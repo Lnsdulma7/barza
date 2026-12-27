@@ -1,0 +1,592 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a2.aeroporto",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Aéroport et voyage en avion"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:aeroporto"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 26 mots et expressions (A2, italien standard), sans leçon. Relecture indépendante (agent relecteur, non natif) : italien standard, vocabulaire courant"
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.volo",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "volo",
+      "fr": "vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il volo per Napoli parte alle dieci.",
+          "fr": "Le vol pour Naples part à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.imbarco",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "imbarco",
+      "fr": "embarquement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'imbarco è al cancello cinque.",
+          "fr": "L'embarquement est à la porte cinq."
+        }
+      ],
+      "forms": {
+        "article": "l'imbarco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.cancello",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "cancello",
+      "fr": "porte d'embarquement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il cancello è lontano.",
+          "fr": "La porte d'embarquement est loin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.controllo",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "controllo",
+      "fr": "contrôle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il controllo è molto lento.",
+          "fr": "Le contrôle est très lent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.ritardo-del-volo",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "ritardo del volo",
+      "fr": "retard du vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il ritardo del volo è di un'ora.",
+          "fr": "Le retard du vol est d'une heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.posto",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "posto",
+      "fr": "place",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mio posto è vicino al finestrino.",
+          "fr": "Ma place est près du hublot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.finestrino",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "finestrino",
+      "fr": "hublot, vitre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Guardo dal finestrino.",
+          "fr": "Je regarde par la vitre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.passeggero",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "passeggero",
+      "fr": "passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il passeggero cerca la sua valigia.",
+          "fr": "Le passager cherche sa valise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.equipaggio",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "equipaggio",
+      "fr": "équipage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'equipaggio è molto gentile.",
+          "fr": "L'équipage est très gentil."
+        }
+      ],
+      "forms": {
+        "article": "l'equipaggio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.decollo",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "decollo",
+      "fr": "décollage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il decollo è alle nove.",
+          "fr": "Le décollage est à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.atterraggio",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "atterraggio",
+      "fr": "atterrissage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'atterraggio è difficile con il vento.",
+          "fr": "L'atterrissage est difficile avec le vent."
+        }
+      ],
+      "forms": {
+        "article": "l'atterraggio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.arrivo",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "arrivo",
+      "fr": "arrivée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'arrivo è previsto alle otto.",
+          "fr": "L'arrivée est prévue à huit heures."
+        }
+      ],
+      "forms": {
+        "article": "l'arrivo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.cambio",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "cambio",
+      "fr": "change",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Faccio il cambio in banca.",
+          "fr": "Je fais le change à la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.cartina",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "cartina",
+      "fr": "carte (plan)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Guardo la cartina della città.",
+          "fr": "Je regarde le plan de la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.guida",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "guida",
+      "fr": "guide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Compro una guida di Roma.",
+          "fr": "J'achète un guide de Rome."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.crociera",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "crociera",
+      "fr": "croisière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Faccio una crociera in estate.",
+          "fr": "Je fais une croisière en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.tenda",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "tenda",
+      "fr": "tente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Monto la tenda vicino al lago.",
+          "fr": "Je monte la tente près du lac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.ostello",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "ostello",
+      "fr": "auberge de jeunesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Dormo in un ostello a Firenze.",
+          "fr": "Je dors dans une auberge de jeunesse à Florence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.chiave-della-camera",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "chiave della camera",
+      "fr": "clé de la chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Lascio la chiave della camera alla reception.",
+          "fr": "Je laisse la clé de la chambre à la réception."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.atterrare",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "atterrare",
+      "fr": "atterrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "L'aereo atterra a mezzogiorno.",
+          "fr": "L'avion atterrit à midi."
+        }
+      ],
+      "forms": {
+        "present": "atterra"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.decollare",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "decollare",
+      "fr": "décoller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "L'aereo decolla in orario.",
+          "fr": "L'avion décolle à l'heure."
+        }
+      ],
+      "forms": {
+        "present": "decolla"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.salutare",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "salutare",
+      "fr": "saluer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Saluto i miei amici alla stazione.",
+          "fr": "Je salue mes amis à la gare."
+        }
+      ],
+      "forms": {
+        "present": "saluto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.aeroporto.fotografare",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "fotografare",
+      "fr": "photographier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Fotografo il tramonto.",
+          "fr": "Je photographie le coucher de soleil."
+        }
+      ],
+      "forms": {
+        "present": "fotografo"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.aeroporto.buon-volo",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "Buon volo!",
+      "fr": "Bon vol !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buon volo e buon viaggio!",
+          "fr": "Bon vol et bon voyage !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.aeroporto.il-volo-e-in-orario",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "Il volo è in orario?",
+      "fr": "Le vol est-il à l'heure ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, il volo è in orario?",
+          "fr": "Excusez-moi, le vol est-il à l'heure ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.aeroporto.dove-ritiro-i-bagagli",
+      "level": "A2",
+      "tags": [
+        "theme:aeroporto"
+      ],
+      "text": "Dove ritiro i bagagli?",
+      "fr": "Où est-ce que je récupère les bagages ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, dove ritiro i bagagli?",
+          "fr": "Excusez-moi, où est-ce que je récupère les bagages ?"
+        }
+      ]
+    }
+  ]
+}

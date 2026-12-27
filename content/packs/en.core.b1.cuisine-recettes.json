@@ -1,0 +1,752 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "en",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "en.core.b1.cuisine-recettes",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Cuisine et recettes"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:cuisine-recettes"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 36 entrées. Relecture indépendante (agent relecteur, non natif) : anglais américain, formes, traductions, exemples et niveau vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.recipe",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "recipe",
+      "fr": "recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "This recipe needs only five simple ingredients.",
+          "fr": "Cette recette ne demande que cinq ingrédients simples."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.ingredient",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "ingredient",
+      "fr": "ingrédient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Please check that you have every ingredient before you start.",
+          "fr": "Vérifiez que vous avez chaque ingrédient avant de commencer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.oven",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "oven",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Heat the oven to 350°F before you start.",
+          "fr": "Faites chauffer le four à 350 °F (180 °C) avant de commencer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.whisk",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "whisk",
+      "fr": "fouet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Use a whisk to beat the eggs until they are light.",
+          "fr": "Utilisez un fouet pour battre les œufs jusqu'à ce qu'ils soient mousseux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.pan",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "pan",
+      "fr": "poêle, casserole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Put a little oil in the pan.",
+          "fr": "Mettez un peu d'huile dans la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.pot",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "pot",
+      "fr": "marmite, casserole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "She filled the pot with water for the pasta.",
+          "fr": "Elle a rempli la marmite d'eau pour les pâtes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.bowl",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "bowl",
+      "fr": "bol, saladier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Mix the eggs and sugar in a large bowl.",
+          "fr": "Mélangez les œufs et le sucre dans un grand saladier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.teaspoon",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "teaspoon",
+      "fr": "cuillère à café",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Add one teaspoon of salt to the water.",
+          "fr": "Ajoutez une cuillère à café de sel dans l'eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.knife",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "knife",
+      "fr": "couteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "knives"
+      },
+      "examples": [
+        {
+          "text": "Be careful, this knife is very sharp.",
+          "fr": "Attention, ce couteau est très tranchant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.cutting-board",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "cutting board",
+      "fr": "planche à découper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Wash the cutting board after cutting raw meat.",
+          "fr": "Lavez la planche à découper après avoir coupé de la viande crue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.flour",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "flour",
+      "fr": "farine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "You need two cups of flour for this cake.",
+          "fr": "Il faut deux tasses de farine pour ce gâteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.dough",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "dough",
+      "fr": "pâte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Let the dough rest for an hour before baking.",
+          "fr": "Laissez reposer la pâte une heure avant de la cuire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.sauce",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "sauce",
+      "fr": "sauce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "The pasta is served with a rich tomato sauce.",
+          "fr": "Les pâtes sont servies avec une riche sauce tomate."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.slice",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "slice",
+      "fr": "tranche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Would you like another slice of cake?",
+          "fr": "Voulez-vous une autre tranche de gâteau ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.pinch",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "pinch",
+      "fr": "pincée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Add a pinch of salt to the soup.",
+          "fr": "Ajoutez une pincée de sel à la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.delicious",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "delicious",
+      "fr": "délicieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Your soup is absolutely delicious.",
+          "fr": "Votre soupe est absolument délicieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.tasty",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "tasty",
+      "fr": "savoureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "The vegetables were fresh and tasty.",
+          "fr": "Les légumes étaient frais et savoureux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.raw",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "raw",
+      "fr": "cru",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Don't eat raw eggs if you are pregnant.",
+          "fr": "Ne mangez pas d'œufs crus si vous êtes enceinte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.spicy",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "spicy",
+      "fr": "épicé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "I can't eat this dish because it is too spicy.",
+          "fr": "Je ne peux pas manger ce plat parce qu'il est trop épicé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.chop",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "chop",
+      "fr": "hacher, couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "First, chop the onions and the garlic.",
+          "fr": "D'abord, hachez les oignons et l'ail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.peel",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "peel",
+      "fr": "éplucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Peel the potatoes and cut them into small pieces.",
+          "fr": "Épluchez les pommes de terre et coupez-les en petits morceaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.slice-up",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "slice up",
+      "fr": "couper en tranches",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Please slice up the bread for the sandwiches.",
+          "fr": "Coupez le pain en tranches pour les sandwichs, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.boil",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "boil",
+      "fr": "faire bouillir, bouillir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Boil the eggs for ten minutes.",
+          "fr": "Faites bouillir les œufs pendant dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.fry",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "fry",
+      "fr": "faire frire, poêler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "I like to fry fish with a little butter.",
+          "fr": "J'aime faire frire le poisson avec un peu de beurre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.bake",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "bake",
+      "fr": "cuire au four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Bake the bread for forty minutes until it is golden.",
+          "fr": "Faites cuire le pain au four quarante minutes jusqu'à ce qu'il soit doré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.roast",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "roast",
+      "fr": "rôtir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "We usually roast a chicken on Sunday.",
+          "fr": "Nous faisons généralement rôtir un poulet le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.stir",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "stir",
+      "fr": "remuer, mélanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Stir the sauce slowly so it doesn't burn.",
+          "fr": "Remuez la sauce doucement pour qu'elle ne brûle pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.pour",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "pour",
+      "fr": "verser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Pour the milk into the bowl and mix well.",
+          "fr": "Versez le lait dans le saladier et mélangez bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.melt",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "melt",
+      "fr": "faire fondre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Melt the butter in a small pan.",
+          "fr": "Faites fondre le beurre dans une petite casserole."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.grate",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "grate",
+      "fr": "râper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Grate the cheese and sprinkle it over the pasta.",
+          "fr": "Râpez le fromage et parsemez-en les pâtes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.en.cuisine-recettes.sprinkle",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "sprinkle",
+      "fr": "saupoudrer, parsemer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Sprinkle a little sugar on top of the cake.",
+          "fr": "Saupoudrez un peu de sucre sur le gâteau."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine-recettes.from-scratch",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "from scratch",
+      "fr": "à partir de zéro, maison",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "She makes her pasta from scratch every week.",
+          "fr": "Elle fait ses pâtes maison toutes les semaines."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine-recettes.a-piece-of-cake",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "a piece of cake",
+      "fr": "simple comme bonjour, fastoche",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "The exam was a piece of cake.",
+          "fr": "L'examen était simple comme bonjour."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine-recettes.to-taste",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "to taste",
+      "fr": "à votre goût",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Add salt and pepper to taste.",
+          "fr": "Ajoutez du sel et du poivre à votre goût."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine-recettes.set-the-table",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "set the table",
+      "fr": "mettre la table",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Could you set the table while I finish cooking?",
+          "fr": "Peux-tu mettre la table pendant que je finis de cuisiner ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.en.cuisine-recettes.cut-down-on",
+      "level": "B1",
+      "tags": [
+        "theme:cuisine-recettes"
+      ],
+      "text": "cut down on",
+      "fr": "réduire sa consommation de",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "The doctor told him to cut down on sugar.",
+          "fr": "Le médecin lui a dit de réduire sa consommation de sucre."
+        }
+      ]
+    }
+  ]
+}
