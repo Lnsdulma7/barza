@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -54,10 +54,18 @@ const IT_THEMES: Record<string, string[]> = {
   itmodo: ['imperativo-lei', 'imperativo-tu', 'condizionale-presente', 'congiuntivo-presente', 'periodo-ipotetico', 'congiuntivo-imperfetto', 'periodo-ipotetico-passato'],
 }
 
+/** Thèmes des leçons de français (`gram.fr.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
+const FR_THEMES: Record<string, string[]> = {
+  frbase: [],
+  frtemps: [],
+  frmode: [],
+}
+
 export function themeOfLesson(id: string): string {
   const [, theme, slug] = id.split('.')
   if (theme === 'en') return Object.entries(EN_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'enstructures'
   if (theme === 'es') return Object.entries(ES_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'esestructuras'
+  if (theme === 'fr') return Object.entries(FR_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'frstructures'
   if (theme === 'ru') return Object.entries(RU_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'rustructures'
   if (theme === 'de') return Object.entries(DE_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'destructuren'
   if (theme === 'it') return Object.entries(IT_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'itstrutture'

@@ -1,0 +1,594 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "fr",
+  "sources": [
+    "en"
+  ],
+  "pack": {
+    "id": "fr.core.a1.vetements",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Les vêtements",
+      "en": "Clothes"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:vetements"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mots et expressions. Relecture indépendante (agent relecteur, non natif) : environ 58 entrées corrigées (genres, pluriels, formes verbales, définitions trop difficiles ou contenant le mot, traductions anglaises précisées, exemples)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.vetements",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "les vêtements",
+      "fr": "Ce qu’on porte pour se couvrir.",
+      "en": "clothes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mes vêtements sont dans l’armoire.",
+          "en": "My clothes are in the wardrobe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.chemise",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "la chemise",
+      "fr": "Vêtement avec un col et des boutons.",
+      "en": "shirt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les chemises"
+      },
+      "examples": [
+        {
+          "text": "Il porte une chemise blanche.",
+          "en": "He is wearing a white shirt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.pantalon",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "le pantalon",
+      "fr": "Vêtement pour les deux jambes.",
+      "en": "pants; trousers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les pantalons"
+      },
+      "examples": [
+        {
+          "text": "Ce pantalon est trop grand.",
+          "en": "These pants are too big."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.robe",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "la robe",
+      "fr": "Vêtement d’une seule pièce pour femme.",
+      "en": "dress",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les robes"
+      },
+      "examples": [
+        {
+          "text": "Elle porte une robe rouge.",
+          "en": "She is wearing a red dress."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.jupe",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "la jupe",
+      "fr": "Vêtement de femme, de la taille aux genoux.",
+      "en": "skirt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les jupes"
+      },
+      "examples": [
+        {
+          "text": "Cette jupe est très courte.",
+          "en": "This skirt is very short."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.pull",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "le pull",
+      "fr": "Vêtement chaud en laine.",
+      "en": "sweater",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les pulls"
+      },
+      "examples": [
+        {
+          "text": "Mets un pull, il fait froid.",
+          "en": "Put on a sweater, it is cold."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.manteau",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "le manteau",
+      "fr": "Vêtement chaud pour l’hiver.",
+      "en": "coat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les manteaux"
+      },
+      "examples": [
+        {
+          "text": "Il porte un long manteau noir.",
+          "en": "He is wearing a long black coat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.veste",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "la veste",
+      "fr": "Vêtement court qu’on met sur les autres.",
+      "en": "jacket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les vestes"
+      },
+      "examples": [
+        {
+          "text": "J’ai oublié ma veste.",
+          "en": "I forgot my jacket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.t-shirt",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "le t-shirt",
+      "fr": "Vêtement léger à manches courtes.",
+      "en": "T-shirt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les t-shirts"
+      },
+      "examples": [
+        {
+          "text": "Il porte un t-shirt bleu.",
+          "en": "He is wearing a blue T-shirt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.chaussures",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "les chaussures",
+      "fr": "Elles protègent les pieds.",
+      "en": "shoes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mes chaussures sont neuves.",
+          "en": "My shoes are new."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.chaussettes",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "les chaussettes",
+      "fr": "Elles couvrent les pieds dans les chaussures.",
+      "en": "socks",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "J’ai perdu une chaussette.",
+          "en": "I lost a sock."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.chapeau",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "le chapeau",
+      "fr": "Il se met sur la tête.",
+      "en": "hat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les chapeaux"
+      },
+      "examples": [
+        {
+          "text": "Il porte un chapeau noir.",
+          "en": "He is wearing a black hat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.echarpe",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "l’écharpe",
+      "fr": "Longue bande de tissu autour du cou.",
+      "en": "scarf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les écharpes"
+      },
+      "examples": [
+        {
+          "text": "Elle porte une écharpe rouge.",
+          "en": "She is wearing a red scarf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.lunettes",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "les lunettes",
+      "fr": "Elles aident à bien voir.",
+      "en": "glasses",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Où sont mes lunettes ?",
+          "en": "Where are my glasses?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.ceinture",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "la ceinture",
+      "fr": "Elle tient le pantalon à la taille.",
+      "en": "belt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les ceintures"
+      },
+      "examples": [
+        {
+          "text": "Il a une ceinture noire.",
+          "en": "He has a black belt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.poche",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "la poche",
+      "fr": "Petit sac cousu dans un vêtement.",
+      "en": "pocket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les poches"
+      },
+      "examples": [
+        {
+          "text": "Mes clés sont dans ma poche.",
+          "en": "My keys are in my pocket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.taille",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "la taille",
+      "fr": "Dimension d’un vêtement.",
+      "en": "size",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les tailles"
+      },
+      "examples": [
+        {
+          "text": "Quelle taille faites-vous ?",
+          "en": "What size are you?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.prix",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "le prix",
+      "fr": "Ce qu’il faut payer.",
+      "en": "price",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les prix"
+      },
+      "examples": [
+        {
+          "text": "Quel est le prix de ce pull ?",
+          "en": "What is the price of this sweater?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.porter",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "porter",
+      "fr": "Avoir sur soi.",
+      "en": "to wear; to carry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "porte",
+        "pres3sg": "porte",
+        "participe": "porté"
+      },
+      "examples": [
+        {
+          "text": "Elle porte une robe bleue.",
+          "en": "She is wearing a blue dress."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.mettre",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "mettre",
+      "fr": "Placer ; enfiler un vêtement.",
+      "en": "to put; to put on",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mets",
+        "pres3sg": "met",
+        "participe": "mis"
+      },
+      "examples": [
+        {
+          "text": "Je mets mon manteau.",
+          "en": "I put on my coat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.essayer",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "essayer",
+      "fr": "Mettre un vêtement pour voir s’il va.",
+      "en": "to try (on)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "essaie",
+        "pres3sg": "essaie",
+        "participe": "essayé"
+      },
+      "examples": [
+        {
+          "text": "Je peux essayer cette veste ?",
+          "en": "Can I try on this jacket?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.neuf",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "neuf",
+      "fr": "Qui vient d’être fait ou acheté.",
+      "en": "new; brand new",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "neuve"
+      },
+      "examples": [
+        {
+          "text": "Mes chaussures sont neuves.",
+          "en": "My shoes are new."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.vetements.cher",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "cher",
+      "fr": "Qui coûte beaucoup d’argent.",
+      "en": "expensive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "chère"
+      },
+      "examples": [
+        {
+          "text": "Ce manteau est trop cher.",
+          "en": "This coat is too expensive."
+        }
+      ]
+    }
+  ]
+}

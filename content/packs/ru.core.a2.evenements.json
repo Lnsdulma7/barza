@@ -1,0 +1,803 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.evenements",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Fêtes, invitations et vie sociale"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:evenements"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire A2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, parties du discours, exemples)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.prazdnik",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "праздник",
+      "fr": "fête, jour férié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Завтра большой праздник.",
+          "fr": "Demain, c'est une grande fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.priglashenie",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "приглашение",
+      "fr": "invitation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я получил приглашение на свадьбу.",
+          "fr": "J'ai reçu une invitation à un mariage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.gost",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "гость",
+      "fr": "invité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "К нам идут гости.",
+          "fr": "Des invités viennent chez nous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.khozyain",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "хозяин",
+      "fr": "hôte, maître de maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Хозяин встречает гостей.",
+          "fr": "L'hôte accueille les invités."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.khozyayka",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "хозяйка",
+      "fr": "hôtesse, maîtresse de maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Хозяйка накрывает на стол.",
+          "fr": "L'hôtesse met la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.svadba",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "свадьба",
+      "fr": "mariage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Свадьба будет летом.",
+          "fr": "Le mariage aura lieu en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.zhenikh",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "жених",
+      "fr": "fiancé, marié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Жених очень волнуется.",
+          "fr": "Le marié est très nerveux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.nevesta",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "невеста",
+      "fr": "fiancée, mariée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Невеста в белом платье.",
+          "fr": "La mariée est en robe blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.podarok",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "подарок",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я выбираю подарок для друга.",
+          "fr": "Je choisis un cadeau pour un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.tost",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "тост",
+      "fr": "toast",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Он произносит красивый тост.",
+          "fr": "Il prononce un beau toast."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.otkrytka",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "открытка",
+      "fr": "carte (de vœux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я пишу открытку.",
+          "fr": "J'écris une carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.pozdravlenie",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "поздравление",
+      "fr": "félicitations, vœux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Спасибо за поздравление!",
+          "fr": "Merci pour vos vœux !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.novyy-god",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "Новый год",
+      "fr": "Nouvel An",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы ждём Новый год.",
+          "fr": "Nous attendons le Nouvel An."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.elka",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "ёлка",
+      "fr": "sapin de Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Дети украшают ёлку.",
+          "fr": "Les enfants décorent le sapin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.rozhdestvo",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "Рождество",
+      "fr": "Noël",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "На Рождество мы собираемся вместе.",
+          "fr": "À Noël, nous nous réunissons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.paskha",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "Пасха",
+      "fr": "Pâques",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "На Пасху мы красим яйца.",
+          "fr": "À Pâques, nous peignons des œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.kontsert",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "концерт",
+      "fr": "concert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мы идём на концерт.",
+          "fr": "Nous allons à un concert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.vecherinka",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "вечеринка",
+      "fr": "soirée, fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У сестры дома вечеринка.",
+          "fr": "Il y a une soirée chez ma sœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.vstrecha",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "встреча",
+      "fr": "rencontre, rendez-vous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Завтра у нас встреча.",
+          "fr": "Demain, nous avons un rendez-vous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.druzya",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "друзья",
+      "fr": "amis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мои друзья живут рядом.",
+          "fr": "Mes amis habitent tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.sosedi",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "соседи",
+      "fr": "voisins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Соседи шумят ночью.",
+          "fr": "Les voisins font du bruit la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.znakomyy",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "знакомый",
+      "fr": "connaissance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой старый знакомый.",
+          "fr": "C'est une vieille connaissance à moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.muzyka",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "музыка",
+      "fr": "musique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Играет весёлая музыка.",
+          "fr": "De la musique joyeuse joue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.pozdravlyat",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "поздравлять",
+      "fr": "féliciter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "поздравляю"
+      },
+      "examples": [
+        {
+          "text": "Я поздравляю тебя с праздником.",
+          "fr": "Je te souhaite une bonne fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.priglashat",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "приглашать",
+      "fr": "inviter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "приглашаю"
+      },
+      "examples": [
+        {
+          "text": "Я приглашаю друзей домой.",
+          "fr": "J'invite des amis chez moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.darit",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "дарить",
+      "fr": "offrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "дарю"
+      },
+      "examples": [
+        {
+          "text": "Я дарю маме цветы.",
+          "fr": "J'offre des fleurs à maman."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.prazdnovat",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "праздновать",
+      "fr": "fêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "праздную"
+      },
+      "examples": [
+        {
+          "text": "Мы празднуем день рождения.",
+          "fr": "Nous fêtons l'anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.vstrechat",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "встречать",
+      "fr": "accueillir, rencontrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "встречаю"
+      },
+      "examples": [
+        {
+          "text": "Я встречаю гостей.",
+          "fr": "J'accueille des invités."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.znakomitsya",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "знакомиться",
+      "fr": "faire connaissance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "знакомлюсь"
+      },
+      "examples": [
+        {
+          "text": "Я знакомлюсь с соседями.",
+          "fr": "Je fais connaissance avec les voisins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.ugoshchat",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "угощать",
+      "fr": "offrir à manger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "угощаю"
+      },
+      "examples": [
+        {
+          "text": "Я угощаю гостей пирогом.",
+          "fr": "Je régale les invités avec une tarte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.sobiratsya",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "собираться",
+      "fr": "se réunir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "собираюсь",
+        "p1": "собираемся"
+      },
+      "examples": [
+        {
+          "text": "Мы собираемся у бабушки.",
+          "fr": "Nous nous réunissons chez grand-mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.evenements.prazdnichnyy",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "праздничный",
+      "fr": "de fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "праздничная"
+      },
+      "examples": [
+        {
+          "text": "На столе праздничный торт.",
+          "fr": "Sur la table, il y a un gâteau de fête."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.evenements.s-dnem-rozhdeniya",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "С днём рождения!",
+      "fr": "Joyeux anniversaire !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "С днём рождения, Саша!",
+          "fr": "Joyeux anniversaire, Sacha !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.evenements.s-novym-godom",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "С Новым годом!",
+      "fr": "Bonne année !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "С Новым годом, друзья!",
+          "fr": "Bonne année, mes amis !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.evenements.pozdravlyayu",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "Поздравляю!",
+      "fr": "Félicitations !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ты сдал экзамен? Поздравляю!",
+          "fr": "Tu as réussi l'examen ? Félicitations !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.evenements.budte-kak-doma",
+      "level": "A2",
+      "tags": [
+        "theme:evenements"
+      ],
+      "text": "Будьте как дома.",
+      "fr": "Faites comme chez vous.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Проходите, будьте как дома.",
+          "fr": "Entrez, faites comme chez vous."
+        }
+      ]
+    }
+  ]
+}

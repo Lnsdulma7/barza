@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.287.21 — 2026-12-27 — Allemand A1 : mots et phrases en plus
+## 0.287.22 — 2026-12-27 — Allemand A1 : mots et phrases en plus
 
 - Allemand A1 : 3 packs (objets du quotidien, verbes, heure et dates), 70 entrées, relus par un agent indépendant ; A1 dépasse 600 entrées.
+
+## 0.287.21 — 2026-12-27 — Roumain C1 : vocabulaire
+
+- Vocabulaire roumain C1 : 8 packs, environ 630 entrées, relus par un agent indépendant.
 
 ## 0.287.20 — 2026-12-27 — Allemand A1, A2 et B1 : plus de phrases
 
