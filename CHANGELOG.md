@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.4 — 2026-12-27 — Italien : 12 scènes B1
+
+- 12 scènes B1 italiennes (relecture indépendante faite).
+
 ## 0.286.3 — 2026-12-27 — Italien : 12 scènes A2 + lieux des scènes A1 corrigés en français
 
 - 12 scènes A2 italiennes (relecture indépendante faite) ; correction du champ lieu (français/anglais) des scènes A1.
