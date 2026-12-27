@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.6 — 2026-12-27 — Allemand B2 : médecine, habitat, alimentation, caractère
+
+- Allemand B2 lot 2 : 4 packs (médecine, habitat, alimentation, caractère), 88 entrées (masqué).
+
 ## 0.285.5 — 2026-12-27 — Allemand : icônes de fêtes redessinées
 
 - Allemand : 9 icônes de fêtes redessinées en origami (validées par Léo), à la place des provisoires.
