@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.281.3 — 2026-12-27 — Allemand : test de niveau A1 à B2
+
+- Allemand (caché) : test de positionnement A1-B2 (48 questions, vocabulaire, grammaire, expressions, écoute), relecture indépendante
+
 ## 0.281.2 — 2026-12-27 — Allemand : packs Société, Environnement, Technique et Droit B2
 
 - Allemand (caché) : 4 packs B2 (société, environnement, technique, droit) avec leçons passif, irréel en wenn, obwohl/trotzdem, génitif ; relecture indépendante
