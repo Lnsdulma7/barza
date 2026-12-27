@@ -1,0 +1,928 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.maison",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Maison"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:maison",
+      "gram:lieu"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 33 mots et expressions de la maison (russe standard), 1 leçon (в et на + le nom en -е) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif, doutes vérifiés sur le web) : 9 corrections (на кухне au lieu de в кухне, exceptions du prépositionnel signalées, exemples de в, телевизор, « premier étage » = rez-de-chaussée en France) ; aller-retour : 1 écart corrigé (étage)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.dom",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "дом",
+      "fr": "maison ; immeuble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой дом большой.",
+          "fr": "Ma maison est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.kvartira",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "квартира",
+      "fr": "appartement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя квартира маленькая.",
+          "fr": "Mon appartement est petit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.komnata",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "комната",
+      "fr": "pièce, chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя комната большая.",
+          "fr": "Ma chambre est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.kukhnya",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "кухня",
+      "fr": "cuisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Кухня маленькая.",
+          "fr": "La cuisine est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.spalnya",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "спальня",
+      "fr": "chambre à coucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Спальня рядом.",
+          "fr": "La chambre à coucher est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.vannaya",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "ванная",
+      "fr": "salle de bains",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ванная рядом.",
+          "fr": "La salle de bains est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.tualet",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "туалет",
+      "fr": "toilettes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где туалет?",
+          "fr": "Où sont les toilettes ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.stol",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "стол",
+      "fr": "table ; bureau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Стол большой.",
+          "fr": "La table est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.stul",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "стул",
+      "fr": "chaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Стул маленький.",
+          "fr": "La chaise est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.krovat",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "кровать",
+      "fr": "lit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Кровать большая.",
+          "fr": "Le lit est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.okno",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "окно",
+      "fr": "fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Окно открыто.",
+          "fr": "La fenêtre est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.dver",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "дверь",
+      "fr": "porte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Дверь закрыта.",
+          "fr": "La porte est fermée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.divan",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "диван",
+      "fr": "canapé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Диван большой.",
+          "fr": "Le canapé est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.shkaf",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "шкаф",
+      "fr": "armoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Шкаф большой.",
+          "fr": "L'armoire est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.lampa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "лампа",
+      "fr": "lampe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Лампа на столе.",
+          "fr": "La lampe est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.televizor",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "телевизор",
+      "fr": "télévision (l'appareil)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Телевизор в комнате.",
+          "fr": "La télévision est dans la chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.kholodilnik",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "холодильник",
+      "fr": "réfrigérateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Холодильник большой.",
+          "fr": "Le réfrigérateur est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.balkon",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "балкон",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Балкон маленький.",
+          "fr": "Le balcon est petit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.klyuch",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "ключ",
+      "fr": "clé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где мой ключ?",
+          "fr": "Où est ma clé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.etazh",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "этаж",
+      "fr": "étage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это первый этаж.",
+          "fr": "C'est le rez-de-chaussée (en russe : « premier étage »)."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.bolshoy",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "большой",
+      "fr": "grand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "большая"
+      },
+      "examples": [
+        {
+          "text": "Дом большой.",
+          "fr": "La maison est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.malenkiy",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "маленький",
+      "fr": "petit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "маленькая"
+      },
+      "examples": [
+        {
+          "text": "Кухня маленькая.",
+          "fr": "La cuisine est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.novyy",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "новый",
+      "fr": "nouveau, neuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "новая"
+      },
+      "examples": [
+        {
+          "text": "Квартира новая.",
+          "fr": "L'appartement est neuf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.staryy",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "старый",
+      "fr": "vieux, ancien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "старая"
+      },
+      "examples": [
+        {
+          "text": "Дом старый.",
+          "fr": "La maison est vieille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.gde",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "где",
+      "fr": "où",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Где ты?",
+          "fr": "Où es-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.zdes",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "здесь",
+      "fr": "ici",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Я здесь.",
+          "fr": "Je suis ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.tam",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "там",
+      "fr": "là-bas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ключ там.",
+          "fr": "La clé est là-bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.ryadom",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "рядом",
+      "fr": "tout près, à côté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Метро рядом.",
+          "fr": "Le métro est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.v",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "в",
+      "fr": "dans, à (un lieu, une ville)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Мы в доме.",
+          "fr": "Nous sommes dans la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.maison.na",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "на",
+      "fr": "sur ; à (certains lieux, comme la cuisine)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Лампа на столе.",
+          "fr": "La lampe est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.maison.gde-tualet",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Где туалет?",
+      "fr": "Où sont les toilettes ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, где туалет?",
+          "fr": "Excusez-moi, où sont les toilettes ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.maison.prokhodite",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Проходите.",
+      "fr": "Entrez, je vous en prie. (poli, ou à plusieurs)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Добро пожаловать! Проходите.",
+          "fr": "Bienvenue ! Entrez, je vous en prie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.maison.chuvstvuyte-sebya",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Чувствуйте себя как дома.",
+      "fr": "Faites comme chez vous.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Проходите и чувствуйте себя как дома.",
+          "fr": "Entrez et faites comme chez vous."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.v-na-lieu",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "fr": "Où ? в et на + le nom en -е",
+      "title": {
+        "fr": "Où ? в et на + le nom en -е"
+      },
+      "teaser": "в доме · на кухне · на столе",
+      "body": {
+        "fr": "- Pour dire **où** quelque chose se trouve, on utilise *в* (dans) ou *на* (sur), puis le nom avec une **terminaison -е**.\n- *дом* → *в доме* · *комната* → *в комнате* · *квартира* → *в квартире* · *стол* → *на столе* · *кухня* → *на кухне*\n- Les noms en -а / -я remplacent leur voyelle finale par *-е* : *комната* → *комнате*.\n- Les noms masculins prennent *-е* à la fin : *дом* → *доме*, *стол* → *столе*.\n- *На* sert aussi pour certains lieux : *на кухне*, *на балконе*. À apprendre avec le mot.\n- Quelques exceptions existent (*в шкафу*, *на двери*, *на кровати*, *в ванной*) : tu les verras plus tard.\n- Pas de verbe : *Мама на кухне.* (« Maman sur la cuisine. » : en russe, on dit *на* pour ce lieu).\n\n| Nom | Où ? |\n|---|---|\n| *дом* | *в доме* |\n| *кухня* | *на кухне* |\n| *комната* | *в комнате* |\n| *стол* | *на столе* |"
+      },
+      "idea": {
+        "fr": "En français, *dans la cuisine* ou *sur la table* ne changent pas le nom. En russe, le nom prend une terminaison particulière pour dire « où » : *в доме*, *на столе*. C'est le cas qu'on appelle prépositionnel, et la terminaison est le plus souvent *-е*."
+      },
+      "examples": [
+        {
+          "text": "Мама на кухне.",
+          "fr": "Maman est dans la cuisine."
+        },
+        {
+          "text": "Лампа на столе.",
+          "fr": "La lampe est sur la table."
+        },
+        {
+          "text": "Мы в доме.",
+          "fr": "Nous sommes dans la maison."
+        },
+        {
+          "text": "Я в комнате.",
+          "fr": "Je suis dans la chambre."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *в* ou *на* pour dire « où », ne laisse pas le nom tel quel : *в дом* est faux, on dit *в доме*."
+      },
+      "exercises": [
+        "ex.ru.vna-01",
+        "ex.ru.vna-02",
+        "ex.ru.vna-03",
+        "ex.ru.vna-04",
+        "ex.ru.vna-05",
+        "ex.ru.vna-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vna-01",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мы в {{доме}}.",
+      "fr": "Nous sommes dans la maison.",
+      "accept": {
+        "1": [
+          "доме"
+        ]
+      },
+      "explain": {
+        "fr": "*Дом* → *в доме* (terminaison -е)."
+      },
+      "see": [
+        "gram.ru.v-na-lieu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vna-02",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мама на {{кухне}}.",
+      "fr": "Maman est dans la cuisine.",
+      "accept": {
+        "1": [
+          "кухне"
+        ]
+      },
+      "explain": {
+        "fr": "*Кухня* → *на кухне* (on dit *на* pour la cuisine ; -я devient -е)."
+      },
+      "see": [
+        "gram.ru.v-na-lieu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vna-03",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ключ на {{столе}}.",
+      "fr": "La clé est sur la table.",
+      "accept": {
+        "1": [
+          "столе"
+        ]
+      },
+      "explain": {
+        "fr": "*Стол* → *на столе*."
+      },
+      "see": [
+        "gram.ru.v-na-lieu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vna-04",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я в {{комнате}}.",
+      "fr": "Je suis dans la chambre.",
+      "accept": {
+        "1": [
+          "комнате"
+        ]
+      },
+      "explain": {
+        "fr": "*Комната* → *в комнате*."
+      },
+      "see": [
+        "gram.ru.v-na-lieu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vna-05",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мы в {{квартире}}.",
+      "fr": "Nous sommes dans l'appartement.",
+      "accept": {
+        "1": [
+          "квартире"
+        ]
+      },
+      "explain": {
+        "fr": "*Квартира* → *в квартире*."
+      },
+      "see": [
+        "gram.ru.v-na-lieu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vna-06",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Лампа {{на}} столе.",
+      "fr": "La lampe est sur la table.",
+      "accept": {
+        "1": [
+          "на"
+        ]
+      },
+      "explain": {
+        "fr": "*На* = « sur » (une surface) : *на столе*."
+      },
+      "see": [
+        "gram.ru.v-na-lieu"
+      ]
+    }
+  ]
+}
