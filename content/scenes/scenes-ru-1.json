@@ -1,0 +1,959 @@
+{
+  "version": "1.0.0",
+  "pack": "core.ru.a1",
+  "note": "Scènes de la session du jour en russe (A1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.ru.znakomstvo",
+      "title": "Знакомство",
+      "where": {
+        "fr": "Sous le chêne de Mikhaïlovskoïe",
+        "en": "Under the oak in Mikhailovskoye"
+      },
+      "words": [
+        "exp.ru.salutations.zdravstvuyte",
+        "exp.ru.salutations.menya-zovut",
+        "exp.ru.salutations.ochen-priyatno",
+        "exp.ru.salutations.privet",
+        "exp.ru.salutations.kak-tebya-zovut"
+      ],
+      "lines": [
+        {
+          "who": "timofei",
+          "text": "[Здравствуйте]! [Меня зовут] Тимофей.",
+          "fr": "Bonjour ! Je m’appelle Timofeï.",
+          "refs": [
+            "exp.ru.salutations.zdravstvuyte",
+            "exp.ru.salutations.menya-zovut"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "[Очень приятно], Тимофей. Я Зоя.",
+          "fr": "Enchantée, Timofeï. Je suis Zoïa.",
+          "refs": [
+            "exp.ru.salutations.ochen-priyatno"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "[Привет], Тимофей!",
+          "fr": "Salut, Timofeï !",
+          "refs": [
+            "exp.ru.salutations.privet"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "zoia",
+          "text": "[Как тебя зовут], милая?",
+          "fr": "Comment tu t’appelles, ma chère ?",
+          "refs": [
+            "exp.ru.salutations.kak-tebya-zovut"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Меня зовут Арина.",
+          "fr": "Je m’appelle Arina.",
+          "refs": [],
+          "mood": "parle"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.spasibo",
+      "title": "Спасибо!",
+      "where": {
+        "fr": "Chez Zoïa, à Koukoboï",
+        "en": "At Zoya’s, Kukoboy"
+      },
+      "words": [
+        "exp.ru.salutations.dobro-pozhalovat",
+        "exp.ru.salutations.spasibo",
+        "exp.ru.salutations.ne-za-chto",
+        "exp.ru.salutations.izvinite",
+        "exp.ru.salutations.do-svidaniya"
+      ],
+      "lines": [
+        {
+          "who": "zoia",
+          "text": "[Добро пожаловать]! Заходи, Арина.",
+          "fr": "Bienvenue ! Entre, Arina.",
+          "refs": [
+            "exp.ru.salutations.dobro-pozhalovat"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "[Спасибо], Зоя! Какой тёплый дом.",
+          "fr": "Merci, Zoïa ! Quelle maison chaleureuse.",
+          "refs": [
+            "exp.ru.salutations.spasibo"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "zoia",
+          "text": "[Не за что]. Садись.",
+          "fr": "De rien. Assieds-toi.",
+          "refs": [
+            "exp.ru.salutations.ne-za-chto"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "[Извините], я опоздала.",
+          "fr": "Excusez-moi, je suis en retard.",
+          "refs": [
+            "exp.ru.salutations.izvinite"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Ничего. Вот чай.",
+          "fr": "Ce n’est rien. Voici du thé.",
+          "refs": []
+        },
+        {
+          "who": "arina",
+          "text": "Вкусно! Мне пора. [До свидания]!",
+          "fr": "Délicieux ! Je dois partir. Au revoir !",
+          "refs": [
+            "exp.ru.salutations.do-svidaniya"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "zoia",
+          "text": "Приходи ещё.",
+          "fr": "Reviens bientôt.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.kak-dela",
+      "title": "Как дела?",
+      "where": {
+        "fr": "Sur la place de Palekh",
+        "en": "On the square in Palekh"
+      },
+      "words": [
+        "exp.ru.salutations.dobroe-utro",
+        "exp.ru.salutations.kak-dela",
+        "exp.ru.salutations.normalno",
+        "exp.ru.salutations.vsyo-khorosho",
+        "exp.ru.salutations.poka"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "[Доброе утро], Тимофей! [Как дела]?",
+          "fr": "Bonjour, Timofeï ! Comment ça va ?",
+          "refs": [
+            "exp.ru.salutations.dobroe-utro",
+            "exp.ru.salutations.kak-dela"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "[Нормально], спасибо. А у тебя?",
+          "fr": "Ça va, merci. Et toi ?",
+          "refs": [
+            "exp.ru.salutations.normalno"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "[Всё хорошо]! Сегодня я играю на гармошке.",
+          "fr": "Tout va bien ! Aujourd’hui, je joue de l’accordéon.",
+          "refs": [
+            "exp.ru.salutations.vsyo-khorosho"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "Здорово! Я люблю музыку.",
+          "fr": "Super ! J’aime la musique.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "rinat",
+          "text": "Тогда приходи вечером.",
+          "fr": "Alors viens ce soir.",
+          "refs": []
+        },
+        {
+          "who": "timofei",
+          "text": "Хорошо. До вечера! [Пока]!",
+          "fr": "D’accord. À ce soir ! Salut !",
+          "refs": [
+            "exp.ru.salutations.poka"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.semya-1",
+      "title": "Моя семья",
+      "where": {
+        "fr": "Dans la maison d’Arina, à Kostroma",
+        "en": "At Arina’s house, Kostroma"
+      },
+      "words": [
+        "voc.ru.famille.mama",
+        "voc.ru.famille.papa",
+        "voc.ru.famille.brat",
+        "voc.ru.famille.sestra",
+        "voc.ru.famille.babushka"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Это фото. Это моя [мама], а это мой [папа].",
+          "fr": "C’est une photo. Voici ma maman, et voici mon papa.",
+          "refs": [
+            "voc.ru.famille.mama",
+            "voc.ru.famille.papa"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "А это кто?",
+          "fr": "Et ça, c’est qui ?",
+          "refs": [],
+          "mood": "pensif"
+        },
+        {
+          "who": "arina",
+          "text": "Это мой [брат] и моя [сестра].",
+          "fr": "Voici mon frère et ma sœur.",
+          "refs": [
+            "voc.ru.famille.brat",
+            "voc.ru.famille.sestra"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "А эта женщина?",
+          "fr": "Et cette femme ?",
+          "refs": []
+        },
+        {
+          "who": "arina",
+          "text": "Это моя [бабушка]. Она живёт в Костроме.",
+          "fr": "C’est ma grand-mère. Elle habite à Kostroma.",
+          "refs": [
+            "voc.ru.famille.babushka"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "У тебя большая семья!",
+          "fr": "Tu as une grande famille !",
+          "refs": [],
+          "mood": "surpris"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.semya-2",
+      "title": "Большая семья",
+      "where": {
+        "fr": "Au bord de la rivière, en Iakoutie",
+        "en": "By the river, Yakutia"
+      },
+      "words": [
+        "voc.ru.famille.semya",
+        "voc.ru.famille.roditeli",
+        "voc.ru.famille.zhit",
+        "voc.ru.famille.dedushka",
+        "voc.ru.famille.drug"
+      ],
+      "lines": [
+        {
+          "who": "olga",
+          "text": "У тебя есть [семья], Аял?",
+          "fr": "Tu as une famille, Aïal ?",
+          "refs": [
+            "voc.ru.famille.semya"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Да. Мои [родители] [живут] в Якутске.",
+          "fr": "Oui. Mes parents habitent à Iakoutsk.",
+          "refs": [
+            "voc.ru.famille.roditeli",
+            "voc.ru.famille.zhit"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "А где живёт твой [дедушка]?",
+          "fr": "Et où habite ton grand-père ?",
+          "refs": [
+            "voc.ru.famille.dedushka"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "На севере, у реки. Он мой лучший [друг].",
+          "fr": "Dans le nord, près de la rivière. C’est mon meilleur ami.",
+          "refs": [
+            "voc.ru.famille.drug"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "olga",
+          "text": "Как хорошо!",
+          "fr": "Comme c’est bien !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.zavtrak",
+      "title": "Завтрак",
+      "where": {
+        "fr": "Chez Zoïa, à Koukoboï",
+        "en": "At Zoya’s, Kukoboy"
+      },
+      "words": [
+        "voc.ru.nourriture.khleb",
+        "voc.ru.nourriture.syr",
+        "voc.ru.nourriture.moloko",
+        "voc.ru.nourriture.yaytso",
+        "voc.ru.nourriture.voda"
+      ],
+      "lines": [
+        {
+          "who": "zoia",
+          "text": "Садись, Тимофей. Вот [хлеб] и [сыр].",
+          "fr": "Assieds-toi, Timofeï. Voici du pain et du fromage.",
+          "refs": [
+            "voc.ru.nourriture.khleb",
+            "voc.ru.nourriture.syr"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Спасибо! А есть [молоко]?",
+          "fr": "Merci ! Et y a-t-il du lait ?",
+          "refs": [
+            "voc.ru.nourriture.moloko"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Есть. Вот молоко и одно [яйцо].",
+          "fr": "Oui. Voici du lait et un œuf.",
+          "refs": [
+            "voc.ru.nourriture.yaytso"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "А [воды] можно?",
+          "fr": "Et de l’eau, c’est possible ?",
+          "refs": [
+            "voc.ru.nourriture.voda"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Конечно! Пей и ешь.",
+          "fr": "Bien sûr ! Bois et mange.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.obed",
+      "title": "Обед",
+      "where": {
+        "fr": "Dans la cuisine d’Arina, à Kostroma",
+        "en": "In Arina’s kitchen, Kostroma"
+      },
+      "words": [
+        "exp.ru.nourriture.khochu-est",
+        "voc.ru.nourriture.borshch",
+        "voc.ru.nourriture.pelmeni",
+        "voc.ru.alphabet.chay",
+        "voc.ru.nourriture.vkusno"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Привет! [Я хочу есть]. Что у нас сегодня?",
+          "fr": "Salut ! J’ai faim. Qu’est-ce qu’on mange aujourd’hui ?",
+          "refs": [
+            "exp.ru.nourriture.khochu-est"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Сегодня [борщ] и [пельмени].",
+          "fr": "Aujourd’hui, il y a du bortsch et des pelmenis.",
+          "refs": [
+            "voc.ru.nourriture.borshch",
+            "voc.ru.nourriture.pelmeni"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "rinat",
+          "text": "Отлично! А [чай] есть?",
+          "fr": "Super ! Et y a-t-il du thé ?",
+          "refs": [
+            "voc.ru.alphabet.chay"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Конечно. Попробуй борщ.",
+          "fr": "Bien sûr. Goûte le bortsch.",
+          "refs": []
+        },
+        {
+          "who": "rinat",
+          "text": "Ммм, как [вкусно]!",
+          "fr": "Mmm, que c’est bon !",
+          "refs": [
+            "voc.ru.nourriture.vkusno"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "Я рада!",
+          "fr": "J’en suis ravie !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.rynok",
+      "title": "Сколько это стоит?",
+      "where": {
+        "fr": "Au marché de Palekh",
+        "en": "At the market in Palekh"
+      },
+      "words": [
+        "exp.ru.nombres.skolko-stoit",
+        "voc.ru.nombres.dva",
+        "voc.ru.nombres.tri",
+        "voc.ru.nombres.pyat",
+        "voc.ru.nombres.desyat"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Здравствуйте! [Сколько это стоит]?",
+          "fr": "Bonjour ! Combien ça coûte ?",
+          "refs": [
+            "exp.ru.nombres.skolko-stoit"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Яблоко — [два] рубля. Груша — [три] рубля.",
+          "fr": "Une pomme, c’est deux roubles. Une poire, c’est trois roubles.",
+          "refs": [
+            "voc.ru.nombres.dva",
+            "voc.ru.nombres.tri"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Дайте, пожалуйста, [пять] яблок.",
+          "fr": "Donnez-moi cinq pommes, s’il vous plaît.",
+          "refs": [
+            "voc.ru.nombres.pyat"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Хорошо. Всего [десять] рублей.",
+          "fr": "D’accord. Ça fait dix roubles en tout.",
+          "refs": [
+            "voc.ru.nombres.desyat"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Вот, пожалуйста. Спасибо!",
+          "fr": "Tenez, s’il vous plaît. Merci !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.gorod",
+      "title": "В городе",
+      "where": {
+        "fr": "Dans le centre de Novgorod",
+        "en": "In central Novgorod"
+      },
+      "words": [
+        "voc.ru.lieux.gorod",
+        "voc.ru.lieux.ploshchad",
+        "voc.ru.lieux.rynok",
+        "voc.ru.lieux.pochta",
+        "voc.ru.lieux.vokzal"
+      ],
+      "lines": [
+        {
+          "who": "aial",
+          "text": "Я первый раз в этом [городе]. Что здесь есть?",
+          "fr": "C’est la première fois que je viens dans cette ville. Qu’y a-t-il ici ?",
+          "refs": [
+            "voc.ru.lieux.gorod"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "timofei",
+          "text": "Здесь большая [площадь]. Там [рынок].",
+          "fr": "Il y a ici une grande place. Là-bas, le marché.",
+          "refs": [
+            "voc.ru.lieux.ploshchad",
+            "voc.ru.lieux.rynok"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "А [почта] далеко?",
+          "fr": "Et la poste, c’est loin ?",
+          "refs": [
+            "voc.ru.lieux.pochta"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Нет, близко. А [вокзал] на другой улице.",
+          "fr": "Non, c’est près. Et la gare est dans une autre rue.",
+          "refs": [
+            "voc.ru.lieux.vokzal"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Спасибо! Я иду на почту.",
+          "fr": "Merci ! Je vais à la poste.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.kak-projti",
+      "title": "Как пройти?",
+      "where": {
+        "fr": "Dans une rue de Novgorod",
+        "en": "In a street in Novgorod"
+      },
+      "words": [
+        "exp.ru.lieux.kak-projti",
+        "voc.ru.lieux.pryamo",
+        "voc.ru.lieux.ulitsa",
+        "voc.ru.lieux.nalevo",
+        "voc.ru.lieux.napravo"
+      ],
+      "lines": [
+        {
+          "who": "aial",
+          "text": "Извините, [как пройти на вокзал]?",
+          "fr": "Excusez-moi, comment aller à la gare ?",
+          "refs": [
+            "exp.ru.lieux.kak-projti"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Идите [прямо] по этой [улице]. Потом [налево].",
+          "fr": "Allez tout droit dans cette rue. Puis à gauche.",
+          "refs": [
+            "voc.ru.lieux.pryamo",
+            "voc.ru.lieux.ulitsa",
+            "voc.ru.lieux.nalevo"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Налево, а потом?",
+          "fr": "À gauche, et ensuite ?",
+          "refs": [],
+          "mood": "pensif"
+        },
+        {
+          "who": "olga",
+          "text": "Потом [направо]. Вокзал там.",
+          "fr": "Ensuite, à droite. La gare est là-bas.",
+          "refs": [
+            "voc.ru.lieux.napravo"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Большое спасибо!",
+          "fr": "Merci beaucoup !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.dom",
+      "title": "Мой дом",
+      "where": {
+        "fr": "Dans la maison de Zoïa, à Koukoboï",
+        "en": "In Zoya’s house, Kukoboy"
+      },
+      "words": [
+        "voc.ru.maison.dom",
+        "voc.ru.maison.kukhnya",
+        "voc.ru.maison.komnata",
+        "voc.ru.maison.okno",
+        "voc.ru.maison.dver"
+      ],
+      "lines": [
+        {
+          "who": "zoia",
+          "text": "Вот мой [дом]. Проходи!",
+          "fr": "Voici ma maison. Entre !",
+          "refs": [
+            "voc.ru.maison.dom"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "Какая большая [кухня]!",
+          "fr": "Quelle grande cuisine !",
+          "refs": [
+            "voc.ru.maison.kukhnya"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "zoia",
+          "text": "А это [комната] для гостей.",
+          "fr": "Et ça, c’est la chambre d’amis.",
+          "refs": [
+            "voc.ru.maison.komnata"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "В комнате есть [окно].",
+          "fr": "Il y a une fenêtre dans la chambre.",
+          "refs": [
+            "voc.ru.maison.okno"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Да, а вот [дверь] на балкон.",
+          "fr": "Oui, et voici la porte du balcon.",
+          "refs": [
+            "voc.ru.maison.dver"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Мне нравится твой дом.",
+          "fr": "J’aime ta maison.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.pogoda",
+      "title": "Какая погода?",
+      "where": {
+        "fr": "Au bord de la Volga, à Kostroma",
+        "en": "On the Volga shore, Kostroma"
+      },
+      "words": [
+        "exp.ru.meteo.kakaya-pogoda",
+        "voc.ru.meteo.sneg",
+        "exp.ru.meteo.mne-kholodno",
+        "voc.ru.meteo.dozhd",
+        "voc.ru.meteo.solntse"
+      ],
+      "lines": [
+        {
+          "who": "timofei",
+          "text": "[Какая сегодня погода]?",
+          "fr": "Quel temps fait-il aujourd’hui ?",
+          "refs": [
+            "exp.ru.meteo.kakaya-pogoda"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Идёт [снег]. [Мне холодно].",
+          "fr": "Il neige. J’ai froid.",
+          "refs": [
+            "voc.ru.meteo.sneg",
+            "exp.ru.meteo.mne-kholodno"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "А вчера был [дождь].",
+          "fr": "Et hier, il a plu.",
+          "refs": [
+            "voc.ru.meteo.dozhd"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Да, а завтра будет [солнце].",
+          "fr": "Oui, et demain il y aura du soleil.",
+          "refs": [
+            "voc.ru.meteo.solntse"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "Тогда пойдём гулять завтра!",
+          "fr": "Alors allons nous promener demain !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.odezhda",
+      "title": "Скоро зима",
+      "where": {
+        "fr": "Chez Zoïa, à Koukoboï",
+        "en": "At Zoya’s, Kukoboy"
+      },
+      "words": [
+        "voc.ru.meteo.zima",
+        "voc.ru.vetements.shapka",
+        "voc.ru.vetements.sharf",
+        "voc.ru.vetements.perchatki",
+        "voc.ru.vetements.kurtka"
+      ],
+      "lines": [
+        {
+          "who": "zoia",
+          "text": "Скоро [зима]. Надень [шапку] и [шарф].",
+          "fr": "L’hiver arrive bientôt. Mets un bonnet et une écharpe.",
+          "refs": [
+            "voc.ru.meteo.zima",
+            "voc.ru.vetements.shapka",
+            "voc.ru.vetements.sharf"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "А [перчатки] где?",
+          "fr": "Et mes gants, où sont-ils ?",
+          "refs": [
+            "voc.ru.vetements.perchatki"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "zoia",
+          "text": "Вот они. И тёплая [куртка] тоже.",
+          "fr": "Les voici. Et aussi une veste chaude.",
+          "refs": [
+            "voc.ru.vetements.kurtka"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Спасибо, Зоя!",
+          "fr": "Merci, Zoïa !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.zdorove",
+      "title": "Мне плохо",
+      "where": {
+        "fr": "Chez Zoïa, à Koukoboï",
+        "en": "At Zoya’s, Kukoboy"
+      },
+      "words": [
+        "exp.ru.corps.mne-ploho",
+        "exp.ru.corps.u-menya-bolit-spina",
+        "voc.ru.corps.bolnoy",
+        "voc.ru.corps.vrach",
+        "voc.ru.corps.golova"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "[Мне плохо]. [У меня болит спина].",
+          "fr": "Je me sens mal. J’ai mal au dos.",
+          "refs": [
+            "exp.ru.corps.mne-ploho",
+            "exp.ru.corps.u-menya-bolit-spina"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "zoia",
+          "text": "Ты [болен], Ринат? Нужен [врач].",
+          "fr": "Tu es malade, Rinat ? Il te faut un médecin.",
+          "refs": [
+            "voc.ru.corps.bolnoy",
+            "voc.ru.corps.vrach"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Да. И [голова] тоже болит.",
+          "fr": "Oui. Et la tête me fait mal aussi.",
+          "refs": [
+            "voc.ru.corps.golova"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Сейчас придёт врач. Лежи.",
+          "fr": "Le médecin arrive tout de suite. Reste couché.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.vokzal",
+      "title": "На вокзале",
+      "where": {
+        "fr": "À la gare de Iaroslavl",
+        "en": "At the Yaroslavl station"
+      },
+      "words": [
+        "exp.ru.transports.odin-bilet-do",
+        "voc.ru.alphabet.bilet",
+        "voc.ru.lieux.poezd",
+        "voc.ru.transports.avtobus",
+        "voc.ru.transports.stantsiya"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "[Один билет до Москвы], пожалуйста.",
+          "fr": "Un billet pour Moscou, s’il vous plaît.",
+          "refs": [
+            "exp.ru.transports.odin-bilet-do"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Вот ваш [билет]. [Поезд] отправляется в десять.",
+          "fr": "Voici votre billet. Le train part à dix heures.",
+          "refs": [
+            "voc.ru.alphabet.bilet",
+            "voc.ru.lieux.poezd"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Спасибо! А [автобус] до [станции] метро ходит?",
+          "fr": "Merci ! Et y a-t-il un bus jusqu’à la station de métro ?",
+          "refs": [
+            "voc.ru.transports.avtobus",
+            "voc.ru.transports.stantsiya"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Да, остановка рядом.",
+          "fr": "Oui, l’arrêt est tout près.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.chitat",
+      "title": "Что ты делаешь?",
+      "where": {
+        "fr": "Sous le chêne de Mikhaïlovskoïe",
+        "en": "Under the oak in Mikhailovskoye"
+      },
+      "words": [
+        "voc.ru.verbes.chitat",
+        "voc.ru.verbes.ponimat",
+        "exp.ru.verbes.ya-ne-znayu",
+        "voc.ru.verbes.pisat",
+        "voc.ru.verbes.govorit"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Что ты делаешь, Тимофей?",
+          "fr": "Que fais-tu, Timofeï ?",
+          "refs": []
+        },
+        {
+          "who": "timofei",
+          "text": "Я [читаю] письмо на бересте.",
+          "fr": "Je lis une lettre sur de l’écorce de bouleau.",
+          "refs": [
+            "voc.ru.verbes.chitat"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Ты [понимаешь], что там написано?",
+          "fr": "Tu comprends ce qui y est écrit ?",
+          "refs": [
+            "voc.ru.verbes.ponimat"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "timofei",
+          "text": "[Я не знаю]. Но я учусь.",
+          "fr": "Je ne sais pas. Mais j’apprends.",
+          "refs": [
+            "exp.ru.verbes.ya-ne-znayu"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Я тоже хочу [писать] так.",
+          "fr": "Moi aussi, je veux écrire comme ça.",
+          "refs": [
+            "voc.ru.verbes.pisat"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Тогда давай [говорить] по-русски.",
+          "fr": "Alors parlons russe.",
+          "refs": [
+            "voc.ru.verbes.govorit"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}
