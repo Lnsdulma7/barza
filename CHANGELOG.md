@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.285.22 — 2026-12-27 — Russe : packs B2 Société, Science, Affaires, Débat (langue encore cachée)
+
+- Quatre packs B2 (société et citoyenneté, science et recherche, affaires et gestion, débat et argumentation), ~107 entrées, leçons sur le participe présent, le gérondif, хотя / несмотря на et le passif ; 25 exercices.
+- Relecture indépendante (non native) et aller-retour de traduction à l'aveugle.
+
 ## 0.285.21 — 2026-12-27 — Allemand : scènes et histoires B2
 
 - Allemand B2 : 8 scènes et 3 histoires, relues par un agent indépendant.
