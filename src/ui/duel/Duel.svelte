@@ -152,7 +152,7 @@
 
 <svelte:window onkeydown={onKey} />
 
-<section class="duel">
+<section class="duel" class:gf={phase === 'jeu'}>
   {#if phase === 'jeu' && q && boss}
     <div class="top">
       <button class="close" aria-label={t('duel.quitter')} onclick={quit}>✕</button>
@@ -200,7 +200,7 @@
             {:else}<span class="muted s13">{t('duel.touchezMots')}</span>{/each}
           </div>
           <div class="tiles">
-            {#each q.tiles! as tile, k}<button class="tile" lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>{/each}
+            {#each q.tiles! as tile, k}<button class="tile" class:used={placed.includes(k)} lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>{/each}
           </div>
         {:else}
           <input bind:this={input} class="inp" lang="ro" bind:value={typed} disabled={!!verdict} autocomplete="off" autocapitalize="off" spellcheck="false"

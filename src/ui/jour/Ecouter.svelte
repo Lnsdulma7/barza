@@ -47,7 +47,7 @@
   onDestroy(() => { run++; stopSpeech() })
 </script>
 
-<section class="ecoute">
+<section class="ecoute gf">
   <Stepper phase={1} onquit={() => leave(onquit)} />
   <div class="head">
     <h1 lang={getTargetLang()}>{scene.title}</h1>

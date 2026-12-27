@@ -53,6 +53,7 @@
   import { lanternKeep, lanternStart, type Protection } from '../../engine/objets'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
   import { heartsRefund } from '../../engine/hearts'
+  import CoeursCompte from '../coeurs/CoeursCompte.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
@@ -409,11 +410,11 @@
   </section>
 {:else if q}
   <!-- S1 · Question -->
-  <section class="session">
+  <section class="session gf">
     <div class="top">
       <!-- Super boss : pas de compteur de questions, seule la barre de vie du boss compte. -->
       {#if sb}
-        <span class="grow"></span>
+        <span class="grow coeurs-boss">{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={30} />{/if}</span>
       {:else}
         <div class="progress" role="progressbar" aria-label={t('quiz.progression')} aria-valuemin="0" aria-valuemax={totalQ} aria-valuenow={Math.min(done, totalQ)}>
           <div style:width="{(Math.min(done, totalQ) / Math.max(1, totalQ)) * 100}%" class:full={rattrapage}></div>
@@ -421,8 +422,9 @@
         {#if rattrapage}
           <span class="count ratt" aria-live="polite">{t('quiz.rattrapage.compteur', { n: Math.min(retryDone + 1, retryTotal), total: retryTotal })}</span>
         {:else}
-        <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}{Math.min(done, totalQ)}/{totalQ}</span>
+        <span class="count">{#if practice.current?.fete}<img class="fete-ico" src={feteIcon(practice.current.fete.icone)} alt="" width="20" height="20" />{/if}</span>
         {/if}
+        <CoeursCompte />
       {/if}
       <button class="icon" aria-label={t('quiz.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -434,14 +436,6 @@
     {#if sb && sbCity}
       <BossVie name={sbCity.superBoss.name} sprite={bossSprite(sbCity.superBoss.id, sbMood)} alt={sbCity.superBoss.name} {fight} hit={bossHit} />
     {/if}
-    <div class="meta">
-      <span class="meta-l">
-        <!-- Super boss : le nom est déjà sur la carte du boss, pas de titre au-dessus des cœurs. -->
-        {#if !sb}<span class="muted small12">{practice.current ? practice.current.title : t('quiz.titreParDefaut')}{isRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}{item ? ` · ${item.level}` : ''}</span>{/if}
-        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
-      </span>
-      <Combo {since} />
-    </div>
     <div class="ghost-l"><FantomeChip kind="quiz" {since} tick={done} /></div>
     <ObjetsBarre {obj} qKey={verdict || cut ? undefined : q.key} started={done > 0 || !!verdict} onlantern={onLantern} onsword={onSword} place="quiz" onspice={onSpice} />
     {#if obj.has('sablier') && !cut}
@@ -449,7 +443,8 @@
     {/if}
 
     <div class="prompt">
-      <Consigne text={q.instruction} />
+      <div class="cons-l"><Consigne text={isRetry(q) ? `${q.instruction} · ${t('quiz.deuxiemeEssai')}` : q.instruction} /><Combo {since} /></div>
+      <div class="corps">
       {#if q.cloze}
         <p lang={langue} class="cloze">{q.cloze.before}<span class="hole">{typed || '…'}</span>{q.cloze.after}</p>
         <span class="muted small14 center-t">« {q.cloze.translation} » · {t('quiz.cloze.forme')} : <b lang={langue}>{q.cloze.hint}</b></span>
@@ -460,12 +455,13 @@
       {:else if q.promptLang === 'ro'}
         <div class="with-listen">
           {@render listen(q.speak)}
-          <span lang={langue} class="big-prompt">{q.prompt}</span>
+          <span lang={langue} class="big-prompt" class:mot={q.prompt.length < 15} class:long={q.prompt.length > 45}>{q.prompt}</span>
         </div>
       {:else}
-        <span class="big-prompt">{frNb(q.prompt)}</span>
+        <span class="big-prompt" class:mot={q.prompt.length < 15} class:long={q.prompt.length > 45}>{frNb(q.prompt)}</span>
       {/if}
       {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang={langue}>« {hint}… »</b></span>{/if}
+      </div>
     </div>
 
     <div class="spacer"></div>
@@ -494,16 +490,15 @@
         {/if}
         <div class="tiles">
           {#each q.tiles as tile, i}
-            <button class="tile" lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tile}</button>
+            <button class="tile" class:used={placed.includes(i)} lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tile}</button>
           {/each}
         </div>
       {:else}
         <label class="field">
           <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
           <input bind:this={input} bind:value={typed} lang={langue} autocomplete="off" autocapitalize="off" spellcheck="false"
-            {...{ autocorrect: 'off' }} />
+            placeholder={t('quiz.saisie.taReponse')} {...{ autocorrect: 'off' }} />
         </label>
-        {#if langue === 'ro'}<span class="muted small12">{t('quiz.saisie.diacritiques')}</span>{/if}
       {/if}
     {/if}
 
@@ -581,7 +576,6 @@
 <style>
   .ghost-l:empty { display: none; }
   .ghost-l { display: flex; }
-  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .center { text-align: center; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
@@ -603,7 +597,6 @@
   .count { display: inline-flex; align-items: center; gap: 6px; }
   .fete-ico { image-rendering: pixelated; }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
-  .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 999px; padding: 3px 10px; }
 
   .deaf { width: 84px; height: 84px; border-radius: 50%; background: var(--ocre); border: none; display: grid; place-items: center; cursor: pointer; }

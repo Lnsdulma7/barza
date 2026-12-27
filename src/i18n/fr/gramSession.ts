@@ -25,8 +25,6 @@ export const gramSession = {
     accueil: 'Retour à l’accueil',
   },
   quitterLabel: 'Quitter les exercices',
-  rappel: 'Rappel',
-  lecon: 'Leçon',
   deuxiemeEssai: 'deuxième essai',
   bienVu: 'Bien vu !',
   tuAsTouche: 'Tu as touché',

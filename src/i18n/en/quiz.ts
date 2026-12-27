@@ -1,6 +1,5 @@
 // Quiz: play screen and setup.
 export const quiz = {
-  titreParDefaut: 'Quiz',
   preparation: 'Preparing the quiz…',
   progression: 'Progress',
   propositions: 'Choices',
@@ -49,7 +48,6 @@ export const quiz = {
   },
   saisie: {
     taReponse: 'Your answer',
-    diacritiques: 'Diacritics count: ș and ț with a comma.',
     lettres: 'Special letters',
     valider: 'Check',
     jeNeSaisPas: 'I don’t know',

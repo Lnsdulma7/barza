@@ -1,8 +1,15 @@
 # Changelog
 
-## 0.287.25 — 2026-12-27 — Allemand B1 : lot 6
+## 0.288.1 — 2026-12-27 — Allemand B1 : lot 6
 
 - Allemand B1 lot 6 : 3 packs (verbes avec préposition, adverbes, qualités et émotions), 88 entrées, relus par un agent indépendant.
+
+## 0.288.0 — 2026-12-27 — Exercices en grand format
+
+- Tous les écrans d'exercice (scènes, combats de boss, quiz, session du jour, marches, grammaire, conjugaison, duel, jeux, test de niveau, cartes) agrandis pour remplir l'écran, sur le modèle de la page de conversation : 43 écrans, avant/après validés par Léo.
+- En-tête sur une ligne : croix à gauche, grosse barre, un cœur et son nombre (la rangée entière en combat de boss). Le nom de l'étape et le compteur « 0/7 » disparaissent.
+- Reconstituer une phrase : les mots se posent sur un grand plateau. Réponse choisie en beige (le rouge est réservé à l'erreur).
+- Tailles calées sur la hauteur de l'écran, avec des réglages pour les petits téléphones et le clavier ouvert (src/ui/exercice/).
 
 ## 0.287.24 — 2026-12-27 — Roumain C2 : vocabulaire
 
