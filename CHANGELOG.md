@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.277.5 — 2026-12-27 — Italien : pack Famille A1
+
+- Pack A1 Famille en italien (44 mots et expressions, leçon « avere », 6 exercices) ; relu par un agent indépendant. L'italien reste caché.
+
 ## 0.277.4 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
 
 - L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
