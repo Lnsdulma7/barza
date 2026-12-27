@@ -25,10 +25,14 @@ describe('validation du contenu', () => {
     expect(msgs).toMatch(/traduction « fr » manquante/)
   })
 
-  it('applique les règles de chaque langue : cyrillique seul dans un texte russe', () => {
+  it('applique les règles de chaque langue : cyrillique seul dans un pack russe, pas dans une glose russe', () => {
     const p = load()
     p.items.push({ type: 'phrase', id: 'exp.ru.test', level: 'A1', tags: [], fr: 'Bonjour', text: 'Salut', ru: 'Привет hello', examples: [{ text: 'Salut', fr: 'Bonjour' }] } as never)
-    expect(checkPacks([p]).map((x) => x.message).join()).toMatch(/cyrillique seul/)
+    // Pack roumain : la glose russe peut citer un mot roumain en lettres latines.
+    expect(checkPacks([p]).map((x) => x.message).join()).not.toMatch(/cyrillique seul/)
+    // Pack dont la langue apprise est le russe : cyrillique seul.
+    const pr = { ...p, lang: 'ru' } as typeof p
+    expect(checkPacks([pr]).map((x) => x.message).join()).toMatch(/cyrillique seul/)
   })
 
   it('bloque les diacritiques à cédille', () => {
