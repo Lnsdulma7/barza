@@ -219,6 +219,19 @@ if (calItErrs.length) {
 }
 console.log(`✓ calendrier des fêtes italien valide : ${calendrierIt.fetes.length} fête(s), ${skinDefsIt.length} skin(s).`)
 
+// Monde russe : calendrier, packs des fêtes, icônes ; skins seulement pour les deux fêtes partagées (3 chacune).
+const calendrierRu: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.ru.json'), 'utf8'))
+const calRuErrs = validateCalendrier(calendrierRu, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierRu.fetes) if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calRuErrs.push(`icône de fête manquante : ${f.id}`)
+const skinDefsRu: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.ru.json'), 'utf8')).skins
+calRuErrs.push(...validateSkins(skinDefsRu, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsRu) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calRuErrs.push(`icône manquante : ${d.id}`)
+if (calRuErrs.length) {
+  for (const e of calRuErrs) console.error(`✗ [fêtes ru] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes russe valide : ${calendrierRu.fetes.length} fête(s), ${skinDefsRu.length} skin(s).`)
+
 // Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
 import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'
 const fiches = JSON.parse(readFileSync('content/conjugaisons/fiches-temps.json', 'utf8'))

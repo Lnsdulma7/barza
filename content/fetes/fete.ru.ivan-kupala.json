@@ -1,0 +1,227 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.ivan-kupala",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Иван Купала (7 juillet)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-ivan-kupala"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-ivan-kupala",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "fr": "La nuit d’été, fête de la Saint-Jean russe",
+   "title": {
+    "fr": "La nuit d’été, fête de la Saint-Jean russe"
+   },
+   "body": {
+    "fr": "Dans la nuit du 7 juillet, on fête **Иван Купала**. Les filles tressent des **венок** de fleurs des champs et les posent sur la rivière. On allume un grand **костёр**, et les enfants sautent **через** les flammes en riant. On raconte que cette nuit-là, une fleur de fougère (**папоротник**) magique s’ouvre dans la forêt."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ivan-kupala.venok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "венок",
+   "fr": "couronne de fleurs",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "венки"
+   },
+   "examples": [
+    {
+     "text": "Я плету венок из ромашек.",
+     "fr": "Je tresse une couronne de marguerites."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ivan-kupala.koster",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "костёр",
+   "fr": "feu de camp",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "gen": "костра"
+   },
+   "examples": [
+    {
+     "text": "Мы сидим у костра.",
+     "fr": "Nous sommes assis près du feu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ivan-kupala.reka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "река",
+   "fr": "rivière",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Венок плывёт по реке.",
+     "fr": "La couronne flotte sur la rivière."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ivan-kupala.leto",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "лето",
+   "fr": "été",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "ins": "летом"
+   },
+   "examples": [
+    {
+     "text": "Летом тепло.",
+     "fr": "En été, il fait chaud."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ivan-kupala.prygat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "прыгать",
+   "fr": "sauter",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "прыгаю",
+    "p3": "прыгают"
+   },
+   "examples": [
+    {
+     "text": "Дети прыгают через костёр.",
+     "fr": "Les enfants sautent par-dessus le feu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ivan-kupala.noch",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "ночь",
+   "fr": "nuit",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Ночь очень тёплая.",
+     "fr": "La nuit est très chaude."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-ivan-kupala.cherez-koster",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "Через костёр!",
+   "fr": "Par-dessus le feu !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Дети кричат: «Через костёр!»",
+     "fr": "Les enfants crient : « Par-dessus le feu ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-ivan-kupala.venok-na-vode",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ivan-kupala"
+   ],
+   "text": "Венок на воде",
+   "fr": "la couronne sur l’eau",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Венок на воде красиво плывёт.",
+     "fr": "La couronne sur l’eau flotte joliment."
+    }
+   ]
+  }
+ ]
+}

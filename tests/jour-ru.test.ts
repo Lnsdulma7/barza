@@ -11,7 +11,7 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('ru.core
 describe('scènes russes de la session du jour', () => {
   const scenes = scenesOfLang('ru')
   it('passent les contrôles des scènes (éléments existants, crochets, couverture)', () => {
-    expect(scenes.length).toBeGreaterThanOrEqual(30)
+    expect(scenes.length).toBeGreaterThanOrEqual(47)
     expect(checkScenes({ version: '1.0.0', pack: 'core.ru.a1', scenes } as never, items)).toEqual([])
   })
 })

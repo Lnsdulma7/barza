@@ -1,0 +1,228 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.kreshchenie",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Крещение (19 janvier)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-kreshchenie"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-kreshchenie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "fr": "L’Épiphanie et l’eau bénite",
+   "title": {
+    "fr": "L’Épiphanie et l’eau bénite"
+   },
+   "body": {
+    "fr": "Le 19 janvier, c’est le **Крещение**. À l’église, le prêtre bénit l’eau (**вода**), et les fidèles en rapportent à la maison dans une bouteille (**бутылка**). Certains courageux se baignent même dans l’eau glacée d’une **прорубь**. On dit que cette eau reste pure toute l’année."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kreshchenie.voda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "вода",
+   "fr": "eau",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Вода в реке холодная.",
+     "fr": "L’eau de la rivière est froide."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kreshchenie.prorub",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "прорубь",
+   "fr": "trou dans la glace",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "prep": "проруби"
+   },
+   "examples": [
+    {
+     "text": "Вода в проруби холодная.",
+     "fr": "L’eau dans le trou de la glace est froide."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kreshchenie.led",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "лёд",
+   "fr": "glace",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "На реке толстый лёд.",
+     "fr": "Sur la rivière, la glace est épaisse."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kreshchenie.butylka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "бутылка",
+   "fr": "bouteille",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "prep": "бутылке"
+   },
+   "examples": [
+    {
+     "text": "Я принесла воду в бутылке.",
+     "fr": "J’ai apporté de l’eau dans une bouteille."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kreshchenie.kholodnyy",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "холодный",
+   "fr": "froid",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "fem": "холодная",
+    "neut": "холодное",
+    "pl": "холодные"
+   },
+   "examples": [
+    {
+     "text": "Вода очень холодная.",
+     "fr": "L’eau est très froide."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-kreshchenie.kupatsya",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "купаться",
+   "fr": "se baigner",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "купаюсь",
+    "s3": "купается"
+   },
+   "examples": [
+    {
+     "text": "Он купается в реке.",
+     "fr": "Il se baigne dans la rivière."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-kreshchenie.s-kreshcheniem",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "С Крещением!",
+   "fr": "Bonne fête du Baptême !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Все говорят: «С Крещением!»",
+     "fr": "Tout le monde dit : « Bonne fête du Baptême ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-kreshchenie.kreshchenskie-morozy",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kreshchenie"
+   ],
+   "text": "Крещенские морозы",
+   "fr": "les grands froids de l’Épiphanie",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "В январе начинаются крещенские морозы.",
+     "fr": "En janvier arrivent les grands froids de l’Épiphanie."
+    }
+   ]
+  }
+ ]
+}

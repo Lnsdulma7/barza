@@ -1,0 +1,221 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.den-znaniy",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : День знаний (1er septembre)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-den-znaniy"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-den-znaniy",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "fr": "La rentrée du 1er septembre",
+   "title": {
+    "fr": "La rentrée du 1er septembre"
+   },
+   "body": {
+    "fr": "Le 1er septembre, c’est la rentrée : **День знаний**. Les enfants arrivent à l’école (**школа**) avec un **букет** de fleurs pour la maîtresse. Les petits qui entrent en première année, les **первоклассники**, portent un grand sac. Un **звонок** retentit, et l’année commence."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-den-znaniy.shkola",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "школа",
+   "fr": "école",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "acc": "школу"
+   },
+   "examples": [
+    {
+     "text": "Я иду в школу.",
+     "fr": "Je vais à l’école."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-den-znaniy.buket",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "букет",
+   "fr": "bouquet",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "У девочки красивый букет.",
+     "fr": "La fillette a un beau bouquet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-den-znaniy.uchitelnitsa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "учительница",
+   "fr": "maîtresse, professeure",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Учительница улыбается.",
+     "fr": "La maîtresse sourit."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-den-znaniy.ryukzak",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "рюкзак",
+   "fr": "sac à dos",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Рюкзак очень тяжёлый.",
+     "fr": "Le sac à dos est très lourd."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-den-znaniy.zvonok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "звонок",
+   "fr": "sonnerie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Звонок прозвенел.",
+     "fr": "La sonnerie a retenti."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-den-znaniy.uchitsya",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "учиться",
+   "fr": "étudier, apprendre",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "учусь",
+    "s3": "учится"
+   },
+   "examples": [
+    {
+     "text": "Я учусь в школе.",
+     "fr": "J’étudie à l’école."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-den-znaniy.s-dnem-znaniy",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "С Днём знаний!",
+   "fr": "Bonne rentrée !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Директор говорит: «С Днём знаний!»",
+     "fr": "Le directeur dit : « Bonne rentrée ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-den-znaniy.pervyy-raz-v-pervyy-klass",
+   "level": "A2",
+   "tags": [
+    "theme:fete-den-znaniy"
+   ],
+   "text": "Первый раз в первый класс",
+   "fr": "Pour la première fois en première année",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Он идёт в первый класс.",
+     "fr": "Il entre en première année."
+    }
+   ]
+  }
+ ]
+}

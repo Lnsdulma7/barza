@@ -1,0 +1,452 @@
+{
+  "version": "1.0.0",
+  "pack": "core.ru.b2",
+  "note": "Scènes de la session du jour en russe (B2) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.ru.universitet",
+      "title": "В университете",
+      "where": {
+        "fr": "À l’université de Novgorod",
+        "en": "At the university in Novgorod"
+      },
+      "words": [
+        "voc.ru.universite.seminar",
+        "voc.ru.universite.zachet",
+        "voc.ru.universite.lektsiya",
+        "voc.ru.universite.stipendiya",
+        "voc.ru.universite.biblioteka"
+      ],
+      "lines": [
+        {
+          "who": "timofei",
+          "text": "У меня сегодня [лекция], а потом [семинар] по истории.",
+          "fr": "Aujourd’hui, j’ai un cours magistral, puis un séminaire d’histoire.",
+          "refs": [
+            "voc.ru.universite.lektsiya",
+            "voc.ru.universite.seminar"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "А я всё утро сижу в [библиотеке]. Завтра у меня [зачёт].",
+          "fr": "Et moi, je passe toute la matinée à la bibliothèque. Demain, j’ai un contrôle.",
+          "refs": [
+            "voc.ru.universite.biblioteka",
+            "voc.ru.universite.zachet"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "timofei",
+          "text": "Не волнуйся, ты хорошо готовилась.",
+          "fr": "Ne t’inquiète pas, tu t’es bien préparée.",
+          "refs": []
+        },
+        {
+          "who": "arina",
+          "text": "Надеюсь. Мне нужно сдать всё без долгов, чтобы получать [стипендию].",
+          "fr": "Je l’espère. Il me faut tout valider sans retard pour toucher la bourse.",
+          "refs": [
+            "voc.ru.universite.stipendiya"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "timofei",
+          "text": "Всё получится. Пойдём пить чай после занятий.",
+          "fr": "Tout ira bien. Allons boire du thé après les cours.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.remont",
+      "title": "Ремонт",
+      "where": {
+        "fr": "Dans l’appartement de Rinat, à Kostroma",
+        "en": "In Rinat’s flat in Kostroma"
+      },
+      "words": [
+        "voc.ru.habitat.molotok",
+        "voc.ru.habitat.otvertka",
+        "voc.ru.habitat.drel",
+        "voc.ru.habitat.kran",
+        "voc.ru.habitat.santekhnik"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Помоги мне, пожалуйста. Нужно повесить полку. Дай [молоток].",
+          "fr": "Aide-moi, s’il te plaît. Il faut accrocher une étagère. Donne-moi le marteau.",
+          "refs": [
+            "voc.ru.habitat.molotok"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Вот. А [дрель] у тебя есть? И [отвёртка]?",
+          "fr": "Voilà. Et as-tu une perceuse ? Et un tournevis ?",
+          "refs": [
+            "voc.ru.habitat.drel",
+            "voc.ru.habitat.otvertka"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Да, всё в ящике. Но на кухне течёт [кран].",
+          "fr": "Oui, tout est dans la boîte à outils. Mais le robinet de la cuisine fuit.",
+          "refs": [
+            "voc.ru.habitat.kran"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "zoia",
+          "text": "Это уже работа для [сантехника]. Давай позвоним ему.",
+          "fr": "Ça, c’est déjà un travail pour un plombier. Appelons-le.",
+          "refs": [
+            "voc.ru.habitat.santekhnik"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Хорошая идея. Я не умею чинить трубы.",
+          "fr": "Bonne idée. Je ne sais pas réparer les tuyaux.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.ekologiya",
+      "title": "Чистый город",
+      "where": {
+        "fr": "Sur la berge de la Volga, à Kostroma",
+        "en": "On the Volga bank in Kostroma"
+      },
+      "words": [
+        "voc.ru.ecologie.pererabotka",
+        "voc.ru.ecologie.otkhody",
+        "voc.ru.ecologie.vybrosy",
+        "voc.ru.ecologie.zapovednik",
+        "voc.ru.ecologie.poteplenie"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Сегодня мы собираем мусор. Нужно разделять [отходы].",
+          "fr": "Aujourd’hui nous ramassons les ordures. Il faut trier les déchets.",
+          "refs": [
+            "voc.ru.ecologie.otkhody"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Это называется [переработка]. Бумага и стекло идут в разные баки.",
+          "fr": "Cela s’appelle le recyclage. Le papier et le verre vont dans des bacs différents.",
+          "refs": [
+            "voc.ru.ecologie.pererabotka"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Из-за [выбросов] заводов в городе грязный воздух.",
+          "fr": "À cause des rejets des usines, l’air de la ville est pollué.",
+          "refs": [
+            "voc.ru.ecologie.vybrosy"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "rinat",
+          "text": "И [потепление] климата тоже опасно. Зимы становятся короче.",
+          "fr": "Et le réchauffement du climat est lui aussi dangereux. Les hivers deviennent plus courts.",
+          "refs": [
+            "voc.ru.ecologie.poteplenie"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Поэтому я мечтаю поехать в [заповедник] и помогать там.",
+          "fr": "Voilà pourquoi je rêve d’aller dans une réserve naturelle et d’y aider.",
+          "refs": [
+            "voc.ru.ecologie.zapovednik"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.probka",
+      "title": "В пробке",
+      "where": {
+        "fr": "Sur la route de Novgorod à Palekh",
+        "en": "On the road from Novgorod to Palekh"
+      },
+      "words": [
+        "voc.ru.transport2.probka",
+        "voc.ru.transport2.zapravka",
+        "voc.ru.transport2.benzin",
+        "voc.ru.transport2.parkovka",
+        "voc.ru.transport2.passazhir"
+      ],
+      "lines": [
+        {
+          "who": "timofei",
+          "text": "Мы стоим в [пробке] уже час.",
+          "fr": "Nous sommes dans les embouteillages depuis une heure.",
+          "refs": [
+            "voc.ru.transport2.probka"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "zoia",
+          "text": "У нас почти кончился [бензин]. Впереди будет [заправка].",
+          "fr": "Nous n’avons presque plus d’essence. Il y aura une station-service devant.",
+          "refs": [
+            "voc.ru.transport2.benzin",
+            "voc.ru.transport2.zapravka"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Хорошо. А потом найдём [парковку] возле музея.",
+          "fr": "D’accord. Et ensuite nous trouverons une place de parking près du musée.",
+          "refs": [
+            "voc.ru.transport2.parkovka"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Ты хороший водитель, а я всего лишь [пассажирка].",
+          "fr": "Tu es un bon conducteur, et moi je ne suis qu’une passagère.",
+          "refs": [
+            "voc.ru.transport2.passazhir"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "Тогда скажи мне, куда ехать.",
+          "fr": "Alors dis-moi où aller.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.match",
+      "title": "Матч",
+      "where": {
+        "fr": "Au stade de Iakoutsk",
+        "en": "At the stadium in Yakutsk"
+      },
+      "words": [
+        "voc.ru.sport.trenirovka",
+        "voc.ru.sport.trener",
+        "voc.ru.sport.match",
+        "voc.ru.sport.pobeda",
+        "voc.ru.sport.bolelshchik"
+      ],
+      "lines": [
+        {
+          "who": "aial",
+          "text": "Ты идёшь на [матч] сегодня вечером?",
+          "fr": "Tu vas au match ce soir ?",
+          "refs": [
+            "voc.ru.sport.match"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Да, я большой [болельщик] нашей команды.",
+          "fr": "Oui, je suis un grand supporter de notre équipe.",
+          "refs": [
+            "voc.ru.sport.bolelshchik"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "aial",
+          "text": "Говорят, у них была хорошая [тренировка] вчера. Новый [тренер] строгий, но справедливый.",
+          "fr": "On dit qu’ils ont eu un bon entraînement hier. Le nouvel entraîneur est strict, mais juste.",
+          "refs": [
+            "voc.ru.sport.trenirovka",
+            "voc.ru.sport.trener"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Если они выиграют, это будет большая [победа].",
+          "fr": "S’ils gagnent, ce sera une grande victoire.",
+          "refs": [
+            "voc.ru.sport.pobeda"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Тогда я куплю нам мороженое!",
+          "fr": "Alors j’achète une glace pour nous deux !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.restoran",
+      "title": "В ресторане",
+      "where": {
+        "fr": "Dans un restaurant de Novgorod",
+        "en": "In a restaurant in Novgorod"
+      },
+      "words": [
+        "voc.ru.gastronomie.ofitsiant",
+        "voc.ru.gastronomie.menyu",
+        "voc.ru.gastronomie.garnir",
+        "voc.ru.gastronomie.desert",
+        "voc.ru.gastronomie.chaevye"
+      ],
+      "lines": [
+        {
+          "who": "zoia",
+          "text": "Добрый вечер! Принесите нам, пожалуйста, [меню].",
+          "fr": "Bonsoir ! Apportez-nous la carte, s’il vous plaît.",
+          "refs": [
+            "voc.ru.gastronomie.menyu"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Я возьму рыбу. А какой [гарнир] вы нам рекомендуете?",
+          "fr": "Je prendrai du poisson. Quel accompagnement nous recommandez-vous ?",
+          "refs": [
+            "voc.ru.gastronomie.garnir"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "[Официант] рекомендует картофельное пюре. А на [десерт] у них блины.",
+          "fr": "Le serveur recommande de la purée de pommes de terre. Et au dessert, ils ont des blinis.",
+          "refs": [
+            "voc.ru.gastronomie.ofitsiant",
+            "voc.ru.gastronomie.desert"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "Отлично. Не забудем оставить [чаевые].",
+          "fr": "Parfait. N’oublions pas de laisser un pourboire.",
+          "refs": [
+            "voc.ru.gastronomie.chaevye"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.rukopis",
+      "title": "Старая рукопись",
+      "where": {
+        "fr": "Dans un musée de Novgorod",
+        "en": "In a museum in Novgorod"
+      },
+      "words": [
+        "voc.ru.histoire2.letopis",
+        "voc.ru.histoire2.rukopis",
+        "voc.ru.histoire2.raskopki",
+        "voc.ru.architecture.sobor",
+        "voc.ru.architecture.kupol"
+      ],
+      "lines": [
+        {
+          "who": "olga",
+          "text": "Это древняя [летопись]. Её нашли при [раскопках] в старом городе.",
+          "fr": "Voici une ancienne chronique. On l’a trouvée lors de fouilles dans la vieille ville.",
+          "refs": [
+            "voc.ru.histoire2.letopis",
+            "voc.ru.histoire2.raskopki"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "А эта [рукопись] ещё старше?",
+          "fr": "Et ce manuscrit est-il encore plus ancien ?",
+          "refs": [
+            "voc.ru.histoire2.rukopis"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "olga",
+          "text": "Да, ей почти восемьсот лет. В ней описан [собор] с золотым [куполом].",
+          "fr": "Oui, elle a presque huit cents ans. On y décrit une cathédrale à la coupole dorée.",
+          "refs": [
+            "voc.ru.architecture.sobor",
+            "voc.ru.architecture.kupol"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Какое сокровище для историков!",
+          "fr": "Quel trésor pour les historiens !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.kompyuter",
+      "title": "Компьютер",
+      "where": {
+        "fr": "Dans un bureau de Palekh",
+        "en": "In an office in Palekh"
+      },
+      "words": [
+        "voc.ru.numerique.klaviatura",
+        "voc.ru.numerique.fayl",
+        "voc.ru.numerique.papka",
+        "voc.ru.numerique.bezopasnost",
+        "voc.ru.numerique.obnovlenie"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Мой компьютер совсем не слушается. Кажется, сломалась [клавиатура].",
+          "fr": "Mon ordinateur ne répond plus du tout. Je crois que le clavier est cassé.",
+          "refs": [
+            "voc.ru.numerique.klaviatura"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "arina",
+          "text": "Дай посмотреть. Ты сохранил [файл] в нужную [папку]?",
+          "fr": "Laisse-moi voir. As-tu enregistré le fichier dans le bon dossier ?",
+          "refs": [
+            "voc.ru.numerique.fayl",
+            "voc.ru.numerique.papka"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Не знаю. И он просит какое-то [обновление].",
+          "fr": "Je ne sais pas. Et il demande une mise à jour.",
+          "refs": [
+            "voc.ru.numerique.obnovlenie"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Установи его, это важно для [безопасности].",
+          "fr": "Installe-la, c’est important pour la sécurité.",
+          "refs": [
+            "voc.ru.numerique.bezopasnost"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,226 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.ziua-barza",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Anniversaire de Barza"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-ziua-barza"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-ziua-barza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "fr": "Le jour de Barza",
+   "title": {
+    "fr": "Le jour de Barza"
+   },
+   "body": {
+    "fr": "Le **9 décembre**, c’est l’anniversaire de **Barza**, la cigogne de l’aventure. Les amis préparent une fête. Au printemps, les **аисты** reviennent à leur **гнездо**. Le 9 décembre, on dit merci à tous ceux qui apprennent chaque jour."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ziua-barza.aist",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "аист",
+   "fr": "cigogne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "аисты"
+   },
+   "examples": [
+    {
+     "text": "Аист летит над домом.",
+     "fr": "La cigogne vole au-dessus de la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ziua-barza.klyuv",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "клюв",
+   "fr": "bec",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "У аиста длинный клюв.",
+     "fr": "La cigogne a un long bec."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ziua-barza.pero",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "перо",
+   "fr": "plume",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "pl": "перья"
+   },
+   "examples": [
+    {
+     "text": "Я нашёл белое перо.",
+     "fr": "J’ai trouvé une plume blanche."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ziua-barza.gnezdo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "гнездо",
+   "fr": "nid",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "examples": [
+    {
+     "text": "Гнездо на крыше.",
+     "fr": "Le nid est sur le toit."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ziua-barza.vesna",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "весна",
+   "fr": "printemps",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "ins": "весной"
+   },
+   "examples": [
+    {
+     "text": "Весной аисты возвращаются.",
+     "fr": "Au printemps, les cigognes reviennent."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-ziua-barza.letat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "летать",
+   "fr": "voler (se déplacer dans les airs)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "летаю"
+   },
+   "examples": [
+    {
+     "text": "Когда я счастлив, я летаю!",
+     "fr": "Quand je suis heureux, je vole !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-ziua-barza.pozdravlyaem-tebya",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "Поздравляем тебя!",
+   "fr": "Nous te félicitons !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Поздравляем тебя и благодарим за всё!",
+     "fr": "Nous te félicitons et te remercions pour tout !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-ziua-barza.spasibo-za-vse",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "Спасибо за всё!",
+   "fr": "Merci pour tout !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Спасибо за всё, друзья!",
+     "fr": "Merci pour tout, mes amis !"
+    }
+   ]
+  }
+ ]
+}

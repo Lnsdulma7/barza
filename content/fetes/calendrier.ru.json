@@ -1,0 +1,210 @@
+{
+ "fetes": [
+  {
+   "id": "novyy-god",
+   "ro": "Новый год",
+   "fr": "Nouvel An (31 décembre)",
+   "salut": {
+    "ro": "С Новым годом!",
+    "fr": "Bonne année !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 31
+   },
+   "icone": "new-year",
+   "pack": "ru.fete.novyy-god",
+   "ferie": true
+  },
+  {
+   "id": "rozhdestvo",
+   "ro": "Рождество",
+   "fr": "Noël orthodoxe (7 janvier)",
+   "salut": {
+    "ro": "С Рождеством!",
+    "fr": "Joyeux Noël !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 1,
+    "jour": 7
+   },
+   "icone": "craciun",
+   "pack": "ru.fete.rozhdestvo",
+   "ferie": true
+  },
+  {
+   "id": "staryy-novyy-god",
+   "ro": "Старый Новый год",
+   "fr": "Vieux Nouvel An (nuit du 13 au 14 janvier)",
+   "salut": {
+    "ro": "Со Старым Новым годом!",
+    "fr": "Bon Vieux Nouvel An !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 1,
+    "jour": 13
+   },
+   "icone": "craciun-vechi",
+   "pack": "ru.fete.staryy-novyy-god",
+   "ferie": false
+  },
+  {
+   "id": "kreshchenie",
+   "ro": "Крещение",
+   "fr": "Épiphanie orthodoxe (19 janvier)",
+   "salut": {
+    "ro": "С Крещением!",
+    "fr": "Bonne fête du Baptême !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 1,
+    "jour": 19
+   },
+   "icone": "boboteaza",
+   "pack": "ru.fete.kreshchenie",
+   "ferie": false
+  },
+  {
+   "id": "maslenitsa",
+   "ro": "Масленица",
+   "fr": "Maslenitsa, semaine des crêpes",
+   "salut": {
+    "ro": "Весёлой Масленицы!",
+    "fr": "Joyeuse semaine des crêpes !"
+   },
+   "date": {
+    "type": "paques",
+    "decalage": -49
+   },
+   "icone": "pancake",
+   "pack": "ru.fete.maslenitsa",
+   "ferie": false,
+   "quand": {
+    "fr": "dimanche, date mobile"
+   }
+  },
+  {
+   "id": "vosmoe-marta",
+   "ro": "8 Марта",
+   "fr": "Journée des femmes (8 mars)",
+   "salut": {
+    "ro": "С 8 Марта!",
+    "fr": "Bonne Journée des femmes !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 3,
+    "jour": 8
+   },
+   "icone": "ziua-femeii",
+   "pack": "ru.fete.vosmoe-marta",
+   "ferie": true
+  },
+  {
+   "id": "kosmonavtiki",
+   "ro": "День космонавтики",
+   "fr": "Journée de la cosmonautique (12 avril)",
+   "salut": {
+    "ro": "С Днём космонавтики!",
+    "fr": "Bonne journée de la conquête spatiale !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 4,
+    "jour": 12
+   },
+   "icone": "independence",
+   "pack": "ru.fete.kosmonavtiki",
+   "ferie": false
+  },
+  {
+   "id": "pasha",
+   "ro": "Пасха",
+   "fr": "Pâques orthodoxe",
+   "salut": {
+    "ro": "Христос воскрес!",
+    "fr": "Le Christ est ressuscité !"
+   },
+   "date": {
+    "type": "paques",
+    "decalage": 0
+   },
+   "icone": "paste",
+   "pack": "ru.fete.pasha",
+   "ferie": false,
+   "quand": {
+    "fr": "dimanche, date mobile"
+   }
+  },
+  {
+   "id": "ivan-kupala",
+   "ro": "Иван Купала",
+   "fr": "Ivan Koupala (nuit du 7 juillet)",
+   "salut": {
+    "ro": "С праздником Ивана Купалы!",
+    "fr": "Bonne fête d’Ivan Koupala !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 7,
+    "jour": 7
+   },
+   "icone": "ziua-vinului",
+   "pack": "ru.fete.ivan-kupala",
+   "ferie": false
+  },
+  {
+   "id": "den-znaniy",
+   "ro": "День знаний",
+   "fr": "Rentrée des classes (1er septembre)",
+   "salut": {
+    "ro": "С Днём знаний!",
+    "fr": "Bonne rentrée !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 9,
+    "jour": 1
+   },
+   "icone": "limba-noastra",
+   "pack": "ru.fete.den-znaniy",
+   "ferie": false
+  },
+  {
+   "id": "anniversaire",
+   "ro": "Ton день рождения",
+   "fr": "Ton anniversaire",
+   "salut": {
+    "ro": "С днём рождения!",
+    "fr": "Joyeux anniversaire !"
+   },
+   "date": {
+    "type": "anniversaire"
+   },
+   "icone": "anniversaire",
+   "pack": "ru.fete.anniversaire",
+   "ferie": false
+  },
+  {
+   "id": "ziua-barza",
+   "ro": "День рождения Barza",
+   "fr": "Anniversaire de Barza",
+   "salut": {
+    "ro": "С днём рождения, Barza!",
+    "fr": "Joyeux anniversaire, Barza !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 9
+   },
+   "icone": "ziua-barza",
+   "pack": "ru.fete.ziua-barza",
+   "ferie": false
+  }
+ ]
+}

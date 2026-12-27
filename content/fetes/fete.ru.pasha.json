@@ -1,0 +1,224 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ru",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ru.fete.pasha",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Пасха (Pâques orthodoxe)"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-pasha"
+  ],
+  "reviewedAt": "2026-12-27",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-27",
+    "note": "Création du pack de la fête du monde russe. Relecture indépendante (non native) faite : corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-27",
+    "note": "Relecture indépendante : traductions, exemples et questions corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ru.fete-pasha",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "fr": "Pâques, des œufs rouges et des gâteaux",
+   "title": {
+    "fr": "Pâques, des œufs rouges et des gâteaux"
+   },
+   "body": {
+    "fr": "À **Пасха**, on s’embrasse trois fois et on dit **Христос воскрес!** ; l’autre répond **Воистину воскрес!** Les **яйца** sont peints en rouge ou en couleurs. Sur la table, il y a le **кулич**, un grand gâteau haut et sucré, et la **пасха**, une crème de fromage blanc."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-pasha.yaytso",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "яйцо",
+   "fr": "œuf",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "pl": "яйца"
+   },
+   "examples": [
+    {
+     "text": "Я крашу яйцо.",
+     "fr": "Je peins un œuf."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-pasha.kulich",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "кулич",
+   "fr": "gâteau de Pâques",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Бабушка испекла кулич.",
+     "fr": "Grand-mère a fait cuire un gâteau de Pâques."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-pasha.krasnyy",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "красный",
+   "fr": "rouge",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "fem": "красная",
+    "pl": "красные"
+   },
+   "examples": [
+    {
+     "text": "Яйца красные.",
+     "fr": "Les œufs sont rouges."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-pasha.kraska",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "краска",
+   "fr": "peinture, colorant",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Эта краска синяя.",
+     "fr": "Ce colorant est bleu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-pasha.radost",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "радость",
+   "fr": "joie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Какая радость!",
+     "fr": "Quelle joie !"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ru.fete-pasha.tselovat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "целовать",
+   "fr": "embrasser",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "целую",
+    "p1": "целуем"
+   },
+   "examples": [
+    {
+     "text": "Мы целуем друзей.",
+     "fr": "Nous embrassons nos amis."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-pasha.khristos-voskres",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "Христос воскрес!",
+   "fr": "Le Christ est ressuscité !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Все говорят: «Христос воскрес!»",
+     "fr": "Tout le monde dit : « Le Christ est ressuscité ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ru.fete-pasha.voistinu-voskres",
+   "level": "A2",
+   "tags": [
+    "theme:fete-pasha"
+   ],
+   "text": "Воистину воскрес!",
+   "fr": "En vérité, il est ressuscité !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Мы отвечаем: «Воистину воскрес!»",
+     "fr": "Nous répondons : « En vérité, il est ressuscité ! »"
+    }
+   ]
+  }
+ ]
+}
