@@ -1,0 +1,681 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.voyage",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Voyage"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:voyage",
+      "gram:origine"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mots et expressions de voyage (russe standard), 1 leçon (из + génitif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (ids бронь et карта, exemples страна et поездка, règle -ь et -и après к/г/х, indices du nominatif dans les exercices) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.puteshestvie",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "путешествие",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это моё первое путешествие.",
+          "fr": "C'est mon premier voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.bilet",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "билет",
+      "fr": "billet, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где мой билет?",
+          "fr": "Où est mon billet ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.pasport",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "паспорт",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Вот мой паспорт.",
+          "fr": "Voici mon passeport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.chemodan",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "чемодан",
+      "fr": "valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой чемодан тяжёлый.",
+          "fr": "Ma valise est lourde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.gostinitsa",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "гостиница",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Гостиница рядом с вокзалом.",
+          "fr": "L'hôtel est près de la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.nomer",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "номер",
+      "fr": "chambre d'hôtel, numéro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Номер маленький.",
+          "fr": "La chambre est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.bron",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "бронь",
+      "fr": "réservation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня есть бронь.",
+          "fr": "J'ai une réservation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.aeroport",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "аэропорт",
+      "fr": "aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Аэропорт далеко.",
+          "fr": "L'aéroport est loin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.vokzal",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "вокзал",
+      "fr": "gare",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Вокзал рядом.",
+          "fr": "La gare est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.karta",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "карта",
+      "fr": "carte (géographique), plan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня есть карта города.",
+          "fr": "J'ai un plan de la ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.strana",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "страна",
+      "fr": "pays",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Франция — красивая страна.",
+          "fr": "La France est un beau pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.gorod",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "город",
+      "fr": "ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это большой город.",
+          "fr": "C'est une grande ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.poezdka",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "поездка",
+      "fr": "trajet, voyage (court)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Поездка долгая.",
+          "fr": "Le trajet est long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.ekhat",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "ехать",
+      "fr": "aller (en véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "еду"
+      },
+      "examples": [
+        {
+          "text": "Я еду в Москву.",
+          "fr": "Je vais à Moscou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.letet",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "лететь",
+      "fr": "aller en avion, voler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "лечу"
+      },
+      "examples": [
+        {
+          "text": "Я лечу в Париж.",
+          "fr": "Je vais à Paris en avion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.puteshestvovat",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "путешествовать",
+      "fr": "voyager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "путешествую"
+      },
+      "examples": [
+        {
+          "text": "Я люблю путешествовать.",
+          "fr": "J'aime voyager."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.zhit",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "жить",
+      "fr": "habiter, vivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "живу"
+      },
+      "examples": [
+        {
+          "text": "Я живу в Париже.",
+          "fr": "J'habite à Paris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.voyage.daleko",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "далеко",
+      "fr": "loin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Это далеко.",
+          "fr": "C'est loin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.voyage.ya-iz-frantsii",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Я из Франции.",
+      "fr": "Je viens de France.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Я из Франции.",
+          "fr": "Bonjour ! Je viens de France."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.voyage.otkuda-vy",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "Откуда вы?",
+      "fr": "D'où venez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, откуда вы?",
+          "fr": "Excusez-moi, d'où venez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.voyage.u-menya-bron",
+      "level": "A2",
+      "tags": [
+        "theme:voyage"
+      ],
+      "text": "У меня есть бронь.",
+      "fr": "J'ai une réservation.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! У меня есть бронь.",
+          "fr": "Bonjour ! J'ai une réservation."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.iz-genitif",
+      "level": "A2",
+      "tags": [
+        "gram:origine"
+      ],
+      "fr": "« Je viens de » : из + génitif",
+      "title": {
+        "fr": "« Je viens de » : из + génitif"
+      },
+      "teaser": "я из Франции · из Парижа",
+      "body": {
+        "fr": "- Pour dire **d'où l'on vient**, on utilise **из** + le nom au **génitif**.\n- *Я из Франции.* (« Je suis de France. ») ; *Мы из Парижа.*\n- Génitif singulier : féminin **-а → -ы** (*Москва* → *Москвы*), féminin **-я → -и** (*Франция* → *Франции*), masculin : **+а** (*Париж* → *Парижа*, *Лион* → *Лиона*).\n- Féminin en **-ь** : **-ь → -и** (*Тверь* → *Твери*). Après *г, к, х, ж, ч, ш, щ*, on écrit **-и** (*Прага* → *Праги*).\n- Question : **Откуда ты ?** / **Откуда вы ?** (« D'où ? »).\n\n| nominatif | après *из* |\n|---|---|\n| *Франция* | *из Франции* |\n| *Москва* | *из Москвы* |\n| *Париж* | *из Парижа* |\n| *Италия* | *из Италии* |"
+      },
+      "idea": {
+        "fr": "En français, *de* suffit : *je viens de France*. En russe, on dit *из* et le nom change de terminaison : *Франция* devient *Франции*. C'est le génitif, un cas qui servira souvent."
+      },
+      "examples": [
+        {
+          "text": "Я из Франции.",
+          "fr": "Je viens de France."
+        },
+        {
+          "text": "Она из Москвы.",
+          "fr": "Elle vient de Moscou."
+        },
+        {
+          "text": "Мы из Парижа.",
+          "fr": "Nous venons de Paris."
+        },
+        {
+          "text": "Откуда вы?",
+          "fr": "D'où venez-vous ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne laisse pas le nom au nominatif : *я из Франция* est faux, on dit *я из Франции*."
+      },
+      "exercises": [
+        "ex.ru.iz-01",
+        "ex.ru.iz-02",
+        "ex.ru.iz-03",
+        "ex.ru.iz-04",
+        "ex.ru.iz-05",
+        "ex.ru.iz-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.iz-01",
+      "level": "A2",
+      "tags": [
+        "gram:origine"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "Я из {{Франции}}. (Франция)",
+      "fr": "Je viens de France.",
+      "accept": {
+        "1": [
+          "Франции"
+        ]
+      },
+      "explain": {
+        "fr": "*Франция* → *Франции*."
+      },
+      "see": [
+        "gram.ru.iz-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.iz-02",
+      "level": "A2",
+      "tags": [
+        "gram:origine"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "Она из {{Москвы}}. (Москва)",
+      "fr": "Elle vient de Moscou.",
+      "accept": {
+        "1": [
+          "Москвы"
+        ]
+      },
+      "explain": {
+        "fr": "*Москва* → *Москвы*."
+      },
+      "see": [
+        "gram.ru.iz-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.iz-03",
+      "level": "A2",
+      "tags": [
+        "gram:origine"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "Мы из {{Парижа}}. (Париж)",
+      "fr": "Nous venons de Paris.",
+      "accept": {
+        "1": [
+          "Парижа"
+        ]
+      },
+      "explain": {
+        "fr": "*Париж* → *Парижа* (on ajoute -а)."
+      },
+      "see": [
+        "gram.ru.iz-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.iz-04",
+      "level": "A2",
+      "tags": [
+        "gram:origine"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "Он из {{Италии}}. (Италия)",
+      "fr": "Il vient d'Italie.",
+      "accept": {
+        "1": [
+          "Италии"
+        ]
+      },
+      "explain": {
+        "fr": "*Италия* → *Италии*."
+      },
+      "see": [
+        "gram.ru.iz-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.iz-05",
+      "level": "A2",
+      "tags": [
+        "gram:origine"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "Они из {{Испании}}. (Испания)",
+      "fr": "Ils viennent d'Espagne.",
+      "accept": {
+        "1": [
+          "Испании"
+        ]
+      },
+      "explain": {
+        "fr": "*Испания* → *Испании*."
+      },
+      "see": [
+        "gram.ru.iz-genitif"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.iz-06",
+      "level": "A2",
+      "tags": [
+        "gram:origine"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au génitif."
+      },
+      "prompt": "Мой брат из {{Лиона}}. (Лион)",
+      "fr": "Mon frère vient de Lyon.",
+      "accept": {
+        "1": [
+          "Лиона"
+        ]
+      },
+      "explain": {
+        "fr": "*Лион* → *Лиона*."
+      },
+      "see": [
+        "gram.ru.iz-genitif"
+      ]
+    }
+  ]
+}
