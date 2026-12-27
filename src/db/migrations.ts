@@ -3,7 +3,7 @@
 // et figer un exemple de sauvegarde vN dans tests/fixtures/backup-vN.json.
 // Les fonctions « par ligne » (…ToV3) servent aussi à la mise à niveau de la base locale (db.ts, version 3).
 
-export const CURRENT_SCHEMA_VERSION = 3
+export const CURRENT_SCHEMA_VERSION = 4
 
 export type BackupData = Record<string, unknown>
 type Row = Record<string, unknown>
@@ -86,6 +86,8 @@ export const migrations: Record<number, (data: BackupData) => BackupData> = {
     errors: mapRows(data, 'errors', errorToV3),
     settings: mapRows(data, 'settings', settingsToV3),
   }),
+  // Signalements d'erreur (v0.275) : nouvelle clé, vide pour une sauvegarde plus ancienne. Rien d'autre ne change.
+  3: (data) => ({ ...data, signalements: Array.isArray(data.signalements) ? data.signalements : [] }),
 }
 
 export function migrate(data: BackupData, fromVersion: number, table = migrations, target = CURRENT_SCHEMA_VERSION): BackupData {
