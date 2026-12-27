@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.12 — 2026-12-27 — Allemand B1 : lot 3
+
+- Allemand B1 lot 3 : 8 packs (déménagement, santé, vacances, loisirs, bureau, cuisine, expressions de conversation), 91 entrées, relus par un agent indépendant.
+
 ## 0.287.11 — 2026-12-27 — Allemand C1 : lot 7
 
 - Allemand C1 lot 7 : 3 packs (droit du travail, enseignement supérieur, société), 44 entrées, relus par un agent indépendant.
