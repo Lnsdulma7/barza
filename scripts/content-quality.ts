@@ -179,7 +179,8 @@ export function qualityReport(packs: Pack[]): QualityReport {
       const rec = item as unknown as Record<string, unknown>
       for (const f of texts(rec, item.id, pack.lang)) {
         // Typographie : la langue du texte décide des règles ; pour le roumain, les règles existantes de content-check s'appliquent.
-        const typed = f.text.replace(/«[^»]*»/g, '« »') // la typographie d'une citation est celle de sa propre langue
+        // La typographie d'une citation est celle de sa propre langue : citation entre « », ou question citée en italique (`*Ce îți trebuie?*`).
+        const typed = f.text.replace(/«[^»]*»/g, '« »').replace(/\*[^*\n]*(?:\*\*[^*\n]+\*\*[^*\n]*)*\?\*/g, '*…*')
         for (const r of TYPO[f.lang] ?? []) if (r.bad.test(typed)) add(item.id, `${f.path} : ${r.why} (« ${f.text.slice(0, 40)} »)`, f.lang === 'fr' && pack.lang === 'ro' ? 'warn-in-ro' : 'error')
         // Orthographe.
         const bad = [...new Set(misspelled(f.text, f.lang, f.kind === 'source' ? taught : undefined))]
