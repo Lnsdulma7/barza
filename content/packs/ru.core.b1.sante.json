@@ -1,0 +1,643 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.sante",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Santé et médecin"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:sante",
+      "gram:aspect"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions de santé (russe standard), 1 leçon (imperfectif et perfectif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (id de принимать, gloss de насморк, marqueurs d'aspect, réponses féminines acceptées) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.vrach",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "врач",
+      "fr": "médecin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мне нужен врач.",
+          "fr": "J'ai besoin d'un médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.bolnitsa",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "больница",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Больница недалеко от дома.",
+          "fr": "L'hôpital n'est pas loin de la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.apteka",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "аптека",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Аптека открыта до десяти.",
+          "fr": "La pharmacie est ouverte jusqu'à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.lekarstvo",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "лекарство",
+      "fr": "médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это лекарство от кашля.",
+          "fr": "C'est un médicament contre la toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.temperatura",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "температура",
+      "fr": "température, fièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня высокая температура.",
+          "fr": "J'ai une forte fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.kashel",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "кашель",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У ребёнка сильный кашель.",
+          "fr": "L'enfant a une forte toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.nasmork",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "насморк",
+      "fr": "nez qui coule, rhume de cerveau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня насморк.",
+          "fr": "J'ai le nez qui coule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.retsept",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "рецепт",
+      "fr": "ordonnance ; recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Врач выписал рецепт.",
+          "fr": "Le médecin a rédigé une ordonnance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.zdorove",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "здоровье",
+      "fr": "santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Здоровье важнее всего.",
+          "fr": "La santé est plus importante que tout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.bolezn",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "болезнь",
+      "fr": "maladie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это серьёзная болезнь.",
+          "fr": "C'est une maladie grave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.prostuda",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "простуда",
+      "fr": "rhume, refroidissement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У сестры простуда.",
+          "fr": "Ma sœur a un rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.zdorovyy",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "здоровый",
+      "fr": "en bonne santé, sain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "здоровая"
+      },
+      "examples": [
+        {
+          "text": "Он здоровый человек.",
+          "fr": "C'est un homme en bonne santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.lechit",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "лечить",
+      "fr": "soigner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "лечу"
+      },
+      "examples": [
+        {
+          "text": "Врач лечит больных.",
+          "fr": "Le médecin soigne les malades."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.chuvstvovat",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "чувствовать",
+      "fr": "sentir, ressentir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "чувствую"
+      },
+      "examples": [
+        {
+          "text": "Я чувствую себя плохо.",
+          "fr": "Je ne me sens pas bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante.prinimat",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "принимать",
+      "fr": "prendre (un médicament)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "принимаю"
+      },
+      "examples": [
+        {
+          "text": "Я принимаю лекарство утром.",
+          "fr": "Je prends le médicament le matin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante.kak-chuvstvuete",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Как вы себя чувствуете?",
+      "fr": "Comment vous sentez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Добрый день! Как вы себя чувствуете?",
+          "fr": "Bonjour ! Comment vous sentez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante.u-menya-temp",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "У меня температура.",
+      "fr": "J'ai de la fièvre.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Мне плохо. У меня температура.",
+          "fr": "Je ne me sens pas bien. J'ai de la fièvre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante.vyzovite-vracha",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Вызовите врача, пожалуйста.",
+      "fr": "Appelez un médecin, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ему плохо. Вызовите врача, пожалуйста.",
+          "fr": "Il ne se sent pas bien. Appelez un médecin, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante.vyzdoravlivay",
+      "level": "B1",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Выздоравливай!",
+      "fr": "Guéris vite ! (tutoiement)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Выздоравливай!",
+          "fr": "Rétablis-toi vite !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.vid",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "fr": "Deux verbes pour une action : читать / прочитать",
+      "title": {
+        "fr": "Deux verbes pour une action : читать / прочитать"
+      },
+      "teaser": "читал · прочитал",
+      "body": {
+        "fr": "- Beaucoup de verbes russes existent **en deux versions** : l'**imperfectif** (l'action en cours, répétée ou qui dure) et le **perfectif** (l'action terminée, avec un résultat).\n- *Я читал книгу.* : j'étais en train de lire, ou j'ai lu sans dire si j'ai fini.\n- *Я прочитал книгу.* : j'ai lu le livre en entier.\n- Le **perfectif** n'a **pas de présent** : sa forme « présente » veut dire le **futur** : *Завтра я прочитаю книгу.*\n- Mots qui appellent l'imperfectif : *каждый день, часто, долго, весь вечер*. Mots qui appellent souvent le perfectif : *уже, за час, наконец*.\n\n| imperfectif | perfectif |\n|---|---|\n| *читать* | *прочитать* |\n| *писать* | *написать* |\n| *делать* | *сделать* |\n| *покупать* | *купить* |"
+      },
+      "idea": {
+        "fr": "En français, *j'ai lu* peut vouloir dire les deux : j'ai lu (un moment) ou j'ai lu (jusqu'au bout). Le russe choisit entre deux verbes : *читал* pour l'action, *прочитал* pour le résultat."
+      },
+      "examples": [
+        {
+          "text": "Я весь вечер читал книгу.",
+          "fr": "J'ai lu le livre toute la soirée."
+        },
+        {
+          "text": "Я прочитал книгу за час.",
+          "fr": "J'ai lu le livre en une heure."
+        },
+        {
+          "text": "Каждый день я читаю новости.",
+          "fr": "Chaque jour, je lis les nouvelles."
+        },
+        {
+          "text": "Завтра я куплю хлеб.",
+          "fr": "Demain, j'achèterai du pain."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne fabrique pas un futur avec *буду* + un verbe perfectif : *буду прочитать* est faux. Pour le futur d'un perfectif, on conjugue directement : *прочитаю*."
+      },
+      "exercises": [
+        "ex.ru.vid-01",
+        "ex.ru.vid-02",
+        "ex.ru.vid-03",
+        "ex.ru.vid-04",
+        "ex.ru.vid-05",
+        "ex.ru.vid-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vid-01",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe, imperfectif ou perfectif."
+      },
+      "prompt": "Вчера я весь вечер {{читал}} книгу. (читать / прочитать)",
+      "fr": "Hier, j'ai lu le livre toute la soirée.",
+      "accept": {
+        "1": [
+          "читал",
+          "читала"
+        ]
+      },
+      "explain": {
+        "fr": "« Toute la soirée » : l'action dure, donc imperfectif."
+      },
+      "see": [
+        "gram.ru.vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vid-02",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe, imperfectif ou perfectif."
+      },
+      "prompt": "Вчера я {{прочитал}} книгу за час. (читать / прочитать)",
+      "fr": "Hier, j'ai lu le livre en une heure.",
+      "accept": {
+        "1": [
+          "прочитал",
+          "прочитала"
+        ]
+      },
+      "explain": {
+        "fr": "« En une heure » : l'action est terminée, donc perfectif."
+      },
+      "see": [
+        "gram.ru.vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vid-03",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe, imperfectif ou perfectif."
+      },
+      "prompt": "Каждый день я {{читаю}} новости. (читать / прочитать)",
+      "fr": "Chaque jour, je lis les nouvelles.",
+      "accept": {
+        "1": [
+          "читаю"
+        ]
+      },
+      "explain": {
+        "fr": "« Chaque jour » : action répétée, donc imperfectif."
+      },
+      "see": [
+        "gram.ru.vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vid-04",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe, imperfectif ou perfectif."
+      },
+      "prompt": "Завтра я {{куплю}} хлеб. (покупать / купить)",
+      "fr": "Demain, j'achèterai du pain.",
+      "accept": {
+        "1": [
+          "куплю"
+        ]
+      },
+      "explain": {
+        "fr": "Futur d'une action unique et terminée : perfectif."
+      },
+      "see": [
+        "gram.ru.vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vid-05",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe, imperfectif ou perfectif."
+      },
+      "prompt": "Я уже {{сделал}} задание. (делать / сделать)",
+      "fr": "J'ai déjà fait l'exercice.",
+      "accept": {
+        "1": [
+          "сделал",
+          "сделала"
+        ]
+      },
+      "explain": {
+        "fr": "« Déjà » : résultat acquis, donc perfectif."
+      },
+      "see": [
+        "gram.ru.vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vid-06",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe, imperfectif ou perfectif."
+      },
+      "prompt": "Он долго {{писал}} письмо. (писать / написать)",
+      "fr": "Il a écrit une lettre pendant longtemps.",
+      "accept": {
+        "1": [
+          "писал",
+          "писала"
+        ]
+      },
+      "explain": {
+        "fr": "« Longtemps » : l'action dure, donc imperfectif."
+      },
+      "see": [
+        "gram.ru.vid"
+      ]
+    }
+  ]
+}
