@@ -1,0 +1,485 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.b2.cronaca",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Actualité et faits divers"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:cronaca"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mots et expressions de l’actualité (italien standard), sans leçon. Relecture indépendante (agent relecteur, non natif) : 1 id corrigé, exemples et gloses améliorés ; doute consigné : niveau B1 de plusieurs entrées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.notizia",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "notizia",
+      "fr": "nouvelle, information",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho sentito una brutta notizia.",
+          "fr": "J’ai entendu une mauvaise nouvelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.giornale",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "giornale",
+      "fr": "journal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Leggo il giornale ogni mattina.",
+          "fr": "Je lis le journal chaque matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.articolo",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "articolo",
+      "fr": "article",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho scritto un articolo sul festival.",
+          "fr": "J’ai écrit un article sur le festival."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.titolo",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "titolo",
+      "fr": "titre, gros titre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il titolo è molto chiaro.",
+          "fr": "Le titre est très clair."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.intervista",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "intervista",
+      "fr": "interview",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "L'intervista è andata in onda ieri.",
+          "fr": "L’interview a été diffusée hier."
+        }
+      ],
+      "forms": {
+        "article": "l'intervista"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.inchiesta",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "inchiesta",
+      "fr": "enquête (journalistique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "L'inchiesta ha scoperto la verità.",
+          "fr": "L’enquête a révélé la vérité."
+        }
+      ],
+      "forms": {
+        "article": "l'inchiesta"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.scandalo",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "scandalo",
+      "fr": "scandale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Lo scandalo ha scosso il paese.",
+          "fr": "Le scandale a secoué le pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.incidente",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "incidente",
+      "fr": "accident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'incidente è avvenuto stamattina.",
+          "fr": "L’accident a eu lieu ce matin."
+        }
+      ],
+      "forms": {
+        "article": "l'incidente"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.vittima",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "vittima",
+      "fr": "victime",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Non ci sono vittime.",
+          "fr": "Il n’y a pas de victimes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.soccorso",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "soccorso",
+      "fr": "secours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il soccorso è arrivato subito.",
+          "fr": "Les secours sont arrivés tout de suite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.fonte",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "fonte",
+      "fr": "source",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La fonte è attendibile.",
+          "fr": "La source est fiable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.smentita",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "smentita",
+      "fr": "démenti",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "C'è stata una smentita ufficiale.",
+          "fr": "Il y a eu un démenti officiel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.riportare",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "riportare",
+      "fr": "rapporter, relater",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Il giornale riporta la notizia.",
+          "fr": "Le journal rapporte la nouvelle."
+        }
+      ],
+      "forms": {
+        "present": "riporto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.diffondere",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "diffondere",
+      "fr": "diffuser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Diffondono la notizia in televisione.",
+          "fr": "Ils diffusent la nouvelle à la télévision."
+        }
+      ],
+      "forms": {
+        "present": "diffondo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.smentire",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "smentire",
+      "fr": "démentir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Il ministro smentisce le voci.",
+          "fr": "Le ministre dément les rumeurs."
+        }
+      ],
+      "forms": {
+        "present": "smentisco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.avvenire",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "avvenire",
+      "fr": "avoir lieu, se produire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "L'incidente avviene di notte.",
+          "fr": "L’accident se produit la nuit."
+        }
+      ],
+      "forms": {
+        "present": "avviene"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cronaca.indagare",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "indagare",
+      "fr": "enquêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "La polizia indaga sul caso.",
+          "fr": "La police enquête sur l’affaire."
+        }
+      ],
+      "forms": {
+        "present": "indago"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cronaca.fare-notizia",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "Fare notizia.",
+      "fr": "Faire l’actualité, faire parler de soi dans la presse.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Il caso ha fatto notizia in tutta Italia.",
+          "fr": "L’affaire a fait l’actualité dans toute l’Italie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cronaca.notizia-dell-ultima-ora",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "Notizia dell'ultima ora.",
+      "fr": "Dernière minute.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ultima ora: scossa di terremoto in Abruzzo.",
+          "fr": "Dernière minute : une secousse sismique dans les Abruzzes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cronaca.secondo-fonti",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "Secondo fonti ufficiali.",
+      "fr": "Selon des sources officielles.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Secondo fonti ufficiali, non ci sono feriti.",
+          "fr": "Selon des sources officielles, il n’y a pas de blessés."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cronaca.finire-in-prima-pagina",
+      "level": "B2",
+      "tags": [
+        "theme:cronaca"
+      ],
+      "text": "Finire in prima pagina.",
+      "fr": "Faire la une du journal.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Il caso è finito in prima pagina.",
+          "fr": "L’affaire a fait la une du journal."
+        }
+      ]
+    }
+  ]
+}

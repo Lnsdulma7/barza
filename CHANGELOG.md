@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.16 — 2026-12-27 — Italien : packs B2 Urbanisme, Psychologie et Actualité
+
+- Trois packs B2 en italien (61 entrées) avec une leçon (hypothèse irréelle passée) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.15 — 2026-12-27 — Italien : packs B2 Arts, Climat et Discours rapporté
 
 - Trois packs B2 en italien (62 entrées) avec une leçon (discours rapporté) ; relus par un agent indépendant. L'italien reste caché.
