@@ -51,6 +51,18 @@ const ES: Record<PhraseId, string> = {
   feteCatre: 'Para: {nom}', feteAcasa: 'En casa', fetePrietenii: 'Tus amigos te desean:',
 }
 
+const RU: Record<PhraseId, string> = {
+  salutMatin: 'Доброе утро', salutJour: 'Добрый день', salutSoir: 'Добрый вечер',
+  bulleConjugaison: 'Отлично! Глаголы?', bulleGrammaire: 'Браво! Грамматика?', bulleQuiz: 'Быстрый квиз?', bulleFini: 'На сегодня всё!',
+  bulleFlamme: 'Огонёк спит.', bulleRetour: 'С возвращением!', bulleEncore: 'Давай, ещё немного!', bulleDebut: 'Давай начнём!',
+  defiEssais: 'Давай, соберём все!',
+  reviseDebut: 'Давай повторим!', reviseLecon: 'И ещё урок!', reviseVerbes: 'Теперь глаголы!', reviseFin: 'Очень хорошо!',
+  bravoLeo: 'Браво, Léo!', bineLeo: 'Хорошо, Léo!', nimicAzi: 'Сегодня ничего',
+  saisonPrintemps: 'Пришла весна!', saisonEte: 'Лето в разгаре!', saisonAutomne: 'Пришла осень.', saisonHiver: 'Зима стучится в дверь.',
+  feteDouble: 'Двойной праздник!', feteAttend: 'Тебе пришла открытка!', feteSalutari: 'Привет из России!', fetePoste: 'МОСКВА',
+  feteCatre: 'Кому: {nom}', feteAcasa: 'Дом', fetePrietenii: 'Твои друзья желают тебе:',
+}
+
 const DE: Record<PhraseId, string> = {
   salutMatin: 'Guten Morgen', salutJour: 'Guten Tag', salutSoir: 'Guten Abend',
   bulleConjugaison: 'Gut! Verben?', bulleGrammaire: 'Bravo! Grammatik?', bulleQuiz: 'Ein kurzes Quiz?', bulleFini: 'Das war’s für heute!',
@@ -75,7 +87,7 @@ const IT: Record<PhraseId, string> = {
   feteCatre: 'Per: {nom}', feteAcasa: 'A casa', fetePrietenii: 'I tuoi amici ti augurano:',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT }
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {

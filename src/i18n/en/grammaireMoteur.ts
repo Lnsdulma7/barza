@@ -25,6 +25,10 @@ export const grammaireMoteur = {
     ittempi: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'passato prossimo, imperfetto, futuro' },
     itmodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperativo, congiuntivo, condizionale' },
     itstrutture: { title: 'Pronouns, word order, linking', summary: 'Pronouns, ci and ne, participle agreement, relative clauses and linking words.', topics: 'pronomi, ci/ne, relative' },
+    rubase: { title: 'Russian basics', summary: 'The alphabet, no verb “to be”, ty and vy.', topics: 'Cyrillic, ты/вы' },
+    rutemps: { title: 'Tenses', summary: 'Present, past, future: when and how to say what happens.', topics: 'present, past, future' },
+    rumodo: { title: 'Orders, wishes, conditions', summary: 'The imperative, the conditional and the subjunctive.', topics: 'imperative, бы' },
+    rustructures: { title: 'Cases, aspects, linking', summary: 'The six cases, verb aspects and linking words.', topics: 'cases, aspects, который' },
   },
   instructions: {
     cloze: 'Complete the sentence',
