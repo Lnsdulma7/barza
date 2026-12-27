@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.19 — 2026-12-27 — Roumain A2, B1 et B2 : vocabulaire complété
+
+- Vocabulaire roumain : A2 (610), B1 (620) et B2 (619) entrées, relus par des agents indépendants.
+
 ## 0.287.18 — 2026-12-27 — Italien B1 : 12 packs de plus (B1 à 620 mots)
 
 - Italien B1 : travail, société, sentiments, voiture, jardin, mode, histoire, verbes, expressions, adjectifs, ville, temps (+335 mots, relecture indépendante)
