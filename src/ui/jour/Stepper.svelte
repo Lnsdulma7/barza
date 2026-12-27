@@ -26,13 +26,10 @@
       <div class="seg" style:flex={FLEX[i]}><div style:width="{fill(i)}%"></div></div>
     {/each}
   </div>
+  <span class="xp" class:pop aria-live="polite" onanimationend={() => (pop = false)}>{t('stepper.gain', { n: gain })}</span>
   <button class="icon" aria-label={t('stepper.quitter')} onclick={onquit}>
     <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
   </button>
-</div>
-<div class="sub">
-  <span class="name">{name ?? names[phase]}</span>
-  <span class="xp" class:pop aria-live="polite" onanimationend={() => (pop = false)}>{t('stepper.gain', { n: gain })}{#if total}{t('stepper.avancement', { n: Math.min(n, total), total })}{/if}</span>
 </div>
 
 <style>
@@ -41,10 +38,8 @@
   .seg { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .seg div { height: 100%; background: var(--ocre); transition: width .3s ease; }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
-  .sub { display: flex; justify-content: space-between; font-size: 12px; color: var(--text-2); margin-top: -4px; }
-  .xp { font-weight: 700; color: var(--text); }
+  .xp { font-weight: 800; font-size: 17px; color: var(--text); white-space: nowrap; }
   .xp.pop { animation: xpPop .5s cubic-bezier(.3, 1.6, .5, 1); color: var(--ocre); }
   @keyframes xpPop { 0% { transform: scale(1); } 40% { transform: scale(1.3); } 100% { transform: scale(1); } }
   :global(html.reduce-motion) .xp.pop { animation: none; }
-  .name { font-weight: 700; color: var(--ocre); letter-spacing: .05em; text-transform: uppercase; }
 </style>

@@ -1,0 +1,172 @@
+/* Duel, test de niveau, quiz des cœurs, marché, vendange et cartes à retourner. */
+
+/* Duel du jour. */
+.duel.gf.gf .arena { padding: 0; }
+.duel.gf.gf .arena .boss { width: auto; height: clamp(120px, 22dvh, 200px); }
+.duel.gf.gf .hp { width: 100%; height: 22px; border-radius: 11px; margin-top: 10px; }
+.duel.gf.gf .bname { font-size: 20px; font-weight: 800; margin-top: 8px; }
+.duel.gf.gf .pips i { height: 18px; border-radius: 9px; }
+.duel.gf.gf .chances b { width: 26px; height: 26px; border-radius: 8px; }
+.duel.gf.gf .close { font-size: 24px; background: none; margin-left: -9px; }
+.duel.gf.gf .qcard { flex: 1; padding: 20px 18px; gap: 14px; border-radius: 24px; }
+.duel.gf.gf .qk { font-size: 17px; text-transform: none; letter-spacing: 0; }
+.duel.gf.gf .qp { font-size: calc(var(--q) * .82); line-height: 1.25; margin: auto 0; text-align: center; text-wrap: balance; }
+.duel.gf.gf .qcard > .muted { font-size: 18px; text-align: center; margin-bottom: auto; }
+.duel.gf.gf .qp:has(+ .muted) { margin-bottom: 0; }
+.duel.gf.gf .inp { min-height: 72px; font-size: 23px; padding: 0 18px; border-radius: 18px; }
+.duel.gf.gf .listen { margin: auto 0; gap: 18px; }
+.duel.gf.gf .line {
+  min-height: calc(var(--tuile-h) + 24px);
+  padding: 12px;
+  gap: 8px;
+  border: 0;
+  border-radius: 18px;
+  background: var(--bg);
+}
+.duel.gf.gf .tiles { gap: 8px; }
+.duel.gf.gf .tile.tile {
+  background: var(--surface-2);
+  border-color: transparent;
+  padding: 0 14px;
+  min-height: clamp(46px, 5.8dvh, 54px);
+}
+.duel.gf.gf .tiles .tile.tile:disabled { background: color-mix(in srgb, var(--surface-2) 40%, var(--surface)); }
+.duel.gf.gf .grow { display: none; }
+
+/* Test de niveau. */
+.ob.gf.gf .jauge { height: 18px; border-radius: 9px; }
+.ob.gf.gf .x svg { width: 28px; height: 28px; }
+.ob.gf.gf .ob-kicker { font-size: 17px; }
+.ob.gf.gf .meta { padding: 0; }
+.ob.gf.gf .prompt { justify-content: center; text-align: center; }
+.ob.gf.gf .instr, .ob.gf.gf .fr { font-size: 19px; }
+.ob.gf.gf .ro { font-size: var(--q); font-weight: 800; line-height: 1.22; text-wrap: balance; }
+.ob.gf.gf .spk { width: 116px; height: 116px; }
+.ob.gf.gf .spk svg { width: 52px; height: 52px; }
+.ob.gf.gf .ob-fill { flex: 0; min-height: 0; }
+.ob.gf.gf .choices button {
+  min-height: clamp(68px, 11.5dvh, 108px);
+  font-size: clamp(18px, 2.6dvh, 23px);
+  line-height: 1.2;
+  font-weight: 700;
+  border-radius: 20px;
+  border: 1px solid var(--card-line, var(--surface-2));
+  text-align: left;
+  padding-inline: 22px;
+  justify-content: flex-start;
+}
+.ob.gf.gf .choices.long button { font-size: var(--rep); min-height: var(--rep-h); padding: 10px 20px; }
+.ob.gf.gf .choices button.sel {
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  color: var(--accent-soft);
+  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
+}
+.ob.gf.gf .ob-link { font-size: 17px; }
+.ob.gf.gf .ob-cta { padding: 0; }
+
+/* Quiz de récupération des cœurs. */
+.recup.gf.gf .label { font-size: 17px; }
+.recup.gf.gf .r-top .muted { font-size: 17px; font-weight: 700; }
+.recup.gf.gf .step { height: 18px; border-radius: 9px; }
+.recup.gf.gf .question { margin: auto 0; font-size: clamp(36px, 5.6dvh, 50px); }
+.recup.gf.gf > .grow { display: none; }
+.recup.gf.gf .feedback { font-size: 19px; }
+.recup.gf.gf .feedback b { font-size: 28px; display: block; }
+
+/* Le marché de Vulpita. */
+.marche.gf.gf .track, .vend.gf.gf .track {
+  height: 18px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--text-2) 24%, var(--bg));
+}
+.marche.gf.gf .bar .muted { font-size: 17px; font-weight: 700; }
+.marche.gf.gf .fox { width: clamp(100px, 28vw, 132px); height: auto; }
+.marche.gf.gf .stand { align-items: center; }
+.marche.gf.gf .bubble .who { width: auto; font-size: 15px; }
+.marche.gf.gf .bubble { gap: 8px; }
+.marche.gf.gf .line { display: inline; font-size: clamp(19px, 2.6dvh, 23px); line-height: 1.3; }
+.marche.gf.gf .listen { min-height: 44px; font-size: 17px; padding: 0 16px; background: var(--surface-2); }
+.marche.gf.gf .rend { padding: 12px 18px; border-radius: 20px; }
+.marche.gf.gf .rend .label { font-size: 17px; }
+.marche.gf.gf .sum { font-size: 40px; line-height: 1.1; }
+.marche.gf.gf .picked img { width: 32px; height: 32px; }
+.marche.gf.gf .coins { flex: 1; grid-auto-rows: 1fr; gap: 12px; max-height: 340px; }
+.marche.gf.gf .coin {
+  justify-content: center;
+  gap: 6px;
+  font-size: 21px;
+  border-radius: 20px;
+  min-height: 84px;
+  border-width: 1px;
+}
+.marche.gf.gf .coin img { width: clamp(44px, 7dvh, 62px); height: auto; }
+.marche.gf.gf .badge { font-size: 17px; padding: 2px 10px; }
+.marche.gf.gf .grow { flex: 0; }
+.marche.gf.gf .actions .btn { min-height: var(--btn-h); font-size: 20px; }
+.marche.gf.gf .tab-link.inline { font-size: 16px; }
+.marche.gf.gf .react .b { font-size: 20px; }
+.marche.gf.gf .react { margin-left: 110px; }
+
+/* La vendange (mots qui tombent). */
+.vend.gf.gf .time { font-size: 20px; }
+.vend.gf.gf .n { font-size: 24px; }
+.vend.gf.gf .n img { width: 34px; height: 34px; }
+.vend.gf.gf .rule { font-size: 20px; padding: 10px 16px; border-radius: 18px; }
+.vend.gf.gf .grape img { width: 76px; height: 76px; }
+.vend.gf.gf .word {
+  font-size: 23px;
+  padding: 6px 16px;
+  border-radius: 16px;
+  border: 1px solid var(--card-line, var(--surface-2));
+}
+.vend.gf.gf .tag { font-size: 22px; }
+.vend.gf.gf .foot img:first-child { width: 96px; height: auto; }
+.vend.gf.gf .foot img + img { width: 104px; height: 104px; }
+
+/* Cartes à retourner. */
+.gf.gf .face .word { font-size: clamp(36px, 5.6dvh, 50px); font-weight: 800; }
+.gf.gf .face .word.fr { font-size: clamp(32px, 4.8dvh, 42px); }
+.gf.gf .face .word.back { font-size: clamp(32px, 4.6dvh, 40px); }
+.gf.gf .face .listen { width: 72px; height: 72px; }
+.gf.gf .face .listen svg { width: 34px; height: 34px; }
+.gf.gf .face .listen.sm { width: 56px; height: 56px; }
+.gf.gf .fr-answer { font-size: clamp(26px, 3.6dvh, 32px); }
+.gf.gf .ex-ro { font-size: 21px; font-weight: 700; }
+.gf.gf .ex-fr { font-size: 18px; }
+.gf.gf .grade { min-height: 78px; }
+.gf.gf .g-label { font-size: 17px; }
+.gf.gf .g-when { font-size: 15px; }
+.gf.gf .face.front { justify-content: center; }
+.duel.gf.gf:has(.tiles) .arena .boss { height: clamp(84px, 14dvh, 130px); }
+.duel.gf.gf:has(.tiles) .qp { font-size: calc(var(--q) * .7); }
+.gf.gf .face { box-shadow: none; border: 1px solid var(--card-line, var(--surface-2)); }
+.ob.gf.gf .jauge, .recup.gf.gf .step:not(.on):not(.done) { background-color: color-mix(in srgb, var(--text-2) 24%, var(--bg)); }
+
+/* Téléphones courts : on serre les blancs avant de toucher aux textes. */
+@media (max-height: 720px) {
+  .duel.gf.gf .qcard { padding: 12px; gap: 9px; }
+  .duel.gf.gf:has(.tiles) .arena .boss { height: 62px; }
+  .duel.gf.gf .bname { font-size: 17px; margin-top: 3px; }
+  .duel.gf.gf .line { min-height: 60px; padding: 8px; }
+  .gf.gf .face { padding-block: 16px; }
+  .gf.gf .face .word, .gf.gf .fr-answer { font-size: 26px; }
+  .gf.gf .face .listen { width: 52px; height: 52px; }
+  .gf.gf .ex-ro { font-size: 18px; }
+  .gf.gf .ex-fr { font-size: 16px; }
+  .gf.gf .grade { min-height: 64px; }
+  .gf.gf .bottom { position: sticky; bottom: 0; z-index: 2; }
+  .ob.gf.gf .choices button { min-height: 58px; }
+  .marche.gf.gf .fox { width: 84px; }
+  .marche.gf.gf .rend { padding: 6px 14px; display: flex; align-items: center; gap: 12px; }
+  .marche.gf.gf .sum { font-size: 26px; }
+  .marche.gf.gf .coin { min-height: 54px; font-size: 18px; }
+  .marche.gf.gf .coin img { width: 34px; }
+  .marche.gf.gf .actions { position: sticky; bottom: 0; background: var(--bg); padding-block: 6px; z-index: 2; }
+}
+
+/* Clavier ouvert : la question, le champ et le bouton d'abord. */
+@media (max-height: 560px) {
+  .duel.gf.gf:has(input) .bname { display: none; }
+  .duel.gf.gf:has(input) .arena .boss { height: 64px; }
+  .duel.gf.gf .listen .spk, .duel.gf.gf .listen button { zoom: .7; }
+}

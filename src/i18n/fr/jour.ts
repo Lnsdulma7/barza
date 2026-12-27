@@ -11,7 +11,6 @@ export const stepper = {
   progressAria: 'Vocabulaire : {etape}',
   quitter: 'Quitter le vocabulaire',
   gain: '+{n} XP',
-  avancement: '· {n}/{total}',
 } as const
 
 export const sessionJour = {
@@ -64,7 +63,6 @@ export const filDuJour = {
 export const alliesCourt = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' } as const
 
 export const scene = {
-  indice: '{lieu}. Touche un mot surligné pour sa traduction.',
   motDuJour: 'Mot du jour · il entre dans tes révisions',
   dejaVu: 'Déjà vu',
   ecouterReplique: 'Écouter la réplique',
@@ -129,7 +127,6 @@ export const exercices = {
   ecouter: 'Écouter',
   lent: 'lent',
   lentAria: 'Écouter lentement',
-  touchePaires: 'Touche un mot {cible}, puis sa traduction.',
   toucheOrdre: 'Touche les mots dans l’ordre.',
   propositions: 'Propositions',
   toutesTrouvees: 'Toutes trouvées',
@@ -173,9 +170,6 @@ export const marche = {
   regarder: 'Regarder', avecAide: 'Avec aide', toutSeul: 'Tout seul', autrement: 'Autrement', bravo: 'Bravo',
   voir: 'Voir', aide: 'Aidé', seul: 'Seul', varier: 'Varier',
   ordre: 'Remets en ordre', erreur: 'Trouve l’erreur', temps: 'Quel temps ?', tableau: 'Complète le tableau',
-  contexte: 'Session du jour · {type}',
-  conjugaison: 'conjugaison',
-  grammaire: 'grammaire',
   introuvable: 'Marche introuvable',
   preparation: 'Préparation…',
   franchie: 'Marche franchie',

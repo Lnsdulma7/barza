@@ -1,0 +1,148 @@
+/* Grammaire, conjugaison, marches et grammaire de fête. */
+
+/* Grammaire : toucher le mot faux, choisir une forme. */
+.gf.gf .tokens { gap: 10px; }
+.gf.gf .tok {
+  min-height: clamp(56px, 9dvh, 82px);
+  padding: 0 18px;
+  font-size: clamp(23px, 3.5dvh, 31px);
+  font-weight: 700;
+  border-radius: 18px;
+  border: 1px solid var(--card-line, var(--surface-2));
+}
+.gf.gf .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+.gf.gf .chip {
+  min-height: var(--rep-h);
+  font-size: 23px;
+  border-radius: 20px;
+  border: 1px solid var(--card-line, var(--surface-2));
+}
+.gf.gf .chip:last-child:nth-child(odd) { grid-column: 1 / -1; }
+
+/* Marches de grammaire et de conjugaison. */
+.session.gf.gf:has(.ladder) { padding: 0; }
+.gf.gf .ctx-title { font-size: 21px; font-weight: 800; }
+.gf.gf .ladder { gap: 6px; }
+.gf.gf .rung { font-size: 15px; padding: 7px 2px; }
+.gf.gf .rung.done { color: var(--bg); }
+.gf.gf .ladder ~ .prompt .sentence { font-size: clamp(26px, 4.7dvh, 42px); }
+.gf.gf .ladder ~ .choices:not(.long):not(.pile) .choice.choice {
+  min-height: clamp(76px, 12dvh, 112px);
+  font-size: clamp(20px, 2.9dvh, 26px);
+  text-align: center;
+}
+.gf.gf .table { width: 100%; font-size: 21px; grid-template-columns: 96px 1fr; row-gap: 10px; }
+.gf.gf .cell { min-height: 56px; font-size: 22px; border-radius: 16px; width: 100%; }
+.gf.gf .row-b { align-items: center; margin: 0; gap: 8px; }
+.gf.gf .show { flex: 1; justify-content: space-evenly; }
+.gf.gf .show .label { font-size: 17px; }
+.gf.gf .show-ro { font-size: clamp(30px, 4.3dvh, 40px); font-weight: 800; }
+.gf.gf .show .small, .gf.gf .tipline { font-size: 17px; line-height: 1.35; }
+.gf.gf .show .pattern { font-size: 24px; }
+.gf.gf .show .ally { font-size: 20px; border-radius: 16px; }
+.gf.gf .show .ally img { width: 72px; height: auto; }
+
+/* Conjugaison. */
+.gf.gf .ask { flex: 1 1 auto; padding: 0; gap: 10px; }
+.gf.gf .ask .corps { gap: 14px; }
+.gf.gf .inf { font-size: clamp(32px, 5dvh, 44px); font-weight: 800; line-height: 1.1; margin: 8px 0; }
+.gf.gf .verb .muted { font-size: 21px; }
+.gf.gf .rows { flex: 1 1 auto; gap: 8px; max-height: 480px; }
+.gf.gf .row:has(.person) { flex: 1; min-height: clamp(44px, 5.8dvh, 54px); }
+.gf.gf .person { width: 92px; font-size: 20px; font-weight: 700; color: var(--text); }
+.gf.gf .row input, .gf.gf .row .res {
+  align-self: stretch;
+  min-height: 0;
+  font-family: inherit;
+  font-size: 22px;
+  font-weight: 700;
+  border-radius: 16px;
+  padding: 0 16px;
+}
+.gf.gf:has(.rows) .ask { flex: 0 0 auto; }
+.gf.gf .cj-chips { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
+.gf.gf .cj-chip {
+  min-height: 58px;
+  display: inline-flex;
+  align-items: center;
+  padding: 0 20px;
+  border-radius: 18px;
+  border: 1px solid var(--card-line, var(--surface-2));
+  background: var(--surface);
+  color: var(--text);
+  font-size: clamp(21px, 3dvh, 27px);
+  font-weight: 800;
+}
+.gf.gf .cj-chip.on { background: var(--text); color: var(--bg); border-color: transparent; }
+.gf.gf .reels { flex: 1; align-items: stretch; padding: 0; gap: 10px; max-height: 300px; margin: auto 0; }
+.gf.gf .reel .cj-label { font-size: 16px; }
+.gf.gf .reel .box {
+  flex: 1;
+  min-height: 130px;
+  font-size: clamp(20px, 5.6vw, 26px);
+  line-height: 1.15;
+  font-weight: 800;
+  border: 1px solid var(--card-line, var(--surface-2));
+  border-radius: 20px;
+  overflow-wrap: normal;
+  hyphens: auto;
+}
+.gf.gf .relaunch { font-size: 18px; min-height: 52px; background: var(--surface-2); color: var(--text); padding: 0 22px; }
+.gf.gf .ring { width: clamp(96px, 14dvh, 128px); height: clamp(96px, 14dvh, 128px); }
+.gf.gf .ring span { width: 82%; height: 82%; font-size: 42px; font-weight: 800; }
+.gf.gf .big-num { font-size: 60px; font-weight: 800; }
+.gf.gf .sprint-score .muted { font-size: 20px; }
+.gf.gf .hist { font-size: 19px; min-height: 0; }
+
+/* Grammaire de fête. */
+.fg.gf.gf .intro { display: none; }
+.fg.gf.gf .phrase .row { font-size: 25px; font-weight: 800; }
+.fg.gf.gf .phrase {
+  border-left-width: 1px;
+  border-left-color: var(--card-line, var(--surface-2));
+  border-radius: 20px;
+  padding: 16px 18px;
+}
+.fg.gf.gf .phrase .muted { font-size: 18px; }
+.fg.gf.gf .expl { font-size: 18px; }
+.fg.gf.gf .quest { padding: 18px 16px; border-radius: 22px; gap: 10px; }
+.fg.gf.gf .q { font-size: 26px; font-weight: 800; line-height: 1.3; }
+.fg.gf.gf .label { font-size: 17px; font-weight: 700; }
+.fg.gf.gf .ch {
+  min-height: 62px;
+  font-size: 21px;
+  font-weight: 700;
+  border-radius: 18px;
+  border: 1px solid var(--card-line, var(--surface-2));
+  background: var(--bg);
+}
+.fg.gf.gf .fb { font-size: 18px; }
+.fg.gf.gf .fb:empty { display: none; }
+.gf.gf .prompt .ordre-fr {
+  font-size: calc(var(--q) * .84);
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.25;
+  text-align: center;
+  text-wrap: balance;
+}
+.gf.gf .ladder ~ .prompt .corps { gap: 18px; }
+.gf.gf .ladder ~ .prompt .sentence.small-s { font-size: calc(var(--q) * .9); }
+.gf.gf .show .ally b + br { display: none; }
+.gf.gf .show .ally .grow { line-height: 1.3; }
+.gf.gf .show .ally .small { display: block; margin-top: 4px; }
+.session.gf.gf > .btn.big:last-child { position: sticky; bottom: 12px; z-index: 2; }
+
+/* Téléphones courts : on serre les blancs avant de toucher aux textes. */
+@media (max-height: 720px) {
+  .gf.gf .rows { gap: 5px; }
+  .gf.gf .row:has(.person) { min-height: 36px; }
+  .gf.gf .row input { font-size: 19px; }
+  .gf.gf .inf { margin: 0; font-size: 26px; }
+}
+
+/* Clavier ouvert : la question, le champ et le bouton d'abord. */
+@media (max-height: 560px) {
+  .gf.gf .reels { max-height: 90px; }
+  .gf.gf .reel .box { min-height: 62px; font-size: 18px; }
+}

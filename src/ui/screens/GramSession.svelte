@@ -41,6 +41,7 @@
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
   import { heartsRefund } from '../../engine/hearts'
+  import CoeursCompte from '../coeurs/CoeursCompte.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import { savePaused, takePaused } from '../coeurs/paused'
@@ -395,16 +396,16 @@
     <button class="btn secondary block" onclick={() => { if (flow) endFlow(); go('accueil') }}>{t('gramSession.boutons.accueil')}</button>
   </section>
 {:else if q}
-  <section class="session">
+  <section class="session gf">
     <div class="top">
       <!-- Boss : pas de compteur de questions, seule la barre de vie du boss compte. -->
       {#if boss}
-        <span class="grow"></span>
+        <span class="grow coeurs-boss">{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={30} />{/if}</span>
       {:else}
         <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={s.total} aria-valuenow={Math.min(s.answered, s.total)}>
           <div style:width="{(Math.min(s.answered, s.total) / Math.max(1, s.total)) * 100}%"></div>
         </div>
-        <span class="count">{Math.min(s.answered, s.total)}/{s.total}</span>
+        <CoeursCompte />
       {/if}
       <button class="icon" aria-label={t('gramSession.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
@@ -412,17 +413,7 @@
     </div>
     {#if boss}
       <BossVie name={boss.name} sprite={bossSprite(boss.id, bossMood)} alt={boss.name} {fight} hit={bossHit} />
-      <div class="meta">
-        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
-      </div>
     {:else}
-    <div class="meta">
-      <span class="meta-l">
-        <span class="muted small12">{exam ? exam.label : recall ? t('gramSession.rappel') : t('gramSession.lecon')} · {exam ? exam.title : tx(lesson?.title)}{isGramRetry(q) ? ` · ${t('quiz.deuxiemeEssai')}` : ''}</span>
-        {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}
-      </span>
-      <Combo {since} />
-    </div>
     <div class="ghost-l">{#if !exam}<FantomeChip kind="grammaire" {since} tick={s.answered} />{/if}</div>
     {/if}
     <ObjetsBarre {obj} qKey={verdict || cut ? undefined : q.key} started={s.answered > 0 || !!verdict} lanternOk={q.kind !== 'error-spot'} onlantern={onLantern}
@@ -432,7 +423,8 @@
     {/if}
 
     <div class="prompt" class:dim={!!verdict && q.kind === 'error-spot'}>
-      <Consigne text={q.instruction} />
+      <div class="cons-l"><Consigne text={isGramRetry(q) ? `${q.instruction} · ${t('quiz.deuxiemeEssai')}` : q.instruction} />{#if !boss}<Combo {since} />{/if}</div>
+      <div class="corps">
       {#if q.cloze}
         <p lang={langue} class="sentence">{q.cloze.before}<span class="hole">{(q.choices ? picked : typed) || '…'}</span>{q.cloze.after}</p>
         {#if !memeLangue}<span class="muted small14">{q.translation}</span>{/if}
@@ -448,10 +440,11 @@
       {:else if q.kind === 'choice'}
         <span class="big-prompt fr">{q.prompt}</span>
       {:else}
-        <span lang={langue} class="big-prompt">{q.prompt}</span>
+        <span lang={langue} class="big-prompt" class:mot={q.prompt.length < 12}>{q.prompt}</span>
         {#if !memeLangue}<span class="muted small14 arrow">→ {q.translation}</span>{/if}
       {/if}
       {#if hint && !verdict}<span class="lhint">{t('quiz.lanterne')} <b lang={langue}>« {hint}… »</b></span>{/if}
+      </div>
     </div>
 
     <div class="spacer"></div>
@@ -488,7 +481,7 @@
       {:else if isText}
         <label class="field">
           <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
-          <input bind:this={input} bind:value={typed} lang={langue} autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
+          <input bind:this={input} bind:value={typed} lang={langue} autocomplete="off" autocapitalize="off" spellcheck="false" placeholder={t('quiz.saisie.taReponse')} {...{ autocorrect: 'off' }} />
         </label>
       {/if}
     {/if}
@@ -585,7 +578,6 @@
 <style>
   .ghost-l:empty { display: none; }
   .ghost-l { display: flex; }
-  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .lhint { font-size: 13px; color: var(--ocre); }
   .chip.off, .choice.off { text-decoration: line-through; opacity: .45; }
   .center { text-align: center; }
@@ -602,9 +594,7 @@
   .top { display: flex; align-items: center; gap: 14px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
-  .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
-  .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; gap: 8px; }
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 999px; padding: 3px 10px; white-space: nowrap; }
 
   .prompt { display: flex; flex-direction: column; gap: 12px; padding-top: 16px; }

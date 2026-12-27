@@ -170,6 +170,13 @@ Une pastille signale une exception (point faible, niveau autre que B1). Le nivea
 ### Empty states
 Sans données, une phrase qui dit quoi faire (« Fais ton premier quiz pour voir ton taux ») plutôt qu'un 0 %, un tiret ou un graphique vide.
 
+### Exercise screens (« grand format »)
+Every exercise, game, test and boss fight carries the `gf` class; sizes live in `src/ui/exercice/` (socle, jour, regles, boss, jeux) and follow the screen height (`dvh` clamps), so nothing is left empty and small phones still fit.
+- **Header on one line:** close button on the left, 18px bar, one heart plus its number. Boss fights show the full row of hearts and no bar. No step name, no n/total counter.
+- **Prompt:** instruction in Barza's bubble, then the question alone, 27–38px (36–58px for a single word), centred in the free space.
+- **Answers:** filled `surface` tiles, 1px card line, 20px radius, 54–88px high, 17–21px bold text aligned left. Selected answer = ocre tint, no coloured outline; red only means a mistake.
+- **Sentence building:** words go on a `surface-2` tray and leave an empty slot behind.
+
 ### Feedback banner
 Grande carte flottante de 28 px d'arrondi, qui monte en 0,28 s. Fond, titre et bouton prennent la couleur du verdict ; le bouton y reprend cette couleur.
 

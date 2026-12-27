@@ -1,0 +1,258 @@
+/* « Grand format » : gabarit commun à tous les exercices (classe .gf sur la section), sur le modèle de la page
+   de conversation. En-tête sur une ligne, consigne et question en grand, réponses qui remplissent la hauteur.
+   Les tailles suivent la hauteur de l'écran (dvh) : un petit téléphone garde tout à l'écran.
+   La classe est doublée (.gf.gf) pour passer devant les styles propres à chaque composant Svelte. */
+.gf {
+  --q: clamp(27px, 4.3dvh, 38px);
+  --rep: clamp(17px, 2.35dvh, 21px);
+  --rep-h: clamp(54px, 9.4dvh, 88px);
+  --btn-h: clamp(58px, 7.6dvh, 68px);
+  --tuile-h: clamp(48px, 6.4dvh, 58px);
+}
+.gf.gf.gf { gap: clamp(8px, 1.5dvh, 14px); }
+.gf.gf .muted.small12,
+.gf.gf .small12,
+.gf.gf .small13,
+.gf.gf .small14,
+.gf.gf .s13,
+.gf.gf .s14,
+.gf.gf .s12 {
+  font-size: 16px;
+  line-height: 1.4;
+}
+
+/* En-tête : croix à gauche, grosse jauge, cœurs à droite. */
+.gf.gf .top { display: flex; align-items: center; gap: 10px; padding: 0; min-height: 44px; }
+.gf.gf .top .icon, .gf.gf .top .cj-icon, .gf.gf .bar .close {
+  order: -1;
+  margin: 0 0 0 -9px;
+  width: 44px;
+  height: 44px;
+  flex: none;
+}
+.gf.gf .top .icon svg, .gf.gf .top .cj-icon svg, .gf.gf .bar .close svg { width: 28px; height: 28px; }
+.gf.gf .progress, .gf.gf .track.plein {
+  height: 18px;
+  border-radius: 9px;
+  background: color-mix(in srgb, var(--text-2) 24%, var(--bg));
+}
+.gf.gf .progress div { border-radius: 9px; }
+.gf.gf .progress.seg { background: none; }
+.gf.gf .progress.seg .cran { height: 18px; }
+.gf.gf .top .count { font-size: 16px; font-weight: 700; color: var(--text); }
+.gf.gf .segs { gap: 5px; }
+.gf.gf .seg { height: 18px; border-radius: 9px; background: color-mix(in srgb, var(--text-2) 24%, var(--bg)); }
+.gf.gf .seg div { border-radius: 9px; }
+
+/* Barza et sa consigne. */
+.gf.gf .consigne { gap: 6px; margin: 0; align-items: center; margin-top: 6px; }
+.gf.gf .consigne .bulle {
+  margin: 0;
+  padding: 12px 18px;
+  font-size: clamp(17px, 2.1dvh, 18.5px);
+  font-weight: 600;
+  line-height: 1.3;
+  border-radius: 18px 18px 18px 5px;
+  border: 1px solid var(--card-line, var(--surface-2));
+  color: var(--text);
+  padding-inline: 15px;
+  text-wrap: balance;
+}
+
+/* La consigne et la pastille de combo sur la même ligne ; les cœurs du combat à droite de la croix. */
+.gf.gf .cons-l { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.gf.gf .coeurs-boss { display: flex; flex-direction: column; align-items: flex-end; }
+
+/* Question : centrée dans la place libre, jamais collée en haut avec un vide dessous. */
+.gf.gf .prompt { flex: 1 1 auto; padding: 0; gap: 12px; }
+.gf.gf .corps {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  min-height: 0;
+  padding: 4px 0;
+}
+.gf.gf .corps > * { max-width: 100%; }
+.gf.gf .spacer { flex: 0 0 0; margin: 0; }
+.gf.gf .big-prompt, .gf.gf .big, .gf.gf .question {
+  font-size: var(--q);
+  line-height: 1.18;
+  margin: 0;
+  text-wrap: balance;
+  font-weight: 800;
+  letter-spacing: -.01em;
+}
+.gf.gf .big-prompt.fr { font-size: calc(var(--q) * .84); }
+.gf.gf .big-prompt.long { font-size: calc(var(--q) * .8); line-height: 1.25; }
+.gf.gf .cloze, .gf.gf .sentence {
+  font-size: calc(var(--q) * .86);
+  line-height: 1.4;
+  margin: 0;
+  text-align: center;
+  text-wrap: balance;
+  font-weight: 800;
+}
+.gf.gf .center-t, .gf.gf .corps .muted { font-size: 18px; line-height: 1.4; text-align: center; margin: 0; }
+.gf.gf .with-listen { gap: 16px; }
+.gf.gf .prompt .listen { width: 68px !important; height: 68px !important; }
+.gf.gf .prompt .listen svg { width: 32px; height: 32px; }
+.gf.gf .lhint { font-size: 17px; text-align: center; }
+
+/* Réponses à choisir. */
+.gf.gf .choices { gap: 10px; margin: 0; }
+.gf.gf .choices .choice.choice {
+  min-height: var(--rep-h);
+  padding: 10px 20px;
+  font-size: var(--rep);
+  line-height: 1.25;
+  font-weight: 700;
+  border-radius: 20px;
+  background: var(--surface);
+  border: 1px solid var(--card-line, var(--surface-2));
+  color: var(--text);
+}
+.gf.gf .choices .choice.sel.sel, .ob.gf.gf .choices button.sel {
+  background: color-mix(in srgb, var(--ocre) 22%, var(--surface));
+  color: var(--text);
+  border-color: transparent;
+}
+.gf.gf .choices .choice.ok.ok, .gf.gf .choices .choice.right.right {
+  background: color-mix(in srgb, var(--juste) 24%, var(--surface));
+  color: var(--juste);
+}
+.gf.gf .choices .choice.ko.ko, .gf.gf .choices .choice.wrong.wrong {
+  background: color-mix(in srgb, var(--accent) 22%, var(--surface));
+  color: var(--accent-soft);
+}
+
+/* Phrase à reconstituer : un grand plateau, des mots qu'on attrape du pouce. */
+.gf.gf .line-answer, .gf.gf .answer-line, .gf.gf .tray {
+  min-height: calc(var(--tuile-h) * 2 + 34px);
+  padding: 12px;
+  gap: 10px;
+  align-content: flex-start;
+  border: 0;
+  border-radius: 22px;
+  background: var(--surface-2);
+  width: 100%;
+}
+.gf.gf .line-answer > .muted, .gf.gf .answer-line > .muted, .gf.gf .tray > .muted {
+  font-size: 17px;
+  margin: auto;
+  text-align: center;
+}
+.gf.gf .tiles, .gf.gf .bank { gap: 10px; justify-content: center; }
+.gf.gf .tile.tile {
+  min-height: var(--tuile-h);
+  padding: 0 17px;
+  font-size: var(--rep);
+  font-weight: 700;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--card-line, var(--surface-2));
+  color: var(--text);
+}
+.gf.gf .tiles .tile.tile:disabled, .gf.gf .bank .tile.tile:disabled {
+  opacity: 1;
+  visibility: visible;
+  color: transparent;
+  background: color-mix(in srgb, var(--surface-2) 70%, var(--bg));
+  border-color: transparent;
+}
+.gf.gf .extra-hint { font-size: 16px; text-align: center; }
+
+/* Réponse à écrire. */
+.gf.gf .field > .muted { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+.gf.gf .field input, .gf.gf input.typed {
+  font-family: inherit;
+  min-height: clamp(60px, 8.6dvh, 78px);
+  padding: 0 20px;
+  font-size: clamp(21px, 2.9dvh, 26px);
+  font-weight: 700;
+  border-radius: 20px;
+  width: 100%;
+}
+.gf.gf .field input::placeholder, .gf.gf input.typed::placeholder { color: var(--text-2); font-weight: 500; opacity: 1; }
+.gf.gf .letters { gap: 8px; }
+.gf.gf .letter {
+  min-height: clamp(50px, 6.6dvh, 60px);
+  font-size: 25px;
+  font-weight: 700;
+  border-radius: 16px;
+  background: var(--surface);
+  border: 1px solid var(--card-line, var(--surface-2));
+}
+
+/* Boutons du bas. */
+.gf.gf .btn.block, .gf.gf .btn.big, .gf.gf .btn.big-btn, .gf.gf .btn.cj-big {
+  min-height: var(--btn-h);
+  font-size: 21px;
+  font-weight: 700;
+}
+.gf.gf .bottom { padding: 0; gap: 10px; background: var(--bg); margin-top: 0; }
+.gf.gf .dunno, .gf.gf .skip { font-size: 17px; min-height: 46px; padding: 0 16px; margin: 0; }
+
+/* Bandeau de verdict. */
+.gf.gf .feedback, .gf.gf .panel { gap: 12px; padding-top: 22px; margin-top: 0; }
+.gf.gf .feedback .v-title, .gf.gf .panel .v-title, .gf.gf .panel .score { font-size: 32px; line-height: 1.15; }
+.gf.gf .feedback .pair.expected, .gf.gf .panel .expected, .gf.gf .feedback .pair:has(.listen) {
+  padding: 14px 16px;
+  border-radius: 18px;
+}
+.gf.gf .feedback .bold, .gf.gf .panel .bold { font-size: 23px; line-height: 1.25; }
+.gf.gf .feedback .strike { font-size: 19px; }
+.gf.gf .explain-link { font-size: 18px; padding: 14px 16px; border-radius: 18px; }
+
+/* Barre d'objets. */
+.gf.gf .bar[role=toolbar] { gap: 7px; }
+.gf.gf .bar[role=toolbar] .it { width: clamp(48px, 6.2dvh, 54px); height: clamp(48px, 6.2dvh, 54px); border-radius: 16px; }
+.gf.gf .bar[role=toolbar] .it img { width: 36px; height: 36px; }
+.gf.gf .bar[role=toolbar] .n { font-size: 14px; padding: 1px 7px; bottom: -5px; right: -5px; }
+.gf.gf .bar[role=toolbar] .pim {
+  height: clamp(48px, 6.2dvh, 54px);
+  font-size: 16px;
+  border-radius: 16px;
+  padding: 0 9px;
+  margin-left: auto;
+}
+.gf.gf .bar[role=toolbar] .pim img { width: 28px; height: 28px; }
+.gf.gf .feedback .pair .small, .gf.gf .feedback .small { font-size: 16px; }
+.gf.gf .big-prompt.mot, .gf.gf .big.mot { font-size: clamp(36px, 6.4dvh, 58px); }
+.gf.gf .perte, .gf.gf .sig { font-size: 16px; }
+.gf.gf .grow:empty { flex: 0 0 0; }
+.gf.gf .sentence.small-s {
+  font-size: calc(var(--q) * .84);
+  font-weight: 800;
+  color: var(--text);
+  line-height: 1.25;
+  text-align: center;
+}
+.gf.gf .link, .gf.gf details summary { font-size: 17px; min-height: 44px; }
+.gf.gf .feedback .v-title, .gf.gf .panel .v-title { font-size: 27px; }
+.gf.gf:has(.feedback) { --q: clamp(23px, 3dvh, 27px); }
+
+/* Téléphones étroits : les objets restent sur une ligne. */
+@media (max-width: 385px) {
+  .gf.gf .bar[role=toolbar] { gap: 6px; }
+  .gf.gf .bar[role=toolbar] .it { width: 46px; }
+  .gf.gf .bar[role=toolbar] .pim { font-size: 15px; padding: 0 9px; gap: 4px; }
+  .gf.gf .foot .btn { font-size: 18px; padding-inline: 12px; }
+}
+
+/* Téléphones courts : on serre les blancs avant de toucher aux textes. */
+@media (max-height: 720px) {
+  .gf.gf { --rep-h: 48px; --tuile-h: 44px; --btn-h: 54px; --q: 25px; gap: 9px; }
+  .gf.gf .choices { gap: 7px; }
+  .gf.gf .choice { padding-block: 5px; }
+  .gf.gf .consigne .bird { zoom: .72; }
+  .gf.gf .line-answer, .gf.gf .tray { min-height: calc(var(--tuile-h) + 20px); padding: 9px; }
+  .gf.gf .letters { margin-top: 6px; }
+}
+
+/* Clavier ouvert : la question, le champ et le bouton d'abord. */
+@media (max-height: 560px) {
+  .gf.gf:has(input) .consigne .bird, .gf.gf:has(input) .bar[role=toolbar] { display: none; }
+}

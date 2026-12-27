@@ -117,14 +117,14 @@
   }
 </script>
 
-<section class="jeu">
+<section class="jeu gf vendange">
   <Stepper phase={0} n={filled} total={rounds.length} {onquit} />
 
   <div class="stage" bind:this={stage}>
     <div class="bg"><VulpScene moment="nuit" /></div>
     {#each grapes as g, k}
       <button class="grape" data-k={k} class:gone={gone.includes(k)} class:bad={bad === k} class:ret={back.includes(k) && !gone.includes(k)}
-        style="left:{g.pos[0]}%;top:{g.pos[1]}px;--rot:{g.pos[3]}deg" aria-label={g.fr} onclick={() => pick(k)}>
+        style="left:{g.pos[0]}%;top:{(g.pos[1] / 336) * 100}%;--rot:{g.pos[3]}deg" aria-label={g.fr} onclick={() => pick(k)}>
         {@html g.svg}<span class="th"></span><span class="tag2">{g.fr}</span>
       </button>
     {/each}

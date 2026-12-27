@@ -152,7 +152,7 @@
 
 <svelte:window onkeydown={onKey} />
 
-<section class="duel">
+<section class="duel" class:gf={phase === 'jeu'}>
   {#if phase === 'jeu' && q && boss}
     <div class="top">
       <button class="close" aria-label={t('duel.quitter')} onclick={quit}>✕</button>
@@ -312,7 +312,7 @@
   .tile:disabled:not(.on) { opacity: .25; }
   .grow { flex: 1; }
   .big { min-height: 58px; font-size: 18px; }
-  .feedback { margin: 0 -16px -16px; }
+  .feedback { margin: 0 -16px calc(-16px - var(--focus-pb, 0px)); padding-bottom: calc(16px + var(--focus-pb, 0px)); }
   .end { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; min-height: calc(100dvh - 32px); padding-top: 24px; }
   .end h1 { margin: 6px 0 0; font-size: 28px; }
   .duo { position: relative; width: 300px; height: 180px; }

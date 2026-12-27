@@ -1,0 +1,115 @@
+/* Session du jour : scène, écoute, répliques, paires, « Rejouer la scène », vendange du soir. */
+
+/* Réplique d'un allié : la bulle de la conversation. */
+.gf.gf .who { width: clamp(76px, 22vw, 96px); font-size: 14px; line-height: 1.2; }
+.gf.gf .who img { width: clamp(72px, 21vw, 92px); height: auto; }
+.gf.gf .line { gap: 6px; width: 100%; align-items: center; }
+.gf.gf .bubble {
+  background: var(--surface);
+  border: 1px solid var(--card-line, var(--surface-2));
+  border-radius: 18px;
+  padding: 14px 16px;
+  font-size: clamp(19px, 2.6dvh, 23px);
+  font-weight: 700;
+  line-height: 1.38;
+}
+.gf.gf .hole { border-bottom-width: 3px; }
+.gf.gf .prompt-fr { font-size: clamp(19px, 2.7dvh, 24px); font-weight: 700; line-height: 1.32; padding: 0; }
+.gf.gf .link-scene { align-self: center; font-size: 17px; color: var(--text); }
+
+/* Exercices du jour : écoute et paires. */
+.gf.gf .big.long { font-size: calc(var(--q) * .82); }
+.gf.gf .corps.court { flex: 0; padding: 0; }
+.gf.gf .corps.court:not(:has(*)) { display: none; }
+.gf.gf .listen-row { gap: 16px; padding: 0; }
+.gf.gf .listen-row img { width: clamp(104px, 17dvh, 150px); height: auto; }
+.gf.gf .big-listen { width: clamp(92px, 15dvh, 136px); height: clamp(92px, 15dvh, 136px); }
+.gf.gf .big-listen svg { width: 50px; height: 50px; }
+.gf.gf .slow { width: 66px; height: 66px; font-size: 17px; align-self: center; color: var(--text); }
+.gf.gf .said { font-size: 26px; }
+.gf.gf .tr { margin: 0; }
+.gf.gf .pairs { flex: 1; grid-auto-rows: 1fr; gap: 12px; max-height: 640px; margin: auto 0; width: 100%; }
+.gf.gf .pairs .pair {
+  min-height: clamp(64px, 10dvh, 96px);
+  font-size: clamp(18px, 2.6dvh, 23px);
+  line-height: 1.2;
+  border-radius: 20px;
+  padding: 8px 12px;
+}
+
+/* Scène : les bulles de la conversation. */
+.gf.gf .head h1 { font-size: clamp(27px, 3.8dvh, 34px); font-weight: 800; line-height: 1.15; }
+.gf.gf .head .muted { font-size: 17px; }
+.scene.gf.gf .lines { gap: 14px; }
+.scene.gf.gf .line { align-items: flex-start; }
+.scene.gf.gf .line .bubble.bubble { background: var(--surface); padding: 13px 44px 14px 16px; flex: 0 1 auto; font-weight: 400; }
+.scene.gf.gf .line.right .bubble.bubble { background: var(--surface-2); border-color: transparent; }
+.scene.gf.gf .line .bubble.on.on { background: var(--sel-bg); }
+.scene.gf.gf .bubble p { font-size: clamp(19px, 2.45dvh, 22px); font-weight: 700; line-height: 1.35; }
+.scene.gf.gf .fr { font-size: 17px; line-height: 1.35; font-weight: 500; }
+.scene.gf.gf .say { top: 3px; right: 2px; width: 44px; height: 44px; background: none; }
+.scene.gf.gf .say svg { width: 24px; height: 24px; }
+.scene.gf.gf .tip { font-size: 18px; border-radius: 14px; padding: 12px 14px; }
+.scene.gf.gf .tip b { font-size: 21px; }
+.scene.gf.gf .tip-n { font-size: 15px; }
+.scene.gf.gf .w:not(.new) { font-weight: 700; }
+.scene.gf.gf .words { gap: 10px; padding-top: 8px; }
+.scene.gf.gf .label { font-size: 17px; color: var(--text); }
+.scene.gf.gf .chips { display: flex; flex-wrap: wrap; gap: 8px; }
+.scene.gf.gf .chip {
+  min-height: 46px;
+  display: inline-flex;
+  align-items: center;
+  font-size: 19px;
+  font-weight: 700;
+  padding: 0 16px;
+  border-radius: 16px;
+}
+.scene.gf.gf .foot .row { gap: 10px; }
+.scene.gf.gf .foot .btn { min-height: var(--btn-h); }
+.scene.gf.gf .foot .rond {
+  flex: none;
+  width: var(--btn-h);
+  padding: 0;
+  background: var(--surface-2);
+  color: var(--text);
+  font-size: 19px;
+  font-weight: 800;
+}
+.scene.gf.gf .foot .rond.on { background: var(--text); color: var(--bg); }
+
+/* Écoute de la scène, « Rejouer la scène », vendange du jour. */
+.ecoute.gf.gf .cast { gap: 6px; }
+.ecoute.gf.gf .cast img { width: 42vw; height: auto; max-width: 190px; }
+.ecoute.gf.gf .stage p { font-size: 21px; font-weight: 700; color: var(--text); text-align: center; }
+.jeu.gf.gf .chat { justify-content: center; gap: 14px; padding: 0; }
+.jeu.gf.gf .msg { gap: 6px; align-items: center; }
+.jeu.gf.gf .bubble { box-shadow: none; }
+.jeu.gf.gf .choices .choice.ko.ko { opacity: .6; }
+.jeu.gf.gf .hint { font-size: 18px; }
+.vendange.gf.gf .stage { flex: 1 1 336px; height: auto; }
+.vendange.gf.gf .grape { width: 31%; margin-left: -15.5%; }
+.vendange.gf.gf .grape .cl { width: clamp(92px, 14dvh, 124px); height: auto; }
+.vendange.gf.gf .tag2 {
+  font-size: 16px;
+  min-width: 0;
+  line-height: 1.12;
+  width: 100%;
+  box-sizing: border-box;
+  padding: 8px 6px 11px;
+}
+.vendange.gf.gf .field { height: 124px; }
+.vendange.gf.gf .speak { width: 104px; height: 104px; margin-left: -52px; }
+.vendange.gf.gf .speak svg { width: 50px; height: 50px; }
+.vendange.gf.gf .nid, .vendange.gf.gf .pan img { width: 88px; height: 88px; }
+.vendange.gf.gf .pcnt { font-size: 20px; top: -22px; }
+.gf.gf .row-b .bubble { font-weight: 600; font-size: 19px; }
+.scene.gf.gf .foot .big-btn, .gf.gf .foot .btn { white-space: nowrap; }
+
+/* Téléphones courts : on serre les blancs avant de toucher aux textes. */
+@media (max-height: 720px) {
+  .vendange.gf.gf .grape .cl { width: 70px; }
+  .vendange.gf.gf .tag2 { font-size: 15px; padding: 5px 4px 9px; }
+  .vendange.gf.gf .speak { width: 88px; height: 88px; margin-left: -44px; }
+  .vendange.gf.gf .field { height: 104px; }
+}

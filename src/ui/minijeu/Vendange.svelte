@@ -105,7 +105,7 @@
   let mood = $derived(elapsed - surprise < 900 && surprise > 0 ? 'surprise' as const : 'contente' as const)
 </script>
 
-<section class="vend">
+<section class="vend gf">
   <div class="bar">
     <div class="track" role="timer" aria-label={t('vendangeJeu.timerAria', { n: left })}><div class="fill" style:width="{(left / 60) * 100}%"></div></div>
     <span class="time">{Math.floor(left / 60)}:{String(left % 60).padStart(2, '0')}</span>
@@ -126,7 +126,7 @@
         class="grape"
         class:ok={h?.ok === true}
         class:ko={h?.ok === false}
-        style:transform="translate({g.x * Math.max(0, fieldW - 110) / 0.8}px, {yOf(g)}px)"
+        style:transform="translate({g.x * Math.max(0, fieldW - 150) / 0.8}px, {yOf(g)}px)"
         onpointerdown={() => tap(g)}
         aria-label={g.word}
       >
