@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.5 — 2026-12-27 — Italien : packs B1 Médias et Environnement
+
+- Deux packs B1 en italien (45 entrées) avec deux leçons (le passif, les pronoms relatifs) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.4 — 2026-12-27 — Italien : test de niveau A1 à B2
 
 - Test de positionnement italien (48 questions : vocabulaire, grammaire, expressions, écoute, 3 par niveau et par bloc), avec choix anglais ; relu par un agent indépendant. L'italien reste caché.
