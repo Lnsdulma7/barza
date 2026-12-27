@@ -90,7 +90,8 @@ describe('plan du jour', () => {
 
 describe('roumain', () => {
   it('un sujet par thème de grammaire des packs', async () => {
-    const { EMBEDDED_PACKS } = await import('../src/content/embedded')
+    const { loadEmbeddedPacks } = await import('../src/content/embedded')
+    const EMBEDDED_PACKS = await loadEmbeddedPacks()
     const ro = indexGrammar(EMBEDDED_PACKS.filter((p) => (p.lang ?? 'ro') === 'ro'))
     const subjects = subjectsFromGrammar(ro, 'Grammaire')
     expect(subjects.length).toBeGreaterThan(3)

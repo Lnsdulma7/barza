@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.275.0 — 2026-12-27 — Chargement plus rapide
+
+- Le fichier principal de l'app passe de 5,8 Mo à 2,6 Mo : les packs de contenu (≈ 3 Mo) et les écrans se chargent à la demande, depuis le cache hors-ligne. Aucun changement de design ni de données.
+- Lighthouse (mobile, test sans cache) : premier affichage 5,1 s → 2,9 s, plus grand affichage 20,7 s → 12,5 s.
+
 ## 0.274.0 — 2026-12-27 — Signaler une erreur
 
 - Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.

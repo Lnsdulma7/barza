@@ -22,11 +22,14 @@
   import { verdictTitle, type Title } from '../../engine/praise'
   import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { allySprite } from '../voyage/assets'
-  import { ALL_ITEMS } from './store'
+  import { ALL_ITEMS, itemsReady } from './store'
   import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
   let { id }: { id: string } = $props()
+  // Les packs se chargent après le premier affichage : la fiche d'un mot attend qu'ils soient là.
+  let itemsOk = $state(false)
+  itemsReady.then(() => (itemsOk = true))
   // Un lecteur par histoire : App.svelte le recrée ({#key}) quand l'id change.
   // svelte-ignore state_referenced_locally
   const story: Story | undefined = storyById(id)
@@ -304,7 +307,7 @@
 
   {#if open}
     {@const w = story.words[open.key]}
-    {@const it = w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
+    {@const it = itemsOk && w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
     <!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
     <div class="veil" onclick={() => (open = null)}></div>
     <div class="sheet" role="dialog" aria-label={t('lecteur.motAria', { mot: open.key })}>
@@ -402,7 +405,7 @@
       {/if}
       {#each touched as k}
         {@const w = story.words[k]}
-        {@const it = w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
+        {@const it = itemsOk && w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
         <div class="wrow">
           <span class="col"><b lang={getTargetLang()}>{it?.text ?? k}</b><span class="muted s13">{it?.fr ?? w?.fr}</span></span>
           {#if !it}
