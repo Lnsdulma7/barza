@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.285.0 — 2026-12-27 — Russe : packs A2 Travail, Études, Logement, Achats
+
+- Russe (toujours masqué) : 4 packs A2 (travail, études et langues, logement, achats et paiement), 71 mots et expressions.
+- 4 leçons : le passé, le futur avec « быть », « нет » + génitif, l'accusatif ; 24 exercices.
+- Relecture indépendante et aller-retour de traduction à l'aveugle faits sur chaque lot.
+
 ## 0.284.1 — 2026-12-27 — Italien : packs A2 (Travail, Études, Achats, Loisirs, Voyage, Logement, Émotions, Administration)
 
 - Huit packs A2 en italien (≈ 230 entrées) avec 6 leçons (passé composé avere/essere, comparatifs, pronoms directs, futur simple, possessifs) ; relus par un agent indépendant. L'italien reste caché.

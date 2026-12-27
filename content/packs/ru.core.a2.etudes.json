@@ -1,0 +1,662 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.etudes",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Études et langues"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:etudes",
+      "gram:futur"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions d'études et de langues (russe standard), 1 leçon (le futur avec быть) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 3 corrections (portée du futur composé, verbe imperfectif rappelé, exercice avec учить) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.urok",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "урок",
+      "fr": "cours, leçon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Урок завтра.",
+          "fr": "Le cours est demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.klass",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "класс",
+      "fr": "classe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Класс большой.",
+          "fr": "La classe est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.student",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "студент",
+      "fr": "étudiant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "f": "студентка"
+      },
+      "examples": [
+        {
+          "text": "Мой брат студент.",
+          "fr": "Mon frère est étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.studentka",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "студентка",
+      "fr": "étudiante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Моя сестра студентка.",
+          "fr": "Ma sœur est étudiante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.kniga",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "книга",
+      "fr": "livre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это моя книга.",
+          "fr": "C'est mon livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.tetrad",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "тетрадь",
+      "fr": "cahier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Тетрадь на столе.",
+          "fr": "Le cahier est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.ruchka",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "ручка",
+      "fr": "stylo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Где моя ручка?",
+          "fr": "Où est mon stylo ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.ekzamen",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "экзамен",
+      "fr": "examen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Экзамен завтра.",
+          "fr": "L'examen est demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.lektsiya",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "лекция",
+      "fr": "cours magistral",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Лекция завтра.",
+          "fr": "Le cours magistral est demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.yazyk",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "язык",
+      "fr": "langue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Русский язык красивый.",
+          "fr": "La langue russe est belle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.slovo",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "слово",
+      "fr": "mot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это новое слово.",
+          "fr": "C'est un mot nouveau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.vopros",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "вопрос",
+      "fr": "question",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня есть вопрос.",
+          "fr": "J'ai une question."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.otvet",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "ответ",
+      "fr": "réponse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это правильный ответ.",
+          "fr": "C'est la bonne réponse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.zadanie",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "задание",
+      "fr": "devoir, exercice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Задание трудное.",
+          "fr": "L'exercice est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.trudnyy",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "трудный",
+      "fr": "difficile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "трудная"
+      },
+      "examples": [
+        {
+          "text": "Экзамен трудный.",
+          "fr": "L'examen est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.legkiy",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "лёгкий",
+      "fr": "facile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "лёгкая"
+      },
+      "examples": [
+        {
+          "text": "Задание лёгкое.",
+          "fr": "L'exercice est facile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.etudes.uchit",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "учить",
+      "fr": "apprendre (par cœur), étudier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "учу"
+      },
+      "examples": [
+        {
+          "text": "Я учу слова.",
+          "fr": "J'apprends des mots."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.etudes.ya-uchu-russkiy",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Я учу русский язык.",
+      "fr": "J'apprends le russe.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Меня зовут Анна. Я учу русский язык.",
+          "fr": "Je m'appelle Anna. J'apprends le russe."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.etudes.povtorite-vopros",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Повторите вопрос, пожалуйста.",
+      "fr": "Répétez la question, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Я не понимаю. Повторите вопрос, пожалуйста.",
+          "fr": "Je ne comprends pas. Répétez la question, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.etudes.kak-po-russki",
+      "level": "A2",
+      "tags": [
+        "theme:etudes"
+      ],
+      "text": "Как это по-русски?",
+      "fr": "Comment dit-on cela en russe ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, как это по-русски?",
+          "fr": "Excusez-moi, comment dit-on cela en russe ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.budu",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "fr": "Le futur : я буду + infinitif",
+      "title": {
+        "fr": "Le futur : я буду + infinitif"
+      },
+      "teaser": "я буду работать · мы будем дома",
+      "body": {
+        "fr": "- Pour dire ce qu'on **fera**, le russe utilise *быть* (être) au futur + **l'infinitif** du verbe : *Я буду работать.* (« Je serai travailler. »)\n- **Я буду · ты будешь · он будет · мы будем · вы будете · они будут**\n- Le verbe qui suit reste à l'infinitif : *Завтра я буду учить слова.*\n- Sans autre verbe, *быть* seul veut dire « être là » : *Завтра я буду дома.* (« Demain, je serai à la maison. »)\n\n| | *быть* (futur) |\n|---|---|\n| *я* | *буду* |\n| *ты* | *будешь* |\n| *он / она* | *будет* |\n| *мы* | *будем* |\n| *вы* | *будете* |\n| *они* | *будут* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *je vais travailler* ou *je travaillerai*. En russe, on utilise le verbe *être* au futur, comme *je serai*, suivi de l'infinitif : *я буду работать*. C'est le futur composé, qui sert pour les verbes d'action qui durent ou se répètent."
+      },
+      "examples": [
+        {
+          "text": "Завтра я буду дома.",
+          "fr": "Demain, je serai à la maison."
+        },
+        {
+          "text": "Ты будешь работать?",
+          "fr": "Vas-tu travailler ?"
+        },
+        {
+          "text": "Мы будем учить слова.",
+          "fr": "Nous allons apprendre des mots."
+        },
+        {
+          "text": "Они будут дома.",
+          "fr": "Ils seront à la maison."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'oublie pas l'infinitif : *Я буду работать*, pas *я буду работаю*. Le deuxième verbe ne change jamais, et il doit être de ceux qui décrivent une action en cours (*работать*, *читать*, *учить*)."
+      },
+      "exercises": [
+        "ex.ru.budu-01",
+        "ex.ru.budu-02",
+        "ex.ru.budu-03",
+        "ex.ru.budu-04",
+        "ex.ru.budu-05",
+        "ex.ru.budu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.budu-01",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe « être » au futur."
+      },
+      "prompt": "Завтра я {{буду}} дома.",
+      "fr": "Demain, je serai à la maison.",
+      "accept": {
+        "1": [
+          "буду"
+        ]
+      },
+      "explain": {
+        "fr": "« Je » : *буду*."
+      },
+      "see": [
+        "gram.ru.budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.budu-02",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe « être » au futur."
+      },
+      "prompt": "Ты {{будешь}} дома?",
+      "fr": "Seras-tu à la maison ?",
+      "accept": {
+        "1": [
+          "будешь"
+        ]
+      },
+      "explain": {
+        "fr": "« Tu » : *будешь*."
+      },
+      "see": [
+        "gram.ru.budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.budu-03",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe « être » au futur."
+      },
+      "prompt": "Мама {{будет}} работать.",
+      "fr": "Maman va travailler.",
+      "accept": {
+        "1": [
+          "будет"
+        ]
+      },
+      "explain": {
+        "fr": "« Il / elle » : *будет*."
+      },
+      "see": [
+        "gram.ru.budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.budu-04",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe « être » au futur."
+      },
+      "prompt": "Мы {{будем}} учить слова.",
+      "fr": "Nous allons apprendre des mots.",
+      "accept": {
+        "1": [
+          "будем"
+        ]
+      },
+      "explain": {
+        "fr": "« Nous » : *будем*."
+      },
+      "see": [
+        "gram.ru.budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.budu-05",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe « être » au futur."
+      },
+      "prompt": "Вы {{будете}} дома?",
+      "fr": "Serez-vous à la maison ?",
+      "accept": {
+        "1": [
+          "будете"
+        ]
+      },
+      "explain": {
+        "fr": "« Vous » : *будете*."
+      },
+      "see": [
+        "gram.ru.budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.budu-06",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe « être » au futur."
+      },
+      "prompt": "Они {{будут}} читать.",
+      "fr": "Ils vont lire.",
+      "accept": {
+        "1": [
+          "будут"
+        ]
+      },
+      "explain": {
+        "fr": "« Ils » : *будут*."
+      },
+      "see": [
+        "gram.ru.budu"
+      ]
+    }
+  ]
+}

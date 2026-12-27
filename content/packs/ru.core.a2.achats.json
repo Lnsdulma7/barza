@@ -1,0 +1,594 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.achats",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Achats et paiement"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:achats",
+      "gram:accusatif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 16 mots et expressions d'achats et de paiement (russe standard), 1 leçon (l'accusatif) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 3 corrections (formulation de l'idée, règle des animés, exercice sur le masculin inanimé хлеб) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.dengi",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "деньги",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "У меня есть деньги.",
+          "fr": "J'ai de l'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.kassa",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "касса",
+      "fr": "caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Касса рядом.",
+          "fr": "La caisse est tout près."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.chek",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "чек",
+      "fr": "ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Где мой чек?",
+          "fr": "Où est mon ticket de caisse ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.skidka",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "скидка",
+      "fr": "réduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Здесь есть скидка.",
+          "fr": "Il y a une réduction ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.karta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "карта",
+      "fr": "carte (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня есть карта.",
+          "fr": "J'ai une carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.nalichnye",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "наличные",
+      "fr": "espèces, liquide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "У меня есть наличные.",
+          "fr": "J'ai du liquide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.paket",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "пакет",
+      "fr": "sac (en plastique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мне нужен пакет.",
+          "fr": "J'ai besoin d'un sac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.podarok",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "подарок",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это мой подарок.",
+          "fr": "C'est mon cadeau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.razmer",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "размер",
+      "fr": "taille, pointure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какой у вас размер?",
+          "fr": "Quelle est votre taille ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.tovar",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "товар",
+      "fr": "article, marchandise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это хороший товар.",
+          "fr": "C'est un bon article."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.platit",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "платить",
+      "fr": "payer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "плачу"
+      },
+      "examples": [
+        {
+          "text": "Я плачу картой.",
+          "fr": "Je paie par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.videt",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "видеть",
+      "fr": "voir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "вижу"
+      },
+      "examples": [
+        {
+          "text": "Я вижу брата.",
+          "fr": "Je vois mon frère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.achats.nuzhen",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "нужен",
+      "fr": "nécessaire (j'ai besoin de…)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "нужна",
+        "n": "нужно"
+      },
+      "examples": [
+        {
+          "text": "Мне нужен пакет.",
+          "fr": "J'ai besoin d'un sac."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.achats.skolko-s-menya",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Сколько с меня?",
+      "fr": "Combien je vous dois ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, сколько с меня?",
+          "fr": "Excusez-moi, combien je vous dois ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.achats.mozhno-kartoy",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Можно картой?",
+      "fr": "Puis-je payer par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Можно картой?",
+          "fr": "Bonjour ! Puis-je payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.achats.dayte-pozhaluysta",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Дайте, пожалуйста, хлеб.",
+      "fr": "Donnez-moi du pain, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Дайте, пожалуйста, хлеб.",
+          "fr": "Bonjour ! Donnez-moi du pain, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.achats.est-skidka",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "У вас есть скидка?",
+      "fr": "Avez-vous une réduction ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, у вас есть скидка?",
+          "fr": "Excusez-moi, avez-vous une réduction ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.vinitelnyy",
+      "level": "A2",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "fr": "Le complément : « книга » → « книгу » (accusatif)",
+      "title": {
+        "fr": "Le complément : « книга » → « книгу » (accusatif)"
+      },
+      "teaser": "читаю книгу · вижу брата",
+      "body": {
+        "fr": "- Le **complément d'objet direct** (ce que l'on achète, lit, voit) se met à l'**accusatif**.\n- Féminins en **-а → -у** : *книга* → *книгу*, *сумка* → *сумку*. En **-я → -ю** : *неделя* → *неделю*.\n- Les noms **masculins** et **neutres** inanimés ne changent pas : *Я покупаю хлеб.*, *Я пью молоко.*\n- Pour une **personne** ou un **animal** : masculin → **-а/-я** (*брат* → *брата*, jamais *брату*), féminin → **-у/-ю** (*мама* → *маму*).\n\n| Nominatif | Accusatif |\n|---|---|\n| *книга* | *книгу* |\n| *сумка* | *сумку* |\n| *хлеб* | *хлеб* (inchangé) |\n| *брат* | *брата* (personne) |\n| *мама* | *маму* |"
+      },
+      "idea": {
+        "fr": "En français, *je lis un livre* et *un livre est ici* utilisent le même mot *livre*. En russe, le nom change de terminaison s'il est complément : *Книга здесь* devient *Я читаю книгу*. C'est l'accusatif, et surtout pour les mots en *-а* (féminins) ou pour les personnes."
+      },
+      "examples": [
+        {
+          "text": "Я читаю книгу.",
+          "fr": "Je lis un livre."
+        },
+        {
+          "text": "Я покупаю сумку.",
+          "fr": "J'achète un sac."
+        },
+        {
+          "text": "Я люблю маму.",
+          "fr": "J'aime ma maman."
+        },
+        {
+          "text": "Я вижу брата.",
+          "fr": "Je vois mon frère."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne laisse pas un féminin en *-а* tel quel après un verbe : *я читаю книга* est faux, on dit *я читаю книгу*."
+      },
+      "exercises": [
+        "ex.ru.vin-01",
+        "ex.ru.vin-02",
+        "ex.ru.vin-03",
+        "ex.ru.vin-04",
+        "ex.ru.vin-05",
+        "ex.ru.vin-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vin-01",
+      "level": "A2",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom à l'accusatif."
+      },
+      "prompt": "Я читаю {{книгу}}.",
+      "fr": "Je lis un livre.",
+      "accept": {
+        "1": [
+          "книгу"
+        ]
+      },
+      "explain": {
+        "fr": "*Книга* → *книгу* (-а devient -у)."
+      },
+      "see": [
+        "gram.ru.vinitelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vin-02",
+      "level": "A2",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom à l'accusatif."
+      },
+      "prompt": "Я покупаю {{сумку}}.",
+      "fr": "J'achète un sac.",
+      "accept": {
+        "1": [
+          "сумку"
+        ]
+      },
+      "explain": {
+        "fr": "*Сумка* → *сумку*."
+      },
+      "see": [
+        "gram.ru.vinitelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vin-03",
+      "level": "A2",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom à l'accusatif."
+      },
+      "prompt": "Я люблю {{маму}}.",
+      "fr": "J'aime ma maman.",
+      "accept": {
+        "1": [
+          "маму"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* → *маму* (personne)."
+      },
+      "see": [
+        "gram.ru.vinitelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vin-04",
+      "level": "A2",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom à l'accusatif."
+      },
+      "prompt": "Я вижу {{брата}}.",
+      "fr": "Je vois mon frère.",
+      "accept": {
+        "1": [
+          "брата"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est une personne : *брата*."
+      },
+      "see": [
+        "gram.ru.vinitelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vin-05",
+      "level": "A2",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom à l'accusatif."
+      },
+      "prompt": "Я покупаю {{хлеб}}.",
+      "fr": "J'achète du pain.",
+      "accept": {
+        "1": [
+          "хлеб"
+        ]
+      },
+      "explain": {
+        "fr": "Masculin inanimé : *хлеб* ne change pas."
+      },
+      "see": [
+        "gram.ru.vinitelnyy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.vin-06",
+      "level": "A2",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom à l'accusatif."
+      },
+      "prompt": "Я пью {{воду}}.",
+      "fr": "Je bois de l'eau.",
+      "accept": {
+        "1": [
+          "воду"
+        ]
+      },
+      "explain": {
+        "fr": "*Вода* → *воду*."
+      },
+      "see": [
+        "gram.ru.vinitelnyy"
+      ]
+    }
+  ]
+}
