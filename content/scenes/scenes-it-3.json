@@ -1,0 +1,721 @@
+{
+  "version": "1.0.0",
+  "pack": "core.it.b1",
+  "note": "Scènes de la session du jour en italien (B1) : 5 éléments par scène, entre crochets ; refs dans l'ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.it.colloquio",
+      "title": "Il colloquio",
+      "where": {
+        "fr": "Dans le bureau d’Efisio, à Cagliari",
+        "en": "In Efisio's office, Cagliari"
+      },
+      "words": [
+        "voc.it.travail.curriculum",
+        "exp.it.candidatura.sono-disponibile",
+        "voc.it.travail.colloquio",
+        "exp.it.candidatura.le-faremo-sapere",
+        "exp.it.salutations.in-bocca-al-lupo"
+      ],
+      "lines": [
+        {
+          "who": "efisio",
+          "text": "Buongiorno, signora. Ha portato il [curriculum]?",
+          "fr": "Bonjour, madame. Avez-vous apporté votre CV ?",
+          "refs": [
+            "voc.it.travail.curriculum"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Sì, eccolo. [Sono disponibile da subito.]",
+          "fr": "Oui, le voici. Je suis disponible tout de suite.",
+          "refs": [
+            "exp.it.candidatura.sono-disponibile"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "Mi parli del suo ultimo lavoro.",
+          "fr": "Parlez-moi de votre dernier travail.",
+          "refs": []
+        },
+        {
+          "who": "rosalia",
+          "text": "Lavoravo in un albergo e mi piaceva molto.",
+          "fr": "Je travaillais dans un hôtel et j’aimais beaucoup ça.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Bene. Il [colloquio] è finito. [Le faremo sapere.]",
+          "fr": "Bien. L’entretien est terminé. Nous vous tiendrons au courant.",
+          "refs": [
+            "voc.it.travail.colloquio",
+            "exp.it.candidatura.le-faremo-sapere"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Grazie! Arrivederci.",
+          "fr": "Merci ! Au revoir.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "[In bocca al lupo!]",
+          "fr": "Bonne chance !",
+          "refs": [
+            "exp.it.salutations.in-bocca-al-lupo"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.ambiente",
+      "title": "Salviamo il pianeta",
+      "where": {
+        "fr": "Dans un parc de Bergame",
+        "en": "In a park in Bergamo"
+      },
+      "words": [
+        "voc.it.ambiente.rifiuti",
+        "voc.it.ambiente.inquinamento",
+        "exp.it.ambiente.differenziata",
+        "voc.it.ambiente.energia",
+        "exp.it.ambiente.spegni-la-luce"
+      ],
+      "lines": [
+        {
+          "who": "elda",
+          "text": "Guarda quanti [rifiuti] per terra!",
+          "fr": "Regarde combien de déchets il y a par terre !",
+          "refs": [
+            "voc.it.ambiente.rifiuti"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "tommaso",
+          "text": "È colpa nostra. L'[inquinamento] è un grande problema.",
+          "fr": "C’est notre faute. La pollution est un grand problème.",
+          "refs": [
+            "voc.it.ambiente.inquinamento"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "elda",
+          "text": "[Faccio la raccolta differenziata.] E tu?",
+          "fr": "Je fais le tri sélectif. Et toi ?",
+          "refs": [
+            "exp.it.ambiente.differenziata"
+          ]
+        },
+        {
+          "who": "tommaso",
+          "text": "Anch'io, e uso meno [energia]. [Spegni la luce!] mi dice sempre mia madre.",
+          "fr": "Moi aussi, et j’utilise moins d’énergie. « Éteins la lumière ! » me dit toujours ma mère.",
+          "refs": [
+            "voc.it.ambiente.energia",
+            "exp.it.ambiente.spegni-la-luce"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "elda",
+          "text": "Dobbiamo fare qualcosa tutti insieme.",
+          "fr": "Nous devons tous faire quelque chose ensemble.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.ordinare",
+      "title": "Cosa mi consiglia?",
+      "where": {
+        "fr": "Dans une trattoria de Naples",
+        "en": "In a trattoria in Naples"
+      },
+      "words": [
+        "voc.it.cucina.antipasto",
+        "exp.it.cucina.cosa-mi-consiglia",
+        "exp.it.cucina.al-sangue",
+        "exp.it.cucina.sono-allergico-alle-noci",
+        "exp.it.salutations.buon-appetito"
+      ],
+      "lines": [
+        {
+          "who": "rosalia",
+          "text": "Buonasera! Come [antipasto] abbiamo la mozzarella.",
+          "fr": "Bonsoir ! Comme entrée, nous avons de la mozzarella.",
+          "refs": [
+            "voc.it.cucina.antipasto"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "[Cosa mi consiglia?] Non conosco la cucina napoletana.",
+          "fr": "Que me conseillez-vous ? Je ne connais pas la cuisine napolitaine.",
+          "refs": [
+            "exp.it.cucina.cosa-mi-consiglia"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Le consiglio la pasta alle vongole. Per secondo c'è la carne.",
+          "fr": "Je vous conseille les pâtes aux palourdes. Comme second plat, il y a de la viande.",
+          "refs": []
+        },
+        {
+          "who": "efisio",
+          "text": "[Vorrei la carne al sangue.] Ma [sono allergico alle noci], attenzione!",
+          "fr": "Je voudrais la viande saignante. Mais je suis allergique aux noix, attention !",
+          "refs": [
+            "exp.it.cucina.al-sangue",
+            "exp.it.cucina.sono-allergico-alle-noci"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Non si preoccupi. [Buon appetito!]",
+          "fr": "Ne vous inquiétez pas. Bon appétit !",
+          "refs": [
+            "exp.it.salutations.buon-appetito"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.mostra",
+      "title": "Alla mostra",
+      "where": {
+        "fr": "Dans un musée de Rome",
+        "en": "In a museum in Rome"
+      },
+      "words": [
+        "voc.it.cultura.quadro",
+        "voc.it.cultura.artista",
+        "voc.it.cultura.mostra",
+        "exp.it.cultura.che-spettacolo",
+        "exp.it.cultura.vale-la-pena"
+      ],
+      "lines": [
+        {
+          "who": "rosalia",
+          "text": "Che bel [quadro]! Chi è l'[artista]?",
+          "fr": "Quel beau tableau ! Qui est l’artiste ?",
+          "refs": [
+            "voc.it.cultura.quadro",
+            "voc.it.cultura.artista"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "gennaro",
+          "text": "Una pittrice romana dell'Ottocento. È la [mostra] più famosa dell'anno.",
+          "fr": "Une peintre romaine du dix-neuvième siècle. C’est l’exposition la plus célèbre de l’année.",
+          "refs": [
+            "voc.it.cultura.mostra"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Non l'avevo mai visto. [Che spettacolo!]",
+          "fr": "Je ne l’avais jamais vu. Quel spectacle !",
+          "refs": [
+            "exp.it.cultura.che-spettacolo"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "gennaro",
+          "text": "Sono contento che ti piaccia. [Vale la pena] venire qui.",
+          "fr": "Je suis content que ça te plaise. Ça vaut la peine de venir ici.",
+          "refs": [
+            "exp.it.cultura.vale-la-pena"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "rosalia",
+          "text": "Torniamo la settimana prossima!",
+          "fr": "Revenons la semaine prochaine !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.soldi",
+      "title": "Dividiamo il conto",
+      "where": {
+        "fr": "Dans un bar d’Urbania",
+        "en": "In a bar in Urbania"
+      },
+      "words": [
+        "exp.it.denaro.dividiamo-il-conto",
+        "exp.it.denaro.offro-io",
+        "exp.it.denaro.non-ho-soldi",
+        "voc.it.denaro.bancomat",
+        "voc.it.denaro.bonifico"
+      ],
+      "lines": [
+        {
+          "who": "samira",
+          "text": "Il conto, per favore. [Dividiamo il conto]?",
+          "fr": "L’addition, s’il vous plaît. On partage l’addition ?",
+          "refs": [
+            "exp.it.denaro.dividiamo-il-conto"
+          ]
+        },
+        {
+          "who": "tommaso",
+          "text": "[Offro io!] È il mio compleanno.",
+          "fr": "C’est moi qui offre ! C’est mon anniversaire.",
+          "refs": [
+            "exp.it.denaro.offro-io"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "samira",
+          "text": "Grazie! Allora lascio la mancia.",
+          "fr": "Merci ! Alors je laisse le pourboire.",
+          "refs": []
+        },
+        {
+          "who": "tommaso",
+          "text": "Ah, [non ho soldi con me]… Ho dimenticato il portafoglio!",
+          "fr": "Ah, je n’ai pas d’argent sur moi… J’ai oublié mon portefeuille !",
+          "refs": [
+            "exp.it.denaro.non-ho-soldi"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "samira",
+          "text": "Non importa. C'è un [bancomat] qui vicino. Poi mi fai un [bonifico].",
+          "fr": "Ce n’est pas grave. Il y a un distributeur tout près. Ensuite, tu me fais un virement.",
+          "refs": [
+            "voc.it.denaro.bancomat",
+            "voc.it.denaro.bonifico"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.imprevisti",
+      "title": "Che sfortuna!",
+      "where": {
+        "fr": "À la gare de Rome",
+        "en": "At the station in Rome"
+      },
+      "words": [
+        "exp.it.imprevisti.ho-perso-il-treno",
+        "voc.it.imprevisti.sciopero",
+        "voc.it.imprevisti.coincidenza",
+        "voc.it.imprevisti.rimborso",
+        "exp.it.imprevisti.niente-panico"
+      ],
+      "lines": [
+        {
+          "who": "efisio",
+          "text": "[Ho perso il treno.] E poi c'è uno [sciopero]!",
+          "fr": "J’ai raté le train. Et en plus, il y a une grève !",
+          "refs": [
+            "exp.it.imprevisti.ho-perso-il-treno",
+            "voc.it.imprevisti.sciopero"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "gennaro",
+          "text": "Mi dispiace. Quando è la prossima [coincidenza]?",
+          "fr": "Je suis désolé. Quand est la prochaine correspondance ?",
+          "refs": [
+            "voc.it.imprevisti.coincidenza"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "Tra due ore. Chiederò un [rimborso] del supplemento.",
+          "fr": "Dans deux heures. Je demanderai le remboursement du supplément.",
+          "refs": [
+            "voc.it.imprevisti.rimborso"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "[Niente panico!] Prendiamo un caffè e aspettiamo.",
+          "fr": "Pas de panique ! Prenons un café et attendons.",
+          "refs": [
+            "exp.it.imprevisti.niente-panico"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Hai ragione. Offro io!",
+          "fr": "Tu as raison. C’est moi qui offre !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.notizie",
+      "title": "Hai sentito la notizia?",
+      "where": {
+        "fr": "Dans la cuisine de Rosalia, à Catane",
+        "en": "In Rosalia's kitchen, Catania"
+      },
+      "words": [
+        "exp.it.media.hai-sentito",
+        "voc.it.media.telegiornale",
+        "voc.it.media.giornalista",
+        "exp.it.media.non-e-vero",
+        "voc.it.media.fonte"
+      ],
+      "lines": [
+        {
+          "who": "rosalia",
+          "text": "[Hai sentito la notizia?] L'hanno detto al [telegiornale].",
+          "fr": "Tu as entendu la nouvelle ? Ils l’ont dit au journal télévisé.",
+          "refs": [
+            "exp.it.media.hai-sentito",
+            "voc.it.media.telegiornale"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "No, dimmi! Che cosa è successo?",
+          "fr": "Non, dis-moi ! Que s’est-il passé ?",
+          "refs": []
+        },
+        {
+          "who": "rosalia",
+          "text": "Dicono che l'Etna si è svegliato. Lo ha scritto un [giornalista].",
+          "fr": "On dit que l’Etna s’est réveillé. C’est un journaliste qui l’a écrit.",
+          "refs": [
+            "voc.it.media.giornalista"
+          ]
+        },
+        {
+          "who": "elda",
+          "text": "[Non è vero!] Qual è la [fonte]?",
+          "fr": "Ce n’est pas vrai ! Quelle est la source ?",
+          "refs": [
+            "exp.it.media.non-e-vero",
+            "voc.it.media.fonte"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "rosalia",
+          "text": "Hai ragione, controllo subito. Su internet c'è tanta confusione.",
+          "fr": "Tu as raison, je vérifie. Sur internet, il y a beaucoup de confusion.",
+          "refs": [],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.coppia",
+      "title": "Andiamo d’accordo",
+      "where": {
+        "fr": "Sur la jetée de Messine",
+        "en": "On the pier in Messina"
+      },
+      "words": [
+        "voc.it.relazioni.fidanzato",
+        "voc.it.relazioni.litigio",
+        "exp.it.relazioni.andiamo-d-accordo",
+        "voc.it.relazioni.fiducia",
+        "exp.it.relazioni.mi-manchi"
+      ],
+      "lines": [
+        {
+          "who": "samira",
+          "text": "Il mio [fidanzato] parte domani per un mese.",
+          "fr": "Mon fiancé part demain pour un mois.",
+          "refs": [
+            "voc.it.relazioni.fidanzato"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "rosalia",
+          "text": "Che peccato! Tu e il tuo fidanzato avete mai avuto un [litigio]?",
+          "fr": "Quel dommage ! Avez-vous déjà eu une dispute ?",
+          "refs": [
+            "voc.it.relazioni.litigio"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Mai! [Andiamo d'accordo] su tutto, e c'è molta [fiducia] tra noi.",
+          "fr": "Jamais ! Nous nous entendons sur tout, et il y a beaucoup de confiance entre nous.",
+          "refs": [
+            "exp.it.relazioni.andiamo-d-accordo",
+            "voc.it.relazioni.fiducia"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "rosalia",
+          "text": "Allora aspettare sarà più facile. Digli solo: «[Mi manchi.]»",
+          "fr": "Alors attendre sera plus facile. Dis-lui simplement : « Tu me manques. »",
+          "refs": [
+            "exp.it.relazioni.mi-manchi"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Lo farò! Grazie, amica mia.",
+          "fr": "Je le ferai ! Merci, mon amie.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.salute",
+      "title": "Non mi sento bene",
+      "where": {
+        "fr": "Au cabinet du médecin, à Catane",
+        "en": "At the doctor's office, Catania"
+      },
+      "words": [
+        "exp.it.corps.non-mi-sento-bene",
+        "voc.it.corps.tosse",
+        "voc.it.sante.influenza",
+        "exp.it.sante.ha-qualche-allergia",
+        "exp.it.sante.dovrebbe-riposare"
+      ],
+      "lines": [
+        {
+          "who": "rosalia",
+          "text": "Dottore, [non mi sento bene]. Ho la [tosse] da tre giorni.",
+          "fr": "Docteur, je ne me sens pas bien. J’ai de la toux depuis trois jours.",
+          "refs": [
+            "exp.it.corps.non-mi-sento-bene",
+            "voc.it.corps.tosse"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "Ha la febbre? Mi sembra un'[influenza]. [Ha qualche allergia?]",
+          "fr": "Avez-vous de la fièvre ? Cela me semble être une grippe. Avez-vous des allergies ?",
+          "refs": [
+            "voc.it.sante.influenza",
+            "exp.it.sante.ha-qualche-allergia"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Un po' di febbre, sì. Nessuna allergia.",
+          "fr": "Un peu de fièvre, oui. Aucune allergie.",
+          "refs": []
+        },
+        {
+          "who": "efisio",
+          "text": "[Dovrebbe riposare] a casa per una settimana.",
+          "fr": "Vous devriez vous reposer chez vous pendant une semaine.",
+          "refs": [
+            "exp.it.sante.dovrebbe-riposare"
+          ]
+        },
+        {
+          "who": "rosalia",
+          "text": "Grazie, dottore.",
+          "fr": "Merci, docteur.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.infanzia",
+      "title": "Che nostalgia!",
+      "where": {
+        "fr": "Dans la cour de la maison d’Efisio, en Sardaigne",
+        "en": "In the courtyard of Efisio's house, Sardinia"
+      },
+      "words": [
+        "voc.it.souvenirs.infanzia",
+        "voc.it.souvenirs.cortile",
+        "voc.it.souvenirs.giocattolo",
+        "voc.it.souvenirs.compleanno",
+        "exp.it.souvenirs.che-nostalgia"
+      ],
+      "lines": [
+        {
+          "who": "efisio",
+          "text": "La mia [infanzia] è passata in questo [cortile].",
+          "fr": "Mon enfance s’est passée dans cette cour.",
+          "refs": [
+            "voc.it.souvenirs.infanzia",
+            "voc.it.souvenirs.cortile"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "tommaso",
+          "text": "Quando ero piccolo, giocavo con un [giocattolo] di legno.",
+          "fr": "Quand j’étais petit, je jouais avec un jouet en bois.",
+          "refs": [
+            "voc.it.souvenirs.giocattolo"
+          ]
+        },
+        {
+          "who": "efisio",
+          "text": "Ogni [compleanno] mia nonna faceva una torta enorme.",
+          "fr": "À chaque anniversaire, ma grand-mère faisait un énorme gâteau.",
+          "refs": [
+            "voc.it.souvenirs.compleanno"
+          ]
+        },
+        {
+          "who": "tommaso",
+          "text": "[Che nostalgia!]",
+          "fr": "Quelle nostalgie !",
+          "refs": [
+            "exp.it.souvenirs.che-nostalgia"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "efisio",
+          "text": "Sì, i bei tempi!",
+          "fr": "Oui, le bon vieux temps !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.partita",
+      "title": "Che partita!",
+      "where": {
+        "fr": "Dans le stade de Naples",
+        "en": "In the stadium in Naples"
+      },
+      "words": [
+        "exp.it.sport.forza",
+        "voc.it.sport.allenatore",
+        "exp.it.sport.che-partita",
+        "voc.it.sport.vittoria",
+        "voc.it.sport.stadio"
+      ],
+      "lines": [
+        {
+          "who": "gennaro",
+          "text": "[Forza!] Corri, corri!",
+          "fr": "Allez ! Cours, cours !",
+          "refs": [
+            "exp.it.sport.forza"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "tommaso",
+          "text": "Il nostro [allenatore] ha cambiato la formazione.",
+          "fr": "Notre entraîneur a changé la composition de l’équipe.",
+          "refs": [
+            "voc.it.sport.allenatore"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Guarda, un gol! [Che partita!]",
+          "fr": "Regarde, un but ! Quel match !",
+          "refs": [
+            "exp.it.sport.che-partita"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "tommaso",
+          "text": "Questa [vittoria] sarà importante per la città.",
+          "fr": "Cette victoire sera importante pour la ville.",
+          "refs": [
+            "voc.it.sport.vittoria"
+          ]
+        },
+        {
+          "who": "gennaro",
+          "text": "Sì! Lo [stadio] è pieno di tifosi felici.",
+          "fr": "Oui ! Le stade est plein de supporters heureux.",
+          "refs": [
+            "voc.it.sport.stadio"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.it.tecnologia",
+      "title": "Non funziona",
+      "where": {
+        "fr": "Dans la boutique de Samira, à Bergame",
+        "en": "In Samira's shop, Bergamo"
+      },
+      "words": [
+        "exp.it.tecnologia.sono-senza-batteria",
+        "voc.it.tecnologia.caricatore",
+        "exp.it.tecnologia.non-c-e-rete",
+        "voc.it.tecnologia.password",
+        "exp.it.tecnologia.spegni-e-riaccendi"
+      ],
+      "lines": [
+        {
+          "who": "tommaso",
+          "text": "Il mio telefonino non funziona. [Sono senza batteria.]",
+          "fr": "Mon téléphone ne marche pas. Je n’ai plus de batterie.",
+          "refs": [
+            "exp.it.tecnologia.sono-senza-batteria"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Ecco un [caricatore]. Qui dentro [non c'è rete].",
+          "fr": "Voici un chargeur. Ici, il n’y a pas de réseau.",
+          "refs": [
+            "voc.it.tecnologia.caricatore",
+            "exp.it.tecnologia.non-c-e-rete"
+          ]
+        },
+        {
+          "who": "tommaso",
+          "text": "Devo mandare un'email, ma ho dimenticato la [password].",
+          "fr": "Je dois envoyer un e-mail, mais j’ai oublié le mot de passe.",
+          "refs": [
+            "voc.it.tecnologia.password"
+          ]
+        },
+        {
+          "who": "samira",
+          "text": "Prova a riavviare: [spegni e riaccendi].",
+          "fr": "Essaie de redémarrer : éteins et rallume.",
+          "refs": [
+            "exp.it.tecnologia.spegni-e-riaccendi"
+          ]
+        },
+        {
+          "who": "tommaso",
+          "text": "Funziona! Grazie mille!",
+          "fr": "Ça marche ! Mille mercis !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

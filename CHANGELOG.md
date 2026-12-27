@@ -5,6 +5,26 @@
 - Accueil : la carte « Parler avec Lilia » est voilée (« Bientôt disponible ») pour tout le monde, Plus compris, tant que la vraie IA n'est pas branchée (`CONVERSATION_IA_OUVERTE`).
 - Conversations guidées (réponses prévues, sans IA) débranchées de Lire & parler et des routes (`CONVERSATION_GUIDEE_OUVERTE`) ; code et contenu gardés.
 
+## 0.286.5 — 2026-12-27 — Italien : 12 scènes B2
+
+- 12 scènes B2 italiennes (relecture indépendante faite) : 60 scènes italiennes au total.
+
+## 0.286.4 — 2026-12-27 — Italien : 12 scènes B1
+
+- 12 scènes B1 italiennes (relecture indépendante faite).
+
+## 0.286.3 — 2026-12-27 — Italien : 12 scènes A2 + lieux des scènes A1 corrigés en français
+
+- 12 scènes A2 italiennes (relecture indépendante faite) ; correction du champ lieu (français/anglais) des scènes A1.
+
+## 0.286.2 — 2026-12-27 — Italien : 4 histoires A1
+
+- 4 histoires graduées A1 en italien (Bergamo, Dolomites, Urbania, Rome), relecture indépendante faite.
+
+## 0.286.1 — 2026-12-27 — Allemand C1 : premiers mots
+
+- Allemand C1 lot 1 : 2 packs (vocabulaire abstrait, expressions), 35 entrées, relus par un agent indépendant.
+
 ## 0.286.0 — 2026-12-27 — Conversation orale avec Lilia (Android) et champ de saisie amélioré
 
 - Conversation libre (IA toujours simulée) : en oral, Lilia parle, un gros micro dicte la réponse, la correction peut être écoutée ; « Je ne peux pas parler » revient au clavier, le mode silencieux garde le clavier.
