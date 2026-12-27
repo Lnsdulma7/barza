@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.284.0 — 2026-12-27 — Russe : packs A1 Verbes, Lieux, Corps, Météo, Vêtements et Transports (langue encore cachée)
+
+- Deux packs A1 relus par une passe indépendante (non native) et vérifiés par aller-retour de traduction : « Verbes courants » (21 entrées, leçons verbes en -ать et en -ить) et « Lieux et directions » (24 entrées, leçon « aller quelque part »). Exercices : 19.
+- Quatre autres packs A1 : « Corps et santé » (leçon « j'ai mal à »), « Météo et saisons » (leçon холодно / мне холодно), « Vêtements et couleurs » (leçon sur l'accord des adjectifs), « Transports » (leçon на + moyen de transport). Exercices : 24.
+
 ## 0.283.2 — 2026-12-27 — Italien : packs Météo, Vêtements et Transports A1
 
 - Trois packs A1 en italien : Météo et saisons (29 entrées, leçon « parler du temps »), Vêtements et couleurs (34, accord des couleurs) et Transports (31, « in treno / a piedi ») ; relus par un agent indépendant. Avec eux, l'A1 italien est complet (11 packs). L'italien reste caché.
