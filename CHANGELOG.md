@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.6 — 2026-12-27 — Italien : 10 histoires A2-B2
+
+- 10 histoires italiennes (A2 ×4, B1 ×3, B2 ×3), relecture indépendante faite : 14 histoires au total.
+
 ## 0.286.5 — 2026-12-27 — Italien : 12 scènes B2
 
 - 12 scènes B2 italiennes (relecture indépendante faite) : 60 scènes italiennes au total.
