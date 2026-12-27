@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.30 — 2026-12-27 — Italien : packs B2 Banque, Administration, Littérature, Nature, Mobilité
+
+- Cinq packs B2 en italien (97 entrées : banque, administration, littérature, nature, mobilité) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.29 — 2026-12-27 — Italien : packs B2 Médecine, Tourisme, Famille, Sport, Maison
 
 - Cinq packs B2 en italien (86 entrées : médecine, tourisme, famille, sport, maison) ; relus par un agent indépendant. L'italien reste caché.
