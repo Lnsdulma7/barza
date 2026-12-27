@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.8 — 2026-12-27 — Allemand A2 et B1 : phrases utiles
+
+- Allemand : phrases A2 (restaurant, téléphone, rendez-vous, santé) et B1 (opinion, comparaison, connecteurs). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.7 — 2026-12-27 — Espagnol : 600 mots et plus par niveau, de A1 à C2
 
 - 37 nouveaux packs de vocabulaire espagnol (espagnol d'Espagne) : A1 630, A2 641, B1 651, B2 995, C1 709 et C2 641 mots et expressions (niveaux C1 et C2 inaugurés). Thèmes : animaux, objets, verbes, adjectifs, technologie, sport, nature, politique, droit, science, médias, philosophie, psychologie, connecteurs, proverbes, idiotismes, registres, histoire, rhétorique, linguistique, argot, lexique scientifique.
