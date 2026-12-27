@@ -87,6 +87,13 @@ export function shuffledChoices(turn: ConvTurn, rng: Rng): ConvChoice[] {
   return shuffle(turn.choices, rng)
 }
 
+/** Mots de la forme correcte absents de la réponse : ce sont eux qu'on souligne dans la correction. */
+export function diffWords(mine: string, fix: string): { text: string; changed: boolean }[] {
+  const clean = (w: string) => w.toLowerCase().replace(/[.,!?;:«»„”"]/g, '')
+  const had = new Set(mine.split(/\s+/).map(clean))
+  return fix.split(/\s+/).filter(Boolean).map((text) => ({ text, changed: !had.has(clean(text)) }))
+}
+
 // ————— Avancement —————
 export interface ConvState {
   /** Verdict de chaque échange déjà joué, dans l'ordre. */

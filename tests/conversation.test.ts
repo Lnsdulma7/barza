@@ -115,3 +115,11 @@ describe('IA simulée', () => {
     await expect(p).rejects.toThrow()
   })
 })
+
+describe('diffWords (correction soulignée)', () => {
+  it('souligne les mots de la bonne phrase qui manquent à la réponse', async () => {
+    const { diffWords } = await import('../src/engine/conversation')
+    expect(diffWords('Da, ea place mierea.', 'Da, îi place mierea.').filter((w) => w.changed).map((w) => w.text)).toEqual(['îi'])
+    expect(diffWords('Da, îi place mierea.', 'Da, îi place mierea.').some((w) => w.changed)).toBe(false)
+  })
+})

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.286.0 — 2026-12-27 — Conversation orale avec Lilia (Android) et champ de saisie amélioré
+
+- Conversation libre (IA toujours simulée) : en oral, Lilia parle, un gros micro dicte la réponse, la correction peut être écoutée ; « Je ne peux pas parler » revient au clavier, le mode silencieux garde le clavier.
+- Champ de saisie sur plusieurs lignes (Entrée envoie), mot corrigé souligné, demande d'aide en français qui ne compte pas dans le plafond du jour.
+
 ## 0.285.43 — 2026-12-27 — Italien : 18 scènes A1 de la session du jour
 
 - Scènes italiennes A1 (18) branchées sur la session du jour ; relecture indépendante faite.

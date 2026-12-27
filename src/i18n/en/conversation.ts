@@ -21,6 +21,15 @@ export const conversation = {
   laBonne: 'The right answer',
   introuvable: 'This conversation no longer exists.',
   erreurReseau: 'The message did not go through. Check your connection and try again.',
+  oral: {
+    parler: 'Tap and answer',
+    parle: '{nom} is speaking…',
+    envoyer: 'Tap to send',
+    pret: 'Tap to send your message',
+    recommencer: 'Start over',
+    peuxPas: 'I can’t speak',
+    lireCorrection: 'Listen to the right sentence',
+  },
   reseau: {
     titre: 'You are offline',
     texte: 'You can still talk with {nom}: she offers you answers to choose from.',
@@ -34,7 +43,7 @@ export const conversation = {
   },
   consentement: {
     titre: 'Chat freely with {nom}',
-    texte: '{nom} answers you thanks to Claude, Anthropic’s AI, which receives your written messages.',
+    texte: '{nom} answers you thanks to Claude, Anthropic’s AI, which receives your written or spoken messages.',
     doux: 'Your first name is not sent. You can turn this option off in the settings.',
     simule: 'For now, {nom}’s replies are simulated: nothing is sent.',
     simulePlusTard: 'Later, {nom} will reply using Claude, Anthropic’s AI, which will receive your written messages. You can turn this off in the settings.',
