@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.277.2 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
+## 0.277.3 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
 
 - L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
+
+## 0.277.2 — 2026-12-27 — Allemand : packs Corps, Météo, Vêtements et Transports A1
+
+- Fin de l’A1 allemand : Corps et santé (25 entrées, leçon « wehtun »), Météo et saisons (23, leçon « es »), Vêtements et couleurs (25, adjectif après sein), Transports (25, « mit » + datif), avec 24 exercices ; relecture indépendante et aller-retour de traduction faits.
 
 ## 0.277.1 — 2026-12-27 — Signalements dans la sauvegarde
 

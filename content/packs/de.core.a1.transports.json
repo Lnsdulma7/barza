@@ -1,0 +1,808 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a1.transports",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Transports et voyage"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transports",
+      "gram:datif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 25 mots et expressions de transports et de voyage, 1 leçon (mit + datif) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : tag corrigé, calque « spät » remplacé, exemple de Gleis, définitions de Fahrkarte et Ticket ; aller-retour de traduction à l'aveugle fait."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.auto",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "das Auto",
+      "fr": "voiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Autos"
+      },
+      "examples": [
+        {
+          "text": "Das Auto ist neu.",
+          "fr": "La voiture est neuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.bus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "der Bus",
+      "fr": "bus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Busse"
+      },
+      "examples": [
+        {
+          "text": "Der Bus kommt gleich.",
+          "fr": "Le bus arrive tout de suite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.zug",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "der Zug",
+      "fr": "train",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Züge"
+      },
+      "examples": [
+        {
+          "text": "Der Zug fährt um acht Uhr.",
+          "fr": "Le train part à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.strassenbahn",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "die Straßenbahn",
+      "fr": "tramway",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Straßenbahnen"
+      },
+      "examples": [
+        {
+          "text": "Die Straßenbahn fährt bis zum Bahnhof.",
+          "fr": "Le tram va jusqu’à la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.ubahn",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "die U-Bahn",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die U-Bahnen"
+      },
+      "examples": [
+        {
+          "text": "Ich fahre mit der U-Bahn zur Arbeit.",
+          "fr": "Je vais au travail en métro."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.fahrrad",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "das Fahrrad",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Fahrräder"
+      },
+      "examples": [
+        {
+          "text": "Mein Fahrrad ist rot.",
+          "fr": "Mon vélo est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.flugzeug",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "das Flugzeug",
+      "fr": "avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Flugzeuge"
+      },
+      "examples": [
+        {
+          "text": "Das Flugzeug landet um zehn.",
+          "fr": "L’avion atterrit à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.schiff",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "das Schiff",
+      "fr": "bateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Schiffe"
+      },
+      "examples": [
+        {
+          "text": "Das Schiff fährt nach Dänemark.",
+          "fr": "Le bateau va au Danemark."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.taxi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "das Taxi",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Taxis"
+      },
+      "examples": [
+        {
+          "text": "Wir nehmen ein Taxi.",
+          "fr": "Nous prenons un taxi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.flughafen",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "der Flughafen",
+      "fr": "aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Flughäfen"
+      },
+      "examples": [
+        {
+          "text": "Der Flughafen ist weit weg.",
+          "fr": "L’aéroport est loin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.fahrkarte",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "die Fahrkarte",
+      "fr": "billet (de train, de bus)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Fahrkarten"
+      },
+      "examples": [
+        {
+          "text": "Eine Fahrkarte nach Köln, bitte.",
+          "fr": "Un billet pour Cologne, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.gleis",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "das Gleis",
+      "fr": "voie, quai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gleise"
+      },
+      "examples": [
+        {
+          "text": "Der Zug fährt von Gleis fünf ab.",
+          "fr": "Le train part de la voie cinq."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.reise",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "die Reise",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Reisen"
+      },
+      "examples": [
+        {
+          "text": "Die Reise dauert drei Stunden.",
+          "fr": "Le voyage dure trois heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.koffer",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "der Koffer",
+      "fr": "valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Koffer"
+      },
+      "examples": [
+        {
+          "text": "Mein Koffer ist schwer.",
+          "fr": "Ma valise est lourde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.ticket",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "das Ticket",
+      "fr": "ticket, billet (d’entrée, de transport)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Tickets"
+      },
+      "examples": [
+        {
+          "text": "Haben Sie ein Ticket?",
+          "fr": "Avez-vous un ticket ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.fliegen",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "fliegen",
+      "fr": "voler, prendre l’avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fliege",
+        "pres3sg": "fliegt"
+      },
+      "examples": [
+        {
+          "text": "Wir fliegen nach Wien.",
+          "fr": "Nous prenons l’avion pour Vienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.reisen",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "reisen",
+      "fr": "voyager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "reise",
+        "pres3sg": "reist"
+      },
+      "examples": [
+        {
+          "text": "Ich reise gern.",
+          "fr": "J’aime voyager."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.ankommen",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "ankommen",
+      "fr": "arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "komme an",
+        "pres3sg": "kommt an"
+      },
+      "examples": [
+        {
+          "text": "Der Zug kommt um acht Uhr an.",
+          "fr": "Le train arrive à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.abfahren",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "abfahren",
+      "fr": "partir (véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fahre ab",
+        "pres2sg": "fährst ab",
+        "pres3sg": "fährt ab"
+      },
+      "examples": [
+        {
+          "text": "Der Bus fährt um neun Uhr ab.",
+          "fr": "Le bus part à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.spaet",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "spät",
+      "fr": "tard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es ist schon spät.",
+          "fr": "Il est déjà tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.transports.frueh",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "früh",
+      "fr": "tôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ich stehe früh auf.",
+          "fr": "Je me lève tôt."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.transports.mit-dem-bus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Ich fahre mit dem Bus.",
+      "fr": "Je prends le bus.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich fahre jeden Tag mit dem Bus.",
+          "fr": "Je prends le bus tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.transports.eine-fahrkarte",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Eine Fahrkarte nach Berlin, bitte.",
+      "fr": "Un billet pour Berlin, s’il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Eine Fahrkarte nach Berlin, bitte.",
+          "fr": "Un billet pour Berlin, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.transports.wann-faehrt",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Wann fährt der Zug?",
+      "fr": "Quand part le train ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, wann fährt der Zug nach Hamburg?",
+          "fr": "Excusez-moi, quand part le train pour Hambourg ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.transports.gute-fahrt",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Gute Fahrt!",
+      "fr": "Bonne route !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tschüss und gute Fahrt!",
+          "fr": "Salut et bonne route !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.mit-dativ",
+      "level": "A1",
+      "tags": [
+        "gram:datif"
+      ],
+      "fr": "« Mit » + datif : mit dem Bus",
+      "title": {
+        "fr": "« Mit » + datif : mit dem Bus"
+      },
+      "teaser": "Ich fahre mit dem Bus.",
+      "body": {
+        "fr": "- Pour dire *comment* on voyage : **mit** + moyen de transport au **datif**.\n- Le datif change l’article : **der → dem**, **das → dem**, **die → der**.\n- Au pluriel : *die → den* (et *-n* au nom, sauf si le pluriel finit déjà par *-n* ou *-s* : *mit den Autos*).\n\n| | nominatif | après *mit* (datif) |\n|---|---|---|\n| masculin | *der Bus* | *mit dem Bus* |\n| neutre | *das Auto* | *mit dem Auto* |\n| féminin | *die Bahn* | *mit der Bahn* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *en bus, en train, à vélo*. En allemand, c’est toujours **mit** + article : *mit dem Bus*, *mit dem Zug*, *mit dem Fahrrad*. L’article prend la forme du datif : *der / das* devient **dem**, *die* devient **der**."
+      },
+      "examples": [
+        {
+          "text": "Ich fahre mit dem Bus.",
+          "fr": "Je prends le bus."
+        },
+        {
+          "text": "Wir fahren mit dem Auto.",
+          "fr": "Nous allons en voiture."
+        },
+        {
+          "text": "Sie fährt mit der U-Bahn.",
+          "fr": "Elle prend le métro."
+        },
+        {
+          "text": "Er kommt mit dem Fahrrad.",
+          "fr": "Il vient à vélo."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *mit der Bus* ni *mit die U-Bahn* : **mit dem Bus**, **mit der U-Bahn**. Et pour « à pied », c’est *zu Fuß* (sans *mit*)."
+      },
+      "exercises": [
+        "ex.de.mit-01",
+        "ex.de.mit-02",
+        "ex.de.mit-03",
+        "ex.de.mit-04",
+        "ex.de.mit-05",
+        "ex.de.mit-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.mit-01",
+      "level": "A1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Ich fahre mit {{dem}} Bus.",
+      "fr": "Je prends le bus.",
+      "accept": {
+        "1": [
+          "dem"
+        ]
+      },
+      "explain": {
+        "fr": "*Bus* est masculin : après *mit*, *der* devient *dem*."
+      },
+      "see": [
+        "gram.de.mit-dativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.mit-02",
+      "level": "A1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Wir fahren mit {{dem}} Auto.",
+      "fr": "Nous allons en voiture.",
+      "accept": {
+        "1": [
+          "dem"
+        ]
+      },
+      "explain": {
+        "fr": "*Auto* est neutre : après *mit*, *das* devient *dem*."
+      },
+      "see": [
+        "gram.de.mit-dativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.mit-03",
+      "level": "A1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Sie fährt mit {{der}} U-Bahn.",
+      "fr": "Elle prend le métro.",
+      "accept": {
+        "1": [
+          "der"
+        ]
+      },
+      "explain": {
+        "fr": "*U-Bahn* est féminin : après *mit*, *die* devient *der*."
+      },
+      "see": [
+        "gram.de.mit-dativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.mit-04",
+      "level": "A1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Er kommt mit {{dem}} Fahrrad.",
+      "fr": "Il vient à vélo.",
+      "accept": {
+        "1": [
+          "dem"
+        ]
+      },
+      "explain": {
+        "fr": "*Fahrrad* est neutre : *dem*."
+      },
+      "see": [
+        "gram.de.mit-dativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.mit-05",
+      "level": "A1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Ich reise mit {{dem}} Zug.",
+      "fr": "Je voyage en train.",
+      "accept": {
+        "1": [
+          "dem"
+        ]
+      },
+      "explain": {
+        "fr": "*Zug* est masculin : *dem*."
+      },
+      "see": [
+        "gram.de.mit-dativ"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.mit-06",
+      "level": "A1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article."
+      },
+      "prompt": "Wir fahren mit {{der}} Straßenbahn.",
+      "fr": "Nous prenons le tram.",
+      "accept": {
+        "1": [
+          "der"
+        ]
+      },
+      "explain": {
+        "fr": "*Straßenbahn* est féminin : *der*."
+      },
+      "see": [
+        "gram.de.mit-dativ"
+      ]
+    }
+  ]
+}
