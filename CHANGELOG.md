@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.8 — 2026-12-27 — Italien : packs Nourriture et Nombres A1
+
+- Deux packs A1 en italien : Nourriture (49 entrées, leçon « piacere ») et Nombres, jours et heure (56 entrées, leçon sur l'heure) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.282.7 — 2026-12-27 — Allemand : 12 scènes et 4 histoires A2
 
 - Allemand : 12 scènes A2 et 4 histoires A2 (logement, voyage, fêtes, loisirs…), relecture indépendante.
