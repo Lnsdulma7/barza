@@ -49,9 +49,9 @@ const DE_THEMES: Record<string, string[]> = {
 
 /** Thèmes des leçons d'italien (`gram.it.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const IT_THEMES: Record<string, string[]> = {
-  itbase: ['essere-presente', 'avere-presente', 'piacere-presente', 'che-ore-sono', 'c-e-ci-sono', 'andare-presente', 'presente-are', 'mi-fa-male', 'tempo-fa', 'colori-accordo', 'in-treno', 'pronomi-diretti', 'possessivi'],
+  itbase: ['essere-presente', 'avere-presente', 'piacere-presente', 'che-ore-sono', 'c-e-ci-sono', 'andare-presente', 'presente-are', 'mi-fa-male', 'tempo-fa', 'colori-accordo', 'in-treno', 'pronomi-diretti', 'possessivi', 'verbi-riflessivi', 'indefiniti-negazione'],
   ittempi: ['passato-prossimo-avere','passato-prossimo-essere','futuro-semplice'],
-  itmodo: [],
+  itmodo: ['imperativo-lei'],
 }
 
 export function themeOfLesson(id: string): string {
