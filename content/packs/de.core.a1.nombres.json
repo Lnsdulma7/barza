@@ -1,0 +1,859 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a1.nombres",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Nombres et heure"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:nombres",
+      "gram:heure"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 30 mots et expressions de nombres, d’heure et de temps, 1 leçon (l’heure) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 4 erreurs corrigées (comptes, journal), 6 améliorations appliquées (exercice sur « um », Uhr facultatif, formats des nombres) ; aller-retour de traduction à l'aveugle fait ; doute : « Wie viel Uhr » moins fréquent que « Wie spät » (les deux gardées)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.null",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "null",
+      "fr": "0 (zéro)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Es sind null Grad.",
+          "fr": "Il fait zéro degré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.eins",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "eins",
+      "fr": "1 (un)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Ich habe eins, du hast zwei.",
+          "fr": "J’en ai un, tu en as deux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.zwei",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "zwei",
+      "fr": "2 (deux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Wir haben zwei Kinder.",
+          "fr": "Nous avons deux enfants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.drei",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "drei",
+      "fr": "3 (trois)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Das Zimmer hat drei Fenster.",
+          "fr": "La chambre a trois fenêtres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.vier",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "vier",
+      "fr": "4 (quatre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Es gibt vier Jahreszeiten.",
+          "fr": "Il y a quatre saisons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.fuenf",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "fünf",
+      "fr": "5 (cinq)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Ich komme um fünf Uhr.",
+          "fr": "J’arrive à cinq heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.sechs",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "sechs",
+      "fr": "6 (six)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Wir essen um sechs Uhr.",
+          "fr": "Nous mangeons à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.sieben",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "sieben",
+      "fr": "7 (sept)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Eine Woche hat sieben Tage.",
+          "fr": "Une semaine a sept jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.acht",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "acht",
+      "fr": "8 (huit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Der Bus kommt um acht.",
+          "fr": "Le bus arrive à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.neun",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "neun",
+      "fr": "9 (neuf)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Die Schule beginnt um neun.",
+          "fr": "L’école commence à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.zehn",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "zehn",
+      "fr": "10 (dix)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Ich brauche zehn Minuten.",
+          "fr": "J’ai besoin de dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.elf",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "elf",
+      "fr": "11 (onze)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Ein Fußballteam hat elf Spieler.",
+          "fr": "Une équipe de foot a onze joueurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.zwoelf",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "zwölf",
+      "fr": "12 (douze)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Ein Jahr hat zwölf Monate.",
+          "fr": "Une année a douze mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.zwanzig",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "zwanzig",
+      "fr": "20 (vingt)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Das Buch kostet zwanzig Euro.",
+          "fr": "Le livre coûte vingt euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.hundert",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "hundert",
+      "fr": "100 (cent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Das sind hundert Gramm.",
+          "fr": "Cela fait cent grammes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.tausend",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "tausend",
+      "fr": "1000 (mille)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Die Stadt hat tausend Einwohner.",
+          "fr": "La ville a mille habitants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.uhr",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "die Uhr",
+      "fr": "heure ; montre, horloge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Uhren"
+      },
+      "examples": [
+        {
+          "text": "Wie viel Uhr ist es?",
+          "fr": "Quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.minute",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "die Minute",
+      "fr": "minute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Minuten"
+      },
+      "examples": [
+        {
+          "text": "Der Zug kommt in fünf Minuten.",
+          "fr": "Le train arrive dans cinq minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.stunde",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "die Stunde",
+      "fr": "heure (durée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Stunden"
+      },
+      "examples": [
+        {
+          "text": "Der Film dauert zwei Stunden.",
+          "fr": "Le film dure deux heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.tag",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "der Tag",
+      "fr": "jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Tage"
+      },
+      "examples": [
+        {
+          "text": "Ein Tag hat vierundzwanzig Stunden.",
+          "fr": "Un jour a vingt-quatre heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.woche",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "die Woche",
+      "fr": "semaine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Wochen"
+      },
+      "examples": [
+        {
+          "text": "Die Woche hat sieben Tage.",
+          "fr": "La semaine a sept jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.monat",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "der Monat",
+      "fr": "mois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Monate"
+      },
+      "examples": [
+        {
+          "text": "Der Monat hat dreißig Tage.",
+          "fr": "Le mois a trente jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.nombres.jahr",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "das Jahr",
+      "fr": "an, année",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Jahre"
+      },
+      "examples": [
+        {
+          "text": "Ich bin zwanzig Jahre alt.",
+          "fr": "J’ai vingt ans."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.nombres.wie-viel-uhr",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Wie viel Uhr ist es?",
+      "fr": "Quelle heure est-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, wie viel Uhr ist es?",
+          "fr": "Excusez-moi, quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.nombres.wie-spaet",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Wie spät ist es?",
+      "fr": "Quelle heure est-il ? (littéralement : à quel point est-il tard ?)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie spät ist es? – Es ist drei Uhr.",
+          "fr": "Quelle heure est-il ? – Il est trois heures."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.nombres.es-ist-uhr",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Es ist drei Uhr.",
+      "fr": "Il est trois heures.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Es ist zehn Uhr, wir müssen gehen.",
+          "fr": "Il est dix heures, nous devons partir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.nombres.halb",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Es ist halb vier.",
+      "fr": "Il est trois heures et demie (littéralement : demi vers quatre).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Der Film beginnt um halb acht.",
+          "fr": "Le film commence à sept heures et demie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.nombres.um-wie-viel-uhr",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Um wie viel Uhr?",
+      "fr": "À quelle heure ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Um wie viel Uhr beginnt der Kurs?",
+          "fr": "À quelle heure commence le cours ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.nombres.wie-viel",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Wie viel kostet das?",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wie viel kostet das Brot?",
+          "fr": "Combien coûte le pain ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.nombres.telefon",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Meine Nummer ist …",
+      "fr": "Mon numéro est …",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Meine Nummer ist null eins sieben sechs.",
+          "fr": "Mon numéro est zéro un sept six."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.uhrzeit",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "fr": "L’heure : « Es ist … Uhr »",
+      "title": {
+        "fr": "L’heure : « Es ist … Uhr »"
+      },
+      "teaser": "Es ist drei Uhr.",
+      "body": {
+        "fr": "- Demander l’heure : **Wie viel Uhr ist es?** ou **Wie spät ist es?**\n- Répondre : **Es ist** + nombre + **Uhr** : *Es ist drei Uhr* (3 h).\n- À une heure précise : **um** + nombre + **Uhr** : *um acht Uhr* (à 8 h).\n- *Eins* devient **ein** devant *Uhr* : *Es ist ein Uhr* (et non *eins Uhr*).\n- Pour la demie, l’allemand compte vers l’heure suivante : *halb vier* = 3 h 30 (sans *Uhr*).\n- À l’oral, *Uhr* est facultatif : *um acht* suffit.\n\n| Heure | Allemand |\n|---|---|\n| 1 h | *ein Uhr* |\n| 2 h | *zwei Uhr* |\n| 3 h 30 | *halb vier* |\n| 12 h | *zwölf Uhr* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *il est trois heures*. En allemand, **es ist drei Uhr** : le mot *Uhr* remplace « heures » et ne change pas. Seule surprise : la demie se compte vers l’heure suivante."
+      },
+      "examples": [
+        {
+          "text": "Es ist acht Uhr.",
+          "fr": "Il est huit heures."
+        },
+        {
+          "text": "Es ist ein Uhr.",
+          "fr": "Il est une heure."
+        },
+        {
+          "text": "Es ist halb zehn.",
+          "fr": "Il est neuf heures et demie."
+        },
+        {
+          "text": "Wir essen um sechs Uhr.",
+          "fr": "Nous mangeons à six heures."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Halb vier* ne veut PAS dire 4 h 30 mais 3 h 30. Et pour 1 h, dis **ein Uhr**, pas *eins Uhr*."
+      },
+      "exercises": [
+        "ex.de.uhr-01",
+        "ex.de.uhr-02",
+        "ex.de.uhr-03",
+        "ex.de.uhr-04",
+        "ex.de.uhr-05",
+        "ex.de.uhr-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.uhr-01",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Es ist drei {{Uhr}}.",
+      "fr": "Il est trois heures.",
+      "accept": {
+        "1": [
+          "Uhr"
+        ]
+      },
+      "explain": {
+        "fr": "On dit *Uhr* après le nombre pour les heures."
+      },
+      "see": [
+        "gram.de.uhrzeit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.uhr-02",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Es ist {{ein}} Uhr.",
+      "fr": "Il est une heure.",
+      "accept": {
+        "1": [
+          "ein"
+        ]
+      },
+      "explain": {
+        "fr": "Devant *Uhr*, *eins* devient *ein*."
+      },
+      "see": [
+        "gram.de.uhrzeit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.uhr-03",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Es ist {{halb}} vier.",
+      "fr": "Il est trois heures et demie.",
+      "accept": {
+        "1": [
+          "halb"
+        ]
+      },
+      "explain": {
+        "fr": "*Halb vier* = 3 h 30 : on compte vers l’heure suivante."
+      },
+      "see": [
+        "gram.de.uhrzeit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.uhr-04",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre."
+      },
+      "prompt": "Der Film beginnt um {{acht}} Uhr.",
+      "fr": "Le film commence à huit heures.",
+      "accept": {
+        "1": [
+          "acht"
+        ]
+      },
+      "explain": {
+        "fr": "Le nombre 8 se dit *acht*."
+      },
+      "see": [
+        "gram.de.uhrzeit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.uhr-05",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Wie viel {{Uhr}} ist es?",
+      "fr": "Quelle heure est-il ?",
+      "accept": {
+        "1": [
+          "Uhr"
+        ]
+      },
+      "explain": {
+        "fr": "On demande l’heure avec *Wie viel Uhr ist es?*"
+      },
+      "see": [
+        "gram.de.uhrzeit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.uhr-06",
+      "level": "A1",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot."
+      },
+      "prompt": "Wir essen {{um}} sechs Uhr.",
+      "fr": "Nous mangeons à six heures.",
+      "accept": {
+        "1": [
+          "um"
+        ]
+      },
+      "explain": {
+        "fr": "Pour une heure précise, on dit *um* + nombre + *Uhr*."
+      },
+      "see": [
+        "gram.de.uhrzeit"
+      ]
+    }
+  ]
+}
