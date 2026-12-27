@@ -7,8 +7,16 @@
       "level": "B1",
       "title": "Eine Reise mit Hindernissen",
       "titleFr": "Un voyage semé d’obstacles",
+      "titleRu": "Путешествие с препятствиями",
+      "titleIt": "Un viaggio pieno di ostacoli",
+      "titleEs": "Un viaje lleno de obstáculos",
+      "titleEn": "A trip full of obstacles",
       "where": {
-        "fr": "Hanovre, Hambourg"
+        "fr": "Hanovre, Hambourg",
+        "ru": "Hannover, Hamburg",
+        "it": "Hannover, Amburgo",
+        "es": "Hannover, Hamburgo",
+        "en": "Hanover, Hamburg"
       },
       "ally": "greta",
       "tags": [
@@ -17,51 +25,95 @@
       "blocks": [
         {
           "title": {
-            "fr": "À la gare"
+            "fr": "À la gare",
+            "ru": "На вокзале",
+            "it": "In stazione",
+            "es": "En la estación",
+            "en": "At the station"
           },
           "text": "Léo und Greta wollen nach Hamburg fahren. Am [Bahnhof] lesen sie eine schlechte Nachricht: Der Zug hat eine große [Verspätung].",
-          "fr": "Léo et Greta veulent aller à Hambourg. À la gare, ils lisent une mauvaise nouvelle : le train a un gros retard."
+          "fr": "Léo et Greta veulent aller à Hambourg. À la gare, ils lisent une mauvaise nouvelle : le train a un gros retard.",
+          "ru": "Léo и Greta хотят поехать в Hamburg. На вокзале они читают плохую новость: поезд сильно опаздывает.",
+          "it": "Léo e Greta vogliono andare ad Amburgo. In stazione leggono una brutta notizia: il treno ha un grosso ritardo.",
+          "es": "Léo y Greta quieren ir a Hamburgo. En la estación leen una mala noticia: el tren tiene un gran retraso.",
+          "en": "Léo and Greta want to go to Hamburg. At the station, they read bad news: the train is badly delayed."
         },
         {
           "who": "greta",
           "text": "Wenn wir den [Anschluss] in Hannover verpassen, kommen wir erst morgen an.",
           "fr": "Si nous ratons la correspondance à Hanovre, nous n’arriverons que demain.",
+          "ru": "Если мы опоздаем на пересадку в Hannover, то приедем только завтра.",
+          "it": "Se perdiamo la coincidenza a Hannover, arriveremo solo domani.",
+          "es": "Si perdemos la conexión en Hannover, solo llegaremos mañana.",
+          "en": "If we miss the connection in Hanover, we won't arrive until tomorrow.",
           "mood": "pensif"
         },
         {
           "who": "leo",
           "text": "Dann [buchen] wir eine Übernachtung, nur für den Fall.",
           "fr": "Alors réservons une nuit, au cas où.",
+          "ru": "Тогда давай забронируем ночлег на всякий случай.",
+          "it": "Allora prenotiamo una notte, per sicurezza.",
+          "es": "Entonces reservemos una noche, por si acaso.",
+          "en": "Then let's book a room for the night, just in case.",
           "mood": "parle"
         },
         {
           "title": {
-            "fr": "La solution"
+            "fr": "La solution",
+            "ru": "Решение",
+            "it": "La soluzione",
+            "es": "La solución",
+            "en": "The solution"
           },
           "text": "Am Ende fällt der Zug nicht aus, aber er ist sehr voll. Léo und Greta müssen stehen. Trotzdem kommen sie am Abend in Hamburg an.",
-          "fr": "Finalement, le train n’est pas supprimé, mais il est très plein. Léo et Greta doivent rester debout. Pourtant ils arrivent le soir à Hambourg."
+          "fr": "Finalement, le train n’est pas supprimé, mais il est très plein. Léo et Greta doivent rester debout. Pourtant ils arrivent le soir à Hambourg.",
+          "ru": "В итоге поезд не отменяют, но он переполнен. Léo и Greta вынуждены стоять. Тем не менее вечером они приезжают в Hamburg.",
+          "it": "Alla fine il treno non è soppresso, ma è molto pieno. Léo e Greta devono stare in piedi. Eppure arrivano la sera ad Amburgo.",
+          "es": "Al final, el tren no se cancela, pero va muy lleno. Léo y Greta tienen que ir de pie. Aun así llegan por la noche a Hamburgo.",
+          "en": "In the end, the train isn't canceled, but it's very crowded. Léo and Greta have to stand. Still, they arrive in Hamburg in the evening."
         },
         {
           "who": "greta",
           "text": "Das war eine lange Reise, aber wir haben es geschafft!",
           "fr": "C’était un long voyage, mais nous y sommes arrivés !",
+          "ru": "Это была долгая дорога, но мы добрались!",
+          "it": "È stato un lungo viaggio, ma ce l'abbiamo fatta!",
+          "es": "¡Fue un viaje largo, pero lo logramos!",
+          "en": "It was a long trip, but we made it!",
           "mood": "content"
         }
       ],
       "words": {
         "bahnhof": {
-          "fr": "gare"
+          "fr": "gare",
+          "ru": "вокзал",
+          "it": "stazione",
+          "es": "estación",
+          "en": "station"
         },
         "verspätung": {
           "fr": "retard",
+          "ru": "опоздание",
+          "it": "ritardo",
+          "es": "retraso",
+          "en": "delay",
           "ref": "voc.de.reiseprobleme.verspaetung"
         },
         "anschluss": {
           "fr": "correspondance",
+          "ru": "пересадка",
+          "it": "coincidenza",
+          "es": "conexión",
+          "en": "connection",
           "ref": "voc.de.reiseprobleme.anschluss"
         },
         "buchen": {
           "fr": "réservons",
+          "ru": "забронируем",
+          "it": "prenotiamo",
+          "es": "reservemos",
+          "en": "let's book",
           "ref": "voc.de.reiseprobleme.buchen"
         }
       },
@@ -69,6 +121,10 @@
         {
           "q": "Wohin wollen Léo und Greta fahren?",
           "fr": "Où veulent aller Léo et Greta ?",
+          "ru": "Куда хотят поехать Léo и Greta?",
+          "it": "Dove vogliono andare Léo e Greta?",
+          "es": "¿A dónde quieren ir Léo y Greta?",
+          "en": "Where do Léo and Greta want to go?",
           "options": [
             "Nach Hamburg.",
             "Nach München.",
@@ -80,6 +136,10 @@
         {
           "q": "Was ist am Bahnhof das Problem?",
           "fr": "Quel est le problème à la gare ?",
+          "ru": "В чём проблема на вокзале?",
+          "it": "Qual è il problema in stazione?",
+          "es": "¿Cuál es el problema en la estación?",
+          "en": "What is the problem at the station?",
           "options": [
             "Der Zug hat eine Verspätung.",
             "Es gibt keine Tickets.",
@@ -91,6 +151,10 @@
         {
           "q": "Was schlägt Léo vor?",
           "fr": "Que propose Léo ?",
+          "ru": "Что предлагает Léo?",
+          "it": "Che cosa propone Léo?",
+          "es": "¿Qué propone Léo?",
+          "en": "What does Léo suggest?",
           "options": [
             "Eine Übernachtung buchen.",
             "Zu Fuß gehen.",
@@ -102,6 +166,10 @@
         {
           "q": "Wann kommen sie in Hamburg an?",
           "fr": "Quand arrivent-ils à Hambourg ?",
+          "ru": "Когда они приезжают в Hamburg?",
+          "it": "Quando arrivano ad Amburgo?",
+          "es": "¿Cuándo llegan a Hamburgo?",
+          "en": "When do they arrive in Hamburg?",
           "options": [
             "Am Abend.",
             "Am Morgen.",
@@ -121,8 +189,16 @@
       "level": "B1",
       "title": "Die neue Stelle",
       "titleFr": "Le nouveau poste",
+      "titleRu": "Новая работа",
+      "titleIt": "Il nuovo posto di lavoro",
+      "titleEs": "El nuevo puesto",
+      "titleEn": "The new job",
       "where": {
-        "fr": "Hambourg"
+        "fr": "Hambourg",
+        "ru": "Hamburg",
+        "it": "Amburgo",
+        "es": "Hamburgo",
+        "en": "Hamburg"
       },
       "ally": "emre",
       "tags": [
@@ -131,56 +207,104 @@
       "blocks": [
         {
           "title": {
-            "fr": "La candidature"
+            "fr": "La candidature",
+            "ru": "Заявка на работу",
+            "it": "La candidatura",
+            "es": "La solicitud",
+            "en": "The application"
           },
           "text": "Emre sucht eine neue [Stelle]. Er schreibt seinen [Lebenslauf] neu und schickt seine [Bewerbung] an eine Firma in Hamburg.",
-          "fr": "Emre cherche un nouveau poste. Il réécrit son CV et envoie sa candidature à une entreprise de Hambourg."
+          "fr": "Emre cherche un nouveau poste. Il réécrit son CV et envoie sa candidature à une entreprise de Hambourg.",
+          "ru": "Emre ищет новую работу. Он переписывает резюме и отправляет заявку в компанию из Hamburg.",
+          "it": "Emre cerca un nuovo lavoro. Riscrive il suo curriculum e invia la candidatura a un'azienda di Amburgo.",
+          "es": "Emre busca un nuevo puesto. Reescribe su currículum y envía su solicitud a una empresa de Hamburgo.",
+          "en": "Emre is looking for a new job. He rewrites his resume and sends his application to a company in Hamburg."
         },
         {
           "who": "emre",
           "text": "Ich habe zehn Jahre [Erfahrung] im Verkauf.",
           "fr": "J’ai dix ans d’expérience dans la vente.",
+          "ru": "У меня десять лет опыта в продажах.",
+          "it": "Ho dieci anni di esperienza nelle vendite.",
+          "es": "Tengo diez años de experiencia en ventas.",
+          "en": "I have ten years of experience in sales.",
           "mood": "parle"
         },
         {
           "title": {
-            "fr": "L’entretien"
+            "fr": "L’entretien",
+            "ru": "Собеседование",
+            "it": "Il colloquio",
+            "es": "La entrevista",
+            "en": "The interview"
           },
           "text": "Eine Woche später hat Emre ein [Vorstellungsgespräch]. Er ist nervös, aber die Chefin ist sehr freundlich.",
-          "fr": "Une semaine plus tard, Emre a un entretien d’embauche. Il est nerveux, mais la cheffe est très aimable."
+          "fr": "Une semaine plus tard, Emre a un entretien d’embauche. Il est nerveux, mais la cheffe est très aimable.",
+          "ru": "Через неделю у Emre собеседование. Он нервничает, но начальница очень любезна.",
+          "it": "Una settimana dopo, Emre ha un colloquio di lavoro. È nervoso, ma la direttrice è molto gentile.",
+          "es": "Una semana después, Emre tiene una entrevista de trabajo. Está nervioso, pero la jefa es muy amable.",
+          "en": "A week later, Emre has a job interview. He's nervous, but the boss is very friendly."
         },
         {
           "who": "milena",
           "text": "Möchten Sie bei uns anfangen? Der Vertrag ist unbefristet.",
           "fr": "Voulez-vous commencer chez nous ? Le contrat est à durée indéterminée.",
+          "ru": "Хотите начать работать у нас? Договор бессрочный.",
+          "it": "Vuole iniziare da noi? Il contratto è a tempo indeterminato.",
+          "es": "¿Quiere empezar con nosotros? El contrato es indefinido.",
+          "en": "Would you like to start working with us? The contract is permanent.",
           "mood": "content"
         },
         {
           "who": "emre",
           "text": "Sehr gern! Wann kann ich anfangen?",
           "fr": "Avec grand plaisir ! Quand puis-je commencer ?",
+          "ru": "С большим удовольствием! Когда я могу приступить?",
+          "it": "Con grande piacere! Quando posso iniziare?",
+          "es": "¡Con mucho gusto! ¿Cuándo puedo empezar?",
+          "en": "Absolutely! When can I start?",
           "mood": "surpris"
         }
       ],
       "words": {
         "stelle": {
           "fr": "poste",
+          "ru": "должность, место работы",
+          "it": "posto di lavoro",
+          "es": "puesto",
+          "en": "job",
           "ref": "voc.de.bewerbung.stelle"
         },
         "lebenslauf": {
           "fr": "CV",
+          "ru": "резюме",
+          "it": "curriculum",
+          "es": "currículum",
+          "en": "resume",
           "ref": "voc.de.bewerbung.lebenslauf"
         },
         "bewerbung": {
           "fr": "candidature",
+          "ru": "заявка на работу",
+          "it": "candidatura",
+          "es": "solicitud",
+          "en": "application",
           "ref": "voc.de.bewerbung.bewerbung"
         },
         "erfahrung": {
           "fr": "expérience",
+          "ru": "опыт",
+          "it": "esperienza",
+          "es": "experiencia",
+          "en": "experience",
           "ref": "voc.de.bewerbung.erfahrung"
         },
         "vorstellungsgespräch": {
           "fr": "entretien d’embauche",
+          "ru": "собеседование",
+          "it": "colloquio di lavoro",
+          "es": "entrevista de trabajo",
+          "en": "job interview",
           "ref": "voc.de.bewerbung.vorstellungsgespraech"
         }
       },
@@ -188,6 +312,10 @@
         {
           "q": "Was schickt Emre an die Firma?",
           "fr": "Qu’envoie Emre à l’entreprise ?",
+          "ru": "Что Emre отправляет в компанию?",
+          "it": "Che cosa invia Emre all'azienda?",
+          "es": "¿Qué envía Emre a la empresa?",
+          "en": "What does Emre send to the company?",
           "options": [
             "Seine Bewerbung.",
             "Ein Paket.",
@@ -199,6 +327,10 @@
         {
           "q": "Wie viele Jahre Erfahrung hat Emre?",
           "fr": "Combien d’années d’expérience a Emre ?",
+          "ru": "Сколько лет опыта у Emre?",
+          "it": "Quanti anni di esperienza ha Emre?",
+          "es": "¿Cuántos años de experiencia tiene Emre?",
+          "en": "How many years of experience does Emre have?",
           "options": [
             "Zehn.",
             "Zwei.",
@@ -210,6 +342,10 @@
         {
           "q": "Wie ist die Chefin?",
           "fr": "Comment est la cheffe ?",
+          "ru": "Какая начальница?",
+          "it": "Com'è la direttrice?",
+          "es": "¿Cómo es la jefa?",
+          "en": "What is the boss like?",
           "options": [
             "Sehr freundlich.",
             "Sehr streng.",
@@ -221,6 +357,10 @@
         {
           "q": "Wie ist der Vertrag?",
           "fr": "Comment est le contrat ?",
+          "ru": "Какой договор?",
+          "it": "Com'è il contratto?",
+          "es": "¿Cómo es el contrato?",
+          "en": "What is the contract like?",
           "options": [
             "Unbefristet.",
             "Befristet auf ein Jahr.",
@@ -240,8 +380,16 @@
       "level": "B1",
       "title": "Der Apfelbaum",
       "titleFr": "Le pommier",
+      "titleRu": "Яблоня",
+      "titleIt": "Il melo",
+      "titleEs": "El manzano",
+      "titleEn": "The apple tree",
       "where": {
-        "fr": "Près de Hamelin"
+        "fr": "Près de Hamelin",
+        "ru": "Недалеко от Hameln",
+        "it": "Vicino a Hamelin",
+        "es": "Cerca de Hamelín",
+        "en": "Near Hamelin"
       },
       "ally": "jochen",
       "tags": [
@@ -250,56 +398,104 @@
       "blocks": [
         {
           "title": {
-            "fr": "Chez les grands-parents"
+            "fr": "Chez les grands-parents",
+            "ru": "У бабушки с дедушкой",
+            "it": "Dai nonni",
+            "es": "En casa de los abuelos",
+            "en": "At the grandparents' house"
           },
           "text": "Jochen und seine Schwester Ingrid besuchen das Haus ihrer Großeltern. Hier haben die beiden ihre [Kindheit] verbracht.",
-          "fr": "Jochen et sa sœur Ingrid visitent la maison de leurs grands-parents. C’est ici que les deux ont passé leur enfance."
+          "fr": "Jochen et sa sœur Ingrid visitent la maison de leurs grands-parents. C’est ici que les deux ont passé leur enfance.",
+          "ru": "Jochen и его сестра Ingrid навещают дом своих бабушки и дедушки. Здесь они оба провели детство.",
+          "it": "Jochen e sua sorella Ingrid visitano la casa dei loro nonni. È qui che i due hanno passato l'infanzia.",
+          "es": "Jochen y su hermana Ingrid visitan la casa de sus abuelos. Aquí pasaron los dos su infancia.",
+          "en": "Jochen and his sister Ingrid visit their grandparents' house. This is where the two of them spent their childhood."
         },
         {
           "who": "jochen",
           "text": "[Weißt du noch], wie wir im Garten gespielt haben?",
           "fr": "Tu te souviens comme nous jouions dans le jardin ?",
+          "ru": "Ты помнишь, как мы играли в саду?",
+          "it": "Ti ricordi come giocavamo in giardino?",
+          "es": "¿Recuerdas cómo jugábamos en el jardín?",
+          "en": "Do you remember how we used to play in the garden?",
           "mood": "content"
         },
         {
           "who": "ingrid",
           "text": "Natürlich! [Früher] haben wir jeden Sommer hier verbracht.",
           "fr": "Bien sûr ! Autrefois, nous passions chaque été ici.",
+          "ru": "Конечно! Раньше мы проводили здесь каждое лето.",
+          "it": "Certo! Un tempo passavamo qui ogni estate.",
+          "es": "¡Claro! Antes pasábamos aquí cada verano.",
+          "en": "Of course! We used to spend every summer here.",
           "mood": "content"
         },
         {
           "title": {
-            "fr": "L’arbre"
+            "fr": "L’arbre",
+            "ru": "Дерево",
+            "it": "L'albero",
+            "es": "El árbol",
+            "en": "The tree"
           },
           "text": "Im Garten steht noch der alte Apfelbaum. Die beiden setzen sich unter den Baum und [erzählen] sich Geschichten aus alten Zeiten.",
-          "fr": "Dans le jardin, il y a encore le vieux pommier. Les deux s’assoient sous l’arbre et se racontent des histoires d’autrefois."
+          "fr": "Dans le jardin, il y a encore le vieux pommier. Les deux s’assoient sous l’arbre et se racontent des histoires d’autrefois.",
+          "ru": "В саду всё ещё стоит старая яблоня. Они садятся под дерево и рассказывают друг другу истории из прошлого.",
+          "it": "In giardino c'è ancora il vecchio melo. I due si siedono sotto l'albero e si raccontano storie di un tempo.",
+          "es": "En el jardín todavía está el viejo manzano. Los dos se sientan bajo el árbol y se cuentan historias de otros tiempos.",
+          "en": "In the garden, the old apple tree is still there. The two sit down under the tree and tell each other stories from the old days."
         },
         {
           "who": "ingrid",
           "text": "Das ist meine schönste [Erinnerung].",
           "fr": "C’est mon plus beau souvenir.",
+          "ru": "Это моё самое прекрасное воспоминание.",
+          "it": "È il mio ricordo più bello.",
+          "es": "Es mi recuerdo más hermoso.",
+          "en": "It's my most beautiful memory.",
           "mood": "content"
         }
       ],
       "words": {
         "kindheit": {
           "fr": "enfance",
+          "ru": "детство",
+          "it": "infanzia",
+          "es": "infancia",
+          "en": "childhood",
           "ref": "voc.de.souvenirs.kindheit"
         },
         "weißt du noch": {
           "fr": "Tu te souviens",
+          "ru": "Ты помнишь",
+          "it": "Ti ricordi",
+          "es": "Recuerdas",
+          "en": "do you remember",
           "ref": "exp.de.souvenirs.weisst-du-noch"
         },
         "früher": {
           "fr": "Autrefois",
+          "ru": "Раньше",
+          "it": "Un tempo",
+          "es": "Antes",
+          "en": "In the old days",
           "ref": "voc.de.souvenirs.frueher"
         },
         "erzählen": {
           "fr": "racontent",
+          "ru": "рассказывают",
+          "it": "raccontano",
+          "es": "cuentan",
+          "en": "tell",
           "ref": "voc.de.souvenirs.erzaehlen"
         },
         "erinnerung": {
           "fr": "souvenir",
+          "ru": "воспоминание",
+          "it": "ricordo",
+          "es": "recuerdo",
+          "en": "memory",
           "ref": "voc.de.souvenirs.erinnerung"
         }
       },
@@ -307,6 +503,10 @@
         {
           "q": "Wessen Haus besuchen Jochen und Ingrid?",
           "fr": "La maison de qui visitent Jochen et Ingrid ?",
+          "ru": "Чей дом навещают Jochen и Ingrid?",
+          "it": "La casa di chi visitano Jochen e Ingrid?",
+          "es": "¿La casa de quiénes visitan Jochen e Ingrid?",
+          "en": "Whose house are Jochen and Ingrid visiting?",
           "options": [
             "Das Haus der Großeltern.",
             "Das Haus von Greta.",
@@ -318,6 +518,10 @@
         {
           "q": "Was haben sie früher im Garten gemacht?",
           "fr": "Qu’ont-ils fait autrefois dans le jardin ?",
+          "ru": "Что они делали раньше в саду?",
+          "it": "Che cosa facevano un tempo in giardino?",
+          "es": "¿Qué hacían antes en el jardín?",
+          "en": "What did they do in the garden in the old days?",
           "options": [
             "Sie haben gespielt.",
             "Sie haben gearbeitet.",
@@ -329,6 +533,10 @@
         {
           "q": "Was steht noch im Garten?",
           "fr": "Qu’y a-t-il encore dans le jardin ?",
+          "ru": "Что ещё есть в саду?",
+          "it": "Che cosa c'è ancora in giardino?",
+          "es": "¿Qué hay todavía en el jardín?",
+          "en": "What is still in the garden?",
           "options": [
             "Der alte Apfelbaum.",
             "Ein Auto.",
@@ -340,6 +548,10 @@
         {
           "q": "Was machen sie unter dem Baum?",
           "fr": "Que font-ils sous l’arbre ?",
+          "ru": "Что они делают под деревом?",
+          "it": "Che cosa fanno sotto l'albero?",
+          "es": "¿Qué hacen bajo el árbol?",
+          "en": "What do they do under the tree?",
           "options": [
             "Sie erzählen sich Geschichten.",
             "Sie essen Kuchen.",
