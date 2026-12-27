@@ -1,0 +1,998 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "core.a1.natura-vreme",
+    "version": "0.1.0",
+    "title": {
+      "fr": "La nature et la météo"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:natura-vreme"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 40 entrées. Relecture indépendante (agent relecteur, non natif) : accords, diacritiques, naturel, niveau et traductions vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.vreme",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "vreme",
+      "fr": "temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vremea",
+        "pl": "vremuri"
+      },
+      "examples": [
+        {
+          "text": "Ce vreme este afară?",
+          "fr": "Quel temps fait-il dehors ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.soare",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "soare",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "soarele",
+        "pl": "sori"
+      },
+      "examples": [
+        {
+          "text": "Soarele strălucește.",
+          "fr": "Le soleil brille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.luna",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "lună",
+      "fr": "lune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "luna",
+        "pl": "luni"
+      },
+      "examples": [
+        {
+          "text": "Luna este plină.",
+          "fr": "La lune est pleine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.cer",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:genre-neutre"
+      ],
+      "text": "cer",
+      "fr": "ciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cerul",
+        "pl": "ceruri"
+      },
+      "examples": [
+        {
+          "text": "Cerul este senin.",
+          "fr": "Le ciel est dégagé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.nor",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "nor",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "norul",
+        "pl": "nori"
+      },
+      "examples": [
+        {
+          "text": "Un nor acoperă soarele.",
+          "fr": "Un nuage cache le soleil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.ploaie",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "ploaie",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ploaia",
+        "pl": "ploi"
+      },
+      "examples": [
+        {
+          "text": "Ploaia nu se oprește.",
+          "fr": "La pluie ne s'arrête pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.zapada",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "zăpadă",
+      "fr": "neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "zăpada"
+      },
+      "examples": [
+        {
+          "text": "Zăpada este albă.",
+          "fr": "La neige est blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.vant",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:genre-neutre"
+      ],
+      "text": "vânt",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "vântul",
+        "pl": "vânturi"
+      },
+      "examples": [
+        {
+          "text": "Vântul este puternic.",
+          "fr": "Le vent est fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.furtuna",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "furtună",
+      "fr": "orage, tempête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "furtuna",
+        "pl": "furtuni"
+      },
+      "examples": [
+        {
+          "text": "Mâine vine o furtună.",
+          "fr": "Demain, un orage arrive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.ceata",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "ceață",
+      "fr": "brouillard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ceața",
+        "pl": "ceți"
+      },
+      "examples": [
+        {
+          "text": "Dimineața este ceață.",
+          "fr": "Le matin, il y a du brouillard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.temperatura",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "temperatură",
+      "fr": "température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "temperatura",
+        "pl": "temperaturi"
+      },
+      "examples": [
+        {
+          "text": "Temperatura este de douăzeci de grade.",
+          "fr": "La température est de vingt degrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.grad",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:genre-neutre"
+      ],
+      "text": "grad",
+      "fr": "degré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "gradul",
+        "pl": "grade"
+      },
+      "examples": [
+        {
+          "text": "Sunt zece grade afară.",
+          "fr": "Il fait dix degrés dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.caldura",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "căldură",
+      "fr": "chaleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "căldura",
+        "pl": "călduri"
+      },
+      "examples": [
+        {
+          "text": "Căldura este mare vara.",
+          "fr": "La chaleur est grande l'été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.frig",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:genre-neutre"
+      ],
+      "text": "frig",
+      "fr": "froid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "frigul"
+      },
+      "examples": [
+        {
+          "text": "Iarna este frig.",
+          "fr": "En hiver, il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.natura",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "natură",
+      "fr": "nature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "natura"
+      },
+      "examples": [
+        {
+          "text": "Iubesc natura.",
+          "fr": "J'aime la nature."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.pamant",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:genre-neutre"
+      ],
+      "text": "pământ",
+      "fr": "terre, sol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "pământul",
+        "pl": "pământuri"
+      },
+      "examples": [
+        {
+          "text": "Pământul este umed.",
+          "fr": "Le sol est humide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.lac",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:genre-neutre"
+      ],
+      "text": "lac",
+      "fr": "lac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "lacul",
+        "pl": "lacuri"
+      },
+      "examples": [
+        {
+          "text": "Mergem la lac duminică.",
+          "fr": "Nous allons au lac dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.mare",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "mare",
+      "fr": "mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "marea",
+        "pl": "mări"
+      },
+      "examples": [
+        {
+          "text": "Vara merg la mare.",
+          "fr": "L'été, je vais à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.munte",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "munte",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "muntele",
+        "pl": "munți"
+      },
+      "examples": [
+        {
+          "text": "Muntele este înalt.",
+          "fr": "La montagne est haute."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.padure",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "pădure",
+      "fr": "forêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "pădurea",
+        "pl": "păduri"
+      },
+      "examples": [
+        {
+          "text": "Mergem în pădure.",
+          "fr": "Nous allons dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.camp",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:genre-neutre"
+      ],
+      "text": "câmp",
+      "fr": "champ",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "câmpul",
+        "pl": "câmpuri"
+      },
+      "examples": [
+        {
+          "text": "Câmpul este verde.",
+          "fr": "Le champ est vert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.copac",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "copac",
+      "fr": "arbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "copacul",
+        "pl": "copaci"
+      },
+      "examples": [
+        {
+          "text": "Copacul este mare.",
+          "fr": "L'arbre est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.iarba",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "iarbă",
+      "fr": "herbe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "iarba",
+        "pl": "ierburi"
+      },
+      "examples": [
+        {
+          "text": "Iarba este udă.",
+          "fr": "L'herbe est mouillée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.frunza",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "frunză",
+      "fr": "feuille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "frunza",
+        "pl": "frunze"
+      },
+      "examples": [
+        {
+          "text": "Frunzele cad toamna.",
+          "fr": "Les feuilles tombent en automne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.plaja",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "plajă",
+      "fr": "plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "plaja",
+        "pl": "plaje"
+      },
+      "examples": [
+        {
+          "text": "Mergem la plajă.",
+          "fr": "Nous allons à la plage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.ploua",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:verbe"
+      ],
+      "text": "a ploua",
+      "fr": "pleuvoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez3sg": "plouă",
+        "participiu": "plouat"
+      },
+      "examples": [
+        {
+          "text": "Plouă de azi dimineață.",
+          "fr": "Il pleut depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.ninge",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:verbe"
+      ],
+      "text": "a ninge",
+      "fr": "neiger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez3sg": "ninge",
+        "participiu": "nins"
+      },
+      "examples": [
+        {
+          "text": "Iarna ninge mult.",
+          "fr": "En hiver, il neige beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.straluci",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme",
+        "gram:verbe"
+      ],
+      "text": "a străluci",
+      "fr": "briller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "strălucesc",
+        "prez3sg": "strălucește",
+        "participiu": "strălucit"
+      },
+      "examples": [
+        {
+          "text": "Soarele strălucește.",
+          "fr": "Le soleil brille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.friguros",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "friguros",
+      "fr": "froid (temps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "friguroasă",
+        "mPl": "friguroși",
+        "fPl": "friguroase"
+      },
+      "examples": [
+        {
+          "text": "Iarna este friguroasă.",
+          "fr": "L'hiver est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.ploios",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "ploios",
+      "fr": "pluvieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ploioasă",
+        "mPl": "ploioși",
+        "fPl": "ploioase"
+      },
+      "examples": [
+        {
+          "text": "Toamna este ploioasă.",
+          "fr": "L'automne est pluvieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.insorit",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "însorit",
+      "fr": "ensoleillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "însorită",
+        "mPl": "însoriți",
+        "fPl": "însorite"
+      },
+      "examples": [
+        {
+          "text": "Ziua este însorită.",
+          "fr": "La journée est ensoleillée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.senin",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "senin",
+      "fr": "dégagé, serein",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "senină",
+        "mPl": "senini",
+        "fPl": "senine"
+      },
+      "examples": [
+        {
+          "text": "Cerul este senin.",
+          "fr": "Le ciel est dégagé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.umed",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "umed",
+      "fr": "humide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "umedă",
+        "mPl": "umezi",
+        "fPl": "umede"
+      },
+      "examples": [
+        {
+          "text": "Aerul este umed.",
+          "fr": "L'air est humide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.natura-vreme.uscat",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "uscat",
+      "fr": "sec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "uscată",
+        "mPl": "uscați",
+        "fPl": "uscate"
+      },
+      "examples": [
+        {
+          "text": "Pământul este uscat.",
+          "fr": "La terre est sèche."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.natura-vreme.ce-vreme-este",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "Ce vreme este?",
+      "fr": "Quel temps fait-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Ce vreme este azi?",
+          "fr": "Quel temps fait-il aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.natura-vreme.este-cald",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "Este cald.",
+      "fr": "Il fait chaud.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Este cald și senin.",
+          "fr": "Il fait chaud et le ciel est dégagé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.natura-vreme.este-frig",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "Este frig.",
+      "fr": "Il fait froid.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Este frig afară, ia geaca!",
+          "fr": "Il fait froid dehors, prends ton blouson !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.natura-vreme.ploua",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "Plouă.",
+      "fr": "Il pleut.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Plouă și nu am umbrelă.",
+          "fr": "Il pleut et je n'ai pas de parapluie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.natura-vreme.ninge",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "Ninge.",
+      "fr": "Il neige.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Ninge de dimineață.",
+          "fr": "Il neige depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.natura-vreme.bate-vantul",
+      "level": "A1",
+      "tags": [
+        "theme:natura-vreme"
+      ],
+      "text": "Bate vântul.",
+      "fr": "Il y a du vent.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Bate vântul puternic.",
+          "fr": "Il y a un vent fort."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1237 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "core.a2.locuinta",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Logement et vie de quartier"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:locuinta"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 49 entrées. Relecture indépendante (agent relecteur, non natif) : accords, diacritiques, naturel, niveau et traductions vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.bloc",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "bloc",
+      "fr": "immeuble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "blocul",
+        "pl": "blocuri"
+      },
+      "examples": [
+        {
+          "text": "Locuiesc într-un bloc vechi.",
+          "fr": "J'habite dans un vieil immeuble."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.garsoniera",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "garsonieră",
+      "fr": "studio",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "garsoniera",
+        "pl": "garsoniere"
+      },
+      "examples": [
+        {
+          "text": "Închiriez o garsonieră.",
+          "fr": "Je loue un studio."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.apartament-cu-doua-camere",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "apartament cu două camere",
+      "fr": "appartement de deux pièces",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "apartamentul cu două camere",
+        "pl": "apartamente cu două camere"
+      },
+      "examples": [
+        {
+          "text": "Căutăm un apartament cu două camere.",
+          "fr": "Nous cherchons un appartement de deux pièces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.balcon",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "balcon",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "balconul",
+        "pl": "balcoane"
+      },
+      "examples": [
+        {
+          "text": "Cafeaua o beau pe balcon.",
+          "fr": "Je bois le café sur le balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.hol",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "hol",
+      "fr": "entrée (vestibule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "holul",
+        "pl": "holuri"
+      },
+      "examples": [
+        {
+          "text": "Haina este în hol.",
+          "fr": "Le manteau est dans l'entrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.coridor",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "coridor",
+      "fr": "couloir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "coridorul",
+        "pl": "coridoare"
+      },
+      "examples": [
+        {
+          "text": "Coridorul este lung.",
+          "fr": "Le couloir est long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.bucatarie-de-vara",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "bucătărie de vară",
+      "fr": "cuisine d'été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "bucătăria de vară",
+        "pl": "bucătării de vară"
+      },
+      "examples": [
+        {
+          "text": "Gătim în bucătăria de vară.",
+          "fr": "Nous cuisinons dans la cuisine d'été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.gard",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "gard",
+      "fr": "clôture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "gardul",
+        "pl": "garduri"
+      },
+      "examples": [
+        {
+          "text": "Gardul este din lemn.",
+          "fr": "La clôture est en bois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.livada",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "livadă",
+      "fr": "verger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "livada",
+        "pl": "livezi"
+      },
+      "examples": [
+        {
+          "text": "Bunicii au o livadă.",
+          "fr": "Mes grands-parents ont un verger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.ograda",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "ogradă",
+      "fr": "cour (de ferme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ograda",
+        "pl": "ogrăzi"
+      },
+      "examples": [
+        {
+          "text": "Găinile sunt în ogradă.",
+          "fr": "Les poules sont dans la cour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.mobila",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "mobilă",
+      "fr": "mobilier, meubles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "mobila",
+        "pl": "mobile"
+      },
+      "examples": [
+        {
+          "text": "Mobila este nouă.",
+          "fr": "Le mobilier est neuf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.saltea",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "saltea",
+      "fr": "matelas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "salteaua",
+        "pl": "saltele"
+      },
+      "examples": [
+        {
+          "text": "Salteaua este tare.",
+          "fr": "Le matelas est dur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.perna",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "pernă",
+      "fr": "oreiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "perna",
+        "pl": "perne"
+      },
+      "examples": [
+        {
+          "text": "Perna este moale.",
+          "fr": "L'oreiller est mou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.patura",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "pătură",
+      "fr": "couverture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "pătura",
+        "pl": "pături"
+      },
+      "examples": [
+        {
+          "text": "Pătura este caldă.",
+          "fr": "La couverture est chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.perdea",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "perdea",
+      "fr": "rideau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "perdeaua",
+        "pl": "perdele"
+      },
+      "examples": [
+        {
+          "text": "Perdelele sunt albe.",
+          "fr": "Les rideaux sont blancs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.bec",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "bec",
+      "fr": "ampoule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "becul",
+        "pl": "becuri"
+      },
+      "examples": [
+        {
+          "text": "Becul s-a ars.",
+          "fr": "L'ampoule a grillé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.priza",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "priză",
+      "fr": "prise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "priza",
+        "pl": "prize"
+      },
+      "examples": [
+        {
+          "text": "Priza nu merge.",
+          "fr": "La prise ne marche pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.incalzire",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "încălzire",
+      "fr": "chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "încălzirea"
+      },
+      "examples": [
+        {
+          "text": "Încălzirea este pornită.",
+          "fr": "Le chauffage est allumé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.soba",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "sobă",
+      "fr": "poêle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "soba",
+        "pl": "sobe"
+      },
+      "examples": [
+        {
+          "text": "Soba încălzește casa.",
+          "fr": "Le poêle chauffe la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.lemne",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "lemne",
+      "fr": "bois de chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "lemnele"
+      },
+      "examples": [
+        {
+          "text": "Aducem lemne pentru iarnă.",
+          "fr": "Nous apportons du bois pour l'hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.chiuveta",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "chiuvetă",
+      "fr": "évier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "chiuveta",
+        "pl": "chiuvete"
+      },
+      "examples": [
+        {
+          "text": "Vasele sunt în chiuvetă.",
+          "fr": "La vaisselle est dans l'évier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.robinet",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "robinet",
+      "fr": "robinet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "robinetul",
+        "pl": "robinete"
+      },
+      "examples": [
+        {
+          "text": "Robinetul curge.",
+          "fr": "Le robinet coule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.masina-de-spalat",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "mașină de spălat",
+      "fr": "machine à laver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "mașina de spălat",
+        "pl": "mașini de spălat"
+      },
+      "examples": [
+        {
+          "text": "Mașina de spălat nu merge.",
+          "fr": "La machine à laver ne marche pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.aspirator",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "aspirator",
+      "fr": "aspirateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "aspiratorul",
+        "pl": "aspiratoare"
+      },
+      "examples": [
+        {
+          "text": "Trec cu aspiratorul.",
+          "fr": "Je passe l'aspirateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.gunoi",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "gunoi",
+      "fr": "ordures, poubelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "gunoiul"
+      },
+      "examples": [
+        {
+          "text": "Scot gunoiul seara.",
+          "fr": "Je sors les poubelles le soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.factura",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "factură",
+      "fr": "facture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "factura",
+        "pl": "facturi"
+      },
+      "examples": [
+        {
+          "text": "Plătesc factura la lumină.",
+          "fr": "Je paie la facture d'électricité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.gaz",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "gaz",
+      "fr": "gaz",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "gazul"
+      },
+      "examples": [
+        {
+          "text": "Factura la gaz este mare.",
+          "fr": "La facture de gaz est élevée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.lumina",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "lumină",
+      "fr": "lumière, électricité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "lumina",
+        "pl": "lumini"
+      },
+      "examples": [
+        {
+          "text": "Nu avem lumină azi.",
+          "fr": "Nous n'avons pas d'électricité aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.apa-calda",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "apă caldă",
+      "fr": "eau chaude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "apa caldă"
+      },
+      "examples": [
+        {
+          "text": "Nu este apă caldă.",
+          "fr": "Il n'y a pas d'eau chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.proprietar",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "proprietar",
+      "fr": "propriétaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "proprietarul",
+        "pl": "proprietari"
+      },
+      "examples": [
+        {
+          "text": "Proprietarul vine luni.",
+          "fr": "Le propriétaire vient lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.chirias",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "chiriaș",
+      "fr": "locataire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "chiriașul",
+        "pl": "chiriași"
+      },
+      "examples": [
+        {
+          "text": "Chiriașii plătesc la timp.",
+          "fr": "Les locataires paient à temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.zona",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "zonă",
+      "fr": "zone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "zona",
+        "pl": "zone"
+      },
+      "examples": [
+        {
+          "text": "Zona este frumoasă.",
+          "fr": "La zone est belle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.parcare",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "parcare",
+      "fr": "parking",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "parcarea",
+        "pl": "parcări"
+      },
+      "examples": [
+        {
+          "text": "Parcarea este plină.",
+          "fr": "Le parking est plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.loc-de-joaca",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:genre-neutre"
+      ],
+      "text": "loc de joacă",
+      "fr": "aire de jeux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "locul de joacă",
+        "pl": "locuri de joacă"
+      },
+      "examples": [
+        {
+          "text": "Copiii merg la locul de joacă.",
+          "fr": "Les enfants vont à l'aire de jeux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.aranja",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:verbe"
+      ],
+      "text": "a aranja",
+      "fr": "ranger, arranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "aranjez",
+        "prez3sg": "aranjează",
+        "participiu": "aranjat"
+      },
+      "examples": [
+        {
+          "text": "Aranjez camera.",
+          "fr": "Je range la chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.decora",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:verbe"
+      ],
+      "text": "a decora",
+      "fr": "décorer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "decorez",
+        "prez3sg": "decorează",
+        "participiu": "decorat"
+      },
+      "examples": [
+        {
+          "text": "Decorăm casa de sărbători.",
+          "fr": "Nous décorons la maison pour les fêtes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.incalzi",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:verbe"
+      ],
+      "text": "a încălzi",
+      "fr": "chauffer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "încălzesc",
+        "prez3sg": "încălzește",
+        "participiu": "încălzit"
+      },
+      "examples": [
+        {
+          "text": "Încălzesc mâncarea.",
+          "fr": "Je réchauffe le repas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.stinge",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:verbe"
+      ],
+      "text": "a stinge",
+      "fr": "éteindre (lumière, feu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "sting",
+        "prez3sg": "stinge",
+        "participiu": "stins"
+      },
+      "examples": [
+        {
+          "text": "Sting lumina.",
+          "fr": "J'éteins la lumière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.aprinde",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta",
+        "gram:verbe"
+      ],
+      "text": "a aprinde",
+      "fr": "allumer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "aprind",
+        "prez3sg": "aprinde",
+        "participiu": "aprins"
+      },
+      "examples": [
+        {
+          "text": "Aprind lumina.",
+          "fr": "J'allume la lumière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.comun",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "comun",
+      "fr": "commun",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "comună",
+        "mPl": "comuni",
+        "fPl": "comune"
+      },
+      "examples": [
+        {
+          "text": "Avem bucătărie comună.",
+          "fr": "Nous avons une cuisine commune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.zgomotos",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "zgomotos",
+      "fr": "bruyant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zgomotoasă",
+        "mPl": "zgomotoși",
+        "fPl": "zgomotoase"
+      },
+      "examples": [
+        {
+          "text": "Strada este zgomotoasă.",
+          "fr": "La rue est bruyante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.central",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "central",
+      "fr": "central",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "centrală",
+        "mPl": "centrali",
+        "fPl": "centrale"
+      },
+      "examples": [
+        {
+          "text": "Apartamentul este central.",
+          "fr": "L'appartement est central."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.modern",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "modern",
+      "fr": "moderne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "modernă",
+        "mPl": "moderni",
+        "fPl": "moderne"
+      },
+      "examples": [
+        {
+          "text": "Blocul este modern.",
+          "fr": "L'immeuble est moderne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.locuinta.mobilat",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "mobilat",
+      "fr": "meublé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "mobilată",
+        "mPl": "mobilați",
+        "fPl": "mobilate"
+      },
+      "examples": [
+        {
+          "text": "Apartamentul este mobilat.",
+          "fr": "L'appartement est meublé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.locuinta.caut-un-apartament",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "Caut un apartament.",
+      "fr": "Je cherche un appartement.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Caut un apartament în centru.",
+          "fr": "Je cherche un appartement au centre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.locuinta.cat-este-chiria",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "Cât este chiria?",
+      "fr": "Quel est le loyer ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Cât este chiria pe lună?",
+          "fr": "Combien est le loyer par mois ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.locuinta.locuiesc-la-etajul-patru",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "Locuiesc la etajul patru.",
+      "fr": "J'habite au quatrième étage.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Locuiesc la etajul patru, apartamentul zece.",
+          "fr": "J'habite au quatrième étage, appartement dix."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.locuinta.nu-avem-apa-calda",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "Nu avem apă caldă.",
+      "fr": "Nous n'avons pas d'eau chaude.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Nu avem apă caldă de ieri.",
+          "fr": "Nous n'avons pas d'eau chaude depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.locuinta.va-rog-sa-reparati-robinetul",
+      "level": "A2",
+      "tags": [
+        "theme:locuinta"
+      ],
+      "text": "Vă rog să reparați robinetul.",
+      "fr": "Veuillez réparer le robinet.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Vă rog să reparați robinetul din baie.",
+          "fr": "Veuillez réparer le robinet de la salle de bain."
+        }
+      ]
+    }
+  ]
+}

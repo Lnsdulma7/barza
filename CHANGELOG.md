@@ -7,6 +7,30 @@
 - Reconstituer une phrase : les mots se posent sur un grand plateau. Réponse choisie en beige (le rouge est réservé à l'erreur).
 - Tailles calées sur la hauteur de l'écran, avec des réglages pour les petits téléphones et le clavier ouvert (src/ui/exercice/).
 
+## 0.287.19 — 2026-12-27 — Roumain A2, B1 et B2 : vocabulaire complété
+
+- Vocabulaire roumain : A2 (610), B1 (620) et B2 (619) entrées, relus par des agents indépendants.
+
+## 0.287.18 — 2026-12-27 — Italien B1 : 12 packs de plus (B1 à 620 mots)
+
+- Italien B1 : travail, société, sentiments, voiture, jardin, mode, histoire, verbes, expressions, adjectifs, ville, temps (+335 mots, relecture indépendante)
+
+## 0.287.17 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+
+- Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
+
+## 0.287.16 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire
+
+- Vocabulaire roumain A1 : 17 packs (salutations, nombres, couleurs, temps, famille, nourriture, maison, corps, vêtements, animaux, météo, ville, transports, verbes, mots utiles), 656 entrées, relues par un agent indépendant ; niveaux A1, A2 et C2 ajoutés au filtre de Mes cartes.
+
+## 0.287.15 — 2026-12-27 — Anglais : 600 mots et expressions au moins par niveau
+
+- Vocabulaire anglais complété : A1 +28, A2 +213, B1 +212, C1 630 (8 packs) et C2 627 (8 packs) ; tous les niveaux A1 à C2 dépassent 600 entrées. Packs relus par des agents indépendants.
+
+## 0.287.14 — 2026-12-27 — Italien A2 : 14 packs de plus (A2 à 618 mots)
+
+- Italien A2 : nature, cuisine, magasins, école, musique, corps, aéroport, maison, caractère, adverbes, banque, restaurant, numérique, sport, mesures (+310 mots, relecture indépendante)
+
 ## 0.287.13 — 2026-12-27 — Allemand B1 : lot 3
 
 - Allemand B1 lot 3 : 8 packs (déménagement, santé, vacances, loisirs, bureau, cuisine, expressions de conversation), 91 entrées, relus par un agent indépendant.

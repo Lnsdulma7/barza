@@ -1,0 +1,841 @@
+{
+  "version": "1.0.0",
+  "pack": "core.ru.a2",
+  "note": "Scènes de la session du jour en russe (A2) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.ru.magazin",
+      "title": "В магазине",
+      "where": {
+        "fr": "Dans une boutique de Palekh",
+        "en": "In a shop in Palekh"
+      },
+      "words": [
+        "voc.ru.achats.skidka",
+        "voc.ru.achats.dengi",
+        "voc.ru.achats.kassa",
+        "voc.ru.achats.karta",
+        "voc.ru.achats.chek"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Добрый день! Я хочу купить шапку. Сегодня есть [скидка]?",
+          "fr": "Bonjour ! Je voudrais acheter un bonnet. Y a-t-il une réduction aujourd’hui ?",
+          "refs": [
+            "voc.ru.achats.skidka"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Да, на шапки скидка двадцать процентов.",
+          "fr": "Oui, il y a vingt pour cent de réduction sur les bonnets.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "Отлично! Но у меня мало [денег].",
+          "fr": "Super ! Mais je n’ai pas beaucoup d’argent.",
+          "refs": [
+            "voc.ru.achats.dengi"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Ничего. Оплатите на [кассе].",
+          "fr": "Ce n’est pas grave. Payez à la caisse.",
+          "refs": [
+            "voc.ru.achats.kassa"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Можно оплатить [картой]?",
+          "fr": "Puis-je payer par carte ?",
+          "refs": [
+            "voc.ru.achats.karta"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Конечно. И не забудьте [чек].",
+          "fr": "Bien sûr. Et n’oubliez pas le ticket.",
+          "refs": [
+            "voc.ru.achats.chek"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.podarok",
+      "title": "Подарок",
+      "where": {
+        "fr": "Au marché de Palekh",
+        "en": "At the market in Palekh"
+      },
+      "words": [
+        "voc.ru.achats.podarok",
+        "voc.ru.achats.razmer",
+        "voc.ru.achats.paket",
+        "exp.ru.achats.skolko-s-menya",
+        "voc.ru.achats.nalichnye"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Мне нужен [подарок] для мамы.",
+          "fr": "Il me faut un cadeau pour ma maman.",
+          "refs": [
+            "voc.ru.achats.podarok"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Возьмите этот свитер. Какой у неё [размер]?",
+          "fr": "Prenez ce pull. Quelle taille fait-elle ?",
+          "refs": [
+            "voc.ru.achats.razmer"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Сорок восьмой.",
+          "fr": "Du quarante-huit.",
+          "refs": []
+        },
+        {
+          "who": "zoia",
+          "text": "Вот. Вам нужен [пакет]?",
+          "fr": "Voilà. Il vous faut un sac ?",
+          "refs": [
+            "voc.ru.achats.paket"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Да, пожалуйста. [Сколько с меня]?",
+          "fr": "Oui, s’il vous plaît. Combien je vous dois ?",
+          "refs": [
+            "exp.ru.achats.skolko-s-menya"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Тысяча рублей.",
+          "fr": "Mille roubles.",
+          "refs": []
+        },
+        {
+          "who": "rinat",
+          "text": "Я плачу [наличными].",
+          "fr": "Je paie en espèces.",
+          "refs": [
+            "voc.ru.achats.nalichnye"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.anketa",
+      "title": "Анкета",
+      "where": {
+        "fr": "À la réception d’une gostinitsa, en Iakoutie",
+        "en": "At a hotel reception in Yakutia"
+      },
+      "words": [
+        "voc.ru.administration.anketa",
+        "voc.ru.administration.familiya",
+        "voc.ru.administration.imya",
+        "voc.ru.administration.data-rozhdeniya",
+        "voc.ru.administration.podpis"
+      ],
+      "lines": [
+        {
+          "who": "olga",
+          "text": "Заполните, пожалуйста, [анкету].",
+          "fr": "Remplissez ce formulaire, s’il vous plaît.",
+          "refs": [
+            "voc.ru.administration.anketa"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Что писать здесь?",
+          "fr": "Qu’est-ce que j’écris ici ?",
+          "refs": [],
+          "mood": "pensif"
+        },
+        {
+          "who": "olga",
+          "text": "Здесь [фамилия], а здесь [имя].",
+          "fr": "Ici, le nom de famille, et ici, le prénom.",
+          "refs": [
+            "voc.ru.administration.familiya",
+            "voc.ru.administration.imya"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Хорошо. А [дата рождения]?",
+          "fr": "D’accord. Et la date de naissance ?",
+          "refs": [
+            "voc.ru.administration.data-rozhdeniya"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Вот тут, внизу. И ещё нужна [подпись].",
+          "fr": "Juste ici, en bas. Et il faut aussi une signature.",
+          "refs": [
+            "voc.ru.administration.podpis"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Готово. Спасибо!",
+          "fr": "C’est fait. Merci !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.ochered",
+      "title": "Очередь",
+      "where": {
+        "fr": "Devant la poste de Novgorod",
+        "en": "In front of the post office in Novgorod"
+      },
+      "words": [
+        "voc.ru.administration.otkryt",
+        "voc.ru.administration.ochered",
+        "voc.ru.administration.nuzhno",
+        "voc.ru.administration.nado",
+        "voc.ru.administration.zakryt"
+      ],
+      "lines": [
+        {
+          "who": "timofei",
+          "text": "Почта [открыта]?",
+          "fr": "La poste est-elle ouverte ?",
+          "refs": [
+            "voc.ru.administration.otkryt"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Да, но там большая [очередь].",
+          "fr": "Oui, mais il y a une longue file d’attente.",
+          "refs": [
+            "voc.ru.administration.ochered"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Мне [нужно] отправить письмо.",
+          "fr": "Je dois envoyer une lettre.",
+          "refs": [
+            "voc.ru.administration.nuzhno"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "Тогда [надо] ждать. А банк уже [закрыт].",
+          "fr": "Alors il faut attendre. Et la banque est déjà fermée.",
+          "refs": [
+            "voc.ru.administration.nado",
+            "voc.ru.administration.zakryt"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Ничего, я подожду.",
+          "fr": "Ce n’est pas grave, j’attendrai.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.nastroenie",
+      "title": "Какое настроение?",
+      "where": {
+        "fr": "Sur la place de Kostroma",
+        "en": "On the square in Kostroma"
+      },
+      "words": [
+        "voc.ru.emotions.nastroenie",
+        "voc.ru.emotions.veselo",
+        "voc.ru.emotions.radost",
+        "voc.ru.emotions.grustno",
+        "voc.ru.emotions.strashno"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Какое у тебя сегодня [настроение]?",
+          "fr": "Quelle humeur as-tu aujourd’hui ?",
+          "refs": [
+            "voc.ru.emotions.nastroenie"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Мне очень [весело]! Я иду на праздник.",
+          "fr": "Je suis de très bonne humeur ! Je vais à la fête.",
+          "refs": [
+            "voc.ru.emotions.veselo"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "rinat",
+          "text": "Какая [радость]!",
+          "fr": "Quelle joie !",
+          "refs": [
+            "voc.ru.emotions.radost"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "arina",
+          "text": "А вчера мне было [грустно].",
+          "fr": "Et hier, j’étais triste.",
+          "refs": [
+            "voc.ru.emotions.grustno"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "rinat",
+          "text": "Почему?",
+          "fr": "Pourquoi ?",
+          "refs": []
+        },
+        {
+          "who": "arina",
+          "text": "Я смотрела страшный фильм. Мне было [страшно].",
+          "fr": "J’ai regardé un film d’horreur. J’avais peur.",
+          "refs": [
+            "voc.ru.emotions.strashno"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.ustal",
+      "title": "Я устал",
+      "where": {
+        "fr": "Au bord de la rivière, en Iakoutie",
+        "en": "By the river, Yakutia"
+      },
+      "words": [
+        "voc.ru.emotions.ustalyy",
+        "voc.ru.emotions.schastlivyy",
+        "voc.ru.emotions.spokoynyy",
+        "voc.ru.emotions.boyatsya",
+        "exp.ru.emotions.ne-volnuysya"
+      ],
+      "lines": [
+        {
+          "who": "aial",
+          "text": "Я сегодня [устал], но [счастлив].",
+          "fr": "Aujourd’hui, je suis fatigué, mais heureux.",
+          "refs": [
+            "voc.ru.emotions.ustalyy",
+            "voc.ru.emotions.schastlivyy"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "olga",
+          "text": "Что случилось?",
+          "fr": "Que s’est-il passé ?",
+          "refs": []
+        },
+        {
+          "who": "aial",
+          "text": "Я поймал большую рыбу!",
+          "fr": "J’ai attrapé un gros poisson !",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "olga",
+          "text": "Молодец! Ты всегда такой [спокойный].",
+          "fr": "Bravo ! Tu es toujours si calme.",
+          "refs": [
+            "voc.ru.emotions.spokoynyy"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Нет, я [боюсь] медведей.",
+          "fr": "Non, j’ai peur des ours.",
+          "refs": [
+            "voc.ru.emotions.boyatsya"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "olga",
+          "text": "[Не волнуйся]. Здесь нет медведей.",
+          "fr": "Ne t’inquiète pas. Il n’y a pas d’ours ici.",
+          "refs": [
+            "exp.ru.emotions.ne-volnuysya"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.ekzamen",
+      "title": "Завтра экзамен",
+      "where": {
+        "fr": "Sous le chêne de Mikhaïlovskoïe",
+        "en": "Under the oak in Mikhailovskoye"
+      },
+      "words": [
+        "voc.ru.etudes.ekzamen",
+        "voc.ru.etudes.tetrad",
+        "voc.ru.etudes.ruchka",
+        "voc.ru.etudes.urok",
+        "voc.ru.etudes.klass"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Завтра у меня [экзамен].",
+          "fr": "Demain, j’ai un examen.",
+          "refs": [
+            "voc.ru.etudes.ekzamen"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "timofei",
+          "text": "У тебя есть [тетрадь] и [ручка]?",
+          "fr": "Tu as un cahier et un stylo ?",
+          "refs": [
+            "voc.ru.etudes.tetrad",
+            "voc.ru.etudes.ruchka"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Да, они в сумке.",
+          "fr": "Oui, ils sont dans mon sac.",
+          "refs": []
+        },
+        {
+          "who": "timofei",
+          "text": "Хорошо. Сегодня последний [урок] в [классе] номер пять.",
+          "fr": "Très bien. Aujourd’hui, dernier cours dans la salle numéro cinq.",
+          "refs": [
+            "voc.ru.etudes.urok",
+            "voc.ru.etudes.klass"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.zadanie",
+      "title": "Трудное задание",
+      "where": {
+        "fr": "Sous le chêne de Mikhaïlovskoïe",
+        "en": "Under the oak in Mikhailovskoye"
+      },
+      "words": [
+        "voc.ru.etudes.zadanie",
+        "voc.ru.etudes.trudnyy",
+        "voc.ru.etudes.vopros",
+        "voc.ru.etudes.legkiy",
+        "voc.ru.etudes.otvet"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Это [задание] очень [трудное].",
+          "fr": "Cet exercice est très difficile.",
+          "refs": [
+            "voc.ru.etudes.zadanie",
+            "voc.ru.etudes.trudnyy"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "timofei",
+          "text": "Не думаю. Первый [вопрос] [лёгкий].",
+          "fr": "Je ne crois pas. La première question est facile.",
+          "refs": [
+            "voc.ru.etudes.vopros",
+            "voc.ru.etudes.legkiy"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Правда? Какой тогда [ответ]?",
+          "fr": "Vraiment ? Quelle est alors la réponse ?",
+          "refs": [
+            "voc.ru.etudes.otvet"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "timofei",
+          "text": "Подумай. Я помогу.",
+          "fr": "Réfléchis. Je t’aiderai.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.kvartira",
+      "title": "Ищу квартиру",
+      "where": {
+        "fr": "Dans le centre de Novgorod",
+        "en": "In central Novgorod"
+      },
+      "words": [
+        "voc.ru.logement.tsentr",
+        "voc.ru.logement.rayon",
+        "voc.ru.logement.arenda",
+        "voc.ru.logement.tsena",
+        "voc.ru.logement.sosed"
+      ],
+      "lines": [
+        {
+          "who": "aial",
+          "text": "Я ищу квартиру в [центре].",
+          "fr": "Je cherche un appartement dans le centre.",
+          "refs": [
+            "voc.ru.logement.tsentr"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "В центре дорого. Лучше посмотри другой [район].",
+          "fr": "C’est cher dans le centre. Regarde plutôt un autre quartier.",
+          "refs": [
+            "voc.ru.logement.rayon"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Сколько там стоит [аренда]?",
+          "fr": "Combien coûte la location là-bas ?",
+          "refs": [
+            "voc.ru.logement.arenda"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "В другом районе пятнадцать тысяч. Хорошая [цена].",
+          "fr": "Dans un autre quartier, c’est quinze mille. C’est un bon prix.",
+          "refs": [
+            "voc.ru.logement.tsena"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "А кто живёт рядом?",
+          "fr": "Et qui sont les voisins ?",
+          "refs": []
+        },
+        {
+          "who": "rinat",
+          "text": "Мой [сосед] там живёт. Он добрый.",
+          "fr": "Mon voisin habite là-bas. Il est gentil.",
+          "refs": [
+            "voc.ru.logement.sosed"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.adres",
+      "title": "Новый адрес",
+      "where": {
+        "fr": "Dans l’immeuble d’Arina, à Kostroma",
+        "en": "In Arina’s building, Kostroma"
+      },
+      "words": [
+        "voc.ru.logement.adres",
+        "voc.ru.logement.podezd",
+        "voc.ru.logement.lift",
+        "voc.ru.logement.dvor",
+        "voc.ru.logement.mebel"
+      ],
+      "lines": [
+        {
+          "who": "zoia",
+          "text": "Какой у тебя новый [адрес]?",
+          "fr": "Quelle est ta nouvelle adresse ?",
+          "refs": [
+            "voc.ru.logement.adres"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Улица Зелёная, дом пять, второй [подъезд].",
+          "fr": "Rue Zelionaïa, numéro cinq, deuxième entrée.",
+          "refs": [
+            "voc.ru.logement.podezd"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "А есть [лифт]?",
+          "fr": "Et y a-t-il un ascenseur ?",
+          "refs": [
+            "voc.ru.logement.lift"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "Нет, но у нас большой [двор].",
+          "fr": "Non, mais nous avons une grande cour.",
+          "refs": [
+            "voc.ru.logement.dvor"
+          ]
+        },
+        {
+          "who": "zoia",
+          "text": "А [мебель]?",
+          "fr": "Et les meubles ?",
+          "refs": [
+            "voc.ru.logement.mebel"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "arina",
+          "text": "Мебель ещё не привезли.",
+          "fr": "On n’a pas encore livré les meubles.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.khobbi",
+      "title": "Моё хобби",
+      "where": {
+        "fr": "Sur la place de Palekh",
+        "en": "On the square in Palekh"
+      },
+      "words": [
+        "voc.ru.loisirs.khobbi",
+        "voc.ru.loisirs.film",
+        "voc.ru.loisirs.vykhodnye",
+        "voc.ru.loisirs.progulka",
+        "voc.ru.loisirs.pesnya"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Какое у тебя [хобби]?",
+          "fr": "Quel est ton passe-temps ?",
+          "refs": [
+            "voc.ru.loisirs.khobbi"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Я люблю старые [фильмы] и книги.",
+          "fr": "J’aime les vieux films et les livres.",
+          "refs": [
+            "voc.ru.loisirs.film"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "А что ты делаешь в [выходные]?",
+          "fr": "Et que fais-tu le week-end ?",
+          "refs": [
+            "voc.ru.loisirs.vykhodnye"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Обычно я хожу на [прогулку] к озеру.",
+          "fr": "En général, je vais me promener au bord du lac.",
+          "refs": [
+            "voc.ru.loisirs.progulka"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "А я играю на гармошке и пою [песни].",
+          "fr": "Moi, je joue de l’accordéon et je chante des chansons.",
+          "refs": [
+            "voc.ru.loisirs.pesnya"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.professiya",
+      "title": "Какая у тебя профессия?",
+      "where": {
+        "fr": "Dans un café de Kostroma",
+        "en": "In a café in Kostroma"
+      },
+      "words": [
+        "voc.ru.travail.professiya",
+        "voc.ru.travail.inzhener",
+        "voc.ru.travail.povar",
+        "voc.ru.travail.nachalnik",
+        "voc.ru.travail.zarplata"
+      ],
+      "lines": [
+        {
+          "who": "arina",
+          "text": "Какая у тебя [профессия]?",
+          "fr": "Quel est ton métier ?",
+          "refs": [
+            "voc.ru.travail.professiya"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Я рыбак. Мой брат — [инженер], а сестра — [повар].",
+          "fr": "Je suis pêcheur. Mon frère est ingénieur, et ma sœur est cuisinière.",
+          "refs": [
+            "voc.ru.travail.inzhener",
+            "voc.ru.travail.povar"
+          ]
+        },
+        {
+          "who": "arina",
+          "text": "А у тебя есть [начальник]?",
+          "fr": "Et as-tu un chef ?",
+          "refs": [
+            "voc.ru.travail.nachalnik"
+          ]
+        },
+        {
+          "who": "aial",
+          "text": "Нет. И [зарплаты] тоже нет.",
+          "fr": "Non. Et pas de salaire non plus.",
+          "refs": [
+            "voc.ru.travail.zarplata"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.gostinitsa",
+      "title": "В гостинице",
+      "where": {
+        "fr": "Dans un hôtel de Iaroslavl",
+        "en": "In a hotel in Yaroslavl"
+      },
+      "words": [
+        "voc.ru.voyage.gostinitsa",
+        "voc.ru.voyage.bron",
+        "voc.ru.voyage.nomer",
+        "voc.ru.voyage.chemodan",
+        "voc.ru.voyage.puteshestvie"
+      ],
+      "lines": [
+        {
+          "who": "rinat",
+          "text": "Добрый вечер! Это [гостиница] в центре?",
+          "fr": "Bonsoir ! C’est bien l’hôtel du centre ?",
+          "refs": [
+            "voc.ru.voyage.gostinitsa"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Да. У вас есть [бронь]?",
+          "fr": "Oui. Avez-vous une réservation ?",
+          "refs": [
+            "voc.ru.voyage.bron"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Да. Мне нужен [номер] на три дня.",
+          "fr": "Oui. Il me faut une chambre pour trois jours.",
+          "refs": [
+            "voc.ru.voyage.nomer"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Хорошо. Вам помочь с [чемоданом]?",
+          "fr": "Très bien. Puis-je vous aider avec votre valise ?",
+          "refs": [
+            "voc.ru.voyage.chemodan"
+          ]
+        },
+        {
+          "who": "rinat",
+          "text": "Спасибо. Это долгое [путешествие]!",
+          "fr": "Merci. C’est un long voyage !",
+          "refs": [
+            "voc.ru.voyage.puteshestvie"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ru.otpusk",
+      "title": "Скоро отпуск",
+      "where": {
+        "fr": "Au bord de la Volga, à Iaroslavl",
+        "en": "On the Volga shore, Yaroslavl"
+      },
+      "words": [
+        "voc.ru.travail.otpusk",
+        "voc.ru.voyage.letet",
+        "voc.ru.voyage.strana",
+        "voc.ru.voyage.poezdka",
+        "voc.ru.travail.vstrecha"
+      ],
+      "lines": [
+        {
+          "who": "olga",
+          "text": "Скоро у меня [отпуск]. Я хочу [лететь] на Алтай.",
+          "fr": "Bientôt, mes vacances. Je veux prendre l’avion pour l’Altaï.",
+          "refs": [
+            "voc.ru.travail.otpusk",
+            "voc.ru.voyage.letet"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "timofei",
+          "text": "Россия — большая [страна]. Это далеко?",
+          "fr": "La Russie est un grand pays. C’est loin ?",
+          "refs": [
+            "voc.ru.voyage.strana"
+          ]
+        },
+        {
+          "who": "olga",
+          "text": "Да, это долгая [поездка].",
+          "fr": "Oui, c’est un long voyage.",
+          "refs": [
+            "voc.ru.voyage.poezdka"
+          ]
+        },
+        {
+          "who": "timofei",
+          "text": "Хорошо! А у меня завтра [встреча] с профессором.",
+          "fr": "Très bien ! Moi, j’ai demain un rendez-vous avec un professeur.",
+          "refs": [
+            "voc.ru.travail.vstrecha"
+          ]
+        }
+      ]
+    }
+  ]
+}
