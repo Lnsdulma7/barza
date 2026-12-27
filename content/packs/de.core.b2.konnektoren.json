@@ -1,0 +1,589 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.konnektoren",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Connecteurs et expressions de lien (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:konnektoren"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 28 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales, ordre des mots des connecteurs vérifiés ; es handelt sich um en expression, ohne … zu / statt … zu, Krankmeldung et kollegial précisés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.ausserdem",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "außerdem",
+      "fr": "en outre, de plus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Außerdem ist die Wohnung günstig.",
+          "fr": "En outre, l’appartement est bon marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.allerdings",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "allerdings",
+      "fr": "cependant, toutefois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Die Idee ist gut, allerdings teuer.",
+          "fr": "L’idée est bonne, mais chère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.dennoch",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "dennoch",
+      "fr": "néanmoins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Er war müde, dennoch arbeitete er weiter.",
+          "fr": "Il était fatigué, néanmoins il a continué à travailler."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.sowohl-als-auch",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "sowohl … als auch",
+      "fr": "aussi bien… que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Sie spricht sowohl Deutsch als auch Englisch.",
+          "fr": "Elle parle aussi bien allemand qu’anglais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.entweder-oder",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "entweder … oder",
+      "fr": "soit… soit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Wir fahren entweder nach Wien oder nach Prag.",
+          "fr": "Nous allons soit à Vienne, soit à Prague."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.weder-noch",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "weder … noch",
+      "fr": "ni… ni",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Er hat weder Zeit noch Geld.",
+          "fr": "Il n’a ni temps ni argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.einerseits-andererseits",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "einerseits … andererseits",
+      "fr": "d’une part… d’autre part",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Einerseits ist es teuer, andererseits praktisch.",
+          "fr": "D’une part c’est cher, d’autre part pratique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.zwar-aber",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "zwar … aber",
+      "fr": "certes… mais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Es ist zwar klein, aber gemütlich.",
+          "fr": "C’est certes petit, mais confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.naemlich",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "nämlich",
+      "fr": "en effet, car",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Ich bleibe zu Hause, ich bin nämlich krank.",
+          "fr": "Je reste à la maison, je suis en effet malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.somit",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "somit",
+      "fr": "ainsi, par conséquent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Somit ist die Frage geklärt.",
+          "fr": "Ainsi, la question est réglée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.folglich",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "folglich",
+      "fr": "par conséquent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Es gab einen Stau, folglich kamen wir zu spät.",
+          "fr": "Il y avait un embouteillage, par conséquent nous sommes arrivés en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.jedoch",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "jedoch",
+      "fr": "cependant, toutefois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Das Wetter war schön, jedoch sehr kalt.",
+          "fr": "Le temps était beau, mais très froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.indem",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "indem",
+      "fr": "en (faisant), du fait que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Man lernt Deutsch, indem man viel spricht.",
+          "fr": "On apprend l’allemand en parlant beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.damit",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "damit",
+      "fr": "pour que, afin que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Ich lerne viel, damit ich die Prüfung bestehe.",
+          "fr": "J’apprends beaucoup pour réussir l’examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.sobald",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "sobald",
+      "fr": "dès que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Ich rufe an, sobald ich ankomme.",
+          "fr": "J’appelle dès que j’arrive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.solange",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "solange",
+      "fr": "tant que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Solange es regnet, bleiben wir hier.",
+          "fr": "Tant qu’il pleut, nous restons ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.falls",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "falls",
+      "fr": "au cas où, si",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Falls du Hilfe brauchst, ruf mich an.",
+          "fr": "Si tu as besoin d’aide, appelle-moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.bevor",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "bevor",
+      "fr": "avant que, avant de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Bevor ich gehe, trinke ich einen Kaffee.",
+          "fr": "Avant de partir, je bois un café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.nachdem",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "nachdem",
+      "fr": "après que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Nachdem er gegessen hatte, ging er schlafen.",
+          "fr": "Après avoir mangé, il est allé dormir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.waehrend",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "während",
+      "fr": "pendant que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Während ich koche, hört er Musik.",
+          "fr": "Pendant que je cuisine, il écoute de la musique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.statt-zu",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "statt … zu",
+      "fr": "au lieu de (faire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Statt zu arbeiten, schläft er.",
+          "fr": "Au lieu de travailler, il dort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.ohne-zu",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "ohne … zu",
+      "fr": "sans (faire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Er geht hinaus, ohne eine Jacke anzuziehen.",
+          "fr": "Il sort sans mettre de veste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.je-desto",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "je … desto",
+      "fr": "plus… plus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Je mehr ich lerne, desto besser verstehe ich.",
+          "fr": "Plus j’apprends, mieux je comprends."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.hingegen",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "hingegen",
+      "fr": "en revanche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Er mag Fleisch, sie hingegen isst Gemüse.",
+          "fr": "Il aime la viande, elle en revanche mange des légumes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.insbesondere",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "insbesondere",
+      "fr": "en particulier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Ich mag Obst, insbesondere Äpfel.",
+          "fr": "J’aime les fruits, en particulier les pommes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.beispielsweise",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "beispielsweise",
+      "fr": "par exemple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Es gibt viele Sportarten, beispielsweise Tennis.",
+          "fr": "Il y a beaucoup de sports, par exemple le tennis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.zumindest",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "zumindest",
+      "fr": "au moins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Zumindest hat es nicht geregnet.",
+          "fr": "Au moins, il n’a pas plu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konnektoren.schliesslich",
+      "level": "B2",
+      "tags": [
+        "theme:konnektoren"
+      ],
+      "text": "schließlich",
+      "fr": "finalement, après tout",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Schließlich haben wir den Weg gefunden.",
+          "fr": "Finalement, nous avons trouvé le chemin."
+        }
+      ]
+    }
+  ]
+}

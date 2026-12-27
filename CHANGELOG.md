@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.29 — 2026-12-27 — Allemand B2 : verbes, connecteurs, vie de bureau
+
+- Allemand B2 lot 11 : 3 packs (verbes fréquents, connecteurs, vie de bureau), 69 entrées.
+
 ## 0.285.28 — 2026-12-27 — Allemand B2 : énergie, sécurité, arts, restaurant
 
 - Allemand B2 lot 10 : 4 packs (énergie et climat, sécurité, arts et musique, restaurant), 82 entrées.
