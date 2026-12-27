@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.13 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire (656 entrées)
+
+- Vocabulaire roumain A1 : 17 packs (salutations, nombres, couleurs, temps, famille, nourriture, maison, corps, vêtements, animaux, météo, ville, transports, verbes, mots utiles), 656 entrées, relues par un agent indépendant ; niveaux A1, A2 et C2 ajoutés au filtre de Mes cartes.
+
 ## 0.287.12 — 2026-12-27 — Italien A1 : 10 packs de plus (A1 à 611 mots)
 
 - Italien A1 : animaux, fruits et légumes, mois, métiers, adjectifs, objets, verbes, en ville, expressions, à table (+170 mots, relecture indépendante)
