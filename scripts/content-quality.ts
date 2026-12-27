@@ -63,6 +63,7 @@ export function plainText(raw: string, lang?: LangCode): string {
     .replace(/\*\*([^*]+)\*\*/g, quote)
     .replace(/\*([^*]+)\*/g, quote)
     .replace(/«([^»]*)»/g, quote)
+    .replace(/»([^«]*)«/g, quote) // guillemets allemands »…«
     .replace(/\{\{([^}]*)\}\}/g, '$1')
     .replace(/[|#>_`~]/g, ' ')
 }

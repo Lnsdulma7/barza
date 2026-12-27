@@ -28,7 +28,7 @@ def walk(node, ptr, lang, out):
         for fr_key, tgt in (('fr', lang), ('titleFr', 'title' + lang.capitalize())):
             if isinstance(node.get(fr_key), str) and node[fr_key].strip() and not node.get(tgt):
                 en_key = 'en' if fr_key == 'fr' else 'titleEn'
-                out.append((ptr + [fr_key], node[fr_key], node.get(en_key)))
+                out.append((ptr + [fr_key], node[fr_key], node.get(en_key), node.get('text') if isinstance(node.get('text'), str) else None))
         for k, v in node.items(): walk(v, ptr + [k], lang, out)
     elif isinstance(node, list):
         for i, v in enumerate(node): walk(v, ptr + [i], lang, out)
@@ -40,9 +40,9 @@ def collect(lang, paths):
         try: d = json.load(open(f, encoding='utf-8'))
         except Exception: continue
         found = []; walk(d, [], lang, found)
-        for ptr, fr, en in found:
+        for ptr, fr, en, text in found:
             key = f + '#' + '/'.join(str(x) for x in ptr)
-            res[key] = {'fr': fr, **({'en': en} if en else {})}
+            res[key] = {'fr': fr, **({'en': en} if en else {}), **({'text': text} if text else {})}
     return res
 
 def main():
