@@ -1,0 +1,790 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées A1 en italien (Léo en Italie). Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "stories": [
+    {
+      "id": "hist.a1.it-bergamo",
+      "level": "A1",
+      "title": "Léo arriva a Bergamo",
+      "titleFr": "Léo arrive à Bergamo",
+      "titleEn": "Léo arrives in Bergamo",
+      "where": {
+        "fr": "Bergamo",
+        "en": "Bergamo"
+      },
+      "ally": "tommaso",
+      "tags": [
+        "theme:salutations"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la gare",
+            "en": "At the station"
+          },
+          "text": "È una mattina di sole a Bergamo. Léo arriva alla [stazione] con una [valigia] grande.",
+          "fr": "C’est une matinée ensoleillée à Bergame. Léo arrive à la gare avec une grande valise."
+        },
+        {
+          "who": "tommaso",
+          "text": "[Ciao]! Sei Léo?",
+          "fr": "Salut ! Tu es Léo ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Sì, sono Léo. Sono francese. [Piacere!]",
+          "fr": "Oui, je suis Léo. Je suis français. Enchanté.",
+          "mood": "content"
+        },
+        {
+          "who": "tommaso",
+          "text": "Mi chiamo Tommaso. [Benvenuto] a Bergamo! Hai fame?",
+          "fr": "Je m’appelle Tommaso. Bienvenue à Bergame ! Tu as faim ?",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Chez le glacier",
+            "en": "In the ice-cream shop"
+          },
+          "text": "Tommaso ha una piccola gelateria vicino alla [piazza]. Prepara un [caffè] con il [latte] per Léo.",
+          "fr": "Tommaso a un petit salon de glaces près de la place. Il prépare un café au lait pour Léo."
+        },
+        {
+          "who": "leo",
+          "text": "[Grazie], Tommaso!",
+          "fr": "Merci, Tommaso !",
+          "mood": "content"
+        },
+        {
+          "who": "tommaso",
+          "text": "[Prego]. Domani andiamo in montagna con Elda.",
+          "fr": "Je t’en prie. Demain, nous allons à la montagne avec Elda.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Che bello! [Grazie]!",
+          "fr": "Super ! Merci !",
+          "mood": "content"
+        },
+        {
+          "who": "tommaso",
+          "text": "Porta una giacca, in montagna fa freddo. Ora andiamo a casa mia.",
+          "fr": "Prends une veste, il fait froid à la montagne. Maintenant, allons chez moi.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Va bene, grazie mille. Sono molto contento di essere qui.",
+          "fr": "D’accord, merci beaucoup. Je suis très content d’être ici.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "stazione": {
+          "fr": "gare",
+          "ru": "вокзал",
+          "de": "Bahnhof",
+          "es": "estación",
+          "en": "station",
+          "ref": "voc.it.lieux.stazione"
+        },
+        "valigia": {
+          "fr": "valise",
+          "ru": "чемодан",
+          "de": "Koffer",
+          "es": "maleta",
+          "en": "suitcase",
+          "ref": "voc.it.transports.valigia"
+        },
+        "ciao": {
+          "fr": "salut (en arrivant comme en partant)",
+          "ru": "привет (и при встрече, и при прощании)",
+          "de": "Hallo, tschüss (beim Kommen wie beim Gehen)",
+          "es": "hola, chao (al llegar y al irse)",
+          "en": "hi, bye (both on arriving and leaving)",
+          "ref": "voc.it.salutations.ciao"
+        },
+        "piacere!": {
+          "fr": "Enchanté(e) !",
+          "ru": "Очень приятно!",
+          "de": "Freut mich!",
+          "es": "¡Mucho gusto!",
+          "en": "Nice to meet you!",
+          "ref": "exp.it.salutations.piacere"
+        },
+        "benvenuto": {
+          "fr": "bienvenu(e)",
+          "ru": "добро пожаловать",
+          "de": "willkommen",
+          "es": "bienvenido(a)",
+          "en": "welcome",
+          "ref": "voc.it.salutations.benvenuto"
+        },
+        "piazza": {
+          "fr": "place",
+          "ru": "площадь",
+          "de": "Platz",
+          "es": "plaza",
+          "en": "square",
+          "ref": "voc.it.lieux.piazza"
+        },
+        "caffè": {
+          "fr": "café (la boisson ; en Italie, un petit café noir serré)",
+          "ru": "кофе (напиток; в Италии это маленький крепкий чёрный кофе)",
+          "de": "Kaffee (das Getränk; in Italien ein kleiner, starker schwarzer Kaffee)",
+          "es": "café (la bebida; en Italia, un cafecito negro, corto y fuerte)",
+          "en": "coffee (the drink; in Italy, a small, strong black coffee)",
+          "ref": "voc.it.nourriture.caffe"
+        },
+        "latte": {
+          "fr": "lait",
+          "ru": "молоко",
+          "de": "Milch",
+          "es": "leche",
+          "en": "milk",
+          "ref": "voc.it.nourriture.latte"
+        },
+        "grazie": {
+          "fr": "merci",
+          "ru": "спасибо",
+          "de": "danke",
+          "es": "gracias",
+          "en": "thank you",
+          "ref": "voc.it.salutations.grazie"
+        },
+        "prego": {
+          "fr": "De rien ; je vous en prie ; (invitation) entrez, après vous.",
+          "ru": "Пожалуйста; не за что; (приглашение) входите, проходите.",
+          "de": "Bitte; gern geschehen; (Einladung) treten Sie ein, nach Ihnen.",
+          "es": "De nada; con gusto; (invitación) pase, usted primero.",
+          "en": "You're welcome; please; (invitation) come in, after you.",
+          "ref": "exp.it.salutations.prego"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dove arriva Léo?",
+          "fr": "Où arrive Léo ?",
+          "options": [
+            "Alla stazione di Bergamo.",
+            "All'aeroporto.",
+            "In un hotel.",
+            "A Roma."
+          ],
+          "proof": "Léo arriva alla stazione"
+        },
+        {
+          "q": "Di che nazionalità è Léo?",
+          "fr": "Quelle est la nationalité de Léo ?",
+          "options": [
+            "È francese.",
+            "È italiano.",
+            "È di Bergamo.",
+            "È di Napoli."
+          ],
+          "proof": "Sono francese"
+        },
+        {
+          "q": "Chi prepara il caffè per Léo?",
+          "fr": "Qui prépare le café pour Léo ?",
+          "options": [
+            "Tommaso.",
+            "Gennaro.",
+            "Efisio.",
+            "Elda."
+          ],
+          "proof": "Tommaso ha una piccola gelateria"
+        },
+        {
+          "q": "Dove vanno domani?",
+          "fr": "Où vont-ils demain ?",
+          "options": [
+            "In montagna.",
+            "Al mare.",
+            "A Roma.",
+            "In treno."
+          ],
+          "proof": "andiamo in montagna"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.it-dolomiti",
+      "level": "A1",
+      "title": "La famiglia di Elda",
+      "titleFr": "La famille d’Elda",
+      "titleEn": "Elda’s family",
+      "where": {
+        "fr": "Dolomites",
+        "en": "Dolomites"
+      },
+      "ally": "elda",
+      "tags": [
+        "theme:famille"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Dans les montagnes",
+            "en": "In the mountains"
+          },
+          "text": "Elda vive in montagna, in una [casa] di legno. Oggi Léo è da lei.",
+          "fr": "Elda vit à la montagne, dans une maison en bois. Aujourd’hui, Léo est chez elle."
+        },
+        {
+          "who": "elda",
+          "text": "[Buongiorno], Léo! Questa è la mia [famiglia].",
+          "fr": "Bonjour, Léo ! Voici ma famille.",
+          "mood": "content"
+        },
+        {
+          "who": "elda",
+          "text": "Mia [madre] abita qui. Mio [padre] è in pensione. Ho una [sorella], si chiama Rosa.",
+          "fr": "Ma mère habite ici. Mon père est à la retraite. J’ai une sœur, elle s’appelle Rosa.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Hai un [fratello]?",
+          "fr": "Tu as un frère ?",
+          "mood": "pensif"
+        },
+        {
+          "who": "elda",
+          "text": "No, ho solo una sorella. E tu?",
+          "fr": "Non, j’ai seulement une sœur. Et toi ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Io ho un [cugino] a Roma.",
+          "fr": "Moi, j’ai un cousin à Rome.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "À table",
+            "en": "At the table"
+          },
+          "text": "La [nonna] di Elda prepara la [colazione]. Il [pane] è caldo e il [latte] è buono.",
+          "fr": "La grand-mère d’Elda prépare le petit-déjeuner. Le pain est chaud et le lait est bon."
+        },
+        {
+          "who": "elda",
+          "text": "Mangia, Léo! Poi andiamo a camminare nel bosco con mio padre.",
+          "fr": "Mange, Léo ! Ensuite, nous allons marcher dans la forêt avec mon père.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Volentieri! La tua famiglia è molto simpatica.",
+          "fr": "Avec plaisir ! Ta famille est très sympathique.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "casa": {
+          "fr": "maison ; chez soi",
+          "ru": "дом; дома",
+          "de": "Haus; zu Hause",
+          "es": "casa; hogar",
+          "en": "house; home",
+          "ref": "voc.it.maison.casa"
+        },
+        "buongiorno": {
+          "fr": "Bonjour (le matin et jusqu’en début d’après-midi).",
+          "ru": "Добрый день (утром и до начала второй половины дня).",
+          "de": "Guten Tag (morgens und bis zum frühen Nachmittag).",
+          "es": "Buenos días (por la mañana y hasta el inicio de la tarde).",
+          "en": "Good morning (in the morning and until early afternoon).",
+          "ref": "exp.it.salutations.buongiorno"
+        },
+        "famiglia": {
+          "fr": "famille",
+          "ru": "семья",
+          "de": "Familie",
+          "es": "familia",
+          "en": "family",
+          "ref": "voc.it.famille.famiglia"
+        },
+        "madre": {
+          "fr": "mère",
+          "ru": "мать",
+          "de": "Mutter",
+          "es": "madre",
+          "en": "mother",
+          "ref": "voc.it.famille.madre"
+        },
+        "padre": {
+          "fr": "père",
+          "ru": "отец",
+          "de": "Vater",
+          "es": "padre",
+          "en": "father",
+          "ref": "voc.it.famille.padre"
+        },
+        "sorella": {
+          "fr": "sœur",
+          "ru": "сестра",
+          "de": "Schwester",
+          "es": "hermana",
+          "en": "sister",
+          "ref": "voc.it.famille.sorella"
+        },
+        "fratello": {
+          "fr": "frère",
+          "ru": "брат",
+          "de": "Bruder",
+          "es": "hermano",
+          "en": "brother",
+          "ref": "voc.it.famille.fratello"
+        },
+        "cugino": {
+          "fr": "cousin",
+          "ru": "двоюродный брат",
+          "de": "Cousin",
+          "es": "primo",
+          "en": "cousin",
+          "ref": "voc.it.famille.cugino"
+        },
+        "nonna": {
+          "fr": "grand-mère",
+          "ru": "бабушка",
+          "de": "Großmutter, Oma",
+          "es": "abuela",
+          "en": "grandmother",
+          "ref": "voc.it.famille.nonna"
+        },
+        "colazione": {
+          "fr": "petit-déjeuner",
+          "ru": "завтрак",
+          "de": "Frühstück",
+          "es": "desayuno",
+          "en": "breakfast",
+          "ref": "voc.it.nourriture.colazione"
+        },
+        "pane": {
+          "fr": "pain",
+          "ru": "хлеб",
+          "de": "Brot",
+          "es": "pan",
+          "en": "bread",
+          "ref": "voc.it.nourriture.pane"
+        },
+        "latte": {
+          "fr": "lait",
+          "ru": "молоко",
+          "de": "Milch",
+          "es": "leche",
+          "en": "milk",
+          "ref": "voc.it.nourriture.latte"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dove vive Elda?",
+          "fr": "Où vit Elda ?",
+          "options": [
+            "In montagna.",
+            "A Roma.",
+            "A Napoli.",
+            "In Sardegna."
+          ],
+          "proof": "Elda vive in montagna"
+        },
+        {
+          "q": "Come si chiama la sorella di Elda?",
+          "fr": "Comment s’appelle la sœur d’Elda ?",
+          "options": [
+            "Rosa.",
+            "Anna.",
+            "Maria.",
+            "Samira."
+          ],
+          "proof": "si chiama Rosa"
+        },
+        {
+          "q": "Che cosa fa il padre di Elda?",
+          "fr": "Que fait le père d’Elda ?",
+          "options": [
+            "È in pensione.",
+            "Lavora a Roma.",
+            "È medico.",
+            "Dorme."
+          ],
+          "proof": "è in pensione"
+        },
+        {
+          "q": "Chi ha un cugino a Roma?",
+          "fr": "Qui a un cousin à Rome ?",
+          "options": [
+            "Léo.",
+            "Elda.",
+            "Tommaso.",
+            "La nonna."
+          ],
+          "proof": "Io ho un cugino a Roma"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.it-urbania",
+      "level": "A1",
+      "title": "Al mercato di Urbania",
+      "titleFr": "Au marché d’Urbania",
+      "titleEn": "At the Urbania market",
+      "where": {
+        "fr": "Urbania",
+        "en": "Urbania"
+      },
+      "ally": "samira",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Au marché",
+            "en": "At the market"
+          },
+          "text": "Oggi Léo e Samira vanno al [mercato] di Urbania. C'è tanta gente e tutto è fresco.",
+          "fr": "Aujourd’hui, Léo et Samira vont au marché d’Urbania. Il y a beaucoup de monde et tout est frais."
+        },
+        {
+          "who": "samira",
+          "text": "Ecco, Léo! Vuoi un panino con il [formaggio]?",
+          "fr": "Tiens, Léo ! Tu veux un sandwich au fromage ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Sì, grazie. Quanto [costa]?",
+          "fr": "Oui, merci. Combien ça coûte ?",
+          "mood": "content"
+        },
+        {
+          "who": "samira",
+          "text": "Costa due euro, ma offro io! Vuoi anche una [mela]?",
+          "fr": "Ça coûte deux euros, mais c’est moi qui offre ! Tu veux aussi une pomme ?",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Sì, una mela e un bicchiere d'[acqua], per favore.",
+          "fr": "Oui, une pomme et un verre d’eau, s’il te plaît.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Sur la place",
+            "en": "On the square"
+          },
+          "text": "Léo mangia il panino in [piazza]. Il formaggio? [È buonissimo]!",
+          "fr": "Léo mange le sandwich sur la place. Le fromage ? Il est délicieux !"
+        },
+        {
+          "who": "samira",
+          "text": "Ti piace Urbania? È una piccola città, ma è molto bella.",
+          "fr": "Tu aimes Urbania ? C’est une petite ville, mais elle est très belle.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Sì, mi piace molto. Domani visitiamo il castello?",
+          "fr": "Oui, ça me plaît beaucoup. Demain, on visite le château ?",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "mercato": {
+          "fr": "marché",
+          "ru": "рынок",
+          "de": "Markt",
+          "es": "mercado",
+          "en": "market",
+          "ref": "voc.it.lieux.mercato"
+        },
+        "formaggio": {
+          "fr": "fromage",
+          "ru": "сыр",
+          "de": "Käse",
+          "es": "queso",
+          "en": "cheese",
+          "ref": "voc.it.nourriture.formaggio"
+        },
+        "costa": {
+          "fr": "coûter",
+          "ru": "стоить",
+          "de": "kosten",
+          "es": "costar",
+          "en": "to cost",
+          "ref": "voc.it.vetements.costare"
+        },
+        "mela": {
+          "fr": "pomme",
+          "ru": "яблоко",
+          "de": "Apfel",
+          "es": "manzana",
+          "en": "apple",
+          "ref": "voc.it.nourriture.mela"
+        },
+        "acqua": {
+          "fr": "eau",
+          "ru": "вода",
+          "de": "Wasser",
+          "es": "agua",
+          "en": "water",
+          "ref": "voc.it.nourriture.acqua"
+        },
+        "piazza": {
+          "fr": "place",
+          "ru": "площадь",
+          "de": "Platz",
+          "es": "plaza",
+          "en": "square",
+          "ref": "voc.it.lieux.piazza"
+        },
+        "è buonissimo": {
+          "fr": "C’est délicieux !",
+          "ru": "Очень вкусно!",
+          "de": "Das ist köstlich!",
+          "es": "¡Está delicioso!",
+          "en": "It's delicious!",
+          "ref": "exp.it.nourriture.e-buonissimo"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dove vanno Léo e Samira?",
+          "fr": "Où vont Léo et Samira ?",
+          "options": [
+            "Al mercato.",
+            "Al cinema.",
+            "In stazione.",
+            "A casa."
+          ],
+          "proof": "vanno al mercato"
+        },
+        {
+          "q": "Che cosa mangia Léo?",
+          "fr": "Que mange Léo ?",
+          "options": [
+            "Un panino con il formaggio.",
+            "Una pizza.",
+            "Un gelato.",
+            "Una torta."
+          ],
+          "proof": "Léo mangia il panino"
+        },
+        {
+          "q": "Quanto costa il panino?",
+          "fr": "Combien coûte le sandwich ?",
+          "options": [
+            "Due euro.",
+            "Cinque euro.",
+            "Dieci euro.",
+            "Un euro."
+          ],
+          "proof": "Costa due euro"
+        },
+        {
+          "q": "Che cosa beve Léo?",
+          "fr": "Que boit Léo ?",
+          "options": [
+            "Un bicchiere d'acqua.",
+            "Un caffè.",
+            "Il latte.",
+            "Il vino."
+          ],
+          "proof": "un bicchiere d'acqua"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.it-roma",
+      "level": "A1",
+      "title": "In treno per Roma",
+      "titleFr": "En train pour Rome",
+      "titleEn": "On the train to Rome",
+      "where": {
+        "fr": "Rome",
+        "en": "Rome"
+      },
+      "ally": "gennaro",
+      "tags": [
+        "theme:transports"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Dans le train",
+            "en": "On the train"
+          },
+          "text": "Léo prende il [treno] per Roma. Il [biglietto] costa venti euro.",
+          "fr": "Léo prend le train pour Rome. Le billet coûte vingt euros."
+        },
+        {
+          "who": "gennaro",
+          "text": "[Buonasera]! Dove va?",
+          "fr": "Bonsoir ! Où allez-vous ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Vado a Roma. Ho un cugino in [città]. Mi chiamo Léo.",
+          "fr": "Je vais à Rome. J’ai un cousin en ville. Je m’appelle Léo.",
+          "mood": "content"
+        },
+        {
+          "who": "gennaro",
+          "text": "Bene! Mi chiamo Gennaro. Oggi [piove], ma domani c'è il sole.",
+          "fr": "Bien ! Je m’appelle Gennaro. Aujourd’hui, il pleut, mais demain, il y a du soleil.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "À Rome",
+            "en": "In Rome"
+          },
+          "text": "Il treno arriva a Roma. Il cugino di Léo aspetta alla [stazione].",
+          "fr": "Le train arrive à Rome. Le cousin de Léo attend à la gare."
+        },
+        {
+          "who": "leo",
+          "text": "[Arrivederci], Gennaro!",
+          "fr": "Au revoir, Gennaro !",
+          "mood": "content"
+        },
+        {
+          "who": "gennaro",
+          "text": "Arrivederci, Léo! Buon soggiorno e buona fortuna a Roma!",
+          "fr": "Au revoir, Léo ! Bon séjour et bonne chance à Rome !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "treno": {
+          "fr": "train",
+          "ru": "поезд",
+          "de": "Zug",
+          "es": "tren",
+          "en": "train",
+          "ref": "voc.it.transports.treno"
+        },
+        "biglietto": {
+          "fr": "billet, ticket",
+          "ru": "билет",
+          "de": "Fahrkarte, Ticket",
+          "es": "boleto, pasaje",
+          "en": "ticket",
+          "ref": "voc.it.transports.biglietto"
+        },
+        "buonasera": {
+          "fr": "Bonsoir (à partir de la fin d’après-midi, vers 17-18 h ; plus tôt dans certaines régions du Sud).",
+          "ru": "Добрый вечер (с конца дня, около 17-18 часов; на юге в некоторых регионах раньше).",
+          "de": "Guten Abend (ab dem späten Nachmittag, gegen 17 bis 18 Uhr; in manchen Regionen im Süden früher).",
+          "es": "Buenas noches (desde el final de la tarde, hacia las 17 o 18 h; más temprano en algunas regiones del sur).",
+          "en": "Good evening (from late afternoon, around 5-6 p.m.; earlier in some parts of the South).",
+          "ref": "exp.it.salutations.buonasera"
+        },
+        "città": {
+          "fr": "ville",
+          "ru": "город",
+          "de": "Stadt",
+          "es": "ciudad",
+          "en": "city",
+          "ref": "voc.it.lieux.citta"
+        },
+        "piove": {
+          "fr": "pleuvoir",
+          "ru": "идти (о дожде)",
+          "de": "regnen",
+          "es": "llover",
+          "en": "to rain",
+          "ref": "voc.it.meteo.piovere"
+        },
+        "stazione": {
+          "fr": "gare",
+          "ru": "вокзал",
+          "de": "Bahnhof",
+          "es": "estación",
+          "en": "station",
+          "ref": "voc.it.lieux.stazione"
+        },
+        "arrivederci": {
+          "fr": "Au revoir.",
+          "ru": "До свидания.",
+          "de": "Auf Wiedersehen.",
+          "es": "Hasta luego.",
+          "en": "Goodbye.",
+          "ref": "exp.it.salutations.arrivederci"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dove va Léo?",
+          "fr": "Où va Léo ?",
+          "options": [
+            "A Roma.",
+            "A Napoli.",
+            "A Bergamo.",
+            "In Sardegna."
+          ],
+          "proof": "Vado a Roma"
+        },
+        {
+          "q": "Quanto costa il biglietto?",
+          "fr": "Combien coûte le billet ?",
+          "options": [
+            "Venti euro.",
+            "Due euro.",
+            "Cento euro.",
+            "Dieci euro."
+          ],
+          "proof": "costa venti euro"
+        },
+        {
+          "q": "Che tempo fa oggi?",
+          "fr": "Quel temps fait-il aujourd’hui ?",
+          "options": [
+            "Piove.",
+            "C'è il sole.",
+            "Fa freddo.",
+            "Nevica."
+          ],
+          "proof": "Oggi piove"
+        },
+        {
+          "q": "Chi aspetta Léo alla stazione?",
+          "fr": "Qui attend Léo à la gare ?",
+          "options": [
+            "Il cugino.",
+            "Tommaso.",
+            "Elda.",
+            "Samira."
+          ],
+          "proof": "Il cugino di Léo aspetta"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}

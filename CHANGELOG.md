@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.2 — 2026-12-27 — Italien : 4 histoires A1
+
+- 4 histoires graduées A1 en italien (Bergamo, Dolomites, Urbania, Rome), relecture indépendante faite.
+
 ## 0.286.1 — 2026-12-27 — Allemand C1 : premiers mots
 
 - Allemand C1 lot 1 : 2 packs (vocabulaire abstrait, expressions), 35 entrées, relus par un agent indépendant.
