@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.1 — 2026-12-27 — Italien C2 : 9 packs (C2 à 620 mots)
+
+- Italien C2 : lexique littéraire, latinismes, philosophie, adjectifs et verbes rares, noms soutenus, sciences, locutions, histoire et opéra (620 mots, relecture indépendante)
+
 ## 0.288.0 — 2026-12-27 — Exercices en grand format
 
 - Tous les écrans d'exercice (scènes, combats de boss, quiz, session du jour, marches, grammaire, conjugaison, duel, jeux, test de niveau, cartes) agrandis pour remplir l'écran, sur le modèle de la page de conversation : 43 écrans, avant/après validés par Léo.
