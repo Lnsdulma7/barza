@@ -1,0 +1,702 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b1.geld",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Argent et banque"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:argent",
+      "gram:adjectif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions d’argent, 1 leçon (adjectifs après ein) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : participes et formes verbales complétés, consignes et exemples précisés ; aller-retour de traduction à l’aveugle fait ; doutes : niveau des leçons futur et wenn/als proche de A2, kündigen (jemandem kündigen)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.konto",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "das Konto",
+      "fr": "compte (en banque)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Konten"
+      },
+      "examples": [
+        {
+          "text": "Ich habe ein Konto bei der Sparkasse.",
+          "fr": "J’ai un compte à la caisse d’épargne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.rechnung",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "die Rechnung",
+      "fr": "facture, addition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Rechnungen"
+      },
+      "examples": [
+        {
+          "text": "Die Rechnung kommt per Post.",
+          "fr": "La facture arrive par la poste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.angebot",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "das Angebot",
+      "fr": "offre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Angebote"
+      },
+      "examples": [
+        {
+          "text": "Das Angebot gilt nur bis Freitag.",
+          "fr": "L’offre n’est valable que jusqu’à vendredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.betrag",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "der Betrag",
+      "fr": "montant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Beträge"
+      },
+      "examples": [
+        {
+          "text": "Der Betrag steht auf der Rechnung.",
+          "fr": "Le montant figure sur la facture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.ueberweisung",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "die Überweisung",
+      "fr": "virement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Überweisungen"
+      },
+      "examples": [
+        {
+          "text": "Die Überweisung dauert zwei Tage.",
+          "fr": "Le virement prend deux jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.kreditkarte",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "die Kreditkarte",
+      "fr": "carte de crédit (différente de la carte bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kreditkarten"
+      },
+      "examples": [
+        {
+          "text": "Ich bezahle mit Kreditkarte.",
+          "fr": "Je paie avec une carte de crédit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.gebuehr",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "die Gebühr",
+      "fr": "frais, taxe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Gebühren"
+      },
+      "examples": [
+        {
+          "text": "Für die Karte zahlt man eine Gebühr.",
+          "fr": "On paie des frais pour la carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.rabatt",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "der Rabatt",
+      "fr": "réduction, remise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Rabatte"
+      },
+      "examples": [
+        {
+          "text": "Als Student bekomme ich Rabatt.",
+          "fr": "En tant qu’étudiant, j’ai une réduction."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.steuer",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "die Steuer",
+      "fr": "impôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Steuern"
+      },
+      "examples": [
+        {
+          "text": "Die Steuern werden vom Gehalt abgezogen.",
+          "fr": "Les impôts sont prélevés sur le salaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.schulden",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "die Schulden",
+      "fr": "dettes (toujours au pluriel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "pl": "die Schulden"
+      },
+      "examples": [
+        {
+          "text": "Er hat hohe Schulden bei der Bank.",
+          "fr": "Il a de grosses dettes à la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.sparen",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "sparen",
+      "fr": "économiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spare",
+        "pres3sg": "spart"
+      },
+      "examples": [
+        {
+          "text": "Ich spare für eine Reise.",
+          "fr": "J’économise pour un voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.ausgeben",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "ausgeben",
+      "fr": "dépenser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gebe aus",
+        "pres3sg": "gibt aus",
+        "pres2sg": "gibst aus",
+        "partizip": "ausgegeben"
+      },
+      "examples": [
+        {
+          "text": "Sie gibt viel Geld für Kleidung aus.",
+          "fr": "Elle dépense beaucoup d’argent en vêtements."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.ueberweisen",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "überweisen",
+      "fr": "virer (de l’argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "überweise",
+        "pres3sg": "überweist",
+        "pres2sg": "überweist",
+        "partizip": "überwiesen"
+      },
+      "examples": [
+        {
+          "text": "Ich überweise das Geld heute.",
+          "fr": "Je vire l’argent aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.abheben",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "abheben",
+      "fr": "retirer (de l’argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "hebe ab",
+        "pres3sg": "hebt ab",
+        "pres2sg": "hebst ab",
+        "partizip": "abgehoben"
+      },
+      "examples": [
+        {
+          "text": "Ich hebe hundert Euro am Automaten ab.",
+          "fr": "Je retire cent euros au distributeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.leihen",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "leihen",
+      "fr": "prêter ; emprunter (avec « mir » ou « dir »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "leihe",
+        "pres3sg": "leiht",
+        "pres2sg": "leihst",
+        "partizip": "geliehen"
+      },
+      "examples": [
+        {
+          "text": "Kannst du mir zehn Euro leihen?",
+          "fr": "Peux-tu me prêter dix euros ?"
+        },
+        {
+          "text": "Ich leihe mir Geld von ihm.",
+          "fr": "J’emprunte de l’argent à lui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.guenstig",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "günstig",
+      "fr": "avantageux, bon marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Flug war sehr günstig.",
+          "fr": "Le vol n’était pas cher du tout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.kostenlos",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "kostenlos",
+      "fr": "gratuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Eintritt ist kostenlos.",
+          "fr": "L’entrée est gratuite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.geld.sparsam",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "sparsam",
+      "fr": "économe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Meine Oma ist sehr sparsam.",
+          "fr": "Ma grand-mère est très économe."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.geld.stimmt-so",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "Stimmt so.",
+      "fr": "Gardez la monnaie.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Das macht zwölf Euro. – Stimmt so.",
+          "fr": "Ça fait douze euros. – Gardez la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.geld.kann-ich-mit-karte-zahlen",
+      "level": "B1",
+      "tags": [
+        "theme:geld"
+      ],
+      "text": "Kann ich mit Karte zahlen?",
+      "fr": "Puis-je payer par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, kann ich mit Karte zahlen?",
+          "fr": "Excusez-moi, puis-je payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.adjektivendung-ein",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "fr": "Les adjectifs après « ein »",
+      "title": {
+        "fr": "Les adjectifs après « ein »"
+      },
+      "teaser": "Das ist ein guter Preis.",
+      "body": {
+        "fr": "- Devant un nom, l’adjectif prend une **terminaison**.\n- Après **ein / kein / mein**, l’adjectif porte la marque du genre : **-er** (masculin), **-e** (féminin), **-es** (neutre).\n- À l’**accusatif masculin**, la terminaison devient **-en**.\n\n| | masculin | féminin | neutre |\n|---|---|---|---|\n| nominatif | *ein guter Preis* | *eine gute Idee* | *ein gutes Angebot* |\n| accusatif | *einen guten Preis* | *eine gute Idee* | *ein gutes Angebot* |\n\n- Après *sein*, l’adjectif **ne change pas** : *Der Preis ist gut.*"
+      },
+      "idea": {
+        "fr": "En français, l’adjectif s’accorde aussi : *un bon prix*, *une bonne idée*. En allemand, il prend une terminaison selon le **genre** du nom : *ein gut**er** Preis*, *eine gut**e** Idee*, *ein gut**es** Angebot*."
+      },
+      "examples": [
+        {
+          "text": "Das ist ein guter Preis.",
+          "fr": "C’est un bon prix."
+        },
+        {
+          "text": "Das ist eine gute Idee.",
+          "fr": "C’est une bonne idée."
+        },
+        {
+          "text": "Das ist ein günstiges Angebot.",
+          "fr": "C’est une offre avantageuse."
+        },
+        {
+          "text": "Ich habe einen guten Preis bekommen.",
+          "fr": "J’ai obtenu un bon prix."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *sein*, pas de terminaison : *Der Preis ist gut* (jamais *guter*). Et à l’accusatif masculin, c’est *-en* : *einen guten Preis*."
+      },
+      "exercises": [
+        "ex.de.adjend-01",
+        "ex.de.adjend-02",
+        "ex.de.adjend-03",
+        "ex.de.adjend-04",
+        "ex.de.adjend-05",
+        "ex.de.adjend-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.adjend-01",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’adjectif bien décliné."
+      },
+      "prompt": "Das ist ein {{guter}} Preis.",
+      "fr": "C’est un bon prix.",
+      "accept": {
+        "1": [
+          "guter"
+        ]
+      },
+      "explain": {
+        "fr": "*Preis* est masculin, au nominatif, après *ein* : *-er*."
+      },
+      "see": [
+        "gram.de.adjektivendung-ein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.adjend-02",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’adjectif bien décliné."
+      },
+      "prompt": "Das ist eine {{gute}} Idee.",
+      "fr": "C’est une bonne idée.",
+      "accept": {
+        "1": [
+          "gute"
+        ]
+      },
+      "explain": {
+        "fr": "*Idee* est féminin : *-e*."
+      },
+      "see": [
+        "gram.de.adjektivendung-ein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.adjend-03",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’adjectif bien décliné."
+      },
+      "prompt": "Das ist ein {{günstiges}} Angebot.",
+      "fr": "C’est une offre avantageuse.",
+      "accept": {
+        "1": [
+          "günstiges"
+        ]
+      },
+      "explain": {
+        "fr": "*Angebot* est neutre : *-es*."
+      },
+      "see": [
+        "gram.de.adjektivendung-ein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.adjend-04",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’adjectif bien décliné."
+      },
+      "prompt": "Ich brauche einen {{neuen}} Vertrag.",
+      "fr": "J’ai besoin d’un nouveau contrat.",
+      "accept": {
+        "1": [
+          "neuen"
+        ]
+      },
+      "explain": {
+        "fr": "*Vertrag* est masculin à l’accusatif : *-en*."
+      },
+      "see": [
+        "gram.de.adjektivendung-ein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.adjend-05",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’adjectif bien décliné."
+      },
+      "prompt": "Sie hat eine {{kleine}} Rechnung bezahlt.",
+      "fr": "Elle a payé une petite facture.",
+      "accept": {
+        "1": [
+          "kleine"
+        ]
+      },
+      "explain": {
+        "fr": "*Rechnung* est féminin : *-e*."
+      },
+      "see": [
+        "gram.de.adjektivendung-ein"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.adjend-06",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l’adjectif bien décliné."
+      },
+      "prompt": "Wir haben ein {{großes}} Haus gekauft.",
+      "fr": "Nous avons acheté une grande maison.",
+      "accept": {
+        "1": [
+          "großes"
+        ]
+      },
+      "explain": {
+        "fr": "*Haus* est neutre : *-es*."
+      },
+      "see": [
+        "gram.de.adjektivendung-ein"
+      ]
+    }
+  ]
+}

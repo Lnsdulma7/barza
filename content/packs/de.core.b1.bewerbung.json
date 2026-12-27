@@ -1,0 +1,738 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b1.bewerbung",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Candidature et travail"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:travail",
+      "gram:infinitif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 22 mots et expressions de candidature, 1 leçon (infinitif avec zu) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : participes et formes verbales complétés, consignes et exemples précisés ; aller-retour de traduction à l’aveugle fait ; doutes : niveau des leçons futur et wenn/als proche de A2, kündigen (jemandem kündigen)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.bewerbung",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "die Bewerbung",
+      "fr": "candidature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Bewerbungen"
+      },
+      "examples": [
+        {
+          "text": "Ich schreibe eine Bewerbung für die Stelle.",
+          "fr": "J’écris une candidature pour le poste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.lebenslauf",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "der Lebenslauf",
+      "fr": "CV",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Lebensläufe"
+      },
+      "examples": [
+        {
+          "text": "Mein Lebenslauf ist nicht sehr lang.",
+          "fr": "Mon CV n’est pas très long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.vorstellungsgespraech",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "das Vorstellungsgespräch",
+      "fr": "entretien d’embauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Vorstellungsgespräche"
+      },
+      "examples": [
+        {
+          "text": "Morgen habe ich ein Vorstellungsgespräch.",
+          "fr": "Demain, j’ai un entretien d’embauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.erfahrung",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "die Erfahrung",
+      "fr": "expérience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Erfahrungen"
+      },
+      "examples": [
+        {
+          "text": "Er hat viel Erfahrung im Verkauf.",
+          "fr": "Il a beaucoup d’expérience dans la vente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.stelle",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "die Stelle",
+      "fr": "poste, emploi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Stellen"
+      },
+      "examples": [
+        {
+          "text": "Die Stelle ist noch frei.",
+          "fr": "Le poste est encore libre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.gehalt",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "das Gehalt",
+      "fr": "salaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gehälter"
+      },
+      "examples": [
+        {
+          "text": "Das Gehalt wird am Monatsende überwiesen.",
+          "fr": "Le salaire est viré en fin de mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.ausbildung",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "die Ausbildung",
+      "fr": "apprentissage, formation professionnelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Ausbildungen"
+      },
+      "examples": [
+        {
+          "text": "Sie macht eine Ausbildung als Köchin.",
+          "fr": "Elle fait un apprentissage de cuisinière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.vertrag",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "der Vertrag",
+      "fr": "contrat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Verträge"
+      },
+      "examples": [
+        {
+          "text": "Ich habe den Vertrag unterschrieben.",
+          "fr": "J’ai signé le contrat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.kuendigung",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "die Kündigung",
+      "fr": "résiliation (licenciement ou démission)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kündigungen"
+      },
+      "examples": [
+        {
+          "text": "Er hat die Kündigung per Post bekommen.",
+          "fr": "Il a reçu sa lettre de licenciement par la poste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.arbeitgeber",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "der Arbeitgeber",
+      "fr": "employeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Arbeitgeber"
+      },
+      "examples": [
+        {
+          "text": "Mein Arbeitgeber zahlt gut.",
+          "fr": "Mon employeur paie bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.aufgabe",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "die Aufgabe",
+      "fr": "tâche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Aufgaben"
+      },
+      "examples": [
+        {
+          "text": "Meine Aufgabe ist die Beratung der Kunden.",
+          "fr": "Ma tâche est le conseil aux clients."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.verantwortung",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "die Verantwortung",
+      "fr": "responsabilité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ich trage die Verantwortung für das Projekt.",
+          "fr": "J’assume la responsabilité du projet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.sich-bewerben",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "sich bewerben",
+      "fr": "postuler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bewerbe mich",
+        "pres3sg": "bewirbt sich",
+        "pres2sg": "bewirbst dich",
+        "partizip": "beworben"
+      },
+      "examples": [
+        {
+          "text": "Ich bewerbe mich um diese Stelle.",
+          "fr": "Je postule à ce poste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.kuendigen",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "kündigen",
+      "fr": "résilier son contrat ; démissionner (avec un complément à la personne : licencier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kündige",
+        "pres3sg": "kündigt"
+      },
+      "examples": [
+        {
+          "text": "Ich kündige zum Ende des Monats.",
+          "fr": "Je résilie mon contrat pour la fin du mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.verdienen",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "verdienen",
+      "fr": "gagner (de l’argent) ; mériter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verdiene",
+        "pres3sg": "verdient",
+        "pres2sg": "verdienst",
+        "partizip": "verdient"
+      },
+      "examples": [
+        {
+          "text": "Sie verdient gut als Ingenieurin.",
+          "fr": "Elle gagne bien sa vie comme ingénieure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.einstellen",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "einstellen",
+      "fr": "embaucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stelle ein",
+        "pres3sg": "stellt ein",
+        "pres2sg": "stellst ein",
+        "partizip": "eingestellt"
+      },
+      "examples": [
+        {
+          "text": "Die Firma stellt neue Mitarbeiter ein.",
+          "fr": "L’entreprise embauche de nouveaux employés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.arbeitslos",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "arbeitslos",
+      "fr": "au chômage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er ist seit drei Monaten arbeitslos.",
+          "fr": "Il est au chômage depuis trois mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.befristet",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "befristet",
+      "fr": "à durée déterminée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Mein Vertrag ist nur befristet.",
+          "fr": "Mon contrat est seulement à durée déterminée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.zustaendig",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "zuständig",
+      "fr": "responsable, compétent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Wer ist dafür zuständig?",
+          "fr": "Qui en est responsable ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.bewerbung.erfahren",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "erfahren",
+      "fr": "expérimenté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er ist schon sehr erfahren.",
+          "fr": "Il est déjà très expérimenté."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.bewerbung.ich-freue-mich-auf-ihre-antwort",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "Ich freue mich auf Ihre Antwort.",
+      "fr": "J’attends votre réponse avec plaisir.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Vielen Dank für Ihre Nachricht. Ich freue mich auf Ihre Antwort.",
+          "fr": "Merci pour votre message. J’attends votre réponse avec plaisir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.bewerbung.wann-kann-ich-anfangen",
+      "level": "B1",
+      "tags": [
+        "theme:bewerbung"
+      ],
+      "text": "Wann kann ich anfangen?",
+      "fr": "Quand puis-je commencer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Die Stelle gefällt mir. Wann kann ich anfangen?",
+          "fr": "Le poste me plaît. Quand puis-je commencer ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.infinitiv-zu",
+      "level": "B1",
+      "tags": [
+        "gram:infinitif"
+      ],
+      "fr": "L’infinitif avec « zu »",
+      "title": {
+        "fr": "L’infinitif avec « zu »"
+      },
+      "teaser": "Er hofft, die Stelle zu bekommen.",
+      "body": {
+        "fr": "- Après beaucoup de verbes et d’expressions (*hoffen*, *versuchen*, *vergessen*, *beginnen*, *Lust haben*, *wichtig sein*), le second verbe est à l’**infinitif précédé de zu**.\n- *Zu* se place **juste avant** l’infinitif, à la **fin** de la phrase ; on met en général une virgule avant.\n- Avec un **verbe à particule séparable**, *zu* s’écrit **entre** la particule et le verbe : *anzurufen*, *aufzustehen*.\n- *Um … zu* + infinitif exprime le **but** (« pour »).\n- Pas de *zu* après un **verbe modal** (*können*, *müssen*) ni après *gehen* : *Ich gehe schlafen.*"
+      },
+      "idea": {
+        "fr": "En français, on dit *j’espère **obtenir*** ou *j’ai oublié **de** t’appeler*. En allemand, c’est **zu** juste devant le verbe à l’infinitif : *Er hofft, die Stelle **zu** bekommen.* Le verbe à l’infinitif reste tout à la fin."
+      },
+      "examples": [
+        {
+          "text": "Er hofft, die Stelle zu bekommen.",
+          "fr": "Il espère obtenir le poste."
+        },
+        {
+          "text": "Es ist wichtig, pünktlich zu sein.",
+          "fr": "Il est important d’être à l’heure."
+        },
+        {
+          "text": "Ich habe vergessen, dich anzurufen.",
+          "fr": "J’ai oublié de t’appeler."
+        },
+        {
+          "text": "Ich lerne Deutsch, um in Berlin zu arbeiten.",
+          "fr": "J’apprends l’allemand pour travailler à Berlin."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas *zu* après un modal ni après *lassen* ou *sehen* : *Ich kann kommen* (jamais *zu kommen*). Avec un préfixe inséparable, *zu* reste un mot à part : *zu bekommen*. Et avec un verbe séparable, *zu* s’intercale : *anzurufen*, pas *zu anrufen*."
+      },
+      "exercises": [
+        "ex.de.zu-01",
+        "ex.de.zu-02",
+        "ex.de.zu-03",
+        "ex.de.zu-04",
+        "ex.de.zu-05",
+        "ex.de.zu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.zu-01",
+      "level": "B1",
+      "tags": [
+        "gram:infinitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Er hofft, die Stelle {{zu}} bekommen.",
+      "fr": "Il espère obtenir le poste.",
+      "accept": {
+        "1": [
+          "zu"
+        ]
+      },
+      "explain": {
+        "fr": "Après *hoffen*, l’infinitif prend *zu*, juste avant le verbe."
+      },
+      "see": [
+        "gram.de.infinitiv-zu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.zu-02",
+      "level": "B1",
+      "tags": [
+        "gram:infinitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Es ist wichtig, pünktlich {{zu}} sein.",
+      "fr": "Il est important d’être à l’heure.",
+      "accept": {
+        "1": [
+          "zu"
+        ]
+      },
+      "explain": {
+        "fr": "Après *es ist wichtig*, on met *zu* + infinitif."
+      },
+      "see": [
+        "gram.de.infinitiv-zu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.zu-03",
+      "level": "B1",
+      "tags": [
+        "gram:infinitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Ich habe keine Lust, heute {{zu}} arbeiten.",
+      "fr": "Je n’ai pas envie de travailler aujourd’hui.",
+      "accept": {
+        "1": [
+          "zu"
+        ]
+      },
+      "explain": {
+        "fr": "Après *Lust haben*, on met *zu* + infinitif."
+      },
+      "see": [
+        "gram.de.infinitiv-zu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.zu-04",
+      "level": "B1",
+      "tags": [
+        "gram:infinitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Wir versuchen, früh {{zu}} kommen.",
+      "fr": "Nous essayons de venir tôt.",
+      "accept": {
+        "1": [
+          "zu"
+        ]
+      },
+      "explain": {
+        "fr": "Après *versuchen* : *zu* + infinitif."
+      },
+      "see": [
+        "gram.de.infinitiv-zu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.zu-05",
+      "level": "B1",
+      "tags": [
+        "gram:infinitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Ich lerne Deutsch, {{um}} in Berlin zu arbeiten.",
+      "fr": "J’apprends l’allemand pour travailler à Berlin.",
+      "accept": {
+        "1": [
+          "um"
+        ]
+      },
+      "explain": {
+        "fr": "*Um … zu* + infinitif exprime le but."
+      },
+      "see": [
+        "gram.de.infinitiv-zu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.zu-06",
+      "level": "B1",
+      "tags": [
+        "gram:infinitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Sie beginnt, ein Buch {{zu}} schreiben.",
+      "fr": "Elle commence à écrire un livre.",
+      "accept": {
+        "1": [
+          "zu"
+        ]
+      },
+      "explain": {
+        "fr": "Après *beginnen* : *zu* + infinitif."
+      },
+      "see": [
+        "gram.de.infinitiv-zu"
+      ]
+    }
+  ]
+}
