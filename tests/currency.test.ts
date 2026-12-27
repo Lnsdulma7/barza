@@ -51,6 +51,7 @@ describe('phrases de la langue apprise', () => {
     const { PHRASE_IDS, phrase, pair } = await import('../src/engine/phrases-langue')
     for (const id of PHRASE_IDS) { expect(phrase(id, 'en')).toBeTruthy(); expect(phrase(id, 'en')).not.toBe(phrase(id, 'ro')) }
     for (const id of PHRASE_IDS) { expect(phrase(id, 'es')).toBeTruthy(); expect(phrase(id, 'es')).not.toBe(phrase(id, 'ro')) }
+    for (const id of PHRASE_IDS) { expect(phrase(id, 'de')).toBeTruthy(); expect(phrase(id, 'de')).not.toBe(phrase(id, 'ro')) }
     setTargetLang('es'); setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['¿Un quiz rápido?', 'Un petit quiz ?'])
     setTargetLang('en'); setUiLang('en'); expect(pair('bulleQuiz', 'x')).toEqual(['A quick quiz?'])
     setUiLang('fr'); expect(pair('bulleQuiz', 'Un petit quiz ?')).toEqual(['A quick quiz?', 'Un petit quiz ?'])
