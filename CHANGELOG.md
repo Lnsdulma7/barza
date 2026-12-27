@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.287.15 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+## 0.287.16 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
 
 - Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
+
+## 0.287.15 — 2026-12-27 — Anglais : 600 mots et expressions au moins par niveau
+
+- Vocabulaire anglais complété : A1 +28, A2 +213, B1 +212, C1 630 (8 packs) et C2 627 (8 packs) ; tous les niveaux A1 à C2 dépassent 600 entrées. Packs relus par des agents indépendants.
 
 ## 0.287.14 — 2026-12-27 — Italien A2 : 14 packs de plus (A2 à 618 mots)
 
