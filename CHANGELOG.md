@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.20 — 2026-12-27 — Italien : packs B2 Gastronomie et Cinéma
+
+- Deux packs B2 en italien (46 entrées) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.19 — 2026-12-27 — Italien : packs B2 Numérique et Université
 
 - Deux packs B2 en italien (42 entrées) ; relus par un agent indépendant. L'italien reste caché.
