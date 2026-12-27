@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.5 — 2026-12-27 — Allemand C2 : premières locutions soutenues
+
+- Allemand : 54 entrées C2 (locutions, tournures soutenues, connecteurs rares). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.4 — 2026-12-27 — Allemand B1 : redewendungen du quotidien
 
 - Allemand : 47 locutions B1 (expressions du quotidien, connecteurs de discours, souhaits). Relecture indépendante (agent relecteur, non natif).
