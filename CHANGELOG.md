@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.18 — 2026-12-27 — Italien B1 : 12 packs de plus (B1 à 620 mots)
+
+- Italien B1 : travail, société, sentiments, voiture, jardin, mode, histoire, verbes, expressions, adjectifs, ville, temps (+335 mots, relecture indépendante)
+
 ## 0.287.17 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
 
 - Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
