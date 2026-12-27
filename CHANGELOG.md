@@ -1,9 +1,17 @@
 # Changelog
 
-## 0.276.1 — 2026-12-27 — Signalements dans la sauvegarde
+## 0.276.3 — 2026-12-27 — Signalements dans la sauvegarde
 
 - La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien (dans la limite de 200 signalements).
 - Les sauvegardes des schémas 1 à 3 restent lisibles (migration testée sur des fichiers figés).
+
+## 0.276.2 — 2026-12-27 — Allemand : packs Nourriture et Nombres A1
+
+- Packs A1 allemand Nourriture et boissons (36 entrées, leçon « möchten ») et Nombres et heure (30 entrées, leçon « l’heure ») avec 12 exercices ; relecture indépendante et aller-retour de traduction faits.
+
+## 0.276.1 — 2026-12-27 — Allemand : pack Famille A1
+
+- Pack A1 Famille en allemand (35 mots et expressions, leçon « haben », 6 exercices) ; relecture indépendante et aller-retour de traduction faits.
 
 ## 0.276.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
 
@@ -17,7 +25,7 @@
 ## 0.274.0 — 2026-12-27 — Signaler une erreur
 
 - Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
-- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (inclus dans la sauvegarde depuis la 0.276.1).
+- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (inclus dans la sauvegarde depuis la 0.276.3).
 
 ## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
 
