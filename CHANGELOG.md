@@ -1,8 +1,16 @@
 # Changelog
 
-## 0.285.25 — 2026-12-27 — Russe : 8 packs B2 (droit, médecine, écologie, numérique, économie, psychologie, art, sport) (langue encore cachée)
+## 0.285.27 — 2026-12-27 — Italien : packs B2 Connecteurs, Adjectifs, Verbes, Abstraits, Expressions
 
-- Huit packs de vocabulaire B2 (environ 200 mots et expressions), relus par deux passes indépendantes (non natives) et vérifiés par aller-retour de traduction à l'aveugle.
+- Cinq packs B2 en italien (98 entrées) ; relus par un agent indépendant. L'italien reste caché.
+
+## 0.285.26 — 2026-12-27 — Allemand B2 : métiers, bâtiments, traditions, pays
+
+- Allemand B2 lot 9 : 4 packs (métiers, bâtiments, traditions, pays), 83 entrées.
+
+## 0.285.25 — 2026-12-27 — Allemand B2 : politique, science, émotions, consommation
+
+- Allemand B2 lot 8 : 4 packs (politique, science, émotions, consommation), 88 entrées.
 
 ## 0.285.24 — 2026-12-27 — Allemand B2 : voiture, langues, histoire, animaux
 
