@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.288.0 — 2026-12-27 — Compte : connexion et déconnexion (aperçu)
+
+- Pages de compte : entrée (Barza assis salue), connexion par code reçu par e-mail ou Google (Apple sur iPhone), création, « Te revoilà », Mon compte, déconnexion et suppression. En aperçu : simulées sur le téléphone, rien n'est envoyé (`COMPTE_OUVERT`).
+- Premier lancement inchangé : la scène d'intro d'abord, avec un lien discret « J'ai déjà un compte » à la fin.
+- Se déconnecter ou supprimer le compte ne touche jamais à la progression.
+- Le prénom « Léo » n'est plus écrit pour tout le monde : c'est celui du compte, ou rien.
+
 ## 0.287.15 — 2026-12-27 — Anglais : 600 mots et expressions au moins par niveau
 
 - Vocabulaire anglais complété : A1 +28, A2 +213, B1 +212, C1 630 (8 packs) et C2 627 (8 packs) ; tous les niveaux A1 à C2 dépassent 600 entrées. Packs relus par des agents indépendants.
