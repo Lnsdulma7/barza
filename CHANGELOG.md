@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.24 — 2026-12-27 — Roumain C2 : vocabulaire
+
+- Vocabulaire roumain C2 : 7 packs, environ 629 entrées, relus par un agent indépendant.
+
 ## 0.287.23 — 2026-12-27 — Allemand A1 : mots et phrases en plus
 
 - Allemand A1 : 3 packs (objets du quotidien, verbes, heure et dates), 70 entrées, relus par un agent indépendant ; A1 dépasse 600 entrées.
