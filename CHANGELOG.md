@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.280.1 — 2026-12-27 — Allemand : packs Travail, Routine et Loisirs A2
+
+- Packs A2 allemand Travail (25 entrées, leçon des modaux), Routine (24, verbes séparables et réfléchis) et Loisirs (27, passé composé avec haben) avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
+
 ## 0.280.0 — 2026-12-27 — Russe : socle et premiers packs (langue encore cachée)
 
 - Le russe n'apparaît pas encore dans l'app (pas dans les langues à apprendre). Socle : dictionnaire orthographique russe pour le contrôle du contenu, typographie, phrases de Barza en russe, thèmes de grammaire.
