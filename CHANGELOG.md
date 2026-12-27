@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.276.0 — 2026-12-27 — Allemand, socle et pack Salutations (masqué)
+
+- Allemand (langue encore cachée : pas dans Réglages) : phrases de Barza en allemand, thèmes de grammaire, lexiques, pack Salutations A1 (50 mots et expressions, leçon « sein », 6 exercices) ; relecture indépendante faite.
+
 ## 0.275.0 — 2026-12-27 — Chargement plus rapide
 
 - Le fichier principal de l'app passe de 5,8 Mo à 2,6 Mo : les packs de contenu (≈ 3 Mo) et les écrans se chargent à la demande, depuis le cache hors-ligne. Aucun changement de design ni de données.
