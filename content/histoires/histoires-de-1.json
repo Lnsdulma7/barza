@@ -1,0 +1,605 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées A1 en allemand (Léo en Allemagne). Texte appris sous `text`. Relecture indépendante (non native) faite.",
+  "stories": [
+    {
+      "id": "hist.a1.de-bremen",
+      "level": "A1",
+      "title": "Léo kommt in Bremen an",
+      "titleFr": "Léo arrive à Brême",
+      "where": {
+        "fr": "Brême"
+      },
+      "ally": "greta",
+      "tags": [
+        "theme:salutations"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la gare"
+          },
+          "text": "Es ist ein sonniger Morgen in Bremen. Léo kommt am [Bahnhof] an. Er hat einen großen [Koffer].",
+          "fr": "C’est un matin ensoleillé à Brême. Léo arrive à la gare. Il a une grande valise."
+        },
+        {
+          "who": "greta",
+          "text": "[Hallo]! Bist du Léo?",
+          "fr": "Salut ! Tu es Léo ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Ja, ich bin Léo. Ich komme aus Frankreich. [Freut mich].",
+          "fr": "Oui, je suis Léo. Je viens de France. Enchanté.",
+          "mood": "content"
+        },
+        {
+          "who": "greta",
+          "text": "Ich heiße Greta. Willkommen in [Bremen]! Hast du [Hunger]?",
+          "fr": "Je m’appelle Greta. Bienvenue à Brême ! Tu as faim ?",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "À la boulangerie"
+          },
+          "text": "Greta geht mit Léo in eine [Bäckerei]. Sie bestellt zwei [Brötchen] und zwei [Kaffee].",
+          "fr": "Greta va avec Léo dans une boulangerie. Elle commande deux petits pains et deux cafés."
+        },
+        {
+          "who": "leo",
+          "text": "[Danke], Greta. Du bist sehr nett.",
+          "fr": "Merci, Greta. Tu es très gentille.",
+          "mood": "content"
+        },
+        {
+          "who": "greta",
+          "text": "Gern geschehen. Morgen fahren wir nach [Hameln].",
+          "fr": "Avec plaisir. Demain, nous allons à Hamelin.",
+          "mood": "parle"
+        }
+      ],
+      "words": {
+        "bahnhof": {
+          "fr": "gare",
+          "ref": "voc.de.lieux.bahnhof"
+        },
+        "koffer": {
+          "fr": "valise",
+          "ref": "voc.de.transports.koffer"
+        },
+        "hallo": {
+          "fr": "salut, bonjour",
+          "ref": "voc.de.salutations.hallo"
+        },
+        "freut mich": {
+          "fr": "enchanté",
+          "ref": "exp.de.salutations.freut-mich"
+        },
+        "bremen": {
+          "fr": "Brême"
+        },
+        "hunger": {
+          "fr": "faim",
+          "ref": "exp.de.nourriture.hunger"
+        },
+        "bäckerei": {
+          "fr": "boulangerie",
+          "ref": "voc.de.lieux.baeckerei"
+        },
+        "brötchen": {
+          "fr": "petits pains",
+          "ref": "voc.de.nourriture.broetchen"
+        },
+        "kaffee": {
+          "fr": "café",
+          "ref": "voc.de.nourriture.kaffee"
+        },
+        "danke": {
+          "fr": "merci",
+          "ref": "voc.de.salutations.danke"
+        },
+        "hameln": {
+          "fr": "Hamelin"
+        }
+      },
+      "questions": [
+        {
+          "q": "Wo kommt Léo an?",
+          "fr": "Où arrive Léo ?",
+          "options": [
+            "Am Bahnhof in Bremen.",
+            "Am Flughafen.",
+            "In einem Hotel.",
+            "In Hameln."
+          ],
+          "proof": "Léo kommt am Bahnhof an"
+        },
+        {
+          "q": "Woher kommt Léo?",
+          "fr": "D’où vient Léo ?",
+          "options": [
+            "Aus Frankreich.",
+            "Aus Bremen.",
+            "Aus Hameln.",
+            "Aus Berlin."
+          ],
+          "proof": "Ich komme aus Frankreich"
+        },
+        {
+          "q": "Wie heißt die Frau am Bahnhof?",
+          "fr": "Comment s’appelle la femme à la gare ?",
+          "options": [
+            "Greta.",
+            "Milena.",
+            "Ingrid.",
+            "Vroni."
+          ],
+          "proof": "Ich heiße Greta"
+        },
+        {
+          "q": "Wohin fahren sie morgen?",
+          "fr": "Où vont-ils demain ?",
+          "options": [
+            "Nach Hameln.",
+            "Nach München.",
+            "Nach Berlin.",
+            "Nach Hause."
+          ],
+          "proof": "Morgen fahren wir nach Hameln"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.de-fruehstueck",
+      "level": "A1",
+      "title": "Das Frühstück bei Emre",
+      "titleFr": "Le petit-déjeuner chez Emre",
+      "where": {
+        "fr": "Hamelin"
+      },
+      "ally": "emre",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la boulangerie"
+          },
+          "text": "Es ist sechs Uhr. In der [Bäckerei] von Emre riecht es nach frischem [Brot].",
+          "fr": "Il est six heures. Dans la boulangerie d’Emre, ça sent le pain frais."
+        },
+        {
+          "who": "emre",
+          "text": "Guten Morgen! Möchtest du ein [Frühstück]?",
+          "fr": "Bonjour ! Tu veux un petit-déjeuner ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Ja, gern. Ich habe [Hunger].",
+          "fr": "Oui, volontiers. J’ai faim.",
+          "mood": "content"
+        },
+        {
+          "who": "emre",
+          "text": "Was möchtest du trinken? Wir haben [Kaffee], [Tee] und [Milch].",
+          "fr": "Que veux-tu boire ? Nous avons du café, du thé et du lait.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Ich nehme einen Tee und ein [Ei].",
+          "fr": "Je prends un thé et un œuf.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "À table"
+          },
+          "text": "Léo isst und trinkt. Das Brot ist noch warm.",
+          "fr": "Léo mange et boit. Le pain est encore chaud."
+        },
+        {
+          "who": "leo",
+          "text": "Das [schmeckt gut]!",
+          "fr": "C’est bon !",
+          "mood": "content"
+        },
+        {
+          "who": "emre",
+          "text": "Danke! Kommst du morgen wieder?",
+          "fr": "Merci ! Tu reviens demain ?",
+          "mood": "parle"
+        }
+      ],
+      "words": {
+        "bäckerei": {
+          "fr": "boulangerie",
+          "ref": "voc.de.lieux.baeckerei"
+        },
+        "brot": {
+          "fr": "pain",
+          "ref": "voc.de.nourriture.brot"
+        },
+        "frühstück": {
+          "fr": "petit-déjeuner",
+          "ref": "voc.de.nourriture.fruehstueck"
+        },
+        "hunger": {
+          "fr": "faim",
+          "ref": "exp.de.nourriture.hunger"
+        },
+        "kaffee": {
+          "fr": "café",
+          "ref": "voc.de.nourriture.kaffee"
+        },
+        "tee": {
+          "fr": "thé",
+          "ref": "voc.de.nourriture.tee"
+        },
+        "milch": {
+          "fr": "lait",
+          "ref": "voc.de.nourriture.milch"
+        },
+        "ei": {
+          "fr": "œuf",
+          "ref": "voc.de.nourriture.ei"
+        },
+        "schmeckt gut": {
+          "fr": "c’est bon",
+          "ref": "exp.de.nourriture.schmeckt"
+        }
+      },
+      "questions": [
+        {
+          "q": "Wo ist Léo?",
+          "fr": "Où est Léo ?",
+          "options": [
+            "In der Bäckerei.",
+            "Im Supermarkt.",
+            "Im Restaurant.",
+            "Zu Hause."
+          ],
+          "proof": "In der Bäckerei von Emre"
+        },
+        {
+          "q": "Was trinkt Léo?",
+          "fr": "Que boit Léo ?",
+          "options": [
+            "Tee.",
+            "Kaffee.",
+            "Milch.",
+            "Saft."
+          ],
+          "proof": "Ich nehme einen Tee"
+        },
+        {
+          "q": "Wie ist das Brot?",
+          "fr": "Comment est le pain ?",
+          "options": [
+            "Warm.",
+            "Kalt.",
+            "Alt.",
+            "Klein."
+          ],
+          "proof": "Das Brot ist noch warm"
+        },
+        {
+          "q": "Was sagt Léo über das Essen?",
+          "fr": "Que dit Léo du repas ?",
+          "options": [
+            "Es schmeckt gut.",
+            "Es ist zu kalt.",
+            "Es ist zu teuer.",
+            "Es ist zu klein."
+          ],
+          "proof": "Das schmeckt gut"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.de-wetter",
+      "level": "A1",
+      "title": "Schnee im Harz",
+      "titleFr": "De la neige dans le Harz",
+      "where": {
+        "fr": "Le Harz"
+      },
+      "ally": "ingrid",
+      "tags": [
+        "theme:meteo"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Dans le Harz"
+          },
+          "text": "Léo ist im Harz. Es ist [Winter], und es ist sehr [kalt]. Es liegt viel [Schnee].",
+          "fr": "Léo est dans le Harz. C’est l’hiver, et il fait très froid. Il y a beaucoup de neige."
+        },
+        {
+          "who": "ingrid",
+          "text": "Willkommen im Harz! Heute ist es sehr kalt.",
+          "fr": "Bienvenue dans le Harz ! Aujourd’hui, il fait très froid.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "[Wie ist das Wetter] morgen?",
+          "fr": "Quel temps fera-t-il demain ?",
+          "mood": "pensif"
+        },
+        {
+          "who": "ingrid",
+          "text": "Morgen scheint die [Sonne]. Aber der [Wind] ist stark.",
+          "fr": "Demain, le soleil brille. Mais le vent est fort.",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "Sur le Brocken"
+          },
+          "text": "Der kleine Zug fährt auf den Berg. Oben sieht man den [Himmel] und viele [Wolken].",
+          "fr": "Le petit train monte sur la montagne. En haut, on voit le ciel et beaucoup de nuages."
+        },
+        {
+          "who": "leo",
+          "text": "Wie schön! Aber ich brauche eine [Mütze].",
+          "fr": "Comme c’est beau ! Mais j’ai besoin d’un bonnet.",
+          "mood": "surpris"
+        },
+        {
+          "who": "ingrid",
+          "text": "Hier, nimm meine Mütze. Es ist kalt!",
+          "fr": "Tiens, prends mon bonnet. Il fait froid !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "winter": {
+          "fr": "hiver",
+          "ref": "voc.de.meteo.winter"
+        },
+        "kalt": {
+          "fr": "froid",
+          "ref": "voc.de.meteo.kalt"
+        },
+        "schnee": {
+          "fr": "neige",
+          "ref": "voc.de.meteo.schnee"
+        },
+        "wie ist das wetter": {
+          "fr": "quel temps fait-il",
+          "ref": "exp.de.meteo.wie-ist-wetter"
+        },
+        "sonne": {
+          "fr": "soleil",
+          "ref": "voc.de.meteo.sonne"
+        },
+        "wind": {
+          "fr": "vent",
+          "ref": "voc.de.meteo.wind"
+        },
+        "himmel": {
+          "fr": "ciel",
+          "ref": "voc.de.meteo.himmel"
+        },
+        "wolken": {
+          "fr": "nuages",
+          "ref": "voc.de.meteo.wolke"
+        },
+        "mütze": {
+          "fr": "bonnet",
+          "ref": "voc.de.vetements.muetze"
+        }
+      },
+      "questions": [
+        {
+          "q": "Welche Jahreszeit ist es?",
+          "fr": "Quelle saison est-ce ?",
+          "options": [
+            "Winter.",
+            "Sommer.",
+            "Frühling.",
+            "Herbst."
+          ],
+          "proof": "Es ist Winter"
+        },
+        {
+          "q": "Wie ist das Wetter morgen?",
+          "fr": "Quel temps fera-t-il demain ?",
+          "options": [
+            "Die Sonne scheint.",
+            "Es regnet.",
+            "Es schneit.",
+            "Es gibt Gewitter."
+          ],
+          "proof": "Morgen scheint die Sonne"
+        },
+        {
+          "q": "Was sieht man oben auf dem Berg?",
+          "fr": "Que voit-on en haut de la montagne ?",
+          "options": [
+            "Den Himmel und viele Wolken.",
+            "Ein Dorf.",
+            "Einen Fluss.",
+            "Ein Restaurant."
+          ],
+          "proof": "den Himmel und viele Wolken"
+        },
+        {
+          "q": "Was gibt Ingrid Léo?",
+          "fr": "Que donne Ingrid à Léo ?",
+          "options": [
+            "Ihre Mütze.",
+            "Ihre Jacke.",
+            "Ihren Schal.",
+            "Ihre Tasche."
+          ],
+          "proof": "nimm meine Mütze"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.de-familie",
+      "level": "A1",
+      "title": "Die Familie von Vroni",
+      "titleFr": "La famille de Vroni",
+      "where": {
+        "fr": "Bavière"
+      },
+      "ally": "vroni",
+      "tags": [
+        "theme:famille"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Le refuge"
+          },
+          "text": "Vroni hat eine kleine [Hütte] in den Bergen. Heute kommt ihre [Familie] zu Besuch.",
+          "fr": "Vroni a un petit refuge dans les montagnes. Aujourd’hui, sa famille vient lui rendre visite."
+        },
+        {
+          "who": "vroni",
+          "text": "Das ist mein [Bruder]. Er heißt Jonas.",
+          "fr": "Voici mon frère. Il s’appelle Jonas.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Freut mich! Hast du auch eine [Schwester]?",
+          "fr": "Enchanté ! Tu as aussi une sœur ?",
+          "mood": "content"
+        },
+        {
+          "who": "vroni",
+          "text": "Ja, aber sie wohnt in Wien. Meine [Eltern] wohnen hier im [Haus] unten.",
+          "fr": "Oui, mais elle habite à Vienne. Mes parents habitent ici, dans la maison en bas.",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "Le repas"
+          },
+          "text": "Alle sitzen am [Tisch]. Die [Oma] bringt eine [Suppe].",
+          "fr": "Tout le monde est assis à table. La grand-mère apporte une soupe."
+        },
+        {
+          "who": "leo",
+          "text": "Das ist eine schöne Familie!",
+          "fr": "C’est une belle famille !",
+          "mood": "content"
+        },
+        {
+          "who": "vroni",
+          "text": "Danke! Du gehörst jetzt auch dazu.",
+          "fr": "Merci ! Tu en fais partie maintenant.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "hütte": {
+          "fr": "refuge"
+        },
+        "familie": {
+          "fr": "famille",
+          "ref": "voc.de.famille.familie"
+        },
+        "bruder": {
+          "fr": "frère",
+          "ref": "voc.de.famille.bruder"
+        },
+        "schwester": {
+          "fr": "sœur",
+          "ref": "voc.de.famille.schwester"
+        },
+        "eltern": {
+          "fr": "parents",
+          "ref": "voc.de.famille.eltern"
+        },
+        "haus": {
+          "fr": "maison",
+          "ref": "voc.de.maison.haus"
+        },
+        "tisch": {
+          "fr": "table",
+          "ref": "voc.de.maison.tisch"
+        },
+        "oma": {
+          "fr": "grand-mère",
+          "ref": "voc.de.famille.oma"
+        },
+        "suppe": {
+          "fr": "soupe",
+          "ref": "voc.de.nourriture.suppe"
+        }
+      },
+      "questions": [
+        {
+          "q": "Wo hat Vroni ihre Hütte?",
+          "fr": "Où Vroni a-t-elle son refuge ?",
+          "options": [
+            "In den Bergen.",
+            "In Bremen.",
+            "Am Meer.",
+            "In Köln."
+          ],
+          "proof": "in den Bergen"
+        },
+        {
+          "q": "Wie heißt der Bruder?",
+          "fr": "Comment s’appelle le frère ?",
+          "options": [
+            "Jonas.",
+            "Emre.",
+            "Jochen.",
+            "Max."
+          ],
+          "proof": "Er heißt Jonas"
+        },
+        {
+          "q": "Wo wohnt die Schwester?",
+          "fr": "Où habite la sœur ?",
+          "options": [
+            "In Wien.",
+            "In Bremen.",
+            "Im Haus unten.",
+            "In Berlin."
+          ],
+          "proof": "sie wohnt in Wien"
+        },
+        {
+          "q": "Was bringt die Oma?",
+          "fr": "Qu’apporte la grand-mère ?",
+          "options": [
+            "Eine Suppe.",
+            "Einen Kuchen.",
+            "Ein Brot.",
+            "Einen Salat."
+          ],
+          "proof": "bringt eine Suppe"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}
