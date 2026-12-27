@@ -1,9 +1,13 @@
 # Changelog
 
-## 0.288.5 — 2026-12-27 — Nouvelle icône de l'app
+## 0.288.6 — 2026-12-27 — Nouvelle icône de l'app
 
 - Icône : Barza en buste sur une tache de papier corail et un fond jaune, comme sur les planches des stores (choix de Léo). PWA, Android et iOS, générées par `npm run icons`.
 - La pastille des notifications ne change pas.
+
+## 0.288.5 — 2026-12-27 — Allemand C2 : premières locutions soutenues
+
+- Allemand : 54 entrées C2 (locutions, tournures soutenues, connecteurs rares). Relecture indépendante (agent relecteur, non natif).
 
 ## 0.288.4 — 2026-12-27 — Allemand B1 : redewendungen du quotidien
 
