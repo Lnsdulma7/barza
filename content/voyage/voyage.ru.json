@@ -1,0 +1,718 @@
+{
+  "version": "0.1.0",
+  "lang": "ru",
+  "title": "Le voyage à travers la Russie",
+  "reviewNote": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle) le 2026-12-27 ; corrections appliquées.",
+  "note": "Voyage du monde russe (folklore de Russie, 8 étapes et 6 alliés tirés des maquettes figées par Léo le 2026-12-23). Répliques en russe standard, tutoiement (vouvoiement chez Olga), niveau A2, à relire par un relecteur indépendant (non natif). Règles de sensibilité : mondes/russe/monde-russe.md. Les seuils d’XP sont ceux du voyage roumain.",
+  "reviewedAt": "2026-12-27",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "mikhailovskoe",
+      "name": "Mikhaïlovskoïe",
+      "xp": 0,
+      "tagline": {
+        "fr": "le chêne du conte",
+        "en": "the tale oak"
+      },
+      "intro": {
+        "fr": "Mikhaïlovskoïe, près de Pskov. Un grand chêne, un chat qui parle, et Timofeï qui te tend un livre : ici commence la recherche de ton frère.",
+        "en": "Mikhailovskoye, near Pskov. A big oak, a talking cat, and Timofei hands you a book: this is where the search for your brother begins."
+      },
+      "allies": [
+        "timofei"
+      ],
+      "greeting": {
+        "text": "Привет! Я Тимофей. Я археолог.",
+        "fr": "Salut ! Je suis Timofeï. Je suis archéologue.",
+        "en": "Hi! I am Timofei. I am an archaeologist.",
+        "ally": "timofei"
+      },
+      "culture": {
+        "icon": "ru-kot",
+        "title": {
+          "fr": "Le livre des contes",
+          "en": "The book of tales"
+        },
+        "sub": {
+          "fr": "le chêne, la chaîne d’or et le chat savant",
+          "en": "the oak, the golden chain and the learned cat"
+        }
+      },
+      "boss": {
+        "id": "leshi",
+        "name": "Le Léchi",
+        "topic": {
+          "fr": "Le Nord · comparatifs",
+          "en": "The North · comparatives"
+        }
+      }
+    },
+    {
+      "id": "novgorod",
+      "name": "Novgorod",
+      "xp": 1500,
+      "tagline": {
+        "fr": "le lac Ilmen et les lettres d’écorce",
+        "en": "Lake Ilmen and the bark letters"
+      },
+      "intro": {
+        "fr": "Novgorod, au bord du lac Ilmen. Timofeï te montre des lettres d’écorce de bouleau et joue des gousli devant l’eau.",
+        "en": "Novgorod, on the shore of Lake Ilmen. Timofei shows you birch-bark letters and plays the gusli by the water."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Привет! Я Тимофей. Я археолог.",
+        "fr": "Salut ! Je suis Timofeï. Je suis archéologue.",
+        "en": "Hi! I am Timofei. I am an archaeologist.",
+        "ally": "timofei"
+      },
+      "culture": {
+        "icon": "ru-morskoy",
+        "title": {
+          "fr": "Les gousli du Tsar des eaux",
+          "en": "The gusli of the Sea Tsar"
+        },
+        "sub": {
+          "fr": "le lac Ilmen et la musique de l’eau",
+          "en": "Lake Ilmen and the music of the water"
+        }
+      },
+      "boss": {
+        "id": "domovoi",
+        "name": "Le Domovoï",
+        "topic": {
+          "fr": "Partout · possessifs",
+          "en": "Everywhere · possessives"
+        }
+      }
+    },
+    {
+      "id": "koukoboi",
+      "name": "Koukoboï",
+      "xp": 4000,
+      "tagline": {
+        "fr": "la cabane aux pattes de poule",
+        "en": "the hut on chicken legs"
+      },
+      "intro": {
+        "fr": "Koukoboï, au fond de la forêt. Zoïa t’offre du thé au samovar avant que tu passes devant la cabane de Baba Yaga.",
+        "en": "Kukoboy, deep in the forest. Zoya offers you samovar tea before you pass Baba Yaga’s hut."
+      },
+      "allies": [
+        "zoia"
+      ],
+      "greeting": {
+        "text": "Здравствуй, милая! Я Зоя. Садись, пей чай.",
+        "fr": "Bonjour, ma chère ! Je suis Zoïa. Assieds-toi, bois du thé.",
+        "en": "Hello, dear! I am Zoya. Sit down, have some tea.",
+        "ally": "zoia"
+      },
+      "culture": {
+        "icon": "ru-yaga",
+        "title": {
+          "fr": "La cabane de Baba Yaga",
+          "en": "Baba Yaga’s hut"
+        },
+        "sub": {
+          "fr": "une maison sur des pattes de poule",
+          "en": "a house on chicken legs"
+        }
+      },
+      "boss": {
+        "id": "kikimora",
+        "name": "La Kikimora",
+        "topic": {
+          "fr": "Viatka · verbes en -ся",
+          "en": "Vyatka · verbs in -ся"
+        }
+      }
+    },
+    {
+      "id": "kostroma",
+      "name": "Kostroma",
+      "xp": 8000,
+      "tagline": {
+        "fr": "la Volga gelée",
+        "en": "the frozen Volga"
+      },
+      "intro": {
+        "fr": "Kostroma, au bord de la Volga gelée. Arina patine en riant et te propose de glisser avec elle.",
+        "en": "Kostroma, on the shore of the frozen Volga. Arina skates, laughing, and asks you to glide with her."
+      },
+      "allies": [
+        "arina"
+      ],
+      "greeting": {
+        "text": "Привет! Меня зовут Арина. Я катаюсь на коньках.",
+        "fr": "Salut ! Je m’appelle Arina. Je fais du patin à glace.",
+        "en": "Hi! My name is Arina. I go ice skating.",
+        "ally": "arina"
+      },
+      "culture": {
+        "icon": "ru-snegurka",
+        "title": {
+          "fr": "Le kokochnik de la Fille de neige",
+          "en": "The Snow Maiden’s kokoshnik"
+        },
+        "sub": {
+          "fr": "le froid, la glace et la fête d’hiver",
+          "en": "the cold, the ice and the winter festival"
+        }
+      },
+      "boss": {
+        "id": "morozko",
+        "name": "Morozko",
+        "topic": {
+          "fr": "Vologda · phrases sans sujet",
+          "en": "Vologda · subjectless sentences"
+        }
+      }
+    },
+    {
+      "id": "palekh",
+      "name": "Palekh",
+      "xp": 13000,
+      "tagline": {
+        "fr": "les boîtes de laque",
+        "en": "the lacquer boxes"
+      },
+      "intro": {
+        "fr": "Palekh, village des boîtes de laque noires et dorées. Rinat joue de l’accordéon pour toi.",
+        "en": "Palekh, village of black and gold lacquer boxes. Rinat plays the accordion for you."
+      },
+      "allies": [
+        "rinat"
+      ],
+      "greeting": {
+        "text": "Добрый день! Я Ринат. Я играю на гармошке.",
+        "fr": "Bonjour ! Je suis Rinat. Je joue de l’accordéon.",
+        "en": "Good afternoon! I am Rinat. I play the accordion.",
+        "ally": "rinat"
+      },
+      "culture": {
+        "icon": "ru-jar",
+        "title": {
+          "fr": "La plume de l’Oiseau de feu",
+          "en": "The Firebird’s feather"
+        },
+        "sub": {
+          "fr": "les boîtes de laque noires et dorées",
+          "en": "the black and gold lacquer boxes"
+        }
+      },
+      "boss": {
+        "id": "kolobok",
+        "name": "Kolobok",
+        "topic": {
+          "fr": "La Volga · préfixes de mouvement",
+          "en": "The Volga · motion prefixes"
+        }
+      }
+    },
+    {
+      "id": "oural",
+      "name": "Oural",
+      "xp": 19000,
+      "tagline": {
+        "fr": "la montagne de cuivre et de malachite",
+        "en": "the mountain of copper and malachite"
+      },
+      "intro": {
+        "fr": "L’Oural, à Polevskoï, près de l’ancienne mine. Olga te montre des pierres vertes, la malachite.",
+        "en": "The Urals, at Polevskoy, near the old mine. Olga shows you green stones: malachite."
+      },
+      "allies": [
+        "olga"
+      ],
+      "greeting": {
+        "text": "Здравствуйте! Я Ольга. Я геолог.",
+        "fr": "Bonjour ! Je suis Olga. Je suis géologue.",
+        "en": "Hello! I am Olga. I am a geologist.",
+        "ally": "olga"
+      },
+      "culture": {
+        "icon": "ru-khoziaika",
+        "title": {
+          "fr": "La malachite de la Maîtresse",
+          "en": "The Mistress’s malachite"
+        },
+        "sub": {
+          "fr": "la mine de cuivre et les lézards",
+          "en": "the copper mine and the lizards"
+        }
+      },
+      "boss": {
+        "id": "liagouchka",
+        "name": "La Princesse grenouille",
+        "topic": {
+          "fr": "Chadrinsk · futur",
+          "en": "Shadrinsk · future tense"
+        }
+      }
+    },
+    {
+      "id": "iakoutie",
+      "name": "Iakoutie",
+      "xp": 26000,
+      "tagline": {
+        "fr": "le pôle du froid",
+        "en": "the cold pole"
+      },
+      "intro": {
+        "fr": "Iakoutie, à Oïmiakon, l’un des endroits les plus froids du monde. Aïal pêche sous la glace et te prête un habit de fourrure.",
+        "en": "Yakutia, at Oymyakon, one of the coldest places on Earth. Ayal fishes under the ice and lends you a fur suit."
+      },
+      "allies": [
+        "aial"
+      ],
+      "greeting": {
+        "text": "Привет! Я Аял. Я рыбак. Я ловлю рыбу подо льдом.",
+        "fr": "Salut ! Je suis Aïal. Je suis pêcheur. Je pêche sous la glace.",
+        "en": "Hi! I am Ayal. I am a fisherman. I catch fish under the ice.",
+        "ally": "aial"
+      },
+      "culture": {
+        "icon": "ru-byk",
+        "title": {
+          "fr": "Les cornes du Taureau du froid",
+          "en": "The horns of the Bull of Cold"
+        },
+        "sub": {
+          "fr": "quand elles cassent, l’hiver finit",
+          "en": "when they break, winter ends"
+        }
+      },
+      "boss": {
+        "id": "emelia",
+        "name": "Émélia",
+        "topic": {
+          "fr": "Iaroslavl · vouloir et pouvoir",
+          "en": "Yaroslavl · wanting and being able"
+        }
+      }
+    },
+    {
+      "id": "bouiane",
+      "name": "Bouïane",
+      "xp": 34000,
+      "tagline": {
+        "fr": "l’île des contes",
+        "en": "the island of tales"
+      },
+      "intro": {
+        "fr": "Bouïane, l’île des contes, au bout de la route. Aïal t’y accompagne : ton frère est tout près.",
+        "en": "Buyan, the island of tales, at the end of the road. Ayal comes with you: your brother is very close."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Привет! Я Аял. Я рыбак. Я ловлю рыбу подо льдом.",
+        "fr": "Salut ! Je suis Aïal. Je suis pêcheur. Je pêche sous la glace.",
+        "en": "Hi! I am Ayal. I am a fisherman. I catch fish under the ice.",
+        "ally": "aial"
+      },
+      "culture": {
+        "icon": "ru-kochtchei",
+        "title": {
+          "fr": "L’œuf et l’aiguille",
+          "en": "The egg and the needle"
+        },
+        "sub": {
+          "fr": "la mort de Kochtcheï, cachée dans une aiguille",
+          "en": "Koschei’s death, hidden in a needle"
+        }
+      },
+      "boss": {
+        "id": "shurale",
+        "name": "Chouralé",
+        "topic": {
+          "fr": "Tatarstan · heure et dates",
+          "en": "Tatarstan · time and dates"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "timofei",
+      "name": "Timofeï",
+      "age": {
+        "fr": "27 ans",
+        "en": "27 years old"
+      },
+      "place": {
+        "fr": "Pskov et Novgorod",
+        "en": "Pskov and Novgorod"
+      },
+      "bio": {
+        "fr": "Archéologue, il lit les lettres d’écorce de bouleau. Calme et curieux.",
+        "en": "An archaeologist, he reads birch-bark letters. Calm and curious."
+      },
+      "register": {
+        "fr": "Oral simple et poli",
+        "en": "Simple, polite speech"
+      },
+      "grammar": {
+        "fr": "Présent, être absent, это",
+        "en": "Present tense, the missing verb \"to be\", это"
+      },
+      "themes": {
+        "fr": "Livres, lettres d’écorce, fouilles, thé",
+        "en": "Books, bark letters, digs, tea"
+      },
+      "voice": {
+        "pitch": 1.0,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Привет! Я Тимофей. Я археолог.",
+          "fr": "Salut ! Je suis Timofeï. Je suis archéologue.",
+          "en": "Hi! I am Timofei. I am an archaeologist."
+        },
+        {
+          "text": "Это берёста. На ней есть буквы.",
+          "fr": "C’est de l’écorce de bouleau. Il y a des lettres dessus.",
+          "en": "This is birch bark. There are letters on it."
+        },
+        {
+          "text": "В Михайловском есть большой дуб. Там живёт Кот учёный.",
+          "fr": "À Mikhaïlovskoïe, il y a un grand chêne. Le Chat savant y vit.",
+          "en": "In Mikhailovskoye there is a big oak. The Learned Cat lives there."
+        },
+        {
+          "text": "Тебе нужна помощь? Я люблю читать старые письма.",
+          "fr": "Tu as besoin d’aide ? J’aime lire les vieilles lettres.",
+          "en": "Do you need help? I like reading old letters."
+        },
+        {
+          "text": "Большая птица летит к озеру. Она спешит.",
+          "fr": "Un grand oiseau vole vers le lac. Il est pressé.",
+          "en": "A big bird is flying toward the lake. It is in a hurry."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "zoia",
+      "name": "Zoïa",
+      "age": {
+        "fr": "70 ans",
+        "en": "70 years old"
+      },
+      "place": {
+        "fr": "Koukoboï",
+        "en": "Kukoboy"
+      },
+      "bio": {
+        "fr": "Grand-mère au samovar toujours chaud. Elle t’appelle « ma chère » et veut que tu manges.",
+        "en": "A grandmother whose samovar is always hot. She calls you \"dear\" and wants you to eat."
+      },
+      "register": {
+        "fr": "Oral doux, un peu ancien",
+        "en": "Gentle, slightly old-fashioned speech"
+      },
+      "grammar": {
+        "fr": "Présent, impératif simple, lieu",
+        "en": "Present tense, simple imperative, place"
+      },
+      "themes": {
+        "fr": "Thé, samovar, cuisine, forêt",
+        "en": "Tea, samovar, cooking, forest"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Здравствуй, милая! Я Зоя. Садись, пей чай.",
+          "fr": "Bonjour, ma chère ! Je suis Zoïa. Assieds-toi, bois du thé.",
+          "en": "Hello, dear! I am Zoya. Sit down, have some tea."
+        },
+        {
+          "text": "Самовар уже горячий. Вот баранки.",
+          "fr": "Le samovar est déjà chaud. Voilà des baranki (petits pains en anneau).",
+          "en": "The samovar is already hot. Here are some bagels."
+        },
+        {
+          "text": "Вон там изба на курьих ножках. Это дом Бабы-яги.",
+          "fr": "Là-bas, une cabane sur des pattes de poule. C’est la maison de Baba Yaga.",
+          "en": "Over there is a hut on chicken legs. It is Baba Yaga’s house."
+        },
+        {
+          "text": "Не бойся. Баба-яга строгая, но добрая.",
+          "fr": "N’aie pas peur. Baba Yaga est sévère, mais gentille.",
+          "en": "Don’t be afraid. Baba Yaga is strict, but kind."
+        },
+        {
+          "text": "Твой брат был здесь. Он пошёл дальше.",
+          "fr": "Ton frère est passé ici. Il est parti plus loin.",
+          "en": "Your brother was here. He went on."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "arina",
+      "name": "Arina",
+      "age": {
+        "fr": "19 ans",
+        "en": "19 years old"
+      },
+      "place": {
+        "fr": "Kostroma",
+        "en": "Kostroma"
+      },
+      "bio": {
+        "fr": "Patineuse, elle glisse sur la Volga dès qu’elle gèle. Rieuse et rapide.",
+        "en": "A skater, she glides on the Volga as soon as it freezes. Cheerful and quick."
+      },
+      "register": {
+        "fr": "Oral jeune et vif",
+        "en": "Young, lively speech"
+      },
+      "grammar": {
+        "fr": "Passé, aspects, tutoiement",
+        "en": "Past tense, aspects, informal \"you\""
+      },
+      "themes": {
+        "fr": "Patin, glace, fête d’hiver, amis",
+        "en": "Skating, ice, winter festival, friends"
+      },
+      "voice": {
+        "pitch": 1.15,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Привет! Меня зовут Арина. Я катаюсь на коньках.",
+          "fr": "Salut ! Je m’appelle Arina. Je fais du patin à glace.",
+          "en": "Hi! My name is Arina. I go ice skating."
+        },
+        {
+          "text": "Волга замёрзла. Лёд очень гладкий.",
+          "fr": "La Volga est gelée. La glace est très lisse.",
+          "en": "The Volga has frozen. The ice is very smooth."
+        },
+        {
+          "text": "В Костроме живёт Снегурочка. Она любит холод.",
+          "fr": "À Kostroma vit la Fille de neige. Elle aime le froid.",
+          "en": "The Snow Maiden lives in Kostroma. She loves the cold."
+        },
+        {
+          "text": "Хочешь попробовать? Держи мою руку!",
+          "fr": "Tu veux essayer ? Prends ma main !",
+          "en": "Want to try? Hold my hand!"
+        },
+        {
+          "text": "Вчера я видела большую птицу. Она летела в Палех.",
+          "fr": "Hier, j’ai vu un grand oiseau. Il volait vers Palekh.",
+          "en": "Yesterday I saw a big bird. It was flying to Palekh."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "rinat",
+      "name": "Rinat",
+      "age": {
+        "fr": "45 ans",
+        "en": "45 years old"
+      },
+      "place": {
+        "fr": "Palekh",
+        "en": "Palekh"
+      },
+      "bio": {
+        "fr": "Accordéoniste venu de Kazan, il joue aux mariages. Chaleureux et blagueur.",
+        "en": "An accordionist from Kazan, he plays at weddings. Warm and joking."
+      },
+      "register": {
+        "fr": "Oral chaleureux",
+        "en": "Warm speech"
+      },
+      "grammar": {
+        "fr": "Génitif, pluriels, quantités",
+        "en": "Genitive, plurals, quantities"
+      },
+      "themes": {
+        "fr": "Musique, mariage, boîtes de laque, Kazan",
+        "en": "Music, weddings, lacquer boxes, Kazan"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Добрый день! Я Ринат. Я играю на гармошке.",
+          "fr": "Bonjour ! Je suis Rinat. Je joue de l’accordéon.",
+          "en": "Good afternoon! I am Rinat. I play the accordion."
+        },
+        {
+          "text": "Я родом из Казани. Сейчас я живу в Палехе.",
+          "fr": "Je suis originaire de Kazan. Maintenant j’habite à Palekh.",
+          "en": "I am from Kazan. Now I live in Palekh."
+        },
+        {
+          "text": "В Палехе рисуют на шкатулках. Они чёрные и золотые.",
+          "fr": "À Palekh, on peint sur des boîtes. Elles sont noires et dorées.",
+          "en": "In Palekh, people paint on boxes. They are black and gold."
+        },
+        {
+          "text": "Послушай мою мелодию. Она весёлая!",
+          "fr": "Écoute ma mélodie. Elle est joyeuse !",
+          "en": "Listen to my tune. It is cheerful!"
+        },
+        {
+          "text": "Жар-птица прилетает по ночам. Она берёт золотые яблоки.",
+          "fr": "L’Oiseau de feu vient la nuit. Il prend des pommes d’or.",
+          "en": "The Firebird comes at night. It takes golden apples."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "olga",
+      "name": "Olga",
+      "age": {
+        "fr": "52 ans",
+        "en": "52 years old"
+      },
+      "place": {
+        "fr": "Oural",
+        "en": "The Urals"
+      },
+      "bio": {
+        "fr": "Géologue, elle connaît chaque pierre de la montagne. Sérieuse mais pleine d’humour.",
+        "en": "A geologist, she knows every stone of the mountain. Serious but humorous."
+      },
+      "register": {
+        "fr": "Oral poli, précis",
+        "en": "Polite, precise speech"
+      },
+      "grammar": {
+        "fr": "Datif, instrumental, vouvoiement",
+        "en": "Dative, instrumental, formal \"you\""
+      },
+      "themes": {
+        "fr": "Pierres, mine, cuivre, montagne",
+        "en": "Stones, mine, copper, mountain"
+      },
+      "voice": {
+        "pitch": 0.85,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Здравствуйте! Я Ольга. Я геолог.",
+          "fr": "Bonjour ! Je suis Olga. Je suis géologue.",
+          "en": "Hello! I am Olga. I am a geologist."
+        },
+        {
+          "text": "Смотрите, это малахит. Он зелёный, как трава.",
+          "fr": "Regardez, c’est de la malachite. Elle est verte comme l’herbe.",
+          "en": "Look, this is malachite. It is green like grass."
+        },
+        {
+          "text": "На Урале много камней. Я знаю каждый камень.",
+          "fr": "Dans l’Oural, il y a beaucoup de pierres. Je connais chaque pierre.",
+          "en": "There are many stones in the Urals. I know every stone."
+        },
+        {
+          "text": "Хозяйка Медной горы хранит медь. У неё есть ящерицы.",
+          "fr": "La Maîtresse de la montagne garde le cuivre. Elle a des lézards.",
+          "en": "The Mistress of the Copper Mountain guards the copper. She has lizards."
+        },
+        {
+          "text": "Не ходите в шахту ночью. Там темно.",
+          "fr": "N’entrez pas dans la mine la nuit. Il y fait noir.",
+          "en": "Do not go into the mine at night. It is dark there."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "aial",
+      "name": "Aïal",
+      "age": {
+        "fr": "33 ans",
+        "en": "33 years old"
+      },
+      "place": {
+        "fr": "Iakoutie",
+        "en": "Yakutia"
+      },
+      "bio": {
+        "fr": "Pêcheur sous la glace, il porte un habit de fourrure. Calme, il parle peu mais juste.",
+        "en": "An ice fisherman in a fur suit. Calm, he speaks little but well."
+      },
+      "register": {
+        "fr": "Oral court et calme",
+        "en": "Short, calm speech"
+      },
+      "grammar": {
+        "fr": "Verbes de mouvement, conditionnel",
+        "en": "Verbs of motion, conditional"
+      },
+      "themes": {
+        "fr": "Pêche, froid, fourrure, île",
+        "en": "Fishing, cold, fur, island"
+      },
+      "voice": {
+        "pitch": 1.05,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Привет! Я Аял. Я рыбак. Я ловлю рыбу подо льдом.",
+          "fr": "Salut ! Je suis Aïal. Je suis pêcheur. Je pêche sous la glace.",
+          "en": "Hi! I am Ayal. I am a fisherman. I catch fish under the ice."
+        },
+        {
+          "text": "В Якутии очень холодно. Но мне тепло.",
+          "fr": "En Iakoutie, il fait très froid. Mais moi, j’ai chaud.",
+          "en": "It is very cold in Yakutia. But I am warm."
+        },
+        {
+          "text": "Это мой тёплый костюм. Он из меха.",
+          "fr": "C’est mon habit chaud. Il est en fourrure.",
+          "en": "This is my warm suit. It is made of fur."
+        },
+        {
+          "text": "Бык Холода живёт в Оймяконе. Когда его рог ломается, зима кончается.",
+          "fr": "Le Taureau du froid vit à Oïmiakon. Quand sa corne casse, l’hiver finit.",
+          "en": "The Bull of Cold lives in Oymyakon. When his horn breaks, winter ends."
+        },
+        {
+          "text": "Твой брат уже недалеко. Иди на остров!",
+          "fr": "Ton frère n’est plus loin. Va vers l’île !",
+          "en": "Your brother is not far now. Go to the island!"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}
