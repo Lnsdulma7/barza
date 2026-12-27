@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
@@ -370,6 +371,7 @@
           <span class="small13 muted">{t('exercices.ratesReviennent')}</span>
         {/if}
         <button class="btn block big-btn" onclick={next}>{t('exercices.continuer')}</button>
+        <SignalerLien ctx={{ ecran: 'jour:' + ex.kind, itemId: 'itemId' in ex ? ex.itemId : undefined, prompt: 'prompt' in ex ? ex.prompt : undefined, attendu: expected(ex) || undefined, donnee: typed || undefined }} />
       </div>
     {:else if ex.kind !== 'paires'}
       <button class="btn block big-btn" disabled={!ready} onclick={validate}>{t('exercices.valider')}</button>

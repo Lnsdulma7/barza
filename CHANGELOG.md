@@ -1,10 +1,15 @@
 # Changelog
 
-## 0.274.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
+## 0.275.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
 
 - Les 4 032 textes de l'interface existent maintenant en espagnol, allemand, italien, russe et roumain ; la langue se choisit dans Réglages et au premier lancement. Seule la langue choisie est téléchargée.
 - Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
 - Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
+
+## 0.274.0 — 2026-12-27 — Signaler une erreur
+
+- Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
+- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (non inclus dans la sauvegarde).
 
 ## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
 

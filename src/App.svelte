@@ -7,6 +7,7 @@
   import { route } from './ui/router.svelte'
   import TabBar from './ui/TabBar.svelte'
   import UpdatePrompt from './ui/UpdatePrompt.svelte'
+  import SignalerFeuille from './ui/signalement/SignalerFeuille.svelte'
   import GelInfo from './ui/xp/GelInfo.svelte'
   import { openGel } from './ui/gel.svelte'
   import Accueil from './ui/screens/Accueil.svelte'
@@ -343,6 +344,7 @@
 {/if}
 
 <UpdatePrompt />
+<SignalerFeuille />
 <GelInfo />
 
 <style>
