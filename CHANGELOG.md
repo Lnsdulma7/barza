@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.287.16 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+## 0.287.17 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
 
 - Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
+
+## 0.287.16 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire
+
+- Vocabulaire roumain A1 : 17 packs (salutations, nombres, couleurs, temps, famille, nourriture, maison, corps, vêtements, animaux, météo, ville, transports, verbes, mots utiles), 656 entrées, relues par un agent indépendant ; niveaux A1, A2 et C2 ajoutés au filtre de Mes cartes.
 
 ## 0.287.15 — 2026-12-27 — Anglais : 600 mots et expressions au moins par niveau
 

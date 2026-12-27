@@ -11,7 +11,7 @@
   import PickSheet, { type PickOption } from '../PickSheet.svelte'
 
   const ctx = liveQuery(() => loadCardsContext())
-  const LEVELS = ['B1', 'B1+', 'B2', 'B2+', 'C1'] as const
+  const LEVELS = ['A1', 'A2', 'B1', 'B1+', 'B2', 'B2+', 'C1', 'C2'] as const
 
   let rows = $derived($ctx ? buildRows($ctx.packs, $ctx.cards, new Date()) : null)
   let found = $derived(rows ? filterRows(rows, f) : [])

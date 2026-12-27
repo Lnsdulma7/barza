@@ -1,0 +1,840 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "core.a1.animale",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Les animaux"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:animale"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 33 entrées. Relecture indépendante (agent relecteur, non natif) : accords, diacritiques, naturel, niveau et traductions vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.animale.animal",
+      "level": "A1",
+      "tags": [
+        "theme:animale",
+        "gram:genre-neutre"
+      ],
+      "text": "animal",
+      "fr": "animal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "animalul",
+        "pl": "animale"
+      },
+      "examples": [
+        {
+          "text": "Care este animalul tău preferat?",
+          "fr": "Quel est ton animal préféré ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.caine",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "câine",
+      "fr": "chien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "câinele",
+        "pl": "câini"
+      },
+      "examples": [
+        {
+          "text": "Câinele meu se numește Rex.",
+          "fr": "Mon chien s'appelle Rex."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.pisica",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "pisică",
+      "fr": "chat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "pisica",
+        "pl": "pisici"
+      },
+      "examples": [
+        {
+          "text": "Pisica doarme pe canapea.",
+          "fr": "Le chat dort sur le canapé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.cal",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "cal",
+      "fr": "cheval",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "calul",
+        "pl": "cai"
+      },
+      "examples": [
+        {
+          "text": "Calul aleargă repede.",
+          "fr": "Le cheval court vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.vaca",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "vacă",
+      "fr": "vache",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vaca",
+        "pl": "vaci"
+      },
+      "examples": [
+        {
+          "text": "Vaca dă lapte.",
+          "fr": "La vache donne du lait."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.oaie",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "oaie",
+      "fr": "brebis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "oaia",
+        "pl": "oi"
+      },
+      "examples": [
+        {
+          "text": "Oile sunt pe deal.",
+          "fr": "Les brebis sont sur la colline."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.capra",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "capră",
+      "fr": "chèvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "capra",
+        "pl": "capre"
+      },
+      "examples": [
+        {
+          "text": "Capra mănâncă iarbă.",
+          "fr": "La chèvre mange de l'herbe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.porc",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "porc",
+      "fr": "cochon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "porcul",
+        "pl": "porci"
+      },
+      "examples": [
+        {
+          "text": "Porcul este în ocol.",
+          "fr": "Le cochon est dans l'enclos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.gaina",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "găină",
+      "fr": "poule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "găina",
+        "pl": "găini"
+      },
+      "examples": [
+        {
+          "text": "Găina face ouă.",
+          "fr": "La poule pond des œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.cocos",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "cocoș",
+      "fr": "coq",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cocoșul",
+        "pl": "cocoși"
+      },
+      "examples": [
+        {
+          "text": "Cocoșul cântă dimineața.",
+          "fr": "Le coq chante le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.rata",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "rață",
+      "fr": "canard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "rața",
+        "pl": "rațe"
+      },
+      "examples": [
+        {
+          "text": "Rațele înoată în baltă.",
+          "fr": "Les canards nagent dans l'étang."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.gasca",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "gâscă",
+      "fr": "oie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "gâsca",
+        "pl": "gâște"
+      },
+      "examples": [
+        {
+          "text": "Gâștele sunt în curte.",
+          "fr": "Les oies sont dans la cour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.pasare",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "pasăre",
+      "fr": "oiseau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "pasărea",
+        "pl": "păsări"
+      },
+      "examples": [
+        {
+          "text": "Pasărea cântă în copac.",
+          "fr": "L'oiseau chante dans l'arbre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.vulpe",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "vulpe",
+      "fr": "renard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "vulpea",
+        "pl": "vulpi"
+      },
+      "examples": [
+        {
+          "text": "Vulpea este șireată.",
+          "fr": "Le renard est rusé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.lup",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "lup",
+      "fr": "loup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "lupul",
+        "pl": "lupi"
+      },
+      "examples": [
+        {
+          "text": "Lupul trăiește în pădure.",
+          "fr": "Le loup vit dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.urs",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "urs",
+      "fr": "ours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "ursul",
+        "pl": "urși"
+      },
+      "examples": [
+        {
+          "text": "Ursul doarme iarna.",
+          "fr": "L'ours dort l'hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.iepure",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "iepure",
+      "fr": "lapin, lièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "iepurele",
+        "pl": "iepuri"
+      },
+      "examples": [
+        {
+          "text": "Iepurele are urechi lungi.",
+          "fr": "Le lapin a de longues oreilles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.soarece",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "șoarece",
+      "fr": "souris",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "șoarecele",
+        "pl": "șoareci"
+      },
+      "examples": [
+        {
+          "text": "Pisica prinde șoarecele.",
+          "fr": "Le chat attrape la souris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.albina",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "albină",
+      "fr": "abeille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "albina",
+        "pl": "albine"
+      },
+      "examples": [
+        {
+          "text": "Albinele fac miere.",
+          "fr": "Les abeilles font du miel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.fluture",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "fluture",
+      "fr": "papillon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "fluturele",
+        "pl": "fluturi"
+      },
+      "examples": [
+        {
+          "text": "Fluturele este colorat.",
+          "fr": "Le papillon est coloré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.furnica",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "furnică",
+      "fr": "fourmi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "furnica",
+        "pl": "furnici"
+      },
+      "examples": [
+        {
+          "text": "Furnicile sunt harnice.",
+          "fr": "Les fourmis sont travailleuses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.tantar",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "țânțar",
+      "fr": "moustique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "țânțarul",
+        "pl": "țânțari"
+      },
+      "examples": [
+        {
+          "text": "Țânțarii mă mușcă.",
+          "fr": "Les moustiques me piquent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.broasca",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "broască",
+      "fr": "grenouille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "broasca",
+        "pl": "broaște"
+      },
+      "examples": [
+        {
+          "text": "Broasca sare în baltă.",
+          "fr": "La grenouille saute dans la mare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.sarpe",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "șarpe",
+      "fr": "serpent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "șarpele",
+        "pl": "șerpi"
+      },
+      "examples": [
+        {
+          "text": "Șarpele este periculos.",
+          "fr": "Le serpent est dangereux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.animal-de-companie",
+      "level": "A1",
+      "tags": [
+        "theme:animale",
+        "gram:genre-neutre"
+      ],
+      "text": "animal de companie",
+      "fr": "animal de compagnie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "animalul de companie",
+        "pl": "animale de companie"
+      },
+      "examples": [
+        {
+          "text": "Ai un animal de companie?",
+          "fr": "As-tu un animal de compagnie ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.latra",
+      "level": "A1",
+      "tags": [
+        "theme:animale",
+        "gram:verbe"
+      ],
+      "text": "a lătra",
+      "fr": "aboyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "latru",
+        "prez3sg": "latră",
+        "participiu": "lătrat"
+      },
+      "examples": [
+        {
+          "text": "Câinele latră la poartă.",
+          "fr": "Le chien aboie au portail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.inota",
+      "level": "A1",
+      "tags": [
+        "theme:animale",
+        "gram:verbe"
+      ],
+      "text": "a înota",
+      "fr": "nager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "înot",
+        "prez3sg": "înoată",
+        "participiu": "înotat"
+      },
+      "examples": [
+        {
+          "text": "Peștele înoată în râu.",
+          "fr": "Le poisson nage dans la rivière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.periculos",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "periculos",
+      "fr": "dangereux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "periculoasă",
+        "mPl": "periculoși",
+        "fPl": "periculoase"
+      },
+      "examples": [
+        {
+          "text": "Lupul este periculos.",
+          "fr": "Le loup est dangereux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.salbatic",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "sălbatic",
+      "fr": "sauvage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "sălbatică",
+        "mPl": "sălbatici",
+        "fPl": "sălbatice"
+      },
+      "examples": [
+        {
+          "text": "Porcul sălbatic trăiește în pădure.",
+          "fr": "Le sanglier vit dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.animale.domestic",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "domestic",
+      "fr": "domestique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "domestică",
+        "mPl": "domestici",
+        "fPl": "domestice"
+      },
+      "examples": [
+        {
+          "text": "Câinele este un animal domestic.",
+          "fr": "Le chien est un animal domestique."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.animale.am-un-caine",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "Am un câine.",
+      "fr": "J'ai un chien.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Am un câine și o pisică.",
+          "fr": "J'ai un chien et un chat."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.animale.cainele-latra",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "Câinele latră.",
+      "fr": "Le chien aboie.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Câinele latră tare noaptea.",
+          "fr": "Le chien aboie fort la nuit."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.animale.pisica-miauna",
+      "level": "A1",
+      "tags": [
+        "theme:animale"
+      ],
+      "text": "Pisica miaună.",
+      "fr": "Le chat miaule.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Pisica miaună la ușă.",
+          "fr": "Le chat miaule à la porte."
+        }
+      ]
+    }
+  ]
+}
