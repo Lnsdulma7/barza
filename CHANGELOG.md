@@ -1,10 +1,8 @@
 # Changelog
 
-## 0.283.0 — 2026-12-27 — Fêtes traduites en espagnol, allemand, italien et russe
+## 0.282.4 — 2026-12-27 — Allemand A2 : animaux, école, sport, cuisine, ville, fêtes
 
-- Les 16 fêtes moldaves (textes, vocabulaire, expressions, exemples, skins) ont leurs traductions en es, de, it, ru (731 textes par langue) ; packs de fête montés d'une version pour que les installations existantes les reçoivent.
-- Contrôle du contenu : les gloses russes d'un pack roumain peuvent citer un mot roumain en lettres latines ; « cyrillique seul » ne vise plus que les packs dont la langue apprise est le russe.
-- Traductions faites par Claude, relues par une passe indépendante par langue : pas de relecture par un locuteur natif.
+- Allemand : 6 packs A2 (animaux, école, sport, cuisine, ville, fêtes), relecture indépendante.
 
 ## 0.282.3 — 2026-12-27 — Allemand : boss de grammaire et pack Grammaire A2
 
