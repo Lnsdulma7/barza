@@ -1,0 +1,1009 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a1.maison",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Maison"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:maison",
+      "gram:il-y-a"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 37 mots et expressions de la maison (italien standard, tu), 1 leçon (c’è / ci sono) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 1 erreur corrigée (décompte), 12 améliorations (glose de stanza, sopra/dentro, exemples dupliqués, forme vicina) ; doute consigné : « Fai come a casa tua » (naturel, variante « come se fossi »)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.casa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "casa",
+      "fr": "maison ; chez soi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La mia casa è piccola.",
+          "fr": "Ma maison est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.appartamento",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "appartamento",
+      "fr": "appartement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Abito in un appartamento al terzo piano.",
+          "fr": "J’habite dans un appartement au troisième étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.stanza",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "stanza",
+      "fr": "pièce ; chambre (usage courant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La stanza è luminosa.",
+          "fr": "La pièce est lumineuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.camera",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "camera",
+      "fr": "chambre (à coucher)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La camera da letto è grande.",
+          "fr": "La chambre à coucher est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.cucina",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "cucina",
+      "fr": "cuisine (la pièce)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La cucina è piccola.",
+          "fr": "La cuisine est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.bagno",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "bagno",
+      "fr": "salle de bains ; toilettes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il bagno è a destra.",
+          "fr": "La salle de bains est à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.salotto",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "salotto",
+      "fr": "salon ; séjour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Guardiamo la televisione in salotto.",
+          "fr": "Nous regardons la télé au salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.giardino",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "giardino",
+      "fr": "jardin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il giardino è pieno di fiori.",
+          "fr": "Le jardin est plein de fleurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.balcone",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "balcone",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il balcone ha una bella vista.",
+          "fr": "Le balcon a une belle vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.porta",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "porta",
+      "fr": "porte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La porta è aperta.",
+          "fr": "La porte est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.finestra",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "finestra",
+      "fr": "fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La finestra è chiusa.",
+          "fr": "La fenêtre est fermée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.piano",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "piano",
+      "fr": "étage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Abito al secondo piano.",
+          "fr": "J’habite au deuxième étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.ascensore",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "ascensore",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo ascensore non funziona.",
+          "fr": "Cet ascenseur ne marche pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.letto",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "letto",
+      "fr": "lit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il letto è comodo.",
+          "fr": "Le lit est confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.tavolo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "tavolo",
+      "fr": "table",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il tavolo è in cucina.",
+          "fr": "La table est dans la cuisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.sedia",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sedia",
+      "fr": "chaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "C'è una sedia vicino alla finestra.",
+          "fr": "Il y a une chaise près de la fenêtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.divano",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "divano",
+      "fr": "canapé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il divano è nuovo.",
+          "fr": "Le canapé est neuf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.armadio",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "armadio",
+      "fr": "armoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo armadio è grande.",
+          "fr": "Cette armoire est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.lampada",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "lampada",
+      "fr": "lampe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La lampada è sul tavolo.",
+          "fr": "La lampe est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.frigorifero",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "frigorifero",
+      "fr": "réfrigérateur ; frigo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il frigorifero è vuoto.",
+          "fr": "Le réfrigérateur est vide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.doccia",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "doccia",
+      "fr": "douche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Faccio la doccia la sera.",
+          "fr": "Je prends ma douche le soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.chiave",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "chiave",
+      "fr": "clé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Dov'è la chiave?",
+          "fr": "Où est la clé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.affitto",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "affitto",
+      "fr": "loyer ; location",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Pago seicento euro di affitto.",
+          "fr": "Je paie six cents euros de loyer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.vicino",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "vicino",
+      "fr": "voisin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mio vicino è gentile.",
+          "fr": "Mon voisin est gentil."
+        }
+      ],
+      "forms": {
+        "f": "vicina"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.nuovo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "nuovo",
+      "fr": "nouveau, neuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il televisore è nuovo.",
+          "fr": "La télévision est neuve."
+        }
+      ],
+      "forms": {
+        "f": "nuova"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.luminoso",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "luminoso",
+      "fr": "lumineux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il salotto è luminoso.",
+          "fr": "Le salon est lumineux."
+        }
+      ],
+      "forms": {
+        "f": "luminosa"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.comodo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "comodo",
+      "fr": "confortable ; pratique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Questa sedia è comoda.",
+          "fr": "Cette chaise est confortable."
+        }
+      ],
+      "forms": {
+        "f": "comoda"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.sopra",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sopra",
+      "fr": "au-dessus (de)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Il quadro è sopra il divano.",
+          "fr": "Le tableau est au-dessus du canapé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.sotto",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sotto",
+      "fr": "sous, en dessous (de)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Il gatto è sotto il letto.",
+          "fr": "Le chat est sous le lit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.dentro",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "dentro",
+      "fr": "dedans ; dans",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Il gatto è dentro casa.",
+          "fr": "Le chat est dans la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.maison.fuori",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "fuori",
+      "fr": "dehors",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "I bambini giocano fuori.",
+          "fr": "Les enfants jouent dehors."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.maison.c-e",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "C'è un bagno.",
+      "fr": "Il y a une salle de bains.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "C'è un bagno vicino alla camera.",
+          "fr": "Il y a une salle de bains près de la chambre."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.maison.ci-sono",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Ci sono due camere.",
+      "fr": "Il y a deux chambres.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ci sono due camere e un salotto.",
+          "fr": "Il y a deux chambres et un salon."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.maison.dove-abiti",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Dove abiti?",
+      "fr": "Où habites-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dove abiti? — Abito a Bologna.",
+          "fr": "Où habites-tu ? — J’habite à Bologne."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.maison.abito-in",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Abito in un appartamento.",
+      "fr": "J’habite dans un appartement.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Abito in un appartamento in centro.",
+          "fr": "J’habite dans un appartement en centre-ville."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.maison.benvenuto-a-casa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Benvenuto a casa mia!",
+      "fr": "Bienvenue chez moi !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entra, benvenuto a casa mia!",
+          "fr": "Entre, bienvenue chez moi !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.maison.fai-come-a-casa-tua",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Fai come a casa tua.",
+      "fr": "Fais comme chez toi.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Siediti, fai come a casa tua.",
+          "fr": "Assieds-toi, fais comme chez toi."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.c-e-ci-sono",
+      "level": "A1",
+      "tags": [
+        "gram:il-y-a"
+      ],
+      "fr": "« C’è » et « ci sono » : dire ce qu’il y a",
+      "title": {
+        "fr": "« C’è » et « ci sono » : dire ce qu’il y a"
+      },
+      "teaser": "c'è · ci sono",
+      "body": {
+        "fr": "- **C’è** + une chose (singulier) : **c’è un letto** (il y a un lit).\n- **Ci sono** + plusieurs choses : **ci sono due sedie** (il y a deux chaises).\n- Pour la question : **c’è un bagno?** — **ci sono camere libere?**\n- Pour nier : **non c’è**, **non ci sono**.\n- Pour dire où : **c’è un tavolo in cucina** (il y a une table dans la cuisine)."
+      },
+      "idea": {
+        "fr": "En français, *il y a* ne change jamais. En italien, on choisit selon ce qu’on compte : **c’è** pour un seul objet, **ci sono** pour plusieurs : le verbe suit ce qui est là."
+      },
+      "examples": [
+        {
+          "text": "C'è un letto in camera.",
+          "fr": "Il y a un lit dans la chambre."
+        },
+        {
+          "text": "Ci sono due sedie.",
+          "fr": "Il y a deux chaises."
+        },
+        {
+          "text": "Non c'è l'ascensore.",
+          "fr": "Il n’y a pas d’ascenseur."
+        },
+        {
+          "text": "Ci sono finestre?",
+          "fr": "Y a-t-il des fenêtres ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *c’è due sedie* ni *ci sono una sedia* : le verbe suit le nombre de choses. Et ne confonds pas **c’è** (il y a) avec **è** (il est, elle est)."
+      },
+      "exercises": [
+        "ex.it.ce-01",
+        "ex.it.ce-02",
+        "ex.it.ce-03",
+        "ex.it.ce-04",
+        "ex.it.ce-05",
+        "ex.it.ce-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.ce-01",
+      "level": "A1",
+      "tags": [
+        "gram:il-y-a"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « c’è » ou « ci sono »."
+      },
+      "prompt": "{{C'è}} un divano in salotto.",
+      "fr": "Il y a un canapé dans le salon.",
+      "accept": {
+        "1": [
+          "C'è",
+          "c'è"
+        ]
+      },
+      "explain": {
+        "fr": "Un seul lit : on emploie *c’è*."
+      },
+      "see": [
+        "gram.it.c-e-ci-sono"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.ce-02",
+      "level": "A1",
+      "tags": [
+        "gram:il-y-a"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « c’è » ou « ci sono »."
+      },
+      "prompt": "{{Ci sono}} quattro sedie.",
+      "fr": "Il y a quatre chaises.",
+      "accept": {
+        "1": [
+          "Ci sono",
+          "ci sono"
+        ]
+      },
+      "explain": {
+        "fr": "Plusieurs chaises : on emploie *ci sono*."
+      },
+      "see": [
+        "gram.it.c-e-ci-sono"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.ce-03",
+      "level": "A1",
+      "tags": [
+        "gram:il-y-a"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « c’è » ou « ci sono »."
+      },
+      "prompt": "In cucina {{c'è}} un tavolo.",
+      "fr": "Dans la cuisine, il y a une table.",
+      "accept": {
+        "1": [
+          "c'è"
+        ]
+      },
+      "explain": {
+        "fr": "Une seule table : *c’è*."
+      },
+      "see": [
+        "gram.it.c-e-ci-sono"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.ce-04",
+      "level": "A1",
+      "tags": [
+        "gram:il-y-a"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « c’è » ou « ci sono »."
+      },
+      "prompt": "In salotto {{ci sono}} tre sedie.",
+      "fr": "Dans le salon, il y a trois chaises.",
+      "accept": {
+        "1": [
+          "ci sono"
+        ]
+      },
+      "explain": {
+        "fr": "Trois chaises : *ci sono*."
+      },
+      "see": [
+        "gram.it.c-e-ci-sono"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.ce-05",
+      "level": "A1",
+      "tags": [
+        "gram:il-y-a"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « c’è » ou « ci sono »."
+      },
+      "prompt": "Non {{c'è}} il balcone.",
+      "fr": "Il n’y a pas de balcon.",
+      "accept": {
+        "1": [
+          "c'è"
+        ]
+      },
+      "explain": {
+        "fr": "Un seul ascenseur : *non c’è*."
+      },
+      "see": [
+        "gram.it.c-e-ci-sono"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.ce-06",
+      "level": "A1",
+      "tags": [
+        "gram:il-y-a"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « c’è » ou « ci sono »."
+      },
+      "prompt": "Non {{ci sono}} finestre in bagno.",
+      "fr": "Il n’y a pas de fenêtres dans la salle de bains.",
+      "accept": {
+        "1": [
+          "ci sono"
+        ]
+      },
+      "explain": {
+        "fr": "Plusieurs fenêtres : *non ci sono*."
+      },
+      "see": [
+        "gram.it.c-e-ci-sono"
+      ]
+    }
+  ]
+}

@@ -5,6 +5,14 @@
 - Deux packs A1 relus par une passe indépendante (non native) et vérifiés par aller-retour de traduction : « Verbes courants » (21 entrées, leçons verbes en -ать et en -ить) et « Lieux et directions » (24 entrées, leçon « aller quelque part »). Exercices : 19.
 - Quatre autres packs A1 : « Corps et santé » (leçon « j'ai mal à »), « Météo et saisons » (leçon холодно / мне холодно), « Vêtements et couleurs » (leçon sur l'accord des adjectifs), « Transports » (leçon на + moyen de transport). Exercices : 24.
 
+## 0.283.2 — 2026-12-27 — Italien : packs Météo, Vêtements et Transports A1
+
+- Trois packs A1 en italien : Météo et saisons (29 entrées, leçon « parler du temps »), Vêtements et couleurs (34, accord des couleurs) et Transports (31, « in treno / a piedi ») ; relus par un agent indépendant. Avec eux, l'A1 italien est complet (11 packs). L'italien reste caché.
+
+## 0.283.1 — 2026-12-27 — Italien : packs Maison, Lieux, Verbes et Corps A1
+
+- Quatre packs A1 en italien : Maison (37 entrées, leçon « c'è / ci sono »), Lieux de la ville (38, « andare »), Verbes courants (31, verbes en -are) et Corps et santé (34, « j'ai mal ») ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.283.0 — 2026-12-27 — Russe : packs A1 Nourriture, Nombres et Maison (langue encore cachée)
 
 - Trois packs A1 relus par une passe indépendante (non native) avec vérification web des doutes et aller-retour de traduction : « Nourriture » (37 entrées, leçon « хотеть »), « Nombres, jours et heure » (31 entrées, leçon один/одна, два/две), « Maison » (33 entrées, leçon в et на + le nom en -е). Exercices : 18.

@@ -1,0 +1,889 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.a1.transports",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Transports"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transports",
+      "gram:moyen-transport"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 31 mots et expressions des transports (italien standard, tu et Lei), 1 leçon (comment on voyage) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 4 erreurs corrigées (3 ids, « a lavoro »), 12 améliorations (come vai, exceptions a piedi/a cavallo, binario, exemples dupliqués)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.treno",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "treno",
+      "fr": "train",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il treno parte alle otto.",
+          "fr": "Le train part à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.autobus",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "autobus",
+      "fr": "bus (urbain ou de ligne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo autobus va in centro.",
+          "fr": "Ce bus va au centre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.metropolitana",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "metropolitana",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Prendo la metropolitana ogni giorno.",
+          "fr": "Je prends le métro tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.tram",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "tram",
+      "fr": "tramway",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il tram passa ogni dieci minuti.",
+          "fr": "Le tramway passe toutes les dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.taxi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "taxi",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Prendiamo un taxi?",
+          "fr": "On prend un taxi ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.aereo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "aereo",
+      "fr": "avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo aereo parte alle sei.",
+          "fr": "Cet avion part à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.macchina",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "macchina",
+      "fr": "voiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ho una macchina piccola.",
+          "fr": "J’ai une petite voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.bicicletta",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "bicicletta",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vado al lavoro in bicicletta.",
+          "fr": "Je vais au travail à vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.biglietto",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "biglietto",
+      "fr": "billet, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Compro il biglietto del treno.",
+          "fr": "J’achète le billet de train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.binario",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "binario",
+      "fr": "voie (numéro de quai)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il treno è al binario cinque.",
+          "fr": "Le train est sur la voie cinq."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.orario",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "orario",
+      "fr": "horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Controllo il nuovo orario del treno.",
+          "fr": "Je vérifie le nouvel horaire du train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.ritardo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "ritardo",
+      "fr": "retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il treno ha dieci minuti di ritardo.",
+          "fr": "Le train a dix minutes de retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.viaggio",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "viaggio",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il viaggio dura tre ore.",
+          "fr": "Le voyage dure trois heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.valigia",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "valigia",
+      "fr": "valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La valigia è pesante.",
+          "fr": "La valise est lourde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.passaporto",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "passaporto",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho il passaporto in borsa.",
+          "fr": "J’ai mon passeport dans le sac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.autostrada",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "autostrada",
+      "fr": "autoroute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa autostrada è a pagamento.",
+          "fr": "Cette autoroute est payante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.traffico",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "traffico",
+      "fr": "circulation, trafic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "C'è molto traffico oggi.",
+          "fr": "Il y a beaucoup de circulation aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.viaggiare",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "viaggiare",
+      "fr": "voyager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Viaggio spesso in treno.",
+          "fr": "Je voyage souvent en train."
+        }
+      ],
+      "forms": {
+        "present": "viaggio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.arrivare",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "arrivare",
+      "fr": "arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Arrivo alle nove.",
+          "fr": "J’arrive à neuf heures."
+        }
+      ],
+      "forms": {
+        "present": "arrivo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.salire",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "salire",
+      "fr": "monter (dans un véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Salgo sul treno.",
+          "fr": "Je monte dans le train."
+        }
+      ],
+      "forms": {
+        "present": "salgo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.scendere",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "scendere",
+      "fr": "descendre (d’un véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Scendo alla prossima fermata.",
+          "fr": "Je descends au prochain arrêt."
+        }
+      ],
+      "forms": {
+        "present": "scendo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.cambiare",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "cambiare",
+      "fr": "changer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Cambio treno a Bologna.",
+          "fr": "Je change de train à Bologne."
+        }
+      ],
+      "forms": {
+        "present": "cambio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.prossimo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "prossimo",
+      "fr": "prochain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La prossima fermata è la mia.",
+          "fr": "Le prochain arrêt est le mien."
+        }
+      ],
+      "forms": {
+        "f": "prossima"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.transports.ultimo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "ultimo",
+      "fr": "dernier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Questo è il mio ultimo treno.",
+          "fr": "C’est mon dernier train."
+        }
+      ],
+      "forms": {
+        "f": "ultima"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.transports.un-biglietto",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Un biglietto per Roma, per favore.",
+      "fr": "Un billet pour Rome, s’il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buongiorno, un biglietto per Roma, per favore.",
+          "fr": "Bonjour, un billet pour Rome, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.transports.a-che-ora-parte",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "A che ora parte il treno?",
+      "fr": "À quelle heure part le train ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, a che ora parte il treno per Milano?",
+          "fr": "Excusez-moi, à quelle heure part le train pour Milan ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.transports.da-quale-binario",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Da quale binario parte?",
+      "fr": "De quelle voie part-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Da quale binario parte il treno per Roma?",
+          "fr": "De quelle voie part le train pour Rome ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.transports.e-in-ritardo",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Il treno è in ritardo.",
+      "fr": "Le train est en retard.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Il treno è in ritardo di dieci minuti.",
+          "fr": "Le train a dix minutes de retard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.transports.dove-devo-scendere",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Dove devo scendere?",
+      "fr": "Où dois-je descendre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Scusi, dove devo scendere per il museo?",
+          "fr": "Excusez-moi, où dois-je descendre pour le musée ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.transports.quanto-dura",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Quanto dura il viaggio?",
+      "fr": "Combien de temps dure le voyage ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Quanto dura il viaggio per Napoli?",
+          "fr": "Combien de temps dure le voyage pour Naples ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.transports.in-treno",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "Vado in treno.",
+      "fr": "Je vais en train.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Vado a Firenze in treno.",
+          "fr": "Je vais à Florence en train."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.in-treno",
+      "level": "A1",
+      "tags": [
+        "gram:moyen-transport"
+      ],
+      "fr": "Dire comment on voyage : « in treno », « a piedi »",
+      "title": {
+        "fr": "Dire comment on voyage : « in treno », « a piedi »"
+      },
+      "teaser": "in treno · in macchina · a piedi",
+      "body": {
+        "fr": "- Avec la plupart des transports, on dit **in** : **in treno**, **in macchina**, **in autobus**, **in aereo**, **in bicicletta**, **in metropolitana**.\n- À pied : **a piedi**.\n- Pour un transport précis (un train donné), on utilise **con** : **parto con il treno delle otto**.\n- Pour demander : **come vai al lavoro?** — **vado in treno**."
+      },
+      "idea": {
+        "fr": "En français, on dit *en train, en voiture, en bus, à vélo, à pied*. En italien, c’est presque toujours **in** (*in treno, in macchina*) ; on dit **in bicicletta** (ou **in bici**) et non « à ». Les exceptions sont **a piedi** (*à pied*) et **a cavallo** (*à cheval*)."
+      },
+      "examples": [
+        {
+          "text": "Vado in treno.",
+          "fr": "Je vais en train."
+        },
+        {
+          "text": "Andiamo in macchina.",
+          "fr": "Nous allons en voiture."
+        },
+        {
+          "text": "Vado al lavoro in bicicletta.",
+          "fr": "Je vais au travail à vélo."
+        },
+        {
+          "text": "Torno a piedi.",
+          "fr": "Je rentre à pied."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *a bicicletta* ni *in piedi* : on dit **in bicicletta** et **a piedi**. (*In piedi* veut dire « debout ».)"
+      },
+      "exercises": [
+        "ex.it.treno-01",
+        "ex.it.treno-02",
+        "ex.it.treno-03",
+        "ex.it.treno-04",
+        "ex.it.treno-05",
+        "ex.it.treno-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.treno-01",
+      "level": "A1",
+      "tags": [
+        "gram:moyen-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « in » ou « a »."
+      },
+      "prompt": "Vado {{in}} treno.",
+      "fr": "Je vais en train.",
+      "accept": {
+        "1": [
+          "in"
+        ]
+      },
+      "explain": {
+        "fr": "Les transports prennent *in* : *in treno*."
+      },
+      "see": [
+        "gram.it.in-treno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.treno-02",
+      "level": "A1",
+      "tags": [
+        "gram:moyen-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « in » ou « a »."
+      },
+      "prompt": "Andiamo {{in}} macchina.",
+      "fr": "Nous allons en voiture.",
+      "accept": {
+        "1": [
+          "in"
+        ]
+      },
+      "explain": {
+        "fr": "*In macchina*."
+      },
+      "see": [
+        "gram.it.in-treno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.treno-03",
+      "level": "A1",
+      "tags": [
+        "gram:moyen-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « in » ou « a »."
+      },
+      "prompt": "Vado al lavoro {{in}} bicicletta.",
+      "fr": "Je vais au travail à vélo.",
+      "accept": {
+        "1": [
+          "in"
+        ]
+      },
+      "explain": {
+        "fr": "*In bicicletta* (pas *a*)."
+      },
+      "see": [
+        "gram.it.in-treno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.treno-04",
+      "level": "A1",
+      "tags": [
+        "gram:moyen-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « in » ou « a »."
+      },
+      "prompt": "Torno {{a}} piedi.",
+      "fr": "Je rentre à pied.",
+      "accept": {
+        "1": [
+          "a"
+        ]
+      },
+      "explain": {
+        "fr": "*A piedi* est l’exception avec *a*."
+      },
+      "see": [
+        "gram.it.in-treno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.treno-05",
+      "level": "A1",
+      "tags": [
+        "gram:moyen-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « in » ou « a »."
+      },
+      "prompt": "Viaggiamo {{in}} aereo.",
+      "fr": "Nous voyageons en avion.",
+      "accept": {
+        "1": [
+          "in"
+        ]
+      },
+      "explain": {
+        "fr": "*In aereo*."
+      },
+      "see": [
+        "gram.it.in-treno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.treno-06",
+      "level": "A1",
+      "tags": [
+        "gram:moyen-transport"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec « in » ou « a »."
+      },
+      "prompt": "Prendo il caffè, poi vado {{in}} metropolitana.",
+      "fr": "Je prends le café, puis je vais en métro.",
+      "accept": {
+        "1": [
+          "in"
+        ]
+      },
+      "explain": {
+        "fr": "*In metropolitana*."
+      },
+      "see": [
+        "gram.it.in-treno"
+      ]
+    }
+  ]
+}
