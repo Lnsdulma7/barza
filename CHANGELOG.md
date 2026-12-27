@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.13 — 2026-12-27 — Italien A2 : 14 packs de plus (A2 à 618 mots)
+
+- Italien A2 : nature, cuisine, magasins, école, musique, corps, aéroport, maison, caractère, adverbes, banque, restaurant, numérique, sport, mesures (+310 mots, relecture indépendante)
+
 ## 0.287.12 — 2026-12-27 — Italien A1 : 10 packs de plus (A1 à 611 mots)
 
 - Italien A1 : animaux, fruits et légumes, mois, métiers, adjectifs, objets, verbes, en ville, expressions, à table (+170 mots, relecture indépendante)
