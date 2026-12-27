@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { mailto } from '../../engine/signalement'
+  import { signalements, supprimer } from '../signalement/etat.svelte'
   // Réglages et sauvegarde (audit UX/UI 2026-12-16) : sortis du bas du Profil vers un écran à part,
   // ouvert par la roue dentée du Profil. Contenu et comportements inchangés.
   import { iaSimuleeOuverte } from '../../engine/offre'
@@ -243,6 +245,25 @@
     {#if persisted === null}{t('reglages.inconnu')}{:else if persisted}{t('reglages.oui')}{:else}{t('reglages.non')} · <button class="link" onclick={onPersist}>{t('reglages.demander')}</button>{/if}
   </p>
 
+  <h2>{t('signalement.reglages.titre')}</h2>
+  <p class="muted note">{t('signalement.reglages.aide')}</p>
+  {#if signalements.liste.length === 0}
+    <p class="muted note">{t('signalement.reglages.vide')}</p>
+  {:else}
+    <div class="card group">
+      {#each signalements.liste as r (r.id)}
+        <div class="sig-ligne">
+          <span class="grow">
+            <b>{t(`signalement.motifs.${r.motif}`)}</b>
+            <span class="muted small12">{r.prompt ?? r.itemId ?? r.ecran}</span>
+          </span>
+          <a class="btn secondary" href={mailto(r)}>{t('signalement.email')}</a>
+          <button class="btn secondary" onclick={() => supprimer(r.id)}>{t('signalement.reglages.supprimer')}</button>
+        </div>
+      {/each}
+    </div>
+  {/if}
+
   <h2>{t('reglages.niveau')}</h2>
   <button class="btn secondary block" onclick={openPlacementTest}>
     {placementFor($profile, getTargetLang()) ? t('reglages.refaireTest') : t('reglages.faireTest')}
@@ -260,6 +281,9 @@
 {#if langOpen}<LangSheet onpick={(c) => { langOpen = false; switchTarget(c) }} onclose={() => (langOpen = false)} />{/if}
 
 <style>
+  .sig-ligne { display: flex; align-items: center; gap: 8px; flex-wrap: wrap; padding: 8px 0; }
+  .sig-ligne .grow { display: flex; flex-direction: column; flex: 1 1 100%; min-width: 0; }
+  .sig-ligne .btn { min-height: 44px; font-size: 14px; text-decoration: none; }
   .plein { position: fixed; inset: 0; z-index: 60; overflow: auto; background: var(--bg); }
   section { display: grid; gap: 12px; padding-bottom: 12px; }
   h2 { margin: 20px 0 0; font-size: 1.15rem; font-weight: 700; }

@@ -40,7 +40,7 @@ const esRaisins = (x, y) => tri('#5a8a3c', [x - .4, y - 2, 1], [x + 3.4, y - 4.6
 
 /* Habillage : ombre calculée sur toute l'image, sinon elle est coupée net sous les bandes fines ; tracés arrondis au
    dixième et filtre de grain inutilisé retiré, pour alléger le fichier. */
-const esIcone = (id) => noGrain(wrapO(ES_ICON[id](), '0 0 40 40'))
+const esIcone = (id, table = ES_ICON) => noGrain(wrapO(table[id](), '0 0 40 40'))
   .replace(/(<filter id="p\d+ds") x="-20%" y="-20%" width="140%" height="140%"/, '$1 filterUnits="userSpaceOnUse" x="-4" y="-4" width="48" height="48"')
   .replace(/<filter id="p\d+pp"[\s\S]*?<\/filter>/, '')
   .replace(/ (points|d)="([^"]+)"/g, (_, k, v) => ` ${k}="${v.replace(/\d+\.\d+/g, n => String(+(+n).toFixed(1)))}"`);

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang, SPECIAL_LETTERS } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
   // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
@@ -533,6 +534,7 @@
           <p class="small12 queued">{t('quiz.correction.ajoute')}</p>
         {/if}
         <button class="btn block big-btn" onclick={next}>{t('quiz.correction.continuer')}</button>
+        <SignalerLien ctx={{ ecran: 'quiz', itemId: q.itemId, prompt: q.prompt, attendu: q.answer, donnee: given || undefined }} />
         {#if verdict !== 'juste' && !isRetry(q)}
           <span class="muted small12 center">{t('quiz.correction.reviendra')}</span>
         {/if}
