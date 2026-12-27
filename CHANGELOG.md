@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.26 — 2026-12-27 — Allemand B2 : métiers, bâtiments, traditions, pays
+
+- Allemand B2 lot 9 : 4 packs (métiers, bâtiments, traditions, pays), 83 entrées.
+
 ## 0.285.25 — 2026-12-27 — Allemand B2 : politique, science, émotions, consommation
 
 - Allemand B2 lot 8 : 4 packs (politique, science, émotions, consommation), 88 entrées.
