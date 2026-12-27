@@ -17,6 +17,10 @@ export const grammaireMoteur = {
     estiempos: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'past tenses, imperfect, future, perfect' },
     esmodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperative, subjunctive, conditional' },
     esestructuras: { title: 'Comparing, linking, pronouns', summary: 'Comparisons, pronouns, por and para, linking words.', topics: 'comparativos, pronombres, por/para' },
+    rubase: { title: 'Russian basics', summary: 'The alphabet, no verb “to be”, ty and vy.', topics: 'Cyrillic, ты/вы' },
+    rutemps: { title: 'Tenses', summary: 'Present, past, future: when and how to say what happens.', topics: 'present, past, future' },
+    rumodo: { title: 'Orders, wishes, conditions', summary: 'The imperative, the conditional and the subjunctive.', topics: 'imperative, бы' },
+    rustructures: { title: 'Cases, aspects, linking', summary: 'The six cases, verb aspects and linking words.', topics: 'cases, aspects, который' },
   },
   instructions: {
     cloze: 'Complete the sentence',

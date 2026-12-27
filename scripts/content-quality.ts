@@ -11,6 +11,7 @@ import dictFr from 'dictionary-fr'
 import dictEs from 'dictionary-es'
 import dictDe from 'dictionary-de'
 import dictIt from 'dictionary-it'
+import dictRu from 'dictionary-ru'
 import type { Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
 
@@ -21,7 +22,7 @@ export interface QualityReport { errors: QualityProblem[]; warnings: QualityProb
 // le dictionnaire italien, que la version en JavaScript pur (nspell) ne savait pas traiter.
 const { Nodehun } = createRequire(import.meta.url)('nodehun') as typeof import('nodehun')
 type Dict = { aff: Uint8Array; dic: Uint8Array }
-const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt }
+const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt, ru: dictRu }
 
 type Speller = InstanceType<typeof Nodehun>
 const spellers = new Map<LangCode, Speller | null>()
@@ -101,6 +102,7 @@ const TYPO: Partial<Record<LangCode, TypoRule[]>> = {
   es: [...COMMON, NO_SPACE_BEFORE, { name: '¿ sans ?', bad: /¿[^?]*$|^[^¿]*\?/, why: 'point d\'interrogation espagnol : ¿ au début et ? à la fin' }],
   it: [...COMMON, NO_SPACE_BEFORE],
   de: [...COMMON, NO_SPACE_BEFORE],
+  ru: [...COMMON, NO_SPACE_BEFORE, { name: 'lettre latine dans un mot russe', bad: /[\p{Script=Cyrillic}][A-Za-z]|[A-Za-z][\p{Script=Cyrillic}]/u, why: 'lettre latine mêlée à des lettres cyrilliques dans un même mot (homoglyphe : a, e, o, p, c, x…)' }],
 }
 
 type Kind = 'learned' | 'source'
