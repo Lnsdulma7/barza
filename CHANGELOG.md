@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.287.0 — 2026-12-27 — Carte « Parler » voilée, conversations guidées débranchées
+
+- Accueil : la carte « Parler avec Lilia » est voilée (« Bientôt disponible ») pour tout le monde, Plus compris, tant que la vraie IA n'est pas branchée (`CONVERSATION_IA_OUVERTE`).
+- Conversations guidées (réponses prévues, sans IA) débranchées de Lire & parler et des routes (`CONVERSATION_GUIDEE_OUVERTE`) ; code et contenu gardés.
+
 ## 0.286.0 — 2026-12-27 — Conversation orale avec Lilia (Android) et champ de saisie amélioré
 
 - Conversation libre (IA toujours simulée) : en oral, Lilia parle, un gros micro dicte la réponse, la correction peut être écoutée ; « Je ne peux pas parler » revient au clavier, le mode silencieux garde le clavier.
