@@ -1,6 +1,7 @@
 // Catalogues d'interface en espagnol, allemand, italien, russe et roumain : mêmes variables que le français,
 // formes de pluriel de la langue, pas de texte vide, pas de cédille roumaine. Une clé absente est permise
 // (elle retombe sur l'anglais) ; une clé en trop ne l'est pas.
+import { readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import { findMessage, keysOf, registerCatalog, t, varsOf, type Message } from '../src/i18n'
 import { fr } from '../src/i18n/fr'
@@ -15,6 +16,13 @@ const frKeys = new Set(keysOf(fr))
 describe('unflatten', () => {
   it('rebâtit l’arbre', () => {
     expect(unflatten({ 'a.b': 'x', 'a.c': { one: '1', other: 'n' } })).toEqual({ a: { b: 'x', c: { one: '1', other: 'n' } } })
+  })
+})
+
+describe('fichiers', () => {
+  it.each(LANGS)('%s : messages.json est de l’UTF-8 valide', (lang) => {
+    const bytes = readFileSync(new URL(`../src/i18n/${lang}/messages.json`, import.meta.url))
+    expect(() => new TextDecoder('utf-8', { fatal: true }).decode(bytes)).not.toThrow()
   })
 })
 

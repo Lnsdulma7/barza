@@ -3,7 +3,7 @@
 import type { IntroTraduite } from '../fr/intro'
 
 export const intro: IntroTraduite = {
-  bulle1: 'Привет, я Barza�!',
+  bulle1: 'Привет, я Barza!',
   bulle2: 'Мне нужно найти брата: он потерялся.',
   bulle3: 'Он в стране, языком которой я плохо владею. Мне нужно практиковаться.',
   bulle4: 'Попрактикуемся вместе?',
