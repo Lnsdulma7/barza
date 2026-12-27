@@ -1,0 +1,948 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a1.maison",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Maison"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:maison",
+      "gram:genre"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 31 mots et expressions de la maison, 1 leçon (les trois genres) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : aucune erreur certaine, 1 amélioration appliquée (exemple de Dusche) ; aller-retour de traduction à l'aveugle fait."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.haus",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Haus",
+      "fr": "maison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Häuser"
+      },
+      "examples": [
+        {
+          "text": "Das Haus ist groß.",
+          "fr": "La maison est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.wohnung",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Wohnung",
+      "fr": "appartement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Wohnungen"
+      },
+      "examples": [
+        {
+          "text": "Meine Wohnung ist klein.",
+          "fr": "Mon appartement est petit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.zimmer",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Zimmer",
+      "fr": "pièce, chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Zimmer"
+      },
+      "examples": [
+        {
+          "text": "Das Zimmer hat ein Fenster.",
+          "fr": "La pièce a une fenêtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.kueche",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Küche",
+      "fr": "cuisine (pièce)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Küchen"
+      },
+      "examples": [
+        {
+          "text": "Die Küche ist hell.",
+          "fr": "La cuisine est claire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.badezimmer",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Badezimmer",
+      "fr": "salle de bains",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Badezimmer"
+      },
+      "examples": [
+        {
+          "text": "Das Badezimmer ist neben dem Schlafzimmer.",
+          "fr": "La salle de bains est à côté de la chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.schlafzimmer",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Schlafzimmer",
+      "fr": "chambre à coucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Schlafzimmer"
+      },
+      "examples": [
+        {
+          "text": "Im Schlafzimmer steht ein Bett.",
+          "fr": "Dans la chambre à coucher, il y a un lit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.wohnzimmer",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Wohnzimmer",
+      "fr": "salon, séjour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Wohnzimmer"
+      },
+      "examples": [
+        {
+          "text": "Wir sitzen im Wohnzimmer.",
+          "fr": "Nous sommes assis dans le salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.garten",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "der Garten",
+      "fr": "jardin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Gärten"
+      },
+      "examples": [
+        {
+          "text": "Der Garten hat viele Blumen.",
+          "fr": "Le jardin a beaucoup de fleurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.tuer",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Tür",
+      "fr": "porte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Türen"
+      },
+      "examples": [
+        {
+          "text": "Mach bitte die Tür zu.",
+          "fr": "Ferme la porte, s’il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.fenster",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Fenster",
+      "fr": "fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Fenster"
+      },
+      "examples": [
+        {
+          "text": "Das Fenster ist offen.",
+          "fr": "La fenêtre est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.tisch",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "der Tisch",
+      "fr": "table",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Tische"
+      },
+      "examples": [
+        {
+          "text": "Der Tisch ist aus Holz.",
+          "fr": "La table est en bois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.stuhl",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "der Stuhl",
+      "fr": "chaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Stühle"
+      },
+      "examples": [
+        {
+          "text": "Der Stuhl ist bequem.",
+          "fr": "La chaise est confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.bett",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Bett",
+      "fr": "lit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Betten"
+      },
+      "examples": [
+        {
+          "text": "Das Bett ist weich.",
+          "fr": "Le lit est moelleux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.sofa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "das Sofa",
+      "fr": "canapé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Sofas"
+      },
+      "examples": [
+        {
+          "text": "Das Sofa steht im Wohnzimmer.",
+          "fr": "Le canapé est dans le salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.lampe",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Lampe",
+      "fr": "lampe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Lampen"
+      },
+      "examples": [
+        {
+          "text": "Die Lampe ist an.",
+          "fr": "La lampe est allumée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.schrank",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "der Schrank",
+      "fr": "armoire, placard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schränke"
+      },
+      "examples": [
+        {
+          "text": "Die Teller sind im Schrank.",
+          "fr": "Les assiettes sont dans le placard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.kuehlschrank",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "der Kühlschrank",
+      "fr": "réfrigérateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kühlschränke"
+      },
+      "examples": [
+        {
+          "text": "Die Milch ist im Kühlschrank.",
+          "fr": "Le lait est dans le réfrigérateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.dusche",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Dusche",
+      "fr": "douche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Duschen"
+      },
+      "examples": [
+        {
+          "text": "Das Badezimmer hat eine Dusche.",
+          "fr": "La salle de bains a une douche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.treppe",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Treppe",
+      "fr": "escalier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Treppen"
+      },
+      "examples": [
+        {
+          "text": "Die Treppe ist steil.",
+          "fr": "L’escalier est raide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.schluessel",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "der Schlüssel",
+      "fr": "clé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schlüssel"
+      },
+      "examples": [
+        {
+          "text": "Wo ist mein Schlüssel?",
+          "fr": "Où est ma clé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.miete",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Miete",
+      "fr": "loyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mieten"
+      },
+      "examples": [
+        {
+          "text": "Die Miete ist hoch.",
+          "fr": "Le loyer est élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.nachbarin",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "die Nachbarin",
+      "fr": "voisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Nachbarinnen"
+      },
+      "examples": [
+        {
+          "text": "Unsere Nachbarin wohnt oben.",
+          "fr": "Notre voisine habite en haut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.gross",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "groß",
+      "fr": "grand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Unser Garten ist groß.",
+          "fr": "Notre jardin est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.klein",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "klein",
+      "fr": "petit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Küche ist klein.",
+          "fr": "La cuisine est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.schoen",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "schön",
+      "fr": "beau, joli",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ist eine schöne Wohnung.",
+          "fr": "C’est un bel appartement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.neu",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "neu",
+      "fr": "neuf, nouveau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Haus ist neu.",
+          "fr": "La maison est neuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.hell",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "hell",
+      "fr": "clair, lumineux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Zimmer ist hell.",
+          "fr": "La pièce est lumineuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.wohnen",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "wohnen",
+      "fr": "habiter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wohne",
+        "pres3sg": "wohnt"
+      },
+      "examples": [
+        {
+          "text": "Wir wohnen in Hamburg.",
+          "fr": "Nous habitons à Hambourg."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.maison.schlafen",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "schlafen",
+      "fr": "dormir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schlafe",
+        "pres3sg": "schläft",
+        "pres2sg": "schläfst"
+      },
+      "examples": [
+        {
+          "text": "Das Kind schläft im Bett.",
+          "fr": "L’enfant dort dans le lit."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.maison.wo-wohnst",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Wo wohnst du?",
+      "fr": "Où habites-tu ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wo wohnst du? – In Berlin.",
+          "fr": "Où habites-tu ? – À Berlin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.maison.zu-hause",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Ich bin zu Hause.",
+      "fr": "Je suis à la maison.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich bin heute zu Hause.",
+          "fr": "Je suis à la maison aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.artikel-genus",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "fr": "Les trois genres : der, die, das",
+      "title": {
+        "fr": "Les trois genres : der, die, das"
+      },
+      "teaser": "der Tisch · die Lampe · das Bett",
+      "body": {
+        "fr": "- Chaque nom allemand a un genre : **der** (masculin), **die** (féminin), **das** (neutre). Il faut apprendre l’article avec le mot.\n- Au pluriel, l’article est toujours **die**.\n- Avec « un » : **ein** (masculin et neutre), **eine** (féminin).\n- Les noms s’écrivent toujours avec une majuscule.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| *le / la* | *der Tisch* | *die Lampe* | *das Bett* | *die Betten* |\n| *un / une* | *ein Tisch* | *eine Lampe* | *ein Bett* | — |"
+      },
+      "idea": {
+        "fr": "En français, un nom est masculin ou féminin. L’allemand ajoute un **neutre** : *das Bett*, *das Fenster*. Le genre ne suit pas toujours le sens (*das Mädchen* est neutre) : apprends chaque nom avec son article."
+      },
+      "examples": [
+        {
+          "text": "Der Tisch ist neu.",
+          "fr": "La table est neuve."
+        },
+        {
+          "text": "Die Lampe ist hell.",
+          "fr": "La lampe est lumineuse."
+        },
+        {
+          "text": "Das Bett ist groß.",
+          "fr": "Le lit est grand."
+        },
+        {
+          "text": "Das ist eine Küche.",
+          "fr": "C’est une cuisine."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne devine pas le genre d’après le français : *la table* est féminin en français, mais **der Tisch** est masculin en allemand. Apprends « der Tisch », pas seulement « Tisch »."
+      },
+      "exercises": [
+        "ex.de.genus-01",
+        "ex.de.genus-02",
+        "ex.de.genus-03",
+        "ex.de.genus-04",
+        "ex.de.genus-05",
+        "ex.de.genus-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genus-01",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article (der, die, das)."
+      },
+      "prompt": "{{Der}} Tisch ist groß.",
+      "fr": "La table est grande.",
+      "accept": {
+        "1": [
+          "Der"
+        ]
+      },
+      "explain": {
+        "fr": "*Tisch* est masculin : *der Tisch*."
+      },
+      "see": [
+        "gram.de.artikel-genus"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genus-02",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article (der, die, das)."
+      },
+      "prompt": "{{Die}} Lampe ist neu.",
+      "fr": "La lampe est neuve.",
+      "accept": {
+        "1": [
+          "Die"
+        ]
+      },
+      "explain": {
+        "fr": "*Lampe* est féminin : *die Lampe*."
+      },
+      "see": [
+        "gram.de.artikel-genus"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genus-03",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article (der, die, das)."
+      },
+      "prompt": "{{Das}} Bett ist weich.",
+      "fr": "Le lit est moelleux.",
+      "accept": {
+        "1": [
+          "Das"
+        ]
+      },
+      "explain": {
+        "fr": "*Bett* est neutre : *das Bett*."
+      },
+      "see": [
+        "gram.de.artikel-genus"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genus-04",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article (der, die, das)."
+      },
+      "prompt": "{{Das}} Fenster ist offen.",
+      "fr": "La fenêtre est ouverte.",
+      "accept": {
+        "1": [
+          "Das"
+        ]
+      },
+      "explain": {
+        "fr": "*Fenster* est neutre : *das Fenster*."
+      },
+      "see": [
+        "gram.de.artikel-genus"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genus-05",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article (der, die, das)."
+      },
+      "prompt": "{{Die}} Küche ist hell.",
+      "fr": "La cuisine est claire.",
+      "accept": {
+        "1": [
+          "Die"
+        ]
+      },
+      "explain": {
+        "fr": "*Küche* est féminin : *die Küche*."
+      },
+      "see": [
+        "gram.de.artikel-genus"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genus-06",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon article (der, die, das)."
+      },
+      "prompt": "{{Die}} Betten sind neu.",
+      "fr": "Les lits sont neufs.",
+      "accept": {
+        "1": [
+          "Die"
+        ]
+      },
+      "explain": {
+        "fr": "Au pluriel, l’article est toujours *die*."
+      },
+      "see": [
+        "gram.de.artikel-genus"
+      ]
+    }
+  ]
+}

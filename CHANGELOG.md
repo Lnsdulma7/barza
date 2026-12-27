@@ -1,10 +1,29 @@
 # Changelog
 
-## 0.277.0 — 2026-12-27 — Russe : socle et premiers packs (langue encore cachée)
+## 0.278.0 — 2026-12-27 — Russe : socle et premiers packs (langue encore cachée)
 
 - Le russe n'apparaît pas encore dans l'app (pas dans les langues à apprendre). Socle : dictionnaire orthographique russe pour le contrôle du contenu, typographie, phrases de Barza en russe, thèmes de grammaire.
 - Monnaie du monde russe : rouble (choix de Léo).
 - Trois packs A1 relus par une passe indépendante (non native) : « Lire le cyrillique » (30 mots internationaux, 1 leçon, 6 exercices) et « Salutations » (46 entrées, 2 leçons, 11 exercices). Et « Famille » (34 entrées, 2 leçons, 12 exercices). Barza, Vulpita et Cocor restent des noms propres.
+
+## 0.277.1 — 2026-12-27 — Signalements dans la sauvegarde
+
+- La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien (dans la limite de 200 signalements).
+- Les sauvegardes des schémas 1 à 3 restent lisibles (migration testée sur des fichiers figés).
+
+## 0.277.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
+
+- Les 4 032 textes de l'interface existent maintenant en espagnol, allemand, italien, russe et roumain ; la langue se choisit dans Réglages et au premier lancement. Seule la langue choisie est téléchargée.
+- Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
+- Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
+
+## 0.276.3 — 2026-12-27 — Allemand : packs Maison, Verbes et Lieux A1
+
+- Packs A1 allemand Maison (31 entrées, leçon des trois genres), Verbes courants (30, leçon du présent régulier) et Lieux et ville (34, leçon « es gibt ») avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
+
+## 0.276.2 — 2026-12-27 — Allemand : packs Nourriture et Nombres A1
+
+- Packs A1 allemand Nourriture et boissons (36 entrées, leçon « möchten ») et Nombres et heure (30 entrées, leçon « l’heure ») avec 12 exercices ; relecture indépendante et aller-retour de traduction faits.
 
 ## 0.276.1 — 2026-12-27 — Allemand : pack Famille A1
 
@@ -22,7 +41,7 @@
 ## 0.274.0 — 2026-12-27 — Signaler une erreur
 
 - Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
-- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (non inclus dans la sauvegarde).
+- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (inclus dans la sauvegarde depuis la 0.277.1).
 
 ## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
 
