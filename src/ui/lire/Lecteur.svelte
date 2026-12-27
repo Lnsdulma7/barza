@@ -1,5 +1,6 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
+  import { prenomJoueur } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
   import { tx } from '../../engine/langs'
@@ -212,7 +213,7 @@
     phase = 'lire'
     window.scrollTo(0, 0)
   }
-  const nameOf = (b: StoryBlock): string => b.name ?? (b.who === 'leo' ? t('profil.nom') : allyShort(b.who ?? ''))
+  const nameOf = (b: StoryBlock): string => b.name ?? (b.who === 'leo' ? (prenomJoueur() ?? t('profil.nom')) : allyShort(b.who ?? ''))
   // Titres calculés page par page : une page qui commence par des répliques rouvre une partie.
   const titles = new Map<number, string>()
   if (story) for (const g of pages) for (const [k, v] of sectionTitles(g.map((i) => story.blocks[i]), nameOf)) titles.set(g[k], v)

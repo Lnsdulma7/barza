@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { prenomJoueur } from '../compte/etat.svelte'
   import { lookOf } from '../skins/store'
   import { t } from '../../i18n'
   import { regles } from '../../engine/hearts'
@@ -275,7 +276,7 @@
   <BarreHaut bind:this={barreRef} {cible} niveau={niveauCible} gele={frost} coeurs={h}
     serie={streak ? { jours: streak.streak, gels } : undefined} />
   <div class="hello">
-    <h1 lang={getTargetLang()} bind:this={greetEl}><span class="w1"><Lettres t="{greet}," /></span> <span class="name"><Lettres t="Léo" /></span></h1>
+    <h1 lang={getTargetLang()} bind:this={greetEl}><span class="w1"><Lettres t={prenomJoueur() ? `${greet},` : `${greet}!`} /></span>{#if prenomJoueur()} <span class="name"><Lettres t={prenomJoueur()!} /></span>{/if}</h1>
   </div>
 
   {#if notice && streak}

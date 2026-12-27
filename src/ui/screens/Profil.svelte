@@ -20,6 +20,9 @@
   import Cigogne from '../Cigogne.svelte'
   import BoutiqueVestiaire from '../boutique/BoutiqueVestiaire.svelte'
   import Etagere from '../trophees/Etagere.svelte'
+  import { compte, prenomJoueur } from '../compte/etat.svelte'
+  import Deconnexion from '../compte/Deconnexion.svelte'
+  import Portrait from '../compte/Portrait.svelte'
   import Leu from '../lei/Leu.svelte'
   import LeiBareme from '../lei/LeiBareme.svelte'
   import { leiBalance, syncLeiBonuses } from '../../db/lei-data'
@@ -31,6 +34,7 @@
   // Profil (audit UX/UI 2026-12-16) : trois parties nettes. En haut Barza, le rang et 3 chiffres ;
   // au milieu « Mon carnet » en liste simple ; réglages et sauvegarde sur un écran à part (roue dentée).
   // Boutique et Vestiaire restent sur l'accueil.
+  let deconnexion = $state(false)
   const journey = journeyLive()
   const progress = liveQuery(() => loadProgressContext())
   onMount(() => { syncCanDo(); syncLeiBonuses() })
@@ -69,7 +73,7 @@
 
   <div class="ph">
     <div class="cadre-p" class:cadre-brode={$look.cadre === 'brode'} class:cadre-dore={$look.cadre === 'dore'} class:cadre-vigne={$look.cadre === 'vigne'}><Cigogne humeur="fiere" taille={112} touchable /></div>
-    <h1>{t('profil.nom')}</h1>
+    <h1>{prenomJoueur() ?? t('compte.monProfil')}</h1>
     {#if $profile?.look?.titre}<span class="tit" lang="ro">« {$profile.look.titre} »</span>{/if}
     {#if $journey}
       <span class="rang">{palierLabel($journey.palier)}</span>
@@ -92,6 +96,10 @@
     </div>
   {/if}
 
+  {#if !compte.actif}
+    <a class="card reg compte" href={compte.connus.length ? '#/profil/compte/retour' : '#/profil/compte/entree'}><Portrait taille={44} /><span class="grow"><b>{t('compte.profil.garder')}</b><span>{t('compte.profil.garderSous')}</span></span>{@render chevron()}</a>
+  {/if}
+
   <h2>{t('profil.carnet')}</h2>
   <nav class="card list" aria-label={t('profil.carnet')}>
     <a href="#/profil/stats"><span class="gi"><PixIco name="stats" size={30} /></span><span class="grow"><b>{t('profil.stats.titre')}</b><span>{t('profil.stats.sous')}</span></span>{@render chevron()}</a>
@@ -112,8 +120,13 @@
   <a class="card reg" href="#/profil/reglages">
     <span class="gi"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.7 1.7 0 0 0 .3 1.8l.1.1a2 2 0 1 1-2.8 2.8l-.1-.1a1.7 1.7 0 0 0-1.8-.3 1.7 1.7 0 0 0-1 1.5V21a2 2 0 1 1-4 0v-.1a1.7 1.7 0 0 0-1.1-1.5 1.7 1.7 0 0 0-1.8.3l-.1.1a2 2 0 1 1-2.8-2.8l.1-.1a1.7 1.7 0 0 0 .3-1.8 1.7 1.7 0 0 0-1.5-1H3a2 2 0 1 1 0-4h.1a1.7 1.7 0 0 0 1.5-1.1 1.7 1.7 0 0 0-.3-1.8l-.1-.1a2 2 0 1 1 2.8-2.8l.1.1a1.7 1.7 0 0 0 1.8.3H9a1.7 1.7 0 0 0 1-1.5V3a2 2 0 1 1 4 0v.1a1.7 1.7 0 0 0 1 1.5 1.7 1.7 0 0 0 1.8-.3l.1-.1a2 2 0 1 1 2.8 2.8l-.1.1a1.7 1.7 0 0 0-.3 1.8V9a1.7 1.7 0 0 0 1.5 1H21a2 2 0 1 1 0 4h-.1a1.7 1.7 0 0 0-1.5 1z"/></svg></span><span class="grow"><b>{t('profil.reglages.titre')}</b><span>{t('profil.reglages.sous')}</span></span>{@render chevron()}
   </a>
+  {#if compte.actif}
+    <a class="card reg compte" href="#/profil/compte"><Portrait taille={44} /><span class="grow"><b>{t('compte.profil.monCompte')}</b><span>{compte.actif.email}</span></span>{@render chevron()}</a>
+    <button class="btn secondary block" onclick={() => (deconnexion = true)}>{t('compte.deconnecter')}</button>
+  {/if}
 </section>
 
+{#if deconnexion}<Deconnexion onclose={() => (deconnexion = false)} />{/if}
 {#if leiOpen}<LeiBareme onclose={() => (leiOpen = false)} />{/if}
 
 <style>
@@ -139,6 +152,7 @@
   .list > a, .list > button, .reg { display: flex; align-items: center; gap: 14px; min-height: 64px; padding: 8px 16px; color: var(--text); text-decoration: none; background: none; border: 0; font: inherit; text-align: left; cursor: pointer; width: 100%; }
   .list > * + * { box-shadow: inset 0 1px 0 var(--line); }
   .reg { padding: 8px 16px; }
+  .reg.compte { background: var(--surface); }
   .gi { width: 40px; height: 40px; flex: none; border-radius: 10px; background: var(--surface-2); display: grid; place-items: center; }
   .grow { flex: 1; display: flex; flex-direction: column; gap: 1px; }
   .grow b { font-size: 16px; font-weight: 700; }

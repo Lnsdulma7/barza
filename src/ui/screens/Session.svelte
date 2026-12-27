@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { prenomJoueur } from '../compte/etat.svelte'
+  import { avecNom } from '../../engine/compte'
   import { getTargetLang } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
   // Langue apprise : attribut `lang` du texte appris (lecteurs d'écran, correcteur du clavier).
@@ -197,7 +199,7 @@
     <div class="end-head">
       <Cigogne humeur={session.total === 0 ? 'endormie' : successRate >= 0.7 ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang={langue} class="ocre bold small14">{session.total === 0 ? phrase('nimicAzi') : successRate >= 0.7 ? phrase('bravoLeo') : phrase('bineLeo')}</span>
+        <span lang={langue} class="ocre bold small14">{session.total === 0 ? phrase('nimicAzi') : successRate >= 0.7 ? avecNom(phrase('bravo'), prenomJoueur()) : avecNom(phrase('bine'), prenomJoueur())}</span>
         <h1>{session.total === 0 ? t('session.finTitre.rien') : t('session.finTitre.terminee')}</h1>
         {#if session.total}
           <span class="muted small14">{t('session.reussites', { n: session.firstTrySuccess, total: session.total })}</span>

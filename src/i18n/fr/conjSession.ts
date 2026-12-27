@@ -6,7 +6,7 @@ export const conjSession = {
   fin: {
     bossVaincu: 'Boss vaincu !',
     pasCetteFois: 'Pas cette fois',
-    bravo: 'Bravo, Léo !',
+    bravo: 'Bravo, {nom} !',
     bossResiste: 'Le boss résiste',
     bonnesSur: { one: '{n} bonne réponse sur {total}', other: '{n} bonnes réponses sur {total}' },
     record: 'Nouveau record !',

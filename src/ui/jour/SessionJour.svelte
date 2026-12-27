@@ -34,6 +34,7 @@
   import { oralOuvert } from '../../engine/offre'
   import { loadReviewContext } from '../../db/review-data'
   import type { SessionState } from '../../engine/queue'
+  import { avecPrenom } from '../compte/etat.svelte'
   import { t } from '../../i18n'
 
   type Phase = 'chargement' | 'jeu' | 'ecoute' | 'scene' | 'comprendre' | 'exercices' | 'parler' | 'cartes' | 'bilan'
@@ -269,7 +270,7 @@
     <div class="end-head">
       <Cigogne humeur={good >= 0.7 ? 'fiere' : 'encourage'} taille={96} />
       <div class="end-title">
-        <span lang={getTargetLang()} class="ocre bold s14">{t(good >= 0.7 ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
+        <span lang={getTargetLang()} class="ocre bold s14">{avecPrenom(good >= 0.7 ? 'sessionJour.bravo' : 'sessionJour.bine')}</span>
         <h1>{t('sessionJour.titre')}</h1>
         <span class="muted s13">{t('sessionJour.resume', { minutes, n: firstTries, total: tot })}</span>
       </div>

@@ -1,0 +1,28 @@
+/* Pages du compte : plein écran, une colonne, mêmes boutons que le reste de l'appli. */
+.cpt { flex: 1 0 auto; display: flex; flex-direction: column; gap: 16px; }
+.cpt .haut { display: grid; grid-template-columns: 44px 1fr 44px; align-items: center; margin: 0 -8px; }
+.cpt .haut button { width: 44px; height: 44px; display: grid; place-items: center; color: var(--text); background: none; border: 0; }
+.cpt .haut h1 { margin: 0; font-size: 20px; font-weight: 700; text-align: center; }
+.cpt h2 { margin: 0; font-size: 24px; font-weight: 700; text-align: center; text-wrap: balance; }
+.cpt .barza { align-self: center; }
+.cpt .centre { margin-block: auto; display: flex; flex-direction: column; gap: 16px; }
+.cpt .aide { margin: 0; font-size: 15px; line-height: 1.45; color: var(--text-2); text-align: center; text-wrap: balance; }
+.cpt .trait { height: 1px; background: var(--line); margin: 20px 0; }
+.cpt .champs { background: var(--surface); border: 1.5px solid var(--line); border-radius: 18px; overflow: hidden; }
+.cpt .champ { display: flex; align-items: center; }
+.cpt .champ + .champ { border-top: 1px solid var(--line); }
+.cpt .champ input { flex: 1; min-width: 0; min-height: 60px; padding: 0 18px; border: 0; background: none; color: var(--text); font: inherit; outline: none; }
+.cpt .champ input::placeholder { color: var(--text-2); opacity: 1; }
+.cpt .champs:focus-within { outline: 3px solid var(--ocre); outline-offset: 2px; }
+.cpt .lien { align-self: center; min-height: 44px; padding: 0 14px; background: none; border: 0; color: var(--text); font: inherit; font-size: 16px; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; display: inline-grid; place-items: center; }
+.cpt .lien.discret { color: var(--text-2); }
+.cpt .bas { margin-top: auto; display: flex; flex-direction: column; gap: 12px; padding-top: 24px; }
+.cpt .ou { display: flex; align-items: center; gap: 12px; color: var(--text-2); font-size: 15px; }
+.cpt .ou::before, .cpt .ou::after { content: ''; flex: 1; height: 1px; background: var(--line); }
+.cpt .legal { margin: 4px 0 0; font-size: 13px; line-height: 1.5; color: var(--text-2); text-align: center; text-wrap: balance; }
+.cpt .legal a { color: var(--text); font-weight: 600; }
+/* Boutons Google et Apple : couleurs fixées par leurs chartes. */
+.cpt .btn.marque { background: #fff; color: #1f1f1f; box-shadow: inset 0 0 0 1px #747775; gap: 12px; }
+.cpt .btn.marque.apple { background: #000; color: #fff; box-shadow: none; }
+:root:not([data-theme='ivoire']) .cpt .btn.marque.apple { background: #fff; color: #000; }
+a.btn { text-decoration: none; }

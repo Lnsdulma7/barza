@@ -1,4 +1,6 @@
 <script lang="ts">
+  import { prenomJoueur } from '../compte/etat.svelte'
+  import { avecNom } from '../../engine/compte'
   import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang, getUiLang, SPECIAL_LETTERS } from '../../engine/langs'
   import { phrase } from '../../engine/phrases-langue'
@@ -359,7 +361,7 @@
     <div class="end-head">
       <Cigogne humeur={rate >= MASTERY_RATIO ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang={langue} class="ocre bold small14">{rate >= MASTERY_RATIO ? phrase('bravoLeo') : phrase('bineLeo')}</span>
+        <span lang={langue} class="ocre bold small14">{rate >= MASTERY_RATIO ? avecNom(phrase('bravo'), prenomJoueur()) : avecNom(phrase('bine'), prenomJoueur())}</span>
         <h1>{recall ? t('gramSession.fin.rappel') : rate >= MASTERY_RATIO ? t('gramSession.fin.acquise') : t('gramSession.fin.terminee')}</h1>
         <span class="muted small14">{t('gramSession.fin.reussites', { n: s.firstTry, total: s.total })}</span>
       </div>

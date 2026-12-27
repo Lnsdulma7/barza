@@ -1,6 +1,7 @@
 <script lang="ts">
   import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang } from '../../engine/langs'
+  import { avecPrenom } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import { tx, type Localized } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
@@ -295,7 +296,7 @@
     <div class="end-head">
       <Cigogne humeur={passed ? 'fiere' : 'encourage'} taille={104} />
       <div class="end-title">
-        <span lang={getTargetLang()} class="ocre bold">{t(passed ? 'sessionJour.bravo' : 'sessionJour.bine', { nom: t('profil.nom') })}</span>
+        <span lang={getTargetLang()} class="ocre bold">{avecPrenom(passed ? 'sessionJour.bravo' : 'sessionJour.bine')}</span>
         <h1>{passed ? t('marche.franchie') : t('marche.aRefaire')}</h1>
         <span class="score">{t('marche.reussites', { n: run.firstTry, total: run.total })}</span>
       </div>

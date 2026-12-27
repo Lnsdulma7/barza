@@ -1,5 +1,6 @@
 <script lang="ts">
   // J3 (gagné, +2 cœurs) et J6 (raté, on rejoue) du lot 14.
+  import { avecPrenom } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import { MINIGAME_GAIN } from '../../engine/hearts'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
@@ -29,7 +30,7 @@
   <div class="top">
     <img src={vulpita(won ? 'fiere' : 'decue')} alt={won ? t('minijeuFin.fiere') : t('minijeuFin.decue')} width="130" height="141" />
     <span class="label">{label}</span>
-    <h1>{won ? t('minijeuFin.bravo', { nom: t('profil.nom') }) : t('minijeuFin.pasCetteFois')}</h1>
+    <h1>{won ? avecPrenom('minijeuFin.bravo') : t('minijeuFin.pasCetteFois')}</h1>
     <span class="muted s14">{sub}</span>
     {#if won && h}
       <span class="gain">
