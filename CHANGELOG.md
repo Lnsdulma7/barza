@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.285.36 — 2026-12-27 — Allemand B2 : cuisine, école, téléphone, jardin
+## 0.285.37 — 2026-12-27 — Allemand B2 : cuisine, école, téléphone, jardin
 
 - Allemand B2 lot 13 : 4 packs (cuisine, école, téléphone, jardin), 67 entrées.
+
+## 0.285.36 — 2026-12-27 — Italien : packs B2 sécurité, campagne, voiture, loisirs, religion
+
+- Cinq packs B2 italiens (sécurité, campagne, voiture, loisirs, religion), 79 entrées, toujours masqués.
 
 ## 0.285.35 — 2026-12-27 — Allemand B2 : hôtel, administration, médias, corps
 
