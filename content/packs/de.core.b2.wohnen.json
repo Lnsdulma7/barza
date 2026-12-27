@@ -1,0 +1,545 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.wohnen",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Habitat et immobilier (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:wohnen"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 22 mot. Relecture indépendante (agent relecteur, non natif) : traduction de l’exemple de sich ernähren corrigée, bäckt, das Gewürz (neutre), würzig = relevé (≠ piquant), niveau B2 des items."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.mieter",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "der Mieter",
+      "fr": "locataire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Mieter"
+      },
+      "examples": [
+        {
+          "text": "Die Mieter beschweren sich über den Lärm.",
+          "fr": "Les locataires se plaignent du bruit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.mietvertrag",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "der Mietvertrag",
+      "fr": "contrat de location",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Mietverträge"
+      },
+      "examples": [
+        {
+          "text": "Ich habe den Mietvertrag unterschrieben.",
+          "fr": "J’ai signé le contrat de location."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.kaution",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Kaution",
+      "fr": "caution (dépôt de garantie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kautionen"
+      },
+      "examples": [
+        {
+          "text": "Die Kaution beträgt drei Monatsmieten.",
+          "fr": "La caution équivaut à trois mois de loyer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.nebenkosten",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Nebenkosten",
+      "fr": "charges",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Nebenkosten sind nicht in der Miete enthalten.",
+          "fr": "Les charges ne sont pas comprises dans le loyer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.eigentumswohnung",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Eigentumswohnung",
+      "fr": "appartement en propriété",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Eigentumswohnungen"
+      },
+      "examples": [
+        {
+          "text": "Sie haben eine Eigentumswohnung gekauft.",
+          "fr": "Ils ont acheté un appartement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.makler",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "der Makler",
+      "fr": "agent immobilier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Makler"
+      },
+      "examples": [
+        {
+          "text": "Der Makler zeigt uns drei Wohnungen.",
+          "fr": "L’agent immobilier nous montre trois appartements."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.besichtigung",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Besichtigung",
+      "fr": "visite (d’un logement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Besichtigungen"
+      },
+      "examples": [
+        {
+          "text": "Die Besichtigung ist am Samstag.",
+          "fr": "La visite a lieu samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.lage",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Lage",
+      "fr": "situation, emplacement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Lagen"
+      },
+      "examples": [
+        {
+          "text": "Die Wohnung hat eine ruhige Lage.",
+          "fr": "L’appartement est bien situé et calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.nachbarschaft",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Nachbarschaft",
+      "fr": "voisinage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Nachbarschaft ist sehr freundlich.",
+          "fr": "Le voisinage est très sympathique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.aufzug",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "der Aufzug",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Aufzüge"
+      },
+      "examples": [
+        {
+          "text": "Der Aufzug ist leider kaputt.",
+          "fr": "L’ascenseur est malheureusement en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.renovierung",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Renovierung",
+      "fr": "rénovation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Renovierungen"
+      },
+      "examples": [
+        {
+          "text": "Die Renovierung kostet viel Geld.",
+          "fr": "La rénovation coûte beaucoup d’argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.hausordnung",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "die Hausordnung",
+      "fr": "règlement intérieur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Hausordnungen"
+      },
+      "examples": [
+        {
+          "text": "Die Hausordnung verbietet Lärm nach zweiundzwanzig Uhr.",
+          "fr": "Le règlement interdit le bruit après vingt-deux heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.grundstueck",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "das Grundstück",
+      "fr": "terrain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Grundstücke"
+      },
+      "examples": [
+        {
+          "text": "Sie bauen ein Haus auf dem Grundstück.",
+          "fr": "Ils construisent une maison sur le terrain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.mieten",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "mieten",
+      "fr": "louer (en tant que locataire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "miete",
+        "pres3sg": "mietet",
+        "pres2sg": "mietest",
+        "partizip": "gemietet"
+      },
+      "examples": [
+        {
+          "text": "Wir mieten eine Wohnung in der Stadt.",
+          "fr": "Nous louons un appartement en ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.vermieten",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "vermieten",
+      "fr": "louer (en tant que propriétaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "vermiete",
+        "pres3sg": "vermietet",
+        "pres2sg": "vermietest",
+        "partizip": "vermietet"
+      },
+      "examples": [
+        {
+          "text": "Sie vermietet ihr altes Haus.",
+          "fr": "Elle loue sa vieille maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.einrichten",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "einrichten",
+      "fr": "aménager, meubler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "richte ein",
+        "pres3sg": "richtet ein",
+        "pres2sg": "richtest ein",
+        "partizip": "eingerichtet"
+      },
+      "examples": [
+        {
+          "text": "Wir richten das Wohnzimmer neu ein.",
+          "fr": "Nous réaménageons le salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.renovieren",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "renovieren",
+      "fr": "rénover",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "renoviere",
+        "pres3sg": "renoviert",
+        "pres2sg": "renovierst",
+        "partizip": "renoviert"
+      },
+      "examples": [
+        {
+          "text": "Er renoviert das Badezimmer selbst.",
+          "fr": "Il rénove la salle de bains lui-même."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.streichen",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "streichen",
+      "fr": "peindre (un mur) ; supprimer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "streiche",
+        "pres3sg": "streicht",
+        "pres2sg": "streichst",
+        "partizip": "gestrichen"
+      },
+      "examples": [
+        {
+          "text": "Wir streichen die Wände weiß.",
+          "fr": "Nous peignons les murs en blanc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.geraeumig",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "geräumig",
+      "fr": "spacieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Küche ist sehr geräumig.",
+          "fr": "La cuisine est très spacieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.laut",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "laut",
+      "fr": "bruyant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Straße ist ziemlich laut.",
+          "fr": "La rue est assez bruyante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.gemuetlich",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "gemütlich",
+      "fr": "confortable, douillet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Zimmer ist klein, aber gemütlich.",
+          "fr": "La pièce est petite, mais douillette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.wohnen.moebliert",
+      "level": "B2",
+      "tags": [
+        "theme:wohnen"
+      ],
+      "text": "möbliert",
+      "fr": "meublé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Wohnung ist möbliert.",
+          "fr": "L’appartement est meublé."
+        }
+      ]
+    }
+  ]
+}
