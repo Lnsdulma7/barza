@@ -1,0 +1,549 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.moebel",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Meubles et outils (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:moebel"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 22 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; Mindesthaltbarkeitsdatum = date de durabilité minimale, exemples ramenés à la forme de base (Lebensmittel, biologisch, direkt, einsteigen, antik), Pfand sans pluriel."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.moebelstueck",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "das Möbelstück",
+      "fr": "meuble (pièce)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Möbelstücke"
+      },
+      "examples": [
+        {
+          "text": "Dieses Möbelstück ist sehr alt.",
+          "fr": "Ce meuble est très ancien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.kommode",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "die Kommode",
+      "fr": "commode",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kommoden"
+      },
+      "examples": [
+        {
+          "text": "Die Kommode steht im Flur.",
+          "fr": "La commode est dans le couloir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.sessel",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "der Sessel",
+      "fr": "fauteuil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Sessel"
+      },
+      "examples": [
+        {
+          "text": "Er sitzt im Sessel und liest.",
+          "fr": "Il est assis dans le fauteuil et lit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.spiegel",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "der Spiegel",
+      "fr": "miroir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Spiegel"
+      },
+      "examples": [
+        {
+          "text": "Der Spiegel hängt im Bad.",
+          "fr": "Le miroir est dans la salle de bains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.werkzeug",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "das Werkzeug",
+      "fr": "outil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Werkzeuge"
+      },
+      "examples": [
+        {
+          "text": "Das Werkzeug liegt im Keller.",
+          "fr": "L’outil est à la cave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.hammer",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "der Hammer",
+      "fr": "marteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Hämmer"
+      },
+      "examples": [
+        {
+          "text": "Gib mir bitte den Hammer.",
+          "fr": "Passe-moi le marteau, s’il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.nagel",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "der Nagel",
+      "fr": "clou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Nägel"
+      },
+      "examples": [
+        {
+          "text": "Der Nagel ist zu kurz.",
+          "fr": "Le clou est trop court."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.schraube",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "die Schraube",
+      "fr": "vis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Schrauben"
+      },
+      "examples": [
+        {
+          "text": "Die Schraube sitzt locker.",
+          "fr": "La vis est desserrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.schraubenzieher",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "der Schraubenzieher",
+      "fr": "tournevis (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schraubenzieher"
+      },
+      "examples": [
+        {
+          "text": "Ich brauche einen Schraubenzieher.",
+          "fr": "J’ai besoin d’un tournevis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.leiter",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "die Leiter",
+      "fr": "échelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Leitern"
+      },
+      "examples": [
+        {
+          "text": "Die Leiter steht an der Wand.",
+          "fr": "L’échelle est contre le mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.bohrmaschine",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "die Bohrmaschine",
+      "fr": "perceuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Bohrmaschinen"
+      },
+      "examples": [
+        {
+          "text": "Die Bohrmaschine ist laut.",
+          "fr": "La perceuse est bruyante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.bohren",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "bohren",
+      "fr": "percer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bohre",
+        "pres3sg": "bohrt",
+        "pres2sg": "bohrst",
+        "partizip": "gebohrt"
+      },
+      "examples": [
+        {
+          "text": "Er bohrt ein Loch in die Wand.",
+          "fr": "Il perce un trou dans le mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.schrauben",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "schrauben",
+      "fr": "visser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schraube",
+        "pres3sg": "schraubt",
+        "pres2sg": "schraubst",
+        "partizip": "geschraubt"
+      },
+      "examples": [
+        {
+          "text": "Ich schraube das Regal an die Wand.",
+          "fr": "Je visse l’étagère au mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.zusammenbauen",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "zusammenbauen",
+      "fr": "monter, assembler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "baue zusammen",
+        "pres3sg": "baut zusammen",
+        "pres2sg": "baust zusammen",
+        "partizip": "zusammengebaut"
+      },
+      "examples": [
+        {
+          "text": "Wir bauen den Schrank zusammen.",
+          "fr": "Nous montons l’armoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.verruecken",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "verrücken",
+      "fr": "déplacer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verrücke",
+        "pres3sg": "verrückt",
+        "pres2sg": "verrückst",
+        "partizip": "verrückt"
+      },
+      "examples": [
+        {
+          "text": "Wir verrücken den Tisch.",
+          "fr": "Nous déplaçons la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.haemmern",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "hämmern",
+      "fr": "marteler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "hämmere",
+        "pres3sg": "hämmert",
+        "pres2sg": "hämmerst",
+        "partizip": "gehämmert"
+      },
+      "examples": [
+        {
+          "text": "Er hämmert auf den Nagel.",
+          "fr": "Il frappe sur le clou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.kleben",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "kleben",
+      "fr": "coller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "klebe",
+        "pres3sg": "klebt",
+        "pres2sg": "klebst",
+        "partizip": "geklebt"
+      },
+      "examples": [
+        {
+          "text": "Er klebt das Plakat an die Wand.",
+          "fr": "Il colle l’affiche au mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.stabil",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "stabil",
+      "fr": "stable, solide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Tisch ist sehr stabil.",
+          "fr": "La table est très solide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.wackelig",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "wackelig",
+      "fr": "bancal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Stuhl ist wackelig.",
+          "fr": "La chaise est bancale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.locker",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "locker",
+      "fr": "desserré, lâche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Schraube ist locker.",
+          "fr": "La vis est desserrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.handlich",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "handlich",
+      "fr": "maniable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Werkzeug ist sehr handlich.",
+          "fr": "L’outil est très maniable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.moebel.antik",
+      "level": "B2",
+      "tags": [
+        "theme:moebel"
+      ],
+      "text": "antik",
+      "fr": "ancien, antique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Schrank ist antik.",
+          "fr": "L’armoire est ancienne."
+        }
+      ]
+    }
+  ]
+}

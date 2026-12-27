@@ -1,0 +1,380 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.lebensmittel",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Courses et alimentation (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:lebensmittel"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 15 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; Mindesthaltbarkeitsdatum = date de durabilité minimale, exemples ramenés à la forme de base (Lebensmittel, biologisch, direkt, einsteigen, antik), Pfand sans pluriel."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.lebensmittel",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "das Lebensmittel",
+      "fr": "denrée alimentaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Lebensmittel"
+      },
+      "examples": [
+        {
+          "text": "Jedes Lebensmittel hat ein Mindesthaltbarkeitsdatum.",
+          "fr": "Chaque denrée alimentaire a une date de durabilité minimale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.verpackung",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "die Verpackung",
+      "fr": "emballage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Verpackungen"
+      },
+      "examples": [
+        {
+          "text": "Zu viel Verpackung ist schlecht für die Umwelt.",
+          "fr": "Trop d’emballage est mauvais pour l’environnement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.mindesthaltbarkeitsdatum",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "das Mindesthaltbarkeitsdatum",
+      "fr": "date de durabilité minimale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Mindesthaltbarkeitsdaten"
+      },
+      "examples": [
+        {
+          "text": "Das Mindesthaltbarkeitsdatum ist abgelaufen.",
+          "fr": "La date de durabilité minimale est dépassée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.metzgerei",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "die Metzgerei",
+      "fr": "boucherie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Metzgereien"
+      },
+      "examples": [
+        {
+          "text": "In der Metzgerei kaufe ich Wurst.",
+          "fr": "À la boucherie, j’achète de la charcuterie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.wochenmarkt",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "der Wochenmarkt",
+      "fr": "marché hebdomadaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Wochenmärkte"
+      },
+      "examples": [
+        {
+          "text": "Auf dem Wochenmarkt gibt es frisches Obst.",
+          "fr": "Au marché, il y a des fruits frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.sonderangebot",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "das Sonderangebot",
+      "fr": "offre spéciale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Sonderangebote"
+      },
+      "examples": [
+        {
+          "text": "Diese Woche gibt es Äpfel im Sonderangebot.",
+          "fr": "Cette semaine, il y a des pommes en promotion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.einkaufszettel",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "der Einkaufszettel",
+      "fr": "liste de courses",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Einkaufszettel"
+      },
+      "examples": [
+        {
+          "text": "Ich schreibe einen Einkaufszettel.",
+          "fr": "J’écris une liste de courses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.einkaufswagen",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "der Einkaufswagen",
+      "fr": "chariot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Einkaufswagen"
+      },
+      "examples": [
+        {
+          "text": "Der Einkaufswagen ist voll.",
+          "fr": "Le chariot est plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.pfand",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "das Pfand",
+      "fr": "consigne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Auf der Flasche ist Pfand.",
+          "fr": "La bouteille est consignée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.wiegen",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "wiegen",
+      "fr": "peser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wiege",
+        "pres3sg": "wiegt",
+        "pres2sg": "wiegst",
+        "partizip": "gewogen"
+      },
+      "examples": [
+        {
+          "text": "Die Verkäuferin wiegt das Obst.",
+          "fr": "La vendeuse pèse les fruits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.verpacken",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "verpacken",
+      "fr": "emballer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verpacke",
+        "pres3sg": "verpackt",
+        "pres2sg": "verpackst",
+        "partizip": "verpackt"
+      },
+      "examples": [
+        {
+          "text": "Der Verkäufer verpackt den Käse.",
+          "fr": "Le vendeur emballe le fromage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.aufbewahren",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "aufbewahren",
+      "fr": "conserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bewahre auf",
+        "pres3sg": "bewahrt auf",
+        "pres2sg": "bewahrst auf",
+        "partizip": "aufbewahrt"
+      },
+      "examples": [
+        {
+          "text": "Man bewahrt Milch im Kühlschrank auf.",
+          "fr": "On conserve le lait au réfrigérateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.haltbar",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "haltbar",
+      "fr": "qui se conserve longtemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Konserve ist lange haltbar.",
+          "fr": "La conserve se garde longtemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.biologisch",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "biologisch",
+      "fr": "biologique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Dieses Obst ist biologisch.",
+          "fr": "Ces fruits sont bio."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.lebensmittel.verdorben",
+      "level": "B2",
+      "tags": [
+        "theme:lebensmittel"
+      ],
+      "text": "verdorben",
+      "fr": "avarié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Milch ist verdorben.",
+          "fr": "Le lait est avarié."
+        }
+      ]
+    }
+  ]
+}

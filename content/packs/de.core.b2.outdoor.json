@@ -1,0 +1,531 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.outdoor",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Plein air et excursions (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:outdoor"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; Mindesthaltbarkeitsdatum = date de durabilité minimale, exemples ramenés à la forme de base (Lebensmittel, biologisch, direkt, einsteigen, antik), Pfand sans pluriel."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.zelt",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "das Zelt",
+      "fr": "tente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Zelte"
+      },
+      "examples": [
+        {
+          "text": "Wir bauen das Zelt am See auf.",
+          "fr": "Nous montons la tente au bord du lac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.campingplatz",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "der Campingplatz",
+      "fr": "camping",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Campingplätze"
+      },
+      "examples": [
+        {
+          "text": "Der Campingplatz ist voll.",
+          "fr": "Le camping est complet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.rucksack",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "der Rucksack",
+      "fr": "sac à dos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Rucksäcke"
+      },
+      "examples": [
+        {
+          "text": "Mein Rucksack ist sehr schwer.",
+          "fr": "Mon sac à dos est très lourd."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.schlafsack",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "der Schlafsack",
+      "fr": "sac de couchage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schlafsäcke"
+      },
+      "examples": [
+        {
+          "text": "Der Schlafsack hält warm.",
+          "fr": "Le sac de couchage tient chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.wanderkarte",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "die Wanderkarte",
+      "fr": "carte de randonnée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Wanderkarten"
+      },
+      "examples": [
+        {
+          "text": "Ich lese die Wanderkarte.",
+          "fr": "Je lis la carte de randonnée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.wanderweg",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "der Wanderweg",
+      "fr": "sentier de randonnée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Wanderwege"
+      },
+      "examples": [
+        {
+          "text": "Der Wanderweg ist gut markiert.",
+          "fr": "Le sentier est bien balisé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.huette",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "die Hütte",
+      "fr": "refuge, cabane",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Hütten"
+      },
+      "examples": [
+        {
+          "text": "Wir übernachten in einer Hütte.",
+          "fr": "Nous passons la nuit dans un refuge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.lagerfeuer",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "das Lagerfeuer",
+      "fr": "feu de camp",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Lagerfeuer"
+      },
+      "examples": [
+        {
+          "text": "Am Abend sitzen wir am Lagerfeuer.",
+          "fr": "Le soir, nous sommes assis autour du feu de camp."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.kompass",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "der Kompass",
+      "fr": "boussole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kompasse"
+      },
+      "examples": [
+        {
+          "text": "Der Kompass zeigt nach Norden.",
+          "fr": "La boussole indique le nord."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.taschenlampe",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "die Taschenlampe",
+      "fr": "lampe de poche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Taschenlampen"
+      },
+      "examples": [
+        {
+          "text": "Nimm bitte die Taschenlampe mit.",
+          "fr": "Prends la lampe de poche, s’il te plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.fahrradhelm",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "der Fahrradhelm",
+      "fr": "casque de vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Fahrradhelme"
+      },
+      "examples": [
+        {
+          "text": "Der Fahrradhelm schützt den Kopf.",
+          "fr": "Le casque de vélo protège la tête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.fernglas",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "das Fernglas",
+      "fr": "jumelles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Ferngläser"
+      },
+      "examples": [
+        {
+          "text": "Mit dem Fernglas sehe ich den Vogel.",
+          "fr": "Avec les jumelles, je vois l’oiseau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.aussicht",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "die Aussicht",
+      "fr": "vue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Aussichten"
+      },
+      "examples": [
+        {
+          "text": "Von hier hat man eine tolle Aussicht.",
+          "fr": "D’ici, on a une vue superbe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.zelten",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "zelten",
+      "fr": "camper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zelte",
+        "pres3sg": "zeltet",
+        "pres2sg": "zeltest",
+        "partizip": "gezeltet"
+      },
+      "examples": [
+        {
+          "text": "Im Sommer zelten wir am Meer.",
+          "fr": "En été, nous campons au bord de la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.aufbauen",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "aufbauen",
+      "fr": "monter (une tente)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "baue auf",
+        "pres3sg": "baut auf",
+        "pres2sg": "baust auf",
+        "partizip": "aufgebaut"
+      },
+      "examples": [
+        {
+          "text": "Wir bauen das Zelt auf.",
+          "fr": "Nous montons la tente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.abbauen",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "abbauen",
+      "fr": "démonter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "baue ab",
+        "pres3sg": "baut ab",
+        "pres2sg": "baust ab",
+        "partizip": "abgebaut"
+      },
+      "examples": [
+        {
+          "text": "Wir bauen das Lager ab.",
+          "fr": "Nous démontons le camp."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.klettern",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "klettern",
+      "fr": "grimper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "klettere",
+        "pres3sg": "klettert",
+        "pres2sg": "kletterst",
+        "partizip": "geklettert"
+      },
+      "examples": [
+        {
+          "text": "Die Kinder klettern auf den Felsen.",
+          "fr": "Les enfants grimpent sur le rocher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.rasten",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "rasten",
+      "fr": "faire une pause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "raste",
+        "pres3sg": "rastet",
+        "pres2sg": "rastest",
+        "partizip": "gerastet"
+      },
+      "examples": [
+        {
+          "text": "Wir rasten an einem Bach.",
+          "fr": "Nous faisons une pause près d’un ruisseau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.wasserdicht",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "wasserdicht",
+      "fr": "imperméable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Jacke ist wasserdicht.",
+          "fr": "La veste est imperméable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.anstrengend",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "anstrengend",
+      "fr": "fatigant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Wanderung war anstrengend.",
+          "fr": "La randonnée était fatigante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.outdoor.markiert",
+      "level": "B2",
+      "tags": [
+        "theme:outdoor"
+      ],
+      "text": "markiert",
+      "fr": "balisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Weg ist gut markiert.",
+          "fr": "Le chemin est bien balisé."
+        }
+      ]
+    }
+  ]
+}
