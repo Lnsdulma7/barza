@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.23 — 2026-12-27 — Allemand B2 : internet, maison, mode, loisirs, bien-être
+
+- Allemand B2 lot 6 : 5 packs (internet, maison, mode, loisirs, bien-être), 101 entrées.
+
 ## 0.285.22 — 2026-12-27 — Allemand B2 : éducation, famille, ville, débat
 
 - Allemand B2 lot 5 : 4 packs (éducation, famille, vie urbaine, communication), 90 entrées.

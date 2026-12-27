@@ -1,0 +1,446 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.gesundheit2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Bien-être et mode de vie (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:gesundheit2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 18 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; exemples corrigés (aufhängen, Anprobe, Entspannung, Kreislauf), sich verabreden réfléchi."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.lebensstil",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "der Lebensstil",
+      "fr": "mode de vie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Lebensstile"
+      },
+      "examples": [
+        {
+          "text": "Ein gesunder Lebensstil beginnt beim Essen.",
+          "fr": "Un mode de vie sain commence par l’alimentation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.bewegung",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "die Bewegung",
+      "fr": "mouvement, exercice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Bewegungen"
+      },
+      "examples": [
+        {
+          "text": "Ohne Bewegung wird man schnell müde.",
+          "fr": "Sans exercice, on se fatigue vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.entspannung",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "die Entspannung",
+      "fr": "détente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Yoga hilft mir bei der Entspannung.",
+          "fr": "Le yoga m’aide à me détendre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.uebergewicht",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "das Übergewicht",
+      "fr": "surpoids",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Er hat Übergewicht und will abnehmen.",
+          "fr": "Il est en surpoids et veut perdre du poids."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.diaet",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "die Diät",
+      "fr": "régime",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Diäten"
+      },
+      "examples": [
+        {
+          "text": "Sie macht seit einem Monat eine Diät.",
+          "fr": "Elle est au régime depuis un mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.fitnessstudio",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "das Fitnessstudio",
+      "fr": "salle de sport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Fitnessstudios"
+      },
+      "examples": [
+        {
+          "text": "Ich gehe zweimal pro Woche ins Fitnessstudio.",
+          "fr": "Je vais deux fois par semaine à la salle de sport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.kreislauf",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "der Kreislauf",
+      "fr": "circulation (sanguine)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kreisläufe"
+      },
+      "examples": [
+        {
+          "text": "Mein Kreislauf macht heute schlapp.",
+          "fr": "Ma circulation me lâche un peu aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.vorsorge",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "die Vorsorge",
+      "fr": "prévention",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vorsorge ist wichtig für die Gesundheit.",
+          "fr": "La prévention est importante pour la santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.sucht",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "die Sucht",
+      "fr": "dépendance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Süchte"
+      },
+      "examples": [
+        {
+          "text": "Rauchen kann zur Sucht werden.",
+          "fr": "Fumer peut devenir une dépendance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.abnehmen",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "abnehmen",
+      "fr": "perdre du poids",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "nehme ab",
+        "pres3sg": "nimmt ab",
+        "pres2sg": "nimmst ab",
+        "partizip": "abgenommen"
+      },
+      "examples": [
+        {
+          "text": "Er hat zehn Kilo abgenommen.",
+          "fr": "Il a perdu dix kilos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.zunehmen",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "zunehmen",
+      "fr": "prendre du poids",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "nehme zu",
+        "pres3sg": "nimmt zu",
+        "pres2sg": "nimmst zu",
+        "partizip": "zugenommen"
+      },
+      "examples": [
+        {
+          "text": "Im Winter nehme ich oft zu.",
+          "fr": "En hiver, je prends souvent du poids."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.vorbeugen",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "vorbeugen",
+      "fr": "prévenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "beuge vor",
+        "pres3sg": "beugt vor",
+        "pres2sg": "beugst vor",
+        "partizip": "vorgebeugt"
+      },
+      "examples": [
+        {
+          "text": "Man kann vielen Krankheiten vorbeugen.",
+          "fr": "On peut prévenir beaucoup de maladies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.einschlafen",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "einschlafen",
+      "fr": "s’endormir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schlafe ein",
+        "pres3sg": "schläft ein",
+        "pres2sg": "schläfst ein",
+        "partizip": "eingeschlafen"
+      },
+      "examples": [
+        {
+          "text": "Ich kann abends nicht einschlafen.",
+          "fr": "Je n’arrive pas à m’endormir le soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.aufhoeren",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "aufhören",
+      "fr": "arrêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "höre auf",
+        "pres3sg": "hört auf",
+        "pres2sg": "hörst auf",
+        "partizip": "aufgehört"
+      },
+      "examples": [
+        {
+          "text": "Er hat mit dem Rauchen aufgehört.",
+          "fr": "Il a arrêté de fumer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.ausgeruht",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "ausgeruht",
+      "fr": "reposé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ich fühle mich heute ausgeruht.",
+          "fr": "Je me sens reposé aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.gesundheitsbewusst",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "gesundheitsbewusst",
+      "fr": "soucieux de sa santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sie lebt sehr gesundheitsbewusst.",
+          "fr": "Elle vit en étant très soucieuse de sa santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.gesundheitsschaedlich",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "gesundheitsschädlich",
+      "fr": "nocif pour la santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Zu viel Zucker ist gesundheitsschädlich.",
+          "fr": "Trop de sucre est nocif pour la santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.gesundheit2.regelmaessig",
+      "level": "B2",
+      "tags": [
+        "theme:gesundheit2"
+      ],
+      "text": "regelmäßig",
+      "fr": "régulier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sie treibt regelmäßig Sport.",
+          "fr": "Elle fait du sport régulièrement."
+        }
+      ]
+    }
+  ]
+}
