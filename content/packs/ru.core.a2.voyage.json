@@ -7,7 +7,7 @@
   ],
   "pack": {
     "id": "ru.core.a2.voyage",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "title": {
       "fr": "Voyage"
     },
@@ -27,6 +27,11 @@
         "version": "0.1.1",
         "date": "2026-12-27",
         "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (ids бронь et карта, exemples страна et поездка, règle -ь et -и après к/г/х, indices du nominatif dans les exercices) ; aller-retour de traduction : 0 écart."
+      },
+      {
+        "version": "0.1.2",
+        "date": "2026-12-27",
+        "note": "Doublons retirés (mots déjà présents dans un pack de niveau inférieur) : 11."
       }
     ]
   },
@@ -49,48 +54,6 @@
         {
           "text": "Это моё первое путешествие.",
           "fr": "C'est mon premier voyage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.bilet",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "билет",
-      "fr": "billet, ticket",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Где мой билет?",
-          "fr": "Où est mon billet ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.pasport",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "паспорт",
-      "fr": "passeport",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Вот мой паспорт.",
-          "fr": "Voici mon passeport."
         }
       ]
     },
@@ -180,69 +143,6 @@
     },
     {
       "type": "vocab",
-      "id": "voc.ru.voyage.aeroport",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "аэропорт",
-      "fr": "aéroport",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Аэропорт далеко.",
-          "fr": "L'aéroport est loin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.vokzal",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "вокзал",
-      "fr": "gare",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Вокзал рядом.",
-          "fr": "La gare est tout près."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.karta",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "карта",
-      "fr": "carte (géographique), plan",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "f",
-      "examples": [
-        {
-          "text": "У меня есть карта города.",
-          "fr": "J'ai un plan de la ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
       "id": "voc.ru.voyage.strana",
       "level": "A2",
       "tags": [
@@ -264,27 +164,6 @@
     },
     {
       "type": "vocab",
-      "id": "voc.ru.voyage.gorod",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "город",
-      "fr": "ville",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Это большой город.",
-          "fr": "C'est une grande ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
       "id": "voc.ru.voyage.poezdka",
       "level": "A2",
       "tags": [
@@ -301,29 +180,6 @@
         {
           "text": "Поездка долгая.",
           "fr": "Le trajet est long."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.ekhat",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "ехать",
-      "fr": "aller (en véhicule)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "forms": {
-        "present": "еду"
-      },
-      "examples": [
-        {
-          "text": "Я еду в Москву.",
-          "fr": "Je vais à Moscou."
         }
       ]
     },
@@ -370,89 +226,6 @@
         {
           "text": "Я люблю путешествовать.",
           "fr": "J'aime voyager."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.zhit",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "жить",
-      "fr": "habiter, vivre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "forms": {
-        "present": "живу"
-      },
-      "examples": [
-        {
-          "text": "Я живу в Париже.",
-          "fr": "J'habite à Paris."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.voyage.daleko",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "далеко",
-      "fr": "loin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "Это далеко.",
-          "fr": "C'est loin."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ru.voyage.ya-iz-frantsii",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "Я из Франции.",
-      "fr": "Je viens de France.",
-      "review": {
-        "status": "ok"
-      },
-      "register": "courant",
-      "examples": [
-        {
-          "text": "Здравствуйте! Я из Франции.",
-          "fr": "Bonjour ! Je viens de France."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ru.voyage.otkuda-vy",
-      "level": "A2",
-      "tags": [
-        "theme:voyage"
-      ],
-      "text": "Откуда вы?",
-      "fr": "D'où venez-vous ?",
-      "review": {
-        "status": "ok"
-      },
-      "register": "courant",
-      "examples": [
-        {
-          "text": "Извините, откуда вы?",
-          "fr": "Excusez-moi, d'où venez-vous ?"
         }
       ]
     },
