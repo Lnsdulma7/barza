@@ -5,6 +5,10 @@
 - Mécanisme prêt pour traduire le contenu (scènes, histoires, packs…) dans les 7 langues d'interface : la glose de la langue d'interface est lue, sinon l'anglais, sinon le français. Aucun texte n'a encore changé.
 - Outil `scripts/gloss_tool.py` pour extraire, injecter et publier les gloses (version des packs montée).
 
+## 0.277.2 — 2026-12-27 — Allemand : packs Corps, Météo, Vêtements et Transports A1
+
+- Fin de l’A1 allemand : Corps et santé (25 entrées, leçon « wehtun »), Météo et saisons (23, leçon « es »), Vêtements et couleurs (25, adjectif après sein), Transports (25, « mit » + datif), avec 24 exercices ; relecture indépendante et aller-retour de traduction faits.
+
 ## 0.277.1 — 2026-12-27 — Signalements dans la sauvegarde
 
 - La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien (dans la limite de 200 signalements).
