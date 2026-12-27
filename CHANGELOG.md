@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.19 — 2026-12-27 — Italien : packs B2 Numérique et Université
+
+- Deux packs B2 en italien (42 entrées) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.18 — 2026-12-27 — Italien : packs B2 Histoire et Traditions
 
 - Deux packs B2 en italien (43 entrées) avec une leçon (gérondif et participe) ; relus par un agent indépendant. L'italien reste caché.
