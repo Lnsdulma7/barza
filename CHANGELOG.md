@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.8 — 2026-12-27 — Italien exposé : langue à apprendre dans Réglages
+
+- L'italien devient une langue à apprendre (demande de Léo : aller jusqu'au bout) : Réglages, défis, réactions de Barza, échelle du test de niveau, audit des langues.
+
 ## 0.287.7 — 2026-12-27 — Allemand C1 : lot 5
 
 - Allemand C1 lot 5 : 4 packs (connecteurs, direction d’équipe, éthique, expressions), 81 entrées, relus par un agent indépendant.
