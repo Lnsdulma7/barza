@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.9 — 2026-12-27 — Italien : packs Nourriture et Nombres A1
+
+- Deux packs A1 en italien : Nourriture (49 entrées, leçon « piacere ») et Nombres, jours et heure (56 entrées, leçon sur l'heure) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.282.8 — 2026-12-27 — Allemand : 12 fêtes (calendrier, packs, grammaire)
 
 - Allemand : calendrier de 12 fêtes (Karneval, Ostern, Oktoberfest, Sankt Martin, Nikolaus, Weihnachten…), 12 packs, mini-leçons de grammaire, skins ; icônes provisoires reprises d’autres mondes (à redessiner).
