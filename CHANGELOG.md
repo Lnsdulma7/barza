@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.25 — 2026-12-27 — Russe : 8 packs B2 (droit, médecine, écologie, numérique, économie, psychologie, art, sport) (langue encore cachée)
+
+- Huit packs de vocabulaire B2 (environ 200 mots et expressions), relus par deux passes indépendantes (non natives) et vérifiés par aller-retour de traduction à l'aveugle.
+
 ## 0.285.24 — 2026-12-27 — Allemand B2 : voiture, langues, histoire, animaux
 
 - Allemand B2 lot 7 : 4 packs (voiture, langues, histoire, animaux), 81 entrées.
