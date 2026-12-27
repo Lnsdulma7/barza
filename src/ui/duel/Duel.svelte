@@ -200,7 +200,7 @@
             {:else}<span class="muted s13">{t('duel.touchezMots')}</span>{/each}
           </div>
           <div class="tiles">
-            {#each q.tiles! as tile, k}<button class="tile" lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>{/each}
+            {#each q.tiles! as tile, k}<button class="tile" class:used={placed.includes(k)} lang="ro" disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>{/each}
           </div>
         {:else}
           <input bind:this={input} class="inp" lang="ro" bind:value={typed} disabled={!!verdict} autocomplete="off" autocapitalize="off" spellcheck="false"
@@ -312,7 +312,7 @@
   .tile:disabled:not(.on) { opacity: .25; }
   .grow { flex: 1; }
   .big { min-height: 58px; font-size: 18px; }
-  .feedback { margin: 0 -16px calc(-16px - var(--focus-pb, 0px)); padding-bottom: calc(16px + var(--focus-pb, 0px)); }
+  .feedback { margin: 0 -16px -16px; }
   .end { display: flex; flex-direction: column; align-items: center; text-align: center; gap: 10px; min-height: calc(100dvh - 32px); padding-top: 24px; }
   .end h1 { margin: 6px 0 0; font-size: 28px; }
   .duo { position: relative; width: 300px; height: 180px; }

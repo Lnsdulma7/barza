@@ -490,7 +490,7 @@
         {/if}
         <div class="tiles">
           {#each q.tiles as tile, i}
-            <button class="tile" lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tile}</button>
+            <button class="tile" class:used={placed.includes(i)} lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tile}</button>
           {/each}
         </div>
       {:else}

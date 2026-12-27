@@ -58,7 +58,8 @@
     return elapsed >= g.at && elapsed < g.at + g.fall
   }))
 
-  const GRAPE_H = 64
+  // Hauteur d'une grappe et de son mot : elle entre par le haut, entièrement cachée.
+  const GRAPE_H = 136
   function yOf(g: Grape): number {
     const h = hit[g.id]
     if (h) return h.y
@@ -126,7 +127,7 @@
         class="grape"
         class:ok={h?.ok === true}
         class:ko={h?.ok === false}
-        style:transform="translate({g.x * Math.max(0, fieldW - 150) / 0.8}px, {yOf(g)}px)"
+        style:transform="translate({g.x * Math.max(0, fieldW - 170) / 0.8}px, {yOf(g)}px)"
         onpointerdown={() => tap(g)}
         aria-label={g.word}
       >

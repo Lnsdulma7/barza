@@ -31,7 +31,7 @@
   flex: none;
 }
 .gf.gf .top .icon svg, .gf.gf .top .cj-icon svg, .gf.gf .bar .close svg { width: 28px; height: 28px; }
-.gf.gf .progress, .gf.gf .track.plein {
+.gf.gf .progress {
   height: 18px;
   border-radius: 9px;
   background: color-mix(in srgb, var(--text-2) 24%, var(--bg));
@@ -61,6 +61,9 @@
 
 /* La consigne et la pastille de combo sur la même ligne ; les cœurs du combat à droite de la croix. */
 .gf.gf .cons-l { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.gf.gf .cons-l .consigne { flex: 0 1 auto; min-width: 0; }
+.gf.gf .cons-l .chip { max-width: 98px; padding: 5px 9px; font-size: 13px; line-height: 1.25; white-space: normal; text-wrap: balance; text-align: center; border-radius: 14px; }
+.gf.gf .chip.hot { color: var(--bg); }
 .gf.gf .coeurs-boss { display: flex; flex-direction: column; align-items: flex-end; }
 
 /* Question : centrée dans la place libre, jamais collée en haut avec un vide dessous. */
@@ -155,7 +158,10 @@
   border: 1px solid var(--card-line, var(--surface-2));
   color: var(--text);
 }
-.gf.gf .tiles .tile.tile:disabled, .gf.gf .bank .tile.tile:disabled {
+/* Après la réponse : la phrase posée reste lisible, les mots non utilisés aussi. */
+.gf.gf .line-answer .tile.tile:disabled, .gf.gf .answer-line .tile.tile:disabled { opacity: 1; color: var(--text); }
+.gf.gf .tiles .tile.tile:disabled:not(.used) { opacity: .6; }
+.gf.gf .tiles .tile.used.used, .gf.gf .bank .tile.used.used {
   opacity: 1;
   visibility: visible;
   color: transparent;
@@ -244,6 +250,9 @@
 
 /* Téléphones courts : on serre les blancs avant de toucher aux textes. */
 @media (max-height: 720px) {
+  .gf.gf .feedback, .gf.gf .panel { gap: 8px; padding-top: 14px; }
+  .gf.gf .feedback .v-title, .gf.gf .panel .v-title { font-size: 23px; }
+  .gf.gf .explain-link { padding: 9px 14px; }
   .gf.gf { --rep-h: 48px; --tuile-h: 44px; --btn-h: 54px; --q: 25px; gap: 9px; }
   .gf.gf .choices { gap: 7px; }
   .gf.gf .choice { padding-block: 5px; }

@@ -3,7 +3,7 @@
 /* Réplique d'un allié : la bulle de la conversation. */
 .gf.gf .who { width: clamp(76px, 22vw, 96px); font-size: 14px; line-height: 1.2; }
 .gf.gf .who img { width: clamp(72px, 21vw, 92px); height: auto; }
-.gf.gf .line { gap: 6px; width: 100%; align-items: center; }
+.gf.gf .line:not(.face .line) { gap: 6px; width: 100%; align-items: center; }
 .gf.gf .bubble {
   background: var(--surface);
   border: 1px solid var(--card-line, var(--surface-2));
@@ -85,7 +85,7 @@
 .jeu.gf.gf .chat { justify-content: center; gap: 14px; padding: 0; }
 .jeu.gf.gf .msg { gap: 6px; align-items: center; }
 .jeu.gf.gf .bubble { box-shadow: none; }
-.jeu.gf.gf .choices .choice.ko.ko { opacity: .6; }
+.jeu.gf.gf .choices .choice.ko.ko { opacity: 1; }
 .jeu.gf.gf .hint { font-size: 18px; }
 .vendange.gf.gf .stage { flex: 1 1 336px; height: auto; }
 .vendange.gf.gf .grape { width: 31%; margin-left: -15.5%; }

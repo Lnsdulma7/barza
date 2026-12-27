@@ -35,9 +35,9 @@
 <style>
   .top { display: flex; align-items: center; gap: 10px; }
   .segs { flex: 1; display: flex; gap: 5px; }
-  .seg { height: 8px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
+  .seg { height: 18px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .seg div { height: 100%; background: var(--ocre); transition: width .3s ease; }
-  .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
+  .icon { order: -1; margin-left: -9px; width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .xp { font-weight: 800; font-size: 17px; color: var(--text); white-space: nowrap; }
   .xp.pop { animation: xpPop .5s cubic-bezier(.3, 1.6, .5, 1); color: var(--ocre); }
   @keyframes xpPop { 0% { transform: scale(1); } 40% { transform: scale(1.3); } 100% { transform: scale(1); } }

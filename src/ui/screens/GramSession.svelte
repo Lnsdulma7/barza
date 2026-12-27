@@ -475,7 +475,7 @@
         </div>
         <div class="tiles">
           {#each q.tokens! as tok, i}
-            <button class="tile" lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tok}</button>
+            <button class="tile" class:used={placed.includes(i)} lang={langue} disabled={placed.includes(i)} onclick={() => (placed = [...placed, i])}>{tok}</button>
           {/each}
         </div>
       {:else if isText}

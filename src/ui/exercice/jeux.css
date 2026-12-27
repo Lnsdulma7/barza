@@ -30,8 +30,9 @@
   padding: 0 14px;
   min-height: clamp(46px, 5.8dvh, 54px);
 }
-.duel.gf.gf .tiles .tile.tile:disabled { background: color-mix(in srgb, var(--surface-2) 40%, var(--surface)); }
+.duel.gf.gf .tiles .tile.used.used { background: color-mix(in srgb, var(--surface-2) 40%, var(--surface)); }
 .duel.gf.gf .grow { display: none; }
+.duel.gf.gf .feedback { margin-bottom: calc(-16px - var(--focus-pb, 0px)); }
 
 /* Test de niveau. */
 .ob.gf.gf .jauge { height: 18px; border-radius: 9px; }
@@ -56,11 +57,6 @@
   justify-content: flex-start;
 }
 .ob.gf.gf .choices.long button { font-size: var(--rep); min-height: var(--rep-h); padding: 10px 20px; }
-.ob.gf.gf .choices button.sel {
-  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
-  color: var(--accent-soft);
-  border-color: color-mix(in srgb, var(--accent) 55%, transparent);
-}
 .ob.gf.gf .ob-link { font-size: 17px; }
 .ob.gf.gf .ob-cta { padding: 0; }
 
@@ -102,6 +98,7 @@
 .marche.gf.gf .coin img { width: clamp(44px, 7dvh, 62px); height: auto; }
 .marche.gf.gf .badge { font-size: 17px; padding: 2px 10px; }
 .marche.gf.gf .grow { flex: 0; }
+.marche.gf.gf .feedback { margin-top: auto; }
 .marche.gf.gf .actions .btn { min-height: var(--btn-h); font-size: 20px; }
 .marche.gf.gf .tab-link.inline { font-size: 16px; }
 .marche.gf.gf .react .b { font-size: 20px; }
@@ -140,7 +137,7 @@
 .duel.gf.gf:has(.tiles) .arena .boss { height: clamp(84px, 14dvh, 130px); }
 .duel.gf.gf:has(.tiles) .qp { font-size: calc(var(--q) * .7); }
 .gf.gf .face { box-shadow: none; border: 1px solid var(--card-line, var(--surface-2)); }
-.ob.gf.gf .jauge, .recup.gf.gf .step:not(.on):not(.done) { background-color: color-mix(in srgb, var(--text-2) 24%, var(--bg)); }
+.ob.gf.gf .jauge, .recup.gf.gf .step:not(.ok):not(.ko) { background-color: color-mix(in srgb, var(--text-2) 24%, var(--bg)); }
 
 /* Téléphones courts : on serre les blancs avant de toucher aux textes. */
 @media (max-height: 720px) {
@@ -156,6 +153,8 @@
   .gf.gf .grade { min-height: 64px; }
   .gf.gf .bottom { position: sticky; bottom: 0; z-index: 2; }
   .ob.gf.gf .choices button { min-height: 58px; }
+  .vend.gf.gf .grape img { width: 52px; height: 52px; }
+  .vend.gf.gf .word { font-size: 19px; padding: 4px 12px; }
   .marche.gf.gf .fox { width: 84px; }
   .marche.gf.gf .rend { padding: 6px 14px; display: flex; align-items: center; gap: 12px; }
   .marche.gf.gf .sum { font-size: 26px; }

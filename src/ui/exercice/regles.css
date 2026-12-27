@@ -11,13 +11,13 @@
   border: 1px solid var(--card-line, var(--surface-2));
 }
 .gf.gf .chips { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
-.gf.gf .chip {
+.gf.gf .chips > .chip {
   min-height: var(--rep-h);
   font-size: 23px;
   border-radius: 20px;
   border: 1px solid var(--card-line, var(--surface-2));
 }
-.gf.gf .chip:last-child:nth-child(odd) { grid-column: 1 / -1; }
+.gf.gf .chips > .chip:last-child:nth-child(odd) { grid-column: 1 / -1; }
 
 /* Marches de grammaire et de conjugaison. */
 .session.gf.gf:has(.ladder) { padding: 0; }
@@ -116,6 +116,8 @@
   border: 1px solid var(--card-line, var(--surface-2));
   background: var(--bg);
 }
+.fg.gf.gf .ch.good { border-color: var(--juste); }
+.fg.gf.gf .ch.bad { border-color: var(--accent); }
 .fg.gf.gf .fb { font-size: 18px; }
 .fg.gf.gf .fb:empty { display: none; }
 .gf.gf .prompt .ordre-fr {
@@ -131,7 +133,7 @@
 .gf.gf .show .ally b + br { display: none; }
 .gf.gf .show .ally .grow { line-height: 1.3; }
 .gf.gf .show .ally .small { display: block; margin-top: 4px; }
-.session.gf.gf > .btn.big:last-child { position: sticky; bottom: 12px; z-index: 2; }
+.session.gf.gf > .btn.big:last-child { position: sticky; bottom: 12px; z-index: 2; box-shadow: 0 0 0 12px var(--bg); }
 
 /* Téléphones courts : on serre les blancs avant de toucher aux textes. */
 @media (max-height: 720px) {

@@ -489,7 +489,6 @@
   /* Creux cerclé : un remplissage ambré faisait compter le cran en cours comme déjà repris. */
   .cran.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--ocre); }
   .phase { font-size: 12px; font-weight: 700; color: var(--ocre); flex: none; }
-  .count { font-size: 13px; font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
   /* Zone tactile 44 px ; la marge négative aligne l'icône sur la marge de 20 px de la page. */
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; margin-right: -10px; }
   /* Contexte sur 2 lignes : métadonnées discrètes + cœurs, puis le titre de la marche (2 lignes au plus). */

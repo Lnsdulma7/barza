@@ -348,7 +348,7 @@
       </div>
       <div class="tiles">
         {#each ex.tiles as tile, k}
-          <button class="tile" lang={getTargetLang()} disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>
+          <button class="tile" class:used={placed.includes(k)} lang={getTargetLang()} disabled={placed.includes(k) || !!verdict} onclick={() => (placed = [...placed, k])}>{tile}</button>
         {/each}
       </div>
     {:else}

@@ -597,7 +597,7 @@
     <ObjetsBarre {obj} qKey={cellVerdicts ? undefined : `t${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
     {@render extras(cellVerdicts ? undefined : `t${index}-${current.id}`, sablierMs('conj-tableau:') * cells.length)}
     <div class="ask">
-      <Consigne>{t('conjSession.tableau.conjugueAu')} <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne>
+      <div class="cons-l"><Consigne>{t('conjSession.tableau.conjugueAu')} <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne><Combo {since} /></div>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
     </div>
 
