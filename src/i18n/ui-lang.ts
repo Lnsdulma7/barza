@@ -3,7 +3,7 @@
 // que tout change d'un coup, sans état à synchroniser.
 import { db, DEFAULT_SETTINGS } from '../db/db'
 import { BOOT_TARGET_LANG, BOOT_UI_LANG, DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, detectUiLang, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
-import { registerAllCatalogs } from './catalogs'
+import { loadCatalog, registerAllCatalogs } from './catalogs'
 
 /** Langue d'interface choisie dans les réglages, ou la langue par défaut (français). */
 async function readUiLang(): Promise<LangCode> {
@@ -59,6 +59,7 @@ export async function loadTargetLang(): Promise<void> {
 export async function loadUiLang(): Promise<void> {
   registerAllCatalogs()
   const lang = await readUiLang()
+  await loadCatalog(lang)
   setUiLang(lang)
   // Les contenus traduits à l'import suivent la copie locale : en retard (première ouverture après la mise à jour), on recharge une fois.
   try {

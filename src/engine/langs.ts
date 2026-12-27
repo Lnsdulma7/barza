@@ -8,6 +8,11 @@ export type LangCode = (typeof LANGS)[number]
 export const UI_LANGS: { code: LangCode; name: string }[] = [
   { code: 'fr', name: 'Français' },
   { code: 'en', name: 'English' },
+  { code: 'es', name: 'Español' },
+  { code: 'de', name: 'Deutsch' },
+  { code: 'it', name: 'Italiano' },
+  { code: 'ru', name: 'Русский' },
+  { code: 'ro', name: 'Română' },
 ]
 
 /** Langues qu'on peut apprendre aujourd'hui (celles dont un pack existe), avec leur nom dans leur propre langue. */

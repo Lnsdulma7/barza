@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.273.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
+
+- Les 4 032 textes de l'interface existent maintenant en espagnol, allemand, italien, russe et roumain ; la langue se choisit dans Réglages et au premier lancement. Seule la langue choisie est téléchargée.
+- Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
+- Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
+
 ## 0.272.0 — 2026-12-27 — Icônes de culture du voyage espagnol
 
 - Voyage espagnol : chaque étape a sa propre icône de culture (horloge de la Puerta del Sol, pont d’Alcántara, arcs de l’Alhambra, porche de Ripoll, Pilar et pont de Pierre, hêtraie d’Anboto, cabane pasiega, phare de Finisterre), validées par Léo. Elles remplacent les icônes du monde anglais.
