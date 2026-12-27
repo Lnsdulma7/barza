@@ -28,6 +28,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   bretzel: lazyFields({}, { nom: () => msg('accessoires.bretzel.nom'), avec: () => msg('accessoires.bretzel.avec') }),
   coucou: lazyFields({}, { nom: () => msg('accessoires.coucou.nom'), avec: () => msg('accessoires.coucou.avec') }),
   oreiller: lazyFields({}, { nom: () => msg('accessoires.oreiller.nom'), avec: () => msg('accessoires.oreiller.avec') }),
+  arlequin: lazyFields({}, { nom: () => msg('accessoires.arlequin.nom'), avec: () => msg('accessoires.arlequin.avec') }),
+  couronneroses: lazyFields({}, { nom: () => msg('accessoires.couronneroses.nom'), avec: () => msg('accessoires.couronneroses.avec') }),
+  plongee: lazyFields({}, { nom: () => msg('accessoires.plongee.nom'), avec: () => msg('accessoires.plongee.avec') }),
+  glace: lazyFields({}, { nom: () => msg('accessoires.glace.nom'), avec: () => msg('accessoires.glace.avec') }),
+  moka: lazyFields({}, { nom: () => msg('accessoires.moka.nom'), avec: () => msg('accessoires.moka.avec') }),
+  tambourin: lazyFields({}, { nom: () => msg('accessoires.tambourin.nom'), avec: () => msg('accessoires.tambourin.avec') }),
+  // Monde italien : béret d'Arlequin, couronne de roses, masque et tuba, cornet de glace, cafetière moka, tambourin.
   // Monde allemand : bonnet à grelots, chapeau à plume, casque de vélo, bretzel, pendule à coucou, oreiller.
   // Monde espagnol : haut-de-forme, txapela, suroît, éventail, churros, guitare.
   // Monde britannique : casquette, bonnet, houx, couronne de chêne, tasse de thé, marron (boutique anglaise).

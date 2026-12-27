@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.42 — 2026-12-27 — Monde italien : coffres, huile pimentée, accessoires et trophées
+
+- Monde italien (masqué) : 3 coffres (majolique, lave, Arlequin), huile pimentée à la place du piment, 6 accessoires de Barza, 16 effigies de trophées avec cadrage, mini boss du duel, textes en 7 langues. Dessins des maquettes figées par Léo le 2026-12-24 ; textes relus par un relecteur indépendant (non natif).
+
 ## 0.285.41 — 2026-12-27 — Allemand B2 : temps, quantités, propriétés
 
 - Allemand B2 lot 15 : 3 packs (temps et fréquence, quantités, propriétés), 68 entrées.

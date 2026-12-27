@@ -60,4 +60,10 @@ if (BOOT_TARGET_LANG === 'de' && ICONS.raifort) {
   ICONS.coffre = ICONS['de-coffre']
   ICONS['coffre-ouvert'] = ICONS['de-coffre-ouvert']
 }
+// Monde italien : l'huile pimentée prend la place du piment.
+if (BOOT_TARGET_LANG === 'it' && ICONS.huile) {
+  ICONS.ardei = ICONS.huile
+  ICONS.coffre = ICONS['it-coffre']
+  ICONS['coffre-ouvert'] = ICONS['it-coffre-ouvert']
+}
 export const objetIcon = (id: string) => ICONS[id]

@@ -39,6 +39,10 @@ export const CADRAGE_ES: Record<string, Cadrage> = {
 export const CADRAGE_DE: Record<string, Cadrage> = {
   musikanten: { s: 0.74, cx: 37, cy: 40 }, ratten: { s: 0.92, cx: 41, cy: 38 }, hexe: { s: 0.86, cx: 41, cy: 38 }, holle: { s: 0.84, cx: 40, cy: 36 }, krabat: { s: 0.92, cx: 41, cy: 37 }, michel: { s: 0.86, cx: 41, cy: 38 }, wolper: { s: 0.84, cx: 40, cy: 36 }, watzmann: { s: 0.84, cx: 41, cy: 41 }, till: { s: 0.88, cx: 41, cy: 39 }, mittag: { s: 0.92, cx: 41, cy: 42 }, heinzel: { s: 0.9, cx: 41, cy: 38 }, igel: { s: 0.84, cx: 40, cy: 47 }, loreley: { s: 0.88, cx: 40, cy: 45 }, klabauter: { s: 0.9, cx: 40, cy: 36 }, butt: { s: 0.84, cx: 40, cy: 43 }, krapp: { s: 0.86, cx: 40, cy: 41 },
 }
+/** Cadrage d'effigie des boss italiens (planche des trophées italiens, figée le 2026-12-24). */
+export const CADRAGE_IT: Record<string, Cadrage> = {
+  arlecchino: { s: 0.92, cx: 42, cy: 41 }, laurino: { s: 0.86, cx: 41, cy: 41 }, befana: { s: 0.84, cx: 43, cy: 41 }, pasquino: { s: 0.86, cx: 40, cy: 42 }, pulcinella: { s: 0.86, cx: 42, cy: 38 }, jana: { s: 0.88, cx: 41, cy: 43 }, liotru: { s: 0.84, cx: 38, cy: 43 }, colapesce: { s: 0.82, cx: 40, cy: 37 }, badalisc: { s: 0.78, cx: 40, cy: 40 }, gatto: { s: 0.86, cx: 41, cy: 40 }, marabbecca: { s: 0.88, cx: 40, cy: 45 }, anguana: { s: 0.88, cx: 41, cy: 43 }, giufa: { s: 0.88, cx: 40, cy: 41 }, mbriana: { s: 0.86, cx: 40, cy: 39 }, salvadego: { s: 0.84, cx: 41, cy: 41 }, linchetto: { s: 0.84, cx: 41, cy: 39 },
+}
 /** Position et taille du dessin d'une effigie dans la médaille (disque centré en 50, 66). */
 export function placement(c: Cadrage | undefined, ew = 66): { x: number; y: number; w: number; h: number } {
   if (!c) return { x: 17, y: 34, w: ew, h: (ew * 90) / 80 }
@@ -125,7 +129,7 @@ export function medaille(def: TropheeDef, p: Palier, w = 86): string {
   s += ring(k)
   s += `<polygon points="${P(INN)}" fill="url(#trg-${k})"/>`
   s += circ(50, 66, 39.6, 20, -Math.PI / 2 + Math.PI / 20).map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r=".9" fill="${MET[k][0]}" opacity=".55"/>`).join('')
-  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
+  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id] ?? CADRAGE_IT[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
   s += `<g clip-path="url(#trci)"><image href="${img}" x="${pl.x.toFixed(2)}" y="${pl.y.toFixed(2)}" width="${pl.w.toFixed(2)}" height="${pl.h.toFixed(2)}" filter="${f}"/>${ic ? `<image href="${ic}" x="${17 + ew * 0.58}" y="${34 + eh * 0.5}" width="${ew * 0.38}" height="${ew * 0.38}" filter="${f}"/>` : ''}</g>`
   for (let i = 0; i < p; i++) { const x = 50 + (i - (p - 1) / 2) * 9; s += loz(x, 96, 3.6, MET[k][0]) + loz(x, 96, 2.6, MET[k][2]) }
   if (p === 3) s += `<g clip-path="url(#trco)" style="mix-blend-mode:screen"><rect class="tr-sheen" x="-40" y="-20" width="34" height="160" fill="url(#trsheen)" transform="rotate(18 50 60)"/></g>`
