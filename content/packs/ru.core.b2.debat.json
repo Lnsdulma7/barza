@@ -1,0 +1,673 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.debat",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Débat et argumentation"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:debat",
+      "gram:passif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de débat (russe standard), 1 leçon (le passif) et 7 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 9 corrections (règles du passif complétées, exemples вывод, очевидный, убеждать, предложение ; exercice de production) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.argument",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "аргумент",
+      "fr": "argument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это сильный аргумент.",
+          "fr": "C'est un argument fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.sporn",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "спор",
+      "fr": "dispute, controverse, débat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Спор был долгим.",
+          "fr": "Le débat a été long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.tochka-zreniya",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "точка зрения",
+      "fr": "point de vue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня другая точка зрения.",
+          "fr": "J'ai un autre point de vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.vyvod",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "вывод",
+      "fr": "conclusion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я делаю вывод, что вы правы.",
+          "fr": "J'en conclus que vous avez raison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.primer",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "пример",
+      "fr": "exemple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Приведу пример.",
+          "fr": "Je vais donner un exemple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.kritika",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "критика",
+      "fr": "critique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Критика была справедливой.",
+          "fr": "La critique était justifiée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.predlozhenie-d",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "предложение",
+      "fr": "proposition, offre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Это интересное предложение о сотрудничестве.",
+          "fr": "C'est une proposition de coopération intéressante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.vozrazhenie",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "возражение",
+      "fr": "objection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У меня есть возражение.",
+          "fr": "J'ai une objection."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.kompromiss",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "компромисс",
+      "fr": "compromis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Нужен компромисс.",
+          "fr": "Il faut un compromis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.fakt",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "факт",
+      "fr": "fait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это неоспоримый факт.",
+          "fr": "C'est un fait indiscutable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.spornyy",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "спорный",
+      "fr": "discutable, contestable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "спорная"
+      },
+      "examples": [
+        {
+          "text": "Это спорный вопрос.",
+          "fr": "C'est une question discutable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.ubeditelnyy",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "убедительный",
+      "fr": "convaincant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "убедительная"
+      },
+      "examples": [
+        {
+          "text": "Это убедительный аргумент.",
+          "fr": "C'est un argument convaincant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.ochevidnyy",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "очевидный",
+      "fr": "évident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "очевидная"
+      },
+      "examples": [
+        {
+          "text": "Это очевидная ошибка.",
+          "fr": "C'est une erreur évidente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.ubezhdat",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "убеждать",
+      "fr": "convaincre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "убеждаю"
+      },
+      "examples": [
+        {
+          "text": "Я убеждаю друга в том, что он неправ.",
+          "fr": "Je convaincs mon ami qu'il a tort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.vozrazhat",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "возражать",
+      "fr": "objecter, s'opposer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "возражаю"
+      },
+      "examples": [
+        {
+          "text": "Я не возражаю.",
+          "fr": "Je ne m'y oppose pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.obsuzhdat",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "обсуждать",
+      "fr": "discuter (de)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "обсуждаю"
+      },
+      "examples": [
+        {
+          "text": "Мы обсуждаем проблему.",
+          "fr": "Nous discutons du problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.debat.utverzhdat",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "утверждать",
+      "fr": "affirmer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "утверждаю"
+      },
+      "examples": [
+        {
+          "text": "Он утверждает, что прав.",
+          "fr": "Il affirme qu'il a raison."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.debat.s-odnoy-storony",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "С одной стороны… с другой стороны…",
+      "fr": "D'un côté… de l'autre…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "С одной стороны, это дорого, с другой стороны, удобно.",
+          "fr": "D'un côté, c'est cher, de l'autre, c'est pratique."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.debat.ya-ne-uveren",
+      "level": "B2",
+      "tags": [
+        "theme:debat"
+      ],
+      "text": "Я не уверен, что вы правы.",
+      "fr": "Je ne suis pas sûr que vous ayez raison.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Простите, я не уверен, что вы правы.",
+          "fr": "Excusez-moi, je ne suis pas sûr que vous ayez raison."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.passiv",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "fr": "Le passif : дом построен, дом строится",
+      "title": {
+        "fr": "Le passif : дом построен, дом строится"
+      },
+      "teaser": "построен · строится",
+      "body": {
+        "fr": "- Le passif russe se forme de **deux manières** :\n- **Participe passif court**, pour une action **terminée** : *Дом **построен** в 1900 году.* (« La maison a été construite en 1900. »). Il s'accorde : *построен* (m.), *построена* (f.), *построено* (n.), *построены* (pl.).\n- **Verbe en -ся**, pour une action **en cours** ou répétée : *Дом **строится**.* (« La maison est en construction. »)\n- L'auteur est à l'**instrumental** : *Дом построен рабочими.*\n- Le participe court se forme sur un verbe **perfectif** (*построить*, *написать*), le passif en *-ся* sur un **imperfectif** (*строить* → *строится*).\n- À l'oral, on dit souvent plutôt *Здесь строят дома* (« on construit des maisons »).\n\n| | exemple |\n|---|---|\n| action terminée | *Книга написана.* |\n| action en cours | *Дома строятся.* |\n| avec auteur | *Книга написана писателем.* |"
+      },
+      "idea": {
+        "fr": "En français, *la maison est construite* peut vouloir dire deux choses : elle est finie ou elle est en construction. En russe, on choisit : *построен* (c'est fini) ou *строится* (c'est en cours)."
+      },
+      "examples": [
+        {
+          "text": "Дом построен в 1900 году.",
+          "fr": "La maison a été construite en 1900."
+        },
+        {
+          "text": "Дом строится уже год.",
+          "fr": "La maison est en construction depuis un an."
+        },
+        {
+          "text": "Книга написана писателем.",
+          "fr": "Le livre a été écrit par un écrivain."
+        },
+        {
+          "text": "Письмо отправлено.",
+          "fr": "La lettre a été envoyée."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour une action terminée, ne mets pas *-ся* : *письмо отправлено*, pas *письмо отправляется* (qui veut dire « est en cours d'envoi »)."
+      },
+      "exercises": [
+        "ex.ru.ps-01",
+        "ex.ru.ps-02",
+        "ex.ru.ps-03",
+        "ex.ru.ps-04",
+        "ex.ru.ps-05",
+        "ex.ru.ps-06",
+        "ex.ru.ps-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ps-01",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du passif."
+      },
+      "prompt": "Дом {{построен}} в 1900 году. (построен / строится)",
+      "fr": "La maison a été construite en 1900.",
+      "accept": {
+        "1": [
+          "построен"
+        ]
+      },
+      "explain": {
+        "fr": "Action terminée, masculin : *построен*."
+      },
+      "see": [
+        "gram.ru.passiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ps-02",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du passif."
+      },
+      "prompt": "Дом {{строится}} уже год. (построен / строится)",
+      "fr": "La maison est en construction depuis un an.",
+      "accept": {
+        "1": [
+          "строится"
+        ]
+      },
+      "explain": {
+        "fr": "Action en cours : *строится*."
+      },
+      "see": [
+        "gram.ru.passiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ps-03",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du passif."
+      },
+      "prompt": "Книга {{написана}} писателем. (написан / написана)",
+      "fr": "Le livre a été écrit par un écrivain.",
+      "accept": {
+        "1": [
+          "написана"
+        ]
+      },
+      "explain": {
+        "fr": "*Книга* est féminin : *написана*."
+      },
+      "see": [
+        "gram.ru.passiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ps-04",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du passif."
+      },
+      "prompt": "Письмо {{отправлено}}. (отправлен / отправлено)",
+      "fr": "La lettre a été envoyée.",
+      "accept": {
+        "1": [
+          "отправлено"
+        ]
+      },
+      "explain": {
+        "fr": "*Письмо* est neutre : *отправлено*."
+      },
+      "see": [
+        "gram.ru.passiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ps-05",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du passif."
+      },
+      "prompt": "Здесь {{строятся}} новые дома. (строится / строятся)",
+      "fr": "Ici, de nouvelles maisons sont construites.",
+      "accept": {
+        "1": [
+          "строятся"
+        ]
+      },
+      "explain": {
+        "fr": "Pluriel, action en cours : *строятся*."
+      },
+      "see": [
+        "gram.ru.passiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ps-06",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du passif."
+      },
+      "prompt": "Все вопросы {{решены}}. (решён / решены)",
+      "fr": "Toutes les questions ont été réglées.",
+      "accept": {
+        "1": [
+          "решены"
+        ]
+      },
+      "explain": {
+        "fr": "Pluriel : *решены*."
+      },
+      "see": [
+        "gram.ru.passiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ps-07",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme du passif."
+      },
+      "prompt": "Дом {{построен}} рабочими. (построить)",
+      "fr": "La maison a été construite par des ouvriers.",
+      "accept": {
+        "1": [
+          "построен"
+        ]
+      },
+      "explain": {
+        "fr": "Passif court au masculin ; l'agent *рабочими* est à l'instrumental."
+      },
+      "see": [
+        "gram.ru.passiv"
+      ]
+    }
+  ]
+}

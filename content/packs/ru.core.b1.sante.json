@@ -7,7 +7,7 @@
   ],
   "pack": {
     "id": "ru.core.b1.sante",
-    "version": "0.1.1",
+    "version": "0.1.2",
     "title": {
       "fr": "Santé et médecin"
     },
@@ -27,73 +27,15 @@
         "version": "0.1.1",
         "date": "2026-12-27",
         "note": "Relecture indépendante (agent relecteur, non natif) : 6 corrections (id de принимать, gloss de насморк, marqueurs d'aspect, réponses féminines acceptées) ; aller-retour de traduction : 0 écart."
+      },
+      {
+        "version": "0.1.2",
+        "date": "2026-12-27",
+        "note": "Doublons retirés (mots déjà présents dans un pack de niveau inférieur) : 5."
       }
     ]
   },
   "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ru.sante.vrach",
-      "level": "B1",
-      "tags": [
-        "theme:sante"
-      ],
-      "text": "врач",
-      "fr": "médecin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "m",
-      "examples": [
-        {
-          "text": "Мне нужен врач.",
-          "fr": "J'ai besoin d'un médecin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.sante.bolnitsa",
-      "level": "B1",
-      "tags": [
-        "theme:sante"
-      ],
-      "text": "больница",
-      "fr": "hôpital",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "f",
-      "examples": [
-        {
-          "text": "Больница недалеко от дома.",
-          "fr": "L'hôpital n'est pas loin de la maison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.sante.apteka",
-      "level": "B1",
-      "tags": [
-        "theme:sante"
-      ],
-      "text": "аптека",
-      "fr": "pharmacie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "f",
-      "examples": [
-        {
-          "text": "Аптека открыта до десяти.",
-          "fr": "La pharmacie est ouverte jusqu'à dix heures."
-        }
-      ]
-    },
     {
       "type": "vocab",
       "id": "voc.ru.sante.lekarstvo",
@@ -112,27 +54,6 @@
         {
           "text": "Это лекарство от кашля.",
           "fr": "C'est un médicament contre la toux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.sante.temperatura",
-      "level": "B1",
-      "tags": [
-        "theme:sante"
-      ],
-      "text": "температура",
-      "fr": "température, fièvre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "gender": "f",
-      "examples": [
-        {
-          "text": "У меня высокая температура.",
-          "fr": "J'ai une forte fièvre."
         }
       ]
     },
@@ -259,29 +180,6 @@
         {
           "text": "У сестры простуда.",
           "fr": "Ma sœur a un rhume."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ru.sante.zdorovyy",
-      "level": "B1",
-      "tags": [
-        "theme:sante"
-      ],
-      "text": "здоровый",
-      "fr": "en bonne santé, sain",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "forms": {
-        "f": "здоровая"
-      },
-      "examples": [
-        {
-          "text": "Он здоровый человек.",
-          "fr": "C'est un homme en bonne santé."
         }
       ]
     },

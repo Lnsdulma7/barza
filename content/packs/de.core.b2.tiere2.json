@@ -1,0 +1,355 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.tiere2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Animaux et élevage (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:tiere2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 14 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; exemples ajustés pour contenir la forme du mot (vergangen, bedroht), Mauer et Werkstatt précisés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.raubtier",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "das Raubtier",
+      "fr": "prédateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Raubtiere"
+      },
+      "examples": [
+        {
+          "text": "Der Wolf ist ein Raubtier.",
+          "fr": "Le loup est un prédateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.saeugetier",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "das Säugetier",
+      "fr": "mammifère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Säugetiere"
+      },
+      "examples": [
+        {
+          "text": "Der Wal ist ein Säugetier.",
+          "fr": "La baleine est un mammifère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.schwarm",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "der Schwarm",
+      "fr": "essaim, banc, volée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schwärme"
+      },
+      "examples": [
+        {
+          "text": "Ein Schwarm Vögel fliegt nach Süden.",
+          "fr": "Une volée d’oiseaux vole vers le sud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.herde",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "die Herde",
+      "fr": "troupeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Herden"
+      },
+      "examples": [
+        {
+          "text": "Die Herde grast auf der Wiese.",
+          "fr": "Le troupeau broute dans la prairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.tierarzt",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "der Tierarzt",
+      "fr": "vétérinaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Tierärzte"
+      },
+      "examples": [
+        {
+          "text": "Der Tierarzt untersucht den Hund.",
+          "fr": "Le vétérinaire examine le chien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.tierhaltung",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "die Tierhaltung",
+      "fr": "élevage (conditions)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Tierhaltung wird kritisiert.",
+          "fr": "Les conditions d’élevage sont critiquées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.lebensraum",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "der Lebensraum",
+      "fr": "habitat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Lebensräume"
+      },
+      "examples": [
+        {
+          "text": "Der Wald ist ein Lebensraum für viele Tiere.",
+          "fr": "La forêt est un habitat pour beaucoup d’animaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.art",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "die Art",
+      "fr": "espèce ; manière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Arten"
+      },
+      "examples": [
+        {
+          "text": "Diese Art ist vom Aussterben bedroht.",
+          "fr": "Cette espèce est menacée d’extinction."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.fleischfresser",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "der Fleischfresser",
+      "fr": "carnivore",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Fleischfresser"
+      },
+      "examples": [
+        {
+          "text": "Der Löwe ist ein Fleischfresser.",
+          "fr": "Le lion est un carnivore."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.winterschlaf",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "der Winterschlaf",
+      "fr": "hibernation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Bär hält Winterschlaf.",
+          "fr": "L’ours hiberne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.jagen",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "jagen",
+      "fr": "chasser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "jage",
+        "pres3sg": "jagt",
+        "pres2sg": "jagst",
+        "partizip": "gejagt"
+      },
+      "examples": [
+        {
+          "text": "Die Katze jagt eine Maus.",
+          "fr": "Le chat chasse une souris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.zuechten",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "züchten",
+      "fr": "élever (animaux), cultiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "züchte",
+        "pres3sg": "züchtet",
+        "pres2sg": "züchtest",
+        "partizip": "gezüchtet"
+      },
+      "examples": [
+        {
+          "text": "Er züchtet Pferde.",
+          "fr": "Il élève des chevaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.bedroht",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "bedroht",
+      "fr": "menacé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Diese Art ist stark bedroht.",
+          "fr": "Cette espèce est fortement menacée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.tiere2.pflegeleicht",
+      "level": "B2",
+      "tags": [
+        "theme:tiere2"
+      ],
+      "text": "pflegeleicht",
+      "fr": "facile d’entretien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Katzen sind pflegeleicht.",
+          "fr": "Les chats sont faciles d’entretien."
+        }
+      ]
+    }
+  ]
+}

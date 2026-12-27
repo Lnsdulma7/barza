@@ -1,0 +1,581 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b1.culture",
+    "version": "0.1.2",
+    "title": {
+      "fr": "Culture et sorties"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:culture",
+      "gram:mouvement"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 19 mots et expressions de culture (russe standard), 1 leçon (идти et ходить) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Doublons retirés (mots déjà présents dans un pack de niveau inférieur) : 3."
+      },
+      {
+        "version": "0.1.2",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 7 corrections (ids роман, культура, отдохнуть ; exemples de fêter et de peintre ; exercices avec « сейчас ») ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.traditsiya",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "традиция",
+      "fr": "tradition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это старая традиция.",
+          "fr": "C'est une vieille tradition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.prazdnik",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "праздник",
+      "fr": "fête, jour férié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Завтра большой праздник.",
+          "fr": "Demain, c'est un grand jour de fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.vystavka",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "выставка",
+      "fr": "exposition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это интересная выставка.",
+          "fr": "C'est une exposition intéressante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.kontsert",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "концерт",
+      "fr": "concert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Концерт начинается в семь.",
+          "fr": "Le concert commence à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.khudozhnik",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "художник",
+      "fr": "peintre, artiste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мой дядя — художник.",
+          "fr": "Mon oncle est peintre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.pisatel",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "писатель",
+      "fr": "écrivain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это известный писатель.",
+          "fr": "C'est un écrivain célèbre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.roman",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "роман",
+      "fr": "roman",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я читаю роман.",
+          "fr": "Je lis un roman."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.stikhi",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "стихи",
+      "fr": "poèmes, poésie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Она любит стихи.",
+          "fr": "Elle aime la poésie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.kultura",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "культура",
+      "fr": "culture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это часть нашей культуры.",
+          "fr": "Cela fait partie de notre culture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.izvestnyy",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "известный",
+      "fr": "célèbre, connu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "известная"
+      },
+      "examples": [
+        {
+          "text": "Это известный музей.",
+          "fr": "C'est un musée célèbre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.starinnyy",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "старинный",
+      "fr": "ancien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "старинная"
+      },
+      "examples": [
+        {
+          "text": "Это старинный город.",
+          "fr": "C'est une ville ancienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.khodit",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "ходить",
+      "fr": "aller (à pied, habituellement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "хожу"
+      },
+      "examples": [
+        {
+          "text": "Я часто хожу в театр.",
+          "fr": "Je vais souvent au théâtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.culture.otmechat",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "отмечать",
+      "fr": "fêter, célébrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "отмечаю"
+      },
+      "examples": [
+        {
+          "text": "Мы отмечаем день рождения.",
+          "fr": "Nous fêtons un anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.culture.khodit-v-teatr",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "Ты часто ходишь в театр?",
+      "fr": "Vas-tu souvent au théâtre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Ты часто ходишь в театр?",
+          "fr": "Salut ! Vas-tu souvent au théâtre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.culture.s-prazdnikom",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "С праздником!",
+      "fr": "Bonne fête ! (pour un jour férié)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Всех с праздником!",
+          "fr": "Bonne fête à tous !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.culture.khorosho-otdokhnut",
+      "level": "B1",
+      "tags": [
+        "theme:culture"
+      ],
+      "text": "Хорошо вам отдохнуть!",
+      "fr": "Reposez-vous bien !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Хорошо вам отдохнуть в выходные!",
+          "fr": "Reposez-vous bien !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.idti-khodit",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "fr": "Aller : идти ou ходить ?",
+      "title": {
+        "fr": "Aller : идти ou ходить ?"
+      },
+      "teaser": "иду · хожу",
+      "body": {
+        "fr": "- Le russe a **deux verbes « aller à pied »** : **идти** (un trajet précis, **maintenant**, dans un seul sens) et **ходить** (**habituellement**, régulièrement, ou aller-retour).\n- *Я иду в музей.* : je suis en chemin vers le musée.\n- *Я часто хожу в музей.* : j'y vais souvent.\n- Au passé, *ходить* peut aussi dire « être allé et revenu » : *Вчера я ходил в музей.* (« Hier, je suis allé au musée (et je suis revenu). »)\n- Même principe en véhicule : **ехать** (maintenant) et **ездить** (habituellement).\n\n| | maintenant | habituellement |\n|---|---|---|\n| à pied | *иду* | *хожу* |\n| en véhicule | *еду* | *езжу* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *je vais* pour tout. En russe, on choisit : *иду* pour le trajet en cours, *хожу* pour l'habitude. Si tu dis *часто*, *каждый день*, *обычно*, c'est presque toujours *ходить*."
+      },
+      "examples": [
+        {
+          "text": "Я иду в музей.",
+          "fr": "Je vais au musée (en ce moment)."
+        },
+        {
+          "text": "Я часто хожу в театр.",
+          "fr": "Je vais souvent au théâtre."
+        },
+        {
+          "text": "Каждый день я хожу на работу.",
+          "fr": "Chaque jour, je vais au travail."
+        },
+        {
+          "text": "Вчера я ходил в музей.",
+          "fr": "Hier, je suis allé au musée."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mélange pas : avec *часто* ou *каждый день*, on dit *хожу*, pas *иду*."
+      },
+      "exercises": [
+        "ex.ru.ik-01",
+        "ex.ru.ik-02",
+        "ex.ru.ik-03",
+        "ex.ru.ik-04",
+        "ex.ru.ik-05",
+        "ex.ru.ik-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ik-01",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe : идти ou ходить."
+      },
+      "prompt": "Сейчас я {{иду}} в музей. (идти / ходить)",
+      "fr": "En ce moment, je vais au musée.",
+      "accept": {
+        "1": [
+          "иду"
+        ]
+      },
+      "explain": {
+        "fr": "« En ce moment » : trajet en cours, donc *идти*."
+      },
+      "see": [
+        "gram.ru.idti-khodit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ik-02",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe : идти ou ходить."
+      },
+      "prompt": "Я часто {{хожу}} в театр. (идти / ходить)",
+      "fr": "Je vais souvent au théâtre.",
+      "accept": {
+        "1": [
+          "хожу"
+        ]
+      },
+      "explain": {
+        "fr": "« Souvent » : habitude, donc *ходить*."
+      },
+      "see": [
+        "gram.ru.idti-khodit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ik-03",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe : идти ou ходить."
+      },
+      "prompt": "Каждый день я {{хожу}} на работу. (идти / ходить)",
+      "fr": "Chaque jour, je vais au travail.",
+      "accept": {
+        "1": [
+          "хожу"
+        ]
+      },
+      "explain": {
+        "fr": "« Chaque jour » : habitude, donc *ходить*."
+      },
+      "see": [
+        "gram.ru.idti-khodit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ik-04",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe : идти ou ходить."
+      },
+      "prompt": "Куда ты сейчас {{идёшь}}? (идти / ходить)",
+      "fr": "Où vas-tu (en ce moment) ?",
+      "accept": {
+        "1": [
+          "идёшь"
+        ]
+      },
+      "explain": {
+        "fr": "Question sur le trajet en cours : *идти*."
+      },
+      "see": [
+        "gram.ru.idti-khodit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ik-05",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe : идти ou ходить."
+      },
+      "prompt": "Сейчас мы {{идём}} в кино. (идти / ходить)",
+      "fr": "Nous allons au cinéma (en ce moment).",
+      "accept": {
+        "1": [
+          "идём"
+        ]
+      },
+      "explain": {
+        "fr": "Trajet en cours : *идти*."
+      },
+      "see": [
+        "gram.ru.idti-khodit"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.ik-06",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe : идти ou ходить."
+      },
+      "prompt": "Он обычно {{ходит}} в парк. (идти / ходить)",
+      "fr": "Il va d'habitude au parc.",
+      "accept": {
+        "1": [
+          "ходит"
+        ]
+      },
+      "explain": {
+        "fr": "« D'habitude » : *ходить*."
+      },
+      "see": [
+        "gram.ru.idti-khodit"
+      ]
+    }
+  ]
+}

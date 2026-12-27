@@ -1,8 +1,28 @@
 # Changelog
 
-## 0.285.21 — 2026-12-27 — Italien : packs B2 Connecteurs, Adjectifs, Verbes, Abstraits, Expressions
+## 0.285.26 — 2026-12-27 — Italien : packs B2 Connecteurs, Adjectifs, Verbes, Abstraits, Expressions
 
-- Cinq packs B2 en italien (98 entrées) : connecteurs, adjectifs, verbes + prépositions, noms abstraits, expressions idiomatiques ; relus par un agent indépendant. L'italien reste caché.
+- Cinq packs B2 en italien (98 entrées) ; relus par un agent indépendant. L'italien reste caché.
+
+## 0.285.25 — 2026-12-27 — Allemand B2 : politique, science, émotions, consommation
+
+- Allemand B2 lot 8 : 4 packs (politique, science, émotions, consommation), 88 entrées.
+
+## 0.285.24 — 2026-12-27 — Allemand B2 : voiture, langues, histoire, animaux
+
+- Allemand B2 lot 7 : 4 packs (voiture, langues, histoire, animaux), 81 entrées.
+
+## 0.285.23 — 2026-12-27 — Allemand B2 : internet, maison, mode, loisirs, bien-être
+
+- Allemand B2 lot 6 : 5 packs (internet, maison, mode, loisirs, bien-être), 101 entrées.
+
+## 0.285.22 — 2026-12-27 — Allemand B2 : éducation, famille, ville, débat
+
+- Allemand B2 lot 5 : 4 packs (éducation, famille, vie urbaine, communication), 90 entrées.
+
+## 0.285.21 — 2026-12-27 — Allemand : scènes et histoires B2
+
+- Allemand B2 : 8 scènes et 3 histoires, relues par un agent indépendant.
 
 ## 0.285.20 — 2026-12-27 — Italien : packs B2 Gastronomie et Cinéma
 
