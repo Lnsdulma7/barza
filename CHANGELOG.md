@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.3 — 2026-12-27 — Italien : fêtes (12 fêtes, calendrier, textes, skins)
+
+- Monde italien : calendrier de 11 fêtes plus anniversaire et Ziua Barzei, 13 packs de fête relus, textes, skins partagés, icônes provisoires à valider par Léo.
+
 ## 0.287.2 — 2026-12-27 — Allemand C1 : lot 2
 
 - Allemand C1 lot 2 : 4 packs (société et politique, science, économie, argumentation), 67 entrées, relus par un agent indépendant.
