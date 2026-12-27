@@ -3,7 +3,7 @@
 // que tout change d'un coup, sans état à synchroniser.
 import { db, DEFAULT_SETTINGS } from '../db/db'
 import { BOOT_TARGET_LANG, BOOT_UI_LANG, DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, detectUiLang, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
-import { registerAllCatalogs } from './catalogs'
+import { loadCatalog, registerAllCatalogs } from './catalogs'
 
 /** Langue d'interface choisie dans les réglages, ou la langue par défaut (français). */
 async function readUiLang(): Promise<LangCode> {
@@ -70,6 +70,13 @@ export async function loadUiLang(): Promise<void> {
     }
   } catch {
     /* pas de stockage de session (tests) : pas de rechargement */
+  }
+  // Catalogue de la langue choisie, après le test de rechargement (inutile de le télécharger deux fois). S'il manque
+  // (hors ligne, version changée), les textes retombent sur l'anglais puis le français : l'appli démarre quand même.
+  try {
+    await loadCatalog(lang)
+  } catch (e) {
+    console.warn('Catalogue de la langue indisponible, repli sur l’anglais', e)
   }
   await loadTargetLang()
   document.documentElement.lang = lang

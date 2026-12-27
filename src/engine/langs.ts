@@ -8,6 +8,11 @@ export type LangCode = (typeof LANGS)[number]
 export const UI_LANGS: { code: LangCode; name: string }[] = [
   { code: 'fr', name: 'Français' },
   { code: 'en', name: 'English' },
+  { code: 'es', name: 'Español' },
+  { code: 'de', name: 'Deutsch' },
+  { code: 'it', name: 'Italiano' },
+  { code: 'ru', name: 'Русский' },
+  { code: 'ro', name: 'Română' },
 ]
 
 /** Langues qu'on peut apprendre aujourd'hui (celles dont un pack existe), avec leur nom dans leur propre langue. */
@@ -147,8 +152,8 @@ export function allTexts(text: Localized | string | undefined | null): string[] 
  * parlent de vrais lei : leurs textes ne changent jamais (voir CURRENCY_FIXED_PREFIXES).
  */
 const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
-  en: { en: 'crowns', fr: 'couronnes' },
-  es: { en: 'doubloons', fr: 'doblones', es: 'doblones' },
+  en: { en: 'crowns', fr: 'couronnes', es: 'coronas', de: 'Kronen', it: 'corone', ru: 'короны', ro: 'coroane' },
+  es: { en: 'doubloons', fr: 'doblones', es: 'doblones', de: 'Dublonen', it: 'dobloni', ru: 'дублоны', ro: 'dublone' },
 }
 
 /** Guillemets d'une citation écrite dans la langue `lang` : „ ” en roumain et allemand, « » en français, espagnol, italien et russe, “ ” en anglais. */

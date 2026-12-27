@@ -5,6 +5,7 @@ import { db, type BarzaDB, type InstalledPack, type Profile } from './db'
 import { migratePlacement } from '../engine/placement'
 import { convertPack } from '../engine/content-convert'
 import { saveFile } from '../platform/native'
+import { ecrire, fusionner, lire } from '../engine/signalement'
 
 export async function exportAll(appVersion: string, reason: BackupFile['reason'] = 'manual', base: BarzaDB = db) {
   const data = {
@@ -20,6 +21,8 @@ export async function exportAll(appVersion: string, reason: BackupFile['reason']
     journal: await base.journal.toArray(),
     importedPacks: (await base.packs.toArray()).filter((p) => p.source === 'importé'),
     skills: await base.skills.toArray(),
+    // Gardés dans le stockage local de l'appareil (pas dans Dexie).
+    signalements: lire(),
   }
   return buildBackup(data, { appVersion, reason })
 }
@@ -49,6 +52,10 @@ export async function importAll(text: string, base: BarzaDB = db) {
       await base.skills.bulkPut(rows('skills'))
     },
   )
+  // Les signalements s'ajoutent à ceux de l'appareil (jamais d'écrasement).
+  const locaux = lire()
+  const fusion = fusionner(locaux, rows('signalements'))
+  if (JSON.stringify(fusion) !== JSON.stringify(locaux)) ecrire(fusion)
   return summary
 }
 
@@ -65,6 +72,7 @@ export async function exportStoredBackup(appVersion: string, name = 'barza'): Pr
     const all = async (t: string) => (has(t) ? raw.table(t).toArray() : [])
     const data: Record<string, unknown[]> = {}
     for (const t of ['profile', 'settings', 'cards', 'reviewLog', 'attempts', 'errors', 'xpLog', 'achievements', 'canDo', 'journal', 'skills']) data[t] = await all(t)
+    data.signalements = lire()
     data.importedPacks = ((await all('packs')) as { source?: string }[]).filter((p) => p.source === 'importé')
     return buildBackup(data, { appVersion, reason: 'pre-update', schemaVersion: raw.verno })
   } finally {

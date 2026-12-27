@@ -51,5 +51,9 @@ La feuille « Comprendre pourquoi » d'un exercice n'a pas de contenu à elle : 
 
 Sens de cartes neutres `#rec` (comprendre) et `#prod` (produire) à la place de `#ro-fr` / `#fr-ro`, langues apprise et d'interface dans les réglages, voix rangée par langue. Migration 2 → 3 « tout ou rien », avec copie de sécurité (table `copies`) et rattrapage pendant 30 jours des anciens noms écrits par un onglet périmé (`src/db/repair-v3.ts`). Tests sur des sauvegardes figées : `tests/fixtures/backup-v2-realiste*.json`.
 
+## Sauvegarde (schéma 4)
+
+Nouvelle clé `signalements` (erreurs signalées par l'apprenant, gardées dans le stockage local de l'appareil, pas dans Dexie). Migration 3 → 4 : clé ajoutée vide, rien d'autre ne change. À l'import, les signalements de la sauvegarde sont fusionnés avec ceux de l'appareil (même id = doublon ignoré, plafond de 200) : une ancienne sauvegarde n'efface jamais rien. Le numéro de schéma de la sauvegarde n'est plus égal à la version de Dexie (qui reste à 3). Tests : `tests/signalements-sauvegarde.test.ts`, sauvegarde figée `tests/fixtures/backup-v3.json`.
+
 ## Textes d'interface
 Les textes de l'interface (écrans et messages du moteur) ne sont pas dans `content/` : voir `docs/interface-i18n.md`.

@@ -1,8 +1,23 @@
 # Changelog
 
-## 0.276.3 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
+## 0.277.2 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
 
 - L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
+
+## 0.277.1 — 2026-12-27 — Signalements dans la sauvegarde
+
+- La sauvegarde exportée contient maintenant les erreurs signalées (schéma 4). À l'import, elles s'ajoutent à celles du téléphone, sans doublon ; une ancienne sauvegarde ne supprime rien (dans la limite de 200 signalements).
+- Les sauvegardes des schémas 1 à 3 restent lisibles (migration testée sur des fichiers figés).
+
+## 0.277.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
+
+- Les 4 032 textes de l'interface existent maintenant en espagnol, allemand, italien, russe et roumain ; la langue se choisit dans Réglages et au premier lancement. Seule la langue choisie est téléchargée.
+- Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
+- Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
+
+## 0.276.3 — 2026-12-27 — Allemand : packs Maison, Verbes et Lieux A1
+
+- Packs A1 allemand Maison (31 entrées, leçon des trois genres), Verbes courants (30, leçon du présent régulier) et Lieux et ville (34, leçon « es gibt ») avec 18 exercices ; relecture indépendante et aller-retour de traduction faits.
 
 ## 0.276.2 — 2026-12-27 — Allemand : packs Nourriture et Nombres A1
 
@@ -24,7 +39,7 @@
 ## 0.274.0 — 2026-12-27 — Signaler une erreur
 
 - Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
-- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (non inclus dans la sauvegarde).
+- Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (inclus dans la sauvegarde depuis la 0.277.1).
 
 ## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
 

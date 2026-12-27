@@ -3,6 +3,6 @@
 import type { VulpitaTraduite } from '../fr/vulpita'
 
 export const vulpita: VulpitaTraduite = {
-  bulle1: 'Привет, я Вульпита, подруга Барзы!',
+  bulle1: 'Привет, я Vulpita, подруга Barza!',
   bulle2: 'Посмотрим, какой у тебя уровень?',
 }
