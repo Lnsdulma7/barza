@@ -1,0 +1,462 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.b2.universita",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Université et recherche"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:universita"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions de l’université (italien standard), sans leçon. Relecture indépendante (agent relecteur, non natif) : 2 doublons retirés, 6 gloses et traductions corrigées (facoltà, appello, relatore, tesi, ECTS, fuori corso) ; doute consigné : réforme des facoltà en dipartimenti."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.ateneo",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "ateneo",
+      "fr": "université (institution)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'ateneo di Bologna è molto antico.",
+          "fr": "L’université de Bologne est très ancienne."
+        }
+      ],
+      "forms": {
+        "article": "l'ateneo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.facolta",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "facoltà",
+      "fr": "faculté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Frequento la facoltà di lettere.",
+          "fr": "Je suis inscrit à la faculté de lettres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.laurea",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "laurea",
+      "fr": "diplôme universitaire (licence, master)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mi sono laureato con il massimo dei voti.",
+          "fr": "J’ai obtenu mon diplôme avec la note maximale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.tesi",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "tesi",
+      "fr": "mémoire de fin d’études ; thèse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Sto scrivendo la tesi.",
+          "fr": "Je suis en train d’écrire mon mémoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.dottorato",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "dottorato",
+      "fr": "doctorat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Fa un dottorato in fisica.",
+          "fr": "Il fait un doctorat en physique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.borsa-di-studio",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "borsa di studio",
+      "fr": "bourse d’études",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ha vinto una borsa di studio.",
+          "fr": "Il a obtenu une bourse d’études."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.tirocinio",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "tirocinio",
+      "fr": "stage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Faccio un tirocinio in un'azienda.",
+          "fr": "Je fais un stage dans une entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.relatore",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "relatore",
+      "fr": "directeur de mémoire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il relatore ha letto la mia tesi.",
+          "fr": "Mon directeur de mémoire a lu ma thèse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.iscrizione",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "iscrizione",
+      "fr": "inscription",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "L'iscrizione si chiude a settembre.",
+          "fr": "Les inscriptions se terminent en septembre."
+        }
+      ],
+      "forms": {
+        "article": "l'iscrizione"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.appello",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "appello",
+      "fr": "date d’examen ; appel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ho l'appello d'esame a luglio.",
+          "fr": "J’ai ma date d’examen en juillet."
+        }
+      ],
+      "forms": {
+        "article": "l'appello"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.credito-formativo",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "credito formativo",
+      "fr": "crédit universitaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi mancano dieci crediti formativi.",
+          "fr": "Il me manque dix crédits universitaires."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.convegno",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "convegno",
+      "fr": "colloque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Parlerò a un convegno a Roma.",
+          "fr": "Je parlerai à un colloque à Rome."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.laurearsi",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "laurearsi",
+      "fr": "obtenir son diplôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Mi laureo a luglio.",
+          "fr": "J’obtiens mon diplôme en juillet."
+        }
+      ],
+      "forms": {
+        "present": "mi laureo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.iscriversi",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "iscriversi",
+      "fr": "s’inscrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Mi iscrivo al corso di storia.",
+          "fr": "Je m’inscris au cours d’histoire."
+        }
+      ],
+      "forms": {
+        "present": "mi iscrivo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.sostenere-un-esame",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "sostenere un esame",
+      "fr": "passer un examen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Sostengo l'esame lunedì.",
+          "fr": "Je passe l’examen lundi."
+        }
+      ],
+      "forms": {
+        "present": "sostengo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.universita.approfondire",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "approfondire",
+      "fr": "approfondir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Voglio approfondire questo tema.",
+          "fr": "Je veux approfondir ce sujet."
+        }
+      ],
+      "forms": {
+        "present": "approfondisco"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.universita.essere-fuori-corso",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "Essere fuori corso.",
+      "fr": "Être étudiant hors délai (au-delà de la durée normale du cursus).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sono fuori corso da due anni.",
+          "fr": "Je suis en retard dans mes études depuis deux ans."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.universita.preparare-un-esame",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "Preparare un esame.",
+      "fr": "Préparer un examen.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Preparo un esame di economia.",
+          "fr": "Je prépare un examen d’économie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.universita.laurearsi-con-lode",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "Laurearsi con lode.",
+      "fr": "Obtenir son diplôme avec les félicitations.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Si è laureata con lode.",
+          "fr": "Elle a obtenu son diplôme avec les félicitations."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.universita.studente-fuori-sede",
+      "level": "B2",
+      "tags": [
+        "theme:universita"
+      ],
+      "text": "Studente fuori sede.",
+      "fr": "Étudiant qui habite loin de sa ville d’origine.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sono uno studente fuori sede.",
+          "fr": "Je suis un étudiant qui loge loin de chez moi."
+        }
+      ]
+    }
+  ]
+}
