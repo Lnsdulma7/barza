@@ -6,6 +6,8 @@ export const calendrierFetes = {
   sousEs: 'Fêtes d’Espagne et anniversaires',
   sousDe: 'Fêtes d’Allemagne et anniversaires',
   noteDe: 'Les fêtes viennent d’Allemagne. Pâques et le carnaval changent de date chaque année ; l’ouverture du Oktoberfest varie entre le 16 et le 22 septembre.',
+  sousIt: 'Fêtes d’Italie et anniversaires',
+  noteIt: 'Les fêtes viennent d’Italie. Pâques et le Mardi gras changent de date chaque année ; Ognissanti et le 25 avril sont des fêtes sobres.',
   noteEs: 'Les fêtes viennent d’Espagne. Pâques change de date chaque année ; Todos los Santos est une fête sobre.',
   sousEn: 'Fêtes du monde anglais et anniversaires',
   souvenirs: { one: 'souvenir', other: 'souvenirs' },

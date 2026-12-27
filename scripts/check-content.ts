@@ -84,6 +84,15 @@ if (voyageItErrs.length) {
 }
 console.log(`✓ voyage italien valide : ${voyageIt.stages.length} étapes, ${voyageIt.allies.length} alliés.`)
 
+// Voyage russe : mêmes contrôles (6 alliés propres au monde russe, texte appris sous `text`).
+const voyageRu = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.ru.json', 'utf8'))) as VoyageFile
+const voyageRuErrs = validateVoyage(voyageRu)
+if (voyageRuErrs.length) {
+  for (const e of voyageRuErrs) console.error(`✗ [voyage ru] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage russe valide : ${voyageRu.stages.length} étapes, ${voyageRu.allies.length} alliés.`)
+
 // Quête de Barza (v0.17) : 8 villes alignées sur le voyage, répliques complètes, diacritiques.
 import { normalizeQuete, validateQuete, type QueteFile } from '../src/engine/quete.ts'
 const quete: QueteFile = JSON.parse(readFileSync('content/quete/quete.json', 'utf8'))
@@ -122,6 +131,14 @@ if (queteItErrs.length) {
   process.exit(1)
 }
 console.log(`✓ quête italienne valide : ${queteIt.cities.length} villes, ${queteIt.cities.length * 2} boss.`)
+
+const queteRu = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.ru.json', 'utf8')))
+const queteRuErrs = validateQuete(queteRu, voyageRu.stages.map((s) => s.id))
+if (queteRuErrs.length) {
+  for (const e of queteRuErrs) console.error(`✗ [quête ru] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête russe valide : ${queteRu.cities.length} villes, ${queteRu.cities.length * 2} boss.`)
 
 // Fêtes (v0.13) : calendrier cohérent avec les packs des fêtes.
 import { validateCalendrier, type CalendrierFile } from '../src/engine/fetes.ts'
@@ -188,6 +205,19 @@ if (calDeErrs.length) {
   process.exit(1)
 }
 console.log(`✓ calendrier des fêtes allemand valide : ${calendrierDe.fetes.length} fête(s), ${skinDefsDe.length} skin(s).`)
+
+// Monde italien : calendrier, packs des fêtes, icônes ; skins seulement pour les deux fêtes partagées (3 chacune).
+const calendrierIt: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.it.json'), 'utf8'))
+const calItErrs = validateCalendrier(calendrierIt, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierIt.fetes) if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calItErrs.push(`icône de fête manquante : ${f.id}`)
+const skinDefsIt: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.it.json'), 'utf8')).skins
+calItErrs.push(...validateSkins(skinDefsIt, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsIt) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calItErrs.push(`icône manquante : ${d.id}`)
+if (calItErrs.length) {
+  for (const e of calItErrs) console.error(`✗ [fêtes it] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes italien valide : ${calendrierIt.fetes.length} fête(s), ${skinDefsIt.length} skin(s).`)
 
 // Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
 import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'
