@@ -1,0 +1,727 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.recht",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Droit et administration"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:droit",
+      "gram:genitif"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mots et expressions de droit, 1 leçon (génitif) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : traductions et collocations précisées (peine, demande, parlement), variantes -es acceptées, aller-retour de traduction à l’aveugle fait ; doute : exercices proches des exemples de leçon."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.recht",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "das Recht",
+      "fr": "droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Rechte"
+      },
+      "examples": [
+        {
+          "text": "Jeder hat das Recht auf Bildung.",
+          "fr": "Chacun a droit à l’éducation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.gericht",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "das Gericht",
+      "fr": "tribunal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gerichte"
+      },
+      "examples": [
+        {
+          "text": "Der Fall kommt vor Gericht.",
+          "fr": "L’affaire passe devant le tribunal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.richter",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "der Richter",
+      "fr": "juge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Richter"
+      },
+      "examples": [
+        {
+          "text": "Der Richter hört den Zeugen an.",
+          "fr": "Le juge entend le témoin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.anwalt",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "der Anwalt",
+      "fr": "avocat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Anwälte"
+      },
+      "examples": [
+        {
+          "text": "Mein Anwalt ruft mich morgen an.",
+          "fr": "Mon avocat m’appelle demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.strafe",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "die Strafe",
+      "fr": "peine, sanction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Strafen"
+      },
+      "examples": [
+        {
+          "text": "Die Strafe ist sehr hoch.",
+          "fr": "La peine est très lourde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.pflicht",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "die Pflicht",
+      "fr": "devoir, obligation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Pflichten"
+      },
+      "examples": [
+        {
+          "text": "Es ist meine Pflicht, zu helfen.",
+          "fr": "C’est mon devoir d’aider."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.freiheit",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "die Freiheit",
+      "fr": "liberté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Freiheiten"
+      },
+      "examples": [
+        {
+          "text": "Die Freiheit ist ein hohes Gut.",
+          "fr": "La liberté est un bien précieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.staat",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "der Staat",
+      "fr": "État",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Staaten"
+      },
+      "examples": [
+        {
+          "text": "Der Staat zahlt einen Teil der Kosten.",
+          "fr": "L’État paie une partie des frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.behoerde",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "die Behörde",
+      "fr": "administration, service public",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Behörden"
+      },
+      "examples": [
+        {
+          "text": "Die Behörde ist nur vormittags geöffnet.",
+          "fr": "L’administration n’est ouverte que le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.antrag",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "der Antrag",
+      "fr": "demande (officielle), requête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Anträge"
+      },
+      "examples": [
+        {
+          "text": "Ich habe einen Antrag gestellt.",
+          "fr": "J’ai déposé une demande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.genehmigung",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "die Genehmigung",
+      "fr": "autorisation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Genehmigungen"
+      },
+      "examples": [
+        {
+          "text": "Für das Fest braucht man eine Genehmigung.",
+          "fr": "Pour la fête, il faut une autorisation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.beantragen",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "beantragen",
+      "fr": "demander (officiellement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "beantrage",
+        "pres3sg": "beantragt",
+        "pres2sg": "beantragst",
+        "partizip": "beantragt"
+      },
+      "examples": [
+        {
+          "text": "Ich beantrage einen neuen Ausweis.",
+          "fr": "Je demande une nouvelle carte d’identité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.genehmigen",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "genehmigen",
+      "fr": "autoriser, approuver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "genehmige",
+        "pres3sg": "genehmigt",
+        "pres2sg": "genehmigst",
+        "partizip": "genehmigt"
+      },
+      "examples": [
+        {
+          "text": "Die Stadt genehmigt das Fest.",
+          "fr": "La ville autorise la fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.bestrafen",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "bestrafen",
+      "fr": "punir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bestrafe",
+        "pres3sg": "bestraft",
+        "pres2sg": "bestrafst",
+        "partizip": "bestraft"
+      },
+      "examples": [
+        {
+          "text": "Das Kind wird nicht bestraft.",
+          "fr": "L’enfant n’est pas puni."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.gelten",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "gelten",
+      "fr": "être valable, s’appliquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gelte",
+        "pres3sg": "gilt",
+        "pres2sg": "giltst",
+        "partizip": "gegolten"
+      },
+      "examples": [
+        {
+          "text": "Die Regel gilt für alle.",
+          "fr": "La règle s’applique à tous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.verklagen",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "verklagen",
+      "fr": "poursuivre en justice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verklage",
+        "pres3sg": "verklagt",
+        "pres2sg": "verklagst",
+        "partizip": "verklagt"
+      },
+      "examples": [
+        {
+          "text": "Er verklagt die Firma.",
+          "fr": "Il poursuit l’entreprise en justice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.schuldig",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "schuldig",
+      "fr": "coupable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Gericht hält ihn für schuldig.",
+          "fr": "Le tribunal le juge coupable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.unschuldig",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "unschuldig",
+      "fr": "innocent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er ist unschuldig.",
+          "fr": "Il est innocent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.recht.legal",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "legal",
+      "fr": "légal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das ist völlig legal.",
+          "fr": "C’est tout à fait légal."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.recht.das-ist-mein-gutes-recht",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "Das ist mein gutes Recht.",
+      "fr": "C’est mon droit le plus strict.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich darf hier sitzen. Das ist mein gutes Recht.",
+          "fr": "J’ai le droit de m’asseoir ici. C’est mon droit le plus strict."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.recht.wo-kann-ich-einen-antrag-stellen",
+      "level": "B2",
+      "tags": [
+        "theme:recht"
+      ],
+      "text": "Wo kann ich einen Antrag stellen?",
+      "fr": "Où puis-je déposer une demande ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, wo kann ich einen Antrag stellen?",
+          "fr": "Excusez-moi, où puis-je déposer une demande ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.genitiv",
+      "level": "B2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "fr": "Le génitif : « des » et « der »",
+      "title": {
+        "fr": "Le génitif : « des » et « der »"
+      },
+      "teaser": "Das ist das Haus des Richters.",
+      "body": {
+        "fr": "- Le **génitif** exprime l’**appartenance** (« de ») et se place **après** le nom complété : *das Haus des Richters*.\n- Masculin et neutre : **des** + nom avec **-s** (ou **-es** après un son sifflant : *des Hauses*).\n- Féminin et pluriel : **der**, sans changement du nom.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *der Richter* | *die Polizei* | *das Gericht* | *die Bürger* |\n| génitif | *des Richters* | *der Polizei* | *des Gerichts* | *der Bürger* |"
+      },
+      "idea": {
+        "fr": "Le français dit *la maison **du** juge* (de + le). L’allemand utilise le **génitif** : *das Haus **des** Richters*. Au masculin et au neutre, le **nom prend aussi un -s** ; au féminin et au pluriel, seul l’article change en **der**."
+      },
+      "examples": [
+        {
+          "text": "Das ist das Haus des Richters.",
+          "fr": "C’est la maison du juge."
+        },
+        {
+          "text": "Die Arbeit der Polizei ist wichtig.",
+          "fr": "Le travail de la police est important."
+        },
+        {
+          "text": "Das Büro des Anwalts ist im Zentrum.",
+          "fr": "Le bureau de l’avocat est au centre."
+        },
+        {
+          "text": "Die Rechte der Bürger sind geschützt.",
+          "fr": "Les droits des citoyens sont protégés."
+        }
+      ],
+      "pitfall": {
+        "fr": "N’oublie pas le **-s** du nom masculin ou neutre : *des Anwalts*, pas *des Anwalt*. Et dans la langue parlée, on remplace souvent le génitif par *von* + datif : *das Haus vom Richter*."
+      },
+      "exercises": [
+        "ex.de.genitiv-01",
+        "ex.de.genitiv-02",
+        "ex.de.genitiv-03",
+        "ex.de.genitiv-04",
+        "ex.de.genitiv-05",
+        "ex.de.genitiv-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genitiv-01",
+      "level": "B2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Das ist das Haus {{des}} Richters.",
+      "fr": "C’est la maison du juge.",
+      "accept": {
+        "1": [
+          "des"
+        ]
+      },
+      "explain": {
+        "fr": "*Richter* est masculin : *des* + nom en *-s*."
+      },
+      "see": [
+        "gram.de.genitiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genitiv-02",
+      "level": "B2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Die Arbeit {{der}} Polizei ist wichtig.",
+      "fr": "Le travail de la police est important.",
+      "accept": {
+        "1": [
+          "der"
+        ]
+      },
+      "explain": {
+        "fr": "*Polizei* est féminin : *der*."
+      },
+      "see": [
+        "gram.de.genitiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genitiv-03",
+      "level": "B2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Das Büro des {{Anwalts}} ist im Zentrum.",
+      "fr": "Le bureau de l’avocat est au centre.",
+      "accept": {
+        "1": [
+          "Anwalts",
+          "Anwaltes"
+        ]
+      },
+      "explain": {
+        "fr": "Au génitif masculin, le nom prend *-s* : *Anwalts*."
+      },
+      "see": [
+        "gram.de.genitiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genitiv-04",
+      "level": "B2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Die Rechte {{der}} Bürger sind geschützt.",
+      "fr": "Les droits des citoyens sont protégés.",
+      "accept": {
+        "1": [
+          "der"
+        ]
+      },
+      "explain": {
+        "fr": "Génitif pluriel : *der*."
+      },
+      "see": [
+        "gram.de.genitiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genitiv-05",
+      "level": "B2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Die Entscheidung {{der}} Regierung ist klar.",
+      "fr": "La décision du gouvernement est claire.",
+      "accept": {
+        "1": [
+          "der"
+        ]
+      },
+      "explain": {
+        "fr": "*Regierung* est féminin : *der*."
+      },
+      "see": [
+        "gram.de.genitiv"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.genitiv-06",
+      "level": "B2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Der Anfang des {{Films}} ist langweilig.",
+      "fr": "Le début du film est ennuyeux.",
+      "accept": {
+        "1": [
+          "Films",
+          "Filmes"
+        ]
+      },
+      "explain": {
+        "fr": "*Film* est masculin : *des Films*."
+      },
+      "see": [
+        "gram.de.genitiv"
+      ]
+    }
+  ]
+}
