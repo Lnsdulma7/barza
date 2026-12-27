@@ -1,10 +1,15 @@
 # Changelog
 
-## 0.275.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
+## 0.276.0 — 2026-12-27 — Interface en espagnol, allemand, italien, russe et roumain
 
 - Les 4 032 textes de l'interface existent maintenant en espagnol, allemand, italien, russe et roumain ; la langue se choisit dans Réglages et au premier lancement. Seule la langue choisie est téléchargée.
 - Traduits par Claude puis relus par une passe indépendante par langue : ce ne sont PAS des textes relus par un locuteur natif. Le bouton de signalement d'erreur reste la voie de correction.
 - Le contenu d'apprentissage (cartes, leçons, histoires) n'est pas concerné : il reste dans sa langue propre.
+
+## 0.275.0 — 2026-12-27 — Chargement plus rapide
+
+- Le fichier principal de l'app passe de 5,8 Mo à 2,6 Mo : les packs de contenu (≈ 3 Mo) et les écrans se chargent à la demande, depuis le cache hors-ligne. Aucun changement de design ni de données.
+- Lighthouse (mobile, test sans cache) : premier affichage 5,1 s → 2,9 s, plus grand affichage 20,7 s → 12,5 s.
 
 ## 0.274.0 — 2026-12-27 — Signaler une erreur
 
