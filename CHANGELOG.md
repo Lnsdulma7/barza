@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.12 — 2026-12-27 — Allemand B1 : modèles de phrases
+
+- Allemand : 68 phrases B1 (Konjunktiv, passif, propositions relatives, tournures impersonnelles). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.11 — 2026-12-27 — Allemand C2 : adjectifs soutenus
 
 - Allemand : 57 adjectifs C2 (jugement, caractère, argumentation). Relecture indépendante (agent relecteur, non natif).
