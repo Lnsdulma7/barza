@@ -1,0 +1,668 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.emotions",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Émotions et sentiments"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:emotions",
+      "gram:emotions"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mots et expressions d'émotions (russe standard), 1 leçon (« мне грустно ») et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 8 corrections (exemples de peur, злой, усталый, радоваться ; formes féminines ; exemple au futur ; id de не волнуйся) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.radost",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "радость",
+      "fr": "joie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это большая радость.",
+          "fr": "C'est une grande joie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.strakh",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "страх",
+      "fr": "peur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я чувствую страх.",
+          "fr": "Je ressens de la peur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.nastroenie",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "настроение",
+      "fr": "humeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У меня хорошее настроение.",
+          "fr": "Je suis de bonne humeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.drug",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "друг",
+      "fr": "ami",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "f": "подруга"
+      },
+      "examples": [
+        {
+          "text": "Он мой друг.",
+          "fr": "C'est mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.podruga",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "подруга",
+      "fr": "amie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Она моя подруга.",
+          "fr": "C'est mon amie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.lyubov",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "любовь",
+      "fr": "amour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Это любовь.",
+          "fr": "C'est de l'amour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.serdce",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "сердце",
+      "fr": "cœur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Моё сердце бьётся.",
+          "fr": "Mon cœur bat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.veselo",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "весело",
+      "fr": "amusant, drôle (c'est amusant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Нам весело.",
+          "fr": "Nous nous amusons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.grustno",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "грустно",
+      "fr": "triste (c'est triste)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Мне грустно.",
+          "fr": "Je suis triste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.strashno",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "страшно",
+      "fr": "effrayant (j'ai peur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Мне страшно.",
+          "fr": "J'ai peur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.skuchno",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "скучно",
+      "fr": "ennuyeux (je m'ennuie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Мне скучно.",
+          "fr": "Je m'ennuie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.stydno",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "стыдно",
+      "fr": "honteux (j'ai honte)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Мне стыдно.",
+          "fr": "J'ai honte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.schastlivyy",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "счастливый",
+      "fr": "heureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "счастливая"
+      },
+      "examples": [
+        {
+          "text": "Я очень счастлив.",
+          "fr": "Je suis très heureux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.zloy",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "злой",
+      "fr": "méchant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "злая"
+      },
+      "examples": [
+        {
+          "text": "Он злой человек.",
+          "fr": "C'est un homme méchant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.ustalyy",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "усталый",
+      "fr": "fatigué",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "усталая"
+      },
+      "examples": [
+        {
+          "text": "У него усталый вид.",
+          "fr": "Il a l'air fatigué."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.spokoynyy",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "спокойный",
+      "fr": "calme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "спокойная"
+      },
+      "examples": [
+        {
+          "text": "Он спокойный человек.",
+          "fr": "C'est un homme calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.radovatsya",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "радоваться",
+      "fr": "se réjouir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "радуюсь"
+      },
+      "examples": [
+        {
+          "text": "Я радуюсь солнцу.",
+          "fr": "Je me réjouis du soleil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.emotions.boyatsya",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "бояться",
+      "fr": "avoir peur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "боюсь"
+      },
+      "examples": [
+        {
+          "text": "Я боюсь собак.",
+          "fr": "J'ai peur des chiens."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.emotions.kak-nastroenie",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "Как настроение?",
+      "fr": "Comment ça va ? (familier ; littéralement : comment est l'humeur ?)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Привет! Как настроение?",
+          "fr": "Salut ! Comment ça va ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.emotions.ne-volnuysya",
+      "level": "A2",
+      "tags": [
+        "theme:emotions"
+      ],
+      "text": "Не волнуйся.",
+      "fr": "Ne t'inquiète pas.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Всё хорошо. Не волнуйся.",
+          "fr": "Tout va bien. Ne t'inquiète pas."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.mne-grustno",
+      "level": "A2",
+      "tags": [
+        "gram:emotions"
+      ],
+      "fr": "« Мне грустно » : dire comment on se sent",
+      "title": {
+        "fr": "« Мне грустно » : dire comment on se sent"
+      },
+      "teaser": "мне грустно · ему весело",
+      "body": {
+        "fr": "- Pour dire **comment on se sent**, le russe met la personne au **datif** et un mot en **-о** qui décrit le sentiment : *мне грустно* (« à moi, triste »).\n- Pas de verbe *être* au présent : *Мне весело.* (« Je m'amuse. »)\n- Pour une autre personne : *ему*, *ей*, *нам*, *им* : *Ей скучно.* (« Elle s'ennuie. »)\n- Au passé on ajoute *было* : *Вчера мне было грустно.* ; au futur *будет* : *Завтра нам будет весело.*\n\n| | sens |\n|---|---|\n| *Мне грустно.* | Je suis triste. |\n| *Тебе страшно?* | As-tu peur ? |\n| *Ему скучно.* | Il s'ennuie. |\n| *Нам весело.* | Nous nous amusons. |"
+      },
+      "idea": {
+        "fr": "En français, on dit *je suis triste* avec un adjectif accordé. En russe, on dit plutôt *à moi, triste* : *мне грустно*. Le mot en *-о* ne change jamais, quel que soit le genre de la personne."
+      },
+      "examples": [
+        {
+          "text": "Завтра нам будет весело.",
+          "fr": "Demain, nous allons nous amuser."
+        },
+        {
+          "text": "Мне грустно.",
+          "fr": "Je suis triste."
+        },
+        {
+          "text": "Тебе страшно?",
+          "fr": "As-tu peur ?"
+        },
+        {
+          "text": "Ей скучно.",
+          "fr": "Elle s'ennuie."
+        },
+        {
+          "text": "Нам было весело.",
+          "fr": "Nous nous sommes amusés."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le mot en *-о* ne s'accorde pas : une femme dit aussi *мне грустно*. Ne dis pas *я грустно*."
+      },
+      "exercises": [
+        "ex.ru.gr-01",
+        "ex.ru.gr-02",
+        "ex.ru.gr-03",
+        "ex.ru.gr-04",
+        "ex.ru.gr-05",
+        "ex.ru.gr-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.gr-01",
+      "level": "A2",
+      "tags": [
+        "gram:emotions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom ou le mot qui convient."
+      },
+      "prompt": "{{Мне}} грустно.",
+      "fr": "Je suis triste.",
+      "accept": {
+        "1": [
+          "Мне"
+        ]
+      },
+      "explain": {
+        "fr": "« À moi » : *мне*."
+      },
+      "see": [
+        "gram.ru.mne-grustno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.gr-02",
+      "level": "A2",
+      "tags": [
+        "gram:emotions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom ou le mot qui convient."
+      },
+      "prompt": "Тебе {{страшно}}?",
+      "fr": "As-tu peur ?",
+      "accept": {
+        "1": [
+          "страшно"
+        ]
+      },
+      "explain": {
+        "fr": "*Страшно* : j'ai peur."
+      },
+      "see": [
+        "gram.ru.mne-grustno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.gr-03",
+      "level": "A2",
+      "tags": [
+        "gram:emotions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom ou le mot qui convient."
+      },
+      "prompt": "{{Ей}} скучно.",
+      "fr": "Elle s'ennuie.",
+      "accept": {
+        "1": [
+          "Ей"
+        ]
+      },
+      "explain": {
+        "fr": "« À elle » : *ей*."
+      },
+      "see": [
+        "gram.ru.mne-grustno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.gr-04",
+      "level": "A2",
+      "tags": [
+        "gram:emotions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom ou le mot qui convient."
+      },
+      "prompt": "Нам {{весело}}.",
+      "fr": "Nous nous amusons.",
+      "accept": {
+        "1": [
+          "весело"
+        ]
+      },
+      "explain": {
+        "fr": "*Весело* : c'est amusant."
+      },
+      "see": [
+        "gram.ru.mne-grustno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.gr-05",
+      "level": "A2",
+      "tags": [
+        "gram:emotions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom ou le mot qui convient."
+      },
+      "prompt": "Мне {{стыдно}}.",
+      "fr": "J'ai honte.",
+      "accept": {
+        "1": [
+          "стыдно"
+        ]
+      },
+      "explain": {
+        "fr": "*Стыдно* : j'ai honte."
+      },
+      "see": [
+        "gram.ru.mne-grustno"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.gr-06",
+      "level": "A2",
+      "tags": [
+        "gram:emotions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom ou le mot qui convient."
+      },
+      "prompt": "Вчера мне {{было}} грустно.",
+      "fr": "Hier, j'étais triste.",
+      "accept": {
+        "1": [
+          "было"
+        ]
+      },
+      "explain": {
+        "fr": "Au passé on ajoute *было*."
+      },
+      "see": [
+        "gram.ru.mne-grustno"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,682 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.administration",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Administration et démarches"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:administration",
+      "gram:obligation"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 21 mots et expressions de démarches (russe standard), 1 leçon (можно, нельзя, нужно, надо) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : 8 corrections (заполнить au futur, exemples телефон, имя, окно ; réponses acceptées нужно/надо ; note не надо/нельзя) ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.anketa",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "анкета",
+      "fr": "formulaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Заполните анкету.",
+          "fr": "Remplissez le formulaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.familiya",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "фамилия",
+      "fr": "nom de famille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Какая у вас фамилия?",
+          "fr": "Quel est votre nom de famille ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.imya",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "имя",
+      "fr": "prénom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Как ваше имя?",
+          "fr": "Quel est votre prénom ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.data-rozhdeniya",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "дата рождения",
+      "fr": "date de naissance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Какая у вас дата рождения?",
+          "fr": "Quelle est votre date de naissance ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.podpis",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "подпись",
+      "fr": "signature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Здесь нужна подпись.",
+          "fr": "Il faut une signature ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.telefon",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "телефон",
+      "fr": "téléphone",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "телефона"
+      },
+      "examples": [
+        {
+          "text": "Какой у вас номер телефона?",
+          "fr": "Quel est votre numéro de téléphone ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.pochta",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "почта",
+      "fr": "poste ; courrier électronique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Почта работает до шести.",
+          "fr": "La poste est ouverte jusqu'à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.bank",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "банк",
+      "fr": "banque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Банк закрыт.",
+          "fr": "La banque est fermée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.viza",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "виза",
+      "fr": "visa",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня есть виза.",
+          "fr": "J'ai un visa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.ochered",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "очередь",
+      "fr": "file d'attente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Здесь большая очередь.",
+          "fr": "Il y a une longue file ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.okno",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "окно",
+      "fr": "guichet (aussi : fenêtre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Подойдите к окну номер три.",
+          "fr": "Approchez-vous du guichet numéro trois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.otkryt",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "открыт",
+      "fr": "ouvert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "открыта"
+      },
+      "examples": [
+        {
+          "text": "Банк открыт.",
+          "fr": "La banque est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.zakryt",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "закрыт",
+      "fr": "fermé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "закрыта"
+      },
+      "examples": [
+        {
+          "text": "Почта закрыта.",
+          "fr": "La poste est fermée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.mozhno",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "можно",
+      "fr": "on peut, il est permis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Здесь можно сидеть.",
+          "fr": "Ici on peut s'asseoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.nelzya",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "нельзя",
+      "fr": "il est interdit, on ne peut pas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Здесь нельзя курить.",
+          "fr": "Ici il est interdit de fumer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.nuzhno",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "нужно",
+      "fr": "il faut, il est nécessaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Мне нужно работать.",
+          "fr": "Il faut que je travaille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.nado",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "надо",
+      "fr": "il faut (courant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Мне надо идти.",
+          "fr": "Il faut que j'y aille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.administration.zapolnit",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "заполнить",
+      "fr": "remplir (un formulaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "future": "заполню"
+      },
+      "examples": [
+        {
+          "text": "Мне надо заполнить анкету.",
+          "fr": "Il faut que je remplisse le formulaire."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.administration.vash-pasport",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "Ваш паспорт, пожалуйста.",
+      "fr": "Votre passeport, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте! Ваш паспорт, пожалуйста.",
+          "fr": "Bonjour ! Votre passeport, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.administration.gde-podpisat",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "Где мне подписать?",
+      "fr": "Où dois-je signer ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, где мне подписать?",
+          "fr": "Excusez-moi, où dois-je signer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.administration.do-kakogo-chasa",
+      "level": "A2",
+      "tags": [
+        "theme:administration"
+      ],
+      "text": "До какого часа вы работаете?",
+      "fr": "Jusqu'à quelle heure êtes-vous ouverts ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Скажите, до какого часа вы работаете?",
+          "fr": "Dites-moi, jusqu'à quelle heure êtes-vous ouverts ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.mozhno-nado",
+      "level": "A2",
+      "tags": [
+        "gram:obligation"
+      ],
+      "fr": "« Il faut », « on peut » : нужно, надо, можно",
+      "title": {
+        "fr": "« Il faut », « on peut » : нужно, надо, можно"
+      },
+      "teaser": "мне надо идти · здесь можно",
+      "body": {
+        "fr": "- Quatre petits mots très utiles se placent **avant un infinitif** : **можно** (on peut, c'est permis), **нельзя** (c'est interdit), **нужно** et **надо** (il faut).\n- La personne est au **datif** : *Мне надо идти.* (« À moi il faut aller. »), *Тебе нужно работать.*\n- Sans personne, c'est général : *Здесь можно сидеть.* (« Ici on peut s'asseoir. »)\n- Au passé on ajoute *было* : *Мне надо было идти.* ; au futur *будет*.\n- Attention : *не надо* / *не нужно* veut dire « ce n'est pas nécessaire », alors que *нельзя* veut dire « c'est interdit ».\n\n| | sens |\n|---|---|\n| *можно* | on peut |\n| *нельзя* | c'est interdit |\n| *нужно / надо* | il faut |"
+      },
+      "idea": {
+        "fr": "En français, on a *il faut*, *on peut*, *il est interdit*. En russe, ce sont des petits mots invariables suivis d'un infinitif : *нужно*, *можно*, *нельзя*. Pas de conjugaison, juste le datif pour dire qui doit."
+      },
+      "examples": [
+        {
+          "text": "Здесь можно сидеть.",
+          "fr": "Ici on peut s'asseoir."
+        },
+        {
+          "text": "Здесь нельзя курить.",
+          "fr": "Ici il est interdit de fumer."
+        },
+        {
+          "text": "Мне надо идти.",
+          "fr": "Il faut que j'y aille."
+        },
+        {
+          "text": "Тебе нужно работать.",
+          "fr": "Il faut que tu travailles."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après ces mots, le verbe reste à l'infinitif et la personne est au datif : *мне надо идти*, pas *я надо иду*."
+      },
+      "exercises": [
+        "ex.ru.mn-01",
+        "ex.ru.mn-02",
+        "ex.ru.mn-03",
+        "ex.ru.mn-04",
+        "ex.ru.mn-05",
+        "ex.ru.mn-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.mn-01",
+      "level": "A2",
+      "tags": [
+        "gram:obligation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui convient."
+      },
+      "prompt": "Здесь {{можно}} сидеть.",
+      "fr": "Ici on peut s'asseoir.",
+      "accept": {
+        "1": [
+          "можно"
+        ]
+      },
+      "explain": {
+        "fr": "*Можно* : c'est permis."
+      },
+      "see": [
+        "gram.ru.mozhno-nado"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.mn-02",
+      "level": "A2",
+      "tags": [
+        "gram:obligation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui convient."
+      },
+      "prompt": "Здесь {{нельзя}} курить.",
+      "fr": "Ici il est interdit de fumer.",
+      "accept": {
+        "1": [
+          "нельзя"
+        ]
+      },
+      "explain": {
+        "fr": "*Нельзя* : c'est interdit."
+      },
+      "see": [
+        "gram.ru.mozhno-nado"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.mn-03",
+      "level": "A2",
+      "tags": [
+        "gram:obligation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui convient."
+      },
+      "prompt": "{{Мне}} надо идти.",
+      "fr": "Il faut que j'y aille.",
+      "accept": {
+        "1": [
+          "Мне"
+        ]
+      },
+      "explain": {
+        "fr": "« À moi » : *мне*."
+      },
+      "see": [
+        "gram.ru.mozhno-nado"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.mn-04",
+      "level": "A2",
+      "tags": [
+        "gram:obligation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui convient."
+      },
+      "prompt": "Тебе {{нужно}} работать.",
+      "fr": "Il faut que tu travailles.",
+      "accept": {
+        "1": [
+          "нужно",
+          "надо"
+        ]
+      },
+      "explain": {
+        "fr": "*Нужно* ou *надо* : il faut."
+      },
+      "see": [
+        "gram.ru.mozhno-nado"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.mn-05",
+      "level": "A2",
+      "tags": [
+        "gram:obligation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui convient."
+      },
+      "prompt": "Нам {{надо}} заполнить анкету.",
+      "fr": "Il faut que nous remplissions le formulaire.",
+      "accept": {
+        "1": [
+          "надо",
+          "нужно"
+        ]
+      },
+      "explain": {
+        "fr": "*Надо* ou *нужно* : il faut."
+      },
+      "see": [
+        "gram.ru.mozhno-nado"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.mn-06",
+      "level": "A2",
+      "tags": [
+        "gram:obligation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui convient."
+      },
+      "prompt": "Вчера мне {{надо}} было работать.",
+      "fr": "Hier, il fallait que je travaille.",
+      "accept": {
+        "1": [
+          "надо",
+          "нужно"
+        ]
+      },
+      "explain": {
+        "fr": "Au passé : *надо было* ou *нужно было*."
+      },
+      "see": [
+        "gram.ru.mozhno-nado"
+      ]
+    }
+  ]
+}
