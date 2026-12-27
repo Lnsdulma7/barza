@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.14 — 2026-12-27 — Allemand A1 et A2 : phrases de tous les jours
+
+- Allemand A1 et A2 : 4 packs de phrases toutes faites (présentations, courses, projets, téléphone et administration), 145 entrées, relus par un agent indépendant.
+
 ## 0.287.13 — 2026-12-27 — Allemand B1 : lot 3
 
 - Allemand B1 lot 3 : 8 packs (déménagement, santé, vacances, loisirs, bureau, cuisine, expressions de conversation), 91 entrées, relus par un agent indépendant.
