@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.31 — 2026-12-27 — Allemand B2 : verbes, connecteurs, vie de bureau
+
+- Allemand B2 lot 11 : 3 packs (verbes fréquents, connecteurs, vie de bureau), 69 entrées.
+
 ## 0.285.30 — 2026-12-27 — Italien : packs B2 Banque, Administration, Littérature, Nature, Mobilité
 
 - Cinq packs B2 en italien (97 entrées : banque, administration, littérature, nature, mobilité) ; relus par un agent indépendant. L'italien reste caché.
