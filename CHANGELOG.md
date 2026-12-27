@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.276.0 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
+
+- L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
+
 ## 0.275.0 — 2026-12-27 — Chargement plus rapide
 
 - Le fichier principal de l'app passe de 5,8 Mo à 2,6 Mo : les packs de contenu (≈ 3 Mo) et les écrans se chargent à la demande, depuis le cache hors-ligne. Aucun changement de design ni de données.

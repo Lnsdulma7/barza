@@ -17,6 +17,10 @@ export const grammaireMoteur = {
     estiempos: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'past tenses, imperfect, future, perfect' },
     esmodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperative, subjunctive, conditional' },
     esestructuras: { title: 'Comparing, linking, pronouns', summary: 'Comparisons, pronouns, por and para, linking words.', topics: 'comparativos, pronombres, por/para' },
+    itbase: { title: 'Italian basics', summary: 'Essere, avere, articles, articulated prepositions, the time, places.', topics: 'essere, avere, il/la, preposizioni articolate' },
+    ittempi: { title: 'Tenses', summary: 'Present, past, future: when and how things happen.', topics: 'passato prossimo, imperfetto, futuro' },
+    itmodo: { title: 'If, subjunctive and imperative', summary: 'Commands, wishes and hypotheses.', topics: 'imperativo, congiuntivo, condizionale' },
+    itstrutture: { title: 'Pronouns, word order, linking', summary: 'Pronouns, ci and ne, participle agreement, relative clauses and linking words.', topics: 'pronomi, ci/ne, relative' },
   },
   instructions: {
     cloze: 'Complete the sentence',
