@@ -31,6 +31,12 @@ export const catalogue = {
   accEventail: { nom: 'Éventail', desc: 'Un éventail à rayures, comme la dame de la Tarasca à Grenade.' },
   accChurros: { nom: 'Cornet de churros', desc: 'Un cornet de churros tout chauds, comme chez Carmen à Madrid.' },
   accGuitare: { nom: 'Petite guitare', desc: 'Une petite guitare, comme celle de Lola à Grenade.' },
+  accGrelots: { nom: 'Bonnet à grelots', desc: 'Un bonnet à deux cornes et à grelots, comme Till Eulenspiegel à Brunswick.' },
+  accChapeauplume: { nom: 'Chapeau à plume', desc: 'Un chapeau rouge à plume verte, comme le joueur de flûte de Hamelin.' },
+  accCasquevelo: { nom: 'Casque de vélo', desc: 'Un casque de vélo jaune, comme celui de Greta à Brême.' },
+  accBretzel: { nom: 'Bretzel', desc: 'Un bretzel doré et salé, comme celui d’Emre à Hamelin.' },
+  accCoucou: { nom: 'Pendule à coucou', desc: 'Une petite pendule à coucou, comme en Forêt-Noire.' },
+  accOreiller: { nom: 'Oreiller de Frau Holle', desc: 'Un oreiller bien gonflé : quand on le secoue, il neige.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -96,6 +102,12 @@ export const accessoires = {
   eventail: { nom: 'Éventail', avec: 'son éventail' },
   churros: { nom: 'Cornet de churros', avec: 'ses churros' },
   guitare: { nom: 'Petite guitare', avec: 'sa guitare' },
+  grelots: { nom: 'Bonnet à grelots', avec: 'son bonnet à grelots' },
+  chapeauplume: { nom: 'Chapeau à plume', avec: 'son chapeau à plume' },
+  casquevelo: { nom: 'Casque de vélo', avec: 'son casque de vélo' },
+  bretzel: { nom: 'Bretzel', avec: 'son bretzel' },
+  coucou: { nom: 'Pendule à coucou', avec: 'sa pendule à coucou' },
+  oreiller: { nom: 'Oreiller de Frau Holle', avec: 'son oreiller' },
 } as const
 
 export const objets = {
@@ -109,6 +121,7 @@ export const objets = {
   sablier: { nom: 'Sablier', court: 'Un chrono par question (9 s en QCM, 22 s à taper). Temps écoulé = erreur.', effet: 'Un chrono par question (9 s en QCM, 22 s à taper). Temps écoulé = erreur. +50 % d’XP.' },
   ardei: { nom: 'Ardei iute', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   pimenton: { nom: 'Boîte de pimentón', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  raifort: { nom: 'Pot de raifort', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   moutarde: { nom: 'Pot de moutarde', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   clochette: { nom: 'Clochette', court: 'Voix seule : le mot {cible} n’est pas écrit.', effet: 'Voix seule : le mot {cible} n’est pas écrit. +30 % d’XP.' },
   aiguille: { nom: 'Aiguille', court: 'Diacritiques exigés : « presque juste » compte faux.', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },

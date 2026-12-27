@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.282.6 — 2026-12-27 — Allemand : coffres, pot de raifort, accessoires et trophées
+
+- Monde allemand : 3 coffres, pot de raifort, 6 accessoires de Barza, cadrage et effigies allégées des trophées, mini boss du duel (maquettes figées le 2026-12-24).
+
 ## 0.282.5 — 2026-12-27 — L'app s'appelle Barza
 
 - Storklang devient Barza : nom de l'app Android et iPhone, texte du micro, objet du mail de signalement, schémas de contenu, documents. Les identifiants de paquet `app.storklang.*` et les clés de stockage `storklang.*` ne changent pas (définitifs à la première publication ; la progression est préservée).

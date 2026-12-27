@@ -59,6 +59,7 @@ export const pimenter = {
   nomArdei: 'ardei iute',
   nomPimenton: 'boîte de pimentón',
   nomMoutarde: 'pot de moutarde',
+  nomRaifort: 'pot de raifort',
   nomClochette: 'clochette',
   nomAiguille: 'aiguille',
   nomMiroir: 'miroir',

@@ -53,8 +53,19 @@ const MINI_BOSSES_ES: MiniBoss[] = [
   { id: 'garoe', name: 'El Garoé' },
   { id: 'meiga', name: 'A Meiga' },
 ]
+/** Monde allemand : les 8 boss d'Apprendre de la quête allemande. */
+const MINI_BOSSES_DE: MiniBoss[] = [
+  { id: 'igel', name: 'Der Igel' },
+  { id: 'till', name: 'Till Eulenspiegel' },
+  { id: 'heinzel', name: 'Die Heinzelmännchen' },
+  { id: 'loreley', name: 'Die Loreley' },
+  { id: 'mittag', name: 'Die Mittagsfrau' },
+  { id: 'krapp', name: 'Der Nachtkrapp' },
+  { id: 'klabauter', name: 'Der Klabautermann' },
+  { id: 'butt', name: 'Der Butt' },
+]
 /** Mini boss du monde actif ; le cycle du duel s'adapte à leur nombre et ignore les identifiants de l'autre monde. */
-export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : MINI_BOSSES_RO
+export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : MINI_BOSSES_RO
 export const MINI_BOSS_BY_ID = new Map(MINI_BOSSES.map((b) => [b.id, b]))
 
 /** État gardé dans le profil. `cycle` : ordre mélangé en cours ; `pos` : prochain boss à tirer. */

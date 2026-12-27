@@ -18,7 +18,7 @@ onLook((l) => { worn = new Set((Object.keys(TENUES) as TenueId[]).filter((a) => 
 /** Dessin d'un allié avec sa tenue de la boutique (aperçu, même si elle n'est pas portée). */
 export const tenueSprite = (id: TenueId, mood: AllyMood = 'content') => TENUE_SVG[`${id}-${mood}`]
 export const allySprite = (id: AllyId, mood: AllyMood = 'content') => (worn.has(id as TenueId) && TENUE_SVG[`${id}-${mood}`]) || ALLY_SVG[`${id}-${mood}`]
-export type BossMood = 'defi' | 'moqueur' | 'touche' | 'vaincu'
+export type BossMood = 'defi' | 'moqueur' | 'touche' | 'vaincu' | 'effigie'
 export const bossSprite = (id: string, mood: BossMood = 'defi') => BOSS_SVG[`${id}-${mood}`] ?? BOSS_SVG[`${id}-defi`]
 export const iconUrl = (id: IconId) => ICON_SVG[id] ?? ICON_SVG[`en-${id}`]
 
