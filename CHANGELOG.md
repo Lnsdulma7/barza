@@ -1,10 +1,14 @@
 # Changelog
 
-## 0.279.0 — 2026-12-27 — Russe : socle et premiers packs (langue encore cachée)
+## 0.280.0 — 2026-12-27 — Russe : socle et premiers packs (langue encore cachée)
 
 - Le russe n'apparaît pas encore dans l'app (pas dans les langues à apprendre). Socle : dictionnaire orthographique russe pour le contrôle du contenu, typographie, phrases de Barza en russe, thèmes de grammaire.
 - Monnaie du monde russe : rouble (choix de Léo).
 - Trois packs A1 relus par une passe indépendante (non native) : « Lire le cyrillique » (30 mots internationaux, 1 leçon, 6 exercices) et « Salutations » (46 entrées, 2 leçons, 11 exercices). Et « Famille » (34 entrées, 2 leçons, 12 exercices). Barza, Vulpita et Cocor restent des noms propres.
+
+## 0.277.4 — 2026-12-27 — Italien, socle et pack Salutations (masqué)
+
+- L'italien n'est pas encore proposé dans Réglages. Socle : phrases de Barza en italien (au « tu »), thèmes de grammaire, lexique et cognats, premier pack A1 « Salutations » (54 mots et expressions, une leçon sur *essere*, 8 exercices), relu par un agent indépendant.
 
 ## 0.277.3 — 2026-12-27 — Allemand : monnaie du monde allemand, le Mark
 

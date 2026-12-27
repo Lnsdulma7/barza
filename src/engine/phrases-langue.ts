@@ -1,5 +1,5 @@
 // Phrases courtes que Barza dit dans la langue APPRISE (salut, bulle de l'accueil, défi, saisons).
-// Le roumain est la référence ; l'anglais, l'espagnol (d'Espagne, au « tú ») et l'allemand (au « du ») les doublent. Une langue sans phrase retombe sur le roumain.
+// Le roumain est la référence ; l'anglais, l'espagnol (d'Espagne, au « tú ») l'allemand (au « du ») et l'italien (au « tu ») les doublent. Une langue sans phrase retombe sur le roumain.
 // Chaque phrase garde sa traduction dans la langue de l'interface (catalogue `t()`), sauf si l'interface est
 // déjà la langue apprise : montrer la même phrase deux fois n'aiderait pas, voir `pair()`.
 import { getTargetLang, getUiLang, type LangCode } from './langs'
@@ -75,7 +75,19 @@ const DE: Record<PhraseId, string> = {
   feteCatre: 'An: {nom}', feteAcasa: 'Zu Hause', fetePrietenii: 'Deine Freunde wünschen dir:',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, ru: RU }
+const IT: Record<PhraseId, string> = {
+  salutMatin: 'Buongiorno', salutJour: 'Buon pomeriggio', salutSoir: 'Buonasera',
+  bulleConjugaison: 'Bene! I verbi?', bulleGrammaire: 'Bravo! La grammatica?', bulleQuiz: 'Un quiz veloce?', bulleFini: 'Per oggi è tutto!',
+  bulleFlamme: 'La fiamma dorme.', bulleRetour: 'Che bello rivederti!', bulleEncore: 'Dai, ancora un po’!', bulleDebut: 'Si parte!',
+  defiEssais: 'Dai, ce la facciamo!',
+  reviseDebut: 'Ripassiamo!', reviseLecon: 'E una lezione!', reviseVerbes: 'Ora i verbi!', reviseFin: 'Molto bene!',
+  bravoLeo: 'Che bravo, Léo!', bineLeo: 'Bene, Léo!', nimicAzi: 'Niente oggi',
+  saisonPrintemps: 'È arrivata la primavera!', saisonEte: 'L’estate è nel pieno!', saisonAutomne: 'È arrivato l’autunno.', saisonHiver: 'L’inverno bussa alla porta.',
+  feteDouble: 'Festa doppia!', feteAttend: 'Hai ricevuto una cartolina!', feteSalutari: 'Saluti dalla Moldavia!', fetePoste: 'ROMA',
+  feteCatre: 'Per: {nom}', feteAcasa: 'A casa', fetePrietenii: 'I tuoi amici ti augurano:',
+}
+
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {
