@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.18 — 2026-12-27 — Italien : packs B2 Histoire et Traditions
+
+- Deux packs B2 en italien (43 entrées) avec une leçon (gérondif et participe) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.17 — 2026-12-27 — Italien : packs B2 Urbanisme, Psychologie et Actualité
 
 - Trois packs B2 en italien (61 entrées) avec une leçon (hypothèse irréelle passée) ; relus par un agent indépendant. L'italien reste caché.
