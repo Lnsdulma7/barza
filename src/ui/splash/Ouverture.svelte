@@ -2,7 +2,8 @@
   // Ouverture de l'app « Le pli » (choisie par Léo le 2026-12-19) : une feuille de papier se plie en quatre coins,
   // puis devient Barza dans une salve de confettis, et le salut du moment apparaît avec sa traduction.
   // Jouée une fois par lancement ; un toucher l'interrompt. Animations réduites : Barza et le salut, sans mouvement.
-  import { t } from '../../i18n'
+  import { avecPrenom, prenomJoueur } from '../compte/etat.svelte'
+  import { avecNom } from '../../engine/compte'
   import contente from '../../assets/cigogne/contente.svg?raw'
   import { getTargetLang } from '../../engine/langs'
   import { pair } from '../../engine/phrases-langue'
@@ -33,8 +34,8 @@
   }
   const reduire = matchMedia('(prefers-reduced-motion: reduce)').matches || reduireStocke()
   const moment = salut(new Date().getHours())
-  const [apprise, traduction] = pair(moment, t(`ouverture.${moment}`))
-  const bonjour = `${apprise}, Léo!`
+  const [apprise, traduction] = pair(moment, avecPrenom(`ouverture.${moment}`))
+  const bonjour = avecNom(`${apprise}, {nom}!`, prenomJoueur())
 
   // Musique selon l'interrupteur Sons. Chrome laisse jouer le son sans geste pour une app installée sur l'écran
   // d'accueil ; sinon rien n'est programmé : le son ne part jamais en retard, hors de l'ouverture.

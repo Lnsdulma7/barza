@@ -1,0 +1,1337 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "fr",
+  "sources": [
+    "en"
+  ],
+  "pack": {
+    "id": "fr.core.a2.achats",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Les achats",
+      "en": "Shopping"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:achats"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 54 mots et expressions. Relecture indépendante (agent relecteur, non natif) : environ 100 entrées corrigées (genres, pluriels absurdes retirés, féminins de métiers, définitions contenant le mot, traductions anglaises précisées, exemples)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.courses",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "les courses",
+      "fr": "Achats de nourriture et de produits.",
+      "en": "groceries; shopping",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Je fais les courses le samedi.",
+          "en": "I do the grocery shopping on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.panier",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le panier",
+      "fr": "Corbeille pour porter ses achats.",
+      "en": "basket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les paniers"
+      },
+      "examples": [
+        {
+          "text": "Elle met les fruits dans son panier.",
+          "en": "She puts the fruit in her basket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.caddie",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le caddie",
+      "fr": "Chariot pour les achats dans un magasin.",
+      "en": "shopping cart",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les caddies"
+      },
+      "examples": [
+        {
+          "text": "Il pousse le caddie.",
+          "en": "He pushes the cart."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.caisse",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la caisse",
+      "fr": "Endroit où l’on paie.",
+      "en": "checkout",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les caisses"
+      },
+      "examples": [
+        {
+          "text": "La queue à la caisse est longue.",
+          "en": "The line at the checkout is long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.queue",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la queue",
+      "fr": "File de personnes qui attendent.",
+      "en": "line; queue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les queues"
+      },
+      "examples": [
+        {
+          "text": "Il y a beaucoup de monde dans la queue.",
+          "en": "There are a lot of people in the line."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.ticket",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le ticket",
+      "fr": "Petit papier qui prouve un achat.",
+      "en": "receipt; ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les tickets"
+      },
+      "examples": [
+        {
+          "text": "Garde ton ticket de caisse.",
+          "en": "Keep your receipt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.monnaie",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la monnaie",
+      "fr": "Petites pièces rendues après un paiement.",
+      "en": "change (coins)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les monnaies"
+      },
+      "examples": [
+        {
+          "text": "Vous avez de la monnaie ?",
+          "en": "Do you have change?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.espece",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "les espèces",
+      "fr": "Argent en billets et en pièces.",
+      "en": "cash",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Je paie en espèces.",
+          "en": "I pay in cash."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.reduction",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la réduction",
+      "fr": "Baisse du prix.",
+      "en": "discount",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les réductions"
+      },
+      "examples": [
+        {
+          "text": "Il y a une réduction sur les chaussures.",
+          "en": "There is a discount on shoes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.soldes",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "les soldes",
+      "fr": "Période où les prix baissent.",
+      "en": "sales",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Les soldes commencent en janvier.",
+          "en": "The sales begin in January."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.promotion",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la promotion",
+      "fr": "Prix plus bas pendant un temps.",
+      "en": "special offer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les promotions"
+      },
+      "examples": [
+        {
+          "text": "Ces pommes sont en promotion.",
+          "en": "These apples are on special offer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.rayon",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le rayon",
+      "fr": "Partie d’un magasin.",
+      "en": "aisle; department",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les rayons"
+      },
+      "examples": [
+        {
+          "text": "Le rayon des fruits est au fond.",
+          "en": "The fruit aisle is at the back."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.etiquette",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "l’étiquette",
+      "fr": "Petit papier qui indique le prix.",
+      "en": "price tag",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les étiquettes"
+      },
+      "examples": [
+        {
+          "text": "Je regarde l’étiquette.",
+          "en": "I look at the price tag."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.cadeau",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le cadeau",
+      "fr": "Chose qu’on offre à quelqu’un.",
+      "en": "gift",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les cadeaux"
+      },
+      "examples": [
+        {
+          "text": "J’achète un cadeau pour ma mère.",
+          "en": "I am buying a gift for my mother."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.sac-en-plastique",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le sac en plastique",
+      "fr": "Sac léger pour porter les achats.",
+      "en": "plastic bag",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les sacs en plastique"
+      },
+      "examples": [
+        {
+          "text": "Je n’ai pas de sac en plastique.",
+          "en": "I don't have a plastic bag."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.boite",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la boîte",
+      "fr": "Récipient fermé.",
+      "en": "box; can",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les boîtes"
+      },
+      "examples": [
+        {
+          "text": "Il y a une boîte de thé sur la table.",
+          "en": "There is a box of tea on the table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.paquet",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le paquet",
+      "fr": "Ensemble de choses emballées.",
+      "en": "package; pack",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les paquets"
+      },
+      "examples": [
+        {
+          "text": "Je prends un paquet de pâtes.",
+          "en": "I take a package of pasta."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.kilo",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le kilo",
+      "fr": "Mille grammes.",
+      "en": "kilo; kilogram",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les kilos"
+      },
+      "examples": [
+        {
+          "text": "Je voudrais un kilo de pommes.",
+          "en": "I would like a kilo of apples."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.litre",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le litre",
+      "fr": "Mesure de liquide.",
+      "en": "liter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les litres"
+      },
+      "examples": [
+        {
+          "text": "Un litre de lait, s’il vous plaît.",
+          "en": "A liter of milk, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.tranche",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la tranche",
+      "fr": "Morceau fin et plat.",
+      "en": "slice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les tranches"
+      },
+      "examples": [
+        {
+          "text": "Je prends deux tranches de jambon.",
+          "en": "I will take two slices of ham."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.morceau",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le morceau",
+      "fr": "Partie d’un tout.",
+      "en": "piece",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les morceaux"
+      },
+      "examples": [
+        {
+          "text": "Un morceau de fromage, s’il vous plaît.",
+          "en": "A piece of cheese, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.marchand",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le marchand",
+      "fr": "Personne qui vend.",
+      "en": "vendor; merchant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les marchands"
+      },
+      "examples": [
+        {
+          "text": "Le marchand de fruits crie au marché.",
+          "en": "The fruit seller shouts at the market."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.qualite",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la qualité",
+      "fr": "Valeur d’un produit.",
+      "en": "quality",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les qualités"
+      },
+      "examples": [
+        {
+          "text": "Ce fromage est de bonne qualité.",
+          "en": "This cheese is of good quality."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.marque",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la marque",
+      "fr": "Nom d’un produit ou d’une entreprise.",
+      "en": "brand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les marques"
+      },
+      "examples": [
+        {
+          "text": "Quelle marque de café préfères-tu ?",
+          "en": "Which brand of coffee do you prefer?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.pointure",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la pointure",
+      "fr": "Taille d’une chaussure.",
+      "en": "shoe size",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les pointures"
+      },
+      "examples": [
+        {
+          "text": "Quelle est votre pointure ?",
+          "en": "What is your shoe size?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.vestiaire",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "le vestiaire",
+      "fr": "Lieu où l’on laisse son manteau.",
+      "en": "cloakroom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les vestiaires"
+      },
+      "examples": [
+        {
+          "text": "Laisse ton manteau au vestiaire.",
+          "en": "Leave your coat in the cloakroom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.cabine-d-essayage",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "la cabine d’essayage",
+      "fr": "Petite pièce pour essayer des vêtements.",
+      "en": "fitting room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les cabines d’essayage"
+      },
+      "examples": [
+        {
+          "text": "La cabine d’essayage est libre.",
+          "en": "The fitting room is free."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.gratuit",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "gratuit",
+      "fr": "Qui ne coûte rien.",
+      "en": "free",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "gratuite"
+      },
+      "examples": [
+        {
+          "text": "L’entrée du musée est gratuite.",
+          "en": "Admission to the museum is free."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.bon-marche",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "bon marché",
+      "fr": "Qui ne coûte pas cher.",
+      "en": "cheap",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ce restaurant est bon marché.",
+          "en": "This restaurant is cheap."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.pas-cher",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "pas cher",
+      "fr": "Qui ne coûte pas beaucoup.",
+      "en": "inexpensive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ce restaurant n’est pas cher.",
+          "en": "This restaurant is not expensive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.lourd",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "lourd",
+      "fr": "Qui pèse beaucoup.",
+      "en": "heavy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "lourde"
+      },
+      "examples": [
+        {
+          "text": "Ce sac est très lourd.",
+          "en": "This bag is very heavy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.leger",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "léger",
+      "fr": "Qui ne pèse pas beaucoup.",
+      "en": "light",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "légère"
+      },
+      "examples": [
+        {
+          "text": "Cette veste est légère.",
+          "en": "This jacket is light."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.court",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "court",
+      "fr": "Pas long.",
+      "en": "short",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "courte"
+      },
+      "examples": [
+        {
+          "text": "Cette jupe est trop courte.",
+          "en": "This skirt is too short."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.long",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "long",
+      "fr": "Qui a une grande dimension, de bout en bout.",
+      "en": "long",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "longue"
+      },
+      "examples": [
+        {
+          "text": "Elle porte une longue robe.",
+          "en": "She is wearing a long dress."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.large",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "large",
+      "fr": "Qui n’est pas étroit.",
+      "en": "wide; loose",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ce pantalon est trop large.",
+          "en": "These pants are too loose."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.serre",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "serré",
+      "fr": "Trop juste sur le corps.",
+      "en": "tight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "serrée"
+      },
+      "examples": [
+        {
+          "text": "Ces chaussures sont trop serrées.",
+          "en": "These shoes are too tight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.pareil",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "pareil",
+      "fr": "Identique.",
+      "en": "the same",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "pareille"
+      },
+      "examples": [
+        {
+          "text": "Ton sac et mon sac sont pareils.",
+          "en": "Your bag and my bag are the same."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.different",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "différent",
+      "fr": "Qui n’est pas pareil.",
+      "en": "different",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "différente"
+      },
+      "examples": [
+        {
+          "text": "Ce modèle est différent.",
+          "en": "This model is different."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.couter-cher",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "coûter cher",
+      "fr": "Avoir un prix élevé.",
+      "en": "to be expensive; to cost a lot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "coûte cher",
+        "pres3sg": "coûte cher",
+        "participe": "coûté cher"
+      },
+      "examples": [
+        {
+          "text": "Cette voiture coûte cher.",
+          "en": "This car is expensive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.vendre",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "vendre",
+      "fr": "Donner contre de l’argent.",
+      "en": "to sell",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "vends",
+        "pres3sg": "vend",
+        "participe": "vendu"
+      },
+      "examples": [
+        {
+          "text": "Ils vendent du pain.",
+          "en": "They sell bread."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.rendre",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "rendre",
+      "fr": "Redonner.",
+      "en": "to give back; to return",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rends",
+        "pres3sg": "rend",
+        "participe": "rendu"
+      },
+      "examples": [
+        {
+          "text": "Il rend les livres à la bibliothèque.",
+          "en": "He returns the books to the library."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.rembourser",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "rembourser",
+      "fr": "Redonner l’argent.",
+      "en": "to refund",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rembourse",
+        "pres3sg": "rembourse",
+        "participe": "remboursé"
+      },
+      "examples": [
+        {
+          "text": "Le magasin me rembourse.",
+          "en": "The store refunds me."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.offrir",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "offrir",
+      "fr": "Donner en cadeau.",
+      "en": "to give (as a gift)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "offre",
+        "pres3sg": "offre",
+        "participe": "offert"
+      },
+      "examples": [
+        {
+          "text": "Je lui offre un livre.",
+          "en": "I am giving him a book."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.emballer",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "emballer",
+      "fr": "Mettre dans du papier.",
+      "en": "to wrap",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "emballe",
+        "pres3sg": "emballe",
+        "participe": "emballé"
+      },
+      "examples": [
+        {
+          "text": "Vous pouvez emballer le cadeau ?",
+          "en": "Can you wrap the gift?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.peser",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "peser",
+      "fr": "Avoir un certain poids.",
+      "en": "to weigh",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pèse",
+        "pres3sg": "pèse",
+        "participe": "pesé"
+      },
+      "examples": [
+        {
+          "text": "Ce paquet pèse deux kilos.",
+          "en": "This package weighs two kilos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.depenser",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "dépenser",
+      "fr": "Utiliser de l’argent.",
+      "en": "to spend",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dépense",
+        "pres3sg": "dépense",
+        "participe": "dépensé"
+      },
+      "examples": [
+        {
+          "text": "Il dépense trop d’argent.",
+          "en": "He spends too much money."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.economiser",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "économiser",
+      "fr": "Mettre de l’argent de côté.",
+      "en": "to save (money)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "économise",
+        "pres3sg": "économise",
+        "participe": "économisé"
+      },
+      "examples": [
+        {
+          "text": "Nous économisons pour les vacances.",
+          "en": "We are saving for the vacation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.achats.faire-la-queue",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "faire la queue",
+      "fr": "Attendre son tour dans une file.",
+      "en": "to stand in line",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fais la queue",
+        "pres3sg": "fait la queue",
+        "participe": "fait la queue"
+      },
+      "examples": [
+        {
+          "text": "Nous faisons la queue à la caisse.",
+          "en": "We stand in line at the checkout."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.achats.je-regarde-seulement",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Je regarde seulement.",
+      "fr": "On dit qu’on ne veut rien acheter pour l’instant.",
+      "en": "I'm just looking.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Merci, je regarde seulement.",
+          "en": "Thanks, I'm just looking."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.achats.vous-avez-ca-en-bleu",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Vous avez ça en bleu ?",
+      "fr": "On demande une autre couleur.",
+      "en": "Do you have this in blue?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Cette robe est jolie. Vous avez ça en bleu ?",
+          "en": "This dress is pretty. Do you have it in blue?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.achats.je-le-prends",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Je le prends.",
+      "fr": "On décide d’acheter.",
+      "en": "I'll take it.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "C’est parfait, je le prends.",
+          "en": "It's perfect, I'll take it."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.achats.je-peux-payer-par-carte",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Je peux payer par carte ?",
+      "fr": "On demande le mode de paiement.",
+      "en": "Can I pay by card?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Je peux payer par carte ici ?",
+          "en": "Can I pay by card here?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.achats.c-est-dans-mes-prix",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "C’est dans mes prix.",
+      "fr": "Le prix me convient.",
+      "en": "It's within my budget.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Oui, c’est dans mes prix.",
+          "en": "Yes, it is within my budget."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.achats.quelle-taille-faites-vous",
+      "level": "A2",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Quelle taille faites-vous ?",
+      "fr": "On demande la taille de vêtement.",
+      "en": "What size are you?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Quelle taille faites-vous, madame ?",
+          "en": "What size are you, madam?"
+        }
+      ]
+    }
+  ]
+}

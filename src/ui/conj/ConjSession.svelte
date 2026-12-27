@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { avecPrenom } from '../compte/etat.svelte'
   import { t } from '../../i18n'
   import Consigne from '../Consigne.svelte'
   import { bumpChemin } from '../../db/jour-data'
@@ -539,7 +540,7 @@
       <div class="end-title">
         {#if mode === 'boss'}
           <span class="ocre bold small14">{bossOver === 'gagne' ? t('conjSession.fin.bossVaincu') : t('conjSession.fin.pasCetteFois')}</span>
-          <h1>{bossOver === 'gagne' ? t('conjSession.fin.bravo') : t('conjSession.fin.bossResiste')}</h1>
+          <h1>{bossOver === 'gagne' ? avecPrenom('conjSession.fin.bravo') : t('conjSession.fin.bossResiste')}</h1>
           <span class="muted small14">{t('conjSession.fin.bonnesSur', { n: correct, total: answered })}</span>
         {:else if mode === 'sprint'}
           <span class="ocre bold small14">{newRecord ? t('conjSession.fin.record') : t('conjSession.fin.sprintTermine')}</span>

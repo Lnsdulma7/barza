@@ -56,9 +56,9 @@ export const prochaineFete = {
 } as const
 
 export const ouverture = {
-  salutMatin: 'Bonjour, Léo !',
-  salutJour: 'Bonjour, Léo !',
-  salutSoir: 'Bonsoir, Léo !',
+  salutMatin: 'Bonjour, {nom} !',
+  salutJour: 'Bonjour, {nom} !',
+  salutSoir: 'Bonsoir, {nom} !',
 } as const
 
 // Titres de séances et textes du menu de fête construits dans le code (ui/jour/apprendre.ts, ui/suggestions/lancer.ts, ui/conj/state.svelte.ts, Accueil).

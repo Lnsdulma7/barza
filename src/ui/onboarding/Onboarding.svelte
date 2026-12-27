@@ -18,8 +18,9 @@
   import Rythme from './etapes/Rythme.svelte'
   import Represente from './etapes/Represente.svelte'
   import Promesse from './etapes/Promesse.svelte'
+  import type { NavCompte, PageCompte } from '../compte/nav'
   import Intro from '../intro/Intro.svelte'
-  import { introDejaVue } from '../intro/vue'
+  import { introDejaVue, marquerIntroVue } from '../intro/vue'
   import { chargerPromesse } from './scenes/promesse'
   import { chargerVulpita } from './scenes/vulpita'
   import { onboarding } from './state.svelte'
@@ -48,6 +49,14 @@
 
   /** Barza se présente d'abord (une seule fois), puis le parcours commence. */
   let intro = $state(!testOnly && !introDejaVue())
+  /** « J'ai déjà un compte » à la fin de la scène : les pages du compte, puis le parcours normal. La flèche ramène à la scène. */
+  let pageCompte = $state<PageCompte>()
+  const navCompte: NavCompte = {
+    aller: (page) => { window.scrollTo(0, 0); pageCompte = page },
+    sortir: () => (pageCompte = undefined),
+    fini: () => { marquerIntroVue(); intro = false; pageCompte = undefined },
+    premier: true,
+  }
   let etape = $state<Etape>(testOnly ? 'test' : 'langue')
   let index = $derived(ORDER.indexOf(etape))
   let result = $state<Result | null>(null)
@@ -162,9 +171,11 @@
   let langue = $derived(t(`langues.${chosenTarget}` as MessageKey))
 </script>
 
-{#if intro}<Intro onfin={() => (intro = false)} />{/if}
+{#if intro}<Intro onfin={() => (intro = false)} oncompte={() => (pageCompte = 'connexion')} couverte={!!pageCompte} />{/if}
 
-{#if !pret || intro}
+{#if pageCompte}
+  <div class="ob">{#await import('../compte/Compte.svelte') then m}{#key pageCompte}<m.default page={pageCompte} nav={navCompte} />{/key}{/await}</div>
+{:else if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
   <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' || chosenTarget === 'es' || chosenTarget === 'de' || chosenTarget === 'it' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />

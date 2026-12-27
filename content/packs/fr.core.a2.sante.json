@@ -1,0 +1,1222 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "fr",
+  "sources": [
+    "en"
+  ],
+  "pack": {
+    "id": "fr.core.a2.sante",
+    "version": "0.1.0",
+    "title": {
+      "fr": "La santé",
+      "en": "Health"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sante"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 49 mots et expressions. Relecture indépendante (agent relecteur, non natif) : environ 100 entrées corrigées (genres, pluriels absurdes retirés, féminins de métiers, définitions contenant le mot, traductions anglaises précisées, exemples)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.rendez-vous-medical",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le rendez-vous médical",
+      "fr": "Rendez-vous avec un médecin.",
+      "en": "doctor's appointment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les rendez-vous médicaux"
+      },
+      "examples": [
+        {
+          "text": "J’ai un rendez-vous médical à dix heures.",
+          "en": "I have a doctor's appointment at ten."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.malade",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le malade",
+      "fr": "Personne que le médecin soigne.",
+      "en": "patient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les malades"
+      },
+      "examples": [
+        {
+          "text": "Le malade dort dans sa chambre.",
+          "en": "The patient is sleeping in his room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.maladie",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "la maladie",
+      "fr": "État où l’on n’est pas en bonne santé.",
+      "en": "illness",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les maladies"
+      },
+      "examples": [
+        {
+          "text": "Cette maladie n’est pas grave.",
+          "en": "This illness is not serious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.symptome",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le symptôme",
+      "fr": "Signe d’une maladie.",
+      "en": "symptom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les symptômes"
+      },
+      "examples": [
+        {
+          "text": "La fièvre est un symptôme.",
+          "en": "Fever is a symptom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.toux",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "la toux",
+      "fr": "Bruit de la gorge quand on est malade.",
+      "en": "cough",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les toux"
+      },
+      "examples": [
+        {
+          "text": "J’ai une toux depuis trois jours.",
+          "en": "I have had a cough for three days."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.grippe",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "la grippe",
+      "fr": "Maladie avec de la fièvre.",
+      "en": "flu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les grippes"
+      },
+      "examples": [
+        {
+          "text": "Mon frère a la grippe.",
+          "en": "My brother has the flu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.mal-de-tete",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le mal de tête",
+      "fr": "Douleur dans la tête.",
+      "en": "headache",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les maux de tête"
+      },
+      "examples": [
+        {
+          "text": "J’ai un mal de tête.",
+          "en": "I have a headache."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.mal-de-gorge",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le mal de gorge",
+      "fr": "Douleur dans la gorge.",
+      "en": "sore throat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les maux de gorge"
+      },
+      "examples": [
+        {
+          "text": "J’ai un mal de gorge depuis hier.",
+          "en": "I have had a sore throat since yesterday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.ordonnance",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "l’ordonnance",
+      "fr": "Papier du médecin pour les médicaments.",
+      "en": "prescription",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les ordonnances"
+      },
+      "examples": [
+        {
+          "text": "Le médecin écrit une ordonnance.",
+          "en": "The doctor writes a prescription."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.comprime",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le comprimé",
+      "fr": "Petit médicament rond à avaler.",
+      "en": "tablet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les comprimés"
+      },
+      "examples": [
+        {
+          "text": "Prends deux comprimés par jour.",
+          "en": "Take two tablets a day."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.sirop",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le sirop",
+      "fr": "Médicament liquide et sucré.",
+      "en": "syrup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les sirops"
+      },
+      "examples": [
+        {
+          "text": "Ce sirop est bon pour la toux.",
+          "en": "This syrup is good for coughs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.pansement",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le pansement",
+      "fr": "Petit papier collé sur une blessure.",
+      "en": "bandage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les pansements"
+      },
+      "examples": [
+        {
+          "text": "Elle met un pansement sur son doigt.",
+          "en": "She puts a bandage on her finger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.blessure",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "la blessure",
+      "fr": "Dommage fait au corps.",
+      "en": "injury",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les blessures"
+      },
+      "examples": [
+        {
+          "text": "Sa blessure n’est pas grave.",
+          "en": "His injury is not serious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.accident",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "l’accident",
+      "fr": "Événement soudain et malheureux.",
+      "en": "accident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les accidents"
+      },
+      "examples": [
+        {
+          "text": "Il y a eu un accident sur la route.",
+          "en": "There was an accident on the road."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.urgence",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "l’urgence",
+      "fr": "Situation qui demande une action immédiate.",
+      "en": "emergency; (plural) emergency room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les urgences"
+      },
+      "examples": [
+        {
+          "text": "Appelez les urgences !",
+          "en": "Call the emergency room!"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.ambulance",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "l’ambulance",
+      "fr": "Véhicule pour transporter les malades.",
+      "en": "ambulance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les ambulances"
+      },
+      "examples": [
+        {
+          "text": "L’ambulance arrive vite.",
+          "en": "The ambulance arrives quickly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.dentiste",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le dentiste",
+      "fr": "Médecin des dents.",
+      "en": "dentist",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les dentistes"
+      },
+      "examples": [
+        {
+          "text": "Je vais chez le dentiste demain.",
+          "en": "I am going to the dentist tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.sang",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le sang",
+      "fr": "Liquide rouge du corps.",
+      "en": "blood",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il y a du sang sur sa main.",
+          "en": "There is blood on his hand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.poids",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le poids",
+      "fr": "Masse d’un corps.",
+      "en": "weight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les poids"
+      },
+      "examples": [
+        {
+          "text": "Quel est ton poids ?",
+          "en": "What is your weight?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.regime",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le régime",
+      "fr": "Manière de manger pour sa santé.",
+      "en": "diet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les régimes"
+      },
+      "examples": [
+        {
+          "text": "Elle suit un régime sans sucre.",
+          "en": "She is on a sugar-free diet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.sommeil",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le sommeil",
+      "fr": "État de repos de la nuit.",
+      "en": "sleep",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Le sommeil est important.",
+          "en": "Sleep is important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.repos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le repos",
+      "fr": "Temps où l’on ne travaille pas.",
+      "en": "rest",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il a besoin de repos.",
+          "en": "He needs rest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.stress",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "le stress",
+      "fr": "Tension qu’on ressent.",
+      "en": "stress",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les stress"
+      },
+      "examples": [
+        {
+          "text": "Le stress rend malade.",
+          "en": "Stress makes you sick."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.enrhume",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "enrhumé",
+      "fr": "Qui a un rhume.",
+      "en": "with a cold",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "enrhumée"
+      },
+      "examples": [
+        {
+          "text": "Je suis enrhumé depuis lundi.",
+          "en": "I have had a cold since Monday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.blesse",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "blessé",
+      "fr": "Qui a une blessure.",
+      "en": "injured",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "blessée"
+      },
+      "examples": [
+        {
+          "text": "Le joueur est blessé.",
+          "en": "The player is injured."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.en-forme",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "en forme",
+      "fr": "Qui se sent bien et plein d’énergie.",
+      "en": "in good shape; feeling fit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Je suis en forme aujourd’hui.",
+          "en": "I feel fit today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.epuise",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "épuisé",
+      "fr": "Très fatigué.",
+      "en": "exhausted",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "épuisée"
+      },
+      "examples": [
+        {
+          "text": "Elle est épuisée après le voyage.",
+          "en": "She is exhausted after the trip."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.gueri",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "guéri",
+      "fr": "Qui n’est plus malade.",
+      "en": "cured",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "guérie"
+      },
+      "examples": [
+        {
+          "text": "Il est guéri, il peut sortir.",
+          "en": "He is cured, he can go out."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.grave",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "grave",
+      "fr": "Qui peut avoir de mauvaises conséquences.",
+      "en": "serious",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ce n’est pas grave.",
+          "en": "It's not serious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.dangereux",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "dangereux",
+      "fr": "Qui peut faire du mal.",
+      "en": "dangerous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "dangereuse"
+      },
+      "examples": [
+        {
+          "text": "Cette route est dangereuse.",
+          "en": "This road is dangerous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.soigner",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "soigner",
+      "fr": "Aider quelqu’un à aller mieux.",
+      "en": "to treat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "soigne",
+        "pres3sg": "soigne",
+        "participe": "soigné"
+      },
+      "examples": [
+        {
+          "text": "Le médecin soigne les malades.",
+          "en": "The doctor treats the patients."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.guerir",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "guérir",
+      "fr": "Retrouver la santé.",
+      "en": "to recover; to heal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "guéris",
+        "pres3sg": "guérit",
+        "participe": "guéri"
+      },
+      "examples": [
+        {
+          "text": "Elle guérit vite.",
+          "en": "She recovers quickly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.tousser",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "tousser",
+      "fr": "Faire du bruit avec la gorge.",
+      "en": "to cough",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tousse",
+        "pres3sg": "tousse",
+        "participe": "toussé"
+      },
+      "examples": [
+        {
+          "text": "Il tousse toute la nuit.",
+          "en": "He coughs all night."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.eternuer",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "éternuer",
+      "fr": "Faire un bruit brusque avec le nez.",
+      "en": "to sneeze",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "éternue",
+        "pres3sg": "éternue",
+        "participe": "éternué"
+      },
+      "examples": [
+        {
+          "text": "Elle éternue souvent au printemps.",
+          "en": "She often sneezes in spring."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.respirer",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "respirer",
+      "fr": "Faire entrer et sortir l’air.",
+      "en": "to breathe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "respire",
+        "pres3sg": "respire",
+        "participe": "respiré"
+      },
+      "examples": [
+        {
+          "text": "Respirez profondément.",
+          "en": "Breathe deeply."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.se-blesser",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "se blesser",
+      "fr": "Se faire mal.",
+      "en": "to hurt oneself",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "me blesse",
+        "pres3sg": "se blesse",
+        "participe": "blessé"
+      },
+      "examples": [
+        {
+          "text": "Il s’est blessé au genou.",
+          "en": "He hurt his knee."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.tomber",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "tomber",
+      "fr": "Aller vers le sol sans le vouloir.",
+      "en": "to fall",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tombe",
+        "pres3sg": "tombe",
+        "participe": "tombé"
+      },
+      "examples": [
+        {
+          "text": "L’enfant tombe de son vélo.",
+          "en": "The child falls off his bike."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.se-coucher",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "se coucher",
+      "fr": "Aller au lit.",
+      "en": "to go to bed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "me couche",
+        "pres3sg": "se couche",
+        "participe": "couché"
+      },
+      "examples": [
+        {
+          "text": "Je me couche à dix heures.",
+          "en": "I go to bed at ten."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.prendre-un-medicament",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "prendre un médicament",
+      "fr": "Avaler un médicament.",
+      "en": "to take medicine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "prends un médicament",
+        "pres3sg": "prend un médicament",
+        "participe": "pris un médicament"
+      },
+      "examples": [
+        {
+          "text": "Elle prend un médicament le soir.",
+          "en": "She takes medicine in the evening."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.prendre-rendez-vous",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "prendre rendez-vous",
+      "fr": "Fixer un moment avec quelqu’un.",
+      "en": "to make an appointment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "prends rendez-vous",
+        "pres3sg": "prend rendez-vous",
+        "participe": "pris rendez-vous"
+      },
+      "examples": [
+        {
+          "text": "Je prends rendez-vous chez le médecin.",
+          "en": "I am making an appointment with the doctor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.maigrir",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "maigrir",
+      "fr": "Devenir plus mince.",
+      "en": "to lose weight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "maigris",
+        "pres3sg": "maigrit",
+        "participe": "maigri"
+      },
+      "examples": [
+        {
+          "text": "Il a maigri de deux kilos.",
+          "en": "He has lost two kilos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.grossir",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "grossir",
+      "fr": "Devenir plus gros.",
+      "en": "to gain weight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "grossis",
+        "pres3sg": "grossit",
+        "participe": "grossi"
+      },
+      "examples": [
+        {
+          "text": "Elle grossit un peu.",
+          "en": "She is gaining a little weight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.sante.dormir-bien",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "dormir bien",
+      "fr": "Avoir un bon sommeil.",
+      "en": "to sleep well",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dors bien",
+        "pres3sg": "dort bien",
+        "participe": "dormi bien"
+      },
+      "examples": [
+        {
+          "text": "Les enfants dorment bien.",
+          "en": "The children sleep well."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.sante.j-ai-mal-a-la-tete",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "J’ai mal à la tête.",
+      "fr": "On dit où l’on souffre.",
+      "en": "I have a headache.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Je ne vais pas bien, j’ai mal à la tête.",
+          "en": "I'm not well, I have a headache."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.sante.je-ne-me-sens-pas-bien",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Je ne me sens pas bien.",
+      "fr": "On dit qu’on est malade.",
+      "en": "I don't feel well.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Je ne me sens pas bien depuis hier.",
+          "en": "I haven't felt well since yesterday."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.sante.il-faut-appeler-un-medecin",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Il faut appeler un médecin.",
+      "fr": "On dit qu’un médecin est nécessaire.",
+      "en": "We need to call a doctor.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "C’est grave, il faut appeler un médecin.",
+          "en": "It's serious, we need to call a doctor."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.sante.prenez-ce-medicament",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Prenez ce médicament.",
+      "fr": "Le médecin donne un conseil.",
+      "en": "Take this medicine.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Prenez ce médicament trois fois par jour.",
+          "en": "Take this medicine three times a day."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.sante.guerissez-vite",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Guérissez vite !",
+      "fr": "On souhaite une bonne santé à un malade.",
+      "en": "Get well soon!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Guérissez vite et reposez-vous bien.",
+          "en": "Get well soon and rest well."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.sante.ca-fait-mal",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Ça fait mal.",
+      "fr": "On dit qu’on ressent une douleur.",
+      "en": "It hurts.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ça fait mal quand je marche.",
+          "en": "It hurts when I walk."
+        }
+      ]
+    }
+  ]
+}
