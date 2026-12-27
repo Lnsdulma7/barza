@@ -1,0 +1,508 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.kunstmusik",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Arts et musique (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:kunstmusik"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 20 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (fossil, stehlen, beobachten, leise, gemischt), zurückgehen précisé."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.kunst",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "die Kunst",
+      "fr": "art",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Künste"
+      },
+      "examples": [
+        {
+          "text": "Er interessiert sich für moderne Kunst.",
+          "fr": "Il s’intéresse à l’art moderne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.orchester",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "das Orchester",
+      "fr": "orchestre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Orchester"
+      },
+      "examples": [
+        {
+          "text": "Das Orchester spielt Beethoven.",
+          "fr": "L’orchestre joue du Beethoven."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.komponist",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "der Komponist",
+      "fr": "compositeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Komponisten"
+      },
+      "examples": [
+        {
+          "text": "Bach ist ein berühmter Komponist.",
+          "fr": "Bach est un célèbre compositeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.instrument",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "das Instrument",
+      "fr": "instrument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Instrumente"
+      },
+      "examples": [
+        {
+          "text": "Welches Instrument spielst du?",
+          "fr": "De quel instrument joues-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.lied",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "das Lied",
+      "fr": "chanson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Lieder"
+      },
+      "examples": [
+        {
+          "text": "Dieses Lied kenne ich gut.",
+          "fr": "Je connais bien cette chanson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.melodie",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "die Melodie",
+      "fr": "mélodie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Melodien"
+      },
+      "examples": [
+        {
+          "text": "Die Melodie geht mir nicht aus dem Kopf.",
+          "fr": "La mélodie ne me sort pas de la tête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.text",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "der Text",
+      "fr": "paroles ; texte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Texte"
+      },
+      "examples": [
+        {
+          "text": "Ich kenne den Text auswendig.",
+          "fr": "Je connais les paroles par cœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.gemaelde",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "das Gemälde",
+      "fr": "tableau, peinture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gemälde"
+      },
+      "examples": [
+        {
+          "text": "Das Gemälde hängt im Museum.",
+          "fr": "Le tableau est accroché au musée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.skulptur",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "die Skulptur",
+      "fr": "sculpture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Skulpturen"
+      },
+      "examples": [
+        {
+          "text": "Die Skulptur steht im Park.",
+          "fr": "La sculpture se trouve dans le parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.galerie",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "die Galerie",
+      "fr": "galerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Galerien"
+      },
+      "examples": [
+        {
+          "text": "Die Galerie zeigt junge Künstler.",
+          "fr": "La galerie expose de jeunes artistes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.theater",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "das Theater",
+      "fr": "théâtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Theater"
+      },
+      "examples": [
+        {
+          "text": "Wir gehen heute ins Theater.",
+          "fr": "Nous allons au théâtre aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.buehne",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "die Bühne",
+      "fr": "scène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Bühnen"
+      },
+      "examples": [
+        {
+          "text": "Die Sängerin betritt die Bühne.",
+          "fr": "La chanteuse monte sur scène."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.applaus",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "der Applaus",
+      "fr": "applaudissements",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Applaus war riesig.",
+          "fr": "Les applaudissements ont été énormes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.komponieren",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "komponieren",
+      "fr": "composer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "komponiere",
+        "pres3sg": "komponiert",
+        "pres2sg": "komponierst",
+        "partizip": "komponiert"
+      },
+      "examples": [
+        {
+          "text": "Er komponiert Filmmusik.",
+          "fr": "Il compose de la musique de film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.zeichnen",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "zeichnen",
+      "fr": "dessiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zeichne",
+        "pres3sg": "zeichnet",
+        "pres2sg": "zeichnest",
+        "partizip": "gezeichnet"
+      },
+      "examples": [
+        {
+          "text": "Das Kind zeichnet ein Haus.",
+          "fr": "L’enfant dessine une maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.ausstellen",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "ausstellen",
+      "fr": "exposer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stelle aus",
+        "pres3sg": "stellt aus",
+        "pres2sg": "stellst aus",
+        "partizip": "ausgestellt"
+      },
+      "examples": [
+        {
+          "text": "Das Museum stellt alte Karten aus.",
+          "fr": "Le musée expose de vieilles cartes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.klatschen",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "klatschen",
+      "fr": "applaudir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "klatsche",
+        "pres3sg": "klatscht",
+        "pres2sg": "klatschst",
+        "partizip": "geklatscht"
+      },
+      "examples": [
+        {
+          "text": "Das Publikum klatscht laut.",
+          "fr": "Le public applaudit fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.begeistern",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "begeistern",
+      "fr": "enthousiasmer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "begeistere",
+        "pres3sg": "begeistert",
+        "pres2sg": "begeisterst",
+        "partizip": "begeistert"
+      },
+      "examples": [
+        {
+          "text": "Das Konzert begeistert die Zuschauer.",
+          "fr": "Le concert enthousiasme les spectateurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.klassisch",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "klassisch",
+      "fr": "classique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sein Stil ist klassisch.",
+          "fr": "Son style est classique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.kunstmusik.leise",
+      "level": "B2",
+      "tags": [
+        "theme:kunstmusik"
+      ],
+      "text": "leise",
+      "fr": "bas (son), silencieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Sei bitte leise, das Baby schläft.",
+          "fr": "Sois silencieux, s’il te plaît, le bébé dort."
+        }
+      ]
+    }
+  ]
+}

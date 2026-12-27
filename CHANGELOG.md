@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.28 — 2026-12-27 — Allemand B2 : énergie, sécurité, arts, restaurant
+
+- Allemand B2 lot 10 : 4 packs (énergie et climat, sécurité, arts et musique, restaurant), 82 entrées.
+
 ## 0.285.27 — 2026-12-27 — Italien : packs B2 Connecteurs, Adjectifs, Verbes, Abstraits, Expressions
 
 - Cinq packs B2 en italien (98 entrées) ; relus par un agent indépendant. L'italien reste caché.

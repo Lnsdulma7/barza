@@ -1,0 +1,401 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.restaurant2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Restaurant et service (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:restaurant2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 16 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (fossil, stehlen, beobachten, leise, gemischt), zurückgehen précisé."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.kellner",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "der Kellner",
+      "fr": "serveur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kellner"
+      },
+      "examples": [
+        {
+          "text": "Der Kellner bringt die Speisekarte.",
+          "fr": "Le serveur apporte la carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.tagesgericht",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "das Tagesgericht",
+      "fr": "plat du jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Tagesgerichte"
+      },
+      "examples": [
+        {
+          "text": "Das Tagesgericht ist heute Fisch.",
+          "fr": "Le plat du jour est du poisson aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.getraenkekarte",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "die Getränkekarte",
+      "fr": "carte des boissons",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Getränkekarten"
+      },
+      "examples": [
+        {
+          "text": "Kann ich die Getränkekarte sehen?",
+          "fr": "Puis-je voir la carte des boissons ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.portion",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "die Portion",
+      "fr": "portion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Portionen"
+      },
+      "examples": [
+        {
+          "text": "Die Portion ist sehr groß.",
+          "fr": "La portion est très grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.sosse",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "die Soße",
+      "fr": "sauce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Soßen"
+      },
+      "examples": [
+        {
+          "text": "Die Soße ist ein bisschen zu salzig.",
+          "fr": "La sauce est un peu trop salée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.karte",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "die Karte",
+      "fr": "carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Karten"
+      },
+      "examples": [
+        {
+          "text": "Wir zahlen mit Karte.",
+          "fr": "Nous payons par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.mahlzeit",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "die Mahlzeit",
+      "fr": "repas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mahlzeiten"
+      },
+      "examples": [
+        {
+          "text": "Die Mahlzeit dauerte zwei Stunden.",
+          "fr": "Le repas a duré deux heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.reservieren",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "reservieren",
+      "fr": "réserver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "reserviere",
+        "pres3sg": "reserviert",
+        "pres2sg": "reservierst",
+        "partizip": "reserviert"
+      },
+      "examples": [
+        {
+          "text": "Ich reserviere einen Tisch für vier Personen.",
+          "fr": "Je réserve une table pour quatre personnes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.bedienen",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "bedienen",
+      "fr": "servir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bediene",
+        "pres3sg": "bedient",
+        "pres2sg": "bedienst",
+        "partizip": "bedient"
+      },
+      "examples": [
+        {
+          "text": "Der Kellner bedient die Gäste.",
+          "fr": "Le serveur sert les clients."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.bringen",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "bringen",
+      "fr": "apporter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bringe",
+        "pres3sg": "bringt",
+        "pres2sg": "bringst",
+        "partizip": "gebracht"
+      },
+      "examples": [
+        {
+          "text": "Könnten Sie uns bitte die Rechnung bringen?",
+          "fr": "Pourriez-vous nous apporter l’addition, s’il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.zurueckgehen",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "zurückgehen",
+      "fr": "retourner ; (plat) être renvoyé en cuisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gehe zurück",
+        "pres3sg": "geht zurück",
+        "pres2sg": "gehst zurück",
+        "partizip": "zurückgegangen"
+      },
+      "examples": [
+        {
+          "text": "Die Suppe muss leider zurückgehen.",
+          "fr": "La soupe doit malheureusement être renvoyée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.salzig",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "salzig",
+      "fr": "salé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Suppe ist zu salzig.",
+          "fr": "La soupe est trop salée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.suess",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "süß",
+      "fr": "sucré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Nachtisch ist sehr süß.",
+          "fr": "Le dessert est très sucré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.roh",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "roh",
+      "fr": "cru",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Fleisch ist noch roh.",
+          "fr": "La viande est encore crue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.restaurant2.gemischt",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "gemischt",
+      "fr": "mélangé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Salat ist gemischt, mit Tomaten und Gurken.",
+          "fr": "La salade est mixte, avec des tomates et des concombres."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.restaurant2.einen-tisch-fuer-zwei-bitte",
+      "level": "B2",
+      "tags": [
+        "theme:restaurant2"
+      ],
+      "text": "Einen Tisch für zwei, bitte.",
+      "fr": "Une table pour deux, s’il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Guten Abend, einen Tisch für zwei, bitte.",
+          "fr": "Bonsoir, une table pour deux, s’il vous plaît."
+        }
+      ]
+    }
+  ]
+}
