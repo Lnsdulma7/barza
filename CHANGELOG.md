@@ -7,6 +7,10 @@
 - Se déconnecter ou supprimer le compte ne touche jamais à la progression.
 - Le prénom « Léo » n'est plus écrit pour tout le monde : c'est celui du compte, ou rien.
 
+## 0.287.16 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire
+
+- Vocabulaire roumain A1 : 17 packs (salutations, nombres, couleurs, temps, famille, nourriture, maison, corps, vêtements, animaux, météo, ville, transports, verbes, mots utiles), 656 entrées, relues par un agent indépendant ; niveaux A1, A2 et C2 ajoutés au filtre de Mes cartes.
+
 ## 0.287.15 — 2026-12-27 — Anglais : 600 mots et expressions au moins par niveau
 
 - Vocabulaire anglais complété : A1 +28, A2 +213, B1 +212, C1 630 (8 packs) et C2 627 (8 packs) ; tous les niveaux A1 à C2 dépassent 600 entrées. Packs relus par des agents indépendants.
