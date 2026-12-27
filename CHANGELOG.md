@@ -1,9 +1,13 @@
 # Changelog
 
-## 0.273.0 — 2026-12-27 — Signaler une erreur
+## 0.274.0 — 2026-12-27 — Signaler une erreur
 
 - Sous « Continuer » dans les exercices (quiz, session du jour, marches, grammaire), un lien « Signaler une erreur » ouvre une feuille : motif, mot facultatif, puis envoi par e-mail ou copie du texte.
 - Le signalement est gardé sur le téléphone ; Réglages > Signalements permet de le renvoyer ou de le supprimer (non inclus dans la sauvegarde).
+
+## 0.273.0 — 2026-12-27 — Icônes des fêtes espagnoles
+
+- Fêtes espagnoles : dix fêtes ont leur propre icône (raisins de Nochevieja, roscón des Rois, ninot des Fallas, tambour de Pâques, feu de San Juan, foulard de San Fermín, drapeau espagnol, chrysanthème de la Toussaint, livre de la Constitution, crèche de Navidad). Avant, elles reprenaient des icônes d’autres pays, dont le drapeau américain et les couleurs roumaines.
 
 ## 0.272.0 — 2026-12-27 — Icônes de culture du voyage espagnol
 
