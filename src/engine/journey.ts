@@ -16,6 +16,8 @@ export const ES_ALLY_IDS: EsAllyId[] = ['carmen', 'paco', 'lola', 'jordi', 'nere
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
 /** Icônes de culture du monde anglais (assets/icones/en-<nom>.svg). */
   | 'horloge' | 'bois' | 'arc' | 'peniche' | 'pont' | 'phare' | 'mur' | 'chardon'
+/** Icônes de culture du monde espagnol (assets/icones/es-<nom>.svg), validées par Léo le 2026-12-27. */
+  | 'es-horloge' | 'es-pont' | 'es-alhambra' | 'es-porche' | 'es-pilar' | 'es-foret' | 'es-cabane' | 'es-phare'
 
 export interface Line { ro: string; fr: string; region?: { code: string; note: Localized } }
 export interface Stage {

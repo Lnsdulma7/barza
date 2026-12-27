@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.272.0 — 2026-12-27 — Icônes de culture du voyage espagnol
+
+- Voyage espagnol : chaque étape a sa propre icône de culture (horloge de la Puerta del Sol, pont d’Alcántara, arcs de l’Alhambra, porche de Ripoll, Pilar et pont de Pierre, hêtraie d’Anboto, cabane pasiega, phare de Finisterre), validées par Léo. Elles remplacent les icônes du monde anglais.
+
 ## 0.271.0 — 2026-12-26 — Examen, profil et ligue : corrections
 
 - Préparation d'examen : avec plusieurs sujets, on choisit son niveau (exercice qui ressemble au cours, ou test) pour chaque sujet, une page par sujet. Le plan du jour suit le niveau de chaque sujet.
