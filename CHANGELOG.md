@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.3 — 2026-12-27 — Italien : packs B1 Candidature, Relations et Argent
+
+- Trois packs B1 en italien (61 entrées) avec deux leçons (hypothèse, pronoms indirects) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.2 — 2026-12-27 — Italien : packs B1 Santé, Souvenirs et Opinions
 
 - Trois premiers packs B1 en italien (74 entrées) avec trois leçons (conditionnel présent, imparfait, subjonctif présent) ; relus par un agent indépendant. L'italien reste caché.
