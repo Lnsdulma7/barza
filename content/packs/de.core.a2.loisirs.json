@@ -1,0 +1,850 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.loisirs",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Loisirs"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:loisirs",
+      "gram:perfekt"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 27 mots et expressions de loisirs, 1 leçon (passé composé avec haben) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 2 erreurs corrigées (radical modifié dans la leçon, malen), 5 améliorations appliquées ; aller-retour de traduction à l'aveugle fait ; doute : auxiliaire sein pour schwimmen/laufen (vu plus tard)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.hobby",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "das Hobby",
+      "fr": "loisir, passe-temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Hobbys"
+      },
+      "examples": [
+        {
+          "text": "Mein Hobby ist Fotografieren.",
+          "fr": "Mon passe-temps, c’est la photo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.freizeit",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "die Freizeit",
+      "fr": "temps libre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "In meiner Freizeit lese ich viel.",
+          "fr": "Pendant mon temps libre, je lis beaucoup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.musik",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "die Musik",
+      "fr": "musique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ich höre gern Musik.",
+          "fr": "J’aime écouter de la musique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.film",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "der Film",
+      "fr": "film",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Filme"
+      },
+      "examples": [
+        {
+          "text": "Der Film war sehr spannend.",
+          "fr": "Le film était très captivant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.kino",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "das Kino",
+      "fr": "cinéma",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Kinos"
+      },
+      "examples": [
+        {
+          "text": "Wir gehen heute ins Kino.",
+          "fr": "Nous allons au cinéma aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.buch",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "das Buch",
+      "fr": "livre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Bücher"
+      },
+      "examples": [
+        {
+          "text": "Ich lese ein gutes Buch.",
+          "fr": "Je lis un bon livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.sport",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "der Sport",
+      "fr": "sport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ich mache dreimal pro Woche Sport.",
+          "fr": "Je fais du sport trois fois par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.fussball",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "der Fußball",
+      "fr": "football",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mein Bruder spielt Fußball.",
+          "fr": "Mon frère joue au football."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.spiel",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "das Spiel",
+      "fr": "jeu ; match",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Spiele"
+      },
+      "examples": [
+        {
+          "text": "Das Spiel beginnt um acht.",
+          "fr": "Le match commence à huit heures."
+        },
+        {
+          "text": "Das Kind hat ein neues Spiel.",
+          "fr": "L’enfant a un nouveau jeu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.spaziergang",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "der Spaziergang",
+      "fr": "promenade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Spaziergänge"
+      },
+      "examples": [
+        {
+          "text": "Nach dem Essen machen wir einen Spaziergang.",
+          "fr": "Après le repas, nous faisons une promenade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.ausflug",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "der Ausflug",
+      "fr": "excursion, sortie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Ausflüge"
+      },
+      "examples": [
+        {
+          "text": "Am Sonntag machen wir einen Ausflug.",
+          "fr": "Dimanche, nous faisons une excursion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.konzert",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "das Konzert",
+      "fr": "concert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Konzerte"
+      },
+      "examples": [
+        {
+          "text": "Das Konzert war toll.",
+          "fr": "Le concert était super."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.foto",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "das Foto",
+      "fr": "photo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Fotos"
+      },
+      "examples": [
+        {
+          "text": "Ich mache ein Foto von dir.",
+          "fr": "Je prends une photo de toi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.party",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "die Party",
+      "fr": "fête, soirée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Partys"
+      },
+      "examples": [
+        {
+          "text": "Am Samstag gibt es eine Party.",
+          "fr": "Samedi, il y a une fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.schwimmen",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "schwimmen",
+      "fr": "nager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schwimme",
+        "pres3sg": "schwimmt",
+        "partizip": "geschwommen"
+      },
+      "examples": [
+        {
+          "text": "Im Sommer schwimme ich im See.",
+          "fr": "En été, je nage dans le lac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.wandern",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "wandern",
+      "fr": "faire de la randonnée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wandere",
+        "pres3sg": "wandert"
+      },
+      "examples": [
+        {
+          "text": "Wir wandern in den Bergen.",
+          "fr": "Nous faisons de la randonnée en montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.laufen",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "laufen",
+      "fr": "courir ; marcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "laufe",
+        "pres3sg": "läuft",
+        "pres2sg": "läufst"
+      },
+      "examples": [
+        {
+          "text": "Er läuft jeden Morgen.",
+          "fr": "Il court tous les matins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.malen",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "malen",
+      "fr": "peindre (un tableau) ; colorier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "male",
+        "pres3sg": "malt"
+      },
+      "examples": [
+        {
+          "text": "Sie malt gern Bilder.",
+          "fr": "Elle aime peindre des tableaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.fotografieren",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "fotografieren",
+      "fr": "photographier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fotografiere",
+        "pres3sg": "fotografiert"
+      },
+      "examples": [
+        {
+          "text": "Ich fotografiere gern Tiere.",
+          "fr": "J’aime photographier les animaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.besuchen",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "besuchen",
+      "fr": "rendre visite à, visiter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "besuche",
+        "pres3sg": "besucht"
+      },
+      "examples": [
+        {
+          "text": "Wir besuchen morgen meine Tante.",
+          "fr": "Nous rendons visite demain à ma tante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.gefallen",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "gefallen",
+      "fr": "plaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gefalle",
+        "pres3sg": "gefällt",
+        "pres2sg": "gefällst"
+      },
+      "examples": [
+        {
+          "text": "Der Film gefällt mir.",
+          "fr": "Le film me plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.langweilig",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "langweilig",
+      "fr": "ennuyeux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Film war langweilig.",
+          "fr": "Le film était ennuyeux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.spannend",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "spannend",
+      "fr": "captivant, palpitant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Buch ist sehr spannend.",
+          "fr": "Le livre est très captivant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.loisirs.lustig",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "lustig",
+      "fr": "drôle, amusant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Dein Bruder ist lustig.",
+          "fr": "Ton frère est drôle."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.loisirs.was-machst",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Was machst du in deiner Freizeit?",
+      "fr": "Que fais-tu pendant ton temps libre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Was machst du in deiner Freizeit? – Ich lese.",
+          "fr": "Que fais-tu pendant ton temps libre ? – Je lis."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.loisirs.ich-spiele-gern",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Ich spiele gern Fußball.",
+      "fr": "J’aime jouer au football.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ich spiele gern Fußball mit Freunden.",
+          "fr": "J’aime jouer au football avec des amis."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.loisirs.hast-du-lust",
+      "level": "A2",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "text": "Hast du Lust?",
+      "fr": "Ça te dit ? Tu as envie ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wir gehen ins Kino. Hast du Lust?",
+          "fr": "Nous allons au cinéma. Ça te dit ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.perfekt-haben",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "fr": "Le passé composé avec « haben »",
+      "title": {
+        "fr": "Le passé composé avec « haben »"
+      },
+      "teaser": "Ich habe Musik gehört.",
+      "body": {
+        "fr": "- Pour parler du passé à l’oral : **haben** conjugué (2e place) + **participe passé** (à la fin).\n- Participe passé régulier : **ge- + radical + -t** : *machen → gemacht*, *spielen → gespielt*.\n- Participe passé irrégulier : **ge- + radical + -en**, souvent avec un radical modifié : *lesen → gelesen*, *trinken → getrunken*, *schwimmen → geschwommen*.\n- Après *-t* ou *-d* du radical : *arbeiten → gearbeitet*. Les verbes **inséparables** (*besuchen*) n’ont pas de *ge-* : *besucht*.\n- Les verbes en **-ieren** n’ont pas de *ge-* : *fotografieren → fotografiert*.\n\n| | |\n|---|---|\n| *ich* | *habe … gemacht* |\n| *du* | *hast … gemacht* |\n| *er / sie / es* | *hat … gemacht* |\n| *wir / sie / Sie* | *haben … gemacht* |\n| *ihr* | *habt … gemacht* |"
+      },
+      "idea": {
+        "fr": "En français, *j’ai fait* : l’auxiliaire *avoir* + participe. En allemand, c’est la même idée : **ich habe gemacht**. La différence : le participe passé part **à la fin de la phrase** : *Ich habe gestern einen Film gesehen.* Et l’allemand utilise ce temps surtout à l’oral."
+      },
+      "examples": [
+        {
+          "text": "Ich habe Musik gehört.",
+          "fr": "J’ai écouté de la musique."
+        },
+        {
+          "text": "Wir haben Fußball gespielt.",
+          "fr": "Nous avons joué au football."
+        },
+        {
+          "text": "Sie hat ein Buch gelesen.",
+          "fr": "Elle a lu un livre."
+        },
+        {
+          "text": "Er hat Fotos gemacht.",
+          "fr": "Il a pris des photos."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas le participe juste après *habe* : **Ich habe gestern einen Film gesehen**, pas *Ich habe gesehen einen Film gestern*. Et pour les verbes de mouvement (*gehen*, *fahren*), c’est *sein*, vu plus tard."
+      },
+      "exercises": [
+        "ex.de.perf-01",
+        "ex.de.perf-02",
+        "ex.de.perf-03",
+        "ex.de.perf-04",
+        "ex.de.perf-05",
+        "ex.de.perf-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.perf-01",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Ich {{habe}} Musik gehört.",
+      "fr": "J’ai écouté de la musique.",
+      "accept": {
+        "1": [
+          "habe"
+        ]
+      },
+      "explain": {
+        "fr": "Le passé composé se forme avec *haben* + participe : *ich habe*."
+      },
+      "see": [
+        "gram.de.perfekt-haben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.perf-02",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Wir haben Fußball {{gespielt}}. (spielen)",
+      "fr": "Nous avons joué au football.",
+      "accept": {
+        "1": [
+          "gespielt"
+        ]
+      },
+      "explain": {
+        "fr": "*Spielen* → *gespielt* (« ge- » + radical + « -t »)."
+      },
+      "see": [
+        "gram.de.perfekt-haben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.perf-03",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Sie hat ein Buch {{gelesen}}. (lesen)",
+      "fr": "Elle a lu un livre.",
+      "accept": {
+        "1": [
+          "gelesen"
+        ]
+      },
+      "explain": {
+        "fr": "*Lesen* est irrégulier : *gelesen*."
+      },
+      "see": [
+        "gram.de.perfekt-haben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.perf-04",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Er {{hat}} Fotos gemacht.",
+      "fr": "Il a pris des photos.",
+      "accept": {
+        "1": [
+          "hat"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *er*, *haben* devient *hat*."
+      },
+      "see": [
+        "gram.de.perfekt-haben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.perf-05",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Ich habe den Film {{gesehen}}. (sehen)",
+      "fr": "J’ai vu le film.",
+      "accept": {
+        "1": [
+          "gesehen"
+        ]
+      },
+      "explain": {
+        "fr": "*Sehen* est irrégulier : *gesehen*."
+      },
+      "see": [
+        "gram.de.perfekt-haben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.perf-06",
+      "level": "A2",
+      "tags": [
+        "gram:perfekt"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque."
+      },
+      "prompt": "Wir haben Tiere {{fotografiert}}.",
+      "fr": "Nous avons photographié des animaux.",
+      "accept": {
+        "1": [
+          "fotografiert"
+        ]
+      },
+      "explain": {
+        "fr": "Les verbes en *-ieren* n’ont pas de *ge-* : *fotografiert*."
+      },
+      "see": [
+        "gram.de.perfekt-haben"
+      ]
+    }
+  ]
+}

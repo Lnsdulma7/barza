@@ -1,0 +1,810 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.a2.travail",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Travail"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:travail",
+      "gram:modal"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 25 mots et expressions du travail, 1 leçon (verbes de modalité) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 3 erreurs certaines corrigées (comptes, sollen, titre de la leçon), 8 améliorations appliquées ; aller-retour de traduction à l'aveugle fait ; doute : registre de « Was sind Sie von Beruf ? »."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.arbeit",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "die Arbeit",
+      "fr": "travail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Arbeit beginnt um acht Uhr.",
+          "fr": "Le travail commence à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.beruf",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Beruf",
+      "fr": "métier, profession",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Berufe"
+      },
+      "examples": [
+        {
+          "text": "Was ist dein Beruf?",
+          "fr": "Quel est ton métier ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.firma",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "die Firma",
+      "fr": "entreprise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Firmen"
+      },
+      "examples": [
+        {
+          "text": "Er arbeitet in einer großen Firma.",
+          "fr": "Il travaille dans une grande entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.kollege",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Kollege",
+      "fr": "collègue (homme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kollegen"
+      },
+      "examples": [
+        {
+          "text": "Mein Kollege ist sehr hilfsbereit.",
+          "fr": "Mon collègue est très serviable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.kollegin",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "die Kollegin",
+      "fr": "collègue (femme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Kolleginnen"
+      },
+      "examples": [
+        {
+          "text": "Meine Kollegin spricht drei Sprachen.",
+          "fr": "Ma collègue parle trois langues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.chef",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Chef",
+      "fr": "chef, patron",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Chefs"
+      },
+      "examples": [
+        {
+          "text": "Der Chef ist heute nicht da.",
+          "fr": "Le patron n’est pas là aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.besprechung",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "die Besprechung",
+      "fr": "réunion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Besprechungen"
+      },
+      "examples": [
+        {
+          "text": "Die Besprechung dauert eine Stunde.",
+          "fr": "La réunion dure une heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.termin",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Termin",
+      "fr": "rendez-vous ; date fixée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Termine"
+      },
+      "examples": [
+        {
+          "text": "Ich habe morgen einen Termin.",
+          "fr": "J’ai un rendez-vous demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.gehalt",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "das Gehalt",
+      "fr": "salaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gehälter"
+      },
+      "examples": [
+        {
+          "text": "Das Gehalt kommt am Monatsende.",
+          "fr": "Le salaire arrive en fin de mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.urlaub",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Urlaub",
+      "fr": "congés, vacances",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Im August habe ich Urlaub.",
+          "fr": "En août, je suis en congé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.lehrer",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Lehrer",
+      "fr": "enseignant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Lehrer"
+      },
+      "examples": [
+        {
+          "text": "Mein Lehrer erklärt sehr gut.",
+          "fr": "Mon professeur explique très bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.verkaeufer",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Verkäufer",
+      "fr": "vendeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Verkäufer"
+      },
+      "examples": [
+        {
+          "text": "Der Verkäufer zeigt mir die Schuhe.",
+          "fr": "Le vendeur me montre les chaussures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.ingenieur",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "der Ingenieur",
+      "fr": "ingénieur (une ingénieure : « die Ingenieurin »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Ingenieure"
+      },
+      "examples": [
+        {
+          "text": "Mein Vater ist Ingenieur.",
+          "fr": "Mon père est ingénieur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.bewerbung",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "die Bewerbung",
+      "fr": "candidature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Bewerbungen"
+      },
+      "examples": [
+        {
+          "text": "Ich schreibe eine Bewerbung.",
+          "fr": "J’écris une candidature."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.muessen",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "müssen",
+      "fr": "devoir, être obligé de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "muss",
+        "pres3sg": "muss",
+        "pres2sg": "musst"
+      },
+      "examples": [
+        {
+          "text": "Ich muss heute arbeiten.",
+          "fr": "Je dois travailler aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.koennen",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "können",
+      "fr": "pouvoir, savoir faire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kann",
+        "pres3sg": "kann",
+        "pres2sg": "kannst"
+      },
+      "examples": [
+        {
+          "text": "Kannst du mir helfen?",
+          "fr": "Peux-tu m’aider ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.wollen",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "wollen",
+      "fr": "vouloir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "will",
+        "pres3sg": "will",
+        "pres2sg": "willst"
+      },
+      "examples": [
+        {
+          "text": "Wir wollen nach Hause gehen.",
+          "fr": "Nous voulons rentrer à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.duerfen",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "dürfen",
+      "fr": "avoir le droit de, pouvoir (permission)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "darf",
+        "pres3sg": "darf",
+        "pres2sg": "darfst"
+      },
+      "examples": [
+        {
+          "text": "Hier darf man nicht rauchen.",
+          "fr": "Ici, on n’a pas le droit de fumer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.sollen",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "sollen",
+      "fr": "devoir (ordre ou obligation venant de quelqu’un d’autre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "soll",
+        "pres3sg": "soll",
+        "pres2sg": "sollst"
+      },
+      "examples": [
+        {
+          "text": "Du sollst mehr schlafen.",
+          "fr": "Tu dois dormir davantage (on te l’a dit)."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.verdienen",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "verdienen",
+      "fr": "gagner (de l’argent) ; mériter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verdiene",
+        "pres3sg": "verdient"
+      },
+      "examples": [
+        {
+          "text": "Er verdient gut.",
+          "fr": "Il gagne bien sa vie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.beschaeftigt",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "beschäftigt",
+      "fr": "occupé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ich bin heute sehr beschäftigt.",
+          "fr": "Je suis très occupé aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.travail.arbeitslos",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "arbeitslos",
+      "fr": "au chômage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er ist seit einem Jahr arbeitslos.",
+          "fr": "Il est au chômage depuis un an."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.travail.was-sind-sie",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Was sind Sie von Beruf?",
+      "fr": "Quel est votre métier ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Entschuldigung, was sind Sie von Beruf?",
+          "fr": "Excusez-moi, quel est votre métier ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.travail.ich-habe-keine-zeit",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Ich habe keine Zeit.",
+      "fr": "Je n’ai pas le temps.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tut mir leid, ich habe heute keine Zeit.",
+          "fr": "Désolé, je n’ai pas le temps aujourd’hui."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.travail.feierabend",
+      "level": "A2",
+      "tags": [
+        "theme:travail"
+      ],
+      "text": "Ich habe Feierabend.",
+      "fr": "J’ai fini ma journée de travail.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Um fünf Uhr habe ich Feierabend.",
+          "fr": "À cinq heures, j’ai fini ma journée."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.de.modalverben",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "fr": "Les verbes de modalité : müssen, können, wollen…",
+      "title": {
+        "fr": "Les verbes de modalité : müssen, können, wollen…"
+      },
+      "teaser": "Ich muss arbeiten.",
+      "body": {
+        "fr": "- Un verbe de modalité se conjugue, et le **verbe principal** va à la fin de la phrase, à l’**infinitif** : *Ich muss heute arbeiten.*\n- Ces verbes ont une forme irrégulière au singulier : *ich kann, du kannst, er kann*.\n- *Ich will* est direct ; pour demander poliment, on dit *ich möchte*. Et *ich muss … nicht* = « je n’ai pas besoin de », pas « je ne dois pas ».\n\n| | *müssen* | *können* | *wollen* | *dürfen* | *sollen* |\n|---|---|---|---|---|---|\n| *ich* | *muss* | *kann* | *will* | *darf* | *soll* |\n| *du* | *musst* | *kannst* | *willst* | *darfst* | *sollst* |\n| *er / sie / es* | *muss* | *kann* | *will* | *darf* | *soll* |\n| *wir / sie / Sie* | *müssen* | *können* | *wollen* | *dürfen* | *sollen* |\n| *ihr* | *müsst* | *könnt* | *wollt* | *dürft* | *sollt* |"
+      },
+      "idea": {
+        "fr": "En français aussi, *je dois, je peux, je veux* se suivent d’un infinitif. En allemand, la grande différence est l’ordre : l’infinitif part **tout à la fin** : *Ich will heute Abend ins Kino gehen.* Et à *ich* et *er*, il n’y a **pas de terminaison** : *ich kann*, *er kann*."
+      },
+      "examples": [
+        {
+          "text": "Ich muss heute arbeiten.",
+          "fr": "Je dois travailler aujourd’hui."
+        },
+        {
+          "text": "Er kann gut kochen.",
+          "fr": "Il sait bien cuisiner."
+        },
+        {
+          "text": "Wir wollen morgen kommen.",
+          "fr": "Nous voulons venir demain."
+        },
+        {
+          "text": "Hier darf man nicht parken.",
+          "fr": "Ici, on n’a pas le droit de se garer."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas de *-t* à *er kann* ni à *er muss* : **er kann**, **er muss**. Et ne place pas l’infinitif juste après le modal : **Ich muss heute arbeiten**, pas *Ich muss arbeiten heute*."
+      },
+      "exercises": [
+        "ex.de.modal-01",
+        "ex.de.modal-02",
+        "ex.de.modal-03",
+        "ex.de.modal-04",
+        "ex.de.modal-05",
+        "ex.de.modal-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.modal-01",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe de modalité."
+      },
+      "prompt": "Ich {{muss}} heute arbeiten. (müssen)",
+      "fr": "Je dois travailler aujourd’hui.",
+      "accept": {
+        "1": [
+          "muss"
+        ]
+      },
+      "explain": {
+        "fr": "À *ich*, *müssen* devient *muss* (sans terminaison)."
+      },
+      "see": [
+        "gram.de.modalverben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.modal-02",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe de modalité."
+      },
+      "prompt": "Er {{kann}} gut kochen. (können)",
+      "fr": "Il sait bien cuisiner.",
+      "accept": {
+        "1": [
+          "kann"
+        ]
+      },
+      "explain": {
+        "fr": "À *er*, *können* devient *kann* (sans -t)."
+      },
+      "see": [
+        "gram.de.modalverben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.modal-03",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe de modalité."
+      },
+      "prompt": "Du {{willst}} nach Hause gehen. (wollen)",
+      "fr": "Tu veux rentrer à la maison.",
+      "accept": {
+        "1": [
+          "willst"
+        ]
+      },
+      "explain": {
+        "fr": "À *du*, *wollen* devient *willst*."
+      },
+      "see": [
+        "gram.de.modalverben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.modal-04",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe de modalité."
+      },
+      "prompt": "Im Kino {{darf}} man nicht telefonieren. (dürfen)",
+      "fr": "Au cinéma, on n’a pas le droit de téléphoner.",
+      "accept": {
+        "1": [
+          "darf"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *man*, *dürfen* devient *darf*."
+      },
+      "see": [
+        "gram.de.modalverben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.modal-05",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe de modalité."
+      },
+      "prompt": "Wir {{müssen}} jetzt gehen. (müssen)",
+      "fr": "Nous devons partir maintenant.",
+      "accept": {
+        "1": [
+          "müssen"
+        ]
+      },
+      "explain": {
+        "fr": "À *wir*, la forme est celle de l’infinitif : *müssen*."
+      },
+      "see": [
+        "gram.de.modalverben"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.de.modal-06",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe de modalité."
+      },
+      "prompt": "Ihr {{könnt}} hier warten. (können)",
+      "fr": "Vous pouvez attendre ici (plusieurs personnes).",
+      "accept": {
+        "1": [
+          "könnt"
+        ]
+      },
+      "explain": {
+        "fr": "À *ihr*, *können* devient *könnt*."
+      },
+      "see": [
+        "gram.de.modalverben"
+      ]
+    }
+  ]
+}
