@@ -1,0 +1,696 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "core.a1.transport-baza",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Les transports"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transport-baza"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 28 entrées. Relecture indépendante (agent relecteur, non natif) : accords, diacritiques, naturel, niveau et traductions vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.autobuz",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "autobuz",
+      "fr": "autobus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "autobuzul",
+        "pl": "autobuze"
+      },
+      "examples": [
+        {
+          "text": "Autobuzul vine la opt.",
+          "fr": "L'autobus arrive à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.microbuz",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "microbuz",
+      "fr": "minibus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "microbuzul",
+        "pl": "microbuze"
+      },
+      "examples": [
+        {
+          "text": "Microbuzul este plin.",
+          "fr": "Le minibus est plein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.tren",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "tren",
+      "fr": "train",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "trenul",
+        "pl": "trenuri"
+      },
+      "examples": [
+        {
+          "text": "Trenul pleacă la nouă.",
+          "fr": "Le train part à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.taxi",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "taxi",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "taxiul",
+        "pl": "taxiuri"
+      },
+      "examples": [
+        {
+          "text": "Iau un taxi la gară.",
+          "fr": "Je prends un taxi pour la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.masina",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "mașină",
+      "fr": "voiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "mașina",
+        "pl": "mașini"
+      },
+      "examples": [
+        {
+          "text": "Mașina mea este veche.",
+          "fr": "Ma voiture est vieille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.bicicleta",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "bicicletă",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "bicicleta",
+        "pl": "biciclete"
+      },
+      "examples": [
+        {
+          "text": "Merg cu bicicleta.",
+          "fr": "Je vais à vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.avion",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "avion",
+      "fr": "avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "avionul",
+        "pl": "avioane"
+      },
+      "examples": [
+        {
+          "text": "Avionul aterizează la zece.",
+          "fr": "L'avion atterrit à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.valiza",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "valiză",
+      "fr": "valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "valiza",
+        "pl": "valize"
+      },
+      "examples": [
+        {
+          "text": "Valiza este în portbagaj.",
+          "fr": "La valise est dans le coffre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.pasaport",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "pașaport",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "pașaportul",
+        "pl": "pașapoarte"
+      },
+      "examples": [
+        {
+          "text": "Pașaportul este pe masă.",
+          "fr": "Le passeport est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.peron",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "peron",
+      "fr": "quai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "peronul",
+        "pl": "peroane"
+      },
+      "examples": [
+        {
+          "text": "Trenul este pe peronul doi.",
+          "fr": "Le train est sur le quai deux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.pasager",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "pasager",
+      "fr": "passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "pasagerul",
+        "pl": "pasageri"
+      },
+      "examples": [
+        {
+          "text": "Pasagerii urcă în autobuz.",
+          "fr": "Les passagers montent dans le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.orar",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:genre-neutre"
+      ],
+      "text": "orar",
+      "fr": "horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "orarul",
+        "pl": "orare"
+      },
+      "examples": [
+        {
+          "text": "Orarul trenurilor este aici.",
+          "fr": "L'horaire des trains est ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.intarziere",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "întârziere",
+      "fr": "retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "întârzierea",
+        "pl": "întârzieri"
+      },
+      "examples": [
+        {
+          "text": "Trenul are întârziere.",
+          "fr": "Le train a du retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.calatori",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:verbe"
+      ],
+      "text": "a călători",
+      "fr": "voyager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "călătoresc",
+        "prez3sg": "călătorește",
+        "participiu": "călătorit"
+      },
+      "examples": [
+        {
+          "text": "Călătoresc des cu trenul.",
+          "fr": "Je voyage souvent en train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.pleca",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:verbe"
+      ],
+      "text": "a pleca",
+      "fr": "partir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "plec",
+        "prez3sg": "pleacă",
+        "participiu": "plecat"
+      },
+      "examples": [
+        {
+          "text": "Trenul pleacă la nouă.",
+          "fr": "Le train part à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.veni",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:verbe"
+      ],
+      "text": "a veni",
+      "fr": "venir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "vin",
+        "prez3sg": "vine",
+        "participiu": "venit"
+      },
+      "examples": [
+        {
+          "text": "Autobuzul vine repede.",
+          "fr": "Le bus arrive vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.merge",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:verbe"
+      ],
+      "text": "a merge",
+      "fr": "aller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "merg",
+        "prez3sg": "merge",
+        "participiu": "mers"
+      },
+      "examples": [
+        {
+          "text": "Merg la școală.",
+          "fr": "Je vais à l'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.conduce",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:verbe"
+      ],
+      "text": "a conduce",
+      "fr": "conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "conduc",
+        "prez3sg": "conduce",
+        "participiu": "condus"
+      },
+      "examples": [
+        {
+          "text": "Tata conduce mașina.",
+          "fr": "Papa conduit la voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.astepta",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:verbe"
+      ],
+      "text": "a aștepta",
+      "fr": "attendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "aștept",
+        "prez3sg": "așteaptă",
+        "participiu": "așteptat"
+      },
+      "examples": [
+        {
+          "text": "Aștept autobuzul.",
+          "fr": "J'attends le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.transport-baza.lua",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza",
+        "gram:verbe"
+      ],
+      "text": "a lua",
+      "fr": "prendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "iau",
+        "prez3sg": "ia",
+        "participiu": "luat"
+      },
+      "examples": [
+        {
+          "text": "Iau trenul de dimineață.",
+          "fr": "Je prends le train du matin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.un-bilet-va-rog",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "Un bilet, vă rog.",
+      "fr": "Un billet, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Un bilet până la Bălți, vă rog.",
+          "fr": "Un billet pour Bălți, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.cat-costa-biletul",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "Cât costă biletul?",
+      "fr": "Combien coûte le billet ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Cât costă biletul până la Orhei?",
+          "fr": "Combien coûte le billet pour Orhei ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.la-ce-ora-pleaca-trenul",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "La ce oră pleacă trenul?",
+      "fr": "À quelle heure part le train ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "La ce oră pleacă trenul spre Iași?",
+          "fr": "À quelle heure part le train pour Iași ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.cobor-aici",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "Cobor aici.",
+      "fr": "Je descends ici.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Cobor aici, vă rog!",
+          "fr": "Je descends ici, s'il vous plaît !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.aceasta-este-statia",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "Aceasta este stația…?",
+      "fr": "Est-ce l'arrêt… ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Aceasta este stația Centru?",
+          "fr": "Est-ce l'arrêt Centru ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.cu-autobuzul",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "cu autobuzul",
+      "fr": "en autobus",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Merg la lucru cu autobuzul.",
+          "fr": "Je vais au travail en autobus."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.cu-trenul",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "cu trenul",
+      "fr": "en train",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Călătoresc cu trenul.",
+          "fr": "Je voyage en train."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.transport-baza.cu-masina",
+      "level": "A1",
+      "tags": [
+        "theme:transport-baza"
+      ],
+      "text": "cu mașina",
+      "fr": "en voiture",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Mergem cu mașina la Soroca.",
+          "fr": "Nous allons à Soroca en voiture."
+        }
+      ]
+    }
+  ]
+}
