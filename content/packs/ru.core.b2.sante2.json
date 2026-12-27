@@ -1,0 +1,687 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.sante2",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Corps et santé avancée"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:sante2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : lexique de santé de niveau B2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.simptom",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "симптом",
+      "fr": "symptôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какие у вас симптомы?",
+          "fr": "Quels sont vos symptômes ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.diagnoz",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "диагноз",
+      "fr": "diagnostic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Врач поставил диагноз.",
+          "fr": "Le médecin a posé un diagnostic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.lechenie",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "лечение",
+      "fr": "traitement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Лечение длится месяц.",
+          "fr": "Le traitement dure un mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.tabletka",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "таблетка",
+      "fr": "comprimé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Принимайте одну таблетку утром.",
+          "fr": "Prenez un comprimé le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.privivka",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "прививка",
+      "fr": "vaccin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я сделал прививку.",
+          "fr": "Je me suis fait vacciner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.analiz",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "анализ",
+      "fr": "analyse (médicale)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я сдал анализы крови.",
+          "fr": "J'ai fait des analyses de sang."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.temperatura",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "температура",
+      "fr": "fièvre, température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У ребёнка высокая температура.",
+          "fr": "L'enfant a une forte fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.davlenie",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "давление",
+      "fr": "tension",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "У меня низкое давление.",
+          "fr": "J'ai une tension basse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.nasmork",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "насморк",
+      "fr": "rhume (nez qui coule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У меня сильный насморк.",
+          "fr": "J'ai un gros rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.kashel",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "кашель",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У него сильный кашель.",
+          "fr": "Il a une forte toux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.allergiya",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "аллергия",
+      "fr": "allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У меня аллергия на пыльцу.",
+          "fr": "J'ai une allergie au pollen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.travma",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "травма",
+      "fr": "blessure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "У него травма ноги.",
+          "fr": "Il a une blessure à la jambe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.perelom",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "перелом",
+      "fr": "fracture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "У неё перелом руки.",
+          "fr": "Elle a une fracture du bras."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.rana",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "рана",
+      "fr": "plaie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Рана быстро заживает.",
+          "fr": "La plaie guérit vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.retsept",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "рецепт",
+      "fr": "ordonnance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Врач выписал рецепт.",
+          "fr": "Le médecin a rédigé une ordonnance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.skoraya-pomoshch",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "скорая помощь",
+      "fr": "ambulance, urgences",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Вызовите скорую помощь!",
+          "fr": "Appelez une ambulance !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.vyzdorovlenie",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "выздоровление",
+      "fr": "guérison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Желаю вам скорого выздоровления.",
+          "fr": "Je vous souhaite un prompt rétablissement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.zdorovyy",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "здоровый",
+      "fr": "en bonne santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "здоровая"
+      },
+      "examples": [
+        {
+          "text": "Он ведёт здоровый образ жизни.",
+          "fr": "Il mène une vie saine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.bolnoy",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "больной",
+      "fr": "malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "больная"
+      },
+      "examples": [
+        {
+          "text": "Моя бабушка тяжело больная.",
+          "fr": "Ma grand-mère est gravement malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.ostryy",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "острый",
+      "fr": "aigu, vif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "острая"
+      },
+      "examples": [
+        {
+          "text": "У меня острая боль.",
+          "fr": "J'ai une douleur aiguë."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.khronicheskiy",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "хронический",
+      "fr": "chronique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "хроническая"
+      },
+      "examples": [
+        {
+          "text": "У него хроническая болезнь.",
+          "fr": "Il a une maladie chronique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.bolet",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "болеть",
+      "fr": "être malade, faire mal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "болею",
+        "s3": "болит"
+      },
+      "examples": [
+        {
+          "text": "У меня болит голова.",
+          "fr": "J'ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.lechit",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "лечить",
+      "fr": "soigner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "лечу",
+        "s3": "лечит"
+      },
+      "examples": [
+        {
+          "text": "Врач лечит пациента.",
+          "fr": "Le médecin soigne un patient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.vyzdoravlivat",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "выздоравливать",
+      "fr": "guérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "выздоравливаю"
+      },
+      "examples": [
+        {
+          "text": "Я быстро выздоравливаю.",
+          "fr": "Je guéris vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.kashlyat",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "кашлять",
+      "fr": "tousser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "кашляю",
+        "s3": "кашляет"
+      },
+      "examples": [
+        {
+          "text": "Он кашляет всю ночь.",
+          "fr": "Il tousse toute la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.chikhat",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "чихать",
+      "fr": "éternuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "чихаю"
+      },
+      "examples": [
+        {
+          "text": "Я часто чихаю.",
+          "fr": "J'éternue souvent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.izmeryat",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "измерять",
+      "fr": "mesurer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "измеряю"
+      },
+      "examples": [
+        {
+          "text": "Я измеряю температуру.",
+          "fr": "Je prends ma température."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.sante2.chuvstvovat-sebya",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "чувствовать себя",
+      "fr": "se sentir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "чувствую себя"
+      },
+      "examples": [
+        {
+          "text": "Я чувствую себя хорошо.",
+          "fr": "Je me sens bien."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante2.kak-vy-sebya-chuvstvuete",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "Как вы себя чувствуете?",
+      "fr": "Comment vous sentez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Здравствуйте, как вы себя чувствуете после операции?",
+          "fr": "Bonjour, comment vous sentez-vous après l'opération ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.sante2.chto-u-vas-bolit",
+      "level": "B2",
+      "tags": [
+        "theme:sante2"
+      ],
+      "text": "Что у вас болит?",
+      "fr": "Où avez-vous mal ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "На что жалуетесь? Что у вас болит?",
+          "fr": "De quoi vous plaignez-vous ? Où avez-vous mal ?"
+        }
+      ]
+    }
+  ]
+}

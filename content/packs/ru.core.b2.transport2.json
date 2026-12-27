@@ -1,0 +1,618 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.b2.transport2",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Transports et circulation"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:transport2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : lexique de transport et de circulation de niveau B2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif) : exemples reformulés et traductions précisées ; aller-retour de traduction : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.svetofor",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "светофор",
+      "fr": "feu de signalisation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "На светофоре красный свет.",
+          "fr": "Le feu est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.perekrestok",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "перекрёсток",
+      "fr": "carrefour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "На перекрёстке поверните направо.",
+          "fr": "Au carrefour, tournez à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.probka",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "пробка",
+      "fr": "embouteillage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мы застряли в пробке.",
+          "fr": "Nous sommes coincés dans un embouteillage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.shtraf",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "штраф",
+      "fr": "amende",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Он получил штраф.",
+          "fr": "Il a reçu une amende."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.voditelskie-prava",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "водительские права",
+      "fr": "permis de conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "У меня есть водительские права.",
+          "fr": "J'ai un permis de conduire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.zapravka",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "заправка",
+      "fr": "station-service",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Впереди есть заправка.",
+          "fr": "Il y a une station-service devant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.benzin",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "бензин",
+      "fr": "essence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Бензин подорожал.",
+          "fr": "L'essence a augmenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.shina",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "шина",
+      "fr": "pneu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Мне нужно поменять шину.",
+          "fr": "Je dois changer un pneu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.tormoz",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "тормоз",
+      "fr": "frein",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Тормоза не работают.",
+          "fr": "Les freins ne fonctionnent pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.rul",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "руль",
+      "fr": "volant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Он сидит за рулём.",
+          "fr": "Il est au volant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.parkovka",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "парковка",
+      "fr": "parking, stationnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Здесь есть бесплатная парковка.",
+          "fr": "Il y a un parking gratuit ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.ostanovka",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "остановка",
+      "fr": "arrêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Остановка недалеко от дома.",
+          "fr": "L'arrêt est près de la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.passazhir",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "пассажир",
+      "fr": "passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "В автобусе много пассажиров.",
+          "fr": "Il y a beaucoup de passagers dans le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.voditel",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "водитель",
+      "fr": "conducteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Водитель остановил машину.",
+          "fr": "Le conducteur a arrêté la voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.peshekhod",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "пешеход",
+      "fr": "piéton",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Пешеходы переходят дорогу.",
+          "fr": "Les piétons traversent la route."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.velosipedist",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "велосипедист",
+      "fr": "cycliste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Велосипедист ехал медленно.",
+          "fr": "Le cycliste roulait lentement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.avariya",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "авария",
+      "fr": "accident (de la route)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Вчера была авария.",
+          "fr": "Hier, il y a eu un accident."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.metro",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "метро",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Я еду на метро.",
+          "fr": "Je vais en métro."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.medlennyy",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "медленный",
+      "fr": "lent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "медленная"
+      },
+      "examples": [
+        {
+          "text": "Это медленный поезд.",
+          "fr": "C'est un train lent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.skorostnoy",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "скоростной",
+      "fr": "à grande vitesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "скоростная"
+      },
+      "examples": [
+        {
+          "text": "Мы ехали на скоростном поезде.",
+          "fr": "Nous voyagions en train à grande vitesse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.ekhat",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "ехать",
+      "fr": "aller (en véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "еду"
+      },
+      "examples": [
+        {
+          "text": "Я еду в город.",
+          "fr": "Je vais en ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.vodit",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "водить",
+      "fr": "conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "вожу"
+      },
+      "examples": [
+        {
+          "text": "Я вожу машину.",
+          "fr": "Je conduis une voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.parkovatsya",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "парковаться",
+      "fr": "se garer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "паркуюсь"
+      },
+      "examples": [
+        {
+          "text": "Я паркуюсь у дома.",
+          "fr": "Je me gare devant la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.obgonyat",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "обгонять",
+      "fr": "dépasser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "обгоняю",
+        "s3": "обгоняет"
+      },
+      "examples": [
+        {
+          "text": "Грузовик обгоняет машину.",
+          "fr": "Un camion dépasse la voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.tormozit",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "тормозить",
+      "fr": "freiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "торможу",
+        "s3": "тормозит"
+      },
+      "examples": [
+        {
+          "text": "Водитель резко тормозит.",
+          "fr": "Le conducteur freine brusquement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.transport2.narushat",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "нарушать",
+      "fr": "enfreindre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "нарушаю",
+        "s3": "нарушает"
+      },
+      "examples": [
+        {
+          "text": "Он нарушает правила.",
+          "fr": "Il enfreint les règles."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.transport2.kak-doekhat-do-vokzala",
+      "level": "B2",
+      "tags": [
+        "theme:transport2"
+      ],
+      "text": "Как доехать до вокзала?",
+      "fr": "Comment aller à la gare ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Скажите, как доехать до вокзала?",
+          "fr": "Dites-moi, comment aller à la gare ?"
+        }
+      ]
+    }
+  ]
+}
