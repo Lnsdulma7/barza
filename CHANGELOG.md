@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.22 — 2026-12-27 — Allemand B2 : éducation, famille, ville, débat
+
+- Allemand B2 lot 5 : 4 packs (éducation, famille, vie urbaine, communication), 90 entrées.
+
 ## 0.285.21 — 2026-12-27 — Allemand : scènes et histoires B2
 
 - Allemand B2 : 8 scènes et 3 histoires, relues par un agent indépendant.

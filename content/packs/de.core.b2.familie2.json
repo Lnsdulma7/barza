@@ -1,0 +1,569 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.familie2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Famille et relations (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:familie2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales (forts, séparables, réfléchis) et traductions vérifiés ; Verkehrsmittel au singulier, exemples et nuances (Seminar, Berufsverkehr) corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.erziehung",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "die Erziehung",
+      "fr": "éducation (des enfants)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Erziehung der Kinder ist nicht einfach.",
+          "fr": "L’éducation des enfants n’est pas simple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.verwandtschaft",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "die Verwandtschaft",
+      "fr": "famille élargie, parenté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die ganze Verwandtschaft kommt zur Hochzeit.",
+          "fr": "Toute la famille vient au mariage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.elternteil",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "der Elternteil",
+      "fr": "parent (l’un des deux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Elternteile"
+      },
+      "examples": [
+        {
+          "text": "Ein Elternteil muss oft Beruf und Kinder allein organisieren.",
+          "fr": "Un parent doit souvent organiser seul travail et enfants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.generation",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "die Generation",
+      "fr": "génération",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Generationen"
+      },
+      "examples": [
+        {
+          "text": "Drei Generationen leben unter einem Dach.",
+          "fr": "Trois générations vivent sous le même toit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.ehe",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "die Ehe",
+      "fr": "mariage (union)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Ehen"
+      },
+      "examples": [
+        {
+          "text": "Ihre Ehe hält schon dreißig Jahre.",
+          "fr": "Leur mariage dure depuis trente ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.scheidung",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "die Scheidung",
+      "fr": "divorce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Scheidungen"
+      },
+      "examples": [
+        {
+          "text": "Die Scheidung war für alle schwer.",
+          "fr": "Le divorce a été difficile pour tous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.schwiegersohn",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "der Schwiegersohn",
+      "fr": "gendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schwiegersöhne"
+      },
+      "examples": [
+        {
+          "text": "Mein Schwiegersohn kocht sehr gut.",
+          "fr": "Mon gendre cuisine très bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.schwiegermutter",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "die Schwiegermutter",
+      "fr": "belle-mère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Schwiegermütter"
+      },
+      "examples": [
+        {
+          "text": "Meine Schwiegermutter wohnt in der Nähe.",
+          "fr": "Ma belle-mère habite à proximité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.zusammenhalt",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "der Zusammenhalt",
+      "fr": "solidarité, cohésion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "In der Familie gibt es viel Zusammenhalt.",
+          "fr": "Dans la famille, il y a beaucoup de solidarité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.vorbild",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "das Vorbild",
+      "fr": "modèle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Vorbilder"
+      },
+      "examples": [
+        {
+          "text": "Mein Vater ist mein Vorbild.",
+          "fr": "Mon père est mon modèle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.fuersorge",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "die Fürsorge",
+      "fr": "soins, attention",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Fürsorge für die Großeltern ist wichtig.",
+          "fr": "Prendre soin des grands-parents est important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.aufziehen",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "aufziehen",
+      "fr": "élever (un enfant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ziehe auf",
+        "pres3sg": "zieht auf",
+        "pres2sg": "ziehst auf",
+        "partizip": "aufgezogen"
+      },
+      "examples": [
+        {
+          "text": "Sie hat drei Kinder allein aufgezogen.",
+          "fr": "Elle a élevé trois enfants seule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.heiraten",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "heiraten",
+      "fr": "se marier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "heirate",
+        "pres3sg": "heiratet",
+        "pres2sg": "heiratest",
+        "partizip": "geheiratet"
+      },
+      "examples": [
+        {
+          "text": "Sie heiraten im Mai.",
+          "fr": "Ils se marient en mai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.sich-scheiden-lassen",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "sich scheiden lassen",
+      "fr": "divorcer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lasse mich scheiden",
+        "pres3sg": "lässt sich scheiden",
+        "pres2sg": "lässt dich scheiden",
+        "partizip": "scheiden lassen"
+      },
+      "examples": [
+        {
+          "text": "Sie wollen sich scheiden lassen.",
+          "fr": "Ils veulent divorcer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.sich-kuemmern",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "sich kümmern",
+      "fr": "s’occuper (de)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kümmere mich",
+        "pres3sg": "kümmert sich",
+        "pres2sg": "kümmerst dich",
+        "partizip": "gekümmert"
+      },
+      "examples": [
+        {
+          "text": "Ich kümmere mich um meine Großmutter.",
+          "fr": "Je m’occupe de ma grand-mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.erziehen",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "erziehen",
+      "fr": "éduquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erziehe",
+        "pres3sg": "erzieht",
+        "pres2sg": "erziehst",
+        "partizip": "erzogen"
+      },
+      "examples": [
+        {
+          "text": "Sie erziehen ihre Kinder streng.",
+          "fr": "Ils éduquent leurs enfants strictement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.streiten",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "streiten",
+      "fr": "se disputer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "streite",
+        "pres3sg": "streitet",
+        "pres2sg": "streitest",
+        "partizip": "gestritten"
+      },
+      "examples": [
+        {
+          "text": "Die Geschwister streiten oft.",
+          "fr": "Les frères et sœurs se disputent souvent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.sich-versoehnen",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "sich versöhnen",
+      "fr": "se réconcilier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "versöhne mich",
+        "pres3sg": "versöhnt sich",
+        "pres2sg": "versöhnst dich",
+        "partizip": "versöhnt"
+      },
+      "examples": [
+        {
+          "text": "Nach dem Streit versöhnen sie sich.",
+          "fr": "Après la dispute, ils se réconcilient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.erben",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "erben",
+      "fr": "hériter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erbe",
+        "pres3sg": "erbt",
+        "pres2sg": "erbst",
+        "partizip": "geerbt"
+      },
+      "examples": [
+        {
+          "text": "Sie erbt das Haus ihrer Tante.",
+          "fr": "Elle hérite de la maison de sa tante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.geschieden",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "geschieden",
+      "fr": "divorcé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er ist geschieden und hat zwei Kinder.",
+          "fr": "Il est divorcé et a deux enfants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.alleinerziehend",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "alleinerziehend",
+      "fr": "élevant seul(e) ses enfants",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Eine alleinerziehende Mutter hat es nicht leicht.",
+          "fr": "Une mère qui élève seule ses enfants n’a pas la vie facile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.verwandt",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "verwandt",
+      "fr": "apparenté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Wir sind miteinander verwandt.",
+          "fr": "Nous sommes parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.familie2.liebevoll",
+      "level": "B2",
+      "tags": [
+        "theme:familie2"
+      ],
+      "text": "liebevoll",
+      "fr": "affectueux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er ist ein liebevoller Vater.",
+          "fr": "C’est un père affectueux."
+        }
+      ]
+    }
+  ]
+}
