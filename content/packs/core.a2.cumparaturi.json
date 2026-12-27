@@ -1,0 +1,828 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "core.a2.cumparaturi",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Achats et argent"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:cumparaturi"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 33 entrées. Relecture indépendante (agent relecteur, non natif) : accords, diacritiques, naturel, niveau et traductions vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.bani",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "bani",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "banii"
+      },
+      "examples": [
+        {
+          "text": "Nu am bani la mine.",
+          "fr": "Je n'ai pas d'argent sur moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.euro",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "euro",
+      "fr": "euro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "euro",
+        "pl": "euro"
+      },
+      "examples": [
+        {
+          "text": "Costă zece euro.",
+          "fr": "Ça coûte dix euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.card",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:genre-neutre"
+      ],
+      "text": "card",
+      "fr": "carte bancaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cardul",
+        "pl": "carduri"
+      },
+      "examples": [
+        {
+          "text": "Plătesc cu cardul.",
+          "fr": "Je paie par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.numerar",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:genre-neutre"
+      ],
+      "text": "numerar",
+      "fr": "espèces",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "numerarul"
+      },
+      "examples": [
+        {
+          "text": "Plătesc în numerar.",
+          "fr": "Je paie en espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.chitanta",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "chitanță",
+      "fr": "reçu, quittance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "chitanța",
+        "pl": "chitanțe"
+      },
+      "examples": [
+        {
+          "text": "Vă rog o chitanță.",
+          "fr": "Un reçu, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.bon",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:genre-neutre"
+      ],
+      "text": "bon",
+      "fr": "ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "bonul",
+        "pl": "bonuri"
+      },
+      "examples": [
+        {
+          "text": "Păstrez bonul fiscal.",
+          "fr": "Je garde le ticket de caisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.oferta",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "ofertă",
+      "fr": "offre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "oferta",
+        "pl": "oferte"
+      },
+      "examples": [
+        {
+          "text": "Oferta este bună.",
+          "fr": "L'offre est bonne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.cumparator",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "cumpărător",
+      "fr": "acheteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cumpărătorul",
+        "pl": "cumpărători"
+      },
+      "examples": [
+        {
+          "text": "Cumpărătorii așteaptă la casă.",
+          "fr": "Les acheteurs attendent à la caisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.client",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "client",
+      "fr": "client",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "clientul",
+        "pl": "clienți"
+      },
+      "examples": [
+        {
+          "text": "Clientul întreabă prețul.",
+          "fr": "Le client demande le prix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.lista-de-cumparaturi",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "lista de cumpărături",
+      "fr": "liste de courses",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "lista de cumpărături",
+        "pl": "liste de cumpărături"
+      },
+      "examples": [
+        {
+          "text": "Scriu lista de cumpărături.",
+          "fr": "J'écris la liste de courses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.chiosc",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:genre-neutre"
+      ],
+      "text": "chioșc",
+      "fr": "kiosque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "chioșcul",
+        "pl": "chioșcuri"
+      },
+      "examples": [
+        {
+          "text": "Cumpăr ziarul de la chioșc.",
+          "fr": "J'achète le journal au kiosque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.brutarie",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "brutărie",
+      "fr": "boulangerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "brutăria",
+        "pl": "brutării"
+      },
+      "examples": [
+        {
+          "text": "Brutăria deschide la șase.",
+          "fr": "La boulangerie ouvre à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.macelarie",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "măcelărie",
+      "fr": "boucherie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "măcelăria",
+        "pl": "măcelării"
+      },
+      "examples": [
+        {
+          "text": "Cumpărăm carne de la măcelărie.",
+          "fr": "Nous achetons la viande à la boucherie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.librarie",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "librărie",
+      "fr": "librairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "librăria",
+        "pl": "librării"
+      },
+      "examples": [
+        {
+          "text": "Librăria are cărți noi.",
+          "fr": "La librairie a des livres neufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.kilogram",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:genre-neutre"
+      ],
+      "text": "kilogram",
+      "fr": "kilogramme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "kilogramul",
+        "pl": "kilograme"
+      },
+      "examples": [
+        {
+          "text": "Un kilogram de mere, vă rog.",
+          "fr": "Un kilo de pommes, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.litru",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "litru",
+      "fr": "litre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "litrul",
+        "pl": "litri"
+      },
+      "examples": [
+        {
+          "text": "Un litru de lapte, vă rog.",
+          "fr": "Un litre de lait, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.jumatate-de-kilogram",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "jumătate de kilogram",
+      "fr": "demi-kilo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "jumătatea de kilogram",
+        "pl": "jumătăți de kilogram"
+      },
+      "examples": [
+        {
+          "text": "Vreau jumătate de kilogram de brânză.",
+          "fr": "Je veux un demi-kilo de fromage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.cutie",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "cutie",
+      "fr": "boîte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "cutia",
+        "pl": "cutii"
+      },
+      "examples": [
+        {
+          "text": "O cutie de ciocolate.",
+          "fr": "Une boîte de chocolats."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.marfa",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "marfă",
+      "fr": "marchandise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "marfa",
+        "pl": "mărfuri"
+      },
+      "examples": [
+        {
+          "text": "Marfa este proaspătă.",
+          "fr": "La marchandise est fraîche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.vinde",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:verbe"
+      ],
+      "text": "a vinde",
+      "fr": "vendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "vând",
+        "prez3sg": "vinde",
+        "participiu": "vândut"
+      },
+      "examples": [
+        {
+          "text": "Vând legume la piață.",
+          "fr": "Je vends des légumes au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.numara",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:verbe"
+      ],
+      "text": "a număra",
+      "fr": "compter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "număr",
+        "prez3sg": "numără",
+        "participiu": "numărat"
+      },
+      "examples": [
+        {
+          "text": "Număr banii.",
+          "fr": "Je compte l'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.cheltui",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:verbe"
+      ],
+      "text": "a cheltui",
+      "fr": "dépenser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "cheltuiesc",
+        "prez3sg": "cheltuiește",
+        "participiu": "cheltuit"
+      },
+      "examples": [
+        {
+          "text": "Cheltuiesc mulți bani pe mâncare.",
+          "fr": "Je dépense beaucoup d'argent pour la nourriture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.economisi",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:verbe"
+      ],
+      "text": "a economisi",
+      "fr": "économiser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "economisesc",
+        "prez3sg": "economisește",
+        "participiu": "economisit"
+      },
+      "examples": [
+        {
+          "text": "Economisesc pentru vacanță.",
+          "fr": "J'économise pour les vacances."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.imprumuta",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:verbe"
+      ],
+      "text": "a împrumuta",
+      "fr": "prêter, emprunter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "împrumut",
+        "prez3sg": "împrumută",
+        "participiu": "împrumutat"
+      },
+      "examples": [
+        {
+          "text": "Îți împrumut zece lei.",
+          "fr": "Je te prête dix lei."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.returna",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:verbe"
+      ],
+      "text": "a returna",
+      "fr": "rendre, retourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "returnez",
+        "prez3sg": "returnează",
+        "participiu": "returnat"
+      },
+      "examples": [
+        {
+          "text": "Returnez pantalonul.",
+          "fr": "Je rends le pantalon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.negocia",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi",
+        "gram:verbe"
+      ],
+      "text": "a negocia",
+      "fr": "marchander, négocier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "negociez",
+        "prez3sg": "negociază",
+        "participiu": "negociat"
+      },
+      "examples": [
+        {
+          "text": "La piață negociem prețul.",
+          "fr": "Au marché, nous marchandons le prix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.cumparaturi.gratuit",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "gratuit",
+      "fr": "gratuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "gratuită",
+        "mPl": "gratuiți",
+        "fPl": "gratuite"
+      },
+      "examples": [
+        {
+          "text": "Intrarea este gratuită.",
+          "fr": "L'entrée est gratuite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.cumparaturi.este-prea-scump",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "Este prea scump.",
+      "fr": "C'est trop cher.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Este prea scump pentru mine.",
+          "fr": "C'est trop cher pour moi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.cumparaturi.aveti-ceva-mai-ieftin",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "Aveți ceva mai ieftin?",
+      "fr": "Avez-vous quelque chose de moins cher ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Aveți ceva mai ieftin, vă rog?",
+          "fr": "Avez-vous quelque chose de moins cher, s'il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.cumparaturi.platesc-cu-cardul",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "Plătesc cu cardul.",
+      "fr": "Je paie par carte.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Pot să plătesc cu cardul?",
+          "fr": "Puis-je payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.cumparaturi.ma-uit-doar",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "Mă uit doar.",
+      "fr": "Je regarde seulement.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Mulțumesc, mă uit doar.",
+          "fr": "Merci, je regarde seulement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.cumparaturi.pastrati-restul",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "Păstrați restul.",
+      "fr": "Gardez la monnaie.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Mulțumesc, păstrați restul.",
+          "fr": "Merci, gardez la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.cumparaturi.aveti-marimea-mea",
+      "level": "A2",
+      "tags": [
+        "theme:cumparaturi"
+      ],
+      "text": "Aveți mărimea mea?",
+      "fr": "Avez-vous ma taille ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Aveți mărimea mea, vă rog?",
+          "fr": "Avez-vous ma taille, s'il vous plaît ?"
+        }
+      ]
+    }
+  ]
+}

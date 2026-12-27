@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.17 — 2026-12-27 — Roumain A2 et B1 : vocabulaire complété
+
+- Vocabulaire roumain : A2 (13 packs, 610 entrées) et B1 (6 packs de plus, 620 entrées au total), relus par des agents indépendants.
+
 ## 0.287.16 — 2026-12-27 — Roumain A1 : 17 packs de vocabulaire
 
 - Vocabulaire roumain A1 : 17 packs (salutations, nombres, couleurs, temps, famille, nourriture, maison, corps, vêtements, animaux, météo, ville, transports, verbes, mots utiles), 656 entrées, relues par un agent indépendant ; niveaux A1, A2 et C2 ajoutés au filtre de Mes cartes.
