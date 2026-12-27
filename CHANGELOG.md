@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.280.3 — 2026-12-27 — L'app s'appelle Barza
+
+- Storklang devient Barza : nom de l'app Android et iPhone, texte du micro, objet du mail de signalement, schémas de contenu, documents. Les identifiants de paquet `app.storklang.*` et les clés de stockage `storklang.*` ne changent pas (définitifs à la première publication ; la progression est préservée).
+
 ## 0.280.2 — 2026-12-27 — Italien : pack Famille A1
 
 - Pack A1 Famille en italien (44 mots et expressions, leçon « avere », 6 exercices) ; relu par un agent indépendant. L'italien reste caché.

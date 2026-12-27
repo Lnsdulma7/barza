@@ -1,4 +1,4 @@
-// Langues de Storklang (décision du 2026-12-20) : codes ISO 639-1, mêmes codes pour la langue apprise,
+// Langues de Barza (décision du 2026-12-20) : codes ISO 639-1, mêmes codes pour la langue apprise,
 // la langue de l'interface et les clés des textes du contenu (`{ "ro": "socru", "fr": "beau-père" }`).
 
 export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru'] as const
@@ -38,9 +38,9 @@ export function detectUiLang(preferred: readonly string[]): LangCode {
   return preferred.length ? 'en' : DEFAULT_UI_LANG
 }
 
-/** Langue apprise par défaut : celle de Barza avant Storklang. */
+/** Langue apprise par défaut : celle de l'app avant le multilingue. */
 export const DEFAULT_TARGET_LANG: LangCode = 'ro'
-/** Langue de l'interface par défaut : celle de Barza avant Storklang. */
+/** Langue de l'interface par défaut : celle de l'app avant le multilingue. */
 export const DEFAULT_UI_LANG: LangCode = 'fr'
 
 export function isLangCode(x: unknown): x is LangCode {

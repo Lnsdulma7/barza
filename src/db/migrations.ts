@@ -8,7 +8,7 @@ export const CURRENT_SCHEMA_VERSION = 4
 export type BackupData = Record<string, unknown>
 type Row = Record<string, unknown>
 
-// ---------------------------------------------------------------- schéma 3 (Storklang v1)
+// ---------------------------------------------------------------- schéma 3 (Barza v1)
 // Les noms liés au couple roumain/français deviennent neutres en langue (choix de Léo, 2026-12-21) :
 // sens de carte `ro-fr` → `rec` (comprendre), `fr-ro` → `prod` (produire) ; exercices
 // `qcm-ro-fr` → `qcm-rec`, `qcm-fr-ro` → `qcm-prod`. Rien d'autre ne change : dates, notes,
@@ -77,7 +77,7 @@ function mapRows(data: BackupData, key: string, fn: (row: Row) => Row): unknown 
 export const migrations: Record<number, (data: BackupData) => BackupData> = {
   // v0.7 : nouvelle table `skills` (conjugaisons, leçons), vide pour une sauvegarde plus ancienne.
   1: (data) => ({ ...data, skills: Array.isArray(data.skills) ? data.skills : [] }),
-  // Storklang v1 : noms neutres en langue (voir plus haut).
+  // Barza v1 : noms neutres en langue (voir plus haut).
   2: (data) => ({
     ...data,
     cards: mapRows(data, 'cards', cardToV3),

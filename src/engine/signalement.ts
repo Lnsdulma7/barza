@@ -86,7 +86,7 @@ export function corps(s: Signalement): string {
 }
 
 export function sujet(s: Signalement): string {
-  return `Storklang : erreur signalée (${s.langue}${s.itemId ? ` · ${s.itemId}` : ''})`
+  return `Barza : erreur signalée (${s.langue}${s.itemId ? ` · ${s.itemId}` : ''})`
 }
 
 export function mailto(s: Signalement): string {

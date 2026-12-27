@@ -1,4 +1,4 @@
-// Garde-fous de qualité du contenu (Storklang v9). Sans locuteur natif payé, ce sont des contrôles automatiques,
+// Garde-fous de qualité du contenu (Barza v9). Sans locuteur natif payé, ce sont des contrôles automatiques,
 // à ajouter à la relecture indépendante, jamais à la remplacer : orthographe (dictionnaires Hunspell), typographie
 // de chaque langue, exemples qui contiennent bien leur mot, étapes de relecture notées dans le journal du pack.
 // Les packs d'une autre langue que le roumain sont contrôlés strictement (erreurs bloquantes) ; la traduction

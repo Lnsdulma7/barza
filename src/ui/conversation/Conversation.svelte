@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Conversation avec un allié (Storklang v8) : 10 échanges dans un seul fil qui défile. Deux modes, même déroulé :
+  // Conversation avec un allié (Barza v8) : 10 échanges dans un seul fil qui défile. Deux modes, même déroulé :
   // guidé (trois réponses à choisir, hors-ligne, toujours disponible) et libre (réponses écrites, jugées par l'IA, avec plafond du jour).
   // Choix du mode : engine/conversation.ts (chooseMode). L'IA est pour l'instant simulée (engine/conversation-ai.ts).
   import { onDestroy, onMount, tick } from 'svelte'

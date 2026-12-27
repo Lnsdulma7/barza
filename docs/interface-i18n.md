@@ -1,4 +1,4 @@
-# Textes d'interface (Storklang v2)
+# Textes d'interface (Barza v2)
 
 Les textes de l'interface passent par `t('domaine.clé', { variables })` (`src/i18n/`). Le catalogue français (`src/i18n/fr/`, un fichier par domaine d'écran) est la référence et fixe le type des clés. Les autres langues sont des catalogues partiels (`registerCatalog`) : clé absente → anglais → français. Les textes de **contenu** restent dans `content/` (lus par `tx()`).
 
@@ -21,7 +21,7 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 - messages de contrôle du contenu (`errs.push(...)`, scripts) : destinés aux développeurs ;
 - l'écran de secours de mise à jour (`src/ui/upgrade-failure.ts`) : affiché avant le démarrage de l'appli ;
 
-## Deuxième langue d'interface : l'anglais (Storklang v5)
+## Deuxième langue d'interface : l'anglais (Barza v5)
 - **Choix de la langue** : `src/i18n/ui-lang.ts`. `loadUiLang()` lit `settings.uiLang` avant le premier rendu (`main.ts`) ; `changeUiLang()` l'enregistre puis recharge l'appli. Pas d'état réactif : tout change d'un coup. Sélecteur dans Réglages (`UI_LANGS` dans `engine/langs.ts`).
 - **Catalogue** : `src/i18n/en/` reprend les fichiers de `fr/`, typé `Translated<typeof fr>` : TypeScript refuse une clé manquante ou en trop. `catalogs.ts` les enregistre. `tests/i18n-en.test.ts` vérifie mêmes clés, mêmes variables, pas de cédille ni d'accent français. Pour ajouter une langue : copier `en/`, traduire, l'ajouter à `catalogs.ts` et `UI_LANGS`.
 - **Phrases en morceaux** : `tParts(clé, emplacements, vars)` (helpers.ts) laisse placer du balisage dans une phrase unique.

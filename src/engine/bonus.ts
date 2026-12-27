@@ -1,4 +1,4 @@
-// Jeux bonus : SUPPRIMÉS (décision de Léo du 2026-12-20, Storklang v3). Il ne reste que l'identification du jeu d'un jour passé,
+// Jeux bonus : SUPPRIMÉS (décision de Léo du 2026-12-20, Barza v3). Il ne reste que l'identification du jeu d'un jour passé,
 // pour que les trophées « bonus » déjà gagnés (achievements `bonus:<jour>`) soient repris à l'identique (engine/trophees.ts, retro).
 import { dayIndex } from './minijeu'
 

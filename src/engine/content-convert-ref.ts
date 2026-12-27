@@ -1,5 +1,5 @@
 // Conversion des fichiers de référence (objectifs CECR, glossaire, fiches de temps) du format 1 au
-// format 2 (Storklang v1) : les textes écrits en français seul deviennent des objets par langue
+// format 2 (Barza v1) : les textes écrits en français seul deviennent des objets par langue
 // { fr: "…" }. Les paires ro/fr (exemples) restent des champs frères. Logique pure, idempotente :
 // un fichier déjà au format 2 est rendu tel quel. Voir content-convert.ts pour les packs.
 import type { Localized } from './langs.ts'

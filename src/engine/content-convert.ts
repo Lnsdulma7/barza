@@ -1,4 +1,4 @@
-// Conversion d'un pack vers le format 3 (Storklang v1 puis v9). Logique pure, partagée par le script
+// Conversion d'un pack vers le format 3 (Barza v1 puis v9). Logique pure, partagée par le script
 // de conversion des fichiers (scripts/convert-content-v2.ts) et par l'import d'une sauvegarde ou d'un
 // pack ancien. Idempotent : un pack déjà au format 3 est rendu tel quel. Les textes sont recopiés SANS
 // modification ; seule leur place change. Format 1 → 2 : textes d'explication par langue

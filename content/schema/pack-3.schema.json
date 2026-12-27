@@ -1,8 +1,8 @@
 {
   "$schema": "http://json-schema.org/draft-07/schema#",
   "$id": "https://barza.local/schema/pack-3.json",
-  "title": "Pack de contenu Storklang, format 3",
-  "description": "Format 3 (Storklang v9) : textes d'explication par langue (`{ \"fr\": \"…\" }`), `lang` et `sources` sur le pack, niveaux A1 à C2. Voir le doc « Storklang v1 : schéma de contenu neutre ». Les contrôles hors JSON Schema (IDs uniques, renvois, règles par langue, jeux de rôle) sont dans scripts/content-check.ts.",
+  "title": "Pack de contenu Barza, format 3",
+  "description": "Format 3 (Barza v9) : textes d'explication par langue (`{ \"fr\": \"…\" }`), `lang` et `sources` sur le pack, niveaux A1 à C2. Voir le doc « Barza v1 : schéma de contenu neutre ». Les contrôles hors JSON Schema (IDs uniques, renvois, règles par langue, jeux de rôle) sont dans scripts/content-check.ts.",
   "type": "object",
   "required": [
     "formatVersion",

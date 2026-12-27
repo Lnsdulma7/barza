@@ -13,7 +13,7 @@ export interface Problem {
 const ajv = new Ajv({ allErrors: true, strict: false })
 const validateSchema = ajv.compile(schema)
 
-/** Règles propres à chaque langue (voir le doc « Storklang v1 », règle 10). Chaque règle vise les textes écrits dans cette langue. */
+/** Règles propres à chaque langue (voir le doc « Barza v1 », règle 10). Chaque règle vise les textes écrits dans cette langue. */
 interface LangRule { name: string; bad: RegExp; why: string }
 const LANG_RULES: Partial<Record<LangCode, LangRule[]>> = {
   ro: [{ name: 'cédille', bad: /[şţŞŢ]/u, why: 'cédille interdite (ş ţ) : utiliser ș ț (virgule)' }],
@@ -178,7 +178,7 @@ export function checkPacks(packs: Pack[], previousIds: Iterable<string> = []): P
       continue
     }
     if (packIds.has(pid)) problems.push({ pack: pid, message: 'pack en double' })
-    // Les packs roumains gardent leurs IDs d'avant Storklang ; ceux des autres langues sont préfixés (`en.core.a1.salutations`).
+    // Les packs roumains gardent leurs IDs d'avant Barza ; ceux des autres langues sont préfixés (`en.core.a1.salutations`).
     if (pack.lang !== 'ro' && !pid.startsWith(`${pack.lang}.`)) problems.push({ pack: pid, message: `l'ID d'un pack en « ${pack.lang} » doit commencer par « ${pack.lang}. »` })
     packIds.add(pid)
 

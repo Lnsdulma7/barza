@@ -177,7 +177,7 @@
   @media (prefers-reduced-motion: reduce) { .label :global(.term.gold) { animation: none; } }
   .label { font-size: 13px; line-height: 1.2; font-weight: 800; letter-spacing: .06em; text-transform: uppercase; color: #ffd9d3; }
   .label .tm { font-weight: 700; opacity: .9; }
-  /* Carte « Session du jour » (accueil Storklang, VALIDÉE le 2026-12-20) : un seul bloc, jauge à 3 traits lumineux, étapes en puces. */
+  /* Carte « Session du jour » (accueil Barza, VALIDÉE le 2026-12-20) : un seul bloc, jauge à 3 traits lumineux, étapes en puces. */
   .sess-li { display: block; min-height: 0; }
   .sess .cta { display: flex; flex-direction: column; align-items: stretch; gap: 4px; width: 100%; padding: 13px 18px 13px; border-radius: 22px; background: var(--accent-btn); color: #fff; box-shadow: 0 4px 0 color-mix(in srgb, var(--accent-btn) 70%, #000); text-align: left; position: relative; }
   .sess .cta:active { box-shadow: none; transform: translateY(3px); }

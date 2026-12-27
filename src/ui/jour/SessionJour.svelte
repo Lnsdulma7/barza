@@ -1,6 +1,6 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
-  // Session du jour (v0.26, demande de Léo du 2026-12-16 ; Storklang v3 : 6 temps une fois « Parler » ajouté) : jeu de révision sur les mots dus
+  // Session du jour (v0.26, demande de Léo du 2026-12-16 ; Barza v3 : 6 temps une fois « Parler » ajouté) : jeu de révision sur les mots dus
   // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène écoutée sans texte puis lue →
   // comprendre (3 questions sur la scène) → 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
   import { onMount } from 'svelte'
