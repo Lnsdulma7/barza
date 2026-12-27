@@ -1,0 +1,970 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ro",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "core.a2.restaurant",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Au restaurant et à la cuisine"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:restaurant"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 39 entrées. Relecture indépendante (agent relecteur, non natif) : accords, diacritiques, naturel, niveau et traductions vérifiés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.rezervare-la-masa",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "rezervare la masă",
+      "fr": "réservation (table)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "rezervarea la masă",
+        "pl": "rezervări la masă"
+      },
+      "examples": [
+        {
+          "text": "Am o rezervare la masă pentru ora șapte.",
+          "fr": "J'ai une réservation à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.ospatarita",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "ospătăriță",
+      "fr": "serveuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ospătărița",
+        "pl": "ospătărițe"
+      },
+      "examples": [
+        {
+          "text": "Ospătărița este foarte amabilă.",
+          "fr": "La serveuse est très aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.aperitiv",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "aperitiv",
+      "fr": "entrée, apéritif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "aperitivul",
+        "pl": "aperitive"
+      },
+      "examples": [
+        {
+          "text": "Luăm un aperitiv.",
+          "fr": "Nous prenons une entrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.fel-principal",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "fel principal",
+      "fr": "plat principal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "felul principal",
+        "pl": "feluri principale"
+      },
+      "examples": [
+        {
+          "text": "Felul principal este friptura.",
+          "fr": "Le plat principal est le rôti."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.desert",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "desert",
+      "fr": "dessert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "desertul",
+        "pl": "deserturi"
+      },
+      "examples": [
+        {
+          "text": "Ca desert, o înghețată.",
+          "fr": "En dessert, une glace."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.friptura",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "friptură",
+      "fr": "rôti, viande grillée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "friptura",
+        "pl": "fripturi"
+      },
+      "examples": [
+        {
+          "text": "Friptura este foarte fragedă.",
+          "fr": "Le rôti est très tendre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.ciorba",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "ciorbă",
+      "fr": "soupe aigre (ciorbă)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "ciorba",
+        "pl": "ciorbe"
+      },
+      "examples": [
+        {
+          "text": "Ciorba de legume este caldă.",
+          "fr": "La ciorbă de légumes est chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.ardei-umplut",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "ardei umplut",
+      "fr": "poivron farci",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "ardeiul umplut",
+        "pl": "ardei umpluți"
+      },
+      "examples": [
+        {
+          "text": "Ardeii umpluți sunt delicioși.",
+          "fr": "Les poivrons farcis sont délicieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.cartofi-prajiti",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "cartofi prăjiți",
+      "fr": "frites",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cartofii prăjiți"
+      },
+      "examples": [
+        {
+          "text": "Copiii vor cartofi prăjiți.",
+          "fr": "Les enfants veulent des frites."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.garnitura",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "garnitură",
+      "fr": "garniture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "garnitura",
+        "pl": "garnituri"
+      },
+      "examples": [
+        {
+          "text": "Garnitura este orez.",
+          "fr": "La garniture est du riz."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.sos",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "sos",
+      "fr": "sauce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "sosul",
+        "pl": "sosuri"
+      },
+      "examples": [
+        {
+          "text": "Sosul este picant.",
+          "fr": "La sauce est épicée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.gustare",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "gustare",
+      "fr": "en-cas, snack",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "gustarea",
+        "pl": "gustări"
+      },
+      "examples": [
+        {
+          "text": "Luăm o gustare la prânz.",
+          "fr": "Nous prenons un en-cas à midi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.bacsis",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "bacșiș",
+      "fr": "pourboire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "bacșișul",
+        "pl": "bacșișuri"
+      },
+      "examples": [
+        {
+          "text": "Las bacșiș ospătarului.",
+          "fr": "Je laisse un pourboire au serveur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.tacamuri",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "tacâmuri",
+      "fr": "couverts",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "tacâmurile"
+      },
+      "examples": [
+        {
+          "text": "Tacâmurile sunt pe masă.",
+          "fr": "Les couverts sont sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.servetel",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "șervețel",
+      "fr": "serviette en papier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "șervețelul",
+        "pl": "șervețele"
+      },
+      "examples": [
+        {
+          "text": "Aveți un șervețel?",
+          "fr": "Avez-vous une serviette en papier ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.reteta",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "rețetă",
+      "fr": "recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "rețeta",
+        "pl": "rețete"
+      },
+      "examples": [
+        {
+          "text": "Mama îmi dă rețeta.",
+          "fr": "Maman me donne la recette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.ingredient",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "ingredient",
+      "fr": "ingrédient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "ingredientul",
+        "pl": "ingrediente"
+      },
+      "examples": [
+        {
+          "text": "Avem toate ingredientele.",
+          "fr": "Nous avons tous les ingrédients."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.drojdie",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "drojdie",
+      "fr": "levure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "drojdia"
+      },
+      "examples": [
+        {
+          "text": "Pun drojdie în aluat.",
+          "fr": "Je mets de la levure dans la pâte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.iaurt",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "iaurt",
+      "fr": "yaourt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "iaurtul",
+        "pl": "iaurturi"
+      },
+      "examples": [
+        {
+          "text": "Mănânc iaurt cu fructe.",
+          "fr": "Je mange du yaourt aux fruits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.cascaval",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "cașcaval",
+      "fr": "fromage à pâte pressée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "cașcavalul"
+      },
+      "examples": [
+        {
+          "text": "Cașcavalul este pe masă.",
+          "fr": "Le fromage est sur la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.sunca",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "șuncă",
+      "fr": "jambon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "sgDef": "șunca"
+      },
+      "examples": [
+        {
+          "text": "Sandvișul are șuncă.",
+          "fr": "Le sandwich a du jambon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.mezeluri",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:genre-neutre"
+      ],
+      "text": "mezeluri",
+      "fr": "charcuterie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "sgDef": "mezelurile"
+      },
+      "examples": [
+        {
+          "text": "Mezelurile sunt pe farfurie.",
+          "fr": "La charcuterie est sur l'assiette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.carnat",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "cârnat",
+      "fr": "saucisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "sgDef": "cârnatul",
+        "pl": "cârnați"
+      },
+      "examples": [
+        {
+          "text": "Cârnații sunt la grătar.",
+          "fr": "Les saucisses sont au gril."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.comanda",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:verbe"
+      ],
+      "text": "a comanda",
+      "fr": "commander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "comand",
+        "prez3sg": "comandă",
+        "participiu": "comandat"
+      },
+      "examples": [
+        {
+          "text": "Comandăm două supe.",
+          "fr": "Nous commandons deux soupes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.servi",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:verbe"
+      ],
+      "text": "a servi",
+      "fr": "servir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "servesc",
+        "prez3sg": "servește",
+        "participiu": "servit"
+      },
+      "examples": [
+        {
+          "text": "Ospătarul servește cina.",
+          "fr": "Le serveur sert le dîner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.recomanda",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant",
+        "gram:verbe"
+      ],
+      "text": "a recomanda",
+      "fr": "recommander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "prez1sg": "recomand",
+        "prez3sg": "recomandă",
+        "participiu": "recomandat"
+      },
+      "examples": [
+        {
+          "text": "Ce recomandați?",
+          "fr": "Que recommandez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.picant",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "picant",
+      "fr": "épicé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "picantă",
+        "mPl": "picanți",
+        "fPl": "picante"
+      },
+      "examples": [
+        {
+          "text": "Sosul este picant.",
+          "fr": "La sauce est épicée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.fraged",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "fraged",
+      "fr": "tendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "fragedă",
+        "mPl": "fragezi",
+        "fPl": "fragede"
+      },
+      "examples": [
+        {
+          "text": "Carnea este fragedă.",
+          "fr": "La viande est tendre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.vegetarian",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "vegetarian",
+      "fr": "végétarien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "vegetariană",
+        "mPl": "vegetarieni",
+        "fPl": "vegetariene"
+      },
+      "examples": [
+        {
+          "text": "Sunt vegetarian.",
+          "fr": "Je suis végétarien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.delicios",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "delicios",
+      "fr": "délicieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "delicioasă",
+        "mPl": "delicioși",
+        "fPl": "delicioase"
+      },
+      "examples": [
+        {
+          "text": "Plăcinta este delicioasă.",
+          "fr": "La plăcinte (tourte) est délicieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.fript",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "fript",
+      "fr": "rôti, grillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "friptă",
+        "mPl": "fripți",
+        "fPl": "fripte"
+      },
+      "examples": [
+        {
+          "text": "Peștele fript este bun.",
+          "fr": "Le poisson grillé est bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.restaurant.fiert",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "fiert",
+      "fr": "bouilli",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "fiartă",
+        "mPl": "fierți",
+        "fPl": "fierte"
+      },
+      "examples": [
+        {
+          "text": "Cartofii fierți sunt gata.",
+          "fr": "Les pommes de terre bouillies sont prêtes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.restaurant.o-masa-pentru-doi-va-rog",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "O masă pentru doi, vă rog.",
+      "fr": "Une table pour deux, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "O masă pentru doi, lângă fereastră, vă rog.",
+          "fr": "Une table pour deux, près de la fenêtre, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.restaurant.ce-recomandati",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Ce recomandați?",
+      "fr": "Que recommandez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Ce recomandați la desert?",
+          "fr": "Que recommandez-vous en dessert ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.restaurant.nota-va-rog",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Nota, vă rog.",
+      "fr": "L'addition, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Nota, vă rog, plătim împreună.",
+          "fr": "L'addition, s'il vous plaît, nous payons ensemble."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.restaurant.sunt-alergic-la-nuci",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Sunt alergic la nuci.",
+      "fr": "Je suis allergique aux noix.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Sunt alergic la nuci, aveți altceva?",
+          "fr": "Je suis allergique aux noix, avez-vous autre chose ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.restaurant.fara-carne-va-rog",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Fără carne, vă rog.",
+      "fr": "Sans viande, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "O supă fără carne, vă rog.",
+          "fr": "Une soupe sans viande, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.restaurant.apa-plata-va-rog",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Apă plată, vă rog.",
+      "fr": "De l'eau plate, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "O sticlă de apă plată, vă rog.",
+          "fr": "Une bouteille d'eau plate, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.restaurant.este-foarte-bun",
+      "level": "A2",
+      "tags": [
+        "theme:restaurant"
+      ],
+      "text": "Este foarte bun!",
+      "fr": "C'est très bon !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "Mulțumesc, supa este foarte bună!",
+          "fr": "Merci, la soupe est très bonne !"
+        }
+      ]
+    }
+  ]
+}
