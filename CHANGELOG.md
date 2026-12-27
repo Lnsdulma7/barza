@@ -1,8 +1,14 @@
 # Changelog
 
-## 0.280.6 — 2026-12-27 — Allemand : packs Candidature, Voyage, Relations et Argent B1
+## 0.281.1 — 2026-12-27 — Allemand : packs Candidature, Voyage, Relations et Argent B1
 
 - Allemand (caché) : 4 packs B1 (candidature, retards de voyage, relations, argent) avec leçons infinitif en zu, futur, wenn/als, adjectifs après ein ; relecture indépendante
+
+## 0.281.0 — 2026-12-27 — Scènes et histoires traduites en espagnol, allemand, italien et russe
+
+- Les scènes et les histoires (roumain, anglais, espagnol) ont leurs traductions en espagnol, allemand, italien et russe : une interface dans l'une de ces langues lit la sienne, sinon l'anglais, sinon le français (mécanisme généralisé à toutes les langues d'interface).
+- Traductions faites par Claude puis relues par une passe indépendante par langue : pas de relecture par un locuteur natif. Interface roumaine : pas encore de glose roumaine (elle lit l'anglais).
+- Outil `scripts/gloss_tool.py` (extraire, injecter, monter la version des packs) pour les lots suivants.
 
 ## 0.280.5 — 2026-12-27 — Allemand : packs Santé, Souvenirs, Opinions et Médias B1
 

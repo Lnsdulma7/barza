@@ -149,3 +149,23 @@ describe('traductions anglaises des contenus chargés à l’import', () => {
     expect(swapFrForEn({ titleFr: 'Le matin' })).toEqual({ titleFr: 'Le matin' })
   })
 })
+
+describe('gloses dans les autres langues d’interface', () => {
+  it('prend la glose de la langue d’interface, puis l’anglais, puis le français', async () => {
+    const { swapFrForGloss } = await import('../src/engine/gloss')
+    const node = { items: [{ fr: 'maison', en: 'house', de: 'Haus' }, { fr: 'chat', en: 'cat' }, { fr: 'chien' }] }
+    expect(swapFrForGloss(node, 'de')).toEqual({ items: [{ fr: 'Haus', en: 'house', de: 'Haus' }, { fr: 'cat', en: 'cat' }, { fr: 'chien' }] })
+    expect(swapFrForGloss(node, 'it')).toEqual({ items: [{ fr: 'house', en: 'house', de: 'Haus' }, { fr: 'cat', en: 'cat' }, { fr: 'chien' }] })
+  })
+  it('titleFr suit la même règle', async () => {
+    const { swapFrForGloss } = await import('../src/engine/gloss')
+    expect(swapFrForGloss({ titleFr: 'Le matin', titleEn: 'The morning', titleEs: 'La mañana' }, 'es')).toMatchObject({ titleFr: 'La mañana' })
+  })
+  it('needsGloss : ni le français ni la langue apprise', async () => {
+    const { needsGloss } = await import('../src/engine/gloss')
+    expect(needsGloss('fr', 'ro')).toBe(false)
+    expect(needsGloss('ro', 'ro')).toBe(false)
+    expect(needsGloss('de', 'ro')).toBe(true)
+    expect(needsGloss('en', 'es')).toBe(true)
+  })
+})
