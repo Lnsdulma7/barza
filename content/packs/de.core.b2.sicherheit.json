@@ -1,0 +1,568 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.sicherheit",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Sécurité et police (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:sicherheit"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (fossil, stehlen, beobachten, leise, gemischt), zurückgehen précisé."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.polizei",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "die Polizei",
+      "fr": "police",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Polizei kommt sofort.",
+          "fr": "La police arrive tout de suite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.polizist",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Polizist",
+      "fr": "policier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Polizisten"
+      },
+      "examples": [
+        {
+          "text": "Der Polizist regelt den Verkehr.",
+          "fr": "Le policier règle la circulation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.notruf",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Notruf",
+      "fr": "appel d’urgence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Notrufe"
+      },
+      "examples": [
+        {
+          "text": "Den Notruf erreichen Sie unter 112.",
+          "fr": "Vous joignez les urgences au 112."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.notfall",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Notfall",
+      "fr": "urgence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Notfälle"
+      },
+      "examples": [
+        {
+          "text": "Im Notfall rufen Sie bitte an.",
+          "fr": "En cas d’urgence, appelez, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.diebstahl",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Diebstahl",
+      "fr": "vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Diebstähle"
+      },
+      "examples": [
+        {
+          "text": "Der Diebstahl wurde gestern gemeldet.",
+          "fr": "Le vol a été signalé hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.dieb",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Dieb",
+      "fr": "voleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Diebe"
+      },
+      "examples": [
+        {
+          "text": "Der Dieb ist durch das Fenster gekommen.",
+          "fr": "Le voleur est entré par la fenêtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.zeuge",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Zeuge",
+      "fr": "témoin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Zeugen"
+      },
+      "examples": [
+        {
+          "text": "Der Zeuge hat den Unfall gesehen.",
+          "fr": "Le témoin a vu l’accident."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.anzeige",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "die Anzeige",
+      "fr": "plainte ; annonce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Anzeigen"
+      },
+      "examples": [
+        {
+          "text": "Er erstattet Anzeige bei der Polizei.",
+          "fr": "Il porte plainte à la police."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.feuerwehr",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "die Feuerwehr",
+      "fr": "pompiers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Feuerwehr löscht den Brand.",
+          "fr": "Les pompiers éteignent l’incendie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.brand",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Brand",
+      "fr": "incendie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Brände"
+      },
+      "examples": [
+        {
+          "text": "Der Brand war schnell gelöscht.",
+          "fr": "L’incendie a été vite éteint."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.rettungswagen",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "der Rettungswagen",
+      "fr": "ambulance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Rettungswagen"
+      },
+      "examples": [
+        {
+          "text": "Der Rettungswagen ist schon unterwegs.",
+          "fr": "L’ambulance est déjà en route."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.gefahr",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "die Gefahr",
+      "fr": "danger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Gefahren"
+      },
+      "examples": [
+        {
+          "text": "Es besteht keine Gefahr.",
+          "fr": "Il n’y a pas de danger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.vorsicht",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "die Vorsicht",
+      "fr": "prudence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Vorsicht, die Stufe!",
+          "fr": "Attention, la marche !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.melden",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "melden",
+      "fr": "signaler, annoncer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "melde",
+        "pres3sg": "meldet",
+        "pres2sg": "meldest",
+        "partizip": "gemeldet"
+      },
+      "examples": [
+        {
+          "text": "Ich melde den Schaden der Versicherung.",
+          "fr": "Je signale les dégâts à l’assurance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.stehlen",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "stehlen",
+      "fr": "voler (dérober)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stehle",
+        "pres3sg": "stiehlt",
+        "pres2sg": "stiehlst",
+        "partizip": "gestohlen"
+      },
+      "examples": [
+        {
+          "text": "Der Dieb stiehlt ein Fahrrad.",
+          "fr": "Le voleur vole un vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.verhaften",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "verhaften",
+      "fr": "arrêter (police)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verhafte",
+        "pres3sg": "verhaftet",
+        "pres2sg": "verhaftest",
+        "partizip": "verhaftet"
+      },
+      "examples": [
+        {
+          "text": "Die Polizei verhaftet den Dieb.",
+          "fr": "La police arrête le voleur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.warnen",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "warnen",
+      "fr": "avertir, mettre en garde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "warne",
+        "pres3sg": "warnt",
+        "pres2sg": "warnst",
+        "partizip": "gewarnt"
+      },
+      "examples": [
+        {
+          "text": "Ich warne dich vor dem Hund.",
+          "fr": "Je te mets en garde contre le chien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.retten",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "retten",
+      "fr": "sauver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rette",
+        "pres3sg": "rettet",
+        "pres2sg": "rettest",
+        "partizip": "gerettet"
+      },
+      "examples": [
+        {
+          "text": "Der Feuerwehrmann rettet ein Kind.",
+          "fr": "Le pompier sauve un enfant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.beobachten",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "beobachten",
+      "fr": "observer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "beobachte",
+        "pres3sg": "beobachtet",
+        "pres2sg": "beobachtest",
+        "partizip": "beobachtet"
+      },
+      "examples": [
+        {
+          "text": "Ein Nachbar beobachtet alles.",
+          "fr": "Un voisin observe tout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.verdaechtig",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "verdächtig",
+      "fr": "suspect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Mann sah verdächtig aus.",
+          "fr": "L’homme avait l’air suspect."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.verletzt",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "verletzt",
+      "fr": "blessé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Der Fahrer ist leicht verletzt.",
+          "fr": "Le conducteur est légèrement blessé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.sicherheit.vermisst",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "vermisst",
+      "fr": "disparu, porté manquant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Kind wird seit gestern vermisst.",
+          "fr": "L’enfant est porté disparu depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.de.sicherheit.hilfe",
+      "level": "B2",
+      "tags": [
+        "theme:sicherheit"
+      ],
+      "text": "Hilfe!",
+      "fr": "Au secours !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Hilfe! Ich brauche einen Arzt!",
+          "fr": "Au secours ! J’ai besoin d’un médecin !"
+        }
+      ]
+    }
+  ]
+}

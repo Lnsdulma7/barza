@@ -1,0 +1,545 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.energie2",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Énergie et climat (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:energie2"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (fossil, stehlen, beobachten, leise, gemischt), zurückgehen précisé."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.erneuerbaren",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "die Erneuerbaren",
+      "fr": "énergies renouvelables",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Erneuerbaren werden immer wichtiger.",
+          "fr": "Les énergies renouvelables deviennent de plus en plus importantes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.sonnenenergie",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "die Sonnenenergie",
+      "fr": "énergie solaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Sonnenenergie ist umweltfreundlich.",
+          "fr": "L’énergie solaire est écologique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.windkraft",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "die Windkraft",
+      "fr": "énergie éolienne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Windkraft liefert viel Strom.",
+          "fr": "L’énergie éolienne fournit beaucoup d’électricité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.kraftwerk",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "das Kraftwerk",
+      "fr": "centrale électrique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Kraftwerke"
+      },
+      "examples": [
+        {
+          "text": "Das Kraftwerk liegt am Fluss.",
+          "fr": "La centrale est au bord du fleuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.kohle",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "die Kohle",
+      "fr": "charbon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Kohle wird bald nicht mehr gebraucht.",
+          "fr": "On n’aura bientôt plus besoin de charbon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.erdoel",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "das Erdöl",
+      "fr": "pétrole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Erdöl wird knapp.",
+          "fr": "Le pétrole se raréfie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.erdgas",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "das Erdgas",
+      "fr": "gaz naturel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Viele Haushalte heizen mit Erdgas.",
+          "fr": "Beaucoup de foyers se chauffent au gaz naturel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.stromverbrauch",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "der Stromverbrauch",
+      "fr": "consommation d’électricité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Stromverbrauch steigt.",
+          "fr": "La consommation d’électricité augmente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.erderwaermung",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "die Erderwärmung",
+      "fr": "réchauffement climatique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Erderwärmung ist ein ernstes Problem.",
+          "fr": "Le réchauffement climatique est un problème grave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.treibhauseffekt",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "der Treibhauseffekt",
+      "fr": "effet de serre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Treibhauseffekt verändert das Klima.",
+          "fr": "L’effet de serre change le climat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.meeresspiegel",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "der Meeresspiegel",
+      "fr": "niveau de la mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Meeresspiegel steigt langsam.",
+          "fr": "Le niveau de la mer monte lentement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.massnahme",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "die Maßnahme",
+      "fr": "mesure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Maßnahmen"
+      },
+      "examples": [
+        {
+          "text": "Die Regierung plant neue Maßnahmen.",
+          "fr": "Le gouvernement prévoit de nouvelles mesures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.ausstieg",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "der Ausstieg",
+      "fr": "sortie, abandon progressif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Ausstieg aus der Kohle dauert Jahre.",
+          "fr": "La sortie du charbon prend des années."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.co2-ausstoss",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "der CO2-Ausstoß",
+      "fr": "émissions de CO2",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der CO2-Ausstoß muss sinken.",
+          "fr": "Les émissions de CO2 doivent baisser."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.erzeugen",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "erzeugen",
+      "fr": "produire (énergie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erzeuge",
+        "pres3sg": "erzeugt",
+        "pres2sg": "erzeugst",
+        "partizip": "erzeugt"
+      },
+      "examples": [
+        {
+          "text": "Das Windrad erzeugt Strom.",
+          "fr": "L’éolienne produit de l’électricité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.verbrennen",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "verbrennen",
+      "fr": "brûler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verbrenne",
+        "pres3sg": "verbrennt",
+        "pres2sg": "verbrennst",
+        "partizip": "verbrannt"
+      },
+      "examples": [
+        {
+          "text": "Man verbrennt Kohle im Kraftwerk.",
+          "fr": "On brûle du charbon à la centrale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.ausstossen",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "ausstoßen",
+      "fr": "émettre, rejeter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stoße aus",
+        "pres3sg": "stößt aus",
+        "pres2sg": "stößt aus",
+        "partizip": "ausgestoßen"
+      },
+      "examples": [
+        {
+          "text": "Autos stoßen viel CO2 aus.",
+          "fr": "Les voitures émettent beaucoup de CO2."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.daemmen",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "dämmen",
+      "fr": "isoler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dämme",
+        "pres3sg": "dämmt",
+        "pres2sg": "dämmst",
+        "partizip": "gedämmt"
+      },
+      "examples": [
+        {
+          "text": "Wir dämmen das Dach.",
+          "fr": "Nous isolons le toit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.ersetzen",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "ersetzen",
+      "fr": "remplacer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ersetze",
+        "pres3sg": "ersetzt",
+        "pres2sg": "ersetzt",
+        "partizip": "ersetzt"
+      },
+      "examples": [
+        {
+          "text": "Wir ersetzen die alte Heizung.",
+          "fr": "Nous remplaçons le vieux chauffage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.erwaermen",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "erwärmen",
+      "fr": "réchauffer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "erwärme",
+        "pres3sg": "erwärmt",
+        "pres2sg": "erwärmst",
+        "partizip": "erwärmt"
+      },
+      "examples": [
+        {
+          "text": "Die Sonne erwärmt das Wasser.",
+          "fr": "Le soleil réchauffe l’eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.erneuerbar",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "erneuerbar",
+      "fr": "renouvelable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Diese Energie ist erneuerbar.",
+          "fr": "Cette énergie est renouvelable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.fossil",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "fossil",
+      "fr": "fossile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Kohle, Öl und Gas sind fossil.",
+          "fr": "Le charbon, le pétrole et le gaz sont fossiles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.energie2.klimaneutral",
+      "level": "B2",
+      "tags": [
+        "theme:energie2"
+      ],
+      "text": "klimaneutral",
+      "fr": "neutre pour le climat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Stadt will bis 2040 klimaneutral sein.",
+          "fr": "La ville veut être neutre pour le climat d’ici 2040."
+        }
+      ]
+    }
+  ]
+}
