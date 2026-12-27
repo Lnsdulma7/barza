@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.11 — 2026-12-27 — Allemand C1 : lot 7
+
+- Allemand C1 lot 7 : 3 packs (droit du travail, enseignement supérieur, société), 44 entrées, relus par un agent indépendant.
+
 ## 0.287.10 — 2026-12-27 — Carte « Parler » : « Découvrir avec Plus »
 
 - La carte « Parler avec Lilia » est voilée sans Plus (« Découvrir avec » + étiquette violette « Plus », 7 langues) ; en activant Plus, le voile tombe et la conversation s'ouvre (IA simulée).
