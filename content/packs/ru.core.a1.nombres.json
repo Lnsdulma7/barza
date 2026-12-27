@@ -1,0 +1,873 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a1.nombres",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Nombres, jours et heure"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:nombres",
+      "gram:nombres"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 31 mots et expressions (chiffres jusqu'à mille, jours de la semaine, heure), 1 leçon (один, одна, два, две) et 6 exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (agent relecteur, non natif, doutes vérifiés sur le web) : 6 corrections (« Хорошего дня » écarté au profit d'une phrase exacte, formulation de la leçon, « кафе » = lieu) ; aller-retour : 0 écart."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.nol",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "ноль",
+      "fr": "zéro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Ноль градусов.",
+          "fr": "Zéro degré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.odin",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "один",
+      "fr": "un (masculin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "forms": {
+        "f": "одна",
+        "n": "одно"
+      },
+      "examples": [
+        {
+          "text": "Один билет, пожалуйста.",
+          "fr": "Un billet, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.dva",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "два",
+      "fr": "deux (masculin et neutre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "forms": {
+        "f": "две"
+      },
+      "examples": [
+        {
+          "text": "Два билета, пожалуйста.",
+          "fr": "Deux billets, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.tri",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "три",
+      "fr": "trois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Три билета, пожалуйста.",
+          "fr": "Trois billets, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.chetyre",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "четыре",
+      "fr": "quatre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Четыре билета, пожалуйста.",
+          "fr": "Quatre billets, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.pyat",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "пять",
+      "fr": "cinq",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "У меня пять книг.",
+          "fr": "J'ai cinq livres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.shest",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "шесть",
+      "fr": "six",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "У меня шесть книг.",
+          "fr": "J'ai six livres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.sem",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "семь",
+      "fr": "sept",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "В неделе семь дней.",
+          "fr": "Il y a sept jours dans une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.vosem",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "восемь",
+      "fr": "huit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "У меня восемь книг.",
+          "fr": "J'ai huit livres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.devyat",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "девять",
+      "fr": "neuf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Мне девять лет.",
+          "fr": "J'ai neuf ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.desyat",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "десять",
+      "fr": "dix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "До дома десять минут.",
+          "fr": "La maison est à dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.dvadtsat",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "двадцать",
+      "fr": "vingt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Мне двадцать лет.",
+          "fr": "J'ai vingt ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.tridtsat",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "тридцать",
+      "fr": "trente",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Мне тридцать лет.",
+          "fr": "J'ai trente ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.sorok",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "сорок",
+      "fr": "quarante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Мне сорок лет.",
+          "fr": "J'ai quarante ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.pyatdesyat",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "пятьдесят",
+      "fr": "cinquante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Мне пятьдесят лет.",
+          "fr": "J'ai cinquante ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.sto",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "сто",
+      "fr": "cent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Это сто рублей.",
+          "fr": "Ça fait cent roubles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.tysyacha",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "тысяча",
+      "fr": "mille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "numéral",
+      "examples": [
+        {
+          "text": "Это тысяча рублей.",
+          "fr": "Ça fait mille roubles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.ponedelnik",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "понедельник",
+      "fr": "lundi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Сегодня понедельник.",
+          "fr": "Aujourd'hui, c'est lundi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.vtornik",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "вторник",
+      "fr": "mardi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Сегодня вторник.",
+          "fr": "Aujourd'hui, c'est mardi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.sreda",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "среда",
+      "fr": "mercredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сегодня среда.",
+          "fr": "Aujourd'hui, c'est mercredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.chetverg",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "четверг",
+      "fr": "jeudi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Сегодня четверг.",
+          "fr": "Aujourd'hui, c'est jeudi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.pyatnitsa",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "пятница",
+      "fr": "vendredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сегодня пятница.",
+          "fr": "Aujourd'hui, c'est vendredi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.subbota",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "суббота",
+      "fr": "samedi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Сегодня суббота.",
+          "fr": "Aujourd'hui, c'est samedi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.voskresenye",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "воскресенье",
+      "fr": "dimanche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Сегодня воскресенье.",
+          "fr": "Aujourd'hui, c'est dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.den",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "день",
+      "fr": "jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Сегодня хороший день.",
+          "fr": "Aujourd'hui, c'est une belle journée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.chas",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "час",
+      "fr": "heure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Который час?",
+          "fr": "Quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.minuta",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "минута",
+      "fr": "minute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Одна минута, пожалуйста.",
+          "fr": "Une minute, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.segodnya",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "сегодня",
+      "fr": "aujourd'hui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Сегодня я дома.",
+          "fr": "Aujourd'hui, je suis à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.nombres.zavtra",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "завтра",
+      "fr": "demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Завтра я дома.",
+          "fr": "Demain, je suis à la maison."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.nombres.skolko-stoit",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Сколько это стоит?",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, сколько это стоит?",
+          "fr": "Excusez-moi, combien ça coûte ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ru.nombres.kotoryy-chas",
+      "level": "A1",
+      "tags": [
+        "theme:nombres"
+      ],
+      "text": "Который час?",
+      "fr": "Quelle heure est-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Извините, который час?",
+          "fr": "Excusez-moi, quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.ru.odin-dva",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "fr": "Un et deux : один, одна, два, две",
+      "title": {
+        "fr": "Un et deux : один, одна, два, две"
+      },
+      "teaser": "один брат · одна сестра · две сестры",
+      "body": {
+        "fr": "- Les chiffres **1** et **2** changent de forme selon le genre du nom : *один / одна / одно* et *два / две*.\n- Masculin : *один брат*, *два брата*. Féminin : *одна сестра*, *две сестры*. Neutre : *одно кафе*, *два кафе*.\n- Les autres chiffres (*три, четыре, пять…*) ne changent pas selon le genre.\n- Le nom suivant change aussi de forme : *два брата*, mais *пять братьев*. Tu verras ces règles plus tard : pour l'instant, retiens les chiffres et les genres de 1 et 2.\n\n| | masculin | féminin | neutre |\n|---|---|---|---|\n| un | *один* | *одна* | *одно* |\n| deux | *два* | *две* | *два* |"
+      },
+      "idea": {
+        "fr": "En français, *un* et *une* changent selon le genre (*un frère*, *une sœur*). En russe, *un* a trois formes (*один / одна / одно*) et *deux* en a deux (*два / две*). Pour les autres chiffres, rien à retenir de plus."
+      },
+      "examples": [
+        {
+          "text": "Один брат.",
+          "fr": "Un frère."
+        },
+        {
+          "text": "Одна сестра.",
+          "fr": "Une sœur."
+        },
+        {
+          "text": "Одно кафе.",
+          "fr": "Un café (le lieu)."
+        },
+        {
+          "text": "Две сестры.",
+          "fr": "Deux sœurs."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *два сестры* : avec un nom féminin, on dit *две сестры*."
+      },
+      "exercises": [
+        "ex.ru.chisla-01",
+        "ex.ru.chisla-02",
+        "ex.ru.chisla-03",
+        "ex.ru.chisla-04",
+        "ex.ru.chisla-05",
+        "ex.ru.chisla-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chisla-01",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon chiffre."
+      },
+      "prompt": "{{Один}} брат.",
+      "fr": "Un frère.",
+      "accept": {
+        "1": [
+          "один"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est masculin : *один*."
+      },
+      "see": [
+        "gram.ru.odin-dva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chisla-02",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon chiffre."
+      },
+      "prompt": "{{Одна}} сестра.",
+      "fr": "Une sœur.",
+      "accept": {
+        "1": [
+          "одна"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* est féminin : *одна*."
+      },
+      "see": [
+        "gram.ru.odin-dva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chisla-03",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon chiffre."
+      },
+      "prompt": "{{Одно}} кафе.",
+      "fr": "Un café (le lieu).",
+      "accept": {
+        "1": [
+          "одно"
+        ]
+      },
+      "explain": {
+        "fr": "*Кафе* est neutre : *одно*."
+      },
+      "see": [
+        "gram.ru.odin-dva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chisla-04",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon chiffre."
+      },
+      "prompt": "{{Два}} брата.",
+      "fr": "Deux frères.",
+      "accept": {
+        "1": [
+          "два"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est masculin : *два*."
+      },
+      "see": [
+        "gram.ru.odin-dva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chisla-05",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon chiffre."
+      },
+      "prompt": "{{Две}} сестры.",
+      "fr": "Deux sœurs.",
+      "accept": {
+        "1": [
+          "две"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* est féminin : *две*."
+      },
+      "see": [
+        "gram.ru.odin-dva"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.ru.chisla-06",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon chiffre."
+      },
+      "prompt": "У меня {{две}} сестры.",
+      "fr": "J'ai deux sœurs.",
+      "accept": {
+        "1": [
+          "две"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестры* est féminin : on dit *две*."
+      },
+      "see": [
+        "gram.ru.odin-dva"
+      ]
+    }
+  ]
+}

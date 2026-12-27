@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.283.0 — 2026-12-27 — Russe : packs A1 Nourriture, Nombres et Maison (langue encore cachée)
+
+- Trois packs A1 relus par une passe indépendante (non native) avec vérification web des doutes et aller-retour de traduction : « Nourriture » (37 entrées, leçon « хотеть »), « Nombres, jours et heure » (31 entrées, leçon один/одна, два/две), « Maison » (33 entrées, leçon в et на + le nom en -е). Exercices : 18.
+
 ## 0.282.7 — 2026-12-27 — Allemand : 12 scènes et 4 histoires A2
 
 - Allemand : 12 scènes A2 et 4 histoires A2 (logement, voyage, fêtes, loisirs…), relecture indépendante.

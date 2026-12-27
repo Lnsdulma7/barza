@@ -34,7 +34,7 @@ const ES_THEMES: Record<string, string[]> = {
 
 /** Thème des leçons de russe (`gram.ru.<slug>`). */
 const RU_THEMES: Record<string, string[]> = {
-  rubase: ['alphabet-lire', 'etre-absent', 'ty-vy', 'moy-moya', 'u-menya-est'],
+  rubase: ['alphabet-lire', 'etre-absent', 'ty-vy', 'moy-moya', 'u-menya-est', 'hotet-present', 'odin-dva', 'v-na-lieu'],
   rutemps: [],
   rumodo: [],
   rustructures: [],
