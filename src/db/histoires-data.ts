@@ -8,6 +8,7 @@ import histoiresEs1 from '../../content/histoires/histoires-es-1.json'
 import histoiresEs2 from '../../content/histoires/histoires-es-2.json'
 import histoiresEs3 from '../../content/histoires/histoires-es-3.json'
 import histoiresEs4 from '../../content/histoires/histoires-es-4.json'
+import histoiresDe1 from '../../content/histoires/histoires-de-1.json'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { addableRefs, questionExercise, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
 import { cardId, isNew, newCard } from '../engine/srs'
@@ -24,7 +25,8 @@ function storiesOf(files: unknown[]): Story[] {
 export const STORIES_RO = storiesOf(glossData([histoiresB1]))
 export const STORIES_EN = storiesOf([histoiresEn1, histoiresEn2])
 export const STORIES_ES = storiesOf([histoiresEs1, histoiresEs2, histoiresEs3, histoiresEs4])
-export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'ro' ? STORIES_RO : [])
+export const STORIES_DE = storiesOf([histoiresDe1])
+export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'de' ? STORIES_DE : lang === 'ro' ? STORIES_RO : [])
 
 /** Histoires du monde actif, dans l'ordre de lecture conseillé. */
 export const STORIES: Story[] = storiesOfLang(BOOT_TARGET_LANG)
