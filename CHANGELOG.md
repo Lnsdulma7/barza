@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.280.5 — 2026-12-27 — Allemand : packs Santé, Souvenirs, Opinions et Médias B1
+
+- Allemand (caché) : 4 packs B1 (santé, souvenirs, opinions, médias) avec leçons Konjunktiv II, prétérit, dass, relatives ; relecture indépendante
+
 ## 0.280.4 — 2026-12-27 — Allemand : packs Logement et Administration A2
 
 - Packs A2 allemand Logement (27 entrées, prépositions à deux cas) et Administration (23, possessifs) avec 12 exercices ; relecture indépendante et aller-retour de traduction faits.
