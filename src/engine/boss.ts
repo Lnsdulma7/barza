@@ -8,6 +8,7 @@ import { lazyWith, msg } from '../i18n/lazy'
 import { EN_GRAM_BOSSES } from './boss-en'
 import { ES_GRAM_BOSSES } from './boss-es'
 import { DE_GRAM_BOSSES } from './boss-de'
+import { IT_GRAM_BOSSES } from './boss-it'
 
 export { BOSS_LIFE, BOSS_SHIELDS, BOSS_TOTAL, bossEnd, bossRemaining, hitBoss, isVulnerable, startFight } from './boss-fight'
 export type { BossEnd, BossFight, BossHit } from './boss-fight'
@@ -43,6 +44,7 @@ export const GRAM_BOSSES: GramBoss[] = [
   ...EN_GRAM_BOSSES,
   ...ES_GRAM_BOSSES,
   ...DE_GRAM_BOSSES,
+  ...IT_GRAM_BOSSES,
   gramBoss({
     id: 'zmeu', name: 'Zmeul', stage: 'soroca', stageName: 'Soroca',
     lessons: ['gram.cas.genitif-datif', 'gram.cas.article-possessif', 'gram.cas.datif-personnes'],

@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.39 — 2026-12-27 — Italien : boss de grammaire, pack Grammaire A2 et monnaie lire
+
+- Les 8 boss d'Apprendre du monde italien deviennent jouables (liés aux leçons), 3 leçons nouvelles (verbes modaux, prépositions articulées, impératif de tu) avec 18 exercices, et la monnaie du monde italien est la lire. Italien toujours masqué.
+
 ## 0.285.38 — 2026-12-27 — Monde italien : voyage, quête et 96 dessins
 
 - Monde italien (masqué) : voyage en 8 étapes (Bergame, Dolomites, Urbania, Rome, Naples, Sardaigne, Catane, Messine), 6 alliés, quête de 16 boss et 96 dessins exportés des maquettes figées par Léo. Répliques en italien niveau A2, relues par un relecteur indépendant (non natif) ; corrections appliquées.

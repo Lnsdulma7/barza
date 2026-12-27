@@ -42,7 +42,13 @@ describe('monnaie selon la langue apprise', () => {
     setUiLang('en')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 marks')
   })
-  it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('it', 'fr')).toBe('lei') })
+  it('passe aux lires en italien', () => {
+    setTargetLang('it'); setUiLang('fr')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 lires')
+    setUiLang('en')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 lire')
+  })
+  it('donne lei par défaut', () => { expect(currencyName('ro', 'fr')).toBe('lei'); expect(currencyName('fr', 'fr')).toBe('lei') })
 })
 
 describe('phrases de la langue apprise', () => {
