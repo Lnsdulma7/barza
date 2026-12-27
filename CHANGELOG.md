@@ -4,6 +4,10 @@
 
 - Trois packs A1 relus par une passe indépendante (non native) avec vérification web des doutes et aller-retour de traduction : « Nourriture » (37 entrées, leçon « хотеть »), « Nombres, jours et heure » (31 entrées, leçon один/одна, два/две), « Maison » (33 entrées, leçon в et на + le nom en -е). Exercices : 18.
 
+## 0.282.9 — 2026-12-27 — Italien : packs Nourriture et Nombres A1
+
+- Deux packs A1 en italien : Nourriture (49 entrées, leçon « piacere ») et Nombres, jours et heure (56 entrées, leçon sur l'heure) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.282.8 — 2026-12-27 — Allemand : 12 fêtes (calendrier, packs, grammaire)
 
 - Allemand : calendrier de 12 fêtes (Karneval, Ostern, Oktoberfest, Sankt Martin, Nikolaus, Weihnachten…), 12 packs, mini-leçons de grammaire, skins ; icônes provisoires reprises d’autres mondes (à redessiner).
