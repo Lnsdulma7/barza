@@ -130,7 +130,13 @@
 
   // Toucher Barza : elle saute, claque du bec (cri) et répond dans la bulle quelques secondes.
   // Langue apprise : roumain ou anglais ; la traduction suit la langue de l'interface.
-  const paire = (cle: string): string[] => [t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  // Allemand : les répliques sont du texte appris (pas de l'interface), donc elles vivent ici et non dans le catalogue.
+  const DE_REACTIONS: Record<string, string> = {
+    gadili: 'Das kitzelt!', au: 'Aua!', fraza: 'Noch ein Satz?', feu: 'Am Feuer ist es so schön!', etangGele: 'Das Eis ist dick!',
+    etangPluie: 'Wie schön der Regen ist!', plage: 'Wie warm der Sand ist!', etangAutomne: 'So viele Blätter!',
+    lavandes: 'Der Lavendel riecht so gut!', chasse: 'Was für ein schöner Sonnenuntergang!', ecole: 'Schau, ein Schmetterling!',
+  }
+  const paire = (cle: string): string[] => [getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',

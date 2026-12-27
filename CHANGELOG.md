@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.15 — 2026-12-27 — Allemand : ouverture dans l'app
+
+- L'allemand devient une langue apprenable (Réglages, premier lancement) : défis des alliés, réactions de Barza, échelle du test de niveau, Profil, audit des langues avec fr/de et en/de. Contenu A1 à B2 relu par un agent indépendant.
+
 ## 0.285.14 — 2026-12-27 — Italien : packs B2 Politique, Justice et Profession
 
 - Trois packs B2 en italien (69 entrées) avec une leçon (subjonctif imparfait) ; relus par un agent indépendant. L'italien reste caché.
