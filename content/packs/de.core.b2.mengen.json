@@ -1,0 +1,589 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.mengen",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Quantités et mesures (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:mengen"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 24 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels, formes verbales et traductions vérifiés ; adverbes de temps, faux amis (eckig) et exemples précisés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.menge",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Menge",
+      "fr": "quantité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Mengen"
+      },
+      "examples": [
+        {
+          "text": "Die Menge ist ausreichend.",
+          "fr": "La quantité est suffisante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.gewicht",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "das Gewicht",
+      "fr": "poids",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Gewichte"
+      },
+      "examples": [
+        {
+          "text": "Das Gewicht des Pakets beträgt zwei Kilo.",
+          "fr": "Le poids du colis est de deux kilos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.laenge",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Länge",
+      "fr": "longueur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Längen"
+      },
+      "examples": [
+        {
+          "text": "Die Länge der Brücke beträgt dreihundert Meter.",
+          "fr": "La longueur du pont est de trois cents mètres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.breite",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Breite",
+      "fr": "largeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Breiten"
+      },
+      "examples": [
+        {
+          "text": "Die Breite des Zimmers ist vier Meter.",
+          "fr": "La largeur de la pièce est de quatre mètres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.hoehe",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Höhe",
+      "fr": "hauteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Höhen"
+      },
+      "examples": [
+        {
+          "text": "Die Höhe des Turms beträgt fünfzig Meter.",
+          "fr": "La hauteur de la tour est de cinquante mètres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.tiefe",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Tiefe",
+      "fr": "profondeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Tiefen"
+      },
+      "examples": [
+        {
+          "text": "Die Tiefe des Sees ist zehn Meter.",
+          "fr": "La profondeur du lac est de dix mètres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.durchschnitt",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "der Durchschnitt",
+      "fr": "moyenne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Durchschnitt liegt bei drei Prozent.",
+          "fr": "La moyenne est de trois pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.prozentsatz",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "der Prozentsatz",
+      "fr": "pourcentage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Prozentsätze"
+      },
+      "examples": [
+        {
+          "text": "Der Prozentsatz ist hoch.",
+          "fr": "Le pourcentage est élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.haelfte",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Hälfte",
+      "fr": "moitié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Hälften"
+      },
+      "examples": [
+        {
+          "text": "Die Hälfte der Schüler fehlt.",
+          "fr": "La moitié des élèves est absente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.drittel",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "das Drittel",
+      "fr": "tiers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "die Drittel"
+      },
+      "examples": [
+        {
+          "text": "Ein Drittel der Kosten übernimmt die Stadt.",
+          "fr": "La ville prend en charge un tiers des coûts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.minderheit",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Minderheit",
+      "fr": "minorité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Minderheiten"
+      },
+      "examples": [
+        {
+          "text": "Nur eine Minderheit stimmt zu.",
+          "fr": "Seulement une minorité est d’accord."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.anteil",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "der Anteil",
+      "fr": "part, proportion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Anteile"
+      },
+      "examples": [
+        {
+          "text": "Der Anteil der Frauen steigt.",
+          "fr": "La proportion de femmes augmente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.summe",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Summe",
+      "fr": "somme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Summen"
+      },
+      "examples": [
+        {
+          "text": "Die Summe beträgt hundert Euro.",
+          "fr": "La somme s’élève à cent euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.anzahl",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "die Anzahl",
+      "fr": "nombre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Die Anzahl der Besucher ist gestiegen.",
+          "fr": "Le nombre de visiteurs a augmenté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.zaehlen",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "zählen",
+      "fr": "compter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zähle",
+        "pres3sg": "zählt",
+        "pres2sg": "zählst",
+        "partizip": "gezählt"
+      },
+      "examples": [
+        {
+          "text": "Das Kind zählt bis hundert.",
+          "fr": "L’enfant compte jusqu’à cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.rechnen",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "rechnen",
+      "fr": "calculer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rechne",
+        "pres3sg": "rechnet",
+        "pres2sg": "rechnest",
+        "partizip": "gerechnet"
+      },
+      "examples": [
+        {
+          "text": "Sie rechnet im Kopf.",
+          "fr": "Elle calcule de tête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.betragen",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "betragen",
+      "fr": "s’élever à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "betrage",
+        "pres3sg": "beträgt",
+        "pres2sg": "beträgst",
+        "partizip": "betragen"
+      },
+      "examples": [
+        {
+          "text": "Die Gesamtsumme beträgt zwanzig Euro.",
+          "fr": "La somme totale s’élève à vingt euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.schaetzen",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "schätzen",
+      "fr": "estimer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "schätze",
+        "pres3sg": "schätzt",
+        "pres2sg": "schätzt",
+        "partizip": "geschätzt"
+      },
+      "examples": [
+        {
+          "text": "Ich schätze die Zahl auf tausend.",
+          "fr": "J’estime le nombre à mille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.verdoppeln",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "verdoppeln",
+      "fr": "doubler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verdopple",
+        "pres3sg": "verdoppelt",
+        "pres2sg": "verdoppelst",
+        "partizip": "verdoppelt"
+      },
+      "examples": [
+        {
+          "text": "Die Firma verdoppelt den Umsatz.",
+          "fr": "L’entreprise double son chiffre d’affaires."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.insgesamt",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "insgesamt",
+      "fr": "au total",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Insgesamt kommen hundert Gäste.",
+          "fr": "Au total, cent invités viennent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.ungefaehr",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "ungefähr",
+      "fr": "environ",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Es sind ungefähr zehn Kilometer.",
+          "fr": "Cela fait environ dix kilomètres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.durchschnittlich",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "durchschnittlich",
+      "fr": "en moyenne, moyen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Er verdient durchschnittlich dreitausend Euro im Monat.",
+          "fr": "Il gagne en moyenne trois mille euros par mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.ausreichend",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "ausreichend",
+      "fr": "suffisant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Wir haben ausreichend Zeit.",
+          "fr": "Nous avons suffisamment de temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.mengen.mehrere",
+      "level": "B2",
+      "tags": [
+        "theme:mengen"
+      ],
+      "text": "mehrere",
+      "fr": "plusieurs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Es kamen mehrere Gäste.",
+          "fr": "Plusieurs invités sont venus."
+        }
+      ]
+    }
+  ]
+}
