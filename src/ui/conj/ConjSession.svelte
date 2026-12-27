@@ -47,6 +47,7 @@
   import EncouragementPage from '../EncouragementPage.svelte'
   import { shouldEncourage } from '../../engine/encouragement'
   import { heartsRefund } from '../../engine/hearts'
+  import CoeursCompte from '../coeurs/CoeursCompte.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import { heartsLive } from '../coeurs/store'
   import './conj.css'
@@ -586,18 +587,17 @@
   </section>
 {:else if mode === 'tableau' && current && currentTense}
   <!-- C4 · Tableau à compléter -->
-  <section class="screen">
+  <section class="screen gf">
     <div class="top">
       <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
-      <span class="count">{progressNow}/{total}</span>
+      <CoeursCompte />
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="meta-l"><span class="muted small12">{cfg?.title && cfg.title !== t('conjSession.tableau.titre') ? t('conjSession.tableau.titreNom', { nom: cfg.title }) : t('conjSession.tableau.titre')}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} qKey={cellVerdicts ? undefined : `t${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
     {@render extras(cellVerdicts ? undefined : `t${index}-${current.id}`, sablierMs('conj-tableau:') * cells.length)}
     <div class="ask">
-      <Consigne>{t('conjSession.tableau.conjugueAu')} <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne>
+      <div class="cons-l"><Consigne>{t('conjSession.tableau.conjugueAu')} <b class="ocre">{TENSE_BY_ID[currentTense].au}</b></Consigne><Combo {since} /></div>
       <div class="verb"><span lang="ro" class="inf">{current.inf}</span><span class="muted">{current.fr}</span></div>
     </div>
 
@@ -646,20 +646,21 @@
   </section>
 {:else if mode === 'choix' && q}
   <!-- C4 · Choix du temps en contexte -->
-  <section class="screen">
+  <section class="screen gf">
     <div class="top">
       <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={index}><div style:width="{(index / Math.max(1, total)) * 100}%"></div></div>
-      <span class="count">{index}/{total}</span>
+      <CoeursCompte />
       {@render closeBtn()}
     </div>
-    <div class="meta"><span class="meta-l"><span class="muted small12">{t('conjSession.choix.titre')}</span>{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span><Combo {since} /></div>
     <div class="ghost-l"><FantomeChip kind="conjugaison" {since} tick={answered} /></div>
     <ObjetsBarre {obj} qKey={verdict ? undefined : `c${index}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
     {@render extras(verdict ? undefined : `c${index}-${q.before}`, sablierMs('conj-choix'))}
     <div class="ask">
-      <Consigne text={t('conjSession.choix.consigne')} />
+      <div class="cons-l"><Consigne text={t('conjSession.choix.consigne')} /><Combo {since} /></div>
+      <div class="corps">
       <p lang="ro" class="sentence">{q.before}<span class="hole" class:ok={!!verdict}>{verdict ? q.options[q.answerIndex] : picked !== undefined ? q.options[picked] : ' '}</span>{q.after}</p>
       {#if !verdict}<details class="tr"><summary>{t('conjSession.choix.traduction')}</summary><span>{q.fr}</span></details>{/if}
+      </div>
     </div>
     <div class="grow"></div>
     {#if verdict}
@@ -682,7 +683,7 @@
   </section>
 {:else if prompt}
   <!-- C4 · Sprint, roulette ; B1 · boss -->
-  <section class="screen">
+  <section class="screen gf">
     {#if mode === 'sprint'}
       <div class="top"><span class="muted small12 grow">{t('conjSession.sprint.titre', { n: SPRINT_SECONDS })}</span>{@render closeBtn()}</div>
       <div class="sprint-head">
@@ -693,18 +694,14 @@
       <div class="top">
         <!-- Boss : pas de compteur de questions, seule la barre de vie du boss compte. -->
         {#if mode === 'boss'}
-          <span class="grow"></span>
+          <span class="grow coeurs-boss">{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={30} />{/if}</span>
         {:else}
           <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={total} aria-valuenow={progressNow}><div style:width="{(progressNow / Math.max(1, total)) * 100}%"></div></div>
-          <span class="count">{progressNow}/{total}</span>
+          <CoeursCompte />
         {/if}
         {@render closeBtn()}
       </div>
       {#if mode === 'boss'}<BossVie name={bossName} sprite={bossSprite(bossId, bossFace)} alt={bossName} fight={boss} hit={bossHit} />{/if}
-      <div class="meta">
-        <span class="meta-l">{#if mode !== 'boss'}<span class="muted small12">{t('conjSession.roulette.titre')}</span>{/if}{#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={16} />{/if}</span>
-        {#if mode !== 'boss'}<Combo {since} />{/if}
-      </div>
       {#if mode === 'roulette'}
         <ObjetsBarre {obj} qKey={verdict ? undefined : `r${answered}`} started={answered > 0} lanternOk={false} onsword={onSword} place="conjugaison" />
         {@render extras(verdict ? undefined : `r${answered}-${prompt.inf}-${prompt.tense}-${prompt.person}`, sablierMs('conj-roulette'))}
@@ -719,25 +716,28 @@
         <div class="reel"><span class="cj-label">{t('conjSession.roulette.temps')}</span><div class="box"><span>{TENSE_BY_ID[prompt.tense].label}</span></div></div>
         <div class="reel"><span class="cj-label">{t('conjSession.roulette.personne')}</span><div class="box"><span lang="ro">{prompt.person}</span></div></div>
       </div>
+      <div class="combo-r"><Combo {since} /></div>
       {#if !verdict}
         <button class="relaunch" disabled={relaunches <= 0} onclick={relaunch}>{t('conjSession.roulette.relancer', { n: relaunches })}</button>
       {/if}
     {:else}
       <div class="ask">
         <Consigne text={t('conjSession.roulette.consigne')} />
+        <div class="corps">
         <div class="cj-chips">
           <span class="cj-chip on static" lang="ro">{prompt.inf}</span>
           <span class="cj-chip static">{TENSE_BY_ID[prompt.tense].label}</span>
           <span class="cj-chip static" lang="ro">{prompt.person}</span>
         </div>
         <span class="muted small14">{prompt.fr}</span>
+        </div>
       </div>
     {/if}
 
     {#if !verdict}
       <label class="field">
         <span class="muted small12">{t('quiz.saisie.taReponse')}</span>
-        <input bind:this={single} bind:value={typed} lang="ro" autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
+        <input bind:this={single} bind:value={typed} lang="ro" placeholder={t('quiz.saisie.taReponse')} autocomplete="off" autocapitalize="off" spellcheck="false" {...{ autocorrect: 'off' }} />
       </label>
       {#if mode === 'sprint'}
         <div class="hist" aria-label={t('conjSession.sprint.derniers')} aria-live="polite">
@@ -792,9 +792,9 @@
 {/if}
 
 <style>
+  .combo-r { display: flex; justify-content: center; }
   .ghost-l:empty { display: none; }
   .ghost-l { display: flex; }
-  .meta-l { display: flex; flex-direction: column; gap: 4px; }
   .bold { font-weight: 700; }
   .ocre { color: var(--ocre); }
   .small12 { font-size: 12px; }
@@ -805,8 +805,6 @@
   .top { display: flex; align-items: center; gap: 14px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
-  .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
-  .meta { display: flex; justify-content: space-between; align-items: center; min-height: 28px; }
   .combo { font-size: 13px; font-weight: 700; color: var(--ocre); border: 0; border-radius: 999px; padding: 3px 10px; }
   .hearts { display: flex; gap: 4px; }
   .ask { display: flex; flex-direction: column; gap: 6px; padding-top: 8px; }

@@ -223,13 +223,12 @@
   </section>
 {:else if card && item}
   <!-- R1 · Session -->
-  <section class="session" class:jour={!!jour}>
+  <section class="session gf" class:jour={!!jour}>
     {#if !jour}
     <div class="top">
       <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={session.total} aria-valuenow={done}>
         <div style:width="{(done / Math.max(1, session.total)) * 100}%"></div>
       </div>
-      <span class="count">{done}/{session.total}</span>
       <button class="icon" aria-label={t('session.quitterLabel')} onclick={() => (confirmExit = true)}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
       </button>
@@ -348,7 +347,6 @@
   .top { display: flex; align-items: center; gap: 14px; }
   .progress { flex: 1; height: 10px; background: var(--surface-2); border-radius: 999px; overflow: hidden; }
   .progress div { height: 100%; background: var(--ocre); transition: width .3s ease; }
-  .count { font-size: 13px; font-weight: 600; color: var(--text-2); }
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; }
   .meta { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; }
   .badge { font-size: 12px; font-weight: 700; border-radius: 999px; padding: 2px 9px; }

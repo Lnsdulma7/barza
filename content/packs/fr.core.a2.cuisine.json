@@ -1,0 +1,1385 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "fr",
+  "sources": [
+    "en"
+  ],
+  "pack": {
+    "id": "fr.core.a2.cuisine",
+    "version": "0.1.0",
+    "title": {
+      "fr": "La cuisine et le restaurant",
+      "en": "Cooking and eating out"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:cuisine"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 55 mots et expressions. Relecture indépendante (agent relecteur, non natif) : environ 100 entrées corrigées (genres, pluriels absurdes retirés, féminins de métiers, définitions contenant le mot, traductions anglaises précisées, exemples)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.recette",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la recette",
+      "fr": "Liste d’étapes pour préparer un plat.",
+      "en": "recipe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les recettes"
+      },
+      "examples": [
+        {
+          "text": "J’ai une bonne recette de gâteau.",
+          "en": "I have a good cake recipe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.ingredient",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "l’ingrédient",
+      "fr": "Produit utilisé dans un plat.",
+      "en": "ingredient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les ingrédients"
+      },
+      "examples": [
+        {
+          "text": "Il manque un ingrédient.",
+          "en": "An ingredient is missing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.farine",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la farine",
+      "fr": "Poudre blanche pour faire du pain.",
+      "en": "flour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les farines"
+      },
+      "examples": [
+        {
+          "text": "Il faut deux cents grammes de farine.",
+          "en": "You need two hundred grams of flour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.huile",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "l’huile",
+      "fr": "Liquide gras pour cuisiner.",
+      "en": "oil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les huiles"
+      },
+      "examples": [
+        {
+          "text": "Je mets de l’huile dans la poêle.",
+          "en": "I put oil in the pan."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.vinaigre",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le vinaigre",
+      "fr": "Liquide acide pour la salade.",
+      "en": "vinegar",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les vinaigres"
+      },
+      "examples": [
+        {
+          "text": "Un peu de vinaigre dans la salade.",
+          "en": "A little vinegar in the salad."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.creme",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la crème",
+      "fr": "Partie grasse du lait.",
+      "en": "cream",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les crèmes"
+      },
+      "examples": [
+        {
+          "text": "Elle ajoute de la crème dans la soupe.",
+          "en": "She adds cream to the soup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.yaourt",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le yaourt",
+      "fr": "Produit du lait, doux et frais.",
+      "en": "yogurt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les yaourts"
+      },
+      "examples": [
+        {
+          "text": "Je mange un yaourt le matin.",
+          "en": "I eat a yogurt in the morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.viande-hachee",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la viande hachée",
+      "fr": "Viande coupée en petits morceaux.",
+      "en": "ground meat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les viandes hachées"
+      },
+      "examples": [
+        {
+          "text": "Il faut de la viande hachée pour la sauce.",
+          "en": "You need ground meat for the sauce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.boeuf",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le bœuf",
+      "fr": "Viande de la vache.",
+      "en": "beef",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les bœufs"
+      },
+      "examples": [
+        {
+          "text": "Je cuis du bœuf avec des carottes.",
+          "en": "I cook beef with carrots."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.porc",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le porc",
+      "fr": "Viande du cochon.",
+      "en": "pork",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les porcs"
+      },
+      "examples": [
+        {
+          "text": "Elle n’aime pas le porc.",
+          "en": "She doesn't like pork."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.agneau",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "l’agneau",
+      "fr": "Viande du petit mouton.",
+      "en": "lamb",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les agneaux"
+      },
+      "examples": [
+        {
+          "text": "Nous mangeons de l’agneau à Pâques.",
+          "en": "We eat lamb at Easter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.champignon",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le champignon",
+      "fr": "Aliment brun ou blanc qui pousse dans les bois.",
+      "en": "mushroom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les champignons"
+      },
+      "examples": [
+        {
+          "text": "Je cuisine des champignons.",
+          "en": "I cook mushrooms."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.ail",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "l’ail",
+      "fr": "Légume au goût très fort, en petites gousses.",
+      "en": "garlic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les ails"
+      },
+      "examples": [
+        {
+          "text": "Je mets de l’ail dans la sauce.",
+          "en": "I put garlic in the sauce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.haricot",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le haricot",
+      "fr": "Petite graine ou gousse verte.",
+      "en": "bean",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les haricots"
+      },
+      "examples": [
+        {
+          "text": "Les haricots verts sont prêts.",
+          "en": "The green beans are ready."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.chou",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le chou",
+      "fr": "Gros légume vert.",
+      "en": "cabbage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les choux"
+      },
+      "examples": [
+        {
+          "text": "Le chou est bon pour la soupe.",
+          "en": "Cabbage is good for soup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.concombre",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le concombre",
+      "fr": "Long légume vert, frais.",
+      "en": "cucumber",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les concombres"
+      },
+      "examples": [
+        {
+          "text": "Elle coupe un concombre.",
+          "en": "She cuts a cucumber."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.poire",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la poire",
+      "fr": "Fruit à la forme de goutte.",
+      "en": "pear",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les poires"
+      },
+      "examples": [
+        {
+          "text": "Je mange une poire.",
+          "en": "I am eating a pear."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.cerise",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la cerise",
+      "fr": "Petit fruit rouge à noyau.",
+      "en": "cherry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les cerises"
+      },
+      "examples": [
+        {
+          "text": "Les cerises sont mûres en juin.",
+          "en": "Cherries are ripe in June."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.peche",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la pêche",
+      "fr": "Fruit d’été, doux et juteux.",
+      "en": "peach",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les pêches"
+      },
+      "examples": [
+        {
+          "text": "Cette pêche est très sucrée.",
+          "en": "This peach is very sweet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.melon",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le melon",
+      "fr": "Gros fruit d’été.",
+      "en": "melon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les melons"
+      },
+      "examples": [
+        {
+          "text": "Nous mangeons du melon en été.",
+          "en": "We eat melon in summer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.tarte",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la tarte",
+      "fr": "Gâteau plat avec des fruits.",
+      "en": "pie; tart",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les tartes"
+      },
+      "examples": [
+        {
+          "text": "Ma grand-mère fait une tarte aux pommes.",
+          "en": "My grandmother makes an apple pie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.crepe",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la crêpe",
+      "fr": "Galette fine faite avec des œufs et du lait.",
+      "en": "crepe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les crêpes"
+      },
+      "examples": [
+        {
+          "text": "Nous mangeons des crêpes le deux février.",
+          "en": "We eat crepes on the second of February."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.plat-principal",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le plat principal",
+      "fr": "Plat le plus important du repas.",
+      "en": "main course",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les plats principaux"
+      },
+      "examples": [
+        {
+          "text": "Le plat principal est du poulet.",
+          "en": "The main course is chicken."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.sauce",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la sauce",
+      "fr": "Liquide épais qui accompagne un plat.",
+      "en": "sauce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les sauces"
+      },
+      "examples": [
+        {
+          "text": "La sauce est un peu salée.",
+          "en": "The sauce is a little salty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.poele",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la poêle",
+      "fr": "Récipient plat pour faire cuire.",
+      "en": "frying pan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les poêles"
+      },
+      "examples": [
+        {
+          "text": "Je cuis les œufs dans la poêle.",
+          "en": "I cook the eggs in the frying pan."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.casserole",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la casserole",
+      "fr": "Récipient profond pour faire cuire.",
+      "en": "saucepan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les casseroles"
+      },
+      "examples": [
+        {
+          "text": "Je fais bouillir l’eau dans la casserole.",
+          "en": "I boil the water in the saucepan."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.bol",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le bol",
+      "fr": "Récipient rond pour boire ou manger.",
+      "en": "bowl",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les bols"
+      },
+      "examples": [
+        {
+          "text": "Un bol de soupe, s’il vous plaît.",
+          "en": "A bowl of soup, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.cuillere-a-soupe",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la cuillère à soupe",
+      "fr": "Grande cuillère.",
+      "en": "tablespoon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les cuillères à soupe"
+      },
+      "examples": [
+        {
+          "text": "Ajoute deux cuillères à soupe d’huile.",
+          "en": "Add two tablespoons of oil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.carte-des-vins",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la carte des vins",
+      "fr": "Liste des vins d’un restaurant.",
+      "en": "wine list",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les cartes des vins"
+      },
+      "examples": [
+        {
+          "text": "Pouvez-vous apporter la carte des vins ?",
+          "en": "Can you bring the wine list?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.specialite",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "la spécialité",
+      "fr": "Plat que le restaurant fait très bien.",
+      "en": "specialty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les spécialités"
+      },
+      "examples": [
+        {
+          "text": "La spécialité de la maison est le cassoulet.",
+          "en": "The house specialty is cassoulet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.vegetarien",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "le végétarien",
+      "fr": "Personne qui ne mange pas de viande.",
+      "en": "vegetarian",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "les végétariens",
+        "f": "végétarienne"
+      },
+      "examples": [
+        {
+          "text": "Mon frère est végétarien.",
+          "en": "My brother is a vegetarian."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.allergie",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "l’allergie",
+      "fr": "Réaction du corps à un produit.",
+      "en": "allergy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "les allergies"
+      },
+      "examples": [
+        {
+          "text": "J’ai une allergie aux noix.",
+          "en": "I have an allergy to nuts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.cru",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "cru",
+      "fr": "Qui n’est pas cuit.",
+      "en": "raw",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "crue"
+      },
+      "examples": [
+        {
+          "text": "Je mange des carottes crues.",
+          "en": "I eat raw carrots."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.cuit",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "cuit",
+      "fr": "Qui a passé du temps à la chaleur.",
+      "en": "cooked",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "cuite"
+      },
+      "examples": [
+        {
+          "text": "Le poulet est bien cuit.",
+          "en": "The chicken is well cooked."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.frais",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "frais",
+      "fr": "Récent, pas encore vieux.",
+      "en": "fresh",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "fraîche"
+      },
+      "examples": [
+        {
+          "text": "Le poisson est très frais.",
+          "en": "The fish is very fresh."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.epice",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "épicé",
+      "fr": "Très relevé, qui pique la bouche.",
+      "en": "spicy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "épicée"
+      },
+      "examples": [
+        {
+          "text": "Ce plat est trop épicé.",
+          "en": "This dish is too spicy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.delicieux",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "délicieux",
+      "fr": "Très bon à manger.",
+      "en": "delicious",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "délicieuse"
+      },
+      "examples": [
+        {
+          "text": "Ce gâteau est délicieux.",
+          "en": "This cake is delicious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.mur",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "mûr",
+      "fr": "Prêt à être mangé, en parlant d’un fruit.",
+      "en": "ripe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "mûre"
+      },
+      "examples": [
+        {
+          "text": "Ces pêches sont mûres.",
+          "en": "These peaches are ripe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.amer",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "amer",
+      "fr": "Qui a un goût désagréable, comme le café noir.",
+      "en": "bitter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "amère"
+      },
+      "examples": [
+        {
+          "text": "Le café est un peu amer.",
+          "en": "The coffee is a little bitter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.aigre",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "aigre",
+      "fr": "Qui a un goût acide.",
+      "en": "sour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ce fruit est aigre.",
+          "en": "This fruit is sour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.cuire",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "cuire",
+      "fr": "Rendre prêt à manger avec la chaleur.",
+      "en": "to cook",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "cuis",
+        "pres3sg": "cuit",
+        "participe": "cuit"
+      },
+      "examples": [
+        {
+          "text": "Il cuit le riz vingt minutes.",
+          "en": "He cooks the rice for twenty minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.couper",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "couper",
+      "fr": "Séparer avec un couteau.",
+      "en": "to cut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "coupe",
+        "pres3sg": "coupe",
+        "participe": "coupé"
+      },
+      "examples": [
+        {
+          "text": "Je coupe les oignons.",
+          "en": "I cut the onions."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.melanger",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "mélanger",
+      "fr": "Mettre ensemble pour ne faire qu’un.",
+      "en": "to mix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mélange",
+        "pres3sg": "mélange",
+        "participe": "mélangé"
+      },
+      "examples": [
+        {
+          "text": "Il mélange la farine et les œufs.",
+          "en": "He mixes the flour and the eggs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.ajouter",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "ajouter",
+      "fr": "Mettre en plus.",
+      "en": "to add",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ajoute",
+        "pres3sg": "ajoute",
+        "participe": "ajouté"
+      },
+      "examples": [
+        {
+          "text": "Ajoutez un peu de sel.",
+          "en": "Add a little salt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.verser",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "verser",
+      "fr": "Faire couler un liquide.",
+      "en": "to pour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "verse",
+        "pres3sg": "verse",
+        "participe": "versé"
+      },
+      "examples": [
+        {
+          "text": "Elle verse du lait dans le bol.",
+          "en": "She pours milk into the bowl."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.eplucher",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "éplucher",
+      "fr": "Enlever la peau.",
+      "en": "to peel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "épluche",
+        "pres3sg": "épluche",
+        "participe": "épluché"
+      },
+      "examples": [
+        {
+          "text": "J’épluche les pommes de terre.",
+          "en": "I am peeling the potatoes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.faire-bouillir",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "faire bouillir",
+      "fr": "Chauffer un liquide jusqu’à ce qu’il bouille.",
+      "en": "to boil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "fais bouillir",
+        "pres3sg": "fait bouillir",
+        "participe": "fait bouillir"
+      },
+      "examples": [
+        {
+          "text": "Il fait bouillir de l’eau.",
+          "en": "He is boiling water."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.gouter",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "goûter",
+      "fr": "Manger un peu pour juger.",
+      "en": "to taste; to try",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "goûte",
+        "pres3sg": "goûte",
+        "participe": "goûté"
+      },
+      "examples": [
+        {
+          "text": "Goûte la soupe, est-elle assez salée ?",
+          "en": "Taste the soup, is it salty enough?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.servir",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "servir",
+      "fr": "Donner à manger ou à boire.",
+      "en": "to serve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "sers",
+        "pres3sg": "sert",
+        "participe": "servi"
+      },
+      "examples": [
+        {
+          "text": "Il sert le dîner à huit heures.",
+          "en": "He serves dinner at eight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.fr.cuisine.inviter-a-diner",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "inviter à dîner",
+      "fr": "Demander à quelqu’un de venir manger.",
+      "en": "to invite to dinner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "invite à dîner",
+        "pres3sg": "invite à dîner",
+        "participe": "invité à dîner"
+      },
+      "examples": [
+        {
+          "text": "J’invite mes voisins à dîner.",
+          "en": "I am inviting my neighbors to dinner."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.cuisine.c-est-delicieux",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "C’est délicieux !",
+      "fr": "On dit qu’un plat est très bon.",
+      "en": "It's delicious!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Merci, c’est délicieux !",
+          "en": "Thank you, it's delicious!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.cuisine.je-suis-allergique-aux-noix",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "Je suis allergique aux noix.",
+      "fr": "On dit qu’un aliment nous fait mal.",
+      "en": "I'm allergic to nuts.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Attention, je suis allergique aux noix.",
+          "en": "Careful, I'm allergic to nuts."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.cuisine.qu-est-ce-que-vous-me-conseillez",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "Qu’est-ce que vous me conseillez ?",
+      "fr": "On demande un conseil au serveur.",
+      "en": "What do you recommend?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Qu’est-ce que vous me conseillez ce soir ?",
+          "en": "What do you recommend tonight?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.cuisine.je-prends-le-plat-du-jour",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "Je prends le plat du jour.",
+      "fr": "On commande le plat proposé aujourd’hui.",
+      "en": "I'll have the dish of the day.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Moi, je prends le plat du jour.",
+          "en": "I'll have the dish of the day."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.fr.cuisine.c-est-tout-merci",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "C’est tout, merci.",
+      "fr": "On indique qu’on ne veut rien d’autre.",
+      "en": "That's all, thank you.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Un café, c’est tout, merci.",
+          "en": "A coffee, that's all, thank you."
+        }
+      ]
+    }
+  ]
+}

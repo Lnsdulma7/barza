@@ -155,7 +155,7 @@
       <button class="later" onclick={() => onquit(keep)}>{keep ? t('plusDeCoeurs.quitterGarder') : t('plusDeCoeurs.quitter')}</button>
     </div>
   {:else if phase === 'recup' && cur}
-    <section class="recup">
+    <section class="recup gf">
       <div class="r-top">
         <span class="label ocre">{t('plusDeCoeurs.recuperation')}</span>
         <span class="steps" aria-hidden="true">

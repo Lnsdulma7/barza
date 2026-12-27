@@ -1,4 +1,5 @@
 <script lang="ts">
+  import { frNb } from '../../engine/histoires'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
@@ -93,7 +94,7 @@
 </script>
 
 {#if r}
-  <section class="jeu">
+  <section class="jeu gf">
     <Stepper phase={0} n={i + (solved ? 1 : 0)} total={rounds.length} {onquit} />
 
     <div class="chat" bind:this={chat}>
@@ -127,7 +128,7 @@
         <img src={allySprite(x.who, done || (x === r && solved) ? 'content' : wrong.length && x === r ? 'pensif' : 'parle')} alt="" width="40" height="43" />
         <span>{allyShort(x.who)}</span>
       {:else}
-        <Cigogne humeur={done || (x === r && solved) ? 'contente' : 'encourage'} taille={40} />
+        <Cigogne humeur={done || (x === r && solved) ? 'contente' : 'encourage'} taille={88} />
         <span>{t('jeuTrous.barza')}</span>
       {/if}
     </div>
@@ -135,7 +136,7 @@
       {#if x.mode === 'phrase'}
         {x.before}<span class="hole" class:filled={done || (x === r && solved)}>{done || (x === r && solved) ? x.answer : ' '}</span>{x.after}
       {:else}
-        <span lang="fr" class="qcm">{t('jeuTrous.commentDit', { mot: x.fr })}</span>
+        <span lang="fr" class="qcm">{frNb(t('jeuTrous.commentDit', { mot: x.fr }))}</span>
         {#if done || (x === r && solved)}<b class="hole filled">{x.answer}</b>{/if}
       {/if}
     </div>

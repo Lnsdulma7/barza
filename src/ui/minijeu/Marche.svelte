@@ -100,7 +100,7 @@
   const unit = (v: number) => (v === 1 ? t('marcheJeu.leu') : t('marcheJeu.lei', { n: v }))
 </script>
 
-<section class="marche">
+<section class="marche gf">
   <div class="bar">
     <div class="track" role="progressbar" aria-label={t('marcheJeu.clientAria', { n: i + 1, total: MARCHE_CLIENTS })}><div class="fill" style:width="{((i + (verdict ? 1 : 0)) / MARCHE_CLIENTS) * 100}%"></div></div>
     <span class="muted s13 b">{i + 1}/{MARCHE_CLIENTS}</span>

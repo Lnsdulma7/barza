@@ -30,8 +30,6 @@ export const conjSession = {
     terminer: 'Finish',
   },
   tableau: {
-    titre: 'Table',
-    titreNom: 'Table · {nom}',
     conjugueAu: 'Conjugate in the',
     diacritiques: ' (diacritics)',
     journal: 'Missed forms go to the mistake log, and this table will come back sooner.',
@@ -40,12 +38,10 @@ export const conjSession = {
     alternances: 'Alternations: {liste}',
   },
   choix: {
-    titre: 'Choose the tense in context',
     consigne: 'Choose the right form',
     traduction: 'See the translation',
   },
   roulette: {
-    titre: 'Roulette · at random',
     verbe: 'Verb',
     temps: 'Tense',
     personne: 'Person',

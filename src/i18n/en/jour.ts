@@ -10,7 +10,6 @@ export const stepper = {
   progressAria: 'Vocabulary: {etape}',
   quitter: 'Quit the vocabulary',
   gain: '+{n} XP',
-  avancement: '· {n}/{total}',
 }
 
 export const sessionJour = {
@@ -63,7 +62,6 @@ export const filDuJour = {
 export const alliesCourt = { andrei: 'Andrei', bunica: 'Bunica', cumatra: 'Tania', nicu: 'Nea Nicu', lilia: 'Lilia', nanas: 'Nașul' }
 
 export const scene = {
-  indice: '{lieu}. Tap a highlighted word for its translation.',
   motDuJour: 'Word of the day · it goes into your reviews',
   dejaVu: 'Already seen',
   ecouterReplique: 'Listen to the line',
@@ -128,7 +126,6 @@ export const exercices = {
   ecouter: 'Listen',
   lent: 'slow',
   lentAria: 'Listen slowly',
-  touchePaires: 'Tap a {cible} word, then its translation.',
   toucheOrdre: 'Tap the words in order.',
   propositions: 'Choices',
   toutesTrouvees: 'All found',
@@ -172,9 +169,6 @@ export const marche = {
   regarder: 'Watch', avecAide: 'With help', toutSeul: 'On your own', autrement: 'Another way', bravo: 'Well done',
   voir: 'See', aide: 'Helped', seul: 'Alone', varier: 'Vary',
   ordre: 'Put in order', erreur: 'Find the mistake', temps: 'Which tense?', tableau: 'Complete the table',
-  contexte: 'Daily session · {type}',
-  conjugaison: 'conjugation',
-  grammaire: 'grammar',
   introuvable: 'Step not found',
   preparation: 'Getting ready…',
   franchie: 'Step cleared',

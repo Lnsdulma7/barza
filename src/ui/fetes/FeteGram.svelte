@@ -22,7 +22,7 @@
   const [avant, apres] = g ? g.q.ro.split('___') : ['', '']
 </script>
 
-<section class="fg" style="--c1:{cols[0]};--c3:{cols[2]}">
+<section class="fg gf" style="--c1:{cols[0]};--c3:{cols[2]}">
   {#if g && fete}
     <SubHead over={t('feteGram.titre')} title={g.titre} back="#/accueil" />
     <div class="intro">

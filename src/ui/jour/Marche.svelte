@@ -25,6 +25,9 @@
   import XpFin from '../xp/XpFin.svelte'
   import PerteCoeur from '../coeurs/PerteCoeur.svelte'
   import CoeursFin from '../coeurs/CoeursFin.svelte'
+  import { frNb } from '../../engine/histoires'
+  import Consigne from '../Consigne.svelte'
+  import CoeursCompte from '../coeurs/CoeursCompte.svelte'
   import CoeursLigne from '../coeurs/CoeursLigne.svelte'
   import PlusDeCoeurs from '../coeurs/PlusDeCoeurs.svelte'
   import DefiEssais from './DefiEssais.svelte'
@@ -274,19 +277,13 @@
       <div class="progress" role="progressbar" aria-label={t('commun.progression')} aria-valuemin="0" aria-valuemax={run.total} aria-valuenow={shown}>
         <div style:width="{(shown / Math.max(1, run.total)) * 100}%"></div>
       </div>
-      <span class="count">{shown}/{run.total}</span>
     {/if}
+    <CoeursCompte />
     <button class="icon" aria-label={t('commun.quitter')} onclick={() => (confirmExit = true)}>
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg>
     </button>
   </div>
-  <div class="ctx">
-    <div class="ctx-meta">
-      <span class="ctx-kind">{t('marche.contexte', { type: isConj ? t('marche.conjugaison') : t('marche.grammaire') })}{m?.level ? ` · ${m.level}` : ''}</span>
-      {#if $heartsLive}<CoeursLigne count={$heartsLive.count} size={14} />{/if}
-    </div>
-    <h2 class="ctx-title">{tx(m?.title)}</h2>
-  </div>
+  {#if intro}<h2 class="ctx-title">{frNb(tx(m?.title))}</h2>{/if}
 {/snippet}
 
 {#if !m}
@@ -319,12 +316,12 @@
     <button class="btn block {flow && !isConj ? 'secondary' : 'big'}" onclick={quit}>{t('sessionJour.retourAccueil')}</button>
   </section>
 {:else if intro}
-  <section class="session">
+  <section class="session gf">
     {@render top()}
     {@render ladder()}
     <div class="row-b">
-      <Cigogne humeur="encourage" taille={78} />
-      <div class="bubble"><span>{tx(m.barza)}</span></div>
+      <Cigogne humeur="encourage" taille={112} />
+      <div class="bubble"><span>{frNb(tx(m.barza))}</span></div>
     </div>
     <div class="card show">
       <span class="label">{isConj ? t('marche.motif') : t('marche.enUnePhrase')}</span>
@@ -357,12 +354,13 @@
     <button class="btn block big" onclick={() => (intro = false)}>{t('marche.compris')}</button>
   </section>
 {:else if q}
-  <section class="session">
+  <section class="session gf">
     {@render top()}
     {@render ladder()}
     <div class="prompt">
-      <span class="label">{q.kind ? t('marche.autrementType', { type: kindLabel(q.kind) }) : q.choices ? (q.phase === 'aide' ? t('marche.bonMot') : t('marche.choisis')) : t('marche.ecrisMot')}{q.label ? ` · ${q.label}` : ''}</span>
-      {#if q.kind !== 'error'}<span class="muted">{q.fr}</span>{/if}
+      <Consigne>{q.kind ? t('marche.autrementType', { type: kindLabel(q.kind) }) : q.choices ? (q.phase === 'aide' ? t('marche.bonMot') : t('marche.choisis')) : t('marche.ecrisMot')}{q.label ? ` · ${q.label}` : ''}</Consigne>
+      <div class="corps">
+      {#if q.kind !== 'error'}<span class="muted" class:ordre-fr={q.kind === 'order'}>{q.fr}</span>{/if}
       {#if q.kind === 'order'}
         <div class="tray" lang={getTargetLang()} aria-label={t('marche.taPhraseAria')}>
           {#each placed as i}<button class="tile" onclick={() => !verdict && toggleTile(i)}>{q.tiles![i]}</button>{/each}
@@ -384,6 +382,7 @@
       {:else}
         <p lang={getTargetLang()} class="sentence">{q.ro.split('___')[0]}<span class="hole">{(q.choices ? picked : typed) || '?'}</span>{q.ro.split('___')[1]}</p>
       {/if}
+      </div>
     </div>
     <div class="spacer"></div>
     {#if verdict}
@@ -490,13 +489,9 @@
   /* Creux cerclé : un remplissage ambré faisait compter le cran en cours comme déjà repris. */
   .cran.cur { background: var(--surface-2); box-shadow: inset 0 0 0 2px var(--ocre); }
   .phase { font-size: 12px; font-weight: 700; color: var(--ocre); flex: none; }
-  .count { font-size: 13px; font-weight: 600; color: var(--text-2); font-variant-numeric: tabular-nums; min-width: 3ch; text-align: right; }
   /* Zone tactile 44 px ; la marge négative aligne l'icône sur la marge de 20 px de la page. */
   .icon { width: 44px; height: 44px; display: grid; place-items: center; background: none; border: 0; padding: 0; cursor: pointer; margin-right: -10px; }
   /* Contexte sur 2 lignes : métadonnées discrètes + cœurs, puis le titre de la marche (2 lignes au plus). */
-  .ctx { display: flex; flex-direction: column; gap: 4px; }
-  .ctx-meta { display: flex; justify-content: space-between; align-items: center; gap: 8px; font-size: 12px; color: var(--text-2); }
-  .ctx-kind { min-width: 0; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
   .ctx-title { margin: 0; font-size: 15px; font-weight: 600; line-height: 1.3; text-wrap: balance; display: -webkit-box; -webkit-line-clamp: 2; line-clamp: 2; -webkit-box-orient: vertical; overflow: hidden; }
   .ladder { display: flex; gap: 4px; }
   /* Pendant le deuxième essai, l'échelle redescendrait à l'étape d'origine de la question : on l'estompe. */
