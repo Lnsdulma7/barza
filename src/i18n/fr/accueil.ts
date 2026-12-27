@@ -94,6 +94,7 @@ export const accueil = {
   pourLePlaisir: 'Pour le plaisir',
   bientot: 'Bientôt',
   bientotDisponible: 'Bientôt disponible',
+  parlerDecouvrir: 'Découvrir avec',
   parlerAvecLilia: 'Parler avec Lilia',
   parlerAvecLiliaSous: 'Une vraie conversation, à voix haute',
   niveauParCompetence: 'Niveau par compétence',
