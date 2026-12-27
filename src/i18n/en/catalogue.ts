@@ -36,6 +36,12 @@ export const catalogue = {
   accBretzel: { nom: 'Pretzel', desc: 'A golden salted pretzel, like Emre’s in Hamelin.' },
   accCoucou: { nom: 'Cuckoo clock', desc: 'A little cuckoo clock, as in the Black Forest.' },
   accOreiller: { nom: 'Frau Holle’s pillow', desc: 'A fluffy pillow: shake it and it snows.' },
+  accArlequin: { nom: 'Harlequin’s beret', desc: 'A Harlequin beret sewn from colorful patches, like in Bergamo.' },
+  accCouronneroses: { nom: 'Crown of roses', desc: 'A crown of roses, like King Laurin’s in the Dolomites.' },
+  accPlongee: { nom: 'Mask and snorkel', desc: 'A mask and snorkel to dive like Colapesce in Messina.' },
+  accGlace: { nom: 'Ice-cream cone', desc: 'An ice-cream cone, like Tommaso’s in Bergamo.' },
+  accMoka: { nom: 'Moka pot', desc: 'A little moka pot, like Gennaro’s in Naples.' },
+  accTambourin: { nom: 'Tambourine', desc: 'Pulcinella’s tambourine to keep the beat in the lanes of Naples.' },
   accSpice: { nom: 'Wheat crown', desc: 'A crown of wheat ears, as at harvest.' },
   gel: { nom: 'Streak freeze', desc: 'Protects your streak on a day you can’t play, after the freezes you earned. Only one bought in reserve.' },
   suffixeTenue: 'Visible in every scene.',
@@ -107,6 +113,12 @@ export const accessoires = {
   bretzel: { nom: 'Pretzel', avec: 'a pretzel' },
   coucou: { nom: 'Cuckoo clock', avec: 'a cuckoo clock' },
   oreiller: { nom: 'Frau Holle’s pillow', avec: 'a pillow' },
+  arlequin: { nom: 'Harlequin’s beret', avec: 'a Harlequin beret' },
+  couronneroses: { nom: 'Crown of roses', avec: 'a crown of roses' },
+  plongee: { nom: 'Mask and snorkel', avec: 'a mask and snorkel' },
+  glace: { nom: 'Ice-cream cone', avec: 'a ice-cream cone' },
+  moka: { nom: 'Moka pot', avec: 'a moka pot' },
+  tambourin: { nom: 'Tambourine', avec: 'a tambourine' },
 }
 
 export const objets = {
@@ -121,6 +133,7 @@ export const objets = {
   ardei: { nom: 'Ardei iute', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   pimenton: { nom: 'Pimentón tin', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   raifort: { nom: 'Horseradish jar', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
+  huile: { nom: 'Chili oil', court: 'Everything must be typed, no choices offered.', effet: 'Everything must be typed, no choices offered. +50% XP.' },
   moutarde: { nom: 'Mustard pot', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   clochette: { nom: 'Little bell', court: 'Voice only: the {cible} word isn’t written.', effet: 'Voice only: the {cible} word isn’t written. +30% XP.' },
   aiguille: { nom: 'Needle', court: 'Diacritics required: “almost right” counts wrong.', effet: 'Diacritics required: “almost right” counts wrong. +30% XP.' },

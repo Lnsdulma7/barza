@@ -64,8 +64,19 @@ const MINI_BOSSES_DE: MiniBoss[] = [
   { id: 'klabauter', name: 'Der Klabautermann' },
   { id: 'butt', name: 'Der Butt' },
 ]
+/** Monde italien : les 8 boss d'Apprendre de la quête italienne. */
+const MINI_BOSSES_IT: MiniBoss[] = [
+  { id: 'linchetto', name: 'Il Linchetto' },
+  { id: 'salvadego', name: 'L’Homo Salvadego' },
+  { id: 'mbriana', name: 'La Bella \'Mbriana' },
+  { id: 'gatto', name: 'Il Gatto Mammone' },
+  { id: 'giufa', name: 'Giufà' },
+  { id: 'marabbecca', name: 'A Marabbecca' },
+  { id: 'anguana', name: 'L’Anguana' },
+  { id: 'badalisc', name: 'Il Badalisc' },
+]
 /** Mini boss du monde actif ; le cycle du duel s'adapte à leur nombre et ignore les identifiants de l'autre monde. */
-export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : MINI_BOSSES_RO
+export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : BOOT_TARGET_LANG === 'it' ? MINI_BOSSES_IT : MINI_BOSSES_RO
 export const MINI_BOSS_BY_ID = new Map(MINI_BOSSES.map((b) => [b.id, b]))
 
 /** État gardé dans le profil. `cycle` : ordre mélangé en cours ; `pos` : prochain boss à tirer. */

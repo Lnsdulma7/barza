@@ -37,6 +37,12 @@ export const catalogue = {
   accBretzel: { nom: 'Bretzel', desc: 'Un bretzel doré et salé, comme celui d’Emre à Hamelin.' },
   accCoucou: { nom: 'Pendule à coucou', desc: 'Une petite pendule à coucou, comme en Forêt-Noire.' },
   accOreiller: { nom: 'Oreiller de Frau Holle', desc: 'Un oreiller bien gonflé : quand on le secoue, il neige.' },
+  accArlequin: { nom: 'Béret d’Arlequin', desc: 'Un béret d’Arlequin cousu de pièces colorées, comme à Bergame.' },
+  accCouronneroses: { nom: 'Couronne de roses', desc: 'Une couronne de roses, comme celle du roi Laurin dans les Dolomites.' },
+  accPlongee: { nom: 'Masque et tuba', desc: 'Un masque et un tuba pour plonger comme Colapesce à Messine.' },
+  accGlace: { nom: 'Cornet de glace', desc: 'Un cornet de glace, comme ceux de Tommaso à Bergame.' },
+  accMoka: { nom: 'Cafetière moka', desc: 'Une petite cafetière moka, comme chez Gennaro à Naples.' },
+  accTambourin: { nom: 'Tambourin', desc: 'Un tambourin de Pulcinella pour battre la mesure dans les ruelles de Naples.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -108,6 +114,12 @@ export const accessoires = {
   bretzel: { nom: 'Bretzel', avec: 'son bretzel' },
   coucou: { nom: 'Pendule à coucou', avec: 'sa pendule à coucou' },
   oreiller: { nom: 'Oreiller de Frau Holle', avec: 'son oreiller' },
+  arlequin: { nom: 'Béret d’Arlequin', avec: 'son béret d’Arlequin' },
+  couronneroses: { nom: 'Couronne de roses', avec: 'sa couronne de roses' },
+  plongee: { nom: 'Masque et tuba', avec: 'son masque et son tuba' },
+  glace: { nom: 'Cornet de glace', avec: 'son cornet de glace' },
+  moka: { nom: 'Cafetière moka', avec: 'sa cafetière moka' },
+  tambourin: { nom: 'Tambourin', avec: 'son tambourin' },
 } as const
 
 export const objets = {
@@ -122,6 +134,7 @@ export const objets = {
   ardei: { nom: 'Ardei iute', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   pimenton: { nom: 'Boîte de pimentón', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   raifort: { nom: 'Pot de raifort', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  huile: { nom: 'Huile pimentée', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   moutarde: { nom: 'Pot de moutarde', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   clochette: { nom: 'Clochette', court: 'Voix seule : le mot {cible} n’est pas écrit.', effet: 'Voix seule : le mot {cible} n’est pas écrit. +30 % d’XP.' },
   aiguille: { nom: 'Aiguille', court: 'Diacritiques exigés : « presque juste » compte faux.', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },

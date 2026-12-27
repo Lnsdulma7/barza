@@ -58,6 +58,7 @@ export const pimenter = {
   nomPimenton: 'pimentón tin',
   nomMoutarde: 'mustard pot',
   nomRaifort: 'horseradish jar',
+  nomHuile: 'chili oil',
   nomClochette: 'little bell',
   nomAiguille: 'needle',
   nomMiroir: 'mirror',

@@ -33,7 +33,7 @@ export interface Objet {
   nuancier?: string[]
   lang?: 'ro'
   /** Objet d'un seul monde (absent = tous les mondes). */
-  monde?: 'en' | 'es' | 'de'
+  monde?: 'en' | 'es' | 'de' | 'it'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -90,6 +90,13 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:bretzel', rayon: 'cigogne', slot: 'accessoire', value: 'bretzel', prix: 350, icone: 'bretzel', monde: 'de' }, 'accBretzel'),
   std({ id: 'acc:coucou', rayon: 'cigogne', slot: 'accessoire', value: 'coucou', prix: 350, icone: 'coucou', monde: 'de' }, 'accCoucou'),
   std({ id: 'acc:oreiller', rayon: 'cigogne', slot: 'accessoire', value: 'oreiller', prix: 350, icone: 'oreiller', monde: 'de' }, 'accOreiller'),
+  // Monde italien : les six accessoires de Barza.
+  std({ id: 'acc:arlequin', rayon: 'cigogne', slot: 'accessoire', value: 'arlequin', prix: 350, icone: 'arlequin', monde: 'it' }, 'accArlequin'),
+  std({ id: 'acc:couronneroses', rayon: 'cigogne', slot: 'accessoire', value: 'couronneroses', prix: 350, icone: 'couronneroses', monde: 'it' }, 'accCouronneroses'),
+  std({ id: 'acc:plongee', rayon: 'cigogne', slot: 'accessoire', value: 'plongee', prix: 350, icone: 'plongee', monde: 'it' }, 'accPlongee'),
+  std({ id: 'acc:glace', rayon: 'cigogne', slot: 'accessoire', value: 'glace', prix: 350, icone: 'glace', monde: 'it' }, 'accGlace'),
+  std({ id: 'acc:moka', rayon: 'cigogne', slot: 'accessoire', value: 'moka', prix: 350, icone: 'moka', monde: 'it' }, 'accMoka'),
+  std({ id: 'acc:tambourin', rayon: 'cigogne', slot: 'accessoire', value: 'tambourin', prix: 350, icone: 'tambourin', monde: 'it' }, 'accTambourin'),
 ]
 /** Catalogue du monde actif : les objets des autres mondes n'y sont pas. */
 export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.monde === BOOT_TARGET_LANG)

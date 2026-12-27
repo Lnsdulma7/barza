@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.41 — 2026-12-27 — Monde italien : coffres, huile pimentée, accessoires et trophées
+
+- Monde italien (masqué) : 3 coffres (majolique, lave, Arlequin), huile pimentée à la place du piment, 6 accessoires de Barza, 16 effigies de trophées avec cadrage, mini boss du duel, textes en 7 langues. Dessins des maquettes figées par Léo le 2026-12-24 ; textes relus par un relecteur indépendant (non natif).
+
 ## 0.285.40 — 2026-12-27 — Italien : boss de grammaire, pack Grammaire A2 et monnaie lire
 
 - Les 8 boss d'Apprendre du monde italien deviennent jouables (liés aux leçons), 3 leçons nouvelles (verbes modaux, prépositions articulées, impératif de tu) avec 18 exercices, et la monnaie du monde italien est la lire. Italien toujours masqué.
