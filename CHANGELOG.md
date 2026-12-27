@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.5 — 2026-12-27 — Italien : 12 scènes B2
+
+- 12 scènes B2 italiennes (relecture indépendante faite) : 60 scènes italiennes au total.
+
 ## 0.286.4 — 2026-12-27 — Italien : 12 scènes B1
 
 - 12 scènes B1 italiennes (relecture indépendante faite).
