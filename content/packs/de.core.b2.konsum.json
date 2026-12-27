@@ -1,0 +1,426 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "de",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "de.core.b2.konsum",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Consommation et commerce (B2)"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:konsum"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 17 mot. Relecture indépendante (agent relecteur, non natif) : genres, pluriels et formes verbales vérifiés ; exemples ramenés à la forme de base (adjectifs, singulier), zurückgeben = rendre, sich lohnen réfléchi."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.verbraucher",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "der Verbraucher",
+      "fr": "consommateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Verbraucher"
+      },
+      "examples": [
+        {
+          "text": "Die Verbraucher achten auf den Preis.",
+          "fr": "Les consommateurs font attention au prix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.qualitaet",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "die Qualität",
+      "fr": "qualité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Qualitäten"
+      },
+      "examples": [
+        {
+          "text": "Die Qualität ist ausgezeichnet.",
+          "fr": "La qualité est excellente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.garantie",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "die Garantie",
+      "fr": "garantie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Garantien"
+      },
+      "examples": [
+        {
+          "text": "Auf das Gerät gibt es zwei Jahre Garantie.",
+          "fr": "L’appareil a deux ans de garantie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.reklamation",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "die Reklamation",
+      "fr": "réclamation (produit défectueux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Reklamationen"
+      },
+      "examples": [
+        {
+          "text": "Ich möchte eine Reklamation einreichen.",
+          "fr": "Je voudrais déposer une réclamation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.umtausch",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "der Umtausch",
+      "fr": "échange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Umtausche"
+      },
+      "examples": [
+        {
+          "text": "Ein Umtausch ist nur mit Kassenbon möglich.",
+          "fr": "Un échange n’est possible qu’avec le ticket de caisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.kassenbon",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "der Kassenbon",
+      "fr": "ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Kassenbons"
+      },
+      "examples": [
+        {
+          "text": "Bitte heben Sie den Kassenbon auf.",
+          "fr": "Veuillez conserver le ticket de caisse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.schlussverkauf",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "der Schlussverkauf",
+      "fr": "soldes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "die Schlussverkäufe"
+      },
+      "examples": [
+        {
+          "text": "Im Schlussverkauf sind die Preise niedrig.",
+          "fr": "Pendant les soldes, les prix sont bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.onlinehandel",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "der Onlinehandel",
+      "fr": "commerce en ligne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Der Onlinehandel wächst jedes Jahr.",
+          "fr": "Le commerce en ligne croît chaque année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.lieferung",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "die Lieferung",
+      "fr": "livraison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "die Lieferungen"
+      },
+      "examples": [
+        {
+          "text": "Die Lieferung dauert drei Tage.",
+          "fr": "La livraison prend trois jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.umtauschen",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "umtauschen",
+      "fr": "échanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tausche um",
+        "pres3sg": "tauscht um",
+        "pres2sg": "tauschst um",
+        "partizip": "umgetauscht"
+      },
+      "examples": [
+        {
+          "text": "Kann ich die Hose umtauschen?",
+          "fr": "Puis-je échanger le pantalon ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.liefern",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "liefern",
+      "fr": "livrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "liefere",
+        "pres3sg": "liefert",
+        "pres2sg": "lieferst",
+        "partizip": "geliefert"
+      },
+      "examples": [
+        {
+          "text": "Wir liefern kostenlos nach Hause.",
+          "fr": "Nous livrons gratuitement à domicile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.zurueckgeben",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "zurückgeben",
+      "fr": "rendre, restituer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gebe zurück",
+        "pres3sg": "gibt zurück",
+        "pres2sg": "gibst zurück",
+        "partizip": "zurückgegeben"
+      },
+      "examples": [
+        {
+          "text": "Ich gebe das Buch in den Laden zurück.",
+          "fr": "Je rends le livre au magasin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.sich-lohnen",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "sich lohnen",
+      "fr": "valoir la peine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lohne mich",
+        "pres3sg": "lohnt sich",
+        "pres2sg": "lohnst dich",
+        "partizip": "gelohnt"
+      },
+      "examples": [
+        {
+          "text": "Der Kauf lohnt sich nicht.",
+          "fr": "L’achat n’en vaut pas la peine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.defekt",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "defekt",
+      "fr": "défectueux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Gerät ist defekt.",
+          "fr": "L’appareil est défectueux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.gebraucht",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "gebraucht",
+      "fr": "d’occasion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Das Auto ist gebraucht.",
+          "fr": "La voiture est d’occasion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.reduziert",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "reduziert",
+      "fr": "soldé, réduit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Jacke ist reduziert.",
+          "fr": "La veste est soldée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.de.konsum.hochwertig",
+      "level": "B2",
+      "tags": [
+        "theme:konsum"
+      ],
+      "text": "hochwertig",
+      "fr": "de haute qualité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Die Verarbeitung ist sehr hochwertig.",
+          "fr": "La finition est de très haute qualité."
+        }
+      ]
+    }
+  ]
+}
