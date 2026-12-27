@@ -23,16 +23,22 @@
       message = t('signalement.copieEchec')
     }
   }
+  // Écouteur en capture : tant que la feuille est ouverte, les raccourcis clavier de l'exercice derrière ne reçoivent rien
+  // (Entrée ne fait pas avancer l'exercice, Échap ne ouvre pas « quitter »).
   function onKey(e: KeyboardEvent) {
-    if (e.key === 'Escape' && signalements.ouvert) { e.stopPropagation(); fermer() }
+    if (!signalements.ouvert) return
+    e.stopPropagation()
+    if (e.key === 'Escape') fermer()
   }
+  /** Le focus entre dans la feuille à l'ouverture. */
+  function focus(node: HTMLElement) { node.querySelector<HTMLElement>('button, a')?.focus({ preventScroll: true }) }
 </script>
 
-<svelte:window onkeydown={onKey} />
+<svelte:window onkeydowncapture={onKey} />
 
 {#if signalements.ouvert}
   <div class="scrim" role="presentation" onclick={fermer}></div>
-  <div class="sheet" role="dialog" aria-modal="true" aria-label={t('signalement.titre')}>
+  <div class="sheet" role="dialog" aria-modal="true" aria-label={t('signalement.titre')} use:focus>
     {#if signalements.envoye}
       <h2>{t('signalement.merci')}</h2>
       <p class="aide">{t('signalement.mercie')}</p>

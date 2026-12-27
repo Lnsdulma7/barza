@@ -33,6 +33,9 @@ export interface Signalement extends Contexte {
 
 export const MAX_SIGNALEMENTS = 200
 const MAX_NOTE = 500
+/** Un mailto trop long est refusé par certains clients : les textes de l'exercice sont rognés. */
+const MAX_TEXTE = 200
+const rogner = (v?: string) => (v && v.length > MAX_TEXTE ? v.slice(0, MAX_TEXTE) + '…' : v)
 
 /** Ajoute un signalement en tête de liste ; les plus anciens sortent au-delà du plafond. */
 export function ajouter(liste: readonly Signalement[], s: Signalement): Signalement[] {
@@ -45,7 +48,7 @@ export function retirer(liste: readonly Signalement[], id: string): Signalement[
 
 export function creer(ctx: Contexte, motif: Motif, note: string, meta: { langue: string; interface: string; version: string }, now = new Date()): Signalement {
   const n = note.trim().slice(0, MAX_NOTE)
-  return { ...ctx, id: crypto.randomUUID(), date: now.toISOString(), motif, note: n || undefined, ...meta }
+  return { ...ctx, prompt: rogner(ctx.prompt), attendu: rogner(ctx.attendu), donnee: rogner(ctx.donnee), id: crypto.randomUUID(), date: now.toISOString(), motif, note: n || undefined, ...meta }
 }
 
 /** Texte du message, lisible par une personne et par Claude. Les champs vides sont omis. */
@@ -81,7 +84,7 @@ const CLE = 'barza.signalements'
 export function lire(): Signalement[] {
   try {
     const v = JSON.parse(localStorage.getItem(CLE) ?? '[]')
-    return Array.isArray(v) ? v : []
+    return Array.isArray(v) ? v.filter((x) => x && typeof x.id === 'string' && (MOTIFS as readonly string[]).includes(x.motif)) : []
   } catch {
     return []
   }
