@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.39 — 2026-12-27 — Allemand B2 : meubles, plein air, train, courses
+
+- Allemand B2 lot 14 : 4 packs (meubles et outils, plein air, train, courses), 72 entrées.
+
 ## 0.285.38 — 2026-12-27 — Monde italien : voyage, quête et 96 dessins
 
 - Monde italien (masqué) : voyage en 8 étapes (Bergame, Dolomites, Urbania, Rome, Naples, Sardaigne, Catane, Messine), 6 alliés, quête de 16 boss et 96 dessins exportés des maquettes figées par Léo. Répliques en italien niveau A2, relues par un relecteur indépendant (non natif) ; corrections appliquées.
