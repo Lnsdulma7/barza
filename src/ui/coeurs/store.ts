@@ -54,4 +54,10 @@ if (BOOT_TARGET_LANG === 'es' && ICONS.pimenton) {
   ICONS.coffre = ICONS['es-coffre']
   ICONS['coffre-ouvert'] = ICONS['es-coffre-ouvert']
 }
+// Monde allemand : le pot de raifort prend la place du piment.
+if (BOOT_TARGET_LANG === 'de' && ICONS.raifort) {
+  ICONS.ardei = ICONS.raifort
+  ICONS.coffre = ICONS['de-coffre']
+  ICONS['coffre-ouvert'] = ICONS['de-coffre-ouvert']
+}
 export const objetIcon = (id: string) => ICONS[id]

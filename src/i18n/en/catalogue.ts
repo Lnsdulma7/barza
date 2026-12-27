@@ -30,6 +30,12 @@ export const catalogue = {
   accEventail: { nom: 'Folding fan', desc: 'A striped folding fan, like the lady of the Tarasca in Granada.' },
   accChurros: { nom: 'Cone of churros', desc: 'A cone of hot churros, like at Carmen’s in Madrid.' },
   accGuitare: { nom: 'Little guitar', desc: 'A little guitar, like Lola’s in Granada.' },
+  accGrelots: { nom: 'Jester’s bell cap', desc: 'A two-horned cap with bells, like Till Eulenspiegel in Brunswick.' },
+  accChapeauplume: { nom: 'Feathered hat', desc: 'A red hat with a green feather, like the Pied Piper of Hamelin.' },
+  accCasquevelo: { nom: 'Bike helmet', desc: 'A yellow bike helmet, like Greta’s in Bremen.' },
+  accBretzel: { nom: 'Pretzel', desc: 'A golden salted pretzel, like Emre’s in Hamelin.' },
+  accCoucou: { nom: 'Cuckoo clock', desc: 'A little cuckoo clock, as in the Black Forest.' },
+  accOreiller: { nom: 'Frau Holle’s pillow', desc: 'A fluffy pillow: shake it and it snows.' },
   accSpice: { nom: 'Wheat crown', desc: 'A crown of wheat ears, as at harvest.' },
   gel: { nom: 'Streak freeze', desc: 'Protects your streak on a day you can’t play, after the freezes you earned. Only one bought in reserve.' },
   suffixeTenue: 'Visible in every scene.',
@@ -95,6 +101,12 @@ export const accessoires = {
   eventail: { nom: 'Folding fan', avec: 'a fan' },
   churros: { nom: 'Cone of churros', avec: 'churros' },
   guitare: { nom: 'Little guitar', avec: 'a guitar' },
+  grelots: { nom: 'Jester’s bell cap', avec: 'a bell cap' },
+  chapeauplume: { nom: 'Feathered hat', avec: 'a feathered hat' },
+  casquevelo: { nom: 'Bike helmet', avec: 'a bike helmet' },
+  bretzel: { nom: 'Pretzel', avec: 'a pretzel' },
+  coucou: { nom: 'Cuckoo clock', avec: 'a cuckoo clock' },
+  oreiller: { nom: 'Frau Holle’s pillow', avec: 'a pillow' },
 }
 
 export const objets = {
@@ -108,6 +120,7 @@ export const objets = {
   sablier: { nom: 'Hourglass', court: 'A timer per question (9 s for multiple choice, 22 s for typing). Time out = mistake.', effet: 'A timer per question (9 s for multiple choice, 22 s for typing). Time out = mistake. +50% XP.' },
   ardei: { nom: 'Ardei iute', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   pimenton: { nom: 'Pimentón tin', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
+  raifort: { nom: 'Horseradish jar', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   moutarde: { nom: 'Mustard pot', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   clochette: { nom: 'Little bell', court: 'Voice only: the {cible} word isn’t written.', effet: 'Voice only: the {cible} word isn’t written. +30% XP.' },
   aiguille: { nom: 'Needle', court: 'Diacritics required: “almost right” counts wrong.', effet: 'Diacritics required: “almost right” counts wrong. +30% XP.' },

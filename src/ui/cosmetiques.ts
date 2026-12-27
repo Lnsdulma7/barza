@@ -22,6 +22,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   eventail: lazyFields({}, { nom: () => msg('accessoires.eventail.nom'), avec: () => msg('accessoires.eventail.avec') }),
   churros: lazyFields({}, { nom: () => msg('accessoires.churros.nom'), avec: () => msg('accessoires.churros.avec') }),
   guitare: lazyFields({}, { nom: () => msg('accessoires.guitare.nom'), avec: () => msg('accessoires.guitare.avec') }),
+  grelots: lazyFields({}, { nom: () => msg('accessoires.grelots.nom'), avec: () => msg('accessoires.grelots.avec') }),
+  chapeauplume: lazyFields({}, { nom: () => msg('accessoires.chapeauplume.nom'), avec: () => msg('accessoires.chapeauplume.avec') }),
+  casquevelo: lazyFields({}, { nom: () => msg('accessoires.casquevelo.nom'), avec: () => msg('accessoires.casquevelo.avec') }),
+  bretzel: lazyFields({}, { nom: () => msg('accessoires.bretzel.nom'), avec: () => msg('accessoires.bretzel.avec') }),
+  coucou: lazyFields({}, { nom: () => msg('accessoires.coucou.nom'), avec: () => msg('accessoires.coucou.avec') }),
+  oreiller: lazyFields({}, { nom: () => msg('accessoires.oreiller.nom'), avec: () => msg('accessoires.oreiller.avec') }),
+  // Monde allemand : bonnet à grelots, chapeau à plume, casque de vélo, bretzel, pendule à coucou, oreiller.
   // Monde espagnol : haut-de-forme, txapela, suroît, éventail, churros, guitare.
   // Monde britannique : casquette, bonnet, houx, couronne de chêne, tasse de thé, marron (boutique anglaise).
 }
