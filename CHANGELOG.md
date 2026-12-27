@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.11 — 2026-12-27 — Allemand C2 : adjectifs soutenus
+
+- Allemand : 57 adjectifs C2 (jugement, caractère, argumentation). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.10 — 2026-12-27 — Allemand C2 : noms abstraits
 
 - Allemand : 59 noms C2 (rhétorique, société, littérature, usages). Relecture indépendante (agent relecteur, non natif).
