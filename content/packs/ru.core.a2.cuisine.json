@@ -1,0 +1,838 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ru",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ru.core.a2.cuisine",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Cuisine et repas"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:cuisine"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : vocabulaire A2 (russe standard), sans leçon."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-27",
+        "note": "Relecture indépendante (2 relecteurs + rétro-traduction à l’aveugle, non natifs) : corrections appliquées (traductions, exemples, doublons)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.retsept",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "рецепт",
+      "fr": "recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это бабушкин рецепт.",
+          "fr": "C'est la recette de grand-mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.ingredient",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "ингредиент",
+      "fr": "ingrédient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Какие нужны ингредиенты?",
+          "fr": "Quels ingrédients faut-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.muka",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "мука",
+      "fr": "farine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Для блинов нужна мука.",
+          "fr": "Pour les blinis, il faut de la farine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.testo",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "тесто",
+      "fr": "pâte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Тесто должно отдохнуть.",
+          "fr": "La pâte doit reposer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.dukhovka",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "духовка",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Пирог стоит в духовке.",
+          "fr": "La tarte est dans le four."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.plita",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "плита",
+      "fr": "cuisinière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Суп стоит на плите.",
+          "fr": "La soupe est sur la cuisinière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.miska",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "миска",
+      "fr": "bol, saladier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Положи салат в миску.",
+          "fr": "Mets la salade dans le bol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.podnos",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "поднос",
+      "fr": "plateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Официант несёт поднос.",
+          "fr": "Le serveur porte un plateau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.spetsii",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "специи",
+      "fr": "épices",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Я люблю острые специи.",
+          "fr": "J'aime les épices fortes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.perets",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "перец",
+      "fr": "poivre (ou poivron)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Добавь немного перца.",
+          "fr": "Ajoute un peu de poivre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.uksus",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "уксус",
+      "fr": "vinaigre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "В салат нужен уксус.",
+          "fr": "Il faut du vinaigre dans la salade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.med",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "мёд",
+      "fr": "miel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "ins": "мёдом"
+      },
+      "examples": [
+        {
+          "text": "Я пью чай с мёдом.",
+          "fr": "Je bois du thé au miel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.varene",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "варенье",
+      "fr": "confiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Бабушка варит варенье.",
+          "fr": "Grand-mère fait de la confiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.pirog",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "пирог",
+      "fr": "tourte, tarte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Мама печёт пирог.",
+          "fr": "Maman fait cuire une tarte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.tort",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "торт",
+      "fr": "gâteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Это торт на день рождения.",
+          "fr": "C'est le gâteau d'anniversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.pechene",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "печенье",
+      "fr": "biscuits",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "К чаю есть печенье.",
+          "fr": "Il y a des biscuits avec le thé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.smetana",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "сметана",
+      "fr": "crème aigre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Борщ со сметаной вкуснее.",
+          "fr": "Le bortsch est meilleur avec de la crème aigre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.tvorog",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "творог",
+      "fr": "fromage blanc",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "На завтрак я ем творог.",
+          "fr": "Au petit-déjeuner, je mange du fromage blanc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.griby",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "грибы",
+      "fr": "champignons",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Мы собираем грибы в лесу.",
+          "fr": "Nous ramassons des champignons dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.kapusta",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "капуста",
+      "fr": "chou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Для щей нужна капуста.",
+          "fr": "Pour la soupe aux choux, il faut du chou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.morkov",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "морковь",
+      "fr": "carotte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Я режу морковь.",
+          "fr": "Je coupe des carottes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.luk",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "лук",
+      "fr": "oignon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "лука"
+      },
+      "examples": [
+        {
+          "text": "От лука я плачу.",
+          "fr": "L'oignon me fait pleurer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.chesnok",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "чеснок",
+      "fr": "ail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "В соус нужен чеснок.",
+          "fr": "Il faut de l'ail dans la sauce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.yagoda",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "ягода",
+      "fr": "baie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Летом мы собираем ягоды.",
+          "fr": "En été, nous cueillons des baies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.klubnika",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "клубника",
+      "fr": "fraise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Клубника сладкая.",
+          "fr": "La fraise est sucrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.apelsin",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "апельсин",
+      "fr": "orange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Я ем апельсин.",
+          "fr": "Je mange une orange."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.rezat",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "резать",
+      "fr": "couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "режу"
+      },
+      "examples": [
+        {
+          "text": "Я режу хлеб.",
+          "fr": "Je coupe du pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.zharit",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "жарить",
+      "fr": "faire frire, rôtir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "жарю"
+      },
+      "examples": [
+        {
+          "text": "Я жарю картошку.",
+          "fr": "Je fais frire des pommes de terre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.varit",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "варить",
+      "fr": "faire bouillir, cuire à l'eau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "варю"
+      },
+      "examples": [
+        {
+          "text": "Я варю суп.",
+          "fr": "Je fais cuire une soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.pech",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "печь",
+      "fr": "faire cuire au four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пеку",
+        "s3": "печёт"
+      },
+      "examples": [
+        {
+          "text": "Я пеку пирог.",
+          "fr": "Je fais cuire une tarte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.meshat",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "мешать",
+      "fr": "mélanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "мешаю"
+      },
+      "examples": [
+        {
+          "text": "Я мешаю суп ложкой.",
+          "fr": "Je remue la soupe avec une cuillère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.probovat",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "пробовать",
+      "fr": "goûter, essayer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "пробую"
+      },
+      "examples": [
+        {
+          "text": "Я пробую суп.",
+          "fr": "Je goûte la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.nakryvat",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "накрывать",
+      "fr": "mettre (la table)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "накрываю"
+      },
+      "examples": [
+        {
+          "text": "Я накрываю на стол.",
+          "fr": "Je mets la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.svezhiy",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "свежий",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "свежая"
+      },
+      "examples": [
+        {
+          "text": "Хлеб свежий.",
+          "fr": "Le pain est frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.ostryy",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "острый",
+      "fr": "piquant, tranchant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "острая"
+      },
+      "examples": [
+        {
+          "text": "Суп очень острый.",
+          "fr": "La soupe est très piquante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.zhirnyy",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "жирный",
+      "fr": "gras",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "жирная"
+      },
+      "examples": [
+        {
+          "text": "Мясо слишком жирное.",
+          "fr": "La viande est trop grasse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ru.cuisine.sytnyy",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine"
+      ],
+      "text": "сытный",
+      "fr": "copieux, nourrissant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "сытная"
+      },
+      "examples": [
+        {
+          "text": "Это сытный обед.",
+          "fr": "C'est un déjeuner copieux."
+        }
+      ]
+    }
+  ]
+}
