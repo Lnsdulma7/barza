@@ -4,38 +4,78 @@
   "reviewedAt": "2026-12-09",
   "skills": {
     "vocab-quotidien": {
-      "fr": "Vocabulaire du quotidien (famille, marché, transports)"
+      "fr": "Vocabulaire du quotidien (famille, marché, transports)",
+      "ru": "Повседневная лексика (семья, рынок, транспорт)",
+      "it": "Vocabolario quotidiano (famiglia, mercato, trasporti)",
+      "de": "Alltagswortschatz (Familie, Markt, Verkehrsmittel)",
+      "es": "Vocabulario cotidiano (familia, mercado, transporte)"
     },
     "expressions": {
-      "fr": "Expressions toutes faites"
+      "fr": "Expressions toutes faites",
+      "ru": "Готовые выражения",
+      "it": "Espressioni idiomatiche",
+      "de": "Feste Redewendungen",
+      "es": "Expresiones hechas"
     },
     "articles": {
-      "fr": "Articles, accords et nombres"
+      "fr": "Articles, accords et nombres",
+      "ru": "Артикли, согласование и числительные",
+      "it": "Articoli, accordi e numeri",
+      "de": "Artikel, Kongruenz und Zahlen",
+      "es": "Artículos, concordancia y números"
     },
     "genitif-datif": {
-      "fr": "Génitif-datif (al, a, ai, ale ; -ului, -ei)"
+      "fr": "Génitif-datif (al, a, ai, ale ; -ului, -ei)",
+      "ru": "Генитив-датив (al, a, ai, ale; -ului, -ei)",
+      "it": "Genitivo-dativo (al, a, ai, ale; -ului, -ei)",
+      "de": "Genitiv-Dativ (al, a, ai, ale; -ului, -ei)",
+      "es": "Genitivo-dativo (al, a, ai, ale; -ului, -ei)"
     },
     "pronoms": {
-      "fr": "Pronoms clitiques et relatifs (îl, căreia…)"
+      "fr": "Pronoms clitiques et relatifs (îl, căreia…)",
+      "ru": "Клитические и относительные местоимения (îl, căreia…)",
+      "it": "Pronomi clitici e relativi (îl, căreia…)",
+      "de": "Klitische Pronomen und Relativpronomen (îl, căreia…)",
+      "es": "Pronombres clíticos y relativos (îl, căreia…)"
     },
     "temps-courants": {
-      "fr": "Présent, passé composé et futur"
+      "fr": "Présent, passé composé et futur",
+      "ru": "Настоящее время, перфект и будущее время",
+      "it": "Presente, passato composto e futuro",
+      "de": "Präsens, Perfekt und Futur",
+      "es": "Presente, pretérito compuesto y futuro"
     },
     "modes": {
-      "fr": "Subjonctif, conditionnel et imparfait"
+      "fr": "Subjonctif, conditionnel et imparfait",
+      "ru": "Конъюнктив, условное наклонение и имперфект",
+      "it": "Congiuntivo, condizionale e imperfetto",
+      "de": "Konjunktiv, Konditional und Imperfekt",
+      "es": "Subjuntivo, condicional e imperfecto"
     },
     "nuances-c1": {
-      "fr": "Nuances avancées (niveau C1)"
+      "fr": "Nuances avancées (niveau C1)",
+      "ru": "Тонкости для продвинутых (уровень C1)",
+      "it": "Sfumature avanzate (livello C1)",
+      "de": "Feinheiten für Fortgeschrittene (Niveau C1)",
+      "es": "Matices avanzados (nivel C1)"
     },
     "ecoute": {
-      "fr": "Compréhension orale"
+      "fr": "Compréhension orale",
+      "ru": "Понимание на слух",
+      "it": "Comprensione orale",
+      "de": "Hörverstehen",
+      "es": "Comprensión auditiva"
     }
   },
   "blocks": [
     {
       "id": "vocab",
       "title": {
-        "fr": "Vocabulaire"
+        "fr": "Vocabulaire",
+        "ru": "Лексика",
+        "it": "Vocabolario",
+        "de": "Wortschatz",
+        "es": "Vocabulario"
       },
       "questions": [
         {
@@ -47,6 +87,10 @@
           ],
           "instruction": {
             "fr": "Que veut dire le mot en gras ?",
+            "ru": "Что значит выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
             "en": "What does the word in bold mean?"
           },
           "ro": "**Soacra** mea gătește foarte bine.",
@@ -61,6 +105,30 @@
             "sister-in-law",
             "female cousin",
             "godmother"
+          ],
+          "answerRu": "свекровь или теща (мать супруга или супруги)",
+          "distractorsRu": [
+            "золовка",
+            "двоюродная сестра",
+            "крёстная"
+          ],
+          "answerIt": "la suocera (madre del coniuge)",
+          "distractorsIt": [
+            "la cognata",
+            "la cugina",
+            "la madrina"
+          ],
+          "answerDe": "die Schwiegermutter (Mutter des Ehepartners)",
+          "distractorsDe": [
+            "die Schwägerin",
+            "die Cousine",
+            "die Patentante"
+          ],
+          "answerEs": "la suegra",
+          "distractorsEs": [
+            "la cuñada",
+            "la prima",
+            "la madrina"
           ]
         },
         {
@@ -72,6 +140,10 @@
           ],
           "instruction": {
             "fr": "Que veut dire le mot en gras ?",
+            "ru": "Что значит выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
             "en": "What does the word in bold mean?"
           },
           "ro": "Cât costă un kilogram de **roșii**?",
@@ -86,6 +158,30 @@
             "potatoes",
             "cherries",
             "peppers"
+          ],
+          "answerRu": "помидоры",
+          "distractorsRu": [
+            "картофель",
+            "вишня",
+            "перцы"
+          ],
+          "answerIt": "pomodori",
+          "distractorsIt": [
+            "patate",
+            "ciliegie",
+            "peperoni"
+          ],
+          "answerDe": "Tomaten",
+          "distractorsDe": [
+            "Kartoffeln",
+            "Kirschen",
+            "Paprika"
+          ],
+          "answerEs": "tomates",
+          "distractorsEs": [
+            "papas",
+            "cerezas",
+            "pimientos"
           ]
         },
         {
@@ -97,6 +193,10 @@
           ],
           "instruction": {
             "fr": "Que veut dire le mot en gras ?",
+            "ru": "Что значит выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
             "en": "What does the word in bold mean?"
           },
           "ro": "Am **pierdut** autobuzul și am venit pe jos.",
@@ -111,6 +211,30 @@
             "taken",
             "waited for",
             "found"
+          ],
+          "answerRu": "упустил",
+          "distractorsRu": [
+            "сел",
+            "ждал",
+            "нашёл"
+          ],
+          "answerIt": "perso",
+          "distractorsIt": [
+            "preso",
+            "aspettato",
+            "trovato"
+          ],
+          "answerDe": "verpasst",
+          "distractorsDe": [
+            "genommen",
+            "gewartet",
+            "gefunden"
+          ],
+          "answerEs": "perdido",
+          "distractorsEs": [
+            "tomado",
+            "esperado",
+            "encontrado"
           ]
         },
         {
@@ -119,6 +243,10 @@
           "skill": "expressions",
           "instruction": {
             "fr": "Que veut dire cette expression ?",
+            "ru": "Что значит это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet dieser Ausdruck?",
+            "es": "¿Qué significa esta expresión?",
             "en": "What does this expression mean?"
           },
           "ro": "Nu-mi vine să cred!",
@@ -133,6 +261,30 @@
             "I don't want to come!",
             "He doesn't believe me!",
             "I don't think he is coming!"
+          ],
+          "answerRu": "Я не могу в это поверить!",
+          "distractorsRu": [
+            "Мне не хочется приходить!",
+            "Он мне не верит!",
+            "Не думаю, что он придёт!"
+          ],
+          "answerIt": "Non riesco a crederci!",
+          "distractorsIt": [
+            "Non ho voglia di venire!",
+            "Non mi crede!",
+            "Non credo che venga!"
+          ],
+          "answerDe": "Ich kann es nicht glauben!",
+          "distractorsDe": [
+            "Ich will nicht kommen!",
+            "Er glaubt mir nicht!",
+            "Ich glaube nicht, dass er kommt!"
+          ],
+          "answerEs": "¡No puedo creerlo!",
+          "distractorsEs": [
+            "¡No quiero venir!",
+            "¡No me cree!",
+            "¡No creo que venga!"
           ]
         },
         {
@@ -144,6 +296,10 @@
           ],
           "instruction": {
             "fr": "Que veut dire la phrase ?",
+            "ru": "Что значит это предложение?",
+            "it": "Che cosa significa la frase?",
+            "de": "Was bedeutet der Satz?",
+            "es": "¿Qué significa la frase?",
             "en": "What does the sentence mean?"
           },
           "ro": "S-a supărat pe mine.",
@@ -158,6 +314,30 @@
             "He made fun of me.",
             "He counted on me.",
             "He leaned on me."
+          ],
+          "answerRu": "Он на меня рассердился.",
+          "distractorsRu": [
+            "Он надо мной посмеялся.",
+            "Он на меня рассчитывал.",
+            "Он на меня опирался."
+          ],
+          "answerIt": "Si è arrabbiato con me.",
+          "distractorsIt": [
+            "Mi ha preso in giro.",
+            "Ha contato su di me.",
+            "Si è appoggiato a me."
+          ],
+          "answerDe": "Er ist sauer auf mich.",
+          "distractorsDe": [
+            "Er hat sich über mich lustig gemacht.",
+            "Er hat sich auf mich verlassen.",
+            "Er hat sich an mich gelehnt."
+          ],
+          "answerEs": "Se enfadó conmigo.",
+          "distractorsEs": [
+            "Se burló de mí.",
+            "Contó conmigo.",
+            "Se apoyó en mí."
           ]
         },
         {
@@ -169,6 +349,10 @@
           ],
           "instruction": {
             "fr": "Que veut dire le mot en gras ?",
+            "ru": "Что значит выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
             "en": "What does the word in bold mean?"
           },
           "ro": "Nu-ți face griji, mă **descurc**.",
@@ -183,6 +367,30 @@
             "I'm hurrying",
             "I'm losing heart",
             "I'm resting"
+          ],
+          "answerRu": "я справляюсь",
+          "distractorsRu": [
+            "я спешу",
+            "я падаю духом",
+            "я отдыхаю"
+          ],
+          "answerIt": "me la cavo",
+          "distractorsIt": [
+            "mi sbrigo",
+            "mi scoraggio",
+            "mi riposo"
+          ],
+          "answerDe": "ich komme zurecht",
+          "distractorsDe": [
+            "ich beeile mich",
+            "ich verliere den Mut",
+            "ich ruhe mich aus"
+          ],
+          "answerEs": "me las arreglo",
+          "distractorsEs": [
+            "me doy prisa",
+            "me desanimo",
+            "descanso"
           ]
         },
         {
@@ -191,6 +399,10 @@
           "skill": "nuances-c1",
           "instruction": {
             "fr": "Que veut dire l'expression en gras ?",
+            "ru": "Что значит выделенное выражение?",
+            "it": "Che cosa significa l'espressione in grassetto?",
+            "de": "Was bedeutet der fett gedruckte Ausdruck?",
+            "es": "¿Qué significa la expresión en negrita?",
             "en": "What does the expression in bold mean?"
           },
           "ro": "Toată ziua **taie frunze la câini**.",
@@ -205,6 +417,30 @@
             "he talks nonsense all day",
             "he works in the garden all day",
             "he nitpicks all day"
+          ],
+          "answerRu": "он целыми днями бездельничает",
+          "distractorsRu": [
+            "он целыми днями болтает глупости",
+            "он целыми днями работает в саду",
+            "он целыми днями придирается к мелочам"
+          ],
+          "answerIt": "non fa niente tutto il giorno",
+          "distractorsIt": [
+            "dice sciocchezze tutto il giorno",
+            "lavora in giardino tutto il giorno",
+            "cerca il pelo nell'uovo tutto il giorno"
+          ],
+          "answerDe": "er tut den ganzen Tag nichts",
+          "distractorsDe": [
+            "er redet den ganzen Tag Unsinn",
+            "er arbeitet den ganzen Tag im Garten",
+            "er sucht den ganzen Tag das Haar in der Suppe"
+          ],
+          "answerEs": "no hace nada en todo el día",
+          "distractorsEs": [
+            "dice tonterías todo el día",
+            "trabaja en el jardín todo el día",
+            "se pasa el día buscándole tres pies al gato"
           ]
         }
       ]
@@ -212,7 +448,11 @@
     {
       "id": "grammaire",
       "title": {
-        "fr": "Grammaire"
+        "fr": "Grammaire",
+        "ru": "Грамматика",
+        "it": "Grammatica",
+        "de": "Grammatik",
+        "es": "Gramática"
       },
       "questions": [
         {
@@ -224,10 +464,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "____ meu are cinci ani.",
           "fr": "Mon enfant a cinq ans.",
+          "ru": "Моему ребёнку пять лет.",
+          "it": "Mio figlio ha cinque anni.",
+          "de": "Mein Kind ist fünf Jahre alt.",
+          "es": "Mi hijo tiene cinco años.",
           "answer": "Copilul",
           "distractors": [
             "Copil",
@@ -236,6 +484,30 @@
           ],
           "answerEn": "Copilul",
           "distractorsEn": [
+            "Copil",
+            "Un copil",
+            "Copilului"
+          ],
+          "answerRu": "Copilul",
+          "distractorsRu": [
+            "Copil",
+            "Un copil",
+            "Copilului"
+          ],
+          "answerIt": "Copilul",
+          "distractorsIt": [
+            "Copil",
+            "Un copil",
+            "Copilului"
+          ],
+          "answerDe": "Copilul",
+          "distractorsDe": [
+            "Copil",
+            "Un copil",
+            "Copilului"
+          ],
+          "answerEs": "Copilul",
+          "distractorsEs": [
             "Copil",
             "Un copil",
             "Copilului"
@@ -251,10 +523,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Am ____ surori.",
           "fr": "J'ai deux sœurs.",
+          "ru": "У меня две сестры.",
+          "it": "Ho due sorelle.",
+          "de": "Ich habe zwei Schwestern.",
+          "es": "Tengo dos hermanas.",
           "answer": "două",
           "distractors": [
             "doi",
@@ -263,6 +543,30 @@
           ],
           "answerEn": "două",
           "distractorsEn": [
+            "doi",
+            "a doua",
+            "al doilea"
+          ],
+          "answerRu": "două",
+          "distractorsRu": [
+            "doi",
+            "a doua",
+            "al doilea"
+          ],
+          "answerIt": "două",
+          "distractorsIt": [
+            "doi",
+            "a doua",
+            "al doilea"
+          ],
+          "answerDe": "două",
+          "distractorsDe": [
+            "doi",
+            "a doua",
+            "al doilea"
+          ],
+          "answerEs": "două",
+          "distractorsEs": [
             "doi",
             "a doua",
             "al doilea"
@@ -279,10 +583,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Casa ____ mei este în Orhei.",
           "fr": "La maison de mes parents est à Orhei.",
+          "ru": "Дом моих родителей находится в Орхее.",
+          "it": "La casa dei miei genitori è a Orhei.",
+          "de": "Das Haus meiner Eltern ist in Orhei.",
+          "es": "La casa de mis padres está en Orhei.",
           "answer": "părinților",
           "distractors": [
             "părinții",
@@ -291,6 +603,30 @@
           ],
           "answerEn": "părinților",
           "distractorsEn": [
+            "părinții",
+            "părinți",
+            "de părinții"
+          ],
+          "answerRu": "părinților",
+          "distractorsRu": [
+            "părinții",
+            "părinți",
+            "de părinții"
+          ],
+          "answerIt": "părinților",
+          "distractorsIt": [
+            "părinții",
+            "părinți",
+            "de părinții"
+          ],
+          "answerDe": "părinților",
+          "distractorsDe": [
+            "părinții",
+            "părinți",
+            "de părinții"
+          ],
+          "answerEs": "părinților",
+          "distractorsEs": [
             "părinții",
             "părinți",
             "de părinții"
@@ -306,10 +642,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Ea este o prietenă ____ mamei mele.",
           "fr": "C'est une amie de ma mère.",
+          "ru": "Она подруга моей мамы.",
+          "it": "È un'amica di mia madre.",
+          "de": "Sie ist eine Freundin meiner Mutter.",
+          "es": "Es una amiga de mi madre.",
           "answer": "a",
           "distractors": [
             "al",
@@ -322,6 +666,30 @@
             "ai",
             "ale"
           ],
+          "answerRu": "a",
+          "distractorsRu": [
+            "al",
+            "ai",
+            "ale"
+          ],
+          "answerIt": "a",
+          "distractorsIt": [
+            "al",
+            "ai",
+            "ale"
+          ],
+          "answerDe": "a",
+          "distractorsDe": [
+            "al",
+            "ai",
+            "ale"
+          ],
+          "answerEs": "a",
+          "distractorsEs": [
+            "al",
+            "ai",
+            "ale"
+          ],
           "en": "She is a friend of my mother's."
         },
         {
@@ -330,10 +698,18 @@
           "skill": "pronoms",
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Pe Ion ____ văd mâine.",
           "fr": "Ion, je le vois demain.",
+          "ru": "Ион, я увижу его завтра.",
+          "it": "Ion, lo vedo domani.",
+          "de": "Ion sehe ich morgen.",
+          "es": "A Ion lo veo mañana.",
           "answer": "îl",
           "distractors": [
             "îi",
@@ -346,6 +722,30 @@
             "o",
             "le"
           ],
+          "answerRu": "îl",
+          "distractorsRu": [
+            "îi",
+            "o",
+            "le"
+          ],
+          "answerIt": "îl",
+          "distractorsIt": [
+            "îi",
+            "o",
+            "le"
+          ],
+          "answerDe": "îl",
+          "distractorsDe": [
+            "îi",
+            "o",
+            "le"
+          ],
+          "answerEs": "îl",
+          "distractorsEs": [
+            "îi",
+            "o",
+            "le"
+          ],
           "en": "Ion, I'll see him tomorrow."
         },
         {
@@ -354,10 +754,18 @@
           "skill": "pronoms",
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Femeia ____ i-am dat florile este vecina mea.",
           "fr": "La femme à qui j'ai donné les fleurs est ma voisine.",
+          "ru": "Женщина, которой я подарил цветы, моя соседка.",
+          "it": "La donna a cui ho dato i fiori è la mia vicina.",
+          "de": "Die Frau, der ich die Blumen gegeben habe, ist meine Nachbarin.",
+          "es": "La mujer a quien le di las flores es mi vecina.",
           "answer": "căreia",
           "distractors": [
             "care",
@@ -370,6 +778,30 @@
             "căruia",
             "pe care"
           ],
+          "answerRu": "căreia",
+          "distractorsRu": [
+            "care",
+            "căruia",
+            "pe care"
+          ],
+          "answerIt": "căreia",
+          "distractorsIt": [
+            "care",
+            "căruia",
+            "pe care"
+          ],
+          "answerDe": "căreia",
+          "distractorsDe": [
+            "care",
+            "căruia",
+            "pe care"
+          ],
+          "answerEs": "căreia",
+          "distractorsEs": [
+            "care",
+            "căruia",
+            "pe care"
+          ],
           "en": "The woman I gave the flowers to is my neighbor."
         },
         {
@@ -378,10 +810,18 @@
           "skill": "nuances-c1",
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "____ oboselii, a terminat lucrarea la timp.",
           "fr": "Malgré la fatigue, il a fini le travail à temps.",
+          "ru": "Несмотря на усталость, он вовремя закончил работу.",
+          "it": "Nonostante la stanchezza, ha finito il lavoro in tempo.",
+          "de": "Trotz der Müdigkeit hat er die Arbeit rechtzeitig beendet.",
+          "es": "A pesar del cansancio, terminó el trabajo a tiempo.",
           "answer": "În ciuda",
           "distractors": [
             "Din cauza",
@@ -394,6 +834,30 @@
             "Datorită",
             "În loc de"
           ],
+          "answerRu": "În ciuda",
+          "distractorsRu": [
+            "Din cauza",
+            "Datorită",
+            "În loc de"
+          ],
+          "answerIt": "În ciuda",
+          "distractorsIt": [
+            "Din cauza",
+            "Datorită",
+            "În loc de"
+          ],
+          "answerDe": "În ciuda",
+          "distractorsDe": [
+            "Din cauza",
+            "Datorită",
+            "În loc de"
+          ],
+          "answerEs": "În ciuda",
+          "distractorsEs": [
+            "Din cauza",
+            "Datorită",
+            "În loc de"
+          ],
           "en": "Despite being tired, he finished the work on time."
         }
       ]
@@ -401,7 +865,11 @@
     {
       "id": "verbes",
       "title": {
-        "fr": "Verbes"
+        "fr": "Verbes",
+        "ru": "Глаголы",
+        "it": "Verbi",
+        "de": "Verben",
+        "es": "Verbos"
       },
       "questions": [
         {
@@ -413,10 +881,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Eu ____ la piață în fiecare sâmbătă.",
           "fr": "Je vais au marché tous les samedis.",
+          "ru": "Я хожу на рынок каждую субботу.",
+          "it": "Vado al mercato ogni sabato.",
+          "de": "Ich gehe jeden Samstag auf den Markt.",
+          "es": "Voy al mercado todos los sábados.",
           "answer": "merg",
           "distractors": [
             "merge",
@@ -425,6 +901,30 @@
           ],
           "answerEn": "merg",
           "distractorsEn": [
+            "merge",
+            "mergi",
+            "mergem"
+          ],
+          "answerRu": "merg",
+          "distractorsRu": [
+            "merge",
+            "mergi",
+            "mergem"
+          ],
+          "answerIt": "merg",
+          "distractorsIt": [
+            "merge",
+            "mergi",
+            "mergem"
+          ],
+          "answerDe": "merg",
+          "distractorsDe": [
+            "merge",
+            "mergi",
+            "mergem"
+          ],
+          "answerEs": "merg",
+          "distractorsEs": [
             "merge",
             "mergi",
             "mergem"
@@ -440,10 +940,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Ieri noi ____ la bunica.",
           "fr": "Hier, nous sommes allés chez grand-mère.",
+          "ru": "Вчера мы ходили к бабушке.",
+          "it": "Ieri siamo andati dalla nonna.",
+          "de": "Gestern waren wir bei Oma.",
+          "es": "Ayer fuimos a casa de la abuela.",
           "answer": "am fost",
           "distractors": [
             "au fost",
@@ -456,6 +964,30 @@
             "ați fost",
             "suntem"
           ],
+          "answerRu": "am fost",
+          "distractorsRu": [
+            "au fost",
+            "ați fost",
+            "suntem"
+          ],
+          "answerIt": "am fost",
+          "distractorsIt": [
+            "au fost",
+            "ați fost",
+            "suntem"
+          ],
+          "answerDe": "am fost",
+          "distractorsDe": [
+            "au fost",
+            "ați fost",
+            "suntem"
+          ],
+          "answerEs": "am fost",
+          "distractorsEs": [
+            "au fost",
+            "ați fost",
+            "suntem"
+          ],
           "en": "Yesterday we went to grandma's."
         },
         {
@@ -464,10 +996,18 @@
           "skill": "temps-courants",
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Mâine ____ ploua.",
           "fr": "Demain, il pleuvra.",
+          "ru": "Завтра пойдёт дождь.",
+          "it": "Domani pioverà.",
+          "de": "Morgen wird es regnen.",
+          "es": "Mañana lloverá.",
           "answer": "va",
           "distractors": [
             "o să",
@@ -476,6 +1016,30 @@
           ],
           "answerEn": "va",
           "distractorsEn": [
+            "o să",
+            "vor",
+            "are"
+          ],
+          "answerRu": "va",
+          "distractorsRu": [
+            "o să",
+            "vor",
+            "are"
+          ],
+          "answerIt": "va",
+          "distractorsIt": [
+            "o să",
+            "vor",
+            "are"
+          ],
+          "answerDe": "va",
+          "distractorsDe": [
+            "o să",
+            "vor",
+            "are"
+          ],
+          "answerEs": "va",
+          "distractorsEs": [
             "o să",
             "vor",
             "are"
@@ -492,10 +1056,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Mama vrea ca fratele meu să ____ medic.",
           "fr": "Ma mère veut que mon frère devienne médecin.",
+          "ru": "Мама хочет, чтобы мой брат стал врачом.",
+          "it": "Mia madre vuole che mio fratello diventi medico.",
+          "de": "Meine Mutter will, dass mein Bruder Arzt wird.",
+          "es": "Mi madre quiere que mi hermano sea médico.",
           "answer": "devină",
           "distractors": [
             "devine",
@@ -504,6 +1076,30 @@
           ],
           "answerEn": "devină",
           "distractorsEn": [
+            "devine",
+            "deveni",
+            "devenit"
+          ],
+          "answerRu": "devină",
+          "distractorsRu": [
+            "devine",
+            "deveni",
+            "devenit"
+          ],
+          "answerIt": "devină",
+          "distractorsIt": [
+            "devine",
+            "deveni",
+            "devenit"
+          ],
+          "answerDe": "devină",
+          "distractorsDe": [
+            "devine",
+            "deveni",
+            "devenit"
+          ],
+          "answerEs": "devină",
+          "distractorsEs": [
             "devine",
             "deveni",
             "devenit"
@@ -519,10 +1115,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Dacă aș avea timp, ____ mai des la voi.",
           "fr": "Si j'avais le temps, je viendrais plus souvent chez vous.",
+          "ru": "Если бы у меня было время, я бы чаще приходил к вам.",
+          "it": "Se avessi tempo, verrei più spesso da voi.",
+          "de": "Wenn ich Zeit hätte, würde ich öfter zu euch kommen.",
+          "es": "Si tuviera tiempo, iría a verlos más a menudo.",
           "answer": "aș veni",
           "distractors": [
             "voi veni",
@@ -531,6 +1135,30 @@
           ],
           "answerEn": "aș veni",
           "distractorsEn": [
+            "voi veni",
+            "am venit",
+            "vin"
+          ],
+          "answerRu": "aș veni",
+          "distractorsRu": [
+            "voi veni",
+            "am venit",
+            "vin"
+          ],
+          "answerIt": "aș veni",
+          "distractorsIt": [
+            "voi veni",
+            "am venit",
+            "vin"
+          ],
+          "answerDe": "aș veni",
+          "distractorsDe": [
+            "voi veni",
+            "am venit",
+            "vin"
+          ],
+          "answerEs": "aș veni",
+          "distractorsEs": [
             "voi veni",
             "am venit",
             "vin"
@@ -547,10 +1175,18 @@
           ],
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Când eram mici, ____ în fiecare vară la Soroca.",
           "fr": "Quand nous étions petits, nous allions chaque été à Soroca.",
+          "ru": "Когда мы были маленькими, каждое лето мы ездили в Сороки.",
+          "it": "Quando eravamo piccoli, andavamo ogni estate a Soroca.",
+          "de": "Als wir klein waren, sind wir jeden Sommer nach Soroca gefahren.",
+          "es": "Cuando éramos pequeños, íbamos cada verano a Soroca.",
           "answer": "mergeam",
           "distractors": [
             "mergem",
@@ -563,6 +1199,30 @@
             "vom merge",
             "mersesem"
           ],
+          "answerRu": "mergeam",
+          "distractorsRu": [
+            "mergem",
+            "vom merge",
+            "mersesem"
+          ],
+          "answerIt": "mergeam",
+          "distractorsIt": [
+            "mergem",
+            "vom merge",
+            "mersesem"
+          ],
+          "answerDe": "mergeam",
+          "distractorsDe": [
+            "mergem",
+            "vom merge",
+            "mersesem"
+          ],
+          "answerEs": "mergeam",
+          "distractorsEs": [
+            "mergem",
+            "vom merge",
+            "mersesem"
+          ],
           "en": "When we were little, we went to Soroca every summer."
         },
         {
@@ -571,10 +1231,18 @@
           "skill": "nuances-c1",
           "instruction": {
             "fr": "Complète la phrase",
+            "ru": "Дополни предложение",
+            "it": "Completa la frase",
+            "de": "Vervollständige den Satz",
+            "es": "Completa la frase",
             "en": "Complete the sentence"
           },
           "ro": "Ion nu răspunde la telefon. ____ dormind.",
           "fr": "Ion ne répond pas au téléphone. Il doit être en train de dormir.",
+          "ru": "Ион не отвечает на телефон. Наверное, он спит.",
+          "it": "Ion non risponde al telefono. Starà dormendo.",
+          "de": "Ion geht nicht ans Telefon. Er schläft wohl gerade.",
+          "es": "Ion no contesta el teléfono. Debe de estar durmiendo.",
           "answer": "O fi",
           "distractors": [
             "Este",
@@ -587,6 +1255,30 @@
             "A fost",
             "Era"
           ],
+          "answerRu": "O fi",
+          "distractorsRu": [
+            "Este",
+            "A fost",
+            "Era"
+          ],
+          "answerIt": "O fi",
+          "distractorsIt": [
+            "Este",
+            "A fost",
+            "Era"
+          ],
+          "answerDe": "O fi",
+          "distractorsDe": [
+            "Este",
+            "A fost",
+            "Era"
+          ],
+          "answerEs": "O fi",
+          "distractorsEs": [
+            "Este",
+            "A fost",
+            "Era"
+          ],
           "en": "Ion isn't answering the phone. He must be sleeping."
         }
       ]
@@ -594,7 +1286,11 @@
     {
       "id": "ecoute",
       "title": {
-        "fr": "Écoute"
+        "fr": "Écoute",
+        "ru": "Аудирование",
+        "it": "Ascolto",
+        "de": "Hören",
+        "es": "Escucha"
       },
       "audio": true,
       "questions": [
@@ -607,6 +1303,10 @@
           ],
           "instruction": {
             "fr": "Écoute et choisis le sens",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Hör zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
             "en": "Listen and choose the meaning"
           },
           "ro": "Mi-e foame, hai să mâncăm ceva.",
@@ -621,6 +1321,30 @@
             "I'm thirsty, let's drink something.",
             "I'm cold, let's go home.",
             "I'm tired, let's rest."
+          ],
+          "answerRu": "Я голоден, давай что-нибудь поедим.",
+          "distractorsRu": [
+            "Я хочу пить, давай что-нибудь выпьем.",
+            "Мне холодно, пойдём домой.",
+            "Я устал, пойдём отдохнём."
+          ],
+          "answerIt": "Ho fame, andiamo a mangiare qualcosa.",
+          "distractorsIt": [
+            "Ho sete, andiamo a bere qualcosa.",
+            "Ho freddo, torniamo a casa.",
+            "Sono stanco, andiamo a riposarci."
+          ],
+          "answerDe": "Ich habe Hunger, lass uns etwas essen.",
+          "distractorsDe": [
+            "Ich habe Durst, lass uns etwas trinken.",
+            "Mir ist kalt, lass uns nach Hause gehen.",
+            "Ich bin müde, lass uns ausruhen."
+          ],
+          "answerEs": "Tengo hambre, vamos a comer algo.",
+          "distractorsEs": [
+            "Tengo sed, vamos a beber algo.",
+            "Tengo frío, volvamos a casa.",
+            "Estoy cansado, vamos a descansar."
           ]
         },
         {
@@ -632,6 +1356,10 @@
           ],
           "instruction": {
             "fr": "Écoute et choisis le sens",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Hör zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
             "en": "Listen and choose the meaning"
           },
           "ro": "La ce oră pleacă autobuzul spre Chișinău?",
@@ -646,6 +1374,30 @@
             "How much is the bus to Chișinău?",
             "Where does the bus to Chișinău stop?",
             "The bus to Chișinău is late."
+          ],
+          "answerRu": "Во сколько отправляется автобус в Кишинёв?",
+          "distractorsRu": [
+            "Сколько стоит автобус в Кишинёв?",
+            "Где останавливается автобус в Кишинёв?",
+            "Автобус в Кишинёв опаздывает."
+          ],
+          "answerIt": "A che ora parte l'autobus per Chișinău?",
+          "distractorsIt": [
+            "Quanto costa l'autobus per Chișinău?",
+            "Dove si ferma l'autobus per Chișinău?",
+            "L'autobus per Chișinău è in ritardo."
+          ],
+          "answerDe": "Um wie viel Uhr fährt der Bus nach Chișinău?",
+          "distractorsDe": [
+            "Wie viel kostet der Bus nach Chișinău?",
+            "Wo hält der Bus nach Chișinău?",
+            "Der Bus nach Chișinău hat Verspätung."
+          ],
+          "answerEs": "¿A qué hora sale el autobús a Chișinău?",
+          "distractorsEs": [
+            "¿Cuánto cuesta el autobús a Chișinău?",
+            "¿Dónde para el autobús a Chișinău?",
+            "El autobús a Chișinău lleva retraso."
           ]
         },
         {
@@ -657,6 +1409,10 @@
           ],
           "instruction": {
             "fr": "Écoute et choisis le sens",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Hör zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
             "en": "Listen and choose the meaning"
           },
           "ro": "Bunica ne-a invitat la masă duminică.",
@@ -671,6 +1427,30 @@
             "We invited grandma to dinner on Sunday.",
             "Grandma invites us to dinner every Sunday.",
             "Grandma set the table on Sunday."
+          ],
+          "answerRu": "Бабушка пригласила нас на обед в воскресенье.",
+          "distractorsRu": [
+            "Мы пригласили бабушку на обед в воскресенье.",
+            "Бабушка приглашает нас на обед каждое воскресенье.",
+            "Бабушка накрыла на стол в воскресенье."
+          ],
+          "answerIt": "La nonna ci ha invitati a pranzo domenica.",
+          "distractorsIt": [
+            "Abbiamo invitato la nonna a pranzo domenica.",
+            "La nonna ci invita a pranzo ogni domenica.",
+            "La nonna ha apparecchiato la tavola domenica."
+          ],
+          "answerDe": "Oma hat uns am Sonntag zum Essen eingeladen.",
+          "distractorsDe": [
+            "Wir haben Oma am Sonntag zum Essen eingeladen.",
+            "Oma lädt uns jeden Sonntag zum Essen ein.",
+            "Oma hat am Sonntag den Tisch gedeckt."
+          ],
+          "answerEs": "La abuela nos invitó a comer el domingo.",
+          "distractorsEs": [
+            "Invitamos a la abuela a comer el domingo.",
+            "La abuela nos invita a comer todos los domingos.",
+            "La abuela puso la mesa el domingo."
           ]
         },
         {
@@ -683,6 +1463,10 @@
           ],
           "instruction": {
             "fr": "Écoute et choisis le sens",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Hör zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
             "en": "Listen and choose the meaning"
           },
           "ro": "Dacă nu te grăbești, o să întârziem la nuntă.",
@@ -697,6 +1481,30 @@
             "If you hurry, we'll be on time for the wedding.",
             "Don't rush, the wedding starts late.",
             "We were late for the wedding because you didn't hurry."
+          ],
+          "answerRu": "Если ты не поторопишься, мы опоздаем на свадьбу.",
+          "distractorsRu": [
+            "Если ты поторопишься, мы придём на свадьбу вовремя.",
+            "Не торопись, свадьба начнётся с опозданием.",
+            "Мы опоздали на свадьбу, потому что ты не поторопился."
+          ],
+          "answerIt": "Se non ti sbrighi, faremo tardi al matrimonio.",
+          "distractorsIt": [
+            "Se ti sbrighi, arriveremo in orario al matrimonio.",
+            "Non avere fretta, il matrimonio inizia in ritardo.",
+            "Siamo arrivati tardi al matrimonio perché non ti sei sbrigato."
+          ],
+          "answerDe": "Wenn du dich nicht beeilst, kommen wir zu spät zur Hochzeit.",
+          "distractorsDe": [
+            "Wenn du dich beeilst, sind wir pünktlich zur Hochzeit da.",
+            "Beeil dich nicht, die Hochzeit fängt später an.",
+            "Wir sind zu spät zur Hochzeit gekommen, weil du dich nicht beeilt hast."
+          ],
+          "answerEs": "Si no te das prisa, vamos a llegar tarde a la boda.",
+          "distractorsEs": [
+            "Si te das prisa, llegaremos a tiempo a la boda.",
+            "No tengas prisa, la boda empieza tarde.",
+            "Llegamos tarde a la boda porque no te diste prisa."
           ]
         },
         {
@@ -705,6 +1513,10 @@
           "skill": "ecoute",
           "instruction": {
             "fr": "Écoute et choisis le sens",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Hör zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
             "en": "Listen and choose the meaning"
           },
           "ro": "Nu cred că ar trebui să-i spunem încă.",
@@ -719,6 +1531,30 @@
             "I think we should tell him again.",
             "He hasn't told us anything yet.",
             "We must not tell him anything anymore."
+          ],
+          "answerRu": "Не думаю, что нам пока стоит ему это говорить.",
+          "distractorsRu": [
+            "Думаю, нам стоит сказать ему ещё раз.",
+            "Он нам пока ничего не сказал.",
+            "Нам больше не нужно ничего ему говорить."
+          ],
+          "answerIt": "Non credo che dovremmo dirglielo per ora.",
+          "distractorsIt": [
+            "Penso che dovremmo ridirglielo.",
+            "Non ci ha ancora detto niente.",
+            "Non dobbiamo più dirgli niente."
+          ],
+          "answerDe": "Ich glaube nicht, dass wir es ihm schon sagen sollten.",
+          "distractorsDe": [
+            "Ich glaube, wir sollten es ihm noch einmal sagen.",
+            "Er hat uns noch nichts gesagt.",
+            "Wir sollen ihm nichts mehr sagen."
+          ],
+          "answerEs": "No creo que debamos decírselo todavía.",
+          "distractorsEs": [
+            "Creo que deberíamos volver a decírselo.",
+            "Todavía no nos ha dicho nada.",
+            "Ya no hay que decirle nada."
           ]
         },
         {
@@ -730,6 +1566,10 @@
           ],
           "instruction": {
             "fr": "Écoute et choisis le sens",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Hör zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
             "en": "Listen and choose the meaning"
           },
           "ro": "Am rămas fără bani, așa că m-am întors acasă mai devreme.",
@@ -744,6 +1584,30 @@
             "I earned some money, so I stayed longer.",
             "I forgot my money, so I went back for it.",
             "I went home earlier to save money."
+          ],
+          "answerRu": "У меня закончились деньги, поэтому я вернулся домой пораньше.",
+          "distractorsRu": [
+            "Я заработал денег, поэтому остался подольше.",
+            "Я забыл деньги, поэтому вернулся за ними.",
+            "Я вернулся домой пораньше, чтобы сэкономить деньги."
+          ],
+          "answerIt": "Sono rimasto senza soldi, così sono tornato a casa prima.",
+          "distractorsIt": [
+            "Ho guadagnato dei soldi, così sono rimasto più a lungo.",
+            "Ho dimenticato i soldi, così sono tornato a prenderli.",
+            "Sono tornato a casa prima per risparmiare."
+          ],
+          "answerDe": "Ich hatte kein Geld mehr, also bin ich früher nach Hause gegangen.",
+          "distractorsDe": [
+            "Ich habe Geld verdient, also bin ich länger geblieben.",
+            "Ich habe mein Geld vergessen, also bin ich zurückgegangen, um es zu holen.",
+            "Ich bin früher nach Hause gegangen, um Geld zu sparen."
+          ],
+          "answerEs": "Me quedé sin dinero, así que volví a casa más temprano.",
+          "distractorsEs": [
+            "Gané dinero, así que me quedé más tiempo.",
+            "Olvidé mi dinero, así que volví a buscarlo.",
+            "Volví a casa más temprano para ahorrar dinero."
           ]
         },
         {
@@ -752,6 +1616,10 @@
           "skill": "nuances-c1",
           "instruction": {
             "fr": "Écoute et choisis le sens",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Hör zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
             "en": "Listen and choose the meaning"
           },
           "ro": "Las-o baltă, nu merită să-ți faci griji.",
@@ -766,6 +1634,30 @@
             "Leave her alone, she doesn't deserve your worries.",
             "Go to the pond, it will clear your head.",
             "Be careful, you have good reasons to worry."
+          ],
+          "answerRu": "Брось, не стоит из-за этого переживать.",
+          "distractorsRu": [
+            "Оставь её в покое, она не стоит твоих переживаний.",
+            "Сходи к пруду, развеешься.",
+            "Будь осторожен, у тебя есть веские причины для беспокойства."
+          ],
+          "answerIt": "Lascia perdere, non vale la pena preoccuparsi.",
+          "distractorsIt": [
+            "Lasciala stare, non merita le tue preoccupazioni.",
+            "Vai allo stagno, ti schiarirai le idee.",
+            "Fai attenzione, hai buoni motivi per preoccuparti."
+          ],
+          "answerDe": "Lass es gut sein, es lohnt sich nicht, sich Sorgen zu machen.",
+          "distractorsDe": [
+            "Lass sie in Ruhe, sie verdient deine Sorgen nicht.",
+            "Geh zum Teich, das bringt dich auf andere Gedanken.",
+            "Pass auf, du hast allen Grund, dir Sorgen zu machen."
+          ],
+          "answerEs": "Déjalo, no vale la pena preocuparse.",
+          "distractorsEs": [
+            "Déjala en paz, no merece tus preocupaciones.",
+            "Ve al estanque, te despejará la cabeza.",
+            "Ten cuidado, tienes buenos motivos para preocuparte."
           ]
         }
       ]
