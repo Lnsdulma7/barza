@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.287.13 — 2026-12-27 — Allemand B1 : lot 3
+
+- Allemand B1 lot 3 : 8 packs (déménagement, santé, vacances, loisirs, bureau, cuisine, expressions de conversation), 91 entrées, relus par un agent indépendant.
+
 ## 0.287.12 — 2026-12-27 — Italien A1 : 10 packs de plus (A1 à 611 mots)
 
 - Italien A1 : animaux, fruits et légumes, mois, métiers, adjectifs, objets, verbes, en ville, expressions, à table (+170 mots, relecture indépendante)
