@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.6 — 2026-12-27 — Italien : packs B1 Médias et Environnement
+
+- Deux packs B1 en italien (45 entrées) avec deux leçons (le passif, les pronoms relatifs) ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.5 — 2026-12-27 — Allemand : icônes de fêtes redessinées
 
 - Allemand : 9 icônes de fêtes redessinées en origami (validées par Léo), à la place des provisoires.

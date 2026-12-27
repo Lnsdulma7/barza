@@ -1,0 +1,724 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.b1.ambiente",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Environnement"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:ambiente",
+      "gram:pronoms-relatifs"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 23 mots et expressions de l’environnement (italien standard, tu), 1 leçon (les pronoms relatifs) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 7 erreurs corrigées (titre, piège, id, compte, exercice), améliorations notées ; doute consigné : niveau B1 de natura et mare."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.ambiente",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "ambiente",
+      "fr": "environnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Dobbiamo proteggere questo ambiente.",
+          "fr": "Nous devons protéger cet environnement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.natura",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "natura",
+      "fr": "nature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Amo la natura.",
+          "fr": "J’aime la nature."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.inquinamento",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "inquinamento",
+      "fr": "pollution",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo inquinamento è un grosso problema.",
+          "fr": "Cette pollution est un gros problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.rifiuti",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "rifiuti",
+      "fr": "déchets",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Separo i rifiuti a casa.",
+          "fr": "Je trie les déchets à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.riciclaggio",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "riciclaggio",
+      "fr": "recyclage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il riciclaggio è importante.",
+          "fr": "Le recyclage est important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.energia",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "energia",
+      "fr": "énergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Questa energia solare costa meno.",
+          "fr": "Cette énergie solaire coûte moins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.clima",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "clima",
+      "fr": "climat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il clima sta cambiando.",
+          "fr": "Le climat change."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.foresta",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "foresta",
+      "fr": "forêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La foresta è molto antica.",
+          "fr": "La forêt est très ancienne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.mare",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "mare",
+      "fr": "mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il mare è pulito qui.",
+          "fr": "La mer est propre ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.animale",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "animale",
+      "fr": "animal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo animale è in pericolo.",
+          "fr": "Cet animal est en danger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.pianta",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "pianta",
+      "fr": "plante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Annaffio le piante ogni giorno.",
+          "fr": "J’arrose les plantes tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.risorsa",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "risorsa",
+      "fr": "ressource",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "L'acqua è una risorsa preziosa.",
+          "fr": "L’eau est une ressource précieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.proteggere",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "proteggere",
+      "fr": "protéger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Proteggo i miei figli.",
+          "fr": "Je protège mes enfants."
+        }
+      ],
+      "forms": {
+        "present": "proteggo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.riciclare",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "riciclare",
+      "fr": "recycler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ricicliamo la carta.",
+          "fr": "Nous recyclons le papier."
+        }
+      ],
+      "forms": {
+        "present": "riciclo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.inquinare",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "inquinare",
+      "fr": "polluer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Le fabbriche inquinano l'aria.",
+          "fr": "Les usines polluent l’air."
+        }
+      ],
+      "forms": {
+        "present": "inquino"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.sprecare",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "sprecare",
+      "fr": "gaspiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Non spreco l'acqua.",
+          "fr": "Je ne gaspille pas l’eau."
+        }
+      ],
+      "forms": {
+        "present": "spreco"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.salvare",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "salvare",
+      "fr": "sauver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Vogliamo salvare il pianeta.",
+          "fr": "Nous voulons sauver la planète."
+        }
+      ],
+      "forms": {
+        "present": "salvo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.pulito",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "pulito",
+      "fr": "propre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "L'acqua è pulita.",
+          "fr": "L’eau est propre."
+        }
+      ],
+      "forms": {
+        "f": "pulita"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.ambiente.inquinato",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "inquinato",
+      "fr": "pollué",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Il fiume è inquinato.",
+          "fr": "Le fleuve est pollué."
+        }
+      ],
+      "forms": {
+        "f": "inquinata"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.ambiente.dobbiamo-fare-qualcosa",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "Dobbiamo fare qualcosa.",
+      "fr": "Nous devons faire quelque chose.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "L'aria è sporca: dobbiamo fare qualcosa.",
+          "fr": "L’air est sale : nous devons faire quelque chose."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.ambiente.differenziata",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "Faccio la raccolta differenziata.",
+      "fr": "Je fais le tri sélectif.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "A casa faccio la raccolta differenziata.",
+          "fr": "À la maison, je fais le tri sélectif."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.ambiente.e-colpa-di",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "È colpa di…",
+      "fr": "C’est la faute de…",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "È colpa dell'inquinamento se si ammalano.",
+          "fr": "C’est à cause de la pollution qu’ils tombent malades."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.ambiente.spegni-la-luce",
+      "level": "B1",
+      "tags": [
+        "theme:ambiente"
+      ],
+      "text": "Spegni la luce!",
+      "fr": "Éteins la lumière !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Esci dalla stanza? Spegni la luce!",
+          "fr": "Tu sors de la pièce ? Éteins la lumière !"
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.pronomi-relativi",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-relatifs"
+      ],
+      "fr": "Les pronoms relatifs : « che » et « cui »",
+      "title": {
+        "fr": "Les pronoms relatifs : « che » et « cui »"
+      },
+      "teaser": "il libro che leggo · la città in cui abito",
+      "body": {
+        "fr": "- **Che** remplace un sujet ou un complément direct : **Il libro che leggo è bello.** (le livre que je lis) ; **Ho un amico che abita a Roma.** (qui)\n- **Cui** remplace un complément avec préposition : **la città in cui abito**, **la persona di cui parlo**, **l’amico a cui scrivo**.\n- Avec **cui**, on garde en général la préposition devant : **in cui, di cui, a cui, con cui, per cui**.\n- **Quello che** = « ce que / ce qui » : **Quello che dici è vero.**"
+      },
+      "idea": {
+        "fr": "En français, on distingue *qui / que / dont / où*. En italien, **che** remplace *qui* et *que*, et **cui** (avec la préposition) remplace *dont, où, à qui…* : **la città in cui abito** (la ville où j’habite)."
+      },
+      "examples": [
+        {
+          "text": "Il libro che leggo è bello.",
+          "fr": "Le livre que je lis est beau."
+        },
+        {
+          "text": "La città in cui abito è piccola.",
+          "fr": "La ville où j’habite est petite."
+        },
+        {
+          "text": "La persona di cui parlo è mia sorella.",
+          "fr": "La personne dont je parle est ma sœur."
+        },
+        {
+          "text": "Quello che dici è vero.",
+          "fr": "Ce que tu dis est vrai."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne répète pas le pronom après **che** : *il libro che lo leggo* est faux, on dit **il libro che leggo**. Et n’oublie pas la préposition avec **cui** : *la città cui abito* est faux, on dit **la città in cui abito**."
+      },
+      "exercises": [
+        "ex.it.rel-01",
+        "ex.it.rel-02",
+        "ex.it.rel-03",
+        "ex.it.rel-04",
+        "ex.it.rel-05",
+        "ex.it.rel-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.rel-01",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom relatif."
+      },
+      "prompt": "Il libro {{che}} leggo è bello.",
+      "fr": "Le livre que je lis est beau.",
+      "accept": {
+        "1": [
+          "che"
+        ]
+      },
+      "explain": {
+        "fr": "Complément direct : *che*."
+      },
+      "see": [
+        "gram.it.pronomi-relativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.rel-02",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom relatif."
+      },
+      "prompt": "La città in {{cui}} abito è piccola.",
+      "fr": "La ville où j’habite est petite.",
+      "accept": {
+        "1": [
+          "cui"
+        ]
+      },
+      "explain": {
+        "fr": "Après une préposition : *cui*."
+      },
+      "see": [
+        "gram.it.pronomi-relativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.rel-03",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom relatif."
+      },
+      "prompt": "La persona di {{cui}} parlo è mia sorella.",
+      "fr": "La personne dont je parle est ma sœur.",
+      "accept": {
+        "1": [
+          "cui"
+        ]
+      },
+      "explain": {
+        "fr": "*Di cui* = dont."
+      },
+      "see": [
+        "gram.it.pronomi-relativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.rel-04",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom relatif."
+      },
+      "prompt": "Ho un amico {{che}} abita a Roma.",
+      "fr": "J’ai un ami qui habite à Rome.",
+      "accept": {
+        "1": [
+          "che"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet : *che*."
+      },
+      "see": [
+        "gram.it.pronomi-relativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.rel-05",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom relatif."
+      },
+      "prompt": "Quello {{che}} dici è vero.",
+      "fr": "Ce que tu dis est vrai.",
+      "accept": {
+        "1": [
+          "che"
+        ]
+      },
+      "explain": {
+        "fr": "*Quello che* = ce que."
+      },
+      "see": [
+        "gram.it.pronomi-relativi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.rel-06",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-relatifs"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le pronom relatif."
+      },
+      "prompt": "L'amico a {{cui}} scrivo è francese.",
+      "fr": "L’ami à qui j’écris est français.",
+      "accept": {
+        "1": [
+          "cui"
+        ]
+      },
+      "explain": {
+        "fr": "*A cui* = à qui."
+      },
+      "see": [
+        "gram.it.pronomi-relativi"
+      ]
+    }
+  ]
+}
