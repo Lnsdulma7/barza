@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.286.3 — 2026-12-27 — Italien : 12 scènes A2 + lieux des scènes A1 corrigés en français
+
+- 12 scènes A2 italiennes (relecture indépendante faite) ; correction du champ lieu (français/anglais) des scènes A1.
+
 ## 0.286.2 — 2026-12-27 — Italien : 4 histoires A1
 
 - 4 histoires graduées A1 en italien (Bergamo, Dolomites, Urbania, Rome), relecture indépendante faite.
