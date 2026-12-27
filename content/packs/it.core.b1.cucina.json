@@ -1,0 +1,704 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.b1.cucina",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Cuisine et restaurant"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:cucina",
+      "gram:pronoms-combines"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 22 mots et expressions de la cuisine (italien standard, tu et Lei), 1 leçon (les pronoms combinés) et 6 exercices. Relecture indépendante (agent relecteur, non natif) : 6 erreurs corrigées (phrase al sangue, ids, règle de glie-, place avec infinitif, explication), améliorations notées ; doute consigné : il conto, per favore."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.ricetta",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "ricetta",
+      "fr": "recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mia nonna ha una ricetta segreta.",
+          "fr": "Ma grand-mère a une recette secrète."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.ingrediente",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "ingrediente",
+      "fr": "ingrédient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mi manca un ingrediente.",
+          "fr": "Il me manque un ingrédient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.forno",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "forno",
+      "fr": "four",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il forno è già caldo.",
+          "fr": "Le four est déjà chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.padella",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "padella",
+      "fr": "poêle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Uso la padella grande.",
+          "fr": "J’utilise la grande poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.pentola",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "pentola",
+      "fr": "casserole, marmite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La pentola è sul fuoco.",
+          "fr": "La casserole est sur le feu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.antipasto",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "antipasto",
+      "fr": "entrée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Prendo un antipasto di mare.",
+          "fr": "Je prends une entrée de fruits de mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.primo",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "primo",
+      "fr": "premier plat (pâtes, riz)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Come primo prendo gli spaghetti.",
+          "fr": "En premier plat, je prends des spaghettis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.secondo",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "secondo",
+      "fr": "plat principal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Come secondo vorrei il pesce.",
+          "fr": "En plat principal, je voudrais du poisson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.contorno",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "contorno",
+      "fr": "accompagnement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il contorno è incluso.",
+          "fr": "L’accompagnement est compris."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.dolce",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "dolce",
+      "fr": "dessert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Non prendo il dolce.",
+          "fr": "Je ne prends pas de dessert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.coperto",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "coperto",
+      "fr": "frais de couvert (supplément par personne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il coperto costa due euro.",
+          "fr": "Le couvert coûte deux euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.mancia",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "mancia",
+      "fr": "pourboire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Lascio una piccola mancia.",
+          "fr": "Je laisse un petit pourboire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.cuocere",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "cuocere",
+      "fr": "cuire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Cuocio la pasta per dieci minuti.",
+          "fr": "Je fais cuire les pâtes dix minutes."
+        }
+      ],
+      "forms": {
+        "present": "cuocio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.tagliare",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "tagliare",
+      "fr": "couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Taglio le cipolle.",
+          "fr": "Je coupe les oignons."
+        }
+      ],
+      "forms": {
+        "present": "taglio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.mescolare",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "mescolare",
+      "fr": "mélanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Mescolo bene il sugo.",
+          "fr": "Je mélange bien la sauce."
+        }
+      ],
+      "forms": {
+        "present": "mescolo"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.assaggiare",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "assaggiare",
+      "fr": "goûter, déguster",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Assaggio il vino.",
+          "fr": "Je goûte le vin."
+        }
+      ],
+      "forms": {
+        "present": "assaggio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.cucina.ordinare",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "ordinare",
+      "fr": "commander ; ranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ordino una pizza.",
+          "fr": "Je commande une pizza."
+        }
+      ],
+      "forms": {
+        "present": "ordino"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cucina.cosa-mi-consiglia",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "Cosa mi consiglia?",
+      "fr": "Que me conseillez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Non conosco il menu: cosa mi consiglia?",
+          "fr": "Je ne connais pas le menu : que me conseillez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cucina.il-conto-per-favore",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "Il conto, per favore.",
+      "fr": "L’addition, s’il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Siamo pronti: il conto, per favore.",
+          "fr": "Nous sommes prêts : l’addition, s’il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cucina.buon-appetito",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "Buon appetito!",
+      "fr": "Bon appétit !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Buon appetito a tutti!",
+          "fr": "Bon appétit à tous !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cucina.al-sangue",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "Vorrei la carne al sangue.",
+      "fr": "Je voudrais la viande saignante.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Per me la bistecca: vorrei la carne al sangue.",
+          "fr": "Pour moi le steak : je voudrais la viande saignante."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.it.cucina.sono-allergico-alle-noci",
+      "level": "B1",
+      "tags": [
+        "theme:cucina"
+      ],
+      "text": "Sono allergico alle noci.",
+      "fr": "Je suis allergique aux noix.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Attenzione: sono allergico alle noci.",
+          "fr": "Attention : je suis allergique aux noix."
+        }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.it.pronomi-combinati",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-combines"
+      ],
+      "fr": "Deux pronoms ensemble : « me lo dai », « glielo dico »",
+      "title": {
+        "fr": "Deux pronoms ensemble : « me lo dai », « glielo dico »"
+      },
+      "teaser": "me lo dai · te la porto · glielo dico",
+      "body": {
+        "fr": "- Quand on a **deux pronoms** (indirect + direct), on les met **ensemble avant le verbe**, l’indirect d’abord.\n- **mi, ti, ci, vi** deviennent **me, te, ce, ve** devant **lo, la, li, le** : **me lo dai** (tu me le donnes), **te la porto** (je te l’apporte), **ce li mandano** (ils nous les envoient).\n- **gli** et **le** (à lui, à elle) deviennent **glie-** et se soudent : **glielo dico**, **gliela porto**, **glieli mando**.\n- Avec un infinitif, tout se colle à la fin (le **-e** tombe) : **voglio dirtelo**, **puoi portarmela?** Avec un verbe modal, on peut aussi les mettre avant : **te lo voglio dire**, **me la puoi portare?**\n- Phrases de restaurant : **Me lo porta?** (Vous me l’apportez ?), **Glielo preparo subito.** (Je le lui prépare tout de suite.)"
+      },
+      "idea": {
+        "fr": "En français on dit *je te le donne*, *je le lui dis*. L’italien soude les deux pronoms et change leur forme : **me lo**, **te la**, **glielo**. Au restaurant, cela revient tout le temps."
+      },
+      "examples": [
+        {
+          "text": "Me lo porta, per favore?",
+          "fr": "Vous me l’apportez, s’il vous plaît ?"
+        },
+        {
+          "text": "Te la mando domani.",
+          "fr": "Je te l’envoie demain."
+        },
+        {
+          "text": "Glielo dico io.",
+          "fr": "C’est moi qui le lui dis."
+        },
+        {
+          "text": "Ce li portano subito.",
+          "fr": "On nous les apporte tout de suite."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *mi lo dai* : on dit **me lo dai**. Et pour « à lui, à elle + le », on soude toujours **glie-** (**glielo, gliela, glieli, gliele**), jamais *gli lo*."
+      },
+      "exercises": [
+        "ex.it.comb-01",
+        "ex.it.comb-02",
+        "ex.it.comb-03",
+        "ex.it.comb-04",
+        "ex.it.comb-05",
+        "ex.it.comb-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comb-01",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-combines"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec les deux pronoms soudés."
+      },
+      "prompt": "{{Me lo}} porta, per favore?",
+      "fr": "Vous me l’apportez, s’il vous plaît ?",
+      "accept": {
+        "1": [
+          "Me lo",
+          "me lo"
+        ]
+      },
+      "explain": {
+        "fr": "*Mi + lo* donne *me lo*."
+      },
+      "see": [
+        "gram.it.pronomi-combinati"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comb-02",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-combines"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec les deux pronoms soudés."
+      },
+      "prompt": "{{Te la}} mando domani.",
+      "fr": "Je te l’envoie demain.",
+      "accept": {
+        "1": [
+          "Te la",
+          "te la"
+        ]
+      },
+      "explain": {
+        "fr": "*Ti + la* donne *te la*."
+      },
+      "see": [
+        "gram.it.pronomi-combinati"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comb-03",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-combines"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec les deux pronoms soudés."
+      },
+      "prompt": "{{Glielo}} dico io.",
+      "fr": "C’est moi qui le lui dis.",
+      "accept": {
+        "1": [
+          "Glielo",
+          "glielo"
+        ]
+      },
+      "explain": {
+        "fr": "*Gli + lo* donne *glielo*."
+      },
+      "see": [
+        "gram.it.pronomi-combinati"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comb-04",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-combines"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec les deux pronoms soudés."
+      },
+      "prompt": "{{Ce li}} portano subito.",
+      "fr": "On nous les apporte tout de suite.",
+      "accept": {
+        "1": [
+          "Ce li",
+          "ce li"
+        ]
+      },
+      "explain": {
+        "fr": "*Ci + li* donne *ce li*."
+      },
+      "see": [
+        "gram.it.pronomi-combinati"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comb-05",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-combines"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec les deux pronoms soudés."
+      },
+      "prompt": "Il conto? {{Glielo}} porto subito.",
+      "fr": "L’addition ? Je vous l’apporte tout de suite.",
+      "accept": {
+        "1": [
+          "Glielo",
+          "glielo"
+        ]
+      },
+      "explain": {
+        "fr": "Avec le client (Lei), *Le + lo* donne *glielo*."
+      },
+      "see": [
+        "gram.it.pronomi-combinati"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.it.comb-06",
+      "level": "B1",
+      "tags": [
+        "gram:pronoms-combines"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec les deux pronoms soudés."
+      },
+      "prompt": "Vuoi il libro? {{Te lo}} presto.",
+      "fr": "Tu veux le livre ? Je te le prête.",
+      "accept": {
+        "1": [
+          "Te lo",
+          "te lo"
+        ]
+      },
+      "explain": {
+        "fr": "*Ti + lo* donne *te lo*."
+      },
+      "see": [
+        "gram.it.pronomi-combinati"
+      ]
+    }
+  ]
+}
