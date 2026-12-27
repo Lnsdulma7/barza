@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.285.21 — 2026-12-27 — Italien : packs B2 Connecteurs, Adjectifs, Verbes, Abstraits, Expressions
+
+- Cinq packs B2 en italien (98 entrées) : connecteurs, adjectifs, verbes + prépositions, noms abstraits, expressions idiomatiques ; relus par un agent indépendant. L'italien reste caché.
+
 ## 0.285.20 — 2026-12-27 — Italien : packs B2 Gastronomie et Cinéma
 
 - Deux packs B2 en italien (46 entrées) ; relus par un agent indépendant. L'italien reste caché.
