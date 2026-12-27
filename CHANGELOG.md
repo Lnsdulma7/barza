@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.285.20 — 2026-12-27 — Russe : packs B1 Emploi, Problèmes, Relations, Argent, Culture, Environnement, Ville, Goûts (langue encore cachée)
+
+- Huit packs B1 de plus et leçons sur l'instrumental, l'impératif, les verbes en -ся, le comparatif, идти et ходить, le futur perfectif, les prépositions de lieu et le datif.
+- Environ 45 doublons de mots retirés entre les packs russes (le niveau inférieur garde le mot).
+- Relecture indépendante (non native) et aller-retour de traduction à l'aveugle sur chaque lot.
+
 ## 0.285.19 — 2026-12-27 — Italien : packs B2 Numérique et Université
 
 - Deux packs B2 en italien (42 entrées) ; relus par un agent indépendant. L'italien reste caché.
