@@ -1,8 +1,12 @@
 # Changelog
 
-## 0.287.22 — 2026-12-27 — Allemand A1 : mots et phrases en plus
+## 0.287.23 — 2026-12-27 — Allemand A1 : mots et phrases en plus
 
 - Allemand A1 : 3 packs (objets du quotidien, verbes, heure et dates), 70 entrées, relus par un agent indépendant ; A1 dépasse 600 entrées.
+
+## 0.287.22 — 2026-12-27 — Italien C1 : 16 packs (C1 à 616 mots)
+
+- Italien C1 : droit, économie, abstrait, lexique soutenu, science, lettres, politique internationale, psychologie, management, art, idiomes, traditions, presse, adjectifs, société (616 mots, relecture indépendante)
 
 ## 0.287.21 — 2026-12-27 — Roumain C1 : vocabulaire
 

@@ -1,0 +1,917 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.c1.stampa",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Presse, médias et opinion publique"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:stampa"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 41 mots et expressions (C1, italien standard), sans leçon. Relecture indépendante (agent relecteur, non natif) : italien standard, registre soutenu et spécialisé"
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.testata",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "testata",
+      "fr": "titre de presse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La testata pubblica un'inchiesta.",
+          "fr": "Le titre publie une enquête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.quotidiano",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "quotidiano",
+      "fr": "quotidien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il quotidiano ha una tiratura alta.",
+          "fr": "Le quotidien a un fort tirage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.settimanale",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "settimanale",
+      "fr": "hebdomadaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il settimanale esce il giovedì.",
+          "fr": "L'hebdomadaire sort le jeudi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.scoop",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "scoop",
+      "fr": "scoop",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il giornalista ottiene uno scoop.",
+          "fr": "Le journaliste obtient un scoop."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.editoriale",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "editoriale",
+      "fr": "éditorial",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'editoriale divide i lettori.",
+          "fr": "L'éditorial divise les lecteurs."
+        }
+      ],
+      "forms": {
+        "article": "l'editoriale"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.cronaca",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "cronaca",
+      "fr": "chronique, faits divers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La cronaca nera occupa la prima pagina.",
+          "fr": "Les faits divers occupent la une."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.inviato",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "inviato",
+      "fr": "envoyé spécial",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'inviato racconta la guerra.",
+          "fr": "L'envoyé spécial raconte la guerre."
+        }
+      ],
+      "forms": {
+        "article": "l'inviato"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.diffamazione",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "diffamazione",
+      "fr": "diffamation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Lo querela per diffamazione.",
+          "fr": "Il le poursuit pour diffamation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.disinformazione",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "disinformazione",
+      "fr": "désinformation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La disinformazione si diffonde online.",
+          "fr": "La désinformation se propage en ligne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.sondaggio",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "sondaggio",
+      "fr": "sondage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il sondaggio dà il partito al venti per cento.",
+          "fr": "Le sondage donne le parti à vingt pour cent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.ascolto",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "ascolto",
+      "fr": "audience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il programma ha ascolti record.",
+          "fr": "L'émission a des audiences record."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.palinsesto",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "palinsesto",
+      "fr": "grille des programmes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il palinsesto autunnale è ricco.",
+          "fr": "La grille d'automne est riche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.conduttore",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "conduttore",
+      "fr": "présentateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il conduttore intervista l'ospite.",
+          "fr": "Le présentateur interviewe l'invité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.diretta",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "diretta",
+      "fr": "direct",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La partita va in diretta.",
+          "fr": "Le match passe en direct."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.replica",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "replica",
+      "fr": "rediffusion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Trasmettono la replica domani.",
+          "fr": "Ils diffusent la rediffusion demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.lettore-forte",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "lettore forte",
+      "fr": "gros lecteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "È un lettore forte di saggi.",
+          "fr": "C'est un gros lecteur d'essais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.tiratura",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "tiratura",
+      "fr": "tirage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La tiratura è calata.",
+          "fr": "Le tirage a baissé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.stampa-estera",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "stampa estera",
+      "fr": "presse étrangère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La stampa estera segue l'evento.",
+          "fr": "La presse étrangère suit l'événement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.portavoce",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "portavoce",
+      "fr": "porte-parole",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il portavoce smentisce le voci.",
+          "fr": "Le porte-parole dément les rumeurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.comunicato",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "comunicato",
+      "fr": "communiqué",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Diffondono un comunicato stampa.",
+          "fr": "Ils diffusent un communiqué de presse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.conferenza-stampa",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "conferenza stampa",
+      "fr": "conférence de presse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La conferenza stampa è alle dieci.",
+          "fr": "La conférence de presse est à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.reportage",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "reportage",
+      "fr": "reportage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il reportage mostra la realtà.",
+          "fr": "Le reportage montre la réalité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.approfondimento",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "approfondimento",
+      "fr": "analyse approfondie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il giornale offre un approfondimento.",
+          "fr": "Le journal propose une analyse approfondie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.titolista",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "titolista",
+      "fr": "auteur de titres",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il titolista cerca un titolo efficace.",
+          "fr": "Le rédacteur de titres cherche un titre efficace."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.giornalismo",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "giornalismo",
+      "fr": "journalisme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il giornalismo d'inchiesta è raro.",
+          "fr": "Le journalisme d'investigation est rare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.schieramento-politico",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "schieramento politico",
+      "fr": "camp politique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ogni schieramento politico accusa l'altro.",
+          "fr": "Chaque camp politique accuse l'autre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.tendenza",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "tendenza",
+      "fr": "tendance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La tendenza è in crescita.",
+          "fr": "La tendance est à la hausse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.fenomeno",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "fenomeno",
+      "fr": "phénomène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "È un fenomeno sociale nuovo.",
+          "fr": "C'est un phénomène social nouveau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.influencer",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "influencer",
+      "fr": "influenceur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Un influencer ha un milione di seguaci.",
+          "fr": "Un influenceur a un million d'abonnés."
+        }
+      ],
+      "forms": {
+        "article": "l'influencer"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.seguace",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "seguace",
+      "fr": "abonné, adepte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "I seguaci aumentano ogni giorno.",
+          "fr": "Les abonnés augmentent chaque jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.visibilita",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "visibilità",
+      "fr": "visibilité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Cerca visibilità sui social.",
+          "fr": "Il cherche de la visibilité sur les réseaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.reputazione",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "reputazione",
+      "fr": "réputation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La reputazione è compromessa.",
+          "fr": "La réputation est compromise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.divulgare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "divulgare",
+      "fr": "divulguer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Divulgano il documento riservato.",
+          "fr": "Ils divulguent le document confidentiel."
+        }
+      ],
+      "forms": {
+        "present": "divulgano"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.insabbiare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "insabbiare",
+      "fr": "étouffer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Insabbiano lo scandalo da mesi.",
+          "fr": "Ils étouffent le scandale depuis des mois."
+        }
+      ],
+      "forms": {
+        "present": "insabbiano"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.smascherare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "smascherare",
+      "fr": "démasquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Il giornalista smaschera la frode.",
+          "fr": "Le journaliste démasque la fraude."
+        }
+      ],
+      "forms": {
+        "present": "smaschera"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.diffamare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "diffamare",
+      "fr": "diffamer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Diffama un collega online.",
+          "fr": "Il diffame un collègue en ligne."
+        }
+      ],
+      "forms": {
+        "present": "diffama"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.trapelare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "trapelare",
+      "fr": "filtrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "La notizia trapela dalla riunione.",
+          "fr": "La nouvelle filtre de la réunion."
+        }
+      ],
+      "forms": {
+        "present": "trapela"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.intervistare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "intervistare",
+      "fr": "interviewer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Intervisto il sindaco.",
+          "fr": "J'interviewe le maire."
+        }
+      ],
+      "forms": {
+        "present": "intervisto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.commentare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "commentare",
+      "fr": "commenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Commenta la sentenza in diretta.",
+          "fr": "Il commente le jugement en direct."
+        }
+      ],
+      "forms": {
+        "present": "commenta"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.rettificare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "rettificare",
+      "fr": "rectifier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Il giornale rettifica l'articolo.",
+          "fr": "Le journal rectifie l'article."
+        }
+      ],
+      "forms": {
+        "present": "rettifica"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.stampa.divampare",
+      "level": "C1",
+      "tags": [
+        "theme:stampa"
+      ],
+      "text": "divampare",
+      "fr": "éclater, flamber",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "La polemica divampa sul web.",
+          "fr": "La polémique éclate sur le web."
+        }
+      ],
+      "forms": {
+        "present": "divampa"
+      }
+    }
+  ]
+}

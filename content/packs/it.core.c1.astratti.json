@@ -1,0 +1,1174 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "it",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "it.core.c1.astratti",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Noms abstraits et réflexion"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:astratti"
+    ],
+    "reviewedAt": "2026-12-27",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-27",
+        "note": "Création : 54 mots et expressions (C1, italien standard), sans leçon. Relecture indépendante (agent relecteur, non natif) : italien standard, registre soutenu et spécialisé"
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.premessa",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "premessa",
+      "fr": "prémisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Partiamo da una premessa semplice.",
+          "fr": "Partons d'une prémisse simple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.obiezione",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "obiezione",
+      "fr": "objection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "L'obiezione è fondata.",
+          "fr": "L'objection est fondée."
+        }
+      ],
+      "forms": {
+        "article": "l'obiezione"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.assunto",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "assunto",
+      "fr": "postulat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'assunto di base è discutibile.",
+          "fr": "Le postulat de base est discutable."
+        }
+      ],
+      "forms": {
+        "article": "l'assunto"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.coerenza",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "coerenza",
+      "fr": "cohérence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Manca coerenza nel suo ragionamento.",
+          "fr": "Il manque de cohérence dans son raisonnement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.contraddizione",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "contraddizione",
+      "fr": "contradiction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "C'è una contraddizione evidente.",
+          "fr": "Il y a une contradiction évidente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.paradosso",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "paradosso",
+      "fr": "paradoxe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "È un paradosso della società moderna.",
+          "fr": "C'est un paradoxe de la société moderne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.sfumatura",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "sfumatura",
+      "fr": "nuance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Cogli la sfumatura del significato?",
+          "fr": "Saisis-tu la nuance de sens ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.presupposto",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "presupposto",
+      "fr": "présupposé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il presupposto è sbagliato.",
+          "fr": "Le présupposé est faux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.nesso",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "nesso",
+      "fr": "lien logique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Non vedo il nesso tra i due fatti.",
+          "fr": "Je ne vois pas le lien entre les deux faits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.premura",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "premura",
+      "fr": "empressement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mi ha risposto con premura.",
+          "fr": "Il m'a répondu avec empressement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.criterio",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "criterio",
+      "fr": "critère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il criterio di scelta è l'esperienza.",
+          "fr": "Le critère de choix est l'expérience."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.prospettiva",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "prospettiva",
+      "fr": "perspective",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Cambia la prospettiva del discorso.",
+          "fr": "La perspective du discours change."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.approccio",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "approccio",
+      "fr": "approche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "L'approccio al problema è nuovo.",
+          "fr": "L'approche du problème est nouvelle."
+        }
+      ],
+      "forms": {
+        "article": "l'approccio"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.portata",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "portata",
+      "fr": "portée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La portata della scoperta è enorme.",
+          "fr": "La portée de la découverte est énorme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.spunto",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "spunto",
+      "fr": "idée, point de départ",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il libro offre molti spunti di riflessione.",
+          "fr": "Le livre offre beaucoup de pistes de réflexion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.riflessione",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "riflessione",
+      "fr": "réflexion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Merita una riflessione più profonda.",
+          "fr": "Cela mérite une réflexion plus profonde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.dilemma",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "dilemma",
+      "fr": "dilemme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Si trova di fronte a un dilemma morale.",
+          "fr": "Il se trouve devant un dilemme moral."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.dicotomia",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "dicotomia",
+      "fr": "dichotomie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La dicotomia tra natura e cultura è superata.",
+          "fr": "La dichotomie entre nature et culture est dépassée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.nodo",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "nodo",
+      "fr": "nœud, point crucial",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Questo è il nodo della questione.",
+          "fr": "C'est le nœud de la question."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.fulcro",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "fulcro",
+      "fr": "pivot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il fulcro del discorso è la libertà.",
+          "fr": "Le pivot du discours est la liberté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.premonizione",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "premonizione",
+      "fr": "prémonition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ebbe una premonizione.",
+          "fr": "Il eut une prémonition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.ambiguita",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "ambiguità",
+      "fr": "ambiguïté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "L'ambiguità del testo è voluta.",
+          "fr": "L'ambiguïté du texte est voulue."
+        }
+      ],
+      "forms": {
+        "article": "l'ambiguità"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.lacuna",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "lacuna",
+      "fr": "lacune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La sua preparazione ha molte lacune.",
+          "fr": "Sa préparation a beaucoup de lacunes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.svolta",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "svolta",
+      "fr": "tournant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "È stata una svolta decisiva.",
+          "fr": "Ce fut un tournant décisif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.retroscena",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "retroscena",
+      "fr": "coulisses, dessous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Conosco i retroscena della vicenda.",
+          "fr": "Je connais les dessous de l'affaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.luogo-comune",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "luogo comune",
+      "fr": "lieu commun",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il discorso è pieno di luoghi comuni.",
+          "fr": "Le discours est plein de lieux communs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.ovvieta",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "ovvietà",
+      "fr": "banalité, évidence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Dice solo ovvietà.",
+          "fr": "Il ne dit que des banalités."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.pertinenza",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "pertinenza",
+      "fr": "pertinence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ne contesto la pertinenza.",
+          "fr": "J'en conteste la pertinence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.corollario",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "corollario",
+      "fr": "corollaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ne è un corollario naturale.",
+          "fr": "C'en est un corollaire naturel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.inerzia",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "inerzia",
+      "fr": "inertie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "L'inerzia del sistema blocca tutto.",
+          "fr": "L'inertie du système bloque tout."
+        }
+      ],
+      "forms": {
+        "article": "l'inerzia"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.equivoco",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "equivoco",
+      "fr": "malentendu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "È nato un grosso equivoco.",
+          "fr": "Un gros malentendu est né."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.vulnerabilita",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "vulnerabilità",
+      "fr": "vulnérabilité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La vulnerabilità del sistema preoccupa.",
+          "fr": "La vulnérabilité du système inquiète."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.tenacia",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "tenacia",
+      "fr": "ténacité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "La sua tenacia è ammirevole.",
+          "fr": "Sa ténacité est admirable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.lungimiranza",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "lungimiranza",
+      "fr": "clairvoyance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ha dimostrato grande lungimiranza.",
+          "fr": "Il a fait preuve de grande clairvoyance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.dedizione",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "dedizione",
+      "fr": "dévouement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Lavora con totale dedizione.",
+          "fr": "Il travaille avec un dévouement total."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.scrupolo",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "scrupolo",
+      "fr": "scrupule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Agisce senza scrupoli.",
+          "fr": "Il agit sans scrupules."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.indole",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "indole",
+      "fr": "tempérament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "È un'indole schiva.",
+          "fr": "C'est un tempérament réservé."
+        }
+      ],
+      "forms": {
+        "article": "un'indole"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.piglio",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "piglio",
+      "fr": "ton, air",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Parla con piglio deciso.",
+          "fr": "Il parle d'un ton décidé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.cruccio",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "cruccio",
+      "fr": "souci",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Il suo unico cruccio è il tempo.",
+          "fr": "Son seul souci est le temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.affanno",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "affanno",
+      "fr": "angoisse, essoufflement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Vive nell'affanno quotidiano.",
+          "fr": "Il vit dans l'angoisse quotidienne."
+        }
+      ],
+      "forms": {
+        "article": "nell'affanno"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.inquietudine",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "inquietudine",
+      "fr": "inquiétude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Provo una vaga inquietudine.",
+          "fr": "Je ressens une vague inquiétude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.sgomento",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "sgomento",
+      "fr": "effroi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Ha accolto la notizia con sgomento.",
+          "fr": "Il a accueilli la nouvelle avec effroi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.rammarico",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "rammarico",
+      "fr": "regret",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Esprimo il mio rammarico.",
+          "fr": "J'exprime mon regret."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.compiacimento",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "compiacimento",
+      "fr": "satisfaction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Lo disse con compiacimento.",
+          "fr": "Il le dit avec satisfaction."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.ambivalente",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "ambivalente",
+      "fr": "ambivalent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ha un atteggiamento ambivalente.",
+          "fr": "Il a une attitude ambivalente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.ineluttabile",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "ineluttabile",
+      "fr": "inéluctable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La sconfitta sembra ineluttabile.",
+          "fr": "La défaite semble inéluctable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.plausibile",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "plausibile",
+      "fr": "plausible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "La spiegazione è plausibile.",
+          "fr": "L'explication est plausible."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.controverso",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "controverso",
+      "fr": "controversé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "È un tema controverso.",
+          "fr": "C'est un sujet controversé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.elusivo",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "elusivo",
+      "fr": "évasif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Dà una risposta elusiva.",
+          "fr": "Il donne une réponse évasive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.sfuggente",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "sfuggente",
+      "fr": "insaisissable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "È un personaggio sfuggente.",
+          "fr": "C'est un personnage insaisissable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.sprezzante",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "sprezzante",
+      "fr": "méprisant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Parla con tono sprezzante.",
+          "fr": "Il parle sur un ton méprisant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.schivo",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "schivo",
+      "fr": "réservé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "È un ragazzo schivo.",
+          "fr": "C'est un garçon réservé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.accorto",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "accorto",
+      "fr": "avisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "È un imprenditore accorto.",
+          "fr": "C'est un entrepreneur avisé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.it.astratti.scaltro",
+      "level": "C1",
+      "tags": [
+        "theme:astratti"
+      ],
+      "text": "scaltro",
+      "fr": "rusé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "È un avversario scaltro.",
+          "fr": "C'est un adversaire rusé."
+        }
+      ]
+    }
+  ]
+}
