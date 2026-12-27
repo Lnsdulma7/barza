@@ -21,6 +21,10 @@ export const grammaireMoteur = {
     detiempos: { title: 'Les temps', summary: 'Présent, passés, futur : quand et comment dire ce qui se passe.', topics: 'Perfekt, Präteritum, Futur' },
     demodo: { title: 'Si, subjonctif et impératif', summary: 'Les ordres, les souhaits et les hypothèses.', topics: 'Imperativ, Konjunktiv II, Konditional' },
     destructuren: { title: 'Cas, ordre des mots, liaisons', summary: 'Datif, génitif, verbe en fin de proposition, relatives et mots de liaison.', topics: 'Dativ, Genitiv, Nebensatz, Relativsatz' },
+    itbase: { title: 'Les bases de l’italien', summary: 'Essere, avere, les articles, les prépositions articulées, l’heure, les lieux.', topics: 'essere, avere, il/la, preposizioni articolate' },
+    ittempi: { title: 'Les temps', summary: 'Présent, passés, futur : quand et comment dire ce qui se passe.', topics: 'passato prossimo, imperfetto, futuro' },
+    itmodo: { title: 'Si, subjonctif et impératif', summary: 'Les ordres, les souhaits et les hypothèses.', topics: 'imperativo, congiuntivo, condizionale' },
+    itstrutture: { title: 'Pronoms, ordre des mots, liaisons', summary: 'Pronoms, ci et ne, accord du participe, relatives et mots de liaison.', topics: 'pronomi, ci/ne, relative' },
   },
   instructions: {
     cloze: 'Complète la phrase',
