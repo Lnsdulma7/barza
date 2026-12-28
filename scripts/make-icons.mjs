@@ -13,7 +13,7 @@ const TACHE = 'M102.1,62.5C101.9,66.5 101.9,70.3 101.3,74.2C100.6,78.2 99.8,82.3
 // Buste rendu en 3D (même modèle que les planches des stores), détouré.
 const buste = readFileSync('scripts/icone/barza-face.webp').toString('base64')
 const [LARGEUR_BUSTE, HAUTEUR_BUSTE] = [112, 142.5]
-// Milieu de la tête et de la huppe dans l’icône pleine : ce point vient au centre quand on réduit.
+// Point du visage, un peu sous le milieu tête et huppe, dans l’icône pleine : ce point vient au centre quand on réduit.
 const VISAGE = [50, 48]
 
 // La pastille des notifications garde la silhouette entière, sans son ombre au sol.
