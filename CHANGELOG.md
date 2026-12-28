@@ -4,6 +4,8 @@
 
 - Mots maîtrisés gagnés sur 7 jours, 30 jours ou depuis le début ; points à renforcer ; jours actifs ; temps de pratique (révisions, exercices, lecture) ; mémoire. Aucune écriture dans la base.
 - Le graphique des cartes révisées et le taux de réussite ne sont plus affichés.
+- Abonnement : nouveaux libellés des avantages Plus, « Exercices à voix haute » retiré, « Tableau de bord parent (facultatif) » ajouté (aussi dans la comparaison).
+- Profil : Boutique et Vestiaire passent au-dessus de « Mon carnet ».
 
 ## 0.288.26 — 2026-12-28 — Icône : Barza de face, clin d'œil
 

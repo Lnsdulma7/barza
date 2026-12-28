@@ -48,7 +48,7 @@
   let plusChoisi = $derived(abonnement.formule === 'annuel' || abonnement.formule === 'mensuel')
   let familleChoisie = $derived(abonnement.formule === 'famille')
   const [toutAvant, toutApres] = tSplit('plus.avantages.toutPlus', 'plus')
-  const AVANTAGES_PLUS = ['conversation', 'textes', 'voix', 'coeurs', 'langues', 'examens'] as const
+  const AVANTAGES_PLUS = ['conversation', 'textes', 'coeurs', 'langues', 'examens', 'parents'] as const
   const AVANTAGES_GRATUIT = ['lecons', 'guidees', 'coeursGratuit', 'deuxLangues', 'unExamen', 'sansPub'] as const
 </script>
 

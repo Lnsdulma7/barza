@@ -101,6 +101,8 @@
     <a class="card reg compte" href={compte.connus.length ? '#/profil/compte/retour' : '#/profil/compte/entree'}><Portrait taille={44} /><span class="grow"><b>{t('compte.profil.garder')}</b><span>{t('compte.profil.garderSous')}</span></span>{@render chevron()}</a>
   {/if}
 
+  <BoutiqueVestiaire />
+
   <h2>{t('profil.carnet')}</h2>
   <nav class="card list" aria-label={t('profil.carnet')}>
     <a href="#/profil/stats"><span class="gi"><PixIco name="stats" size={30} /></span><span class="grow"><b>{t('profil.stats.titre')}</b><span>{t('profil.stats.sous')}</span></span>{@render chevron()}</a>
@@ -115,7 +117,6 @@
     <button onclick={() => (leiOpen = true)} aria-haspopup="dialog"><span class="gi"><Leu size={22} /></span><span class="grow"><b>{t('profil.lei.titre')}</b><span>{t('profil.lei.sous', { n: ($lei ?? 0).toLocaleString(localeOf()) })}</span></span>{@render chevron()}</button>
   </nav>
 
-  <BoutiqueVestiaire />
   <Etagere />
 
   <a class="card reg" href="#/profil/reglages">
