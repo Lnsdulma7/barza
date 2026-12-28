@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.20 — 2026-12-27 — Allemand C2 : noms savants 3
+
+- Allemand C2 : 39 noms savants (droit, rhétorique, sciences, société). Relecture indépendante (agent relecteur, non natif) et corrections appliquées.
+
 ## 0.288.19 — 2026-12-27 — Allemand C2 : verbes savants 2
 
 - Allemand C2 : 61 verbes savants (droit, rhétorique, administration). Relecture indépendante (agent relecteur, non natif) et corrections appliquées.
