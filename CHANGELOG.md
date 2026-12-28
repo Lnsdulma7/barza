@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.18 — 2026-12-27 — Allemand B1, C1, C2 : formules et adverbes
+
+- Allemand : 62 entrées (B1 16 formules de conversation, C1 19 locutions soutenues, C2 27 adverbes de registre soutenu). Relecture indépendante (agent relecteur, non natif).
+
 ## 0.288.17 — 2026-12-27 — Allemand A2, B1, C1 : lot de phrases et locutions
 
 - Allemand : 94 entrées (A2 15 phrases du quotidien, B1 33 formules de discussion, C1 46 locutions et collocations soutenues). Relecture indépendante (agent relecteur, non natif).
