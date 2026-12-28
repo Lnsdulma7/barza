@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.297.0 — 2026-12-28 — Corrections des cours d'espagnol, d'italien, d'allemand et de russe
+
+- Environ 740 corrections dans les cours d'origine, relevées pendant la traduction en polonais puis revues par un relecteur indépendant (non natif) : règles de grammaire trop générales ou fausses, traductions, exemples, étages russes, titres des packs allemands désormais en français.
+- Aucun identifiant ne change : la progression est conservée.
+
 ## 0.296.0 — 2026-12-28 — Cours d'italien, d'allemand et de russe en polonais
 
 - Tout le cours d'italien (environ 10 600 textes), tout le cours d'allemand (environ 10 600) et tout le cours de russe (environ 12 500) sont traduits en polonais : vocabulaire, leçons, exercices, scènes, histoires, fêtes, quête. Relecture indépendante (non native) et rétro-traduction à l'aveugle.
