@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.288.24 — 2026-12-28 — Relecture alternée des packs (échantillon de 200 mots par langue)
+
+- Nouvelle méthode de relecture (niveau, formes, sens, exemple), sur 200 mots tirés au hasard dans chacune des 7 langues : 3 à 7 % d'écarts, surtout des niveaux CECR trop hauts.
+- Corrigés : 35 traductions ou exemples, 6 doublons à niveaux incohérents retirés (identifiants non publiés). Les écarts de niveau sont signalés mais pas modifiés.
+
 ## 0.288.23 — 2026-12-28 — Dédoublonnage des packs et compléments à 600 mots uniques
 
 - 221 doublons exacts retirés (même mot, même niveau, dans deux packs ; surtout russe B2, allemand, anglais). Aucun identifiant publié ni référencé n'est supprimé.
