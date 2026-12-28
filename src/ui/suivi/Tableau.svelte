@@ -1,5 +1,6 @@
 <script lang="ts">
-  import { getTargetLang } from '../../engine/langs'
+  import { onDestroy } from 'svelte'
+  import { getTargetLang, quoted } from '../../engine/langs'
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
   import Cigogne from '../Cigogne.svelte'
@@ -8,6 +9,13 @@
   import { ENFANTS, PAUSE, PHRASES, SEMAINE, TEMPS, type EnfantId } from './exemples'
 
   let { famille }: { famille: boolean } = $props()
+
+  // Le message « rien n'a été envoyé » ne vaut qu'au retour d'un envoi.
+  onDestroy(() => (suivi.envoye = false))
+  const choisir = (id: EnfantId) => {
+    suivi.enfant = id
+    suivi.envoye = false
+  }
 
   let ids = $derived<EnfantId[]>(famille ? ['lina', 'tom'] : ['lina'])
   let enfant = $derived(ENFANTS[famille ? suivi.enfant : 'lina'])
@@ -24,7 +32,7 @@
 
 <div class="onglets">
   {#each ids as id (id)}
-    <button class:on={enfant.id === id} aria-pressed={enfant.id === id} onclick={() => (suivi.enfant = id)}>{ENFANTS[id].nom}</button>
+    <button class:on={enfant.id === id} aria-pressed={enfant.id === id} onclick={() => choisir(id)}>{ENFANTS[id].nom}</button>
   {/each}
   {#if famille}<a href="#/profil/suivi/ajouter" aria-label={t('suivi.ajouter.titre')}>+</a>{/if}
 </div>
@@ -33,7 +41,7 @@
 
 <div class="hero">
   <h2>{actifs ? t('suivi.travaille', { nom: enfant.nom, n: actifs }) : t('suivi.pause', { nom: enfant.nom })}</h2>
-  <Cigogne humeur={actifs ? 'fiere' : 'contente'} taille={96} />
+  <Cigogne humeur={actifs ? 'fiere' : 'contente'} taille={96} accessoire={null} />
 </div>
 
 <div class="card bloc">
@@ -76,7 +84,7 @@
 
   <div class="card bloc aide">
     <b class="petit">{t('suivi.aide')}</b>
-    <q lang={getTargetLang()}>{PHRASES[getTargetLang()]}</q>
+    <b class="phrase" lang={getTargetLang()}>{quoted(PHRASES[getTargetLang()])}</b>
     <span class="note">{t('suivi.aideTexte', { nom: enfant.nom })}</span>
   </div>
 
@@ -86,7 +94,7 @@
   </div>
 
   <div class="card liste">
-    <a class="ligne" href="#/profil/suivi/objectif"><span><b>{t('suivi.objectif.ligne', { n: suivi.objectif })}</b><small>{t('suivi.objectif.ensemble')}</small></span><span aria-hidden="true">›</span></a>
+    <a class="ligne" href="#/profil/suivi/objectif"><span><b>{t('suivi.objectif.ligne', { n: suivi.objectif })}</b><small>{suivi.propose ? t('suivi.objectif.attente', { n: suivi.propose, nom: enfant.nom }) : t('suivi.objectif.ensemble')}</small></span><span aria-hidden="true">›</span></a>
   </div>
 {:else}
   <div class="card bloc">
@@ -124,5 +132,5 @@
   .piste { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
   .piste i { display: block; height: 100%; background: var(--ocre); }
   .aide { background: color-mix(in srgb, var(--ocre) 16%, var(--surface)); }
-  .aide q { font-family: var(--font-title); font-size: 19px; font-weight: 700; }
+  .aide .phrase { font-family: var(--font-title); font-size: 19px; font-weight: 700; }
 </style>

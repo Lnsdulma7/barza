@@ -18,7 +18,7 @@
 
 <SubHead title={t('suivi.bravo.titre')} back="#/profil/suivi" />
 <p class="bulle">{t(`suivi.bravo.${choisi}`)}</p>
-<div class="barza"><Cigogne humeur="contente" taille={130} /></div>
+<div class="barza"><Cigogne humeur="contente" taille={130} accessoire={null} /></div>
 <div class="card liste" role="radiogroup" aria-label={t('suivi.bravo.message')}>
   {#each MESSAGES as m (m)}
     <label class="ligne"><b>{t(`suivi.bravo.${m}`)}</b><input type="radio" class="sq" name="bravo" value={m} bind:group={choisi} /></label>

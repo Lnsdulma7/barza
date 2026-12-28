@@ -8,7 +8,7 @@ export const suivi = {
     other: "{nom} practised {n} days this week",
   },
   pause: "{nom} took a break this week",
-  pauseTexte: "The {n} mastered words are saved. A 5-minute session is enough to start again.",
+  pauseTexte: "Mastered words saved: {n}. A 5-minute session is enough to start again.",
   tenu: {
     one: "{n}-day goal reached",
     other: "{n}-day goal reached",
@@ -18,15 +18,15 @@ export const suivi = {
   maitrises: "mastered words",
   retenus: "of words remembered",
   pointsDePlus: {
-    one: "{n} point more",
-    other: "{n} points more",
+    one: "{n} more point",
+    other: "{n} more points",
   },
   temps: "Practice time",
   dontConversations: {
     one: "of practice, including {n} conversation.",
     other: "of practice, including {n} conversations.",
   },
-  aide: "A hand tonight",
+  aide: "Lend a hand tonight",
   aideTexte: "{nom} is practising answering in the past tense.",
   faibles: {
     verbes: "Irregular verbs",
@@ -37,10 +37,10 @@ export const suivi = {
   avantTexte: "{n} days out of {total}, {min} minutes",
   prive: "{nom} sees the same page. Conversations and texts stay private.",
   bravo: {
-    titre: "Send a well done",
+    titre: "Send a “well done”",
     message: "The message",
     jours: "Well done for your 5 days!",
-    progres: "You are making progress, it shows.",
+    progres: "You’re making progress, and it shows.",
     controle: "Good luck for Friday!",
     envoyer: "Send to {nom}",
   },
@@ -51,6 +51,10 @@ export const suivi = {
       other: "Goal: {n} days",
     },
     ensemble: "Per week, chosen together",
+    attente: {
+      one: "{n} day suggested, waiting for {nom}",
+      other: "{n} days suggested, waiting for {nom}",
+    },
     question: "How many days a week?",
     accord: "{nom} gets your suggestion. Their yes counts as much as yours.",
     proposer: {
@@ -68,14 +72,14 @@ export const suivi = {
     controle: "Before a test",
     controleSous: "Three days before, with what is left to review",
     pourQui: "For whom",
-    note: "No email in weeks without a session. Each report stops in one click.",
+    note: "No emails in weeks without a session. Stop either report in one click.",
   },
   ajouter: {
     titre: "Follow a child",
     accroche: "Follow their progress, with their agreement",
     comment: "How it works",
     invitation: "You send an invitation",
-    invitationSous: "A link, or a code to type in Barza",
+    invitationSous: "A link, or a code to enter in Barza",
     accord: "Your child accepts",
     accordSous: "After seeing what you will see",
     debut: "Following starts",
