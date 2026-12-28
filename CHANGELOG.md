@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.288.26 — 2026-12-28 — Icône : Barza de face, clin d'œil
+
+- Icône : Barza regarde l'utilisateur et fait un clin d'œil, bec court centré, sur la même tache corail et le même fond jaune (choix de Léo). PWA, Android et iOS.
+- La pastille des notifications ne change pas.
+
 ## 0.288.25 — 2026-12-28 — Passe de niveaux CECR sur tous les mots
 
 - 700 mots des 7 langues déplacés vers un niveau CECR plus juste (mots courants classés trop haut, mots rares classés trop bas), après relecture par des agents indépendants (non natifs). Les mots publiés et les niveaux qui passeraient sous 600 mots uniques sont laissés tels quels. Aucun identifiant ne change.
