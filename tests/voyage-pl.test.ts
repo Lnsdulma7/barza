@@ -2,6 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { existsSync, readFileSync } from 'node:fs'
 import { PL_ALLY_IDS, validateVoyage, type VoyageFile } from '../src/engine/journey'
 import { normalizeLearned, normalizeQuete } from '../src/engine/quete'
+import { MINI_BOSSES_PL } from '../src/engine/duel'
 import { voyageOf, queteOfLang, VOYAGE_PL, QUETE_PL } from '../src/db/world'
 
 const quetePl = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.pl.json', 'utf8')))
@@ -64,5 +65,12 @@ describe('voyage polonais (monde polonais)', () => {
   it('les identifiants de la Pologne ne recouvrent pas ceux des autres mondes (progression sûre)', () => {
     const others = new Set([...JSON.parse(readFileSync('content/voyage/voyage.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.en.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.es.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.de.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.it.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.ru.json', 'utf8')).stages].map((s: { id: string }) => s.id))
     for (const s of v.stages) expect(others.has(s.id)).toBe(false)
+  })
+
+  it('les boss polonais ne reprennent aucun identifiant d’un autre monde, et le duel connaît les huit boss d’Apprendre', () => {
+    const idsOf = (f: string) => normalizeQuete(JSON.parse(readFileSync(`content/quete/${f}`, 'utf8'))).cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id])
+    const others = new Set(['quete.json', 'quete.en.json', 'quete.es.json', 'quete.de.json', 'quete.it.json', 'quete.ru.json'].flatMap(idsOf))
+    for (const id of idsOf('quete.pl.json')) expect(others.has(id), id).toBe(false)
+    expect(MINI_BOSSES_PL.map((b) => ({ id: b.id, name: b.name }))).toEqual(quetePl.cities.map((c) => ({ id: c.apprendreBoss.id, name: c.apprendreBoss.name })))
   })
 })

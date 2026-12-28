@@ -10,12 +10,12 @@ interface PlCity { stage: string; apprendreBoss: { id: string; name: string; lin
 /** Leçons (`gram.pl.<slug>`) qui nourrissent chaque boss, et leur résumé affiché à l'intro. */
 const LESSONS: Record<string, { slugs: string[]; label: string }> = {
   klobuk: { slugs: ['moj-moja', 'swoj'], label: 'Possessifs · mój · twój · swój' },
-  kaczka: { slugs: ['trzeba-mozna', 'nie-dopelniacz'], label: 'Devoir et pouvoir · trzeba · można · nie wolno' },
+  kaczka: { slugs: ['trzeba-mozna'], label: 'Devoir et pouvoir · trzeba · można · nie wolno' },
   krasnoludek: { slugs: ['stopniowanie', 'przymiotnik'], label: 'Comparatifs · mniejszy · większy · niż' },
   goplana: { slugs: ['lubie-podoba', 'celownik', 'zaimki-krotkie'], label: 'Datif et goûts · mi · ci · podoba mi się' },
-  flisak: { slugs: ['narzednik', 'byc-present'], label: 'Instrumental · jestem flisakiem · z żabami' },
+  flisak: { slugs: ['narzednik'], label: 'Instrumental · jestem flisakiem · z żabami' },
   planetnik: { slugs: ['przyimki-miejsca', 'w-na-gdzie'], label: 'Lieu · na chmurze · nad górami · pod chmurą' },
-  bebok: { slugs: ['sie', 'sie-bezosobowe'], label: 'Verbes avec się · chowam się · boję się' },
+  bebok: { slugs: ['sie'], label: 'Verbes avec się · chowam się · boję się' },
   licho: { slugs: ['zeby', 'mowa-zalezna'], label: 'Subordonnées · że · żeby' },
 }
 

@@ -87,7 +87,7 @@ const MINI_BOSSES_RU: MiniBoss[] = [
   { id: 'shurale', name: 'Chouralé' },
 ]
 /** Monde polonais : les 8 boss d'Apprendre de la quête polonaise. */
-const MINI_BOSSES_PL: MiniBoss[] = [
+export const MINI_BOSSES_PL: MiniBoss[] = [
   { id: 'klobuk', name: 'Le Kłobuk' },
   { id: 'kaczka', name: 'La Cane d’or' },
   { id: 'krasnoludek', name: 'Le Petit Nain' },
