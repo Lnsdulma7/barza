@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.289.0 — 2026-12-28 — « Ma progression » remplace « Statistiques »
+
+- Mots maîtrisés gagnés sur 7 jours, 30 jours ou depuis le début ; points à renforcer ; jours actifs ; temps de pratique (révisions, exercices, lecture) ; mémoire. Aucune écriture dans la base.
+- Le graphique des cartes révisées et le taux de réussite ne sont plus affichés.
+
 ## 0.288.25 — 2026-12-28 — Passe de niveaux CECR sur tous les mots
 
 - 700 mots des 7 langues déplacés vers un niveau CECR plus juste (mots courants classés trop haut, mots rares classés trop bas), après relecture par des agents indépendants (non natifs). Les mots publiés et les niveaux qui passeraient sous 600 mots uniques sont laissés tels quels. Aucun identifiant ne change.
