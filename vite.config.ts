@@ -47,8 +47,6 @@ export default defineConfig({
         // Le paquet principal dépasse 2 Mio (v0.36), puis 4 Mio (v0.222 : le contenu des packs y est embarqué) :
         // il doit rester dans le cache hors-ligne. À terme, sortir les packs dans des morceaux chargés à la demande.
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
-        // Les pages statiques de confidentialité ne doivent pas être remplacées par l'appli.
-        navigateFallbackDenylist: [/\/confidentialite\//],
       },
     }),
   ],
