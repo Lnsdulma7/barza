@@ -11,7 +11,7 @@ import { barzaProfil, POSES } from './src/barza/profil.mjs'
 
 const HERE = dirname(fileURLToPath(import.meta.url))
 const ROOT = join(HERE, '..', '..')
-const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe', 'troupe2', 'britannique', 'fetes-en', 'espagne', 'fetes-es', 'calques', 'vulp', 'art']
+const FILES = ['lib', 'scene', 'scene2', 'scene3', 'persos', 'persos2', 'troupe', 'troupe2', 'britannique', 'fetes-en', 'espagne', 'fetes-es', 'fetes-ru', 'calques', 'vulp', 'art']
 const ctx = vm.createContext({ console, Math })
 for (const f of FILES) vm.runInContext(readFileSync(join(HERE, 'src', f + '.js'), 'utf8'), ctx, { filename: f + '.js' })
 const O = (expr) => vm.runInContext(expr, ctx)
@@ -110,6 +110,7 @@ ${lignes(calques)}}
     for (const id of O('Object.keys(FETE_ICON)')) out(`src/assets/fetes/${id}.svg`, O(`FETE_ICON[${JSON.stringify(id)}]()`), 'icones')
     for (const id of O('Object.keys(FETE_ICON_EN)')) out(`src/assets/fetes/${id}.svg`, O(`FETE_ICON_EN[${JSON.stringify(id)}]()`), 'icones')
     for (const id of O('Object.keys(FETE_ICON_ES)')) out(`src/assets/fetes/es-${id}.svg`, O(`esIcone(${JSON.stringify(id)}, FETE_ICON_ES)`), 'icones')
+    for (const id of O('Object.keys(FETE_ICON_RU)')) out(`src/assets/fetes/ru-${id}.svg`, O(`ruIcone(${JSON.stringify(id)})`), 'icones')
     for (const fam of O('Object.keys(EMBLEM)')) for (const t of O('Object.keys(TIER)')) out(`src/assets/succes/badge-${fam}-${t}.svg`, O(`badge(${JSON.stringify(fam)}, ${JSON.stringify(t)})`), 'icones')
     for (const id of O('Object.keys(SHOP)')) out(`src/assets/icones/${id}.svg`, O(`noGrain(wrapO(SHOP[${JSON.stringify(id)}](), '0 0 40 40'))`), 'icones')
     for (const id of O('Object.keys(ES_ICON)')) out(`src/assets/icones/es-${id}.svg`, O(`esIcone(${JSON.stringify(id)})`), 'icones')
