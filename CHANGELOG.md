@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.19 — 2026-12-27 — Allemand C2 : verbes savants 2
+
+- Allemand C2 : 61 verbes savants (droit, rhétorique, administration). Relecture indépendante (agent relecteur, non natif) et corrections appliquées.
+
 ## 0.288.18 — 2026-12-27 — Allemand B1, C1, C2 : formules et adverbes
 
 - Allemand : 62 entrées (B1 16 formules de conversation, C1 19 locutions soutenues, C2 27 adverbes de registre soutenu). Relecture indépendante (agent relecteur, non natif).
