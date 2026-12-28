@@ -26,7 +26,7 @@ export const reviser = {
   },
   fait: { titre: 'Tout est revu', demain: { one: 'À demain pour {n} révision', other: 'À demain pour {n} révisions' }, repos: 'Les prochaines cartes reviennent au bon moment.' },
   tuiles: { titre: 'Si tu as encore envie', nouveaux: 'Nouveaux', nouveauxSous: { one: '{n} mot', other: '{n} mots' }, quiz: 'Quiz', quizSous: '10 questions', faibles: 'Points faibles', faiblesSous: { one: '{n} mot', other: '{n} mots' } },
-  memoire: { titre: 'Ta mémoire', solides: 'solides', enCours: 'en cours', aDecouvrir: 'à découvrir' },
+  memoire: { titre: 'Ta mémoire', solides: 'maîtrisés', enCours: 'en cours', aDecouvrir: 'à découvrir' },
   voirCartes: { one: 'Voir mon mot', other: 'Voir mes {n} mots' },
   calendrier: 'Calendrier de la série',
   cartes: {

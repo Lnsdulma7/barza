@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.289.1 — 2026-12-28 — « maîtrisés » au lieu de « solides »
+
+- Onglets Réviser et Apprendre : « maîtrisés » remplace « solides » (7 langues).
+
 ## 0.289.0 — 2026-12-28 — « Ma progression » remplace « Statistiques »
 
 - Mots maîtrisés gagnés sur 7 jours, 30 jours ou depuis le début ; points à renforcer ; jours actifs ; temps de pratique (révisions, exercices, lecture) ; mémoire. Aucune écriture dans la base.
