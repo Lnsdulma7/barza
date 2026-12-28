@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.296.0 — 2026-12-28 — Cours d'italien, d'allemand et de russe en polonais
+
+- Tout le cours d'italien (environ 10 600 textes), tout le cours d'allemand (environ 10 600) et tout le cours de russe (environ 12 500) sont traduits en polonais : vocabulaire, leçons, exercices, scènes, histoires, fêtes, quête. Relecture indépendante (non native) et rétro-traduction à l'aveugle.
+- Allemand et russe : dans 21 packs de phrases et de vocabulaire A1-C2, les traductions en anglais, espagnol, italien, russe ou allemand étaient décalées d'une ou deux lignes (le français était juste). Elles sont remises en face du bon mot, et l'outil d'injection vérifie maintenant la place de chaque texte.
+
 ## 0.295.0 — 2026-12-28 — Cours d'espagnol en polonais, corrections du cours de roumain
 
 - Tout le cours d'espagnol est traduit en polonais (environ 11 200 textes) : vocabulaire, leçons, exercices, scènes, histoires, fêtes, quête. Relecture indépendante (non native) et rétro-traduction à l'aveugle.
