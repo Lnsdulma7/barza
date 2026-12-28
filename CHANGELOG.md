@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.288.23 — 2026-12-28 — Dédoublonnage des packs et compléments à 600 mots uniques
+
+- 221 doublons exacts retirés (même mot, même niveau, dans deux packs ; surtout russe B2, allemand, anglais). Aucun identifiant publié ni référencé n'est supprimé.
+- Compléments pour retrouver 600 mots uniques par niveau : anglais A1 (+14) et A2 (+5), allemand A1 (+23) et B1 (+5). Relecture indépendante (agent relecteur, non natif), corrections appliquées.
+
 ## 0.288.22 — 2026-12-27 — Allemand C2 : adjectifs et adverbes savants
 
 - Allemand C2 : 43 adjectifs et adverbes savants (droit, jugement, rhétorique). Relecture indépendante (agent relecteur, non natif), corrections appliquées.
