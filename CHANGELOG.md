@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.293.0 — 2026-12-28 — Rappel actif en révision, rétention après 3 semaines
+
+- Réviser : pour les mots, on écrit la réponse avant de la voir. La note est suggérée (juste = Bien, accents manquants = Difficile, faux ou « Je ne sais pas » = À revoir), jamais Facile d'office ; « Changer la note » reste possible. Les phrases gardent le retournement d'un toucher.
+- Réglages : « Écrire la réponse avant de la voir » (activé par défaut) ; désactivé = ancien fonctionnement.
+- Progression : nouvelle ligne « retenus après 3 semaines ou plus sans révision » (le vrai test de la mémoire).
+- Aucune migration : réglage facultatif, journal des révisions inchangé. Le temps de réponse enregistré inclut désormais la saisie.
 ## 0.292.0 — 2026-12-28 — Interface en polonais
 
 - L'interface existe en polonais : 4 333 textes, choisis dans Réglages, au premier lancement, ou d'office sur un téléphone en polonais. Relus par une passe indépendante (non native).
@@ -7,6 +13,7 @@
 - Le contenu des cours (traductions des mots, leçons, histoires) s'affiche encore en anglais quand l'interface est en polonais, et en français pour qui apprend l'anglais.
 - Test de niveau : une interface sans choix rédigés (polonais, roumain) montre l'anglais au lieu du français.
 - Le polonais comme langue à apprendre reste « Bientôt ».
+
 
 ## 0.291.0 — 2026-12-28 — Polonais : socle et vocabulaire A1-C2 (langue encore cachée)
 
