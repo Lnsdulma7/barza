@@ -1,11 +1,22 @@
 <script lang="ts">
   import { t } from '../i18n'
   import { registerSW } from 'virtual:pwa-register'
+  import { makeUpdateChecker } from './sw-update'
 
   let needRefresh = $state(false)
   let offlineReady = $state(false)
 
+  const HOUR_MS = 60 * 60 * 1000
+
   const updateSW = registerSW({
+    // Recherche d'une nouvelle version au retour sur l'app (elle reste souvent ouverte en arrière-plan) et toutes les heures.
+    onRegisteredSW(_url, reg) {
+      if (!reg) return
+      const check = makeUpdateChecker(reg)
+      void check()
+      setInterval(() => void check(), HOUR_MS)
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') void check() })
+    },
     onNeedRefresh() { needRefresh = true },
     onOfflineReady() {
       offlineReady = true

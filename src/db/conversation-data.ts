@@ -17,7 +17,7 @@ export interface ConvPrefs {
   usage?: AiUsage
   /** true = accepté, false = désactivé, absent = pas encore demandé. */
   consent?: boolean
-  /** IA simulée : avec Plus tant que la vente est fermée, ou par l'interrupteur de test des Réglages (Settings.aiSim). */
+  /** IA simulée : seulement avec Plus tant que la vente est fermée. L'ancien interrupteur de test (Settings.aiSim) n'ouvre plus rien. */
   sim: boolean
   /** Mode silencieux : pas d'oral, on garde le clavier. */
   silent: boolean
@@ -25,18 +25,13 @@ export interface ConvPrefs {
 
 export async function loadConvPrefs(base: BarzaDB = db): Promise<ConvPrefs> {
   const [p, s] = await Promise.all([base.profile.get('me'), base.settings.get('me')])
-  return { progress: p?.conversations ?? {}, usage: p?.aiUsage, consent: s?.aiConsent, sim: s?.aiSim === true || iaSimuleeOuverte(), silent: s?.silent === true }
+  return { progress: p?.conversations ?? {}, usage: p?.aiUsage, consent: s?.aiConsent, sim: iaSimuleeOuverte(), silent: s?.silent === true }
 }
 
 /** L'apprenant accepte (true) ou désactive (false) l'envoi de ses messages à l'IA. */
 export async function setAiConsent(on: boolean, base: BarzaDB = db) {
   const cur = await base.settings.get('me')
   await base.settings.put({ ...DEFAULT_SETTINGS, ...cur, aiConsent: on, id: 'me' })
-}
-
-export async function setAiSim(on: boolean, base: BarzaDB = db) {
-  const cur = await base.settings.get('me')
-  await base.settings.put({ ...DEFAULT_SETTINGS, ...cur, aiSim: on, id: 'me' })
 }
 
 /** Compte un échange avec l'IA dans le plafond du jour. */
