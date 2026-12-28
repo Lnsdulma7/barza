@@ -17,7 +17,7 @@ import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engi
 import { db, type BarzaDB } from './db'
 
 /** Calendrier du monde choisi au démarrage (l'appli se recharge quand on change de langue apprise) : roumain, ou anglais. */
-export const CALENDRIER = (BOOT_TARGET_LANG === 'en' ? calendrierEn : BOOT_TARGET_LANG === 'es' ? calendrierEs : BOOT_TARGET_LANG === 'de' ? calendrierDe : BOOT_TARGET_LANG === 'it' ? calendrierIt : BOOT_TARGET_LANG === 'ru' ? calendrierRu : glossData(calendrierRo)) as CalendrierFile
+export const CALENDRIER = glossData(BOOT_TARGET_LANG === 'en' ? calendrierEn : BOOT_TARGET_LANG === 'es' ? calendrierEs : BOOT_TARGET_LANG === 'de' ? calendrierDe : BOOT_TARGET_LANG === 'it' ? calendrierIt : BOOT_TARGET_LANG === 'ru' ? calendrierRu : calendrierRo) as CalendrierFile
 export const FETES: Fete[] = CALENDRIER.fetes
 
 const files = import.meta.glob<Pack>('/content/fetes/fete.*.json', { eager: true, import: 'default' })

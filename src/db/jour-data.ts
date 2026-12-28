@@ -38,9 +38,9 @@ import { db, type BarzaDB } from './db'
 import { loadReviewContext } from './review-data'
 import { recordReview } from './reviews'
 
-/** Scènes d'une langue apprise : le texte appris est sous `text` (format neutre) ou `ro` (roumain), lu comme `ro`. */
+/** Scènes d'une langue apprise : le texte appris est sous `text` (format neutre) ou `ro` (roumain), lu comme `ro` ; traductions dans la langue d'interface. */
 function scenesOf(files: unknown[]): ScenesFile['scenes'] {
-  return (files as { scenes: Record<string, unknown>[] }[]).flatMap((f, bande) =>
+  return (glossData(files) as { scenes: Record<string, unknown>[] }[]).flatMap((f, bande) =>
     f.scenes.map((s) => ({
       ...s,
       bande,
@@ -49,7 +49,7 @@ function scenesOf(files: unknown[]): ScenesFile['scenes'] {
   ) as unknown as ScenesFile['scenes']
 }
 
-export const SCENES_RO = scenesOf(glossData([scenes1, scenes2, scenes3, scenes4])).map((s) => ({ ...s, bande: 0 })) // tout est B1 : un seul palier
+export const SCENES_RO = scenesOf([scenes1, scenes2, scenes3, scenes4]).map((s) => ({ ...s, bande: 0 })) // tout est B1 : un seul palier
 export const SCENES_EN = scenesOf([scenesEn1, scenesEn2, scenesEn3])
 export const SCENES_ES = scenesOf([scenesEs1, scenesEs2, scenesEs3, scenesEs4])
 export const SCENES_DE = scenesOf([scenesDe1, scenesDe2, scenesDe3, scenesDe4])

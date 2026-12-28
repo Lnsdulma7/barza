@@ -10,7 +10,7 @@ describe('test de niveau roumain dans la langue de l’interface', () => {
     expect(checkPlacementTest(test_)).toEqual([])
   })
 
-  for (const [lang, cap] of [['es', 'Es'], ['de', 'De'], ['it', 'It'], ['ru', 'Ru']] as const) {
+  for (const [lang, cap] of [['es', 'Es'], ['de', 'De'], ['it', 'It'], ['ru', 'Ru'], ['pl', 'Pl']] as const) {
     it(`prend les choix ${lang} : 1 bonne réponse et 3 distracteurs distincts par question`, () => {
       const t = inUiLang(test_, lang)
       for (const q of t.blocks.flatMap((b) => b.questions)) {
@@ -30,7 +30,7 @@ describe('test de niveau roumain dans la langue de l’interface', () => {
     expect(inUiLang(test_, 'fr')).toBe(test_)
   })
 
-  for (const lang of ['pl', 'ro']) {
+  for (const lang of ['ro']) {
     it(`montre l’anglais, jamais le français, à une interface sans choix rédigés (${lang})`, () => {
       for (const q of inUiLang(test_, lang).blocks.flatMap((b) => b.questions)) {
         const own = all.find((x) => x.id === q.id)

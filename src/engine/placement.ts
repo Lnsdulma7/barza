@@ -12,7 +12,7 @@ export type Level = 'A1' | 'A2' | 'B1' | 'B2' | 'C1'
 export const LEVELS: Level[] = ['A1', 'A2', 'B1', 'B2', 'C1']
 
 /** Langues d'interface qui ont leurs propres choix : `answerEs`, `distractorsEs`, `es` (phrase d'aide)… (l'anglais garde `answerEn`…). */
-const GLOSS_UI = ['es', 'de', 'it', 'ru'] as const
+const GLOSS_UI = ['es', 'de', 'it', 'ru', 'pl'] as const
 type GlossUi = (typeof GLOSS_UI)[number]
 type Cap = Capitalize<GlossUi>
 type Glossed = { [K in `answer${Cap}`]?: string } & { [K in `distractors${Cap}`]?: string[] } & { [K in GlossUi]?: string }
