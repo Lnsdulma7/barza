@@ -16,6 +16,7 @@
   import { chargerImages, SEGMENTS } from './images'
   import { Orchestre } from './orchestre'
   import { composer } from './sons'
+  import { COMPTE_OUVERT } from '../../engine/offre'
   import { marquerIntroVue } from './vue'
 
   let { onfin, oncompte, couverte = false }: {
@@ -200,7 +201,8 @@
   </div>
   <div class="fin" class:cachee={!boutonVisible} style:opacity={entreeBouton} style:transform="translateY({fixe ? 0 : (1 - entreeBouton) * 18}px)">
     <button class="btn block" onclick={terminer}>{t('intro.commencer')}</button>
-    <button class="deja" onclick={oncompte}>{t('compte.dejaUnCompte')}</button>
+    <!-- Pour qui change de téléphone : utile seulement quand de vrais comptes existent (choix de Léo, 2026-12-28). -->
+    {#if COMPTE_OUVERT}<button class="deja" onclick={oncompte}>{t('compte.dejaUnCompte')}</button>{/if}
   </div>
 </div>
 

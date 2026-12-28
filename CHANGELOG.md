@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.289.1 — 2026-12-28 — Intro : lien de connexion caché
+
+- « J'ai déjà un compte », à la fin de la scène d'intro, est caché tant que les vrais comptes n'existent pas (`COMPTE_OUVERT`). La connexion en aperçu reste dans le Profil.
+
 ## 0.289.0 — 2026-12-28 — « Ma progression » remplace « Statistiques »
 
 - Mots maîtrisés gagnés sur 7 jours, 30 jours ou depuis le début ; points à renforcer ; jours actifs ; temps de pratique (révisions, exercices, lecture) ; mémoire. Aucune écriture dans la base.
