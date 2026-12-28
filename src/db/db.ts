@@ -140,6 +140,8 @@ export interface Settings {
   accents?: Partial<Record<LangCode, string>>
   /** Mode silencieux (Barza v3) : pas d'écoute ni d'oral ; ces exercices sont écartés d'office, sans perte ni gain. */
   silent?: boolean
+  /** Rappel actif en révision : taper la réponse avant de la voir. Absent = activé ; false = retourner la carte d'un tap. */
+  recall?: boolean
   /** Conversation libre avec l'IA (v8) : l'apprenant a accepté l'envoi de ses messages ; false = désactivée. Absent = pas encore demandé. */
   aiConsent?: boolean
   /** TEST (v8) : simule l'IA sans réseau ni coût, tant qu'il n'y a pas de serveur. À retirer avant la publication. */
