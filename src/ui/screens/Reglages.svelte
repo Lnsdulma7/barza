@@ -3,7 +3,6 @@
   import { signalements, supprimer } from '../signalement/etat.svelte'
   // Réglages et sauvegarde (audit UX/UI 2026-12-16) : sortis du bas du Profil vers un écran à part,
   // ouvert par la roue dentée du Profil. Contenu et comportements inchangés.
-  import { iaSimuleeOuverte } from '../../engine/offre'
   import { playMotif } from '../sfx'
   import { VIBRATIONS } from '../../engine/sfx-motifs'
   import { liveQuery } from 'dexie'
@@ -195,8 +194,6 @@
   <div class="card group">
     <Switch label={t('convReglages.ia')} checked={s.aiConsent === true} disabled={s.aiConsent === undefined} onchange={(e) => save({ aiConsent: e.currentTarget.checked })} />
     <p class="muted note">{t('convReglages.iaAide')} <a href="#/profil/confidentialite">{t('confidentialite.lien')}</a></p>
-    <Switch label={t('convReglages.sim')} checked={s.aiSim === true || iaSimuleeOuverte()} disabled={iaSimuleeOuverte()} onchange={(e) => save({ aiSim: e.currentTarget.checked })} />
-    <p class="muted note">{t('convReglages.simAide')}</p>
   </div>
 
   <h2>{t('reglages.rappels')}</h2>

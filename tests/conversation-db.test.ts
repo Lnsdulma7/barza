@@ -50,3 +50,11 @@ describe('conversations en base', () => {
     expect((parsed.data.settings as { aiConsent?: boolean }[])[0].aiConsent).toBe(true)
   })
 })
+
+describe('IA simulée réservée à Plus', () => {
+  it('l’ancien interrupteur de test (aiSim) n’ouvre plus l’IA sans Plus', async () => {
+    const base = await fresh()
+    await base.settings.put({ id: 'me', sounds: true, vibrations: true, theme: 'sombre', speechRate: 0.9, retention: 0.9, reduceMotion: false, newPerDay: 10, aiSim: true })
+    expect((await loadConvPrefs(base)).sim).toBe(false)
+  })
+})

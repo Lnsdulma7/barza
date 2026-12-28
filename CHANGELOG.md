@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.288.27 — 2026-12-28 — Mises à jour : recherche au retour sur l'app et toutes les heures ; IA simulée réservée à Plus
+
+- L'app installée cherche une nouvelle version quand on y revient et toutes les heures (sur Android elle reste souvent ouverte en arrière-plan, sans rechargement, et le téléphone restait sur l'ancienne version).
+- L'interrupteur de test « Simuler l'IA » des Réglages est retiré : sans Plus, l'IA simulée (conversation, correction du Journal) reste fermée.
+
 ## 0.288.26 — 2026-12-28 — Icône : Barza de face, clin d'œil
 
 - Icône : Barza regarde l'utilisateur et fait un clin d'œil, bec court centré, sur la même tache corail et le même fond jaune (choix de Léo). PWA, Android et iOS.
