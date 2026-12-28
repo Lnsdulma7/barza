@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.sztuka",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Art et littérature",
       "en": "Art and literature"
     },
     "level": "B2",
     "tags": [
-      "theme:sztuka"
+      "theme:sztuka",
+      "gram:participe-adjectif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1590,6 +1596,234 @@
           "fr": "Ce poète est tombé dans l'oubli.",
           "en": "This poet fell into oblivion."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.imieslow-przymiotnikowy",
+      "level": "B2",
+      "tags": [
+        "gram:participe-adjectif"
+      ],
+      "fr": "Qui lit, écrit par : czytający, napisany",
+      "en": "Reading, written by: czytający, napisany",
+      "title": {
+        "fr": "Qui lit, écrit par : czytający, napisany",
+        "en": "Reading, written by: czytający, napisany"
+      },
+      "teaser": "czytający chłopiec · list napisany przez Marka",
+      "body": {
+        "fr": "- **Qui fait l'action** : prends la forme *oni* du présent et ajoute *-cy* : *czytają* → *czytający*, *piszą* → *piszący*. Le verbe est imperfectif (action en cours).\n- **Qui a subi l'action** : le mot finit le plus souvent en *-ny*, *-ony* ou *-ty* : *napisany*, *zrobiony*, *otwarty*.\n- Les deux s'accordent avec le nom, comme un adjectif : genre, nombre et cas.\n- « Par » se dit *przez* + accusatif : *napisany przez Marka*.\n\n| | qui lit | écrit |\n|---|---|---|\n| masculin | *czytający* | *napisany* |\n| féminin | *czytająca* | *napisana* |\n| neutre | *czytające* | *napisane* |\n| pluriel (choses, femmes) | *czytające* | *napisane* |",
+        "en": "- **The one doing the action**: take the *oni* form of the present and add *-cy*: *czytają* → *czytający*, *piszą* → *piszący*. The verb is imperfective (action in progress).\n- **The one the action is done to**: the word most often ends in *-ny*, *-ony*, or *-ty*: *napisany*, *zrobiony*, *otwarty*.\n- Both agree with the noun, like any adjective: gender, number, and case.\n- “By” is *przez* + accusative: *napisany przez Marka*.\n\n| | reading | written |\n|---|---|---|\n| masculine | *czytający* | *napisany* |\n| feminine | *czytająca* | *napisana* |\n| neuter | *czytające* | *napisane* |\n| plural (things, women) | *czytające* | *napisane* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *un garçon qui lit* ou *une lettre écrite par Marek*. En polonais, un seul mot suffit dans les deux cas : *czytający* (qui lit) et *napisany* (écrit). C'est un verbe transformé en adjectif.",
+        "en": "In English, you say *a boy reading a book* or *a letter written by Marek*. Polish does the same with *czytający* (reading) and *napisany* (written). The difference: these words behave like adjectives, so their ending changes."
+      },
+      "examples": [
+        {
+          "text": "Kobieta stojąca przy drzwiach to moja szefowa.",
+          "fr": "La femme qui est debout près de la porte est ma cheffe.",
+          "en": "The woman standing by the door is my boss."
+        },
+        {
+          "text": "Znasz tego chłopaka czytającego gazetę?",
+          "fr": "Tu connais ce garçon qui lit le journal ?",
+          "en": "Do you know that guy reading the newspaper?"
+        },
+        {
+          "text": "To jest obraz namalowany przez Marka.",
+          "fr": "C'est un tableau peint par Marek.",
+          "en": "This is a picture painted by Marek."
+        },
+        {
+          "text": "Kupiłam książkę napisaną przez młodą autorkę.",
+          "fr": "J'ai acheté un livre écrit par une jeune autrice. (femme)",
+          "en": "I bought a book written by a young author. (woman speaking)"
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour un groupe avec au moins un homme, la forme change : *-ny* devient *-ni* et *-ony* devient *-eni*. On dit *zaproszone koleżanki* (des amies invitées), mais *zaproszeni goście* (des invités).",
+        "en": "For a group with at least one man, the form changes: *-ny* becomes *-ni* and *-ony* becomes *-eni*. You say *zaproszone koleżanki* (invited female friends), but *zaproszeni goście* (invited guests)."
+      },
+      "exercises": [
+        "ex.pl.imieslow-przymiotnikowy-01",
+        "ex.pl.imieslow-przymiotnikowy-02",
+        "ex.pl.imieslow-przymiotnikowy-03",
+        "ex.pl.imieslow-przymiotnikowy-04",
+        "ex.pl.imieslow-przymiotnikowy-05",
+        "ex.pl.imieslow-przymiotnikowy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przymiotnikowy-01",
+      "level": "B2",
+      "tags": [
+        "gram:participe-adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en adjectif et accorde-le.",
+        "en": "Turn the verb into an adjective and make it agree."
+      },
+      "prompt": "Chłopiec {{czytający}} książkę to mój brat. (czytać)",
+      "fr": "Le garçon qui lit un livre est mon frère.",
+      "en": "The boy reading a book is my brother.",
+      "accept": {
+        "1": [
+          "czytający"
+        ]
+      },
+      "explain": {
+        "fr": "*Czytają* + *-cy* : *czytający*, au masculin comme *chłopiec*.",
+        "en": "*Czytają* + *-cy*: *czytający*, masculine like *chłopiec*."
+      },
+      "see": [
+        "gram.pl.imieslow-przymiotnikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przymiotnikowy-02",
+      "level": "B2",
+      "tags": [
+        "gram:participe-adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en adjectif et accorde-le.",
+        "en": "Turn the verb into an adjective and make it agree."
+      },
+      "prompt": "Kobieta {{siedząca}} przy oknie to Ania. (siedzieć)",
+      "fr": "La femme assise près de la fenêtre, c'est Ania.",
+      "en": "The woman sitting by the window is Ania.",
+      "accept": {
+        "1": [
+          "siedząca"
+        ]
+      },
+      "explain": {
+        "fr": "C'est elle qui est assise, donc la forme active : *siedzą* donne *siedzący*, et *siedząca* au féminin.",
+        "en": "She is doing the sitting: *siedzą* gives *siedzący*, and *siedząca* in the feminine."
+      },
+      "see": [
+        "gram.pl.imieslow-przymiotnikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przymiotnikowy-03",
+      "level": "B2",
+      "tags": [
+        "gram:participe-adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en adjectif et accorde-le.",
+        "en": "Turn the verb into an adjective and make it agree."
+      },
+      "prompt": "To jest list {{napisany}} przez Marka. (napisać)",
+      "fr": "C'est une lettre écrite par Marek.",
+      "en": "This is a letter written by Marek.",
+      "accept": {
+        "1": [
+          "napisany"
+        ]
+      },
+      "explain": {
+        "fr": "La lettre subit l'action. *List* est masculin : *napisany*.",
+        "en": "The letter is what gets written. *List* is masculine: *napisany*."
+      },
+      "see": [
+        "gram.pl.imieslow-przymiotnikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przymiotnikowy-04",
+      "level": "B2",
+      "tags": [
+        "gram:participe-adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en adjectif et accorde-le.",
+        "en": "Turn the verb into an adjective and make it agree."
+      },
+      "prompt": "Zobacz zdjęcia {{zrobione}} w Gdańsku. (zrobić)",
+      "fr": "Regarde les photos prises à Gdańsk.",
+      "en": "Look at the photos taken in Gdańsk.",
+      "accept": {
+        "1": [
+          "zrobione"
+        ]
+      },
+      "explain": {
+        "fr": "*Zrobić* donne *zrobiony*. *Zdjęcia* est un pluriel de choses : *zrobione*.",
+        "en": "*Zrobić* gives *zrobiony*. *Zdjęcia* is a plural of things: *zrobione*."
+      },
+      "see": [
+        "gram.pl.imieslow-przymiotnikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przymiotnikowy-05",
+      "level": "B2",
+      "tags": [
+        "gram:participe-adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en adjectif et accorde-le.",
+        "en": "Turn the verb into an adjective and make it agree."
+      },
+      "prompt": "Szukam osoby {{mówiącej}} po angielsku. (mówić)",
+      "fr": "Je cherche une personne qui parle anglais.",
+      "en": "I'm looking for a person who speaks English.",
+      "accept": {
+        "1": [
+          "mówiącej"
+        ]
+      },
+      "explain": {
+        "fr": "*Szukać* demande le génitif : *osoby mówiącej*.",
+        "en": "*Szukać* takes the genitive: *osoby mówiącej*."
+      },
+      "see": [
+        "gram.pl.imieslow-przymiotnikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przymiotnikowy-06",
+      "level": "B2",
+      "tags": [
+        "gram:participe-adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en adjectif et accorde-le.",
+        "en": "Turn the verb into an adjective and make it agree."
+      },
+      "prompt": "Wszyscy {{zaproszeni}} goście już przyszli. (zaprosić)",
+      "fr": "Tous les invités sont déjà arrivés.",
+      "en": "All the invited guests have already arrived.",
+      "accept": {
+        "1": [
+          "zaproszeni"
+        ]
+      },
+      "explain": {
+        "fr": "*Goście* est un pluriel masculin personnel : *zaproszony* devient *zaproszeni*.",
+        "en": "*Goście* is a masculine personal plural: *zaproszony* becomes *zaproszeni*."
+      },
+      "see": [
+        "gram.pl.imieslow-przymiotnikowy"
       ]
     }
   ]

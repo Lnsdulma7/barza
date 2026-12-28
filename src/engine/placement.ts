@@ -42,9 +42,14 @@ export type Ressenti = 1 | 2 | 3 | 4 | 5
 export type Raison = 'famille' | 'voyage' | 'travail' | 'etudes' | 'installer' | 'culture' | 'plaisir'
 export const RAISONS: Raison[] = ['famille', 'voyage', 'travail', 'etudes', 'installer', 'culture', 'plaisir']
 
+/** Langues dont le test va de A1 à B2 ; celui du roumain, écrit le premier, va de B1 à C1. */
+export function startsAtA1(lang: string): boolean {
+  return ['en', 'es', 'de', 'it', 'ru', 'pl'].includes(lang)
+}
+
 /** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1 (roumain) ; en anglais 1 → A1, 2 → A2, 3 → B1, 4-5 → B2. Le ressenti ne fait que choisir par où commencer. */
 export function startLevelFromRessenti(r: Ressenti, lang: string = 'ro'): Level {
-  if (lang === 'en' || lang === 'es' || lang === 'de' || lang === 'it' || lang === 'ru') return (['A1', 'A2', 'B1', 'B2', 'B2'] as Level[])[r - 1]
+  if (startsAtA1(lang)) return (['A1', 'A2', 'B1', 'B2', 'B2'] as Level[])[r - 1]
   return r <= 3 ? 'B1' : r === 4 ? 'B2' : 'C1'
 }
 
@@ -255,7 +260,7 @@ export function niveauxParBloc(test: PlacementTest, answers: Record<string, Outc
 
 /** Ce que l'apprenant disait savoir (niveau ressenti 1 à 5), en niveaux du CECR : « Tu estimais … ». */
 export function ressentiCecr(r: Ressenti, lang: string = 'ro'): string {
-  const bandes = lang === 'en' || lang === 'es' || lang === 'de' || lang === 'it' || lang === 'ru' ? ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
+  const bandes = startsAtA1(lang) ? ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2'] : ['A1', 'A1–A2', 'A2–B1', 'B1–B2', 'B2–C1']
   return bandes[r - 1]
 }
 

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.komunikacja",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Communication : téléphone et courrier",
       "en": "Communication: phone and mail"
     },
     "level": "A2",
     "tags": [
-      "theme:komunikacja"
+      "theme:komunikacja",
+      "gram:pronom-cod"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1279,6 +1285,234 @@
           "fr": "Je te donnerai bientôt des nouvelles.",
           "en": "I'll be in touch with you soon."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.zaimki-krotkie",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "fr": "Me, te, le, lui : mnie, cię, go, mu",
+      "en": "Me, you, him, her: mnie, cię, go, ją",
+      "title": {
+        "fr": "Me, te, le, lui : mnie, cię, go, mu",
+        "en": "Me, you, him, her: mnie, cię, go, ją"
+      },
+      "teaser": "znam go · lubię ją · daj mi",
+      "body": {
+        "fr": "- Première série, pour la personne qu'on voit, qu'on aime, qu'on connaît : *mnie*, *cię*, *go*, *ją*.\n- Deuxième série, pour la personne **à qui** on donne ou on dit quelque chose : *mi*, *ci*, *mu*, *jej*.\n- *Pomagać* (aider) et *dziękować* (remercier) demandent la deuxième série : *Pomagam mu.*\n- Ces petits mots se mettent près du verbe, avant ou après : *Znam go dobrze.* *Dobrze go znam.*\n- Dans une phrase négative, *ją* devient *jej* : *Znam ją.* → *Nie znam jej.*\n\n| | *znam…* (je connais) | *daję…* (je donne) |\n|---|---|---|\n| moi | *mnie* | *mi* |\n| toi | *cię* | *ci* |\n| lui | *go* | *mu* |\n| elle | *ją* | *jej* |",
+        "en": "- First set, for the person you see, love or know: *mnie*, *cię*, *go*, *ją*.\n- Second set, for the person you give or say something **to**: *mi*, *ci*, *mu*, *jej*.\n- *Pomagać* (to help) and *dziękować* (to thank) take the second set: *Pomagam mu.*\n- These little words go near the verb, before or after it: *Znam go dobrze.* *Dobrze go znam.*\n- In a negative sentence, *ją* becomes *jej*: *Znam ją.* → *Nie znam jej.*\n\n| | *znam…* (I know) | *daję…* (I give) |\n|---|---|---|\n| me | *mnie* | *mi* |\n| you (one person) | *cię* | *ci* |\n| him | *go* | *mu* |\n| her | *ją* | *jej* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *je le connais*, mais *je lui donne un livre*. Le polonais fait la même différence : *znam go*, mais *daję mu książkę*.",
+        "en": "In English, *him* is the same in *I know him* and *I give him a book*. Polish uses two different words: *znam go*, but *daję mu książkę*."
+      },
+      "examples": [
+        {
+          "text": "Kocham cię.",
+          "fr": "Je t'aime.",
+          "en": "I love you."
+        },
+        {
+          "text": "Często go widzę.",
+          "fr": "Je le vois souvent.",
+          "en": "I often see him."
+        },
+        {
+          "text": "Daj mi numer telefonu.",
+          "fr": "Donne-moi ton numéro de téléphone.",
+          "en": "Give me your phone number."
+        },
+        {
+          "text": "Piszę jej wiadomość.",
+          "fr": "Je lui écris un message. (à elle)",
+          "en": "I'm writing her a message."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne commence pas une phrase par *cię*, *go*, *mi*, *ci* ou *mu*. « Je le connais » se dit *Znam go*, jamais *Go znam*.",
+        "en": "Never start a sentence with *cię*, *go*, *mi*, *ci* or *mu*. Say *Znam go* (I know him), never *Go znam*."
+      },
+      "exercises": [
+        "ex.pl.zaimki-krotkie-01",
+        "ex.pl.zaimki-krotkie-02",
+        "ex.pl.zaimki-krotkie-03",
+        "ex.pl.zaimki-krotkie-04",
+        "ex.pl.zaimki-krotkie-05",
+        "ex.pl.zaimki-krotkie-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zaimki-krotkie-01",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom court.",
+        "en": "Complete with the right short pronoun."
+      },
+      "prompt": "Dobrze {{cię}} rozumiem.",
+      "fr": "Je te comprends bien.",
+      "en": "I understand you well. (to a friend)",
+      "accept": {
+        "1": [
+          "cię"
+        ]
+      },
+      "explain": {
+        "fr": "« Je te comprends » : première série, *cię*.",
+        "en": "“You”, the person I understand: first set, *cię*."
+      },
+      "see": [
+        "gram.pl.zaimki-krotkie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zaimki-krotkie-02",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom court.",
+        "en": "Complete with the right short pronoun."
+      },
+      "prompt": "Daj {{mi}} klucz.",
+      "fr": "Donne-moi la clé.",
+      "en": "Give me the key.",
+      "accept": {
+        "1": [
+          "mi"
+        ]
+      },
+      "explain": {
+        "fr": "On donne la clé à quelqu'un : deuxième série, *mi*.",
+        "en": "You give the key to someone: second set, *mi*."
+      },
+      "see": [
+        "gram.pl.zaimki-krotkie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zaimki-krotkie-03",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom court.",
+        "en": "Complete with the right short pronoun."
+      },
+      "prompt": "To jest Marek. Znam {{go}} ze szkoły.",
+      "fr": "Voici Marek. Je le connais de l'école.",
+      "en": "This is Marek. I know him from school.",
+      "accept": {
+        "1": [
+          "go"
+        ]
+      },
+      "explain": {
+        "fr": "Marek est un homme, on le connaît : *go*.",
+        "en": "Marek is a man, and he is the person I know: *go*."
+      },
+      "see": [
+        "gram.pl.zaimki-krotkie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zaimki-krotkie-04",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom court.",
+        "en": "Complete with the right short pronoun."
+      },
+      "prompt": "To jest Ania. Bardzo {{ją}} lubię.",
+      "fr": "Voici Ania. Je l'aime beaucoup.",
+      "en": "This is Ania. I like her a lot.",
+      "accept": {
+        "1": [
+          "ją"
+        ]
+      },
+      "explain": {
+        "fr": "Ania est une femme, on l'aime bien : *ją*.",
+        "en": "Ania is a woman, and she is the person I like: *ją*."
+      },
+      "see": [
+        "gram.pl.zaimki-krotkie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zaimki-krotkie-05",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom court.",
+        "en": "Complete with the right short pronoun."
+      },
+      "prompt": "Marek ma urodziny. Kupuję {{mu}} prezent.",
+      "fr": "C'est l'anniversaire de Marek. Je lui achète un cadeau.",
+      "en": "It's Marek's birthday. I'm buying him a present.",
+      "accept": {
+        "1": [
+          "mu"
+        ]
+      },
+      "explain": {
+        "fr": "Le cadeau est pour lui, c'est « à qui » : *mu*.",
+        "en": "The present is for him, so use the second set: *mu*."
+      },
+      "see": [
+        "gram.pl.zaimki-krotkie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zaimki-krotkie-06",
+      "level": "A2",
+      "tags": [
+        "gram:pronom-cod"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom court.",
+        "en": "Complete with the right short pronoun."
+      },
+      "prompt": "Czy mogę {{ci}} pomóc?",
+      "fr": "Je peux t'aider ?",
+      "en": "Can I help you? (to a friend)",
+      "accept": {
+        "1": [
+          "ci"
+        ]
+      },
+      "explain": {
+        "fr": "*Pomóc* (aider) demande la deuxième série : *ci*.",
+        "en": "*Pomóc* (to help) takes the second set: *ci*."
+      },
+      "see": [
+        "gram.pl.zaimki-krotkie"
       ]
     }
   ]

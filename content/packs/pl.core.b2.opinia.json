@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.b2.opinia",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Opinion et argumentation",
       "en": "Opinion and argumentation"
     },
     "level": "B2",
     "tags": [
-      "theme:opinia"
+      "theme:opinia",
+      "gram:concession",
+      "gram:ordre-des-mots"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1151,6 +1158,470 @@
           "fr": "Reste à savoir si cela sera rentable.",
           "en": "The question remains whether it will pay off."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.choc-mimo",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "fr": "Bien que, malgré : chociaż, mimo że, mimo",
+      "en": "Although, despite: chociaż, mimo że, mimo",
+      "title": {
+        "fr": "Bien que, malgré : chociaż, mimo że, mimo",
+        "en": "Although, despite: chociaż, mimo że, mimo"
+      },
+      "teaser": "chociaż pada · mimo że pada · mimo deszczu",
+      "body": {
+        "fr": "- **Avec un verbe** : *chociaż*, *choć* (plus court) ou *mimo że*. Le verbe garde sa forme normale.\n- **Avec un nom** : *mimo* ou *pomimo* + génitif : *mimo deszczu*, *pomimo problemów*.\n- **Malgré cela** : *mimo to* : *Pada. Mimo to idziemy.*\n- Mets une virgule entre les deux parties de la phrase : *Idziemy, chociaż pada.* Dans *mimo że*, pas de virgule au milieu.\n\n| français | polonais | suivi de |\n|---|---|---|\n| bien que | *chociaż*, *choć*, *mimo że* | un verbe |\n| malgré | *mimo*, *pomimo* | un nom au génitif |\n| malgré cela | *mimo to* | une phrase |",
+        "en": "- **With a verb**: *chociaż*, *choć* (shorter), or *mimo że*. The verb keeps its normal form.\n- **With a noun**: *mimo* or *pomimo* + genitive: *mimo deszczu*, *pomimo problemów*.\n- **In spite of that**: *mimo to*: *Pada. Mimo to idziemy.*\n- Put a comma between the two parts of the sentence: *Idziemy, chociaż pada.* There is no comma inside *mimo że*.\n\n| English | Polish | followed by |\n|---|---|---|\n| although | *chociaż*, *choć*, *mimo że* | a verb |\n| despite | *mimo*, *pomimo* | a noun in the genitive |\n| in spite of that | *mimo to* | a sentence |"
+      },
+      "idea": {
+        "fr": "En français, on dit *bien qu'il pleuve* (avec un verbe) ou *malgré la pluie* (avec un nom). Le polonais fait la même différence : *chociaż pada* et *mimo deszczu*. Et bonne nouvelle : pas de subjonctif.",
+        "en": "In English, you say *although it's raining* (with a verb) or *despite the rain* (with a noun). Polish makes the same difference: *chociaż pada* and *mimo deszczu*."
+      },
+      "examples": [
+        {
+          "text": "Chociaż pada, idziemy na spacer.",
+          "fr": "Bien qu'il pleuve, nous allons nous promener.",
+          "en": "Although it's raining, we're going for a walk."
+        },
+        {
+          "text": "Ania pracuje, mimo że jest chora.",
+          "fr": "Ania travaille bien qu'elle soit malade.",
+          "en": "Ania is working even though she's sick."
+        },
+        {
+          "text": "Mimo hałasu dobrze spałem.",
+          "fr": "Malgré le bruit, j'ai bien dormi. (homme)",
+          "en": "Despite the noise, I slept well. (man speaking)"
+        },
+        {
+          "text": "Było późno. Mimo to Marek nie chciał wracać do domu.",
+          "fr": "Il était tard. Malgré cela, Marek ne voulait pas rentrer.",
+          "en": "It was late. In spite of that, Marek didn't want to go home."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mélange pas *mimo* et *mimo że*. Devant un nom : *mimo deszczu*. Devant une phrase avec un verbe : *mimo że pada deszcz*.",
+        "en": "Don't mix up *mimo* and *mimo że*. Before a noun: *mimo deszczu*. Before a clause with a verb: *mimo że pada deszcz*."
+      },
+      "exercises": [
+        "ex.pl.choc-mimo-01",
+        "ex.pl.choc-mimo-02",
+        "ex.pl.choc-mimo-03",
+        "ex.pl.choc-mimo-04",
+        "ex.pl.choc-mimo-05",
+        "ex.pl.choc-mimo-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.choc-mimo-01",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase pour exprimer « bien que » ou « malgré ».",
+        "en": "Complete the sentence to express “although” or “despite.”"
+      },
+      "prompt": "Idziemy na spacer, {{chociaż}} pada deszcz. (chociaż / mimo)",
+      "fr": "Nous allons nous promener bien qu'il pleuve.",
+      "en": "We're going for a walk although it's raining.",
+      "accept": {
+        "1": [
+          "chociaż",
+          "choć",
+          "mimo że",
+          "pomimo że",
+          "mimo iż",
+          "pomimo iż"
+        ]
+      },
+      "explain": {
+        "fr": "Il y a un verbe après (*pada*) : *chociaż*.",
+        "en": "There is a verb after it (*pada*): *chociaż*."
+      },
+      "see": [
+        "gram.pl.choc-mimo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.choc-mimo-02",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase pour exprimer « bien que » ou « malgré ».",
+        "en": "Complete the sentence to express “although” or “despite.”"
+      },
+      "prompt": "Mecz odbył się {{mimo}} deszczu. (chociaż / mimo)",
+      "fr": "Le match a eu lieu malgré la pluie.",
+      "en": "The game took place despite the rain.",
+      "accept": {
+        "1": [
+          "mimo",
+          "pomimo"
+        ]
+      },
+      "explain": {
+        "fr": "Il y a seulement un nom au génitif : *mimo deszczu*.",
+        "en": "There is only a noun in the genitive: *mimo deszczu*."
+      },
+      "see": [
+        "gram.pl.choc-mimo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.choc-mimo-03",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase pour exprimer « bien que » ou « malgré ».",
+        "en": "Complete the sentence to express “although” or “despite.”"
+      },
+      "prompt": "Marek kupił samochód, mimo {{że}} nie ma prawa jazdy.",
+      "fr": "Marek a acheté une voiture bien qu'il n'ait pas le permis.",
+      "en": "Marek bought a car even though he doesn't have a driver's license.",
+      "accept": {
+        "1": [
+          "że",
+          "iż"
+        ]
+      },
+      "explain": {
+        "fr": "Devant un verbe, il faut *mimo że*.",
+        "en": "Before a verb, you need *mimo że*."
+      },
+      "see": [
+        "gram.pl.choc-mimo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.choc-mimo-04",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase pour exprimer « bien que » ou « malgré ».",
+        "en": "Complete the sentence to express “although” or “despite.”"
+      },
+      "prompt": "Mimo {{zmęczenia}} Ania dalej pracuje. (zmęczenie)",
+      "fr": "Malgré la fatigue, Ania continue de travailler.",
+      "en": "Despite being tired, Ania keeps working.",
+      "accept": {
+        "1": [
+          "zmęczenia"
+        ]
+      },
+      "explain": {
+        "fr": "*Mimo* demande le génitif : *zmęczenie* → *zmęczenia*.",
+        "en": "*Mimo* takes the genitive: *zmęczenie* → *zmęczenia*."
+      },
+      "see": [
+        "gram.pl.choc-mimo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.choc-mimo-05",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase pour exprimer « bien que » ou « malgré ».",
+        "en": "Complete the sentence to express “although” or “despite.”"
+      },
+      "prompt": "Pomimo {{problemów}} skończyliśmy projekt na czas. (problemy)",
+      "fr": "Malgré les problèmes, nous avons fini le projet à temps.",
+      "en": "Despite the problems, we finished the project on time.",
+      "accept": {
+        "1": [
+          "problemów"
+        ]
+      },
+      "explain": {
+        "fr": "Génitif pluriel : *problemy* → *problemów*.",
+        "en": "Genitive plural: *problemy* → *problemów*."
+      },
+      "see": [
+        "gram.pl.choc-mimo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.choc-mimo-06",
+      "level": "B2",
+      "tags": [
+        "gram:concession"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase pour exprimer « bien que » ou « malgré ».",
+        "en": "Complete the sentence to express “although” or “despite.”"
+      },
+      "prompt": "Było zimno. Mimo {{to}} poszliśmy nad morze.",
+      "fr": "Il faisait froid. Malgré cela, nous sommes allés à la mer.",
+      "en": "It was cold. In spite of that, we went to the seaside.",
+      "accept": {
+        "1": [
+          "to",
+          "tego"
+        ]
+      },
+      "explain": {
+        "fr": "« Malgré cela » est une expression fixe : *mimo to*.",
+        "en": "“In spite of that” is a set phrase: *mimo to*."
+      },
+      "see": [
+        "gram.pl.choc-mimo"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.szyk-zdania",
+      "level": "B2",
+      "tags": [
+        "gram:ordre-des-mots"
+      ],
+      "fr": "L'ordre des mots : mettre en valeur",
+      "en": "Word order: showing what matters",
+      "title": {
+        "fr": "L'ordre des mots : mettre en valeur",
+        "en": "Word order: showing what matters"
+      },
+      "teaser": "Ania kupiła samochód · Samochód kupiła Ania",
+      "body": {
+        "fr": "- L'ordre neutre est comme en français : sujet, verbe, complément : *Ania kupiła samochód.*\n- La fin du mot montre qui fait quoi. Tu peux donc changer l'ordre sans changer les rôles.\n- Commence par ce qu'on connaît déjà, finis par ce qui est nouveau.\n- Les pronoms courts (*mi*, *ci*, *go*, *mu*, *się*) sont faibles : ils ne commencent pas la phrase et évitent la fin quand c'est possible : *Marek mi go pokazał.*\n- Pour insister ou opposer, prends la forme longue : *mnie*, *tobie*, *jego*, *jemu*.\n\n| question | réponse |\n|---|---|\n| *Co kupiła Ania?* | *Ania kupiła samochód.* |\n| *Kto kupił samochód?* | *Samochód kupiła Ania.* |\n\n| | court | long |\n|---|---|---|\n| à moi | *mi* | *mnie* |\n| à toi | *ci* | *tobie* |\n| le (lui) | *go* | *jego* |\n| à lui | *mu* | *jemu* |",
+        "en": "- The neutral order is like English: subject, verb, object: *Ania kupiła samochód.*\n- The ending of a word shows who does what. So you can change the order without changing the roles.\n- Start with what is already known, finish with what is new.\n- Short pronouns (*mi*, *ci*, *go*, *mu*, *się*) are weak: they don't start a sentence, and they avoid the end when possible: *Marek mi go pokazał.*\n- For emphasis or contrast, use the long form: *mnie*, *tobie*, *jego*, *jemu*.\n\n| question | answer |\n|---|---|\n| *Co kupiła Ania?* | *Ania kupiła samochód.* |\n| *Kto kupił samochód?* | *Samochód kupiła Ania.* |\n\n| | short | long |\n|---|---|---|\n| to me | *mi* | *mnie* |\n| to you | *ci* | *tobie* |\n| him | *go* | *jego* |\n| to him | *mu* | *jemu* |"
+      },
+      "idea": {
+        "fr": "En français, pour insister, on dit *c'est Ania qui a acheté la voiture*. En polonais, on déplace les mots : l'information importante va le plus souvent à la fin. *Samochód kupiła Ania.*",
+        "en": "In English, you stress a word with your voice: *ANIA bought the car*. In Polish, you can also move the words: the important information most often goes at the end. *Samochód kupiła Ania.*"
+      },
+      "examples": [
+        {
+          "text": "Ania kupiła samochód.",
+          "fr": "Ania a acheté une voiture.",
+          "en": "Ania bought a car."
+        },
+        {
+          "text": "Samochód kupiła Ania.",
+          "fr": "C'est Ania qui a acheté la voiture.",
+          "en": "It was Ania who bought the car."
+        },
+        {
+          "text": "Marek mi go pokazał.",
+          "fr": "Marek me l'a montré.",
+          "en": "Marek showed it to me."
+        },
+        {
+          "text": "Jego znam, ale jej nie znam.",
+          "fr": "Lui, je le connais, mais elle, je ne la connais pas.",
+          "en": "Him I know, but her I don't."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne commence jamais une phrase par *go*, *mi*, *mu* ou *się*. On dit *Nie znam go* ou, pour insister, *Jego nie znam*, mais pas *Go nie znam*.",
+        "en": "Never start a sentence with *go*, *mi*, *mu*, or *się*. You say *Nie znam go* or, for emphasis, *Jego nie znam*, but not *Go nie znam*."
+      },
+      "exercises": [
+        "ex.pl.szyk-zdania-01",
+        "ex.pl.szyk-zdania-02",
+        "ex.pl.szyk-zdania-03",
+        "ex.pl.szyk-zdania-04",
+        "ex.pl.szyk-zdania-05",
+        "ex.pl.szyk-zdania-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.szyk-zdania-01",
+      "level": "B2",
+      "tags": [
+        "gram:ordre-des-mots"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme : regarde qui fait l'action et sur quoi on insiste.",
+        "en": "Choose the right form: look at who does the action and what is stressed."
+      },
+      "prompt": "Kto kupił samochód? Samochód kupiła {{Ania}}. (Ania / Anię)",
+      "fr": "Qui a acheté la voiture ? C'est Ania qui a acheté la voiture.",
+      "en": "Who bought the car? It was Ania who bought the car.",
+      "accept": {
+        "1": [
+          "Ania"
+        ]
+      },
+      "explain": {
+        "fr": "Même à la fin, *Ania* est le sujet : nominatif.",
+        "en": "Even at the end, *Ania* is the subject: nominative."
+      },
+      "see": [
+        "gram.pl.szyk-zdania"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.szyk-zdania-02",
+      "level": "B2",
+      "tags": [
+        "gram:ordre-des-mots"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme : regarde qui fait l'action et sur quoi on insiste.",
+        "en": "Choose the right form: look at who does the action and what is stressed."
+      },
+      "prompt": "Kogo spotkał Marek? Marek spotkał {{Anię}}. (Ania / Anię)",
+      "fr": "Qui Marek a-t-il rencontré ? Marek a rencontré Ania.",
+      "en": "Who did Marek meet? Marek met Ania.",
+      "accept": {
+        "1": [
+          "Anię"
+        ]
+      },
+      "explain": {
+        "fr": "Ici, *Ania* est le complément : accusatif, *Anię*.",
+        "en": "Here *Ania* is the object: accusative, *Anię*."
+      },
+      "see": [
+        "gram.pl.szyk-zdania"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.szyk-zdania-03",
+      "level": "B2",
+      "tags": [
+        "gram:ordre-des-mots"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme : regarde qui fait l'action et sur quoi on insiste.",
+        "en": "Choose the right form: look at who does the action and what is stressed."
+      },
+      "prompt": "Daj {{mi}} tę książkę. (mi / mnie)",
+      "fr": "Donne-moi ce livre.",
+      "en": "Give me this book.",
+      "accept": {
+        "1": [
+          "mi"
+        ]
+      },
+      "explain": {
+        "fr": "Pas d'insistance : forme courte *mi*.",
+        "en": "No emphasis: short form *mi*."
+      },
+      "see": [
+        "gram.pl.szyk-zdania"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.szyk-zdania-04",
+      "level": "B2",
+      "tags": [
+        "gram:ordre-des-mots"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme : regarde qui fait l'action et sur quoi on insiste.",
+        "en": "Choose the right form: look at who does the action and what is stressed."
+      },
+      "prompt": "Dobrze {{go}} znam. (go / jego)",
+      "fr": "Je le connais bien.",
+      "en": "I know him well.",
+      "accept": {
+        "1": [
+          "go"
+        ]
+      },
+      "explain": {
+        "fr": "Pas d'insistance : forme courte *go*, au milieu de la phrase.",
+        "en": "No emphasis: short form *go*, in the middle of the sentence."
+      },
+      "see": [
+        "gram.pl.szyk-zdania"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.szyk-zdania-05",
+      "level": "B2",
+      "tags": [
+        "gram:ordre-des-mots"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme : regarde qui fait l'action et sur quoi on insiste.",
+        "en": "Choose the right form: look at who does the action and what is stressed."
+      },
+      "prompt": "Daj tę książkę {{mnie}}, a nie jemu. (mi / mnie)",
+      "fr": "Donne ce livre à moi, et pas à lui.",
+      "en": "Give this book to me, not to him.",
+      "accept": {
+        "1": [
+          "mnie"
+        ]
+      },
+      "explain": {
+        "fr": "On oppose deux personnes : forme longue *mnie*.",
+        "en": "Two people are contrasted: long form *mnie*."
+      },
+      "see": [
+        "gram.pl.szyk-zdania"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.szyk-zdania-06",
+      "level": "B2",
+      "tags": [
+        "gram:ordre-des-mots"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis la bonne forme : regarde qui fait l'action et sur quoi on insiste.",
+        "en": "Choose the right form: look at who does the action and what is stressed."
+      },
+      "prompt": "Anię lubię, ale {{jego}} nie lubię. (go / jego)",
+      "fr": "Ania, je l'aime bien, mais lui, je ne l'aime pas.",
+      "en": "Ania I like, but him I don't.",
+      "accept": {
+        "1": [
+          "jego"
+        ]
+      },
+      "explain": {
+        "fr": "On oppose *Anię* et *jego* : il faut la forme longue.",
+        "en": "*Anię* and *jego* are contrasted: you need the long form."
+      },
+      "see": [
+        "gram.pl.szyk-zdania"
       ]
     }
   ]

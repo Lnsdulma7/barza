@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.a1.famille",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Famille et personnes",
       "en": "Family and people"
     },
     "level": "A1",
     "tags": [
-      "theme:famille"
+      "theme:famille",
+      "gram:possessif",
+      "gram:avoir"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1552,6 +1559,462 @@
           "fr": "Mes frères et sœurs vivent en ville.",
           "en": "My siblings live in the city."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.moj-moja",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "fr": "Mon, ma, mes : mój, moja, moje, moi",
+      "en": "My: mój, moja, moje, moi",
+      "title": {
+        "fr": "Mon, ma, mes : mój, moja, moje, moi",
+        "en": "My: mój, moja, moje, moi"
+      },
+      "teaser": "mój brat · moja siostra · moi rodzice",
+      "body": {
+        "fr": "- Regarde le genre du nom : masculin *mój*, féminin *moja*, neutre *moje*.\n- « Ton, ta » suit le même modèle : *twój*, *twoja*, *twoje*.\n- Pour « mes », il y a deux formes. *Moi* pour un groupe où il y a au moins un homme : *moi rodzice*. *Moje* pour tout le reste : *moje siostry*, *moje klucze*.\n\n| nom | mon, ma, mes | ton, ta, tes |\n|---|---|---|\n| *brat* (masculin) | *mój* | *twój* |\n| *siostra* (féminin) | *moja* | *twoja* |\n| *dziecko* (neutre) | *moje* | *twoje* |\n| *rodzice* (groupe avec un homme) | *moi* | *twoi* |\n| *klucze* (autres pluriels) | *moje* | *twoje* |",
+        "en": "- Look at the gender of the noun: masculine *mój*, feminine *moja*, neuter *moje*.\n- “Your” (to a friend) follows the same pattern: *twój*, *twoja*, *twoje*.\n- In the plural there are two forms. *Moi* is for a group with at least one man: *moi rodzice*. *Moje* is for everything else: *moje siostry*, *moje klucze*.\n\n| noun | my | your |\n|---|---|---|\n| *brat* (masculine) | *mój* | *twój* |\n| *siostra* (feminine) | *moja* | *twoja* |\n| *dziecko* (neuter) | *moje* | *twoje* |\n| *rodzice* (group with a man) | *moi* | *twoi* |\n| *klucze* (other plurals) | *moje* | *twoje* |"
+      },
+      "idea": {
+        "fr": "En français, *mon* ou *ma* dépend du nom qui suit (*mon frère*, *ma sœur*). En polonais, c'est pareil, avec une forme de plus pour le neutre, et deux formes pour « mes ».",
+        "en": "In English, *my* never changes. In Polish, it depends on the noun that follows: *mój brat* (my brother), *moja siostra* (my sister). *Your* works the same way."
+      },
+      "examples": [
+        {
+          "text": "To jest mój brat.",
+          "fr": "C'est mon frère.",
+          "en": "This is my brother."
+        },
+        {
+          "text": "Czy to jest twoja siostra?",
+          "fr": "C'est ta sœur ?",
+          "en": "Is this your sister?"
+        },
+        {
+          "text": "To są moi rodzice.",
+          "fr": "Ce sont mes parents.",
+          "en": "These are my parents."
+        },
+        {
+          "text": "Gdzie są moje klucze?",
+          "fr": "Où sont mes clés ?",
+          "en": "Where are my keys?"
+        }
+      ],
+      "pitfall": {
+        "fr": "*Tata* (papa) finit par *-a*, mais c'est un homme : on dit *mój tata*, pas *moja tata*.",
+        "en": "*Tata* (dad) ends in *-a*, but it refers to a man: you say *mój tata*, not *moja tata*."
+      },
+      "exercises": [
+        "ex.pl.moj-moja-01",
+        "ex.pl.moj-moja-02",
+        "ex.pl.moj-moja-03",
+        "ex.pl.moj-moja-04",
+        "ex.pl.moj-moja-05",
+        "ex.pl.moj-moja-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.moj-moja-01",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mój ou twój.",
+        "en": "Complete with the right form of mój or twój."
+      },
+      "prompt": "To jest {{moja}} mama.",
+      "fr": "C'est ma maman.",
+      "en": "This is my mom.",
+      "accept": {
+        "1": [
+          "moja"
+        ]
+      },
+      "explain": {
+        "fr": "*Mama* est féminin : *moja*.",
+        "en": "*Mama* is feminine: *moja*."
+      },
+      "see": [
+        "gram.pl.moj-moja"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.moj-moja-02",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mój ou twój.",
+        "en": "Complete with the right form of mój or twój."
+      },
+      "prompt": "To jest {{mój}} syn.",
+      "fr": "C'est mon fils.",
+      "en": "This is my son.",
+      "accept": {
+        "1": [
+          "mój"
+        ]
+      },
+      "explain": {
+        "fr": "*Syn* est masculin : *mój*.",
+        "en": "*Syn* is masculine: *mój*."
+      },
+      "see": [
+        "gram.pl.moj-moja"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.moj-moja-03",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mój ou twój.",
+        "en": "Complete with the right form of mój or twój."
+      },
+      "prompt": "To jest {{moje}} dziecko.",
+      "fr": "C'est mon enfant.",
+      "en": "This is my child.",
+      "accept": {
+        "1": [
+          "moje"
+        ]
+      },
+      "explain": {
+        "fr": "*Dziecko* finit par *-o* : neutre, donc *moje*.",
+        "en": "*Dziecko* ends in *-o*: neuter, so *moje*."
+      },
+      "see": [
+        "gram.pl.moj-moja"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.moj-moja-04",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mój ou twój.",
+        "en": "Complete with the right form of mój or twój."
+      },
+      "prompt": "Czy to jest {{twój}} tata?",
+      "fr": "C'est ton papa ?",
+      "en": "Is this your dad? (to a friend)",
+      "accept": {
+        "1": [
+          "twój"
+        ]
+      },
+      "explain": {
+        "fr": "*Tata* désigne un homme : *twój*.",
+        "en": "*Tata* refers to a man: *twój*."
+      },
+      "see": [
+        "gram.pl.moj-moja"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.moj-moja-05",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mój ou twój.",
+        "en": "Complete with the right form of mój or twój."
+      },
+      "prompt": "Gdzie są {{moi}} rodzice?",
+      "fr": "Où sont mes parents ?",
+      "en": "Where are my parents?",
+      "accept": {
+        "1": [
+          "moi"
+        ]
+      },
+      "explain": {
+        "fr": "*Rodzice* est un groupe avec un homme : *moi*.",
+        "en": "*Rodzice* is a group with a man: *moi*."
+      },
+      "see": [
+        "gram.pl.moj-moja"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.moj-moja-06",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mój ou twój.",
+        "en": "Complete with the right form of mój or twój."
+      },
+      "prompt": "Czy to są {{twoje}} córki?",
+      "fr": "Ce sont tes filles ?",
+      "en": "Are these your daughters? (to a friend)",
+      "accept": {
+        "1": [
+          "twoje"
+        ]
+      },
+      "explain": {
+        "fr": "Un groupe de femmes, sans homme : *twoje*.",
+        "en": "A group of women, with no man: *twoje*."
+      },
+      "see": [
+        "gram.pl.moj-moja"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.miec",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "fr": "Avoir : mam, masz, ma",
+      "en": "To have: mam, masz, ma",
+      "title": {
+        "fr": "Avoir : mam, masz, ma",
+        "en": "To have: mam, masz, ma"
+      },
+      "teaser": "mam siostrę · masz czas · mają samochód",
+      "body": {
+        "fr": "- Base : *ma* (il a, elle a). Ajoute la fin : *mam*, *masz*, *mamy*, *macie*, *mają*.\n- Après *mieć*, un nom en *-a* prend *-ę* : *siostra* → *Mam siostrę.*\n- Le nom d'une chose qui finit par une consonne ne change pas : *Mam rower.*\n- Pour l'âge : *Mam dwadzieścia lat.* (J'ai vingt ans.)\n\n| personne | forme |\n|---|---|\n| j'ai | *mam* |\n| tu as | *masz* |\n| il, elle a | *ma* |\n| nous avons | *mamy* |\n| vous avez (plusieurs amis) | *macie* |\n| ils, elles ont | *mają* |",
+        "en": "- Base: *ma* (he has, she has). Add the ending: *mam*, *masz*, *mamy*, *macie*, *mają*.\n- After *mieć*, a noun in *-a* takes *-ę*: *siostra* → *Mam siostrę.*\n- The name of a thing that ends in a consonant doesn't change: *Mam rower.*\n- For age: *Mam dwadzieścia lat.* (I'm twenty.)\n\n| person | form |\n|---|---|\n| I have | *mam* |\n| you have (one friend) | *masz* |\n| he, she has | *ma* |\n| we have | *mamy* |\n| you have (several friends) | *macie* |\n| they have | *mają* |"
+      },
+      "idea": {
+        "fr": "En français, *avoir* a des formes très différentes : *j'ai*, *tu as*, *ils ont*. En polonais, *mieć* (avoir) est très régulier : garde *ma* et change la fin. Comme en français, il sert aussi à dire l'âge.",
+        "en": "In English, you say *I have* but *she has*. In Polish, *mieć* (to have) is very regular: keep *ma* and change the ending. Polish also uses it for age: you “have” twenty years."
+      },
+      "examples": [
+        {
+          "text": "Mam siostrę.",
+          "fr": "J'ai une sœur.",
+          "en": "I have a sister."
+        },
+        {
+          "text": "Masz czas?",
+          "fr": "Tu as le temps ?",
+          "en": "Do you have time?"
+        },
+        {
+          "text": "Rodzice mają samochód.",
+          "fr": "Les parents ont une voiture.",
+          "en": "The parents have a car."
+        },
+        {
+          "text": "Ania ma dwadzieścia lat.",
+          "fr": "Ania a vingt ans.",
+          "en": "Ania is twenty years old."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'oublie pas de changer *-a* en *-ę* : on dit *Mam siostrę*, pas *Mam siostra*.",
+        "en": "Don't forget to change *-a* to *-ę*: you say *Mam siostrę*, not *Mam siostra*."
+      },
+      "exercises": [
+        "ex.pl.miec-01",
+        "ex.pl.miec-02",
+        "ex.pl.miec-03",
+        "ex.pl.miec-04",
+        "ex.pl.miec-05",
+        "ex.pl.miec-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.miec-01",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mieć (avoir) ou du nom entre parenthèses.",
+        "en": "Complete with the right form of mieć (to have) or of the noun in parentheses."
+      },
+      "prompt": "Dzisiaj {{mam}} czas.",
+      "fr": "Aujourd'hui, j'ai le temps.",
+      "en": "I have time today.",
+      "accept": {
+        "1": [
+          "mam"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je » : *mam*.",
+        "en": "For “I”: *mam*."
+      },
+      "see": [
+        "gram.pl.miec"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.miec-02",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mieć (avoir) ou du nom entre parenthèses.",
+        "en": "Complete with the right form of mieć (to have) or of the noun in parentheses."
+      },
+      "prompt": "Czy {{masz}} rower?",
+      "fr": "Tu as un vélo ?",
+      "en": "Do you have a bike? (to a friend)",
+      "accept": {
+        "1": [
+          "masz"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu » : *masz*.",
+        "en": "For “you” (one friend): *masz*."
+      },
+      "see": [
+        "gram.pl.miec"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.miec-03",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mieć (avoir) ou du nom entre parenthèses.",
+        "en": "Complete with the right form of mieć (to have) or of the noun in parentheses."
+      },
+      "prompt": "Marek {{ma}} dużą rodzinę.",
+      "fr": "Marek a une grande famille.",
+      "en": "Marek has a big family.",
+      "accept": {
+        "1": [
+          "ma"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il » ou « elle » : *ma*.",
+        "en": "For “he” or “she”: *ma*."
+      },
+      "see": [
+        "gram.pl.miec"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.miec-04",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mieć (avoir) ou du nom entre parenthèses.",
+        "en": "Complete with the right form of mieć (to have) or of the noun in parentheses."
+      },
+      "prompt": "Dziadkowie {{mają}} dom w Gdańsku.",
+      "fr": "Les grands-parents ont une maison à Gdańsk.",
+      "en": "The grandparents have a house in Gdańsk.",
+      "accept": {
+        "1": [
+          "mają"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « ils » ou « elles » : *mają*.",
+        "en": "For “they”: *mają*."
+      },
+      "see": [
+        "gram.pl.miec"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.miec-05",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mieć (avoir) ou du nom entre parenthèses.",
+        "en": "Complete with the right form of mieć (to have) or of the noun in parentheses."
+      },
+      "prompt": "Czy {{macie}} bilety?",
+      "fr": "Vous avez les billets ? (à plusieurs amis)",
+      "en": "Do you have the tickets? (to several friends)",
+      "accept": {
+        "1": [
+          "macie"
+        ]
+      },
+      "explain": {
+        "fr": "Pour plusieurs amis : *macie*.",
+        "en": "For several friends: *macie*."
+      },
+      "see": [
+        "gram.pl.miec"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.miec-06",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de mieć (avoir) ou du nom entre parenthèses.",
+        "en": "Complete with the right form of mieć (to have) or of the noun in parentheses."
+      },
+      "prompt": "Mam {{córkę}}. (córka)",
+      "fr": "J'ai une fille.",
+      "en": "I have a daughter.",
+      "accept": {
+        "1": [
+          "córkę"
+        ]
+      },
+      "explain": {
+        "fr": "*Córka* finit par *-a* : après *mam*, on dit *córkę*.",
+        "en": "*Córka* ends in *-a*: after *mam*, you say *córkę*."
+      },
+      "see": [
+        "gram.pl.miec"
       ]
     }
   ]

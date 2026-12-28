@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -54,11 +54,24 @@ const IT_THEMES: Record<string, string[]> = {
   itmodo: ['imperativo-lei', 'imperativo-tu', 'condizionale-presente', 'congiuntivo-presente', 'periodo-ipotetico', 'congiuntivo-imperfetto', 'periodo-ipotetico-passato'],
 }
 
+/** Thèmes des leçons de polonais (`gram.pl.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
+const PL_THEMES: Record<string, string[]> = {
+  plbase: ['alfabet-czytac', 'byc-present', 'bez-zaimka', 'rodzaj', 'pan-pani', 'moj-moja', 'miec', 'czasowniki-am', 'czasowniki-e', 'czasowniki-i', 'boli-mnie', 'przymiotnik', 'liczby', 'lubie-podoba', 'trzeba-mozna', 'zaimki-krotkie', 'sie', 'swoj', 'godzina', 'stopniowanie', 'liczba-mnoga'],
+  plcas: ['biernik', 'nie-dopelniacz', 'w-na-gdzie', 'dopelniacz', 'do-z-od', 'narzednik', 'celownik', 'przyimki-miejsca', 'liczebniki-przypadki', 'zbiorowe', 'wolacz'],
+  pltemps: ['przeszly', 'przyszly-bede', 'aspekt', 'przyszly-dokonany', 'meskoosobowy', 'isc-jechac', 'przedrostki-ruchu'],
+  plmode: ['rozkazujacy', 'przypuszczajacy', 'gdyby', 'zeby', 'oby-niech'],
+}
+
 /** Thèmes des leçons de français (`gram.fr.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const FR_THEMES: Record<string, string[]> = {
   frbase: [],
   frtemps: [],
   frmode: [],
+}
+
+/** Retire l'indice final entre parenthèses (« … дома. (работать) ») : il s'affiche, mais n'est pas lu à voix haute. */
+function withoutHint(text: string): string {
+  return text.replace(/([.!?…])\s*\([^()]*\)\s*$/, '$1')
 }
 
 export function themeOfLesson(id: string): string {
@@ -67,6 +80,7 @@ export function themeOfLesson(id: string): string {
   if (theme === 'es') return Object.entries(ES_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'esestructuras'
   if (theme === 'fr') return Object.entries(FR_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'frstructures'
   if (theme === 'ru') return Object.entries(RU_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'rustructures'
+  if (theme === 'pl') return Object.entries(PL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'plstructures'
   if (theme === 'de') return Object.entries(DE_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'destructuren'
   if (theme === 'it') return Object.entries(IT_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'itstrutture'
   return theme ?? 'divers'
@@ -175,7 +189,7 @@ export function toQuestion(ex: ExerciseItem, rng: Rng, n = 0): GramQuestion | un
       const after = ex.prompt.slice(m.index + m[0].length)
       const answer = first[0]
       const choices = ex.options ? shuffle(ex.options, rng) : undefined
-      return { ...base, cloze: { before, after }, prompt: ex.prompt, choices, accepted: first, answer, speak: before + answer + after }
+      return { ...base, cloze: { before, after }, prompt: ex.prompt, choices, accepted: first, answer, speak: before + answer + withoutHint(after) }
     }
     case 'choice': {
       if (!ex.options || !first.length) return undefined

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.ecole",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "École, travail et loisirs",
       "en": "School, work and leisure"
     },
     "level": "A1",
     "tags": [
-      "theme:ecole"
+      "theme:ecole",
+      "gram:present"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1799,6 +1805,234 @@
           "fr": "Les devoirs sont difficiles.",
           "en": "The homework is difficult."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.czasowniki-e",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "fr": "Verbes en -ę, -esz : piszę, pracuję",
+      "en": "Verbs in -ę, -esz: piszę, pracuję",
+      "title": {
+        "fr": "Verbes en -ę, -esz : piszę, pracuję",
+        "en": "Verbs in -ę, -esz: piszę, pracuję"
+      },
+      "teaser": "piszę · piszesz · pracuję · pracujesz",
+      "body": {
+        "fr": "- Les fins sont *-ę*, *-esz*, *-e*, *-emy*, *-ecie*, *-ą*.\n- Verbes en *-ować* : *-owa-* devient *-uj-*. *Kupować* (acheter) → *kupuję*, *studiować* (faire des études) → *studiuję*.\n- *Pisać* (écrire) change *s* en *sz* : *piszę*.\n- *Pić* (boire) ajoute *j* : *piję*, *pijesz*.\n\n| personne | *pisać* (écrire) | *pracować* (travailler) |\n|---|---|---|\n| je | *piszę* | *pracuję* |\n| tu | *piszesz* | *pracujesz* |\n| il, elle | *pisze* | *pracuje* |\n| nous | *piszemy* | *pracujemy* |\n| vous (plusieurs amis) | *piszecie* | *pracujecie* |\n| ils, elles | *piszą* | *pracują* |",
+        "en": "- The endings are *-ę*, *-esz*, *-e*, *-emy*, *-ecie*, *-ą*.\n- Verbs in *-ować*: *-owa-* turns into *-uj-*. *Kupować* (to buy) → *kupuję*, *studiować* (to study at college) → *studiuję*.\n- *Pisać* (to write) changes *s* to *sz*: *piszę*.\n- *Pić* (to drink) adds *j*: *piję*, *pijesz*.\n\n| person | *pisać* (to write) | *pracować* (to work) |\n|---|---|---|\n| I | *piszę* | *pracuję* |\n| you (one friend) | *piszesz* | *pracujesz* |\n| he, she | *pisze* | *pracuje* |\n| we | *piszemy* | *pracujemy* |\n| you (several friends) | *piszecie* | *pracujecie* |\n| they | *piszą* | *pracują* |"
+      },
+      "idea": {
+        "fr": "En français, certains verbes changent au milieu : *venir* donne *je viens*. En polonais aussi. *Pracować* (travailler) donne *pracuję* : le *-owa-* du milieu devient *-uj-*. Bonne nouvelle : c'est presque toujours le même changement.",
+        "en": "In English, *to work* gives *I work*: nothing changes in the middle. In Polish, *pracować* (to work) gives *pracuję*: the *-owa-* in the middle turns into *-uj-*. The good news is that this change is almost always the same."
+      },
+      "examples": [
+        {
+          "text": "Piszę do Marka.",
+          "fr": "J'écris à Marek.",
+          "en": "I'm writing to Marek."
+        },
+        {
+          "text": "Gdzie pracujesz?",
+          "fr": "Où est-ce que tu travailles ?",
+          "en": "Where do you work?"
+        },
+        {
+          "text": "Ania pije kawę.",
+          "fr": "Ania boit du café.",
+          "en": "Ania is drinking coffee."
+        },
+        {
+          "text": "Kupujemy nowy komputer.",
+          "fr": "Nous achetons un nouvel ordinateur.",
+          "en": "We're buying a new computer."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne garde pas *-owa-* au présent. On dit *pracuję*, pas *pracowam*, et *kupujesz*, pas *kupowasz*.",
+        "en": "Don't keep *-owa-* in the present. You say *pracuję*, not *pracowam*, and *kupujesz*, not *kupowasz*."
+      },
+      "exercises": [
+        "ex.pl.czasowniki-e-01",
+        "ex.pl.czasowniki-e-02",
+        "ex.pl.czasowniki-e-03",
+        "ex.pl.czasowniki-e-04",
+        "ex.pl.czasowniki-e-05",
+        "ex.pl.czasowniki-e-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-e-01",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Teraz {{piszę}} do Ani. (pisać)",
+      "fr": "Maintenant, j'écris à Ania.",
+      "en": "I'm writing to Ania now.",
+      "accept": {
+        "1": [
+          "piszę"
+        ]
+      },
+      "explain": {
+        "fr": "*Pisać* change *s* en *sz*, et « je » prend *-ę* : *piszę*.",
+        "en": "*Pisać* changes *s* to *sz*, and “I” takes *-ę*: *piszę*."
+      },
+      "see": [
+        "gram.pl.czasowniki-e"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-e-02",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Marek {{pracuje}} w banku. (pracować)",
+      "fr": "Marek travaille dans une banque.",
+      "en": "Marek works at a bank.",
+      "accept": {
+        "1": [
+          "pracuje"
+        ]
+      },
+      "explain": {
+        "fr": "*-owa-* devient *-uj-*, et « il » prend *-e* : *pracuje*.",
+        "en": "*-owa-* turns into *-uj-*, and “he” takes *-e*: *pracuje*."
+      },
+      "see": [
+        "gram.pl.czasowniki-e"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-e-03",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Co {{pijesz}}? (pić)",
+      "fr": "Qu'est-ce que tu bois ?",
+      "en": "What are you drinking? (to a friend)",
+      "accept": {
+        "1": [
+          "pijesz"
+        ]
+      },
+      "explain": {
+        "fr": "*Pić* ajoute *j*, et « tu » prend *-esz* : *pijesz*.",
+        "en": "*Pić* adds *j*, and “you” (one friend) takes *-esz*: *pijesz*."
+      },
+      "see": [
+        "gram.pl.czasowniki-e"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-e-04",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Dzisiaj {{kupujemy}} książki. (kupować)",
+      "fr": "Aujourd'hui, nous achetons des livres.",
+      "en": "We're buying books today.",
+      "accept": {
+        "1": [
+          "kupujemy"
+        ]
+      },
+      "explain": {
+        "fr": "*-owa-* devient *-uj-*, et « nous » prend *-emy* : *kupujemy*.",
+        "en": "*-owa-* turns into *-uj-*, and “we” takes *-emy*: *kupujemy*."
+      },
+      "see": [
+        "gram.pl.czasowniki-e"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-e-05",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Uczniowie {{piszą}} w zeszytach. (pisać)",
+      "fr": "Les élèves écrivent dans leurs cahiers.",
+      "en": "The students are writing in their notebooks.",
+      "accept": {
+        "1": [
+          "piszą"
+        ]
+      },
+      "explain": {
+        "fr": "« Ils » prend *-ą* : *piszą*.",
+        "en": "“They” takes *-ą*: *piszą*."
+      },
+      "see": [
+        "gram.pl.czasowniki-e"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-e-06",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Czy {{studiujecie}} w Warszawie? (studiować)",
+      "fr": "Vous faites vos études à Varsovie ? (à plusieurs amis)",
+      "en": "Do you go to college in Warsaw? (to several friends)",
+      "accept": {
+        "1": [
+          "studiujecie"
+        ]
+      },
+      "explain": {
+        "fr": "*-owa-* devient *-uj-*, et on ajoute *-ecie* : *studiujecie*.",
+        "en": "*-owa-* turns into *-uj-*, and you add *-ecie*: *studiujecie*."
+      },
+      "see": [
+        "gram.pl.czasowniki-e"
       ]
     }
   ]

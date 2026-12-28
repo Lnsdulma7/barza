@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.podroze",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Voyage et hôtel",
       "en": "Travel and hotel"
     },
     "level": "A2",
     "tags": [
-      "theme:podroze"
+      "theme:podroze",
+      "gram:destination"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1817,6 +1823,234 @@
           "fr": "Est-ce un train direct pour Varsovie ?",
           "en": "Is this a direct train to Warsaw?"
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.do-z-od",
+      "level": "A2",
+      "tags": [
+        "gram:destination"
+      ],
+      "fr": "Aller à, venir de : do, z, od",
+      "en": "Going to, coming from: do, z, od",
+      "title": {
+        "fr": "Aller à, venir de : do, z, od",
+        "en": "Going to, coming from: do, z, od"
+      },
+      "teaser": "do Krakowa · z pracy · od babci",
+      "body": {
+        "fr": "- **do** : tu vas vers un lieu ou chez quelqu'un. *Jadę do Krakowa.* *Idę do lekarza.*\n- **z** : tu viens d'un lieu. *Wracam z pracy.* *Jestem z Francji.*\n- **od** : ça vient d'une personne, ou tu reviens de chez elle. *List od babci.* *Wracam od lekarza.*\n- *Z* devient *ze* devant certains groupes de consonnes, pour mieux prononcer : *ze szkoły*, *ze sklepu*.\n- Avec quelques lieux, « à » se dit *na* : *na pocztę* (à la poste), *na lotnisko* (à l'aéroport).\n\n| | aller | revenir |\n|---|---|---|\n| *Kraków* | *do Krakowa* | *z Krakowa* |\n| *szkoła* | *do szkoły* | *ze szkoły* |\n| *dom* | *do domu* | *z domu* |\n| *Ania* | *do Ani* | *od Ani* |",
+        "en": "- **do**: you are going to a place or to someone's home or office. *Jadę do Krakowa.* *Idę do lekarza.*\n- **z**: you are coming from a place. *Wracam z pracy.* *Jestem z Francji.*\n- **od**: it comes from a person, or you are coming back from seeing them. *List od babci.* *Wracam od lekarza.*\n- *Z* becomes *ze* before some groups of consonants, to make it easier to say: *ze szkoły*, *ze sklepu*.\n- With a few places, “to” is *na*: *na pocztę* (to the post office), *na lotnisko* (to the airport).\n\n| | going | coming back |\n|---|---|---|\n| *Kraków* | *do Krakowa* | *z Krakowa* |\n| *szkoła* | *do szkoły* | *ze szkoły* |\n| *dom* | *do domu* | *z domu* |\n| *Ania* | *do Ani* | *od Ani* |"
+      },
+      "idea": {
+        "fr": "En français, *je vais à l'école* et *je viens de l'école* changent juste le petit mot. En polonais, le petit mot change aussi : *do* pour aller, *z* pour revenir. Et le nom qui suit est au **génitif**, la forme de *szklanka wody*.",
+        "en": "In English, you go *to* school and come back *from* school. Polish works the same way: *do* for going, *z* for coming back. The noun that follows is in the **genitive**, the form you see in *szklanka wody* (a glass of water)."
+      },
+      "examples": [
+        {
+          "text": "Jutro jadę do Krakowa.",
+          "fr": "Demain, je vais à Cracovie.",
+          "en": "I'm going to Kraków tomorrow."
+        },
+        {
+          "text": "Marek wraca ze szkoły.",
+          "fr": "Marek revient de l'école.",
+          "en": "Marek is coming back from school."
+        },
+        {
+          "text": "Mam prezent od siostry.",
+          "fr": "J'ai un cadeau de ma sœur.",
+          "en": "I have a present from my sister."
+        },
+        {
+          "text": "Muszę iść do lekarza.",
+          "fr": "Je dois aller chez le médecin.",
+          "en": "I have to go to the doctor."
+        }
+      ],
+      "pitfall": {
+        "fr": "Quand quelque chose vient d'une personne, « de » se dit *od*, pas *z* : *prezent od Marka* (un cadeau de Marek), mais *pociąg z Krakowa* (le train de Cracovie).",
+        "en": "For a person, “from” is *od*, not *z*: *prezent od Marka* (a present from Marek), but *pociąg z Krakowa* (the train from Kraków)."
+      },
+      "exercises": [
+        "ex.pl.do-z-od-01",
+        "ex.pl.do-z-od-02",
+        "ex.pl.do-z-od-03",
+        "ex.pl.do-z-od-04",
+        "ex.pl.do-z-od-05",
+        "ex.pl.do-z-od-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.do-z-od-01",
+      "level": "A2",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *do*, *z*, *od* ou la bonne forme du nom.",
+        "en": "Complete with *do*, *z*, *od* or the right form of the noun."
+      },
+      "prompt": "Jedziemy {{do}} Gdańska.",
+      "fr": "Nous allons à Gdańsk.",
+      "en": "We're going to Gdańsk.",
+      "accept": {
+        "1": [
+          "do"
+        ]
+      },
+      "explain": {
+        "fr": "On va vers une ville : *do*.",
+        "en": "You are going to a city: *do*."
+      },
+      "see": [
+        "gram.pl.do-z-od"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.do-z-od-02",
+      "level": "A2",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *do*, *z*, *od* ou la bonne forme du nom.",
+        "en": "Complete with *do*, *z*, *od* or the right form of the noun."
+      },
+      "prompt": "Ania jest {{z}} Krakowa.",
+      "fr": "Ania vient de Cracovie.",
+      "en": "Ania is from Kraków.",
+      "accept": {
+        "1": [
+          "z"
+        ]
+      },
+      "explain": {
+        "fr": "Pour dire d'où on vient, avec un lieu : *z*.",
+        "en": "To say where someone is from, with a place: *z*."
+      },
+      "see": [
+        "gram.pl.do-z-od"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.do-z-od-03",
+      "level": "A2",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *do*, *z*, *od* ou la bonne forme du nom.",
+        "en": "Complete with *do*, *z*, *od* or the right form of the noun."
+      },
+      "prompt": "Dzieci idą do {{szkoły}}. (szkoła)",
+      "fr": "Les enfants vont à l'école.",
+      "en": "The children are going to school.",
+      "accept": {
+        "1": [
+          "szkoły"
+        ]
+      },
+      "explain": {
+        "fr": "Après *do*, on met le génitif : *szkoła* devient *szkoły*.",
+        "en": "After *do*, use the genitive: *szkoła* becomes *szkoły*."
+      },
+      "see": [
+        "gram.pl.do-z-od"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.do-z-od-04",
+      "level": "A2",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *do*, *z*, *od* ou la bonne forme du nom.",
+        "en": "Complete with *do*, *z*, *od* or the right form of the noun."
+      },
+      "prompt": "To jest kartka {{od}} babci.",
+      "fr": "C'est une carte envoyée par ma grand-mère.",
+      "en": "This is a card from my grandmother.",
+      "accept": {
+        "1": [
+          "od"
+        ]
+      },
+      "explain": {
+        "fr": "La carte vient d'une personne : *od*.",
+        "en": "The card comes from a person: *od*."
+      },
+      "see": [
+        "gram.pl.do-z-od"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.do-z-od-05",
+      "level": "A2",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *do*, *z*, *od* ou la bonne forme du nom.",
+        "en": "Complete with *do*, *z*, *od* or the right form of the noun."
+      },
+      "prompt": "Marek wraca z {{pracy}}. (praca)",
+      "fr": "Marek rentre du travail.",
+      "en": "Marek is coming back from work.",
+      "accept": {
+        "1": [
+          "pracy"
+        ]
+      },
+      "explain": {
+        "fr": "Après *z* (de), on met le génitif : *praca* devient *pracy*.",
+        "en": "After *z* (from), use the genitive: *praca* becomes *pracy*."
+      },
+      "see": [
+        "gram.pl.do-z-od"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.do-z-od-06",
+      "level": "A2",
+      "tags": [
+        "gram:destination"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *do*, *z*, *od* ou la bonne forme du nom.",
+        "en": "Complete with *do*, *z*, *od* or the right form of the noun."
+      },
+      "prompt": "Wieczorem idę do {{Ani}}. (Ania)",
+      "fr": "Ce soir, je vais chez Ania.",
+      "en": "I'm going to Ania's place this evening.",
+      "accept": {
+        "1": [
+          "Ani"
+        ]
+      },
+      "explain": {
+        "fr": "« Chez » se dit aussi *do*. *Ania* devient *Ani*.",
+        "en": "*Do* also works for someone's place. *Ania* becomes *Ani*."
+      },
+      "see": [
+        "gram.pl.do-z-od"
       ]
     }
   ]

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.emocje",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Émotions et caractère",
       "en": "Emotions and character"
     },
     "level": "A2",
     "tags": [
-      "theme:emocje"
+      "theme:emocje",
+      "gram:reflechi"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1512,6 +1518,234 @@
           "fr": "Merci ! Pas de problème.",
           "en": "Thank you! No problem."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.sie",
+      "level": "A2",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "fr": "Les verbes avec się : nazywam się, uczę się",
+      "en": "Verbs with się: nazywam się, uczę się",
+      "title": {
+        "fr": "Les verbes avec się : nazywam się, uczę się",
+        "en": "Verbs with się: nazywam się, uczę się"
+      },
+      "teaser": "nazywam się · uczę się · jak się czujesz?",
+      "body": {
+        "fr": "- *Się* ne change jamais. Seul le verbe se conjugue.\n- Certains verbes ont *się* comme en français : *nazywać się* (s'appeler), *myć się* (se laver), *spotykać się* (se retrouver).\n- D'autres ont *się* sans « se » en français : *uczyć się* (apprendre), *śmiać się* (rire), *bać się* (avoir peur). Apprends-les avec leur *się*.\n- *Się* peut se mettre après le verbe ou avant : *Uczę się polskiego.* *Dlaczego się uczysz?*\n\n| personne | s'appeler |\n|---|---|\n| je | *nazywam się* |\n| tu | *nazywasz się* |\n| il, elle | *nazywa się* |\n| nous | *nazywamy się* |\n| vous | *nazywacie się* |\n| ils, elles | *nazywają się* |",
+        "en": "- *Się* never changes. Only the verb is conjugated.\n- Sometimes *się* matches “myself” or “each other”: *myć się* (to wash oneself), *spotykać się* (to meet each other).\n- Very often, English has no extra word: *uczyć się* (to learn), *śmiać się* (to laugh), *bać się* (to be afraid). Learn them together with their *się*.\n- *Się* can go after the verb or before it: *Uczę się polskiego.* *Dlaczego się uczysz?*\n\n| person | to be called |\n|---|---|\n| I | *nazywam się* |\n| you (one person) | *nazywasz się* |\n| he, she | *nazywa się* |\n| we | *nazywamy się* |\n| you (several people) | *nazywacie się* |\n| they | *nazywają się* |"
+      },
+      "idea": {
+        "fr": "En français, on change le petit mot : *je me lave*, *tu te laves*, *il se lave*. En polonais, c'est plus simple : *się* est le même pour tout le monde.",
+        "en": "In English, you say *myself*, *yourself*, *himself*, and often nothing at all (*I'm learning*). In Polish, many verbs come with one little word, *się*, and it is the same for everyone."
+      },
+      "examples": [
+        {
+          "text": "Nazywam się Marek Nowak.",
+          "fr": "Je m'appelle Marek Nowak.",
+          "en": "My name is Marek Nowak."
+        },
+        {
+          "text": "Jak się czujesz?",
+          "fr": "Comment te sens-tu ?",
+          "en": "How do you feel?"
+        },
+        {
+          "text": "Uczę się polskiego.",
+          "fr": "J'apprends le polonais.",
+          "en": "I'm learning Polish."
+        },
+        {
+          "text": "Ania boi się burzy.",
+          "fr": "Ania a peur de l'orage.",
+          "en": "Ania is afraid of storms."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Się* ne commence jamais une phrase. Et dans une question, il se place le plus souvent juste après le mot interrogatif : *Jak się czujesz?*",
+        "en": "*Się* never starts a sentence. And in a question, it most often comes right after the question word: *Jak się czujesz?*"
+      },
+      "exercises": [
+        "ex.pl.sie-01",
+        "ex.pl.sie-02",
+        "ex.pl.sie-03",
+        "ex.pl.sie-04",
+        "ex.pl.sie-05",
+        "ex.pl.sie-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-01",
+      "level": "A2",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *się* ou avec la bonne forme du verbe.",
+        "en": "Complete with *się* or with the right form of the verb."
+      },
+      "prompt": "Jak {{się}} nazywasz?",
+      "fr": "Comment t'appelles-tu ?",
+      "en": "What's your name?",
+      "accept": {
+        "1": [
+          "się"
+        ]
+      },
+      "explain": {
+        "fr": "*Się* reste le même pour « tu », et se place après *jak*.",
+        "en": "*Się* stays the same for “you”, and comes after *jak*."
+      },
+      "see": [
+        "gram.pl.sie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-02",
+      "level": "A2",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *się* ou avec la bonne forme du verbe.",
+        "en": "Complete with *się* or with the right form of the verb."
+      },
+      "prompt": "Ta ulica {{nazywa}} się Długa. (nazywać się)",
+      "fr": "Cette rue s'appelle Długa.",
+      "en": "This street is called Długa.",
+      "accept": {
+        "1": [
+          "nazywa"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il » ou « elle », on dit *nazywa się*, même pour une chose.",
+        "en": "For “he”, “she” or “it”, you say *nazywa się*."
+      },
+      "see": [
+        "gram.pl.sie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-03",
+      "level": "A2",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *się* ou avec la bonne forme du verbe.",
+        "en": "Complete with *się* or with the right form of the verb."
+      },
+      "prompt": "Marek {{uczy}} się polskiego. (uczyć się)",
+      "fr": "Marek apprend le polonais.",
+      "en": "Marek is learning Polish.",
+      "accept": {
+        "1": [
+          "uczy"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il », on dit *uczy się*.",
+        "en": "For “he”, you say *uczy się*."
+      },
+      "see": [
+        "gram.pl.sie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-04",
+      "level": "A2",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *się* ou avec la bonne forme du verbe.",
+        "en": "Complete with *się* or with the right form of the verb."
+      },
+      "prompt": "Dzieci {{bawią}} się w parku. (bawić się)",
+      "fr": "Les enfants jouent dans le parc.",
+      "en": "The children are playing in the park.",
+      "accept": {
+        "1": [
+          "bawią"
+        ]
+      },
+      "explain": {
+        "fr": "Les enfants, c'est « ils » : *bawią się*.",
+        "en": "The children are “they”: *bawią się*."
+      },
+      "see": [
+        "gram.pl.sie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-05",
+      "level": "A2",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *się* ou avec la bonne forme du verbe.",
+        "en": "Complete with *się* or with the right form of the verb."
+      },
+      "prompt": "Dlaczego {{się}} śmiejesz?",
+      "fr": "Pourquoi est-ce que tu ris ?",
+      "en": "Why are you laughing?",
+      "accept": {
+        "1": [
+          "się"
+        ]
+      },
+      "explain": {
+        "fr": "« Rire » se dit *śmiać się* : il ne faut pas oublier *się*.",
+        "en": "“To laugh” is *śmiać się*: don't forget *się*."
+      },
+      "see": [
+        "gram.pl.sie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-06",
+      "level": "A2",
+      "tags": [
+        "gram:reflechi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec *się* ou avec la bonne forme du verbe.",
+        "en": "Complete with *się* or with the right form of the verb."
+      },
+      "prompt": "Często {{spotykamy}} się w kawiarni. (spotykać się)",
+      "fr": "Nous nous retrouvons souvent au café.",
+      "en": "We often meet at the café.",
+      "accept": {
+        "1": [
+          "spotykamy"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous », on dit *spotykamy się*. *Się* ne change pas.",
+        "en": "For “we”, you say *spotykamy się*. *Się* does not change."
+      },
+      "see": [
+        "gram.pl.sie"
       ]
     }
   ]

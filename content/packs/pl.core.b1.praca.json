@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.b1.praca",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Emploi et carrière",
       "en": "Work and career"
     },
     "level": "B1",
     "tags": [
-      "theme:praca"
+      "theme:praca",
+      "gram:aspect",
+      "gram:futur"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -975,6 +982,462 @@
           "fr": "Je cherche un travail à plein temps.",
           "en": "I am looking for a full-time job."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.aspekt",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "fr": "Deux verbes pour une action : robić, zrobić",
+      "en": "Two verbs for one action: robić, zrobić",
+      "title": {
+        "fr": "Deux verbes pour une action : robić, zrobić",
+        "en": "Two verbs for one action: robić, zrobić"
+      },
+      "teaser": "czytać · przeczytać",
+      "body": {
+        "fr": "- Verbe **imperfectif** (*robić*, *czytać*) : l'action dure, se répète, ou on ne parle pas du résultat.\n- Verbe **perfectif** (*zrobić*, *przeczytać*) : l'action a lieu une fois et elle est terminée.\n- Souvent, le perfectif a un petit mot collé devant : *pisać* → *napisać*. Parfois, c'est la fin qui change : *kupować* → *kupić*.\n- Le perfectif n'a pas de présent : il parle du passé ou du futur.\n- Après *zacząć* (commencer) et *skończyć* (finir), l'infinitif est toujours imperfectif : *skończyć pisać*.\n\n| | imperfectif | perfectif |\n|---|---|---|\n| faire | *robić* | *zrobić* |\n| lire | *czytać* | *przeczytać* |\n| écrire | *pisać* | *napisać* |\n| acheter | *kupować* | *kupić* |",
+        "en": "- **Imperfective** verb (*robić*, *czytać*): the action lasts, is repeated, or you say nothing about the result.\n- **Perfective** verb (*zrobić*, *przeczytać*): the action happens once and is finished.\n- The perfective often has a short piece added in front: *pisać* → *napisać*. Sometimes the end changes instead: *kupować* → *kupić*.\n- The perfective has no present: it talks about the past or the future.\n- After *zacząć* (to start) and *skończyć* (to finish), the infinitive is always imperfective: *skończyć pisać*.\n\n| | imperfective | perfective |\n|---|---|---|\n| to do | *robić* | *zrobić* |\n| to read | *czytać* | *przeczytać* |\n| to write | *pisać* | *napisać* |\n| to buy | *kupować* | *kupić* |"
+      },
+      "idea": {
+        "fr": "En français, tu choisis entre *je lisais* et *j'ai lu*. En polonais, tu choisis entre deux verbes : *czytać* (l'action en cours ou répétée) et *przeczytać* (l'action menée jusqu'au bout).",
+        "en": "In English, you choose between *I was reading* and *I have read*. In Polish, you choose between two verbs: *czytać* (the action going on or repeated) and *przeczytać* (the action carried through to the end)."
+      },
+      "examples": [
+        {
+          "text": "Wczoraj czytałem książkę przez dwie godziny.",
+          "fr": "Hier, j'ai lu un livre pendant deux heures. (homme)",
+          "en": "Yesterday I read a book for two hours. (man)"
+        },
+        {
+          "text": "Przeczytałem tę książkę w jeden dzień.",
+          "fr": "J'ai lu ce livre en un jour. (homme)",
+          "en": "I read this book in one day. (man)"
+        },
+        {
+          "text": "Ania często kupuje kwiaty.",
+          "fr": "Ania achète souvent des fleurs.",
+          "en": "Ania often buys flowers."
+        },
+        {
+          "text": "Marek długo pisał raport i wreszcie go napisał.",
+          "fr": "Marek a longtemps travaillé à son rapport et il l'a enfin terminé.",
+          "en": "Marek spent a long time writing the report and finally finished it."
+        }
+      ],
+      "pitfall": {
+        "fr": "*J'ai lu* peut se traduire par les deux verbes. Avec une durée (*przez godzinę*) ou une habitude (*często*, *codziennie*), prends le plus souvent l'imperfectif : *czytałem przez godzinę*.",
+        "en": "*I read* (past) can be either verb. With a length of time (*przez godzinę*) or a habit (*często*, *codziennie*), use the imperfective most of the time: *czytałem przez godzinę*."
+      },
+      "exercises": [
+        "ex.pl.aspekt-01",
+        "ex.pl.aspekt-02",
+        "ex.pl.aspekt-03",
+        "ex.pl.aspekt-04",
+        "ex.pl.aspekt-05",
+        "ex.pl.aspekt-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.aspekt-01",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Ania codziennie {{czyta}} gazetę. (czytać / przeczytać)",
+      "fr": "Ania lit le journal tous les jours.",
+      "en": "Ania reads the newspaper every day.",
+      "accept": {
+        "1": [
+          "czyta"
+        ]
+      },
+      "explain": {
+        "fr": "*Codziennie* indique une habitude, au présent : *czyta*.",
+        "en": "*Codziennie* shows a habit, in the present: *czyta*."
+      },
+      "see": [
+        "gram.pl.aspekt"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.aspekt-02",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Marek już {{zrobił}} zakupy. (robić / zrobić)",
+      "fr": "Marek a déjà fait les courses.",
+      "en": "Marek has already done the shopping.",
+      "accept": {
+        "1": [
+          "zrobił"
+        ]
+      },
+      "explain": {
+        "fr": "C'est fini, le résultat est là : *zrobił*.",
+        "en": "It is finished, the result is there: *zrobił*."
+      },
+      "see": [
+        "gram.pl.aspekt"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.aspekt-03",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Wczoraj Ania {{pisała}} maile przez dwie godziny. (pisać / napisać)",
+      "fr": "Hier, Ania a écrit des mails pendant deux heures.",
+      "en": "Yesterday Ania wrote emails for two hours.",
+      "accept": {
+        "1": [
+          "pisała"
+        ]
+      },
+      "explain": {
+        "fr": "*Przez dwie godziny* donne une durée : *pisała*.",
+        "en": "*Przez dwie godziny* gives a length of time: *pisała*."
+      },
+      "see": [
+        "gram.pl.aspekt"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.aspekt-04",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Zwykle {{kupuję}} chleb w tym sklepie. (kupować / kupić)",
+      "fr": "D'habitude, j'achète le pain dans ce magasin.",
+      "en": "I usually buy bread in this store.",
+      "accept": {
+        "1": [
+          "kupuję"
+        ]
+      },
+      "explain": {
+        "fr": "*Zwykle* indique une habitude : *kupuję*.",
+        "en": "*Zwykle* shows a habit: *kupuję*."
+      },
+      "see": [
+        "gram.pl.aspekt"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.aspekt-05",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Marek wreszcie {{napisał}} ten list. (pisać / napisać)",
+      "fr": "Marek a enfin écrit cette lettre.",
+      "en": "Marek has finally written that letter.",
+      "accept": {
+        "1": [
+          "napisał"
+        ]
+      },
+      "explain": {
+        "fr": "*Wreszcie* (enfin) annonce un résultat : *napisał*.",
+        "en": "*Wreszcie* (finally) announces a result: *napisał*."
+      },
+      "see": [
+        "gram.pl.aspekt"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.aspekt-06",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Muszę skończyć {{pisać}} raport. (pisać / napisać)",
+      "fr": "Je dois finir d'écrire le rapport.",
+      "en": "I have to finish writing the report.",
+      "accept": {
+        "1": [
+          "pisać"
+        ]
+      },
+      "explain": {
+        "fr": "Après *skończyć*, l'infinitif est imperfectif : *pisać*.",
+        "en": "After *skończyć*, the infinitive is imperfective: *pisać*."
+      },
+      "see": [
+        "gram.pl.aspekt"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.przyszly-dokonany",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "fr": "Je ferai (une fois) : zrobię, napiszę, kupię",
+      "en": "I will do it (once): zrobię, napiszę, kupię",
+      "title": {
+        "fr": "Je ferai (une fois) : zrobię, napiszę, kupię",
+        "en": "I will do it (once): zrobię, napiszę, kupię"
+      },
+      "teaser": "robię · będę robić · zrobię",
+      "body": {
+        "fr": "- Prends un verbe **perfectif** (*zrobić*) et donne-lui les terminaisons du présent : *robię* → *zrobię*.\n- La forme ressemble à un présent, mais le sens est **futur**.\n- *Będę* + verbe imperfectif : l'action dure ou se répète. *Zrobię* : elle sera finie.\n- À connaître : *wziąć* → *wezmę* (je prendrai), *dać* → *dam* (je donnerai), *pójść* → *pójdę* (j'irai).\n\n| | *zrobić* | *powiedzieć* (dire) |\n|---|---|---|\n| *ja* | *zrobię* | *powiem* |\n| *ty* | *zrobisz* | *powiesz* |\n| *on, ona* | *zrobi* | *powie* |\n| *my* | *zrobimy* | *powiemy* |\n| *wy* | *zrobicie* | *powiecie* |\n| *oni, one* | *zrobią* | *powiedzą* |",
+        "en": "- Take a **perfective** verb (*zrobić*) and give it the present endings: *robię* → *zrobię*.\n- The form looks like a present, but the meaning is **future**.\n- *Będę* + imperfective verb: the action lasts or is repeated. *Zrobię*: it will be completed.\n- Learn these: *wziąć* → *wezmę* (I will take), *dać* → *dam* (I will give), *pójść* → *pójdę* (I will go).\n\n| | *zrobić* | *powiedzieć* (to say) |\n|---|---|---|\n| *ja* | *zrobię* | *powiem* |\n| *ty* | *zrobisz* | *powiesz* |\n| *on, ona* | *zrobi* | *powie* |\n| *my* | *zrobimy* | *powiemy* |\n| *wy* | *zrobicie* | *powiecie* |\n| *oni, one* | *zrobią* | *powiedzą* |"
+      },
+      "idea": {
+        "fr": "Tu connais *będę robić* (je ferai, action qui dure ou se répète). Pour une action faite une fois, jusqu'au bout, un seul mot suffit, comme *ferai* en français : *zrobię*.",
+        "en": "You know *będę robić* (I will be doing, an action that lasts or is repeated). For an action done once, to the end, one word is enough. There is no word for *will*: *zrobię* means *I will do*."
+      },
+      "examples": [
+        {
+          "text": "Jutro zrobię zakupy.",
+          "fr": "Demain, je ferai les courses.",
+          "en": "I'll do the shopping tomorrow."
+        },
+        {
+          "text": "Zadzwonię do ciebie wieczorem.",
+          "fr": "Je t'appellerai ce soir.",
+          "en": "I'll call you this evening."
+        },
+        {
+          "text": "Ania kupi bilety do Gdańska.",
+          "fr": "Ania achètera les billets pour Gdańsk.",
+          "en": "Ania will buy the tickets to Gdańsk."
+        },
+        {
+          "text": "Powiem ci o tym jutro.",
+          "fr": "Je t'en parlerai demain.",
+          "en": "I'll tell you about it tomorrow."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets jamais *będę* devant un verbe perfectif. On dit *zrobię* ou *będę robić*, mais pas « będę zrobić ».",
+        "en": "Never put *będę* before a perfective verb. You say *zrobię* or *będę robić*, but not “będę zrobić”."
+      },
+      "exercises": [
+        "ex.pl.przyszly-dokonany-01",
+        "ex.pl.przyszly-dokonany-02",
+        "ex.pl.przyszly-dokonany-03",
+        "ex.pl.przyszly-dokonany-04",
+        "ex.pl.przyszly-dokonany-05",
+        "ex.pl.przyszly-dokonany-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-dokonany-01",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe entre parenthèses au futur.",
+        "en": "Put the verb in parentheses in the future."
+      },
+      "prompt": "Jutro {{zrobię}} obiad. (zrobić)",
+      "fr": "Demain, je ferai le déjeuner.",
+      "en": "I'll make lunch tomorrow.",
+      "accept": {
+        "1": [
+          "zrobię"
+        ]
+      },
+      "explain": {
+        "fr": "Comme *robię*, avec *z-* devant : *zrobię*.",
+        "en": "Like *robię*, with *z-* in front: *zrobię*."
+      },
+      "see": [
+        "gram.pl.przyszly-dokonany"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-dokonany-02",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe entre parenthèses au futur.",
+        "en": "Put the verb in parentheses in the future."
+      },
+      "prompt": "Marek {{kupi}} chleb. (kupić)",
+      "fr": "Marek achètera du pain.",
+      "en": "Marek will buy bread.",
+      "accept": {
+        "1": [
+          "kupi"
+        ]
+      },
+      "explain": {
+        "fr": "*On* : *kupi*, comme *zrobi*.",
+        "en": "*On*: *kupi*, like *zrobi*."
+      },
+      "see": [
+        "gram.pl.przyszly-dokonany"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-dokonany-03",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe entre parenthèses au futur.",
+        "en": "Put the verb in parentheses in the future."
+      },
+      "prompt": "Wieczorem {{napiszę}} do Ani. (napisać)",
+      "fr": "Ce soir, j'écrirai à Ania.",
+      "en": "I'll write to Ania this evening.",
+      "accept": {
+        "1": [
+          "napiszę"
+        ]
+      },
+      "explain": {
+        "fr": "Comme *piszę*, avec *na-* devant : *napiszę*.",
+        "en": "Like *piszę*, with *na-* in front: *napiszę*."
+      },
+      "see": [
+        "gram.pl.przyszly-dokonany"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-dokonany-04",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe entre parenthèses au futur.",
+        "en": "Put the verb in parentheses in the future."
+      },
+      "prompt": "Czy {{zadzwonisz}} do mnie jutro? (zadzwonić)",
+      "fr": "Est-ce que tu m'appelleras demain ?",
+      "en": "Will you call me tomorrow? (one friend)",
+      "accept": {
+        "1": [
+          "zadzwonisz"
+        ]
+      },
+      "explain": {
+        "fr": "*Ty* se termine par *-sz* : *zadzwonisz*.",
+        "en": "*Ty* ends in *-sz*: *zadzwonisz*."
+      },
+      "see": [
+        "gram.pl.przyszly-dokonany"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-dokonany-05",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe entre parenthèses au futur.",
+        "en": "Put the verb in parentheses in the future."
+      },
+      "prompt": "Za chwilę {{wezmę}} prysznic. (wziąć)",
+      "fr": "Je vais prendre une douche dans un instant.",
+      "en": "I'll take a shower in a moment.",
+      "accept": {
+        "1": [
+          "wezmę"
+        ]
+      },
+      "explain": {
+        "fr": "*Wziąć* change beaucoup : *wezmę*, *weźmiesz*.",
+        "en": "*Wziąć* changes a lot: *wezmę*, *weźmiesz*."
+      },
+      "see": [
+        "gram.pl.przyszly-dokonany"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-dokonany-06",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe entre parenthèses au futur.",
+        "en": "Put the verb in parentheses in the future."
+      },
+      "prompt": "Oni {{powiedzą}} nam prawdę. (powiedzieć)",
+      "fr": "Ils nous diront la vérité.",
+      "en": "They will tell us the truth.",
+      "accept": {
+        "1": [
+          "powiedzą"
+        ]
+      },
+      "explain": {
+        "fr": "*Oni* : *powiedzą*, avec *dz*, alors que *powiem* ne l'a pas.",
+        "en": "*Oni*: *powiedzą*, with *dz*, which *powiem* does not have."
+      },
+      "see": [
+        "gram.pl.przyszly-dokonany"
       ]
     }
   ]

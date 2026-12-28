@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.achats",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Magasin et restaurant",
       "en": "Shopping and restaurant"
     },
     "level": "A1",
     "tags": [
-      "theme:achats"
+      "theme:achats",
+      "gram:negation"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1648,6 +1654,234 @@
           "fr": "Que me conseillez-vous pour le déjeuner ?",
           "en": "What do you recommend for lunch?"
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.nie-dopelniacz",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "fr": "Dire « pas de » : nie mam czasu",
+      "en": "Saying “no” or “not any”: nie mam czasu",
+      "title": {
+        "fr": "Dire « pas de » : nie mam czasu",
+        "en": "Saying “no” or “not any”: nie mam czasu"
+      },
+      "teaser": "mam czas → nie mam czasu",
+      "body": {
+        "fr": "- Pour nier, mets *nie* juste devant le verbe : *nie mam*, *nie lubię*.\n- Le nom qui reçoit l'action change alors de fin.\n- « Il n'y a pas de » se dit *nie ma* + la même forme : *Nie ma chleba.*\n- Au masculin en consonne, les hommes et les animaux prennent presque toujours *-a*. Les choses prennent *-u* ou *-a* : apprends-les une par une.\n\n| type de nom | nom seul | après *nie* + verbe |\n|---|---|---|\n| féminin en *-a* | *kawa* (café) | *nie piję kawy* |\n| féminin en *-ka*, *-ga* | *bułka* (petit pain) | *nie mam bułki* |\n| neutre | *mleko* (lait) | *nie mam mleka* |\n| masculin en *-u* | *czas* (temps) | *nie mam czasu* |\n| masculin en *-a* | *chleb* (pain) | *nie mam chleba* |",
+        "en": "- To make a sentence negative, put *nie* right before the verb: *nie mam*, *nie lubię*.\n- The noun that receives the action then changes its ending.\n- “There is no” is *nie ma* + the same form: *Nie ma chleba.*\n- With masculine nouns ending in a consonant, men and animals almost always take *-a*. Things take *-u* or *-a*: learn them one by one.\n\n| type of noun | noun alone | after *nie* + verb |\n|---|---|---|\n| feminine in *-a* | *kawa* (coffee) | *nie piję kawy* |\n| feminine in *-ka*, *-ga* | *bułka* (bread roll) | *nie mam bułki* |\n| neuter | *mleko* (milk) | *nie mam mleka* |\n| masculine with *-u* | *czas* (time) | *nie mam czasu* |\n| masculine with *-a* | *chleb* (bread) | *nie mam chleba* |"
+      },
+      "idea": {
+        "fr": "En français, *j'ai un vélo* devient *je n'ai pas de vélo* : *un* change en *de*. En polonais aussi, quelque chose change après la négation, mais c'est la fin du nom : *mam czas*, mais *nie mam czasu*. Cette forme s'appelle le **génitif**.",
+        "en": "In English, *I have some time* becomes *I don't have any time*: *some* changes to *any*. In Polish, something changes too, but it's the end of the noun: *mam czas*, but *nie mam czasu*. This form is called the **genitive**."
+      },
+      "examples": [
+        {
+          "text": "Nie mam czasu.",
+          "fr": "Je n'ai pas le temps.",
+          "en": "I don't have time."
+        },
+        {
+          "text": "Marek nie pije kawy.",
+          "fr": "Marek ne boit pas de café.",
+          "en": "Marek doesn't drink coffee."
+        },
+        {
+          "text": "Nie ma mleka.",
+          "fr": "Il n'y a pas de lait.",
+          "en": "There's no milk."
+        },
+        {
+          "text": "Nie mam siostry.",
+          "fr": "Je n'ai pas de sœur.",
+          "en": "I don't have a sister."
+        }
+      ],
+      "pitfall": {
+        "fr": "Avec *nie*, ne garde pas la forme de la phrase positive. *Mam kartę* (j'ai une carte) devient *Nie mam karty*, pas *Nie mam kartę*.",
+        "en": "With *nie*, don't keep the form from the positive sentence. *Mam kartę* (I have a card) becomes *Nie mam karty*, not *Nie mam kartę*."
+      },
+      "exercises": [
+        "ex.pl.nie-dopelniacz-01",
+        "ex.pl.nie-dopelniacz-02",
+        "ex.pl.nie-dopelniacz-03",
+        "ex.pl.nie-dopelniacz-04",
+        "ex.pl.nie-dopelniacz-05",
+        "ex.pl.nie-dopelniacz-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.nie-dopelniacz-01",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Nie mam {{czasu}}. (czas)",
+      "fr": "Je n'ai pas le temps.",
+      "en": "I don't have time.",
+      "accept": {
+        "1": [
+          "czasu"
+        ]
+      },
+      "explain": {
+        "fr": "*Czas* prend *-u* après la négation.",
+        "en": "*Czas* takes *-u* after a negative verb."
+      },
+      "see": [
+        "gram.pl.nie-dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.nie-dopelniacz-02",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Nie piję {{herbaty}}. (herbata)",
+      "fr": "Je ne bois pas de thé.",
+      "en": "I don't drink tea.",
+      "accept": {
+        "1": [
+          "herbaty"
+        ]
+      },
+      "explain": {
+        "fr": "Féminin en *-a* : *-a* devient *-y*.",
+        "en": "Feminine in *-a*: *-a* becomes *-y*."
+      },
+      "see": [
+        "gram.pl.nie-dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.nie-dopelniacz-03",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Nie ma {{chleba}}. (chleb)",
+      "fr": "Il n'y a pas de pain.",
+      "en": "There's no bread.",
+      "accept": {
+        "1": [
+          "chleba"
+        ]
+      },
+      "explain": {
+        "fr": "Après *nie ma*, *chleb* prend *-a*.",
+        "en": "After *nie ma*, *chleb* takes *-a*."
+      },
+      "see": [
+        "gram.pl.nie-dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.nie-dopelniacz-04",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Ania nie je {{mięsa}}. (mięso)",
+      "fr": "Ania ne mange pas de viande.",
+      "en": "Ania doesn't eat meat.",
+      "accept": {
+        "1": [
+          "mięsa"
+        ]
+      },
+      "explain": {
+        "fr": "Neutre : *-o* devient *-a*.",
+        "en": "Neuter: *-o* becomes *-a*."
+      },
+      "see": [
+        "gram.pl.nie-dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.nie-dopelniacz-05",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Nie mam {{torebki}}. (torebka)",
+      "fr": "Je n'ai pas de sac à main.",
+      "en": "I don't have a purse.",
+      "accept": {
+        "1": [
+          "torebki"
+        ]
+      },
+      "explain": {
+        "fr": "Après *k*, on écrit *-i*, pas *-y* : *torebki*.",
+        "en": "After *k*, you write *-i*, not *-y*: *torebki*."
+      },
+      "see": [
+        "gram.pl.nie-dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.nie-dopelniacz-06",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Nie znam {{Marka}}. (Marek)",
+      "fr": "Je ne connais pas Marek.",
+      "en": "I don't know Marek.",
+      "accept": {
+        "1": [
+          "Marka"
+        ]
+      },
+      "explain": {
+        "fr": "Un homme prend *-a*, et le *e* de *Marek* disparaît.",
+        "en": "A man takes *-a*, and the *e* in *Marek* drops out."
+      },
+      "see": [
+        "gram.pl.nie-dopelniacz"
       ]
     }
   ]

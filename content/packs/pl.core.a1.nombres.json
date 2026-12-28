@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.nombres",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Nombres, heure et quantités",
       "en": "Numbers, time and quantities"
     },
     "level": "A1",
     "tags": [
-      "theme:nombres"
+      "theme:nombres",
+      "gram:nombres"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1794,6 +1800,234 @@
           "fr": "Combien ça coûte ? – Dix zlotys.",
           "en": "How much is it? – Ten zlotys."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.liczby",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "fr": "Compter : dwa bilety, pięć biletów",
+      "en": "Counting: dwa bilety, pięć biletów",
+      "title": {
+        "fr": "Compter : dwa bilety, pięć biletów",
+        "en": "Counting: dwa bilety, pięć biletów"
+      },
+      "teaser": "jeden bilet · dwa bilety · pięć biletów",
+      "body": {
+        "fr": "- 1 : le singulier. *Jeden bilet* (billet), *jedna kawa*, *jedno jabłko*.\n- 2, 3, 4 : le pluriel normal. *Dwa bilety*, *trzy bilety*.\n- De 5 à 21 : une autre forme, le génitif pluriel. *Pięć biletów*.\n- « Deux » a deux formes : *dwie* au féminin, *dwa* au neutre et au masculin (choses et animaux).\n- Pour les groupes d'hommes, il y a d'autres formes. Tu les verras plus tard.\n\n| 1 | 2, 3, 4 | de 5 à 21 |\n|---|---|---|\n| *jeden bilet* | *dwa bilety* | *pięć biletów* |\n| *jedna książka* | *dwie książki* | *pięć książek* |\n| *jedno jabłko* | *dwa jabłka* | *pięć jabłek* |\n| *jeden złoty* | *dwa złote* | *pięć złotych* |",
+        "en": "- 1: the singular. *Jeden bilet* (ticket), *jedna kawa*, *jedno jabłko*.\n- 2, 3, 4: the normal plural. *Dwa bilety*, *trzy bilety*.\n- From 5 to 21: another form, the genitive plural. *Pięć biletów*.\n- “Two” has two forms: *dwie* for feminine nouns, *dwa* for neuter nouns and for masculine things and animals.\n- Groups of men use other forms. You will see them later.\n\n| 1 | 2, 3, 4 | 5 to 21 |\n|---|---|---|\n| *jeden bilet* | *dwa bilety* | *pięć biletów* |\n| *jedna książka* | *dwie książki* | *pięć książek* |\n| *jedno jabłko* | *dwa jabłka* | *pięć jabłek* |\n| *jeden złoty* | *dwa złote* | *pięć złotych* |"
+      },
+      "idea": {
+        "fr": "En français, dès « deux », on met le pluriel, et c'est fini. En polonais, il y a deux pluriels après un nombre : un pour 2, 3 et 4, un autre à partir de 5.",
+        "en": "In English, you add *-s* from two onward, and that's it. In Polish, there are two plurals after a number: one for 2, 3 and 4, and another one from 5 up."
+      },
+      "examples": [
+        {
+          "text": "Mam jeden bilet.",
+          "fr": "J'ai un billet.",
+          "en": "I have one ticket."
+        },
+        {
+          "text": "Marek ma dwie siostry.",
+          "fr": "Marek a deux sœurs.",
+          "en": "Marek has two sisters."
+        },
+        {
+          "text": "Kupuję trzy jabłka.",
+          "fr": "J'achète trois pommes.",
+          "en": "I'm buying three apples."
+        },
+        {
+          "text": "To kosztuje pięć złotych.",
+          "fr": "Ça coûte cinq zlotys.",
+          "en": "It costs five zlotys."
+        }
+      ],
+      "pitfall": {
+        "fr": "12, 13 et 14 suivent la règle de 5 : *dwanaście biletów*. Mais si le nombre finit par le mot *dwa*, *trzy* ou *cztery*, on revient au pluriel normal : *dwadzieścia dwa bilety* (22).",
+        "en": "12, 13 and 14 follow the rule for 5: *dwanaście biletów*. But if the number ends with the word *dwa*, *trzy* or *cztery*, you go back to the normal plural: *dwadzieścia dwa bilety* (22)."
+      },
+      "exercises": [
+        "ex.pl.liczby-01",
+        "ex.pl.liczby-02",
+        "ex.pl.liczby-03",
+        "ex.pl.liczby-04",
+        "ex.pl.liczby-05",
+        "ex.pl.liczby-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczby-01",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right number or the right form of the noun in parentheses."
+      },
+      "prompt": "Mam dwa {{bilety}}. (bilet)",
+      "fr": "J'ai deux billets.",
+      "en": "I have two tickets.",
+      "accept": {
+        "1": [
+          "bilety"
+        ]
+      },
+      "explain": {
+        "fr": "Après 2, 3, 4 : le pluriel normal, *bilety*.",
+        "en": "After 2, 3, 4: the normal plural, *bilety*."
+      },
+      "see": [
+        "gram.pl.liczby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczby-02",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right number or the right form of the noun in parentheses."
+      },
+      "prompt": "Mam sześć {{biletów}}. (bilet)",
+      "fr": "J'ai six billets.",
+      "en": "I have six tickets.",
+      "accept": {
+        "1": [
+          "biletów"
+        ]
+      },
+      "explain": {
+        "fr": "À partir de 5 : *biletów*.",
+        "en": "From 5 up: *biletów*."
+      },
+      "see": [
+        "gram.pl.liczby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczby-03",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right number or the right form of the noun in parentheses."
+      },
+      "prompt": "Poproszę {{dwie}} kawy.",
+      "fr": "Deux cafés, s'il vous plaît.",
+      "en": "Two coffees, please.",
+      "accept": {
+        "1": [
+          "dwie"
+        ]
+      },
+      "explain": {
+        "fr": "*Kawa* est féminin : on dit *dwie*, pas *dwa*.",
+        "en": "*Kawa* is feminine: you say *dwie*, not *dwa*."
+      },
+      "see": [
+        "gram.pl.liczby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczby-04",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right number or the right form of the noun in parentheses."
+      },
+      "prompt": "Ania ma trzy {{koty}}. (kot)",
+      "fr": "Ania a trois chats.",
+      "en": "Ania has three cats.",
+      "accept": {
+        "1": [
+          "koty"
+        ]
+      },
+      "explain": {
+        "fr": "Après 3 : le pluriel normal, *koty*.",
+        "en": "After 3: the normal plural, *koty*."
+      },
+      "see": [
+        "gram.pl.liczby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczby-05",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right number or the right form of the noun in parentheses."
+      },
+      "prompt": "Kupuję dziesięć {{jabłek}}. (jabłko)",
+      "fr": "J'achète dix pommes.",
+      "en": "I'm buying ten apples.",
+      "accept": {
+        "1": [
+          "jabłek"
+        ]
+      },
+      "explain": {
+        "fr": "À partir de 5, *jabłko* devient *jabłek*.",
+        "en": "From 5 up, *jabłko* becomes *jabłek*."
+      },
+      "see": [
+        "gram.pl.liczby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczby-06",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right number or the right form of the noun in parentheses."
+      },
+      "prompt": "Mam cztery {{książki}}. (książka)",
+      "fr": "J'ai quatre livres.",
+      "en": "I have four books.",
+      "accept": {
+        "1": [
+          "książki"
+        ]
+      },
+      "explain": {
+        "fr": "Après 4 : le pluriel normal, *książki*.",
+        "en": "After 4: the normal plural, *książki*."
+      },
+      "see": [
+        "gram.pl.liczby"
       ]
     }
   ]

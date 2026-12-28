@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.media",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Médias et débat public",
       "en": "Media and public debate"
     },
     "level": "B2",
     "tags": [
-      "theme:media"
+      "theme:media",
+      "gram:impersonnel-passe"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1091,6 +1097,234 @@
           "fr": "Ce n'est qu'une tempête dans un verre d'eau.",
           "en": "It is just a storm in a teacup."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.bezosobowe-no-to",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-passe"
+      ],
+      "fr": "On a construit : zbudowano, otwarto",
+      "en": "It was built: zbudowano, otwarto",
+      "title": {
+        "fr": "On a construit : zbudowano, otwarto",
+        "en": "It was built: zbudowano, otwarto"
+      },
+      "teaser": "zbudowano · otwarto · mówiono",
+      "body": {
+        "fr": "- Pars du participe passif et change la fin : *-ny* devient *-no*, *-ty* devient *-to*.\n- La forme ne change jamais : ni genre, ni pluriel.\n- Elle parle de **personnes** qu'on ne nomme pas.\n- Le complément reste à l'accusatif : *Zbudowano szkołę*. Avec *nie*, il passe au génitif : *Nie zbudowano szkoły*.\n- Verbe perfectif : action terminée (*napisano*). Verbe imperfectif : action répétée ou qui dure (*pisano*).\n- Tu la verras surtout dans la presse, les livres et les textes officiels.\n\n| verbe | participe | on a… |\n|---|---|---|\n| *zbudować* | *zbudowany* | *zbudowano* |\n| *zrobić* | *zrobiony* | *zrobiono* |\n| *otworzyć* | *otwarty* | *otwarto* |\n| *zamknąć* | *zamknięty* | *zamknięto* |",
+        "en": "- Start from the passive participle and change the ending: *-ny* becomes *-no*, *-ty* becomes *-to*.\n- The form never changes: no gender, no plural.\n- It refers to **people** who are not named.\n- The object stays in the accusative: *Zbudowano szkołę*. With *nie*, it moves to the genitive: *Nie zbudowano szkoły*.\n- Perfective verb: finished action (*napisano*). Imperfective verb: repeated or lasting action (*pisano*).\n- You'll see it mostly in the press, in books, and in official texts.\n\n| verb | participle | impersonal past |\n|---|---|---|\n| *zbudować* | *zbudowany* | *zbudowano* |\n| *zrobić* | *zrobiony* | *zrobiono* |\n| *otworzyć* | *otwarty* | *otwarto* |\n| *zamknąć* | *zamknięty* | *zamknięto* |"
+      },
+      "idea": {
+        "fr": "En français, *on a construit un pont* ne dit pas qui l'a fait. Le polonais a une forme spéciale pour cela : *zbudowano*. Pas de sujet, une seule forme, toujours au passé.",
+        "en": "In English, *a bridge was built* doesn't say who did it. Polish has a special form for this: *zbudowano*. It has no subject, only one form, and it's always in the past."
+      },
+      "examples": [
+        {
+          "text": "W naszym mieście zbudowano nową szkołę.",
+          "fr": "Dans notre ville, on a construit une nouvelle école.",
+          "en": "A new school was built in our city."
+        },
+        {
+          "text": "W Gdańsku otwarto nowe muzeum.",
+          "fr": "À Gdańsk, on a ouvert un nouveau musée.",
+          "en": "A new museum was opened in Gdańsk."
+        },
+        {
+          "text": "Kiedyś często o tym mówiono.",
+          "fr": "Autrefois, on en parlait souvent.",
+          "en": "People used to talk about it often."
+        },
+        {
+          "text": "Nie podano przyczyny awarii.",
+          "fr": "On n'a pas indiqué la cause de la panne.",
+          "en": "The cause of the breakdown was not given."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le nom n'est pas le sujet, c'est le complément. On dit *Zbudowano nową szkołę* (accusatif), pas *Zbudowano nowa szkoła*.",
+        "en": "In English, *a new school* is the subject of *was built*. In Polish, it's the object: you say *Zbudowano nową szkołę* (accusative), not *Zbudowano nowa szkoła*."
+      },
+      "exercises": [
+        "ex.pl.bezosobowe-no-to-01",
+        "ex.pl.bezosobowe-no-to-02",
+        "ex.pl.bezosobowe-no-to-03",
+        "ex.pl.bezosobowe-no-to-04",
+        "ex.pl.bezosobowe-no-to-05",
+        "ex.pl.bezosobowe-no-to-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bezosobowe-no-to-01",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -no ou en -to.",
+        "en": "Put the verb in the -no or -to form."
+      },
+      "prompt": "W tym roku {{zbudowano}} nowy most. (zbudować)",
+      "fr": "Cette année, on a construit un nouveau pont.",
+      "en": "A new bridge was built this year.",
+      "accept": {
+        "1": [
+          "zbudowano"
+        ]
+      },
+      "explain": {
+        "fr": "*Zbudowany* devient *zbudowano*.",
+        "en": "*Zbudowany* becomes *zbudowano*."
+      },
+      "see": [
+        "gram.pl.bezosobowe-no-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bezosobowe-no-to-02",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -no ou en -to.",
+        "en": "Put the verb in the -no or -to form."
+      },
+      "prompt": "Dawniej {{pisano}} listy ręcznie. (pisać)",
+      "fr": "Autrefois, on écrivait les lettres à la main.",
+      "en": "In the past, letters were written by hand.",
+      "accept": {
+        "1": [
+          "pisano"
+        ]
+      },
+      "explain": {
+        "fr": "C'est une habitude, le verbe est imperfectif : *pisany* devient *pisano*.",
+        "en": "It's a habit, so the verb is imperfective: *pisany* becomes *pisano*."
+      },
+      "see": [
+        "gram.pl.bezosobowe-no-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bezosobowe-no-to-03",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -no ou en -to.",
+        "en": "Put the verb in the -no or -to form."
+      },
+      "prompt": "W centrum {{otwarto}} nową kawiarnię. (otworzyć)",
+      "fr": "Au centre-ville, on a ouvert un nouveau café.",
+      "en": "A new café was opened downtown.",
+      "accept": {
+        "1": [
+          "otwarto"
+        ]
+      },
+      "explain": {
+        "fr": "Le participe est *otwarty*, donc *otwarto*.",
+        "en": "The participle is *otwarty*, so *otwarto*."
+      },
+      "see": [
+        "gram.pl.bezosobowe-no-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bezosobowe-no-to-04",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -no ou en -to.",
+        "en": "Put the verb in the -no or -to form."
+      },
+      "prompt": "Wczoraj {{ogłoszono}} wyniki konkursu. (ogłosić)",
+      "fr": "Hier, on a annoncé les résultats du concours.",
+      "en": "The results of the contest were announced yesterday.",
+      "accept": {
+        "1": [
+          "ogłoszono"
+        ]
+      },
+      "explain": {
+        "fr": "Le participe est *ogłoszony*, avec *sz* : *ogłoszono*.",
+        "en": "The participle is *ogłoszony*, with *sz*: *ogłoszono*."
+      },
+      "see": [
+        "gram.pl.bezosobowe-no-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bezosobowe-no-to-05",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -no ou en -to.",
+        "en": "Put the verb in the -no or -to form."
+      },
+      "prompt": "Długo {{dyskutowano}} o tym projekcie. (dyskutować)",
+      "fr": "On a longtemps discuté de ce projet.",
+      "en": "This project was discussed for a long time.",
+      "accept": {
+        "1": [
+          "dyskutowano"
+        ]
+      },
+      "explain": {
+        "fr": "La forme existe même sans complément direct : *dyskutowano o*…",
+        "en": "The form works even without a direct object: *dyskutowano o*…"
+      },
+      "see": [
+        "gram.pl.bezosobowe-no-to"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bezosobowe-no-to-06",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -no ou en -to.",
+        "en": "Put the verb in the -no or -to form."
+      },
+      "prompt": "W artykule nie {{podano}} nazwiska autora. (podać)",
+      "fr": "Dans l'article, on n'a pas donné le nom de l'auteur.",
+      "en": "The author's name was not given in the article.",
+      "accept": {
+        "1": [
+          "podano"
+        ]
+      },
+      "explain": {
+        "fr": "*Podany* devient *podano*. Avec *nie*, le nom est au génitif : *nazwiska*.",
+        "en": "*Podany* becomes *podano*. With *nie*, the noun is in the genitive: *nazwiska*."
+      },
+      "see": [
+        "gram.pl.bezosobowe-no-to"
       ]
     }
   ]

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.zakupy",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Achats et vêtements",
       "en": "Shopping and clothes"
     },
     "level": "A2",
     "tags": [
-      "theme:zakupy"
+      "theme:zakupy",
+      "gram:comparatif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1515,6 +1521,234 @@
           "fr": "Est-ce le dernier exemplaire dans ma taille ?",
           "en": "Is this the last one in my size?"
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.stopniowanie",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "fr": "Comparer : tańszy, lepszy, niż",
+      "en": "Comparing: tańszy, lepszy, niż",
+      "title": {
+        "fr": "Comparer : tańszy, lepszy, niż",
+        "en": "Comparing: tańszy, lepszy, niż"
+      },
+      "teaser": "tańszy · lepszy · większy niż",
+      "body": {
+        "fr": "- Le plus souvent, on ajoute **-szy** : *stary* → *starszy*. Une consonne peut changer : *drogi* → *droższy*.\n- Après deux consonnes, on ajoute souvent **-iejszy** : *ładny* → *ładniejszy*, *zimny* → *zimniejszy*.\n- La fin s'accorde comme pour tout adjectif : *starszy brat*, *starsza siostra*, *starsze dziecko*.\n- « Que » se dit **niż** : *Marek jest starszy niż Ania.* On peut aussi dire **od** + génitif : *starszy od Ani*.\n- Certains adjectifs, comme *zmęczony* (fatigué), prennent **bardziej** (plus) : *bardziej zmęczony*.\n\n| adjectif | plus… |\n|---|---|\n| *tani* (pas cher) | *tańszy* |\n| *drogi* (cher) | *droższy* |\n| *dobry* (bon) | *lepszy* |\n| *zły* (mauvais) | *gorszy* |\n| *duży* (grand) | *większy* |\n| *mały* (petit) | *mniejszy* |",
+        "en": "- Most of the time, you add **-szy**: *stary* → *starszy*. A consonant may change: *drogi* → *droższy*.\n- After two consonants, you often add **-iejszy**: *ładny* → *ładniejszy*, *zimny* → *zimniejszy*.\n- The ending agrees as with any adjective: *starszy brat*, *starsza siostra*, *starsze dziecko*.\n- “Than” is **niż**: *Marek jest starszy niż Ania.* You can also say **od** + genitive: *starszy od Ani*.\n- Some adjectives, like *zmęczony* (tired), take **bardziej** (more): *bardziej zmęczony*.\n\n| adjective | comparative |\n|---|---|\n| *tani* (cheap) | *tańszy* |\n| *drogi* (expensive) | *droższy* |\n| *dobry* (good) | *lepszy* |\n| *zły* (bad) | *gorszy* |\n| *duży* (big) | *większy* |\n| *mały* (small) | *mniejszy* |"
+      },
+      "idea": {
+        "fr": "En français, on ajoute *plus* : *plus jeune*, *plus cher*. En polonais, c'est le plus souvent la fin de l'adjectif qui change : *młody* → *młodszy*. Le français le fait aussi avec *bon* → *meilleur*.",
+        "en": "In English, you add *-er* to short adjectives: *young*, *younger*. Polish does the same with **-szy**: *młody* → *młodszy*."
+      },
+      "examples": [
+        {
+          "text": "Ten sweter jest tańszy niż tamten.",
+          "fr": "Ce pull est moins cher que celui-là.",
+          "en": "This sweater is cheaper than that one."
+        },
+        {
+          "text": "Marek jest starszy od Ani.",
+          "fr": "Marek est plus âgé qu'Ania.",
+          "en": "Marek is older than Ania."
+        },
+        {
+          "text": "Kraków jest większy niż Gdańsk.",
+          "fr": "Cracovie est plus grande que Gdańsk.",
+          "en": "Kraków is bigger than Gdańsk."
+        },
+        {
+          "text": "Ta kawa jest lepsza.",
+          "fr": "Ce café est meilleur.",
+          "en": "This coffee is better."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'ajoute pas *bardziej* partout comme « plus » en français. « Plus cher » se dit *droższy*, pas *bardziej drogi*.",
+        "en": "Don't use *bardziej* just because English says *more*. “More expensive” is *droższy*, not *bardziej drogi*."
+      },
+      "exercises": [
+        "ex.pl.stopniowanie-01",
+        "ex.pl.stopniowanie-02",
+        "ex.pl.stopniowanie-03",
+        "ex.pl.stopniowanie-04",
+        "ex.pl.stopniowanie-05",
+        "ex.pl.stopniowanie-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.stopniowanie-01",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison.",
+        "en": "Complete the comparison."
+      },
+      "prompt": "Ten telefon jest {{droższy}} niż tamten. (drogi)",
+      "fr": "Ce téléphone est plus cher que celui-là.",
+      "en": "This phone is more expensive than that one.",
+      "accept": {
+        "1": [
+          "droższy"
+        ]
+      },
+      "explain": {
+        "fr": "*Drogi* devient *droższy* : le *g* se change en *ż*.",
+        "en": "*Drogi* becomes *droższy*: the *g* changes to *ż*."
+      },
+      "see": [
+        "gram.pl.stopniowanie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.stopniowanie-02",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison.",
+        "en": "Complete the comparison."
+      },
+      "prompt": "Ania jest {{młodsza}} od Marka. (młody)",
+      "fr": "Ania est plus jeune que Marek.",
+      "en": "Ania is younger than Marek.",
+      "accept": {
+        "1": [
+          "młodsza"
+        ]
+      },
+      "explain": {
+        "fr": "*Młody* donne *młodszy*, et *młodsza* pour une femme.",
+        "en": "*Młody* gives *młodszy*, and *młodsza* for a woman."
+      },
+      "see": [
+        "gram.pl.stopniowanie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.stopniowanie-03",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison.",
+        "en": "Complete the comparison."
+      },
+      "prompt": "Ta torba jest ładniejsza {{niż}} tamta.",
+      "fr": "Ce sac est plus joli que celui-là.",
+      "en": "This bag is prettier than that one.",
+      "accept": {
+        "1": [
+          "niż"
+        ]
+      },
+      "explain": {
+        "fr": "« Que » se dit *niż*. Avec *od*, il faudrait changer la fin : *od tamtej*.",
+        "en": "“Than” is *niż*. With *od*, the ending would change: *od tamtej*."
+      },
+      "see": [
+        "gram.pl.stopniowanie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.stopniowanie-04",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison.",
+        "en": "Complete the comparison."
+      },
+      "prompt": "Ta zupa jest {{lepsza}} niż wczoraj. (dobry)",
+      "fr": "Cette soupe est meilleure qu'hier.",
+      "en": "This soup is better than yesterday.",
+      "accept": {
+        "1": [
+          "lepsza"
+        ]
+      },
+      "explain": {
+        "fr": "*Dobry* a une forme à part : *lepszy*. *Zupa* est féminin : *lepsza*.",
+        "en": "*Dobry* has a special form: *lepszy*. *Zupa* is feminine: *lepsza*."
+      },
+      "see": [
+        "gram.pl.stopniowanie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.stopniowanie-05",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison.",
+        "en": "Complete the comparison."
+      },
+      "prompt": "Moje mieszkanie jest {{większe}} niż twoje. (duży)",
+      "fr": "Mon appartement est plus grand que le tien.",
+      "en": "My apartment is bigger than yours.",
+      "accept": {
+        "1": [
+          "większe"
+        ]
+      },
+      "explain": {
+        "fr": "*Duży* donne *większy*. *Mieszkanie* est neutre : *większe*.",
+        "en": "*Duży* gives *większy*. *Mieszkanie* is neuter: *większe*."
+      },
+      "see": [
+        "gram.pl.stopniowanie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.stopniowanie-06",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la comparaison.",
+        "en": "Complete the comparison."
+      },
+      "prompt": "Dzisiaj jestem {{bardziej}} zmęczony niż wczoraj.",
+      "fr": "Aujourd'hui, je suis plus fatigué qu'hier. (homme)",
+      "en": "I'm more tired today than yesterday. (man)",
+      "accept": {
+        "1": [
+          "bardziej"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *zmęczony*, « plus » se dit *bardziej*.",
+        "en": "With *zmęczony*, “more” is *bardziej*."
+      },
+      "see": [
+        "gram.pl.stopniowanie"
       ]
     }
   ]

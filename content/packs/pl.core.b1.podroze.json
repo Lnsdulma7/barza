@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b1.podroze",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Voyage et tourisme",
       "en": "Travel and tourism"
     },
     "level": "B1",
     "tags": [
-      "theme:podroze"
+      "theme:podroze",
+      "gram:mouvement"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -810,6 +816,234 @@
           "fr": "En été, j'aime faire du stop.",
           "en": "In summer I like to hitchhike."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.przedrostki-ruchu",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "fr": "Arriver, sortir, partir : przyjść, wyjść, odjechać",
+      "en": "Arrive, go out, leave: przyjść, wyjść, odjechać",
+      "title": {
+        "fr": "Arriver, sortir, partir : przyjść, wyjść, odjechać",
+        "en": "Arrive, go out, leave: przyjść, wyjść, odjechać"
+      },
+      "teaser": "przyjść · wyjść · dojechać",
+      "body": {
+        "fr": "- **przy-** : arriver, venir. **wy-** : sortir, partir. **do-** : aller jusqu'au but.\n- **w-** (ou *we-*) : entrer. **od-** : s'éloigner.\n- *Iść* devient *-jść* : *przyjść*, *wyjść*.\n- Ces verbes sont perfectifs. Au passé : *przyszedł / przyszła*, *przyjechał / przyjechała*. Au futur : *przyjdę*, *przyjadę*.\n- On sort **z** (*wyjść z domu*), on entre **do** (*wejść do domu*).\n\n| | à pied | en véhicule |\n|---|---|---|\n| arriver, venir | *przyjść* | *przyjechać* |\n| sortir, partir | *wyjść* | *wyjechać* |\n| aller jusqu'à | *dojść* | *dojechać* |\n| entrer | *wejść* | *wjechać* |\n| s'éloigner | *odejść* | *odjechać* |",
+        "en": "- **przy-**: to arrive, to come. **wy-**: to go out, to leave. **do-**: to get as far as the goal.\n- **w-** (or *we-*): to go in. **od-**: to move away.\n- *Iść* becomes *-jść*: *przyjść*, *wyjść*.\n- These verbs are perfective. Past: *przyszedł / przyszła*, *przyjechał / przyjechała*. Future: *przyjdę*, *przyjadę*.\n- You go out **z** (*wyjść z domu*), you go in **do** (*wejść do domu*).\n\n| | on foot | by vehicle |\n|---|---|---|\n| to arrive, to come | *przyjść* | *przyjechać* |\n| to go out, to leave | *wyjść* | *wyjechać* |\n| to get as far as | *dojść* | *dojechać* |\n| to go in | *wejść* | *wjechać* |\n| to move away | *odejść* | *odjechać* |"
+      },
+      "idea": {
+        "fr": "Tu connais *iść* (à pied) et *jechać* (en véhicule). Ajoute un petit morceau devant, et tu dis dans quel sens on va : *przyjechać* (arriver), *wyjechać* (partir), comme *venir* devient *revenir* en français.",
+        "en": "In English, a small word after the verb gives the direction: *come in*, *go out*. In Polish, it is a small piece in front: *wejść* (to go in), *wyjść* (to go out). The base is still *iść* (on foot) or *jechać* (by vehicle)."
+      },
+      "examples": [
+        {
+          "text": "Ania przyszła o ósmej.",
+          "fr": "Ania est arrivée à huit heures. (à pied)",
+          "en": "Ania arrived at eight. (on foot)"
+        },
+        {
+          "text": "Marek wyszedł z domu.",
+          "fr": "Marek est sorti de chez lui.",
+          "en": "Marek left the house."
+        },
+        {
+          "text": "Dojechaliśmy do Gdańska wieczorem.",
+          "fr": "Nous sommes arrivés à Gdańsk le soir. (en véhicule)",
+          "en": "We got to Gdańsk in the evening. (by vehicle)"
+        },
+        {
+          "text": "Pociąg odjechał pięć minut temu.",
+          "fr": "Le train est parti il y a cinq minutes.",
+          "en": "The train left five minutes ago."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Arriver* et *partir* ne disent pas comment on se déplace. Le polonais, si : pour un train, une voiture ou un voyage dans une autre ville, prends *-jechać* : *przyjechał z Krakowa*.",
+        "en": "*Arrive* and *leave* don't say how you travel. Polish does: for a train, a car or a trip to another city, use *-jechać*: *przyjechał z Krakowa*."
+      },
+      "exercises": [
+        "ex.pl.przedrostki-ruchu-01",
+        "ex.pl.przedrostki-ruchu-02",
+        "ex.pl.przedrostki-ruchu-03",
+        "ex.pl.przedrostki-ruchu-04",
+        "ex.pl.przedrostki-ruchu-05",
+        "ex.pl.przedrostki-ruchu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przedrostki-ruchu-01",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Marek {{przyszedł}} do nas o siódmej. (przyjść / wyjść)",
+      "fr": "Marek est venu chez nous à sept heures.",
+      "en": "Marek came to our place at seven.",
+      "accept": {
+        "1": [
+          "przyszedł"
+        ]
+      },
+      "explain": {
+        "fr": "Il vient vers nous : *przy-*. Au passé : *przyszedł*.",
+        "en": "He comes toward us: *przy-*. In the past: *przyszedł*."
+      },
+      "see": [
+        "gram.pl.przedrostki-ruchu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przedrostki-ruchu-02",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Ania {{wyszła}} z biura o piątej. (wejść / wyjść)",
+      "fr": "Ania est sortie du bureau à cinq heures.",
+      "en": "Ania left the office at five.",
+      "accept": {
+        "1": [
+          "wyszła"
+        ]
+      },
+      "explain": {
+        "fr": "On sort : *wy-* avec *z*. Au passé : *wyszła*.",
+        "en": "Going out: *wy-* with *z*. In the past: *wyszła*."
+      },
+      "see": [
+        "gram.pl.przedrostki-ruchu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przedrostki-ruchu-03",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Babcia {{przyjechała}} pociągiem z Krakowa. (przyjść / przyjechać)",
+      "fr": "Mamie est arrivée de Cracovie en train.",
+      "en": "Grandma came from Kraków by train.",
+      "accept": {
+        "1": [
+          "przyjechała"
+        ]
+      },
+      "explain": {
+        "fr": "En train : *-jechać*, donc *przyjechała*.",
+        "en": "By train: *-jechać*, so *przyjechała*."
+      },
+      "see": [
+        "gram.pl.przedrostki-ruchu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przedrostki-ruchu-04",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Autobus {{odjechał}} minutę temu. (odejść / odjechać)",
+      "fr": "Le bus est parti il y a une minute.",
+      "en": "The bus left a minute ago.",
+      "accept": {
+        "1": [
+          "odjechał"
+        ]
+      },
+      "explain": {
+        "fr": "Un véhicule qui s'éloigne : *odjechał*.",
+        "en": "A vehicle moving away: *odjechał*."
+      },
+      "see": [
+        "gram.pl.przedrostki-ruchu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przedrostki-ruchu-05",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Po dwóch godzinach jazdy {{dojechaliśmy}} do hotelu. (dojść / dojechać)",
+      "fr": "Après deux heures de route, nous sommes arrivés à l'hôtel. (groupe avec un homme)",
+      "en": "After a two-hour drive, we got to the hotel. (group with a man)",
+      "accept": {
+        "1": [
+          "dojechaliśmy"
+        ]
+      },
+      "explain": {
+        "fr": "On atteint le but en véhicule : *do-* + *jechać*.",
+        "en": "You reach the goal by vehicle: *do-* + *jechać*."
+      },
+      "see": [
+        "gram.pl.przedrostki-ruchu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przedrostki-ruchu-06",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et mets-le à la bonne forme.",
+        "en": "Choose the right verb and put it in the right form."
+      },
+      "prompt": "Jutro {{wyjadę}} do Gdańska na tydzień. (wyjść / wyjechać)",
+      "fr": "Demain, je partirai une semaine à Gdańsk.",
+      "en": "Tomorrow I'll leave for Gdańsk for a week.",
+      "accept": {
+        "1": [
+          "wyjadę"
+        ]
+      },
+      "explain": {
+        "fr": "Un voyage : *wyjechać*. Au futur, « je » : *wyjadę*.",
+        "en": "A trip: *wyjechać*. In the future, “I”: *wyjadę*."
+      },
+      "see": [
+        "gram.pl.przedrostki-ruchu"
       ]
     }
   ]

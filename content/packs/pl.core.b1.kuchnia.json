@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b1.kuchnia",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Cuisine et traditions polonaises",
       "en": "Polish cuisine and traditions"
     },
     "level": "B1",
     "tags": [
-      "theme:kuchnia"
+      "theme:kuchnia",
+      "gram:imperatif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -813,6 +819,234 @@
           "fr": "La veille de Noël, nous mangeons des plats sans viande.",
           "en": "On Christmas Eve we eat meatless dishes."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.rozkazujacy",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "fr": "Fais ! Lis ! L'impératif : zrób, czytaj",
+      "en": "Do it! Read! The imperative: zrób, czytaj",
+      "title": {
+        "fr": "Fais ! Lis ! L'impératif : zrób, czytaj",
+        "en": "Do it! Read! The imperative: zrób, czytaj"
+      },
+      "teaser": "zrób · zróbmy · zróbcie",
+      "body": {
+        "fr": "- Le plus souvent, pars de la forme *oni* et enlève **-ą** : *czytają* → *czytaj*, *piszą* → *pisz*, *zrobią* → *zrób* (ici, le *i* tombe aussi et *o* devient *ó*).\n- « Nous » : ajoute **-my**. « Vous » (plusieurs amis) : ajoute **-cie**.\n- À connaître : *być* → *bądź*, *wziąć* → *weź*, *iść* → *idź*, *zamknąć* → *zamknij*.\n- Pour rester poli : *proszę* + infinitif : *Proszę poczekać.*\n- Pour dire de faire une chose précise, on prend souvent le perfectif : *Kup chleb!* Pour interdire, le plus souvent l'imperfectif : *Nie kupuj chleba!*\n\n| | *ty* | *my* | *wy* |\n|---|---|---|---|\n| *czytać* | *czytaj* | *czytajmy* | *czytajcie* |\n| *zrobić* | *zrób* | *zróbmy* | *zróbcie* |\n| *być* | *bądź* | *bądźmy* | *bądźcie* |",
+        "en": "- Most of the time, start from the *oni* form and drop **-ą**: *czytają* → *czytaj*, *piszą* → *pisz*, *zrobią* → *zrób* (here the *i* drops too and *o* becomes *ó*).\n- “Let's”: add **-my**. Several friends: add **-cie**.\n- Learn these: *być* → *bądź*, *wziąć* → *weź*, *iść* → *idź*, *zamknąć* → *zamknij*.\n- To stay polite: *proszę* + infinitive: *Proszę poczekać.*\n- To ask for one specific thing, the perfective is common: *Kup chleb!* To forbid, use the imperfective most of the time: *Nie kupuj chleba!*\n\n| | *ty* | *my* | *wy* |\n|---|---|---|---|\n| *czytać* | *czytaj* | *czytajmy* | *czytajcie* |\n| *zrobić* | *zrób* | *zróbmy* | *zróbcie* |\n| *być* | *bądź* | *bądźmy* | *bądźcie* |"
+      },
+      "idea": {
+        "fr": "En français, tu dis *lis*, *lisons*, *lisez*. Le polonais a aussi trois formes : *czytaj*, *czytajmy*, *czytajcie*. La forme de *ty* est la base, on lui ajoute *-my* ou *-cie*.",
+        "en": "In English, *read!* works for one person or for ten, and you add *let's* for “we”. Polish has three forms: *czytaj* (one friend), *czytajcie* (several people), *czytajmy* (let's read)."
+      },
+      "examples": [
+        {
+          "text": "Kup chleb i mleko!",
+          "fr": "Achète du pain et du lait !",
+          "en": "Buy bread and milk!"
+        },
+        {
+          "text": "Nie otwieraj okna!",
+          "fr": "N'ouvre pas la fenêtre !",
+          "en": "Don't open the window!"
+        },
+        {
+          "text": "Zróbmy razem kolację!",
+          "fr": "Préparons le dîner ensemble !",
+          "en": "Let's make dinner together!"
+        },
+        {
+          "text": "Proszę chwilę poczekać.",
+          "fr": "Veuillez patienter un instant.",
+          "en": "Please wait a moment."
+        }
+      ],
+      "pitfall": {
+        "fr": "Avec *nie*, le verbe change souvent : *Otwórz okno!* (ouvre la fenêtre), mais *Nie otwieraj okna!* (n'ouvre pas). Pour une action précise, l'ordre prend souvent le perfectif, et l'interdiction le plus souvent l'imperfectif.",
+        "en": "With *nie*, the verb itself often changes: *Otwórz okno!* (open the window), but *Nie otwieraj okna!* (don't open it). For one specific action, an order often takes the perfective, and a ban most often takes the imperfective."
+      },
+      "exercises": [
+        "ex.pl.rozkazujacy-01",
+        "ex.pl.rozkazujacy-02",
+        "ex.pl.rozkazujacy-03",
+        "ex.pl.rozkazujacy-04",
+        "ex.pl.rozkazujacy-05",
+        "ex.pl.rozkazujacy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rozkazujacy-01",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif.",
+        "en": "Put the verb in the imperative."
+      },
+      "prompt": "Aniu, {{czytaj}} głośniej! (czytać)",
+      "fr": "Ania, lis plus fort !",
+      "en": "Ania, read louder!",
+      "accept": {
+        "1": [
+          "czytaj"
+        ]
+      },
+      "explain": {
+        "fr": "*Czytają* sans *-ą* : *czytaj*.",
+        "en": "*Czytają* without *-ą*: *czytaj*."
+      },
+      "see": [
+        "gram.pl.rozkazujacy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rozkazujacy-02",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif.",
+        "en": "Put the verb in the imperative."
+      },
+      "prompt": "Marku, {{zrób}} kawę! (zrobić)",
+      "fr": "Marek, fais du café !",
+      "en": "Marek, make some coffee!",
+      "accept": {
+        "1": [
+          "zrób"
+        ]
+      },
+      "explain": {
+        "fr": "*Zrobią* sans la fin, avec *ó* : *zrób*.",
+        "en": "*Zrobią* without the ending, with *ó*: *zrób*."
+      },
+      "see": [
+        "gram.pl.rozkazujacy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rozkazujacy-03",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif.",
+        "en": "Put the verb in the imperative."
+      },
+      "prompt": "Dzieci, {{piszcie}} powoli! (pisać)",
+      "fr": "Les enfants, écrivez lentement !",
+      "en": "Children, write slowly!",
+      "accept": {
+        "1": [
+          "piszcie"
+        ]
+      },
+      "explain": {
+        "fr": "Plusieurs personnes : *pisz* + *-cie*.",
+        "en": "Several people: *pisz* + *-cie*."
+      },
+      "see": [
+        "gram.pl.rozkazujacy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rozkazujacy-04",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif.",
+        "en": "Put the verb in the imperative."
+      },
+      "prompt": "Pada deszcz, {{weź}} parasol! (wziąć)",
+      "fr": "Il pleut, prends un parapluie !",
+      "en": "It's raining, take an umbrella! (to one friend)",
+      "accept": {
+        "1": [
+          "weź"
+        ]
+      },
+      "explain": {
+        "fr": "*Wziąć* est irrégulier : *weź*.",
+        "en": "*Wziąć* is irregular: *weź*."
+      },
+      "see": [
+        "gram.pl.rozkazujacy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rozkazujacy-05",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif.",
+        "en": "Put the verb in the imperative."
+      },
+      "prompt": "Jest nam zimno, {{zamknijmy}} okno! (zamknąć)",
+      "fr": "Nous avons froid, fermons la fenêtre !",
+      "en": "We're cold, let's close the window!",
+      "accept": {
+        "1": [
+          "zamknijmy"
+        ]
+      },
+      "explain": {
+        "fr": "« Nous » : *zamknij* + *-my*.",
+        "en": "“Let's”: *zamknij* + *-my*."
+      },
+      "see": [
+        "gram.pl.rozkazujacy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rozkazujacy-06",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif.",
+        "en": "Put the verb in the imperative."
+      },
+      "prompt": "Marku, nie {{kupuj}} tego chleba! (kupować / kupić)",
+      "fr": "Marek, n'achète pas ce pain !",
+      "en": "Marek, don't buy this bread!",
+      "accept": {
+        "1": [
+          "kupuj"
+        ]
+      },
+      "explain": {
+        "fr": "Pour interdire, on prend l'imperfectif *kupować* : *kupuj*.",
+        "en": "To forbid, use the imperfective *kupować*: *kupuj*."
+      },
+      "see": [
+        "gram.pl.rozkazujacy"
       ]
     }
   ]

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b1.rekcja",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Verbes à régime et cas",
       "en": "Verbs with case government"
     },
     "level": "B1",
     "tags": [
-      "theme:rekcja"
+      "theme:rekcja",
+      "gram:datif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1333,6 +1339,234 @@
           "fr": "Je me suis habitué au climat froid.",
           "en": "I got used to the cold climate."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.celownik",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "fr": "À qui ? Le datif : Markowi, mamie, dzieciom",
+      "en": "To whom? The dative: Markowi, mamie, dzieciom",
+      "title": {
+        "fr": "À qui ? Le datif : Markowi, mamie, dzieciom",
+        "en": "To whom? The dative: Markowi, mamie, dzieciom"
+      },
+      "teaser": "daję Markowi · pomagam mamie",
+      "body": {
+        "fr": "- Masculin : le plus souvent **-owi** : *syn* → *synowi*, *Marek* → *Markowi*.\n- Quelques noms masculins courts ont **-u** : *brat* → *bratu*, *ojciec* → *ojcu*, *pan* → *panu*.\n- Neutre : **-u** : *dziecko* → *dziecku*.\n- Féminin : même forme qu'après *w* ou *o* (le locatif) : *mama* → *mamie*, *siostra* → *siostrze*, *Ania* → *Ani*.\n- Pluriel : **-om** pour tous : *rodzice* → *rodzicom*, *dzieci* → *dzieciom*.\n- Verbes utiles : *dawać* (donner), *pomagać* (aider), *dziękować* (remercier).\n\n| | base | datif |\n|---|---|---|\n| masculin | *syn* | *synowi* |\n| féminin | *mama* | *mamie* |\n| neutre | *dziecko* | *dziecku* |\n| pluriel | *dzieci* | *dzieciom* |",
+        "en": "- Masculine: most often **-owi**: *syn* → *synowi*, *Marek* → *Markowi*.\n- A few short masculine nouns take **-u**: *brat* → *bratu*, *ojciec* → *ojcu*, *pan* → *panu*.\n- Neuter: **-u**: *dziecko* → *dziecku*.\n- Feminine: same form as after *w* or *o* (the locative): *mama* → *mamie*, *siostra* → *siostrze*, *Ania* → *Ani*.\n- Plural: **-om** for all: *rodzice* → *rodzicom*, *dzieci* → *dzieciom*.\n- Useful verbs: *dawać* (to give), *pomagać* (to help), *dziękować* (to thank).\n\n| | basic form | dative |\n|---|---|---|\n| masculine | *syn* | *synowi* |\n| feminine | *mama* | *mamie* |\n| neuter | *dziecko* | *dziecku* |\n| plural | *dzieci* | *dzieciom* |"
+      },
+      "idea": {
+        "fr": "En français, *à* montre qui reçoit : *je donne le livre à Marek*. En polonais, pas de petit mot : c'est la fin du nom qui le dit, *Daję książkę Markowi*. Cette forme s'appelle le **datif**.",
+        "en": "In English, word order or *to* shows who receives: *I give Marek the book*, *I give the book to Marek*. In Polish, the end of the noun does it: *Daję książkę Markowi*. This form is called the **dative**."
+      },
+      "examples": [
+        {
+          "text": "Daję książkę Markowi.",
+          "fr": "Je donne le livre à Marek.",
+          "en": "I'm giving the book to Marek."
+        },
+        {
+          "text": "Pomagam mamie w kuchni.",
+          "fr": "J'aide maman à la cuisine.",
+          "en": "I'm helping Mom in the kitchen."
+        },
+        {
+          "text": "Ania dziękuje bratu za pomoc.",
+          "fr": "Ania remercie son frère pour son aide.",
+          "en": "Ania thanks her brother for his help."
+        },
+        {
+          "text": "Kupiliśmy dzieciom lody.",
+          "fr": "Nous avons acheté des glaces aux enfants.",
+          "en": "We bought the children ice cream."
+        }
+      ],
+      "pitfall": {
+        "fr": "En français, on aide **quelqu'un** et on remercie **quelqu'un**, sans *à*. En polonais, *pomagać* et *dziękować* demandent le datif : *pomagam bratu*, *dziękuję mamie*.",
+        "en": "In English, *help* and *thank* take a plain object (*I help my brother*). In Polish, *pomagać* and *dziękować* need the dative: *pomagam bratu*, *dziękuję mamie*."
+      },
+      "exercises": [
+        "ex.pl.celownik-01",
+        "ex.pl.celownik-02",
+        "ex.pl.celownik-03",
+        "ex.pl.celownik-04",
+        "ex.pl.celownik-05",
+        "ex.pl.celownik-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.celownik-01",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au datif.",
+        "en": "Put the word in parentheses in the dative."
+      },
+      "prompt": "Daję prezent {{synowi}}. (syn)",
+      "fr": "Je donne un cadeau à mon fils.",
+      "en": "I'm giving my son a present.",
+      "accept": {
+        "1": [
+          "synowi"
+        ]
+      },
+      "explain": {
+        "fr": "Masculin, le plus souvent *-owi* : *synowi*.",
+        "en": "Masculine, most often *-owi*: *synowi*."
+      },
+      "see": [
+        "gram.pl.celownik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.celownik-02",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au datif.",
+        "en": "Put the word in parentheses in the dative."
+      },
+      "prompt": "Pomagam {{mamie}}. (mama)",
+      "fr": "J'aide maman.",
+      "en": "I'm helping Mom.",
+      "accept": {
+        "1": [
+          "mamie"
+        ]
+      },
+      "explain": {
+        "fr": "*Pomagać* demande le datif : *mama* → *mamie*.",
+        "en": "*Pomagać* needs the dative: *mama* → *mamie*."
+      },
+      "see": [
+        "gram.pl.celownik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.celownik-03",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au datif.",
+        "en": "Put the word in parentheses in the dative."
+      },
+      "prompt": "Dziękuję {{rodzicom}} za wszystko. (rodzice)",
+      "fr": "Je remercie mes parents pour tout.",
+      "en": "I thank my parents for everything.",
+      "accept": {
+        "1": [
+          "rodzicom"
+        ]
+      },
+      "explain": {
+        "fr": "Au pluriel, la fin est *-om* : *rodzicom*.",
+        "en": "In the plural, the ending is *-om*: *rodzicom*."
+      },
+      "see": [
+        "gram.pl.celownik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.celownik-04",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au datif.",
+        "en": "Put the word in parentheses in the dative."
+      },
+      "prompt": "Marek pomaga {{bratu}} w pracy. (brat)",
+      "fr": "Marek aide son frère au travail.",
+      "en": "Marek helps his brother at work.",
+      "accept": {
+        "1": [
+          "bratu"
+        ]
+      },
+      "explain": {
+        "fr": "*Brat* fait partie des noms en *-u* : *bratu*.",
+        "en": "*Brat* is one of the nouns with *-u*: *bratu*."
+      },
+      "see": [
+        "gram.pl.celownik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.celownik-05",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au datif.",
+        "en": "Put the word in parentheses in the dative."
+      },
+      "prompt": "Opowiadam {{dziecku}} bajkę. (dziecko)",
+      "fr": "Je raconte une histoire à l'enfant.",
+      "en": "I'm telling the child a story.",
+      "accept": {
+        "1": [
+          "dziecku"
+        ]
+      },
+      "explain": {
+        "fr": "Neutre : *-u*, donc *dziecku*.",
+        "en": "Neuter: *-u*, so *dziecku*."
+      },
+      "see": [
+        "gram.pl.celownik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.celownik-06",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au datif.",
+        "en": "Put the word in parentheses in the dative."
+      },
+      "prompt": "Ania kupiła {{siostrze}} kwiaty. (siostra)",
+      "fr": "Ania a acheté des fleurs à sa sœur.",
+      "en": "Ania bought her sister flowers.",
+      "accept": {
+        "1": [
+          "siostrze"
+        ]
+      },
+      "explain": {
+        "fr": "Féminin, avec *r* qui devient *rz* : *siostrze*.",
+        "en": "Feminine, with *r* turning into *rz*: *siostrze*."
+      },
+      "see": [
+        "gram.pl.celownik"
       ]
     }
   ]
