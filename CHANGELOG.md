@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.22 — 2026-12-27 — Allemand C2 : adjectifs et adverbes savants
+
+- Allemand C2 : 43 adjectifs et adverbes savants (droit, jugement, rhétorique). Relecture indépendante (agent relecteur, non natif), corrections appliquées.
+
 ## 0.288.21 — 2026-12-27 — Allemand C2 : locutions 6
 
 - Allemand C2 : 45 locutions et expressions savantes (images, mythologie, vie publique). Relecture indépendante (agent relecteur, non natif) de l'ensemble du lot, corrections appliquées.
