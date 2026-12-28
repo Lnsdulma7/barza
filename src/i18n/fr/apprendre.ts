@@ -6,7 +6,7 @@ export const apprendre = {
     grammaire: 'Grammaire',
     conjugaison: 'Conjugaison',
     leconsAcquises: { one: '{n} leçon acquise sur {total}', other: '{n} leçons acquises sur {total}' },
-    verbesSolides: { one: '{n} verbe solide sur {total}', other: '{n} verbes solides sur {total}' },
+    verbesSolides: { one: '{n} verbe maîtrisé sur {total}', other: '{n} verbes maîtrisés sur {total}' },
     tuEnEsA: 'Tu en es à',
     verbeDuJour: 'Verbe du jour',
     commencer: 'Commencer la leçon',
@@ -42,7 +42,7 @@ export const apprendre = {
   conjPage: {
     vdj: 'Ton verbe du jour · ≈ 4 min',
     temps: 'Les temps',
-    solides: '{done} sur {total} verbes solides',
+    solides: '{done} sur {total} verbes maîtrisés',
     boss: 'Boss des irréguliers',
     jeux: 'Jeux de conjugaison',
     avances: 'Temps avancés',

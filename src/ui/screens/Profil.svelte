@@ -59,6 +59,8 @@
   const profile = liveQuery(() => db.profile.get('me'))
   const xp = xpLive()
   let gels = $derived($xp ? $xp.streak.freezes + $xp.streak.boughtLeft : 0)
+  import { PLUS_OUVERT } from '../../engine/offre'
+  import { abonnement } from '../plus/actif.svelte'
 </script>
 
 {#snippet chevron()}
@@ -102,6 +104,10 @@
   {/if}
 
   <BoutiqueVestiaire />
+
+  {#if !PLUS_OUVERT && abonnement.actif}
+    <a class="card reg" href="#/profil/suivi"><span class="grow"><b>{t('suivi.titre')}</b><span>{t('suivi.sous')}</span></span>{@render chevron()}</a>
+  {/if}
 
   <h2>{t('profil.carnet')}</h2>
   <nav class="card list" aria-label={t('profil.carnet')}>
