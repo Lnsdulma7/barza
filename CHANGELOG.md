@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.297.0 — 2026-12-28 — Cours de français en polonais, corrections des cours d'origine
+
+- Tout le cours de français est traduit en polonais (environ 3 900 textes) : tous les cours existent maintenant en polonais. Seuls quelques énoncés du test de niveau restent en anglais, comme dans les autres langues.
+- Environ 800 corrections dans les cours d'espagnol, d'italien, d'allemand, de russe et de français, relevées pendant la traduction en polonais puis revues par un relecteur indépendant (non natif) : règles de grammaire trop générales ou fausses, traductions, exemples, étages russes, titres des packs allemands désormais en français.
+- Aucun identifiant ne change : la progression est conservée.
+
 ## 0.296.0 — 2026-12-28 — Cours d'italien, d'allemand et de russe en polonais
 
 - Tout le cours d'italien (environ 10 600 textes), tout le cours d'allemand (environ 10 600) et tout le cours de russe (environ 12 500) sont traduits en polonais : vocabulaire, leçons, exercices, scènes, histoires, fêtes, quête. Relecture indépendante (non native) et rétro-traduction à l'aveugle.

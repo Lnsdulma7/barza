@@ -52,4 +52,4 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 - Jamais de forme qui suppose le genre de l'utilisateur (« zrobiłeś », « gotowy »).
 - `lei.ordinal2`/`ordinal3` : caractère invisible (U+2060), le polonais écrit l'ordinal en toutes lettres.
 - Limite : `succesMoteur.*.mesure` n'a que deux formes (1 / plusieurs) : « 302 opanowanych słów » est approximatif.
-- Gloses `pl` du contenu : cours d’anglais, de roumain, d’espagnol, d’italien, d’allemand et de russe complets (v0.296.0). Cours de français : repli sur l'anglais.
+- Gloses `pl` du contenu : cours d’anglais, de roumain, d’espagnol, d’italien, d’allemand, de russe et de français complets (v0.297.0).
