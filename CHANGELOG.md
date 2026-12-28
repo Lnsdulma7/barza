@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.289.0 — 2026-12-28 — « Ma progression » remplace « Statistiques »
+
+- Mots maîtrisés gagnés sur 7 jours, 30 jours ou depuis le début ; points à renforcer ; jours actifs ; temps de pratique (révisions, exercices, lecture) ; mémoire. Aucune écriture dans la base.
+- Le graphique des cartes révisées et le taux de réussite ne sont plus affichés.
+- Abonnement : nouveaux libellés des avantages Plus, « Exercices à voix haute » retiré, « Tableau de bord parent (facultatif) » ajouté (aussi dans la comparaison).
+- Profil : Boutique et Vestiaire passent au-dessus de « Mon carnet ».
+
 ## 0.288.27 — 2026-12-28 — Mises à jour : recherche au retour sur l'app et toutes les heures ; IA simulée réservée à Plus
 
 - L'app installée cherche une nouvelle version quand on y revient et toutes les heures (sur Android elle reste souvent ouverte en arrière-plan, sans rechargement, et le téléphone restait sur l'ancienne version).

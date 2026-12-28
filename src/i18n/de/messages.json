@@ -758,8 +758,8 @@
  },
  "profil.motsVusAria": "{vus} gesehene Wörter, davon {maitrises} gemeistert: Liste ansehen",
  "profil.carnet": "Mein Notizbuch",
- "profil.stats.titre": "Statistiken",
- "profil.stats.sous": "Wiederholungen, Behalten, Wörter nach Status",
+ "profil.stats.titre": "Mein Fortschritt",
+ "profil.stats.sous": "Gemeisterte Wörter, Punkte zum Festigen, Übungszeit",
  "profil.cecr.titre": "GER-Ziele",
  "profil.cecr.sous": "{done} von {total} „Ich kann“-Zielen für {niveau}",
  "profil.cecr.sousVide": "Was ich kann",
@@ -795,41 +795,71 @@
  "profil.lei.sous": "{n} Lei · so verdienst du mehr",
  "profil.reglages.titre": "Einstellungen und Sicherung",
  "profil.reglages.sous": "Ziel, Töne, Erinnerungen, Export",
- "stats.titre": "Statistiken",
+ "stats.titre": "Mein Fortschritt",
  "stats.periode": "Zeitraum",
- "stats.parJour": "Wiederholte Karten pro Tag",
- "stats.parSemaine": "Wiederholte Karten pro Woche",
- "stats.objectif": "Ziel {xp} XP ≈ {cartes} Karten",
- "stats.vide": "Keine Karte im Zeitraum wiederholt. Mach eine Session, dann füllt sich dein Diagramm.",
- "stats.barresAria": "Wiederholte Karten: {liste}",
- "stats.aujourdhui": "heute",
- "stats.cetteSemaine": "diese Woche",
- "stats.revisees": {
-  "one": "{n} Karte wiederholt",
-  "other": "{n} Karten wiederholt"
+ "stats.gagnes": {
+  "one": "{n} Wort mehr gemeistert",
+  "other": "{n} Wörter mehr gemeistert"
  },
- "stats.total": "{revisees} insgesamt",
- "stats.objectifAtteint": {
-  "one": "Ziel an {n} von {total} Tagen erreicht · {revisees}",
-  "other": "Ziel an {n} von {total} Tagen erreicht · {revisees}"
+ "stats.acquis": {
+  "one": "{n} Wort gemeistert",
+  "other": "{n} Wörter gemeistert"
  },
- "stats.retention": "Behalten",
- "stats.retentionVide": "Noch keine Karte fällig geworden.",
- "stats.retentionNote": {
-  "one": "zum Fälligkeitstermin gewusst · {n} Karte",
-  "other": "zum Fälligkeitstermin gewusst · {n} Karten"
+ "stats.acquisDepuis": {
+  "one": "{n} Wort seit {mois} gemeistert",
+  "other": "{n} Wörter seit {mois} gemeistert"
  },
- "stats.reussite": "Erfolgsquote",
- "stats.reussiteVide": "Mach dein erstes Quiz, dann siehst du deine Quote.",
- "stats.reussiteNote": "Quiz und Übungen",
- "stats.motsParEtat": "Wörter nach Status",
- "stats.etatsAria": "{nouvelles} noch nicht gesehen, {enCours} in Arbeit, {maitrisees} gemeistert",
- "stats.pasVus": "Noch nicht gesehen {n}",
- "stats.enCours": "In Arbeit {n}",
- "stats.maitrises": "Gemeistert {n}",
- "stats.suspendus": "Pausiert: {n}",
+ "stats.aucun": "Dein erstes gemeistertes Wort kommt bald",
+ "stats.surMots": {
+  "one": "Von {n} Wort auf {cible}. Ein gemeistertes Wort bleibt langfristig im Gedächtnis.",
+  "other": "Von {n} Wörtern auf {cible}. Ein gemeistertes Wort bleibt langfristig im Gedächtnis."
+ },
+ "stats.etatsAria": "{nouvelles} zu entdecken, {enCours} in Arbeit, {maitrisees} gemeistert",
+ "stats.maitrises": "gemeistert",
+ "stats.enCours": "in Arbeit",
+ "stats.aDecouvrir": "zu entdecken",
+ "stats.controleJours": {
+  "one": "Test morgen",
+  "other": "Test in {n} Tagen"
+ },
+ "stats.controleAujourdhui": "Test heute",
+ "stats.notions": {
+  "one": "{n} Thema im Programm",
+  "other": "{n} Themen im Programm"
+ },
+ "stats.renforcer": "Zum Festigen",
+ "stats.erreurs": {
+  "one": "{n} Fehler",
+  "other": "{n} Fehler"
+ },
+ "stats.semaine": "Deine letzten 7 Tage",
+ "stats.mois": "Deine letzten 30 Tage",
+ "stats.parMois": "Deine gemeisterten Wörter, Monat für Monat",
+ "stats.joursActifs": {
+  "one": "aktiver Tag",
+  "other": "aktive Tage"
+ },
+ "stats.sessions": {
+  "one": "Session",
+  "other": "Sessions"
+ },
+ "stats.joursAria": "Aktive Tage: {actifs} von {total}",
+ "stats.temps": "Deine Übungszeit",
+ "stats.dePratique": "geübt",
+ "stats.minutes": "{n} Min.",
+ "stats.heures": "{h} Std. {m} Min.",
+ "stats.activite.exercices": "Übungen",
+ "stats.activite.revisions": "Wiederholungen",
+ "stats.activite.lecture": "Lesen",
+ "stats.tempsVide": "In diesem Zeitraum noch nicht geübt. Eine Session von 5 Minuten reicht zum Start.",
+ "stats.memoire": "Dein Gedächtnis",
+ "stats.retenus": "der Wörter weißt du noch, wenn sie wiederkommen.",
+ "stats.memoireVide": "Noch war keine Karte fällig.",
+ "stats.avant7": "Die 7 Tage davor: {pct}.",
+ "stats.avant30": "Die 30 Tage davor: {pct}.",
+ "stats.debuts": "Seit deinem Start.",
  "stats.depuisDebut": "seit Beginn",
- "stats.surPeriode": "in {periode}",
+ "stats.surPeriode": "über {periode}",
  "infoSheet.retention": "Behalten",
  "infoSheet.arrivees": {
   "one": "{n} Karte fällig geworden",
@@ -3991,12 +4021,12 @@
  "plus.page.mensuelle": "Monatstarif",
  "plus.page.famille": "Familie",
  "plus.page.gratuit": "Gratis",
- "plus.avantages.conversation": "1 freies Gespräch pro Tag",
+ "plus.avantages.conversation": "1 Gespräch mit der KI pro Tag",
  "plus.avantages.textes": "3 korrigierte Texte pro Tag",
- "plus.avantages.voix": "Übungen zum Laut-Sprechen",
  "plus.avantages.coeurs": "10 Herzen, doppelt so schnell aufgeladen",
- "plus.avantages.langues": "3 oder mehr Sprachen",
- "plus.avantages.examens": "3 Prüfungsthemen",
+ "plus.avantages.langues": "3 oder mehr Sprachen gleichzeitig",
+ "plus.avantages.examens": "3 kombinierbare Prüfungsthemen",
+ "plus.avantages.parents": "Eltern-Übersicht (optional)",
  "plus.avantages.toutPlus": "Alles aus {plus} inklusive",
  "plus.avantages.personnes": "Bis zu 6 Personen",
  "plus.avantages.chacun": "Jeder mit eigenen Herzen und eigenem Fortschritt",
@@ -4020,14 +4050,14 @@
  "plus.rappel.ton": "Deine Erinnerung",
  "plus.rappel.fin": "Beginn des Abos, es sei denn, du kündigst",
  "plus.rappel.commencer": "Meine 7 Gratistage starten",
- "plus.compare.titre": "{x} mehr Herzen und jeden Tag ein freies Gespräch!",
+ "plus.compare.titre": "{x} mehr Herzen und jeden Tag ein Gespräch mit der KI!",
  "plus.compare.x": "2x",
  "plus.compare.gratuit": "Gratis",
  "plus.compare.coeurs": "Herzen",
  "plus.compare.langues": "Sprachen",
- "plus.compare.conversation": "Freies Gespräch",
+ "plus.compare.conversation": "Gespräch mit der KI",
  "plus.compare.textes": "Korrigierte Texte",
- "plus.compare.voix": "Übungen zum Laut-Sprechen",
+ "plus.compare.parents": "Eltern-Übersicht",
  "plus.compare.leconsHistoires": "Lektionen und Geschichten",
  "plus.compare.inclus": "Enthalten",
  "plus.compare.nonInclus": "Nicht enthalten",

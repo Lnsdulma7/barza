@@ -6,7 +6,7 @@
   import { getTargetLang, tx } from '../../engine/langs'
   import { t } from '../../i18n'
   import { newStartedToday, queueStats, todayQueue, forecast } from '../../engine/queue'
-  import { cardsByState } from '../../engine/progress'
+  import { memoryStates } from '../../engine/progression'
   import { reviewTotals } from '../../engine/escalier'
   import { duePairs, TENSE_BY_ID } from '../../engine/conj'
   import { loadReviewContext } from '../../db/review-data'
@@ -43,7 +43,7 @@
       reviewedToday: c.todayLog.length,
       themes: themeSlugs(c.items.values()),
       tomorrow: forecast(c.cards, now, 2, c.liveItems)[1] ?? 0,
-      etat: cardsByState(c.cards, c.liveItems, now),
+      etat: memoryStates(c.cards, c.liveItems, now),
     }
   })
   let lesson = $derived($gram?.dueLessons[0])

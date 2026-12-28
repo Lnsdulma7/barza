@@ -7,7 +7,8 @@
   import { GIVRE, xpLive } from '../xp/store'
   import { onMount } from 'svelte'
   import { CANDO_GOALS, loadProgressContext, syncCanDo } from '../../db/progress-data'
-  import { groupErrors, levelProgress, periodStart, wordsSeen, cardsByState } from '../../engine/progress'
+  import { groupErrors, levelProgress, periodStart, wordsSeen } from '../../engine/progress'
+  import { memoryStates } from '../../engine/progression'
   import { palierLabel } from '../../engine/rank'
   import { ALLIES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
@@ -49,7 +50,7 @@
     const level = (lvl === 'B2' || lvl === 'C1' ? lvl : 'B1') as 'B1' | 'B2' | 'C1'
     return {
       seen: wordsSeen(c.cards, c.liveItems),
-      mastered: cardsByState(c.cards, c.liveItems, now).maitrisees,
+      mastered: memoryStates(c.cards, c.liveItems, now).maitrisees,
       level,
       cando: levelProgress(CANDO_GOALS, c.canDo, level),
       errorPoints: groupErrors(c.attempts, c.items, periodStart('30j', now)).length,
@@ -100,6 +101,8 @@
     <a class="card reg compte" href={compte.connus.length ? '#/profil/compte/retour' : '#/profil/compte/entree'}><Portrait taille={44} /><span class="grow"><b>{t('compte.profil.garder')}</b><span>{t('compte.profil.garderSous')}</span></span>{@render chevron()}</a>
   {/if}
 
+  <BoutiqueVestiaire />
+
   <h2>{t('profil.carnet')}</h2>
   <nav class="card list" aria-label={t('profil.carnet')}>
     <a href="#/profil/stats"><span class="gi"><PixIco name="stats" size={30} /></span><span class="grow"><b>{t('profil.stats.titre')}</b><span>{t('profil.stats.sous')}</span></span>{@render chevron()}</a>
@@ -114,7 +117,6 @@
     <button onclick={() => (leiOpen = true)} aria-haspopup="dialog"><span class="gi"><Leu size={22} /></span><span class="grow"><b>{t('profil.lei.titre')}</b><span>{t('profil.lei.sous', { n: ($lei ?? 0).toLocaleString(localeOf()) })}</span></span>{@render chevron()}</button>
   </nav>
 
-  <BoutiqueVestiaire />
   <Etagere />
 
   <a class="card reg" href="#/profil/reglages">

@@ -16,7 +16,7 @@
     { l: 'langues', g: '2', p: 'troisOuPlus' },
     { l: 'conversation', g: 'non', p: 'parJour1' },
     { l: 'textes', g: 'non', p: 'parJour3' },
-    { l: 'voix', g: 'non', p: 'oui' },
+    { l: 'parents', g: 'non', p: 'oui' },
   ]
   const valeur = (c: Cellule) => (/^\d+$/.test(c) ? c : t(`plus.compare.${c}` as 'plus.compare.parJour1'))
 </script>
