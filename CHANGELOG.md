@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.290.0 — 2026-12-28 — Polonais : socle (langue encore cachée)
+
+- Le polonais (`pl`) devient un code de langue : monnaie (zloty), guillemets „ ”, lettres spéciales, voix pl-PL, drapeau, phrases de Barza, nom dans les 7 catalogues.
+- Contrôle du contenu : schéma des packs, dictionnaire polonais (Hunspell), règle « pas de cyrillique », lexique `pl.txt`.
+- Pas encore proposé dans l'app : ni choix de langue apprise, ni langue d'interface (contenu et textes à venir).
+
 ## 0.289.0 — 2026-12-28 — « Ma progression » remplace « Statistiques »
 
 - Mots maîtrisés gagnés sur 7 jours, 30 jours ou depuis le début ; points à renforcer ; jours actifs ; temps de pratique (révisions, exercices, lecture) ; mémoire. Aucune écriture dans la base.

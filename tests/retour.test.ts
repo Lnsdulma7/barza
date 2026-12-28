@@ -12,7 +12,7 @@ import { retour as es } from '../src/i18n/es/retour'
 import { retour as it_ } from '../src/i18n/it/retour'
 import { retour as ro } from '../src/i18n/ro/retour'
 import { retour as ru } from '../src/i18n/ru/retour'
-import { LANGS } from '../src/engine/langs'
+import { UI_LANGS } from '../src/engine/langs'
 import { BATTEMENT, composerRetour, type NoteRetour } from '../src/engine/retour-musique'
 import type { ArriveeAudio } from '../src/ui/arrivee/audio'
 import { MusiqueRetour } from '../src/ui/retour/musique'
@@ -91,7 +91,7 @@ describe('images', () => {
 describe('dialogue traduit', () => {
   it('existe dans les 7 langues prévues, sans texte vide ni trop long pour une bulle', () => {
     const textes = { fr, en, ro, es, de, it: it_, ru }
-    expect(Object.keys(textes).sort()).toEqual([...LANGS].sort())
+    expect(Object.keys(textes).sort()).toEqual(UI_LANGS.map((l) => l.code).sort())
     for (const [langue, x] of Object.entries(textes)) {
       for (const cle of ['bulle1', 'bulle2', 'commencer'] as const) {
         const texte = x[cle]

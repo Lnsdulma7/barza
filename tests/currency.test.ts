@@ -42,6 +42,12 @@ describe('monnaie selon la langue apprise', () => {
     setUiLang('en')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 roubles')
   })
+  it('passe aux zlotys en polonais', () => {
+    setTargetLang('pl'); setUiLang('fr')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 zlotys')
+    setUiLang('en')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Buy for 300 zlotys')
+  })
   it('passe aux marks en allemand', () => {
     setTargetLang('de'); setUiLang('fr')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 marks')
