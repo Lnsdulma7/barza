@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { activityStamps, lastDays, masteredAt, masteredByMonth, masteredSince, practice } from '../src/engine/progression'
+import { activityStamps, lastDays, masteredAt, masteredByMonth, masteredNow, masteredSince, memoryStates, practice } from '../src/engine/progression'
 import { activeSeconds } from '../src/engine/minutes'
 import { newCard, Rating, State, type ReviewLogEntry, type StoredCard } from '../src/engine/srs'
 
@@ -20,9 +20,15 @@ describe('mots maîtrisés dans le temps', () => {
   it('retrouve la solidité d’alors', () => {
     expect([...masteredAt(cards, history, live, ago(6))]).toEqual(['voc.b'])
   })
+  it('garde un mot arrivé à échéance, pas un point faible', () => {
+    const due = { ...card('voc.a', 30), due: ago(1) }
+    const leech = { ...card('voc.b', 40), leech: true }
+    expect([...masteredNow([due, leech], live)]).toEqual(['voc.a'])
+    expect(memoryStates([due, leech], live, now)).toMatchObject({ maitrisees: 1, enCours: 1 })
+  })
   it('compte les mots gagnés depuis le début de la période', () => {
-    expect(masteredSince(cards, history, live, ago(6), now)).toBe(1)
-    expect(masteredSince(cards, history, live, ago(1), now)).toBe(0)
+    expect(masteredSince(cards, history, live, ago(6))).toBe(1)
+    expect(masteredSince(cards, history, live, ago(1))).toBe(0)
   })
   it('donne le compte à la fin de chaque mois depuis le premier geste', () => {
     const months = masteredByMonth(cards, history, live, now)

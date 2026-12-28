@@ -62,7 +62,6 @@ export const stats = {
   maitrises: 'maîtrisés',
   enCours: 'en cours',
   aDecouvrir: 'à découvrir',
-  controle: 'Ton contrôle',
   controleJours: { one: 'Contrôle demain', other: 'Contrôle dans {n} jours' },
   controleAujourdhui: 'Contrôle aujourd’hui',
   notions: { one: '{n} notion au programme', other: '{n} notions au programme' },

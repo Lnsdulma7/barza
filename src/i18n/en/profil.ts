@@ -73,15 +73,14 @@ export const stats = {
   maitrises: 'mastered',
   enCours: 'in progress',
   aDecouvrir: 'to discover',
-  controle: 'Your test',
   controleJours: {
     one: 'Test tomorrow',
     other: 'Test in {n} days'
   },
   controleAujourdhui: 'Test today',
   notions: {
-    one: '{n} topic on the list',
-    other: '{n} topics on the list'
+    one: '{n} key point to cover',
+    other: '{n} key points to cover'
   },
   renforcer: 'To strengthen',
   erreurs: {
@@ -99,11 +98,11 @@ export const stats = {
     one: 'session',
     other: 'sessions'
   },
-  joursAria: '{actifs} active days out of {total}',
+  joursAria: 'Active days: {actifs} out of {total}',
   temps: 'Your practice time',
   dePratique: 'of practice',
   minutes: '{n} min',
-  heures: '{h} h {m}',
+  heures: '{h} h {m} min',
   activite: {
     exercices: 'Exercises',
     revisions: 'Reviews',
@@ -113,8 +112,8 @@ export const stats = {
   memoire: 'Your memory',
   retenus: 'of words remembered when they come back.',
   memoireVide: 'No card has come due yet.',
-  avant7: 'The 7 days before: {pct}.',
-  avant30: 'The 30 days before: {pct}.',
+  avant7: 'Previous 7 days: {pct}.',
+  avant30: 'Previous 30 days: {pct}.',
   debuts: 'Since you started.',
   depuisDebut: 'since the start',
   surPeriode: 'over {periode}'

@@ -1,12 +1,16 @@
 // « Ma progression » (maquette validée le 2026-12-28) : mots maîtrisés gagnés, jours actifs et temps de pratique.
 // Logique pure, testée dans tests/progression.test.ts.
-import { MASTERED_DAYS, cardStatus } from './cards-list'
-import { IDLE_CAP_S, activeSeconds, type StudyStamp } from './minutes'
+import { MASTERED_DAYS } from './cards-list'
+import { gestureSeconds, type StudyStamp } from './minutes'
+import { cardsByState } from './progress'
 import { isNew, type ReviewLogEntry, type StoredCard } from './srs'
 import { dayKey } from './xp'
 
 /** Au-delà de cette pause entre deux gestes, on compte une nouvelle session. */
 export const SESSION_GAP_S = 300
+
+/** Une carte tient « dans la durée » : ni suspendue ni point faible, au moins 21 jours de solidité. */
+const holds = (c: StoredCard, stability: number) => !c.leech && stability >= MASTERED_DAYS
 
 /**
  * Mots qui étaient maîtrisés à la date donnée. La solidité d'alors d'une carte est celle notée
@@ -24,31 +28,41 @@ export function masteredAt(cards: StoredCard[], log: ReviewLogEntry[], liveItems
     if (!liveItems.has(c.itemId) || c.suspended || c.createdAt >= date) continue
     const next = firstAfter.get(c.id)
     const stability = next ? next.stabilityBefore : isNew(c) ? 0 : c.stability
-    byItem.set(c.itemId, (byItem.get(c.itemId) ?? true) && stability >= MASTERED_DAYS)
+    // Une carte réinitialisée depuis perd aussi son passé : on ne le reconstruit pas.
+    byItem.set(c.itemId, (byItem.get(c.itemId) ?? true) && holds(c, stability))
   }
   return new Set([...byItem].filter(([, ok]) => ok).map(([id]) => id))
 }
 
-/** Mots maîtrisés aujourd'hui (même règle que « Mes cartes »). */
-export function masteredNow(cards: StoredCard[], liveItems: Set<string>, now: Date): Set<string> {
+/** Mots maîtrisés aujourd'hui. Un mot arrivé à échéance le reste tant qu'il n'est pas raté. */
+export function masteredNow(cards: StoredCard[], liveItems: Set<string>): Set<string> {
   const byItem = new Map<string, boolean>()
   for (const c of cards) {
     if (!liveItems.has(c.itemId) || c.suspended) continue
-    byItem.set(c.itemId, (byItem.get(c.itemId) ?? true) && cardStatus(c, now) === 'maitrisee')
+    byItem.set(c.itemId, (byItem.get(c.itemId) ?? true) && !isNew(c) && holds(c, c.stability))
   }
   return new Set([...byItem].filter(([, ok]) => ok).map(([id]) => id))
 }
 
+/** « Mots par état » avec la règle ci-dessus : un mot à échéance reste dans les maîtrisés. */
+export function memoryStates(cards: StoredCard[], liveItems: Set<string>, now: Date): ReturnType<typeof cardsByState> {
+  const s = cardsByState(cards, liveItems, now)
+  const maitrisees = masteredNow(cards, liveItems).size
+  return { ...s, maitrisees, enCours: s.enCours - (maitrisees - s.maitrisees) }
+}
+
 /** Nombre de mots maîtrisés maintenant qui ne l'étaient pas au début de la période. */
-export function masteredSince(cards: StoredCard[], log: ReviewLogEntry[], liveItems: Set<string>, start: Date, now: Date): number {
+export function masteredSince(cards: StoredCard[], log: ReviewLogEntry[], liveItems: Set<string>, start: Date): number {
   const before = masteredAt(cards, log, liveItems, start)
-  return [...masteredNow(cards, liveItems, now)].filter((id) => !before.has(id)).length
+  return [...masteredNow(cards, liveItems)].filter((id) => !before.has(id)).length
 }
 
 /** Mots maîtrisés à la fin de chaque mois, depuis le premier geste (6 mois au plus). */
 export function masteredByMonth(
   cards: StoredCard[], log: ReviewLogEntry[], liveItems: Set<string>, now: Date, months = 6,
 ): { month: Date; count: number }[] {
+  // La langue apprise seulement.
+  log = log.filter((l) => liveItems.has(l.cardId.split('#')[0]))
   if (!log.length) return []
   const first = new Date(Math.min(...log.map((l) => l.reviewedAt.getTime())))
   const out: { month: Date; count: number }[] = []
@@ -56,7 +70,7 @@ export function masteredByMonth(
     const month = new Date(now.getFullYear(), now.getMonth() - i, 1)
     const end = new Date(month.getFullYear(), month.getMonth() + 1, 1)
     if (end <= first) continue
-    const set = i === 0 ? masteredNow(cards, liveItems, now) : masteredAt(cards, log, liveItems, end)
+    const set = i === 0 ? masteredNow(cards, liveItems) : masteredAt(cards, log, liveItems, end)
     out.push({ month, count: set.size })
   }
   return out
@@ -105,7 +119,7 @@ export function practice(stamps: ActivityStamp[], start?: Date): Practice {
     for (const s of list) {
       const gap = prev ? (s.at - prev.at) / 1000 : Infinity
       if (gap > SESSION_GAP_S) sessions++
-      const seconds = prev && gap <= IDLE_CAP_S ? activeSeconds([prev, s]) - activeSeconds([prev]) : activeSeconds([s])
+      const seconds = gestureSeconds(s, prev)
       byActivity.set(s.activity, (byActivity.get(s.activity) ?? 0) + seconds)
       prev = s
     }

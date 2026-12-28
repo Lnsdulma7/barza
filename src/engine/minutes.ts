@@ -158,6 +158,12 @@ export const IDLE_CAP_S = 90
 /** Durée comptée pour un geste isolé quand on n'en connaît pas la durée. */
 export const FIRST_S = 25
 
+/** Secondes d'un geste : l'écart avec le précédent, ou son temps de réflexion après une pause. */
+export function gestureSeconds(s: StudyStamp, prev?: StudyStamp): number {
+  const gap = prev ? (s.at - prev.at) / 1000 : Infinity
+  return gap <= IDLE_CAP_S ? Math.max(0, gap) : Math.min(IDLE_CAP_S, s.ms ? s.ms / 1000 : FIRST_S)
+}
+
 /**
  * Temps actif d'une série de gestes d'une journée, en secondes : chaque geste compte l'écart avec le précédent,
  * plafonné à IDLE_CAP_S (une pause longue ne compte pas) ; le premier geste d'une série compte son temps de réflexion
@@ -166,12 +172,7 @@ export const FIRST_S = 25
 export function activeSeconds(stamps: StudyStamp[]): number {
   const sorted = [...stamps].sort((a, b) => a.at - b.at)
   let total = 0
-  let prev: number | undefined
-  for (const s of sorted) {
-    const gap = prev === undefined ? Infinity : (s.at - prev) / 1000
-    total += gap <= IDLE_CAP_S ? Math.max(0, gap) : Math.min(IDLE_CAP_S, s.ms ? s.ms / 1000 : FIRST_S)
-    prev = s.at
-  }
+  sorted.forEach((x, i) => (total += gestureSeconds(x, sorted[i - 1])))
   return Math.round(total)
 }
 

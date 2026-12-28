@@ -5,11 +5,12 @@
   import { examLive } from '../../db/examen-data'
   import { loadProgressContext } from '../../db/progress-data'
   import { daysLeft, examPhase, lessonOrder } from '../../engine/examen'
-  import { cardsByState, groupErrors, pct, periodStart, retentionCounts, type Period } from '../../engine/progress'
-  import { activityStamps, lastDays, masteredByMonth, masteredSince, practice } from '../../engine/progression'
+  import { groupErrors, pct, periodStart, retentionCounts, type Period } from '../../engine/progress'
+  import { activityStamps, lastDays, masteredByMonth, masteredSince, memoryStates, practice } from '../../engine/progression'
   import { dayKey } from '../../engine/xp'
   import { t } from '../../i18n'
   import { localeOf, periodOptions } from '../../i18n/helpers'
+  import Cigogne from '../Cigogne.svelte'
   import InfoSheet from '../progress/InfoSheet.svelte'
   import Segmented from '../progress/Segmented.svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -26,7 +27,7 @@
     if (!c) return null
     const now = new Date()
     const start = periodStart(period, now)
-    const states = cardsByState(c.cards, c.liveItems, now)
+    const states = memoryStates(c.cards, c.liveItems, now)
     const total = states.nouvelles + states.enCours + states.maitrisees
     const ret = retentionCounts(c.log, start)
     // La période d'avant, de même longueur, pour comparer la mémoire.
@@ -39,14 +40,17 @@
     }
     const stamps = activityStamps(c.log, c.attempts)
     const done = practice(stamps, start)
-    const first = stamps.length ? new Date(stamps[0].at) : now
+    const own = c.log.filter((l) => c.liveItems.has(l.cardId.split('#')[0]))
+    const first = own.length ? new Date(Math.min(...own.map((l) => l.reviewedAt.getTime()))) : now
     return {
       states, total, ret, before, done, first,
+      // Le total est la somme des lignes affichées, arrondies à la minute.
+      minutes: done.parts.reduce((n, p) => n + Math.round(p.seconds / 60), 0),
       retention: ret.reviewed ? ret.recalled / ret.reviewed : undefined,
-      gained: start ? masteredSince(c.cards, c.log, c.liveItems, start, now) : 0,
+      gained: start ? masteredSince(c.cards, c.log, c.liveItems, start) : 0,
       months: period === 'tout' ? masteredByMonth(c.cards, c.log, c.liveItems, now) : [],
       days: period === 'tout' ? [] : lastDays(now, period === '7j' ? 7 : 30),
-      weak: groupErrors(c.attempts, c.items, periodStart('30j', now), c.verbs, c.grammar).slice(0, 3),
+      weak: groupErrors(c.attempts, c.items, start, c.verbs, c.grammar).slice(0, 3),
     }
   })
 
@@ -87,7 +91,10 @@
   <Segmented options={periods} bind:value={period} label={t('stats.periode')} />
 
   {#if view}
-    <h2 class="hero">{hero}</h2>
+    <div class="hero">
+      <h2>{hero}</h2>
+      <Cigogne humeur="fiere" taille={96} />
+    </div>
 
     <button class="card block tap" onclick={() => (info = 'etats')} aria-haspopup="dialog">
       <span class="split" role="img" aria-label={t('stats.etatsAria', { nouvelles: view.states.nouvelles, enCours: view.states.enCours, maitrisees: view.states.maitrisees })}>
@@ -106,7 +113,7 @@
       <button class="card block tap control" onclick={() => go('accueil')}>
         <span class="over">{control.days === 0 ? t('stats.controleAujourdhui') : t('stats.controleJours', { n: control.days })}</span>
         <b class="subject">{control.title}</b>
-        <span class="muted small12">{t('stats.notions', { n: control.notions })}</span>
+        <span class="small12">{t('stats.notions', { n: control.notions })}</span>
       </button>
     {/if}
 
@@ -150,7 +157,7 @@
     <h2 class="title">{t('stats.temps')}</h2>
     <div class="card block">
       {#if view.done.parts.length}
-        <p class="sentence"><b class="big">{duration(view.done.seconds)}</b> {t('stats.dePratique')}</p>
+        <p class="sentence"><b class="big">{duration(view.minutes * 60)}</b> {t('stats.dePratique')}</p>
         <div class="parts">
           {#each view.done.parts as p (p.activity)}
             <span>{t(`stats.activite.${p.activity}`)}</span>
@@ -192,7 +199,8 @@
 
 <style>
   section { display: grid; gap: 12px; }
-  .hero { margin: 6px 0 0; font-size: 24px; }
+  .hero { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+  .hero h2 { margin: 0; font-size: 24px; }
   .title { margin: 10px 0 0; font-size: 17px; }
   .tap { text-align: left; color: var(--text); font: inherit; cursor: pointer; width: 100%; }
   .block { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
@@ -208,8 +216,8 @@
   .s-new { background: var(--surface-2); border: 1px solid var(--text-2); box-sizing: border-box; }
   .s-mid { background: var(--ocre); }
   .s-done { background: #3f8d57; }
-  .control { border-color: #7c4dcc; }
-  .over { font-size: 12px; font-weight: 700; color: var(--text-2); text-transform: uppercase; }
+  .control { background: var(--exam); color: var(--exam-on); border-color: var(--exam); }
+  .over { font-size: 12px; font-weight: 700; }
   .subject { font-family: var(--font-title); font-size: 19px; }
   .list { padding: 0 14px; }
   .line {
@@ -223,7 +231,7 @@
   .days.many { grid-template-columns: repeat(10, 1fr); }
   .days div { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 12px; color: var(--text-2); width: 100%; }
   .days i {
-    width: 100%; max-width: 36px; aspect-ratio: 1; border-radius: 999px; background: var(--surface-2);
+    width: 100%; max-width: 36px; aspect-ratio: 1; border-radius: 999px; background: var(--line);
     display: grid; place-items: center; font-style: normal; font-weight: 700; color: #fff;
   }
   .days i.on { background: #3f8d57; }

@@ -1,6 +1,6 @@
 <script lang="ts">
   // K2 · Rétention et K3 · Mots par état (maquettes du lot 13) : explications ouvertes en touchant
-  // les cases des Statistiques (et la case « rétention » du Profil).
+  // les cases de Ma progression (et la case « rétention » du Profil).
   import { onMount } from 'svelte'
   import { pct, type StateCounts } from '../../engine/progress'
   import { t } from '../../i18n'
@@ -75,9 +75,9 @@
   .r-t { flex: 1; display: flex; flex-direction: column; gap: 3px; }
   .r-h { display: flex; justify-content: space-between; font-size: 15px; }
   .sw { width: 14px; height: 14px; margin-top: 3px; border-radius: 4px; flex: none; }
-  .s-new { background: #4a3d35; }
+  .s-new { background: var(--surface-2); border: 1px solid var(--text-2); box-sizing: border-box; }
   .s-mid { background: var(--ocre); }
-  .s-done { background: var(--accent); }
+  .s-done { background: #3f8d57; }
   .link { display: flex; justify-content: space-between; align-items: center; background: var(--bg); border: 0; border-radius: var(--radius-s); padding: 12px 14px; color: var(--text); font-weight: 600; font-size: 14px; text-decoration: none; }
   .s12 { font-size: 12px; }
   .s13 { font-size: 13px; line-height: 1.45; }

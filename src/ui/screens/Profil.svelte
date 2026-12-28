@@ -7,7 +7,8 @@
   import { GIVRE, xpLive } from '../xp/store'
   import { onMount } from 'svelte'
   import { CANDO_GOALS, loadProgressContext, syncCanDo } from '../../db/progress-data'
-  import { groupErrors, levelProgress, periodStart, wordsSeen, cardsByState } from '../../engine/progress'
+  import { groupErrors, levelProgress, periodStart, wordsSeen } from '../../engine/progress'
+  import { memoryStates } from '../../engine/progression'
   import { palierLabel } from '../../engine/rank'
   import { ALLIES } from '../../db/journey-data'
   import { journeyLive } from '../voyage/store'
@@ -49,7 +50,7 @@
     const level = (lvl === 'B2' || lvl === 'C1' ? lvl : 'B1') as 'B1' | 'B2' | 'C1'
     return {
       seen: wordsSeen(c.cards, c.liveItems),
-      mastered: cardsByState(c.cards, c.liveItems, now).maitrisees,
+      mastered: memoryStates(c.cards, c.liveItems, now).maitrisees,
       level,
       cando: levelProgress(CANDO_GOALS, c.canDo, level),
       errorPoints: groupErrors(c.attempts, c.items, periodStart('30j', now)).length,
