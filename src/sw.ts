@@ -16,7 +16,12 @@ declare const self: ServiceWorkerGlobalScope & { __WB_MANIFEST: (string | { url:
 
 precacheAndRoute(self.__WB_MANIFEST)
 cleanupOutdatedCaches()
-registerRoute(new NavigationRoute(createHandlerBoundToURL('index.html')))
+registerRoute(
+  new NavigationRoute(createHandlerBoundToURL('index.html'), {
+    // Pages statiques de confidentialité : servies telles quelles, pas remplacées par l'appli.
+    denylist: [/\/confidentialite\//],
+  }),
+)
 // Images de la scène « Le retour » (2,7 Mo, hors précache) : gardées après la première vue, pour la rejouer sans réseau.
 registerRoute(
   ({ url }) => /\/retour-[\w-]+\.bin$/.test(url.pathname),
