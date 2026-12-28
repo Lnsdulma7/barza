@@ -5,7 +5,11 @@
 - Le polonais (`pl`) devient un code de langue : monnaie (zloty), guillemets „ ”, lettres spéciales, voix pl-PL, drapeau, phrases de Barza, nom dans les 7 catalogues.
 - Contrôle du contenu : schéma des packs, dictionnaire polonais (Hunspell), règle « pas de cyrillique », lexique `pl.txt`.
 - Vocabulaire polonais A1 à C2 : 88 packs, 4 773 entrées uniques (A1 933, A2 934, B1 707, B2 724, C1 649, C2 826), relecture indépendante par niveau (non native).
-- Pas encore proposé dans l'app : ni choix de langue apprise, ni langue d'interface (contenu et textes à venir).
+- Pas encore proposé dans l'app : ni choix de langue apprise, ni langue d'interface (textes et monde à venir).
+
+## 0.289.1 — 2026-12-28 — Intro : lien de connexion caché
+
+- « J'ai déjà un compte », à la fin de la scène d'intro, est caché tant que les vrais comptes n'existent pas (`COMPTE_OUVERT`). La connexion en aperçu reste dans le Profil.
 
 ## 0.289.0 — 2026-12-28 — « Ma progression » remplace « Statistiques »
 
