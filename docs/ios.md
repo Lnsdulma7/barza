@@ -30,7 +30,7 @@ La même app (code Svelte) est emballée pour iPhone avec Capacitor 8, dans le d
 4. Micro : la demande d'autorisation apparaît avec le texte d'usage ; l'enregistrement se réécoute.
 5. Le son : l'interrupteur « silence » de l'iPhone coupe parfois le son web ; à tester (sons, voix).
 6. Barre du haut et barre du bas (encoche, zone d'accueil) : l'app utilise déjà `safe-area-inset` ; vérifier sur un modèle récent.
-7. Les 7 langues d'interface et le thème « Système ».
+7. Les 8 langues d’interface et le thème « Système ».
 
 ## Ce que seul Léo peut faire (rien n'a été créé ni dépensé)
 

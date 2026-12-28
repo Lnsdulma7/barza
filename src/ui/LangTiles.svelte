@@ -1,5 +1,5 @@
 <script lang="ts">
-  // Grille des 7 langues : une tuile par langue (drapeau, nom dans sa propre langue, nom dans la langue de l'interface).
+  // Grille des langues : une tuile par langue (drapeau, nom dans sa propre langue, nom dans la langue de l'interface).
   // Les langues sans contenu prêt restent visibles, marquées « Bientôt », et ne se choisissent pas.
   import { t } from '../i18n'
   import { LANGS, LANG_NAMES, type LangCode } from '../engine/langs'
@@ -11,7 +11,7 @@
 <div class="tiles" role="radiogroup" aria-label={t('langTiles.aria')}>
   {#each LANGS as code}
     {@const ok = available.includes(code)}
-    <button class="tile" class:on={selected === code} class:last={code === LANGS[LANGS.length - 1]} role="radio" aria-checked={selected === code} disabled={!ok} onclick={() => onselect(code)}>
+    <button class="tile" class:on={selected === code} class:last={LANGS.length % 2 === 1 && code === LANGS[LANGS.length - 1]} role="radio" aria-checked={selected === code} disabled={!ok} onclick={() => onselect(code)}>
       <span class="fl">{@html FLAGS[code]}</span>
       <b lang={code}>{LANG_NAMES[code]}</b>
       <small>{ok ? t(`langues.${code}`) : t('langTiles.bientot')}</small>

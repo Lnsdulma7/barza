@@ -107,7 +107,7 @@ const PL: Record<PhraseId, string> = {
   reviseDebut: 'Powtarzamy!', reviseLecon: 'I jeszcze lekcja!', reviseVerbes: 'Teraz czasowniki!', reviseFin: 'Bardzo dobrze!',
   bravo: 'Brawo, {nom}!', bine: 'Dobrze, {nom}!', nimicAzi: 'Dziś nic',
   saisonPrintemps: 'Przyszła wiosna!', saisonEte: 'Lato w pełni!', saisonAutomne: 'Przyszła jesień.', saisonHiver: 'Zima puka do drzwi.',
-  feteDouble: 'Podwójne święto!', feteAttend: 'Dostałeś kartkę!', feteSalutari: 'Pozdrowienia z Polski!', fetePoste: 'WARSZAWA',
+  feteDouble: 'Podwójne święto!', feteAttend: 'Masz nową kartkę!', feteSalutari: 'Pozdrowienia z Polski!', fetePoste: 'WARSZAWA',
   feteCatre: 'Do: {nom}', feteAcasa: 'W domu', fetePrietenii: 'Twoi przyjaciele życzą ci:',
 }
 
