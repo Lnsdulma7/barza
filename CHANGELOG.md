@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.21 — 2026-12-27 — Allemand C2 : locutions 6
+
+- Allemand C2 : 45 locutions et expressions savantes (images, mythologie, vie publique). Relecture indépendante (agent relecteur, non natif) de l'ensemble du lot, corrections appliquées.
+
 ## 0.288.20 — 2026-12-27 — Allemand C2 : noms savants 3
 
 - Allemand C2 : 39 noms savants (droit, rhétorique, sciences, société). Relecture indépendante (agent relecteur, non natif) et corrections appliquées.
