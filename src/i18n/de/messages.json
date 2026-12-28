@@ -758,8 +758,8 @@
  },
  "profil.motsVusAria": "{vus} gesehene Wörter, davon {maitrises} gemeistert: Liste ansehen",
  "profil.carnet": "Mein Notizbuch",
- "profil.stats.titre": "Statistiken",
- "profil.stats.sous": "Wiederholungen, Behalten, Wörter nach Status",
+ "profil.stats.titre": "Mein Fortschritt",
+ "profil.stats.sous": "Sichere Wörter, Punkte zum Festigen, Übungszeit",
  "profil.cecr.titre": "GER-Ziele",
  "profil.cecr.sous": "{done} von {total} „Ich kann“-Zielen für {niveau}",
  "profil.cecr.sousVide": "Was ich kann",
@@ -795,41 +795,72 @@
  "profil.lei.sous": "{n} Lei · so verdienst du mehr",
  "profil.reglages.titre": "Einstellungen und Sicherung",
  "profil.reglages.sous": "Ziel, Töne, Erinnerungen, Export",
- "stats.titre": "Statistiken",
+ "stats.titre": "Mein Fortschritt",
  "stats.periode": "Zeitraum",
- "stats.parJour": "Wiederholte Karten pro Tag",
- "stats.parSemaine": "Wiederholte Karten pro Woche",
- "stats.objectif": "Ziel {xp} XP ≈ {cartes} Karten",
- "stats.vide": "Keine Karte im Zeitraum wiederholt. Mach eine Session, dann füllt sich dein Diagramm.",
- "stats.barresAria": "Wiederholte Karten: {liste}",
- "stats.aujourdhui": "heute",
- "stats.cetteSemaine": "diese Woche",
- "stats.revisees": {
-  "one": "{n} Karte wiederholt",
-  "other": "{n} Karten wiederholt"
+ "stats.gagnes": {
+  "one": "{n} Wort mehr sicher gelernt",
+  "other": "{n} Wörter mehr sicher gelernt"
  },
- "stats.total": "{revisees} insgesamt",
- "stats.objectifAtteint": {
-  "one": "Ziel an {n} von {total} Tagen erreicht · {revisees}",
-  "other": "Ziel an {n} von {total} Tagen erreicht · {revisees}"
+ "stats.acquis": {
+  "one": "{n} Wort sicher gelernt",
+  "other": "{n} Wörter sicher gelernt"
  },
- "stats.retention": "Behalten",
- "stats.retentionVide": "Noch keine Karte fällig geworden.",
- "stats.retentionNote": {
-  "one": "zum Fälligkeitstermin gewusst · {n} Karte",
-  "other": "zum Fälligkeitstermin gewusst · {n} Karten"
+ "stats.acquisDepuis": {
+  "one": "{n} Wort sicher gelernt seit {mois}",
+  "other": "{n} Wörter sicher gelernt seit {mois}"
  },
- "stats.reussite": "Erfolgsquote",
- "stats.reussiteVide": "Mach dein erstes Quiz, dann siehst du deine Quote.",
- "stats.reussiteNote": "Quiz und Übungen",
- "stats.motsParEtat": "Wörter nach Status",
- "stats.etatsAria": "{nouvelles} noch nicht gesehen, {enCours} in Arbeit, {maitrisees} gemeistert",
- "stats.pasVus": "Noch nicht gesehen {n}",
- "stats.enCours": "In Arbeit {n}",
- "stats.maitrises": "Gemeistert {n}",
- "stats.suspendus": "Pausiert: {n}",
+ "stats.aucun": "Dein erstes sicher gelerntes Wort kommt bald",
+ "stats.surMots": {
+  "one": "Von {n} Wort ({cible}). Ein sicher gelerntes Wort bleibt im Gedächtnis.",
+  "other": "Von {n} Wörtern ({cible}). Ein sicher gelerntes Wort bleibt im Gedächtnis."
+ },
+ "stats.etatsAria": "{nouvelles} zu entdecken, {enCours} in Arbeit, {maitrisees} sicher",
+ "stats.maitrises": "sicher",
+ "stats.enCours": "in Arbeit",
+ "stats.aDecouvrir": "zu entdecken",
+ "stats.controle": "Dein Test",
+ "stats.controleJours": {
+  "one": "Test morgen",
+  "other": "Test in {n} Tagen"
+ },
+ "stats.controleAujourdhui": "Test heute",
+ "stats.notions": {
+  "one": "{n} Thema im Programm",
+  "other": "{n} Themen im Programm"
+ },
+ "stats.renforcer": "Zum Festigen",
+ "stats.erreurs": {
+  "one": "{n} Fehler",
+  "other": "{n} Fehler"
+ },
+ "stats.semaine": "Deine letzten 7 Tage",
+ "stats.mois": "Deine letzten 30 Tage",
+ "stats.parMois": "Deine sicheren Wörter, Monat für Monat",
+ "stats.joursActifs": {
+  "one": "aktiver Tag",
+  "other": "aktive Tage"
+ },
+ "stats.sessions": {
+  "one": "Session",
+  "other": "Sessions"
+ },
+ "stats.joursAria": "{actifs} aktive Tage von {total}",
+ "stats.temps": "Deine Übungszeit",
+ "stats.dePratique": "Übung",
+ "stats.minutes": "{n} Min.",
+ "stats.heures": "{h} Std. {m}",
+ "stats.activite.exercices": "Übungen",
+ "stats.activite.revisions": "Wiederholungen",
+ "stats.activite.lecture": "Lesen",
+ "stats.tempsVide": "In diesem Zeitraum noch nicht geübt. Eine Session von 5 Minuten reicht zum Start.",
+ "stats.memoire": "Dein Gedächtnis",
+ "stats.retenus": "der Wörter weißt du noch, wenn sie wiederkommen.",
+ "stats.memoireVide": "Noch keine Karte war fällig.",
+ "stats.avant7": "Die 7 Tage davor: {pct}.",
+ "stats.avant30": "Die 30 Tage davor: {pct}.",
+ "stats.debuts": "Seit deinem Start.",
  "stats.depuisDebut": "seit Beginn",
- "stats.surPeriode": "in {periode}",
+ "stats.surPeriode": "über {periode}",
  "infoSheet.retention": "Behalten",
  "infoSheet.arrivees": {
   "one": "{n} Karte fällig geworden",

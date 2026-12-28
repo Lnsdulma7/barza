@@ -237,7 +237,7 @@
   {:else if route.tab === 'social'}
     {#key route.sub}{#await import('./ui/social/Social.svelte') then m}<m.default sub={route.sub} />{/await}{/key}
   {:else if route.sub === 'stats'}
-    {#await import('./ui/screens/Stats.svelte') then m}<m.default  />{/await}
+    {#await import('./ui/screens/Progression.svelte') then m}<m.default  />{/await}
   {:else if route.sub === 'calendrier'}
     {#await import('./ui/calendrier/Serie.svelte') then m}<m.default back="#/profil" />{/await}
   {:else if route.sub === 'cecr'}

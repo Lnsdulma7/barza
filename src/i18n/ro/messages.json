@@ -802,8 +802,8 @@
  },
  "profil.motsVusAria": "{vus} cuvinte văzute, din care {maitrises} stăpânite: vezi lista",
  "profil.carnet": "Carnetul meu",
- "profil.stats.titre": "Statistici",
- "profil.stats.sous": "Recapitulări, retenție, cuvinte pe stare",
+ "profil.stats.titre": "Progresul meu",
+ "profil.stats.sous": "Cuvinte stăpânite, puncte de consolidat, timp de exersare",
  "profil.cecr.titre": "Obiective CECR",
  "profil.cecr.sous": "{done} din {total} „pot să” la {niveau}",
  "profil.cecr.sousVide": "Ce știu să fac",
@@ -842,42 +842,79 @@
  "profil.lei.sous": "{n} lei · cum să câștigi",
  "profil.reglages.titre": "Setări și backup",
  "profil.reglages.sous": "Obiectiv, sunete, mementouri, export",
- "stats.titre": "Statistici",
- "stats.periode": "Perioadă",
- "stats.parJour": "Carduri recapitulate pe zi",
- "stats.parSemaine": "Carduri recapitulate pe săptămână",
- "stats.objectif": "obiectiv {xp} XP ≈ carduri: {cartes}",
- "stats.vide": "Niciun card recapitulat în perioadă. Fă o sesiune ca să-ți vezi graficul umplându-se.",
- "stats.barresAria": "Carduri recapitulate: {liste}",
- "stats.aujourdhui": "azi",
- "stats.cetteSemaine": "săptămâna asta",
- "stats.revisees": {
-  "one": "{n} card recapitulat",
-  "few": "{n} carduri recapitulate",
-  "other": "{n} de carduri recapitulate"
+ "stats.titre": "Progresul meu",
+ "stats.periode": "Perioada",
+ "stats.gagnes": {
+  "one": "{n} cuvânt în plus stăpânit",
+  "other": "{n} de cuvinte în plus stăpânite",
+  "few": "{n} cuvinte în plus stăpânite"
  },
- "stats.total": "{revisees} în total",
- "stats.objectifAtteint": {
-  "one": "Obiectiv atins {n} zi din {total} · {revisees}",
-  "few": "Obiectiv atins {n} zile din {total} · {revisees}",
-  "other": "Obiectiv atins {n} de zile din {total} · {revisees}"
+ "stats.acquis": {
+  "one": "{n} cuvânt stăpânit",
+  "other": "{n} de cuvinte stăpânite",
+  "few": "{n} cuvinte stăpânite"
  },
- "stats.retention": "Retenție",
- "stats.retentionVide": "Încă niciun card ajuns la scadență.",
- "stats.retentionNote": {
-  "one": "reținute la scadență · {n} card",
-  "few": "reținute la scadență · {n} carduri",
-  "other": "reținute la scadență · {n} de carduri"
+ "stats.acquisDepuis": {
+  "one": "{n} cuvânt stăpânit din {mois}",
+  "other": "{n} de cuvinte stăpânite din {mois}",
+  "few": "{n} cuvinte stăpânite din {mois}"
  },
- "stats.reussite": "Rată de reușită",
- "stats.reussiteVide": "Fă primul quiz ca să-ți vezi rata.",
- "stats.reussiteNote": "quizuri și exerciții",
- "stats.motsParEtat": "Cuvinte pe stare",
- "stats.etatsAria": "{nouvelles} încă nevăzute, {enCours} în curs, {maitrisees} stăpânite",
- "stats.pasVus": "Încă nevăzute {n}",
- "stats.enCours": "În curs {n}",
- "stats.maitrises": "Stăpânite {n}",
- "stats.suspendus": "Suspendate: {n}",
+ "stats.aucun": "Primul tău cuvânt stăpânit e pe drum",
+ "stats.surMots": {
+  "one": "Din {n} cuvânt de {cible}. Un cuvânt stăpânit rămâne în memorie.",
+  "other": "Din {n} de cuvinte de {cible}. Un cuvânt stăpânit rămâne în memorie.",
+  "few": "Din {n} cuvinte de {cible}. Un cuvânt stăpânit rămâne în memorie."
+ },
+ "stats.etatsAria": "{nouvelles} de descoperit, {enCours} în lucru, {maitrisees} stăpânite",
+ "stats.maitrises": "stăpânite",
+ "stats.enCours": "în lucru",
+ "stats.aDecouvrir": "de descoperit",
+ "stats.controle": "Testul tău",
+ "stats.controleJours": {
+  "one": "Test mâine",
+  "other": "Test peste {n} de zile",
+  "few": "Test peste {n} zile"
+ },
+ "stats.controleAujourdhui": "Test azi",
+ "stats.notions": {
+  "one": "{n} noțiune în program",
+  "other": "{n} de noțiuni în program",
+  "few": "{n} noțiuni în program"
+ },
+ "stats.renforcer": "De consolidat",
+ "stats.erreurs": {
+  "one": "{n} greșeală",
+  "other": "{n} de greșeli",
+  "few": "{n} greșeli"
+ },
+ "stats.semaine": "Ultimele tale 7 zile",
+ "stats.mois": "Ultimele tale 30 de zile",
+ "stats.parMois": "Cuvintele tale stăpânite, lună de lună",
+ "stats.joursActifs": {
+  "one": "zi activă",
+  "other": "de zile active",
+  "few": "zile active"
+ },
+ "stats.sessions": {
+  "one": "sesiune",
+  "other": "de sesiuni",
+  "few": "sesiuni"
+ },
+ "stats.joursAria": "Zile active: {actifs} din {total}",
+ "stats.temps": "Timpul tău de exersare",
+ "stats.dePratique": "de exersare",
+ "stats.minutes": "{n} min",
+ "stats.heures": "{h} h {m}",
+ "stats.activite.exercices": "Exerciții",
+ "stats.activite.revisions": "Recapitulări",
+ "stats.activite.lecture": "Lectură",
+ "stats.tempsVide": "Încă n-ai exersat în această perioadă. O sesiune de 5 minute e de ajuns ca să începi.",
+ "stats.memoire": "Memoria ta",
+ "stats.retenus": "dintre cuvinte reținute când revin.",
+ "stats.memoireVide": "Niciun card nu a ajuns încă la termen.",
+ "stats.avant7": "Cele 7 zile dinainte: {pct}.",
+ "stats.avant30": "Cele 30 de zile dinainte: {pct}.",
+ "stats.debuts": "De când ai început.",
  "stats.depuisDebut": "de la început",
  "stats.surPeriode": "pe {periode}",
  "infoSheet.retention": "Retenție",

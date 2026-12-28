@@ -22,7 +22,7 @@ export const profil = {
   maitrises: { one: '{n} mastered', other: '{n} mastered' },
   motsVusAria: '{vus} words seen, {maitrises} of them mastered: see the list',
   carnet: 'My notebook',
-  stats: { titre: 'Statistics', sous: 'Reviews, retention, words by status' },
+  stats: { titre: 'My progress', sous: "Mastered words, points to strengthen, practice time" },
   cecr: { titre: 'CEFR goals', sous: '{done} of {total} “I can” at {niveau}', sousVide: 'What I can do' },
   erreurs: {
     titre: 'Mistake log',
@@ -50,33 +50,75 @@ export const profil = {
 }
 
 export const stats = {
-  titre: 'Statistics',
+  titre: 'My progress',
   periode: 'Period',
-  parJour: 'Cards reviewed per day',
-  parSemaine: 'Cards reviewed per week',
-  objectif: 'goal {xp} XP ≈ {cartes} cards',
-  vide: 'No card reviewed in this period. Do a session to see your chart fill up.',
-  barresAria: 'Cards reviewed: {liste}',
-  aujourdhui: 'today',
-  cetteSemaine: 'this week',
-  revisees: { one: '{n} card reviewed', other: '{n} cards reviewed' },
-  total: '{revisees} in total',
-  objectifAtteint: { one: 'Goal reached {n} day out of {total} · {revisees}', other: 'Goal reached {n} days out of {total} · {revisees}' },
-  retention: 'Retention',
-  retentionVide: 'No card has come due yet.',
-  retentionNote: { one: 'recalled when due · {n} card', other: 'recalled when due · {n} cards' },
-  reussite: 'Success rate',
-  reussiteVide: 'Do your first quiz to see your rate.',
-  reussiteNote: 'quizzes and exercises',
-  motsParEtat: 'Words by status',
-  etatsAria: '{nouvelles} not seen yet, {enCours} in progress, {maitrisees} mastered',
-  pasVus: 'Not seen yet {n}',
-  enCours: 'In progress {n}',
-  maitrises: 'Mastered {n}',
-  suspendus: 'Suspended: {n}',
+  gagnes: {
+    one: '{n} more word mastered',
+    other: '{n} more words mastered'
+  },
+  acquis: {
+    one: '{n} word mastered',
+    other: '{n} words mastered'
+  },
+  acquisDepuis: {
+    one: '{n} word mastered since {mois}',
+    other: '{n} words mastered since {mois}'
+  },
+  aucun: 'Your first mastered word is on its way',
+  surMots: {
+    one: 'Out of {n} {cible} word. A mastered word is one that sticks.',
+    other: 'Out of {n} {cible} words. A mastered word is one that sticks.'
+  },
+  etatsAria: '{nouvelles} to discover, {enCours} in progress, {maitrisees} mastered',
+  maitrises: 'mastered',
+  enCours: 'in progress',
+  aDecouvrir: 'to discover',
+  controle: 'Your test',
+  controleJours: {
+    one: 'Test tomorrow',
+    other: 'Test in {n} days'
+  },
+  controleAujourdhui: 'Test today',
+  notions: {
+    one: '{n} topic on the list',
+    other: '{n} topics on the list'
+  },
+  renforcer: 'To strengthen',
+  erreurs: {
+    one: '{n} mistake',
+    other: '{n} mistakes'
+  },
+  semaine: 'Your last 7 days',
+  mois: 'Your last 30 days',
+  parMois: 'Your mastered words, month by month',
+  joursActifs: {
+    one: 'active day',
+    other: 'active days'
+  },
+  sessions: {
+    one: 'session',
+    other: 'sessions'
+  },
+  joursAria: '{actifs} active days out of {total}',
+  temps: 'Your practice time',
+  dePratique: 'of practice',
+  minutes: '{n} min',
+  heures: '{h} h {m}',
+  activite: {
+    exercices: 'Exercises',
+    revisions: 'Reviews',
+    lecture: 'Reading'
+  },
+  tempsVide: 'No practice in this period yet. A 5-minute session is enough to start.',
+  memoire: 'Your memory',
+  retenus: 'of words remembered when they come back.',
+  memoireVide: 'No card has come due yet.',
+  avant7: 'The 7 days before: {pct}.',
+  avant30: 'The 30 days before: {pct}.',
+  debuts: 'Since you started.',
   depuisDebut: 'since the start',
-  surPeriode: 'over {periode}',
-}
+  surPeriode: 'over {periode}'
+} as const
 
 export const infoSheet = {
   retention: 'Retention',

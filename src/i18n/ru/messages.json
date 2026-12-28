@@ -846,8 +846,8 @@
  },
  "profil.motsVusAria": "Слов изучено: {vus}, из них освоено: {maitrises}. Открыть список",
  "profil.carnet": "Мой дневник",
- "profil.stats.titre": "Статистика",
- "profil.stats.sous": "Повторения, удержание, слова по статусам",
+ "profil.stats.titre": "Мой прогресс",
+ "profil.stats.sous": "Освоенные слова, что подтянуть, время занятий",
  "profil.cecr.titre": "Цели CECR",
  "profil.cecr.sous": "{done} из {total} пунктов «я могу» на уровне {niveau}",
  "profil.cecr.sousVide": "Что я умею",
@@ -889,47 +889,90 @@
  "profil.lei.sous": "{n} lei · как заработать",
  "profil.reglages.titre": "Настройки и резервная копия",
  "profil.reglages.sous": "Цель, звуки, напоминания, экспорт",
- "stats.titre": "Статистика",
+ "stats.titre": "Мой прогресс",
  "stats.periode": "Период",
- "stats.parJour": "Карточек повторено за день",
- "stats.parSemaine": "Карточек повторено за неделю",
- "stats.objectif": "цель {xp} XP ≈ карточек: {cartes}",
- "stats.vide": "За этот период нет повторённых карточек. Пройди занятие, и график начнёт заполняться.",
- "stats.barresAria": "Повторено карточек: {liste}",
- "stats.aujourdhui": "сегодня",
- "stats.cetteSemaine": "на этой неделе",
- "stats.revisees": {
-  "one": "{n} карточка повторена",
-  "few": "{n} карточки повторены",
-  "many": "{n} карточек повторено",
-  "other": "{n} карточки повторено"
+ "stats.gagnes": {
+  "one": "Ещё {n} слово освоено",
+  "few": "Ещё {n} слова освоено",
+  "many": "Ещё {n} слов освоено",
+  "other": "Ещё {n} слова освоено"
  },
- "stats.total": "всего {revisees}",
- "stats.objectifAtteint": {
-  "one": "Цель достигнута: {n} день из {total} · {revisees}",
-  "few": "Цель достигнута: {n} дня из {total} · {revisees}",
-  "many": "Цель достигнута: {n} дней из {total} · {revisees}",
-  "other": "Цель достигнута: {n} дня из {total} · {revisees}"
+ "stats.acquis": {
+  "one": "{n} слово освоено",
+  "few": "{n} слова освоено",
+  "many": "{n} слов освоено",
+  "other": "{n} слова освоено"
  },
- "stats.retention": "Удержание",
- "stats.retentionVide": "Пока нет карточек, срок которых подошёл.",
- "stats.retentionNote": {
-  "one": "вспомнено в срок · {n} карточка",
-  "few": "вспомнено в срок · {n} карточки",
-  "many": "вспомнено в срок · {n} карточек",
-  "other": "вспомнено в срок · {n} карточки"
+ "stats.acquisDepuis": {
+  "one": "{n} слово освоено с начала: {mois}",
+  "few": "{n} слова освоено с начала: {mois}",
+  "many": "{n} слов освоено с начала: {mois}",
+  "other": "{n} слова освоено с начала: {mois}"
  },
- "stats.reussite": "Доля верных ответов",
- "stats.reussiteVide": "Пройди первый квиз, чтобы увидеть свой результат.",
- "stats.reussiteNote": "квизы и упражнения",
- "stats.motsParEtat": "Слова по статусам",
- "stats.etatsAria": "Ещё не встречались: {nouvelles}, в процессе: {enCours}, освоено: {maitrisees}",
- "stats.pasVus": "Ещё не встречались: {n}",
- "stats.enCours": "В процессе: {n}",
- "stats.maitrises": "Освоено: {n}",
- "stats.suspendus": "Приостановлено: {n}",
+ "stats.aucun": "Первое освоенное слово уже близко",
+ "stats.surMots": {
+  "one": "Всего слов ({cible}): {n}. Освоенное слово надолго остаётся в памяти.",
+  "few": "Всего слов ({cible}): {n}. Освоенное слово надолго остаётся в памяти.",
+  "many": "Всего слов ({cible}): {n}. Освоенное слово надолго остаётся в памяти.",
+  "other": "Всего слов ({cible}): {n}. Освоенное слово надолго остаётся в памяти."
+ },
+ "stats.etatsAria": "Впереди: {nouvelles}, в работе: {enCours}, освоено: {maitrisees}",
+ "stats.maitrises": "освоено",
+ "stats.enCours": "в работе",
+ "stats.aDecouvrir": "впереди",
+ "stats.controle": "Твоя контрольная",
+ "stats.controleJours": {
+  "one": "Контрольная через {n} день",
+  "few": "Контрольная через {n} дня",
+  "many": "Контрольная через {n} дней",
+  "other": "Контрольная через {n} дня"
+ },
+ "stats.controleAujourdhui": "Контрольная сегодня",
+ "stats.notions": {
+  "one": "{n} тема в программе",
+  "few": "{n} темы в программе",
+  "many": "{n} тем в программе",
+  "other": "{n} темы в программе"
+ },
+ "stats.renforcer": "Что подтянуть",
+ "stats.erreurs": {
+  "one": "{n} ошибка",
+  "few": "{n} ошибки",
+  "many": "{n} ошибок",
+  "other": "{n} ошибки"
+ },
+ "stats.semaine": "Последние 7 дней",
+ "stats.mois": "Последние 30 дней",
+ "stats.parMois": "Освоенные слова по месяцам",
+ "stats.joursActifs": {
+  "one": "активный день",
+  "few": "активных дня",
+  "many": "активных дней",
+  "other": "активных дня"
+ },
+ "stats.sessions": {
+  "one": "занятие",
+  "few": "занятия",
+  "many": "занятий",
+  "other": "занятия"
+ },
+ "stats.joursAria": "Активных дней: {actifs} из {total}",
+ "stats.temps": "Время занятий",
+ "stats.dePratique": "занятий",
+ "stats.minutes": "{n} мин",
+ "stats.heures": "{h} ч {m}",
+ "stats.activite.exercices": "Упражнения",
+ "stats.activite.revisions": "Повторение",
+ "stats.activite.lecture": "Чтение",
+ "stats.tempsVide": "За этот период занятий ещё нет. Чтобы начать, хватит 5 минут.",
+ "stats.memoire": "Твоя память",
+ "stats.retenus": "слов вспоминаются, когда возвращаются.",
+ "stats.memoireVide": "Пока ни одна карточка не подошла к сроку.",
+ "stats.avant7": "7 дней до этого: {pct}.",
+ "stats.avant30": "30 дней до этого: {pct}.",
+ "stats.debuts": "С самого начала.",
  "stats.depuisDebut": "с самого начала",
- "stats.surPeriode": "за период: {periode}",
+ "stats.surPeriode": "за период «{periode}»",
  "infoSheet.retention": "Удержание",
  "infoSheet.arrivees": {
   "one": "{n} карточка, срок которой подошёл",
