@@ -12,10 +12,11 @@ import { intro as fr } from '../src/i18n/fr/intro'
 import { intro as it_ } from '../src/i18n/it/intro'
 import { intro as ro } from '../src/i18n/ro/intro'
 import { intro as ru } from '../src/i18n/ru/intro'
+import { intro as pl } from '../src/i18n/pl/intro'
 import { UI_LANGS } from '../src/engine/langs'
 
 const segments = paquet.segments as unknown as Segments
-const TEXTES = { ro, en, fr, es, de, it: it_, ru }
+const TEXTES = { ro, en, fr, es, de, it: it_, ru, pl }
 const bulles = (x: Record<keyof typeof fr, string>): Bulles => [x.bulle1, x.bulle2, x.bulle3, x.bulle4]
 const d = derouler(segments, bulles(fr))
 const total = paquet.tailles.length - 1
@@ -72,7 +73,7 @@ describe('images', () => {
 })
 
 describe('dialogue traduit', () => {
-  it('existe dans les 7 langues prévues, sans texte vide ni trop long pour une bulle', () => {
+  it('existe dans toutes les langues d’interface, sans texte vide ni trop long pour une bulle', () => {
     expect(Object.keys(TEXTES).sort()).toEqual(UI_LANGS.map((l) => l.code).sort())
     for (const [langue, textes] of Object.entries(TEXTES)) {
       for (const [cle, texte] of Object.entries(textes)) {

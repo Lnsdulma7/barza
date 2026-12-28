@@ -25,7 +25,7 @@ La même app (code Svelte) est emballée pour Android avec Capacitor 8. La PWA G
 2. Export puis import d'une sauvegarde de la PWA.
 3. Synthèse vocale (`speechSynthesis`) : voix roumaine et autres langues dans la WebView. Si absente ou capricieuse, il faudra un plugin natif de synthèse vocale.
 4. Micro : la demande d'autorisation apparaît et l'enregistrement marche.
-5. Les 7 langues d'interface et le thème « Système ».
+5. Les 8 langues d’interface et le thème « Système ».
 
 ## Ce que seul Léo peut faire (rien n'a été créé ni dépensé)
 

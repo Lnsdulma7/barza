@@ -30,6 +30,6 @@ export const PHRASES: Record<LangCode, string> = {
   it: 'Che cosa hai fatto oggi?',
   fr: 'Qu’est-ce que tu as fait aujourd’hui ?',
   ru: 'Как прошёл твой день?',
-  pl: 'Co dzisiaj robiłeś?',
+  pl: 'Jak ci minął dzień?',
   el: 'Τι έκανες σήμερα;',
 }

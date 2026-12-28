@@ -22,6 +22,7 @@ const LOADERS: Partial<Record<LangCode, () => Promise<{ default: Flat }>>> = {
   it: () => import('./it/messages.json'),
   ru: () => import('./ru/messages.json'),
   ro: () => import('./ro/messages.json'),
+  pl: () => import('./pl/messages.json'),
 }
 
 /** Reconstruit l'arbre `a: { b: { c: 'texte' } }` d'après les clés `a.b.c`. */

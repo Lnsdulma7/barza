@@ -13,6 +13,7 @@ export const UI_LANGS: { code: LangCode; name: string }[] = [
   { code: 'it', name: 'Italiano' },
   { code: 'ru', name: 'Русский' },
   { code: 'ro', name: 'Română' },
+  { code: 'pl', name: 'Polski' },
 ]
 
 /** Langues qu'on peut apprendre aujourd'hui (celles dont un pack existe), avec leur nom dans leur propre langue. */
@@ -156,13 +157,13 @@ export function allTexts(text: Localized | string | undefined | null): string[] 
  * parlent de vrais lei : leurs textes ne changent jamais (voir CURRENCY_FIXED_PREFIXES).
  */
 const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
-  en: { en: 'crowns', fr: 'couronnes', es: 'coronas', de: 'Kronen', it: 'corone', ru: 'короны', ro: 'coroane' },
-  es: { en: 'doubloons', fr: 'doblones', es: 'doblones', de: 'Dublonen', it: 'dobloni', ru: 'дублоны', ro: 'dublone' },
-  de: { en: 'marks', fr: 'marks', es: 'marcos', de: 'Mark', it: 'marchi', ru: 'марки', ro: 'mărci' },
-  it: { en: 'lire', fr: 'lires', es: 'liras', de: 'Lire', it: 'lire', ru: 'лиры', ro: 'lire' },
-  fr: { en: 'francs', fr: 'francs', es: 'francos', de: 'Franken', it: 'franchi', ru: 'франки', ro: 'franci' },
-  ru: { en: 'roubles', fr: 'roubles', es: 'rublos', de: 'Rubel', it: 'rubli', ru: 'рублей', ro: 'ruble' },
-  pl: { en: 'zlotys', fr: 'zlotys', es: 'eslotis', de: 'Zloty', it: 'zloty', ru: 'злотых', ro: 'zloți', pl: 'złotych' },
+  en: { en: 'crowns', fr: 'couronnes', es: 'coronas', de: 'Kronen', it: 'corone', ru: 'короны', ro: 'coroane', pl: 'koron' },
+  es: { en: 'doubloons', fr: 'doblones', es: 'doblones', de: 'Dublonen', it: 'dobloni', ru: 'дублоны', ro: 'dublone', pl: 'dublonów' },
+  de: { en: 'marks', fr: 'marks', es: 'marcos', de: 'Mark', it: 'marchi', ru: 'марки', ro: 'mărci', pl: 'marek' },
+  it: { en: 'lire', fr: 'lires', es: 'liras', de: 'Lire', it: 'lire', ru: 'лиры', ro: 'lire', pl: 'lirów' },
+  fr: { en: 'francs', fr: 'francs', es: 'francos', de: 'Franken', it: 'franchi', ru: 'франки', ro: 'franci', pl: 'franków' },
+  ru: { en: 'roubles', fr: 'roubles', es: 'rublos', de: 'Rubel', it: 'rubli', ru: 'рублей', ro: 'ruble', pl: 'rubli' },
+  pl: { en: 'zlotys', fr: 'zlotys', es: 'eslotis', de: 'Zloty', it: 'zloty', ru: 'злотых', ro: 'zloți', pl: 'złotych', el: 'ζλότι' },
   el: { en: 'euros', fr: 'euros', es: 'euros', de: 'Euro', it: 'euro', ru: 'евро', ro: 'euro', pl: 'euro', el: 'ευρώ' },
 }
 

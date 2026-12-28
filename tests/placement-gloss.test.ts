@@ -29,4 +29,15 @@ describe('test de niveau roumain dans la langue de l’interface', () => {
     for (const q of t.blocks.flatMap((b) => b.questions)) expect(q.answer).toBe(all.find((x) => x.id === q.id)?.answerEn)
     expect(inUiLang(test_, 'fr')).toBe(test_)
   })
+
+  for (const lang of ['pl', 'ro']) {
+    it(`montre l’anglais, jamais le français, à une interface sans choix rédigés (${lang})`, () => {
+      for (const q of inUiLang(test_, lang).blocks.flatMap((b) => b.questions)) {
+        const own = all.find((x) => x.id === q.id)
+        expect(q.answer, q.id).toBe(own?.answerEn ?? own?.answer)
+        expect(q.distractors, q.id).toEqual(own?.distractorsEn ?? own?.distractors)
+        expect(q.fr, q.id).toBe(own?.en)
+      }
+    })
+  }
 })
