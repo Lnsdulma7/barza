@@ -1,0 +1,766 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b1.zakupy",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Consommation et argent",
+      "en": "Shopping and money"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:zakupy"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 29 entrées de niveau B1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.rabat",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "rabat",
+      "fr": "remise, réduction",
+      "en": "discount",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rabaty",
+        "gen": "rabatu"
+      },
+      "examples": [
+        {
+          "text": "Dostałem dziesięć procent rabatu.",
+          "fr": "J'ai eu dix pour cent de réduction.",
+          "en": "I got ten percent off."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.zwrot",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zwrot",
+      "fr": "retour, remboursement",
+      "en": "return, refund",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zwroty",
+        "gen": "zwrotu"
+      },
+      "examples": [
+        {
+          "text": "Zwrot towaru jest możliwy w ciągu czternastu dni.",
+          "fr": "Le retour de la marchandise est possible sous quatorze jours.",
+          "en": "Returning goods is possible within fourteen days."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.konto-bankowe",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "konto bankowe",
+      "fr": "compte bancaire",
+      "en": "bank account",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "konta bankowe"
+      },
+      "examples": [
+        {
+          "text": "Założyłem konto bankowe w Polsce.",
+          "fr": "J'ai ouvert un compte bancaire en Pologne.",
+          "en": "I opened a bank account in Poland."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.budzet",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "budżet",
+      "fr": "budget",
+      "en": "budget",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "budżety",
+        "gen": "budżetu"
+      },
+      "examples": [
+        {
+          "text": "Mamy ograniczony budżet na wakacje.",
+          "fr": "Nous avons un budget limité pour les vacances.",
+          "en": "We have a limited budget for the vacation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.koszt",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "koszt",
+      "fr": "coût",
+      "en": "cost",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "koszty",
+        "gen": "kosztu"
+      },
+      "examples": [
+        {
+          "text": "Koszty życia w mieście rosną.",
+          "fr": "Le coût de la vie en ville augmente.",
+          "en": "The cost of living in the city is rising."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.wydatek",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "wydatek",
+      "fr": "dépense",
+      "en": "expense",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wydatki",
+        "gen": "wydatku"
+      },
+      "examples": [
+        {
+          "text": "Największy wydatek to czynsz.",
+          "fr": "La plus grosse dépense est le loyer.",
+          "en": "The biggest expense is the rent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.towar",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "towar",
+      "fr": "marchandise",
+      "en": "goods",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "towary",
+        "gen": "towaru"
+      },
+      "examples": [
+        {
+          "text": "Towar dojdzie w ciągu dwóch dni.",
+          "fr": "La marchandise arrivera sous deux jours.",
+          "en": "The goods will arrive within two days."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.marka",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "marka",
+      "fr": "marque",
+      "en": "brand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "marki"
+      },
+      "examples": [
+        {
+          "text": "To znana polska marka ubrań.",
+          "fr": "C'est une marque de vêtements polonaise connue.",
+          "en": "This is a well-known Polish clothing brand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.dostawa",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "dostawa",
+      "fr": "livraison",
+      "en": "delivery",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "dostawy"
+      },
+      "examples": [
+        {
+          "text": "Dostawa jest darmowa od stu złotych.",
+          "fr": "La livraison est gratuite à partir de cent zlotys.",
+          "en": "Delivery is free for orders over one hundred zlotys."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.kupujacy",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "kupujący",
+      "fr": "acheteur",
+      "en": "buyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kupujący",
+        "gen": "kupującego"
+      },
+      "examples": [
+        {
+          "text": "Kupujący zapłacił od razu.",
+          "fr": "L'acheteur a payé tout de suite.",
+          "en": "The buyer paid straight away."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.oszczedzac-na",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "oszczędzać na",
+      "fr": "économiser pour ; faire des économies sur",
+      "en": "to save up for, to economize on",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "oszczędzam",
+        "s3": "oszczędza"
+      },
+      "examples": [
+        {
+          "text": "Oszczędzam na wakacje od roku.",
+          "fr": "J'économise pour les vacances depuis un an.",
+          "en": "I have been saving for a vacation for a year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.pozyczyc",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "pożyczyć",
+      "fr": "prêter ; emprunter",
+      "en": "to lend, to borrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pożyczę",
+        "s3": "pożyczy"
+      },
+      "examples": [
+        {
+          "text": "Pożyczyłem koledze sto złotych.",
+          "fr": "J'ai prêté cent zlotys à un copain.",
+          "en": "I lent a friend a hundred zlotys."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.zwrocic",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zwrócić",
+      "fr": "rendre, rembourser",
+      "en": "to return, to give back",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zwrócę",
+        "s3": "zwróci"
+      },
+      "examples": [
+        {
+          "text": "Muszę zwrócić ten sweter.",
+          "fr": "Je dois rendre ce pull.",
+          "en": "I have to return this sweater."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.przymierzyc",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "przymierzyć",
+      "fr": "essayer (un vêtement)",
+      "en": "to try on",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przymierzę",
+        "s3": "przymierzy"
+      },
+      "examples": [
+        {
+          "text": "Czy mogę przymierzyć tę kurtkę?",
+          "fr": "Puis-je essayer cette veste ?",
+          "en": "May I try on this jacket?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.targowac-sie",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "targować się",
+      "fr": "marchander",
+      "en": "to haggle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "targuję się",
+        "s3": "targuje się"
+      },
+      "examples": [
+        {
+          "text": "Na targu można się targować.",
+          "fr": "Au marché, on peut marchander.",
+          "en": "You can haggle at the market."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.zamowic",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zamówić",
+      "fr": "commander",
+      "en": "to order",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zamówię",
+        "s3": "zamówi"
+      },
+      "examples": [
+        {
+          "text": "Zamówiłem książkę w internecie.",
+          "fr": "J'ai commandé un livre sur internet.",
+          "en": "I ordered a book online."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.oplacac-sie",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "opłacać się",
+      "fr": "valoir la peine (financièrement)",
+      "en": "to be worthwhile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "s3": "opłaca się"
+      },
+      "examples": [
+        {
+          "text": "Nie opłaca się kupować nowego telefonu.",
+          "fr": "Cela ne vaut pas la peine d'acheter un nouveau téléphone.",
+          "en": "It is not worth buying a new phone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.wystarczyc",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "wystarczyć",
+      "fr": "suffire",
+      "en": "to be enough",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wystarczę",
+        "s3": "wystarczy"
+      },
+      "examples": [
+        {
+          "text": "Pieniędzy wystarczy do końca miesiąca.",
+          "fr": "L'argent suffira jusqu'à la fin du mois.",
+          "en": "The money will last until the end of the month."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.przeceniony",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "przeceniony",
+      "fr": "soldé",
+      "en": "marked down",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "przeceniona"
+      },
+      "examples": [
+        {
+          "text": "Te buty są przecenione o połowę.",
+          "fr": "Ces chaussures sont soldées de moitié.",
+          "en": "These shoes are half price."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.darmowy",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "darmowy",
+      "fr": "gratuit",
+      "en": "free",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "darmowa"
+      },
+      "examples": [
+        {
+          "text": "Parking jest tu darmowy.",
+          "fr": "Le parking est gratuit ici.",
+          "en": "Parking here is free."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.uzywany",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "używany",
+      "fr": "d'occasion, utilisé",
+      "en": "used, second-hand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "używana"
+      },
+      "examples": [
+        {
+          "text": "Kupiłem używany samochód.",
+          "fr": "J'ai acheté une voiture d'occasion.",
+          "en": "I bought a used car."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.luksusowy",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "luksusowy",
+      "fr": "de luxe",
+      "en": "luxury",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "luksusowa"
+      },
+      "examples": [
+        {
+          "text": "To luksusowy hotel.",
+          "fr": "C'est un hôtel de luxe.",
+          "en": "This is a luxury hotel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.wyprzedany",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "wyprzedany",
+      "fr": "épuisé, en rupture",
+      "en": "sold out",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wyprzedana"
+      },
+      "examples": [
+        {
+          "text": "Te bilety są już wyprzedane.",
+          "fr": "Ces billets sont déjà épuisés.",
+          "en": "These tickets are already sold out."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.poprosze-paragon",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Poproszę paragon.",
+      "fr": "Je voudrais un ticket de caisse.",
+      "en": "I would like a receipt, please.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poproszę paragon, to prezent.",
+          "fr": "Je voudrais un ticket de caisse, c'est un cadeau.",
+          "en": "I would like a receipt, please, it is a gift."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.czy-to-jest-w-promocji",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Czy to jest w promocji?",
+      "fr": "Est-ce en promotion ?",
+      "en": "Is this on sale?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Czy ten sweter jest w promocji?",
+          "fr": "Ce pull est-il en promotion ?",
+          "en": "Is this sweater on sale?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.zbyt-drogo",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zbyt drogo",
+      "fr": "trop cher",
+      "en": "too expensive",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dla mnie to zbyt drogo.",
+          "fr": "Pour moi, c'est trop cher.",
+          "en": "That is too expensive for me."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.doplacic-do-czegos",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "dopłacić do czegoś",
+      "fr": "payer un supplément pour quelque chose",
+      "en": "to pay extra for something",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Musiałem dopłacić do biletu.",
+          "fr": "J'ai dû payer un supplément pour le billet.",
+          "en": "I had to pay extra for the ticket."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.nie-stac-mnie",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "nie stać mnie",
+      "fr": "je n'en ai pas les moyens",
+      "en": "I cannot afford it",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie stać mnie na taki samochód.",
+          "fr": "Je n'ai pas les moyens d'avoir une telle voiture.",
+          "en": "I cannot afford such a car."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.zaoszczedzic-na-czyms",
+      "level": "B1",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zaoszczędzić na czymś",
+      "fr": "économiser sur quelque chose",
+      "en": "to save on something",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chciałam zaoszczędzić na biletach.",
+          "fr": "Je voulais économiser sur les billets.",
+          "en": "I wanted to save on tickets."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,1520 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.c2.poezja",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Langue littéraire et poétique",
+      "en": "Literary and poetic language"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:poezja"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 58 entrées de niveau C2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.osnowa",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "osnowa",
+      "fr": "trame (d'un récit, d'un tissu)",
+      "en": "warp, framework (of a story)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "osnowy"
+      },
+      "examples": [
+        {
+          "text": "Osnowa powieści jest prosta.",
+          "fr": "La trame du roman est simple.",
+          "en": "The framework of the novel is simple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.rym",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "rym",
+      "fr": "rime",
+      "en": "rhyme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rymy",
+        "gen": "rymu"
+      },
+      "examples": [
+        {
+          "text": "Ten rym brzmi nieco sztucznie.",
+          "fr": "Cette rime sonne un peu artificiellement.",
+          "en": "This rhyme sounds a bit artificial."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.sonet",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "sonet",
+      "fr": "sonnet",
+      "en": "sonnet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sonety",
+        "gen": "sonetu"
+      },
+      "examples": [
+        {
+          "text": "Poeta napisał cykl sonetów.",
+          "fr": "Le poète a écrit un cycle de sonnets.",
+          "en": "The poet wrote a cycle of sonnets."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.elegia",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "elegia",
+      "fr": "élégie",
+      "en": "elegy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "elegie"
+      },
+      "examples": [
+        {
+          "text": "Elegia kończy się cichym wersem.",
+          "fr": "L'élégie s'achève sur un vers silencieux.",
+          "en": "The elegy ends with a quiet line."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.fraszka",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "fraszka",
+      "fr": "épigramme, courte pièce satirique",
+      "en": "short witty poem",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "fraszki"
+      },
+      "examples": [
+        {
+          "text": "Kochanowski pisał fraszki.",
+          "fr": "Kochanowski écrivait des épigrammes.",
+          "en": "Kochanowski wrote short witty poems."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.zwrotka",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "zwrotka",
+      "fr": "strophe",
+      "en": "stanza",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "zwrotki"
+      },
+      "examples": [
+        {
+          "text": "Ostatnia zwrotka jest najpiękniejsza.",
+          "fr": "La dernière strophe est la plus belle.",
+          "en": "The last stanza is the most beautiful."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.wers",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "wers",
+      "fr": "vers",
+      "en": "line of verse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wersy",
+        "gen": "wersu"
+      },
+      "examples": [
+        {
+          "text": "Zapamiętałem ten jeden wers.",
+          "fr": "J'ai retenu ce seul vers.",
+          "en": "I remembered that one line."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.przenosnia",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "przenośnia",
+      "fr": "figure de style, sens figuré",
+      "en": "figure of speech",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przenośnie"
+      },
+      "examples": [
+        {
+          "text": "Użył śmiałej przenośni.",
+          "fr": "Il a employé une métaphore audacieuse.",
+          "en": "He used a bold figure of speech."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.metafora",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "metafora",
+      "fr": "métaphore",
+      "en": "metaphor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "metafory"
+      },
+      "examples": [
+        {
+          "text": "Metafora zdradza styl autora.",
+          "fr": "La métaphore trahit le style de l'auteur.",
+          "en": "The metaphor betrays the author's style."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.porownanie",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "porównanie",
+      "fr": "comparaison (figure)",
+      "en": "simile, comparison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "porównania"
+      },
+      "examples": [
+        {
+          "text": "Porównanie jest trafne i świeże.",
+          "fr": "La comparaison est juste et fraîche.",
+          "en": "The simile is apt and fresh."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.apostrofa",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "apostrofa",
+      "fr": "apostrophe (figure)",
+      "en": "apostrophe (figure)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "apostrofy"
+      },
+      "examples": [
+        {
+          "text": "Wiersz zaczyna się od apostrofy.",
+          "fr": "Le poème commence par une apostrophe.",
+          "en": "The poem begins with an apostrophe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.aluzja",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "aluzja",
+      "fr": "allusion",
+      "en": "allusion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "aluzje"
+      },
+      "examples": [
+        {
+          "text": "To aluzja do starej legendy.",
+          "fr": "C'est une allusion à une vieille légende.",
+          "en": "It is an allusion to an old legend."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.natchnienie",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "natchnienie",
+      "fr": "inspiration",
+      "en": "inspiration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "natchnienia"
+      },
+      "examples": [
+        {
+          "text": "Natchnienie przyszło nocą.",
+          "fr": "L'inspiration est venue la nuit.",
+          "en": "Inspiration came at night."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.wena",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "wena",
+      "fr": "veine créatrice, inspiration",
+      "en": "creative flow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Zabrakło mu weny.",
+          "fr": "La veine créatrice lui a manqué.",
+          "en": "He ran out of inspiration."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.zaduma",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "zaduma",
+      "fr": "rêverie pensive, méditation",
+      "en": "pensive reverie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Wpadł w głęboką zadumę.",
+          "fr": "Il tomba dans une profonde méditation.",
+          "en": "He fell into deep reverie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.tesknota",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "tęsknota",
+      "fr": "nostalgie, désir ardent",
+      "en": "longing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "tęsknoty"
+      },
+      "examples": [
+        {
+          "text": "Wiersz oddaje tęsknotę za domem.",
+          "fr": "Le poème rend la nostalgie du foyer.",
+          "en": "The poem conveys a longing for home."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.melancholia",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "melancholia",
+      "fr": "mélancolie",
+      "en": "melancholy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Cała płyta tchnie melancholią.",
+          "fr": "Tout l'album respire la mélancolie.",
+          "en": "The whole album breathes melancholy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.przemijanie",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "przemijanie",
+      "fr": "fugacité, écoulement du temps",
+      "en": "transience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Poeta pisze o przemijaniu.",
+          "fr": "Le poète écrit sur la fugacité du temps.",
+          "en": "The poet writes about transience."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.przeczucie",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "przeczucie",
+      "fr": "pressentiment",
+      "en": "premonition, foreboding",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "przeczucia"
+      },
+      "examples": [
+        {
+          "text": "Miał złe przeczucie.",
+          "fr": "Il avait un mauvais pressentiment.",
+          "en": "He had a bad feeling."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.blask",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "blask",
+      "fr": "éclat, lueur",
+      "en": "radiance, glow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "blaski",
+        "gen": "blasku"
+      },
+      "examples": [
+        {
+          "text": "Blask księżyca zalał dolinę.",
+          "fr": "La lueur de la lune inonda la vallée.",
+          "en": "The moonlight flooded the valley."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.mrok",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "mrok",
+      "fr": "obscurité, pénombre",
+      "en": "gloom, darkness",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "mroku"
+      },
+      "examples": [
+        {
+          "text": "Mrok powoli zapadał nad miastem.",
+          "fr": "L'obscurité tombait lentement sur la ville.",
+          "en": "Darkness slowly fell over the town."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.zmierzch",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "zmierzch",
+      "fr": "crépuscule",
+      "en": "dusk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "zmierzchu"
+      },
+      "examples": [
+        {
+          "text": "Wrócił o zmierzchu.",
+          "fr": "Il est rentré au crépuscule.",
+          "en": "He came back at dusk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.swit",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "świt",
+      "fr": "aube",
+      "en": "dawn",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "świtu"
+      },
+      "examples": [
+        {
+          "text": "O świcie ptaki zaczęły śpiewać.",
+          "fr": "À l'aube, les oiseaux se sont mis à chanter.",
+          "en": "At dawn the birds began to sing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.otchlan",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "otchłań",
+      "fr": "abîme",
+      "en": "abyss",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "otchłanie"
+      },
+      "examples": [
+        {
+          "text": "Spojrzał w otchłań.",
+          "fr": "Il a regardé dans l'abîme.",
+          "en": "He looked into the abyss."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.przestworze",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "przestworze",
+      "fr": "vaste étendue (du ciel)",
+      "en": "expanse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "przestworza"
+      },
+      "examples": [
+        {
+          "text": "Orzeł szybował w przestworzach.",
+          "fr": "L'aigle planait dans l'immensité du ciel.",
+          "en": "The eagle soared in the vast expanse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.ostoja",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "ostoja",
+      "fr": "refuge, havre",
+      "en": "refuge, stronghold",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ostoje"
+      },
+      "examples": [
+        {
+          "text": "Dom był jego ostoją.",
+          "fr": "La maison était son havre.",
+          "en": "The home was his refuge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.wizja",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "wizja",
+      "fr": "vision",
+      "en": "vision",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wizje"
+      },
+      "examples": [
+        {
+          "text": "Poeta miał niezwykłą wizję.",
+          "fr": "Le poète eut une vision extraordinaire.",
+          "en": "The poet had an extraordinary vision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.opowiesc",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "opowieść",
+      "fr": "récit, conte",
+      "en": "tale, narrative",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "opowieści"
+      },
+      "examples": [
+        {
+          "text": "To opowieść o utraconej miłości.",
+          "fr": "C'est le récit d'un amour perdu.",
+          "en": "It is a tale of lost love."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.bajanie",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "bajanie",
+      "fr": "fabulation, radotage",
+      "en": "idle talk, fabling",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "To tylko bajanie starego człowieka.",
+          "fr": "Ce n'est que le radotage d'un vieil homme.",
+          "en": "It is only an old man's idle talk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.piesn",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "pieśń",
+      "fr": "chant, chanson (poétique)",
+      "en": "song, hymn",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "pieśni"
+      },
+      "examples": [
+        {
+          "text": "Pieśń płynęła nad polami.",
+          "fr": "Le chant s'élevait sur les champs.",
+          "en": "The song drifted over the fields."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.ballada",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "ballada",
+      "fr": "ballade",
+      "en": "ballad",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ballady"
+      },
+      "examples": [
+        {
+          "text": "Mickiewicz napisał wiele ballad.",
+          "fr": "Mickiewicz a écrit de nombreuses ballades.",
+          "en": "Mickiewicz wrote many ballads."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.epopeja",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "epopeja",
+      "fr": "épopée",
+      "en": "epic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "epopeje"
+      },
+      "examples": [
+        {
+          "text": "„Pan Tadeusz” to narodowa epopeja.",
+          "fr": "« Pan Tadeusz » est une épopée nationale.",
+          "en": "“Pan Tadeusz” is a national epic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.zaklecie",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "zaklęcie",
+      "fr": "incantation, sortilège",
+      "en": "spell, incantation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zaklęcia"
+      },
+      "examples": [
+        {
+          "text": "Wypowiedział stare zaklęcie.",
+          "fr": "Il prononça une vieille incantation.",
+          "en": "He uttered an old spell."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.legenda",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "legenda",
+      "fr": "légende",
+      "en": "legend",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "legendy"
+      },
+      "examples": [
+        {
+          "text": "Legenda głosi, że smok mieszkał pod zamkiem.",
+          "fr": "La légende raconte qu'un dragon vivait sous le château.",
+          "en": "Legend has it that a dragon lived under the castle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.bohater",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "bohater",
+      "fr": "héros, protagoniste",
+      "en": "hero, protagonist",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "bohaterowie"
+      },
+      "examples": [
+        {
+          "text": "Bohater powieści ginie na końcu.",
+          "fr": "Le héros du roman meurt à la fin.",
+          "en": "The hero of the novel dies at the end."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.fabula",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "fabuła",
+      "fr": "intrigue (d'une œuvre)",
+      "en": "plot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "fabuły"
+      },
+      "examples": [
+        {
+          "text": "Fabuła jest zawiła, ale ciekawa.",
+          "fr": "L'intrigue est compliquée mais intéressante.",
+          "en": "The plot is intricate but interesting."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.puenta",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "puenta",
+      "fr": "chute (d'une histoire)",
+      "en": "punchline, twist ending",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "puenty"
+      },
+      "examples": [
+        {
+          "text": "Opowiadanie ma zaskakującą puentę.",
+          "fr": "La nouvelle a une chute surprenante.",
+          "en": "The short story has a surprising twist."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.natchnac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "natchnąć",
+      "fr": "inspirer, insuffler",
+      "en": "to inspire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "natchnę",
+        "s3": "natchnie"
+      },
+      "examples": [
+        {
+          "text": "Widok gór natchnął go do pisania.",
+          "fr": "La vue des montagnes l'a inspiré à écrire.",
+          "en": "The sight of the mountains inspired him to write."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.opiewac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "opiewać",
+      "fr": "chanter, célébrer (en vers)",
+      "en": "to extol in verse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "opiewam",
+        "s3": "opiewa"
+      },
+      "examples": [
+        {
+          "text": "Poeta opiewał piękno ojczyzny.",
+          "fr": "Le poète célébrait la beauté de la patrie.",
+          "en": "The poet extolled the beauty of the homeland."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.tchnac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "tchnąć",
+      "fr": "insuffler, exhaler",
+      "en": "to breathe (life, spirit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tchnę",
+        "s3": "tchnie"
+      },
+      "examples": [
+        {
+          "text": "Wiersz tchnie spokojem.",
+          "fr": "Le poème respire la sérénité.",
+          "en": "The poem breathes calm."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.rozbrzmiewac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "rozbrzmiewać",
+      "fr": "retentir, résonner",
+      "en": "to resound",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rozbrzmiewam",
+        "s3": "rozbrzmiewa",
+        "perf": "rozbrzmieć"
+      },
+      "examples": [
+        {
+          "text": "W sali rozbrzmiewał chór.",
+          "fr": "Un chœur résonnait dans la salle.",
+          "en": "A choir resounded in the hall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.snic",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "śnić",
+      "fr": "rêver (à)",
+      "en": "to dream",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "śnię",
+        "s3": "śni"
+      },
+      "examples": [
+        {
+          "text": "Śnił o dalekich krajach.",
+          "fr": "Il rêvait de pays lointains.",
+          "en": "He dreamed of faraway lands."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.przemijac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "przemijać",
+      "fr": "passer, s'écouler (temps)",
+      "en": "to pass away",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przemijam",
+        "s3": "przemija",
+        "perf": "przeminąć"
+      },
+      "examples": [
+        {
+          "text": "Wszystko przemija.",
+          "fr": "Tout passe.",
+          "en": "Everything passes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.zachwycac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "zachwycać",
+      "fr": "ravir, enchanter",
+      "en": "to enchant, to delight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zachwycam",
+        "s3": "zachwyca",
+        "perf": "zachwycić"
+      },
+      "examples": [
+        {
+          "text": "Jej głos zachwycał słuchaczy.",
+          "fr": "Sa voix ravissait les auditeurs.",
+          "en": "Her voice enchanted the listeners."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.rozpamietywac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "rozpamiętywać",
+      "fr": "ressasser",
+      "en": "to dwell on, to brood over",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rozpamiętuję",
+        "s3": "rozpamiętuje"
+      },
+      "examples": [
+        {
+          "text": "Rozpamiętywał dawne krzywdy.",
+          "fr": "Il ressassait ses anciennes blessures.",
+          "en": "He brooded over old wrongs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.zaklinac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "zaklinać",
+      "fr": "conjurer, supplier",
+      "en": "to conjure, to implore",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zaklinam",
+        "s3": "zaklina",
+        "perf": "zakląć"
+      },
+      "examples": [
+        {
+          "text": "Zaklinał ją, by została.",
+          "fr": "Il la conjurait de rester.",
+          "en": "He implored her to stay."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.przywolywac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "przywoływać",
+      "fr": "évoquer, rappeler",
+      "en": "to evoke, to call up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przywołuję",
+        "s3": "przywołuje",
+        "perf": "przywołać"
+      },
+      "examples": [
+        {
+          "text": "Ta melodia przywołuje dzieciństwo.",
+          "fr": "Cette mélodie évoque l'enfance.",
+          "en": "This melody evokes childhood."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.mienic-sie",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "mienić się",
+      "fr": "chatoyer, miroiter",
+      "en": "to shimmer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mienię się",
+        "s3": "mieni się"
+      },
+      "examples": [
+        {
+          "text": "Jezioro mieni się w słońcu.",
+          "fr": "Le lac miroite au soleil.",
+          "en": "The lake shimmers in the sun."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.migotac",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "migotać",
+      "fr": "scintiller",
+      "en": "to twinkle, to flicker",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "migoczę",
+        "s3": "migocze",
+        "perf": "zamigotać"
+      },
+      "examples": [
+        {
+          "text": "Gwiazdy migotały nad lasem.",
+          "fr": "Les étoiles scintillaient au-dessus de la forêt.",
+          "en": "Stars twinkled above the forest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.nostalgiczny",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "nostalgiczny",
+      "fr": "nostalgique",
+      "en": "nostalgic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "nostalgiczna"
+      },
+      "examples": [
+        {
+          "text": "To bardzo nostalgiczny wiersz.",
+          "fr": "C'est un poème très nostalgique.",
+          "en": "It is a very nostalgic poem."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.przejmujacy",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "przejmujący",
+      "fr": "saisissant, poignant",
+      "en": "poignant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "przejmująca"
+      },
+      "examples": [
+        {
+          "text": "Przeczytał przejmujący fragment.",
+          "fr": "Il lut un passage poignant.",
+          "en": "He read a poignant passage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.zwiewny",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "zwiewny",
+      "fr": "aérien, léger",
+      "en": "airy, ethereal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zwiewna"
+      },
+      "examples": [
+        {
+          "text": "Miała na sobie zwiewną suknię.",
+          "fr": "Elle portait une robe légère et aérienne.",
+          "en": "She wore a light, flowing dress."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.nieuchwytny",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "nieuchwytny",
+      "fr": "insaisissable",
+      "en": "elusive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "nieuchwytna"
+      },
+      "examples": [
+        {
+          "text": "Jego sens pozostał nieuchwytny.",
+          "fr": "Son sens demeura insaisissable.",
+          "en": "Its meaning remained elusive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.ulotny",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "ulotny",
+      "fr": "fugace, éphémère",
+      "en": "fleeting",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ulotna"
+      },
+      "examples": [
+        {
+          "text": "Piękno bywa ulotne.",
+          "fr": "La beauté est parfois fugace.",
+          "en": "Beauty can be fleeting."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.patetyczny",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "patetyczny",
+      "fr": "pompeux, grandiloquent",
+      "en": "pompous, grandiloquent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "patetyczna"
+      },
+      "examples": [
+        {
+          "text": "Jego styl jest zbyt patetyczny.",
+          "fr": "Son style est trop pompeux.",
+          "en": "His style is too grandiloquent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.poezja.poetycko",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "poetycko",
+      "fr": "poétiquement",
+      "en": "poetically",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Opisała zachód słońca poetycko.",
+          "fr": "Elle a décrit le coucher du soleil poétiquement.",
+          "en": "She described the sunset poetically."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.poezja.zlota-polska-jesien",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "złota polska jesień",
+      "fr": "l'automne doré de Pologne (arrière-saison)",
+      "en": "golden Polish autumn",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nastała złota polska jesień.",
+          "fr": "La belle arrière-saison polonaise est arrivée.",
+          "en": "The golden Polish autumn has arrived."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.poezja.litwo-ojczyzno-moja",
+      "level": "C2",
+      "tags": [
+        "theme:poezja"
+      ],
+      "text": "Litwo! Ojczyzno moja!",
+      "fr": "Lituanie ! Ma patrie ! (début de « Pan Tadeusz »)",
+      "en": "Lithuania! My homeland! (opening of “Pan Tadeusz”)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Litwo! Ojczyzno moja! – zaczyna się epopeja.",
+          "fr": "« Lituanie ! Ma patrie ! » : ainsi commence l'épopée.",
+          "en": "“Lithuania! My homeland!” – so the epic begins."
+        }
+      ]
+    }
+  ]
+}

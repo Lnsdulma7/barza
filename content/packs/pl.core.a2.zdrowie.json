@@ -1,0 +1,1821 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a2.zdrowie",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Santé chez le médecin",
+      "en": "Health at the doctor's"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:zdrowie"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 73 entrées de niveau A2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.przychodnia",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "przychodnia",
+      "fr": "centre de santé, dispensaire",
+      "en": "clinic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przychodnie"
+      },
+      "examples": [
+        {
+          "text": "Przychodnia jest blisko domu.",
+          "fr": "Le centre de santé est près de chez moi.",
+          "en": "The clinic is close to home."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.pogotowie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "pogotowie",
+      "fr": "urgences, ambulance (service)",
+      "en": "ambulance service",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Zadzwoń na pogotowie!",
+          "fr": "Appelle les urgences !",
+          "en": "Call an ambulance!"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.poczekalnia",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "poczekalnia",
+      "fr": "salle d'attente",
+      "en": "waiting room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "poczekalnie"
+      },
+      "examples": [
+        {
+          "text": "W poczekalni jest dużo ludzi.",
+          "fr": "Il y a beaucoup de monde dans la salle d'attente.",
+          "en": "There are a lot of people in the waiting room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.syrop",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "syrop",
+      "fr": "sirop",
+      "en": "syrup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "syropy"
+      },
+      "examples": [
+        {
+          "text": "Dziecko dostało syrop na kaszel.",
+          "fr": "L'enfant a reçu du sirop contre la toux.",
+          "en": "The child got cough syrup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zastrzyk",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zastrzyk",
+      "fr": "piqûre, injection",
+      "en": "injection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zastrzyki"
+      },
+      "examples": [
+        {
+          "text": "Nie lubię zastrzyków.",
+          "fr": "Je n'aime pas les piqûres.",
+          "en": "I don't like injections."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.szczepienie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "szczepienie",
+      "fr": "vaccination",
+      "en": "vaccination",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "szczepienia"
+      },
+      "examples": [
+        {
+          "text": "Dziecko ma szczepienie w piątek.",
+          "fr": "L'enfant a sa vaccination vendredi.",
+          "en": "The child has a vaccination on Friday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.badanie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "badanie",
+      "fr": "examen (médical), analyse",
+      "en": "examination, test",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "badania"
+      },
+      "examples": [
+        {
+          "text": "Jutro mam badanie krwi.",
+          "fr": "Demain, j'ai une prise de sang.",
+          "en": "Tomorrow I have a blood test."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.krew",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "krew",
+      "fr": "sang",
+      "en": "blood",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "krwi"
+      },
+      "examples": [
+        {
+          "text": "Z palca leci krew.",
+          "fr": "Le doigt saigne.",
+          "en": "Blood is coming from my finger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.cisnienie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ciśnienie",
+      "fr": "tension (artérielle), pression",
+      "en": "blood pressure, pressure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Mam wysokie ciśnienie.",
+          "fr": "J'ai de la tension.",
+          "en": "I have high blood pressure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.gardlo",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "gardło",
+      "fr": "gorge",
+      "en": "throat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "gardła"
+      },
+      "examples": [
+        {
+          "text": "Boli mnie gardło.",
+          "fr": "J'ai mal à la gorge.",
+          "en": "I have a sore throat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.alergia",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "alergia",
+      "fr": "allergie",
+      "en": "allergy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "alergie"
+      },
+      "examples": [
+        {
+          "text": "Mam alergię na pyłki.",
+          "fr": "J'ai une allergie au pollen.",
+          "en": "I have an allergy to pollen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zwolnienie-lekarskie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zwolnienie lekarskie",
+      "fr": "arrêt maladie",
+      "en": "sick note, doctor's note",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Dostałem zwolnienie lekarskie na tydzień.",
+          "fr": "J'ai eu un arrêt maladie d'une semaine.",
+          "en": "I got a doctor's note for a week."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.wypadek",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "wypadek",
+      "fr": "accident",
+      "en": "accident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wypadki"
+      },
+      "examples": [
+        {
+          "text": "Był wypadek na drodze.",
+          "fr": "Il y a eu un accident sur la route.",
+          "en": "There was an accident on the road."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.ubezpieczenie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ubezpieczenie",
+      "fr": "assurance",
+      "en": "insurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ubezpieczenia"
+      },
+      "examples": [
+        {
+          "text": "Mam ubezpieczenie zdrowotne.",
+          "fr": "J'ai une assurance maladie.",
+          "en": "I have health insurance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.skierowanie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "skierowanie",
+      "fr": "lettre d'adressage (vers un spécialiste)",
+      "en": "referral",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "skierowania"
+      },
+      "examples": [
+        {
+          "text": "Potrzebuję skierowania do specjalisty.",
+          "fr": "J'ai besoin d'une lettre d'adressage vers un spécialiste.",
+          "en": "I need a referral to a specialist."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.kichac",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "kichać",
+      "fr": "éternuer",
+      "en": "to sneeze",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kicham",
+        "s3": "kicha",
+        "perf": "kichnąć"
+      },
+      "examples": [
+        {
+          "text": "Wiosną często kicham.",
+          "fr": "Au printemps, j'éternue souvent.",
+          "en": "In spring I often sneeze."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.badac",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "badać",
+      "fr": "examiner",
+      "en": "to examine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "badam",
+        "s3": "bada",
+        "perf": "zbadać"
+      },
+      "examples": [
+        {
+          "text": "Lekarz bada pacjenta.",
+          "fr": "Le médecin examine le patient.",
+          "en": "The doctor is examining the patient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.wypisywac",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "wypisywać",
+      "fr": "prescrire, délivrer (un document)",
+      "en": "to write out, to prescribe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wypisuję",
+        "s3": "wypisuje",
+        "perf": "wypisać"
+      },
+      "examples": [
+        {
+          "text": "Lekarz wypisuje receptę.",
+          "fr": "Le médecin rédige l'ordonnance.",
+          "en": "The doctor is writing the prescription."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zazywac",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zażywać",
+      "fr": "prendre (un médicament)",
+      "en": "to take (medicine)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zażywam",
+        "s3": "zażywa",
+        "perf": "zażyć"
+      },
+      "examples": [
+        {
+          "text": "Zażywam witaminy codziennie.",
+          "fr": "Je prends des vitamines tous les jours.",
+          "en": "I take vitamins every day."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.skaleczyc-sie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "skaleczyć się",
+      "fr": "se couper",
+      "en": "to cut oneself",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "skaleczę się",
+        "s3": "skaleczy się"
+      },
+      "examples": [
+        {
+          "text": "Skaleczyłem się nożem.",
+          "fr": "Je me suis coupé avec un couteau.",
+          "en": "I cut myself with a knife."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zwichnac",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zwichnąć",
+      "fr": "se fouler, se luxer",
+      "en": "to sprain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zwichnę",
+        "s3": "zwichnie"
+      },
+      "examples": [
+        {
+          "text": "Zwichnąłem sobie kostkę.",
+          "fr": "Je me suis foulé la cheville.",
+          "en": "I sprained my ankle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.wracac-do-zdrowia",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "wracać do zdrowia",
+      "fr": "se rétablir",
+      "en": "to recover",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wracam do zdrowia",
+        "s3": "wraca do zdrowia",
+        "perf": "wrócić do zdrowia"
+      },
+      "examples": [
+        {
+          "text": "Babcia wraca do zdrowia po operacji.",
+          "fr": "Grand-mère se rétablit après l'opération.",
+          "en": "Grandma is recovering after the operation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.oslabiony",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "osłabiony",
+      "fr": "affaibli",
+      "en": "weak, run-down",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "osłabiona"
+      },
+      "examples": [
+        {
+          "text": "Po grypie jestem osłabiony.",
+          "fr": "Après la grippe, je suis affaibli.",
+          "en": "After the flu I am run-down."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.przeziebiony",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "przeziębiony",
+      "fr": "enrhumé",
+      "en": "having a cold",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "przeziębiona"
+      },
+      "examples": [
+        {
+          "text": "Mój brat jest przeziębiony.",
+          "fr": "Mon frère est enrhumé.",
+          "en": "My brother has a cold."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.uczulony",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "uczulony",
+      "fr": "allergique",
+      "en": "allergic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "uczulona"
+      },
+      "examples": [
+        {
+          "text": "Jestem uczulony na koty.",
+          "fr": "Je suis allergique aux chats.",
+          "en": "I am allergic to cats."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.na-szczescie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "na szczęście",
+      "fr": "heureusement",
+      "en": "fortunately",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Na szczęście nic mi nie jest.",
+          "fr": "Heureusement, je n'ai rien.",
+          "en": "Fortunately, nothing is wrong with me."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.ostatnio",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ostatnio",
+      "fr": "dernièrement",
+      "en": "lately, recently",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ostatnio źle śpię.",
+          "fr": "Dernièrement, je dors mal.",
+          "en": "Lately I sleep badly."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.co-panu-dolega",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Co panu dolega?",
+      "fr": "Qu'est-ce qui ne va pas, monsieur ?",
+      "en": "What seems to be the trouble?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Dzień dobry, co panu dolega?",
+          "fr": "Bonjour, qu'est-ce qui ne va pas, monsieur ?",
+          "en": "Good morning, what seems to be the trouble?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.zle-sie-czuje",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Źle się czuję.",
+      "fr": "Je ne me sens pas bien.",
+      "en": "I don't feel well.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Od rana źle się czuję.",
+          "fr": "Je ne me sens pas bien depuis ce matin.",
+          "en": "I have not felt well since morning."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.jestem-przeziebiony",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Jestem przeziębiony.",
+      "fr": "J'ai un rhume.",
+      "en": "I have a cold.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jestem przeziębiony, nie przyjdę.",
+          "fr": "J'ai un rhume, je ne viendrai pas.",
+          "en": "I have a cold, I won't come."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.boli-mnie-glowa",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Boli mnie głowa.",
+      "fr": "J'ai mal à la tête.",
+      "en": "I have a headache.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Od rana boli mnie głowa.",
+          "fr": "J'ai mal à la tête depuis ce matin.",
+          "en": "I have had a headache since morning."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.prosze-otworzyc-usta",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Proszę otworzyć usta.",
+      "fr": "Ouvrez la bouche, s'il vous plaît.",
+      "en": "Please open your mouth.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Proszę otworzyć usta i powiedzieć „aaa”.",
+          "fr": "Ouvrez la bouche et dites « aaa ».",
+          "en": "Please open your mouth and say “aaa”."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.prosze-oddychac-gleboko",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Proszę oddychać głęboko.",
+      "fr": "Respirez profondément, s'il vous plaît.",
+      "en": "Please breathe deeply.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Proszę oddychać głęboko i nie ruszać się.",
+          "fr": "Respirez profondément et ne bougez pas.",
+          "en": "Please breathe deeply and don't move."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.zdrowiej-szybko",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Zdrowiej szybko!",
+      "fr": "Rétablis-toi vite !",
+      "en": "Get well soon!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zdrowiej szybko, czekamy na ciebie!",
+          "fr": "Rétablis-toi vite, on t'attend !",
+          "en": "Get well soon, we are waiting for you!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.duzo-pij-i-odpoczywaj",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Dużo pij i odpoczywaj.",
+      "fr": "Bois beaucoup et repose-toi.",
+      "en": "Drink plenty and rest.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Masz grypę, dużo pij i odpoczywaj.",
+          "fr": "Tu as la grippe, bois beaucoup et repose-toi.",
+          "en": "You have flu, drink plenty and rest."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.wezwac-karetke",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Wezwać karetkę.",
+      "fr": "Appeler une ambulance.",
+      "en": "To call an ambulance.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Szybko, trzeba wezwać karetkę!",
+          "fr": "Vite, il faut appeler une ambulance !",
+          "en": "Quick, we must call an ambulance!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.jestem-na-cos-uczulony",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Jestem na coś uczulony.",
+      "fr": "Je suis allergique à quelque chose.",
+      "en": "I am allergic to something.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie wiem, na co jestem uczulony.",
+          "fr": "Je ne sais pas à quoi je suis allergique.",
+          "en": "I don't know what I am allergic to."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.dentysta",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "dentysta",
+      "fr": "dentiste",
+      "en": "dentist",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dentyści"
+      },
+      "examples": [
+        {
+          "text": "Idę do dentysty w środę.",
+          "fr": "Je vais chez le dentiste mercredi.",
+          "en": "I am going to the dentist on Wednesday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.okulista",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "okulista",
+      "fr": "ophtalmologue",
+      "en": "eye doctor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "okuliści"
+      },
+      "examples": [
+        {
+          "text": "Okulista zbadał mi wzrok.",
+          "fr": "L'ophtalmologue m'a examiné la vue.",
+          "en": "The eye doctor tested my eyesight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.rejestracja",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "rejestracja",
+      "fr": "accueil (prise de rendez-vous), inscription",
+      "en": "registration, appointments desk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Zapisz się w rejestracji.",
+          "fr": "Inscris-toi à l'accueil.",
+          "en": "Sign up at the appointments desk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.gabinet",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "gabinet",
+      "fr": "cabinet (médical)",
+      "en": "doctor's office",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "gabinety"
+      },
+      "examples": [
+        {
+          "text": "Gabinet lekarski jest na pierwszym piętrze.",
+          "fr": "Le cabinet médical est au premier étage.",
+          "en": "The doctor's office is on the first floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.lekarz-rodzinny",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "lekarz rodzinny",
+      "fr": "médecin de famille",
+      "en": "family doctor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mój lekarz rodzinny jest bardzo miły.",
+          "fr": "Mon médecin de famille est très gentil.",
+          "en": "My family doctor is very nice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.gips",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "gips",
+      "fr": "plâtre",
+      "en": "cast",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "gipsu"
+      },
+      "examples": [
+        {
+          "text": "Mam nogę w gipsie.",
+          "fr": "J'ai la jambe dans le plâtre.",
+          "en": "I have my leg in a cast."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.plaster",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "plaster",
+      "fr": "pansement",
+      "en": "adhesive bandage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "plastry"
+      },
+      "examples": [
+        {
+          "text": "Przyklej plaster na ranę.",
+          "fr": "Colle un pansement sur la plaie.",
+          "en": "Put an adhesive bandage on the wound."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.bandaz",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "bandaż",
+      "fr": "bandage",
+      "en": "bandage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "bandaże"
+      },
+      "examples": [
+        {
+          "text": "Lekarz zakłada bandaż.",
+          "fr": "Le médecin pose un bandage.",
+          "en": "The doctor puts on a bandage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.siniak",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "siniak",
+      "fr": "bleu, hématome",
+      "en": "bruise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "siniaki"
+      },
+      "examples": [
+        {
+          "text": "Mam siniaka na nodze.",
+          "fr": "J'ai un bleu sur la jambe.",
+          "en": "I have a bruise on my leg."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.nudnosci",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "nudności",
+      "fr": "nausées",
+      "en": "nausea",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Rano mam nudności.",
+          "fr": "Le matin, j'ai des nausées.",
+          "en": "I have nausea in the morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zawroty-glowy",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zawroty głowy",
+      "fr": "vertiges",
+      "en": "dizziness",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mam zawroty głowy od rana.",
+          "fr": "J'ai des vertiges depuis ce matin.",
+          "en": "I have been dizzy since morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.wysypka",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "wysypka",
+      "fr": "éruption cutanée",
+      "en": "rash",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wysypki"
+      },
+      "examples": [
+        {
+          "text": "Dziecko ma wysypkę na ręce.",
+          "fr": "L'enfant a une éruption sur le bras.",
+          "en": "The child has a rash on his arm."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.opuchlizna",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "opuchlizna",
+      "fr": "gonflement",
+      "en": "swelling",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "opuchlizny"
+      },
+      "examples": [
+        {
+          "text": "Noga ma opuchliznę.",
+          "fr": "La jambe est gonflée.",
+          "en": "The leg has a swelling."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.witaminy",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "witaminy",
+      "fr": "vitamines",
+      "en": "vitamins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Biorę witaminy zimą.",
+          "fr": "Je prends des vitamines l'hiver.",
+          "en": "I take vitamins in winter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.krople",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "krople",
+      "fr": "gouttes",
+      "en": "drops",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Używam kropli do nosa.",
+          "fr": "J'utilise des gouttes pour le nez.",
+          "en": "I use nose drops."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.masc",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "maść",
+      "fr": "pommade",
+      "en": "ointment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "maści"
+      },
+      "examples": [
+        {
+          "text": "Posmaruj rękę maścią.",
+          "fr": "Applique la pommade sur la main.",
+          "en": "Apply the ointment to your hand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.termometr",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "termometr",
+      "fr": "thermomètre",
+      "en": "thermometer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "termometry"
+      },
+      "examples": [
+        {
+          "text": "Włóż termometr pod pachę.",
+          "fr": "Mets le thermomètre sous l'aisselle.",
+          "en": "Put the thermometer under your arm."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.waga",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "waga",
+      "fr": "poids, balance",
+      "en": "weight, scales",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Waga pokazuje siedemdziesiąt kilo.",
+          "fr": "La balance indique soixante-dix kilos.",
+          "en": "The scales show seventy kilos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.goic-sie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "goić się",
+      "fr": "cicatriser, guérir (plaie)",
+      "en": "to heal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "goję się",
+        "s3": "goi się"
+      },
+      "examples": [
+        {
+          "text": "Rana goi się szybko.",
+          "fr": "La plaie cicatrise vite.",
+          "en": "The wound is healing fast."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.krwawic",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "krwawić",
+      "fr": "saigner",
+      "en": "to bleed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "krwawię",
+        "s3": "krwawi"
+      },
+      "examples": [
+        {
+          "text": "Palec krwawi.",
+          "fr": "Le doigt saigne.",
+          "en": "The finger is bleeding."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zasypiac",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zasypiać",
+      "fr": "s'endormir",
+      "en": "to fall asleep",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zasypiam",
+        "s3": "zasypia",
+        "perf": "zasnąć"
+      },
+      "examples": [
+        {
+          "text": "Źle zasypiam.",
+          "fr": "Je m'endors mal.",
+          "en": "I find it hard to fall asleep."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.umierac",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "umierać",
+      "fr": "mourir",
+      "en": "to die",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "umieram",
+        "s3": "umiera",
+        "perf": "umrzeć"
+      },
+      "examples": [
+        {
+          "text": "Roślina bez wody umiera.",
+          "fr": "Une plante sans eau meurt.",
+          "en": "A plant dies without water."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.ranny",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ranny",
+      "fr": "blessé",
+      "en": "injured",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ranna"
+      },
+      "examples": [
+        {
+          "text": "Jeden kierowca jest ranny.",
+          "fr": "Un conducteur est blessé.",
+          "en": "One driver is injured."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.obolaly",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "obolały",
+      "fr": "courbaturé, endolori",
+      "en": "sore, aching",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "obolała"
+      },
+      "examples": [
+        {
+          "text": "Po treningu jestem obolały.",
+          "fr": "Après l'entraînement, je suis courbaturé.",
+          "en": "I am sore after training."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.senny",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "senny",
+      "fr": "somnolent, qui a sommeil",
+      "en": "sleepy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "senna"
+      },
+      "examples": [
+        {
+          "text": "Jestem dziś bardzo senny.",
+          "fr": "Je suis très somnolent aujourd'hui.",
+          "en": "I am very sleepy today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.bezpieczny",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "bezpieczny",
+      "fr": "sûr, en sécurité",
+      "en": "safe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bezpieczna"
+      },
+      "examples": [
+        {
+          "text": "Ta okolica jest bezpieczna.",
+          "fr": "Ce quartier est sûr.",
+          "en": "This area is safe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.niebezpieczny",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "niebezpieczny",
+      "fr": "dangereux",
+      "en": "dangerous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "niebezpieczna"
+      },
+      "examples": [
+        {
+          "text": "Ta droga jest niebezpieczna.",
+          "fr": "Cette route est dangereuse.",
+          "en": "This road is dangerous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.ostrozny",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ostrożny",
+      "fr": "prudent",
+      "en": "careful",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ostrożna"
+      },
+      "examples": [
+        {
+          "text": "Bądź ostrożny na lodzie.",
+          "fr": "Sois prudent sur la glace.",
+          "en": "Be careful on the ice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.ostroznie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ostrożnie",
+      "fr": "prudemment, avec précaution",
+      "en": "carefully",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Jedź ostrożnie.",
+          "fr": "Roule prudemment.",
+          "en": "Drive carefully."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.co-najmniej",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "co najmniej",
+      "fr": "au moins",
+      "en": "at least",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Śpij co najmniej osiem godzin.",
+          "fr": "Dors au moins huit heures.",
+          "en": "Sleep at least eight hours."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.czuje-sie-lepiej",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Czuję się lepiej.",
+      "fr": "Je me sens mieux.",
+      "en": "I feel better.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Po lekach czuję się lepiej.",
+          "fr": "Après les médicaments, je me sens mieux.",
+          "en": "I feel better after the medicine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.mam-zawroty-glowy",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Mam zawroty głowy.",
+      "fr": "J'ai des vertiges.",
+      "en": "I feel dizzy.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nagle mam zawroty głowy.",
+          "fr": "Soudain, j'ai des vertiges.",
+          "en": "Suddenly I feel dizzy."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.boli-mnie-w-klatce-piersiowej",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Boli mnie w klatce piersiowej.",
+      "fr": "J'ai mal à la poitrine.",
+      "en": "I have chest pain.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Boli mnie w klatce piersiowej, dzwonię po lekarza.",
+          "fr": "J'ai mal à la poitrine, j'appelle le médecin.",
+          "en": "I have chest pain, I am calling the doctor."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.musze-isc-do-lekarza",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Muszę iść do lekarza.",
+      "fr": "Je dois aller chez le médecin.",
+      "en": "I must go to the doctor.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Muszę iść do lekarza jutro rano.",
+          "fr": "Je dois aller chez le médecin demain matin.",
+          "en": "I must go to the doctor tomorrow morning."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.wez-dwie-tabletki",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Weź dwie tabletki.",
+      "fr": "Prends deux comprimés.",
+      "en": "Take two tablets.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Weź dwie tabletki rano i wieczorem.",
+          "fr": "Prends deux comprimés matin et soir.",
+          "en": "Take two tablets in the morning and evening."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.dbaj-o-siebie",
+      "level": "A2",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Dbaj o siebie.",
+      "fr": "Prends soin de toi.",
+      "en": "Take care of yourself.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dbaj o siebie i odpoczywaj.",
+          "fr": "Prends soin de toi et repose-toi.",
+          "en": "Take care of yourself and rest."
+        }
+      ]
+    }
+  ]
+}

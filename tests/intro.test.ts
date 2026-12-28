@@ -12,7 +12,7 @@ import { intro as fr } from '../src/i18n/fr/intro'
 import { intro as it_ } from '../src/i18n/it/intro'
 import { intro as ro } from '../src/i18n/ro/intro'
 import { intro as ru } from '../src/i18n/ru/intro'
-import { LANGS } from '../src/engine/langs'
+import { UI_LANGS } from '../src/engine/langs'
 
 const segments = paquet.segments as unknown as Segments
 const TEXTES = { ro, en, fr, es, de, it: it_, ru }
@@ -73,7 +73,7 @@ describe('images', () => {
 
 describe('dialogue traduit', () => {
   it('existe dans les 7 langues prévues, sans texte vide ni trop long pour une bulle', () => {
-    expect(Object.keys(TEXTES).sort()).toEqual([...LANGS].sort())
+    expect(Object.keys(TEXTES).sort()).toEqual(UI_LANGS.map((l) => l.code).sort())
     for (const [langue, textes] of Object.entries(TEXTES)) {
       for (const [cle, texte] of Object.entries(textes)) {
         expect(texte.trim(), `${langue}.${cle}`).not.toBe('')

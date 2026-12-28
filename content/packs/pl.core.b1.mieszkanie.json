@@ -1,0 +1,971 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b1.mieszkanie",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Logement et technique",
+      "en": "Housing and technology"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:mieszkanie"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 37 entrées de niveau B1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.kawalerka",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "kawalerka",
+      "fr": "studio",
+      "en": "studio apartment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kawalerki"
+      },
+      "examples": [
+        {
+          "text": "Mieszkam w kawalerce na trzecim piętrze.",
+          "fr": "J'habite un studio au troisième étage.",
+          "en": "I live in a studio apartment on the third floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.umowa-najmu",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "umowa najmu",
+      "fr": "contrat de location",
+      "en": "rental agreement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "umowy najmu"
+      },
+      "examples": [
+        {
+          "text": "Umowa najmu jest na rok.",
+          "fr": "Le contrat de location est d'un an.",
+          "en": "The rental agreement is for a year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.rachunki",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "rachunki",
+      "fr": "factures (charges)",
+      "en": "bills",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rachunki"
+      },
+      "examples": [
+        {
+          "text": "Rachunki za prąd są wysokie.",
+          "fr": "Les factures d'électricité sont élevées.",
+          "en": "Electricity bills are high."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.kaloryfer",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "kaloryfer",
+      "fr": "radiateur",
+      "en": "radiator",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kaloryfery",
+        "gen": "kaloryfera"
+      },
+      "examples": [
+        {
+          "text": "Kaloryfer jest dziś zimny.",
+          "fr": "Le radiateur est froid aujourd'hui.",
+          "en": "The radiator is cold today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.odkurzacz",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "odkurzacz",
+      "fr": "aspirateur",
+      "en": "vacuum cleaner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "odkurzacze",
+        "gen": "odkurzacza"
+      },
+      "examples": [
+        {
+          "text": "Pożyczyłem odkurzacz od sąsiadki.",
+          "fr": "J'ai emprunté un aspirateur à la voisine.",
+          "en": "I borrowed a vacuum cleaner from the neighbor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.firanka",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "firanka",
+      "fr": "voilage, rideau",
+      "en": "sheer curtain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "firanki"
+      },
+      "examples": [
+        {
+          "text": "Mama uprała firanki.",
+          "fr": "Maman a lavé les voilages.",
+          "en": "Mom washed the sheer curtains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.remont",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "remont",
+      "fr": "rénovation, travaux",
+      "en": "renovation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "remonty",
+        "gen": "remontu"
+      },
+      "examples": [
+        {
+          "text": "Robimy remont w łazience.",
+          "fr": "Nous faisons des travaux dans la salle de bains.",
+          "en": "We are renovating the bathroom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.awaria",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "awaria",
+      "fr": "panne",
+      "en": "breakdown, failure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "awarie"
+      },
+      "examples": [
+        {
+          "text": "W nocy była awaria prądu.",
+          "fr": "Il y a eu une panne de courant dans la nuit.",
+          "en": "There was a power outage in the night."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.hydraulik",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "hydraulik",
+      "fr": "plombier",
+      "en": "plumber",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "hydraulicy",
+        "gen": "hydraulika"
+      },
+      "examples": [
+        {
+          "text": "Wezwałem hydraulika do cieknącego kranu.",
+          "fr": "J'ai appelé un plombier pour le robinet qui fuit.",
+          "en": "I called a plumber for the leaking faucet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.kran",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "kran",
+      "fr": "robinet",
+      "en": "faucet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "krany",
+        "gen": "kranu"
+      },
+      "examples": [
+        {
+          "text": "Z kranu leci tylko zimna woda.",
+          "fr": "Du robinet ne coule que de l'eau froide.",
+          "en": "Only cold water comes from the faucet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.gniazdko",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "gniazdko",
+      "fr": "prise électrique",
+      "en": "outlet, socket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "gniazdka"
+      },
+      "examples": [
+        {
+          "text": "W pokoju brakuje gniazdek.",
+          "fr": "Il manque des prises dans la pièce.",
+          "en": "The room does not have enough outlets."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.zarowka",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "żarówka",
+      "fr": "ampoule",
+      "en": "light bulb",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "żarówki"
+      },
+      "examples": [
+        {
+          "text": "Muszę wymienić żarówkę w przedpokoju.",
+          "fr": "Je dois changer l'ampoule dans l'entrée.",
+          "en": "I have to replace the light bulb in the hallway."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.drukarka",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "drukarka",
+      "fr": "imprimante",
+      "en": "printer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "drukarki"
+      },
+      "examples": [
+        {
+          "text": "Drukarka nie ma papieru.",
+          "fr": "L'imprimante n'a plus de papier.",
+          "en": "The printer is out of paper."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.klawiatura",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "klawiatura",
+      "fr": "clavier",
+      "en": "keyboard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "klawiatury"
+      },
+      "examples": [
+        {
+          "text": "Ta klawiatura ma polskie litery.",
+          "fr": "Ce clavier a les lettres polonaises.",
+          "en": "This keyboard has Polish letters."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.usterka",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "usterka",
+      "fr": "défaut, petite panne",
+      "en": "fault, defect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "usterki"
+      },
+      "examples": [
+        {
+          "text": "W mieszkaniu jest kilka usterek.",
+          "fr": "Dans l'appartement, il y a quelques défauts.",
+          "en": "There are a few defects in the apartment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wynajac",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wynająć",
+      "fr": "louer (prendre ou donner en location)",
+      "en": "to rent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wynajmę",
+        "s3": "wynajmie"
+      },
+      "examples": [
+        {
+          "text": "Wynająłem pokój od studentki.",
+          "fr": "J'ai loué une chambre à une étudiante.",
+          "en": "I rented a room from a student."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.przeprowadzic-sie",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "przeprowadzić się",
+      "fr": "déménager",
+      "en": "to move (house)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przeprowadzę się",
+        "s3": "przeprowadzi się"
+      },
+      "examples": [
+        {
+          "text": "W maju przeprowadzamy się do Poznania.",
+          "fr": "En mai, nous déménageons à Poznań.",
+          "en": "In May we are moving to Poznań."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.urzadzic",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "urządzić",
+      "fr": "aménager, meubler",
+      "en": "to furnish, to arrange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "urządzę",
+        "s3": "urządzi"
+      },
+      "examples": [
+        {
+          "text": "Urządziliśmy mieszkanie w jeden weekend.",
+          "fr": "Nous avons aménagé l'appartement en un week-end.",
+          "en": "We furnished the apartment in one weekend."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.naprawic",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "naprawić",
+      "fr": "réparer",
+      "en": "to repair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "naprawię",
+        "s3": "naprawi"
+      },
+      "examples": [
+        {
+          "text": "Sąsiad naprawił mi kran.",
+          "fr": "Le voisin m'a réparé le robinet.",
+          "en": "The neighbor fixed my faucet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.zepsuc-sie",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "zepsuć się",
+      "fr": "tomber en panne",
+      "en": "to break down",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zepsuję się",
+        "s3": "zepsuje się"
+      },
+      "examples": [
+        {
+          "text": "Znowu zepsuł się komputer.",
+          "fr": "L'ordinateur est de nouveau tombé en panne.",
+          "en": "The computer has broken down again."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.dzialac",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "działać",
+      "fr": "fonctionner",
+      "en": "to work, to function",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "działam",
+        "s3": "działa"
+      },
+      "examples": [
+        {
+          "text": "Internet nie działa od rana.",
+          "fr": "Internet ne fonctionne pas depuis ce matin.",
+          "en": "The internet has not worked since morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wlaczyc",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "włączyć",
+      "fr": "allumer, activer",
+      "en": "to turn on",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "włączę",
+        "s3": "włączy"
+      },
+      "examples": [
+        {
+          "text": "Włącz światło, proszę.",
+          "fr": "Allume la lumière, s'il te plaît.",
+          "en": "Turn on the light, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wylaczyc",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wyłączyć",
+      "fr": "éteindre",
+      "en": "to turn off",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wyłączę",
+        "s3": "wyłączy"
+      },
+      "examples": [
+        {
+          "text": "Wyłącz telewizor przed snem.",
+          "fr": "Éteins la télévision avant de dormir.",
+          "en": "Turn off the TV before sleep."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.podlaczyc",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "podłączyć",
+      "fr": "brancher",
+      "en": "to connect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "podłączę",
+        "s3": "podłączy"
+      },
+      "examples": [
+        {
+          "text": "Podłącz drukarkę do komputera.",
+          "fr": "Branche l'imprimante à l'ordinateur.",
+          "en": "Connect the printer to the computer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.zainstalowac",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "zainstalować",
+      "fr": "installer",
+      "en": "to install",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zainstaluję",
+        "s3": "zainstaluje"
+      },
+      "examples": [
+        {
+          "text": "Zainstaluj ten program na telefonie.",
+          "fr": "Installe ce programme sur ton téléphone.",
+          "en": "Install this program on your phone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.uruchomic",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "uruchomić",
+      "fr": "démarrer, lancer",
+      "en": "to start up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "uruchomię",
+        "s3": "uruchomi"
+      },
+      "examples": [
+        {
+          "text": "Uruchom komputer ponownie.",
+          "fr": "Redémarre l'ordinateur.",
+          "en": "Restart the computer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wywiesic",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wywiesić",
+      "fr": "afficher, accrocher (dehors)",
+      "en": "to hang up (outside), to put up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wywieszę",
+        "s3": "wywiesi"
+      },
+      "examples": [
+        {
+          "text": "Na święto wywieszę flagę na balkonie.",
+          "fr": "Pour la fête, j'accrocherai le drapeau au balcon.",
+          "en": "I will hang a flag on the balcony for the holiday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.przestronny",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "przestronny",
+      "fr": "spacieux",
+      "en": "spacious",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "przestronna"
+      },
+      "examples": [
+        {
+          "text": "Mieszkanie jest jasne i przestronne.",
+          "fr": "L'appartement est lumineux et spacieux.",
+          "en": "The apartment is bright and spacious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.zepsuty",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "zepsuty",
+      "fr": "en panne, cassé",
+      "en": "broken",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zepsuta"
+      },
+      "examples": [
+        {
+          "text": "Winda jest zepsuta od tygodnia.",
+          "fr": "L'ascenseur est en panne depuis une semaine.",
+          "en": "The elevator has been broken for a week."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.nowoczesny",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "nowoczesny",
+      "fr": "moderne",
+      "en": "modern",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "nowoczesna"
+      },
+      "examples": [
+        {
+          "text": "Mamy nowoczesną kuchnię.",
+          "fr": "Nous avons une cuisine moderne.",
+          "en": "We have a modern kitchen."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.zrobic-porzadki",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "zrobić porządki",
+      "fr": "faire du rangement",
+      "en": "to tidy up",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "W weekend zrobię porządki w szafie.",
+          "fr": "Ce week-end, je rangerai l'armoire.",
+          "en": "This weekend I will clean up the closet."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.na-wlasny-rachunek",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "na własny rachunek",
+      "fr": "à son compte, à ses frais",
+      "en": "on one's own account",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pracuje na własny rachunek.",
+          "fr": "Il travaille à son compte.",
+          "en": "He works for himself."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.pod-jednym-dachem",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "pod jednym dachem",
+      "fr": "sous le même toit",
+      "en": "under one roof",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Trzy pokolenia mieszkają pod jednym dachem.",
+          "fr": "Trois générations vivent sous le même toit.",
+          "en": "Three generations live under one roof."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.dach-nad-glowa",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "dach nad głową",
+      "fr": "un toit sur la tête",
+      "en": "a roof over one's head",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Najważniejsze, że mamy dach nad głową.",
+          "fr": "L'essentiel, c'est que nous ayons un toit.",
+          "en": "The main thing is that we have a roof over our heads."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.sprawdzic-w-internecie",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "sprawdzić w internecie",
+      "fr": "vérifier sur internet",
+      "en": "to check online",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sprawdzę rozkład w internecie.",
+          "fr": "Je vérifierai les horaires sur internet.",
+          "en": "I will check the timetable online."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.byc-bez-pradu",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "być bez prądu",
+      "fr": "être sans électricité",
+      "en": "to be without power",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Cała ulica była bez prądu.",
+          "fr": "Toute la rue était sans électricité.",
+          "en": "The whole street was without power."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.cztery-sciany",
+      "level": "B1",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "cztery ściany",
+      "fr": "son chez-soi (litt. quatre murs)",
+      "en": "four walls (one's own home)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Wreszcie mamy swoje cztery ściany.",
+          "fr": "Enfin, nous avons notre chez-nous.",
+          "en": "At last we have our own four walls."
+        }
+      ]
+    }
+  ]
+}

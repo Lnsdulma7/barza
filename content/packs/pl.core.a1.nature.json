@@ -1,0 +1,1554 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a1.nature",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Animaux, nature et météo",
+      "en": "Animals, nature and weather"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:nature"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 59 entrées de niveau A1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.zwierze",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "zwierzę",
+      "fr": "animal",
+      "en": "animal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zwierzęta",
+        "gen": "zwierzęcia"
+      },
+      "examples": [
+        {
+          "text": "Mam w domu dwa zwierzęta.",
+          "fr": "J'ai deux animaux à la maison.",
+          "en": "I have two animals at home."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.pies",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "pies",
+      "fr": "chien",
+      "en": "dog",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "psy",
+        "gen": "psa"
+      },
+      "examples": [
+        {
+          "text": "Mój pies lubi spacery.",
+          "fr": "Mon chien aime les promenades.",
+          "en": "My dog likes walks."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.kot",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "kot",
+      "fr": "chat",
+      "en": "cat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "koty",
+        "gen": "kota"
+      },
+      "examples": [
+        {
+          "text": "Kot śpi na kanapie.",
+          "fr": "Le chat dort sur le canapé.",
+          "en": "The cat is sleeping on the sofa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.ptak",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "ptak",
+      "fr": "oiseau",
+      "en": "bird",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ptaki",
+        "gen": "ptaka"
+      },
+      "examples": [
+        {
+          "text": "Ptak siedzi na drzewie.",
+          "fr": "L'oiseau est perché sur l'arbre.",
+          "en": "The bird sits in the tree."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.kon",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "koń",
+      "fr": "cheval",
+      "en": "horse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "konie",
+        "gen": "konia"
+      },
+      "examples": [
+        {
+          "text": "Koń biegnie po łące.",
+          "fr": "Le cheval court dans la prairie.",
+          "en": "The horse runs across the meadow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.krowa",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "krowa",
+      "fr": "vache",
+      "en": "cow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "krowy"
+      },
+      "examples": [
+        {
+          "text": "Krowa je trawę.",
+          "fr": "La vache mange de l'herbe.",
+          "en": "The cow is eating grass."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.swinia",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "świnia",
+      "fr": "cochon",
+      "en": "pig",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "świnie"
+      },
+      "examples": [
+        {
+          "text": "Świnia mieszka w gospodarstwie.",
+          "fr": "Le cochon vit à la ferme.",
+          "en": "The pig lives on the farm."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.owca",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "owca",
+      "fr": "mouton",
+      "en": "sheep",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "owce"
+      },
+      "examples": [
+        {
+          "text": "Owce są na łące.",
+          "fr": "Les moutons sont dans la prairie.",
+          "en": "The sheep are in the meadow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.kura",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "kura",
+      "fr": "poule",
+      "en": "hen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kury"
+      },
+      "examples": [
+        {
+          "text": "Kury dają jajka.",
+          "fr": "Les poules donnent des œufs.",
+          "en": "Hens lay eggs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.mysz",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "mysz",
+      "fr": "souris",
+      "en": "mouse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "myszy"
+      },
+      "examples": [
+        {
+          "text": "W kuchni jest mysz.",
+          "fr": "Il y a une souris dans la cuisine.",
+          "en": "There is a mouse in the kitchen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.krolik",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "królik",
+      "fr": "lapin",
+      "en": "rabbit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "króliki",
+        "gen": "królika"
+      },
+      "examples": [
+        {
+          "text": "Dzieci mają małego królika.",
+          "fr": "Les enfants ont un petit lapin.",
+          "en": "The children have a little rabbit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.niedzwiedz",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "niedźwiedź",
+      "fr": "ours",
+      "en": "bear",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "niedźwiedzie",
+        "gen": "niedźwiedzia"
+      },
+      "examples": [
+        {
+          "text": "W lesie mieszka niedźwiedź.",
+          "fr": "Un ours vit dans la forêt.",
+          "en": "A bear lives in the forest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.wilk",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "wilk",
+      "fr": "loup",
+      "en": "wolf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wilki",
+        "gen": "wilka"
+      },
+      "examples": [
+        {
+          "text": "Wilk jest dziki.",
+          "fr": "Le loup est sauvage.",
+          "en": "The wolf is wild."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.zaba",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "żaba",
+      "fr": "grenouille",
+      "en": "frog",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "żaby"
+      },
+      "examples": [
+        {
+          "text": "Żaba skacze do wody.",
+          "fr": "La grenouille saute dans l'eau.",
+          "en": "The frog jumps into the water."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.motyl",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "motyl",
+      "fr": "papillon",
+      "en": "butterfly",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "motyle",
+        "gen": "motyla"
+      },
+      "examples": [
+        {
+          "text": "Piękny motyl siedzi na kwiatku.",
+          "fr": "Un beau papillon est posé sur une fleur.",
+          "en": "A beautiful butterfly is sitting on a flower."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.pszczola",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "pszczoła",
+      "fr": "abeille",
+      "en": "bee",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "pszczoły"
+      },
+      "examples": [
+        {
+          "text": "Pszczoła robi miód.",
+          "fr": "L'abeille fait du miel.",
+          "en": "The bee makes honey."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.drzewo",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "drzewo",
+      "fr": "arbre",
+      "en": "tree",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "drzewa"
+      },
+      "examples": [
+        {
+          "text": "Przed domem rośnie drzewo.",
+          "fr": "Un arbre pousse devant la maison.",
+          "en": "A tree grows in front of the house."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.kwiat",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "kwiat",
+      "fr": "fleur",
+      "en": "flower",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kwiaty",
+        "gen": "kwiatu"
+      },
+      "examples": [
+        {
+          "text": "Kupiłem kwiaty dla mamy.",
+          "fr": "J'ai acheté des fleurs pour maman.",
+          "en": "I bought flowers for mom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.trawa",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "trawa",
+      "fr": "herbe",
+      "en": "grass",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "trawy"
+      },
+      "examples": [
+        {
+          "text": "Trawa jest mokra.",
+          "fr": "L'herbe est mouillée.",
+          "en": "The grass is wet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.las",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "las",
+      "fr": "forêt",
+      "en": "forest",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "lasy",
+        "gen": "lasu",
+        "forms": "lesie"
+      },
+      "examples": [
+        {
+          "text": "W lesie zbieramy grzyby.",
+          "fr": "Dans la forêt, nous ramassons des champignons.",
+          "en": "In the forest we pick mushrooms."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.park",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "park",
+      "fr": "parc",
+      "en": "park",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "parki",
+        "gen": "parku"
+      },
+      "examples": [
+        {
+          "text": "Spacerujemy w parku.",
+          "fr": "Nous nous promenons dans le parc.",
+          "en": "We are walking in the park."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.gora",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "góra",
+      "fr": "montagne",
+      "en": "mountain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "góry"
+      },
+      "examples": [
+        {
+          "text": "Jedziemy w góry.",
+          "fr": "Nous allons à la montagne.",
+          "en": "We are going to the mountains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.morze",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "morze",
+      "fr": "mer",
+      "en": "sea",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "morza"
+      },
+      "examples": [
+        {
+          "text": "Latem jedziemy nad morze.",
+          "fr": "En été, nous allons à la mer.",
+          "en": "In summer we go to the seaside."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.jezioro",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "jezioro",
+      "fr": "lac",
+      "en": "lake",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "jeziora"
+      },
+      "examples": [
+        {
+          "text": "Pływamy w jeziorze.",
+          "fr": "Nous nageons dans le lac.",
+          "en": "We swim in the lake."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.rzeka",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "rzeka",
+      "fr": "rivière, fleuve",
+      "en": "river",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "rzeki"
+      },
+      "examples": [
+        {
+          "text": "Wisła to największa rzeka w Polsce.",
+          "fr": "La Vistule est le plus grand fleuve de Pologne.",
+          "en": "The Vistula is the biggest river in Poland."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.wies",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "wieś",
+      "fr": "campagne, village",
+      "en": "village, countryside",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wsie"
+      },
+      "examples": [
+        {
+          "text": "Dziadkowie mieszkają na wsi.",
+          "fr": "Mes grands-parents vivent à la campagne.",
+          "en": "My grandparents live in the countryside."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.slonce",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "słońce",
+      "fr": "soleil",
+      "en": "sun",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "słońca"
+      },
+      "examples": [
+        {
+          "text": "Słońce świeci mocno.",
+          "fr": "Le soleil brille fort.",
+          "en": "The sun is shining strongly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.ksiezyc",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "księżyc",
+      "fr": "lune",
+      "en": "moon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "księżyce",
+        "gen": "księżyca"
+      },
+      "examples": [
+        {
+          "text": "Księżyc jest dziś jasny.",
+          "fr": "La lune est brillante aujourd'hui.",
+          "en": "The moon is bright today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.gwiazda",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "gwiazda",
+      "fr": "étoile",
+      "en": "star",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "gwiazdy"
+      },
+      "examples": [
+        {
+          "text": "Na niebie są gwiazdy.",
+          "fr": "Il y a des étoiles dans le ciel.",
+          "en": "There are stars in the sky."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.niebo",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "niebo",
+      "fr": "ciel",
+      "en": "sky",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "niebiosa"
+      },
+      "examples": [
+        {
+          "text": "Niebo jest dziś niebieskie.",
+          "fr": "Le ciel est bleu aujourd'hui.",
+          "en": "The sky is blue today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.pogoda",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "pogoda",
+      "fr": "temps (météo)",
+      "en": "weather",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Dziś jest ładna pogoda.",
+          "fr": "Aujourd'hui, il fait beau.",
+          "en": "The weather is nice today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.deszcz",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "deszcz",
+      "fr": "pluie",
+      "en": "rain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "deszczu"
+      },
+      "examples": [
+        {
+          "text": "Pada deszcz.",
+          "fr": "Il pleut.",
+          "en": "It is raining."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.snieg",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "śnieg",
+      "fr": "neige",
+      "en": "snow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "śniegu"
+      },
+      "examples": [
+        {
+          "text": "Zimą pada śnieg.",
+          "fr": "En hiver, il neige.",
+          "en": "It snows in winter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.wiatr",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "wiatr",
+      "fr": "vent",
+      "en": "wind",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "wiatru"
+      },
+      "examples": [
+        {
+          "text": "Dziś jest silny wiatr.",
+          "fr": "Il y a un vent fort aujourd'hui.",
+          "en": "There is a strong wind today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.chmura",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "chmura",
+      "fr": "nuage",
+      "en": "cloud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "chmury"
+      },
+      "examples": [
+        {
+          "text": "Na niebie są ciemne chmury.",
+          "fr": "Il y a de sombres nuages dans le ciel.",
+          "en": "There are dark clouds in the sky."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.burza",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "burza",
+      "fr": "orage",
+      "en": "storm",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "burze"
+      },
+      "examples": [
+        {
+          "text": "Wieczorem będzie burza.",
+          "fr": "Il y aura un orage ce soir.",
+          "en": "There will be a storm this evening."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.mgla",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "mgła",
+      "fr": "brouillard",
+      "en": "fog",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "mgły"
+      },
+      "examples": [
+        {
+          "text": "Rano była gęsta mgła.",
+          "fr": "Ce matin, il y avait un épais brouillard.",
+          "en": "There was thick fog this morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.temperatura",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "temperatura",
+      "fr": "température",
+      "en": "temperature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "temperatury"
+      },
+      "examples": [
+        {
+          "text": "Jaka jest dziś temperatura?",
+          "fr": "Quelle est la température aujourd'hui ?",
+          "en": "What is the temperature today?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.stopien",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "stopień",
+      "fr": "degré",
+      "en": "degree",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "stopnie",
+        "gen": "stopnia"
+      },
+      "examples": [
+        {
+          "text": "Jest dwadzieścia stopni.",
+          "fr": "Il fait vingt degrés.",
+          "en": "It is twenty degrees."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.mroz",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "mróz",
+      "fr": "gel, grand froid",
+      "en": "frost",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "mrozy",
+        "gen": "mrozu"
+      },
+      "examples": [
+        {
+          "text": "Dziś jest duży mróz.",
+          "fr": "Aujourd'hui, il gèle fort.",
+          "en": "There is a hard frost today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.upal",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "upał",
+      "fr": "canicule, forte chaleur",
+      "en": "heat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "upały",
+        "gen": "upału"
+      },
+      "examples": [
+        {
+          "text": "W lipcu jest upał.",
+          "fr": "En juillet, il fait très chaud.",
+          "en": "It is very hot in July."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.parasol",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "parasol",
+      "fr": "parapluie",
+      "en": "umbrella",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "parasole",
+        "gen": "parasola"
+      },
+      "examples": [
+        {
+          "text": "Weź parasol, pada deszcz.",
+          "fr": "Prends un parapluie, il pleut.",
+          "en": "Take an umbrella, it is raining."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.padac",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "padać",
+      "fr": "tomber (pluie, neige)",
+      "en": "to fall (rain, snow)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "s3": "pada"
+      },
+      "examples": [
+        {
+          "text": "Dziś pada deszcz.",
+          "fr": "Aujourd'hui, il pleut.",
+          "en": "It is raining today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.swiecic",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "świecić",
+      "fr": "briller",
+      "en": "to shine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "świecę",
+        "s3": "świeci"
+      },
+      "examples": [
+        {
+          "text": "Słońce świeci cały dzień.",
+          "fr": "Le soleil brille toute la journée.",
+          "en": "The sun shines all day."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.rosnac",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "rosnąć",
+      "fr": "pousser, grandir",
+      "en": "to grow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rosnę",
+        "s3": "rośnie"
+      },
+      "examples": [
+        {
+          "text": "W ogrodzie rosną kwiaty.",
+          "fr": "Des fleurs poussent dans le jardin.",
+          "en": "Flowers grow in the garden."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.plywac",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "pływać",
+      "fr": "nager",
+      "en": "to swim",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pływam",
+        "s3": "pływa"
+      },
+      "examples": [
+        {
+          "text": "Lubię pływać w jeziorze.",
+          "fr": "J'aime nager dans le lac.",
+          "en": "I like swimming in the lake."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.biegac",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "biegać",
+      "fr": "courir",
+      "en": "to run",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "biegam",
+        "s3": "biega"
+      },
+      "examples": [
+        {
+          "text": "Pies biega po parku.",
+          "fr": "Le chien court dans le parc.",
+          "en": "The dog runs around the park."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.latac",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "latać",
+      "fr": "voler",
+      "en": "to fly",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "latam",
+        "s3": "lata"
+      },
+      "examples": [
+        {
+          "text": "Ptaki latają nad lasem.",
+          "fr": "Les oiseaux volent au-dessus de la forêt.",
+          "en": "Birds fly over the forest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.sloneczny",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "słoneczny",
+      "fr": "ensoleillé",
+      "en": "sunny",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "słoneczna"
+      },
+      "examples": [
+        {
+          "text": "To był słoneczny dzień.",
+          "fr": "C'était une journée ensoleillée.",
+          "en": "It was a sunny day."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.mokry",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "mokry",
+      "fr": "mouillé",
+      "en": "wet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "mokra"
+      },
+      "examples": [
+        {
+          "text": "Moje buty są mokre.",
+          "fr": "Mes chaussures sont mouillées.",
+          "en": "My shoes are wet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.suchy",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "suchy",
+      "fr": "sec",
+      "en": "dry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "sucha"
+      },
+      "examples": [
+        {
+          "text": "Moja skóra jest sucha.",
+          "fr": "Ma peau est sèche.",
+          "en": "My skin is dry."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.dziki",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "dziki",
+      "fr": "sauvage",
+      "en": "wild",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "dzika"
+      },
+      "examples": [
+        {
+          "text": "W lesie żyją dzikie zwierzęta.",
+          "fr": "Des animaux sauvages vivent dans la forêt.",
+          "en": "Wild animals live in the forest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nature.pochmurny",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "pochmurny",
+      "fr": "nuageux",
+      "en": "cloudy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "pochmurna"
+      },
+      "examples": [
+        {
+          "text": "Dziś jest pochmurny dzień.",
+          "fr": "Aujourd'hui, le temps est couvert.",
+          "en": "Today is a cloudy day."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nature.jaka-jest-pogoda",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "Jaka jest pogoda?",
+      "fr": "quel temps fait-il ?",
+      "en": "what's the weather like?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jaka jest pogoda w Polsce?",
+          "fr": "Quel temps fait-il en Pologne ?",
+          "en": "What is the weather like in Poland?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nature.jest-zimno",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "Jest zimno",
+      "fr": "il fait froid",
+      "en": "it is cold",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jest zimno, weź szalik.",
+          "fr": "Il fait froid, prends une écharpe.",
+          "en": "It is cold, take a scarf."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nature.jest-goraco",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "Jest gorąco",
+      "fr": "il fait chaud",
+      "en": "it is hot",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jest gorąco, napijmy się wody.",
+          "fr": "Il fait chaud, buvons de l'eau.",
+          "en": "It is hot, let's drink some water."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nature.pada-deszcz",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "Pada deszcz",
+      "fr": "il pleut",
+      "en": "it is raining",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pada deszcz, zostaję w domu.",
+          "fr": "Il pleut, je reste à la maison.",
+          "en": "It is raining, I am staying at home."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nature.pada-snieg",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "Pada śnieg",
+      "fr": "il neige",
+      "en": "it is snowing",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pada śnieg, jest pięknie.",
+          "fr": "Il neige, c'est beau.",
+          "en": "It is snowing, it is beautiful."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nature.swieci-slonce",
+      "level": "A1",
+      "tags": [
+        "theme:nature"
+      ],
+      "text": "Świeci słońce",
+      "fr": "il y a du soleil",
+      "en": "the sun is shining",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Świeci słońce, idziemy na spacer.",
+          "fr": "Il y a du soleil, nous allons nous promener.",
+          "en": "The sun is shining, we are going for a walk."
+        }
+      ]
+    }
+  ]
+}

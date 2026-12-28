@@ -25,4 +25,5 @@ export const FLAGS: Record<LangCode, string> = {
   de: bars(['#000000', '#DD0000', '#FFCE00'], false),
   it: bars(['#009246', '#FFFFFF', '#CE2B37'], true),
   ru: bars(['#FFFFFF', '#0039A6', '#D52B1E'], false),
+  pl: bars(['#FFFFFF', '#DC143C'], false),
 }

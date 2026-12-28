@@ -3,7 +3,7 @@ import { describe, expect, it } from 'vitest'
 import paquetDrapeau from '../src/assets/encourager/encourager-drapeau.json'
 import paquetElastique from '../src/assets/encourager/encourager-elastique.json'
 import paquet from '../src/assets/encourager/encourager.json'
-import { LANGS } from '../src/engine/langs'
+import { UI_LANGS } from '../src/engine/langs'
 import { encouragement as de } from '../src/i18n/de/encouragement'
 import { encouragement as en } from '../src/i18n/en/accueilScene'
 import { encouragement as es } from '../src/i18n/es/encouragement'
@@ -99,7 +99,7 @@ describe('scène : roulé-boulé, bulle, départ en courant', () => {
   })
 
   it('reste courte : la bulle s’ouvre avant 2 s, il est reparti avant 6 s dans toutes les langues', () => {
-    expect(Object.keys(textes).sort()).toEqual([...LANGS].sort())
+    expect(Object.keys(textes).sort()).toEqual(UI_LANGS.map((l) => l.code).sort())
     for (const [langue, { bulle }] of Object.entries(textes)) {
       const x = derouler(segments, bulle)
       expect(x.bulle, langue).toBeLessThan(2)

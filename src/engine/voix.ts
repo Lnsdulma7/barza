@@ -10,6 +10,7 @@ export const PHRASE_VOIX: Record<LangCode, string> = {
   de: 'Willkommen! Schön, dich kennenzulernen.',
   it: 'Benvenuto! Piacere di conoscerti.',
   ru: 'Добро пожаловать! Рад познакомиться.',
+  pl: 'Witaj! Miło cię poznać.',
 }
 
 /** Voix enregistrée pour la langue, si l'appareil l'a encore ; sinon `undefined` (la première voix de la langue sert alors). */

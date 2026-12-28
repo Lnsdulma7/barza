@@ -1,0 +1,1813 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a1.nourriture",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Nourriture et boissons",
+      "en": "Food and drink"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:nourriture"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 69 entrées de niveau A1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.jedzenie",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "jedzenie",
+      "fr": "nourriture",
+      "en": "food",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Lubię polskie jedzenie.",
+          "fr": "J'aime la cuisine polonaise.",
+          "en": "I like Polish food."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.chleb",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "chleb",
+      "fr": "pain",
+      "en": "bread",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "chleby",
+        "gen": "chleba"
+      },
+      "examples": [
+        {
+          "text": "Kupuję świeży chleb.",
+          "fr": "J'achète du pain frais.",
+          "en": "I am buying fresh bread."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.bulka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "bułka",
+      "fr": "petit pain",
+      "en": "bread roll",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "bułki"
+      },
+      "examples": [
+        {
+          "text": "Na śniadanie jem bułkę z masłem.",
+          "fr": "Au petit-déjeuner, je mange un petit pain au beurre.",
+          "en": "For breakfast I eat a roll with butter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.maslo",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "masło",
+      "fr": "beurre",
+      "en": "butter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "masła"
+      },
+      "examples": [
+        {
+          "text": "Masło jest w lodówce.",
+          "fr": "Le beurre est dans le frigo.",
+          "en": "The butter is in the fridge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.ser",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "ser",
+      "fr": "fromage",
+      "en": "cheese",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sery",
+        "gen": "sera"
+      },
+      "examples": [
+        {
+          "text": "Lubię ser na kanapce.",
+          "fr": "J'aime le fromage sur un sandwich.",
+          "en": "I like cheese on a sandwich."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.jajko",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "jajko",
+      "fr": "œuf",
+      "en": "egg",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "jajka"
+      },
+      "examples": [
+        {
+          "text": "Jem dwa jajka na śniadanie.",
+          "fr": "Je mange deux œufs au petit-déjeuner.",
+          "en": "I eat two eggs for breakfast."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.mleko",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "mleko",
+      "fr": "lait",
+      "en": "milk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "gen": "mleka"
+      },
+      "examples": [
+        {
+          "text": "Piję kawę z mlekiem.",
+          "fr": "Je bois du café avec du lait.",
+          "en": "I drink coffee with milk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.kawa",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "kawa",
+      "fr": "café (boisson)",
+      "en": "coffee",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kawy"
+      },
+      "examples": [
+        {
+          "text": "Poproszę czarną kawę.",
+          "fr": "Un café noir, s'il vous plaît.",
+          "en": "A black coffee, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.herbata",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "herbata",
+      "fr": "thé",
+      "en": "tea",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "herbaty"
+      },
+      "examples": [
+        {
+          "text": "Wolę herbatę niż kawę.",
+          "fr": "Je préfère le thé au café.",
+          "en": "I prefer tea to coffee."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.woda",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "woda",
+      "fr": "eau",
+      "en": "water",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wody"
+      },
+      "examples": [
+        {
+          "text": "Poproszę szklankę wody.",
+          "fr": "Un verre d'eau, s'il vous plaît.",
+          "en": "A glass of water, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.sok",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "sok",
+      "fr": "jus",
+      "en": "juice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "soki",
+        "gen": "soku"
+      },
+      "examples": [
+        {
+          "text": "Dzieci piją sok pomarańczowy.",
+          "fr": "Les enfants boivent du jus d'orange.",
+          "en": "The children drink orange juice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.piwo",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "piwo",
+      "fr": "bière",
+      "en": "beer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "piwa"
+      },
+      "examples": [
+        {
+          "text": "Jedno piwo, proszę.",
+          "fr": "Une bière, s'il vous plaît.",
+          "en": "One beer, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.wino",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "wino",
+      "fr": "vin",
+      "en": "wine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "wina"
+      },
+      "examples": [
+        {
+          "text": "Kieliszek czerwonego wina.",
+          "fr": "Un verre de vin rouge.",
+          "en": "A glass of red wine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.cukier",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "cukier",
+      "fr": "sucre",
+      "en": "sugar",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "cukru"
+      },
+      "examples": [
+        {
+          "text": "Kawa bez cukru, proszę.",
+          "fr": "Un café sans sucre, s'il vous plaît.",
+          "en": "Coffee without sugar, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.sol",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "sól",
+      "fr": "sel",
+      "en": "salt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Podaj mi sól.",
+          "fr": "Passe-moi le sel.",
+          "en": "Pass me the salt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.pieprz",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "pieprz",
+      "fr": "poivre",
+      "en": "pepper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "pieprzu"
+      },
+      "examples": [
+        {
+          "text": "Dodaj trochę pieprzu.",
+          "fr": "Ajoute un peu de poivre.",
+          "en": "Add a little pepper."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.mieso",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "mięso",
+      "fr": "viande",
+      "en": "meat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "mięsa"
+      },
+      "examples": [
+        {
+          "text": "Nie jem mięsa.",
+          "fr": "Je ne mange pas de viande.",
+          "en": "I don't eat meat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.kurczak",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "kurczak",
+      "fr": "poulet",
+      "en": "chicken",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kurczaki",
+        "gen": "kurczaka"
+      },
+      "examples": [
+        {
+          "text": "Na obiad jest kurczak z ryżem.",
+          "fr": "Au déjeuner, il y a du poulet avec du riz.",
+          "en": "For lunch there is chicken with rice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.ryba",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "ryba",
+      "fr": "poisson (aliment ou animal)",
+      "en": "fish",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ryby"
+      },
+      "examples": [
+        {
+          "text": "W piątek jemy rybę.",
+          "fr": "Le vendredi, nous mangeons du poisson.",
+          "en": "On Fridays we eat fish."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.kielbasa",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "kiełbasa",
+      "fr": "saucisse",
+      "en": "sausage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kiełbasy"
+      },
+      "examples": [
+        {
+          "text": "Kiełbasa z grilla jest pyszna.",
+          "fr": "La saucisse grillée est délicieuse.",
+          "en": "Grilled sausage is delicious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.szynka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "szynka",
+      "fr": "jambon",
+      "en": "ham",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "szynki"
+      },
+      "examples": [
+        {
+          "text": "Kanapka z szynką i serem.",
+          "fr": "Un sandwich au jambon et au fromage.",
+          "en": "A ham and cheese sandwich."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.kanapka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "kanapka",
+      "fr": "sandwich, tartine",
+      "en": "sandwich",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kanapki"
+      },
+      "examples": [
+        {
+          "text": "Zjem kanapkę w pracy.",
+          "fr": "Je mangerai un sandwich au travail.",
+          "en": "I will eat a sandwich at work."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.zupa",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "zupa",
+      "fr": "soupe",
+      "en": "soup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "zupy"
+      },
+      "examples": [
+        {
+          "text": "Zupa pomidorowa jest gorąca.",
+          "fr": "La soupe à la tomate est chaude.",
+          "en": "The tomato soup is hot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.ryz",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "ryż",
+      "fr": "riz",
+      "en": "rice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "ryżu"
+      },
+      "examples": [
+        {
+          "text": "Ryż z kurczakiem to prosty obiad.",
+          "fr": "Le riz au poulet est un déjeuner simple.",
+          "en": "Rice with chicken is a simple lunch."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.makaron",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "makaron",
+      "fr": "pâtes",
+      "en": "pasta",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "makarony",
+        "gen": "makaronu"
+      },
+      "examples": [
+        {
+          "text": "Makaron z sosem jest pyszny.",
+          "fr": "Les pâtes à la sauce sont délicieuses.",
+          "en": "Pasta with sauce is delicious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.ziemniak",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "ziemniak",
+      "fr": "pomme de terre",
+      "en": "potato",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ziemniaki",
+        "gen": "ziemniaka"
+      },
+      "examples": [
+        {
+          "text": "Ziemniaki gotują się w garnku.",
+          "fr": "Les pommes de terre cuisent dans la casserole.",
+          "en": "The potatoes are cooking in the pot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.warzywo",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "warzywo",
+      "fr": "légume",
+      "en": "vegetable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "warzywa"
+      },
+      "examples": [
+        {
+          "text": "Dzieci jedzą dużo warzyw.",
+          "fr": "Les enfants mangent beaucoup de légumes.",
+          "en": "Children eat a lot of vegetables."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.owoc",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "owoc",
+      "fr": "fruit",
+      "en": "fruit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "owoce",
+        "gen": "owocu"
+      },
+      "examples": [
+        {
+          "text": "Codziennie jem owoce.",
+          "fr": "Je mange des fruits tous les jours.",
+          "en": "I eat fruit every day."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.jablko",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "jabłko",
+      "fr": "pomme",
+      "en": "apple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "jabłka"
+      },
+      "examples": [
+        {
+          "text": "Jabłko jest słodkie.",
+          "fr": "La pomme est sucrée.",
+          "en": "The apple is sweet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.banan",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "banan",
+      "fr": "banane",
+      "en": "banana",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "banany",
+        "gen": "banana"
+      },
+      "examples": [
+        {
+          "text": "Dziecko je banana.",
+          "fr": "L'enfant mange une banane.",
+          "en": "The child is eating a banana."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.pomarancza",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "pomarańcza",
+      "fr": "orange",
+      "en": "orange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "pomarańcze"
+      },
+      "examples": [
+        {
+          "text": "Kupiłem kilo pomarańczy.",
+          "fr": "J'ai acheté un kilo d'oranges.",
+          "en": "I bought a kilo of oranges."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.truskawka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "truskawka",
+      "fr": "fraise",
+      "en": "strawberry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "truskawki"
+      },
+      "examples": [
+        {
+          "text": "Latem jemy truskawki.",
+          "fr": "En été, nous mangeons des fraises.",
+          "en": "In summer we eat strawberries."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.pomidor",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "pomidor",
+      "fr": "tomate",
+      "en": "tomato",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pomidory",
+        "gen": "pomidora"
+      },
+      "examples": [
+        {
+          "text": "Sałatka z pomidorów jest świeża.",
+          "fr": "La salade de tomates est fraîche.",
+          "en": "The tomato salad is fresh."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.ogorek",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "ogórek",
+      "fr": "concombre",
+      "en": "cucumber",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ogórki",
+        "gen": "ogórka"
+      },
+      "examples": [
+        {
+          "text": "Dodaję ogórek do sałatki.",
+          "fr": "J'ajoute un concombre à la salade.",
+          "en": "I add a cucumber to the salad."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.marchewka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "marchewka",
+      "fr": "carotte",
+      "en": "carrot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "marchewki"
+      },
+      "examples": [
+        {
+          "text": "Zupa jest z marchewką.",
+          "fr": "La soupe est aux carottes.",
+          "en": "The soup has carrots in it."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.cebula",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "cebula",
+      "fr": "oignon",
+      "en": "onion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "cebule"
+      },
+      "examples": [
+        {
+          "text": "Kroję cebulę.",
+          "fr": "Je coupe l'oignon.",
+          "en": "I am cutting the onion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.salatka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "sałatka",
+      "fr": "salade (plat)",
+      "en": "salad",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "sałatki"
+      },
+      "examples": [
+        {
+          "text": "Poproszę sałatkę grecką.",
+          "fr": "Une salade grecque, s'il vous plaît.",
+          "en": "A Greek salad, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.ciasto",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "ciasto",
+      "fr": "gâteau, pâte",
+      "en": "cake, dough",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ciasta"
+      },
+      "examples": [
+        {
+          "text": "Babcia piecze ciasto.",
+          "fr": "Grand-mère fait un gâteau.",
+          "en": "Grandma is baking a cake."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.czekolada",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "czekolada",
+      "fr": "chocolat",
+      "en": "chocolate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "czekolady"
+      },
+      "examples": [
+        {
+          "text": "Dzieci lubią czekoladę.",
+          "fr": "Les enfants aiment le chocolat.",
+          "en": "Children like chocolate."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.lody",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "lody",
+      "fr": "glace (dessert)",
+      "en": "ice cream",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "lody"
+      },
+      "examples": [
+        {
+          "text": "Latem jem dużo lodów.",
+          "fr": "En été, je mange beaucoup de glaces.",
+          "en": "In summer I eat a lot of ice cream."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.sniadanie",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "śniadanie",
+      "fr": "petit-déjeuner",
+      "en": "breakfast",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "śniadania"
+      },
+      "examples": [
+        {
+          "text": "Śniadanie jest o ósmej.",
+          "fr": "Le petit-déjeuner est à huit heures.",
+          "en": "Breakfast is at eight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.obiad",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "obiad",
+      "fr": "déjeuner, repas principal",
+      "en": "lunch, main meal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "obiady",
+        "gen": "obiadu"
+      },
+      "examples": [
+        {
+          "text": "Obiad jest o drugiej.",
+          "fr": "Le déjeuner est à deux heures.",
+          "en": "Lunch is at two."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.kolacja",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "kolacja",
+      "fr": "dîner, souper",
+      "en": "supper, dinner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kolacje"
+      },
+      "examples": [
+        {
+          "text": "Na kolację jemy zupę.",
+          "fr": "Au dîner, nous mangeons de la soupe.",
+          "en": "For dinner we eat soup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.pierogi",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "pierogi",
+      "fr": "pierogi (raviolis polonais)",
+      "en": "pierogi (dumplings)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pierogi"
+      },
+      "examples": [
+        {
+          "text": "Pierogi z kapustą to mój ulubiony obiad.",
+          "fr": "Les pierogi au chou sont mon repas préféré.",
+          "en": "Pierogi with cabbage are my favorite meal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.dzem",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "dżem",
+      "fr": "confiture",
+      "en": "jam",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dżemy",
+        "gen": "dżemu"
+      },
+      "examples": [
+        {
+          "text": "Bułka z dżemem to moje śniadanie.",
+          "fr": "Un petit pain à la confiture, c'est mon petit-déjeuner.",
+          "en": "A roll with jam is my breakfast."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.talerz",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "talerz",
+      "fr": "assiette",
+      "en": "plate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "talerze",
+        "gen": "talerza"
+      },
+      "examples": [
+        {
+          "text": "Talerz stoi na stole.",
+          "fr": "L'assiette est sur la table.",
+          "en": "The plate is on the table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.szklanka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "szklanka",
+      "fr": "verre (à eau)",
+      "en": "glass (tumbler)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "szklanki"
+      },
+      "examples": [
+        {
+          "text": "Wypij szklankę wody.",
+          "fr": "Bois un verre d'eau.",
+          "en": "Drink a glass of water."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.filizanka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "filiżanka",
+      "fr": "tasse",
+      "en": "cup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "filiżanki"
+      },
+      "examples": [
+        {
+          "text": "Filiżanka kawy, proszę.",
+          "fr": "Une tasse de café, s'il vous plaît.",
+          "en": "A cup of coffee, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.lyzka",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "łyżka",
+      "fr": "cuillère",
+      "en": "spoon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "łyżki"
+      },
+      "examples": [
+        {
+          "text": "Potrzebuję łyżki do zupy.",
+          "fr": "J'ai besoin d'une cuillère pour la soupe.",
+          "en": "I need a spoon for the soup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.widelec",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "widelec",
+      "fr": "fourchette",
+      "en": "fork",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "widelce",
+        "gen": "widelca"
+      },
+      "examples": [
+        {
+          "text": "Widelec leży obok talerza.",
+          "fr": "La fourchette est à côté de l'assiette.",
+          "en": "The fork is next to the plate."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.noz",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "nóż",
+      "fr": "couteau",
+      "en": "knife",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "noże",
+        "gen": "noża"
+      },
+      "examples": [
+        {
+          "text": "Nóż jest ostry.",
+          "fr": "Le couteau est tranchant.",
+          "en": "The knife is sharp."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.jesc",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "jeść",
+      "fr": "manger",
+      "en": "to eat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "jem",
+        "s3": "je",
+        "perf": "zjeść"
+      },
+      "examples": [
+        {
+          "text": "Jem śniadanie o siódmej.",
+          "fr": "Je prends le petit-déjeuner à sept heures.",
+          "en": "I eat breakfast at seven."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.pic",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "pić",
+      "fr": "boire",
+      "en": "to drink",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "piję",
+        "s3": "pije",
+        "perf": "wypić"
+      },
+      "examples": [
+        {
+          "text": "Piję dużo wody.",
+          "fr": "Je bois beaucoup d'eau.",
+          "en": "I drink a lot of water."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.gotowac",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "gotować",
+      "fr": "cuisiner, cuire",
+      "en": "to cook",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "gotuję",
+        "s3": "gotuje",
+        "perf": "ugotować"
+      },
+      "examples": [
+        {
+          "text": "Lubię gotować zupę.",
+          "fr": "J'aime faire la soupe.",
+          "en": "I like cooking soup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.smakowac",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "smakować",
+      "fr": "avoir bon goût",
+      "en": "to taste (be tasty)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "smakuję",
+        "s3": "smakuje"
+      },
+      "examples": [
+        {
+          "text": "Zupa bardzo mi smakuje.",
+          "fr": "La soupe me plaît beaucoup.",
+          "en": "I like the taste of the soup very much."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.chciec",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "chcieć",
+      "fr": "vouloir",
+      "en": "to want",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "chcę",
+        "s3": "chce"
+      },
+      "examples": [
+        {
+          "text": "Chcę kawy z mlekiem.",
+          "fr": "Je veux un café au lait.",
+          "en": "I want a coffee with milk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.smaczny",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "smaczny",
+      "fr": "bon (au goût)",
+      "en": "tasty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "smaczna"
+      },
+      "examples": [
+        {
+          "text": "Ta zupa jest smaczna.",
+          "fr": "Cette soupe est bonne.",
+          "en": "This soup is tasty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.slodki",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "słodki",
+      "fr": "sucré, doux",
+      "en": "sweet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "słodka"
+      },
+      "examples": [
+        {
+          "text": "Ciasto jest bardzo słodkie.",
+          "fr": "Le gâteau est très sucré.",
+          "en": "The cake is very sweet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.gorzki",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "gorzki",
+      "fr": "amer",
+      "en": "bitter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "gorzka"
+      },
+      "examples": [
+        {
+          "text": "Czarna herbata jest gorzka.",
+          "fr": "Le thé noir est amer.",
+          "en": "Black tea is bitter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.slony",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "słony",
+      "fr": "salé",
+      "en": "salty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "słona"
+      },
+      "examples": [
+        {
+          "text": "Zupa jest za słona.",
+          "fr": "La soupe est trop salée.",
+          "en": "The soup is too salty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.swiezy",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "świeży",
+      "fr": "frais",
+      "en": "fresh",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "świeża"
+      },
+      "examples": [
+        {
+          "text": "Chleb jest świeży.",
+          "fr": "Le pain est frais.",
+          "en": "The bread is fresh."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.glodny",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "głodny",
+      "fr": "affamé",
+      "en": "hungry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "głodna"
+      },
+      "examples": [
+        {
+          "text": "Jestem bardzo głodny.",
+          "fr": "J'ai très faim.",
+          "en": "I am very hungry."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.zimny",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "zimny",
+      "fr": "froid",
+      "en": "cold (thing)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zimna"
+      },
+      "examples": [
+        {
+          "text": "Poproszę zimną wodę.",
+          "fr": "De l'eau froide, s'il vous plaît.",
+          "en": "Cold water, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.nourriture.goracy",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "gorący",
+      "fr": "chaud (brûlant)",
+      "en": "hot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "gorąca"
+      },
+      "examples": [
+        {
+          "text": "Herbata jest gorąca.",
+          "fr": "Le thé est chaud.",
+          "en": "The tea is hot."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nourriture.jestem-glodny",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "Jestem głodny",
+      "fr": "j'ai faim",
+      "en": "I am hungry",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jestem głodny, zjemy coś?",
+          "fr": "J'ai faim, on mange quelque chose ?",
+          "en": "I am hungry, shall we eat something?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nourriture.chce-mi-sie-pic",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "Chce mi się pić",
+      "fr": "j'ai soif",
+      "en": "I am thirsty",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chce mi się pić, podaj wodę.",
+          "fr": "J'ai soif, passe-moi l'eau.",
+          "en": "I am thirsty, pass me the water."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nourriture.na-sniadanie",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "Na śniadanie",
+      "fr": "au petit-déjeuner",
+      "en": "for breakfast",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Na śniadanie jem jajka.",
+          "fr": "Au petit-déjeuner, je mange des œufs.",
+          "en": "For breakfast I eat eggs."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nourriture.to-mi-smakuje",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "To mi smakuje",
+      "fr": "j'aime ça (au goût)",
+      "en": "I like this (taste)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To mi bardzo smakuje.",
+          "fr": "J'aime beaucoup ça.",
+          "en": "I like this very much."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.nourriture.dziekuje-to-wszystko",
+      "level": "A1",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "text": "Dziękuję, to wszystko",
+      "fr": "merci, ce sera tout",
+      "en": "thank you, that's all",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziękuję, to wszystko.",
+          "fr": "Merci, ce sera tout.",
+          "en": "Thank you, that's all."
+        }
+      ]
+    }
+  ]
+}

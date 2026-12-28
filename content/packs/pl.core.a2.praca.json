@@ -1,0 +1,1947 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a2.praca",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Travail et métiers",
+      "en": "Work and jobs"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:praca"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 77 entrées de niveau A2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.stanowisko",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "stanowisko",
+      "fr": "poste",
+      "en": "position, post",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "stanowiska"
+      },
+      "examples": [
+        {
+          "text": "Mam nowe stanowisko w firmie.",
+          "fr": "J'ai un nouveau poste dans l'entreprise.",
+          "en": "I have a new position in the company."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.pensja",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "pensja",
+      "fr": "salaire",
+      "en": "salary",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "pensje"
+      },
+      "examples": [
+        {
+          "text": "Moja pensja jest niska.",
+          "fr": "Mon salaire est bas.",
+          "en": "My salary is low."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.pracodawca",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "pracodawca",
+      "fr": "employeur",
+      "en": "employer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pracodawcy"
+      },
+      "examples": [
+        {
+          "text": "Mój pracodawca jest bardzo miły.",
+          "fr": "Mon employeur est très gentil.",
+          "en": "My employer is very nice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.pracownik",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "pracownik",
+      "fr": "employé, salarié",
+      "en": "employee",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pracownicy"
+      },
+      "examples": [
+        {
+          "text": "W firmie jest dwudziestu pracowników.",
+          "fr": "Il y a vingt employés dans l'entreprise.",
+          "en": "There are twenty employees in the company."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.umowa",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "umowa",
+      "fr": "contrat",
+      "en": "contract",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "umowy"
+      },
+      "examples": [
+        {
+          "text": "Podpisałem umowę na rok.",
+          "fr": "J'ai signé un contrat pour un an.",
+          "en": "I signed a one-year contract."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.etat",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "etat",
+      "fr": "poste à temps plein (emploi salarié)",
+      "en": "full-time job",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "etaty"
+      },
+      "examples": [
+        {
+          "text": "Pracuję na pełnym etacie.",
+          "fr": "Je travaille à temps plein.",
+          "en": "I work full time."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.awans",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "awans",
+      "fr": "promotion",
+      "en": "promotion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "awanse"
+      },
+      "examples": [
+        {
+          "text": "Dostała awans w zeszłym roku.",
+          "fr": "Elle a eu une promotion l'année dernière.",
+          "en": "She got a promotion last year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.podwyzka",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "podwyżka",
+      "fr": "augmentation de salaire",
+      "en": "raise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "podwyżki"
+      },
+      "examples": [
+        {
+          "text": "Proszę szefa o podwyżkę.",
+          "fr": "Je demande une augmentation au patron.",
+          "en": "I am asking the boss for a raise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.premia",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "premia",
+      "fr": "prime",
+      "en": "bonus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "premie"
+      },
+      "examples": [
+        {
+          "text": "W grudniu dostajemy premię.",
+          "fr": "En décembre, nous touchons une prime.",
+          "en": "In December we get a bonus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.projekt",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "projekt",
+      "fr": "projet",
+      "en": "project",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "projekty"
+      },
+      "examples": [
+        {
+          "text": "Kończymy duży projekt.",
+          "fr": "Nous terminons un grand projet.",
+          "en": "We are finishing a big project."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zespol",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zespół",
+      "fr": "équipe",
+      "en": "team",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zespoły",
+        "gen": "zespołu"
+      },
+      "examples": [
+        {
+          "text": "Nasz zespół jest bardzo dobry.",
+          "fr": "Notre équipe est très bonne.",
+          "en": "Our team is very good."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.kierownik",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "kierownik",
+      "fr": "responsable, directeur (d'un service)",
+      "en": "manager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kierownicy"
+      },
+      "examples": [
+        {
+          "text": "Kierownik jest na spotkaniu.",
+          "fr": "Le responsable est en réunion.",
+          "en": "The manager is in a meeting."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.dyrektor",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "dyrektor",
+      "fr": "directeur",
+      "en": "director",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dyrektorzy"
+      },
+      "examples": [
+        {
+          "text": "Dyrektor wraca jutro.",
+          "fr": "Le directeur revient demain.",
+          "en": "The director returns tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.kucharz",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "kucharz",
+      "fr": "cuisinier",
+      "en": "cook, chef",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kucharze"
+      },
+      "examples": [
+        {
+          "text": "Kucharz gotuje w restauracji.",
+          "fr": "Le cuisinier cuisine au restaurant.",
+          "en": "The cook works in the restaurant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.fryzjer",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "fryzjer",
+      "fr": "coiffeur",
+      "en": "hairdresser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "fryzjerzy"
+      },
+      "examples": [
+        {
+          "text": "Idę do fryzjera.",
+          "fr": "Je vais chez le coiffeur.",
+          "en": "I am going to the hairdresser."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.mechanik",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "mechanik",
+      "fr": "mécanicien",
+      "en": "mechanic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "mechanicy"
+      },
+      "examples": [
+        {
+          "text": "Mechanik naprawia mój samochód.",
+          "fr": "Le mécanicien répare ma voiture.",
+          "en": "The mechanic is repairing my car."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.policjant",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "policjant",
+      "fr": "policier",
+      "en": "police officer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "policjanci"
+      },
+      "examples": [
+        {
+          "text": "Policjant pyta o dokumenty.",
+          "fr": "Le policier demande les papiers.",
+          "en": "The police officer asks for documents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.strazak",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "strażak",
+      "fr": "pompier",
+      "en": "firefighter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "strażacy"
+      },
+      "examples": [
+        {
+          "text": "Strażacy szybko przyjechali.",
+          "fr": "Les pompiers sont vite arrivés.",
+          "en": "The firefighters arrived quickly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.listonosz",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "listonosz",
+      "fr": "facteur",
+      "en": "mail carrier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "listonosze"
+      },
+      "examples": [
+        {
+          "text": "Listonosz przynosi listy rano.",
+          "fr": "Le facteur apporte le courrier le matin.",
+          "en": "The mail carrier brings letters in the morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.rolnik",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "rolnik",
+      "fr": "agriculteur",
+      "en": "farmer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rolnicy"
+      },
+      "examples": [
+        {
+          "text": "Rolnik pracuje na polu.",
+          "fr": "L'agriculteur travaille dans le champ.",
+          "en": "The farmer works in the field."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.kierowca",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "kierowca",
+      "fr": "conducteur, chauffeur",
+      "en": "driver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kierowcy"
+      },
+      "examples": [
+        {
+          "text": "Kierowca autobusu jest uprzejmy.",
+          "fr": "Le conducteur du bus est poli.",
+          "en": "The bus driver is polite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.inzynier",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "inżynier",
+      "fr": "ingénieur",
+      "en": "engineer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "inżynierowie"
+      },
+      "examples": [
+        {
+          "text": "Jej mąż jest inżynierem.",
+          "fr": "Son mari est ingénieur.",
+          "en": "Her husband is an engineer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.prawnik",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "prawnik",
+      "fr": "juriste, avocat (conseil)",
+      "en": "lawyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "prawnicy"
+      },
+      "examples": [
+        {
+          "text": "Prawnik czyta umowę.",
+          "fr": "Le juriste lit le contrat.",
+          "en": "The lawyer is reading the contract."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.programista",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "programista",
+      "fr": "programmeur, développeur",
+      "en": "programmer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "programiści"
+      },
+      "examples": [
+        {
+          "text": "Programista pracuje zdalnie.",
+          "fr": "Le développeur travaille à distance.",
+          "en": "The programmer works remotely."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zatrudniac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zatrudniać",
+      "fr": "embaucher, employer",
+      "en": "to employ, to hire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zatrudniam",
+        "s3": "zatrudnia",
+        "perf": "zatrudnić"
+      },
+      "examples": [
+        {
+          "text": "Firma zatrudnia nowych ludzi.",
+          "fr": "L'entreprise embauche de nouvelles personnes.",
+          "en": "The company is hiring new people."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zwalniac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zwalniać",
+      "fr": "licencier",
+      "en": "to dismiss, to lay off",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zwalniam",
+        "s3": "zwalnia",
+        "perf": "zwolnić"
+      },
+      "examples": [
+        {
+          "text": "Firma zwalnia pracowników.",
+          "fr": "L'entreprise licencie des employés.",
+          "en": "The company is laying off employees."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zarabiac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zarabiać",
+      "fr": "gagner (de l'argent)",
+      "en": "to earn",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zarabiam",
+        "s3": "zarabia",
+        "perf": "zarobić"
+      },
+      "examples": [
+        {
+          "text": "Dobrze zarabiam w tej firmie.",
+          "fr": "Je gagne bien ma vie dans cette entreprise.",
+          "en": "I earn well in this company."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.spozniac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "spóźniać się",
+      "fr": "être en retard",
+      "en": "to be late",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spóźniam się",
+        "s3": "spóźnia się",
+        "perf": "spóźnić się"
+      },
+      "examples": [
+        {
+          "text": "Często spóźniam się do pracy.",
+          "fr": "Je suis souvent en retard au travail.",
+          "en": "I am often late for work."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.umawiac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "umawiać się",
+      "fr": "prendre rendez-vous, se donner rendez-vous",
+      "en": "to arrange to meet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "umawiam się",
+        "s3": "umawia się",
+        "perf": "umówić się"
+      },
+      "examples": [
+        {
+          "text": "Umawiam się z klientem na piątek.",
+          "fr": "Je prends rendez-vous avec le client pour vendredi.",
+          "en": "I am arranging to meet the customer on Friday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zalatwiac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "załatwiać",
+      "fr": "régler, s'occuper de (une affaire)",
+      "en": "to deal with, to sort out",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "załatwiam",
+        "s3": "załatwia",
+        "perf": "załatwić"
+      },
+      "examples": [
+        {
+          "text": "Załatwiam ważną sprawę.",
+          "fr": "Je règle une affaire importante.",
+          "en": "I am dealing with an important matter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.kierowac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "kierować",
+      "fr": "diriger",
+      "en": "to manage, to direct",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kieruję",
+        "s3": "kieruje"
+      },
+      "examples": [
+        {
+          "text": "Ona kieruje małym zespołem.",
+          "fr": "Elle dirige une petite équipe.",
+          "en": "She manages a small team."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.awansowac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "awansować",
+      "fr": "être promu",
+      "en": "to be promoted",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "awansuję",
+        "s3": "awansuje"
+      },
+      "examples": [
+        {
+          "text": "Marek szybko awansował.",
+          "fr": "Marek a vite été promu.",
+          "en": "Marek was promoted quickly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.odpowiedzialny",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "odpowiedzialny",
+      "fr": "responsable",
+      "en": "responsible",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "odpowiedzialna"
+      },
+      "examples": [
+        {
+          "text": "To odpowiedzialna praca.",
+          "fr": "C'est un travail de responsabilité.",
+          "en": "It is a job with a lot of responsibility."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.pracowity",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "pracowity",
+      "fr": "travailleur, bosseur",
+      "en": "hard-working",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "pracowita"
+      },
+      "examples": [
+        {
+          "text": "Ona jest bardzo pracowita.",
+          "fr": "Elle est très travailleuse.",
+          "en": "She is very hard-working."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.doswiadczony",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "doświadczony",
+      "fr": "expérimenté",
+      "en": "experienced",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "doświadczona"
+      },
+      "examples": [
+        {
+          "text": "Ona jest bardzo doświadczona.",
+          "fr": "Elle est très expérimentée.",
+          "en": "She is very experienced."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.bezrobotny",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "bezrobotny",
+      "fr": "au chômage",
+      "en": "unemployed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bezrobotna"
+      },
+      "examples": [
+        {
+          "text": "Mój kuzyn jest bezrobotny.",
+          "fr": "Mon cousin est au chômage.",
+          "en": "My cousin is unemployed."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zawodowo",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zawodowo",
+      "fr": "professionnellement",
+      "en": "professionally",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Zawodowo zajmuję się handlem.",
+          "fr": "Professionnellement, je m'occupe de commerce.",
+          "en": "Professionally, I work in sales."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zdalnie",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zdalnie",
+      "fr": "à distance",
+      "en": "remotely",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Pracuję zdalnie dwa dni w tygodniu.",
+          "fr": "Je travaille à distance deux jours par semaine.",
+          "en": "I work remotely two days a week."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.mam-duzo-pracy",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Mam dużo pracy.",
+      "fr": "J'ai beaucoup de travail.",
+      "en": "I have a lot of work.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, mam dużo pracy.",
+          "fr": "Désolé, j'ai beaucoup de travail.",
+          "en": "Sorry, I have a lot of work."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.pracuje-na-pol-etatu",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Pracuję na pół etatu.",
+      "fr": "Je travaille à mi-temps.",
+      "en": "I work part-time.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pracuję na pół etatu w sklepie.",
+          "fr": "Je travaille à mi-temps dans un magasin.",
+          "en": "I work part-time in a store."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.jestem-na-urlopie",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Jestem na urlopie.",
+      "fr": "Je suis en congé.",
+      "en": "I am on vacation.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przez dwa tygodnie jestem na urlopie.",
+          "fr": "Je suis en congé pendant deux semaines.",
+          "en": "I am on vacation for two weeks."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.rozmowa-kwalifikacyjna",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "rozmowa kwalifikacyjna",
+      "fr": "entretien d'embauche",
+      "en": "job interview",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jutro mam rozmowę kwalifikacyjną.",
+          "fr": "Demain, j'ai un entretien d'embauche.",
+          "en": "Tomorrow I have a job interview."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.szukam-pracy",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Szukam pracy.",
+      "fr": "Je cherche du travail.",
+      "en": "I am looking for a job.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Od miesiąca szukam pracy.",
+          "fr": "Depuis un mois, je cherche du travail.",
+          "en": "I have been looking for a job for a month."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.dobra-robota",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Dobra robota!",
+      "fr": "Bon travail !",
+      "en": "Good job!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dobra robota, kolego!",
+          "fr": "Bon travail, mon ami !",
+          "en": "Good job, my friend!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.zaraz-wracam",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Zaraz wracam.",
+      "fr": "Je reviens tout de suite.",
+      "en": "I'll be right back.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poczekaj, zaraz wracam.",
+          "fr": "Attends, je reviens tout de suite.",
+          "en": "Wait, I'll be right back."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.mam-przerwe-na-lunch",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Mam przerwę na lunch.",
+      "fr": "J'ai la pause déjeuner.",
+      "en": "I am on my lunch break.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mam przerwę na lunch o dwunastej.",
+          "fr": "J'ai la pause déjeuner à midi.",
+          "en": "My lunch break is at twelve."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.zlozyc-podanie",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "złożyć podanie",
+      "fr": "déposer une candidature, faire une demande écrite",
+      "en": "to submit an application",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chcę złożyć podanie o pracę.",
+          "fr": "Je veux déposer une candidature.",
+          "en": "I want to submit a job application."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.nie-mam-czasu",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Nie mam czasu.",
+      "fr": "Je n'ai pas le temps.",
+      "en": "I don't have time.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, teraz nie mam czasu.",
+          "fr": "Désolé, je n'ai pas le temps maintenant.",
+          "en": "Sorry, I don't have time now."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.rozmowa-o-prace",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "rozmowa o pracę",
+      "fr": "entretien d'embauche",
+      "en": "job interview",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mam rozmowę o pracę w czwartek.",
+          "fr": "J'ai un entretien d'embauche jeudi.",
+          "en": "I have a job interview on Thursday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.list-motywacyjny",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "list motywacyjny",
+      "fr": "lettre de motivation",
+      "en": "cover letter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Piszę list motywacyjny.",
+          "fr": "J'écris une lettre de motivation.",
+          "en": "I am writing a cover letter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.wymagania",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "wymagania",
+      "fr": "exigences, conditions requises",
+      "en": "requirements",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Przeczytaj wymagania na stanowisko.",
+          "fr": "Lis les conditions requises pour le poste.",
+          "en": "Read the requirements for the position."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.godziny-pracy",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "godziny pracy",
+      "fr": "horaires de travail",
+      "en": "working hours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Godziny pracy są od ósmej do szesnastej.",
+          "fr": "Les horaires de travail vont de huit à seize heures.",
+          "en": "Working hours are from eight to four."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.dzien-wolny",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "dzień wolny",
+      "fr": "jour de congé",
+      "en": "day off",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Jutro mam dzień wolny.",
+          "fr": "Demain, j'ai un jour de congé.",
+          "en": "Tomorrow I have a day off."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.emeryt",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "emeryt",
+      "fr": "retraité",
+      "en": "pensioner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "emeryci"
+      },
+      "examples": [
+        {
+          "text": "Mój dziadek jest emerytem.",
+          "fr": "Mon grand-père est retraité.",
+          "en": "My grandfather is a pensioner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zaklad-pracy",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zakład pracy",
+      "fr": "lieu de travail, entreprise",
+      "en": "workplace",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Zakład pracy jest niedaleko domu.",
+          "fr": "Mon lieu de travail est près de chez moi.",
+          "en": "The workplace is near my home."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.fabryka",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "fabryka",
+      "fr": "usine",
+      "en": "factory",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "fabryki"
+      },
+      "examples": [
+        {
+          "text": "Pracuję w fabryce mebli.",
+          "fr": "Je travaille dans une usine de meubles.",
+          "en": "I work in a furniture factory."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.magazyn",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "magazyn",
+      "fr": "entrepôt, magasin (stock)",
+      "en": "warehouse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "magazyny"
+      },
+      "examples": [
+        {
+          "text": "Towar jest w magazynie.",
+          "fr": "La marchandise est à l'entrepôt.",
+          "en": "The goods are in the warehouse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.budowa",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "budowa",
+      "fr": "chantier",
+      "en": "construction site",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "budowy"
+      },
+      "examples": [
+        {
+          "text": "Mój wujek pracuje na budowie.",
+          "fr": "Mon oncle travaille sur un chantier.",
+          "en": "My uncle works on a construction site."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.elektryk",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "elektryk",
+      "fr": "électricien",
+      "en": "electrician",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "elektrycy"
+      },
+      "examples": [
+        {
+          "text": "Elektryk naprawia instalację.",
+          "fr": "L'électricien répare l'installation.",
+          "en": "The electrician is repairing the wiring."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.weterynarz",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "weterynarz",
+      "fr": "vétérinaire",
+      "en": "vet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "weterynarze"
+      },
+      "examples": [
+        {
+          "text": "Weterynarz leczy mojego psa.",
+          "fr": "Le vétérinaire soigne mon chien.",
+          "en": "The vet is treating my dog."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.ksiegowy",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "księgowy",
+      "fr": "comptable",
+      "en": "accountant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "księgowi"
+      },
+      "examples": [
+        {
+          "text": "Księgowy sprawdza faktury.",
+          "fr": "Le comptable vérifie les factures.",
+          "en": "The accountant checks the invoices."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.tlumacz-przysiegly",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "tłumacz przysięgły",
+      "fr": "traducteur assermenté",
+      "en": "sworn translator",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Szukam tłumacza przysięgłego.",
+          "fr": "Je cherche un traducteur assermenté.",
+          "en": "I am looking for a sworn translator."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.przechodzic-na-emeryture",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "przechodzić na emeryturę",
+      "fr": "partir à la retraite",
+      "en": "to retire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przechodzę na emeryturę",
+        "s3": "przechodzi na emeryturę",
+        "perf": "przejść na emeryturę"
+      },
+      "examples": [
+        {
+          "text": "Dziadek przechodzi na emeryturę.",
+          "fr": "Grand-père part à la retraite.",
+          "en": "Grandpa is retiring."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zastepowac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zastępować",
+      "fr": "remplacer",
+      "en": "to replace, to stand in for",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zastępuję",
+        "s3": "zastępuje",
+        "perf": "zastąpić"
+      },
+      "examples": [
+        {
+          "text": "Zastępuję koleżankę na urlopie.",
+          "fr": "Je remplace une collègue en congé.",
+          "en": "I am covering for a colleague on leave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.szkolic-sie",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "szkolić się",
+      "fr": "se former",
+      "en": "to train (oneself)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "szkolę się",
+        "s3": "szkoli się",
+        "perf": "przeszkolić się"
+      },
+      "examples": [
+        {
+          "text": "Szkolę się w nowej firmie.",
+          "fr": "Je me forme dans la nouvelle entreprise.",
+          "en": "I am being trained in the new company."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.pracowac-na-zmiany",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "pracować na zmiany",
+      "fr": "travailler en équipes alternées",
+      "en": "to work shifts",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pracuję na zmiany",
+        "s3": "pracuje na zmiany"
+      },
+      "examples": [
+        {
+          "text": "W szpitalu pracuje się na zmiany.",
+          "fr": "À l'hôpital, on travaille par équipes.",
+          "en": "In hospitals people work shifts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.obslugiwac",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "obsługiwać",
+      "fr": "servir (client), faire fonctionner",
+      "en": "to serve, to operate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "obsługuję",
+        "s3": "obsługuje",
+        "perf": "obsłużyć"
+      },
+      "examples": [
+        {
+          "text": "Obsługuję klientów w sklepie.",
+          "fr": "Je sers les clients dans le magasin.",
+          "en": "I serve customers in the store."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.wykwalifikowany",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "wykwalifikowany",
+      "fr": "qualifié",
+      "en": "skilled, qualified",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wykwalifikowana"
+      },
+      "examples": [
+        {
+          "text": "Szukamy wykwalifikowanych pracowników.",
+          "fr": "Nous cherchons des employés qualifiés.",
+          "en": "We are looking for skilled workers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zatrudniony",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zatrudniony",
+      "fr": "employé",
+      "en": "employed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zatrudniona"
+      },
+      "examples": [
+        {
+          "text": "Jestem zatrudniony na umowę o pracę.",
+          "fr": "Je suis salarié sous contrat de travail.",
+          "en": "I am employed under an employment contract."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.tymczasowy",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "tymczasowy",
+      "fr": "temporaire",
+      "en": "temporary",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "tymczasowa"
+      },
+      "examples": [
+        {
+          "text": "To praca tymczasowa.",
+          "fr": "C'est un travail temporaire.",
+          "en": "It is a temporary job."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.dobrze-platny",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "dobrze płatny",
+      "fr": "bien payé",
+      "en": "well-paid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "dobrze płatna"
+      },
+      "examples": [
+        {
+          "text": "Ta praca jest dobrze płatna.",
+          "fr": "Ce travail est bien payé.",
+          "en": "This job is well paid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.na-stale",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "na stałe",
+      "fr": "de façon permanente",
+      "en": "permanently",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Przeprowadzam się tu na stałe.",
+          "fr": "Je m'installe ici définitivement.",
+          "en": "I am moving here permanently."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.od-poniedzialku-do-piatku",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "od poniedziałku do piątku",
+      "fr": "du lundi au vendredi",
+      "en": "from Monday to Friday",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Pracuję od poniedziałku do piątku.",
+          "fr": "Je travaille du lundi au vendredi.",
+          "en": "I work from Monday to Friday."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.kiedy-zaczynasz-prace",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Kiedy zaczynasz pracę?",
+      "fr": "Quand commences-tu le travail ?",
+      "en": "When do you start work?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Kiedy zaczynasz pracę w nowej firmie?",
+          "fr": "Quand commences-tu dans la nouvelle entreprise ?",
+          "en": "When do you start at the new company?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.jestem-na-zwolnieniu",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Jestem na zwolnieniu.",
+      "fr": "Je suis en arrêt maladie.",
+      "en": "I am on sick leave.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Od tygodnia jestem na zwolnieniu.",
+          "fr": "Je suis en arrêt maladie depuis une semaine.",
+          "en": "I have been on sick leave for a week."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.nie-mam-jeszcze-pracy",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Nie mam jeszcze pracy.",
+      "fr": "Je n'ai pas encore de travail.",
+      "en": "I don't have a job yet.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie mam jeszcze pracy, szukam.",
+          "fr": "Je n'ai pas encore de travail, je cherche.",
+          "en": "I don't have a job yet, I'm looking."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.koncze-o-szesnastej",
+      "level": "A2",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Kończę o szesnastej.",
+      "fr": "Je finis à seize heures.",
+      "en": "I finish at four.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "W piątek kończę o szesnastej.",
+          "fr": "Le vendredi, je finis à seize heures.",
+          "en": "On Friday I finish at four."
+        }
+      ]
+    }
+  ]
+}

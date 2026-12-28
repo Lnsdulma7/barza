@@ -1,0 +1,1375 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b2.medycyna",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Médecine et santé",
+      "en": "Medicine and health"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:medycyna"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 52 entrées de niveau B2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.diagnoza",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "diagnoza",
+      "fr": "diagnostic",
+      "en": "diagnosis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "diagnozy",
+        "gen": "diagnozy"
+      },
+      "examples": [
+        {
+          "text": "Diagnoza była dla niej szokiem.",
+          "fr": "Le diagnostic a été un choc pour elle.",
+          "en": "The diagnosis was a shock for her."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.tetno",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "tętno",
+      "fr": "pouls",
+      "en": "pulse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "gen": "tętna"
+      },
+      "examples": [
+        {
+          "text": "Pacjent ma przyspieszone tętno.",
+          "fr": "Le patient a un pouls accéléré.",
+          "en": "The patient has a rapid pulse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.udar",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "udar",
+      "fr": "AVC (accident vasculaire cérébral)",
+      "en": "stroke",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "udary",
+        "gen": "udaru"
+      },
+      "examples": [
+        {
+          "text": "Udar mózgu wymaga szybkiej pomocy.",
+          "fr": "Un AVC nécessite une aide rapide.",
+          "en": "A stroke requires quick help."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.nowotwor",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "nowotwór",
+      "fr": "tumeur, cancer",
+      "en": "tumor, cancer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "nowotwory",
+        "gen": "nowotworu"
+      },
+      "examples": [
+        {
+          "text": "Nowotwór wykryto na wczesnym etapie.",
+          "fr": "La tumeur a été détectée à un stade précoce.",
+          "en": "The tumor was detected at an early stage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.operacja",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "operacja",
+      "fr": "opération",
+      "en": "surgery, operation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "operacje",
+        "gen": "operacji"
+      },
+      "examples": [
+        {
+          "text": "Czeka ją operacja kolana.",
+          "fr": "Une opération du genou l'attend.",
+          "en": "She faces knee surgery."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.rekonwalescencja",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "rekonwalescencja",
+      "fr": "convalescence",
+      "en": "convalescence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "rekonwalescencji"
+      },
+      "examples": [
+        {
+          "text": "Rekonwalescencja potrwa kilka tygodni.",
+          "fr": "La convalescence durera quelques semaines.",
+          "en": "Convalescence will take several weeks."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.lek",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "lek",
+      "fr": "médicament",
+      "en": "medicine, drug",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "leki",
+        "gen": "leku"
+      },
+      "examples": [
+        {
+          "text": "Ten lek wydawany jest na receptę.",
+          "fr": "Ce médicament est délivré sur ordonnance.",
+          "en": "This medicine is available on prescription."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.skutek-uboczny",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "skutek uboczny",
+      "fr": "effet secondaire",
+      "en": "side effect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "skutki uboczne",
+        "gen": "skutku ubocznego"
+      },
+      "examples": [
+        {
+          "text": "Lek może mieć skutki uboczne.",
+          "fr": "Le médicament peut avoir des effets secondaires.",
+          "en": "The drug may have side effects."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.antybiotyk",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "antybiotyk",
+      "fr": "antibiotique",
+      "en": "antibiotic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "antybiotyki",
+        "gen": "antybiotyku"
+      },
+      "examples": [
+        {
+          "text": "Przepisano mi antybiotyk na tydzień.",
+          "fr": "On m'a prescrit un antibiotique pour une semaine.",
+          "en": "I was prescribed an antibiotic for a week."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.specjalista",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "specjalista",
+      "fr": "spécialiste",
+      "en": "specialist",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "specjaliści",
+        "gen": "specjalisty"
+      },
+      "examples": [
+        {
+          "text": "Lekarz skierował mnie do specjalisty.",
+          "fr": "Le médecin m'a adressé à un spécialiste.",
+          "en": "The doctor referred me to a specialist."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.karetka",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "karetka",
+      "fr": "ambulance",
+      "en": "ambulance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "karetki",
+        "gen": "karetki"
+      },
+      "examples": [
+        {
+          "text": "Karetka przyjechała po pięciu minutach.",
+          "fr": "L'ambulance est arrivée au bout de cinq minutes.",
+          "en": "The ambulance arrived after five minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.badanie-krwi",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "badanie krwi",
+      "fr": "analyse de sang",
+      "en": "blood test",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "badania krwi",
+        "gen": "badania krwi"
+      },
+      "examples": [
+        {
+          "text": "Muszę zrobić badanie krwi.",
+          "fr": "Je dois faire une prise de sang.",
+          "en": "I need to have a blood test."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.rentgen",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "rentgen",
+      "fr": "radiographie",
+      "en": "X-ray",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rentgeny",
+        "gen": "rentgena"
+      },
+      "examples": [
+        {
+          "text": "Zrobiono mi rentgen płuc.",
+          "fr": "On m'a fait une radio des poumons.",
+          "en": "I had a chest X-ray."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.profilaktyka",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "profilaktyka",
+      "fr": "prévention",
+      "en": "prevention",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "profilaktyki"
+      },
+      "examples": [
+        {
+          "text": "Profilaktyka jest tańsza niż leczenie.",
+          "fr": "La prévention coûte moins cher que le traitement.",
+          "en": "Prevention is cheaper than treatment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.leczenie",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "leczenie",
+      "fr": "traitement, soins",
+      "en": "treatment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "leczenia",
+        "gen": "leczenia"
+      },
+      "examples": [
+        {
+          "text": "Leczenie trwa już pół roku.",
+          "fr": "Le traitement dure depuis six mois.",
+          "en": "The treatment has been going on for half a year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.kuracja",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "kuracja",
+      "fr": "cure, traitement",
+      "en": "course of treatment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kuracje",
+        "gen": "kuracji"
+      },
+      "examples": [
+        {
+          "text": "Rozpoczął kurację witaminami.",
+          "fr": "Il a commencé une cure de vitamines.",
+          "en": "He started a course of vitamins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zdrowie-psychiczne",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zdrowie psychiczne",
+      "fr": "santé mentale",
+      "en": "mental health",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "gen": "zdrowia psychicznego"
+      },
+      "examples": [
+        {
+          "text": "Dbaj o swoje zdrowie psychiczne.",
+          "fr": "Prends soin de ta santé mentale.",
+          "en": "Take care of your mental health."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.bezsennosc",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "bezsenność",
+      "fr": "insomnie",
+      "en": "insomnia",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "bezsenności"
+      },
+      "examples": [
+        {
+          "text": "Od tygodnia cierpi na bezsenność.",
+          "fr": "Il souffre d'insomnie depuis une semaine.",
+          "en": "He has suffered from insomnia for a week."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.otylosc",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "otyłość",
+      "fr": "obésité",
+      "en": "obesity",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "otyłości"
+      },
+      "examples": [
+        {
+          "text": "Otyłość zwiększa ryzyko chorób serca.",
+          "fr": "L'obésité augmente le risque de maladies cardiaques.",
+          "en": "Obesity increases the risk of heart disease."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zakazac",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zakażać",
+      "fr": "infecter, contaminer",
+      "en": "to infect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zakażam",
+        "s3": "zakaża",
+        "perf": "zakazić"
+      },
+      "examples": [
+        {
+          "text": "Wirus zakaża drogi oddechowe.",
+          "fr": "Le virus infecte les voies respiratoires.",
+          "en": "The virus infects the respiratory tract."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.rehabilitowac",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "rehabilitować",
+      "fr": "rééduquer",
+      "en": "to rehabilitate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rehabilituję",
+        "s3": "rehabilituje",
+        "perf": "zrehabilitować"
+      },
+      "examples": [
+        {
+          "text": "Fizjoterapeuta rehabilituje pacjentów po urazach.",
+          "fr": "Le kinésithérapeute rééduque les patients après des blessures.",
+          "en": "The physiotherapist rehabilitates patients after injuries."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.ambulatoryjny",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "ambulatoryjny",
+      "fr": "ambulatoire",
+      "en": "outpatient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ambulatoryjna"
+      },
+      "examples": [
+        {
+          "text": "To leczenie ambulatoryjne.",
+          "fr": "C'est un traitement ambulatoire.",
+          "en": "This is outpatient treatment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zdrowotny",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zdrowotny",
+      "fr": "de santé",
+      "en": "health (adj.)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zdrowotna"
+      },
+      "examples": [
+        {
+          "text": "Są problemy zdrowotne w rodzinie.",
+          "fr": "Il y a des problèmes de santé dans la famille.",
+          "en": "There are health problems in the family."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.medycyna.stan-zdrowia",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "stan zdrowia",
+      "fr": "état de santé",
+      "en": "state of health",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jego stan zdrowia się poprawił.",
+          "fr": "Son état de santé s'est amélioré.",
+          "en": "His state of health has improved."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.medycyna.pierwsza-pomoc",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "pierwsza pomoc",
+      "fr": "premiers secours",
+      "en": "first aid",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Kursy pierwszej pomocy są bardzo przydatne.",
+          "fr": "Les cours de premiers secours sont très utiles.",
+          "en": "First aid courses are very useful."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.medycyna.na-wlasne-ryzyko",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "na własne ryzyko",
+      "fr": "à ses risques et périls",
+      "en": "at one's own risk",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Robisz to na własne ryzyko.",
+          "fr": "Tu le fais à tes risques et périls.",
+          "en": "You do it at your own risk."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.medycyna.byc-w-dobrych-rekach",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "być w dobrych rękach",
+      "fr": "être entre de bonnes mains",
+      "en": "to be in good hands",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pacjent jest w dobrych rękach.",
+          "fr": "Le patient est entre de bonnes mains.",
+          "en": "The patient is in good hands."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.pogorszenie",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "pogorszenie",
+      "fr": "aggravation, dégradation",
+      "en": "deterioration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "pogorszenia",
+        "gen": "pogorszenia"
+      },
+      "examples": [
+        {
+          "text": "Nastąpiło pogorszenie stanu chorego.",
+          "fr": "L'état du malade s'est aggravé.",
+          "en": "The patient's condition deteriorated."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.oparzenie",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "oparzenie",
+      "fr": "brûlure",
+      "en": "burn",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "oparzenia",
+        "gen": "oparzenia"
+      },
+      "examples": [
+        {
+          "text": "Ma oparzenie na ręce.",
+          "fr": "Il a une brûlure à la main.",
+          "en": "He has a burn on his hand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.przeszczep",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "przeszczep",
+      "fr": "greffe",
+      "en": "transplant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "przeszczepy",
+        "gen": "przeszczepu"
+      },
+      "examples": [
+        {
+          "text": "Czeka na przeszczep nerki.",
+          "fr": "Il attend une greffe de rein.",
+          "en": "He is waiting for a kidney transplant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.krwawienie",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "krwawienie",
+      "fr": "saignement",
+      "en": "bleeding",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "krwawienia",
+        "gen": "krwawienia"
+      },
+      "examples": [
+        {
+          "text": "Krwawienie udało się zatamować.",
+          "fr": "On a réussi à arrêter le saignement.",
+          "en": "The bleeding was stopped."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.odwodnienie",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "odwodnienie",
+      "fr": "déshydratation",
+      "en": "dehydration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "gen": "odwodnienia"
+      },
+      "examples": [
+        {
+          "text": "Upał może wywołać odwodnienie.",
+          "fr": "La chaleur peut provoquer une déshydratation.",
+          "en": "Heat can cause dehydration."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.kondycja",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "kondycja",
+      "fr": "forme physique",
+      "en": "fitness, condition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "kondycji"
+      },
+      "examples": [
+        {
+          "text": "Ćwiczę, żeby poprawić kondycję.",
+          "fr": "Je m'entraîne pour améliorer ma forme.",
+          "en": "I exercise to improve my fitness."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.nietolerancja",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "nietolerancja",
+      "fr": "intolérance",
+      "en": "intolerance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "nietolerancje",
+        "gen": "nietolerancji"
+      },
+      "examples": [
+        {
+          "text": "Ma nietolerancję laktozy.",
+          "fr": "Il a une intolérance au lactose.",
+          "en": "He has lactose intolerance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zaszczepic",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zaszczepić",
+      "fr": "vacciner",
+      "en": "to vaccinate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zaszczepię",
+        "s3": "zaszczepi"
+      },
+      "examples": [
+        {
+          "text": "Zaszczepiłam dziecko przeciw grypie.",
+          "fr": "J'ai fait vacciner mon enfant contre la grippe.",
+          "en": "I had my child vaccinated against flu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zlamac",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "złamać",
+      "fr": "casser, fracturer",
+      "en": "to break",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "złamię",
+        "s3": "złamie"
+      },
+      "examples": [
+        {
+          "text": "Złamał rękę podczas upadku.",
+          "fr": "Il s'est cassé le bras en tombant.",
+          "en": "He broke his arm in a fall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zagoic-sie",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zagoić się",
+      "fr": "cicatriser",
+      "en": "to heal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zagoję się",
+        "s3": "zagoi się"
+      },
+      "examples": [
+        {
+          "text": "Rana szybko się zagoiła.",
+          "fr": "La plaie a vite cicatrisé.",
+          "en": "The wound healed quickly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.ulzyc",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "ulżyć",
+      "fr": "soulager",
+      "en": "to relieve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ulżę",
+        "s3": "ulży"
+      },
+      "examples": [
+        {
+          "text": "Ten lek ulży w bólu.",
+          "fr": "Ce médicament soulagera la douleur.",
+          "en": "This medicine will relieve the pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zaslabnac",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zasłabnąć",
+      "fr": "avoir un malaise",
+      "en": "to feel faint",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zasłabnę",
+        "s3": "zasłabnie"
+      },
+      "examples": [
+        {
+          "text": "Na dworcu zasłabła starsza kobieta.",
+          "fr": "Une femme âgée a eu un malaise à la gare.",
+          "en": "An elderly woman felt faint at the station."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.smiertelny",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "śmiertelny",
+      "fr": "mortel",
+      "en": "fatal, deadly",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "śmiertelna"
+      },
+      "examples": [
+        {
+          "text": "To śmiertelna choroba.",
+          "fr": "C'est une maladie mortelle.",
+          "en": "It is a deadly disease."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.bolesny",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "bolesny",
+      "fr": "douloureux",
+      "en": "painful",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bolesna"
+      },
+      "examples": [
+        {
+          "text": "Zabieg jest dość bolesny.",
+          "fr": "L'intervention est assez douloureuse.",
+          "en": "The procedure is quite painful."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.medycyna.byc-przy-zdrowych-zmyslach",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "być przy zdrowych zmysłach",
+      "fr": "être sain d'esprit",
+      "en": "to be of sound mind",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Nie był przy zdrowych zmysłach.",
+          "fr": "Il n'avait pas toute sa raison.",
+          "en": "He was not of sound mind."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.medycyna.tryb-zycia",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "tryb życia",
+      "fr": "mode de vie",
+      "en": "lifestyle",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zmienił swój tryb życia.",
+          "fr": "Il a changé son mode de vie.",
+          "en": "He changed his lifestyle."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.medycyna.dla-wlasnego-dobra",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "dla własnego dobra",
+      "fr": "pour ton propre bien",
+      "en": "for one's own good",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zrób to dla własnego dobra.",
+          "fr": "Fais-le pour ton propre bien.",
+          "en": "Do it for your own good."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zabieg-operacyjny",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zabieg operacyjny",
+      "fr": "intervention chirurgicale",
+      "en": "surgical procedure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "zabiegu operacyjnego"
+      },
+      "examples": [
+        {
+          "text": "Zabieg operacyjny trwał trzy godziny.",
+          "fr": "L'intervention chirurgicale a duré trois heures.",
+          "en": "The surgical procedure lasted three hours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.badanie-kontrolne",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "badanie kontrolne",
+      "fr": "examen de contrôle",
+      "en": "check-up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "badania kontrolne",
+        "gen": "badania kontrolnego"
+      },
+      "examples": [
+        {
+          "text": "Mam badanie kontrolne w piątek.",
+          "fr": "J'ai un examen de contrôle vendredi.",
+          "en": "I have a check-up on Friday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.wizyta-kontrolna",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "wizyta kontrolna",
+      "fr": "visite de contrôle",
+      "en": "follow-up visit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wizyty kontrolne",
+        "gen": "wizyty kontrolnej"
+      },
+      "examples": [
+        {
+          "text": "Umówiłem się na wizytę kontrolną.",
+          "fr": "J'ai pris rendez-vous pour une visite de contrôle.",
+          "en": "I booked a follow-up visit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.pobrac-krew",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "pobrać krew",
+      "fr": "prélever du sang",
+      "en": "to take blood",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pobiorę krew",
+        "s3": "pobierze krew"
+      },
+      "examples": [
+        {
+          "text": "Pielęgniarka pobrała mi krew.",
+          "fr": "L'infirmière m'a prélevé du sang.",
+          "en": "The nurse took my blood."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zdiagnozowac",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zdiagnozować",
+      "fr": "diagnostiquer",
+      "en": "to diagnose",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zdiagnozuję",
+        "s3": "zdiagnozuje"
+      },
+      "examples": [
+        {
+          "text": "Lekarz szybko zdiagnozował u niej anemię.",
+          "fr": "Le médecin a rapidement diagnostiqué une anémie chez elle.",
+          "en": "The doctor quickly diagnosed anemia in her."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.zbic-goraczke",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "zbić gorączkę",
+      "fr": "faire baisser la fièvre",
+      "en": "to bring down a fever",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zbiję gorączkę",
+        "s3": "zbije gorączkę"
+      },
+      "examples": [
+        {
+          "text": "Dałem dziecku syrop, żeby zbić gorączkę.",
+          "fr": "J'ai donné du sirop à l'enfant pour faire baisser la fièvre.",
+          "en": "I gave the child syrup to bring down the fever."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.alergiczny",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "alergiczny",
+      "fr": "allergique (relatif à l'allergie)",
+      "en": "allergic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "alergiczna"
+      },
+      "examples": [
+        {
+          "text": "Ma silną reakcję alergiczną.",
+          "fr": "Il a une forte réaction allergique.",
+          "en": "He has a strong allergic reaction."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.medycyna.przeciwbolowy",
+      "level": "B2",
+      "tags": [
+        "theme:medycyna"
+      ],
+      "text": "przeciwbólowy",
+      "fr": "antidouleur",
+      "en": "pain-relieving, analgesic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "przeciwbólowa"
+      },
+      "examples": [
+        {
+          "text": "Wziąłem tabletkę przeciwbólową.",
+          "fr": "J'ai pris un comprimé antidouleur.",
+          "en": "I took a painkiller tablet."
+        }
+      ]
+    }
+  ]
+}

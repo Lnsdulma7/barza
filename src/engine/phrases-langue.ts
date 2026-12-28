@@ -99,7 +99,19 @@ const IT: Record<PhraseId, string> = {
   feteCatre: 'Per: {nom}', feteAcasa: 'A casa', fetePrietenii: 'I tuoi amici ti augurano:',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, fr: FR }
+const PL: Record<PhraseId, string> = {
+  salutMatin: 'Dzień dobry', salutJour: 'Dzień dobry', salutSoir: 'Dobry wieczór',
+  bulleConjugaison: 'Dobrze! Czasowniki?', bulleGrammaire: 'Brawo! Gramatyka?', bulleQuiz: 'Szybki quiz?', bulleFini: 'To wszystko na dziś!',
+  bulleFlamme: 'Płomyk śpi.', bulleRetour: 'Miło cię znów widzieć!', bulleEncore: 'No dalej, jeszcze trochę!', bulleDebut: 'Zaczynamy!',
+  defiEssais: 'No dalej, zbierzmy wszystkie!',
+  reviseDebut: 'Powtarzamy!', reviseLecon: 'I jeszcze lekcja!', reviseVerbes: 'Teraz czasowniki!', reviseFin: 'Bardzo dobrze!',
+  bravo: 'Brawo, {nom}!', bine: 'Dobrze, {nom}!', nimicAzi: 'Dziś nic',
+  saisonPrintemps: 'Przyszła wiosna!', saisonEte: 'Lato w pełni!', saisonAutomne: 'Przyszła jesień.', saisonHiver: 'Zima puka do drzwi.',
+  feteDouble: 'Podwójne święto!', feteAttend: 'Dostałeś kartkę!', feteSalutari: 'Pozdrowienia z Polski!', fetePoste: 'WARSZAWA',
+  feteCatre: 'Do: {nom}', feteAcasa: 'W domu', fetePrietenii: 'Twoi przyjaciele życzą ci:',
+}
+
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, fr: FR }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {

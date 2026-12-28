@@ -1,0 +1,1521 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a2.zakupy",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Achats et vêtements",
+      "en": "Shopping and clothes"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:zakupy"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 61 entrées de niveau A2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.centrum-handlowe",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "centrum handlowe",
+      "fr": "centre commercial",
+      "en": "shopping center",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "W sobotę idziemy do centrum handlowego.",
+          "fr": "Samedi, nous allons au centre commercial.",
+          "en": "On Saturday we are going to the shopping center."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.koszyk",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "koszyk",
+      "fr": "panier",
+      "en": "basket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "koszyki"
+      },
+      "examples": [
+        {
+          "text": "Wezmę koszyk.",
+          "fr": "Je vais prendre un panier.",
+          "en": "I will take a basket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.wozek",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "wózek",
+      "fr": "chariot",
+      "en": "shopping cart",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wózki"
+      },
+      "examples": [
+        {
+          "text": "Wózek stoi przy wejściu.",
+          "fr": "Le chariot est près de l'entrée.",
+          "en": "The shopping carts are by the entrance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.portfel",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "portfel",
+      "fr": "portefeuille",
+      "en": "wallet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "portfele"
+      },
+      "examples": [
+        {
+          "text": "Zgubiłem portfel.",
+          "fr": "J'ai perdu mon portefeuille.",
+          "en": "I lost my wallet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.karta-platnicza",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "karta płatnicza",
+      "fr": "carte de paiement",
+      "en": "payment card",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Czy mogę zapłacić kartą płatniczą?",
+          "fr": "Puis-je payer par carte ?",
+          "en": "Can I pay by card?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.przymierzalnia",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "przymierzalnia",
+      "fr": "cabine d'essayage",
+      "en": "fitting room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przymierzalnie"
+      },
+      "examples": [
+        {
+          "text": "Przymierzalnia jest z tyłu.",
+          "fr": "La cabine d'essayage est au fond.",
+          "en": "The fitting room is at the back."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.bluzka",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "bluzka",
+      "fr": "chemisier, blouse",
+      "en": "blouse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "bluzki"
+      },
+      "examples": [
+        {
+          "text": "Ta bluzka jest za mała.",
+          "fr": "Ce chemisier est trop petit.",
+          "en": "This blouse is too small."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.skarpetki",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "skarpetki",
+      "fr": "chaussettes",
+      "en": "socks",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Potrzebuję ciepłych skarpetek.",
+          "fr": "J'ai besoin de chaussettes chaudes.",
+          "en": "I need warm socks."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.buty",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "buty",
+      "fr": "chaussures",
+      "en": "shoes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Te buty są wygodne.",
+          "fr": "Ces chaussures sont confortables.",
+          "en": "These shoes are comfortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.reklamacja",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "reklamacja",
+      "fr": "réclamation (produit défectueux)",
+      "en": "complaint, claim",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "reklamacje"
+      },
+      "examples": [
+        {
+          "text": "Składam reklamację na te buty.",
+          "fr": "Je dépose une réclamation pour ces chaussures.",
+          "en": "I am making a complaint about these shoes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.gwarancja",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "gwarancja",
+      "fr": "garantie",
+      "en": "warranty, guarantee",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "gwarancje"
+      },
+      "examples": [
+        {
+          "text": "Telefon ma dwuletnią gwarancję.",
+          "fr": "Le téléphone a une garantie de deux ans.",
+          "en": "The phone has a two-year warranty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.opakowanie",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "opakowanie",
+      "fr": "emballage, paquet",
+      "en": "packaging",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "opakowania"
+      },
+      "examples": [
+        {
+          "text": "Poproszę większe opakowanie.",
+          "fr": "Je voudrais le paquet plus grand.",
+          "en": "I would like the bigger pack."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.oddawac",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "oddawać",
+      "fr": "rendre, rapporter",
+      "en": "to return, to give back",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "oddaję",
+        "s3": "oddaje",
+        "perf": "oddać"
+      },
+      "examples": [
+        {
+          "text": "Oddaję bluzkę do sklepu.",
+          "fr": "Je rapporte le chemisier au magasin.",
+          "en": "I am taking the blouse back to the store."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.modny",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "modny",
+      "fr": "à la mode",
+      "en": "fashionable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "modna"
+      },
+      "examples": [
+        {
+          "text": "To bardzo modna kurtka.",
+          "fr": "C'est une veste très à la mode.",
+          "en": "It is a very fashionable jacket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.ciasny",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "ciasny",
+      "fr": "serré, étroit",
+      "en": "tight, narrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ciasna"
+      },
+      "examples": [
+        {
+          "text": "Ta spódnica jest zbyt ciasna.",
+          "fr": "Cette jupe est trop serrée.",
+          "en": "This skirt is too tight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.luzny",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "luźny",
+      "fr": "ample, lâche",
+      "en": "loose",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "luźna"
+      },
+      "examples": [
+        {
+          "text": "Ten sweter jest luźny.",
+          "fr": "Ce pull est ample.",
+          "en": "This sweater is loose."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.jednorazowy",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "jednorazowy",
+      "fr": "jetable",
+      "en": "disposable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "jednorazowa"
+      },
+      "examples": [
+        {
+          "text": "Ta torba jest jednorazowa.",
+          "fr": "Ce sac est jetable.",
+          "en": "This bag is disposable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.w-sam-raz",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "w sam raz",
+      "fr": "juste ce qu'il faut",
+      "en": "just right",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ten rozmiar jest w sam raz.",
+          "fr": "Cette taille est juste ce qu'il faut.",
+          "en": "This size is just right."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.za-darmo",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "za darmo",
+      "fr": "gratuitement",
+      "en": "for free",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ten bilet dostałem za darmo.",
+          "fr": "J'ai eu ce billet gratuitement.",
+          "en": "I got this ticket for free."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.w-czym-moge-pomoc",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "W czym mogę pomóc?",
+      "fr": "En quoi puis-je vous aider ?",
+      "en": "How can I help you?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dzień dobry, w czym mogę pomóc?",
+          "fr": "Bonjour, en quoi puis-je vous aider ?",
+          "en": "Good morning, how can I help you?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.tylko-sie-rozgladam",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Tylko się rozglądam.",
+      "fr": "Je regarde seulement.",
+      "en": "I'm just looking.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziękuję, tylko się rozglądam.",
+          "fr": "Merci, je regarde seulement.",
+          "en": "Thank you, I'm just looking."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.czy-jest-wiekszy-rozmiar",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Czy jest większy rozmiar?",
+      "fr": "Avez-vous une taille plus grande ?",
+      "en": "Is there a bigger size?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Czy jest większy rozmiar tej koszuli?",
+          "fr": "Avez-vous une taille plus grande de cette chemise ?",
+          "en": "Is there a bigger size of this shirt?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.biore-to",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Biorę to.",
+      "fr": "Je le prends.",
+      "en": "I'll take it.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ładna sukienka, biorę ją.",
+          "fr": "Jolie robe, je la prends.",
+          "en": "Nice dress, I'll take it."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.to-za-drogo",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "To za drogo.",
+      "fr": "C'est trop cher.",
+      "en": "That's too expensive.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To za drogo jak na taką torbę.",
+          "fr": "C'est trop cher pour un tel sac.",
+          "en": "That's too expensive for such a bag."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.nie-stac-mnie-na-to",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Nie stać mnie na to.",
+      "fr": "Je n'ai pas les moyens.",
+      "en": "I can't afford it.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie stać mnie na nowy samochód.",
+          "fr": "Je n'ai pas les moyens d'acheter une voiture neuve.",
+          "en": "I can't afford a new car."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.reszte-zatrzymaj",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Resztę zatrzymaj.",
+      "fr": "Garde la monnaie.",
+      "en": "Keep the change.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Dziękuję, resztę zatrzymaj.",
+          "fr": "Merci, garde la monnaie.",
+          "en": "Thanks, keep the change."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.sklep-spozywczy",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "sklep spożywczy",
+      "fr": "magasin d'alimentation",
+      "en": "grocery store",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Sklep spożywczy jest za rogiem.",
+          "fr": "L'épicerie est au coin de la rue.",
+          "en": "The grocery store is around the corner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.lista-zakupow",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "lista zakupów",
+      "fr": "liste de courses",
+      "en": "shopping list",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Mam listę zakupów.",
+          "fr": "J'ai une liste de courses.",
+          "en": "I have a shopping list."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.kolejka-do-kasy",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "kolejka do kasy",
+      "fr": "file à la caisse",
+      "en": "checkout line",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Kolejka do kasy jest bardzo długa.",
+          "fr": "La file à la caisse est très longue.",
+          "en": "The checkout line is very long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.sklep-odziezowy",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "sklep odzieżowy",
+      "fr": "magasin de vêtements",
+      "en": "clothing store",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Sklep odzieżowy jest na pierwszym piętrze.",
+          "fr": "Le magasin de vêtements est au premier étage.",
+          "en": "The clothing store is on the second floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.ksiegarnia",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "księgarnia",
+      "fr": "librairie",
+      "en": "bookstore",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "księgarnie"
+      },
+      "examples": [
+        {
+          "text": "W księgarni kupuję podręczniki.",
+          "fr": "À la librairie, j'achète des manuels.",
+          "en": "At the bookstore I buy textbooks."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.kwiaciarnia",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "kwiaciarnia",
+      "fr": "fleuriste",
+      "en": "florist's",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kwiaciarnie"
+      },
+      "examples": [
+        {
+          "text": "W kwiaciarni kupiłem róże.",
+          "fr": "Chez le fleuriste, j'ai acheté des roses.",
+          "en": "I bought roses at the florist's."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.drogeria",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "drogeria",
+      "fr": "droguerie, parfumerie (cosmétiques)",
+      "en": "drugstore (cosmetics)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "drogerie"
+      },
+      "examples": [
+        {
+          "text": "W drogerii kupuję mydło i szampon.",
+          "fr": "À la droguerie, j'achète du savon et du shampoing.",
+          "en": "At the drugstore I buy soap and shampoo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.szampon",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "szampon",
+      "fr": "shampoing",
+      "en": "shampoo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "szampony"
+      },
+      "examples": [
+        {
+          "text": "Skończył mi się szampon.",
+          "fr": "Je n'ai plus de shampoing.",
+          "en": "I have run out of shampoo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.pasta-do-zebow",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "pasta do zębów",
+      "fr": "dentifrice",
+      "en": "toothpaste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Pasta do zębów jest na półce.",
+          "fr": "Le dentifrice est sur l'étagère.",
+          "en": "The toothpaste is on the shelf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.guzik",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "guzik",
+      "fr": "bouton",
+      "en": "button",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "guziki"
+      },
+      "examples": [
+        {
+          "text": "Odpadł mi guzik od koszuli.",
+          "fr": "Un bouton de ma chemise est tombé.",
+          "en": "A button fell off my shirt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.kieszen",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "kieszeń",
+      "fr": "poche",
+      "en": "pocket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kieszenie"
+      },
+      "examples": [
+        {
+          "text": "Klucze mam w kieszeni.",
+          "fr": "J'ai les clés dans ma poche.",
+          "en": "I have the keys in my pocket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.rekaw",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "rękaw",
+      "fr": "manche",
+      "en": "sleeve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rękawy"
+      },
+      "examples": [
+        {
+          "text": "Rękawy są za krótkie.",
+          "fr": "Les manches sont trop courtes.",
+          "en": "The sleeves are too short."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.obcas",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "obcas",
+      "fr": "talon",
+      "en": "heel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "obcasy"
+      },
+      "examples": [
+        {
+          "text": "Lubię buty na wysokim obcasie.",
+          "fr": "J'aime les chaussures à talons hauts.",
+          "en": "I like high-heeled shoes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.sandaly",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "sandały",
+      "fr": "sandales",
+      "en": "sandals",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Latem noszę sandały.",
+          "fr": "L'été, je porte des sandales.",
+          "en": "In summer I wear sandals."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.kapcie",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "kapcie",
+      "fr": "pantoufles",
+      "en": "slippers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Załóż kapcie, w domu jest zimno.",
+          "fr": "Mets des pantoufles, il fait froid dans la maison.",
+          "en": "Put on slippers, it is cold in the house."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.dodatek",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "dodatek",
+      "fr": "accessoire, supplément",
+      "en": "accessory, extra",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dodatki"
+      },
+      "examples": [
+        {
+          "text": "Ten dodatek pasuje do sukienki.",
+          "fr": "Cet accessoire va avec la robe.",
+          "en": "This accessory goes with the dress."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.bizuteria",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "biżuteria",
+      "fr": "bijoux",
+      "en": "jewelry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Babcia ma piękną biżuterię.",
+          "fr": "Grand-mère a de beaux bijoux.",
+          "en": "Grandma has beautiful jewelry."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.zabawka",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zabawka",
+      "fr": "jouet",
+      "en": "toy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "zabawki"
+      },
+      "examples": [
+        {
+          "text": "Kupiłem synowi zabawkę.",
+          "fr": "J'ai acheté un jouet à mon fils.",
+          "en": "I bought my son a toy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.kosmetyki",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "kosmetyki",
+      "fr": "cosmétiques",
+      "en": "cosmetics",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Dostała kosmetyki na urodziny.",
+          "fr": "Elle a reçu des cosmétiques pour son anniversaire.",
+          "en": "She got cosmetics for her birthday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.znizka",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zniżka",
+      "fr": "réduction",
+      "en": "discount",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "zniżki"
+      },
+      "examples": [
+        {
+          "text": "Studenci mają zniżkę.",
+          "fr": "Les étudiants ont une réduction.",
+          "en": "Students get a discount."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.karta-stalego-klienta",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "karta stałego klienta",
+      "fr": "carte de fidélité",
+      "en": "loyalty card",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Czy ma pan kartę stałego klienta?",
+          "fr": "Avez-vous une carte de fidélité ?",
+          "en": "Do you have a loyalty card?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.rozbierac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "rozbierać się",
+      "fr": "se déshabiller",
+      "en": "to get undressed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rozbieram się",
+        "s3": "rozbiera się",
+        "perf": "rozebrać się"
+      },
+      "examples": [
+        {
+          "text": "Rozbieram się w przymierzalni.",
+          "fr": "Je me déshabille dans la cabine d'essayage.",
+          "en": "I get undressed in the fitting room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.zwracac",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "zwracać",
+      "fr": "rendre, rembourser",
+      "en": "to return, to give back",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zwracam",
+        "s3": "zwraca",
+        "perf": "zwrócić"
+      },
+      "examples": [
+        {
+          "text": "Zwracam spodnie do sklepu.",
+          "fr": "Je rends le pantalon au magasin.",
+          "en": "I am returning the pants to the store."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.porownywac",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "porównywać",
+      "fr": "comparer",
+      "en": "to compare",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "porównuję",
+        "s3": "porównuje",
+        "perf": "porównać"
+      },
+      "examples": [
+        {
+          "text": "Porównuję ceny w kilku sklepach.",
+          "fr": "Je compare les prix dans plusieurs magasins.",
+          "en": "I am comparing prices in several stores."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.robic-zakupy",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "robić zakupy",
+      "fr": "faire les courses",
+      "en": "to do the shopping",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "robię zakupy",
+        "s3": "robi zakupy"
+      },
+      "examples": [
+        {
+          "text": "W sobotę robię zakupy.",
+          "fr": "Le samedi, je fais les courses.",
+          "en": "On Saturday I do the shopping."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.kolorowy",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "kolorowy",
+      "fr": "coloré",
+      "en": "colorful",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "kolorowa"
+      },
+      "examples": [
+        {
+          "text": "Ta torba jest kolorowa.",
+          "fr": "Ce sac est coloré.",
+          "en": "This bag is colorful."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.wzorzysty",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "wzorzysty",
+      "fr": "à motifs",
+      "en": "patterned",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wzorzysta"
+      },
+      "examples": [
+        {
+          "text": "Ta koszula jest wzorzysta.",
+          "fr": "Cette chemise est à motifs.",
+          "en": "This shirt is patterned."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.jednokolorowy",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "jednokolorowy",
+      "fr": "uni",
+      "en": "plain, solid-color",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "jednokolorowa"
+      },
+      "examples": [
+        {
+          "text": "Ten sweter jest jednokolorowy.",
+          "fr": "Ce pull est uni.",
+          "en": "This sweater is a solid color."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.skorzany",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "skórzany",
+      "fr": "en cuir",
+      "en": "leather",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "skórzana"
+      },
+      "examples": [
+        {
+          "text": "Ta kurtka jest skórzana.",
+          "fr": "Cette veste est en cuir.",
+          "en": "This jacket is leather."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.bawelniany",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "bawełniany",
+      "fr": "en coton",
+      "en": "cotton",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bawełniana"
+      },
+      "examples": [
+        {
+          "text": "Ta koszula jest bawełniana.",
+          "fr": "Cette chemise est en coton.",
+          "en": "This shirt is made of cotton."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.welniany",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "wełniany",
+      "fr": "en laine",
+      "en": "woolen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wełniana"
+      },
+      "examples": [
+        {
+          "text": "Mam wełniany szalik.",
+          "fr": "J'ai une écharpe en laine.",
+          "en": "I have a woolen scarf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zakupy.tanio",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "tanio",
+      "fr": "à bas prix",
+      "en": "cheaply",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Kupiłem to tanio.",
+          "fr": "J'ai acheté cela pas cher.",
+          "en": "I bought it cheaply."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.czy-to-jest-przecenione",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Czy to jest przecenione?",
+      "fr": "Est-ce soldé ?",
+      "en": "Is this on sale?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Czy ta kurtka jest przeceniona?",
+          "fr": "Cette veste est-elle soldée ?",
+          "en": "Is this jacket on sale?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.moge-prosic-o-zwrot",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Mogę prosić o zwrot?",
+      "fr": "Puis-je demander un remboursement ?",
+      "en": "May I ask for a refund?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mogę prosić o zwrot pieniędzy?",
+          "fr": "Puis-je demander un remboursement ?",
+          "en": "May I ask for a refund?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zakupy.czy-to-ostatnia-sztuka",
+      "level": "A2",
+      "tags": [
+        "theme:zakupy"
+      ],
+      "text": "Czy to ostatnia sztuka?",
+      "fr": "Est-ce le dernier exemplaire ?",
+      "en": "Is this the last one?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Czy to ostatnia sztuka w moim rozmiarze?",
+          "fr": "Est-ce le dernier exemplaire dans ma taille ?",
+          "en": "Is this the last one in my size?"
+        }
+      ]
+    }
+  ]
+}

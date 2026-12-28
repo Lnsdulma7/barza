@@ -1,0 +1,1558 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a1.famille",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Famille et personnes",
+      "en": "Family and people"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:famille"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 59 entrées de niveau A1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.rodzina",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "rodzina",
+      "fr": "famille",
+      "en": "family",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "rodziny"
+      },
+      "examples": [
+        {
+          "text": "Moja rodzina jest duża.",
+          "fr": "Ma famille est grande.",
+          "en": "My family is big."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.matka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "matka",
+      "fr": "mère",
+      "en": "mother",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "matki"
+      },
+      "examples": [
+        {
+          "text": "Moja matka jest lekarką.",
+          "fr": "Ma mère est médecin.",
+          "en": "My mother is a doctor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.mama",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "mama",
+      "fr": "maman",
+      "en": "mom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "mamy"
+      },
+      "examples": [
+        {
+          "text": "Mama gotuje obiad.",
+          "fr": "Maman prépare le déjeuner.",
+          "en": "Mum is cooking lunch."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.ojciec",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "ojciec",
+      "fr": "père",
+      "en": "father",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ojcowie",
+        "gen": "ojca"
+      },
+      "examples": [
+        {
+          "text": "Mój ojciec pracuje w fabryce.",
+          "fr": "Mon père travaille dans une usine.",
+          "en": "My father works in a factory."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.tata",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "tata",
+      "fr": "papa",
+      "en": "dad",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "tatowie",
+        "gen": "taty"
+      },
+      "examples": [
+        {
+          "text": "Tata wraca z pracy o szóstej.",
+          "fr": "Papa rentre du travail à six heures.",
+          "en": "Dad comes home from work at six."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.rodzice",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "rodzice",
+      "fr": "parents",
+      "en": "parents",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rodzice"
+      },
+      "examples": [
+        {
+          "text": "Moi rodzice mieszkają w Poznaniu.",
+          "fr": "Mes parents habitent à Poznań.",
+          "en": "My parents live in Poznań."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.syn",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "syn",
+      "fr": "fils",
+      "en": "son",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "synowie",
+        "gen": "syna"
+      },
+      "examples": [
+        {
+          "text": "Mój syn ma pięć lat.",
+          "fr": "Mon fils a cinq ans.",
+          "en": "My son is five years old."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.corka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "córka",
+      "fr": "fille (par rapport aux parents)",
+      "en": "daughter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "córki"
+      },
+      "examples": [
+        {
+          "text": "Moja córka chodzi do szkoły.",
+          "fr": "Ma fille va à l'école.",
+          "en": "My daughter goes to school."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.dziecko",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "dziecko",
+      "fr": "enfant",
+      "en": "child",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "dzieci",
+        "gen": "dziecka"
+      },
+      "examples": [
+        {
+          "text": "To dziecko jest bardzo grzeczne.",
+          "fr": "Cet enfant est très sage.",
+          "en": "This child is very well-behaved."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.brat",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "brat",
+      "fr": "frère",
+      "en": "brother",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "bracia",
+        "gen": "brata"
+      },
+      "examples": [
+        {
+          "text": "Mam jednego brata.",
+          "fr": "J'ai un frère.",
+          "en": "I have one brother."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.siostra",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "siostra",
+      "fr": "sœur",
+      "en": "sister",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "siostry"
+      },
+      "examples": [
+        {
+          "text": "Moja siostra studiuje w Warszawie.",
+          "fr": "Ma sœur fait ses études à Varsovie.",
+          "en": "My sister studies in Warsaw."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.dziadek",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "dziadek",
+      "fr": "grand-père",
+      "en": "grandfather",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dziadkowie",
+        "gen": "dziadka"
+      },
+      "examples": [
+        {
+          "text": "Mój dziadek lubi wędkować.",
+          "fr": "Mon grand-père aime pêcher.",
+          "en": "My grandfather likes fishing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.babcia",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "babcia",
+      "fr": "grand-mère",
+      "en": "grandmother",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "babcie"
+      },
+      "examples": [
+        {
+          "text": "Babcia mieszka na wsi.",
+          "fr": "Grand-mère habite à la campagne.",
+          "en": "Grandma lives in the countryside."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.wnuk",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "wnuk",
+      "fr": "petit-fils",
+      "en": "grandson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wnuki",
+        "gen": "wnuka"
+      },
+      "examples": [
+        {
+          "text": "Dziadek kocha swojego wnuka.",
+          "fr": "Le grand-père aime son petit-fils.",
+          "en": "Grandfather loves his grandson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.wnuczka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "wnuczka",
+      "fr": "petite-fille",
+      "en": "granddaughter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wnuczki"
+      },
+      "examples": [
+        {
+          "text": "Babcia ma jedną wnuczkę.",
+          "fr": "Grand-mère a une petite-fille.",
+          "en": "Grandma has one granddaughter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.wujek",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "wujek",
+      "fr": "oncle",
+      "en": "uncle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wujkowie",
+        "gen": "wujka"
+      },
+      "examples": [
+        {
+          "text": "Wujek mieszka za granicą.",
+          "fr": "Mon oncle vit à l'étranger.",
+          "en": "My uncle lives abroad."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.ciocia",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "ciocia",
+      "fr": "tante",
+      "en": "aunt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ciocie"
+      },
+      "examples": [
+        {
+          "text": "Ciocia przyjeżdża w sobotę.",
+          "fr": "Ma tante vient samedi.",
+          "en": "My aunt is coming on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.kuzyn",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "kuzyn",
+      "fr": "cousin",
+      "en": "male cousin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kuzyni",
+        "gen": "kuzyna"
+      },
+      "examples": [
+        {
+          "text": "Mój kuzyn gra w piłkę.",
+          "fr": "Mon cousin joue au football.",
+          "en": "My cousin plays soccer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.kuzynka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "kuzynka",
+      "fr": "cousine",
+      "en": "female cousin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kuzynki"
+      },
+      "examples": [
+        {
+          "text": "Moja kuzynka ma na imię Ewa.",
+          "fr": "Ma cousine s'appelle Ewa.",
+          "en": "My cousin is called Ewa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.zona",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "żona",
+      "fr": "épouse, femme",
+      "en": "wife",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "żony"
+      },
+      "examples": [
+        {
+          "text": "Moja żona lubi podróże.",
+          "fr": "Ma femme aime les voyages.",
+          "en": "My wife likes traveling."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.malzenstwo",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "małżeństwo",
+      "fr": "couple marié, mariage",
+      "en": "married couple, marriage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "małżeństwa"
+      },
+      "examples": [
+        {
+          "text": "To młode małżeństwo.",
+          "fr": "C'est un jeune couple marié.",
+          "en": "They are a young married couple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.chlopak",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "chłopak",
+      "fr": "garçon, petit ami",
+      "en": "boy, boyfriend",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "chłopcy",
+        "gen": "chłopaka"
+      },
+      "examples": [
+        {
+          "text": "Jej chłopak ma samochód.",
+          "fr": "Son petit ami a une voiture.",
+          "en": "Her boyfriend has a car."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.dziewczyna",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "dziewczyna",
+      "fr": "fille (jeune), petite amie",
+      "en": "girl, girlfriend",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "dziewczyny"
+      },
+      "examples": [
+        {
+          "text": "Ta dziewczyna jest moją siostrą.",
+          "fr": "Cette fille est ma sœur.",
+          "en": "That girl is my sister."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.mezczyzna",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "mężczyzna",
+      "fr": "homme",
+      "en": "man",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "mężczyźni",
+        "gen": "mężczyzny"
+      },
+      "examples": [
+        {
+          "text": "Ten mężczyzna jest wysoki.",
+          "fr": "Cet homme est grand.",
+          "en": "That man is tall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.kobieta",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "kobieta",
+      "fr": "femme (adulte)",
+      "en": "woman",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kobiety"
+      },
+      "examples": [
+        {
+          "text": "Ta kobieta ma ładny kapelusz.",
+          "fr": "Cette femme a un joli chapeau.",
+          "en": "That woman has a nice hat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.chlopiec",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "chłopiec",
+      "fr": "garçon (enfant)",
+      "en": "boy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "chłopcy",
+        "gen": "chłopca"
+      },
+      "examples": [
+        {
+          "text": "Mały chłopiec bawi się w ogrodzie.",
+          "fr": "Le petit garçon joue dans le jardin.",
+          "en": "The little boy is playing in the garden."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.dziewczynka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "dziewczynka",
+      "fr": "petite fille",
+      "en": "little girl",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "dziewczynki"
+      },
+      "examples": [
+        {
+          "text": "Dziewczynka ma czerwoną sukienkę.",
+          "fr": "La petite fille a une robe rouge.",
+          "en": "The little girl has a red dress."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.niemowle",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "niemowlę",
+      "fr": "bébé, nourrisson",
+      "en": "baby, infant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "niemowlęta"
+      },
+      "examples": [
+        {
+          "text": "Niemowlę śpi w łóżeczku.",
+          "fr": "Le bébé dort dans son petit lit.",
+          "en": "The baby is sleeping in the crib."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.osoba",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "osoba",
+      "fr": "personne",
+      "en": "person",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "osoby",
+        "forms": "osób"
+      },
+      "examples": [
+        {
+          "text": "W domu mieszka pięć osób.",
+          "fr": "Cinq personnes habitent dans la maison.",
+          "en": "Five people live in the house."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.ludzie",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "ludzie",
+      "fr": "gens",
+      "en": "people",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ludzie"
+      },
+      "examples": [
+        {
+          "text": "Ludzie są tu bardzo mili.",
+          "fr": "Les gens sont très gentils ici.",
+          "en": "People are very nice here."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.czlowiek",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "człowiek",
+      "fr": "être humain, homme (en général)",
+      "en": "human being, man",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ludzie",
+        "gen": "człowieka"
+      },
+      "examples": [
+        {
+          "text": "Ten człowiek mi pomógł.",
+          "fr": "Cet homme m'a aidé.",
+          "en": "That man helped me."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.sasiad",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "sąsiad",
+      "fr": "voisin",
+      "en": "neighbor (male)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sąsiedzi",
+        "gen": "sąsiada"
+      },
+      "examples": [
+        {
+          "text": "Nasz sąsiad ma psa.",
+          "fr": "Notre voisin a un chien.",
+          "en": "Our neighbor has a dog."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.sasiadka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "sąsiadka",
+      "fr": "voisine",
+      "en": "neighbor (female)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "sąsiadki"
+      },
+      "examples": [
+        {
+          "text": "Sąsiadka jest bardzo sympatyczna.",
+          "fr": "La voisine est très sympathique.",
+          "en": "The neighbor is very nice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.tesc",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "teść",
+      "fr": "beau-père (père de l'épouse ou de l'époux)",
+      "en": "father-in-law",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "teściowie",
+        "gen": "teścia"
+      },
+      "examples": [
+        {
+          "text": "Mój teść mieszka na wsi.",
+          "fr": "Mon beau-père habite à la campagne.",
+          "en": "My father-in-law lives in the countryside."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.tesciowa",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "teściowa",
+      "fr": "belle-mère",
+      "en": "mother-in-law",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "teściowe"
+      },
+      "examples": [
+        {
+          "text": "Teściowa przyjechała na święta.",
+          "fr": "Ma belle-mère est venue pour les fêtes.",
+          "en": "My mother-in-law came for the holidays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.ziec",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "zięć",
+      "fr": "gendre",
+      "en": "son-in-law",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zięciowie",
+        "gen": "zięcia"
+      },
+      "examples": [
+        {
+          "text": "Mój zięć jest inżynierem.",
+          "fr": "Mon gendre est ingénieur.",
+          "en": "My son-in-law is an engineer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.synowa",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "synowa",
+      "fr": "belle-fille (épouse du fils)",
+      "en": "daughter-in-law",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "synowe"
+      },
+      "examples": [
+        {
+          "text": "Moja synowa dobrze gotuje.",
+          "fr": "Ma belle-fille cuisine bien.",
+          "en": "My daughter-in-law cooks well."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.wiek",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "wiek",
+      "fr": "âge",
+      "en": "age",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wieki",
+        "gen": "wieku"
+      },
+      "examples": [
+        {
+          "text": "Jaki jest jego wiek?",
+          "fr": "Quel est son âge ?",
+          "en": "What is his age?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.urodziny",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "urodziny",
+      "fr": "anniversaire",
+      "en": "birthday",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "urodziny"
+      },
+      "examples": [
+        {
+          "text": "Moje urodziny są w maju.",
+          "fr": "Mon anniversaire est en mai.",
+          "en": "My birthday is in May."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.slub",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "ślub",
+      "fr": "mariage (cérémonie)",
+      "en": "wedding",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "śluby",
+        "gen": "ślubu"
+      },
+      "examples": [
+        {
+          "text": "Ślub odbędzie się w czerwcu.",
+          "fr": "Le mariage aura lieu en juin.",
+          "en": "The wedding will take place in June."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.impreza",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "impreza",
+      "fr": "fête, soirée",
+      "en": "party",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "imprezy"
+      },
+      "examples": [
+        {
+          "text": "W sobotę jest impreza u Kasi.",
+          "fr": "Samedi il y a une fête chez Kasia.",
+          "en": "On Saturday there is a party at Kasia's."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.kochac",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "kochać",
+      "fr": "aimer (d'amour)",
+      "en": "to love",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kocham",
+        "s3": "kocha",
+        "perf": "pokochać"
+      },
+      "examples": [
+        {
+          "text": "Kocham moją rodzinę.",
+          "fr": "J'aime ma famille.",
+          "en": "I love my family."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.lubic",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "lubić",
+      "fr": "aimer bien",
+      "en": "to like",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lubię",
+        "s3": "lubi"
+      },
+      "examples": [
+        {
+          "text": "Lubię moją siostrę.",
+          "fr": "J'aime bien ma sœur.",
+          "en": "I like my sister."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.miec",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "mieć",
+      "fr": "avoir",
+      "en": "to have",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mam",
+        "s3": "ma"
+      },
+      "examples": [
+        {
+          "text": "Mam dwoje dzieci.",
+          "fr": "J'ai deux enfants.",
+          "en": "I have two children."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.urodzic-sie",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "urodzić się",
+      "fr": "naître",
+      "en": "to be born",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "urodzę się",
+        "s3": "urodzi się"
+      },
+      "examples": [
+        {
+          "text": "Urodziłem się w Gdańsku.",
+          "fr": "Je suis né à Gdańsk.",
+          "en": "I was born in Gdańsk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.pobrac-sie",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "pobrać się",
+      "fr": "se marier (à deux)",
+      "en": "to get married",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pobiorę się",
+        "s3": "pobierze się"
+      },
+      "examples": [
+        {
+          "text": "Chcą się pobrać w lecie.",
+          "fr": "Ils veulent se marier cet été.",
+          "en": "They want to get married in the summer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.odwiedzac",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "odwiedzać",
+      "fr": "rendre visite à",
+      "en": "to visit (people)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "odwiedzam",
+        "s3": "odwiedza",
+        "perf": "odwiedzić"
+      },
+      "examples": [
+        {
+          "text": "Często odwiedzam babcię.",
+          "fr": "Je rends souvent visite à ma grand-mère.",
+          "en": "I often visit my grandmother."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.mlody",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "młody",
+      "fr": "jeune",
+      "en": "young",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "młoda"
+      },
+      "examples": [
+        {
+          "text": "Moja siostra jest młoda.",
+          "fr": "Ma sœur est jeune.",
+          "en": "My sister is young."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.zonaty",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "żonaty",
+      "fr": "marié (homme)",
+      "en": "married (of a man)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zamężna"
+      },
+      "examples": [
+        {
+          "text": "Mój brat jest żonaty.",
+          "fr": "Mon frère est marié.",
+          "en": "My brother is married."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.samotny",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "samotny",
+      "fr": "seul, solitaire",
+      "en": "lonely, single",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "samotna"
+      },
+      "examples": [
+        {
+          "text": "Dziadek czuje się samotny.",
+          "fr": "Mon grand-père se sent seul.",
+          "en": "Grandfather feels lonely."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.rodzinny",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "rodzinny",
+      "fr": "familial",
+      "en": "family (adj.)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "rodzinna"
+      },
+      "examples": [
+        {
+          "text": "Mamy rodzinny obiad w niedzielę.",
+          "fr": "Nous avons un déjeuner de famille le dimanche.",
+          "en": "We have a family lunch on Sunday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.wspolny",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "wspólny",
+      "fr": "commun",
+      "en": "shared, common",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wspólna"
+      },
+      "examples": [
+        {
+          "text": "Mamy wspólny dom.",
+          "fr": "Nous avons une maison commune.",
+          "en": "We have a shared house."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.famille.to-jest-moj-brat",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "To jest mój brat",
+      "fr": "voici mon frère",
+      "en": "this is my brother",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To jest mój brat, Paweł.",
+          "fr": "Voici mon frère, Paweł.",
+          "en": "This is my brother, Paweł."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.famille.mam-duza-rodzine",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Mam dużą rodzinę",
+      "fr": "j'ai une grande famille",
+      "en": "I have a big family",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mam dużą rodzinę, pięcioro rodzeństwa.",
+          "fr": "J'ai une grande famille, cinq frères et sœurs.",
+          "en": "I have a big family, five siblings."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.famille.jestem-jedynakiem",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Jestem jedynakiem",
+      "fr": "je suis fils unique",
+      "en": "I am an only child (male)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jestem jedynakiem i nie mam rodzeństwa.",
+          "fr": "Je suis fils unique et je n'ai ni frères ni sœurs.",
+          "en": "I am an only child and have no siblings."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.famille.ile-masz-rodzenstwa",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Ile masz rodzeństwa?",
+      "fr": "combien as-tu de frères et sœurs ?",
+      "en": "how many siblings do you have?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ile masz rodzeństwa? – Dwoje.",
+          "fr": "Combien as-tu de frères et sœurs ? – Deux.",
+          "en": "How many siblings do you have? – Two."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.famille.jestem-zonaty",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Jestem żonaty",
+      "fr": "je suis marié (homme)",
+      "en": "I am married (man)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jestem żonaty od trzech lat.",
+          "fr": "Je suis marié depuis trois ans.",
+          "en": "I have been married for three years."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.famille.jestem-mezatka",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "Jestem mężatką",
+      "fr": "je suis mariée",
+      "en": "I am married (woman)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jestem mężatką od roku.",
+          "fr": "Je suis mariée depuis un an.",
+          "en": "I have been married for a year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.famille.rodzenstwo",
+      "level": "A1",
+      "tags": [
+        "theme:famille"
+      ],
+      "text": "rodzeństwo",
+      "fr": "frères et sœurs",
+      "en": "siblings",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Moje rodzeństwo mieszka w mieście.",
+          "fr": "Mes frères et sœurs vivent en ville.",
+          "en": "My siblings live in the city."
+        }
+      ]
+    }
+  ]
+}

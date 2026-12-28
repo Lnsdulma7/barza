@@ -1,0 +1,684 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.c1.proverbes",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Proverbes et sagesse populaire",
+      "en": "Proverbs and folk wisdom"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:proverbes"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 28 entrées de niveau C1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.proverbes.przyslowie",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "przysłowie",
+      "fr": "proverbe",
+      "en": "proverb",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "przysłowia",
+        "gen": "przysłowia"
+      },
+      "examples": [
+        {
+          "text": "Babcia zna przysłowie na każdą okazję.",
+          "fr": "Ma grand-mère connaît un proverbe pour chaque occasion.",
+          "en": "My grandmother knows a proverb for every occasion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.proverbes.powiedzenie",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "powiedzenie",
+      "fr": "dicton, expression consacrée",
+      "en": "saying",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "powiedzenia",
+        "gen": "powiedzenia"
+      },
+      "examples": [
+        {
+          "text": "To stare powiedzenie wciąż jest aktualne.",
+          "fr": "Ce vieux dicton est toujours d'actualité.",
+          "en": "This old saying is still relevant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.proverbes.maksyma",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "maksyma",
+      "fr": "maxime",
+      "en": "maxim",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "maksymy",
+        "gen": "maksymy"
+      },
+      "examples": [
+        {
+          "text": "Jego życiową maksymą było uczciwe działanie.",
+          "fr": "Sa maxime de vie était d'agir honnêtement.",
+          "en": "His life maxim was to act honestly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.proverbes.banal",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "banał",
+      "fr": "banalité, platitude",
+      "en": "platitude, cliché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "banały",
+        "gen": "banału"
+      },
+      "examples": [
+        {
+          "text": "Jego przemówienie było pełne banałów.",
+          "fr": "Son discours était plein de banalités.",
+          "en": "His speech was full of platitudes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.proverbes.moral",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "morał",
+      "fr": "morale (d'une histoire)",
+      "en": "moral (of a story)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "morały",
+        "gen": "morału"
+      },
+      "examples": [
+        {
+          "text": "Jaki jest morał tej bajki?",
+          "fr": "Quelle est la morale de cette fable ?",
+          "en": "What is the moral of this fable?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.proverbes.przestroga",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "przestroga",
+      "fr": "avertissement, mise en garde",
+      "en": "warning, cautionary lesson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przestrogi",
+        "gen": "przestrogi"
+      },
+      "examples": [
+        {
+          "text": "Niech to będzie dla ciebie przestrogą.",
+          "fr": "Que cela te serve d'avertissement.",
+          "en": "Let this be a warning to you."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.proverbes.ludowy",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "ludowy",
+      "fr": "populaire, folklorique",
+      "en": "folk, popular",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ludowa"
+      },
+      "examples": [
+        {
+          "text": "Ten rym to ludowa mądrość.",
+          "fr": "Cette rime est de la sagesse populaire.",
+          "en": "This rhyme is folk wisdom."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.darowanemu-koniowi-w-zeby-sie-nie-zaglada",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Darowanemu koniowi w zęby się nie zagląda.",
+      "fr": "À cheval donné, on ne regarde pas la bride.",
+      "en": "Don't look a gift horse in the mouth.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie narzekaj na prezent, darowanemu koniowi w zęby się nie zagląda.",
+          "fr": "Ne te plains pas du cadeau, à cheval donné on ne regarde pas la bride.",
+          "en": "Don't complain about the gift; don't look a gift horse in the mouth."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.jak-sobie-poscielisz-tak-sie-wyspisz",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Jak sobie pościelisz, tak się wyśpisz.",
+      "fr": "On récolte ce que l'on sème.",
+      "en": "As you make your bed, so you must lie in it.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Sam podjąłeś tę decyzję, jak sobie pościelisz, tak się wyśpisz.",
+          "fr": "C'est toi qui as pris cette décision : on récolte ce que l'on sème.",
+          "en": "You made that decision yourself; as you make your bed, so you must lie in it."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.kuj-zelazo-poki-gorace",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Kuj żelazo, póki gorące.",
+      "fr": "Il faut battre le fer tant qu'il est chaud.",
+      "en": "Strike while the iron is hot.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zgłoś się teraz, kuj żelazo, póki gorące.",
+          "fr": "Présente-toi maintenant, il faut battre le fer tant qu'il est chaud.",
+          "en": "Apply now; strike while the iron is hot."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.fortuna-kolem-sie-toczy",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Fortuna kołem się toczy.",
+      "fr": "La fortune est changeante.",
+      "en": "Fortune's wheel keeps turning.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziś przegrywasz, jutro wygrasz: fortuna kołem się toczy.",
+          "fr": "Aujourd'hui tu perds, demain tu gagneras : la fortune est changeante.",
+          "en": "Today you lose, tomorrow you win; fortune's wheel keeps turning."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.jablko-nie-pada-daleko-od-jabloni",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Jabłko nie pada daleko od jabłoni.",
+      "fr": "Tel père, tel fils.",
+      "en": "The apple doesn't fall far from the tree.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jest tak samo uparty jak ojciec: jabłko nie pada daleko od jabłoni.",
+          "fr": "Il est aussi têtu que son père : tel père, tel fils.",
+          "en": "He is as stubborn as his father; the apple doesn't fall far from the tree."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.nie-oceniaj-ksiazki-po-okladce",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Nie oceniaj książki po okładce.",
+      "fr": "Il ne faut pas juger sur les apparences.",
+      "en": "Don't judge a book by its cover.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poznaj go najpierw, nie oceniaj książki po okładce.",
+          "fr": "Fais d'abord sa connaissance, ne juge pas sur les apparences.",
+          "en": "Get to know him first; don't judge a book by its cover."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.co-nagle-to-po-diable",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Co nagle, to po diable.",
+      "fr": "Ce qui est fait à la hâte est mal fait.",
+      "en": "Haste makes waste.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie spiesz się, co nagle, to po diable.",
+          "fr": "Ne te précipite pas, ce qui est fait à la hâte est mal fait.",
+          "en": "Don't rush; haste makes waste."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.bez-pracy-nie-ma-kolaczy",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Bez pracy nie ma kołaczy.",
+      "fr": "On n'a rien sans rien.",
+      "en": "No pain, no gain.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chcesz sukcesu? Bez pracy nie ma kołaczy.",
+          "fr": "Tu veux réussir ? On n'a rien sans rien.",
+          "en": "You want success? No pain, no gain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.laska-panska-na-pstrym-koniu-jezdzi",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Łaska pańska na pstrym koniu jeździ.",
+      "fr": "La faveur des grands est changeante.",
+      "en": "The favor of the powerful is fickle.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziś jest faworytem, jutro nie: łaska pańska na pstrym koniu jeździ.",
+          "fr": "Aujourd'hui il est le favori, demain non : la faveur des grands est changeante.",
+          "en": "Today he's the favorite, tomorrow not; the favor of the powerful is fickle."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.nie-ma-rozy-bez-kolcow",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Nie ma róży bez kolców.",
+      "fr": "Il n'y a pas de rose sans épines.",
+      "en": "There is no rose without thorns.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Praca jest ciekawa, ale nie ma róży bez kolców.",
+          "fr": "Le travail est intéressant, mais il n'y a pas de rose sans épines.",
+          "en": "The job is interesting but there is no rose without thorns."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.co-dwie-glowy-to-nie-jedna",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Co dwie głowy, to nie jedna.",
+      "fr": "Deux avis valent mieux qu'un.",
+      "en": "Two heads are better than one.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zapytajmy jeszcze Ewę, co dwie głowy, to nie jedna.",
+          "fr": "Demandons encore à Ewa, deux avis valent mieux qu'un.",
+          "en": "Let's ask Ewa too; two heads are better than one."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.zakazany-owoc-smakuje-najlepiej",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Zakazany owoc smakuje najlepiej.",
+      "fr": "Le fruit défendu est le plus savoureux.",
+      "en": "Forbidden fruit tastes sweetest.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Im bardziej zabraniali, tym chętniej to robił: zakazany owoc smakuje najlepiej.",
+          "fr": "Plus on le lui interdisait, plus il le faisait : le fruit défendu est le plus savoureux.",
+          "en": "The more they forbade it, the more eagerly he did it; forbidden fruit tastes sweetest."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.wyjatek-potwierdza-regule",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Wyjątek potwierdza regułę.",
+      "fr": "L'exception confirme la règle.",
+      "en": "The exception proves the rule.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zdarzają się odstępstwa, ale wyjątek potwierdza regułę.",
+          "fr": "Il y a des écarts, mais l'exception confirme la règle.",
+          "en": "There are deviations, but the exception proves the rule."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.okazja-czyni-zlodzieja",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Okazja czyni złodzieja.",
+      "fr": "L'occasion fait le larron.",
+      "en": "Opportunity makes the thief.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie zostawiaj portfela na wierzchu, okazja czyni złodzieja.",
+          "fr": "Ne laisse pas ton portefeuille en vue, l'occasion fait le larron.",
+          "en": "Don't leave your wallet in sight; opportunity makes the thief."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.uderz-w-stol-a-nozyce-sie-odezwa",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Uderz w stół, a nożyce się odezwą.",
+      "fr": "Qui se sent morveux, qu’il se mouche (équivalent).",
+      "en": "If the shoe fits, wear it (equivalent).",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Uderz w stół, a nożyce się odezwą: ktoś się od razu obruszył.",
+          "fr": "Qui se sent morveux se mouche : quelqu'un s'est tout de suite offusqué.",
+          "en": "If the shoe fits, wear it: someone immediately took offense."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.raz-na-wozie-raz-pod-wozem",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Raz na wozie, raz pod wozem.",
+      "fr": "Tantôt en haut de la roue, tantôt en bas.",
+      "en": "Sometimes you win, sometimes you lose.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przegrałem, ale raz na wozie, raz pod wozem.",
+          "fr": "J'ai perdu, mais tantôt on gagne, tantôt on perd.",
+          "en": "I lost, but sometimes you win, sometimes you lose."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.chciec-to-moc",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Chcieć to móc.",
+      "fr": "Vouloir, c'est pouvoir.",
+      "en": "Where there's a will, there's a way.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie poddawaj się, chcieć to móc.",
+          "fr": "Ne te décourage pas, vouloir, c'est pouvoir.",
+          "en": "Don't give up; where there's a will, there's a way."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.kto-pyta-nie-bladzi",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Kto pyta, nie błądzi.",
+      "fr": "Qui demande ne s'égare pas.",
+      "en": "He who asks does not go astray.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zapytaj kogoś o drogę, kto pyta, nie błądzi.",
+          "fr": "Demande ton chemin à quelqu'un : qui demande ne s'égare pas.",
+          "en": "Ask someone the way; he who asks does not go astray."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.kropla-drazy-skale",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Kropla drąży skałę.",
+      "fr": "Goutte à goutte, l’eau creuse la pierre.",
+      "en": "Constant dripping wears away the stone.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ćwicz codziennie, kropla drąży skałę.",
+          "fr": "Exerce-toi chaque jour : goutte à goutte, l’eau creuse la pierre.",
+          "en": "Practice daily; constant dripping wears away the stone."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.lepiej-zapobiegac-niz-leczyc",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Lepiej zapobiegać niż leczyć.",
+      "fr": "Mieux vaut prévenir que guérir.",
+      "en": "Prevention is better than cure.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chodź na badania, lepiej zapobiegać niż leczyć.",
+          "fr": "Va faire des examens, mieux vaut prévenir que guérir.",
+          "en": "Go for check-ups; prevention is better than cure."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.proverbes.gdy-kota-nie-ma-myszy-harcuja",
+      "level": "C1",
+      "tags": [
+        "theme:proverbes"
+      ],
+      "text": "Gdy kota nie ma, myszy harcują.",
+      "fr": "Quand le chat n'est pas là, les souris dansent.",
+      "en": "When the cat's away, the mice will play.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Szef na urlopie, gdy kota nie ma, myszy harcują.",
+          "fr": "Le chef est en congé, quand le chat n'est pas là, les souris dansent.",
+          "en": "The boss is on vacation; when the cat's away, the mice will play."
+        }
+      ]
+    }
+  ]
+}

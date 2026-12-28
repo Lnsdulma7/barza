@@ -1,0 +1,1822 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a1.maison",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Maison et pièces",
+      "en": "Home and rooms"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:maison"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 69 entrées de niveau A1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.dom",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "dom",
+      "fr": "maison",
+      "en": "house",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "domy",
+        "gen": "domu"
+      },
+      "examples": [
+        {
+          "text": "Mój dom jest mały.",
+          "fr": "Ma maison est petite.",
+          "en": "My house is small."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.mieszkanie",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "mieszkanie",
+      "fr": "appartement",
+      "en": "apartment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "mieszkania"
+      },
+      "examples": [
+        {
+          "text": "Mieszkanie jest na trzecim piętrze.",
+          "fr": "L'appartement est au troisième étage.",
+          "en": "The apartment is on the third floor above the ground floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.pokoj",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "pokój",
+      "fr": "pièce, chambre",
+      "en": "room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pokoje",
+        "gen": "pokoju"
+      },
+      "examples": [
+        {
+          "text": "Mam dwa pokoje i kuchnię.",
+          "fr": "J'ai deux pièces et une cuisine.",
+          "en": "I have two rooms and a kitchen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.kuchnia",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "kuchnia",
+      "fr": "cuisine",
+      "en": "kitchen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kuchnie"
+      },
+      "examples": [
+        {
+          "text": "W kuchni jest ciepło.",
+          "fr": "Il fait chaud dans la cuisine.",
+          "en": "It is warm in the kitchen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.lazienka",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "łazienka",
+      "fr": "salle de bains",
+      "en": "bathroom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "łazienki"
+      },
+      "examples": [
+        {
+          "text": "Łazienka jest na końcu korytarza.",
+          "fr": "La salle de bains est au bout du couloir.",
+          "en": "The bathroom is at the end of the hall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.sypialnia",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sypialnia",
+      "fr": "chambre à coucher",
+      "en": "bedroom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "sypialnie"
+      },
+      "examples": [
+        {
+          "text": "Sypialnia jest cicha.",
+          "fr": "La chambre est calme.",
+          "en": "The bedroom is quiet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.salon",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "salon",
+      "fr": "salon",
+      "en": "living room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "salony",
+        "gen": "salonu"
+      },
+      "examples": [
+        {
+          "text": "Telewizor stoi w salonie.",
+          "fr": "Le téléviseur est dans le salon.",
+          "en": "The television is in the living room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.toaleta",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "toaleta",
+      "fr": "toilettes",
+      "en": "toilet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "toalety"
+      },
+      "examples": [
+        {
+          "text": "Gdzie jest toaleta?",
+          "fr": "Où sont les toilettes ?",
+          "en": "Where is the toilet?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.korytarz",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "korytarz",
+      "fr": "couloir",
+      "en": "corridor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "korytarze",
+        "gen": "korytarza"
+      },
+      "examples": [
+        {
+          "text": "Buty stoją w korytarzu.",
+          "fr": "Les chaussures sont dans le couloir.",
+          "en": "The shoes are in the hall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.balkon",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "balkon",
+      "fr": "balcon",
+      "en": "balcony",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "balkony",
+        "gen": "balkonu"
+      },
+      "examples": [
+        {
+          "text": "Na balkonie mam kwiaty.",
+          "fr": "J'ai des fleurs sur le balcon.",
+          "en": "I have flowers on the balcony."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.ogrod",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "ogród",
+      "fr": "jardin",
+      "en": "garden",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ogrody",
+        "gen": "ogrodu"
+      },
+      "examples": [
+        {
+          "text": "Dzieci bawią się w ogrodzie.",
+          "fr": "Les enfants jouent dans le jardin.",
+          "en": "The children play in the garden."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.pietro",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "piętro",
+      "fr": "étage",
+      "en": "floor (above the ground floor)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "piętra"
+      },
+      "examples": [
+        {
+          "text": "Mieszkam na pierwszym piętrze.",
+          "fr": "J'habite au premier étage.",
+          "en": "I live on the first floor above the ground floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.winda",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "winda",
+      "fr": "ascenseur",
+      "en": "elevator",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "windy"
+      },
+      "examples": [
+        {
+          "text": "Winda nie działa.",
+          "fr": "L'ascenseur ne marche pas.",
+          "en": "The elevator is not working."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.schody",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "schody",
+      "fr": "escalier",
+      "en": "stairs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "schody"
+      },
+      "examples": [
+        {
+          "text": "Idę po schodach.",
+          "fr": "Je monte par l'escalier.",
+          "en": "I walk up the stairs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.drzwi",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "drzwi",
+      "fr": "porte",
+      "en": "door",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "drzwi"
+      },
+      "examples": [
+        {
+          "text": "Zamknij drzwi, proszę.",
+          "fr": "Ferme la porte, s'il te plaît.",
+          "en": "Please close the door."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.okno",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "okno",
+      "fr": "fenêtre",
+      "en": "window",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "okna"
+      },
+      "examples": [
+        {
+          "text": "Otwórz okno, jest gorąco.",
+          "fr": "Ouvre la fenêtre, il fait chaud.",
+          "en": "Open the window, it is hot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.sciana",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "ściana",
+      "fr": "mur, paroi",
+      "en": "wall",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ściany"
+      },
+      "examples": [
+        {
+          "text": "Obraz wisi na ścianie.",
+          "fr": "Le tableau est accroché au mur.",
+          "en": "The picture hangs on the wall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.podloga",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "podłoga",
+      "fr": "sol, plancher",
+      "en": "floor (surface)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "podłogi"
+      },
+      "examples": [
+        {
+          "text": "Podłoga jest czysta.",
+          "fr": "Le sol est propre.",
+          "en": "The floor is clean."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.sufit",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sufit",
+      "fr": "plafond",
+      "en": "ceiling",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sufity",
+        "gen": "sufitu"
+      },
+      "examples": [
+        {
+          "text": "Sufit jest bardzo wysoki.",
+          "fr": "Le plafond est très haut.",
+          "en": "The ceiling is very high."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.klucz",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "klucz",
+      "fr": "clé",
+      "en": "key",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "klucze",
+        "gen": "klucza"
+      },
+      "examples": [
+        {
+          "text": "Gdzie jest mój klucz?",
+          "fr": "Où est ma clé ?",
+          "en": "Where is my key?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.stol",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "stół",
+      "fr": "table",
+      "en": "table",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "stoły",
+        "gen": "stołu"
+      },
+      "examples": [
+        {
+          "text": "Obiad jest na stole.",
+          "fr": "Le repas est sur la table.",
+          "en": "Lunch is on the table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.krzeslo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "krzesło",
+      "fr": "chaise",
+      "en": "chair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "krzesła",
+        "forms": "krześle"
+      },
+      "examples": [
+        {
+          "text": "Usiądź na krześle.",
+          "fr": "Assieds-toi sur la chaise.",
+          "en": "Sit on the chair."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.lozko",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "łóżko",
+      "fr": "lit",
+      "en": "bed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "łóżka"
+      },
+      "examples": [
+        {
+          "text": "Łóżko jest wygodne.",
+          "fr": "Le lit est confortable.",
+          "en": "The bed is comfortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.szafa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "szafa",
+      "fr": "armoire",
+      "en": "wardrobe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "szafy"
+      },
+      "examples": [
+        {
+          "text": "Ubrania są w szafie.",
+          "fr": "Les vêtements sont dans l'armoire.",
+          "en": "The clothes are in the wardrobe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.polka",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "półka",
+      "fr": "étagère",
+      "en": "shelf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "półki"
+      },
+      "examples": [
+        {
+          "text": "Książki stoją na półce.",
+          "fr": "Les livres sont sur l'étagère.",
+          "en": "The books are on the shelf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.kanapa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "kanapa",
+      "fr": "canapé",
+      "en": "sofa",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kanapy"
+      },
+      "examples": [
+        {
+          "text": "Siedzę na kanapie.",
+          "fr": "Je suis assis sur le canapé.",
+          "en": "I am sitting on the sofa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.fotel",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "fotel",
+      "fr": "fauteuil",
+      "en": "armchair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "fotele",
+        "gen": "fotela"
+      },
+      "examples": [
+        {
+          "text": "Dziadek śpi w fotelu.",
+          "fr": "Grand-père dort dans le fauteuil.",
+          "en": "Grandfather is sleeping in the armchair."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.biurko",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "biurko",
+      "fr": "bureau (meuble)",
+      "en": "desk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "biurka"
+      },
+      "examples": [
+        {
+          "text": "Laptop leży na biurku.",
+          "fr": "L'ordinateur portable est sur le bureau.",
+          "en": "The laptop is on the desk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.lampa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "lampa",
+      "fr": "lampe",
+      "en": "lamp",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "lampy"
+      },
+      "examples": [
+        {
+          "text": "Zapal lampę, proszę.",
+          "fr": "Allume la lampe, s'il te plaît.",
+          "en": "Please turn on the lamp."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.dywan",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "dywan",
+      "fr": "tapis",
+      "en": "carpet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dywany",
+        "gen": "dywanu"
+      },
+      "examples": [
+        {
+          "text": "Na podłodze leży dywan.",
+          "fr": "Un tapis est posé sur le sol.",
+          "en": "A carpet lies on the floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.zaslona",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "zasłona",
+      "fr": "rideau",
+      "en": "curtain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "zasłony"
+      },
+      "examples": [
+        {
+          "text": "Zasłony są niebieskie.",
+          "fr": "Les rideaux sont bleus.",
+          "en": "The curtains are blue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.lustro",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "lustro",
+      "fr": "miroir",
+      "en": "mirror",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "lustra"
+      },
+      "examples": [
+        {
+          "text": "Lustro wisi w łazience.",
+          "fr": "Le miroir est dans la salle de bains.",
+          "en": "The mirror hangs in the bathroom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.telewizor",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "telewizor",
+      "fr": "téléviseur",
+      "en": "television set",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "telewizory",
+        "gen": "telewizora"
+      },
+      "examples": [
+        {
+          "text": "Telewizor jest nowy.",
+          "fr": "Le téléviseur est neuf.",
+          "en": "The television is new."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.lodowka",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "lodówka",
+      "fr": "réfrigérateur",
+      "en": "fridge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "lodówki"
+      },
+      "examples": [
+        {
+          "text": "Mleko jest w lodówce.",
+          "fr": "Le lait est dans le frigo.",
+          "en": "The milk is in the fridge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.kuchenka",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "kuchenka",
+      "fr": "cuisinière",
+      "en": "stove",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kuchenki"
+      },
+      "examples": [
+        {
+          "text": "Zupa stoi na kuchence.",
+          "fr": "La soupe est sur la cuisinière.",
+          "en": "The soup is on the stove."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.zlew",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "zlew",
+      "fr": "évier",
+      "en": "sink",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zlewy",
+        "gen": "zlewu"
+      },
+      "examples": [
+        {
+          "text": "Naczynia są w zlewie.",
+          "fr": "La vaisselle est dans l'évier.",
+          "en": "The dishes are in the sink."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.prysznic",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "prysznic",
+      "fr": "douche",
+      "en": "shower",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "prysznice",
+        "gen": "prysznica"
+      },
+      "examples": [
+        {
+          "text": "Biorę prysznic rano.",
+          "fr": "Je prends une douche le matin.",
+          "en": "I take a shower in the morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.wanna",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "wanna",
+      "fr": "baignoire",
+      "en": "bathtub",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wanny"
+      },
+      "examples": [
+        {
+          "text": "Wanna jest biała.",
+          "fr": "La baignoire est blanche.",
+          "en": "The bathtub is white."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.mydlo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "mydło",
+      "fr": "savon",
+      "en": "soap",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "mydła"
+      },
+      "examples": [
+        {
+          "text": "Umyj ręce mydłem.",
+          "fr": "Lave-toi les mains avec du savon.",
+          "en": "Wash your hands with soap."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.recznik",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "ręcznik",
+      "fr": "serviette de bain",
+      "en": "towel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ręczniki",
+        "gen": "ręcznika"
+      },
+      "examples": [
+        {
+          "text": "Potrzebuję czystego ręcznika.",
+          "fr": "J'ai besoin d'une serviette propre.",
+          "en": "I need a clean towel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.posciel",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "pościel",
+      "fr": "literie, draps",
+      "en": "bedding",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Pościel jest świeża.",
+          "fr": "La literie est propre.",
+          "en": "The bedding is fresh."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.poduszka",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "poduszka",
+      "fr": "oreiller, coussin",
+      "en": "pillow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "poduszki"
+      },
+      "examples": [
+        {
+          "text": "Mam miękką poduszkę.",
+          "fr": "J'ai un oreiller moelleux.",
+          "en": "I have a soft pillow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.garaz",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "garaż",
+      "fr": "garage",
+      "en": "garage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "garaże",
+        "gen": "garażu"
+      },
+      "examples": [
+        {
+          "text": "Samochód stoi w garażu.",
+          "fr": "La voiture est dans le garage.",
+          "en": "The car is in the garage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.meble",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "meble",
+      "fr": "meubles",
+      "en": "furniture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "meble"
+      },
+      "examples": [
+        {
+          "text": "Nowe meble są drogie.",
+          "fr": "Les meubles neufs sont chers.",
+          "en": "New furniture is expensive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.czynsz",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "czynsz",
+      "fr": "loyer",
+      "en": "rent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "czynszu"
+      },
+      "examples": [
+        {
+          "text": "Czynsz jest wysoki.",
+          "fr": "Le loyer est élevé.",
+          "en": "The rent is high."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.sasiedztwo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sąsiedztwo",
+      "fr": "voisinage",
+      "en": "neighborhood",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "W moim sąsiedztwie jest park.",
+          "fr": "Dans mon voisinage, il y a un parc.",
+          "en": "There is a park in my neighborhood."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.sprzatac",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "sprzątać",
+      "fr": "ranger, nettoyer",
+      "en": "to tidy up, clean",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "sprzątam",
+        "s3": "sprząta",
+        "perf": "posprzątać"
+      },
+      "examples": [
+        {
+          "text": "W sobotę sprzątam mieszkanie.",
+          "fr": "Le samedi, je range l'appartement.",
+          "en": "On Saturday I clean the apartment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.myc",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "myć",
+      "fr": "laver",
+      "en": "to wash",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "myję",
+        "s3": "myje",
+        "perf": "umyć"
+      },
+      "examples": [
+        {
+          "text": "Myję ręce przed obiadem.",
+          "fr": "Je me lave les mains avant le déjeuner.",
+          "en": "I wash my hands before lunch."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.spac",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "spać",
+      "fr": "dormir",
+      "en": "to sleep",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "śpię",
+        "s3": "śpi"
+      },
+      "examples": [
+        {
+          "text": "Dziecko śpi w swoim pokoju.",
+          "fr": "L'enfant dort dans sa chambre.",
+          "en": "The child sleeps in its room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.otwierac",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "otwierać",
+      "fr": "ouvrir",
+      "en": "to open",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "otwieram",
+        "s3": "otwiera",
+        "perf": "otworzyć"
+      },
+      "examples": [
+        {
+          "text": "Otwieram okno rano.",
+          "fr": "J'ouvre la fenêtre le matin.",
+          "en": "I open the window in the morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.zamykac",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "zamykać",
+      "fr": "fermer",
+      "en": "to close",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zamykam",
+        "s3": "zamyka",
+        "perf": "zamknąć"
+      },
+      "examples": [
+        {
+          "text": "Zamykam drzwi na klucz.",
+          "fr": "Je ferme la porte à clé.",
+          "en": "I lock the door."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.wchodzic",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "wchodzić",
+      "fr": "entrer",
+      "en": "to enter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wchodzę",
+        "s3": "wchodzi",
+        "perf": "wejść"
+      },
+      "examples": [
+        {
+          "text": "Wchodzę do domu.",
+          "fr": "J'entre dans la maison.",
+          "en": "I am going into the house."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.wychodzic",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "wychodzić",
+      "fr": "sortir",
+      "en": "to go out",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wychodzę",
+        "s3": "wychodzi",
+        "perf": "wyjść"
+      },
+      "examples": [
+        {
+          "text": "Wychodzę z domu o ósmej.",
+          "fr": "Je sors de chez moi à huit heures.",
+          "en": "I leave home at eight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.siedziec",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "siedzieć",
+      "fr": "être assis",
+      "en": "to sit (be seated)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "siedzę",
+        "s3": "siedzi"
+      },
+      "examples": [
+        {
+          "text": "Siedzę w salonie.",
+          "fr": "Je suis assis dans le salon.",
+          "en": "I am sitting in the living room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.stac",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "stać",
+      "fr": "se tenir debout, être (posé)",
+      "en": "to stand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "stoję",
+        "s3": "stoi"
+      },
+      "examples": [
+        {
+          "text": "Stół stoi w kuchni.",
+          "fr": "La table est dans la cuisine.",
+          "en": "The table stands in the kitchen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.lezec",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "leżeć",
+      "fr": "être couché, se trouver",
+      "en": "to lie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "leżę",
+        "s3": "leży"
+      },
+      "examples": [
+        {
+          "text": "Książka leży na stole.",
+          "fr": "Le livre est sur la table.",
+          "en": "The book is on the table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.wisiec",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "wisieć",
+      "fr": "être suspendu",
+      "en": "to hang",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wiszę",
+        "s3": "wisi"
+      },
+      "examples": [
+        {
+          "text": "Obraz wisi nad kanapą.",
+          "fr": "Le tableau est accroché au-dessus du canapé.",
+          "en": "The picture hangs above the sofa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.maly",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "mały",
+      "fr": "petit",
+      "en": "small",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "mała"
+      },
+      "examples": [
+        {
+          "text": "Mamy mały ogród.",
+          "fr": "Nous avons un petit jardin.",
+          "en": "We have a small garden."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.duzy",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "duży",
+      "fr": "grand, gros",
+      "en": "big",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "duża"
+      },
+      "examples": [
+        {
+          "text": "Salon jest duży.",
+          "fr": "Le salon est grand.",
+          "en": "The living room is big."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.wygodny",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "wygodny",
+      "fr": "confortable",
+      "en": "comfortable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wygodna"
+      },
+      "examples": [
+        {
+          "text": "Ten fotel jest bardzo wygodny.",
+          "fr": "Ce fauteuil est très confortable.",
+          "en": "This armchair is very comfortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.czysty",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "czysty",
+      "fr": "propre",
+      "en": "clean",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "czysta"
+      },
+      "examples": [
+        {
+          "text": "Kuchnia jest czysta.",
+          "fr": "La cuisine est propre.",
+          "en": "The kitchen is clean."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.brudny",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "brudny",
+      "fr": "sale",
+      "en": "dirty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "brudna"
+      },
+      "examples": [
+        {
+          "text": "Podłoga jest brudna.",
+          "fr": "Le sol est sale.",
+          "en": "The floor is dirty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.jasny",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "jasny",
+      "fr": "clair, lumineux",
+      "en": "bright, light",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "jasna"
+      },
+      "examples": [
+        {
+          "text": "Mamy jasny pokój.",
+          "fr": "Nous avons une pièce lumineuse.",
+          "en": "We have a bright room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.ciemny",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "ciemny",
+      "fr": "sombre",
+      "en": "dark",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ciemna"
+      },
+      "examples": [
+        {
+          "text": "Korytarz jest ciemny.",
+          "fr": "Le couloir est sombre.",
+          "en": "The hallway is dark."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.maison.cichy",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "cichy",
+      "fr": "calme, silencieux",
+      "en": "quiet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "cicha"
+      },
+      "examples": [
+        {
+          "text": "Moja ulica jest cicha.",
+          "fr": "Ma rue est calme.",
+          "en": "My street is quiet."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.maison.czuj-sie-jak-u-siebie-w-domu",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Czuj się jak u siebie w domu",
+      "fr": "fais comme chez toi",
+      "en": "make yourself at home",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wejdź, czuj się jak u siebie w domu.",
+          "fr": "Entre, fais comme chez toi.",
+          "en": "Come in, make yourself at home."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.maison.gdzie-jest-lazienka",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Gdzie jest łazienka?",
+      "fr": "où est la salle de bains ?",
+      "en": "where is the bathroom?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, gdzie jest łazienka?",
+          "fr": "Excusez-moi, où est la salle de bains ?",
+          "en": "Excuse me, where is the bathroom?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.maison.w-domu",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "W domu",
+      "fr": "à la maison",
+      "en": "at home",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "W domu jest ciepło.",
+          "fr": "À la maison, il fait chaud.",
+          "en": "It is warm at home."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.maison.zdejmij-buty",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "Zdejmij buty",
+      "fr": "enlève tes chaussures",
+      "en": "take off your shoes",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zdejmij buty w korytarzu.",
+          "fr": "Enlève tes chaussures dans le couloir.",
+          "en": "Take off your shoes in the hall."
+        }
+      ]
+    }
+  ]
+}
