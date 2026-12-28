@@ -46,3 +46,10 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 - Un fichier de la langue `<langue>.` (pack espagnol avec l'interface espagnole) n'a pas de glose à écrire.
 - Limite : pas de glose `ro` (interface roumaine pour apprendre une autre langue) : la clé `ro` sert déjà de texte appris dans les scènes et les conversations. Une interface roumaine lit donc l'anglais, puis le français, tant qu'un nom de champ dédié n'est pas choisi.
 - Journal des lots de gloses (es, de, it, ru) : 1 scènes et histoires ; 2 marches et conversations ; 3 fêtes (16 packs et skins, packs montés d'une version). Le numéro de version de l'app et le changelog de ces lots sont portés par les PR 335 et 344 ; le lot 3 n'en ajoute pas pour éviter les conflits avec les autres fils.
+
+## Polonais (v0.292.0)
+- Mêmes règles que es/de/it/ru/ro. `lei` reste écrit `lei` dans le catalogue et se place là où un génitif pluriel est juste (`koron`, `rubli`…, voir `CURRENCY`). `{cible}` et les noms arrivent au nominatif : tourner la phrase en conséquence.
+- Jamais de forme qui suppose le genre de l'utilisateur (« zrobiłeś », « gotowy »).
+- `lei.ordinal2`/`ordinal3` : caractère invisible (U+2060), le polonais écrit l'ordinal en toutes lettres.
+- Limite : `succesMoteur.*.mesure` n'a que deux formes (1 / plusieurs) : « 302 opanowanych słów » est approximatif.
+- Pas encore de gloses `pl` du contenu : repli sur l'anglais, et sur le français dans les packs d'anglais (qui n'ont pas de glose anglaise).

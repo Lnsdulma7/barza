@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.292.0 — 2026-12-28 — Interface en polonais
+
+- L'interface existe en polonais : 4 333 textes, choisis dans Réglages, au premier lancement, ou d'office sur un téléphone en polonais. Relus par une passe indépendante (non native).
+- Monnaies nommées en polonais ; grille des langues à 8 tuiles sans trou.
+- Le contenu des cours (traductions des mots, leçons, histoires) s'affiche encore en anglais quand l'interface est en polonais, et en français pour qui apprend l'anglais.
+- Test de niveau : une interface sans choix rédigés (polonais, roumain) montre l'anglais au lieu du français.
+- Le polonais comme langue à apprendre reste « Bientôt ».
+
 ## 0.291.0 — 2026-12-28 — Polonais : socle et vocabulaire A1-C2 (langue encore cachée)
 
 - Le polonais (`pl`) devient un code de langue : monnaie (zloty), guillemets „ ”, lettres spéciales, voix pl-PL, drapeau, phrases de Barza, nom dans les 7 catalogues.

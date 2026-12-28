@@ -11,6 +11,7 @@ import { vulpita as en } from '../src/i18n/en/vulpita'
 import { vulpita as es } from '../src/i18n/es/vulpita'
 import { vulpita as fr } from '../src/i18n/fr/vulpita'
 import { vulpita as italien } from '../src/i18n/it/vulpita'
+import { vulpita as pl } from '../src/i18n/pl/vulpita'
 import { vulpita as ro } from '../src/i18n/ro/vulpita'
 import { vulpita as ru } from '../src/i18n/ru/vulpita'
 import { decouper } from '../src/ui/film/pellicule'
@@ -19,7 +20,7 @@ import { deroulerPromesse, imagesPromesse, SEGMENTS as PROMESSE, sonsPromesse } 
 import { deroulerVulpita, imagesVulpita, SEGMENTS as VULPITA, sonsVulpita } from '../src/ui/onboarding/scenes/vulpita'
 
 const BANDES = ['debut', 'a2', 'b1'] as const
-const LANGUES = { fr, en, ro, es, de, it: italien, ru }
+const LANGUES = { fr, en, ro, es, de, it: italien, ru, pl }
 
 describe('pictos de la promesse', () => {
   it('existent tous, avec un fond', () => {
