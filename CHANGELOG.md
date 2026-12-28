@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.295.0 — 2026-12-28 — Cours d'espagnol en polonais, corrections du cours de roumain
+
+- Tout le cours d'espagnol est traduit en polonais (environ 11 200 textes) : vocabulaire, leçons, exercices, scènes, histoires, fêtes, quête. Relecture indépendante (non native) et rétro-traduction à l'aveugle.
+- Cours de roumain, erreurs corrigées dans les 8 langues : drum, bilet, bagaj, vin, palton, tort sont neutres ; « ți le » (féminin ou neutre) et « ți-i » (masculin) ; accord de 12, 21, 22 ; copiii → copiilor ; imparfait des verbes en -ea ; sens de « a călca pe bec » et « a fi la mintea cocoșului » ; orthographe de a semăna, a omorî, proces-verbal ; plusieurs exemples et traductions françaises.
+
 ## 0.294.0 — 2026-12-28 — Cours d'anglais et de roumain en polonais
 
 - Tout le cours d'anglais est traduit en polonais : vocabulaire, leçons, exercices, scènes, histoires, visites, fêtes, quête et examen (environ 11 350 textes). Relecture indépendante (non native) et rétro-traduction à l'aveugle du vocabulaire.
