@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.293.0 — 2026-12-28 — Cours d'anglais en polonais
+
+- Tout le cours d'anglais est traduit en polonais : vocabulaire, leçons, exercices, scènes, histoires, visites, fêtes, quête et examen (environ 11 350 textes). Relecture indépendante (non native) et rétro-traduction à l'aveugle du vocabulaire.
+- Correctif pour toutes les langues d'interface : hors du monde roumain, les scènes, histoires, fêtes, skins, défis de boss et exemples d'examen restaient en français alors que leur traduction existait.
+- Les alliés des mondes autres que roumain ont leur majuscule (« Olly », « Lola »).
+- Grammaire : les points d'un long chapitre passent sur deux rangées et n'écrasent plus son titre.
+- Les autres cours s'affichent encore en anglais quand l'interface est en polonais.
+
 ## 0.292.0 — 2026-12-28 — Interface en polonais
 
 - L'interface existe en polonais : 4 333 textes, choisis dans Réglages, au premier lancement, ou d'office sur un téléphone en polonais. Relus par une passe indépendante (non native).

@@ -17,18 +17,24 @@ import { STAGES } from './journey-data'
 import { WORLD_QUETE as queteFile } from './world'
 import { loadXpContext } from './xp-data'
 import skinsRoFile from '../../content/fetes/skins.json'
-import skinsEn from '../../content/fetes/skins.en.json'
-import skinsEs from '../../content/fetes/skins.es.json'
-import skinsDe from '../../content/fetes/skins.de.json'
-import skinsIt from '../../content/fetes/skins.it.json'
-import skinsRu from '../../content/fetes/skins.ru.json'
+import skinsEnFile from '../../content/fetes/skins.en.json'
+import skinsEsFile from '../../content/fetes/skins.es.json'
+import skinsDeFile from '../../content/fetes/skins.de.json'
+import skinsItFile from '../../content/fetes/skins.it.json'
+import skinsRuFile from '../../content/fetes/skins.ru.json'
 import { BOOT_TARGET_LANG } from '../engine/langs'
 import { glossData } from '../engine/gloss'
 import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
 import { feteChestOpen } from '../engine/fetes'
 import { DEFAULT_BIRTHDAY, FETES, parseOccurrence } from './fetes-data'
 
-const skinsRo = glossData(skinsRoFile) // interface anglaise : noms en anglais
+// Noms dans la langue d'interface.
+const skinsRo = glossData(skinsRoFile)
+const skinsEn = glossData(skinsEnFile)
+const skinsEs = glossData(skinsEsFile)
+const skinsDe = glossData(skinsDeFile)
+const skinsIt = glossData(skinsItFile)
+const skinsRu = glossData(skinsRuFile)
 
 /** Les 45 skins de fête du monde choisi (content/fetes/skins.json, ou skins.en.json pour l'anglais). */
 export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : BOOT_TARGET_LANG === 'es' ? skinsEs.skins : BOOT_TARGET_LANG === 'de' ? skinsDe.skins : BOOT_TARGET_LANG === 'it' ? skinsIt.skins : BOOT_TARGET_LANG === 'ru' ? skinsRu.skins : skinsRo.skins) as SkinDef[]

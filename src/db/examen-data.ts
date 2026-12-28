@@ -18,7 +18,7 @@ export async function loadExam(base: BarzaDB = db): Promise<ExamContext> {
   const profile = await base.profile.get('me')
   const state = profile?.examen?.[lang]
   try {
-    if (lang === 'en') return { state, subjects: EN_SUBJECTS.map(subjectFromConfig), idx: indexGrammar(await Dexie.waitFor(loadExamPacks())) }
+    if (lang === 'en') return { state, subjects: EN_SUBJECTS.map(subjectFromConfig), idx: indexGrammar(packsOfLang(await Dexie.waitFor(loadExamPacks()), 'en')) }
     const idx = indexGrammar(packsOfLang((await base.packs.toArray()).map((p) => p.data)))
     return { state, subjects: lang === 'ro' ? subjectsFromGrammar(idx, t('examen.grammaire')) : [], idx }
   } catch (e) {
