@@ -18,6 +18,8 @@
   } from '../../engine/queue'
   import { formatInterval, isNew, makeScheduler, previewDue, type Grade, type StoredCard } from '../../engine/srs'
   import { cartesFaciles } from '../../engine/arrivee'
+  import { recallVerdict, suggestedGrade } from '../../engine/recall'
+  import type { Verdict } from '../../engine/quiz'
   import { loadReviewContext } from '../../db/review-data'
   import { recordReview } from '../../db/reviews'
   import Cigogne from '../Cigogne.svelte'
@@ -44,6 +46,11 @@
   let confirmExit = $state(false)
   let toast = $state('')
   let shownAt = Date.now()
+  // Rappel actif : on tape la réponse avant de la voir ; la note est suggérée, l'apprenant peut la changer.
+  let recallOn = $state(true)
+  let typed = $state('')
+  let verdict = $state<Verdict | undefined>()
+  let changing = $state(false)
 
   onMount(async () => {
     const ctx = await loadReviewContext()
@@ -66,6 +73,7 @@
     cards = Object.fromEntries(list.map((c) => [c.id, c]))
     items = ctx.items
     retention = ctx.settings.retention
+    recallOn = ctx.settings.recall !== false
     // Session du jour reprise : on garde la file et les notes déjà données.
     const saved = jour?.resume
     session = saved ? { ...saved, queue: saved.queue.filter((id) => id in cards) } : startSession(list.map((c) => c.id))
@@ -79,6 +87,8 @@
   })
   let item = $derived(card ? items.get(card.itemId) : undefined)
   let finished = $derived(!loading && !card)
+  // Rappel actif seulement pour les mots : une phrase entière se corrige mal par comparaison exacte (on garde le retournement).
+  let typing = $derived(recallOn && item?.type === 'vocab')
   // Son de victoire en fin de session (v0.12.1), une seule fois.
   let cheered = false
   let ended = false
@@ -133,6 +143,14 @@
     }, 160)
   }
 
+  function check(dontKnow = false) {
+    if (!card || !item || flipped || turning) return
+    if (!dontKnow && !typed.trim()) return
+    if (dontKnow) typed = ''
+    verdict = dontKnow ? 'faux' : recallVerdict(card.direction, item, typed)
+    flip()
+  }
+
   async function grade(g: Grade) {
     if (!card || !flipped || busy) return
     busy = true
@@ -148,6 +166,9 @@
       else if (r.unlocked) showToast(t('session.toastDebloquee', { source: getUiLang().toUpperCase(), cible: 'RO' }))
     } finally {
       flipped = false
+      typed = ''
+      verdict = undefined
+      changing = false
       busy = false
       shownAt = Date.now()
     }
@@ -162,9 +183,12 @@
 
   function onKey(e: KeyboardEvent) {
     if (confirmExit || finished || loading || jour?.pause) return
-    if (!flipped && (e.key === ' ' || e.key === 'Enter')) {
+    if (!flipped && !typing && (e.key === ' ' || e.key === 'Enter')) {
       e.preventDefault()
       flip()
+    } else if (flipped && typing && verdict && !changing && e.key === 'Enter' && !e.repeat) {
+      e.preventDefault()
+      grade(suggestedGrade(verdict))
     } else if (flipped && ['1', '2', '3', '4'].includes(e.key)) {
       grade(Number(e.key) as Grade)
     } else if (e.key === 'Escape') {
@@ -247,10 +271,10 @@
     </div>
 
     <!-- svelte-ignore a11y_no_noninteractive_tabindex -->
-    <div class="face" class:front={!flipped} class:turning class:revealed={flipped}
-      role={flipped ? undefined : 'button'} tabindex={flipped ? undefined : 0}
-      aria-label={flipped ? undefined : t('session.retourner')} onclick={flip}
-      onkeydown={(e) => { if (!flipped && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); flip() } }}>
+    <div class="face" class:front={!flipped && !typing} class:turning class:revealed={flipped}
+      role={flipped || typing ? undefined : 'button'} tabindex={flipped || typing ? undefined : 0}
+      aria-label={flipped || typing ? undefined : t('session.retourner')} onclick={() => { if (!typing) flip() }}
+      onkeydown={(e) => { if (!flipped && !typing && (e.key === 'Enter' || e.key === ' ')) { e.preventDefault(); e.stopPropagation(); flip() } }}>
       {#if !flipped}
         <div class="spacer"></div>
         {#if card.direction === 'rec'}
@@ -264,9 +288,17 @@
           <span class="word fr">{item.fr}</span>
         {/if}
         <div class="spacer"></div>
-        <span class="muted small13">
-          {card.direction === 'rec' ? t('session.consigneRec') : t('session.consigneProd')}
-        </span>
+        {#if typing}
+          <span class="muted small13">{card.direction === 'rec' ? t('session.rappelRec') : t('session.rappelProd', { cible: langue.toUpperCase() })}</span>
+          <!-- svelte-ignore a11y_autofocus -->
+          <input class="recall-in" type="text" lang={card.direction === 'rec' ? getUiLang() : langue} autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false"
+            aria-label={t('session.rappelAria')} bind:value={typed} autofocus
+            onkeydown={(e) => { if (e.key === 'Enter') { e.preventDefault(); e.stopPropagation(); check() } }} />
+        {:else}
+          <span class="muted small13">
+            {card.direction === 'rec' ? t('session.consigneRec') : t('session.consigneProd')}
+          </span>
+        {/if}
       {:else}
         <!-- Verso (audit UX/UI 2026-12-16) : tout centré, de haut en bas ; haut-parleur à côté du mot. -->
         <div class="spacer"></div>
@@ -279,6 +311,14 @@
           {/if}
         </div>
         <span class="fr-answer">{item.fr}</span>
+        {#if typing && verdict}
+          <div class="result {verdict}" role="status">
+            {#if typed.trim() === ''}{t('session.rappelPasSu')}
+            {:else if verdict === 'juste'}{t('session.rappelJuste', { reponse: typed.trim(), note: t('session.notes.good') })}
+            {:else if verdict === 'presque'}{t('session.rappelPresque', { reponse: typed.trim(), note: t('session.notes.hard') })}
+            {:else}{t('session.rappelFaux', { reponse: typed.trim() })}{/if}
+          </div>
+        {/if}
         {#if item.type === 'vocab' && item.gender}<span class="muted small12">{t('session.nom', { genre: t(`genre.${item.gender}`) })}</span>{/if}
         <div class="line"></div>
         {#each item.examples.slice(0, 2) as ex}
@@ -299,8 +339,14 @@
     </div>
 
     <div class="bottom">
-      {#if !flipped}
+      {#if !flipped && typing}
+        <button class="btn block big-btn" disabled={!typed.trim()} onclick={() => check()}>{t('session.verifier')}</button>
+        <button class="btn secondary block" onclick={() => check(true)}>{t('session.jeNeSaisPas')}</button>
+      {:else if !flipped}
         <button class="btn block big-btn" onclick={flip}>{t('session.afficher')}</button>
+      {:else if typing && verdict && !changing}
+        <button class="btn block big-btn" disabled={busy} onclick={() => verdict && grade(suggestedGrade(verdict))}>{t('commun.continuer')}</button>
+        <button class="btn secondary block" onclick={() => (changing = true)}>{t('session.changerNote')}</button>
       {:else}
         <span class="muted small12 center">{t('session.commentRetrouvee')}</span>
         <div class="grades">
@@ -377,6 +423,7 @@
   .md-badge { flex: none; font-size: 11px; font-weight: 700; color: var(--bg); background: var(--ocre); border-radius: 999px; padding: 1px 6px; }
 
   .bottom { display: flex; flex-direction: column; gap: 8px; padding: 8px 0 calc(8px + env(safe-area-inset-bottom)); }
+  .bottom :global(.btn.secondary) { margin-top: 4px; }
   .grades { display: flex; gap: 8px; }
   /* Notation (audit UX) : fonds teintés pleins, sans contour, plats comme les boutons (Plat moderne). */
   .grade { flex: 1; min-width: 0; min-height: 64px; background: var(--surface-2); color: var(--text); border: 0; border-radius: 18px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; cursor: pointer;
@@ -388,6 +435,13 @@
   .grade.easy { color: var(--presque-tx); background: var(--presque-bg); }
   .g-label { font-size: 14px; font-weight: 700; }
   .g-when { font-size: 12px; opacity: .85; min-height: 1.2em; }
+
+  .recall-in { width: 100%; max-width: 420px; min-height: 52px; border-radius: 12px; border: 1px solid var(--line); background: var(--bg); color: var(--text); font: inherit; font-size: 20px; padding: 0 14px; text-align: center; }
+  .recall-in:focus { outline: none; border-color: var(--ocre); box-shadow: 0 0 0 3px color-mix(in srgb, var(--ocre) 45%, transparent); }
+  .result { width: 100%; border-radius: 10px; padding: 8px 10px; font-size: 14px; background: var(--surface-2); color: var(--text-2); }
+  .result.juste { color: var(--juste-tx); background: var(--juste-bg); }
+  .result.presque { color: var(--presque-tx); background: var(--presque-bg); }
+  .result.faux { color: var(--faux-tx); background: var(--faux-bg); }
 
   .toast { position: fixed; left: 50%; bottom: calc(110px + env(safe-area-inset-bottom)); transform: translateX(-50%); background: var(--surface-2); border: 0; border-radius: 10px; padding: 10px 14px; font-size: 14px; max-width: 90vw; z-index: 5; }
 

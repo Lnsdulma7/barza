@@ -5,7 +5,7 @@
   import { examLive } from '../../db/examen-data'
   import { loadProgressContext } from '../../db/progress-data'
   import { daysLeft, examPhase, lessonOrder } from '../../engine/examen'
-  import { groupErrors, pct, periodStart, retentionCounts, type Period } from '../../engine/progress'
+  import { groupErrors, longPauseCounts, pct, periodStart, retentionCounts, type Period } from '../../engine/progress'
   import { activityStamps, lastDays, masteredByMonth, masteredSince, memoryStates, practice } from '../../engine/progression'
   import { dayKey } from '../../engine/xp'
   import { t } from '../../i18n'
@@ -30,6 +30,7 @@
     const states = memoryStates(c.cards, c.liveItems, now)
     const total = states.nouvelles + states.enCours + states.maitrisees
     const ret = retentionCounts(c.log, start)
+    const long = longPauseCounts(c.log, start)
     // La période d'avant, de même longueur, pour comparer la mémoire.
     let before: number | undefined
     if (start) {
@@ -43,7 +44,7 @@
     const own = c.log.filter((l) => c.liveItems.has(l.cardId.split('#')[0]))
     const first = own.length ? new Date(Math.min(...own.map((l) => l.reviewedAt.getTime()))) : now
     return {
-      states, total, ret, before, done, first,
+      states, total, ret, long, before, done, first,
       // Le total est la somme des lignes affichées, arrondies à la minute.
       minutes: done.parts.reduce((n, p) => n + Math.round(p.seconds / 60), 0),
       retention: ret.reviewed ? ret.recalled / ret.reviewed : undefined,
@@ -180,6 +181,11 @@
         {/if}
         {@render infoIcon()}
       </span>
+      {#if view.long.reviewed}
+        <span class="sentence"><b class="long">{pct(view.long.recalled / view.long.reviewed)}</b> {t('stats.retenusLong', { n: view.long.reviewed })}</span>
+      {:else if view.ret.reviewed}
+        <span class="muted small12">{t('stats.retenusLongVide')}</span>
+      {/if}
       {#if period === 'tout'}
         <span class="muted small12">{t('stats.debuts')}</span>
       {:else if view.before !== undefined}
@@ -243,6 +249,7 @@
   .facts b { color: var(--text); }
   .sentence { margin: 0; }
   .big { font-family: var(--font-title); font-size: 26px; }
+  .long { font-family: var(--font-title); font-size: 20px; color: var(--juste-tx); }
   .parts { display: grid; grid-template-columns: auto 1fr auto; gap: 8px 10px; align-items: center; font-size: 14px; }
   .parts b { text-align: right; white-space: nowrap; }
   .track { height: 10px; border-radius: 999px; background: var(--surface-2); overflow: hidden; }
