@@ -1,0 +1,833 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b1.urzedy",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Transports et démarches",
+      "en": "Transport and paperwork"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:urzedy"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 32 entrées de niveau B1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.przesiadka",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "przesiadka",
+      "fr": "correspondance, changement",
+      "en": "transfer, connection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przesiadki"
+      },
+      "examples": [
+        {
+          "text": "Mamy przesiadkę w Poznaniu.",
+          "fr": "Nous avons une correspondance à Poznań.",
+          "en": "We have a transfer in Poznań."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.polaczenie",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "połączenie",
+      "fr": "liaison, connexion",
+      "en": "connection, service",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "połączenia"
+      },
+      "examples": [
+        {
+          "text": "Jest bezpośrednie połączenie z Wrocławiem.",
+          "fr": "Il y a une liaison directe avec Wrocław.",
+          "en": "There is a direct connection to Wrocław."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.kontrola-biletow",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "kontrola biletów",
+      "fr": "contrôle des billets",
+      "en": "ticket inspection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kontrole biletów"
+      },
+      "examples": [
+        {
+          "text": "W tramwaju była kontrola biletów.",
+          "fr": "Il y a eu un contrôle des billets dans le tram.",
+          "en": "There was a ticket inspection on the tram."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.bilet-miesieczny",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "bilet miesięczny",
+      "fr": "abonnement mensuel",
+      "en": "monthly ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "bilety miesięczne"
+      },
+      "examples": [
+        {
+          "text": "Kupuję bilet miesięczny na komunikację.",
+          "fr": "J'achète un abonnement mensuel de transport.",
+          "en": "I buy a monthly public transport ticket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.objazd",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "objazd",
+      "fr": "déviation",
+      "en": "detour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "objazdy",
+        "gen": "objazdu"
+      },
+      "examples": [
+        {
+          "text": "Droga jest zamknięta, jest objazd.",
+          "fr": "La route est fermée, il y a une déviation.",
+          "en": "The road is closed, there is a detour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.podanie",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "podanie",
+      "fr": "demande, requête",
+      "en": "written request, application",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "podania"
+      },
+      "examples": [
+        {
+          "text": "Napisałam podanie do dyrektora.",
+          "fr": "J'ai écrit une demande au directeur.",
+          "en": "I wrote a request to the director."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.oplata",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "opłata",
+      "fr": "frais, redevance",
+      "en": "fee",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "opłaty"
+      },
+      "examples": [
+        {
+          "text": "Opłata za wydanie dokumentu wynosi sto złotych.",
+          "fr": "Les frais de délivrance du document s'élèvent à cent zlotys.",
+          "en": "The fee for issuing the document is one hundred zlotys."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.zameldowanie",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "zameldowanie",
+      "fr": "déclaration de résidence",
+      "en": "registration of residence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zameldowania"
+      },
+      "examples": [
+        {
+          "text": "Do zameldowania potrzebna jest umowa najmu.",
+          "fr": "Pour la déclaration de résidence, il faut un contrat de location.",
+          "en": "A rental contract is needed for registration."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.przepisy",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "przepisy",
+      "fr": "règlement, règles",
+      "en": "regulations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "przepisy"
+      },
+      "examples": [
+        {
+          "text": "Musimy przestrzegać przepisów ruchu.",
+          "fr": "Nous devons respecter le code de la route.",
+          "en": "We must obey traffic regulations."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.tankowac",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "tankować",
+      "fr": "faire le plein",
+      "en": "to refuel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tankuję",
+        "s3": "tankuje",
+        "perf": "zatankować"
+      },
+      "examples": [
+        {
+          "text": "Muszę zatankować przed wyjazdem.",
+          "fr": "Je dois faire le plein avant de partir.",
+          "en": "I have to fill up before leaving."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.zalatwic",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "załatwić",
+      "fr": "régler (une affaire), obtenir",
+      "en": "to sort out, to arrange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "załatwię",
+        "s3": "załatwi"
+      },
+      "examples": [
+        {
+          "text": "Muszę załatwić kilka spraw w urzędzie.",
+          "fr": "Je dois régler quelques affaires à l'administration.",
+          "en": "I have to sort out a few matters at the office."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.wypelnic",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "wypełnić",
+      "fr": "remplir (un formulaire)",
+      "en": "to fill in",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wypełnię",
+        "s3": "wypełni"
+      },
+      "examples": [
+        {
+          "text": "Wypełnij ten formularz w domu.",
+          "fr": "Remplis ce formulaire à la maison.",
+          "en": "Fill in this form at home."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.zlozyc",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "złożyć",
+      "fr": "déposer (un dossier) ; plier",
+      "en": "to submit, to fold",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "złożę",
+        "s3": "złoży"
+      },
+      "examples": [
+        {
+          "text": "Złożyłam wniosek w poniedziałek.",
+          "fr": "J'ai déposé la demande lundi.",
+          "en": "I submitted the application on Monday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.podpisac",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "podpisać",
+      "fr": "signer",
+      "en": "to sign",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "podpiszę",
+        "s3": "podpisze"
+      },
+      "examples": [
+        {
+          "text": "Podpisz tutaj, proszę.",
+          "fr": "Signez ici, s'il vous plaît.",
+          "en": "Please sign here."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.zameldowac-sie",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "zameldować się",
+      "fr": "s'enregistrer (à l'hôtel, à l'adresse)",
+      "en": "to check in, to register",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zamelduję się",
+        "s3": "zamelduje się"
+      },
+      "examples": [
+        {
+          "text": "Zameldowaliśmy się w hotelu o piętnastej.",
+          "fr": "Nous nous sommes enregistrés à l'hôtel à quinze heures.",
+          "en": "We checked into the hotel at three."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.odebrac",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "odebrać",
+      "fr": "récupérer, retirer",
+      "en": "to collect, to pick up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "odbiorę",
+        "s3": "odbierze"
+      },
+      "examples": [
+        {
+          "text": "Odbiorę paczkę z poczty jutro.",
+          "fr": "Je récupérerai le colis à la poste demain.",
+          "en": "I will pick up the package from the post office tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.przedluzyc",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "przedłużyć",
+      "fr": "prolonger, renouveler",
+      "en": "to extend, to renew",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przedłużę",
+        "s3": "przedłuży"
+      },
+      "examples": [
+        {
+          "text": "Chcę przedłużyć wizę o miesiąc.",
+          "fr": "Je veux prolonger mon visa d'un mois.",
+          "en": "I want to extend my visa by a month."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.zaplacic",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "zapłacić",
+      "fr": "payer",
+      "en": "to pay",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zapłacę",
+        "s3": "zapłaci"
+      },
+      "examples": [
+        {
+          "text": "Mandat trzeba zapłacić w ciągu tygodnia.",
+          "fr": "L'amende doit être payée dans la semaine.",
+          "en": "The fine must be paid within a week."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.zglosic",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "zgłosić",
+      "fr": "déclarer, signaler",
+      "en": "to report, to declare",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zgłoszę",
+        "s3": "zgłosi"
+      },
+      "examples": [
+        {
+          "text": "Zgłosiłem kradzież na policji.",
+          "fr": "J'ai déclaré le vol à la police.",
+          "en": "I reported the theft to the police."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.przestrzegac",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "przestrzegać",
+      "fr": "respecter (des règles, + génitif)",
+      "en": "to obey, to observe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przestrzegam",
+        "s3": "przestrzega"
+      },
+      "examples": [
+        {
+          "text": "Przestrzegaj przepisów ruchu drogowego.",
+          "fr": "Respecte le code de la route.",
+          "en": "Obey the traffic regulations."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.niewazny",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "nieważny",
+      "fr": "non valable",
+      "en": "invalid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "nieważna"
+      },
+      "examples": [
+        {
+          "text": "Ten paszport jest już nieważny.",
+          "fr": "Ce passeport n'est plus valable.",
+          "en": "This passport is no longer valid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.bezplatny",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "bezpłatny",
+      "fr": "gratuit",
+      "en": "free of charge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bezpłatna"
+      },
+      "examples": [
+        {
+          "text": "Wstęp na wystawę jest bezpłatny.",
+          "fr": "L'entrée à l'exposition est gratuite.",
+          "en": "Admission to the exhibition is free."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.niezbedny",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "niezbędny",
+      "fr": "indispensable, nécessaire",
+      "en": "essential",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "niezbędna"
+      },
+      "examples": [
+        {
+          "text": "Do wniosku niezbędny jest dokument tożsamości.",
+          "fr": "Une pièce d'identité est indispensable pour la demande.",
+          "en": "An identity document is essential for the application."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.miejski",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "miejski",
+      "fr": "municipal, urbain",
+      "en": "municipal, urban",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "miejska"
+      },
+      "examples": [
+        {
+          "text": "Komunikacja miejska jest tania.",
+          "fr": "Les transports urbains sont bon marché.",
+          "en": "Public transport in the city is cheap."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.urzedy.na-lewo",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "na lewo",
+      "fr": "à gauche",
+      "en": "to the left",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Na lewo jest apteka.",
+          "fr": "À gauche, il y a une pharmacie.",
+          "en": "The pharmacy is on the left."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.urzedy.czy-to-jest-ta-droga",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "Czy to jest ta droga?",
+      "fr": "Est-ce la bonne route ?",
+      "en": "Is this the right way?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, czy to jest droga do dworca?",
+          "fr": "Excusez-moi, est-ce la route de la gare ?",
+          "en": "Excuse me, is this the way to the station?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.urzedy.zdazyc-na-pociag",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "zdążyć na pociąg",
+      "fr": "attraper son train à temps",
+      "en": "to catch the train in time",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ledwo zdążyłem na pociąg.",
+          "fr": "J'ai eu mon train de justesse.",
+          "en": "I only just caught the train."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.urzedy.ruch-drogowy",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "ruch drogowy",
+      "fr": "circulation routière",
+      "en": "road traffic",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "W godzinach szczytu ruch drogowy jest duży.",
+          "fr": "Aux heures de pointe, la circulation est dense.",
+          "en": "At rush hour road traffic is heavy."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.urzedy.godziny-szczytu",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "godziny szczytu",
+      "fr": "heures de pointe",
+      "en": "rush hour",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "W godzinach szczytu autobusy są pełne.",
+          "fr": "Aux heures de pointe, les bus sont pleins.",
+          "en": "At rush hour buses are full."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.urzedy.do-zalatwienia",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "do załatwienia",
+      "fr": "à régler",
+      "en": "to be dealt with",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mam jeszcze kilka spraw do załatwienia.",
+          "fr": "J'ai encore quelques affaires à régler.",
+          "en": "I still have some things to take care of."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.urzedy.prosze-zajac-miejsce",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "Proszę zająć miejsce.",
+      "fr": "Veuillez vous asseoir.",
+      "en": "Please take a seat.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Proszę zająć miejsce i poczekać.",
+          "fr": "Veuillez vous asseoir et attendre.",
+          "en": "Please take a seat and wait."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.urzedy.na-ktorym-peronie",
+      "level": "B1",
+      "tags": [
+        "theme:urzedy"
+      ],
+      "text": "Na którym peronie?",
+      "fr": "Sur quel quai ?",
+      "en": "Which platform?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Na którym peronie stoi pociąg do Gdańska?",
+          "fr": "Sur quel quai se trouve le train pour Gdańsk ?",
+          "en": "Which platform is the train to Gdańsk on?"
+        }
+      ]
+    }
+  ]
+}

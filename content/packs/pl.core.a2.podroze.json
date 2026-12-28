@@ -1,0 +1,1823 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a2.podroze",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Voyage et hôtel",
+      "en": "Travel and hotel"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:podroze"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 73 entrées de niveau A2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.wycieczka",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "wycieczka",
+      "fr": "excursion, voyage organisé",
+      "en": "trip, excursion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wycieczki"
+      },
+      "examples": [
+        {
+          "text": "W sobotę jedziemy na wycieczkę.",
+          "fr": "Samedi, nous partons en excursion.",
+          "en": "On Saturday we are going on a trip."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.opoznienie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "opóźnienie",
+      "fr": "retard",
+      "en": "delay",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "opóźnienia"
+      },
+      "examples": [
+        {
+          "text": "Samolot ma godzinne opóźnienie.",
+          "fr": "L'avion a une heure de retard.",
+          "en": "The plane has an hour's delay."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.lot",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "lot",
+      "fr": "vol",
+      "en": "flight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "loty",
+        "gen": "lotu"
+      },
+      "examples": [
+        {
+          "text": "Lot do Rzymu trwa dwie godziny.",
+          "fr": "Le vol pour Rome dure deux heures.",
+          "en": "The flight to Rome takes two hours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.dowod-osobisty",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "dowód osobisty",
+      "fr": "carte d'identité",
+      "en": "ID card",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Pokaż dowód osobisty, proszę.",
+          "fr": "Montrez votre carte d'identité, s'il vous plaît.",
+          "en": "Show your ID card, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.odprawa",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "odprawa",
+      "fr": "enregistrement (à l'aéroport)",
+      "en": "check-in",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "odprawy"
+      },
+      "examples": [
+        {
+          "text": "Odprawa zaczyna się o piątej.",
+          "fr": "L'enregistrement commence à cinq heures.",
+          "en": "Check-in starts at five."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.granica",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "granica",
+      "fr": "frontière",
+      "en": "border",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "granice"
+      },
+      "examples": [
+        {
+          "text": "Na granicy sprawdzają paszporty.",
+          "fr": "À la frontière, ils vérifient les passeports.",
+          "en": "They check passports at the border."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.clo",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "cło",
+      "fr": "douane (droits)",
+      "en": "customs duty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Za ten alkohol płacimy cło.",
+          "fr": "Nous payons des droits de douane pour cet alcool.",
+          "en": "We pay customs duty on this alcohol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.schronisko",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "schronisko",
+      "fr": "auberge, refuge",
+      "en": "hostel, mountain hut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "schroniska"
+      },
+      "examples": [
+        {
+          "text": "Nocujemy w schronisku górskim.",
+          "fr": "Nous dormons dans un refuge de montagne.",
+          "en": "We stay in a mountain hut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.pokoj-jednoosobowy",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "pokój jednoosobowy",
+      "fr": "chambre simple",
+      "en": "single room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Szukam pokoju jednoosobowego.",
+          "fr": "Je cherche une chambre simple.",
+          "en": "I am looking for a single room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.pokoj-dwuosobowy",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "pokój dwuosobowy",
+      "fr": "chambre double",
+      "en": "double room",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Zarezerwowałem pokój dwuosobowy.",
+          "fr": "J'ai réservé une chambre double.",
+          "en": "I booked a double room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.recepcja",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "recepcja",
+      "fr": "réception",
+      "en": "reception desk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "recepcje"
+      },
+      "examples": [
+        {
+          "text": "Klucz jest w recepcji.",
+          "fr": "La clé est à la réception.",
+          "en": "The key is at reception."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.nocleg",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "nocleg",
+      "fr": "hébergement pour la nuit, nuitée",
+      "en": "overnight stay, lodging",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "noclegi"
+      },
+      "examples": [
+        {
+          "text": "Szukamy taniego noclegu.",
+          "fr": "Nous cherchons un hébergement pas cher.",
+          "en": "We are looking for cheap lodging."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.plaza",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "plaża",
+      "fr": "plage",
+      "en": "beach",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "plaże"
+      },
+      "examples": [
+        {
+          "text": "Plaża jest piaszczysta.",
+          "fr": "La plage est sablonneuse.",
+          "en": "The beach is sandy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.gory",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "góry",
+      "fr": "montagne (les montagnes)",
+      "en": "mountains",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Zimą jedziemy w góry.",
+          "fr": "En hiver, nous allons à la montagne.",
+          "en": "In winter we go to the mountains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.namiot",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "namiot",
+      "fr": "tente",
+      "en": "tent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "namioty"
+      },
+      "examples": [
+        {
+          "text": "Rozbijamy namiot nad rzeką.",
+          "fr": "Nous montons la tente au bord de la rivière.",
+          "en": "We are pitching the tent by the river."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.przewodnik",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "przewodnik",
+      "fr": "guide (personne ou livre)",
+      "en": "guide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "przewodnicy"
+      },
+      "examples": [
+        {
+          "text": "Przewodnik opowiada o historii zamku.",
+          "fr": "Le guide raconte l'histoire du château.",
+          "en": "The guide tells the history of the castle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.zabytek",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "zabytek",
+      "fr": "monument historique",
+      "en": "historic monument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zabytki"
+      },
+      "examples": [
+        {
+          "text": "W Warszawie jest wiele zabytków.",
+          "fr": "À Varsovie, il y a beaucoup de monuments.",
+          "en": "There are many historic monuments in Warsaw."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.pamiatka",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "pamiątka",
+      "fr": "souvenir",
+      "en": "souvenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "pamiątki"
+      },
+      "examples": [
+        {
+          "text": "Kupiłem pamiątkę dla siostry.",
+          "fr": "J'ai acheté un souvenir pour ma sœur.",
+          "en": "I bought a souvenir for my sister."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.wynajem",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "wynajem",
+      "fr": "location (action de louer)",
+      "en": "rental",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Wynajem samochodu jest tani.",
+          "fr": "La location de voiture est bon marché.",
+          "en": "Car rental is cheap."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.stacja-benzynowa",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "stacja benzynowa",
+      "fr": "station-service",
+      "en": "gas station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Tankujemy na stacji benzynowej.",
+          "fr": "Nous faisons le plein à la station-service.",
+          "en": "We fill up at the gas station."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.autostrada",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "autostrada",
+      "fr": "autoroute",
+      "en": "highway",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "autostrady"
+      },
+      "examples": [
+        {
+          "text": "Autostrada jest płatna.",
+          "fr": "L'autoroute est payante.",
+          "en": "The highway is a toll road."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.przesiadac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "przesiadać się",
+      "fr": "changer (de train, de bus)",
+      "en": "to transfer, to change (trains)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przesiadam się",
+        "s3": "przesiada się",
+        "perf": "przesiąść się"
+      },
+      "examples": [
+        {
+          "text": "W Poznaniu przesiadamy się na inny pociąg.",
+          "fr": "À Poznań, nous changeons de train.",
+          "en": "In Poznań we change to another train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.pakowac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "pakować się",
+      "fr": "faire ses valises",
+      "en": "to pack",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pakuję się",
+        "s3": "pakuje się",
+        "perf": "spakować się"
+      },
+      "examples": [
+        {
+          "text": "Wieczorem pakuję się na wyjazd.",
+          "fr": "Le soir, je fais mes valises pour le départ.",
+          "en": "In the evening I pack for the trip."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.nocowac",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "nocować",
+      "fr": "passer la nuit, dormir",
+      "en": "to stay overnight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "nocuję",
+        "s3": "nocuje",
+        "perf": "przenocować"
+      },
+      "examples": [
+        {
+          "text": "Nocujemy w małym hotelu.",
+          "fr": "Nous passons la nuit dans un petit hôtel.",
+          "en": "We are staying overnight in a small hotel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.wypozyczac",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "wypożyczać",
+      "fr": "louer (en tant que client), emprunter",
+      "en": "to rent, to borrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wypożyczam",
+        "s3": "wypożycza",
+        "perf": "wypożyczyć"
+      },
+      "examples": [
+        {
+          "text": "Wypożyczam samochód na tydzień.",
+          "fr": "Je loue une voiture pour une semaine.",
+          "en": "I am renting a car for a week."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.wymeldowac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "wymeldować się",
+      "fr": "libérer la chambre, partir de l'hôtel",
+      "en": "to check out",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wymelduję się",
+        "s3": "wymelduje się"
+      },
+      "examples": [
+        {
+          "text": "Muszę się wymeldować do południa.",
+          "fr": "Je dois libérer la chambre avant midi.",
+          "en": "I have to check out by noon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.zgubic-sie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "zgubić się",
+      "fr": "se perdre",
+      "en": "to get lost",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zgubię się",
+        "s3": "zgubi się"
+      },
+      "examples": [
+        {
+          "text": "Zgubiliśmy się w lesie.",
+          "fr": "Nous nous sommes perdus dans la forêt.",
+          "en": "We got lost in the forest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.zdazyc",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "zdążyć",
+      "fr": "arriver à temps",
+      "en": "to make it in time",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zdążę",
+        "s3": "zdąży"
+      },
+      "examples": [
+        {
+          "text": "Zdążymy na pociąg?",
+          "fr": "Arriverons-nous à temps pour le train ?",
+          "en": "Will we make the train?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.bezposredni",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "bezpośredni",
+      "fr": "direct",
+      "en": "direct",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bezpośrednia"
+      },
+      "examples": [
+        {
+          "text": "To jest lot bezpośredni.",
+          "fr": "C'est un vol direct.",
+          "en": "This is a direct flight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.zagraniczny",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "zagraniczny",
+      "fr": "étranger (de l'étranger)",
+      "en": "foreign",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zagraniczna"
+      },
+      "examples": [
+        {
+          "text": "Mam zagraniczny numer telefonu.",
+          "fr": "J'ai un numéro de téléphone étranger.",
+          "en": "I have a foreign phone number."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.turystyczny",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "turystyczny",
+      "fr": "touristique",
+      "en": "tourist",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "turystyczna"
+      },
+      "examples": [
+        {
+          "text": "Czy to jest mapa turystyczna?",
+          "fr": "Est-ce une carte touristique ?",
+          "en": "Is this a tourist map?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.w-jedna-strone",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "w jedną stronę",
+      "fr": "aller simple",
+      "en": "one way",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Poproszę bilet w jedną stronę.",
+          "fr": "Un aller simple, s'il vous plaît.",
+          "en": "A one-way ticket, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.tam-i-z-powrotem",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "tam i z powrotem",
+      "fr": "aller-retour",
+      "en": "round trip",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Bilet tam i z powrotem kosztuje trzydzieści złotych.",
+          "fr": "L'aller-retour coûte trente zlotys.",
+          "en": "A round-trip ticket costs thirty zlotys."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.szczesliwej-podrozy",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Szczęśliwej podróży!",
+      "fr": "Bon voyage !",
+      "en": "Have a good trip!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Szczęśliwej podróży, odezwij się!",
+          "fr": "Bon voyage, donne des nouvelles !",
+          "en": "Have a good trip, keep in touch!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.milego-pobytu",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Miłego pobytu!",
+      "fr": "Bon séjour !",
+      "en": "Enjoy your stay!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziękujemy i życzymy miłego pobytu.",
+          "fr": "Merci et bon séjour.",
+          "en": "Thank you and enjoy your stay."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.poprosze-klucz-do-pokoju",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Poproszę klucz do pokoju.",
+      "fr": "La clé de la chambre, s'il vous plaît.",
+      "en": "The room key, please.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poproszę klucz do pokoju numer pięć.",
+          "fr": "La clé de la chambre cinq, s'il vous plaît.",
+          "en": "The key to room five, please."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.o-ktorej-jest-sniadanie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "O której jest śniadanie?",
+      "fr": "À quelle heure est le petit-déjeuner ?",
+      "en": "What time is breakfast?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "O której jest śniadanie w hotelu?",
+          "fr": "À quelle heure est le petit-déjeuner à l'hôtel ?",
+          "en": "What time is breakfast at the hotel?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.czy-jest-tu-internet",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Czy jest tu internet?",
+      "fr": "Y a-t-il internet ici ?",
+      "en": "Is there internet here?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, czy jest tu internet?",
+          "fr": "Excusez-moi, y a-t-il internet ici ?",
+          "en": "Excuse me, is there internet here?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.zgubilem-bagaz",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Zgubiłem bagaż.",
+      "fr": "J'ai perdu mon bagage.",
+      "en": "I have lost my luggage.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zgubiłem bagaż na lotnisku.",
+          "fr": "J'ai perdu mon bagage à l'aéroport.",
+          "en": "I lost my luggage at the airport."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.ktory-peron",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Który peron?",
+      "fr": "Quel quai ?",
+      "en": "Which platform?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, który peron do Warszawy?",
+          "fr": "Excusez-moi, quel quai pour Varsovie ?",
+          "en": "Excuse me, which platform for Warsaw?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.jedziemy-na-wakacje",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Jedziemy na wakacje.",
+      "fr": "Nous partons en vacances.",
+      "en": "We are going on vacation.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "W lipcu jedziemy na wakacje do Grecji.",
+          "fr": "En juillet, nous partons en vacances en Grèce.",
+          "en": "In July we are going on vacation to Greece."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.dobrej-zabawy",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Dobrej zabawy!",
+      "fr": "Amuse-toi bien !",
+      "en": "Have fun!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jedziecie nad morze? Dobrej zabawy!",
+          "fr": "Vous allez à la mer ? Amusez-vous bien !",
+          "en": "Are you going to the seaside? Have fun!"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.miejsce",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "miejsce",
+      "fr": "place, siège",
+      "en": "seat, place",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "miejsca"
+      },
+      "examples": [
+        {
+          "text": "Mam miejsce przy oknie.",
+          "fr": "J'ai une place près de la fenêtre.",
+          "en": "I have a window seat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.przedzial",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "przedział",
+      "fr": "compartiment",
+      "en": "compartment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "przedziały"
+      },
+      "examples": [
+        {
+          "text": "W przedziale jest sześć miejsc.",
+          "fr": "Il y a six places dans le compartiment.",
+          "en": "There are six seats in the compartment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.bilet-ulgowy",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "bilet ulgowy",
+      "fr": "billet à tarif réduit",
+      "en": "reduced-price ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Student kupuje bilet ulgowy.",
+          "fr": "L'étudiant achète un billet à tarif réduit.",
+          "en": "A student buys a reduced-price ticket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.karta-pokladowa",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "karta pokładowa",
+      "fr": "carte d'embarquement",
+      "en": "boarding pass",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Pokaż kartę pokładową.",
+          "fr": "Montre la carte d'embarquement.",
+          "en": "Show your boarding pass."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.prom",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "prom",
+      "fr": "ferry",
+      "en": "ferry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "promy"
+      },
+      "examples": [
+        {
+          "text": "Prom płynie do Szwecji.",
+          "fr": "Le ferry va en Suède.",
+          "en": "The ferry sails to Sweden."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.spiwor",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "śpiwór",
+      "fr": "sac de couchage",
+      "en": "sleeping bag",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "śpiwory"
+      },
+      "examples": [
+        {
+          "text": "W górach potrzebuję ciepłego śpiwora.",
+          "fr": "En montagne, il me faut un sac de couchage chaud.",
+          "en": "In the mountains I need a warm sleeping bag."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.apartament",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "apartament",
+      "fr": "appartement de vacances, suite",
+      "en": "apartment, suite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "apartamenty"
+      },
+      "examples": [
+        {
+          "text": "Wynajęliśmy apartament nad morzem.",
+          "fr": "Nous avons loué un appartement au bord de la mer.",
+          "en": "We rented an apartment by the sea."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.pelne-wyzywienie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "pełne wyżywienie",
+      "fr": "pension complète",
+      "en": "full board",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Cena obejmuje pełne wyżywienie.",
+          "fr": "Le prix comprend la pension complète.",
+          "en": "The price includes full board."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.recznik-plazowy",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "ręcznik plażowy",
+      "fr": "serviette de plage",
+      "en": "beach towel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Zabierz ręcznik plażowy.",
+          "fr": "Prends une serviette de plage.",
+          "en": "Take a beach towel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.krem-do-opalania",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "krem do opalania",
+      "fr": "crème solaire",
+      "en": "sunscreen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Posmaruj się kremem do opalania.",
+          "fr": "Mets de la crème solaire.",
+          "en": "Put on sunscreen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.ubezpieczenie-podrozne",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "ubezpieczenie podróżne",
+      "fr": "assurance voyage",
+      "en": "travel insurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Mam ubezpieczenie podróżne.",
+          "fr": "J'ai une assurance voyage.",
+          "en": "I have travel insurance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.ladowac",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "lądować",
+      "fr": "atterrir",
+      "en": "to land",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ląduję",
+        "s3": "ląduje",
+        "perf": "wylądować"
+      },
+      "examples": [
+        {
+          "text": "Samolot ląduje o piątej.",
+          "fr": "L'avion atterrit à cinq heures.",
+          "en": "The plane lands at five."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.startowac",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "startować",
+      "fr": "décoller",
+      "en": "to take off",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "startuję",
+        "s3": "startuje"
+      },
+      "examples": [
+        {
+          "text": "Samolot startuje za chwilę.",
+          "fr": "L'avion décolle dans un instant.",
+          "en": "The plane takes off in a moment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.odprawiac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "odprawiać się",
+      "fr": "s'enregistrer",
+      "en": "to check in",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "odprawiam się",
+        "s3": "odprawia się",
+        "perf": "odprawić się"
+      },
+      "examples": [
+        {
+          "text": "Odprawiam się przez internet.",
+          "fr": "Je m'enregistre par internet.",
+          "en": "I check in online."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.meldowac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "meldować się",
+      "fr": "s'enregistrer (hôtel)",
+      "en": "to check in (hotel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "melduję się",
+        "s3": "melduje się",
+        "perf": "zameldować się"
+      },
+      "examples": [
+        {
+          "text": "Melduję się w hotelu o piętnastej.",
+          "fr": "Je m'enregistre à l'hôtel à quinze heures.",
+          "en": "I check in at the hotel at three."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.nurkowac",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "nurkować",
+      "fr": "plonger",
+      "en": "to dive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "nurkuję",
+        "s3": "nurkuje"
+      },
+      "examples": [
+        {
+          "text": "Lubię nurkować w morzu.",
+          "fr": "J'aime plonger dans la mer.",
+          "en": "I like diving in the sea."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.wyruszac",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "wyruszać",
+      "fr": "se mettre en route, partir",
+      "en": "to set off",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wyruszam",
+        "s3": "wyrusza",
+        "perf": "wyruszyć"
+      },
+      "examples": [
+        {
+          "text": "Wyruszamy rano.",
+          "fr": "Nous nous mettons en route le matin.",
+          "en": "We set off in the morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.kontrolowac",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "kontrolować",
+      "fr": "contrôler",
+      "en": "to check, to inspect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kontroluję",
+        "s3": "kontroluje",
+        "perf": "skontrolować"
+      },
+      "examples": [
+        {
+          "text": "Celnik kontroluje bagaże.",
+          "fr": "Le douanier contrôle les bagages.",
+          "en": "The customs officer checks the luggage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.nadmorski",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "nadmorski",
+      "fr": "côtier, en bord de mer",
+      "en": "seaside",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "nadmorska"
+      },
+      "examples": [
+        {
+          "text": "To nadmorska miejscowość.",
+          "fr": "C'est une station balnéaire.",
+          "en": "It is a seaside resort town."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.gorski",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "górski",
+      "fr": "de montagne",
+      "en": "mountain (adj.)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "górska"
+      },
+      "examples": [
+        {
+          "text": "To górska wioska.",
+          "fr": "C'est un village de montagne.",
+          "en": "It is a mountain village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.opozniony",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "opóźniony",
+      "fr": "retardé",
+      "en": "delayed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "opóźniona"
+      },
+      "examples": [
+        {
+          "text": "Mój pociąg jest opóźniony.",
+          "fr": "Mon train est en retard.",
+          "en": "My train is delayed."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.odwolany",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "odwołany",
+      "fr": "annulé",
+      "en": "canceled",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "odwołana"
+      },
+      "examples": [
+        {
+          "text": "Lot został odwołany.",
+          "fr": "Le vol a été annulé.",
+          "en": "The flight has been canceled."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.pelny",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "pełny",
+      "fr": "plein, complet",
+      "en": "full",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "pełna"
+      },
+      "examples": [
+        {
+          "text": "Hotel jest dziś pełny.",
+          "fr": "L'hôtel est complet aujourd'hui.",
+          "en": "The hotel is full today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.jednoosobowy",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "jednoosobowy",
+      "fr": "à une personne",
+      "en": "single",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "jednoosobowa"
+      },
+      "examples": [
+        {
+          "text": "Ta rezerwacja jest jednoosobowa.",
+          "fr": "Cette réservation est pour une personne.",
+          "en": "This reservation is for one person."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.nad-morzem",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "nad morzem",
+      "fr": "au bord de la mer",
+      "en": "by the sea",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Wakacje spędzamy nad morzem.",
+          "fr": "Nous passons les vacances au bord de la mer.",
+          "en": "We spend the holidays by the sea."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.w-gorach",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "w górach",
+      "fr": "à la montagne",
+      "en": "in the mountains",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "W górach jest już śnieg.",
+          "fr": "À la montagne, il y a déjà de la neige.",
+          "en": "There is already snow in the mountains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.podroze.za-granica",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "za granicą",
+      "fr": "à l'étranger",
+      "en": "abroad",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Mój brat mieszka za granicą.",
+          "fr": "Mon frère vit à l'étranger.",
+          "en": "My brother lives abroad."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.gdzie-jest-odprawa",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Gdzie jest odprawa?",
+      "fr": "Où est l'enregistrement ?",
+      "en": "Where is check-in?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, gdzie jest odprawa?",
+          "fr": "Excusez-moi, où est l'enregistrement ?",
+          "en": "Excuse me, where is check-in?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.mam-rezerwacje",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Mam rezerwację.",
+      "fr": "J'ai une réservation.",
+      "en": "I have a reservation.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mam rezerwację na dwie osoby.",
+          "fr": "J'ai une réservation pour deux personnes.",
+          "en": "I have a reservation for two people."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.jak-dlugo-trwa-podroz",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Jak długo trwa podróż?",
+      "fr": "Combien de temps dure le voyage ?",
+      "en": "How long is the trip?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jak długo trwa podróż do Gdańska?",
+          "fr": "Combien de temps dure le voyage jusqu'à Gdańsk ?",
+          "en": "How long is the trip to Gdańsk?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.podroze.czy-to-jest-bezposredni-pociag",
+      "level": "A2",
+      "tags": [
+        "theme:podroze"
+      ],
+      "text": "Czy to jest bezpośredni pociąg?",
+      "fr": "Est-ce un train direct ?",
+      "en": "Is this a direct train?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Czy to jest bezpośredni pociąg do Warszawy?",
+          "fr": "Est-ce un train direct pour Varsovie ?",
+          "en": "Is this a direct train to Warsaw?"
+        }
+      ]
+    }
+  ]
+}

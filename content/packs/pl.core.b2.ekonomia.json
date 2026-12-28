@@ -1,0 +1,977 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b2.ekonomia",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Économie et finance",
+      "en": "Economy and finance"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:ekonomia"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 37 entrées de niveau B2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.kryzys",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "kryzys",
+      "fr": "crise",
+      "en": "crisis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kryzysy",
+        "gen": "kryzysu"
+      },
+      "examples": [
+        {
+          "text": "Kryzys gospodarczy dotknął wiele branż.",
+          "fr": "La crise économique a touché de nombreux secteurs.",
+          "en": "The economic crisis affected many industries."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.wzrost",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "wzrost",
+      "fr": "croissance, hausse",
+      "en": "growth, increase",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wzrosty",
+        "gen": "wzrostu"
+      },
+      "examples": [
+        {
+          "text": "Odnotowano wzrost cen o pięć procent.",
+          "fr": "Une hausse des prix de cinq pour cent a été enregistrée.",
+          "en": "A five percent price rise was recorded."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.konkurencja",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "konkurencja",
+      "fr": "concurrence",
+      "en": "competition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "konkurencje",
+        "gen": "konkurencji"
+      },
+      "examples": [
+        {
+          "text": "Konkurencja zmusza firmy do obniżania cen.",
+          "fr": "La concurrence pousse les entreprises à baisser leurs prix.",
+          "en": "Competition forces companies to lower prices."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.inwestycja",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "inwestycja",
+      "fr": "investissement",
+      "en": "investment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "inwestycje",
+        "gen": "inwestycji"
+      },
+      "examples": [
+        {
+          "text": "Ta inwestycja szybko się zwróciła.",
+          "fr": "Cet investissement a vite été rentabilisé.",
+          "en": "This investment paid off quickly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.inwestor",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "inwestor",
+      "fr": "investisseur",
+      "en": "investor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "inwestorzy",
+        "gen": "inwestora"
+      },
+      "examples": [
+        {
+          "text": "Inwestorzy boją się niepewności.",
+          "fr": "Les investisseurs craignent l'incertitude.",
+          "en": "Investors fear uncertainty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.rata",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "rata",
+      "fr": "mensualité, versement",
+      "en": "installment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "raty",
+        "gen": "raty"
+      },
+      "examples": [
+        {
+          "text": "Miesięczna rata jest dość wysoka.",
+          "fr": "La mensualité est assez élevée.",
+          "en": "The monthly installment is quite high."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.zysk",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "zysk",
+      "fr": "bénéfice, profit",
+      "en": "profit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zyski",
+        "gen": "zysku"
+      },
+      "examples": [
+        {
+          "text": "Firma osiągnęła duży zysk.",
+          "fr": "L'entreprise a réalisé un gros bénéfice.",
+          "en": "The company made a big profit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.dochod",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "dochód",
+      "fr": "revenu",
+      "en": "income",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dochody",
+        "gen": "dochodu"
+      },
+      "examples": [
+        {
+          "text": "Jego dochód jest niski.",
+          "fr": "Son revenu est faible.",
+          "en": "His income is low."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.faktura",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "faktura",
+      "fr": "facture",
+      "en": "invoice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "faktury",
+        "gen": "faktury"
+      },
+      "examples": [
+        {
+          "text": "Prześlij mi proszę fakturę.",
+          "fr": "Envoie-moi la facture, s'il te plaît.",
+          "en": "Please send me the invoice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.rachunek-bankowy",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "rachunek bankowy",
+      "fr": "compte bancaire",
+      "en": "bank account",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rachunki bankowe",
+        "gen": "rachunku bankowego"
+      },
+      "examples": [
+        {
+          "text": "Wpłata trafi na twój rachunek bankowy.",
+          "fr": "Le versement arrivera sur ton compte bancaire.",
+          "en": "The payment will go to your bank account."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.waluta",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "waluta",
+      "fr": "monnaie, devise",
+      "en": "currency",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "waluty",
+        "gen": "waluty"
+      },
+      "examples": [
+        {
+          "text": "Kurs waluty zmienia się codziennie.",
+          "fr": "Le cours de la devise change chaque jour.",
+          "en": "The exchange rate changes daily."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.eksport",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "eksport",
+      "fr": "exportation",
+      "en": "export",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "eksportu"
+      },
+      "examples": [
+        {
+          "text": "Eksport żywności stale rośnie.",
+          "fr": "L'exportation de denrées alimentaires augmente sans cesse.",
+          "en": "Food exports keep growing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.import",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "import",
+      "fr": "importation",
+      "en": "import",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "importu"
+      },
+      "examples": [
+        {
+          "text": "Import ropy jest kosztowny.",
+          "fr": "L'importation de pétrole est coûteuse.",
+          "en": "Oil imports are expensive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.bankructwo",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "bankructwo",
+      "fr": "faillite",
+      "en": "bankruptcy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "bankructwa",
+        "gen": "bankructwa"
+      },
+      "examples": [
+        {
+          "text": "Firma stanęła na progu bankructwa.",
+          "fr": "L'entreprise était au bord de la faillite.",
+          "en": "The company was on the brink of bankruptcy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.majatek",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "majątek",
+      "fr": "patrimoine, fortune",
+      "en": "assets, wealth",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "majątku"
+      },
+      "examples": [
+        {
+          "text": "Odziedziczył duży majątek.",
+          "fr": "Il a hérité d'une grande fortune.",
+          "en": "He inherited a large fortune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.bogactwo",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "bogactwo",
+      "fr": "richesse",
+      "en": "wealth",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "bogactwa",
+        "gen": "bogactwa"
+      },
+      "examples": [
+        {
+          "text": "Bogactwo nie zawsze daje szczęście.",
+          "fr": "La richesse ne fait pas toujours le bonheur.",
+          "en": "Wealth does not always bring happiness."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.zadluzyc-sie",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "zadłużyć się",
+      "fr": "s'endetter",
+      "en": "to get into debt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zadłużę się",
+        "s3": "zadłuży się"
+      },
+      "examples": [
+        {
+          "text": "Zadłużył się u znajomych.",
+          "fr": "Il s'est endetté auprès de connaissances.",
+          "en": "He got into debt with acquaintances."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.splacac",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "spłacać",
+      "fr": "rembourser (progressivement)",
+      "en": "to pay off, to repay",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spłacam",
+        "s3": "spłaca",
+        "perf": "spłacić"
+      },
+      "examples": [
+        {
+          "text": "Spłacam kredyt od pięciu lat.",
+          "fr": "Je rembourse mon crédit depuis cinq ans.",
+          "en": "I have been repaying my loan for five years."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.opodatkowac",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "opodatkować",
+      "fr": "imposer, taxer",
+      "en": "to tax",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "opodatkuję",
+        "s3": "opodatkuje"
+      },
+      "examples": [
+        {
+          "text": "Państwo opodatkowało nowe dochody.",
+          "fr": "L'État a imposé les nouveaux revenus.",
+          "en": "The state taxed the new income."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.dofinansowac",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "dofinansować",
+      "fr": "cofinancer, subventionner",
+      "en": "to co-fund, to subsidize",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dofinansuję",
+        "s3": "dofinansuje"
+      },
+      "examples": [
+        {
+          "text": "Miasto dofinansuje budowę żłobka.",
+          "fr": "La ville cofinancera la construction de la crèche.",
+          "en": "The city will co-fund the construction of the nursery."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.obnizyc",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "obniżyć",
+      "fr": "baisser, diminuer",
+      "en": "to lower, to reduce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "obniżę",
+        "s3": "obniży"
+      },
+      "examples": [
+        {
+          "text": "Bank obniżył stopy procentowe.",
+          "fr": "La banque a baissé les taux d'intérêt.",
+          "en": "The bank lowered interest rates."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.gospodarczy",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "gospodarczy",
+      "fr": "économique (relatif à l'économie)",
+      "en": "economic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "gospodarcza"
+      },
+      "examples": [
+        {
+          "text": "Mamy trudną sytuację gospodarczą.",
+          "fr": "Nous avons une situation économique difficile.",
+          "en": "We have a difficult economic situation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.finansowy",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "finansowy",
+      "fr": "financier",
+      "en": "financial",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "finansowa"
+      },
+      "examples": [
+        {
+          "text": "Potrzebuję porady finansowej.",
+          "fr": "J'ai besoin d'un conseil financier.",
+          "en": "I need financial advice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.zamozny",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "zamożny",
+      "fr": "aisé, riche",
+      "en": "wealthy, well-off",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zamożna"
+      },
+      "examples": [
+        {
+          "text": "To zamożna rodzina.",
+          "fr": "C'est une famille aisée.",
+          "en": "This is a well-off family."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.drastycznie",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "drastycznie",
+      "fr": "drastiquement",
+      "en": "drastically",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ceny paliw drastycznie wzrosły.",
+          "fr": "Les prix des carburants ont drastiquement augmenté.",
+          "en": "Fuel prices rose drastically."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.ekonomia.produkt-krajowy-brutto",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "produkt krajowy brutto",
+      "fr": "produit intérieur brut",
+      "en": "gross domestic product",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Produkt krajowy brutto wzrósł o trzy procent.",
+          "fr": "Le produit intérieur brut a augmenté de trois pour cent.",
+          "en": "Gross domestic product rose by three percent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.ekonomia.zwiazac-koniec-z-koncem",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "związać koniec z końcem",
+      "fr": "joindre les deux bouts",
+      "en": "to make ends meet",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Trudno im związać koniec z końcem.",
+          "fr": "Ils ont du mal à joindre les deux bouts.",
+          "en": "They struggle to make ends meet."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.ekonomia.zyc-ponad-stan",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "żyć ponad stan",
+      "fr": "vivre au-dessus de ses moyens",
+      "en": "to live beyond one's means",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Żyją ponad stan i się zadłużają.",
+          "fr": "Ils vivent au-dessus de leurs moyens et s'endettent.",
+          "en": "They live beyond their means and get into debt."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.ekonomia.sila-nabywcza",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "siła nabywcza",
+      "fr": "pouvoir d'achat",
+      "en": "purchasing power",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Siła nabywcza pensji spadła.",
+          "fr": "Le pouvoir d'achat des salaires a baissé.",
+          "en": "The purchasing power of salaries has fallen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.hipoteka",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "hipoteka",
+      "fr": "hypothèque",
+      "en": "mortgage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "hipoteki",
+        "gen": "hipoteki"
+      },
+      "examples": [
+        {
+          "text": "Spłacają hipotekę od dziesięciu lat.",
+          "fr": "Ils remboursent leur hypothèque depuis dix ans.",
+          "en": "They have been paying off their mortgage for ten years."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.marza",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "marża",
+      "fr": "marge",
+      "en": "margin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "marże",
+        "gen": "marży"
+      },
+      "examples": [
+        {
+          "text": "Sklep ma niewielką marżę.",
+          "fr": "Le magasin a une faible marge.",
+          "en": "The shop has a small margin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.stagnacja",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "stagnacja",
+      "fr": "stagnation",
+      "en": "stagnation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "stagnacji"
+      },
+      "examples": [
+        {
+          "text": "Gospodarka przeżywa stagnację.",
+          "fr": "L'économie connaît une stagnation.",
+          "en": "The economy is experiencing stagnation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.zbilansowac",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "zbilansować",
+      "fr": "équilibrer (un budget)",
+      "en": "to balance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zbilansuję",
+        "s3": "zbilansuje"
+      },
+      "examples": [
+        {
+          "text": "Trudno zbilansować budżet domowy.",
+          "fr": "Il est difficile d'équilibrer un budget familial.",
+          "en": "It is hard to balance a household budget."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.ekonomia.nierentowny",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "nierentowny",
+      "fr": "non rentable",
+      "en": "unprofitable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "nierentowna"
+      },
+      "examples": [
+        {
+          "text": "To nierentowna kopalnia.",
+          "fr": "C'est une mine non rentable.",
+          "en": "This is an unprofitable mine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.ekonomia.sztuczny-wzrost-cen",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "sztuczny wzrost cen",
+      "fr": "hausse artificielle des prix",
+      "en": "artificial price rise",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Ekonomiści ostrzegają przed sztucznym wzrostem cen.",
+          "fr": "Les économistes mettent en garde contre une hausse artificielle des prix.",
+          "en": "Economists warn of an artificial price rise."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.ekonomia.pojsc-z-torbami",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "pójść z torbami",
+      "fr": "être ruiné",
+      "en": "to go bankrupt, to lose everything",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Przez ten kredyt pójdą z torbami.",
+          "fr": "À cause de ce crédit, ils seront ruinés.",
+          "en": "Because of this loan they will lose everything."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.ekonomia.sypac-groszem",
+      "level": "B2",
+      "tags": [
+        "theme:ekonomia"
+      ],
+      "text": "sypać groszem",
+      "fr": "jeter l'argent par les fenêtres",
+      "en": "to splash out money",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Lubi sypać groszem na prawo i lewo.",
+          "fr": "Il aime dépenser sans compter.",
+          "en": "He likes splashing out money left and right."
+        }
+      ]
+    }
+  ]
+}

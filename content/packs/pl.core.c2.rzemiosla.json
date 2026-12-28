@@ -1,0 +1,1704 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.c2.rzemiosla",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Métiers anciens et artisanat",
+      "en": "Old trades and crafts"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:rzemiosla"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 63 entrées de niveau C2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kowal",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kowal",
+      "fr": "forgeron",
+      "en": "blacksmith",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kowale",
+        "gen": "kowala"
+      },
+      "examples": [
+        {
+          "text": "Kowal podkuwał konie.",
+          "fr": "Le forgeron ferrait les chevaux.",
+          "en": "The blacksmith shod horses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kolodziej",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kołodziej",
+      "fr": "charron",
+      "en": "wheelwright",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kołodzieje",
+        "gen": "kołodzieja"
+      },
+      "examples": [
+        {
+          "text": "Kołodziej naprawił koło wozu.",
+          "fr": "Le charron a réparé la roue de la charrette.",
+          "en": "The wheelwright repaired the cart wheel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.bednarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "bednarz",
+      "fr": "tonnelier",
+      "en": "cooper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "bednarze",
+        "gen": "bednarza"
+      },
+      "examples": [
+        {
+          "text": "Bednarz robił beczki z dębu.",
+          "fr": "Le tonnelier fabriquait des tonneaux de chêne.",
+          "en": "The cooper made oak barrels."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.garncarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "garncarz",
+      "fr": "potier",
+      "en": "potter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "garncarze",
+        "gen": "garncarza"
+      },
+      "examples": [
+        {
+          "text": "Garncarz lepił dzbany z gliny.",
+          "fr": "Le potier modelait des cruches en argile.",
+          "en": "The potter shaped jugs from clay."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kowalstwo",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kowalstwo",
+      "fr": "art du forgeron",
+      "en": "blacksmithing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Kowalstwo to stare rzemiosło.",
+          "fr": "La forge est un vieil artisanat.",
+          "en": "Blacksmithing is an old craft."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.szewc",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "szewc",
+      "fr": "cordonnier",
+      "en": "shoemaker",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "szewcy",
+        "gen": "szewca"
+      },
+      "examples": [
+        {
+          "text": "Szewc obił podeszwy.",
+          "fr": "Le cordonnier a refait les semelles.",
+          "en": "The shoemaker resoled the shoes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.krawiec",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "krawiec",
+      "fr": "tailleur",
+      "en": "tailor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "krawcy",
+        "gen": "krawca"
+      },
+      "examples": [
+        {
+          "text": "Krawiec uszył mu frak.",
+          "fr": "Le tailleur lui a cousu un habit.",
+          "en": "The tailor made him a tailcoat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kusnierz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kuśnierz",
+      "fr": "fourreur",
+      "en": "furrier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kuśnierze",
+        "gen": "kuśnierza"
+      },
+      "examples": [
+        {
+          "text": "Kuśnierz szył futra.",
+          "fr": "Le fourreur cousait des fourrures.",
+          "en": "The furrier sewed fur coats."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.rymarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "rymarz",
+      "fr": "sellier",
+      "en": "saddler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rymarze",
+        "gen": "rymarza"
+      },
+      "examples": [
+        {
+          "text": "Rymarz zrobił nową uprząż.",
+          "fr": "Le sellier a fabriqué un nouveau harnais.",
+          "en": "The saddler made a new harness."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.powroznik",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "powroźnik",
+      "fr": "cordier",
+      "en": "ropemaker",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "powroźnicy",
+        "gen": "powroźnika"
+      },
+      "examples": [
+        {
+          "text": "Powroźnik splatał liny.",
+          "fr": "Le cordier tressait des cordes.",
+          "en": "The ropemaker twisted ropes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.stolarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "stolarz",
+      "fr": "menuisier",
+      "en": "carpenter, joiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "stolarze",
+        "gen": "stolarza"
+      },
+      "examples": [
+        {
+          "text": "Stolarz zrobił dębowy stół.",
+          "fr": "Le menuisier a fabriqué une table en chêne.",
+          "en": "The joiner made an oak table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.ciesla",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "cieśla",
+      "fr": "charpentier",
+      "en": "carpenter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "cieśle",
+        "gen": "cieśli"
+      },
+      "examples": [
+        {
+          "text": "Cieśla wzniósł dach.",
+          "fr": "Le charpentier a dressé la toiture.",
+          "en": "The carpenter raised the roof."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.murarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "murarz",
+      "fr": "maçon",
+      "en": "bricklayer, mason",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "murarze",
+        "gen": "murarza"
+      },
+      "examples": [
+        {
+          "text": "Murarze kładli cegły.",
+          "fr": "Les maçons posaient des briques.",
+          "en": "The masons laid bricks."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kamieniarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kamieniarz",
+      "fr": "tailleur de pierre",
+      "en": "stonemason",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kamieniarze",
+        "gen": "kamieniarza"
+      },
+      "examples": [
+        {
+          "text": "Kamieniarz ociosywał głaz.",
+          "fr": "Le tailleur de pierre dégrossissait un bloc.",
+          "en": "The stonemason dressed a boulder."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.dekarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "dekarz",
+      "fr": "couvreur",
+      "en": "roofer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dekarze",
+        "gen": "dekarza"
+      },
+      "examples": [
+        {
+          "text": "Dekarz położył nowy gont.",
+          "fr": "Le couvreur a posé un nouveau bardeau.",
+          "en": "The roofer laid new shingles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.szklarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "szklarz",
+      "fr": "vitrier",
+      "en": "glazier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "szklarze",
+        "gen": "szklarza"
+      },
+      "examples": [
+        {
+          "text": "Szklarz wstawił nową szybę.",
+          "fr": "Le vitrier a posé une nouvelle vitre.",
+          "en": "The glazier fitted a new pane."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.zegarmistrz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "zegarmistrz",
+      "fr": "horloger",
+      "en": "watchmaker",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zegarmistrzowie",
+        "gen": "zegarmistrza"
+      },
+      "examples": [
+        {
+          "text": "Zegarmistrz naprawił stary zegar.",
+          "fr": "L'horloger a réparé la vieille horloge.",
+          "en": "The watchmaker repaired the old clock."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.zlotnik",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "złotnik",
+      "fr": "orfèvre",
+      "en": "goldsmith",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "złotnicy",
+        "gen": "złotnika"
+      },
+      "examples": [
+        {
+          "text": "Złotnik wykuł pierścień.",
+          "fr": "L'orfèvre a forgé une bague.",
+          "en": "The goldsmith forged a ring."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.jubiler",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "jubiler",
+      "fr": "bijoutier",
+      "en": "jeweler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "jubilerzy",
+        "gen": "jubilera"
+      },
+      "examples": [
+        {
+          "text": "Jubiler wycenił naszyjnik.",
+          "fr": "Le bijoutier a estimé le collier.",
+          "en": "The jeweler appraised the necklace."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.introligator",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "introligator",
+      "fr": "relieur",
+      "en": "bookbinder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "introligatorzy",
+        "gen": "introligatora"
+      },
+      "examples": [
+        {
+          "text": "Introligator oprawił księgę w skórę.",
+          "fr": "Le relieur a relié le livre en cuir.",
+          "en": "The bookbinder bound the book in leather."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kaligraf",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kaligraf",
+      "fr": "calligraphe",
+      "en": "calligrapher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kaligrafowie",
+        "gen": "kaligrafa"
+      },
+      "examples": [
+        {
+          "text": "Kaligraf przepisał dokument.",
+          "fr": "Le calligraphe a recopié le document.",
+          "en": "The calligrapher copied the document."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.pisarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "pisarz",
+      "fr": "scribe, écrivain",
+      "en": "scribe, writer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pisarze",
+        "gen": "pisarza"
+      },
+      "examples": [
+        {
+          "text": "Pisarz królewski spisał wyrok.",
+          "fr": "Le scribe royal a consigné la sentence.",
+          "en": "The royal scribe recorded the sentence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.wyrobnik",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "wyrobnik",
+      "fr": "journalier",
+      "en": "day laborer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wyrobnicy",
+        "gen": "wyrobnika"
+      },
+      "examples": [
+        {
+          "text": "Wyrobnik pracował od świtu do zmroku.",
+          "fr": "Le journalier travaillait de l'aube au crépuscule.",
+          "en": "The day laborer worked from dawn to dusk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.czeladnik",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "czeladnik",
+      "fr": "compagnon (artisan)",
+      "en": "journeyman",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "czeladnicy",
+        "gen": "czeladnika"
+      },
+      "examples": [
+        {
+          "text": "Czeladnik uczył się u mistrza.",
+          "fr": "Le compagnon apprenait chez le maître.",
+          "en": "The journeyman learned under the master."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.cech",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "cech",
+      "fr": "corporation de métier",
+      "en": "guild",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "cechy",
+        "gen": "cechu"
+      },
+      "examples": [
+        {
+          "text": "Cech rzemieślników ustalał ceny.",
+          "fr": "La corporation des artisans fixait les prix.",
+          "en": "The craftsmen's guild set the prices."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.rzemieslnik",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "rzemieślnik",
+      "fr": "artisan",
+      "en": "craftsman",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rzemieślnicy",
+        "gen": "rzemieślnika"
+      },
+      "examples": [
+        {
+          "text": "Rzemieślnicy sprzedawali towar na rynku.",
+          "fr": "Les artisans vendaient leurs produits au marché.",
+          "en": "Craftsmen sold their wares at the market."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.warsztat",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "warsztat",
+      "fr": "atelier",
+      "en": "workshop",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "warsztaty",
+        "gen": "warsztatu"
+      },
+      "examples": [
+        {
+          "text": "Pracował w ciasnym warsztacie.",
+          "fr": "Il travaillait dans un atelier exigu.",
+          "en": "He worked in a cramped workshop."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kuznia",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kuźnia",
+      "fr": "forge",
+      "en": "smithy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kuźnie"
+      },
+      "examples": [
+        {
+          "text": "Z kuźni dobiegał stukot młotów.",
+          "fr": "De la forge venait le bruit des marteaux.",
+          "en": "The clang of hammers came from the smithy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.mlyn",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "młyn",
+      "fr": "moulin",
+      "en": "mill",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "młyny",
+        "gen": "młyna"
+      },
+      "examples": [
+        {
+          "text": "Młyn stał nad rzeką.",
+          "fr": "Le moulin se dressait au bord de la rivière.",
+          "en": "The mill stood by the river."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.mlynarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "młynarz",
+      "fr": "meunier",
+      "en": "miller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "młynarze",
+        "gen": "młynarza"
+      },
+      "examples": [
+        {
+          "text": "Młynarz mielił mąkę.",
+          "fr": "Le meunier moulait la farine.",
+          "en": "The miller ground flour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.piekarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "piekarz",
+      "fr": "boulanger",
+      "en": "baker",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "piekarze",
+        "gen": "piekarza"
+      },
+      "examples": [
+        {
+          "text": "Piekarz wstaje o trzeciej.",
+          "fr": "Le boulanger se lève à trois heures.",
+          "en": "The baker gets up at three."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.rzeznik",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "rzeźnik",
+      "fr": "boucher",
+      "en": "butcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rzeźnicy",
+        "gen": "rzeźnika"
+      },
+      "examples": [
+        {
+          "text": "Rzeźnik ostrzył noże.",
+          "fr": "Le boucher aiguisait ses couteaux.",
+          "en": "The butcher sharpened his knives."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kominiarz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kominiarz",
+      "fr": "ramoneur",
+      "en": "chimney sweep",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kominiarze",
+        "gen": "kominiarza"
+      },
+      "examples": [
+        {
+          "text": "Kominiarz przynosi szczęście.",
+          "fr": "Le ramoneur porte bonheur.",
+          "en": "A chimney sweep brings luck."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.woznica",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "woźnica",
+      "fr": "cocher, charretier",
+      "en": "coachman, carter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "woźnice",
+        "gen": "woźnicy"
+      },
+      "examples": [
+        {
+          "text": "Woźnica smagnął konie batem.",
+          "fr": "Le cocher fouetta les chevaux.",
+          "en": "The coachman whipped the horses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.flisak",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "flisak",
+      "fr": "flotteur de bois",
+      "en": "raftsman",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "flisacy",
+        "gen": "flisaka"
+      },
+      "examples": [
+        {
+          "text": "Flisacy spławiali drewno Wisłą.",
+          "fr": "Les flotteurs descendaient le bois sur la Vistule.",
+          "en": "Raftsmen floated timber down the Vistula."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.rybak",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "rybak",
+      "fr": "pêcheur",
+      "en": "fisherman",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rybacy",
+        "gen": "rybaka"
+      },
+      "examples": [
+        {
+          "text": "Rybacy wypłynęli o świcie.",
+          "fr": "Les pêcheurs sont partis à l'aube.",
+          "en": "The fishermen set out at dawn."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.tkacz",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "tkacz",
+      "fr": "tisserand",
+      "en": "weaver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "tkacze",
+        "gen": "tkacza"
+      },
+      "examples": [
+        {
+          "text": "Tkacz tkał płótno na krosnach.",
+          "fr": "Le tisserand tissait de la toile sur son métier.",
+          "en": "The weaver wove linen on his loom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.krosna",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "krosna",
+      "fr": "métier à tisser",
+      "en": "loom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Krosna stały w kącie izby.",
+          "fr": "Le métier à tisser était dans un coin de la pièce.",
+          "en": "The loom stood in the corner of the room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kolowrotek",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kołowrotek",
+      "fr": "rouet",
+      "en": "spinning wheel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kołowrotki",
+        "gen": "kołowrotka"
+      },
+      "examples": [
+        {
+          "text": "Babcia przędła na kołowrotku.",
+          "fr": "Grand-mère filait au rouet.",
+          "en": "Grandmother spun at the spinning wheel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.przedza",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "przędza",
+      "fr": "fil, filé",
+      "en": "yarn",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Zafarbowała przędzę na niebiesko.",
+          "fr": "Elle a teint le fil en bleu.",
+          "en": "She dyed the yarn blue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kopyto",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kopyto",
+      "fr": "forme (de cordonnier), sabot",
+      "en": "shoemaker's last, hoof",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "kopyta"
+      },
+      "examples": [
+        {
+          "text": "Szewc naciągnął skórę na kopyto.",
+          "fr": "Le cordonnier a tendu le cuir sur la forme.",
+          "en": "The shoemaker stretched the leather over the last."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kowadlo",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kowadło",
+      "fr": "enclume",
+      "en": "anvil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "kowadła"
+      },
+      "examples": [
+        {
+          "text": "Młot uderzył w kowadło.",
+          "fr": "Le marteau a frappé l'enclume.",
+          "en": "The hammer struck the anvil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.miech",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "miech",
+      "fr": "soufflet",
+      "en": "bellows",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "miechy",
+        "gen": "miecha"
+      },
+      "examples": [
+        {
+          "text": "Kowal dmuchał miechem.",
+          "fr": "Le forgeron actionnait le soufflet.",
+          "en": "The smith worked the bellows."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.dluto",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "dłuto",
+      "fr": "ciseau (à bois, à pierre)",
+      "en": "chisel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "dłuta"
+      },
+      "examples": [
+        {
+          "text": "Rzeźbiarz wziął dłuto.",
+          "fr": "Le sculpteur a pris un ciseau.",
+          "en": "The sculptor took up a chisel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.strug",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "strug",
+      "fr": "rabot",
+      "en": "plane (tool)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "strugi",
+        "gen": "struga"
+      },
+      "examples": [
+        {
+          "text": "Stolarz wygładził deskę strugiem.",
+          "fr": "Le menuisier a lissé la planche au rabot.",
+          "en": "The joiner smoothed the board with a plane."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.obcegi",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "obcęgi",
+      "fr": "tenailles",
+      "en": "pincers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Chwycił gwóźdź obcęgami.",
+          "fr": "Il a saisi le clou avec des tenailles.",
+          "en": "He gripped the nail with pincers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.kuc",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kuć",
+      "fr": "forger, marteler",
+      "en": "to forge, to hammer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kuję",
+        "s3": "kuje",
+        "perf": "skuć",
+        "forms": "kuł"
+      },
+      "examples": [
+        {
+          "text": "Kuł żelazo w ogniu.",
+          "fr": "Il forgeait le fer au feu.",
+          "en": "He forged iron in the fire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.tkac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "tkać",
+      "fr": "tisser",
+      "en": "to weave",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "tkam",
+        "s3": "tka",
+        "perf": "utkać"
+      },
+      "examples": [
+        {
+          "text": "Tkała kilim przez miesiąc.",
+          "fr": "Elle a tissé un kilim pendant un mois.",
+          "en": "She wove a kilim for a month."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.przasc",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "prząść",
+      "fr": "filer",
+      "en": "to spin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przędę",
+        "s3": "przędzie"
+      },
+      "examples": [
+        {
+          "text": "Przędła len przy kominku.",
+          "fr": "Elle filait du lin près de la cheminée.",
+          "en": "She spun flax by the fireplace."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.wyplatac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "wyplatać",
+      "fr": "tresser",
+      "en": "to plait, to weave (wicker)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wyplatam",
+        "s3": "wyplata",
+        "perf": "wypleść"
+      },
+      "examples": [
+        {
+          "text": "Wyplatał kosze z wikliny.",
+          "fr": "Il tressait des paniers en osier.",
+          "en": "He wove baskets out of wicker."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.rzezbic",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "rzeźbić",
+      "fr": "sculpter",
+      "en": "to carve, to sculpt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rzeźbię",
+        "s3": "rzeźbi",
+        "perf": "wyrzeźbić"
+      },
+      "examples": [
+        {
+          "text": "Rzeźbił w drewnie figurki.",
+          "fr": "Il sculptait des figurines dans le bois.",
+          "en": "He carved figurines in wood."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.ciosac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "ciosać",
+      "fr": "dégrossir, tailler",
+      "en": "to hew",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ciosam",
+        "s3": "ciosa",
+        "perf": "ociosać"
+      },
+      "examples": [
+        {
+          "text": "Ciosał belki toporem.",
+          "fr": "Il taillait des poutres à la hache.",
+          "en": "He hewed beams with an ax."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.szlifowac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "szlifować",
+      "fr": "polir, meuler",
+      "en": "to polish, to grind",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "szlifuję",
+        "s3": "szlifuje",
+        "perf": "oszlifować"
+      },
+      "examples": [
+        {
+          "text": "Szlifował kamień do połysku.",
+          "fr": "Il polissait la pierre jusqu'à la faire briller.",
+          "en": "He polished the stone until it shone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.lutowac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "lutować",
+      "fr": "souder (à l'étain)",
+      "en": "to solder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "lutuję",
+        "s3": "lutuje",
+        "perf": "przylutować"
+      },
+      "examples": [
+        {
+          "text": "Lutował przewody cyną.",
+          "fr": "Il soudait des fils à l'étain.",
+          "en": "He soldered wires with tin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.toczyc",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "toczyć",
+      "fr": "tourner (au tour), faire rouler",
+      "en": "to turn (on a lathe), to roll",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "toczę",
+        "s3": "toczy",
+        "perf": "stoczyć"
+      },
+      "examples": [
+        {
+          "text": "Toczył nogi do krzeseł.",
+          "fr": "Il tournait des pieds de chaises.",
+          "en": "He turned chair legs on a lathe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.garbowac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "garbować",
+      "fr": "tanner",
+      "en": "to tan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "garbuję",
+        "s3": "garbuje",
+        "perf": "wygarbować"
+      },
+      "examples": [
+        {
+          "text": "Garbowali skóry w kadziach.",
+          "fr": "Ils tannaient les peaux dans des cuves.",
+          "en": "They tanned hides in vats."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.farbowac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "farbować",
+      "fr": "teindre",
+      "en": "to dye",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "farbuję",
+        "s3": "farbuje",
+        "perf": "ufarbować"
+      },
+      "examples": [
+        {
+          "text": "Farbował wełnę na czerwono.",
+          "fr": "Il teignait la laine en rouge.",
+          "en": "He dyed wool red."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.bielic",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "bielić",
+      "fr": "blanchir, chauler",
+      "en": "to whiten, to whitewash",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bielę",
+        "s3": "bieli",
+        "perf": "wybielić"
+      },
+      "examples": [
+        {
+          "text": "Bielono ściany wapnem.",
+          "fr": "On blanchissait les murs à la chaux.",
+          "en": "The walls were whitewashed with lime."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.szyc",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "szyć",
+      "fr": "coudre",
+      "en": "to sew",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "szyję",
+        "s3": "szyje",
+        "perf": "uszyć"
+      },
+      "examples": [
+        {
+          "text": "Uszyła sukienkę ze lnu.",
+          "fr": "Elle a cousu une robe en lin.",
+          "en": "She sewed a dress of linen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.haftowac",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "haftować",
+      "fr": "broder",
+      "en": "to embroider",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "haftuję",
+        "s3": "haftuje",
+        "perf": "wyhaftować"
+      },
+      "examples": [
+        {
+          "text": "Haftowała ręcznik w kwiaty.",
+          "fr": "Elle brodait une serviette de fleurs.",
+          "en": "She embroidered a towel with flowers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rzemiosla.rzemieslniczy",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "rzemieślniczy",
+      "fr": "artisanal",
+      "en": "artisan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "rzemieślnicza"
+      },
+      "examples": [
+        {
+          "text": "Kupiliśmy rzemieślniczy ser.",
+          "fr": "Nous avons acheté un fromage artisanal.",
+          "en": "We bought an artisan cheese."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.rzemiosla.zlota-raczka",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "złota rączka",
+      "fr": "bricoleur doué",
+      "en": "handyman",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Mój sąsiad to prawdziwa złota rączka.",
+          "fr": "Mon voisin est un vrai bricoleur.",
+          "en": "My neighbor is a real handyman."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.rzemiosla.kuc-zelazo-poki-gorace",
+      "level": "C2",
+      "tags": [
+        "theme:rzemiosla"
+      ],
+      "text": "kuć żelazo, póki gorące",
+      "fr": "battre le fer tant qu'il est chaud",
+      "en": "strike while the iron is hot",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Trzeba kuć żelazo, póki gorące.",
+          "fr": "Il faut battre le fer tant qu'il est chaud.",
+          "en": "One must strike while the iron is hot."
+        }
+      ]
+    }
+  ]
+}

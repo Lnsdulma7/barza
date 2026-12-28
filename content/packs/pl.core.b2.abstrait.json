@@ -1,0 +1,1825 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b2.abstrait",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Mots abstraits, verbes préfixés et collocations",
+      "en": "Abstract words, prefixed verbs and collocations"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:abstrait"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 70 entrées de niveau B2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.znaczenie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "znaczenie",
+      "fr": "signification, importance",
+      "en": "meaning, significance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "znaczenia",
+        "gen": "znaczenia"
+      },
+      "examples": [
+        {
+          "text": "Znaczenie tego słowa jest niejasne.",
+          "fr": "Le sens de ce mot est peu clair.",
+          "en": "The meaning of this word is unclear."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wplyw",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wpływ",
+      "fr": "influence, impact",
+      "en": "influence, impact",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wpływy",
+        "gen": "wpływu"
+      },
+      "examples": [
+        {
+          "text": "Klimat ma wpływ na plony.",
+          "fr": "Le climat a un impact sur les récoltes.",
+          "en": "Climate affects harvests."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przyczyna",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przyczyna",
+      "fr": "cause",
+      "en": "cause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przyczyny",
+        "gen": "przyczyny"
+      },
+      "examples": [
+        {
+          "text": "Przyczyną awarii był upał.",
+          "fr": "La cause de la panne était la chaleur.",
+          "en": "The cause of the failure was the heat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zwiazek-przyczynowy",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "związek przyczynowy",
+      "fr": "lien de cause à effet",
+      "en": "causal link",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "związku przyczynowego"
+      },
+      "examples": [
+        {
+          "text": "Nie ma związku przyczynowego między tymi faktami.",
+          "fr": "Il n'y a pas de lien de cause à effet entre ces faits.",
+          "en": "There is no causal link between these facts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.tendencja",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "tendencja",
+      "fr": "tendance",
+      "en": "trend, tendency",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "tendencje",
+        "gen": "tendencji"
+      },
+      "examples": [
+        {
+          "text": "Widać tendencję spadkową.",
+          "fr": "On observe une tendance à la baisse.",
+          "en": "A downward trend is visible."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.okolicznosc",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "okoliczność",
+      "fr": "circonstance",
+      "en": "circumstance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "okoliczności",
+        "gen": "okoliczności"
+      },
+      "examples": [
+        {
+          "text": "W tych okolicznościach nie mogę się zgodzić.",
+          "fr": "Dans ces circonstances, je ne peux pas accepter.",
+          "en": "In these circumstances I cannot agree."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.sytuacja",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "sytuacja",
+      "fr": "situation",
+      "en": "situation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "sytuacje",
+        "gen": "sytuacji"
+      },
+      "examples": [
+        {
+          "text": "Sytuacja wymknęła się spod kontroli.",
+          "fr": "La situation a échappé à tout contrôle.",
+          "en": "The situation got out of control."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wartosc",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wartość",
+      "fr": "valeur",
+      "en": "value",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wartości",
+        "gen": "wartości"
+      },
+      "examples": [
+        {
+          "text": "Rodzina to dla mnie największa wartość.",
+          "fr": "La famille est pour moi la plus grande valeur.",
+          "en": "Family is the greatest value for me."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.prawda",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "prawda",
+      "fr": "vérité",
+      "en": "truth",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "prawdy",
+        "gen": "prawdy"
+      },
+      "examples": [
+        {
+          "text": "Powiedz mi prawdę.",
+          "fr": "Dis-moi la vérité.",
+          "en": "Tell me the truth."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wyzwanie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wyzwanie",
+      "fr": "défi",
+      "en": "challenge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "wyzwania",
+        "gen": "wyzwania"
+      },
+      "examples": [
+        {
+          "text": "To duże wyzwanie dla zespołu.",
+          "fr": "C'est un grand défi pour l'équipe.",
+          "en": "This is a big challenge for the team."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.ryzyko",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "ryzyko",
+      "fr": "risque",
+      "en": "risk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ryzyka",
+        "gen": "ryzyka"
+      },
+      "examples": [
+        {
+          "text": "Ryzyko jest wysokie.",
+          "fr": "Le risque est élevé.",
+          "en": "The risk is high."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przeszkoda",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przeszkoda",
+      "fr": "obstacle",
+      "en": "obstacle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przeszkody",
+        "gen": "przeszkody"
+      },
+      "examples": [
+        {
+          "text": "Nie widzę żadnej przeszkody.",
+          "fr": "Je ne vois aucun obstacle.",
+          "en": "I see no obstacles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.ograniczenie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "ograniczenie",
+      "fr": "restriction, limite",
+      "en": "limitation, restriction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ograniczenia",
+        "gen": "ograniczenia"
+      },
+      "examples": [
+        {
+          "text": "Ograniczenia zostaną zniesione.",
+          "fr": "Les restrictions seront levées.",
+          "en": "The restrictions will be lifted."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zasada",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zasada",
+      "fr": "principe, règle",
+      "en": "principle, rule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "zasady",
+        "gen": "zasady"
+      },
+      "examples": [
+        {
+          "text": "Mam swoje zasady.",
+          "fr": "J'ai mes principes.",
+          "en": "I have my principles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wyjatek",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wyjątek",
+      "fr": "exception",
+      "en": "exception",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wyjątki",
+        "gen": "wyjątku"
+      },
+      "examples": [
+        {
+          "text": "Każda reguła ma wyjątki.",
+          "fr": "Chaque règle a des exceptions.",
+          "en": "Every rule has exceptions."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.roznica",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "różnica",
+      "fr": "différence",
+      "en": "difference",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "różnice",
+        "gen": "różnicy"
+      },
+      "examples": [
+        {
+          "text": "Widzę dużą różnicę w jakości.",
+          "fr": "Je vois une grande différence de qualité.",
+          "en": "I see a big difference in quality."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.podobienstwo",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "podobieństwo",
+      "fr": "ressemblance, similitude",
+      "en": "similarity",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "podobieństwa",
+        "gen": "podobieństwa"
+      },
+      "examples": [
+        {
+          "text": "Między nimi jest wiele podobieństw.",
+          "fr": "Il y a beaucoup de ressemblances entre eux.",
+          "en": "There are many similarities between them."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.ogol",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "ogół",
+      "fr": "ensemble, généralité",
+      "en": "whole, generality",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "ogółu"
+      },
+      "examples": [
+        {
+          "text": "Na ogół wstaję o szóstej.",
+          "fr": "En général, je me lève à six heures.",
+          "en": "Generally I get up at six."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przedlozyc",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przedłożyć",
+      "fr": "soumettre, présenter",
+      "en": "to submit, to put forward",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przedłożę",
+        "s3": "przedłoży"
+      },
+      "examples": [
+        {
+          "text": "Przedłożył projekt do akceptacji.",
+          "fr": "Il a soumis le projet pour approbation.",
+          "en": "He submitted the project for approval."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przeprowadzic",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przeprowadzić",
+      "fr": "mener à bien, effectuer",
+      "en": "to carry out, to conduct",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przeprowadzę",
+        "s3": "przeprowadzi"
+      },
+      "examples": [
+        {
+          "text": "Przeprowadzimy ankietę wśród klientów.",
+          "fr": "Nous mènerons une enquête auprès des clients.",
+          "en": "We will conduct a survey among customers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.dokonac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "dokonać",
+      "fr": "accomplir, effectuer",
+      "en": "to accomplish, to make",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dokonam",
+        "s3": "dokona"
+      },
+      "examples": [
+        {
+          "text": "Dokonał trudnego wyboru.",
+          "fr": "Il a fait un choix difficile.",
+          "en": "He made a difficult choice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.spowodowac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "spowodować",
+      "fr": "causer, provoquer",
+      "en": "to cause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "spowoduję",
+        "s3": "spowoduje"
+      },
+      "examples": [
+        {
+          "text": "Burza spowodowała duże straty.",
+          "fr": "L'orage a causé de gros dégâts.",
+          "en": "The storm caused heavy losses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przyczynic-sie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przyczynić się",
+      "fr": "contribuer",
+      "en": "to contribute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przyczynię się",
+        "s3": "przyczyni się"
+      },
+      "examples": [
+        {
+          "text": "Reforma przyczyni się do wzrostu.",
+          "fr": "La réforme contribuera à la croissance.",
+          "en": "The reform will contribute to growth."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.obejmowac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "obejmować",
+      "fr": "englober, couvrir",
+      "en": "to include, to cover",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "obejmuję",
+        "s3": "obejmuje",
+        "perf": "objąć"
+      },
+      "examples": [
+        {
+          "text": "Umowa obejmuje serwis.",
+          "fr": "Le contrat inclut la maintenance.",
+          "en": "The contract includes servicing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.dazyc",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "dążyć",
+      "fr": "tendre vers, aspirer à",
+      "en": "to strive for",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dążę",
+        "s3": "dąży"
+      },
+      "examples": [
+        {
+          "text": "Dążymy do porozumienia.",
+          "fr": "Nous visons un accord.",
+          "en": "We strive for an agreement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zalezec",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zależeć",
+      "fr": "dépendre",
+      "en": "to depend",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zależę",
+        "s3": "zależy"
+      },
+      "examples": [
+        {
+          "text": "Wszystko zależy od pogody.",
+          "fr": "Tout dépend de la météo.",
+          "en": "Everything depends on the weather."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.opierac-sie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "opierać się",
+      "fr": "se fonder sur, résister",
+      "en": "to be based on, to resist",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "opieram się",
+        "s3": "opiera się",
+        "perf": "oprzeć się"
+      },
+      "examples": [
+        {
+          "text": "Ta teoria opiera się na faktach.",
+          "fr": "Cette théorie repose sur des faits.",
+          "en": "This theory is based on facts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przewidywac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przewidywać",
+      "fr": "prévoir",
+      "en": "to predict, to anticipate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przewiduję",
+        "s3": "przewiduje",
+        "perf": "przewidzieć"
+      },
+      "examples": [
+        {
+          "text": "Eksperci przewidują wzrost cen.",
+          "fr": "Les experts prévoient une hausse des prix.",
+          "en": "Experts predict a rise in prices."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.uwzglednic",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "uwzględnić",
+      "fr": "prendre en compte",
+      "en": "to take into account",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "uwzględnię",
+        "s3": "uwzględni"
+      },
+      "examples": [
+        {
+          "text": "Trzeba uwzględnić wszystkie koszty.",
+          "fr": "Il faut prendre en compte tous les coûts.",
+          "en": "All costs must be taken into account."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.doceniac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "doceniać",
+      "fr": "apprécier, reconnaître la valeur",
+      "en": "to appreciate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "doceniam",
+        "s3": "docenia",
+        "perf": "docenić"
+      },
+      "examples": [
+        {
+          "text": "Doceniam twoją pomoc.",
+          "fr": "J'apprécie ton aide.",
+          "en": "I appreciate your help."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zrezygnowac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zrezygnować",
+      "fr": "renoncer",
+      "en": "to give up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zrezygnuję",
+        "s3": "zrezygnuje"
+      },
+      "examples": [
+        {
+          "text": "Zrezygnował z kariery sportowej.",
+          "fr": "Il a renoncé à sa carrière sportive.",
+          "en": "He gave up his sporting career."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.podjac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "podjąć",
+      "fr": "prendre (une décision), entreprendre",
+      "en": "to take (a decision), to undertake",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "podejmę",
+        "s3": "podejmie"
+      },
+      "examples": [
+        {
+          "text": "Rada podjęła ważną decyzję.",
+          "fr": "Le conseil a pris une décision importante.",
+          "en": "The council took an important decision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.istotny",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "istotny",
+      "fr": "essentiel, important",
+      "en": "significant, essential",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "istotna"
+      },
+      "examples": [
+        {
+          "text": "To istotna różnica.",
+          "fr": "C'est une différence importante.",
+          "en": "This is a significant difference."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.nieunikniony",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "nieunikniony",
+      "fr": "inévitable",
+      "en": "inevitable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "nieunikniona"
+      },
+      "examples": [
+        {
+          "text": "Konflikt był nieunikniony.",
+          "fr": "Le conflit était inévitable.",
+          "en": "The conflict was inevitable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zlozony",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "złożony",
+      "fr": "complexe",
+      "en": "complex",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "złożona"
+      },
+      "examples": [
+        {
+          "text": "To złożony problem.",
+          "fr": "C'est un problème complexe.",
+          "en": "It is a complex problem."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.sprzeczny",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "sprzeczny",
+      "fr": "contradictoire",
+      "en": "contradictory",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "sprzeczna"
+      },
+      "examples": [
+        {
+          "text": "Podali sprzeczne informacje.",
+          "fr": "Ils ont donné des informations contradictoires.",
+          "en": "They gave contradictory information."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.dostateczny",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "dostateczny",
+      "fr": "suffisant",
+      "en": "sufficient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "dostateczna"
+      },
+      "examples": [
+        {
+          "text": "Nie mamy dostatecznych dowodów.",
+          "fr": "Nous n'avons pas de preuves suffisantes.",
+          "en": "We do not have sufficient evidence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.stopniowo",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "stopniowo",
+      "fr": "progressivement",
+      "en": "gradually",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Sytuacja stopniowo się poprawia.",
+          "fr": "La situation s'améliore progressivement.",
+          "en": "The situation is gradually improving."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.odgrywac-role",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "odgrywać rolę",
+      "fr": "jouer un rôle",
+      "en": "to play a role",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Edukacja odgrywa kluczową rolę.",
+          "fr": "L'éducation joue un rôle clé.",
+          "en": "Education plays a key role."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.miec-wplyw-na",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "mieć wpływ na",
+      "fr": "avoir une influence sur",
+      "en": "to have an influence on",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Reklama ma wpływ na wybory.",
+          "fr": "La publicité influence les choix.",
+          "en": "Advertising influences choices."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.zwrocic-uwage-na",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zwrócić uwagę na",
+      "fr": "attirer l'attention sur, faire attention à",
+      "en": "to pay attention to",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zwróć uwagę na szczegóły.",
+          "fr": "Fais attention aux détails.",
+          "en": "Pay attention to the details."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.brac-pod-uwage",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "brać pod uwagę",
+      "fr": "prendre en considération",
+      "en": "to take into consideration",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Bierzemy pod uwagę wszystkie opinie.",
+          "fr": "Nous prenons en considération tous les avis.",
+          "en": "We take all opinions into consideration."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.zajac-stanowisko",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zająć stanowisko",
+      "fr": "prendre position",
+      "en": "to take a stance",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Rząd zajął stanowisko w sprawie podatków.",
+          "fr": "Le gouvernement a pris position sur les impôts.",
+          "en": "The government took a stance on taxes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przelom",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przełom",
+      "fr": "tournant, percée",
+      "en": "turning point, breakthrough",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "przełomy",
+        "gen": "przełomu"
+      },
+      "examples": [
+        {
+          "text": "Rok 1989 był przełomem w historii Polski.",
+          "fr": "L'année 1989 fut un tournant dans l'histoire de la Pologne.",
+          "en": "The year 1989 was a turning point in Polish history."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zaplecze",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zaplecze",
+      "fr": "infrastructure de soutien, moyens logistiques",
+      "en": "support base, back-up facilities",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zaplecza",
+        "gen": "zaplecza"
+      },
+      "examples": [
+        {
+          "text": "Firma ma solidne zaplecze techniczne.",
+          "fr": "L'entreprise dispose d'une solide infrastructure technique.",
+          "en": "The company has solid technical back-up."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zakres",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zakres",
+      "fr": "étendue, portée",
+      "en": "scope, range",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "zakresu"
+      },
+      "examples": [
+        {
+          "text": "Zakres badań jest szeroki.",
+          "fr": "L'étendue de la recherche est large.",
+          "en": "The scope of the research is wide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.podstawa",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "podstawa",
+      "fr": "base, fondement",
+      "en": "basis, foundation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "podstawy",
+        "gen": "podstawy"
+      },
+      "examples": [
+        {
+          "text": "To stanowi podstawę naszej współpracy.",
+          "fr": "Cela constitue la base de notre coopération.",
+          "en": "This forms the basis of our cooperation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.kryterium",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "kryterium",
+      "fr": "critère",
+      "en": "criterion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "kryteria",
+        "gen": "kryterium"
+      },
+      "examples": [
+        {
+          "text": "Główne kryterium to cena.",
+          "fr": "Le critère principal est le prix.",
+          "en": "The main criterion is price."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.dylemat",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "dylemat",
+      "fr": "dilemme",
+      "en": "dilemma",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dylematy",
+        "gen": "dylematu"
+      },
+      "examples": [
+        {
+          "text": "Stanęliśmy przed trudnym dylematem.",
+          "fr": "Nous avons été confrontés à un dilemme difficile.",
+          "en": "We faced a difficult dilemma."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.ciaglosc",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "ciągłość",
+      "fr": "continuité",
+      "en": "continuity",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "ciągłości"
+      },
+      "examples": [
+        {
+          "text": "Zapewniono ciągłość dostaw.",
+          "fr": "La continuité des livraisons a été assurée.",
+          "en": "The continuity of deliveries was ensured."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.priorytet",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "priorytet",
+      "fr": "priorité",
+      "en": "priority",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "priorytety",
+        "gen": "priorytetu"
+      },
+      "examples": [
+        {
+          "text": "Bezpieczeństwo to nasz priorytet.",
+          "fr": "La sécurité est notre priorité.",
+          "en": "Safety is our priority."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.przewaga",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "przewaga",
+      "fr": "avantage, supériorité",
+      "en": "advantage, superiority",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przewagi",
+        "gen": "przewagi"
+      },
+      "examples": [
+        {
+          "text": "Mają znaczną przewagę nad konkurencją.",
+          "fr": "Ils ont un net avantage sur la concurrence.",
+          "en": "They have a considerable advantage over the competition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.perspektywa",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "perspektywa",
+      "fr": "perspective",
+      "en": "perspective",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "perspektywy",
+        "gen": "perspektywy"
+      },
+      "examples": [
+        {
+          "text": "Z tej perspektywy sprawa wygląda inaczej.",
+          "fr": "De ce point de vue, l'affaire paraît différente.",
+          "en": "From this perspective the matter looks different."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.kompetencje",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "kompetencje",
+      "fr": "compétences, attributions",
+      "en": "competences, powers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "gen": "kompetencji"
+      },
+      "examples": [
+        {
+          "text": "To wykracza poza moje kompetencje.",
+          "fr": "Cela dépasse mes compétences.",
+          "en": "This goes beyond my competence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zdefiniowac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zdefiniować",
+      "fr": "définir",
+      "en": "to define",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zdefiniuję",
+        "s3": "zdefiniuje"
+      },
+      "examples": [
+        {
+          "text": "Trzeba jasno zdefiniować problem.",
+          "fr": "Il faut définir clairement le problème.",
+          "en": "The problem must be clearly defined."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wykluczyc",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wykluczyć",
+      "fr": "exclure, écarter",
+      "en": "to exclude, to rule out",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wykluczę",
+        "s3": "wykluczy"
+      },
+      "examples": [
+        {
+          "text": "Nie można wykluczyć takiej możliwości.",
+          "fr": "On ne peut pas exclure une telle possibilité.",
+          "en": "Such a possibility cannot be ruled out."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zilustrowac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zilustrować",
+      "fr": "illustrer",
+      "en": "to illustrate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zilustruję",
+        "s3": "zilustruje"
+      },
+      "examples": [
+        {
+          "text": "Chcę zilustrować ten problem przykładem.",
+          "fr": "Je veux illustrer ce problème par un exemple.",
+          "en": "I want to illustrate this problem with an example."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wywolac",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wywołać",
+      "fr": "provoquer, déclencher",
+      "en": "to cause, to trigger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wywołam",
+        "s3": "wywoła"
+      },
+      "examples": [
+        {
+          "text": "Jego słowa wywołały burzę.",
+          "fr": "Ses paroles ont déclenché une tempête.",
+          "en": "His words triggered a storm."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wywodzic-sie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wywodzić się",
+      "fr": "provenir, tirer son origine",
+      "en": "to originate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wywodzę się",
+        "s3": "wywodzi się"
+      },
+      "examples": [
+        {
+          "text": "To słowo wywodzi się z łaciny.",
+          "fr": "Ce mot vient du latin.",
+          "en": "This word originates from Latin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.wszechstronny",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wszechstronny",
+      "fr": "polyvalent, complet",
+      "en": "versatile, comprehensive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wszechstronna"
+      },
+      "examples": [
+        {
+          "text": "To wszechstronny sportowiec.",
+          "fr": "C'est un sportif polyvalent.",
+          "en": "He is a versatile athlete."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.watpliwy",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "wątpliwy",
+      "fr": "douteux",
+      "en": "doubtful, questionable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wątpliwa"
+      },
+      "examples": [
+        {
+          "text": "To wątpliwa korzyść.",
+          "fr": "C'est un avantage douteux.",
+          "en": "This is a questionable benefit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.powszechny",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "powszechny",
+      "fr": "répandu, général",
+      "en": "common, widespread",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "powszechna"
+      },
+      "examples": [
+        {
+          "text": "To powszechna praktyka.",
+          "fr": "C'est une pratique courante.",
+          "en": "This is a widespread practice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.marginalny",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "marginalny",
+      "fr": "marginal",
+      "en": "marginal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "marginalna"
+      },
+      "examples": [
+        {
+          "text": "To marginalne zjawisko.",
+          "fr": "C'est un phénomène marginal.",
+          "en": "This is a marginal phenomenon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.arbitralny",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "arbitralny",
+      "fr": "arbitraire",
+      "en": "arbitrary",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "arbitralna"
+      },
+      "examples": [
+        {
+          "text": "Decyzja była arbitralna.",
+          "fr": "La décision était arbitraire.",
+          "en": "The decision was arbitrary."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zwlaszcza",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zwłaszcza",
+      "fr": "surtout, en particulier",
+      "en": "especially",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Lubię zwłaszcza zimę.",
+          "fr": "J'aime surtout l'hiver.",
+          "en": "I especially like winter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.zaledwie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "zaledwie",
+      "fr": "à peine, seulement",
+      "en": "merely, only",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Zostało zaledwie pięć minut.",
+          "fr": "Il ne reste que cinq minutes.",
+          "en": "Only five minutes are left."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.abstrait.nadmiernie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "nadmiernie",
+      "fr": "excessivement",
+      "en": "excessively",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Nadmiernie ufasz ludziom.",
+          "fr": "Tu fais trop confiance aux gens.",
+          "en": "You trust people excessively."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.w-pewnym-sensie",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "w pewnym sensie",
+      "fr": "dans un certain sens",
+      "en": "in a sense",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "W pewnym sensie masz rację.",
+          "fr": "Dans un certain sens, tu as raison.",
+          "en": "In a sense you are right."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.w-miare-mozliwosci",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "w miarę możliwości",
+      "fr": "dans la mesure du possible",
+      "en": "as far as possible",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pomogę w miarę możliwości.",
+          "fr": "J'aiderai dans la mesure du possible.",
+          "en": "I will help as far as possible."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.abstrait.bez-wzgledu-na",
+      "level": "B2",
+      "tags": [
+        "theme:abstrait"
+      ],
+      "text": "bez względu na",
+      "fr": "quel que soit",
+      "en": "regardless of",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Bez względu na pogodę wyruszamy.",
+          "fr": "Quel que soit le temps, nous partons.",
+          "en": "We set off regardless of the weather."
+        }
+      ]
+    }
+  ]
+}

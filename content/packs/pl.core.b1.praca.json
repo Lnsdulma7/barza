@@ -1,0 +1,981 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b1.praca",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Emploi et carrière",
+      "en": "Work and career"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:praca"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 38 entrées de niveau B1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zyciorys",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "życiorys",
+      "fr": "CV, curriculum vitæ",
+      "en": "CV",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "życiorysy",
+        "gen": "życiorysu"
+      },
+      "examples": [
+        {
+          "text": "Wyślę swój życiorys do firmy.",
+          "fr": "J'enverrai mon CV à l'entreprise.",
+          "en": "I will send my CV to the company."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.wynagrodzenie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "wynagrodzenie",
+      "fr": "rémunération, salaire",
+      "en": "pay, remuneration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "wynagrodzenia"
+      },
+      "examples": [
+        {
+          "text": "Wynagrodzenie jest wypłacane do dziesiątego.",
+          "fr": "La rémunération est versée au plus tard le dix.",
+          "en": "Pay is issued by the tenth of the month."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.umowa-o-prace",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "umowa o pracę",
+      "fr": "contrat de travail",
+      "en": "employment contract",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "umowy o pracę"
+      },
+      "examples": [
+        {
+          "text": "Mam umowę o pracę na czas nieokreślony.",
+          "fr": "J'ai un contrat de travail à durée indéterminée.",
+          "en": "I have a permanent employment contract."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.bezrobocie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "bezrobocie",
+      "fr": "chômage",
+      "en": "unemployment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "gen": "bezrobocia"
+      },
+      "examples": [
+        {
+          "text": "Bezrobocie w regionie spada.",
+          "fr": "Le chômage dans la région baisse.",
+          "en": "Unemployment in the region is falling."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.staz",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "staż",
+      "fr": "stage",
+      "en": "internship",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "staże",
+        "gen": "stażu"
+      },
+      "examples": [
+        {
+          "text": "Odbywam staż w banku.",
+          "fr": "Je fais un stage dans une banque.",
+          "en": "I am doing an internship at a bank."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.doswiadczenie-zawodowe",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "doświadczenie zawodowe",
+      "fr": "expérience professionnelle",
+      "en": "work experience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "doświadczenia zawodowe"
+      },
+      "examples": [
+        {
+          "text": "Mam trzy lata doświadczenia zawodowego.",
+          "fr": "J'ai trois ans d'expérience professionnelle.",
+          "en": "I have three years of work experience."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.obowiazek",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "obowiązek",
+      "fr": "devoir, obligation",
+      "en": "duty, obligation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "obowiązki",
+        "gen": "obowiązku"
+      },
+      "examples": [
+        {
+          "text": "Moje obowiązki są bardzo różne.",
+          "fr": "Mes tâches sont très variées.",
+          "en": "My duties are very varied."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.kariera",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "kariera",
+      "fr": "carrière",
+      "en": "career",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kariery"
+      },
+      "examples": [
+        {
+          "text": "Ona robi szybką karierę w banku.",
+          "fr": "Elle fait une carrière rapide dans une banque.",
+          "en": "She is building a fast-moving career in banking."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.urlop-macierzynski",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "urlop macierzyński",
+      "fr": "congé maternité",
+      "en": "maternity leave",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "urlopy macierzyńskie"
+      },
+      "examples": [
+        {
+          "text": "Jest na urlopie macierzyńskim.",
+          "fr": "Elle est en congé maternité.",
+          "en": "She is on maternity leave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zwolnienie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zwolnienie",
+      "fr": "licenciement ; arrêt maladie",
+      "en": "dismissal, sick note",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zwolnienia"
+      },
+      "examples": [
+        {
+          "text": "Po fuzji firma ogłosiła zwolnienia.",
+          "fr": "Après la fusion, l'entreprise a annoncé des licenciements.",
+          "en": "After the merger the company announced layoffs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.wypowiedzenie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "wypowiedzenie",
+      "fr": "préavis ; lettre de démission",
+      "en": "notice, resignation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "wypowiedzenia"
+      },
+      "examples": [
+        {
+          "text": "Złożyłam wypowiedzenie w poniedziałek.",
+          "fr": "J'ai remis ma démission lundi.",
+          "en": "I handed in my notice on Monday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.terminarz",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "terminarz",
+      "fr": "agenda, planning",
+      "en": "planner, schedule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "terminarze",
+        "gen": "terminarza"
+      },
+      "examples": [
+        {
+          "text": "Mam bardzo napięty terminarz.",
+          "fr": "J'ai un emploi du temps très chargé.",
+          "en": "I have a very tight schedule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zatrudnic",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zatrudnić",
+      "fr": "embaucher",
+      "en": "to employ, to hire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zatrudnię",
+        "s3": "zatrudni"
+      },
+      "examples": [
+        {
+          "text": "Firma zatrudniła trzech nowych inżynierów.",
+          "fr": "L'entreprise a embauché trois nouveaux ingénieurs.",
+          "en": "The company hired three new engineers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zwolnic",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zwolnić",
+      "fr": "licencier ; libérer",
+      "en": "to dismiss, to release",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zwolnię",
+        "s3": "zwolni"
+      },
+      "examples": [
+        {
+          "text": "Szef zwolnił dwóch pracowników.",
+          "fr": "Le patron a licencié deux employés.",
+          "en": "The boss dismissed two employees."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zajmowac-sie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zajmować się",
+      "fr": "s'occuper de (+ instrumental)",
+      "en": "to deal with (+ instrumental)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zajmuję się",
+        "s3": "zajmuje się"
+      },
+      "examples": [
+        {
+          "text": "Zajmuję się obsługą klientów.",
+          "fr": "Je m'occupe du service clients.",
+          "en": "I deal with customer service."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.aplikowac",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "aplikować",
+      "fr": "postuler",
+      "en": "to apply",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "aplikuję",
+        "s3": "aplikuje",
+        "perf": "zaaplikować"
+      },
+      "examples": [
+        {
+          "text": "Aplikuję na kilka stanowisk.",
+          "fr": "Je postule à plusieurs postes.",
+          "en": "I am applying for several positions."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.rezygnowac",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "rezygnować",
+      "fr": "renoncer, démissionner",
+      "en": "to give up, to resign",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rezygnuję",
+        "s3": "rezygnuje",
+        "perf": "zrezygnować"
+      },
+      "examples": [
+        {
+          "text": "Zrezygnowałem z tej pracy po roku.",
+          "fr": "J'ai démissionné de ce travail au bout d'un an.",
+          "en": "I resigned from this job after a year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.negocjowac",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "negocjować",
+      "fr": "négocier",
+      "en": "to negotiate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "negocjuję",
+        "s3": "negocjuje"
+      },
+      "examples": [
+        {
+          "text": "Negocjuję warunki nowej umowy.",
+          "fr": "Je négocie les conditions du nouveau contrat.",
+          "en": "I am negotiating the terms of the new contract."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.wspolpracowac",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "współpracować",
+      "fr": "collaborer",
+      "en": "to collaborate, to cooperate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "współpracuję",
+        "s3": "współpracuje"
+      },
+      "examples": [
+        {
+          "text": "Współpracujemy z firmami z Niemiec.",
+          "fr": "Nous collaborons avec des entreprises allemandes.",
+          "en": "We work with companies from Germany."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.dotrzymac",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "dotrzymać",
+      "fr": "respecter (un délai, une promesse)",
+      "en": "to keep (a deadline, a promise)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dotrzymam",
+        "s3": "dotrzyma"
+      },
+      "examples": [
+        {
+          "text": "Muszę dotrzymać terminu.",
+          "fr": "Je dois respecter le délai.",
+          "en": "I have to meet the deadline."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.przelozyc",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "przełożyć",
+      "fr": "reporter ; mettre ailleurs",
+      "en": "to postpone, to move",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przełożę",
+        "s3": "przełoży"
+      },
+      "examples": [
+        {
+          "text": "Przełożyliśmy spotkanie na jutro.",
+          "fr": "Nous avons reporté la réunion à demain.",
+          "en": "We moved the meeting to tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.wykonac",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "wykonać",
+      "fr": "exécuter, réaliser",
+      "en": "to carry out, to perform",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wykonam",
+        "s3": "wykona"
+      },
+      "examples": [
+        {
+          "text": "Wykonałem wszystkie zadania na czas.",
+          "fr": "J'ai effectué toutes les tâches à temps.",
+          "en": "I carried out all the tasks on time."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.odpowiadac-za",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "odpowiadać za",
+      "fr": "être responsable de (+ accusatif)",
+      "en": "to be responsible for",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "odpowiadam",
+        "s3": "odpowiada"
+      },
+      "examples": [
+        {
+          "text": "Odpowiadam za cały projekt.",
+          "fr": "Je suis responsable de tout le projet.",
+          "en": "I am responsible for the whole project."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.zawodowy",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zawodowy",
+      "fr": "professionnel (relatif à la profession)",
+      "en": "professional, vocational",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zawodowa"
+      },
+      "examples": [
+        {
+          "text": "Mam duże doświadczenie zawodowe.",
+          "fr": "J'ai une grande expérience professionnelle.",
+          "en": "I have a lot of professional experience."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.staly",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "stały",
+      "fr": "permanent, fixe",
+      "en": "permanent, fixed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "stała"
+      },
+      "examples": [
+        {
+          "text": "Szukam stałej pracy.",
+          "fr": "Je cherche un emploi stable.",
+          "en": "I am looking for a permanent job."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.wymagajacy",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "wymagający",
+      "fr": "exigeant",
+      "en": "demanding",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wymagająca"
+      },
+      "examples": [
+        {
+          "text": "To wymagająca praca.",
+          "fr": "C'est un travail exigeant.",
+          "en": "This is a demanding job."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.samodzielny",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "samodzielny",
+      "fr": "autonome, indépendant",
+      "en": "independent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "samodzielna"
+      },
+      "examples": [
+        {
+          "text": "Ona jest bardzo samodzielna.",
+          "fr": "Elle est très autonome.",
+          "en": "She is very independent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.sluzbowo",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "służbowo",
+      "fr": "pour affaires, dans le cadre du travail",
+      "en": "on business",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Jadę do Wiednia służbowo.",
+          "fr": "Je vais à Vienne pour le travail.",
+          "en": "I am going to Vienna on business."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.praca.na-czas",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "na czas",
+      "fr": "à temps",
+      "en": "on time",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Skończyłem projekt na czas.",
+          "fr": "J'ai fini le projet à temps.",
+          "en": "I finished the project on time."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.pracowac-na-etacie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "pracować na etacie",
+      "fr": "travailler en tant que salarié",
+      "en": "to work as an employee",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pracuję na etacie od dwóch lat.",
+          "fr": "Je travaille comme salarié depuis deux ans.",
+          "en": "I have been an employee for two years."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.isc-na-zwolnienie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "iść na zwolnienie",
+      "fr": "se mettre en arrêt maladie",
+      "en": "to go on sick leave",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Muszę iść na zwolnienie.",
+          "fr": "Je dois me mettre en arrêt maladie.",
+          "en": "I have to go on sick leave."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.zrobic-kariere",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "zrobić karierę",
+      "fr": "faire carrière",
+      "en": "to make a career",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chce zrobić karierę w medycynie.",
+          "fr": "Il veut faire carrière en médecine.",
+          "en": "He wants to make a career in medicine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.miec-duzo-na-glowie",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "mieć dużo na głowie",
+      "fr": "avoir beaucoup de choses à faire, être débordé",
+      "en": "to have a lot on one's plate",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Mam dużo na głowie w tym tygodniu.",
+          "fr": "Je suis débordé cette semaine.",
+          "en": "I have a lot on my plate this week."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.pracowac-po-godzinach",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "pracować po godzinach",
+      "fr": "faire des heures supplémentaires",
+      "en": "to work overtime",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Często pracuję po godzinach.",
+          "fr": "Je fais souvent des heures supplémentaires.",
+          "en": "I often work overtime."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.praca-zespolowa",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "praca zespołowa",
+      "fr": "travail d'équipe",
+      "en": "teamwork",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Praca zespołowa jest bardzo ważna.",
+          "fr": "Le travail d'équipe est très important.",
+          "en": "Teamwork is very important."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.wolny-zawod",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "wolny zawód",
+      "fr": "profession libérale",
+      "en": "liberal profession",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Prawnik wykonuje wolny zawód.",
+          "fr": "L'avocat exerce une profession libérale.",
+          "en": "A lawyer practices a liberal profession."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.gratuluje-awansu",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "Gratuluję awansu!",
+      "fr": "Félicitations pour ta promotion !",
+      "en": "Congratulations on your promotion!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Gratuluję awansu, zasłużyłeś na to!",
+          "fr": "Félicitations pour ta promotion, tu l'as mérité !",
+          "en": "Congratulations on your promotion, you deserved it!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.praca.praca-na-pelen-etat",
+      "level": "B1",
+      "tags": [
+        "theme:praca"
+      ],
+      "text": "praca na pełen etat",
+      "fr": "travail à plein temps",
+      "en": "full-time work",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Szukam pracy na pełen etat.",
+          "fr": "Je cherche un travail à plein temps.",
+          "en": "I am looking for a full-time job."
+        }
+      ]
+    }
+  ]
+}

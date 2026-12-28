@@ -1,0 +1,1654 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a1.achats",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Magasin et restaurant",
+      "en": "Shopping and restaurant"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:achats"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 64 entrées de niveau A1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.zakupy",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "zakupy",
+      "fr": "courses, achats",
+      "en": "shopping",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zakupy"
+      },
+      "examples": [
+        {
+          "text": "Robię zakupy w sobotę.",
+          "fr": "Je fais les courses le samedi.",
+          "en": "I do my shopping on Saturday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.cena",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "cena",
+      "fr": "prix",
+      "en": "price",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ceny"
+      },
+      "examples": [
+        {
+          "text": "Jaka jest cena tego swetra?",
+          "fr": "Quel est le prix de ce pull ?",
+          "en": "What is the price of this sweater?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.pieniadze",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "pieniądze",
+      "fr": "argent",
+      "en": "money",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pieniądze",
+        "forms": "pieniędzy"
+      },
+      "examples": [
+        {
+          "text": "Nie mam dużo pieniędzy.",
+          "fr": "Je n'ai pas beaucoup d'argent.",
+          "en": "I don't have much money."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.zloty",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "złoty",
+      "fr": "zloty (monnaie polonaise)",
+      "en": "zloty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "złote",
+        "gen": "złotego"
+      },
+      "examples": [
+        {
+          "text": "Ten chleb kosztuje cztery złote.",
+          "fr": "Ce pain coûte quatre zlotys.",
+          "en": "This bread costs four zlotys."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.euro",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "euro",
+      "fr": "euro",
+      "en": "euro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "To kosztuje dziesięć euro.",
+          "fr": "Cela coûte dix euros.",
+          "en": "It costs ten euros."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.grosz",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "grosz",
+      "fr": "grosz (centime polonais)",
+      "en": "grosz",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "grosze",
+        "gen": "grosza"
+      },
+      "examples": [
+        {
+          "text": "Brakuje mi pięćdziesięciu groszy.",
+          "fr": "Il me manque cinquante groszy.",
+          "en": "I am fifty groszy short."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.karta",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "karta",
+      "fr": "carte (bancaire)",
+      "en": "card",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "karty"
+      },
+      "examples": [
+        {
+          "text": "Karta jest w portfelu.",
+          "fr": "La carte est dans le portefeuille.",
+          "en": "The card is in the wallet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.gotowka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "gotówka",
+      "fr": "espèces",
+      "en": "cash",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Płacę gotówką.",
+          "fr": "Je paie en espèces.",
+          "en": "I pay in cash."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.reszta",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "reszta",
+      "fr": "monnaie (rendue)",
+      "en": "change",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Proszę, oto reszta.",
+          "fr": "Voici la monnaie.",
+          "en": "Here is your change."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.rachunek",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "rachunek",
+      "fr": "addition, facture",
+      "en": "bill",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rachunki",
+        "gen": "rachunku"
+      },
+      "examples": [
+        {
+          "text": "Poproszę rachunek.",
+          "fr": "L'addition, s'il vous plaît.",
+          "en": "The bill, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.paragon",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "paragon",
+      "fr": "ticket de caisse",
+      "en": "receipt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "paragony",
+        "gen": "paragonu"
+      },
+      "examples": [
+        {
+          "text": "Proszę o paragon.",
+          "fr": "Je voudrais un ticket de caisse.",
+          "en": "I would like a receipt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.sprzedawca",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "sprzedawca",
+      "fr": "vendeur",
+      "en": "salesclerk (male)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sprzedawcy",
+        "gen": "sprzedawcy"
+      },
+      "examples": [
+        {
+          "text": "Sprzedawca jest bardzo miły.",
+          "fr": "Le vendeur est très aimable.",
+          "en": "The salesclerk is very nice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.sprzedawczyni",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "sprzedawczyni",
+      "fr": "vendeuse",
+      "en": "salesclerk (female)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "sprzedawczynie"
+      },
+      "examples": [
+        {
+          "text": "Sprzedawczyni pomaga klientom.",
+          "fr": "La vendeuse aide les clients.",
+          "en": "The salesclerk helps customers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.klient",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "klient",
+      "fr": "client",
+      "en": "customer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "klienci",
+        "gen": "klienta"
+      },
+      "examples": [
+        {
+          "text": "W sklepie jest dużo klientów.",
+          "fr": "Il y a beaucoup de clients dans le magasin.",
+          "en": "There are many customers in the store."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.kilogram",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kilogram",
+      "fr": "kilogramme",
+      "en": "kilogram",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kilogramy",
+        "gen": "kilograma"
+      },
+      "examples": [
+        {
+          "text": "Poproszę kilogram jabłek.",
+          "fr": "Un kilo de pommes, s'il vous plaît.",
+          "en": "A kilo of apples, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.butelka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "butelka",
+      "fr": "bouteille",
+      "en": "bottle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "butelki"
+      },
+      "examples": [
+        {
+          "text": "Poproszę butelkę wody.",
+          "fr": "Une bouteille d'eau, s'il vous plaît.",
+          "en": "A bottle of water, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.paczka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "paczka",
+      "fr": "paquet, colis",
+      "en": "packet, parcel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "paczki"
+      },
+      "examples": [
+        {
+          "text": "Dostałem paczkę z Francji.",
+          "fr": "J'ai reçu un colis de France.",
+          "en": "I received a parcel from France."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.prezent",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "prezent",
+      "fr": "cadeau",
+      "en": "present",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "prezenty",
+        "gen": "prezentu"
+      },
+      "examples": [
+        {
+          "text": "Kupuję prezent dla mamy.",
+          "fr": "J'achète un cadeau pour maman.",
+          "en": "I am buying a present for mom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.targ",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "targ",
+      "fr": "marché (en plein air)",
+      "en": "market",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "targi",
+        "gen": "targu"
+      },
+      "examples": [
+        {
+          "text": "Na targu kupuję warzywa.",
+          "fr": "Au marché, j'achète des légumes.",
+          "en": "I buy vegetables at the market."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.promocja",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "promocja",
+      "fr": "promotion, soldes",
+      "en": "special offer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "promocje"
+      },
+      "examples": [
+        {
+          "text": "Dziś jest promocja na mleko.",
+          "fr": "Aujourd'hui, le lait est en promotion.",
+          "en": "There is a special offer on milk today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.menu",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "menu",
+      "fr": "carte (restaurant)",
+      "en": "menu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Poproszę menu.",
+          "fr": "La carte, s'il vous plaît.",
+          "en": "The menu, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.kelner",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kelner",
+      "fr": "serveur",
+      "en": "waiter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kelnerzy",
+        "gen": "kelnera"
+      },
+      "examples": [
+        {
+          "text": "Kelner przynosi zupę.",
+          "fr": "Le serveur apporte la soupe.",
+          "en": "The waiter is bringing the soup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.kelnerka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kelnerka",
+      "fr": "serveuse",
+      "en": "waitress",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kelnerki"
+      },
+      "examples": [
+        {
+          "text": "Kelnerka jest bardzo miła.",
+          "fr": "La serveuse est très aimable.",
+          "en": "The waitress is very nice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.stolik",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "stolik",
+      "fr": "petite table (restaurant)",
+      "en": "table (in a restaurant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "stoliki",
+        "gen": "stolika"
+      },
+      "examples": [
+        {
+          "text": "Mamy rezerwację na stolik.",
+          "fr": "Nous avons réservé une table.",
+          "en": "We have a table reservation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.danie",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "danie",
+      "fr": "plat",
+      "en": "dish",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "dania"
+      },
+      "examples": [
+        {
+          "text": "Jakie jest danie dnia?",
+          "fr": "Quel est le plat du jour ?",
+          "en": "What is the dish of the day?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.napoj",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "napój",
+      "fr": "boisson",
+      "en": "drink",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "napoje",
+        "gen": "napoju"
+      },
+      "examples": [
+        {
+          "text": "Jaki napój podać?",
+          "fr": "Quelle boisson puis-je vous servir ?",
+          "en": "What drink may I bring you?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.deser",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "deser",
+      "fr": "dessert",
+      "en": "dessert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "desery",
+        "gen": "deseru"
+      },
+      "examples": [
+        {
+          "text": "Na deser jest ciasto.",
+          "fr": "Au dessert, il y a du gâteau.",
+          "en": "For dessert there is cake."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.przystawka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "przystawka",
+      "fr": "entrée, amuse-bouche",
+      "en": "starter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przystawki"
+      },
+      "examples": [
+        {
+          "text": "Na przystawkę wezmę sałatkę.",
+          "fr": "En entrée, je prendrai une salade.",
+          "en": "For a starter I will have a salad."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.zamowienie",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "zamówienie",
+      "fr": "commande",
+      "en": "order",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zamówienia"
+      },
+      "examples": [
+        {
+          "text": "Czy mogę przyjąć zamówienie?",
+          "fr": "Puis-je prendre votre commande ?",
+          "en": "May I take your order?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.napiwek",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "napiwek",
+      "fr": "pourboire",
+      "en": "tip",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "napiwki",
+        "gen": "napiwku"
+      },
+      "examples": [
+        {
+          "text": "Zostawiam napiwek.",
+          "fr": "Je laisse un pourboire.",
+          "en": "I am leaving a tip."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.rezerwacja",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "rezerwacja",
+      "fr": "réservation",
+      "en": "reservation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "rezerwacje"
+      },
+      "examples": [
+        {
+          "text": "Mam rezerwację na dwie osoby.",
+          "fr": "J'ai une réservation pour deux personnes.",
+          "en": "I have a reservation for two people."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.serwetka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "serwetka",
+      "fr": "serviette en papier",
+      "en": "napkin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "serwetki"
+      },
+      "examples": [
+        {
+          "text": "Poproszę serwetkę.",
+          "fr": "Une serviette, s'il vous plaît.",
+          "en": "A napkin, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.kubek",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kubek",
+      "fr": "tasse (grande), mug",
+      "en": "mug",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kubki",
+        "gen": "kubka"
+      },
+      "examples": [
+        {
+          "text": "Pijem kawę z kubka.",
+          "fr": "Je bois du café dans un mug.",
+          "en": "I drink coffee from a mug."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.kieliszek",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kieliszek",
+      "fr": "verre à pied",
+      "en": "wine glass",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kieliszki",
+        "gen": "kieliszka"
+      },
+      "examples": [
+        {
+          "text": "Poproszę kieliszek wina.",
+          "fr": "Un verre de vin, s'il vous plaît.",
+          "en": "A glass of wine, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.torebka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "torebka",
+      "fr": "petit sac, sachet",
+      "en": "small bag",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "torebki"
+      },
+      "examples": [
+        {
+          "text": "Poproszę torebkę.",
+          "fr": "Un sachet, s'il vous plaît.",
+          "en": "A bag, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.lista",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "lista",
+      "fr": "liste",
+      "en": "list",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "listy"
+      },
+      "examples": [
+        {
+          "text": "Mam listę zakupów.",
+          "fr": "J'ai une liste de courses.",
+          "en": "I have a shopping list."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.kolejka",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kolejka",
+      "fr": "file d'attente",
+      "en": "line",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kolejki"
+      },
+      "examples": [
+        {
+          "text": "W sklepie jest długa kolejka.",
+          "fr": "Il y a une longue file dans le magasin.",
+          "en": "There is a long line in the store."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.wyprzedaz",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "wyprzedaż",
+      "fr": "soldes",
+      "en": "sale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wyprzedaże"
+      },
+      "examples": [
+        {
+          "text": "W sklepie jest wyprzedaż butów.",
+          "fr": "Il y a des soldes de chaussures dans le magasin.",
+          "en": "There is a shoe sale in the store."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.odziez",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "odzież",
+      "fr": "vêtements (vente)",
+      "en": "clothing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Sklep z odzieżą jest na piętrze.",
+          "fr": "Le magasin de vêtements est à l'étage.",
+          "en": "The clothing store is on the upper floor."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.kosztowac",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "kosztować",
+      "fr": "coûter",
+      "en": "to cost",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kosztuję",
+        "s3": "kosztuje"
+      },
+      "examples": [
+        {
+          "text": "Ile kosztuje ten chleb?",
+          "fr": "Combien coûte ce pain ?",
+          "en": "How much does this bread cost?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.sprzedawac",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "sprzedawać",
+      "fr": "vendre",
+      "en": "to sell",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "sprzedaję",
+        "s3": "sprzedaje",
+        "perf": "sprzedać"
+      },
+      "examples": [
+        {
+          "text": "Sprzedają tu świeże owoce.",
+          "fr": "On vend ici des fruits frais.",
+          "en": "They sell fresh fruit here."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.rezerwowac",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "rezerwować",
+      "fr": "réserver",
+      "en": "to book",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "rezerwuję",
+        "s3": "rezerwuje",
+        "perf": "zarezerwować"
+      },
+      "examples": [
+        {
+          "text": "Rezerwuję stolik na ósmą.",
+          "fr": "Je réserve une table pour huit heures.",
+          "en": "I am booking a table for eight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.wydawac",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "wydawać",
+      "fr": "dépenser, rendre (monnaie)",
+      "en": "to spend, give out",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wydaję",
+        "s3": "wydaje",
+        "perf": "wydać"
+      },
+      "examples": [
+        {
+          "text": "Wydaję dużo pieniędzy na jedzenie.",
+          "fr": "Je dépense beaucoup d'argent en nourriture.",
+          "en": "I spend a lot of money on food."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.oszczedzac",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "oszczędzać",
+      "fr": "économiser",
+      "en": "to save",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "oszczędzam",
+        "s3": "oszczędza",
+        "perf": "zaoszczędzić"
+      },
+      "examples": [
+        {
+          "text": "Oszczędzam na wakacje.",
+          "fr": "J'économise pour les vacances.",
+          "en": "I am saving for vacation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.brakowac",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "brakować",
+      "fr": "manquer",
+      "en": "to be missing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "s3": "brakuje"
+      },
+      "examples": [
+        {
+          "text": "Brakuje mi dwóch złotych.",
+          "fr": "Il me manque deux zlotys.",
+          "en": "I am two zlotys short."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.podawac",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "podawać",
+      "fr": "servir, passer",
+      "en": "to serve, pass",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "podaję",
+        "s3": "podaje",
+        "perf": "podać"
+      },
+      "examples": [
+        {
+          "text": "Podaję zupę gościom.",
+          "fr": "Je sers la soupe aux invités.",
+          "en": "I am serving soup to the guests."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.drogi",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "drogi",
+      "fr": "cher",
+      "en": "expensive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "droga"
+      },
+      "examples": [
+        {
+          "text": "Ten płaszcz jest drogi.",
+          "fr": "Ce manteau est cher.",
+          "en": "This coat is expensive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.tani",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "tani",
+      "fr": "bon marché",
+      "en": "cheap",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "tania"
+      },
+      "examples": [
+        {
+          "text": "Ten sweter jest tani.",
+          "fr": "Ce pull n'est pas cher.",
+          "en": "This sweater is cheap."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.otwarty",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "otwarty",
+      "fr": "ouvert",
+      "en": "open",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "otwarta"
+      },
+      "examples": [
+        {
+          "text": "Sklep jest otwarty do dwudziestej.",
+          "fr": "Le magasin est ouvert jusqu'à vingt heures.",
+          "en": "The store is open until eight p.m."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.zamkniety",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "zamknięty",
+      "fr": "fermé",
+      "en": "closed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zamknięta"
+      },
+      "examples": [
+        {
+          "text": "Bank jest dziś zamknięty.",
+          "fr": "La banque est fermée aujourd'hui.",
+          "en": "The bank is closed today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.zajety",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "zajęty",
+      "fr": "occupé",
+      "en": "busy, taken",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zajęta"
+      },
+      "examples": [
+        {
+          "text": "Ten stolik jest zajęty.",
+          "fr": "Cette table est occupée.",
+          "en": "This table is taken."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.gotowy",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "gotowy",
+      "fr": "prêt",
+      "en": "ready",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "gotowa"
+      },
+      "examples": [
+        {
+          "text": "Obiad jest gotowy.",
+          "fr": "Le déjeuner est prêt.",
+          "en": "Lunch is ready."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.achats.wegetarianski",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "wegetariański",
+      "fr": "végétarien",
+      "en": "vegetarian",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "wegetariańska"
+      },
+      "examples": [
+        {
+          "text": "Czy macie danie wegetariańskie?",
+          "fr": "Avez-vous un plat végétarien ?",
+          "en": "Do you have a vegetarian dish?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.poprosze-rachunek",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Poproszę rachunek",
+      "fr": "l'addition, s'il vous plaît",
+      "en": "the bill, please",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poproszę rachunek, już skończyliśmy.",
+          "fr": "L'addition, s'il vous plaît, nous avons fini.",
+          "en": "The bill, please, we have finished."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.poprosze-kawe",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Poproszę kawę",
+      "fr": "un café, s'il vous plaît",
+      "en": "a coffee, please",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poproszę kawę z mlekiem.",
+          "fr": "Un café au lait, s'il vous plaît.",
+          "en": "A coffee with milk, please."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.czy-moge-zaplacic-karta",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Czy mogę zapłacić kartą?",
+      "fr": "puis-je payer par carte ?",
+      "en": "can I pay by card?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Czy mogę zapłacić kartą?",
+          "fr": "Puis-je payer par carte ?",
+          "en": "Can I pay by card?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.czym-moge-sluzyc",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Czym mogę służyć?",
+      "fr": "que puis-je faire pour vous ?",
+      "en": "how can I help you?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Dzień dobry, czym mogę służyć?",
+          "fr": "Bonjour, que puis-je faire pour vous ?",
+          "en": "Good morning, how can I help you?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.czy-jest-wolny-stolik",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Czy jest wolny stolik?",
+      "fr": "y a-t-il une table libre ?",
+      "en": "is there a free table?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Czy jest wolny stolik dla dwóch osób?",
+          "fr": "Y a-t-il une table libre pour deux personnes ?",
+          "en": "Is there a free table for two?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.tylko-sie-rozgladam",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Tylko się rozglądam",
+      "fr": "je regarde seulement",
+      "en": "I'm just looking",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziękuję, tylko się rozglądam.",
+          "fr": "Merci, je regarde seulement.",
+          "en": "Thank you, I am just looking."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.to-za-drogo",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "To za drogo",
+      "fr": "c'est trop cher",
+      "en": "it's too expensive",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "To za drogo, poproszę taniej.",
+          "fr": "C'est trop cher, moins cher s'il vous plaît.",
+          "en": "It is too expensive, something cheaper please."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.wezme-to",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Wezmę to",
+      "fr": "je le prends",
+      "en": "I'll take it",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Podoba mi się, wezmę to.",
+          "fr": "Ça me plaît, je le prends.",
+          "en": "I like it, I'll take it."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.reszty-nie-trzeba",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Reszty nie trzeba",
+      "fr": "gardez la monnaie",
+      "en": "keep the change",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziękuję, reszty nie trzeba.",
+          "fr": "Merci, gardez la monnaie.",
+          "en": "Thank you, keep the change."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.rachunek-osobno",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Rachunek osobno",
+      "fr": "additions séparées",
+      "en": "separate bills",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poprosimy rachunek osobno.",
+          "fr": "Nous voudrions des additions séparées.",
+          "en": "We would like separate bills."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.achats.co-pan-poleca",
+      "level": "A1",
+      "tags": [
+        "theme:achats"
+      ],
+      "text": "Co pan poleca?",
+      "fr": "que me conseillez-vous ? (à un homme)",
+      "en": "what do you recommend? (to a man)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Co pan poleca na obiad?",
+          "fr": "Que me conseillez-vous pour le déjeuner ?",
+          "en": "What do you recommend for lunch?"
+        }
+      ]
+    }
+  ]
+}

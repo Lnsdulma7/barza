@@ -1,0 +1,1709 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a2.miasto",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Ville et directions",
+      "en": "City and directions"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:miasto"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 68 entrées de niveau A2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.rog",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "róg",
+      "fr": "coin (de rue)",
+      "en": "corner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "rogi",
+        "gen": "rogu"
+      },
+      "examples": [
+        {
+          "text": "Apteka jest na rogu.",
+          "fr": "La pharmacie est au coin.",
+          "en": "The pharmacy is on the corner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.przejscie-dla-pieszych",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "przejście dla pieszych",
+      "fr": "passage piéton",
+      "en": "pedestrian crossing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Przejdź przez przejście dla pieszych.",
+          "fr": "Traverse au passage piéton.",
+          "en": "Cross at the pedestrian crossing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.swiatla",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "światła",
+      "fr": "feux (de signalisation)",
+      "en": "traffic lights",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Na światłach skręć w lewo.",
+          "fr": "Aux feux, tourne à gauche.",
+          "en": "At the lights turn left."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.parking",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "parking",
+      "fr": "aire de stationnement",
+      "en": "parking lot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "parkingi"
+      },
+      "examples": [
+        {
+          "text": "Parking jest za budynkiem.",
+          "fr": "Le parking est derrière le bâtiment.",
+          "en": "The parking lot is behind the building."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.korek",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "korek",
+      "fr": "embouteillage",
+      "en": "traffic jam",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "korki"
+      },
+      "examples": [
+        {
+          "text": "Na drodze jest duży korek.",
+          "fr": "Il y a un gros embouteillage sur la route.",
+          "en": "There is a big traffic jam on the road."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.mandat",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "mandat",
+      "fr": "amende, contravention",
+      "en": "fine, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "mandaty"
+      },
+      "examples": [
+        {
+          "text": "Dostałem mandat za złe parkowanie.",
+          "fr": "J'ai eu une amende pour stationnement gênant.",
+          "en": "I got a fine for bad parking."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.zamek",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "zamek",
+      "fr": "château",
+      "en": "castle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zamki"
+      },
+      "examples": [
+        {
+          "text": "Zamek jest otwarty dla turystów.",
+          "fr": "Le château est ouvert aux touristes.",
+          "en": "The castle is open to tourists."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.plac-zabaw",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "plac zabaw",
+      "fr": "aire de jeux",
+      "en": "playground",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Dzieci bawią się na placu zabaw.",
+          "fr": "Les enfants jouent sur l'aire de jeux.",
+          "en": "The children play on the playground."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.fontanna",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "fontanna",
+      "fr": "fontaine",
+      "en": "fountain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "fontanny"
+      },
+      "examples": [
+        {
+          "text": "Fontanna stoi na środku rynku.",
+          "fr": "La fontaine se trouve au milieu de la place.",
+          "en": "The fountain stands in the middle of the square."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.pomnik",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "pomnik",
+      "fr": "monument, statue",
+      "en": "monument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pomniki"
+      },
+      "examples": [
+        {
+          "text": "Przy parku stoi stary pomnik.",
+          "fr": "Près du parc, il y a un vieux monument.",
+          "en": "There is an old monument by the park."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.urzad",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "urząd",
+      "fr": "office, administration",
+      "en": "government office",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "urzędy"
+      },
+      "examples": [
+        {
+          "text": "Urząd jest otwarty od ósmej.",
+          "fr": "L'administration est ouverte à partir de huit heures.",
+          "en": "The office is open from eight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.komisariat",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "komisariat",
+      "fr": "commissariat",
+      "en": "police station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "komisariaty"
+      },
+      "examples": [
+        {
+          "text": "Komisariat jest niedaleko.",
+          "fr": "Le commissariat n'est pas loin.",
+          "en": "The police station is not far."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.poczta-glowna",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "poczta główna",
+      "fr": "poste centrale",
+      "en": "main post office",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Poczta główna jest przy rynku.",
+          "fr": "La poste centrale est près de la place.",
+          "en": "The main post office is by the square."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.bankomat",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "bankomat",
+      "fr": "distributeur de billets",
+      "en": "cash machine, ATM",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "bankomaty"
+      },
+      "examples": [
+        {
+          "text": "Gdzie jest najbliższy bankomat?",
+          "fr": "Où est le distributeur le plus proche ?",
+          "en": "Where is the nearest ATM?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.odleglosc",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "odległość",
+      "fr": "distance",
+      "en": "distance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "odległości"
+      },
+      "examples": [
+        {
+          "text": "Odległość jest niewielka.",
+          "fr": "La distance est petite.",
+          "en": "The distance is small."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.okolica",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "okolica",
+      "fr": "environs, quartier",
+      "en": "neighborhood, area",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "okolice"
+      },
+      "examples": [
+        {
+          "text": "To spokojna okolica.",
+          "fr": "C'est un quartier calme.",
+          "en": "It is a quiet area."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.dzielnica",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "dzielnica",
+      "fr": "quartier (district)",
+      "en": "district",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "dzielnice"
+      },
+      "examples": [
+        {
+          "text": "Mieszkam w ładnej dzielnicy.",
+          "fr": "J'habite dans un joli quartier.",
+          "en": "I live in a nice district."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.isc-prosto",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "iść prosto",
+      "fr": "aller tout droit",
+      "en": "to go straight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "idę prosto",
+        "s3": "idzie prosto"
+      },
+      "examples": [
+        {
+          "text": "Idź prosto aż do skrzyżowania.",
+          "fr": "Va tout droit jusqu'au carrefour.",
+          "en": "Go straight on to the intersection."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.przechodzic",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "przechodzić",
+      "fr": "traverser",
+      "en": "to cross, to pass",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przechodzę",
+        "s3": "przechodzi",
+        "perf": "przejść"
+      },
+      "examples": [
+        {
+          "text": "Przechodzę przez ulicę na zielonym świetle.",
+          "fr": "Je traverse la rue au feu vert.",
+          "en": "I cross the street on the green light."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.parkowac",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "parkować",
+      "fr": "se garer, stationner",
+      "en": "to park",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "parkuję",
+        "s3": "parkuje",
+        "perf": "zaparkować"
+      },
+      "examples": [
+        {
+          "text": "Nie wolno tu parkować.",
+          "fr": "Il est interdit de se garer ici.",
+          "en": "You are not allowed to park here."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.znajdowac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "znajdować się",
+      "fr": "se trouver",
+      "en": "to be located",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "znajduję się",
+        "s3": "znajduje się"
+      },
+      "examples": [
+        {
+          "text": "Dworzec znajduje się niedaleko.",
+          "fr": "La gare se trouve pas loin.",
+          "en": "The station is located not far away."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.trafiac",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "trafiać",
+      "fr": "trouver (son chemin), atteindre",
+      "en": "to find one's way",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "trafiam",
+        "s3": "trafia",
+        "perf": "trafić"
+      },
+      "examples": [
+        {
+          "text": "Czy trafisz do mnie sam?",
+          "fr": "Trouveras-tu seul le chemin jusque chez moi ?",
+          "en": "Will you find your way to my place alone?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.najblizszy",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "najbliższy",
+      "fr": "le plus proche, prochain",
+      "en": "nearest, next",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "najbliższa"
+      },
+      "examples": [
+        {
+          "text": "Gdzie jest najbliższa apteka?",
+          "fr": "Où est la pharmacie la plus proche ?",
+          "en": "Where is the nearest pharmacy?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.zatloczony",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "zatłoczony",
+      "fr": "bondé",
+      "en": "crowded",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zatłoczona"
+      },
+      "examples": [
+        {
+          "text": "Autobus jest bardzo zatłoczony.",
+          "fr": "Le bus est bondé.",
+          "en": "The bus is very crowded."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.ruchliwy",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "ruchliwy",
+      "fr": "animé, fréquenté (rue)",
+      "en": "busy (street)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ruchliwa"
+      },
+      "examples": [
+        {
+          "text": "To bardzo ruchliwa ulica.",
+          "fr": "C'est une rue très fréquentée.",
+          "en": "This is a very busy street."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.niedaleko",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "niedaleko",
+      "fr": "pas loin",
+      "en": "not far",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Mieszkam niedaleko stąd.",
+          "fr": "J'habite pas loin d'ici.",
+          "en": "I live not far from here."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.naprzeciwko",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "naprzeciwko",
+      "fr": "en face",
+      "en": "opposite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Bank jest naprzeciwko poczty.",
+          "fr": "La banque est en face de la poste.",
+          "en": "The bank is opposite the post office."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.dookola",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "dookoła",
+      "fr": "autour",
+      "en": "around",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Dookoła rynku są kawiarnie.",
+          "fr": "Autour de la place, il y a des cafés.",
+          "en": "There are coffee stores around the square."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.ktoredy-do-dworca",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Którędy do dworca?",
+      "fr": "Par où va-t-on à la gare ?",
+      "en": "Which way to the station?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, którędy do dworca?",
+          "fr": "Excusez-moi, par où va-t-on à la gare ?",
+          "en": "Excuse me, which way to the station?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.jak-dojsc-do",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Jak dojść do…?",
+      "fr": "Comment aller à… (à pied) ?",
+      "en": "How do I get to…?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Jak dojść do muzeum?",
+          "fr": "Comment aller au musée ?",
+          "en": "How do I get to the museum?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.zgubilem-sie",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Zgubiłem się.",
+      "fr": "Je suis perdu.",
+      "en": "I am lost.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, zgubiłem się.",
+          "fr": "Excusez-moi, je suis perdu.",
+          "en": "Excuse me, I am lost."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.to-tuz-za-rogiem",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "To tuż za rogiem.",
+      "fr": "C'est juste au coin.",
+      "en": "It's just around the corner.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Apteka jest tuż za rogiem.",
+          "fr": "La pharmacie est juste au coin.",
+          "en": "The pharmacy is just around the corner."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.pierwsza-przecznica-w-prawo",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Pierwsza przecznica w prawo.",
+      "fr": "Première rue à droite.",
+      "en": "First street on the right.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pierwsza przecznica w prawo i jesteś na miejscu.",
+          "fr": "Première rue à droite et vous y êtes.",
+          "en": "First street on the right and you are there."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.moge-pana-podwiezc",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Mogę pana podwieźć.",
+      "fr": "Je peux vous déposer en voiture.",
+      "en": "I can give you a ride.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mogę pana podwieźć do centrum.",
+          "fr": "Je peux vous déposer au centre en voiture.",
+          "en": "I can give you a ride to the center."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.czy-to-jest-tu-blisko",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Czy to jest tu blisko?",
+      "fr": "Est-ce près d'ici ?",
+      "en": "Is it near here?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, czy to jest tu blisko?",
+          "fr": "Excusez-moi, est-ce près d'ici ?",
+          "en": "Excuse me, is it near here?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.stare-miasto",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "stare miasto",
+      "fr": "vieille ville",
+      "en": "old town",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Stare miasto jest pełne turystów.",
+          "fr": "La vieille ville est pleine de touristes.",
+          "en": "The old town is full of tourists."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.wieza",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "wieża",
+      "fr": "tour",
+      "en": "tower",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wieże"
+      },
+      "examples": [
+        {
+          "text": "Z wieży widać całe miasto.",
+          "fr": "Depuis la tour, on voit toute la ville.",
+          "en": "From the tower you can see the whole city."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.kamienica",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "kamienica",
+      "fr": "immeuble ancien (en pierre)",
+      "en": "old city apartment building",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kamienice"
+      },
+      "examples": [
+        {
+          "text": "Mieszkam w starej kamienicy.",
+          "fr": "J'habite dans un vieil immeuble.",
+          "en": "I live in an old apartment building."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.przedmiescie",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "przedmieście",
+      "fr": "banlieue",
+      "en": "suburb",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "przedmieścia"
+      },
+      "examples": [
+        {
+          "text": "Mieszkają na przedmieściach.",
+          "fr": "Ils habitent en banlieue.",
+          "en": "They live in the suburbs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.ulica-glowna",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "ulica główna",
+      "fr": "rue principale",
+      "en": "main street",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ulica główna jest zamknięta.",
+          "fr": "La rue principale est fermée.",
+          "en": "The main street is closed."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.rondo",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "rondo",
+      "fr": "rond-point",
+      "en": "roundabout",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ronda"
+      },
+      "examples": [
+        {
+          "text": "Na rondzie jedź prosto.",
+          "fr": "Au rond-point, va tout droit.",
+          "en": "At the roundabout go straight on."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.latarnia",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "latarnia",
+      "fr": "lampadaire",
+      "en": "street lamp",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "latarnie"
+      },
+      "examples": [
+        {
+          "text": "Latarnie świecą całą noc.",
+          "fr": "Les lampadaires brillent toute la nuit.",
+          "en": "The street lamps shine all night."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.lawka",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "ławka",
+      "fr": "banc",
+      "en": "bench",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ławki"
+      },
+      "examples": [
+        {
+          "text": "Siedzimy na ławce w parku.",
+          "fr": "Nous sommes assis sur un banc au parc.",
+          "en": "We are sitting on a bench in the park."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.kiosk",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "kiosk",
+      "fr": "kiosque",
+      "en": "kiosk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kioski"
+      },
+      "examples": [
+        {
+          "text": "Bilet kupisz w kiosku.",
+          "fr": "Tu peux acheter un ticket au kiosque.",
+          "en": "You can buy a ticket at the kiosk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.straz-miejska",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "straż miejska",
+      "fr": "police municipale",
+      "en": "municipal police (city guard)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Straż miejska sprawdza parkowanie.",
+          "fr": "La police municipale contrôle le stationnement.",
+          "en": "The city guard checks parking."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.rower-miejski",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "rower miejski",
+      "fr": "vélo en libre-service",
+      "en": "city bike (bike share)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Wypożyczam rower miejski na godzinę.",
+          "fr": "Je loue un vélo en libre-service pour une heure.",
+          "en": "I rent a city bike for an hour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.sciezka-rowerowa",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "ścieżka rowerowa",
+      "fr": "piste cyclable",
+      "en": "bike path",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ścieżka rowerowa prowadzi nad rzekę.",
+          "fr": "La piste cyclable mène à la rivière.",
+          "en": "The bike path leads to the river."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.komunikacja-miejska",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "komunikacja miejska",
+      "fr": "transports en commun",
+      "en": "public transport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Komunikacja miejska działa do północy.",
+          "fr": "Les transports en commun fonctionnent jusqu'à minuit.",
+          "en": "Public transport runs until midnight."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.kasownik",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "kasownik",
+      "fr": "composteur",
+      "en": "ticket stamping machine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kasowniki"
+      },
+      "examples": [
+        {
+          "text": "Skasuj bilet w kasowniku.",
+          "fr": "Composte ton billet dans le composteur.",
+          "en": "Stamp the ticket in the machine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.kontroler",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "kontroler",
+      "fr": "contrôleur",
+      "en": "ticket inspector",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kontrolerzy"
+      },
+      "examples": [
+        {
+          "text": "W tramwaju weszli kontrolerzy.",
+          "fr": "Des contrôleurs sont montés dans le tram.",
+          "en": "Ticket inspectors got on the tram."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.pasazer",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "pasażer",
+      "fr": "passager",
+      "en": "passenger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pasażerowie"
+      },
+      "examples": [
+        {
+          "text": "Pasażerowie czekają na peronie.",
+          "fr": "Les passagers attendent sur le quai.",
+          "en": "The passengers are waiting on the platform."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.punkt-informacji-turystycznej",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "punkt informacji turystycznej",
+      "fr": "office de tourisme",
+      "en": "tourist information point",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Mapę dostaniesz w punkcie informacji turystycznej.",
+          "fr": "Tu auras un plan à l'office de tourisme.",
+          "en": "You'll get a map at the tourist information point."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.toaleta-publiczna",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "toaleta publiczna",
+      "fr": "toilettes publiques",
+      "en": "public restroom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Toaleta publiczna jest płatna.",
+          "fr": "Les toilettes publiques sont payantes.",
+          "en": "You have to pay to use the public restroom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.sygnalizacja",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "sygnalizacja",
+      "fr": "signalisation lumineuse",
+      "en": "traffic signals",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Sygnalizacja świetlna nie działa.",
+          "fr": "La signalisation lumineuse ne fonctionne pas.",
+          "en": "The traffic signals are not working."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.przechodzic-na-druga-strone",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "przechodzić na drugą stronę",
+      "fr": "traverser (de l'autre côté)",
+      "en": "to cross to the other side",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przechodzę na drugą stronę",
+        "s3": "przechodzi na drugą stronę",
+        "perf": "przejść na drugą stronę"
+      },
+      "examples": [
+        {
+          "text": "Przechodzimy na drugą stronę ulicy.",
+          "fr": "Nous traversons de l'autre côté de la rue.",
+          "en": "We are crossing to the other side of the street."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.skasowac",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "skasować",
+      "fr": "composter, valider (un billet)",
+      "en": "to validate (a ticket)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "skasuję",
+        "s3": "skasuje"
+      },
+      "examples": [
+        {
+          "text": "Skasuj bilet zaraz po wejściu.",
+          "fr": "Composte le billet dès que tu montes.",
+          "en": "Validate the ticket as soon as you board."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.zawracac",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "zawracać",
+      "fr": "faire demi-tour",
+      "en": "to turn back",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zawracam",
+        "s3": "zawraca",
+        "perf": "zawrócić"
+      },
+      "examples": [
+        {
+          "text": "Zawracam, bo pomyliłem drogę.",
+          "fr": "Je fais demi-tour parce que je me suis trompé de route.",
+          "en": "I am turning back because I took the wrong road."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.mijac",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "mijać",
+      "fr": "croiser, dépasser",
+      "en": "to pass",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mijam",
+        "s3": "mija",
+        "perf": "minąć"
+      },
+      "examples": [
+        {
+          "text": "Mijamy piękny park.",
+          "fr": "Nous passons devant un beau parc.",
+          "en": "We are passing a beautiful park."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.dojezdzac",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "dojeżdżać",
+      "fr": "se rendre (en véhicule), arriver",
+      "en": "to commute, to arrive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dojeżdżam",
+        "s3": "dojeżdża",
+        "perf": "dojechać"
+      },
+      "examples": [
+        {
+          "text": "Do pracy dojeżdżam tramwajem.",
+          "fr": "Je vais au travail en tram.",
+          "en": "I commute to work by tram."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.dochodzic",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "dochodzić",
+      "fr": "arriver à pied",
+      "en": "to get to (on foot)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dochodzę",
+        "s3": "dochodzi",
+        "perf": "dojść"
+      },
+      "examples": [
+        {
+          "text": "Dochodzę do skrzyżowania.",
+          "fr": "J'arrive au carrefour.",
+          "en": "I am reaching the intersection."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.prowadzic",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "prowadzić",
+      "fr": "conduire, mener",
+      "en": "to lead, to drive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "prowadzę",
+        "s3": "prowadzi",
+        "perf": "poprowadzić"
+      },
+      "examples": [
+        {
+          "text": "Ta droga prowadzi do jeziora.",
+          "fr": "Cette route mène au lac.",
+          "en": "This road leads to the lake."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.pieszy",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "pieszy",
+      "fr": "à pied, piéton",
+      "en": "pedestrian",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "piesza"
+      },
+      "examples": [
+        {
+          "text": "To strefa piesza.",
+          "fr": "C'est une zone piétonne.",
+          "en": "This is a pedestrian zone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.boczny",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "boczny",
+      "fr": "latéral, secondaire",
+      "en": "side",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "boczna"
+      },
+      "examples": [
+        {
+          "text": "To jest boczna ulica.",
+          "fr": "C'est une rue secondaire.",
+          "en": "This is a side street."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.w-poblizu",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "w pobliżu",
+      "fr": "à proximité",
+      "en": "nearby",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Czy w pobliżu jest bankomat?",
+          "fr": "Y a-t-il un distributeur à proximité ?",
+          "en": "Is there an ATM nearby?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.miasto.po-drodze",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "po drodze",
+      "fr": "en chemin",
+      "en": "on the way",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Kupię chleb po drodze.",
+          "fr": "J'achèterai du pain en chemin.",
+          "en": "I'll buy bread on the way."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.przepraszam-gdzie-jest",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Przepraszam, gdzie jest…?",
+      "fr": "Excusez-moi, où est… ?",
+      "en": "Excuse me, where is…?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, gdzie jest poczta?",
+          "fr": "Excusez-moi, où est la poste ?",
+          "en": "Excuse me, where is the post office?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.prosze-isc-prosto",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Proszę iść prosto.",
+      "fr": "Allez tout droit, s'il vous plaît.",
+      "en": "Please go straight.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Proszę iść prosto aż do mostu.",
+          "fr": "Allez tout droit jusqu'au pont.",
+          "en": "Please go straight on to the bridge."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.miasto.na-nastepnym-przystanku-wysiadam",
+      "level": "A2",
+      "tags": [
+        "theme:miasto"
+      ],
+      "text": "Na następnym przystanku wysiadam.",
+      "fr": "Je descends au prochain arrêt.",
+      "en": "I get off at the next stop.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Na następnym przystanku wysiadam, proszę przepuścić.",
+          "fr": "Je descends au prochain arrêt, laissez-moi passer.",
+          "en": "I get off at the next stop, please let me through."
+        }
+      ]
+    }
+  ]
+}

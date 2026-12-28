@@ -1,0 +1,1359 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a2.restauracja",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Restaurant et cuisine",
+      "en": "Restaurant and cooking"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:restauracja"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 54 entrées de niveau A2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.bar-mleczny",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "bar mleczny",
+      "fr": "bar à lait (cantine populaire polonaise)",
+      "en": "milk bar (cheap Polish canteen)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "W barze mlecznym obiad jest tani.",
+          "fr": "Dans un bar à lait, le déjeuner est bon marché.",
+          "en": "In a milk bar lunch is cheap."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.danie-dnia",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "danie dnia",
+      "fr": "plat du jour",
+      "en": "dish of the day",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Danie dnia to zupa i kotlet.",
+          "fr": "Le plat du jour est une soupe et une escalope.",
+          "en": "The dish of the day is soup and a cutlet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.kotlet",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "kotlet",
+      "fr": "escalope, côtelette",
+      "en": "cutlet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kotlety"
+      },
+      "examples": [
+        {
+          "text": "Kotlet z ziemniakami to klasyka.",
+          "fr": "L'escalope avec des pommes de terre est un classique.",
+          "en": "A cutlet with potatoes is a classic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.barszcz",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "barszcz",
+      "fr": "soupe de betteraves rouges",
+      "en": "beetroot soup",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Barszcz czerwony jedzą na Wigilię.",
+          "fr": "On mange la soupe de betteraves rouges la veille de Noël.",
+          "en": "Red borscht is eaten on Christmas Eve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.nalesnik",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "naleśnik",
+      "fr": "crêpe",
+      "en": "pancake",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "naleśniki"
+      },
+      "examples": [
+        {
+          "text": "Na śniadanie jemy naleśniki.",
+          "fr": "Au petit-déjeuner, nous mangeons des crêpes.",
+          "en": "We eat pancakes for breakfast."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.pieczywo",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "pieczywo",
+      "fr": "pain, produits de boulangerie",
+      "en": "bread, baked goods",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Do zupy podają świeże pieczywo.",
+          "fr": "Avec la soupe, ils servent du pain frais.",
+          "en": "With the soup they serve fresh bread."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.sos",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "sos",
+      "fr": "sauce",
+      "en": "sauce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sosy"
+      },
+      "examples": [
+        {
+          "text": "Ten sos jest za ostry.",
+          "fr": "Cette sauce est trop épicée.",
+          "en": "This sauce is too spicy."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.przyprawa",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "przyprawa",
+      "fr": "épice, assaisonnement",
+      "en": "spice, seasoning",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przyprawy"
+      },
+      "examples": [
+        {
+          "text": "Dodaj trochę przypraw.",
+          "fr": "Ajoute un peu d'épices.",
+          "en": "Add some spices."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.przepis",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "przepis",
+      "fr": "recette",
+      "en": "recipe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "przepisy"
+      },
+      "examples": [
+        {
+          "text": "Dasz mi ten przepis?",
+          "fr": "Tu me donneras cette recette ?",
+          "en": "Will you give me this recipe?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.patelnia",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "patelnia",
+      "fr": "poêle",
+      "en": "frying pan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "patelnie"
+      },
+      "examples": [
+        {
+          "text": "Smażę jajka na patelni.",
+          "fr": "Je fais frire les œufs à la poêle.",
+          "en": "I fry eggs in a frying pan."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.garnek",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "garnek",
+      "fr": "casserole, marmite",
+      "en": "pot",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "garnki"
+      },
+      "examples": [
+        {
+          "text": "Zupa gotuje się w garnku.",
+          "fr": "La soupe cuit dans la marmite.",
+          "en": "The soup is cooking in the pot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.polecac",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "polecać",
+      "fr": "recommander",
+      "en": "to recommend",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "polecam",
+        "s3": "poleca",
+        "perf": "polecić"
+      },
+      "examples": [
+        {
+          "text": "Co pan poleca?",
+          "fr": "Que recommandez-vous ?",
+          "en": "What do you recommend?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.smazyc",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "smażyć",
+      "fr": "faire frire, poêler",
+      "en": "to fry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "smażę",
+        "s3": "smaży",
+        "perf": "usmażyć"
+      },
+      "examples": [
+        {
+          "text": "Babcia smaży naleśniki.",
+          "fr": "Grand-mère fait des crêpes.",
+          "en": "Grandma is frying pancakes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.piec",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "piec",
+      "fr": "faire cuire au four, cuire (pain, gâteau)",
+      "en": "to bake",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "piekę",
+        "s3": "piecze",
+        "perf": "upiec"
+      },
+      "examples": [
+        {
+          "text": "Piekę ciasto na urodziny.",
+          "fr": "Je fais un gâteau pour l'anniversaire.",
+          "en": "I am baking a cake for the birthday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.kroic",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "kroić",
+      "fr": "couper",
+      "en": "to cut, to slice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kroję",
+        "s3": "kroi",
+        "perf": "pokroić"
+      },
+      "examples": [
+        {
+          "text": "Kroję chleb na kolację.",
+          "fr": "Je coupe le pain pour le dîner.",
+          "en": "I am slicing bread for dinner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.mieszac",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "mieszać",
+      "fr": "mélanger, remuer",
+      "en": "to mix, to stir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "mieszam",
+        "s3": "miesza",
+        "perf": "zmieszać"
+      },
+      "examples": [
+        {
+          "text": "Mieszaj zupę łyżką.",
+          "fr": "Remue la soupe avec une cuillère.",
+          "en": "Stir the soup with a spoon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.dodawac",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "dodawać",
+      "fr": "ajouter",
+      "en": "to add",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dodaję",
+        "s3": "dodaje",
+        "perf": "dodać"
+      },
+      "examples": [
+        {
+          "text": "Dodaj do zupy trochę soli.",
+          "fr": "Ajoute un peu de sel à la soupe.",
+          "en": "Add some salt to the soup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.nakrywac-do-stolu",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "nakrywać do stołu",
+      "fr": "mettre la table",
+      "en": "to set the table",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "nakrywam do stołu",
+        "s3": "nakrywa do stołu",
+        "perf": "nakryć do stołu"
+      },
+      "examples": [
+        {
+          "text": "Dzieci nakrywają do stołu.",
+          "fr": "Les enfants mettent la table.",
+          "en": "The children are setting the table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.ostry",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "ostry",
+      "fr": "épicé, piquant",
+      "en": "spicy, sharp",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ostra"
+      },
+      "examples": [
+        {
+          "text": "Lubię ostre jedzenie.",
+          "fr": "J'aime la nourriture épicée.",
+          "en": "I like spicy food."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.na-wynos",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "na wynos",
+      "fr": "à emporter",
+      "en": "to go",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Poproszę kawę na wynos.",
+          "fr": "Un café à emporter, s'il vous plaît.",
+          "en": "A coffee to go, please."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.smacznego",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Smacznego!",
+      "fr": "Bon appétit !",
+      "en": "Enjoy your meal!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Smacznego, dzieci!",
+          "fr": "Bon appétit, les enfants !",
+          "en": "Enjoy your meal, kids!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.na-zdrowie",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Na zdrowie!",
+      "fr": "À votre santé ! (toast)",
+      "en": "Cheers!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Na zdrowie, kochani!",
+          "fr": "À votre santé, mes chers !",
+          "en": "Cheers, everyone!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.poprosze-rachunek",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Poproszę rachunek.",
+      "fr": "L'addition, s'il vous plaît.",
+      "en": "The check, please.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, poproszę rachunek.",
+          "fr": "Excusez-moi, l'addition s'il vous plaît.",
+          "en": "Excuse me, the check please."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.jestem-uczulony-na-orzechy",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Jestem uczulony na orzechy.",
+      "fr": "Je suis allergique aux noix.",
+      "en": "I am allergic to nuts.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Uwaga, jestem uczulony na orzechy.",
+          "fr": "Attention, je suis allergique aux noix.",
+          "en": "Careful, I am allergic to nuts."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.co-jest-w-tym-daniu",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Co jest w tym daniu?",
+      "fr": "Qu'y a-t-il dans ce plat ?",
+      "en": "What is in this dish?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, co jest w tym daniu?",
+          "fr": "Excusez-moi, qu'y a-t-il dans ce plat ?",
+          "en": "Excuse me, what is in this dish?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.jeszcze-raz-to-samo",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Jeszcze raz to samo.",
+      "fr": "La même chose, encore une fois.",
+      "en": "The same again.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poproszę jeszcze raz to samo.",
+          "fr": "La même chose encore une fois, s'il vous plaît.",
+          "en": "The same again, please."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.jestem-najedzony",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Jestem już syty.",
+      "fr": "Je suis rassasié.",
+      "en": "I am full.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Dziękuję, jestem już syty.",
+          "fr": "Merci, je suis déjà rassasié.",
+          "en": "Thank you, I am already full."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.maka",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "mąka",
+      "fr": "farine",
+      "en": "flour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Do ciasta potrzebuję mąki.",
+          "fr": "Pour la pâte, j'ai besoin de farine.",
+          "en": "For the dough I need flour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.rosol",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "rosół",
+      "fr": "bouillon (de poule)",
+      "en": "chicken broth",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "rosołu"
+      },
+      "examples": [
+        {
+          "text": "W niedzielę gotujemy rosół.",
+          "fr": "Le dimanche, nous préparons du bouillon.",
+          "en": "On Sunday we make chicken broth."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.ziemniaki",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "ziemniaki",
+      "fr": "pommes de terre",
+      "en": "potatoes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Do obiadu są ziemniaki z koperkiem.",
+          "fr": "Au déjeuner, il y a des pommes de terre à l'aneth.",
+          "en": "For lunch there are potatoes with dill."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.czosnek",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "czosnek",
+      "fr": "ail",
+      "en": "garlic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "czosnku"
+      },
+      "examples": [
+        {
+          "text": "Lubię sos z czosnkiem.",
+          "fr": "J'aime la sauce à l'ail.",
+          "en": "I like garlic sauce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.papryka",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "papryka",
+      "fr": "poivron, paprika",
+      "en": "pepper (vegetable), paprika",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "papryki"
+      },
+      "examples": [
+        {
+          "text": "Do sałatki dodaję paprykę.",
+          "fr": "J'ajoute du poivron à la salade.",
+          "en": "I add pepper to the salad."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.schab",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "schab",
+      "fr": "échine de porc, longe de porc",
+      "en": "pork loin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "schabu"
+      },
+      "examples": [
+        {
+          "text": "Kotlet schabowy to polskie danie.",
+          "fr": "L'escalope de porc est un plat polonais.",
+          "en": "The pork cutlet is a Polish dish."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.wolowina",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "wołowina",
+      "fr": "bœuf (viande)",
+      "en": "beef",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Nie jem wołowiny.",
+          "fr": "Je ne mange pas de bœuf.",
+          "en": "I don't eat beef."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.wieprzowina",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "wieprzowina",
+      "fr": "porc (viande)",
+      "en": "pork",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Wieprzowina jest tutaj popularna.",
+          "fr": "Le porc est populaire ici.",
+          "en": "Pork is popular here."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.szarlotka",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "szarlotka",
+      "fr": "tarte aux pommes",
+      "en": "apple pie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "szarlotki"
+      },
+      "examples": [
+        {
+          "text": "Poproszę kawałek szarlotki.",
+          "fr": "Un morceau de tarte aux pommes, s'il vous plaît.",
+          "en": "A piece of apple pie, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.platki",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "płatki",
+      "fr": "céréales, flocons",
+      "en": "cereal, flakes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Na śniadanie jem płatki z mlekiem.",
+          "fr": "Au petit-déjeuner, je mange des céréales au lait.",
+          "en": "For breakfast I eat cereal with milk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.cytryna",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "cytryna",
+      "fr": "citron",
+      "en": "lemon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "cytryny"
+      },
+      "examples": [
+        {
+          "text": "Wyciśnij sok z cytryny.",
+          "fr": "Presse le jus du citron.",
+          "en": "Squeeze the juice from the lemon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.przekaska",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "przekąska",
+      "fr": "en-cas, snack",
+      "en": "snack",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przekąski"
+      },
+      "examples": [
+        {
+          "text": "Zamawiamy przekąski do piwa.",
+          "fr": "Nous commandons des en-cas pour accompagner la bière.",
+          "en": "We are ordering snacks with the beer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.cukiernia",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "cukiernia",
+      "fr": "pâtisserie",
+      "en": "pastry store, bakery",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "cukiernie"
+      },
+      "examples": [
+        {
+          "text": "W cukierni kupuję pączki.",
+          "fr": "À la pâtisserie, j'achète des beignets.",
+          "en": "At the pastry store I buy doughnuts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.obierac",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "obierać",
+      "fr": "éplucher",
+      "en": "to peel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "obieram",
+        "s3": "obiera",
+        "perf": "obrać"
+      },
+      "examples": [
+        {
+          "text": "Obieram ziemniaki na obiad.",
+          "fr": "J'épluche les pommes de terre pour le déjeuner.",
+          "en": "I am peeling potatoes for lunch."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.scierac",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "ścierać",
+      "fr": "râper",
+      "en": "to grate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ścieram",
+        "s3": "ściera",
+        "perf": "zetrzeć"
+      },
+      "examples": [
+        {
+          "text": "Ścieram marchewkę na sałatkę.",
+          "fr": "Je râpe une carotte pour la salade.",
+          "en": "I am grating a carrot for the salad."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.solic",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "solić",
+      "fr": "saler",
+      "en": "to salt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "solę",
+        "s3": "soli",
+        "perf": "posolić"
+      },
+      "examples": [
+        {
+          "text": "Solę zupę przed obiadem.",
+          "fr": "Je sale la soupe avant le déjeuner.",
+          "en": "I salt the soup before lunch."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.dusic",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "dusić",
+      "fr": "faire mijoter, étuver",
+      "en": "to stew",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "duszę",
+        "s3": "dusi",
+        "perf": "udusić"
+      },
+      "examples": [
+        {
+          "text": "Dusimy mięso w sosie.",
+          "fr": "Nous faisons mijoter la viande dans la sauce.",
+          "en": "We stew the meat in the sauce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.pyszny",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "pyszny",
+      "fr": "délicieux",
+      "en": "delicious",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "pyszna"
+      },
+      "examples": [
+        {
+          "text": "Ta zupa jest pyszna.",
+          "fr": "Cette soupe est délicieuse.",
+          "en": "This soup is delicious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.surowy",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "surowy",
+      "fr": "cru",
+      "en": "raw",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "surowa"
+      },
+      "examples": [
+        {
+          "text": "To mięso jest surowe.",
+          "fr": "Cette viande est crue.",
+          "en": "This meat is raw."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.tlusty",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "tłusty",
+      "fr": "gras",
+      "en": "fatty, greasy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "tłusta"
+      },
+      "examples": [
+        {
+          "text": "To danie jest za tłuste.",
+          "fr": "Ce plat est trop gras.",
+          "en": "This dish is too fatty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.restauracja.na-cieplo",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "na ciepło",
+      "fr": "chaud (servi chaud)",
+      "en": "hot (served hot)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ten deser podajemy na ciepło.",
+          "fr": "Nous servons ce dessert chaud.",
+          "en": "We serve this dessert warm."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.smacznej-kawusi",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Smacznej kawusi!",
+      "fr": "Bon café !",
+      "en": "Enjoy your coffee!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Smacznej kawusi, kochana!",
+          "fr": "Bon café, ma chère !",
+          "en": "Enjoy your coffee, dear!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.rozgosc-sie",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Rozgość się.",
+      "fr": "Mets-toi à l'aise.",
+      "en": "Make yourself comfortable.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Rozgość się i weź ciastko.",
+          "fr": "Mets-toi à l'aise et prends un gâteau.",
+          "en": "Make yourself comfortable and take a cookie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.poczestuj-sie",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Poczęstuj się.",
+      "fr": "Sers-toi.",
+      "en": "Help yourself.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Poczęstuj się ciastem.",
+          "fr": "Sers-toi du gâteau.",
+          "en": "Help yourself to some cake."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.pycha",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Pycha!",
+      "fr": "Un régal !",
+      "en": "Yummy!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "familier",
+      "examples": [
+        {
+          "text": "Pycha, ale dobre!",
+          "fr": "Un régal, comme c'est bon !",
+          "en": "Yummy, so good!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.co-dzis-na-obiad",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Co dziś na obiad?",
+      "fr": "Qu'est-ce qu'on mange à midi ?",
+      "en": "What's for lunch today?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mamo, co dziś na obiad?",
+          "fr": "Maman, qu'est-ce qu'on mange à midi ?",
+          "en": "Mom, what's for lunch today?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.restauracja.podziekowania-dla-kucharza",
+      "level": "A2",
+      "tags": [
+        "theme:restauracja"
+      ],
+      "text": "Podziękowania dla kucharza.",
+      "fr": "Mes compliments au chef.",
+      "en": "Compliments to the chef.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Podziękowania dla kucharza, było pysznie.",
+          "fr": "Mes compliments au chef, c'était délicieux.",
+          "en": "Compliments to the chef, it was delicious."
+        }
+      ]
+    }
+  ]
+}

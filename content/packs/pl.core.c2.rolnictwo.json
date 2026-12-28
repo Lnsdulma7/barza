@@ -1,0 +1,1616 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.c2.rolnictwo",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Agriculture et vie rurale",
+      "en": "Agriculture and rural life"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:rolnictwo"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 61 entrées de niveau C2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.zagroda",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "zagroda",
+      "fr": "ferme (avec cour), enclos",
+      "en": "farmstead",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "zagrody"
+      },
+      "examples": [
+        {
+          "text": "Zagroda stała na skraju wsi.",
+          "fr": "La ferme se trouvait au bout du village.",
+          "en": "The farmstead stood at the edge of the village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.gospodarstwo",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "gospodarstwo",
+      "fr": "exploitation agricole",
+      "en": "farm, holding",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "gospodarstwa"
+      },
+      "examples": [
+        {
+          "text": "Rodzina prowadzi gospodarstwo od pokoleń.",
+          "fr": "La famille tient l'exploitation depuis des générations.",
+          "en": "The family has run the farm for generations."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.gospodarz",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "gospodarz",
+      "fr": "fermier, maître de maison",
+      "en": "farmer, host",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "gospodarze",
+        "gen": "gospodarza"
+      },
+      "examples": [
+        {
+          "text": "Gospodarz wstał przed świtem.",
+          "fr": "Le fermier s'est levé avant l'aube.",
+          "en": "The farmer got up before dawn."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.rola",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "rola",
+      "fr": "terre cultivée",
+      "en": "farmland",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "role"
+      },
+      "examples": [
+        {
+          "text": "Orał rolę od rana.",
+          "fr": "Il labourait la terre depuis le matin.",
+          "en": "He had been plowing the field since morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.zagon",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "zagon",
+      "fr": "planche, sillon (parcelle étroite)",
+      "en": "strip of field",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zagony",
+        "gen": "zagonu"
+      },
+      "examples": [
+        {
+          "text": "Zasiał kilka zagonów marchwi.",
+          "fr": "Il a semé quelques planches de carottes.",
+          "en": "He sowed a few strips of carrots."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.miedza",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "miedza",
+      "fr": "bordure de champ, limite",
+      "en": "field boundary",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "miedze"
+      },
+      "examples": [
+        {
+          "text": "Szli miedzą między zbożami.",
+          "fr": "Ils marchaient sur la bordure entre les champs de blé.",
+          "en": "They walked along the boundary between the cornfields."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.redlina",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "redlina",
+      "fr": "billon, sillon (butte de culture)",
+      "en": "furrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "redliny"
+      },
+      "examples": [
+        {
+          "text": "Ziemniaki sadzono w redlinach.",
+          "fr": "On plantait les pommes de terre en sillons.",
+          "en": "Potatoes were planted in furrows."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.bruzda",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "bruzda",
+      "fr": "sillon",
+      "en": "furrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "bruzdy"
+      },
+      "examples": [
+        {
+          "text": "Pług wyciął głęboką bruzdę.",
+          "fr": "La charrue a tracé un sillon profond.",
+          "en": "The plow cut a deep furrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.plug",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "pług",
+      "fr": "charrue",
+      "en": "plow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pługi",
+        "gen": "pługa"
+      },
+      "examples": [
+        {
+          "text": "Ciągnął pług przez całe pole.",
+          "fr": "Il tirait la charrue à travers tout le champ.",
+          "en": "He pulled the plow across the whole field."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.brona",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "brona",
+      "fr": "herse",
+      "en": "harrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "brony"
+      },
+      "examples": [
+        {
+          "text": "Brona wyrównała grudy.",
+          "fr": "La herse a aplani les mottes.",
+          "en": "The harrow leveled the clods."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.kosa",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "kosa",
+      "fr": "faux",
+      "en": "scythe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kosy"
+      },
+      "examples": [
+        {
+          "text": "Kosa błysnęła w słońcu.",
+          "fr": "La faux a brillé au soleil.",
+          "en": "The scythe flashed in the sun."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.sierp",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "sierp",
+      "fr": "faucille",
+      "en": "sickle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sierpy",
+        "gen": "sierpa"
+      },
+      "examples": [
+        {
+          "text": "Żeńcy ścinali zboże sierpami.",
+          "fr": "Les moissonneurs coupaient le blé à la faucille.",
+          "en": "Reapers cut the grain with sickles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.cep",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "cep",
+      "fr": "fléau (à battre)",
+      "en": "flail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "cepy",
+        "gen": "cepa"
+      },
+      "examples": [
+        {
+          "text": "Dawniej zboże młócono cepami.",
+          "fr": "Autrefois, on battait le blé au fléau.",
+          "en": "In the past grain was threshed with flails."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.snop",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "snop",
+      "fr": "gerbe",
+      "en": "sheaf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "snopy",
+        "gen": "snopa"
+      },
+      "examples": [
+        {
+          "text": "Związali zboże w snopy.",
+          "fr": "Ils ont lié le blé en gerbes.",
+          "en": "They bound the grain into sheaves."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.stog",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "stóg",
+      "fr": "meule",
+      "en": "haystack",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "stogi",
+        "gen": "stogu"
+      },
+      "examples": [
+        {
+          "text": "Stóg siana stał przy lesie.",
+          "fr": "Une meule de foin se dressait près de la forêt.",
+          "en": "A haystack stood by the forest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.zniwa",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "żniwa",
+      "fr": "moisson",
+      "en": "harvest",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Żniwa zaczęły się w lipcu.",
+          "fr": "La moisson a commencé en juillet.",
+          "en": "The harvest began in July."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.omlot",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "omłot",
+      "fr": "battage (des céréales)",
+      "en": "threshing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "omłotu"
+      },
+      "examples": [
+        {
+          "text": "Omłot trwał do późnego wieczora.",
+          "fr": "Le battage a duré jusqu'à tard le soir.",
+          "en": "Threshing lasted until late evening."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.plon",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "plon",
+      "fr": "récolte, rendement",
+      "en": "yield, crop",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "plony",
+        "gen": "plonu"
+      },
+      "examples": [
+        {
+          "text": "Tegoroczne plony są obfite.",
+          "fr": "Les récoltes de cette année sont abondantes.",
+          "en": "This year's crops are plentiful."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.urodzaj",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "urodzaj",
+      "fr": "abondance de récolte",
+      "en": "bumper crop",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "urodzaju"
+      },
+      "examples": [
+        {
+          "text": "Po urodzaju nastał głód.",
+          "fr": "Après l'abondance est venue la famine.",
+          "en": "After the bumper crop came famine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.nieurodzaj",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "nieurodzaj",
+      "fr": "mauvaise récolte",
+      "en": "crop failure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "nieurodzaju"
+      },
+      "examples": [
+        {
+          "text": "Nieurodzaj zmusił wielu do wyjazdu.",
+          "fr": "La mauvaise récolte a poussé beaucoup à partir.",
+          "en": "The crop failure forced many to leave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.susza",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "susza",
+      "fr": "sécheresse",
+      "en": "drought",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "susze"
+      },
+      "examples": [
+        {
+          "text": "Susza zniszczyła zbiory.",
+          "fr": "La sécheresse a détruit les récoltes.",
+          "en": "The drought ruined the harvest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.szkodnik",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "szkodnik",
+      "fr": "nuisible, ravageur",
+      "en": "pest",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "szkodniki",
+        "gen": "szkodnika"
+      },
+      "examples": [
+        {
+          "text": "Szkodniki zjadły młode rośliny.",
+          "fr": "Les nuisibles ont mangé les jeunes plantes.",
+          "en": "Pests ate the young plants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.chwast",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "chwast",
+      "fr": "mauvaise herbe",
+      "en": "weed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "chwasty",
+        "gen": "chwastu"
+      },
+      "examples": [
+        {
+          "text": "Pole zarosło chwastami.",
+          "fr": "Le champ s'est couvert de mauvaises herbes.",
+          "en": "The field became overgrown with weeds."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.nawoz",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "nawóz",
+      "fr": "engrais",
+      "en": "fertilizer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "nawozy",
+        "gen": "nawozu"
+      },
+      "examples": [
+        {
+          "text": "Rolnik rozrzucił nawóz po polu.",
+          "fr": "L'agriculteur a épandu de l'engrais sur le champ.",
+          "en": "The farmer spread fertilizer over the field."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.obornik",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "obornik",
+      "fr": "fumier",
+      "en": "manure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "obornika"
+      },
+      "examples": [
+        {
+          "text": "Obornik użyźnia glebę.",
+          "fr": "Le fumier fertilise le sol.",
+          "en": "Manure enriches the soil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.gnojowka",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "gnojówka",
+      "fr": "purin",
+      "en": "slurry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Gnojówka cuchnęła na całą wieś.",
+          "fr": "Le purin puait dans tout le village.",
+          "en": "The slurry stank throughout the village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.stodola",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "stodoła",
+      "fr": "grange",
+      "en": "barn",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "stodoły"
+      },
+      "examples": [
+        {
+          "text": "Siano złożono w stodole.",
+          "fr": "On a rangé le foin dans la grange.",
+          "en": "The hay was stored in the barn."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.obora",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "obora",
+      "fr": "étable (bovins)",
+      "en": "cowshed",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "obory"
+      },
+      "examples": [
+        {
+          "text": "Krowy stały w oborze.",
+          "fr": "Les vaches étaient dans l'étable.",
+          "en": "The cows stood in the cowshed."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.chlew",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "chlew",
+      "fr": "porcherie",
+      "en": "pigsty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "chlewy"
+      },
+      "examples": [
+        {
+          "text": "Z chlewa dochodziło chrząkanie.",
+          "fr": "On entendait des grognements venant de la porcherie.",
+          "en": "Grunting came from the pigsty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.stajnia",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "stajnia",
+      "fr": "écurie",
+      "en": "stable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "stajnie"
+      },
+      "examples": [
+        {
+          "text": "Koń czekał w stajni.",
+          "fr": "Le cheval attendait dans l'écurie.",
+          "en": "The horse waited in the stable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.kurnik",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "kurnik",
+      "fr": "poulailler",
+      "en": "henhouse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kurniki",
+        "gen": "kurnika"
+      },
+      "examples": [
+        {
+          "text": "Lis zakradł się do kurnika.",
+          "fr": "Un renard s'est glissé dans le poulailler.",
+          "en": "A fox sneaked into the henhouse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.studnia",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "studnia",
+      "fr": "puits",
+      "en": "well",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "studnie"
+      },
+      "examples": [
+        {
+          "text": "Woda ze studni była lodowata.",
+          "fr": "L'eau du puits était glacée.",
+          "en": "The well water was ice-cold."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.woz",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "wóz",
+      "fr": "charrette",
+      "en": "cart, wagon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wozy",
+        "gen": "wozu"
+      },
+      "examples": [
+        {
+          "text": "Załadowali wóz sianem.",
+          "fr": "Ils ont chargé la charrette de foin.",
+          "en": "They loaded the cart with hay."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.chomato",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "chomąto",
+      "fr": "collier (de trait)",
+      "en": "horse collar",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "chomąta"
+      },
+      "examples": [
+        {
+          "text": "Konia zaprzężono w chomąto.",
+          "fr": "On a attelé le cheval avec son collier.",
+          "en": "The horse was harnessed with a collar."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.wedzidlo",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "wędzidło",
+      "fr": "mors (bride)",
+      "en": "bit (horse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "wędzidła"
+      },
+      "examples": [
+        {
+          "text": "Koń szarpał wędzidło.",
+          "fr": "Le cheval tirait sur le mors.",
+          "en": "The horse tugged at the bit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.siano",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "siano",
+      "fr": "foin",
+      "en": "hay",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Pachniało świeżym sianem.",
+          "fr": "Cela sentait le foin frais.",
+          "en": "It smelled of fresh hay."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.sloma",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "słoma",
+      "fr": "paille",
+      "en": "straw",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Wyścielili stajnię słomą.",
+          "fr": "Ils ont garni l'écurie de paille.",
+          "en": "They covered the stable floor with straw."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.sciernisko",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "ściernisko",
+      "fr": "chaume (champ moissonné)",
+      "en": "stubble field",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ścierniska"
+      },
+      "examples": [
+        {
+          "text": "Po żniwach zostało ściernisko.",
+          "fr": "Après la moisson, il restait le chaume.",
+          "en": "After the harvest only stubble remained."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.sad",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "sad",
+      "fr": "verger",
+      "en": "orchard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "sady",
+        "gen": "sadu"
+      },
+      "examples": [
+        {
+          "text": "W sadzie dojrzewały jabłka.",
+          "fr": "Dans le verger mûrissaient les pommes.",
+          "en": "Apples ripened in the orchard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.pasieka",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "pasieka",
+      "fr": "rucher",
+      "en": "apiary",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "pasieki"
+      },
+      "examples": [
+        {
+          "text": "Pasieka stała za sadem.",
+          "fr": "Le rucher se trouvait derrière le verger.",
+          "en": "The apiary stood behind the orchard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.ul",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "ul",
+      "fr": "ruche",
+      "en": "beehive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ule",
+        "gen": "ula"
+      },
+      "examples": [
+        {
+          "text": "Pszczoły wracały do ula.",
+          "fr": "Les abeilles regagnaient la ruche.",
+          "en": "The bees returned to the hive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.miod",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "miód",
+      "fr": "miel",
+      "en": "honey",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "miodu"
+      },
+      "examples": [
+        {
+          "text": "Dostał słoik miodu z pasieki.",
+          "fr": "Il a reçu un pot de miel du rucher.",
+          "en": "He got a jar of honey from the apiary."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.dozynki",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "dożynki",
+      "fr": "fête des moissons",
+      "en": "harvest festival",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Na dożynkach śpiewano pieśni.",
+          "fr": "À la fête des moissons, on chantait des chants.",
+          "en": "Songs were sung at the harvest festival."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.orac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "orać",
+      "fr": "labourer",
+      "en": "to plow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "orzę",
+        "s3": "orze",
+        "perf": "zaorać"
+      },
+      "examples": [
+        {
+          "text": "Orał pole od świtu.",
+          "fr": "Il labourait le champ dès l'aube.",
+          "en": "He plowed the field from dawn."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.bronowac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "bronować",
+      "fr": "herser",
+      "en": "to harrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "bronuję",
+        "s3": "bronuje",
+        "perf": "zabronować"
+      },
+      "examples": [
+        {
+          "text": "Bronował ziemię po orce.",
+          "fr": "Il hersait la terre après le labour.",
+          "en": "He harrowed the soil after plowing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.siac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "siać",
+      "fr": "semer",
+      "en": "to sow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "sieję",
+        "s3": "sieje",
+        "perf": "zasiać"
+      },
+      "examples": [
+        {
+          "text": "Sieje się pszenicę jesienią.",
+          "fr": "On sème le blé en automne.",
+          "en": "Wheat is sown in autumn."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.zac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "żąć",
+      "fr": "moissonner",
+      "en": "to reap",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "żnę",
+        "s3": "żnie",
+        "perf": "zżąć",
+        "forms": "żęto"
+      },
+      "examples": [
+        {
+          "text": "Żęto zboże od rana do nocy.",
+          "fr": "On moissonnait du matin au soir.",
+          "en": "They reaped the grain from morning till night."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.kosic",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "kosić",
+      "fr": "faucher",
+      "en": "to mow, to scythe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "koszę",
+        "s3": "kosi",
+        "perf": "skosić"
+      },
+      "examples": [
+        {
+          "text": "Kosił łąkę o brzasku.",
+          "fr": "Il fauchait le pré à l'aube.",
+          "en": "He mowed the meadow at daybreak."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.mlocic",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "młócić",
+      "fr": "battre (le blé)",
+      "en": "to thresh",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "młócę",
+        "s3": "młóci",
+        "perf": "zmłócić"
+      },
+      "examples": [
+        {
+          "text": "Młócili zboże w stodole.",
+          "fr": "Ils battaient le blé dans la grange.",
+          "en": "They threshed grain in the barn."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.wiac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "wiać",
+      "fr": "vanner",
+      "en": "to winnow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wieję",
+        "s3": "wieje"
+      },
+      "examples": [
+        {
+          "text": "Wiali ziarno na wietrze.",
+          "fr": "Ils vannaient le grain au vent.",
+          "en": "They winnowed the grain in the wind."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.rolnictwo.zbierac-plony",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "zbierać plony",
+      "fr": "récolter",
+      "en": "to gather the harvest",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zbierali plony do późnej jesieni.",
+          "fr": "Ils récoltaient jusqu'à la fin de l'automne.",
+          "en": "They gathered the harvest until late autumn."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.doic",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "doić",
+      "fr": "traire",
+      "en": "to milk",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "doję",
+        "s3": "doi"
+      },
+      "examples": [
+        {
+          "text": "Doiła krowy o piątej rano.",
+          "fr": "Elle trayait les vaches à cinq heures.",
+          "en": "She milked the cows at five in the morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.pasc",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "paść",
+      "fr": "faire paître",
+      "en": "to graze (livestock)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "pasę",
+        "s3": "pasie"
+      },
+      "examples": [
+        {
+          "text": "Chłopiec pasł gęsi nad rzeką.",
+          "fr": "Le garçon gardait les oies au bord de la rivière.",
+          "en": "The boy tended geese by the river."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.uzyzniac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "użyźniać",
+      "fr": "fertiliser, enrichir (sol)",
+      "en": "to fertilize, to enrich",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "użyźniam",
+        "s3": "użyźnia",
+        "perf": "użyźnić"
+      },
+      "examples": [
+        {
+          "text": "Deszcz użyźnia pola.",
+          "fr": "La pluie enrichit les champs.",
+          "en": "Rain enriches the fields."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.karczowac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "karczować",
+      "fr": "défricher",
+      "en": "to clear (land)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "karczuję",
+        "s3": "karczuje",
+        "perf": "wykarczować"
+      },
+      "examples": [
+        {
+          "text": "Karczowali las pod nowe pola.",
+          "fr": "Ils défrichaient la forêt pour de nouveaux champs.",
+          "en": "They cleared the forest for new fields."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.przycinac",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "przycinać",
+      "fr": "tailler, élaguer",
+      "en": "to prune, to trim",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przycinam",
+        "s3": "przycina",
+        "perf": "przyciąć"
+      },
+      "examples": [
+        {
+          "text": "Przycinał drzewa w sadzie.",
+          "fr": "Il taillait les arbres du verger.",
+          "en": "He pruned the trees in the orchard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.urodzajny",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "urodzajny",
+      "fr": "fertile",
+      "en": "fertile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "urodzajna"
+      },
+      "examples": [
+        {
+          "text": "Dolina ma urodzajną glebę.",
+          "fr": "La vallée a un sol fertile.",
+          "en": "The valley has fertile soil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.rolny",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "rolny",
+      "fr": "agricole",
+      "en": "agricultural",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "rolna"
+      },
+      "examples": [
+        {
+          "text": "Rodzina żyje z pracy rolnej.",
+          "fr": "La famille vit du travail agricole.",
+          "en": "The family lives from agricultural work."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.rolnictwo.zyzny",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "żyzny",
+      "fr": "riche, fertile",
+      "en": "fertile, rich",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "żyzna"
+      },
+      "examples": [
+        {
+          "text": "Wołyń słynął z żyznych czarnoziemów.",
+          "fr": "La Volhynie était connue pour ses terres noires fertiles.",
+          "en": "Volhynia was famous for its rich black soil."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.rolnictwo.na-roli",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "na roli",
+      "fr": "aux champs",
+      "en": "in the fields",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Cały dzień spędził na roli.",
+          "fr": "Il a passé toute la journée aux champs.",
+          "en": "He spent the whole day in the fields."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.rolnictwo.co-kto-sieje-to-i-znie",
+      "level": "C2",
+      "tags": [
+        "theme:rolnictwo"
+      ],
+      "text": "Co kto sieje, to i żnie.",
+      "fr": "On récolte ce que l'on sème.",
+      "en": "You reap what you sow.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie uczył się, więc oblał egzamin – co kto sieje, to i żnie.",
+          "fr": "Il n'a pas étudié, donc il a raté l'examen : on récolte ce que l'on sème.",
+          "en": "He didn't study, so he failed the exam: you reap what you sow."
+        }
+      ]
+    }
+  ]
+}

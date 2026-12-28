@@ -1,0 +1,1577 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.c2.retoryka",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Rhétorique et argumentation",
+      "en": "Rhetoric and argumentation"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:retoryka"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 61 entrées de niveau C2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.retoryka",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "retoryka",
+      "fr": "rhétorique",
+      "en": "rhetoric",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Studiował retorykę starożytną.",
+          "fr": "Il étudiait la rhétorique antique.",
+          "en": "He studied ancient rhetoric."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.krasomowca",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "krasomówca",
+      "fr": "orateur éloquent",
+      "en": "eloquent speaker",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "krasomówcy",
+        "gen": "krasomówcy"
+      },
+      "examples": [
+        {
+          "text": "Był słynnym krasomówcą.",
+          "fr": "C'était un orateur célèbre.",
+          "en": "He was a famous orator."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.elokwencja",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "elokwencja",
+      "fr": "éloquence",
+      "en": "eloquence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Zaimponował nam swoją elokwencją.",
+          "fr": "Il nous a impressionnés par son éloquence.",
+          "en": "He impressed us with his eloquence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.erystyka",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "erystyka",
+      "fr": "art de la controverse, dialectique",
+      "en": "eristic, the art of disputation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Erystyka uczy wygrywać spory.",
+          "fr": "L'éristique enseigne à gagner les disputes.",
+          "en": "Eristics teaches how to win arguments."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.sofistyka",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "sofistyka",
+      "fr": "sophistique",
+      "en": "sophistry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "To zwykła sofistyka.",
+          "fr": "C'est de la pure sophistique.",
+          "en": "That is plain sophistry."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.wywod",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "wywód",
+      "fr": "exposé, raisonnement",
+      "en": "line of reasoning",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wywody",
+        "gen": "wywodu"
+      },
+      "examples": [
+        {
+          "text": "Jego wywód był przekonujący.",
+          "fr": "Son raisonnement était convaincant.",
+          "en": "His line of reasoning was convincing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.wnioskowanie",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "wnioskowanie",
+      "fr": "inférence, raisonnement",
+      "en": "inference",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Wnioskowanie opierało się na fałszywych przesłankach.",
+          "fr": "Le raisonnement reposait sur de fausses prémisses.",
+          "en": "The inference rested on false premises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.przeslanka",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "przesłanka",
+      "fr": "prémisse",
+      "en": "premise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "przesłanki"
+      },
+      "examples": [
+        {
+          "text": "Pierwsza przesłanka jest błędna.",
+          "fr": "La première prémisse est erronée.",
+          "en": "The first premise is wrong."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.teza",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "teza",
+      "fr": "thèse",
+      "en": "thesis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "tezy"
+      },
+      "examples": [
+        {
+          "text": "Autor postawił odważną tezę.",
+          "fr": "L'auteur a avancé une thèse audacieuse.",
+          "en": "The author put forward a bold thesis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.antyteza",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "antyteza",
+      "fr": "antithèse",
+      "en": "antithesis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "antytezy"
+      },
+      "examples": [
+        {
+          "text": "Jego mowa opierała się na antytezie.",
+          "fr": "Son discours reposait sur une antithèse.",
+          "en": "His speech rested on an antithesis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.kontrargument",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "kontrargument",
+      "fr": "contre-argument",
+      "en": "counterargument",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kontrargumenty",
+        "gen": "kontrargumentu"
+      },
+      "examples": [
+        {
+          "text": "Znalazł mocny kontrargument.",
+          "fr": "Il a trouvé un solide contre-argument.",
+          "en": "He found a strong counterargument."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.dowod",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "dowód",
+      "fr": "preuve",
+      "en": "proof, evidence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dowody",
+        "gen": "dowodu"
+      },
+      "examples": [
+        {
+          "text": "Brakowało twardych dowodów.",
+          "fr": "Il manquait des preuves solides.",
+          "en": "Hard evidence was lacking."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.paradoks",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "paradoks",
+      "fr": "paradoxe",
+      "en": "paradox",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "paradoksy",
+        "gen": "paradoksu"
+      },
+      "examples": [
+        {
+          "text": "To paradoks naszych czasów.",
+          "fr": "C'est le paradoxe de notre époque.",
+          "en": "It is a paradox of our times."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.sprzecznosc",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "sprzeczność",
+      "fr": "contradiction",
+      "en": "contradiction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "sprzeczności"
+      },
+      "examples": [
+        {
+          "text": "W jego słowach tkwi sprzeczność.",
+          "fr": "Il y a une contradiction dans ses paroles.",
+          "en": "There is a contradiction in his words."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.bledne-kolo",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "błędne koło",
+      "fr": "cercle vicieux",
+      "en": "vicious circle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Wpadli w błędne koło.",
+          "fr": "Ils sont tombés dans un cercle vicieux.",
+          "en": "They fell into a vicious circle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.demagogia",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "demagogia",
+      "fr": "démagogie",
+      "en": "demagoguery",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Odrzucił demagogię polityków.",
+          "fr": "Il rejeta la démagogie des politiciens.",
+          "en": "He rejected the politicians' demagoguery."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.pustoslowie",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "pustosłowie",
+      "fr": "verbiage creux",
+      "en": "empty verbiage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Jego przemówienie to czyste pustosłowie.",
+          "fr": "Son discours est un pur verbiage.",
+          "en": "His speech is pure empty talk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.frazes",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "frazes",
+      "fr": "phrase creuse, lieu commun",
+      "en": "cliché, empty phrase",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "frazesy",
+        "gen": "frazesu"
+      },
+      "examples": [
+        {
+          "text": "Unikał wyświechtanych frazesów.",
+          "fr": "Il évitait les lieux communs usés.",
+          "en": "He avoided worn-out clichés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.truizm",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "truizm",
+      "fr": "truisme",
+      "en": "truism",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "truizmy",
+        "gen": "truizmu"
+      },
+      "examples": [
+        {
+          "text": "To zwykły truizm.",
+          "fr": "C'est un simple truisme.",
+          "en": "It is a mere truism."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.zlosliwosc",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "złośliwość",
+      "fr": "méchanceté, trait malicieux",
+      "en": "spite, malice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "złośliwości"
+      },
+      "examples": [
+        {
+          "text": "Ukrywał złośliwość za uśmiechem.",
+          "fr": "Il cachait sa méchanceté derrière un sourire.",
+          "en": "He hid his malice behind a smile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.ironia",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "ironia",
+      "fr": "ironie",
+      "en": "irony",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Wyczuła w jego głosie ironię.",
+          "fr": "Elle sentit de l'ironie dans sa voix.",
+          "en": "She sensed irony in his voice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.sarkazm",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "sarkazm",
+      "fr": "sarcasme",
+      "en": "sarcasm",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "sarkazmu"
+      },
+      "examples": [
+        {
+          "text": "Odpowiedział z sarkazmem.",
+          "fr": "Il répondit avec sarcasme.",
+          "en": "He answered with sarcasm."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.riposta",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "riposta",
+      "fr": "riposte",
+      "en": "retort",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "riposty"
+      },
+      "examples": [
+        {
+          "text": "Jego riposta rozbawiła salę.",
+          "fr": "Sa riposte a amusé la salle.",
+          "en": "His retort amused the room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.polemika",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "polemika",
+      "fr": "polémique",
+      "en": "polemic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "polemiki"
+      },
+      "examples": [
+        {
+          "text": "Wdali się w ostrą polemikę.",
+          "fr": "Ils se sont lancés dans une vive polémique.",
+          "en": "They got into a sharp polemic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.oracja",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "oracja",
+      "fr": "discours solennel",
+      "en": "oration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "oracje"
+      },
+      "examples": [
+        {
+          "text": "Wygłosił długą orację.",
+          "fr": "Il a prononcé un long discours solennel.",
+          "en": "He delivered a long oration."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.wystapienie",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "wystąpienie",
+      "fr": "intervention, allocution",
+      "en": "speech, address",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "wystąpienia"
+      },
+      "examples": [
+        {
+          "text": "Jego wystąpienie trwało godzinę.",
+          "fr": "Son intervention dura une heure.",
+          "en": "His address lasted an hour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.zarzut",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "zarzut",
+      "fr": "reproche, grief",
+      "en": "accusation, objection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zarzuty",
+        "gen": "zarzutu"
+      },
+      "examples": [
+        {
+          "text": "Odparł wszystkie zarzuty.",
+          "fr": "Il a repoussé tous les griefs.",
+          "en": "He rebutted all the objections."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.apel",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "apel",
+      "fr": "appel (à)",
+      "en": "appeal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "apele",
+        "gen": "apelu"
+      },
+      "examples": [
+        {
+          "text": "Wystosowali apel do rządu.",
+          "fr": "Ils ont lancé un appel au gouvernement.",
+          "en": "They issued an appeal to the government."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.przekonywac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "przekonywać",
+      "fr": "persuader",
+      "en": "to persuade, to convince",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przekonuję",
+        "s3": "przekonuje",
+        "perf": "przekonać"
+      },
+      "examples": [
+        {
+          "text": "Przekonywał ich przez godzinę.",
+          "fr": "Il a tenté de les persuader pendant une heure.",
+          "en": "He tried to persuade them for an hour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.dowodzic",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "dowodzić",
+      "fr": "prouver, démontrer",
+      "en": "to prove, to demonstrate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dowodzę",
+        "s3": "dowodzi",
+        "perf": "dowieść"
+      },
+      "examples": [
+        {
+          "text": "Badania dowodzą czegoś przeciwnego.",
+          "fr": "Les études prouvent le contraire.",
+          "en": "Studies prove the opposite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.obalic",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "obalić",
+      "fr": "réfuter, renverser",
+      "en": "to refute, to overthrow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "obalę",
+        "s3": "obali"
+      },
+      "examples": [
+        {
+          "text": "Obalił jego argumenty jednym zdaniem.",
+          "fr": "Il réfuta ses arguments en une phrase.",
+          "en": "He refuted his arguments in one sentence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.zbijac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "zbijać",
+      "fr": "réfuter (point par point)",
+      "en": "to rebut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zbijam",
+        "s3": "zbija",
+        "perf": "zbić"
+      },
+      "examples": [
+        {
+          "text": "Zbijał zarzuty punkt po punkcie.",
+          "fr": "Il réfutait les griefs point par point.",
+          "en": "He rebutted the objections point by point."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.podwazac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "podważać",
+      "fr": "remettre en cause",
+      "en": "to undermine, to challenge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "podważam",
+        "s3": "podważa",
+        "perf": "podważyć"
+      },
+      "examples": [
+        {
+          "text": "Podważał jej wiarygodność.",
+          "fr": "Il remettait en cause sa crédibilité.",
+          "en": "He challenged her credibility."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.zarzucac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "zarzucać",
+      "fr": "reprocher",
+      "en": "to reproach, to accuse of",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zarzucam",
+        "s3": "zarzuca",
+        "perf": "zarzucić"
+      },
+      "examples": [
+        {
+          "text": "Zarzucano mu stronniczość.",
+          "fr": "On lui reprochait sa partialité.",
+          "en": "He was accused of bias."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.wytykac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "wytykać",
+      "fr": "reprocher, pointer du doigt",
+      "en": "to point out (faults)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wytykam",
+        "s3": "wytyka",
+        "perf": "wytknąć"
+      },
+      "examples": [
+        {
+          "text": "Wytykał im każdy błąd.",
+          "fr": "Il leur reprochait chaque erreur.",
+          "en": "He pointed out their every mistake."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.wnioskowac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "wnioskować",
+      "fr": "conclure, inférer",
+      "en": "to infer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wnioskuję",
+        "s3": "wnioskuje",
+        "perf": "wywnioskować"
+      },
+      "examples": [
+        {
+          "text": "Z tego wnioskuję, że kłamał.",
+          "fr": "J'en conclus qu'il a menti.",
+          "en": "From this I infer that he lied."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.przytaczac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "przytaczać",
+      "fr": "citer, rapporter",
+      "en": "to cite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przytaczam",
+        "s3": "przytacza",
+        "perf": "przytoczyć"
+      },
+      "examples": [
+        {
+          "text": "Przytaczał liczne przykłady.",
+          "fr": "Il citait de nombreux exemples.",
+          "en": "He cited numerous examples."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.powolywac-sie",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "powoływać się",
+      "fr": "se référer à",
+      "en": "to refer to, to invoke",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "powołuję się",
+        "s3": "powołuje się",
+        "perf": "powołać się"
+      },
+      "examples": [
+        {
+          "text": "Powołał się na opinię ekspertów.",
+          "fr": "Il s'est référé à l'avis d'experts.",
+          "en": "He referred to the experts' opinion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.akcentowac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "akcentować",
+      "fr": "souligner, accentuer",
+      "en": "to stress, to emphasize",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "akcentuję",
+        "s3": "akcentuje",
+        "perf": "zaakcentować"
+      },
+      "examples": [
+        {
+          "text": "Akcentował wagę dialogu.",
+          "fr": "Il soulignait l'importance du dialogue.",
+          "en": "He stressed the importance of dialogue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.zastrzegac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "zastrzegać",
+      "fr": "émettre une réserve, préciser",
+      "en": "to stipulate, to reserve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zastrzegam",
+        "s3": "zastrzega",
+        "perf": "zastrzec"
+      },
+      "examples": [
+        {
+          "text": "Zastrzegł, że to tylko opinia.",
+          "fr": "Il a précisé que ce n'était qu'un avis.",
+          "en": "He stipulated that it was only an opinion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.odzegnywac-sie",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "odżegnywać się",
+      "fr": "se désolidariser de",
+      "en": "to distance oneself from",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "odżegnuję się",
+        "s3": "odżegnuje się",
+        "perf": "odżegnać się"
+      },
+      "examples": [
+        {
+          "text": "Odżegnywał się od tych poglądów.",
+          "fr": "Il se désolidarisait de ces opinions.",
+          "en": "He distanced himself from these views."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.perorowac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "perorować",
+      "fr": "pérorer",
+      "en": "to hold forth",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "peroruję",
+        "s3": "peroruje"
+      },
+      "examples": [
+        {
+          "text": "Perorował na każdym zebraniu.",
+          "fr": "Il pérorait à chaque réunion.",
+          "en": "He held forth at every meeting."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.kwestionowac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "kwestionować",
+      "fr": "contester, remettre en question",
+      "en": "to question, to dispute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "kwestionuję",
+        "s3": "kwestionuje",
+        "perf": "zakwestionować"
+      },
+      "examples": [
+        {
+          "text": "Nikt nie kwestionował jego racji.",
+          "fr": "Personne ne contestait qu'il avait raison.",
+          "en": "No one disputed that he was right."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.polemizowac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "polemizować",
+      "fr": "polémiquer",
+      "en": "to argue polemically, to debate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "polemizuję",
+        "s3": "polemizuje"
+      },
+      "examples": [
+        {
+          "text": "Polemizował z poprzednim mówcą.",
+          "fr": "Il polémiquait avec l'orateur précédent.",
+          "en": "He argued against the previous speaker."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.przeinaczac",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "przeinaczać",
+      "fr": "déformer, fausser",
+      "en": "to distort, to twist",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przeinaczam",
+        "s3": "przeinacza",
+        "perf": "przeinaczyć"
+      },
+      "examples": [
+        {
+          "text": "Przeinaczył moje słowa.",
+          "fr": "Il a déformé mes paroles.",
+          "en": "He twisted my words."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.przekonujacy",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "przekonujący",
+      "fr": "convaincant",
+      "en": "convincing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "przekonująca"
+      },
+      "examples": [
+        {
+          "text": "Przedstawił przekonujący argument.",
+          "fr": "Il a présenté un argument convaincant.",
+          "en": "He presented a convincing argument."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.elokwentny",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "elokwentny",
+      "fr": "éloquent",
+      "en": "eloquent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "elokwentna"
+      },
+      "examples": [
+        {
+          "text": "Był elokwentnym rozmówcą.",
+          "fr": "C'était un interlocuteur éloquent.",
+          "en": "He was an eloquent conversationalist."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.zwiezly",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "zwięzły",
+      "fr": "concis",
+      "en": "concise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zwięzła"
+      },
+      "examples": [
+        {
+          "text": "Napisał zwięzłą odpowiedź.",
+          "fr": "Il a écrit une réponse concise.",
+          "en": "He wrote a concise reply."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.rozwlekly",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "rozwlekły",
+      "fr": "prolixe, interminable",
+      "en": "long-winded",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "rozwlekła"
+      },
+      "examples": [
+        {
+          "text": "Jego przemówienie było rozwlekłe.",
+          "fr": "Son discours était interminable.",
+          "en": "His speech was long-winded."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.balamutny",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "bałamutny",
+      "fr": "trompeur, fallacieux",
+      "en": "misleading, fallacious",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bałamutna"
+      },
+      "examples": [
+        {
+          "text": "To bałamutne rozumowanie.",
+          "fr": "C'est un raisonnement fallacieux.",
+          "en": "It is fallacious reasoning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.bezsporny",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "bezsporny",
+      "fr": "incontestable",
+      "en": "indisputable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bezsporna"
+      },
+      "examples": [
+        {
+          "text": "To bezsporny fakt.",
+          "fr": "C'est un fait incontestable.",
+          "en": "It is an indisputable fact."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.jalowy",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "jałowy",
+      "fr": "stérile, vain",
+      "en": "sterile, fruitless",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "jałowa"
+      },
+      "examples": [
+        {
+          "text": "Prowadzili jałową dyskusję.",
+          "fr": "Ils menaient une discussion stérile.",
+          "en": "They held a fruitless discussion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.retoryczny",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "retoryczny",
+      "fr": "rhétorique",
+      "en": "rhetorical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "retoryczna"
+      },
+      "examples": [
+        {
+          "text": "To było pytanie retoryczne.",
+          "fr": "C'était une question rhétorique.",
+          "en": "It was a rhetorical question."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.dobitnie",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "dobitnie",
+      "fr": "avec force, nettement",
+      "en": "forcefully, emphatically",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Powiedział to dobitnie.",
+          "fr": "Il l'a dit avec force.",
+          "en": "He said it emphatically."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.wymownie",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "wymownie",
+      "fr": "éloquemment",
+      "en": "meaningfully, eloquently",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Spojrzała na niego wymownie.",
+          "fr": "Elle le regarda d'un air éloquent.",
+          "en": "She gave him a meaningful look."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.nota-bene",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "nota bene",
+      "fr": "soit dit en passant",
+      "en": "incidentally",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Nota bene, nie miał racji.",
+          "fr": "Soit dit en passant, il avait tort.",
+          "en": "Incidentally, he was wrong."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.zatem",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "zatem",
+      "fr": "donc, par conséquent",
+      "en": "therefore, hence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Myślę, zatem jestem.",
+          "fr": "Je pense, donc je suis.",
+          "en": "I think, therefore I am."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.retoryka.przeto",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "przeto",
+      "fr": "c'est pourquoi, par conséquent (soutenu)",
+      "en": "therefore (elevated)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "Dowody były słabe, przeto sąd go uniewinnił.",
+          "fr": "Les preuves étaient faibles, c'est pourquoi le tribunal l'a acquitté.",
+          "en": "The evidence was weak, hence the court acquitted him."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.retoryka.ad-hoc",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "ad hoc",
+      "fr": "improvisé, sur le moment",
+      "en": "ad hoc",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Wymyślił to ad hoc.",
+          "fr": "Il l'a imaginé sur le moment.",
+          "en": "He came up with it ad hoc."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.retoryka.reductio-ad-absurdum",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "reductio ad absurdum",
+      "fr": "réduction à l'absurde",
+      "en": "reductio ad absurdum",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Użył rozumowania reductio ad absurdum.",
+          "fr": "Il a usé du raisonnement par l'absurde.",
+          "en": "He used a reductio ad absurdum argument."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.retoryka.argumentum-ad-personam",
+      "level": "C2",
+      "tags": [
+        "theme:retoryka"
+      ],
+      "text": "argumentum ad personam",
+      "fr": "argument ad hominem",
+      "en": "ad hominem argument",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "To typowy argumentum ad personam.",
+          "fr": "C'est un argument ad hominem typique.",
+          "en": "This is a typical ad hominem argument."
+        }
+      ]
+    }
+  ]
+}

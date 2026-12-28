@@ -1,0 +1,1587 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.a2.mieszkanie",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Logement",
+      "en": "Housing"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:mieszkanie"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 62 entrées de niveau A2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.blok",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "blok",
+      "fr": "immeuble (d'habitation)",
+      "en": "apartment building",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "bloki"
+      },
+      "examples": [
+        {
+          "text": "Mieszkamy w bloku.",
+          "fr": "Nous habitons dans un immeuble.",
+          "en": "We live in an apartment building."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.klatka-schodowa",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "klatka schodowa",
+      "fr": "cage d'escalier",
+      "en": "stairwell",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Na klatce schodowej jest ciemno.",
+          "fr": "Dans la cage d'escalier, il fait sombre.",
+          "en": "It is dark in the stairwell."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wlasciciel",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "właściciel",
+      "fr": "propriétaire",
+      "en": "owner, landlord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "właściciele"
+      },
+      "examples": [
+        {
+          "text": "Właściciel mieszka obok.",
+          "fr": "Le propriétaire habite à côté.",
+          "en": "The landlord lives next door."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.lokator",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "lokator",
+      "fr": "locataire",
+      "en": "tenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "lokatorzy"
+      },
+      "examples": [
+        {
+          "text": "Nowy lokator wprowadza się jutro.",
+          "fr": "Le nouveau locataire emménage demain.",
+          "en": "The new tenant is moving in tomorrow."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.kaucja",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "kaucja",
+      "fr": "caution (dépôt de garantie)",
+      "en": "deposit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kaucje"
+      },
+      "examples": [
+        {
+          "text": "Kaucja to dwa miesięczne czynsze.",
+          "fr": "La caution équivaut à deux loyers.",
+          "en": "The deposit is two months' rent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.ogloszenie",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "ogłoszenie",
+      "fr": "annonce",
+      "en": "advertisement, notice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ogłoszenia"
+      },
+      "examples": [
+        {
+          "text": "Widziałem ogłoszenie w internecie.",
+          "fr": "J'ai vu une annonce sur internet.",
+          "en": "I saw an advertisement online."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.piwnica",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "piwnica",
+      "fr": "cave",
+      "en": "cellar, basement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "piwnice"
+      },
+      "examples": [
+        {
+          "text": "Rower stoi w piwnicy.",
+          "fr": "Le vélo est à la cave.",
+          "en": "The bike is in the basement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.strych",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "strych",
+      "fr": "grenier",
+      "en": "attic",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "strychy"
+      },
+      "examples": [
+        {
+          "text": "Na strychu są stare rzeczy.",
+          "fr": "Au grenier, il y a de vieilles affaires.",
+          "en": "There are old things in the attic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.pralka",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "pralka",
+      "fr": "machine à laver",
+      "en": "washing machine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "pralki"
+      },
+      "examples": [
+        {
+          "text": "Pralka jest zepsuta.",
+          "fr": "La machine à laver est en panne.",
+          "en": "The washing machine is broken."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.ogrzewanie",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "ogrzewanie",
+      "fr": "chauffage",
+      "en": "heating",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Ogrzewanie jest drogie zimą.",
+          "fr": "Le chauffage est cher en hiver.",
+          "en": "Heating is expensive in winter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.prad",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "prąd",
+      "fr": "électricité, courant",
+      "en": "electricity, current",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "gen": "prądu"
+      },
+      "examples": [
+        {
+          "text": "Nie ma prądu od rana.",
+          "fr": "Il n'y a pas d'électricité depuis ce matin.",
+          "en": "There has been no electricity since morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wynajmowac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wynajmować",
+      "fr": "louer (prendre ou donner en location)",
+      "en": "to rent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wynajmuję",
+        "s3": "wynajmuje",
+        "perf": "wynająć"
+      },
+      "examples": [
+        {
+          "text": "Wynajmuję pokój studentowi.",
+          "fr": "Je loue une chambre à un étudiant.",
+          "en": "I rent a room to a student."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.przeprowadzac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "przeprowadzać się",
+      "fr": "déménager",
+      "en": "to move (house)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przeprowadzam się",
+        "s3": "przeprowadza się",
+        "perf": "przeprowadzić się"
+      },
+      "examples": [
+        {
+          "text": "W maju przeprowadzamy się do Gdańska.",
+          "fr": "En mai, nous déménageons à Gdańsk.",
+          "en": "In May we are moving to Gdańsk."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.zmywac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "zmywać",
+      "fr": "faire la vaisselle",
+      "en": "to wash up",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zmywam",
+        "s3": "zmywa",
+        "perf": "zmyć"
+      },
+      "examples": [
+        {
+          "text": "Po kolacji zmywam naczynia.",
+          "fr": "Après le dîner, je fais la vaisselle.",
+          "en": "After dinner I wash the dishes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.prac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "prać",
+      "fr": "laver (le linge)",
+      "en": "to wash (clothes)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "piorę",
+        "s3": "pierze",
+        "perf": "wyprać"
+      },
+      "examples": [
+        {
+          "text": "Piorę ubrania w niedzielę.",
+          "fr": "Je lave le linge le dimanche.",
+          "en": "I wash clothes on Sunday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.prasowac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "prasować",
+      "fr": "repasser",
+      "en": "to iron",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "prasuję",
+        "s3": "prasuje",
+        "perf": "wyprasować"
+      },
+      "examples": [
+        {
+          "text": "Nie lubię prasować koszul.",
+          "fr": "Je n'aime pas repasser les chemises.",
+          "en": "I don't like ironing shirts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.naprawiac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "naprawiać",
+      "fr": "réparer",
+      "en": "to repair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "naprawiam",
+        "s3": "naprawia",
+        "perf": "naprawić"
+      },
+      "examples": [
+        {
+          "text": "Tata naprawia kran.",
+          "fr": "Papa répare le robinet.",
+          "en": "Dad is fixing the faucet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.urzadzac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "urządzać",
+      "fr": "aménager, meubler",
+      "en": "to furnish, to arrange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "urządzam",
+        "s3": "urządza",
+        "perf": "urządzić"
+      },
+      "examples": [
+        {
+          "text": "Urządzamy nowy pokój.",
+          "fr": "Nous aménageons une nouvelle chambre.",
+          "en": "We are furnishing a new room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wprowadzac-sie",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wprowadzać się",
+      "fr": "emménager",
+      "en": "to move in",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wprowadzam się",
+        "s3": "wprowadza się",
+        "perf": "wprowadzić się"
+      },
+      "examples": [
+        {
+          "text": "Wprowadzam się w piątek.",
+          "fr": "J'emménage vendredi.",
+          "en": "I am moving in on Friday."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wylaczac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wyłączać",
+      "fr": "éteindre, couper",
+      "en": "to switch off",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wyłączam",
+        "s3": "wyłącza",
+        "perf": "wyłączyć"
+      },
+      "examples": [
+        {
+          "text": "Wyłącz światło, proszę.",
+          "fr": "Éteins la lumière, s'il te plaît.",
+          "en": "Switch off the light, please."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wlaczac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "włączać",
+      "fr": "allumer, mettre en marche",
+      "en": "to switch on",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "włączam",
+        "s3": "włącza",
+        "perf": "włączyć"
+      },
+      "examples": [
+        {
+          "text": "Włączam ogrzewanie.",
+          "fr": "J'allume le chauffage.",
+          "en": "I am turning on the heating."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.przytulny",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "przytulny",
+      "fr": "douillet, cosy",
+      "en": "cozy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "przytulna"
+      },
+      "examples": [
+        {
+          "text": "Mamy przytulny salon.",
+          "fr": "Nous avons un salon douillet.",
+          "en": "We have a cozy living room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.glosny",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "głośny",
+      "fr": "bruyant",
+      "en": "noisy, loud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "głośna"
+      },
+      "examples": [
+        {
+          "text": "Sąsiedzi są dziś bardzo głośni.",
+          "fr": "Les voisins sont très bruyants aujourd'hui.",
+          "en": "The neighbors are very noisy today."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.umeblowany",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "umeblowany",
+      "fr": "meublé",
+      "en": "furnished",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "umeblowana"
+      },
+      "examples": [
+        {
+          "text": "Ta kawalerka jest umeblowana.",
+          "fr": "Ce studio est meublé.",
+          "en": "This studio apartment is furnished."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.na-gorze",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "na górze",
+      "fr": "en haut, à l'étage",
+      "en": "upstairs, above",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Sypialnia jest na górze.",
+          "fr": "La chambre est à l'étage.",
+          "en": "The bedroom is upstairs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.na-dole",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "na dole",
+      "fr": "en bas",
+      "en": "downstairs, below",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Kuchnia jest na dole.",
+          "fr": "La cuisine est en bas.",
+          "en": "The kitchen is downstairs."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.czuj-sie-jak-u-siebie-w-domu",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Czuj się jak u siebie w domu.",
+      "fr": "Fais comme chez toi.",
+      "en": "Make yourself at home.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wejdź i czuj się jak u siebie w domu.",
+          "fr": "Entre et fais comme chez toi.",
+          "en": "Come in and make yourself at home."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.zapraszam-do-srodka",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Zapraszam do środka.",
+      "fr": "Entrez, je vous en prie.",
+      "en": "Please come in.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zapraszam do środka, proszę zdjąć buty.",
+          "fr": "Entrez, enlevez vos chaussures s'il vous plaît.",
+          "en": "Please come in, take off your shoes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.zdejmij-buty",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Zdejmij buty.",
+      "fr": "Enlève tes chaussures.",
+      "en": "Take off your shoes.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Zdejmij buty przy drzwiach.",
+          "fr": "Enlève tes chaussures près de la porte.",
+          "en": "Take off your shoes by the door."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.mam-nowych-sasiadow",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Mam nowych sąsiadów.",
+      "fr": "J'ai de nouveaux voisins.",
+      "en": "I have new neighbors.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mam nowych sąsiadów z drugiego piętra.",
+          "fr": "J'ai de nouveaux voisins du deuxième étage.",
+          "en": "I have new neighbors from the second floor."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.nie-ma-cieplej-wody",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Nie ma ciepłej wody.",
+      "fr": "Il n'y a pas d'eau chaude.",
+      "en": "There is no hot water.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Od rana nie ma ciepłej wody.",
+          "fr": "Il n'y a pas d'eau chaude depuis ce matin.",
+          "en": "There has been no hot water since morning."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.wynajac-mieszkanie",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wynająć mieszkanie",
+      "fr": "louer un appartement",
+      "en": "to rent an apartment",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chcemy wynająć mieszkanie w centrum.",
+          "fr": "Nous voulons louer un appartement au centre.",
+          "en": "We want to rent an apartment in the center."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wynajem-mieszkania",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wynajem mieszkania",
+      "fr": "location d'appartement",
+      "en": "apartment rental",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Wynajem mieszkania jest drogi.",
+          "fr": "La location d'un appartement est chère.",
+          "en": "Renting an apartment is expensive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.agencja-nieruchomosci",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "agencja nieruchomości",
+      "fr": "agence immobilière",
+      "en": "real estate agency",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Agencja nieruchomości pokazuje mieszkania.",
+          "fr": "L'agence immobilière montre des appartements.",
+          "en": "The real estate agency shows apartments."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.osiedle",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "osiedle",
+      "fr": "quartier résidentiel, lotissement",
+      "en": "housing development",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "osiedla"
+      },
+      "examples": [
+        {
+          "text": "Mieszkamy na spokojnym osiedlu.",
+          "fr": "Nous habitons dans un quartier résidentiel calme.",
+          "en": "We live on a quiet housing development."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.podworko",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "podwórko",
+      "fr": "cour (d'immeuble)",
+      "en": "yard, courtyard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "podwórka"
+      },
+      "examples": [
+        {
+          "text": "Dzieci bawią się na podwórku.",
+          "fr": "Les enfants jouent dans la cour.",
+          "en": "The children play in the yard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.domofon",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "domofon",
+      "fr": "interphone",
+      "en": "intercom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "domofony"
+      },
+      "examples": [
+        {
+          "text": "Domofon nie działa.",
+          "fr": "L'interphone ne fonctionne pas.",
+          "en": "The intercom doesn't work."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.dzwonek",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "dzwonek",
+      "fr": "sonnette",
+      "en": "doorbell",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dzwonki"
+      },
+      "examples": [
+        {
+          "text": "Ktoś nacisnął dzwonek.",
+          "fr": "Quelqu'un a sonné.",
+          "en": "Someone pressed the doorbell."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.skrzynka-na-listy",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "skrzynka na listy",
+      "fr": "boîte aux lettres",
+      "en": "letterbox",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Sprawdź skrzynkę na listy.",
+          "fr": "Vérifie la boîte aux lettres.",
+          "en": "Check the letterbox."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wykladzina",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wykładzina",
+      "fr": "moquette",
+      "en": "carpeting",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wykładziny"
+      },
+      "examples": [
+        {
+          "text": "W pokoju jest wykładzina.",
+          "fr": "Il y a de la moquette dans la chambre.",
+          "en": "There is carpeting in the room."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.kontakt",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "kontakt",
+      "fr": "prise (électrique)",
+      "en": "outlet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kontakty"
+      },
+      "examples": [
+        {
+          "text": "Gdzie jest kontakt?",
+          "fr": "Où est la prise ?",
+          "en": "Where is the outlet?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.grzejnik",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "grzejnik",
+      "fr": "radiateur",
+      "en": "radiator",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "grzejniki"
+      },
+      "examples": [
+        {
+          "text": "Grzejnik jest zimny.",
+          "fr": "Le radiateur est froid.",
+          "en": "The radiator is cold."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.koc",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "koc",
+      "fr": "couverture",
+      "en": "blanket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "koce"
+      },
+      "examples": [
+        {
+          "text": "Przykryj się kocem.",
+          "fr": "Couvre-toi avec la couverture.",
+          "en": "Cover yourself with the blanket."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.kosz-na-smieci",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "kosz na śmieci",
+      "fr": "poubelle",
+      "en": "trash can",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "examples": [
+        {
+          "text": "Kosz na śmieci stoi pod zlewem.",
+          "fr": "La poubelle est sous l'évier.",
+          "en": "The trash can is under the sink."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.mlotek",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "młotek",
+      "fr": "marteau",
+      "en": "hammer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "młotki"
+      },
+      "examples": [
+        {
+          "text": "Podaj mi młotek.",
+          "fr": "Passe-moi le marteau.",
+          "en": "Pass me the hammer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.gwozdz",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "gwóźdź",
+      "fr": "clou",
+      "en": "nail",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "gwoździe"
+      },
+      "examples": [
+        {
+          "text": "Wbij gwóźdź w ścianę.",
+          "fr": "Plante un clou dans le mur.",
+          "en": "Hammer a nail into the wall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.drabina",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "drabina",
+      "fr": "échelle",
+      "en": "ladder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "drabiny"
+      },
+      "examples": [
+        {
+          "text": "Drabina stoi w piwnicy.",
+          "fr": "L'échelle est à la cave.",
+          "en": "The ladder is in the cellar."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.pudlo",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "pudło",
+      "fr": "carton, boîte",
+      "en": "box",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "pudła"
+      },
+      "examples": [
+        {
+          "text": "Pudła stoją w korytarzu.",
+          "fr": "Les cartons sont dans le couloir.",
+          "en": "The boxes are in the hallway."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wynosic",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wynosić",
+      "fr": "sortir, emporter",
+      "en": "to take out",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wynoszę",
+        "s3": "wynosi",
+        "perf": "wynieść"
+      },
+      "examples": [
+        {
+          "text": "Codziennie wynoszę śmieci.",
+          "fr": "Je sors les poubelles tous les jours.",
+          "en": "I take the trash out every day."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.odkurzac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "odkurzać",
+      "fr": "passer l'aspirateur",
+      "en": "to vacuum",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "odkurzam",
+        "s3": "odkurza",
+        "perf": "odkurzyć"
+      },
+      "examples": [
+        {
+          "text": "W piątek odkurzam dywan.",
+          "fr": "Le vendredi, je passe l'aspirateur sur le tapis.",
+          "en": "On Friday I vacuum the carpet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wycierac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wycierać",
+      "fr": "essuyer",
+      "en": "to wipe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wycieram",
+        "s3": "wyciera",
+        "perf": "wytrzeć"
+      },
+      "examples": [
+        {
+          "text": "Wycieram kurz z półek.",
+          "fr": "J'essuie la poussière des étagères.",
+          "en": "I am wiping the dust off the shelves."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.wieszac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "wieszać",
+      "fr": "accrocher, suspendre",
+      "en": "to hang",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wieszam",
+        "s3": "wiesza",
+        "perf": "powiesić"
+      },
+      "examples": [
+        {
+          "text": "Wieszam obraz na ścianie.",
+          "fr": "J'accroche un tableau au mur.",
+          "en": "I am hanging a picture on the wall."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.przesuwac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "przesuwać",
+      "fr": "déplacer, pousser",
+      "en": "to move, to push",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przesuwam",
+        "s3": "przesuwa",
+        "perf": "przesunąć"
+      },
+      "examples": [
+        {
+          "text": "Pomóż mi przesunąć szafę.",
+          "fr": "Aide-moi à déplacer l'armoire.",
+          "en": "Help me move the wardrobe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.cieknac",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "cieknąć",
+      "fr": "fuir, couler",
+      "en": "to leak",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "cieknę",
+        "s3": "cieknie"
+      },
+      "examples": [
+        {
+          "text": "Dach cieknie podczas deszczu.",
+          "fr": "Le toit fuit quand il pleut.",
+          "en": "The roof leaks when it rains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.psuc-sie",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "psuć się",
+      "fr": "tomber en panne, se gâter",
+      "en": "to break down",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "psuję się",
+        "s3": "psuje się",
+        "perf": "zepsuć się"
+      },
+      "examples": [
+        {
+          "text": "Lodówka często się psuje.",
+          "fr": "Le réfrigérateur tombe souvent en panne.",
+          "en": "The fridge often breaks down."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.dzielic",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "dzielić",
+      "fr": "partager, diviser",
+      "en": "to share, to divide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "dzielę",
+        "s3": "dzieli",
+        "perf": "podzielić"
+      },
+      "examples": [
+        {
+          "text": "Dzielę mieszkanie z kolegą.",
+          "fr": "Je partage l'appartement avec un copain.",
+          "en": "I share the apartment with a friend."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.w-srodku",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "w środku",
+      "fr": "à l'intérieur",
+      "en": "inside",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "W środku jest ciepło.",
+          "fr": "À l'intérieur, il fait chaud.",
+          "en": "It is warm inside."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.mieszkanie.z-tylu",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "z tyłu",
+      "fr": "à l'arrière, derrière",
+      "en": "at the back",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Ogród jest z tyłu domu.",
+          "fr": "Le jardin est derrière la maison.",
+          "en": "The garden is at the back of the house."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.klucze-sa-w-drzwiach",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Klucze są w drzwiach.",
+      "fr": "Les clés sont dans la porte.",
+      "en": "The keys are in the door.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Uwaga, klucze są w drzwiach.",
+          "fr": "Attention, les clés sont dans la porte.",
+          "en": "Careful, the keys are in the door."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.cos-sie-zepsulo",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Coś się zepsuło.",
+      "fr": "Quelque chose est tombé en panne.",
+      "en": "Something has broken down.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Coś się zepsuło w pralce.",
+          "fr": "Quelque chose est tombé en panne dans la machine à laver.",
+          "en": "Something has broken in the washing machine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.nie-dziala",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Nie działa.",
+      "fr": "Ça ne marche pas.",
+      "en": "It doesn't work.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam, winda nie działa.",
+          "fr": "Excusez-moi, l'ascenseur ne marche pas.",
+          "en": "Excuse me, the elevator doesn't work."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.mieszkanie.przepraszam-za-halas",
+      "level": "A2",
+      "tags": [
+        "theme:mieszkanie"
+      ],
+      "text": "Przepraszam za hałas.",
+      "fr": "Désolé pour le bruit.",
+      "en": "Sorry for the noise.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Przepraszam za hałas, mamy imprezę.",
+          "fr": "Désolé pour le bruit, nous faisons une fête.",
+          "en": "Sorry for the noise, we are having a party."
+        }
+      ]
+    }
+  ]
+}

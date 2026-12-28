@@ -1,0 +1,1630 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.c2.prawo",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Termes juridiques",
+      "en": "Legal terms"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:prawo"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 62 entrées de niveau C2 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.ustawodawca",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "ustawodawca",
+      "fr": "législateur",
+      "en": "legislator",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "ustawodawcy",
+        "gen": "ustawodawcy"
+      },
+      "examples": [
+        {
+          "text": "Ustawodawca zmienił przepisy.",
+          "fr": "Le législateur a modifié les dispositions.",
+          "en": "The legislator changed the provisions."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.wykladnia",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "wykładnia",
+      "fr": "interprétation (d'un texte juridique)",
+      "en": "interpretation (of law)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "wykładnie"
+      },
+      "examples": [
+        {
+          "text": "Sąd przyjął szeroką wykładnię przepisu.",
+          "fr": "Le tribunal a retenu une interprétation large de la disposition.",
+          "en": "The court adopted a broad interpretation of the provision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.orzeczenie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "orzeczenie",
+      "fr": "décision de justice, jugement",
+      "en": "ruling, decision",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "orzeczenia"
+      },
+      "examples": [
+        {
+          "text": "Orzeczenie jest prawomocne.",
+          "fr": "La décision est définitive.",
+          "en": "The ruling is final."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.wyrok",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "wyrok",
+      "fr": "jugement, sentence",
+      "en": "judgment, sentence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wyroki",
+        "gen": "wyroku"
+      },
+      "examples": [
+        {
+          "text": "Sąd ogłosił wyrok.",
+          "fr": "Le tribunal a rendu sa sentence.",
+          "en": "The court announced the verdict."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.apelacja",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "apelacja",
+      "fr": "appel (juridique)",
+      "en": "appeal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "apelacje"
+      },
+      "examples": [
+        {
+          "text": "Obrona wniosła apelację.",
+          "fr": "La défense a fait appel.",
+          "en": "The defense lodged an appeal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.kasacja",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "kasacja",
+      "fr": "cassation",
+      "en": "cassation appeal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "kasacje"
+      },
+      "examples": [
+        {
+          "text": "Obrona wniosła kasację do Sądu Najwyższego.",
+          "fr": "La défense a formé un pourvoi en cassation devant la Cour suprême.",
+          "en": "The defense filed a cassation appeal with the Supreme Court."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.oskarzyciel",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "oskarżyciel",
+      "fr": "accusateur, procureur",
+      "en": "prosecutor, accuser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "oskarżyciele",
+        "gen": "oskarżyciela"
+      },
+      "examples": [
+        {
+          "text": "Oskarżyciel przedstawił dowody.",
+          "fr": "L'accusateur a présenté des preuves.",
+          "en": "The prosecutor presented the evidence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.oskarzony",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "oskarżony",
+      "fr": "accusé, prévenu",
+      "en": "defendant, accused",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "oskarżeni",
+        "gen": "oskarżonego"
+      },
+      "examples": [
+        {
+          "text": "Oskarżony nie przyznał się do winy.",
+          "fr": "L'accusé ne s'est pas reconnu coupable.",
+          "en": "The defendant did not plead guilty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.swiadek",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "świadek",
+      "fr": "témoin",
+      "en": "witness",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "świadkowie",
+        "gen": "świadka"
+      },
+      "examples": [
+        {
+          "text": "Świadek złożył zeznania.",
+          "fr": "Le témoin a déposé.",
+          "en": "The witness gave testimony."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zeznanie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zeznanie",
+      "fr": "déposition",
+      "en": "testimony",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zeznania"
+      },
+      "examples": [
+        {
+          "text": "Jego zeznanie było sprzeczne.",
+          "fr": "Sa déposition était contradictoire.",
+          "en": "His testimony was contradictory."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.przesluchanie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "przesłuchanie",
+      "fr": "interrogatoire, audition",
+      "en": "hearing, interrogation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "przesłuchania"
+      },
+      "examples": [
+        {
+          "text": "Przesłuchanie trwało kilka godzin.",
+          "fr": "L'interrogatoire a duré plusieurs heures.",
+          "en": "The interrogation lasted several hours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.przysiegly",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "przysięgły",
+      "fr": "juré",
+      "en": "juror",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "przysięgli",
+        "gen": "przysięgłego"
+      },
+      "examples": [
+        {
+          "text": "Przysięgli uznali go za winnego.",
+          "fr": "Les jurés l'ont déclaré coupable.",
+          "en": "The jurors found him guilty."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.lawa-przysieglych",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "ława przysięgłych",
+      "fr": "jury",
+      "en": "jury",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Ława przysięgłych naradzała się godzinę.",
+          "fr": "Le jury a délibéré pendant une heure.",
+          "en": "The jury deliberated for an hour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.przedawnienie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "przedawnienie",
+      "fr": "prescription",
+      "en": "statute of limitations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "przedawnienia"
+      },
+      "examples": [
+        {
+          "text": "Sprawa uległa przedawnieniu.",
+          "fr": "L'affaire est prescrite.",
+          "en": "The case became time-barred."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.przestepstwo",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "przestępstwo",
+      "fr": "délit, crime",
+      "en": "offense, crime",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "przestępstwa"
+      },
+      "examples": [
+        {
+          "text": "Popełnił poważne przestępstwo.",
+          "fr": "Il a commis une infraction grave.",
+          "en": "He committed a serious crime."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.wykroczenie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "wykroczenie",
+      "fr": "contravention, infraction mineure",
+      "en": "minor offense, petty offense",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "wykroczenia"
+      },
+      "examples": [
+        {
+          "text": "To tylko wykroczenie drogowe.",
+          "fr": "Ce n'est qu'une infraction routière.",
+          "en": "It's only a traffic offense."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.okolicznosc-lagodzaca",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "okoliczność łagodząca",
+      "fr": "circonstance atténuante",
+      "en": "mitigating circumstance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "okoliczności łagodzące"
+      },
+      "examples": [
+        {
+          "text": "Sąd uwzględnił okoliczności łagodzące.",
+          "fr": "Le tribunal a tenu compte des circonstances atténuantes.",
+          "en": "The court took mitigating circumstances into account."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.recydywa",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "recydywa",
+      "fr": "récidive",
+      "en": "recidivism",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "examples": [
+        {
+          "text": "Grozi mu surowsza kara za recydywę.",
+          "fr": "Il risque une peine plus lourde pour récidive.",
+          "en": "He faces a harsher penalty for reoffending."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zawieszenie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zawieszenie",
+      "fr": "sursis, suspension",
+      "en": "suspension; suspended sentence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zawieszenia"
+      },
+      "examples": [
+        {
+          "text": "Dostał wyrok w zawieszeniu.",
+          "fr": "Il a écopé d'une peine avec sursis.",
+          "en": "He got a suspended sentence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.ulaskawienie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "ułaskawienie",
+      "fr": "grâce (présidentielle)",
+      "en": "pardon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ułaskawienia"
+      },
+      "examples": [
+        {
+          "text": "Prezydent udzielił ułaskawienia.",
+          "fr": "Le président a accordé la grâce.",
+          "en": "The president granted a pardon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.amnestia",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "amnestia",
+      "fr": "amnistie",
+      "en": "amnesty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "amnestie"
+      },
+      "examples": [
+        {
+          "text": "Ogłoszono szeroką amnestię.",
+          "fr": "Une large amnistie a été proclamée.",
+          "en": "A broad amnesty was announced."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.pelnomocnik",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "pełnomocnik",
+      "fr": "mandataire, fondé de pouvoir",
+      "en": "proxy, authorized representative",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pełnomocnicy",
+        "gen": "pełnomocnika"
+      },
+      "examples": [
+        {
+          "text": "Pełnomocnik podpisał umowę.",
+          "fr": "Le mandataire a signé le contrat.",
+          "en": "The authorized representative signed the contract."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.pelnomocnictwo",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "pełnomocnictwo",
+      "fr": "procuration",
+      "en": "power of attorney",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "pełnomocnictwa"
+      },
+      "examples": [
+        {
+          "text": "Udzieliła mu pełnomocnictwa.",
+          "fr": "Elle lui a donné procuration.",
+          "en": "She gave him power of attorney."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.spadkobierca",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "spadkobierca",
+      "fr": "héritier",
+      "en": "heir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "spadkobiercy",
+        "gen": "spadkobiercy"
+      },
+      "examples": [
+        {
+          "text": "Jedyny spadkobierca odziedziczył majątek.",
+          "fr": "L'unique héritier a hérité du patrimoine.",
+          "en": "The sole heir inherited the estate."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zapis",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zapis",
+      "fr": "legs, clause",
+      "en": "bequest, entry",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "zapisy",
+        "gen": "zapisu"
+      },
+      "examples": [
+        {
+          "text": "Zapis w testamencie był jasny.",
+          "fr": "La clause du testament était claire.",
+          "en": "The bequest in the will was clear."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.testament",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "testament",
+      "fr": "testament",
+      "en": "will",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "testamenty",
+        "gen": "testamentu"
+      },
+      "examples": [
+        {
+          "text": "Napisał testament przed śmiercią.",
+          "fr": "Il a rédigé son testament avant sa mort.",
+          "en": "He wrote a will before he died."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.odszkodowanie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "odszkodowanie",
+      "fr": "dommages-intérêts",
+      "en": "compensation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "odszkodowania"
+      },
+      "examples": [
+        {
+          "text": "Domagał się odszkodowania.",
+          "fr": "Il réclamait des dommages-intérêts.",
+          "en": "He demanded compensation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zadoscuczynienie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zadośćuczynienie",
+      "fr": "réparation, indemnisation morale",
+      "en": "compensation for non-material harm",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "examples": [
+        {
+          "text": "Sąd zasądził zadośćuczynienie.",
+          "fr": "Le tribunal a accordé une réparation.",
+          "en": "The court awarded compensation for non-material harm."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zobowiazanie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zobowiązanie",
+      "fr": "engagement, obligation",
+      "en": "obligation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zobowiązania",
+        "forms": "zobowiązań"
+      },
+      "examples": [
+        {
+          "text": "Nie wywiązał się ze zobowiązań.",
+          "fr": "Il n'a pas rempli ses obligations.",
+          "en": "He did not meet his obligations."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.wierzyciel",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "wierzyciel",
+      "fr": "créancier",
+      "en": "creditor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "wierzyciele",
+        "gen": "wierzyciela"
+      },
+      "examples": [
+        {
+          "text": "Wierzyciel żądał spłaty długu.",
+          "fr": "Le créancier exigeait le remboursement.",
+          "en": "The creditor demanded repayment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.dluznik",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "dłużnik",
+      "fr": "débiteur",
+      "en": "debtor",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "dłużnicy",
+        "gen": "dłużnika"
+      },
+      "examples": [
+        {
+          "text": "Dłużnik nie płacił od roku.",
+          "fr": "Le débiteur ne payait plus depuis un an.",
+          "en": "The debtor hadn't paid for a year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.poreczenie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "poręczenie",
+      "fr": "caution, garantie",
+      "en": "surety, guarantee",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "poręczenia"
+      },
+      "examples": [
+        {
+          "text": "Wyszedł za poręczeniem.",
+          "fr": "Il est sorti sous caution.",
+          "en": "He was released on bail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zabezpieczenie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zabezpieczenie",
+      "fr": "garantie, sûreté",
+      "en": "security, safeguard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "zabezpieczenia"
+      },
+      "examples": [
+        {
+          "text": "Bank żąda zabezpieczenia kredytu.",
+          "fr": "La banque exige une garantie pour le crédit.",
+          "en": "The bank requires security for the loan."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.ugoda",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "ugoda",
+      "fr": "arrangement, transaction (à l'amiable)",
+      "en": "settlement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "ugody"
+      },
+      "examples": [
+        {
+          "text": "Strony zawarły ugodę.",
+          "fr": "Les parties ont conclu un arrangement.",
+          "en": "The parties reached a settlement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.rozprawa",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "rozprawa",
+      "fr": "audience, procès",
+      "en": "trial, hearing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "rozprawy"
+      },
+      "examples": [
+        {
+          "text": "Rozprawa odbyła się za zamkniętymi drzwiami.",
+          "fr": "L'audience s'est tenue à huis clos.",
+          "en": "The hearing was held behind closed doors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.pozew",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "pozew",
+      "fr": "assignation, plainte (civile)",
+      "en": "lawsuit, claim",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pozwy",
+        "gen": "pozwu"
+      },
+      "examples": [
+        {
+          "text": "Wniósł pozew o rozwód.",
+          "fr": "Il a déposé une demande de divorce.",
+          "en": "He filed a divorce petition."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.powod",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "powód",
+      "fr": "demandeur (en justice)",
+      "en": "plaintiff",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "powodowie",
+        "gen": "powoda"
+      },
+      "examples": [
+        {
+          "text": "Powód domagał się zapłaty.",
+          "fr": "Le demandeur réclamait un paiement.",
+          "en": "The plaintiff demanded payment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.pozwany",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "pozwany",
+      "fr": "défendeur",
+      "en": "defendant (civil)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "pozwani",
+        "gen": "pozwanego"
+      },
+      "examples": [
+        {
+          "text": "Pozwany nie stawił się w sądzie.",
+          "fr": "Le défendeur ne s'est pas présenté au tribunal.",
+          "en": "The defendant did not appear in court."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.umorzenie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "umorzenie",
+      "fr": "classement sans suite",
+      "en": "discontinuance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "umorzenia"
+      },
+      "examples": [
+        {
+          "text": "Prokurator zdecydował o umorzeniu śledztwa.",
+          "fr": "Le procureur a décidé de classer l'enquête.",
+          "en": "The prosecutor decided to discontinue the investigation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.sledztwo",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "śledztwo",
+      "fr": "enquête (judiciaire)",
+      "en": "investigation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "śledztwa"
+      },
+      "examples": [
+        {
+          "text": "Śledztwo trwa od roku.",
+          "fr": "L'enquête dure depuis un an.",
+          "en": "The investigation has been going on for a year."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.areszt",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "areszt",
+      "fr": "détention provisoire",
+      "en": "custody",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "areszty",
+        "gen": "aresztu"
+      },
+      "examples": [
+        {
+          "text": "Sąd zastosował areszt.",
+          "fr": "Le tribunal a ordonné la détention.",
+          "en": "The court ordered pre-trial detention."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zasadzic",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zasądzić",
+      "fr": "allouer (par jugement), condamner à payer",
+      "en": "to award (by judgment)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zasądzę",
+        "s3": "zasądzi"
+      },
+      "examples": [
+        {
+          "text": "Sąd zasądził wysokie odszkodowanie.",
+          "fr": "Le tribunal a alloué de lourdes indemnités.",
+          "en": "The court awarded high compensation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.orzekac",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "orzekać",
+      "fr": "statuer",
+      "en": "to rule, to adjudicate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "orzekam",
+        "s3": "orzeka",
+        "perf": "orzec"
+      },
+      "examples": [
+        {
+          "text": "Sąd orzekł o jego winie.",
+          "fr": "Le tribunal a statué sur sa culpabilité.",
+          "en": "The court ruled on his guilt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.uniewinnic",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "uniewinnić",
+      "fr": "acquitter",
+      "en": "to acquit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "uniewinnię",
+        "s3": "uniewinni"
+      },
+      "examples": [
+        {
+          "text": "Sąd go uniewinnił.",
+          "fr": "Le tribunal l'a acquitté.",
+          "en": "The court acquitted him."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.skazac",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "skazać",
+      "fr": "condamner",
+      "en": "to convict, to sentence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "skażę",
+        "s3": "skaże"
+      },
+      "examples": [
+        {
+          "text": "Skazano go na pięć lat.",
+          "fr": "On l'a condamné à cinq ans.",
+          "en": "He was sentenced to five years."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.oddalic",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "oddalić",
+      "fr": "rejeter (un recours), éloigner",
+      "en": "to dismiss (a claim)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "oddalę",
+        "s3": "oddali"
+      },
+      "examples": [
+        {
+          "text": "Sąd oddalił apelację jako bezzasadną.",
+          "fr": "Le tribunal a rejeté l'appel comme non fondé.",
+          "en": "The court dismissed the appeal as unfounded."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.uniewaznic",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "unieważnić",
+      "fr": "annuler",
+      "en": "to annul",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "unieważnię",
+        "s3": "unieważni"
+      },
+      "examples": [
+        {
+          "text": "Unieważniono umowę.",
+          "fr": "Le contrat a été annulé.",
+          "en": "The contract was annulled."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.prawo.rozwiazac-umowe",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "rozwiązać umowę",
+      "fr": "résilier un contrat",
+      "en": "to terminate a contract",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pracodawca rozwiązał umowę bez wypowiedzenia.",
+          "fr": "L'employeur a résilié le contrat sans préavis.",
+          "en": "The employer terminated the contract without notice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.egzekwowac",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "egzekwować",
+      "fr": "faire appliquer, recouvrer",
+      "en": "to enforce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "egzekwuję",
+        "s3": "egzekwuje",
+        "perf": "wyegzekwować"
+      },
+      "examples": [
+        {
+          "text": "Należy egzekwować prawo.",
+          "fr": "Il faut faire respecter la loi.",
+          "en": "The law must be enforced."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.naruszac",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "naruszać",
+      "fr": "violer, enfreindre",
+      "en": "to infringe, to violate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "naruszam",
+        "s3": "narusza",
+        "perf": "naruszyć"
+      },
+      "examples": [
+        {
+          "text": "Naruszył warunki umowy.",
+          "fr": "Il a violé les conditions du contrat.",
+          "en": "He violated the terms of the contract."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.prawo.dochodzic-swoich-praw",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "dochodzić swoich praw",
+      "fr": "faire valoir ses droits",
+      "en": "to assert one's rights",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Nie bał się dochodzić swoich praw.",
+          "fr": "Il n'avait pas peur de faire valoir ses droits.",
+          "en": "He was not afraid to assert his rights."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.domniemywac",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "domniemywać",
+      "fr": "présumer",
+      "en": "to presume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "domniemywam",
+        "s3": "domniemywa"
+      },
+      "examples": [
+        {
+          "text": "Domniemywano, że był niewinny.",
+          "fr": "On présumait qu'il était innocent.",
+          "en": "He was presumed innocent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.zrzec-sie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "zrzec się",
+      "fr": "renoncer à",
+      "en": "to renounce, to waive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zrzeknę się",
+        "s3": "zrzeknie się"
+      },
+      "examples": [
+        {
+          "text": "Zrzekł się spadku.",
+          "fr": "Il a renoncé à la succession.",
+          "en": "He renounced the inheritance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.przedawnic-sie",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "przedawnić się",
+      "fr": "se prescrire",
+      "en": "to become time-barred",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przedawnię się",
+        "s3": "przedawni się"
+      },
+      "examples": [
+        {
+          "text": "Roszczenie się przedawniło.",
+          "fr": "La créance est prescrite.",
+          "en": "The claim became time-barred."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.prawomocny",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "prawomocny",
+      "fr": "définitif (jugement), passé en force de chose jugée",
+      "en": "final, legally binding",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "prawomocna"
+      },
+      "examples": [
+        {
+          "text": "To prawomocny wyrok.",
+          "fr": "C'est un jugement définitif.",
+          "en": "It is a final judgment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.bezprawny",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "bezprawny",
+      "fr": "illégal, arbitraire",
+      "en": "unlawful",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "bezprawna"
+      },
+      "examples": [
+        {
+          "text": "Bezprawne zatrzymanie jest karalne.",
+          "fr": "Une arrestation illégale est punissable.",
+          "en": "Unlawful detention is punishable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.jawny",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "jawny",
+      "fr": "public, ouvert",
+      "en": "public, open",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "jawna"
+      },
+      "examples": [
+        {
+          "text": "Rozprawa była jawna.",
+          "fr": "L'audience était publique.",
+          "en": "The hearing was public."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.niezawisly",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "niezawisły",
+      "fr": "indépendant (juge)",
+      "en": "independent (judiciary)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "niezawisła"
+      },
+      "examples": [
+        {
+          "text": "Sędzia jest niezawisły.",
+          "fr": "Le juge est indépendant.",
+          "en": "The judge is independent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.wedle",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "wedle",
+      "fr": "selon (soutenu)",
+      "en": "according to",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Wedle prawa był niewinny.",
+          "fr": "Selon la loi, il était innocent.",
+          "en": "According to the law he was innocent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.prawo.na-mocy",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "na mocy",
+      "fr": "en vertu de",
+      "en": "by virtue of",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "préposition",
+      "examples": [
+        {
+          "text": "Na mocy ustawy został zwolniony.",
+          "fr": "En vertu de la loi, il a été libéré.",
+          "en": "By virtue of the act he was released."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.prawo.in-dubio-pro-reo",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "in dubio pro reo",
+      "fr": "le doute profite à l'accusé",
+      "en": "when in doubt, rule for the accused",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Zastosowano zasadę in dubio pro reo.",
+          "fr": "On a appliqué le principe in dubio pro reo.",
+          "en": "The principle in dubio pro reo was applied."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.prawo.ex-lege",
+      "level": "C2",
+      "tags": [
+        "theme:prawo"
+      ],
+      "text": "ex lege",
+      "fr": "de plein droit",
+      "en": "by operation of law",
+      "review": {
+        "status": "ok"
+      },
+      "register": "soutenu",
+      "examples": [
+        {
+          "text": "Prawo przysługuje ex lege.",
+          "fr": "Le droit est acquis de plein droit.",
+          "en": "The right applies by operation of law."
+        }
+      ]
+    }
+  ]
+}

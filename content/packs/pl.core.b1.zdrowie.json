@@ -1,0 +1,759 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "pl",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "pl.core.b1.zdrowie",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Santé et corps",
+      "en": "Health and body"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:zdrowie"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : 29 entrées de niveau B1 (polonais standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.objaw",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "objaw",
+      "fr": "symptôme",
+      "en": "symptom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "objawy",
+        "gen": "objawu"
+      },
+      "examples": [
+        {
+          "text": "Jakie masz objawy?",
+          "fr": "Quels symptômes as-tu ?",
+          "en": "What symptoms do you have?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.choroba",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "choroba",
+      "fr": "maladie",
+      "en": "illness, disease",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "choroby"
+      },
+      "examples": [
+        {
+          "text": "Ta choroba jest zaraźliwa.",
+          "fr": "Cette maladie est contagieuse.",
+          "en": "This illness is contagious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.szczepionka",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "szczepionka",
+      "fr": "vaccin",
+      "en": "vaccine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "szczepionki"
+      },
+      "examples": [
+        {
+          "text": "Dzieci dostają szczepionki w przychodni.",
+          "fr": "Les enfants reçoivent des vaccins au centre de santé.",
+          "en": "Children get vaccines at the clinic."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zlamanie",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "złamanie",
+      "fr": "fracture",
+      "en": "fracture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "złamania"
+      },
+      "examples": [
+        {
+          "text": "Lekarz stwierdził złamanie nogi.",
+          "fr": "Le médecin a constaté une fracture de la jambe.",
+          "en": "The doctor diagnosed a broken leg."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.rana",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "rana",
+      "fr": "plaie, blessure",
+      "en": "wound",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "rany"
+      },
+      "examples": [
+        {
+          "text": "Przemyj ranę wodą.",
+          "fr": "Rince la plaie à l'eau.",
+          "en": "Wash the wound with water."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.oddech",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "oddech",
+      "fr": "respiration, souffle",
+      "en": "breath",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "oddechy",
+        "gen": "oddechu"
+      },
+      "examples": [
+        {
+          "text": "Weź głęboki oddech.",
+          "fr": "Respire profondément.",
+          "en": "Take a deep breath."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zoladek",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "żołądek",
+      "fr": "estomac",
+      "en": "stomach",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "żołądki",
+        "gen": "żołądka"
+      },
+      "examples": [
+        {
+          "text": "Boli mnie żołądek po obiedzie.",
+          "fr": "J'ai mal à l'estomac après le déjeuner.",
+          "en": "My stomach hurts after lunch."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.ramie",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ramię",
+      "fr": "épaule, bras (haut du bras)",
+      "en": "arm, shoulder",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "n",
+      "forms": {
+        "pl": "ramiona",
+        "gen": "ramienia"
+      },
+      "examples": [
+        {
+          "text": "Boli mnie prawe ramię.",
+          "fr": "J'ai mal à l'épaule droite.",
+          "en": "My right shoulder hurts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.kregoslup",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "kręgosłup",
+      "fr": "colonne vertébrale",
+      "en": "spine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "m",
+      "forms": {
+        "pl": "kręgosłupy",
+        "gen": "kręgosłupa"
+      },
+      "examples": [
+        {
+          "text": "Siedzący tryb życia szkodzi kręgosłupowi.",
+          "fr": "Un mode de vie sédentaire nuit à la colonne vertébrale.",
+          "en": "A sedentary lifestyle harms the spine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.dieta",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "dieta",
+      "fr": "régime (alimentaire)",
+      "en": "diet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "gender": "f",
+      "forms": {
+        "pl": "diety"
+      },
+      "examples": [
+        {
+          "text": "Jestem na diecie od miesiąca.",
+          "fr": "Je suis au régime depuis un mois.",
+          "en": "I have been on a diet for a month."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zachorowac",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zachorować",
+      "fr": "tomber malade",
+      "en": "to fall ill",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zachoruję",
+        "s3": "zachoruje"
+      },
+      "examples": [
+        {
+          "text": "Zachorowałam tuż przed wyjazdem.",
+          "fr": "Je suis tombée malade juste avant le départ.",
+          "en": "I fell ill just before the trip."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.wyzdrowiec",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "wyzdrowieć",
+      "fr": "guérir",
+      "en": "to recover",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "wyzdrowieję",
+        "s3": "wyzdrowieje"
+      },
+      "examples": [
+        {
+          "text": "Mam nadzieję, że szybko wyzdrowiejesz.",
+          "fr": "J'espère que tu guériras vite.",
+          "en": "I hope you will recover quickly."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.przeziebic-sie",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "przeziębić się",
+      "fr": "attraper un rhume",
+      "en": "to catch a cold",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "przeziębię się",
+        "s3": "przeziębi się"
+      },
+      "examples": [
+        {
+          "text": "Przeziębiłem się na wycieczce.",
+          "fr": "J'ai attrapé un rhume pendant l'excursion.",
+          "en": "I caught a cold on the trip."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zemdlec",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zemdleć",
+      "fr": "s'évanouir",
+      "en": "to faint",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zemdleję",
+        "s3": "zemdleje"
+      },
+      "examples": [
+        {
+          "text": "Zemdlała z gorąca.",
+          "fr": "Elle s'est évanouie à cause de la chaleur.",
+          "en": "She fainted from the heat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.skrecic",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "skręcić",
+      "fr": "se fouler, tourner",
+      "en": "to sprain, to turn",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "skręcę",
+        "s3": "skręci"
+      },
+      "examples": [
+        {
+          "text": "Skręciłem kostkę na schodach.",
+          "fr": "Je me suis foulé la cheville dans l'escalier.",
+          "en": "I sprained my ankle on the stairs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zaszczepic-sie",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zaszczepić się",
+      "fr": "se faire vacciner",
+      "en": "to get vaccinated",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "zaszczepię się",
+        "s3": "zaszczepi się"
+      },
+      "examples": [
+        {
+          "text": "Zaszczepiłem się przeciw grypie.",
+          "fr": "Je me suis fait vacciner contre la grippe.",
+          "en": "I got vaccinated against the flu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.cwiczyc",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ćwiczyć",
+      "fr": "s'entraîner, faire de l'exercice",
+      "en": "to exercise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "ćwiczę",
+        "s3": "ćwiczy"
+      },
+      "examples": [
+        {
+          "text": "Ćwiczę codziennie rano.",
+          "fr": "Je fais de l'exercice chaque matin.",
+          "en": "I exercise every morning."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.odchudzac-sie",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "odchudzać się",
+      "fr": "suivre un régime amaigrissant",
+      "en": "to lose weight",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "present": "odchudzam się",
+        "s3": "odchudza się"
+      },
+      "examples": [
+        {
+          "text": "Odchudzam się od stycznia.",
+          "fr": "Je suis au régime depuis janvier.",
+          "en": "I have been trying to lose weight since January."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.zarazliwy",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zaraźliwy",
+      "fr": "contagieux",
+      "en": "contagious",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "zaraźliwa"
+      },
+      "examples": [
+        {
+          "text": "Ta grypa jest bardzo zaraźliwa.",
+          "fr": "Cette grippe est très contagieuse.",
+          "en": "This flu is very contagious."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.ciezki",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "ciężki",
+      "fr": "grave (maladie) ; lourd",
+      "en": "serious, heavy",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "ciężka"
+      },
+      "examples": [
+        {
+          "text": "To była ciężka choroba.",
+          "fr": "C'était une maladie grave.",
+          "en": "It was a serious illness."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.pl.zdrowie.skuteczny",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "skuteczny",
+      "fr": "efficace",
+      "en": "effective",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "forms": {
+        "f": "skuteczna"
+      },
+      "examples": [
+        {
+          "text": "Ten syrop jest bardzo skuteczny.",
+          "fr": "Ce sirop est très efficace.",
+          "en": "This syrup is very effective."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.gdzie-cie-boli",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Gdzie cię boli?",
+      "fr": "Où as-tu mal ?",
+      "en": "Where does it hurt?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Gdzie cię boli? Pokaż mi.",
+          "fr": "Où as-tu mal ? Montre-moi.",
+          "en": "Where does it hurt? Show me."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.wracaj-do-zdrowia",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Wracaj do zdrowia!",
+      "fr": "Rétablis-toi vite !",
+      "en": "Get well soon!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Wracaj do zdrowia i odpoczywaj!",
+          "fr": "Rétablis-toi vite et repose-toi !",
+          "en": "Get well soon and rest!"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.miec-goraczke",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "mieć gorączkę",
+      "fr": "avoir de la fièvre",
+      "en": "to have a fever",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Syn ma gorączkę od wczoraj.",
+          "fr": "Mon fils a de la fièvre depuis hier.",
+          "en": "My son has had a fever since yesterday."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.brac-lekarstwa",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "brać lekarstwa",
+      "fr": "prendre des médicaments",
+      "en": "to take medicine",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Muszę brać lekarstwa rano i wieczorem.",
+          "fr": "Je dois prendre des médicaments matin et soir.",
+          "en": "I have to take medicine morning and evening."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.dojsc-do-siebie",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "dojść do siebie",
+      "fr": "se remettre, reprendre des forces",
+      "en": "to recover, to get back on one's feet",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Po grypie długo dochodziłem do siebie.",
+          "fr": "Après la grippe, j'ai mis longtemps à me remettre.",
+          "en": "After the flu it took me a long time to recover."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.umowic-sie-na-wizyte",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "umówić się na wizytę",
+      "fr": "prendre rendez-vous (chez le médecin)",
+      "en": "to make an appointment",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Chcę się umówić na wizytę u dentysty.",
+          "fr": "Je veux prendre rendez-vous chez le dentiste.",
+          "en": "I want to make an appointment with the dentist."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.zdrowy-tryb-zycia",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "zdrowy tryb życia",
+      "fr": "mode de vie sain",
+      "en": "healthy lifestyle",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Prowadzę zdrowy tryb życia.",
+          "fr": "Je mène une vie saine.",
+          "en": "I lead a healthy lifestyle."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.pl.zdrowie.nie-ma-za-co-dziekowac",
+      "level": "B1",
+      "tags": [
+        "theme:zdrowie"
+      ],
+      "text": "Nie ma za co dziękować.",
+      "fr": "Il n'y a pas de quoi remercier.",
+      "en": "No need to thank me.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nie ma za co dziękować, to mój obowiązek.",
+          "fr": "Il n'y a pas de quoi me remercier, c'est mon devoir.",
+          "en": "No need to thank me, it is my duty."
+        }
+      ]
+    }
+  ]
+}
