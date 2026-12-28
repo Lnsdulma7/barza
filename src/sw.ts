@@ -101,7 +101,7 @@ async function maybeRemind(): Promise<void> {
     await self.registration.showNotification(decision.content.title, {
       body: decision.content.body,
       tag: REMINDER_TAG,
-      icon: 'icons/icon-192-v3.png',
+      icon: 'icons/icon-192-v4.png',
       badge: 'icons/badge-96.png',
       lang: 'fr',
       data: { url: './#/reviser' },
