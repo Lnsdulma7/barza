@@ -53,5 +53,7 @@ export default defineConfig({
   test: {
     environment: 'node',
     include: ['tests/**/*.test.ts'],
+    // Certains tests chargent tous les packs de contenu : plus de 5 s (limite par défaut) sur la machine de contrôle.
+    testTimeout: 20_000,
   },
 })
