@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.292.0 — 2026-12-28 — Grec : socle et vocabulaire A1-C2 (langue encore cachée)
+
+- Le grec (`el`) devient un code de langue à apprendre seulement : monnaie (euro), guillemets « », lettres accentuées, voix el-GR, drapeau, phrases de Barza, nom dans les 7 catalogues. Pas de langue d'interface grecque.
+- Contrôle du contenu : schéma des packs, dictionnaire grec (Hunspell), règles « pas de lettre latine » et homoglyphes, lexique `el.txt`.
+- Vocabulaire grec A1 à C2 : 41 packs, 4 543 entrées uniques (A1 918, A2 616, B1 646, B2 689, C1 707, C2 967), relecture indépendante par lot (non native) et rétro-traduction à l'aveugle.
+- Pas encore proposé dans l'app : ni choix de langue apprise (textes et monde à venir). C1/C2 à ne pas mettre en ligne sans l'accord de Léo.
+
 ## 0.291.0 — 2026-12-28 — Polonais : socle et vocabulaire A1-C2 (langue encore cachée)
 
 - Le polonais (`pl`) devient un code de langue : monnaie (zloty), guillemets „ ”, lettres spéciales, voix pl-PL, drapeau, phrases de Barza, nom dans les 7 catalogues.

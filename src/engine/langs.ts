@@ -1,7 +1,7 @@
 // Langues de Barza (décision du 2026-12-20) : codes ISO 639-1, mêmes codes pour la langue apprise,
 // la langue de l'interface et les clés des textes du contenu (`{ "ro": "socru", "fr": "beau-père" }`).
 
-export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru', 'pl'] as const
+export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru', 'pl', 'el'] as const
 export type LangCode = (typeof LANGS)[number]
 
 /** Langues d'interface disponibles aujourd'hui, avec leur nom dans leur propre langue (jamais traduit). */
@@ -26,7 +26,7 @@ export const LEARN_LANGS: { code: LangCode; name: string }[] = [
 ]
 
 /** Nom de chaque langue dans sa propre langue (jamais traduit). */
-export const LANG_NAMES: Record<LangCode, string> = { ro: 'Română', en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', it: 'Italiano', ru: 'Русский', pl: 'Polski' }
+export const LANG_NAMES: Record<LangCode, string> = { ro: 'Română', en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', it: 'Italiano', ru: 'Русский', pl: 'Polski', el: 'Ελληνικά' }
 
 /**
  * Langue d'interface à proposer au premier lancement : la première langue du téléphone que l'app propose,
@@ -163,11 +163,12 @@ const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
   fr: { en: 'francs', fr: 'francs', es: 'francos', de: 'Franken', it: 'franchi', ru: 'франки', ro: 'franci' },
   ru: { en: 'roubles', fr: 'roubles', es: 'rublos', de: 'Rubel', it: 'rubli', ru: 'рублей', ro: 'ruble' },
   pl: { en: 'zlotys', fr: 'zlotys', es: 'eslotis', de: 'Zloty', it: 'zloty', ru: 'злотых', ro: 'zloți', pl: 'złotych' },
+  el: { en: 'euros', fr: 'euros', es: 'euros', de: 'Euro', it: 'euro', ru: 'евро', ro: 'euro', pl: 'euro', el: 'ευρώ' },
 }
 
 /** Guillemets d'une citation écrite dans la langue `lang` : „ ” en roumain et allemand, « » en français, espagnol, italien et russe, “ ” en anglais. */
 export function quoted(text: string, lang: LangCode = currentTargetLang): string {
-  const q: Partial<Record<LangCode, [string, string]>> = { ro: ['„', '”'], de: ['„', '“'], fr: ['« ', ' »'], es: ['«', '»'], it: ['«', '»'], ru: ['«', '»'], pl: ['„', '”'] }
+  const q: Partial<Record<LangCode, [string, string]>> = { ro: ['„', '”'], de: ['„', '“'], fr: ['« ', ' »'], es: ['«', '»'], it: ['«', '»'], ru: ['«', '»'], pl: ['„', '”'], el: ['«', '»'] }
   const [open, close] = q[lang] ?? ['“', '”']
   return `${open}${text}${close}`
 }
@@ -191,4 +192,5 @@ export const SPECIAL_LETTERS: Partial<Record<LangCode, readonly string[]>> = {
   it: ['à', 'è', 'é', 'ì', 'ò', 'ù'],
   de: ['ä', 'ö', 'ü', 'ß'],
   pl: ['ą', 'ć', 'ę', 'ł', 'ń', 'ó', 'ś', 'ź', 'ż'],
+  el: ['ά', 'έ', 'ή', 'ί', 'ό', 'ύ', 'ώ', 'ϊ', 'ϋ'],
 }
