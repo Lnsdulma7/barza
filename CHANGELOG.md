@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.290.0 — 2026-12-28 — Aperçu du tableau de bord parent, « maîtrisés »
+
+- Visible seulement avec Plus activé en aperçu (Profil → Suivi parent) : exemples, bravo, objectif à deux, bilans, ajout d'un enfant (Famille). Rien n'est lu dans la base, rien n'est envoyé.
+- Onglets Réviser et Apprendre : « maîtrisés » remplace « solides » (7 langues).
+
 ## 0.289.1 — 2026-12-28 — Intro : lien de connexion caché
 
 - « J'ai déjà un compte », à la fin de la scène d'intro, est caché tant que les vrais comptes n'existent pas (`COMPTE_OUVERT`). La connexion en aperçu reste dans le Profil.

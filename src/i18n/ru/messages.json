@@ -280,7 +280,7 @@
   "other": "{n} слова"
  },
  "reviser.memoire.titre": "Твоя память",
- "reviser.memoire.solides": "крепкие",
+ "reviser.memoire.solides": "освоено",
  "reviser.memoire.enCours": "в процессе",
  "reviser.memoire.aDecouvrir": "новые",
  "reviser.voirCartes": {
@@ -539,10 +539,10 @@
   "other": "{n} урока освоено из {total}"
  },
  "apprendre.portes.verbesSolides": {
-  "one": "{n} глагол выучен из {total}",
-  "few": "{n} глагола выучено из {total}",
-  "many": "{n} глаголов выучено из {total}",
-  "other": "{n} глагола выучено из {total}"
+  "one": "Освоено глаголов: {n} из {total}",
+  "few": "Освоено глаголов: {n} из {total}",
+  "many": "Освоено глаголов: {n} из {total}",
+  "other": "Освоено глаголов: {n} из {total}"
  },
  "apprendre.portes.tuEnEsA": "Ты на",
  "apprendre.portes.verbeDuJour": "Глагол дня",
@@ -585,7 +585,7 @@
  "apprendre.gramPage.note": "Освоенный урок сам вернётся в «Повторение».",
  "apprendre.conjPage.vdj": "Твой глагол дня · ≈ 4 мин",
  "apprendre.conjPage.temps": "Времена",
- "apprendre.conjPage.solides": "Выучено глаголов: {done} из {total}",
+ "apprendre.conjPage.solides": "Освоено глаголов: {done} из {total}",
  "apprendre.conjPage.boss": "Босс неправильных глаголов",
  "apprendre.conjPage.jeux": "Игры на спряжение",
  "apprendre.conjPage.avances": "Сложные времена",
@@ -4867,5 +4867,97 @@
  "compte.choisir.copie": "Копия второго прогресса хранится в разделе «Настройки и резервная копия».",
  "compte.choisir.suiteEnLigne": "Оставить тот, что в аккаунте",
  "compte.choisir.suiteTelephone": "Оставить тот, что на телефоне",
- "compte.choisir.plusTard": "Решить позже"
+ "compte.choisir.plusTard": "Решить позже",
+ "suivi.titre": "Для родителей",
+ "suivi.sous": "Предпросмотр с примерами",
+ "suivi.apercu": "Предпросмотр: только примеры, ничего не отправляется.",
+ "suivi.rienEnvoye": "Это предпросмотр: ничего не отправлено.",
+ "suivi.travaille": {
+  "one": "{nom}: {n} день занятий на этой неделе",
+  "few": "{nom}: {n} дня занятий на этой неделе",
+  "many": "{nom}: {n} дней занятий на этой неделе",
+  "other": "{nom}: {n} дня занятий на этой неделе"
+ },
+ "suivi.pause": "{nom}: на этой неделе перерыв",
+ "suivi.pauseTexte": "Освоенные слова ({n}) сохранены. Чтобы вернуться, хватит занятия на 5 минут.",
+ "suivi.tenu": {
+  "one": "Достигнута цель: {n} день",
+  "few": "Достигнута цель: {n} дня",
+  "many": "Достигнута цель: {n} дней",
+  "other": "Достигнута цель: {n} дня"
+ },
+ "suivi.sujet": "Прошедшее время",
+ "suivi.notions": "Освоено тем: {n} из {total}",
+ "suivi.maitrises": "освоенных слов",
+ "suivi.retenus": "слов запоминается",
+ "suivi.pointsDePlus": {
+  "one": "на {n} пункт больше",
+  "few": "на {n} пункта больше",
+  "many": "на {n} пунктов больше",
+  "other": "на {n} пункта больше"
+ },
+ "suivi.temps": "Время занятий",
+ "suivi.dontConversations": {
+  "one": "занятий, из них {n} разговор.",
+  "few": "занятий, из них {n} разговора.",
+  "many": "занятий, из них {n} разговоров.",
+  "other": "занятий, из них {n} разговора."
+ },
+ "suivi.aide": "Помощь сегодня вечером",
+ "suivi.aideTexte": "{nom} как раз учится отвечать в прошедшем времени.",
+ "suivi.faibles.verbes": "Неправильные глаголы",
+ "suivi.faibles.questions": "Вопросы в прошедшем времени",
+ "suivi.faibles.maison": "Слова о доме",
+ "suivi.avant": "Неделей раньше",
+ "suivi.avantTexte": "Дней: {n} из {total}, минут: {min}",
+ "suivi.prive": "{nom} видит ту же страницу. Разговоры и тексты остаются личными.",
+ "suivi.bravo.titre": "Отправить похвалу",
+ "suivi.bravo.message": "Сообщение",
+ "suivi.bravo.jours": "Молодец, 5 дней занятий!",
+ "suivi.bravo.progres": "У тебя явный прогресс.",
+ "suivi.bravo.controle": "Удачи в пятницу!",
+ "suivi.bravo.envoyer": "Отправить: {nom}",
+ "suivi.objectif.titre": "Общая цель",
+ "suivi.objectif.ligne": {
+  "one": "Цель: {n} день",
+  "few": "Цель: {n} дня",
+  "many": "Цель: {n} дней",
+  "other": "Цель: {n} дня"
+ },
+ "suivi.objectif.ensemble": "В неделю, по общему решению",
+ "suivi.objectif.question": "Сколько дней в неделю?",
+ "suivi.objectif.accord": "{nom} получит твоё предложение. Согласие ребёнка так же важно, как твоё.",
+ "suivi.objectif.proposer": {
+  "one": "Предложить {n} день",
+  "few": "Предложить {n} дня",
+  "many": "Предложить {n} дней",
+  "other": "Предложить {n} дня"
+ },
+ "suivi.bilans.titre": "Мои отчёты",
+ "suivi.bilans.sous": "По почте, каждую неделю или каждый месяц",
+ "suivi.bilans.semaine": "Каждую неделю",
+ "suivi.bilans.semaineSous": "По воскресеньям в 18:00",
+ "suivi.bilans.mois": "Каждый месяц",
+ "suivi.bilans.moisSous": "1-го числа",
+ "suivi.bilans.controle": "Перед контрольной",
+ "suivi.bilans.controleSous": "За три дня, с тем, что осталось повторить",
+ "suivi.bilans.pourQui": "Для кого",
+ "suivi.bilans.note": "В недели без занятий писем нет. Любой отчёт отключается в один клик.",
+ "suivi.ajouter.titre": "Следить за ребёнком",
+ "suivi.ajouter.accroche": "Следи за успехами с согласия ребёнка",
+ "suivi.ajouter.comment": "Как это работает",
+ "suivi.ajouter.invitation": "Ты отправляешь приглашение",
+ "suivi.ajouter.invitationSous": "Ссылка или код для ввода в Barza",
+ "suivi.ajouter.accord": "Ребёнок соглашается",
+ "suivi.ajouter.accordSous": "Но сначала увидит то же, что и ты",
+ "suivi.ajouter.debut": "Начинается наблюдение",
+ "suivi.ajouter.debutSous": "Первый отчёт придёт в воскресенье",
+ "suivi.ajouter.consentement": "Приглашая, ты соглашаешься, чтобы у ребёнка был аккаунт.",
+ "suivi.ajouter.envoyer": "Отправить приглашение",
+ "suivi.objectif.attente": {
+  "one": "Предложен {n} день, ждём ответа: {nom}",
+  "few": "Предложено {n} дня, ждём ответа: {nom}",
+  "many": "Предложено {n} дней, ждём ответа: {nom}",
+  "other": "Предложено {n} дня, ждём ответа: {nom}"
+ }
 }
