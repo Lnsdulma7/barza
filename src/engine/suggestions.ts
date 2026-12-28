@@ -184,5 +184,22 @@ export const DEFI_RU = Object.fromEntries(
   ]),
 ) as typeof DEFI_RO
 
-/** Défis du monde actif (roumain, anglais, espagnol, allemand, italien ou russe). */
-export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : DEFI_RO
+/** Défis du monde polonais : les alliés du voyage polonais. */
+const PL_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
+  gram: { ally: 'bogdan', name: 'Bogdan', ro: 'Zagadka: mój, moja czy moje?', fr: 'Devinette : mój, moja ou moje ?' },
+  conj: { ally: 'halina', name: 'Halina', ro: 'Co robisz dziś po południu?', fr: 'Que fais-tu cet après-midi ?' },
+  quiz: { ally: 'linh', name: 'Linh', ro: 'Dziesięć pytań, szybko!', fr: 'Dix questions, vite !' },
+  oral: { ally: 'hania', name: 'Hania', ro: 'Słuchaj uważnie i powtarzaj na głos!', fr: 'Écoute bien et répète à voix haute !' },
+}
+export const DEFI_PL = Object.fromEntries(
+  (Object.keys(PL_LINES) as SugCat[]).map((k) => [
+    k,
+    lazyFields(
+      { ally: PL_LINES[k].ally, name: PL_LINES[k].name, ro: PL_LINES[k].ro, fr: PL_LINES[k].fr, couleur: COULEURS[k] },
+      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+    ),
+  ]),
+) as typeof DEFI_RO
+
+/** Défis du monde actif (roumain, anglais, espagnol, allemand, italien, russe ou polonais). */
+export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : DEFI_RO

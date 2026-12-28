@@ -1,0 +1,600 @@
+{
+  "version": "1.0.0",
+  "pack": "core.pl.b1",
+  "note": "Scènes de la session du jour en polonais (B1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.pl.awaria",
+      "title": "Awaria",
+      "where": {
+        "fr": "Chez Linh, un lundi matin",
+        "en": "At Linh's place, on a Monday morning"
+      },
+      "words": [
+        "voc.pl.mieszkanie.kran",
+        "voc.pl.mieszkanie.hydraulik",
+        "voc.pl.mieszkanie.naprawic",
+        "voc.pl.mieszkanie.zepsuc-sie",
+        "voc.pl.mieszkanie.dzialac"
+      ],
+      "lines": [
+        {
+          "who": "linh",
+          "text": "Marku, pomóż! [Kran] cieknie, a [hydraulik] ma czas dopiero w środę.",
+          "fr": "Marek, au secours ! Le robinet fuit, et le plombier n’est libre que mercredi.",
+          "en": "Marek, help! The tap is leaking, and the plumber isn't free until Wednesday.",
+          "refs": [
+            "voc.pl.mieszkanie.kran",
+            "voc.pl.mieszkanie.hydraulik"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "marek",
+          "text": "Spokojnie. Spróbuję to [naprawić].",
+          "fr": "Du calme. Je vais essayer de réparer ça.",
+          "en": "Don't worry. I'll try to fix it.",
+          "refs": [
+            "voc.pl.mieszkanie.naprawic"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Uważaj, przedtem próbował Staszek i coś się [zepsuło]!",
+          "fr": "Attention, Staszek a essayé avant toi et quelque chose s’est cassé !",
+          "en": "Careful, Staszek tried before you and something broke!",
+          "refs": [
+            "voc.pl.mieszkanie.zepsuc-sie"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "Gotowe, wszystko znowu [działa].",
+          "fr": "C’est fait, tout remarche.",
+          "en": "Done, everything is working again.",
+          "refs": [
+            "voc.pl.mieszkanie.dzialac"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "linh",
+          "text": "Jesteś wielki! Zrobię ci herbatę.",
+          "fr": "Tu es génial ! Je vais te faire un thé.",
+          "en": "You're a star! I'll make you some tea.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.tradycje",
+      "title": "Kuchnia babci",
+      "where": {
+        "fr": "Dans la cuisine de Halina",
+        "en": "In Halina's kitchen"
+      },
+      "words": [
+        "voc.pl.kuchnia.skladnik",
+        "voc.pl.kuchnia.smietana",
+        "voc.pl.kuchnia.sernik",
+        "voc.pl.kuchnia.tradycyjny",
+        "exp.pl.kuchnia.dziekuje-jestem-najedzony"
+      ],
+      "lines": [
+        {
+          "who": "hania",
+          "text": "Halino, czego jeszcze brakuje?",
+          "fr": "Halina, qu’est-ce qu’il manque encore ?",
+          "en": "Halina, what else do we need?",
+          "refs": []
+        },
+        {
+          "who": "halina",
+          "text": "Brakuje jeszcze jednego [składnika]: [śmietany] do żurku.",
+          "fr": "Il manque encore un ingrédient : la crème pour le żurek.",
+          "en": "One ingredient is still missing: sour cream for the żurek.",
+          "refs": [
+            "voc.pl.kuchnia.skladnik",
+            "voc.pl.kuchnia.smietana"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "A co pieczesz? Pachnie jak [sernik]!",
+          "fr": "Et qu’est-ce que tu prépares au four ? Ça sent le gâteau au fromage !",
+          "en": "And what are you baking? It smells like cheesecake!",
+          "refs": [
+            "voc.pl.kuchnia.sernik"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "Zgadłaś! To [tradycyjny] przepis mojej mamy.",
+          "fr": "Tu as deviné ! C’est la recette traditionnelle de ma mère.",
+          "en": "You guessed it! It's my mum's traditional recipe.",
+          "refs": [
+            "voc.pl.kuchnia.tradycyjny"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "hania",
+          "text": "Dziękuję, ale chyba już [jestem najedzona].",
+          "fr": "Merci, mais je crois que je n’ai déjà plus faim.",
+          "en": "Thank you, but I think I'm already full.",
+          "refs": [
+            "exp.pl.kuchnia.dziekuje-jestem-najedzony"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "halina",
+          "text": "Nie ma mowy, spróbujesz chociaż kawałka!",
+          "fr": "Pas question, tu en goûteras au moins un morceau !",
+          "en": "No way, you'll try at least a piece!",
+          "refs": [],
+          "mood": "surpris"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.opinie",
+      "title": "Telefon na szlaku",
+      "where": {
+        "fr": "Dans un refuge des Karkonosze",
+        "en": "In a mountain hut in the Karkonosze"
+      },
+      "words": [
+        "voc.pl.opinie.uwazac",
+        "exp.pl.opinie.nie-zgadzam-sie",
+        "voc.pl.opinie.argument",
+        "voc.pl.opinie.wada",
+        "exp.pl.opinie.masz-racje"
+      ],
+      "lines": [
+        {
+          "who": "marek",
+          "text": "[Uważam], że w górach telefon trzeba wyłączyć.",
+          "fr": "Je pense qu’en montagne, il faut éteindre son téléphone.",
+          "en": "I think you should switch off your phone in the mountains.",
+          "refs": [
+            "voc.pl.opinie.uwazac"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "[Nie zgadzam się]. A jeśli ktoś będzie potrzebował pomocy?",
+          "fr": "Je ne suis pas d’accord. Et si quelqu’un a besoin d’aide ?",
+          "en": "I disagree. What if somebody needs help?",
+          "refs": [
+            "exp.pl.opinie.nie-zgadzam-sie"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "To dobry [argument]. Ale telefon ma też jedną [wadę].",
+          "fr": "C’est un bon argument. Mais le téléphone a aussi un inconvénient.",
+          "en": "That's a good argument. But the phone has one disadvantage too.",
+          "refs": [
+            "voc.pl.opinie.argument",
+            "voc.pl.opinie.wada"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "linh",
+          "text": "Jaką?",
+          "fr": "Lequel ?",
+          "en": "What is it?",
+          "refs": []
+        },
+        {
+          "who": "marek",
+          "text": "Kiedy patrzysz w ekran, nie widzisz gór!",
+          "fr": "Quand tu regardes l’écran, tu ne vois pas les montagnes !",
+          "en": "When you look at the screen, you don't see the mountains!",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "linh",
+          "text": "[Masz rację]. Ale jedno zdjęcie i tak zrobię!",
+          "fr": "Tu as raison. Mais je prendrai quand même une photo !",
+          "en": "You're right. But I'll still take one photo!",
+          "refs": [
+            "exp.pl.opinie.masz-racje"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.starowka",
+      "title": "Spacer po starówce",
+      "where": {
+        "fr": "Dans la vieille ville de Varsovie",
+        "en": "In Warsaw's old town"
+      },
+      "words": [
+        "voc.pl.kultura.starowka",
+        "voc.pl.kultura.odbudowac",
+        "voc.pl.kultura.wojna",
+        "voc.pl.kultura.obraz",
+        "voc.pl.kultura.slynny"
+      ],
+      "lines": [
+        {
+          "who": "bogdan",
+          "text": "Ta [starówka] wygląda na bardzo starą.",
+          "fr": "Cette vieille ville a l’air très ancienne.",
+          "en": "This old town looks very old.",
+          "refs": [
+            "voc.pl.kultura.starowka"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "A jednak prawie wszystko trzeba było [odbudować] po [wojnie].",
+          "fr": "Pourtant, il a fallu presque tout reconstruire après la guerre.",
+          "en": "And yet almost everything had to be rebuilt after the war.",
+          "refs": [
+            "voc.pl.kultura.odbudowac",
+            "voc.pl.kultura.wojna"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "Skąd wiedzieli, jak wyglądały domy?",
+          "fr": "Comment savaient-ils à quoi ressemblaient les maisons ?",
+          "en": "How did they know what the houses looked like?",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "linh",
+          "text": "Pomogły im [obrazy] pewnego malarza z osiemnastego wieku.",
+          "fr": "Les tableaux d’un peintre du 18e siècle les ont aidés.",
+          "en": "The paintings of an 18th-century painter helped them.",
+          "refs": [
+            "voc.pl.kultura.obraz"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "To musi być [słynny] malarz! Chodźmy je zobaczyć.",
+          "fr": "Ce doit être un peintre célèbre ! Allons les voir.",
+          "en": "He must be a famous painter! Let's go and see them.",
+          "refs": [
+            "voc.pl.kultura.slynny"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.podroz",
+      "title": "Podróż bez pośpiechu",
+      "where": {
+        "fr": "Dans un train vers la Cachoubie",
+        "en": "On a train to Kashubia"
+      },
+      "words": [
+        "voc.pl.podroze.widok",
+        "voc.pl.podroze.dotrzec",
+        "exp.pl.podroze.co-warto-zobaczyc",
+        "voc.pl.podroze.malowniczy",
+        "exp.pl.podroze.bez-pospiechu"
+      ],
+      "lines": [
+        {
+          "who": "halina",
+          "text": "Jaki piękny [widok]! Dokąd właściwie jedziemy?",
+          "fr": "Quelle belle vue ! Où allons-nous, au juste ?",
+          "en": "What a beautiful view! Where exactly are we going?",
+          "refs": [
+            "voc.pl.podroze.widok"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Do mnie, na Kaszuby. Wieczorem [dotrzemy] nad jezioro.",
+          "fr": "Chez moi, en Cachoubie. Ce soir, nous arriverons au lac.",
+          "en": "To my place, in Kashubia. We'll reach the lake this evening.",
+          "refs": [
+            "voc.pl.podroze.dotrzec"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "[Co warto zobaczyć]?",
+          "fr": "Qu’est-ce qui vaut la peine d’être vu ?",
+          "en": "What is worth seeing?",
+          "refs": [
+            "exp.pl.podroze.co-warto-zobaczyc"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Las, wielkie głazy i najbardziej [malowniczy] zachód słońca w Polsce.",
+          "fr": "La forêt, les rochers et le coucher de soleil le plus pittoresque de Pologne.",
+          "en": "The forest, the boulders and the most picturesque sunset in Poland.",
+          "refs": [
+            "voc.pl.podroze.malowniczy"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "halina",
+          "text": "Wspaniale. Lubię podróżować [bez pośpiechu].",
+          "fr": "Merveilleux. J’aime voyager sans me presser.",
+          "en": "Wonderful. I like travelling without rushing.",
+          "refs": [
+            "exp.pl.podroze.bez-pospiechu"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.relacje",
+      "title": "Kłótnia",
+      "where": {
+        "fr": "Dans l’atelier de Bogdan",
+        "en": "In Bogdan's workshop"
+      },
+      "words": [
+        "voc.pl.relacje.klotnia",
+        "voc.pl.relacje.klocic-sie",
+        "voc.pl.relacje.zaklopotany",
+        "exp.pl.relacje.nie-przejmuj-sie",
+        "voc.pl.relacje.wybaczyc"
+      ],
+      "lines": [
+        {
+          "who": "bogdan",
+          "text": "Staszek i ja mieliśmy małą [kłótnię].",
+          "fr": "Staszek et moi, nous avons eu une petite dispute.",
+          "en": "Staszek and I had a little argument.",
+          "refs": [
+            "voc.pl.relacje.klotnia"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "halina",
+          "text": "O co [się pokłóciliście]?",
+          "fr": "Vous vous êtes disputés à propos de quoi ?",
+          "en": "What did you argue about?",
+          "refs": [
+            "voc.pl.relacje.klocic-sie"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "Spóźnił się pięć minut. Czuję się [zakłopotany].",
+          "fr": "Il avait cinq minutes de retard. Je me sens gêné.",
+          "en": "He was five minutes late. I feel embarrassed.",
+          "refs": [
+            "voc.pl.relacje.zaklopotany"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "[Nie przejmuj się]! Przeproś go, a na pewno ci [wybaczy].",
+          "fr": "Ne t’en fais pas ! Excuse-toi, et il te pardonnera sûrement.",
+          "en": "Don't worry about it! Apologise, and he will surely forgive you.",
+          "refs": [
+            "exp.pl.relacje.nie-przejmuj-sie",
+            "voc.pl.relacje.wybaczyc"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "bogdan",
+          "text": "Masz rację. Kupię mu nowy zegarek!",
+          "fr": "Tu as raison. Je vais lui acheter une nouvelle montre !",
+          "en": "You're right. I'll buy him a new watch!",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.srodowisko",
+      "title": "Sprzątanie jeziora",
+      "where": {
+        "fr": "Au bord d’un lac de Cachoubie",
+        "en": "By a Kashubian lake"
+      },
+      "words": [
+        "voc.pl.srodowisko.smieci",
+        "voc.pl.srodowisko.segregowac",
+        "voc.pl.srodowisko.plastik",
+        "voc.pl.srodowisko.marnowac",
+        "voc.pl.srodowisko.chronic"
+      ],
+      "lines": [
+        {
+          "who": "hania",
+          "text": "Kto pomoże mi zebrać [śmieci] nad jeziorem?",
+          "fr": "Qui m’aide à ramasser les déchets au bord du lac ?",
+          "en": "Who will help me collect the rubbish by the lake?",
+          "refs": [
+            "voc.pl.srodowisko.smieci"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Ja! Czy mamy je od razu [segregować]?",
+          "fr": "Moi ! Est-ce qu’on doit les trier tout de suite ?",
+          "en": "Me! Should we sort it straight away?",
+          "refs": [
+            "voc.pl.srodowisko.segregowac"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Tak. [Plastik] osobno, szkło osobno.",
+          "fr": "Oui. Le plastique d’un côté, le verre de l’autre.",
+          "en": "Yes. Plastic separately, glass separately.",
+          "refs": [
+            "voc.pl.srodowisko.plastik"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "To niesamowite, ile rzeczy ludzie [marnują].",
+          "fr": "C’est incroyable, tout ce que les gens gaspillent.",
+          "en": "It's amazing how much people waste.",
+          "refs": [
+            "voc.pl.srodowisko.marnowac"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Dlatego uczę dzieci, jak [chronić] jezioro.",
+          "fr": "C’est pour ça que j’apprends aux enfants à protéger le lac.",
+          "en": "That's why I teach children how to protect the lake.",
+          "refs": [
+            "voc.pl.srodowisko.chronic"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.zdrowie",
+      "title": "Skręcona kostka",
+      "where": {
+        "fr": "Sur un sentier des Karkonosze",
+        "en": "On a trail in the Karkonosze"
+      },
+      "words": [
+        "voc.pl.zdrowie.skrecic",
+        "exp.pl.zdrowie.gdzie-cie-boli",
+        "voc.pl.zdrowie.zlamanie",
+        "exp.pl.zdrowie.umowic-sie-na-wizyte",
+        "voc.pl.zdrowie.dieta"
+      ],
+      "lines": [
+        {
+          "who": "staszek",
+          "text": "Au! Chyba [skręciłem] kostkę.",
+          "fr": "Aïe ! Je crois que je me suis foulé la cheville.",
+          "en": "Ouch! I think I've sprained my ankle.",
+          "refs": [
+            "voc.pl.zdrowie.skrecic"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "[Gdzie cię boli]? Usiądź, zobaczę.",
+          "fr": "Où as-tu mal ? Assieds-toi, je vais regarder.",
+          "en": "Where does it hurt? Sit down, I'll have a look.",
+          "refs": [
+            "exp.pl.zdrowie.gdzie-cie-boli"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "Tutaj. Czy to [złamanie]?",
+          "fr": "Ici. C’est une fracture ?",
+          "en": "Here. Is it a fracture?",
+          "refs": [
+            "voc.pl.zdrowie.zlamanie"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "Raczej nie, ale musisz [umówić się na wizytę] u lekarza.",
+          "fr": "Je ne crois pas, mais tu dois prendre rendez-vous chez le médecin.",
+          "en": "I don't think so, but you must make an appointment with a doctor.",
+          "refs": [
+            "exp.pl.zdrowie.umowic-sie-na-wizyte"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "A ja tak dbałem o [dietę]!",
+          "fr": "Et moi qui faisais si attention à mon alimentation !",
+          "en": "And I was taking such care of my diet!",
+          "refs": [
+            "voc.pl.zdrowie.dieta"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "Dieta nie chroni przed kamieniami na szlaku. Chodź, pomogę ci zejść.",
+          "fr": "Ça ne protège pas des cailloux du sentier. Viens, je t’aide à descendre.",
+          "en": "A diet won't protect you from stones on the trail. Come on, I'll help you down.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.media",
+      "title": "Wywiad",
+      "where": {
+        "fr": "Dans une rue de Varsovie",
+        "en": "On a street in Warsaw"
+      },
+      "words": [
+        "voc.pl.media.dziennikarz",
+        "voc.pl.media.wywiad",
+        "voc.pl.media.na-zywo",
+        "voc.pl.media.artykul",
+        "voc.pl.media.udostepnic"
+      ],
+      "lines": [
+        {
+          "who": "linh",
+          "text": "Nie uwierzysz! [Dziennikarz] chce zrobić ze mną [wywiad].",
+          "fr": "Tu ne vas pas le croire ! Un journaliste veut m’interviewer.",
+          "en": "You won't believe it! A journalist wants to interview me.",
+          "refs": [
+            "voc.pl.media.dziennikarz",
+            "voc.pl.media.wywiad"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "hania",
+          "text": "Gratulacje! To będzie [na żywo]?",
+          "fr": "Félicitations ! Ce sera en direct ?",
+          "en": "Congratulations! Will it be live?",
+          "refs": [
+            "voc.pl.media.na-zywo"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "linh",
+          "text": "Nie, to [artykuł] o starych neonach.",
+          "fr": "Non, c’est un article sur les vieux néons.",
+          "en": "No, it's an article about old neon signs.",
+          "refs": [
+            "voc.pl.media.artykul"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Koniecznie musisz go [udostępnić]!",
+          "fr": "Tu dois absolument le partager !",
+          "en": "You absolutely have to share it!",
+          "refs": [
+            "voc.pl.media.udostepnic"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Dobrze, ale najpierw sprawdzę każde zdanie.",
+          "fr": "D’accord, mais d’abord je vérifierai chaque phrase.",
+          "en": "OK, but first I'll check every sentence.",
+          "refs": []
+        }
+      ]
+    }
+  ]
+}

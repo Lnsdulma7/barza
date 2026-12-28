@@ -1,0 +1,597 @@
+{
+  "version": "0.1.0",
+  "lang": "pl",
+  "note": "Quête de Barza dans le monde polonais. Répliques en polonais standard, tutoiement, sans forme genrée pour l’utilisateur.",
+  "review": {
+    "status": "doute",
+    "note": "Relecture indépendante (non native) faite et corrigée. Validation native souhaitable."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide",
+      "en": "The empty nest"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "Szukam brata. Przepuścisz mnie?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?",
+      "en": "I am looking for my brother. Will you let me through?"
+    },
+    "defiBoss": {
+      "text": "No to pokaż, co umiesz!",
+      "fr": "Alors montre-moi ce que tu sais !",
+      "en": "Then show me what you can do!"
+    },
+    "finale": {
+      "text": "Tu jesteś! Ja też już mówię po polsku.",
+      "fr": "Te voilà ! Moi aussi, je parle polonais maintenant.",
+      "en": "There you are! I speak Polish now too."
+    }
+  },
+  "cities": [
+    {
+      "stage": "krakow",
+      "superBoss": {
+        "id": "smok",
+        "name": "Le Dragon du Wawel",
+        "lines": {
+          "defi": {
+            "text": "Jestem Smok Wawelski. Jestem duży i głodny. Znasz alfabet?",
+            "fr": "Je suis le Dragon du Wawel. Je suis grand et j’ai faim. Tu connais l’alphabet ?",
+            "en": "I am the Wawel Dragon. I am big and hungry. Do you know the alphabet?"
+          },
+          "moqueur": {
+            "text": "Źle! To nie ta litera. Cha, cha!",
+            "fr": "Faux ! Ce n’est pas la bonne lettre. Ha, ha !",
+            "en": "Wrong! That is not the right letter. Ha, ha!"
+          },
+          "touche": {
+            "text": "Oj! Mój brzuch! Chce mi się pić.",
+            "fr": "Aïe ! Mon ventre ! J’ai soif.",
+            "en": "Ouch! My belly! I am thirsty."
+          },
+          "vaincu": {
+            "text": "Brawo! Twój brat jest w Warszawie.",
+            "fr": "Bravo ! Ton frère est à Varsovie.",
+            "en": "Bravo! Your brother is in Warsaw."
+          }
+        },
+        "place": {
+          "fr": "la colline du Wawel",
+          "en": "Wawel Hill"
+        }
+      },
+      "apprendreBoss": {
+        "id": "klobuk",
+        "name": "Le Kłobuk",
+        "lines": {
+          "defi": {
+            "text": "To twoje jajko? Teraz jest moje!",
+            "fr": "C’est ton œuf ? Maintenant, c’est le mien !",
+            "en": "Is this your egg? Now it is mine!"
+          },
+          "moqueur": {
+            "text": "Nie, nie! To nie jest twoje, to jest moje!",
+            "fr": "Non, non ! Ce n’est pas à toi, c’est à moi !",
+            "en": "No, no! It is not yours, it is mine!"
+          },
+          "touche": {
+            "text": "Dobrze! To jest twój makaron.",
+            "fr": "Bien ! Voilà, ces nouilles sont à toi.",
+            "en": "Good! These noodles are yours."
+          },
+          "vaincu": {
+            "text": "Wygrywasz! Oddaję twoje jajko. Mój dom to twój dom.",
+            "fr": "Tu gagnes ! Je te rends ton œuf. Ma maison est ta maison.",
+            "en": "You win! I am giving your egg back. My home is your home."
+          }
+        },
+        "topic": {
+          "fr": "Mazurie · possessifs",
+          "en": "Masuria · possessives"
+        }
+      },
+      "souvenir": {
+        "id": "owca",
+        "title": {
+          "fr": "Un petit mouton de paille",
+          "en": "A little straw sheep"
+        }
+      }
+    },
+    {
+      "stage": "warszawa",
+      "superBoss": {
+        "id": "bazyliszek",
+        "name": "Le Basilic",
+        "lines": {
+          "defi": {
+            "text": "Jestem Bazyliszek. Widzę cię! Masz lustro?",
+            "fr": "Je suis le Basilic. Je te vois ! Tu as un miroir ?",
+            "en": "I am the Basilisk. I see you! Do you have a mirror?"
+          },
+          "moqueur": {
+            "text": "Nie masz racji! Nie masz lustra!",
+            "fr": "Tu as tort ! Tu n’as pas de miroir !",
+            "en": "You are wrong! You have no mirror!"
+          },
+          "touche": {
+            "text": "Nie! Nie patrz na mnie!",
+            "fr": "Non ! Ne me regarde pas !",
+            "en": "No! Don’t look at me!"
+          },
+          "vaincu": {
+            "text": "Widzę lustro i widzę… siebie. Twój brat leci do Poznania.",
+            "fr": "Je vois le miroir et je vois… moi-même. Ton frère vole vers Poznań.",
+            "en": "I see the mirror and I see… myself. Your brother is flying to Poznań."
+          }
+        },
+        "place": {
+          "fr": "les caves de la vieille ville",
+          "en": "the old town cellars"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kaczka",
+        "name": "La Cane d’or",
+        "lines": {
+          "defi": {
+            "text": "Trzeba wydać sto dukatów, ale nie wolno się dzielić!",
+            "fr": "Il faut dépenser cent ducats, mais il est interdit de partager !",
+            "en": "You must spend a hundred ducats, but you must not share!"
+          },
+          "moqueur": {
+            "text": "Tak nie można! Trzeba pomyśleć.",
+            "fr": "Ça, on ne peut pas ! Il faut réfléchir.",
+            "en": "You can’t do that! You need to think."
+          },
+          "touche": {
+            "text": "Kwa! Dobrze, tak można.",
+            "fr": "Coin ! Bien, comme ça, on peut.",
+            "en": "Quack! Good, that is allowed."
+          },
+          "vaincu": {
+            "text": "Wygrywasz! Teraz wiem: trzeba się dzielić.",
+            "fr": "Tu gagnes ! Maintenant je sais : il faut partager.",
+            "en": "You win! Now I know: you have to share."
+          }
+        },
+        "topic": {
+          "fr": "Varsovie · devoir et pouvoir",
+          "en": "Warsaw · must, may, must not"
+        }
+      },
+      "souvenir": {
+        "id": "lusterko",
+        "title": {
+          "fr": "Un miroir de poche",
+          "en": "A pocket mirror"
+        }
+      }
+    },
+    {
+      "stage": "poznan",
+      "superBoss": {
+        "id": "koziolki",
+        "name": "Les Chevreaux",
+        "lines": {
+          "defi": {
+            "text": "Jest dwunasta! To my, dwa koziołki! Ile masz lat?",
+            "fr": "Il est midi ! C’est nous, les deux chevreaux ! Tu as quel âge ?",
+            "en": "It is twelve o’clock! It’s us, the two little goats! How old are you?"
+          },
+          "moqueur": {
+            "text": "Za późno! Jest już pierwsza.",
+            "fr": "Trop tard ! Il est déjà une heure.",
+            "en": "Too late! It is already one o’clock."
+          },
+          "touche": {
+            "text": "Raz, dwa, trzy… bum! Dobrze liczysz.",
+            "fr": "Un, deux, trois… boum ! Tu comptes bien.",
+            "en": "One, two, three… bang! You count well."
+          },
+          "vaincu": {
+            "text": "Dwanaście punktów! Twój brat leci na Kujawy, nad jezioro.",
+            "fr": "Douze points ! Ton frère vole vers la Cujavie, au bord d’un lac.",
+            "en": "Twelve points! Your brother is flying to Kuyavia, to a lake."
+          }
+        },
+        "place": {
+          "fr": "la tour de l’hôtel de ville",
+          "en": "the town hall tower"
+        }
+      },
+      "apprendreBoss": {
+        "id": "krasnoludek",
+        "name": "Le Petit Nain",
+        "lines": {
+          "defi": {
+            "text": "Jestem mniejszy od kota, ale sprytniejszy od lisa!",
+            "fr": "Je suis plus petit qu’un chat, mais plus malin qu’un renard !",
+            "en": "I am smaller than a cat, but cleverer than a fox!"
+          },
+          "moqueur": {
+            "text": "Nie! Moja czapka jest większa niż twoja odpowiedź.",
+            "fr": "Non ! Mon bonnet est plus grand que ta réponse.",
+            "en": "No! My hat is bigger than your answer."
+          },
+          "touche": {
+            "text": "Oho! Coraz lepiej.",
+            "fr": "Oho ! De mieux en mieux.",
+            "en": "Oho! Better and better."
+          },
+          "vaincu": {
+            "text": "Wygrywasz! To najlepszy wynik we Wrocławiu.",
+            "fr": "Tu gagnes ! C’est le meilleur résultat de Wrocław.",
+            "en": "You win! That is the best score in Wrocław."
+          }
+        },
+        "topic": {
+          "fr": "Wrocław · comparatifs",
+          "en": "Wrocław · comparatives"
+        }
+      },
+      "souvenir": {
+        "id": "dzwonek",
+        "title": {
+          "fr": "Une clochette de chevreau",
+          "en": "A little goat bell"
+        }
+      }
+    },
+    {
+      "stage": "kujawy",
+      "superBoss": {
+        "id": "poludnica",
+        "name": "La Dame de midi",
+        "lines": {
+          "defi": {
+            "text": "Jestem Południca. Co robisz na moim polu w południe? Mam dla ciebie zagadkę.",
+            "fr": "Je suis la Dame de midi. Que fais-tu dans mon champ à midi ? J’ai une énigme pour toi.",
+            "en": "I am Lady Midday. What are you doing in my field at noon? I have a riddle for you."
+          },
+          "moqueur": {
+            "text": "Nie! Za dużo słońca, za mało myślenia.",
+            "fr": "Non ! Trop de soleil, pas assez de réflexion.",
+            "en": "No! Too much sun, not enough thinking."
+          },
+          "touche": {
+            "text": "Hm. Tę zagadkę znało niewiele osób.",
+            "fr": "Hm. Peu de gens connaissaient cette énigme.",
+            "en": "Hm. Few people knew that riddle."
+          },
+          "vaincu": {
+            "text": "Brawo! Twój brat był tu wczoraj. Poleciał na północ, na Kaszuby.",
+            "fr": "Bravo ! Ton frère était ici hier. Il s’est envolé vers le nord, vers la Cachoubie.",
+            "en": "Bravo! Your brother was here yesterday. He flew north, to Kashubia."
+          }
+        },
+        "place": {
+          "fr": "les champs de blé",
+          "en": "the wheat fields"
+        }
+      },
+      "apprendreBoss": {
+        "id": "goplana",
+        "name": "Goplana",
+        "lines": {
+          "defi": {
+            "text": "Podoba mi się twoja łódka. Oddasz mi ją?",
+            "fr": "Ta barque me plaît. Tu me la laisses ?",
+            "en": "I like your boat. Will you give it to me?"
+          },
+          "moqueur": {
+            "text": "Ta odpowiedź mi się nie podoba!",
+            "fr": "Cette réponse ne me plaît pas !",
+            "en": "I don’t like that answer!"
+          },
+          "touche": {
+            "text": "O, to mi się podoba!",
+            "fr": "Oh, ça, ça me plaît !",
+            "en": "Oh, I like that!"
+          },
+          "vaincu": {
+            "text": "Wygrywasz! Daję ci lilię wodną z mojego jeziora.",
+            "fr": "Tu gagnes ! Je te donne un nénuphar de mon lac.",
+            "en": "You win! I am giving you a water lily from my lake."
+          }
+        },
+        "topic": {
+          "fr": "Lac Gopło · datif et goûts",
+          "en": "Lake Gopło · dative and likes"
+        }
+      },
+      "souvenir": {
+        "id": "klos",
+        "title": {
+          "fr": "Un épi de blé",
+          "en": "An ear of wheat"
+        }
+      }
+    },
+    {
+      "stage": "kaszuby",
+      "superBoss": {
+        "id": "stolem",
+        "name": "Le Géant Stolem",
+        "lines": {
+          "defi": {
+            "text": "Jestem Stolem. Rzucam kamieniami. Ten zaraz wrzucę do jeziora! Co zrobisz?",
+            "fr": "Je suis Stolem. Je lance des pierres. Celle-ci, je vais la jeter dans le lac ! Que vas-tu faire ?",
+            "en": "I am Stolem. I throw stones. I am about to throw this one into the lake! What will you do?"
+          },
+          "moqueur": {
+            "text": "Plusk! Twoja odpowiedź wpadła do wody.",
+            "fr": "Plouf ! Ta réponse est tombée à l’eau.",
+            "en": "Splash! Your answer fell into the water."
+          },
+          "touche": {
+            "text": "Uf! Ten kamień jest ciężki.",
+            "fr": "Pfff ! Cette pierre est lourde.",
+            "en": "Phew! This stone is heavy."
+          },
+          "vaincu": {
+            "text": "Odłożę kamień i odpocznę. Twój brat poleciał w góry, w Karkonosze.",
+            "fr": "Je vais poser la pierre et me reposer. Ton frère s’est envolé vers les montagnes, dans les Karkonosze.",
+            "en": "I will put the stone down and rest. Your brother flew to the mountains, to the Karkonosze."
+          }
+        },
+        "place": {
+          "fr": "le bord du lac",
+          "en": "the lake shore"
+        }
+      },
+      "apprendreBoss": {
+        "id": "flisak",
+        "name": "Le Flotteur de bois",
+        "lines": {
+          "defi": {
+            "text": "Jestem flisakiem i płynę z żabami. A ty kim jesteś?",
+            "fr": "Je suis flotteur de bois et je navigue avec des grenouilles. Et toi, qui es-tu ?",
+            "en": "I am a raftsman and I travel with frogs. And who are you?"
+          },
+          "moqueur": {
+            "text": "Kum, kum! Żaby śmieją się z tej odpowiedzi.",
+            "fr": "Coâ, coâ ! Les grenouilles rient de cette réponse.",
+            "en": "Ribbit! The frogs are laughing at that answer."
+          },
+          "touche": {
+            "text": "Ładnie! Zagram ci na skrzypcach.",
+            "fr": "Joli ! Je vais te jouer du violon.",
+            "en": "Nice! I will play the violin for you."
+          },
+          "vaincu": {
+            "text": "Wygrywasz! Popłyniesz ze mną tratwą?",
+            "fr": "Tu gagnes ! Tu viens avec moi en radeau ?",
+            "en": "You win! Will you come with me on my raft?"
+          }
+        },
+        "topic": {
+          "fr": "Toruń · instrumental",
+          "en": "Toruń · instrumental"
+        }
+      },
+      "souvenir": {
+        "id": "kamyk",
+        "title": {
+          "fr": "Un caillou de géant",
+          "en": "A giant’s pebble"
+        }
+      }
+    },
+    {
+      "stage": "karkonosze",
+      "superBoss": {
+        "id": "liczyrzepa",
+        "name": "L’Esprit des montagnes",
+        "lines": {
+          "defi": {
+            "text": "Jestem Duchem Gór! Liczę rzepy: pięć rzep, sześć rzep… Policzysz ze mną?",
+            "fr": "Je suis l’Esprit des montagnes ! Je compte les navets : cinq navets, six navets… Tu comptes avec moi ?",
+            "en": "I am the Mountain Spirit! I am counting turnips: five turnips, six turnips… Will you count with me?"
+          },
+          "moqueur": {
+            "text": "Źle! Teraz muszę liczyć od początku!",
+            "fr": "Faux ! Maintenant, je dois recompter depuis le début !",
+            "en": "Wrong! Now I have to count from the beginning!"
+          },
+          "touche": {
+            "text": "Grrr! Skąd znasz tę liczbę?",
+            "fr": "Grrr ! D’où connais-tu ce nombre ?",
+            "en": "Grrr! How do you know that number?"
+          },
+          "vaincu": {
+            "text": "Zgadza się! Twój brat zszedł z gór i poleciał do Zabrza.",
+            "fr": "C’est juste ! Ton frère est descendu des montagnes et s’est envolé vers Zabrze.",
+            "en": "That is right! Your brother came down from the mountains and flew to Zabrze."
+          }
+        },
+        "place": {
+          "fr": "le sommet de la Śnieżka",
+          "en": "the top of Śnieżka"
+        }
+      },
+      "apprendreBoss": {
+        "id": "planetnik",
+        "name": "Le Płanetnik",
+        "lines": {
+          "defi": {
+            "text": "Siedzę na chmurze, nad górami. A ty stoisz pod chmurą!",
+            "fr": "Je suis assis sur un nuage, au-dessus des montagnes. Et toi, tu es sous le nuage !",
+            "en": "I am sitting on a cloud, above the mountains. And you are standing under the cloud!"
+          },
+          "moqueur": {
+            "text": "Nie! Nad, nie pod! Uwaga, pada deszcz.",
+            "fr": "Non ! Au-dessus, pas en dessous ! Attention, il pleut.",
+            "en": "No! Above, not under! Careful, it is raining."
+          },
+          "touche": {
+            "text": "No, no! Między chmurami widać słońce.",
+            "fr": "Tiens, tiens ! On voit le soleil entre les nuages.",
+            "en": "Well, well! You can see the sun between the clouds."
+          },
+          "vaincu": {
+            "text": "Wygrywasz! Zabieram burzę za góry.",
+            "fr": "Tu gagnes ! J’emmène l’orage derrière les montagnes.",
+            "en": "You win! I am taking the storm behind the mountains."
+          }
+        },
+        "topic": {
+          "fr": "Podhale · prépositions de lieu",
+          "en": "Podhale · prepositions of place"
+        }
+      },
+      "souvenir": {
+        "id": "rzepa",
+        "title": {
+          "fr": "Un petit navet",
+          "en": "A little turnip"
+        }
+      }
+    },
+    {
+      "stage": "zabrze",
+      "superBoss": {
+        "id": "skarbnik",
+        "name": "Le Gardien de la mine",
+        "lines": {
+          "defi": {
+            "text": "Stój! Jestem duchem, który pilnuje kopalni. Odpowiedz, a pokażę ci drogę.",
+            "fr": "Halte ! Je suis l’esprit qui veille sur la mine. Réponds, et je te montrerai le chemin.",
+            "en": "Stop! I am the spirit who watches over the mine. Answer, and I will show you the way."
+          },
+          "moqueur": {
+            "text": "Uważaj! Gdybym był skałą, już bym spadł.",
+            "fr": "Attention ! Si j’étais un rocher, je serais déjà tombé.",
+            "en": "Watch out! If I were a rock, I would have fallen by now."
+          },
+          "touche": {
+            "text": "Dobrze. Słuchasz uważnie.",
+            "fr": "Bien. Tu écoutes attentivement.",
+            "en": "Good. You listen carefully."
+          },
+          "vaincu": {
+            "text": "Idź za światłem. Twój brat jest wysoko, na Księżycu!",
+            "fr": "Suis la lumière. Ton frère est tout là-haut, sur la Lune !",
+            "en": "Follow the light. Your brother is high up, on the Moon!"
+          }
+        },
+        "place": {
+          "fr": "la mine Guido",
+          "en": "the Guido mine"
+        }
+      },
+      "apprendreBoss": {
+        "id": "bebok",
+        "name": "Le Bebok",
+        "lines": {
+          "defi": {
+            "text": "Chowam się w piwnicy i się śmieję. Boisz się?",
+            "fr": "Je me cache dans la cave et je ris. Tu as peur ?",
+            "en": "I am hiding in the cellar and laughing. Are you scared?"
+          },
+          "moqueur": {
+            "text": "Hi, hi! Mylisz się!",
+            "fr": "Hi, hi ! Tu te trompes !",
+            "en": "Hee, hee! You are wrong!"
+          },
+          "touche": {
+            "text": "Ojej! Teraz ja się boję.",
+            "fr": "Oh là là ! Maintenant, c’est moi qui ai peur.",
+            "en": "Oh dear! Now I am the one who is scared."
+          },
+          "vaincu": {
+            "text": "Wygrywasz! Już się nie chowam. Pobawimy się?",
+            "fr": "Tu gagnes ! Je ne me cache plus. On joue ensemble ?",
+            "en": "You win! I am not hiding any more. Shall we play?"
+          }
+        },
+        "topic": {
+          "fr": "Silésie · verbes avec się",
+          "en": "Silesia · verbs with się"
+        }
+      },
+      "souvenir": {
+        "id": "lampka",
+        "title": {
+          "fr": "Une petite lampe de mineur",
+          "en": "A little miner’s lamp"
+        }
+      }
+    },
+    {
+      "stage": "ksiezyc",
+      "superBoss": {
+        "id": "twardowski",
+        "name": "Pan Twardowski",
+        "lines": {
+          "defi": {
+            "text": "Witaj na Księżycu! Jestem Twardowski, czarodziej z Krakowa. To ostatnia próba.",
+            "fr": "Bienvenue sur la Lune ! Je suis Twardowski, magicien de Cracovie. C’est la dernière épreuve.",
+            "en": "Welcome to the Moon! I am Twardowski, a wizard from Kraków. This is the final test."
+          },
+          "moqueur": {
+            "text": "Słyszysz to, pajączku? Jeszcze raz, proszę!",
+            "fr": "Tu entends ça, ma petite araignée ? Encore une fois, s’il te plaît !",
+            "en": "Do you hear that, little spider? Once more, please!"
+          },
+          "touche": {
+            "text": "Na wszystkie gwiazdy! Świetnie powiedziane.",
+            "fr": "Par toutes les étoiles ! Très bien dit.",
+            "en": "By all the stars! Very well said."
+          },
+          "vaincu": {
+            "text": "Próba zakończona! Twój brat czeka za tamtym kraterem.",
+            "fr": "L’épreuve est terminée ! Ton frère t’attend derrière ce cratère, là-bas.",
+            "en": "The test is over! Your brother is waiting behind that crater over there."
+          }
+        },
+        "place": {
+          "fr": "la Lune",
+          "en": "the Moon"
+        }
+      },
+      "apprendreBoss": {
+        "id": "licho",
+        "name": "Le Licho",
+        "lines": {
+          "defi": {
+            "text": "Mówią, że licho nie śpi. Chcesz, żeby spało?",
+            "fr": "On dit que le malheur ne dort pas. Tu veux qu’il dorme ?",
+            "en": "They say that bad luck never sleeps. Do you want it to sleep?"
+          },
+          "moqueur": {
+            "text": "Widzę, że się mylisz. Widzę wszystko!",
+            "fr": "Je vois que tu te trompes. Je vois tout !",
+            "en": "I see that you are wrong. I see everything!"
+          },
+          "touche": {
+            "text": "Au! Nie wiem, jak to robisz.",
+            "fr": "Aïe ! Je ne sais pas comment tu fais.",
+            "en": "Ow! I don’t know how you do it."
+          },
+          "vaincu": {
+            "text": "Wygrywasz! Zamykam oko, żeby w końcu zasnąć.",
+            "fr": "Tu gagnes ! Je ferme l’œil pour m’endormir enfin.",
+            "en": "You win! I am closing my eye to fall asleep at last."
+          }
+        },
+        "topic": {
+          "fr": "Partout · że et żeby",
+          "en": "Everywhere · że and żeby"
+        }
+      },
+      "souvenir": {
+        "id": "gwiazda",
+        "title": {
+          "fr": "Une étoile de papier découpé",
+          "en": "A cut-paper star"
+        }
+      }
+    }
+  ]
+}
