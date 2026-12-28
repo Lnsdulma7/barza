@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.290.0 — 2026-12-28 — Aperçu du tableau de bord parent
+
+- Visible seulement avec Plus activé en aperçu (Profil → Suivi parent) : exemples, bravo, objectif à deux, bilans, ajout d'un enfant (Famille). Rien n'est lu dans la base, rien n'est envoyé.
+
 ## 0.289.1 — 2026-12-28 — « maîtrisés » au lieu de « solides »
 
 - Onglets Réviser et Apprendre : « maîtrisés » remplace « solides » (7 langues).

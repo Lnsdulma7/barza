@@ -266,6 +266,8 @@
     {#key route.sub}{#await import('./ui/boutique/ObjetFiche.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(9))} />{/await}{/key}
   {:else if route.sub === 'vestiaire'}
     {#await import('./ui/boutique/Vestiaire.svelte') then m}<m.default  />{/await}
+  {:else if route.sub === 'suivi' || route.sub.startsWith('suivi/')}
+    {#await import('./ui/suivi/Suivi.svelte') then m}<m.default page={route.sub.slice(6)} />{/await}
   {:else if route.sub === 'compte' || route.sub.startsWith('compte/')}
     {#key route.sub}{#await import('./ui/compte/Compte.svelte') then m}<m.default page={route.sub.slice(7) || 'compte'} nav={navCompte} />{/await}{/key}
   {:else if route.sub === 'reglages'}

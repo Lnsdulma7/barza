@@ -1,0 +1,17 @@
+/* Styles communs aux écrans de l'aperçu parent. */
+.suivi { display: flex; flex-direction: column; gap: 14px; }
+.suivi .apercu { margin: 0; padding: 8px 12px; border-radius: 10px; background: var(--surface-2); color: var(--text-2); font-size: 13px; }
+.suivi h2 { margin: 0; font-size: 22px; }
+.suivi h2.titre { margin-top: 10px; font-size: 17px; }
+.suivi .hero { display: flex; align-items: center; justify-content: space-between; gap: 8px; }
+.suivi .bloc { display: flex; flex-direction: column; gap: 10px; padding: 14px; }
+.suivi .liste { padding: 0 14px; }
+.suivi .ligne {
+  display: flex; justify-content: space-between; align-items: center; gap: 12px; width: 100%; min-height: 58px; padding: 8px 0;
+  background: none; border: 0; color: var(--text); font: inherit; text-align: left; text-decoration: none; cursor: pointer;
+}
+.suivi .ligne + .ligne { border-top: 1px solid var(--line); }
+.suivi .ligne > span { display: flex; flex-direction: column; }
+.suivi .ligne small { font-size: 12px; color: var(--text-2); }
+.suivi .centre { text-align: center; }
+.suivi .note { margin: 0; font-size: 13px; color: var(--text-2); }
