@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.288.25 — 2026-12-28 — Passe de niveaux CECR sur tous les mots
+
+- 700 mots des 7 langues déplacés vers un niveau CECR plus juste (mots courants classés trop haut, mots rares classés trop bas), après relecture par des agents indépendants (non natifs). Les mots publiés et les niveaux qui passeraient sous 600 mots uniques sont laissés tels quels. Aucun identifiant ne change.
+
 ## 0.288.24 — 2026-12-28 — Relecture alternée des packs (échantillon de 200 mots par langue)
 
 - Nouvelle méthode de relecture (niveau, formes, sens, exemple), sur 200 mots tirés au hasard dans chacune des 7 langues : 3 à 7 % d'écarts, surtout des niveaux CECR trop hauts.
