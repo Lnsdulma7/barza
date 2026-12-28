@@ -9,7 +9,7 @@ import { loadCatalog, unflatten } from '../src/i18n/catalogs'
 import { setUiLang, type LangCode } from '../src/engine/langs'
 import { catalogs } from '../src/i18n'
 
-const LANGS: LangCode[] = ['es', 'de', 'it', 'ru', 'ro']
+const LANGS: LangCode[] = ['es', 'de', 'it', 'ru', 'ro', 'pl']
 const texts = (m: Message) => (typeof m === 'string' ? [m] : Object.values(m))
 const frKeys = new Set(keysOf(fr))
 

@@ -11,6 +11,7 @@ import { encouragement as fr } from '../src/i18n/fr/accueilScene'
 import { encouragement as italien } from '../src/i18n/it/encouragement'
 import { encouragement as ro } from '../src/i18n/ro/encouragement'
 import { encouragement as ru } from '../src/i18n/ru/encouragement'
+import { encouragement as pl } from '../src/i18n/pl/encouragement'
 import { derouler, imageA, positionA, type Segments } from '../src/ui/encourager/deroule'
 import { drapeauScene } from '../src/ui/encourager/drapeau'
 import { elastiqueScene } from '../src/ui/encourager/elastique'
@@ -66,7 +67,7 @@ describe('encouragement aux trois quarts', () => {
 
 describe('scène : roulé-boulé, bulle, départ en courant', () => {
   const segments = paquet.segments as unknown as Segments
-  const textes = { ro, en, fr, es, de, it: italien, ru }
+  const textes = { ro, en, fr, es, de, it: italien, ru, pl }
   const d = derouler(segments, fr.bulle)
   const DEMI_ECRAN = 3.3
 

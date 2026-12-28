@@ -69,8 +69,8 @@ export function normalizePlacementTest(raw: unknown): PlacementTest {
  * dans la langue (ni en anglais), la phrase d'aide disparaît plutôt que de rester en français.
  */
 export function inUiLang(test: PlacementTest, uiLang: string): PlacementTest {
+  if (uiLang === 'fr') return test
   const isGloss = (GLOSS_UI as readonly string[]).includes(uiLang)
-  if (uiLang !== 'en' && !isGloss) return test
   const cap = uiLang.charAt(0).toUpperCase() + uiLang.slice(1)
   const rec = (q: PlacementQuestion) => q as unknown as Record<string, string | string[] | undefined>
   return {
