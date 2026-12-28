@@ -113,6 +113,28 @@ export function retentionCounts(log: Pick<ReviewLogEntry, 'reviewedAt' | 'rating
   return { reviewed: rel.length, recalled: rel.filter((l) => l.rating !== Rating.Again).length }
 }
 
+/** Pause minimale (jours) pour qu'un rappel compte comme « mémorisation durable ». */
+export const LONG_PAUSE_DAYS = 21
+
+/**
+ * Rappels après une longue pause : révisions d'une carte déjà apprise, faites au moins 21 jours après sa révision précédente.
+ * C'est le vrai test de la mémoire (un mot revu hier est facile). `start` borne la période de la révision, pas de la précédente.
+ */
+export function longPauseCounts(log: Pick<ReviewLogEntry, 'cardId' | 'reviewedAt' | 'rating' | 'stateBefore'>[], start?: Date): { reviewed: number; recalled: number } {
+  const last = new Map<string, Date>()
+  let reviewed = 0
+  let recalled = 0
+  for (const l of [...log].sort((a, b) => a.reviewedAt.getTime() - b.reviewedAt.getTime())) {
+    const prev = last.get(l.cardId)
+    last.set(l.cardId, l.reviewedAt)
+    if (!prev || l.stateBefore !== State.Review || !inPeriod(l.reviewedAt, start)) continue
+    if ((l.reviewedAt.getTime() - prev.getTime()) / 86_400_000 < LONG_PAUSE_DAYS) continue
+    reviewed++
+    if (l.rating !== Rating.Again) recalled++
+  }
+  return { reviewed, recalled }
+}
+
 export interface AttemptLike {
   itemId: string
   exercise: string

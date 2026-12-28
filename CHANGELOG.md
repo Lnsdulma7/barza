@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.292.0 — 2026-12-28 — Rappel actif en révision, rétention après 3 semaines
+
+- Réviser : pour les mots, on écrit la réponse avant de la voir. La note est suggérée (juste = Bien, accents manquants = Difficile, faux ou « Je ne sais pas » = À revoir), jamais Facile d'office ; « Changer la note » reste possible. Les phrases gardent le retournement d'un toucher.
+- Réglages : « Écrire la réponse avant de la voir » (activé par défaut) ; désactivé = ancien fonctionnement.
+- Progression : nouvelle ligne « retenus après 3 semaines ou plus sans révision » (le vrai test de la mémoire).
+- Aucune migration : réglage facultatif, journal des révisions inchangé. Le temps de réponse enregistré inclut désormais la saisie.
+
 ## 0.291.0 — 2026-12-28 — Polonais : socle et vocabulaire A1-C2 (langue encore cachée)
 
 - Le polonais (`pl`) devient un code de langue : monnaie (zloty), guillemets „ ”, lettres spéciales, voix pl-PL, drapeau, phrases de Barza, nom dans les 7 catalogues.
