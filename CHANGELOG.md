@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.298.0 — 2026-12-28 — Grammaire polonaise A1-B2 (cours masqué)
+
+- Cours de polonais : 55 leçons de grammaire (16 en A1, 14 en A2, 13 en B1, 12 en B2) et 330 exercices, en français et en anglais, rangés en 5 thèmes. Relecture indépendante (non native). Le cours reste « Bientôt » dans le choix des langues.
+- Toutes les langues : l'indice entre parenthèses à la fin d'un exercice n'est plus lu à voix haute.
+
 ## 0.297.0 — 2026-12-28 — Cours de français en polonais, corrections des cours d'origine
 
 - Tout le cours de français est traduit en polonais (environ 3 900 textes) : tous les cours existent maintenant en polonais. Seuls quelques énoncés du test de niveau restent en anglais, comme dans les autres langues.

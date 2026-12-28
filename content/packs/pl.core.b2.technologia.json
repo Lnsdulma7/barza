@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.technologia",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Science et technologie",
       "en": "Science and technology"
     },
     "level": "B2",
     "tags": [
-      "theme:technologia"
+      "theme:technologia",
+      "gram:passif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1433,6 +1439,234 @@
           "fr": "L'appareil correspond à l'état de la technique.",
           "en": "The device reflects the state of the art."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.strona-bierna",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "fr": "Le passif : jest zamknięty, został zbudowany",
+      "en": "The passive: jest zamknięty, został zbudowany",
+      "title": {
+        "fr": "Le passif : jest zamknięty, został zbudowany",
+        "en": "The passive: jest zamknięty, został zbudowany"
+      },
+      "teaser": "jest zamknięty · został zbudowany",
+      "body": {
+        "fr": "- **L'état, le résultat** : *być* + participe d'un verbe perfectif : *Sklep jest zamknięty*.\n- **L'événement** : *zostać* + participe d'un verbe perfectif : *Dom został zbudowany*.\n- **L'action en cours** : *być* + participe d'un verbe imperfectif : *Dom jest budowany* (on est en train de le construire).\n- Le verbe et le participe s'accordent tous les deux avec le sujet.\n- « Par » se dit *przez* + accusatif : *przez miasto*.\n\n| sujet | passé | futur |\n|---|---|---|\n| *dom* | *został zbudowany* | *zostanie zbudowany* |\n| *szkoła* | *została zbudowana* | *zostanie zbudowana* |\n| *muzeum* | *zostało zbudowane* | *zostanie zbudowane* |\n| *domy* | *zostały zbudowane* | *zostaną zbudowane* |\n| *goście* | *zostali zaproszeni* | *zostaną zaproszeni* |",
+        "en": "- **The state, the result**: *być* + participle of a perfective verb: *Sklep jest zamknięty*.\n- **The event**: *zostać* + participle of a perfective verb: *Dom został zbudowany*.\n- **The action in progress**: *być* + participle of an imperfective verb: *Dom jest budowany* (it's being built).\n- Both the verb and the participle agree with the subject.\n- “By” is *przez* + accusative: *przez miasto*.\n\n| subject | past | future |\n|---|---|---|\n| *dom* | *został zbudowany* | *zostanie zbudowany* |\n| *szkoła* | *została zbudowana* | *zostanie zbudowana* |\n| *muzeum* | *zostało zbudowane* | *zostanie zbudowane* |\n| *domy* | *zostały zbudowane* | *zostaną zbudowane* |\n| *goście* | *zostali zaproszeni* | *zostaną zaproszeni* |"
+      },
+      "idea": {
+        "fr": "En français, *le magasin est fermé* peut décrire un état ou un événement. Le polonais choisit : *jest zamknięty* pour l'état, *został zamknięty* pour ce qui est arrivé.",
+        "en": "In English, *the store was closed* can mean a state (it wasn't open) or an event (someone closed it). Polish chooses: *był zamknięty* for the state, *został zamknięty* for the event."
+      },
+      "examples": [
+        {
+          "text": "Sklep jest dziś zamknięty.",
+          "fr": "Le magasin est fermé aujourd'hui.",
+          "en": "The store is closed today."
+        },
+        {
+          "text": "Ten most został zbudowany sto lat temu.",
+          "fr": "Ce pont a été construit il y a cent ans.",
+          "en": "This bridge was built a hundred years ago."
+        },
+        {
+          "text": "Nowa szkoła jest budowana przez miasto.",
+          "fr": "La nouvelle école est en train d'être construite par la ville.",
+          "en": "The new school is being built by the city."
+        },
+        {
+          "text": "Umowa zostanie podpisana jutro.",
+          "fr": "Le contrat sera signé demain.",
+          "en": "The contract will be signed tomorrow."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Zostać* ne va qu'avec un verbe perfectif : *został zbudowany*, jamais *został budowany*. Pour une action en cours, garde *być* : *był budowany*.",
+        "en": "*Zostać* only goes with a perfective verb: *został zbudowany*, never *został budowany*. For an action in progress, keep *być*: *był budowany*."
+      },
+      "exercises": [
+        "ex.pl.strona-bierna-01",
+        "ex.pl.strona-bierna-02",
+        "ex.pl.strona-bierna-03",
+        "ex.pl.strona-bierna-04",
+        "ex.pl.strona-bierna-05",
+        "ex.pl.strona-bierna-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.strona-bierna-01",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au passif avec la bonne forme.",
+        "en": "Complete the passive sentence with the right form."
+      },
+      "prompt": "Ten dom {{został}} zbudowany dwa lata temu. (zostać)",
+      "fr": "Cette maison a été construite il y a deux ans.",
+      "en": "This house was built two years ago.",
+      "accept": {
+        "1": [
+          "został"
+        ]
+      },
+      "explain": {
+        "fr": "*Dom* est masculin : *został*.",
+        "en": "*Dom* is masculine: *został*."
+      },
+      "see": [
+        "gram.pl.strona-bierna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.strona-bierna-02",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au passif avec la bonne forme.",
+        "en": "Complete the passive sentence with the right form."
+      },
+      "prompt": "Ta książka została {{napisana}} w Krakowie. (napisać)",
+      "fr": "Ce livre a été écrit à Cracovie.",
+      "en": "This book was written in Kraków.",
+      "accept": {
+        "1": [
+          "napisana"
+        ]
+      },
+      "explain": {
+        "fr": "Le participe s'accorde avec *książka*, au féminin : *napisana*.",
+        "en": "The participle agrees with *książka*, which is feminine: *napisana*."
+      },
+      "see": [
+        "gram.pl.strona-bierna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.strona-bierna-03",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au passif avec la bonne forme.",
+        "en": "Complete the passive sentence with the right form."
+      },
+      "prompt": "Muzeum {{zostało}} otwarte w maju. (zostać)",
+      "fr": "Le musée a été ouvert en mai.",
+      "en": "The museum was opened in May.",
+      "accept": {
+        "1": [
+          "zostało"
+        ]
+      },
+      "explain": {
+        "fr": "*Muzeum* est neutre : *zostało*.",
+        "en": "*Muzeum* is neuter: *zostało*."
+      },
+      "see": [
+        "gram.pl.strona-bierna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.strona-bierna-04",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au passif avec la bonne forme.",
+        "en": "Complete the passive sentence with the right form."
+      },
+      "prompt": "Te zdjęcia zostały {{zrobione}} przez Anię. (zrobić)",
+      "fr": "Ces photos ont été prises par Ania.",
+      "en": "These photos were taken by Ania.",
+      "accept": {
+        "1": [
+          "zrobione"
+        ]
+      },
+      "explain": {
+        "fr": "*Zdjęcia* est un pluriel de choses : *zrobione*.",
+        "en": "*Zdjęcia* is a plural of things: *zrobione*."
+      },
+      "see": [
+        "gram.pl.strona-bierna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.strona-bierna-05",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au passif avec la bonne forme.",
+        "en": "Complete the passive sentence with the right form."
+      },
+      "prompt": "Wszyscy pracownicy {{zostali}} zaproszeni na spotkanie. (zostać)",
+      "fr": "Tous les employés ont été invités à la réunion.",
+      "en": "All the employees were invited to the meeting.",
+      "accept": {
+        "1": [
+          "zostali"
+        ]
+      },
+      "explain": {
+        "fr": "*Pracownicy* est un pluriel masculin personnel : *zostali*.",
+        "en": "*Pracownicy* is a masculine personal plural: *zostali*."
+      },
+      "see": [
+        "gram.pl.strona-bierna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.strona-bierna-06",
+      "level": "B2",
+      "tags": [
+        "gram:passif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au passif avec la bonne forme.",
+        "en": "Complete the passive sentence with the right form."
+      },
+      "prompt": "Wyniki {{zostaną}} ogłoszone w przyszły piątek. (zostać)",
+      "fr": "Les résultats seront annoncés vendredi prochain.",
+      "en": "The results will be announced next Friday.",
+      "accept": {
+        "1": [
+          "zostaną"
+        ]
+      },
+      "explain": {
+        "fr": "Au futur pluriel, *zostać* donne *zostaną*.",
+        "en": "In the future plural, *zostać* gives *zostaną*."
+      },
+      "see": [
+        "gram.pl.strona-bierna"
       ]
     }
   ]

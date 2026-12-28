@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.ekonomia",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Économie et finance",
       "en": "Economy and finance"
     },
     "level": "B2",
     "tags": [
-      "theme:ekonomia"
+      "theme:ekonomia",
+      "gram:im-tym"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -971,6 +977,234 @@
           "fr": "Il aime dépenser sans compter.",
           "en": "He likes splashing out money left and right."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.im-tym",
+      "level": "B2",
+      "tags": [
+        "gram:im-tym"
+      ],
+      "fr": "Plus…, plus… : im więcej, tym lepiej",
+      "en": "The more, the better: im więcej, tym lepiej",
+      "title": {
+        "fr": "Plus…, plus… : im więcej, tym lepiej",
+        "en": "The more, the better: im więcej, tym lepiej"
+      },
+      "teaser": "im więcej, tym lepiej",
+      "body": {
+        "fr": "- Le modèle : **im** + comparatif, **tym** + comparatif.\n- Il y a toujours une virgule devant *tym*.\n- Le comparatif vient juste après *im* et *tym*, puis le reste : *Im więcej czytasz, tym więcej rozumiesz.*\n- Avec un verbe, prends l'adverbe : *lepiej*, *szybciej*. Avec un nom, prends l'adjectif : *lepszy*, *szybszy*.\n- On peut enlever le verbe : *Im szybciej, tym lepiej.*\n\n| mot de départ | comparatif | sens |\n|---|---|---|\n| *dużo* | *więcej* | plus (quantité) |\n| *mało* | *mniej* | moins |\n| *bardzo* | *bardziej* | plus (intensité) |\n| *dobrze* | *lepiej* | mieux |\n| *źle* | *gorzej* | plus mal |",
+        "en": "- The pattern: **im** + comparative, **tym** + comparative.\n- There is always a comma before *tym*.\n- The comparative comes right after *im* and *tym*, then the rest: *Im więcej czytasz, tym więcej rozumiesz.*\n- With a verb, use the adverb: *lepiej*, *szybciej*. With a noun, use the adjective: *lepszy*, *szybszy*.\n- You can drop the verb: *Im szybciej, tym lepiej.*\n\n| base word | comparative | meaning |\n|---|---|---|\n| *dużo* | *więcej* | more (quantity) |\n| *mało* | *mniej* | less |\n| *bardzo* | *bardziej* | more (intensity) |\n| *dobrze* | *lepiej* | better |\n| *źle* | *gorzej* | worse |"
+      },
+      "idea": {
+        "fr": "En français, on répète le même mot : *plus tu lis, plus tu comprends*. En polonais, chaque partie a son petit mot : *im* ouvre la première, *tym* ouvre la seconde.",
+        "en": "In English, you repeat *the*: *the more, the better*. In Polish, each half has its own little word: *im* opens the first, *tym* opens the second."
+      },
+      "examples": [
+        {
+          "text": "Im szybciej, tym lepiej.",
+          "fr": "Plus vite ce sera, mieux ce sera.",
+          "en": "The sooner, the better."
+        },
+        {
+          "text": "Im więcej czytasz, tym więcej rozumiesz.",
+          "fr": "Plus tu lis, plus tu comprends.",
+          "en": "The more you read, the more you understand."
+        },
+        {
+          "text": "Im dłużej czekam, tym bardziej się denerwuję.",
+          "fr": "Plus j'attends, plus je m'énerve.",
+          "en": "The longer I wait, the more annoyed I get."
+        },
+        {
+          "text": "Im droższy hotel, tym lepsza obsługa.",
+          "fr": "Plus l'hôtel est cher, meilleur est le service.",
+          "en": "The more expensive the hotel, the better the service."
+        }
+      ],
+      "pitfall": {
+        "fr": "« Plus » a deux traductions. *Więcej* compte une quantité (*więcej pracuję*). *Bardziej* mesure une intensité (*bardziej lubię*). On dit donc *tym bardziej lubię*, pas *tym więcej lubię*.",
+        "en": "“More” has two translations. *Więcej* counts a quantity (*więcej pracuję*). *Bardziej* measures intensity (*bardziej lubię*). So you say *tym bardziej lubię*, not *tym więcej lubię*."
+      },
+      "exercises": [
+        "ex.pl.im-tym-01",
+        "ex.pl.im-tym-02",
+        "ex.pl.im-tym-03",
+        "ex.pl.im-tym-04",
+        "ex.pl.im-tym-05",
+        "ex.pl.im-tym-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.im-tym-01",
+      "level": "B2",
+      "tags": [
+        "gram:im-tym"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec im, tym ou un comparatif.",
+        "en": "Complete with im, tym, or a comparative."
+      },
+      "prompt": "Im więcej, {{tym}} lepiej.",
+      "fr": "Plus il y en a, mieux c'est.",
+      "en": "The more, the better.",
+      "accept": {
+        "1": [
+          "tym"
+        ]
+      },
+      "explain": {
+        "fr": "La seconde partie commence par *tym*.",
+        "en": "The second half starts with *tym*."
+      },
+      "see": [
+        "gram.pl.im-tym"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.im-tym-02",
+      "level": "B2",
+      "tags": [
+        "gram:im-tym"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec im, tym ou un comparatif.",
+        "en": "Complete with im, tym, or a comparative."
+      },
+      "prompt": "Pamiętaj: {{im}} wcześniej, tym lepiej.",
+      "fr": "Souviens-toi : le plus tôt sera le mieux.",
+      "en": "Remember: the earlier, the better.",
+      "accept": {
+        "1": [
+          "im"
+        ]
+      },
+      "explain": {
+        "fr": "La première partie commence par *im*.",
+        "en": "The first half starts with *im*."
+      },
+      "see": [
+        "gram.pl.im-tym"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.im-tym-03",
+      "level": "B2",
+      "tags": [
+        "gram:im-tym"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec im, tym ou un comparatif.",
+        "en": "Complete with im, tym, or a comparative."
+      },
+      "prompt": "Im więcej ćwiczysz, tym {{lepiej}} mówisz po polsku. (dobrze)",
+      "fr": "Plus tu t'entraînes, mieux tu parles polonais.",
+      "en": "The more you practice, the better you speak Polish.",
+      "accept": {
+        "1": [
+          "lepiej"
+        ]
+      },
+      "explain": {
+        "fr": "Le comparatif de *dobrze* est *lepiej*.",
+        "en": "The comparative of *dobrze* is *lepiej*."
+      },
+      "see": [
+        "gram.pl.im-tym"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.im-tym-04",
+      "level": "B2",
+      "tags": [
+        "gram:im-tym"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec im, tym ou un comparatif.",
+        "en": "Complete with im, tym, or a comparative."
+      },
+      "prompt": "Im {{mniej}} śpię, tym gorzej pracuję. (mało)",
+      "fr": "Moins je dors, moins bien je travaille.",
+      "en": "The less I sleep, the worse I work.",
+      "accept": {
+        "1": [
+          "mniej"
+        ]
+      },
+      "explain": {
+        "fr": "Le comparatif de *mało* est *mniej*.",
+        "en": "The comparative of *mało* is *mniej*."
+      },
+      "see": [
+        "gram.pl.im-tym"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.im-tym-05",
+      "level": "B2",
+      "tags": [
+        "gram:im-tym"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec im, tym ou un comparatif.",
+        "en": "Complete with im, tym, or a comparative."
+      },
+      "prompt": "Im dłużej mieszkam w Krakowie, tym {{bardziej}} lubię to miasto. (bardzo)",
+      "fr": "Plus longtemps je vis à Cracovie, plus j'aime cette ville.",
+      "en": "The longer I live in Kraków, the more I like this city.",
+      "accept": {
+        "1": [
+          "bardziej"
+        ]
+      },
+      "explain": {
+        "fr": "*Lubić* parle d'intensité : *bardziej*.",
+        "en": "*Lubić* is about intensity: *bardziej*."
+      },
+      "see": [
+        "gram.pl.im-tym"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.im-tym-06",
+      "level": "B2",
+      "tags": [
+        "gram:im-tym"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec im, tym ou un comparatif.",
+        "en": "Complete with im, tym, or a comparative."
+      },
+      "prompt": "Im {{starszy}} jest samochód, tym więcej kosztują naprawy. (stary)",
+      "fr": "Plus la voiture est vieille, plus les réparations coûtent cher.",
+      "en": "The older the car is, the more repairs cost.",
+      "accept": {
+        "1": [
+          "starszy"
+        ]
+      },
+      "explain": {
+        "fr": "On décrit un nom, donc il faut l'adjectif : *stary* → *starszy*.",
+        "en": "This describes a noun, so you need the adjective: *stary* → *starszy*."
+      },
+      "see": [
+        "gram.pl.im-tym"
       ]
     }
   ]

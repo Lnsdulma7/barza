@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.studia",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Études et école",
       "en": "Studies and school"
     },
     "level": "A2",
     "tags": [
-      "theme:studia"
+      "theme:studia",
+      "gram:pluriel"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1613,6 +1619,234 @@
           "fr": "Silence, s'il vous plaît, nous avons un contrôle.",
           "en": "Silence please, we have a test."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.liczba-mnoga",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "fr": "Le pluriel : nowe domy, nowe książki",
+      "en": "The plural: nowe domy, nowe książki",
+      "title": {
+        "fr": "Le pluriel : nowe domy, nowe książki",
+        "en": "The plural: nowe domy, nowe książki"
+      },
+      "teaser": "domy · książki · okna · nowe",
+      "body": {
+        "fr": "- Masculin et féminin : la fin est le plus souvent **-y** : *dom* → *domy*, *szkoła* → *szkoły*. Après *k* et *g*, c'est **-i** : *książka* → *książki*.\n- Après certaines consonnes comme *c*, *cz*, *sz*, *rz*, *l*, *j*, c'est le plus souvent **-e** : *klucz* → *klucze*, *ulica* → *ulice*.\n- Neutre : la fin est le plus souvent **-a** : *okno* → *okna*, *zdjęcie* → *zdjęcia*.\n- L'adjectif finit par **-e** pour les choses, les animaux et les femmes : *nowe domy*, *małe koty*, *młode kobiety*.\n- À retenir : *dziecko* → *dzieci* (enfants), *człowiek* → *ludzie* (gens).\n\n| un | plusieurs |\n|---|---|\n| *nowy zeszyt* | *nowe zeszyty* |\n| *nowa książka* | *nowe książki* |\n| *nowe krzesło* | *nowe krzesła* |\n| *mój klucz* | *moje klucze* |",
+        "en": "- Masculine and feminine: the ending is most often **-y**: *dom* → *domy*, *szkoła* → *szkoły*. After *k* and *g*, it is **-i**: *książka* → *książki*.\n- After some consonants like *c*, *cz*, *sz*, *rz*, *l*, *j*, it is most often **-e**: *klucz* → *klucze*, *ulica* → *ulice*.\n- Neuter: the ending is most often **-a**: *okno* → *okna*, *zdjęcie* → *zdjęcia*.\n- The adjective ends in **-e** for things, animals and women: *nowe domy*, *małe koty*, *młode kobiety*.\n- Remember: *dziecko* → *dzieci* (children), *człowiek* → *ludzie* (people).\n\n| one | several |\n|---|---|\n| *nowy zeszyt* | *nowe zeszyty* |\n| *nowa książka* | *nowe książki* |\n| *nowe krzesło* | *nowe krzesła* |\n| *mój klucz* | *moje klucze* |"
+      },
+      "idea": {
+        "fr": "En français, on ajoute presque toujours un *s*. En polonais, la fin du nom change selon le mot : *dom* → *domy*, *okno* → *okna*. Mais bonne nouvelle : pour les choses, l'adjectif a une seule fin, **-e**.",
+        "en": "In English, you almost always add *-s*, and the adjective never changes. In Polish, the noun ending depends on the word: *dom* → *domy*, *okno* → *okna*. The adjective changes too, but for things it has just one ending, **-e**."
+      },
+      "examples": [
+        {
+          "text": "Te filmy są ciekawe.",
+          "fr": "Ces films sont intéressants.",
+          "en": "These movies are interesting."
+        },
+        {
+          "text": "Moje siostry mieszkają w Krakowie.",
+          "fr": "Mes sœurs habitent à Cracovie.",
+          "en": "My sisters live in Kraków."
+        },
+        {
+          "text": "Kupuję nowe zeszyty.",
+          "fr": "J'achète de nouveaux cahiers.",
+          "en": "I'm buying new notebooks."
+        },
+        {
+          "text": "Stare miasta są piękne.",
+          "fr": "Les vieilles villes sont belles.",
+          "en": "Old cities are beautiful."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour un groupe avec au moins un homme, les formes sont différentes : *nowi studenci* (les nouveaux étudiants), pas *nowe studenty*. Tu les verras plus tard.",
+        "en": "For a group with at least one man, the forms are different: *nowi studenci* (new students), not *nowe studenty*. You will learn them later."
+      },
+      "exercises": [
+        "ex.pl.liczba-mnoga-01",
+        "ex.pl.liczba-mnoga-02",
+        "ex.pl.liczba-mnoga-03",
+        "ex.pl.liczba-mnoga-04",
+        "ex.pl.liczba-mnoga-05",
+        "ex.pl.liczba-mnoga-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczba-mnoga-01",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au pluriel.",
+        "en": "Put the word in parentheses in the plural."
+      },
+      "prompt": "To są nowe {{domy}}. (dom)",
+      "fr": "Ce sont de nouvelles maisons.",
+      "en": "These are new houses.",
+      "accept": {
+        "1": [
+          "domy"
+        ]
+      },
+      "explain": {
+        "fr": "*Dom* prend *-y* : *domy*.",
+        "en": "*Dom* takes *-y*: *domy*."
+      },
+      "see": [
+        "gram.pl.liczba-mnoga"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczba-mnoga-02",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au pluriel.",
+        "en": "Put the word in parentheses in the plural."
+      },
+      "prompt": "Te {{książki}} są trudne. (książka)",
+      "fr": "Ces livres sont difficiles.",
+      "en": "These books are difficult.",
+      "accept": {
+        "1": [
+          "książki"
+        ]
+      },
+      "explain": {
+        "fr": "Après *k*, la fin est *-i* : *książki*.",
+        "en": "After *k*, the ending is *-i*: *książki*."
+      },
+      "see": [
+        "gram.pl.liczba-mnoga"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczba-mnoga-03",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au pluriel.",
+        "en": "Put the word in parentheses in the plural."
+      },
+      "prompt": "W klasie są trzy {{okna}}. (okno)",
+      "fr": "Il y a trois fenêtres dans la classe.",
+      "en": "There are three windows in the classroom.",
+      "accept": {
+        "1": [
+          "okna"
+        ]
+      },
+      "explain": {
+        "fr": "*Okno* est neutre : la fin devient *-a*.",
+        "en": "*Okno* is neuter: the end becomes *-a*."
+      },
+      "see": [
+        "gram.pl.liczba-mnoga"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczba-mnoga-04",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au pluriel.",
+        "en": "Put the word in parentheses in the plural."
+      },
+      "prompt": "Gdzie są moje {{klucze}}? (klucz)",
+      "fr": "Où sont mes clés ?",
+      "en": "Where are my keys?",
+      "accept": {
+        "1": [
+          "klucze"
+        ]
+      },
+      "explain": {
+        "fr": "Après *cz*, la fin est ici *-e* : *klucze*.",
+        "en": "After *cz*, the ending here is *-e*: *klucze*."
+      },
+      "see": [
+        "gram.pl.liczba-mnoga"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczba-mnoga-05",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au pluriel.",
+        "en": "Put the word in parentheses in the plural."
+      },
+      "prompt": "Lubię {{małe}} sklepy. (mały)",
+      "fr": "J'aime les petits magasins.",
+      "en": "I like small stores.",
+      "accept": {
+        "1": [
+          "małe"
+        ]
+      },
+      "explain": {
+        "fr": "Pour des choses au pluriel, l'adjectif finit par *-e*.",
+        "en": "For things in the plural, the adjective ends in *-e*."
+      },
+      "see": [
+        "gram.pl.liczba-mnoga"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.liczba-mnoga-06",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au pluriel.",
+        "en": "Put the word in parentheses in the plural."
+      },
+      "prompt": "W parku bawią się {{dzieci}}. (dziecko)",
+      "fr": "Des enfants jouent dans le parc.",
+      "en": "Children are playing in the park.",
+      "accept": {
+        "1": [
+          "dzieci"
+        ]
+      },
+      "explain": {
+        "fr": "Forme à retenir : *dziecko* devient *dzieci*.",
+        "en": "A form to remember: *dziecko* becomes *dzieci*."
+      },
+      "see": [
+        "gram.pl.liczba-mnoga"
       ]
     }
   ]

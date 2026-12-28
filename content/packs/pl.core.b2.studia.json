@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.studia",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Enseignement supérieur et études",
       "en": "Higher education and studies"
     },
     "level": "B2",
     "tags": [
-      "theme:studia"
+      "theme:studia",
+      "gram:gerondif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1204,6 +1210,234 @@
           "fr": "J'essaie d'être à jour dans le cours.",
           "en": "I try to keep up with the material."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.imieslow-przyslowkowy",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "fr": "En lisant, ayant lu : czytając, przeczytawszy",
+      "en": "While reading, having read: czytając, przeczytawszy",
+      "title": {
+        "fr": "En lisant, ayant lu : czytając, przeczytawszy",
+        "en": "While reading, having read: czytając, przeczytawszy"
+      },
+      "teaser": "czytając · idąc · przeczytawszy",
+      "body": {
+        "fr": "- **En même temps** : prends la forme *oni* du présent et ajoute *-c* : *czytają* → *czytając*, *idą* → *idąc*. Le verbe est imperfectif.\n- **Avant l'autre action** : prends un verbe perfectif au passé et remplace *-ł* par *-wszy* : *przeczytał* → *przeczytawszy*. Après une consonne, c'est *-łszy* : *wyszedł* → *wyszedłszy*.\n- La forme en *-wszy* appartient surtout à l'écrit. À l'oral, on dit plutôt *kiedy przeczytałem* ou *po przeczytaniu*.\n- Une virgule sépare ce groupe du reste de la phrase.\n- *Nie* s'écrit à part : *nie czytając*.\n\n| | forme | sens |\n|---|---|---|\n| *robić* | *robiąc* | en faisant |\n| *być* | *będąc* | en étant |\n| *zrobić* | *zrobiwszy* | ayant fait |",
+        "en": "- **At the same time**: take the *oni* form of the present and add *-c*: *czytają* → *czytając*, *idą* → *idąc*. The verb is imperfective.\n- **Before the other action**: take a perfective verb in the past and replace *-ł* with *-wszy*: *przeczytał* → *przeczytawszy*. After a consonant, it's *-łszy*: *wyszedł* → *wyszedłszy*.\n- The *-wszy* form belongs mostly to writing. In speech, people prefer *kiedy przeczytałem* or *po przeczytaniu*.\n- A comma separates this group from the rest of the sentence.\n- *Nie* is written separately: *nie czytając*.\n\n| | form | meaning |\n|---|---|---|\n| *robić* | *robiąc* | while doing |\n| *być* | *będąc* | while being |\n| *zrobić* | *zrobiwszy* | having done |"
+      },
+      "idea": {
+        "fr": "En français, *en lisant* montre deux actions faites en même temps par la même personne. En polonais, c'est un seul mot qui ne change jamais : *czytając*. Pour *ayant lu*, il y a une autre forme : *przeczytawszy*.",
+        "en": "In English, *while reading* shows two actions done at the same time by the same person. In Polish, it's one word that never changes: *czytając*. For *having read*, there is another form: *przeczytawszy*."
+      },
+      "examples": [
+        {
+          "text": "Czekając na autobus, czytam książkę.",
+          "fr": "En attendant le bus, je lis un livre.",
+          "en": "While waiting for the bus, I read a book."
+        },
+        {
+          "text": "Idąc do pracy, słucham muzyki.",
+          "fr": "En allant au travail, j'écoute de la musique.",
+          "en": "While walking to work, I listen to music."
+        },
+        {
+          "text": "Marek wyszedł, nie mówiąc ani słowa.",
+          "fr": "Marek est sorti sans dire un mot.",
+          "en": "Marek left without saying a word."
+        },
+        {
+          "text": "Przeczytawszy list, Ania zadzwoniła do brata.",
+          "fr": "Ayant lu la lettre, Ania a téléphoné à son frère.",
+          "en": "Having read the letter, Ania called her brother."
+        }
+      ],
+      "pitfall": {
+        "fr": "Les deux actions doivent avoir le même sujet. *Wracając do domu, spotkałem Anię* est correct : c'est moi qui rentre et qui rencontre. Mais si le sujet change, utilise *kiedy* : *Kiedy wracałem do domu, padał deszcz*.",
+        "en": "Both actions must have the same subject. *Wracając do domu, spotkałem Anię* is correct: I'm the one going home and meeting her. But if the subject changes, use *kiedy*: *Kiedy wracałem do domu, padał deszcz*."
+      },
+      "exercises": [
+        "ex.pl.imieslow-przyslowkowy-01",
+        "ex.pl.imieslow-przyslowkowy-02",
+        "ex.pl.imieslow-przyslowkowy-03",
+        "ex.pl.imieslow-przyslowkowy-04",
+        "ex.pl.imieslow-przyslowkowy-05",
+        "ex.pl.imieslow-przyslowkowy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przyslowkowy-01",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -ąc ou en -wszy.",
+        "en": "Put the verb in the -ąc or -wszy form."
+      },
+      "prompt": "Ania gotuje obiad, {{słuchając}} muzyki. (słuchać)",
+      "fr": "Ania prépare le déjeuner en écoutant de la musique.",
+      "en": "Ania is making lunch while listening to music.",
+      "accept": {
+        "1": [
+          "słuchając"
+        ]
+      },
+      "explain": {
+        "fr": "Deux actions en même temps : *słuchają* + *-c*.",
+        "en": "Two actions at the same time: *słuchają* + *-c*."
+      },
+      "see": [
+        "gram.pl.imieslow-przyslowkowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przyslowkowy-02",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -ąc ou en -wszy.",
+        "en": "Put the verb in the -ąc or -wszy form."
+      },
+      "prompt": "Marek siedział w kuchni, {{czytając}} gazetę. (czytać)",
+      "fr": "Marek était assis dans la cuisine et lisait le journal.",
+      "en": "Marek was sitting in the kitchen, reading the newspaper.",
+      "accept": {
+        "1": [
+          "czytając"
+        ]
+      },
+      "explain": {
+        "fr": "La forme ne change pas, même au passé : *czytając*.",
+        "en": "The form doesn't change, even in the past: *czytając*."
+      },
+      "see": [
+        "gram.pl.imieslow-przyslowkowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przyslowkowy-03",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -ąc ou en -wszy.",
+        "en": "Put the verb in the -ąc or -wszy form."
+      },
+      "prompt": "Uczę się słówek, {{jadąc}} do pracy. (jechać)",
+      "fr": "J'apprends du vocabulaire en allant au travail.",
+      "en": "I learn vocabulary while riding to work.",
+      "accept": {
+        "1": [
+          "jadąc"
+        ]
+      },
+      "explain": {
+        "fr": "On part de *jadą*, pas de l'infinitif : *jadąc*.",
+        "en": "Start from *jadą*, not from the infinitive: *jadąc*."
+      },
+      "see": [
+        "gram.pl.imieslow-przyslowkowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przyslowkowy-04",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -ąc ou en -wszy.",
+        "en": "Put the verb in the -ąc or -wszy form."
+      },
+      "prompt": "Ania wyszła z pokoju, nie {{zamykając}} drzwi. (zamykać)",
+      "fr": "Ania est sortie de la pièce sans fermer la porte.",
+      "en": "Ania left the room without closing the door.",
+      "accept": {
+        "1": [
+          "zamykając"
+        ]
+      },
+      "explain": {
+        "fr": "« Sans faire » se dit *nie* + la forme en *-ąc*.",
+        "en": "“Without doing” is *nie* + the *-ąc* form."
+      },
+      "see": [
+        "gram.pl.imieslow-przyslowkowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przyslowkowy-05",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -ąc ou en -wszy.",
+        "en": "Put the verb in the -ąc or -wszy form."
+      },
+      "prompt": "Nie {{znając}} adresu, nie mogliśmy znaleźć domu. (znać)",
+      "fr": "Ne connaissant pas l'adresse, nous ne pouvions pas trouver la maison.",
+      "en": "Not knowing the address, we couldn't find the house.",
+      "accept": {
+        "1": [
+          "znając"
+        ]
+      },
+      "explain": {
+        "fr": "*Znają* + *-c* : *znając*. La forme peut aussi donner la cause.",
+        "en": "*Znają* + *-c*: *znając*. The form can also give the reason."
+      },
+      "see": [
+        "gram.pl.imieslow-przyslowkowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.imieslow-przyslowkowy-06",
+      "level": "B2",
+      "tags": [
+        "gram:gerondif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la forme en -ąc ou en -wszy.",
+        "en": "Put the verb in the -ąc or -wszy form."
+      },
+      "prompt": "Ania, {{napisawszy}} list, poszła na pocztę. (napisać)",
+      "fr": "Ayant écrit la lettre, Ania est allée à la poste.",
+      "en": "Having written the letter, Ania went to the post office.",
+      "accept": {
+        "1": [
+          "napisawszy"
+        ]
+      },
+      "explain": {
+        "fr": "L'action est finie avant l'autre et le verbe est perfectif : *napisał* → *napisawszy*.",
+        "en": "The action is finished before the other one and the verb is perfective: *napisał* → *napisawszy*."
+      },
+      "see": [
+        "gram.pl.imieslow-przyslowkowy"
       ]
     }
   ]

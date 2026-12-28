@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.mieszkanie",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Logement",
       "en": "Housing"
     },
     "level": "A2",
     "tags": [
-      "theme:mieszkanie"
+      "theme:mieszkanie",
+      "gram:possessif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1581,6 +1587,237 @@
           "fr": "Désolé pour le bruit, nous faisons une fête.",
           "en": "Sorry for the noise, we are having a party."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.swoj",
+      "level": "A2",
+      "tags": [
+        "gram:possessif"
+      ],
+      "fr": "Son propre : swój, swoja, swoje",
+      "en": "One's own: swój, swoja, swoje",
+      "title": {
+        "fr": "Son propre : swój, swoja, swoje",
+        "en": "One's own: swój, swoja, swoje"
+      },
+      "teaser": "swój pokój · swoją pracę · swoje mieszkanie",
+      "body": {
+        "fr": "- **Swój** veut dire que la chose est à la personne qui fait l'action, donc au sujet : *Marek myje swój samochód.*\n- Il marche avec toutes les personnes : *Mam swój klucz*, *Masz swój klucz*, *Ania ma swój klucz*.\n- Il s'accorde avec la chose, comme *mój* et *twój*.\n- Si la chose est à quelqu'un d'autre, on dit *jego* (à lui) ou *jej* (à elle).\n- *Swój* n'accompagne pas le sujet lui-même : *Jej brat mieszka w Gdańsku* (son frère habite à Gdańsk).\n\n| nom | exemple (« il aime son… ») |\n|---|---|\n| chose, masculin | *Lubi swój pokój.* |\n| homme ou animal, masculin | *Lubi swojego brata.* |\n| féminin | *Lubi swoją pracę.* |\n| neutre | *Lubi swoje mieszkanie.* |",
+        "en": "- **Swój** means that the thing belongs to the person doing the action, the subject: *Marek myje swój samochód.*\n- It works with every person: *Mam swój klucz* (my own), *Masz swój klucz* (your own), *Ania ma swój klucz* (her own).\n- It agrees with the thing, like *mój* and *twój*.\n- If the thing belongs to someone else, say *jego* (his) or *jej* (her).\n- Don't use *swój* with the subject itself: *Jej brat mieszka w Gdańsku* (her brother lives in Gdańsk).\n\n| noun | example (“he likes his…”) |\n|---|---|\n| thing, masculine | *Lubi swój pokój.* |\n| man or animal, masculine | *Lubi swojego brata.* |\n| feminine | *Lubi swoją pracę.* |\n| neuter | *Lubi swoje mieszkanie.* |"
+      },
+      "idea": {
+        "fr": "En français, *Marek lave sa voiture* n'est pas clair : la sienne, ou celle d'un autre ? Le polonais a un mot exprès pour « la sienne » : *swój*.",
+        "en": "In English, *Marek is washing his car* is not clear: his own car, or another man's? Polish has a special word for “his own”: *swój*."
+      },
+      "examples": [
+        {
+          "text": "Marek sprząta swój pokój.",
+          "fr": "Marek range sa chambre.",
+          "en": "Marek is cleaning his room."
+        },
+        {
+          "text": "Ania kocha swoją rodzinę.",
+          "fr": "Ania aime sa famille.",
+          "en": "Ania loves her family."
+        },
+        {
+          "text": "Mam swoje biurko.",
+          "fr": "J'ai mon propre bureau.",
+          "en": "I have my own desk."
+        },
+        {
+          "text": "Marek odwiedza swojego dziadka.",
+          "fr": "Marek rend visite à son grand-père.",
+          "en": "Marek is visiting his grandfather."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Marek ma jego telefon* veut dire que le téléphone est à un autre homme. Si c'est le sien, dis *Marek ma swój telefon*.",
+        "en": "*Marek ma jego telefon* means the phone belongs to another man. If it is his own, say *Marek ma swój telefon*."
+      },
+      "exercises": [
+        "ex.pl.swoj-01",
+        "ex.pl.swoj-02",
+        "ex.pl.swoj-03",
+        "ex.pl.swoj-04",
+        "ex.pl.swoj-05",
+        "ex.pl.swoj-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.swoj-01",
+      "level": "A2",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *swój*, ou avec *jego* ou *jej*.",
+        "en": "Complete with the right form of *swój*, or with *jego* or *jej*."
+      },
+      "prompt": "Marek myje {{swój}} samochód.",
+      "fr": "Marek lave sa propre voiture.",
+      "en": "Marek is washing his own car.",
+      "accept": {
+        "1": [
+          "swój"
+        ]
+      },
+      "explain": {
+        "fr": "La voiture est à Marek, le sujet. *Samochód* est masculin : *swój*.",
+        "en": "The car belongs to Marek, the subject. *Samochód* is masculine: *swój*."
+      },
+      "see": [
+        "gram.pl.swoj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.swoj-02",
+      "level": "A2",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *swój*, ou avec *jego* ou *jej*.",
+        "en": "Complete with the right form of *swój*, or with *jego* or *jej*."
+      },
+      "prompt": "Ania lubi {{swoją}} pracę. (swój)",
+      "fr": "Ania aime son travail.",
+      "en": "Ania likes her job.",
+      "accept": {
+        "1": [
+          "swoją",
+          "swą"
+        ]
+      },
+      "explain": {
+        "fr": "*Praca* est féminin : après *lubi*, on dit *swoją pracę*.",
+        "en": "*Praca* is feminine: after *lubi*, you say *swoją pracę*."
+      },
+      "see": [
+        "gram.pl.swoj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.swoj-03",
+      "level": "A2",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *swój*, ou avec *jego* ou *jej*.",
+        "en": "Complete with the right form of *swój*, or with *jego* or *jej*."
+      },
+      "prompt": "Bardzo lubię {{swoje}} mieszkanie. (swój)",
+      "fr": "J'aime beaucoup mon appartement.",
+      "en": "I like my apartment a lot.",
+      "accept": {
+        "1": [
+          "swoje",
+          "swe"
+        ]
+      },
+      "explain": {
+        "fr": "*Swój* marche aussi avec « je ». *Mieszkanie* est neutre : *swoje*.",
+        "en": "*Swój* also works with “I”. *Mieszkanie* is neuter: *swoje*."
+      },
+      "see": [
+        "gram.pl.swoj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.swoj-04",
+      "level": "A2",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *swój*, ou avec *jego* ou *jej*.",
+        "en": "Complete with the right form of *swój*, or with *jego* or *jej*."
+      },
+      "prompt": "Czy masz {{swój}} bilet? (swój)",
+      "fr": "Tu as ton billet ?",
+      "en": "Do you have your ticket?",
+      "accept": {
+        "1": [
+          "swój"
+        ]
+      },
+      "explain": {
+        "fr": "*Bilet* est une chose au masculin : *swój*.",
+        "en": "*Bilet* is a masculine thing: *swój*."
+      },
+      "see": [
+        "gram.pl.swoj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.swoj-05",
+      "level": "A2",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *swój*, ou avec *jego* ou *jej*.",
+        "en": "Complete with the right form of *swój*, or with *jego* or *jej*."
+      },
+      "prompt": "Marek często odwiedza {{swojego}} brata. (swój)",
+      "fr": "Marek rend souvent visite à son frère.",
+      "en": "Marek often visits his brother.",
+      "accept": {
+        "1": [
+          "swojego",
+          "swego"
+        ]
+      },
+      "explain": {
+        "fr": "*Brat* est un homme : après *odwiedza*, on dit *swojego brata*.",
+        "en": "*Brat* is a man: after *odwiedza*, you say *swojego brata*."
+      },
+      "see": [
+        "gram.pl.swoj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.swoj-06",
+      "level": "A2",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *swój*, ou avec *jego* ou *jej*.",
+        "en": "Complete with the right form of *swój*, or with *jego* or *jej*."
+      },
+      "prompt": "To jest Ania, a to jest {{jej}} brat.",
+      "fr": "Voici Ania, et voici son frère.",
+      "en": "This is Ania, and this is her brother.",
+      "accept": {
+        "1": [
+          "jej"
+        ]
+      },
+      "explain": {
+        "fr": "Ici, le frère est lui-même présenté : pas de *swój*. On dit *jej* (à elle).",
+        "en": "Here the brother is the one being introduced: no *swój*. You say *jej* (her)."
+      },
+      "see": [
+        "gram.pl.swoj"
       ]
     }
   ]
