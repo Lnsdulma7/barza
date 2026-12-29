@@ -47,6 +47,10 @@ export const CADRAGE_IT: Record<string, Cadrage> = {
 export const CADRAGE_RU: Record<string, Cadrage> = {
   kot: { s: 0.88, cx: 39, cy: 42 }, morskoy: { s: 0.84, cx: 41, cy: 39 }, yaga: { s: 0.84, cx: 40, cy: 35 }, snegurka: { s: 0.88, cx: 42, cy: 41 }, jar: { s: 0.82, cx: 40, cy: 38 }, khoziaika: { s: 0.88, cx: 41, cy: 41 }, byk: { s: 0.72, cx: 36, cy: 40 }, kochtchei: { s: 0.88, cx: 41, cy: 38 }, leshi: { s: 0.84, cx: 40, cy: 40 }, domovoi: { s: 0.86, cx: 40, cy: 44 }, kikimora: { s: 0.86, cx: 43, cy: 41 }, morozko: { s: 0.84, cx: 42, cy: 38 }, kolobok: { s: 0.82, cx: 40, cy: 47 }, liagouchka: { s: 0.86, cx: 41, cy: 41 }, emelia: { s: 0.82, cx: 40, cy: 42 }, shurale: { s: 0.86, cx: 38, cy: 40 },
 }
+/** Cadrage d'effigie des boss polonais (planche des trophées polonais, 2026-12-29). */
+export const CADRAGE_PL: Record<string, Cadrage> = {
+  smok: { s: 0.8, cx: 41, cy: 44 }, bazyliszek: { s: 0.82, cx: 40, cy: 44 }, koziolki: { s: 0.84, cx: 40, cy: 48 }, poludnica: { s: 0.84, cx: 41, cy: 46 }, stolem: { s: 0.76, cx: 40, cy: 38 }, liczyrzepa: { s: 0.82, cx: 40, cy: 42 }, skarbnik: { s: 0.84, cx: 40, cy: 43 }, twardowski: { s: 0.84, cx: 41, cy: 44 }, klobuk: { s: 0.8, cx: 40, cy: 45 }, kaczka: { s: 0.84, cx: 41, cy: 44 }, krasnoludek: { s: 0.84, cx: 41, cy: 42 }, goplana: { s: 0.82, cx: 41, cy: 43 }, flisak: { s: 0.86, cx: 42, cy: 46 }, planetnik: { s: 0.82, cx: 41, cy: 39 }, bebok: { s: 0.82, cx: 40, cy: 46 }, licho: { s: 0.82, cx: 41, cy: 43 },
+}
 /** Position et taille du dessin d'une effigie dans la médaille (disque centré en 50, 66). */
 export function placement(c: Cadrage | undefined, ew = 66): { x: number; y: number; w: number; h: number } {
   if (!c) return { x: 17, y: 34, w: ew, h: (ew * 90) / 80 }
@@ -133,7 +137,7 @@ export function medaille(def: TropheeDef, p: Palier, w = 86): string {
   s += ring(k)
   s += `<polygon points="${P(INN)}" fill="url(#trg-${k})"/>`
   s += circ(50, 66, 39.6, 20, -Math.PI / 2 + Math.PI / 20).map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r=".9" fill="${MET[k][0]}" opacity=".55"/>`).join('')
-  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id] ?? CADRAGE_IT[def.id] ?? CADRAGE_RU[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
+  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id] ?? CADRAGE_IT[def.id] ?? CADRAGE_RU[def.id] ?? CADRAGE_PL[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
   s += `<g clip-path="url(#trci)"><image href="${img}" x="${pl.x.toFixed(2)}" y="${pl.y.toFixed(2)}" width="${pl.w.toFixed(2)}" height="${pl.h.toFixed(2)}" filter="${f}"/>${ic ? `<image href="${ic}" x="${17 + ew * 0.58}" y="${34 + eh * 0.5}" width="${ew * 0.38}" height="${ew * 0.38}" filter="${f}"/>` : ''}</g>`
   for (let i = 0; i < p; i++) { const x = 50 + (i - (p - 1) / 2) * 9; s += loz(x, 96, 3.6, MET[k][0]) + loz(x, 96, 2.6, MET[k][2]) }
   if (p === 3) s += `<g clip-path="url(#trco)" style="mix-blend-mode:screen"><rect class="tr-sheen" x="-40" y="-20" width="34" height="160" fill="url(#trsheen)" transform="rotate(18 50 60)"/></g>`

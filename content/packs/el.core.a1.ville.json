@@ -1,0 +1,1975 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "el",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "el.core.a1.ville",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Ville et transports",
+      "en": "Town and transport"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:ville"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : vocabulaire grec A1 (grec moderne standard, dimotiki)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (relecteurs sans contexte de production, non natifs) : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.poli",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η πόλη",
+      "fr": "la ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η Αθήνα είναι μεγάλη πόλη.",
+          "fr": "Athènes est une grande ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.chorio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το χωριό",
+      "fr": "le village",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η γιαγιά μένει στο χωριό.",
+          "fr": "Grand-mère habite au village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.dromos",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ο δρόμος",
+      "fr": "la rue, la route",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο δρόμος είναι μακρύς.",
+          "fr": "La rue est longue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.odos",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η οδός",
+      "fr": "la rue (adresse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η οδός Ερμού είναι κεντρική.",
+          "fr": "La rue Ermou est centrale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.plateia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η πλατεία",
+      "fr": "la place",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Συναντιόμαστε στην πλατεία.",
+          "fr": "Nous nous retrouvons sur la place."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.kentro",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το κέντρο",
+      "fr": "le centre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Μένω στο κέντρο.",
+          "fr": "J'habite au centre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.geitonia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η γειτονιά",
+      "fr": "le quartier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η γειτονιά μου είναι ήσυχη.",
+          "fr": "Mon quartier est calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.gonia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η γωνία",
+      "fr": "le coin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Στρίψε στη γωνία.",
+          "fr": "Tourne au coin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.parko",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το πάρκο",
+      "fr": "le parc",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Περπατάω στο πάρκο.",
+          "fr": "Je me promène au parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.scholeio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το σχολείο",
+      "fr": "l'école",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το σχολείο ξεκινά στις οχτώ.",
+          "fr": "L'école commence à huit heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.panepistimio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το πανεπιστήμιο",
+      "fr": "l'université",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Σπουδάζω στο πανεπιστήμιο.",
+          "fr": "J'étudie à l'université."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.nosokomeio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το νοσοκομείο",
+      "fr": "l'hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το νοσοκομείο είναι κοντά.",
+          "fr": "L'hôpital est proche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.farmakeio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το φαρμακείο",
+      "fr": "la pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το φαρμακείο είναι ανοιχτό.",
+          "fr": "La pharmacie est ouverte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.trapeza",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η τράπεζα",
+      "fr": "la banque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η τράπεζα κλείνει στις δύο.",
+          "fr": "La banque ferme à deux heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.tachydromeio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το ταχυδρομείο",
+      "fr": "la poste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πάω στο ταχυδρομείο.",
+          "fr": "Je vais à la poste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.astynomia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η αστυνομία",
+      "fr": "la police",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η αστυνομία είναι εδώ.",
+          "fr": "La police est ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.estiatorio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το εστιατόριο",
+      "fr": "le restaurant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τρώμε στο εστιατόριο.",
+          "fr": "Nous mangeons au restaurant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.taverna",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η ταβέρνα",
+      "fr": "la taverne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η ταβέρνα έχει καλό φαγητό.",
+          "fr": "La taverne a une bonne cuisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.kafeneio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το καφενείο",
+      "fr": "le café (lieu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο παππούς πάει στο καφενείο.",
+          "fr": "Grand-père va au café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.xenodocheio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το ξενοδοχείο",
+      "fr": "l'hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το ξενοδοχείο είναι δίπλα στη θάλασσα.",
+          "fr": "L'hôtel est au bord de la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.katastima",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το κατάστημα",
+      "fr": "le magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το κατάστημα είναι κλειστό.",
+          "fr": "Le magasin est fermé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.magazi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το μαγαζί",
+      "fr": "la boutique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το μαγαζί ανοίγει στις εννιά.",
+          "fr": "La boutique ouvre à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.soyper-market",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το σούπερ μάρκετ",
+      "fr": "le supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πάω στο σούπερ μάρκετ.",
+          "fr": "Je vais au supermarché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.laiki",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η λαϊκή",
+      "fr": "le marché (de quartier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Την Τετάρτη πάω στη λαϊκή.",
+          "fr": "Le mercredi je vais au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.ekklisia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η εκκλησία",
+      "fr": "l'église",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η εκκλησία είναι στην πλατεία.",
+          "fr": "L'église est sur la place."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.moyseio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το μουσείο",
+      "fr": "le musée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το μουσείο είναι ανοιχτό.",
+          "fr": "Le musée est ouvert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.theatro",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το θέατρο",
+      "fr": "le théâtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πάμε στο θέατρο.",
+          "fr": "Nous allons au théâtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.kinimatografos",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ο κινηματογράφος",
+      "fr": "le cinéma",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πάμε στον κινηματογράφο.",
+          "fr": "Nous allons au cinéma."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.vivliothiki",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η βιβλιοθήκη",
+      "fr": "la bibliothèque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Διαβάζω στη βιβλιοθήκη.",
+          "fr": "Je lis à la bibliothèque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.paralia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η παραλία",
+      "fr": "la plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η παραλία είναι γεμάτη.",
+          "fr": "La plage est pleine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.thalassa",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η θάλασσα",
+      "fr": "la mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η θάλασσα είναι γαλάζια.",
+          "fr": "La mer est bleue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.voyno",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το βουνό",
+      "fr": "la montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το βουνό έχει χιόνι.",
+          "fr": "La montagne a de la neige."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.nisi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το νησί",
+      "fr": "l'île",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το νησί είναι μικρό.",
+          "fr": "L'île est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.limni",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η λίμνη",
+      "fr": "le lac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η λίμνη είναι ήσυχη.",
+          "fr": "Le lac est calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.potami",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το ποτάμι",
+      "fr": "la rivière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το ποτάμι είναι καθαρό.",
+          "fr": "La rivière est propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.gefyra",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η γέφυρα",
+      "fr": "le pont",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Περνάω τη γέφυρα.",
+          "fr": "Je traverse le pont."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.limani",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το λιμάνι",
+      "fr": "le port",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το πλοίο είναι στο λιμάνι.",
+          "fr": "Le bateau est au port."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.stathmos",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ο σταθμός",
+      "fr": "la gare, la station",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο σταθμός είναι κοντά.",
+          "fr": "La gare est proche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.aerodromio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το αεροδρόμιο",
+      "fr": "l'aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πάμε στο αεροδρόμιο.",
+          "fr": "Nous allons à l'aéroport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.stasi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η στάση",
+      "fr": "l'arrêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η στάση είναι εκεί.",
+          "fr": "L'arrêt est là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.leoforeio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το λεωφορείο",
+      "fr": "le bus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το λεωφορείο έρχεται.",
+          "fr": "Le bus arrive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.treno",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το τρένο",
+      "fr": "le train",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το τρένο φεύγει στις τρεις.",
+          "fr": "Le train part à trois heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.metro",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το μετρό",
+      "fr": "le métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Παίρνω το μετρό.",
+          "fr": "Je prends le métro."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.tram",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το τραμ",
+      "fr": "le tram",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το τραμ πηγαίνει στη θάλασσα.",
+          "fr": "Le tram va à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.taxi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το ταξί",
+      "fr": "le taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Παίρνω ένα ταξί.",
+          "fr": "Je prends un taxi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.aytokinito",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το αυτοκίνητο",
+      "fr": "la voiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το αυτοκίνητό μου είναι καινούργιο.",
+          "fr": "Ma voiture est neuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.podilato",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το ποδήλατο",
+      "fr": "le vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πηγαίνω με το ποδήλατο.",
+          "fr": "Je vais à vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.michani",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η μηχανή",
+      "fr": "la moto",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η μηχανή είναι γρήγορη.",
+          "fr": "La moto est rapide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.aeroplano",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το αεροπλάνο",
+      "fr": "l'avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το αεροπλάνο πετάει ψηλά.",
+          "fr": "L'avion vole haut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.ploio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το πλοίο",
+      "fr": "le bateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το πλοίο φεύγει το πρωί.",
+          "fr": "Le bateau part le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.karavi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το καράβι",
+      "fr": "le navire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το καράβι είναι μεγάλο.",
+          "fr": "Le navire est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.eisitirio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το εισιτήριο",
+      "fr": "le billet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Θέλω ένα εισιτήριο.",
+          "fr": "Je veux un billet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.taxidi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το ταξίδι",
+      "fr": "le voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το ταξίδι είναι μακρύ.",
+          "fr": "Le voyage est long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.valitsa",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η βαλίτσα",
+      "fr": "la valise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η βαλίτσα είναι βαριά.",
+          "fr": "La valise est lourde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.chartis",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ο χάρτης",
+      "fr": "la carte, le plan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχεις έναν χάρτη;",
+          "fr": "As-tu une carte ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.dieythynsi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η διεύθυνση",
+      "fr": "l'adresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ποια είναι η διεύθυνσή σου;",
+          "fr": "Quelle est ton adresse ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.fanari",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το φανάρι",
+      "fr": "le feu (de circulation)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το φανάρι είναι κόκκινο.",
+          "fr": "Le feu est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.pezodromio",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "το πεζοδρόμιο",
+      "fr": "le trottoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Περπατάω στο πεζοδρόμιο.",
+          "fr": "Je marche sur le trottoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.eisodos",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η είσοδος",
+      "fr": "l'entrée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η είσοδος είναι δεξιά.",
+          "fr": "L'entrée est à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.exodos",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η έξοδος",
+      "fr": "la sortie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η έξοδος είναι αριστερά.",
+          "fr": "La sortie est à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.dexia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "η δεξιά",
+      "fr": "la droite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Στρίψε δεξιά.",
+          "fr": "Tourne à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.dexia-2",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "δεξιά",
+      "fr": "à droite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Το σχολείο είναι δεξιά.",
+          "fr": "L'école est à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.aristera",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "αριστερά",
+      "fr": "à gauche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Η τράπεζα είναι αριστερά.",
+          "fr": "La banque est à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.eytheia",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ευθεία",
+      "fr": "tout droit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Πήγαινε ευθεία.",
+          "fr": "Va tout droit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.edo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "εδώ",
+      "fr": "ici",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Μένω εδώ.",
+          "fr": "J'habite ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.ekei",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "εκεί",
+      "fr": "là",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Το πάρκο είναι εκεί.",
+          "fr": "Le parc est là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.konta",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "κοντά",
+      "fr": "près, proche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Το σπίτι είναι κοντά.",
+          "fr": "La maison est proche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.makria",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "μακριά",
+      "fr": "loin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Η δουλειά είναι μακριά.",
+          "fr": "Le travail est loin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.dipla",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "δίπλα",
+      "fr": "à côté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Το φαρμακείο είναι δίπλα.",
+          "fr": "La pharmacie est à côté."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.apenanti",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "απέναντι",
+      "fr": "en face",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Η τράπεζα είναι απέναντι.",
+          "fr": "La banque est en face."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.mesa",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "μέσα",
+      "fr": "dedans",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Το κλειδί είναι μέσα.",
+          "fr": "La clé est dedans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.exo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "έξω",
+      "fr": "dehors",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Παίζουμε έξω.",
+          "fr": "Nous jouons dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.pano",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "πάνω",
+      "fr": "en haut, dessus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Το βιβλίο είναι πάνω.",
+          "fr": "Le livre est en haut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.kato",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "κάτω",
+      "fr": "en bas, dessous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Η γάτα είναι κάτω.",
+          "fr": "Le chat est en bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.mprosta",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "μπροστά",
+      "fr": "devant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Το αυτοκίνητο είναι μπροστά.",
+          "fr": "La voiture est devant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.piso",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "πίσω",
+      "fr": "derrière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Ο κήπος είναι πίσω.",
+          "fr": "Le jardin est derrière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.gyro",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "γύρω",
+      "fr": "autour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Γύρω υπάρχουν δέντρα.",
+          "fr": "Autour il y a des arbres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.anamesa",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ανάμεσα",
+      "fr": "entre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Η στάση είναι ανάμεσα στα δύο μαγαζιά.",
+          "fr": "L'arrêt est entre les deux magasins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.pigaino",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "πηγαίνω",
+      "fr": "aller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Πηγαίνω στη δουλειά.",
+          "fr": "Je vais au travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.erchomai",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "έρχομαι",
+      "fr": "venir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Έρχομαι αμέσως.",
+          "fr": "J'arrive tout de suite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.feygo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "φεύγω",
+      "fr": "partir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Φεύγω στις πέντε.",
+          "fr": "Je pars à cinq heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.ftano",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "φτάνω",
+      "fr": "arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Φτάνω στο σπίτι.",
+          "fr": "J'arrive à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.gyrizo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "γυρίζω",
+      "fr": "rentrer, tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Γυρίζω σπίτι αργά.",
+          "fr": "Je rentre tard à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.strivo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "στρίβω",
+      "fr": "tourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Στρίβω δεξιά.",
+          "fr": "Je tourne à droite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.perpatao",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "περπατάω",
+      "fr": "marcher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Περπατάω στο πάρκο.",
+          "fr": "Je marche dans le parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.odigo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "οδηγώ",
+      "fr": "conduire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Οδηγώ το αυτοκίνητο.",
+          "fr": "Je conduis la voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.taxideyo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ταξιδεύω",
+      "fr": "voyager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ταξιδεύω με το τρένο.",
+          "fr": "Je voyage en train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.diaschizo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "διασχίζω",
+      "fr": "traverser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Διασχίζω τον δρόμο.",
+          "fr": "Je traverse la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.chanomai",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "χάνομαι",
+      "fr": "se perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Χάνομαι στην πόλη.",
+          "fr": "Je me perds en ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.stamatao",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "σταματάω",
+      "fr": "s'arrêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Το λεωφορείο σταματάει εδώ.",
+          "fr": "Le bus s'arrête ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.anevaino",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "ανεβαίνω",
+      "fr": "monter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ανεβαίνω στο λεωφορείο.",
+          "fr": "Je monte dans le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.katevaino",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "κατεβαίνω",
+      "fr": "descendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Κατεβαίνω στην επόμενη στάση.",
+          "fr": "Je descends au prochain arrêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.ville.pairno",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "παίρνω",
+      "fr": "prendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Παίρνω το τρένο.",
+          "fr": "Je prends le train."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.ville.poy-einai-i-stasi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "Πού είναι η στάση;",
+      "fr": "Où est l'arrêt ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Συγγνώμη, πού είναι η στάση;",
+          "fr": "Pardon, où est l'arrêt ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.ville.pos-pao-sto-kentro",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "Πώς πάω στο κέντρο;",
+      "fr": "Comment aller au centre ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Πώς πάω στο κέντρο;",
+          "fr": "Comment aller au centre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.ville.einai-makria",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "Είναι μακριά;",
+      "fr": "C'est loin ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Το ξενοδοχείο; Είναι μακριά;",
+          "fr": "L'hôtel ? C'est loin ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.ville.ena-eisitirio-parakalo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "Ένα εισιτήριο, παρακαλώ.",
+      "fr": "Un billet, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ένα εισιτήριο για την Αθήνα, παρακαλώ.",
+          "fr": "Un billet pour Athènes, s'il vous plaît."
+        }
+      ]
+    }
+  ]
+}

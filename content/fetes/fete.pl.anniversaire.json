@@ -1,0 +1,246 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "pl",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "pl.fete.anniversaire",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Ton anniversaire",
+   "en": "Holiday: Your birthday"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-anniversaire"
+  ],
+  "reviewedAt": "2026-12-29",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "Création du pack de la fête du monde polonais. Relecture indépendante (non native) faite : corrections appliquées."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.pl.fete-anniversaire",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "fr": "Ton anniversaire",
+   "en": "Your birthday",
+   "title": {
+    "fr": "Ton anniversaire",
+    "en": "Your birthday"
+   },
+   "body": {
+    "fr": "Aujourd’hui, ce sont tes **urodziny** ! En Pologne, on apporte un **tort** avec des **świeczki**, on fait un vœu et on souffle. Tout le monde chante **Sto lat**, qui veut dire « cent ans » : c’est ce qu’on te souhaite de vivre. Beaucoup de gens fêtent aussi leurs **imieniny**, le jour de leur prénom.",
+    "en": "Today is your **urodziny**! In Poland, people bring a **tort** with **świeczki**, you make a wish and blow them out. Everyone sings **Sto lat**, which means “a hundred years”: that is how long they wish you to live. Many people also celebrate their **imieniny**, their name day."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-anniversaire.imieniny",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "imieniny",
+   "fr": "fête du prénom",
+   "en": "name day",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Dziś są imieniny Anny.",
+     "fr": "Aujourd'hui, c'est la fête d'Anna.",
+     "en": "Today is Anna's name day."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-anniversaire.swieczka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "świeczka",
+   "fr": "petite bougie",
+   "en": "small candle",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "świeczki"
+   },
+   "examples": [
+    {
+     "text": "Na torcie są cztery świeczki.",
+     "fr": "Il y a quatre bougies sur le gâteau.",
+     "en": "There are four candles on the cake."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-anniversaire.jubilat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "jubilat",
+   "fr": "personne dont c'est l'anniversaire (homme)",
+   "en": "birthday boy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "jubilaci"
+   },
+   "examples": [
+    {
+     "text": "Jubilat kroi tort.",
+     "fr": "Celui dont c'est l'anniversaire coupe le gâteau.",
+     "en": "The birthday boy cuts the cake."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-anniversaire.balonik",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "balonik",
+   "fr": "petit ballon (gonflable)",
+   "en": "balloon",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "baloniki"
+   },
+   "examples": [
+    {
+     "text": "Dziecko trzyma czerwony balonik.",
+     "fr": "L'enfant tient un ballon rouge.",
+     "en": "The child is holding a red balloon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-anniversaire.dmuchac",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "dmuchać",
+   "fr": "souffler",
+   "en": "to blow",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "dmucham",
+    "s3": "dmucha",
+    "perf": "dmuchnąć"
+   },
+   "examples": [
+    {
+     "text": "Dmuchaj mocno!",
+     "fr": "Souffle fort !",
+     "en": "Blow hard!"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-anniversaire.niespodzianka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "niespodzianka",
+   "fr": "surprise",
+   "en": "surprise",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "niespodzianki"
+   },
+   "examples": [
+    {
+     "text": "Mam dla ciebie niespodziankę.",
+     "fr": "J'ai une surprise pour toi.",
+     "en": "I have a surprise for you."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-anniversaire.sto-lat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Sto lat!",
+   "fr": "Joyeux anniversaire ! (« cent ans »)",
+   "en": "Happy birthday! (“a hundred years”)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Sto lat, kochana!",
+     "fr": "Joyeux anniversaire, ma chère !",
+     "en": "Happy birthday, dear!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-anniversaire.pomysl-zyczenie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Pomyśl życzenie!",
+   "fr": "Fais un vœu !",
+   "en": "Make a wish!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Zamknij oczy i pomyśl życzenie!",
+     "fr": "Ferme les yeux et fais un vœu !",
+     "en": "Close your eyes and make a wish!"
+    }
+   ]
+  }
+ ]
+}

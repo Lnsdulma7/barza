@@ -11,6 +11,7 @@ export const PHRASE_VOIX: Record<LangCode, string> = {
   it: 'Benvenuto! Piacere di conoscerti.',
   ru: 'Добро пожаловать! Рад познакомиться.',
   pl: 'Witaj! Miło cię poznać.',
+  el: 'Καλώς ήρθες! Χαίρομαι που σε γνωρίζω.',
   uk: 'Ласкаво просимо! Приємно познайомитися.',
 }
 

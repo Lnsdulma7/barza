@@ -1,0 +1,250 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "pl",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "pl.fete.noc-swietojanska",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Nuit de la Saint-Jean",
+   "en": "Holiday: Midsummer Night"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-noc-swietojanska"
+  ],
+  "reviewedAt": "2026-12-29",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "Création du pack de la fête du monde polonais. Relecture indépendante (non native) faite : corrections appliquées."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.pl.fete-noc-swietojanska",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "fr": "Nuit de la Saint-Jean",
+   "en": "Midsummer Night",
+   "title": {
+    "fr": "Nuit de la Saint-Jean",
+    "en": "Midsummer Night"
+   },
+   "body": {
+    "fr": "Au début de l’été, on fête une des nuits les plus courtes de l’année. On l’appelle aussi **noc Kupały** ou **sobótka**. Au bord de l’eau, on tresse un **wianek** de fleurs, on y pose une **świeczka** et on le laisse flotter. On allume un **ognisko**. Une légende raconte qu’une **paproć** fleurit cette nuit-là : celui qui trouve la fleur sera riche.",
+    "en": "In early summer, people celebrate one of the shortest nights of the year. It is also called **noc Kupały** or **sobótka**. By the water, people weave a **wianek** of flowers, set a **świeczka** on it and let it float away. They light an **ognisko**. A legend says that a **paproć** blooms that night: whoever finds the flower will be rich."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-noc-swietojanska.wianek",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "wianek",
+   "fr": "couronne de fleurs",
+   "en": "flower wreath",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "wianki"
+   },
+   "examples": [
+    {
+     "text": "Wianek płynie po rzece.",
+     "fr": "La couronne de fleurs flotte sur la rivière.",
+     "en": "The wreath floats on the river."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-noc-swietojanska.ognisko",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "ognisko",
+   "fr": "feu de camp",
+   "en": "bonfire",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "pl": "ogniska"
+   },
+   "examples": [
+    {
+     "text": "Śpiewamy przy ognisku.",
+     "fr": "Nous chantons autour du feu.",
+     "en": "We sing by the bonfire."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-noc-swietojanska.paproc",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "paproć",
+   "fr": "fougère",
+   "en": "fern",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "paprocie",
+    "gen": "paproci"
+   },
+   "examples": [
+    {
+     "text": "Szukamy kwiatu paproci.",
+     "fr": "Nous cherchons la fleur de fougère.",
+     "en": "We are looking for the fern flower."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-noc-swietojanska.legenda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "legenda",
+   "fr": "légende",
+   "en": "legend",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "legendy"
+   },
+   "examples": [
+    {
+     "text": "To stara polska legenda.",
+     "fr": "C'est une vieille légende polonaise.",
+     "en": "It is an old Polish legend."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-noc-swietojanska.ziolo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "zioło",
+   "fr": "herbe (aromatique, médicinale)",
+   "en": "herb",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "pl": "zioła"
+   },
+   "examples": [
+    {
+     "text": "Babcia zbiera zioła na łące.",
+     "fr": "Grand-mère cueille des herbes dans le pré.",
+     "en": "Grandma gathers herbs in the meadow."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-noc-swietojanska.plesc",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "pleść",
+   "fr": "tresser",
+   "en": "to weave, to braid",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "plotę",
+    "s3": "plecie",
+    "perf": "upleść"
+   },
+   "examples": [
+    {
+     "text": "Dziewczyny plotą wianki.",
+     "fr": "Les filles tressent des couronnes.",
+     "en": "The girls are weaving wreaths."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-noc-swietojanska.jedna-z-najkrotszych-nocy-w-roku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "Jedna z najkrótszych nocy w roku",
+   "fr": "Une des nuits les plus courtes de l'année",
+   "en": "One of the shortest nights of the year",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "To jedna z najkrótszych nocy w roku.",
+     "fr": "C'est une des nuits les plus courtes de l'année.",
+     "en": "It is one of the shortest nights of the year."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-noc-swietojanska.puscmy-wianki-na-wode",
+   "level": "A2",
+   "tags": [
+    "theme:fete-noc-swietojanska"
+   ],
+   "text": "Puśćmy wianki na wodę!",
+   "fr": "Mettons les couronnes à l'eau !",
+   "en": "Let's float the wreaths!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Już ciemno, puśćmy wianki na wodę!",
+     "fr": "Il fait déjà nuit, mettons les couronnes à l'eau !",
+     "en": "It's dark now, let's float the wreaths!"
+    }
+   ]
+  }
+ ]
+}

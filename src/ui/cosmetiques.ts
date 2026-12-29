@@ -40,6 +40,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   samovar: lazyFields({}, { nom: () => msg('accessoires.samovar.nom'), avec: () => msg('accessoires.samovar.avec') }),
   plumefeu: lazyFields({}, { nom: () => msg('accessoires.plumefeu.nom'), avec: () => msg('accessoires.plumefeu.avec') }),
   accordeon: lazyFields({}, { nom: () => msg('accessoires.accordeon.nom'), avec: () => msg('accessoires.accordeon.avec') }),
+  bonnetnain: lazyFields({}, { nom: () => msg('accessoires.bonnetnain.nom'), avec: () => msg('accessoires.bonnetnain.avec') }),
+  casquemineur: lazyFields({}, { nom: () => msg('accessoires.casquemineur.nom'), avec: () => msg('accessoires.casquemineur.avec') }),
+  nenuphars: lazyFields({}, { nom: () => msg('accessoires.nenuphars.nom'), avec: () => msg('accessoires.nenuphars.avec') }),
+  obwarzanki: lazyFields({}, { nom: () => msg('accessoires.obwarzanki.nom'), avec: () => msg('accessoires.obwarzanki.avec') }),
+  neon: lazyFields({}, { nom: () => msg('accessoires.neon.nom'), avec: () => msg('accessoires.neon.avec') }),
+  navet: lazyFields({}, { nom: () => msg('accessoires.navet.nom'), avec: () => msg('accessoires.navet.avec') }),
+  // Monde polonais : bonnet du Petit Nain, casque à lampe, couronne de nénuphars, guirlande d'obwarzanki, étoile au néon, navet des montagnes.
   // Monde russe : kokochnik de givre, bonnet à pompon, lunettes du Chat savant, petit samovar, plume de l'Oiseau de feu, accordéon.
   // Monde italien : béret d'Arlequin, couronne de roses, masque et tuba, cornet de glace, cafetière moka, tambourin.
   // Monde allemand : bonnet à grelots, chapeau à plume, casque de vélo, bretzel, pendule à coucou, oreiller.

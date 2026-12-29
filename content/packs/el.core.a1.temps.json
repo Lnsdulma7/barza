@@ -1,0 +1,2015 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "el",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "el.core.a1.temps",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Temps, jours et météo",
+      "en": "Time, days and weather"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:temps"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : vocabulaire grec A1 (grec moderne standard, dimotiki)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (relecteurs sans contexte de production, non natifs) : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ora",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η ώρα",
+      "fr": "l'heure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τι ώρα είναι;",
+          "fr": "Quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.lepto",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το λεπτό",
+      "fr": "la minute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Περιμένω πέντε λεπτά.",
+          "fr": "J'attends cinq minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.deyterolepto",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το δευτερόλεπτο",
+      "fr": "la seconde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Περίμενε ένα δευτερόλεπτο.",
+          "fr": "Attends une seconde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.mera",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η μέρα",
+      "fr": "le jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Σήμερα είναι μια όμορφη μέρα.",
+          "fr": "Aujourd'hui c'est une belle journée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.imera",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η ημέρα",
+      "fr": "le jour (soutenu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η ημέρα έχει είκοσι τέσσερις ώρες.",
+          "fr": "Le jour a vingt-quatre heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.evdomada",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η εβδομάδα",
+      "fr": "la semaine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η εβδομάδα έχει επτά μέρες.",
+          "fr": "La semaine a sept jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.minas",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο μήνας",
+      "fr": "le mois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο μήνας έχει τριάντα μέρες.",
+          "fr": "Le mois a trente jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.chronos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο χρόνος",
+      "fr": "l'an, le temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο χρόνος περνάει γρήγορα.",
+          "fr": "Le temps passe vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.etos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το έτος",
+      "fr": "l'année",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το έτος έχει δώδεκα μήνες.",
+          "fr": "L'année a douze mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.proi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το πρωί",
+      "fr": "le matin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το πρωί πίνω καφέ.",
+          "fr": "Le matin je bois du café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.mesimeri",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το μεσημέρι",
+      "fr": "midi, début d'après-midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το μεσημέρι τρώμε στην κουζίνα.",
+          "fr": "À midi, nous mangeons dans la cuisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.apogeyma",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το απόγευμα",
+      "fr": "l'après-midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το απόγευμα πηγαίνω στο πάρκο.",
+          "fr": "L'après-midi je vais au parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.vrady",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το βράδυ",
+      "fr": "le soir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το βράδυ βλέπουμε ταινία.",
+          "fr": "Le soir nous regardons un film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.nychta",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η νύχτα",
+      "fr": "la nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η νύχτα είναι ήσυχη.",
+          "fr": "La nuit est calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.deytera",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η Δευτέρα",
+      "fr": "lundi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τη Δευτέρα δουλεύω.",
+          "fr": "Le lundi je travaille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.triti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η Τρίτη",
+      "fr": "mardi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Την Τρίτη έχω μάθημα.",
+          "fr": "Le mardi j'ai cours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.tetarti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η Τετάρτη",
+      "fr": "mercredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Την Τετάρτη πάω στη λαϊκή.",
+          "fr": "Le mercredi je vais au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.pempti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η Πέμπτη",
+      "fr": "jeudi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Την Πέμπτη βλέπω φίλους.",
+          "fr": "Le jeudi je vois des amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.paraskeyi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η Παρασκευή",
+      "fr": "vendredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Την Παρασκευή τελειώνω νωρίς.",
+          "fr": "Le vendredi je finis tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.savvato",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το Σάββατο",
+      "fr": "samedi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το Σάββατο κοιμάμαι αργά.",
+          "fr": "Le samedi je dors tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.kyriaki",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η Κυριακή",
+      "fr": "dimanche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Την Κυριακή τρώμε μαζί.",
+          "fr": "Le dimanche nous mangeons ensemble."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.savvatokyriako",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το Σαββατοκύριακο",
+      "fr": "le week-end",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το Σαββατοκύριακο πάμε στην παραλία.",
+          "fr": "Le week-end nous allons à la plage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ianoyarios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Ιανουάριος",
+      "fr": "janvier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο Ιανουάριος είναι κρύος.",
+          "fr": "Janvier est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.fevroyarios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Φεβρουάριος",
+      "fr": "février",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο Φεβρουάριος έχει λίγες μέρες.",
+          "fr": "Février a peu de jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.martios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Μάρτιος",
+      "fr": "mars",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο Μάρτιος είναι ο μήνας της άνοιξης.",
+          "fr": "Mars est le mois du printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.aprilios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Απρίλιος",
+      "fr": "avril",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το Πάσχα είναι τον Απρίλιο.",
+          "fr": "Pâques est en avril."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.maios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Μάιος",
+      "fr": "mai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τον Μάιο ανθίζουν τα λουλούδια.",
+          "fr": "En mai, les fleurs éclosent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ioynios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Ιούνιος",
+      "fr": "juin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τον Ιούνιο κάνει ζέστη.",
+          "fr": "En juin il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ioylios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Ιούλιος",
+      "fr": "juillet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τον Ιούλιο πάμε διακοπές.",
+          "fr": "En juillet nous partons en vacances."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.aygoystos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Αύγουστος",
+      "fr": "août",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο Αύγουστος είναι ζεστός.",
+          "fr": "Août est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.septemvrios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Σεπτέμβριος",
+      "fr": "septembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τον Σεπτέμβριο ανοίγουν τα σχολεία.",
+          "fr": "En septembre les écoles ouvrent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.oktovrios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Οκτώβριος",
+      "fr": "octobre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο Οκτώβριος έχει βροχές.",
+          "fr": "Octobre est un mois pluvieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.noemvrios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Νοέμβριος",
+      "fr": "novembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο Νοέμβριος είναι συννεφιασμένος.",
+          "fr": "Novembre est nuageux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.dekemvrios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο Δεκέμβριος",
+      "fr": "décembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τον Δεκέμβριο γιορτάζουμε τα Χριστούγεννα.",
+          "fr": "En décembre nous fêtons Noël."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.anoixi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η άνοιξη",
+      "fr": "le printemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Την άνοιξη όλα ανθίζουν.",
+          "fr": "Au printemps tout fleurit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.kalokairi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το καλοκαίρι",
+      "fr": "l'été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το καλοκαίρι πάμε θάλασσα.",
+          "fr": "En été nous allons à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.fthinoporo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το φθινόπωρο",
+      "fr": "l'automne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το φθινόπωρο πέφτουν τα φύλλα.",
+          "fr": "En automne les feuilles tombent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.cheimonas",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο χειμώνας",
+      "fr": "l'hiver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο χειμώνας είναι κρύος.",
+          "fr": "L'hiver est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.epochi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η εποχή",
+      "fr": "la saison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ποια είναι η αγαπημένη σου εποχή;",
+          "fr": "Quelle est ta saison préférée ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.kairos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο καιρός",
+      "fr": "le temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Σήμερα ο καιρός είναι καλός.",
+          "fr": "Aujourd'hui il fait beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ilios",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο ήλιος",
+      "fr": "le soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο ήλιος λάμπει.",
+          "fr": "Le soleil brille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.feggari",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το φεγγάρι",
+      "fr": "la lune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το φεγγάρι είναι γεμάτο.",
+          "fr": "La lune est pleine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.asteri",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το αστέρι",
+      "fr": "l'étoile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τα αστέρια λάμπουν.",
+          "fr": "Les étoiles brillent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.oyranos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο ουρανός",
+      "fr": "le ciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο ουρανός είναι γαλάζιος.",
+          "fr": "Le ciel est bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.synnefo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το σύννεφο",
+      "fr": "le nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Υπάρχει ένα μεγάλο σύννεφο.",
+          "fr": "Il y a un gros nuage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.vrochi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η βροχή",
+      "fr": "la pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η βροχή δεν σταματά.",
+          "fr": "La pluie ne s'arrête pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.chioni",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το χιόνι",
+      "fr": "la neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το χιόνι είναι άσπρο.",
+          "fr": "La neige est blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.anemos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο άνεμος",
+      "fr": "le vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο άνεμος είναι δυνατός.",
+          "fr": "Le vent est fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.aeras",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο αέρας",
+      "fr": "le vent, l'air",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχει πολύ αέρα σήμερα.",
+          "fr": "Il y a beaucoup de vent aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.thermokrasia",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η θερμοκρασία",
+      "fr": "la température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η θερμοκρασία είναι είκοσι βαθμούς.",
+          "fr": "La température est de vingt degrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.vathmos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ο βαθμός",
+      "fr": "le degré",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχει δέκα βαθμούς έξω.",
+          "fr": "Il fait dix degrés dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.kataigida",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η καταιγίδα",
+      "fr": "l'orage, la tempête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έρχεται καταιγίδα.",
+          "fr": "Un orage arrive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.omichli",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η ομίχλη",
+      "fr": "le brouillard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχει ομίχλη το πρωί.",
+          "fr": "Il y a du brouillard le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.zesti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η ζέστη",
+      "fr": "la chaleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η ζέστη είναι μεγάλη.",
+          "fr": "La chaleur est forte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.kryo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το κρύο",
+      "fr": "le froid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το κρύο είναι δυνατό.",
+          "fr": "Le froid est vif."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.skia",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η σκιά",
+      "fr": "l'ombre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Καθόμαστε στη σκιά.",
+          "fr": "Nous nous asseyons à l'ombre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.anatoli",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η ανατολή",
+      "fr": "le lever du soleil, l'est",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η ανατολή είναι όμορφη.",
+          "fr": "Le lever du soleil est beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.iliovasilema",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το ηλιοβασίλεμα",
+      "fr": "le coucher de soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Βλέπω το ηλιοβασίλεμα.",
+          "fr": "Je regarde le coucher de soleil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.imerominia",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η ημερομηνία",
+      "fr": "la date",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ποια είναι η ημερομηνία σήμερα;",
+          "fr": "Quelle est la date aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.programma",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "το πρόγραμμα",
+      "fr": "l'emploi du temps, le programme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω γεμάτο πρόγραμμα.",
+          "fr": "J'ai un emploi du temps chargé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.diakopi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η διακοπή",
+      "fr": "l'interruption, la pause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Κάνω μια διακοπή.",
+          "fr": "Je fais une pause."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.diakopes",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "οι διακοπές",
+      "fr": "les vacances",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Οι διακοπές είναι τον Αύγουστο.",
+          "fr": "Les vacances sont en août."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.genethlia",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "τα γενέθλια",
+      "fr": "l'anniversaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Τα γενέθλιά μου είναι τον Μάιο.",
+          "fr": "Mon anniversaire est en mai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.giorti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "η γιορτή",
+      "fr": "la fête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Σήμερα είναι γιορτή.",
+          "fr": "Aujourd'hui c'est jour de fête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.simera",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "σήμερα",
+      "fr": "aujourd'hui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Σήμερα έχει ήλιο.",
+          "fr": "Aujourd'hui il y a du soleil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ayrio",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "αύριο",
+      "fr": "demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Αύριο έχω δουλειά.",
+          "fr": "Demain j'ai du travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.chthes",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "χθες",
+      "fr": "hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Χθες ήμουν στο σπίτι.",
+          "fr": "Hier j'étais à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.tora",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "τώρα",
+      "fr": "maintenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Τώρα τρώω.",
+          "fr": "Maintenant je mange."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.meta",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "μετά",
+      "fr": "après, ensuite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Μετά πηγαίνω στη δουλειά.",
+          "fr": "Ensuite je vais au travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.prin",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "πριν",
+      "fr": "avant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Πριν από το φαγητό πλένω τα χέρια μου.",
+          "fr": "Avant le repas je me lave les mains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.noris",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "νωρίς",
+      "fr": "tôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Ξυπνάω νωρίς.",
+          "fr": "Je me réveille tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.arga",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "αργά",
+      "fr": "tard, lentement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Φτάνω αργά.",
+          "fr": "J'arrive tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.panta",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "πάντα",
+      "fr": "toujours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Πάντα πίνω καφέ.",
+          "fr": "Je bois toujours du café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.pote",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ποτέ",
+      "fr": "jamais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Ποτέ δεν καπνίζω.",
+          "fr": "Je ne fume jamais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.sychna",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "συχνά",
+      "fr": "souvent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Πηγαίνω συχνά στη θάλασσα.",
+          "fr": "Je vais souvent à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.merikes-fores",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "μερικές φορές",
+      "fr": "parfois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Μερικές φορές μένω σπίτι.",
+          "fr": "Parfois je reste à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.idi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ήδη",
+      "fr": "déjà",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Έχω ήδη φάει.",
+          "fr": "J'ai déjà mangé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.akomi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ακόμη",
+      "fr": "encore, toujours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Είμαι ακόμη στη δουλειά.",
+          "fr": "Je suis encore au travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.akoma",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ακόμα",
+      "fr": "encore",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Θέλω ακόμα έναν καφέ.",
+          "fr": "Je veux encore un café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.syntoma",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "σύντομα",
+      "fr": "bientôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Θα έρθω σύντομα.",
+          "fr": "Je viendrai bientôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.meta-apo-ligo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "μετά από λίγο",
+      "fr": "dans un moment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Θα φάμε μετά από λίγο.",
+          "fr": "Nous mangerons dans un moment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.prota",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "πρώτα",
+      "fr": "d'abord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Πρώτα πλένω τα χέρια μου.",
+          "fr": "D'abord je me lave les mains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.telika",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "τελικά",
+      "fr": "finalement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Τελικά έρχομαι κι εγώ.",
+          "fr": "Finalement je viens aussi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.xafnika",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ξαφνικά",
+      "fr": "soudain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Ξαφνικά άρχισε να βρέχει.",
+          "fr": "Soudain il s'est mis à pleuvoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.vrocheros",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "βροχερός",
+      "fr": "pluvieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Η μέρα είναι βροχερή.",
+          "fr": "La journée est pluvieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ilioloystos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ηλιόλουστος",
+      "fr": "ensoleillé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Η μέρα είναι ηλιόλουστη.",
+          "fr": "La journée est ensoleillée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.synnefiasmenos",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "συννεφιασμένος",
+      "fr": "nuageux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ο ουρανός είναι συννεφιασμένος.",
+          "fr": "Le ciel est nuageux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.droseros",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "δροσερός",
+      "fr": "frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Το βράδυ είναι δροσερό.",
+          "fr": "Le soir est frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.ygros",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "υγρός",
+      "fr": "humide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ο αέρας είναι υγρός.",
+          "fr": "L'air est humide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.vrechei",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "βρέχει",
+      "fr": "il pleut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Βρέχει σήμερα.",
+          "fr": "Il pleut aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.chionizei",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "χιονίζει",
+      "fr": "il neige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Χιονίζει στο βουνό.",
+          "fr": "Il neige à la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.kanei-zesti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "κάνει ζέστη",
+      "fr": "il fait chaud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Στην Αθήνα κάνει ζέστη.",
+          "fr": "À Athènes il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.kanei-kryo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "κάνει κρύο",
+      "fr": "il fait froid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Το χειμώνα κάνει κρύο.",
+          "fr": "En hiver il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.lampei",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "λάμπει",
+      "fr": "briller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ο ήλιος λάμπει.",
+          "fr": "Le soleil brille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.perimeno",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "περιμένω",
+      "fr": "attendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Περιμένω το λεωφορείο.",
+          "fr": "J'attends le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.argo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "αργώ",
+      "fr": "être en retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Σήμερα αργώ.",
+          "fr": "Aujourd'hui je suis en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.xekinao",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "ξεκινάω",
+      "fr": "commencer, partir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ξεκινάω τη δουλειά στις εννιά.",
+          "fr": "Je commence le travail à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.teleiono",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "τελειώνω",
+      "fr": "finir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Τελειώνω στις πέντε.",
+          "fr": "Je finis à cinq heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.temps.diarko",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "διαρκώ",
+      "fr": "durer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Το μάθημα διαρκεί μία ώρα.",
+          "fr": "Le cours dure une heure."
+        }
+      ]
+    }
+  ]
+}

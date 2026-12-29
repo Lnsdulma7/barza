@@ -6,7 +6,7 @@ import { firstOfAccent } from '../engine/voix'
 import { getTargetLang, type LangCode } from '../engine/langs'
 
 /** Code de langue demandé à la synthèse vocale pour chaque langue apprise. */
-const SPEECH_LANG: Record<LangCode, string> = { ro: 'ro-RO', en: 'en-US', fr: 'fr-FR', es: 'es-ES', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', pl: 'pl-PL', uk: 'uk-UA' }
+const SPEECH_LANG: Record<LangCode, string> = { ro: 'ro-RO', en: 'en-US', fr: 'fr-FR', es: 'es-ES', de: 'de-DE', it: 'it-IT', ru: 'ru-RU', pl: 'pl-PL', el: 'el-GR', uk: 'uk-UA' }
 const isLang = (v: Pick<SpeechSynthesisVoice, 'lang'>, lang: LangCode) => v.lang.replace('_', '-').toLowerCase().startsWith(lang)
 
 /** Crochets de début et de fin de voix (la musique des mini-jeux baisse pendant la voix). */

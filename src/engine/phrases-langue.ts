@@ -111,6 +111,18 @@ const PL: Record<PhraseId, string> = {
   feteCatre: 'Do: {nom}', feteAcasa: 'W domu', fetePrietenii: 'Twoi przyjaciele życzą ci:',
 }
 
+const EL: Record<PhraseId, string> = {
+  salutMatin: 'Καλημέρα', salutJour: 'Καλό μεσημέρι', salutSoir: 'Καλησπέρα',
+  bulleConjugaison: 'Μπράβο! Ρήματα;', bulleGrammaire: 'Μπράβο! Γραμματική;', bulleQuiz: 'Ένα γρήγορο κουίζ;', bulleFini: 'Αυτά για σήμερα!',
+  bulleFlamme: 'Η φλόγα κοιμάται.', bulleRetour: 'Καλώς ήρθες πάλι!', bulleEncore: 'Έλα, λίγο ακόμα!', bulleDebut: 'Ας ξεκινήσουμε!',
+  defiEssais: 'Έλα, να τα μαζέψουμε όλα!',
+  reviseDebut: 'Ας επαναλάβουμε!', reviseLecon: 'Και ένα μάθημα ακόμα!', reviseVerbes: 'Τώρα τα ρήματα!', reviseFin: 'Πολύ καλά!',
+  bravo: 'Μπράβο, {nom}!', bine: 'Καλά, {nom}!', nimicAzi: 'Σήμερα τίποτα',
+  saisonPrintemps: 'Ήρθε η άνοιξη!', saisonEte: 'Το καλοκαίρι είναι στο απόγειό του!', saisonAutomne: 'Ήρθε το φθινόπωρο.', saisonHiver: 'Ο χειμώνας χτυπά την πόρτα.',
+  feteDouble: 'Διπλή γιορτή!', feteAttend: 'Σου ήρθε μια κάρτα!', feteSalutari: 'Χαιρετίσματα από την Ελλάδα!', fetePoste: 'ΑΘΗΝΑ',
+  feteCatre: 'Προς: {nom}', feteAcasa: 'Σπίτι', fetePrietenii: 'Οι φίλοι σου σου εύχονται:',
+}
+
 const UK: Record<PhraseId, string> = {
   salutMatin: 'Доброго ранку', salutJour: 'Добрий день', salutSoir: 'Добрий вечір',
   bulleConjugaison: 'Чудово! Дієслова?', bulleGrammaire: 'Браво! Граматика?', bulleQuiz: 'Швидка вікторина?', bulleFini: 'На сьогодні все!',
@@ -123,7 +135,7 @@ const UK: Record<PhraseId, string> = {
   feteCatre: 'Кому: {nom}', feteAcasa: 'Вдома', fetePrietenii: 'Твої друзі тобі бажають:',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, uk: UK, fr: FR }
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, el: EL, uk: UK, fr: FR }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {
