@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.304.0 — 2026-12-29 — Le polonais s'ouvre (A1 à B2)
+
+- Le polonais se choisit dans la liste des langues à apprendre : 3 298 mots et expressions, 55 leçons, test de niveau, scènes, histoires, voyage et fêtes, de A1 à B2.
+- Les mots de C1 et C2 sont écrits mais tenus à part : aucune carte, aucun affichage, tant que Léo n'a pas donné son accord.
+- Les leçons de polonais suivent un ordre d'apprentissage : l'alphabet d'abord, puis « être », les genres, les cas…
+- Contrôle automatique des langues étendu au cours de polonais (interface française et anglaise).
+
 ## 0.303.0 — 2026-12-29 — Fêtes du monde polonais (cours masqué)
 
 - Monde polonais : 12 fêtes avec leur icône (Sylwester, Trzech Króli, tłusty czwartek, Marzanna, Wielkanoc, śmigus-dyngus, majówka, noc świętojańska, Wszystkich Świętych, Święty Marcin, andrzejki, Wigilia), plus ton anniversaire et celui de Barza.

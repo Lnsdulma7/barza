@@ -90,8 +90,33 @@ export function themeTitle(id: string): string {
   return GRAM_THEMES.find((t) => t.id === id)?.title ?? id
 }
 
+/**
+ * Ordre d'apprentissage des leçons, par langue. Sans lui, elles suivent l'ordre alphabétique des packs, donc des thèmes de
+ * vocabulaire. Une leçon absente de la liste passe à la fin.
+ */
+const ORDRE_LECONS: Record<string, string[]> = {
+  pl: [
+    // A1
+    'alfabet-czytac', 'byc-present', 'pan-pani', 'bez-zaimka', 'rodzaj', 'moj-moja', 'miec', 'czasowniki-am', 'czasowniki-i', 'czasowniki-e', 'biernik', 'nie-dopelniacz', 'przymiotnik', 'liczby', 'w-na-gdzie', 'boli-mnie',
+    // A2
+    'lubie-podoba', 'trzeba-mozna', 'sie', 'liczba-mnoga', 'narzednik', 'dopelniacz', 'do-z-od', 'godzina', 'isc-jechac', 'przeszly', 'przyszly-bede', 'zaimki-krotkie', 'swoj', 'stopniowanie',
+    // B1
+    'aspekt', 'przyszly-dokonany', 'rozkazujacy', 'meskoosobowy', 'celownik', 'przyimki-miejsca', 'ktory', 'zeby', 'przypuszczajacy', 'gdyby', 'przedrostki-ruchu', 'liczebniki-przypadki', 'mowa-zalezna',
+    // B2
+    'sie-bezosobowe', 'strona-bierna', 'bezosobowe-no-to', 'rzeczownik-odczasownikowy', 'imieslow-przymiotnikowy', 'imieslow-przyslowkowy', 'choc-mimo', 'im-tym', 'oby-niech', 'wolacz', 'zbiorowe', 'szyk-zdania',
+  ],
+}
+const RANGS = new Map<string, number>(Object.entries(ORDRE_LECONS).flatMap(([lang, slugs]) => slugs.map((s, i) => [`gram.${lang}.${s}`, i] as const)))
+
+/** Range les leçons d'une langue qui a un ordre d'apprentissage ; les autres langues gardent l'ordre des packs. */
+function parOrdre(lessons: LessonItem[]): LessonItem[] {
+  if (!lessons.some((l) => RANGS.has(l.id))) return lessons
+  const rang = (l: LessonItem) => RANGS.get(l.id) ?? RANGS.size
+  return [...lessons].sort((a, b) => rang(a) - rang(b))
+}
+
 export interface GrammarIndex {
-  /** Leçons dans l'ordre des packs. */
+  /** Leçons dans l'ordre d'apprentissage de la langue, sinon dans l'ordre des packs. */
   lessons: LessonItem[]
   lessonById: Map<string, LessonItem>
   exercises: Map<string, ExerciseItem>
@@ -100,14 +125,15 @@ export interface GrammarIndex {
 }
 
 export function indexGrammar(packs: Pack[]): GrammarIndex {
-  const lessons: LessonItem[] = []
+  const trouvees: LessonItem[] = []
   const exercises = new Map<string, ExerciseItem>()
   for (const p of packs)
     for (const it of p.items) {
       if (it.deprecated) continue
-      if (it.type === 'lesson') lessons.push(it)
+      if (it.type === 'lesson') trouvees.push(it)
       else if (it.type === 'exercise') exercises.set(it.id, it)
     }
+  const lessons = parOrdre(trouvees)
   const lessonOfExercise = new Map<string, string>()
   for (const l of lessons) for (const e of l.exercises) if (!lessonOfExercise.has(e)) lessonOfExercise.set(e, l.id)
   return { lessons, lessonById: new Map(lessons.map((l) => [l.id, l])), exercises, lessonOfExercise }

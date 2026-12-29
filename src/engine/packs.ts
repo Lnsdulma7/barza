@@ -1,5 +1,5 @@
 // Packs de contenu → cartes de révision. Logique pure, testée dans tests/packs.test.ts.
-import type { ContentItem, Pack, PhraseItem, VocabItem } from './content-types'
+import type { CefrLevel, ContentItem, Pack, PhraseItem, VocabItem } from './content-types'
 import { needsGloss, swapFrForGloss } from './gloss'
 import { getTargetLang, getUiLang, type LangCode } from './langs'
 import { cardId, newCard, type StoredCard } from './srs'
@@ -11,12 +11,20 @@ export function isCardItem(item: ContentItem): item is CardItem {
   return (item.type === 'vocab' || item.type === 'phrase') && !item.deprecated
 }
 
+/** Niveaux écrits mais pas encore en ligne : Léo décide de leur publication. Vider la liste d'une langue suffit à les ouvrir. */
+const NIVEAUX_RETENUS: Partial<Record<LangCode, CefrLevel[]>> = { pl: ['C1', 'C2'] }
+
+/** Pack retenu : il peut être installé, mais ne donne ni carte ni affichage. */
+export function estRetenu(pack: Pack): boolean {
+  return NIVEAUX_RETENUS[pack.lang]?.includes(pack.pack.level) ?? false
+}
+
 /**
  * Les packs de la langue apprise (par défaut celle des réglages). Tout ce qui s'affiche ou se révise vient de ces
  * packs-là : les packs d'une autre langue restent installés mais n'apparaissent ni dans les cartes, ni dans les quiz.
  */
 export function packsOfLang(packs: Pack[], lang: LangCode = getTargetLang()): Pack[] {
-  const own = packs.filter((p) => p.lang === lang)
+  const own = packs.filter((p) => p.lang === lang && !estRetenu(p))
   return needsGloss(getUiLang(), lang) ? own.map((p) => withGlosses(p)) : own
 }
 
@@ -58,7 +66,7 @@ export function compareSemver(a: string, b: string): number {
  */
 export function cardsToCreate(pack: Pack, existingIds: Set<string>, now: Date): StoredCard[] {
   const out: StoredCard[] = []
-  if (pack.pack.optIn) return out
+  if (pack.pack.optIn || estRetenu(pack)) return out
   let i = 0
   for (const item of pack.items) {
     if (!isCardItem(item)) continue
