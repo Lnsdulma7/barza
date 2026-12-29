@@ -1,19 +1,20 @@
 <script lang="ts">
   import { getTargetLang } from '../../engine/langs'
   // Session du jour (v0.26, demande de Léo du 2026-12-16 ; Barza v3 : 6 temps une fois « Parler » ajouté) : jeu de révision sur les mots dus
-  // (« Rejouer la scène » ou « La vendange », en alternance ; remplace l'échauffement) → scène écoutée sans texte puis lue →
+  // (« Rejouer la scène » ; remplace l'échauffement) → scène écoutée sans texte puis lue →
   // comprendre (3 questions sur la scène) → 9 exercices variés sur les 5 mots du jour → cartes retournées (mots du jour + mots ratés au jeu) → bilan.
   import { onMount } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import { buildComprehension, buildJourExercises, pickScene, pickSpeakLines, type JourEx, type JourPlan, type SceneLine } from '../../engine/jour'
-  import { buildTrous, buildVendange, JEU_MIN, pickJeu, selectJeuItems, type JeuKind, type TrousRound, type VendangeRound } from '../../engine/jeu'
+  import { buildTrous, JEU_MIN, selectJeuItems, type TrousRound } from '../../engine/jeu'
   import { cardId } from '../../engine/srs'
   import { seededRng } from '../../engine/quiz'
-  import { bumpChemin, doneScenes, gradeFresh, gradeJeu, loadJour, markSceneDone, SCENES } from '../../db/jour-data'
-  import { dayKey } from '../../engine/xp'
+  import { bumpChemin, doneScenes, gradeFresh, gradeJeu, loadJour, markSceneDone, recordJourResult, SCENES } from '../../db/jour-data'
   import { db } from '../../db/db'
   import { actives, candidateCount, mixExercises, ruleSlots } from '../../engine/priorites'
   import { loadRules } from '../../db/priorites-data'
+  import { buildRevisitExercises, interleave, pickGuess, pickRevisit, revisitCount } from '../../engine/jour-efficacite'
+  import Devine from './Devine.svelte'
   import Session from '../screens/Session.svelte'
   import Cigogne from '../Cigogne.svelte'
   import EncouragementPage from '../EncouragementPage.svelte'
@@ -26,18 +27,17 @@
   import Parler from './Parler.svelte'
   import Exercices from './Exercices.svelte'
   import JeuTrous from './JeuTrous.svelte'
-  import JeuVendange from './JeuVendange.svelte'
   import Stepper from './Stepper.svelte'
   import { startApprendre } from './apprendre'
   import { startJour } from './jourSince'
-  import { clearJour, readJour, saveJour, type ExercicesProgress, type ParlerProgress, type TrousProgress, type VendangeProgress } from './reprise'
+  import { clearJour, readJour, saveJour, type ExercicesProgress, type ParlerProgress, type TrousProgress } from './reprise'
   import { oralOuvert } from '../../engine/offre'
   import { loadReviewContext } from '../../db/review-data'
   import type { SessionState } from '../../engine/queue'
   import { avecPrenom } from '../compte/etat.svelte'
   import { t } from '../../i18n'
 
-  type Phase = 'chargement' | 'jeu' | 'ecoute' | 'scene' | 'comprendre' | 'exercices' | 'parler' | 'cartes' | 'bilan'
+  type Phase = 'chargement' | 'jeu' | 'devine' | 'ecoute' | 'scene' | 'comprendre' | 'exercices' | 'parler' | 'cartes' | 'bilan'
   let phase = $state<Phase>('chargement')
   let plan = $state<JourPlan | null>(null)
   let items = $state<Map<string, CardItem>>(new Map())
@@ -46,6 +46,10 @@
   /** Priorités : les exercices composés sans écoute, pris si « Je ne peux pas écouter » est dit sur la scène. */
   let silentExercises: JourEx[] | undefined
   let speakLines = $state<SceneLine[]>([])
+  /** Mots du jour à deviner avant la scène (pré-test, rien n'est noté). */
+  let guessIds = $state<string[]>([])
+  /** Anciens mots fragiles mêlés aux exercices : leur carte est notée à la fin des exercices. */
+  let revisitIds = $state<string[]>([])
   /** Oral : répliques dites (auto-évaluation), pour le bilan. */
   let spoken = $state(0)
   /** Résultat du temps « comprendre », ajouté à celui des exercices. */
@@ -64,15 +68,13 @@
   let jeu = $state<{ failed: string[]; total: number; firstTry: number }>({ failed: [], total: 0, firstTry: 0 })
   /** Cartes retournées de la fin (ids de cartes ratées). */
   let warm = $state<{ failed: string[]; total: number; firstTry: number }>({ failed: [], total: 0, firstTry: 0 })
-  let jeuKind = $state<JeuKind>('trous')
   let trousRounds = $state<TrousRound[]>([])
-  let vendangeRounds = $state<VendangeRound[]>([])
   let cartesIds = $state<string[]>([])
   let ex = $state<{ missed: Set<string>; right: number; total: number }>({ missed: new Set(), right: 0, total: 0 })
   let cheer = $state(false)
 
   /** Avancement du temps en cours, donné par le composant affiché : `phase` évite de le rendre au temps suivant. */
-  type Step = ExercicesProgress | TrousProgress | VendangeProgress | ParlerProgress | SessionState
+  type Step = ExercicesProgress | TrousProgress | ParlerProgress | SessionState
   let step = $state.raw<{ phase: Phase; data: Step } | undefined>(undefined)
   const resume = <T extends Step>() => (step?.phase === phase ? (step.data as T) : undefined)
   const keep = (data: Step) => { step = { phase, data } }
@@ -80,8 +82,9 @@
   interface Snapshot {
     phase: Phase; step?: { phase: Phase; data: Step }; since: string; elapsed: number
     silentExercises?: JourEx[]
-    plan: JourPlan; exercises: JourEx[]; comprehension: JourEx[]; speakLines: SceneLine[]
-    jeuKind: JeuKind; trousRounds: TrousRound[]; vendangeRounds: VendangeRound[]; cartesIds: string[]
+    plan: JourPlan; exercises: JourEx[]; comprehension: JourEx[]; speakLines: SceneLine[]; guessIds?: string[]; revisitIds?: string[]
+    /** `jeuKind` et `vendangeRounds` : sessions gardées avant le retrait de la vendange (2026-12-29), ignorés. */
+    jeuKind?: string; trousRounds: TrousRound[]; cartesIds: string[]
     jeu: typeof jeu; warm: typeof warm; spoken: number; skippedWords: string[]; refused: boolean; noSpeak: boolean
     savedAt: string; elsewhere: string[]
     /** Encouragement gagné, pas encore vu (absent des sessions gardées avant la v0.201). */
@@ -103,7 +106,7 @@
     saveJour<Snapshot>({
       savedAt: new Date().toISOString(), elsewhere,
       phase, step, since: since.toISOString(), elapsed: Date.now() - t0,
-      plan, exercises, silentExercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds,
+      plan, exercises, silentExercises, comprehension, speakLines, guessIds, revisitIds, trousRounds, cartesIds,
       jeu, warm, spoken, skippedWords, refused, noSpeak, cheer,
       compr: { ...compr, missed: [...compr.missed] }, ex: { ...ex, missed: [...ex.missed] },
     }, since)
@@ -118,7 +121,11 @@
     noListen = refused || silentMode
     noSpeak = s.noSpeak
     cheer = s.cheer ?? false
-    ;({ plan, exercises, comprehension, speakLines, jeuKind, trousRounds, vendangeRounds, cartesIds, jeu, warm, spoken, skippedWords, step } = s)
+    ;({ plan, exercises, comprehension, speakLines, trousRounds, cartesIds, jeu, warm, spoken, skippedWords, step } = s)
+    guessIds = s.guessIds ?? []
+    revisitIds = s.revisitIds ?? []
+    // Une session gardée sur la vendange reprend le jeu « Rejouer la scène » depuis le début (même liste de mots).
+    if (s.jeuKind === 'vendange' && s.phase === 'jeu') step = undefined
     compr = { ...s.compr, missed: new Set(s.compr.missed) }
     ex = { ...s.ex, missed: new Set(s.ex.missed) }
     since = new Date(s.since)
@@ -147,29 +154,32 @@
     silentMode = noListen
     const fresh = p.fresh.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
     const pool = [...ctx.items.values()]
+    // Exercices mélangés : une partie sur d'anciens mots fragiles (intercalage), le reste sur les mots du jour.
+    // Seulement s'il y a des mots du jour : sans eux, la session ne garde que les cartes.
+    const oldIds = fresh.length ? pickRevisit(ctx.cards, new Date(), new Set(p.due.map((c) => c.itemId)), ctx.liveItems, revisitCount(budget.exercises)) : []
+    const oldItems = oldIds.map((id) => ctx.items.get(id)).filter((x): x is CardItem => !!x)
+    revisitIds = oldItems.map((x) => x.id)
+    const old = buildRevisitExercises(oldItems, pool, seededRng(Date.now() + 4))
+    const todayCount = Math.max(3, budget.exercises - old.length)
     if (actives(priorites).length) {
-      const rules = await loadRules(ruleSlots(budget.exercises, priorites), seededRng(Date.now() + 3))
-      const candidates = buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, candidateCount(budget.exercises))
-      exercises = mixExercises(candidates, rules, budget.exercises, priorites, !noListen)
-      silentExercises = mixExercises(candidates, rules, budget.exercises, priorites, false)
-    } else exercises = buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, budget.exercises)
+      const rules = await loadRules(ruleSlots(todayCount, priorites), seededRng(Date.now() + 3))
+      const candidates = buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, candidateCount(todayCount))
+      exercises = interleave(mixExercises(candidates, rules, todayCount, priorites, !noListen), old)
+      silentExercises = interleave(mixExercises(candidates, rules, todayCount, priorites, false), old)
+    } else exercises = interleave(buildJourExercises(fresh, pool, seededRng(Date.now()), p.scene, todayCount), old)
+    guessIds = p.scene ? pickGuess(p.fresh.filter((id) => ctx.items.has(id)), seededRng(Date.now() + 5)) : []
     speakLines = p.scene ? pickSpeakLines(p.scene, p.fresh, budget.parlerLines) : []
     comprehension = p.scene ? buildComprehension(p.scene, p.fresh, seededRng(Date.now() + 2), budget.compr) : []
     const ids = selectJeuItems(p.due, ctx.items)
     if (ids.length >= JEU_MIN) {
-      const rng = seededRng(Date.now() + 1)
-      const vend = buildVendange(ids, ctx.items, rng)
-      // La vendange se joue à l'oreille : en mode silencieux, on garde seulement « Rejouer la scène ».
-      jeuKind = noListen ? 'trous' : pickJeu(dayKey(new Date()), vend.length >= JEU_MIN)
-      vendangeRounds = vend
-      trousRounds = buildTrous(ids, ctx.items, [...ctx.items.values()], SCENES, rng)
+      trousRounds = buildTrous(ids, ctx.items, [...ctx.items.values()], SCENES, seededRng(Date.now() + 1))
       phase = 'jeu'
     } else phase = afterWarmup()
   })
 
   /** Fin du jeu : chaque carte due des mots joués est notée ; les mots à 2 erreurs ou plus reviennent dans les cartes de la fin. */
   async function endJeu(r: { misses: Record<string, number>; total: number; firstTry: number }) {
-    const played = jeuKind === 'vendange' ? vendangeRounds.map((x) => x.itemId) : trousRounds.map((x) => x.itemId)
+    const played = trousRounds.map((x) => x.itemId)
     const all = Object.fromEntries(played.map((id) => [id, r.misses[id] ?? 0]))
     await gradeJeu(plan?.due ?? [], all, retention)
     jeu = { failed: played.filter((id) => (all[id] ?? 0) >= 2), total: r.total, firstTry: r.firstTry }
@@ -182,7 +192,7 @@
   function afterWarmup(): Phase {
     if (!plan?.fresh.length && exercises.length) return 'exercices'
     if (!plan?.fresh.length) return afterExercises() === 'cartes' ? 'cartes' : 'bilan'
-    return plan.scene ? 'ecoute' : 'exercices'
+    return plan.scene ? (guessIds.length ? 'devine' : 'ecoute') : 'exercices'
   }
 
   /** Cartes de la fin : les mots du jour et les mots ratés au jeu du début. */
@@ -218,6 +228,8 @@
     if (plan) {
       // Les mots ratés entrent tout de suite en « Encore » ; les autres sont notés par les cartes de la fin.
       await gradeFresh(plan.fresh.filter((id) => r.missed.has(id) && !elsewhere.includes(cardId(id, 'rec'))), r.missed, retention)
+      // Anciens mots mêlés aux exercices : « À revoir » si ratés, « Bien » sinon (jamais « Facile »), pour que la carte avance vraiment.
+      await gradeFresh(revisitIds.filter((id) => !elsewhere.includes(cardId(id, 'rec'))), r.missed, retention)
       if (plan.scene) await markSceneDone(plan.scene.id)
     }
     phase = oralOuvert() && speakLines.length && !noSpeak && !silentMode ? 'parler' : afterExercises()
@@ -228,9 +240,13 @@
   }
 
   async function toBilan() {
+    if (done) return
     done = true
     clearJour()
     await bumpChemin('jour')
+    // Difficulté des mots NOUVEAUX seulement : part des mots du jour retrouvés sans erreur (ni exercices ni compréhension).
+    const nouveaux = plan?.fresh ?? []
+    if (nouveaux.length) await recordJourResult(1 - nouveaux.filter((id) => ex.missed.has(id)).length / nouveaux.length)
     phase = 'bilan'
     feedback('fin')
   }
@@ -247,10 +263,10 @@
 
 {#if phase === 'chargement'}
   <p class="muted center">{t('sessionJour.preparation')}</p>
-{:else if phase === 'jeu' && jeuKind === 'vendange'}
-  <JeuVendange rounds={vendangeRounds} resume={resume<VendangeProgress>()} onsave={keep} onend={endJeu} onquit={quit} />
 {:else if phase === 'jeu'}
   <JeuTrous rounds={trousRounds} resume={resume<TrousProgress>()} onsave={keep} onend={endJeu} onquit={quit} />
+{:else if phase === 'devine'}
+  <Devine silent={noListen} words={guessIds.map((id) => items.get(id)).filter((x): x is CardItem => !!x)} onnext={() => (phase = 'ecoute')} onquit={quit} />
 {:else if phase === 'scene' && plan?.scene}
   <Scene scene={plan.scene} fresh={plan.fresh} {items} onnext={() => (phase = comprehension.length ? 'comprendre' : 'exercices')} onquit={quit} />
 {:else if phase === 'ecoute' && plan?.scene}

@@ -10,6 +10,7 @@ import type { TenseId } from './conj'
 import { acceptedForms, normalize, sentenceTiles, shuffle, type Rng } from './quiz'
 import { revealsAnswer } from './leak'
 import { isActive, todayQueue } from './queue'
+import { fragileFirst } from './fragile'
 import { isNew, type StoredCard } from './srs'
 import type { Localized } from './langs'
 
@@ -136,7 +137,8 @@ export function planJour(
   const { due } = todayQueue(cards, now, { liveItems: opts.liveItems, newPerDay: 0 })
   const dueMax = opts.dueMax ?? JOUR_DUE_MAX
   const freshMax = opts.freshMax ?? JOUR_NEW
-  const warm = opts.warmup === false ? [] : due.filter((c) => !c.suspended).slice(0, dueMax)
+  // Les mots les plus fragiles d'abord (points faibles, puis plus faible chance de rappel) : les autres restent dus pour Réviser.
+  const warm = opts.warmup === false ? [] : fragileFirst(due.filter((c) => !c.suspended), now).slice(0, dueMax)
   const picked = pickScene(opts.scenes, cards, opts.doneScenes, opts.liveItems, opts.themes)
   if (picked) return { due: warm, scene: picked.scene, fresh: picked.fresh.slice(0, freshMax) }
   // Plus de scène disponible : les 5 prochains mots nouveaux, sans scène.
@@ -182,13 +184,13 @@ export function shortFr(fr: string): string {
   return s || fr
 }
 
-function qcm<T>(answer: T, others: T[], rng: Rng): { choices: T[]; answerIndex: number } {
+export function qcm<T>(answer: T, others: T[], rng: Rng): { choices: T[]; answerIndex: number } {
   const choices = shuffle([answer, ...shuffle(others, rng).slice(0, 3)], rng)
   return { choices, answerIndex: choices.indexOf(answer) }
 }
 
 /** Distracteurs : d'abord les autres mots de la session, complétés par le reste du pack (même type). */
-function others(item: CardItem, mates: CardItem[], pool: CardItem[], field: 'ro' | 'fr', rng: Rng): string[] {
+export function others(item: CardItem, mates: CardItem[], pool: CardItem[], field: 'ro' | 'fr', rng: Rng): string[] {
   const val = (c: CardItem) => (field === 'fr' ? shortFr(c.fr) : c.text)
   const seen = new Set([normalize(val(item))])
   const out: string[] = []
@@ -286,7 +288,8 @@ export function buildJourExercises(fresh: CardItem[], pool: CardItem[], rng: Rng
   out.push(ecoute(at(0)))
   out.push(dictee(at(1))!)
   if (words.length >= 3) {
-    const pairs = words.map((it) => ({ itemId: it.id, ro: it.text, fr: shortFr(it.fr) }))
+    // 5 paires au plus : au-delà (plus de mots nouveaux), la grille devient trop longue.
+    const pairs = words.slice(0, 5).map((it) => ({ itemId: it.id, ro: it.text, fr: shortFr(it.fr) }))
     out.push({ kind: 'paires', key: key('paires'), pairs, right: shuffle(pairs.map((_, i) => i), rng) })
   }
   out.push(trous(at(2)) ?? prodQcm(at(2)))

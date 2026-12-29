@@ -74,6 +74,18 @@ export const scene = {
   sEntrainer: 'On s’entraîne',
 } as const
 
+export const devine = {
+  titre: 'Devine avant de voir',
+  consigne: 'Quel sens ? Tente ta chance, rien n’est noté.',
+  mot: 'Mot {n} sur {total}',
+  aria: 'Ta supposition',
+  voir: 'Voir la réponse',
+  jeNeSais: 'Je ne sais pas',
+  tuAsEcrit: 'Tu as écrit : « {reponse} »',
+  suivant: 'Mot suivant',
+  versScene: 'Voir la scène',
+} as const
+
 export const ecouterScene = {
   consigne: 'Écoute la scène sans le texte',
   indice: '{lieu}',
@@ -142,15 +154,6 @@ export const jeuTrous = {
   presque: 'Presque : relis la phrase.',
   commentDit: 'Comment dit-on « {mot} » ?',
   continuer: 'Continuer',
-} as const
-
-export const jeuVendange = {
-  pasMur: 'Pas mûr : réécoute le mot, cette grappe reviendra.',
-  ecouterMot: 'Écouter le mot',
-  panierPlein: 'Panier plein : {n} grappes.',
-  continuer: 'Continuer',
-  indiceEcoute: 'Écoute le mot, puis touche la grappe de sa traduction.',
-  indiceLis: 'Lis le mot, puis touche la grappe de sa traduction.',
 } as const
 
 export const feteFin = {

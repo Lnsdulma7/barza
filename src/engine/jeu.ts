@@ -1,6 +1,6 @@
 // Jeu de révision du début de la session du jour (demande de Léo, 2026-12-16) : un mini-jeu sur les mots DÉJÀ VUS
-// qui sont dus aujourd'hui, à la place de l'échauffement en cartes retournées. Deux jeux en alternance :
-// « Rejouer la scène » (réplique à trou) et « La vendange de Barza » (mot entendu → grappe de sa traduction).
+// qui sont dus aujourd'hui, à la place de l'échauffement en cartes retournées : « Rejouer la scène » (réplique à trou).
+// La vendange (grappes) a été retirée le 2026-12-29 : trop liée à la Moldavie, peu adaptée aux autres langues.
 // Le jeu note lui-même les cartes : 0 erreur = Bien, 1 = Difficile, 2 ou plus = Encore. Jamais « Facile »
 // (choisir parmi des propositions est plus facile que se rappeler). Logique pure, testée dans tests/jeu.test.ts.
 import type { AllyId } from './journey'
@@ -13,11 +13,6 @@ import type { StoredCard } from './srs'
 /** Mots du jeu : 6 au plus (les autres restent dus pour Réviser), 3 au minimum (sinon le jeu est sauté). */
 export const JEU_MAX = 6
 export const JEU_MIN = 3
-/** La vendange montre 5 grappes au plus. */
-export const VENDANGE_MAX = 5
-
-export type JeuKind = 'trous' | 'vendange'
-
 export interface TrousRound {
   itemId: string
   /** Allié qui parle (réplique de la scène) ; absent pour une phrase d'exemple (c'est Barza). */
@@ -31,7 +26,6 @@ export interface TrousRound {
   choices: string[]
   answerIndex: number
 }
-export interface VendangeRound { itemId: string; ro: string; fr: string }
 
 /** Mots à jouer : les éléments des cartes dues (RO → FR ou FR → RO), sans doublon, non suspendus, 6 au plus. */
 export function selectJeuItems(due: StoredCard[], items: Map<string, CardItem>): string[] {
@@ -113,30 +107,6 @@ export function buildTrous(itemIds: string[], items: Map<string, CardItem>, pool
     out.push(round ?? qcmRound(item, pool, rng))
   }
   return out
-}
-
-/** « La vendange » : mots à traductions toutes différentes (pas deux grappes identiques), 5 au plus, dans le désordre. */
-export function buildVendange(itemIds: string[], items: Map<string, CardItem>, rng: Rng): VendangeRound[] {
-  const seen = new Set<string>()
-  const out: VendangeRound[] = []
-  for (const id of shuffle(itemIds, rng)) {
-    const item = items.get(id)
-    if (!item) continue
-    const fr = shortFr(item.fr)
-    const key = normalize(fr)
-    if (seen.has(key)) continue
-    seen.add(key)
-    out.push({ itemId: id, ro: item.text, fr })
-    if (out.length === VENDANGE_MAX) break
-  }
-  return out
-}
-
-/** Jeu du jour : en alternance (un jour sur deux), la vendange seulement si elle a au moins 3 grappes. */
-export function pickJeu(day: string, vendangeOk: boolean): JeuKind {
-  let h = 0
-  for (const ch of day) h += ch.charCodeAt(0)
-  return h % 2 === 0 && vendangeOk ? 'vendange' : 'trous'
 }
 
 export type JeuNote = 'good' | 'hard' | 'again'
