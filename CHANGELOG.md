@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.301.0 — 2026-12-29 — Grec : socle et vocabulaire A1-C2 (langue encore cachée)
+
+- Le grec (`el`) devient un code de langue à apprendre seulement : monnaie (euro), guillemets « », lettres accentuées, voix el-GR, drapeau, phrases de Barza, nom dans les catalogues. Pas de langue d'interface grecque.
+- Contrôle du contenu : schéma des packs, dictionnaire grec (Hunspell), règles « pas de lettre latine » et homoglyphes, lexique `el.txt`.
+- Vocabulaire grec A1 à C2 : 41 packs, 4 543 entrées uniques (A1 918, A2 616, B1 646, B2 689, C1 707, C2 967), relecture indépendante par lot (non native), rétro-traduction à l'aveugle et vérification web partielle.
+- Pas encore proposé dans l'app. C1/C2 à ne pas mettre en ligne sans l'accord de Léo.
+
 ## 0.300.0 — 2026-12-29 — Session du jour : plus efficace pour apprendre
 
 - Le jeu des grappes (vendange) est retiré de la session du jour (trop lié à la Moldavie) ; « Rejouer la scène » reste. Le « Jeu du jour » de l'accueil est inchangé. Une session gardée sur la vendange repart sur « Rejouer la scène ».

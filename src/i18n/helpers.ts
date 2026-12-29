@@ -11,7 +11,7 @@ export function sens(direction: 'rec' | 'prod'): string {
 }
 
 const LOCALES: Record<LangCode, string> = {
-  fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', ro: 'ro-RO', ru: 'ru-RU', pl: 'pl-PL',
+  fr: 'fr-FR', en: 'en-GB', es: 'es-ES', de: 'de-DE', it: 'it-IT', ro: 'ro-RO', ru: 'ru-RU', pl: 'pl-PL', el: 'el-GR',
 }
 
 /** Locale `Intl` de la langue d'interface (dates, nombres). */

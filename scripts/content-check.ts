@@ -19,6 +19,7 @@ const LANG_RULES: Partial<Record<LangCode, LangRule[]>> = {
   ro: [{ name: 'cédille', bad: /[şţŞŢ]/u, why: 'cédille interdite (ş ţ) : utiliser ș ț (virgule)' }],
   ru: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte russe (cyrillique seul)' }],
   pl: [{ name: 'cyrillique', bad: /\p{Script=Cyrillic}/u, why: 'lettre cyrillique dans un texte polonais (alphabet latin seul)' }],
+  el: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte grec (alphabet grec seul)' }],
   es: [], de: [], it: [], en: [], fr: [],
 }
 /** Règle commune à toutes les langues : jamais de cédille roumaine, où que ce soit (ancien contrôle conservé). */
@@ -125,7 +126,7 @@ export function checkLanguages(pack: Pack): string[] {
   // Les gloses russes d'un pack roumain citent des mots roumains en lettres latines : la règle « cyrillique seul » ne vise
   // que les textes d'un pack dont la langue apprise est le russe. Les autres règles (cédille…) valent partout.
   for (const [path, lang, text] of langTexts(pack.items)) {
-    if ((lang === 'ru' || lang === 'pl') && pack.lang !== lang) continue
+    if ((lang === 'ru' || lang === 'pl' || lang === 'el') && pack.lang !== lang) continue
     rules(lang, path, text)
   }
   // Dans un mot, une expression ou un exemple, la langue apprise du pack s'écrit sous la clé `text`.
