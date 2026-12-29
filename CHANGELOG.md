@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.303.0 — 2026-12-29 — Fêtes du monde polonais (cours masqué)
+
+- Monde polonais : 12 fêtes avec leur icône (Sylwester, Trzech Króli, tłusty czwartek, Marzanna, Wielkanoc, śmigus-dyngus, majówka, noc świętojańska, Wszystkich Świętych, Święty Marcin, andrzejki, Wigilia), plus ton anniversaire et celui de Barza.
+- Chaque fête a son texte de culture, 8 mots ou expressions et un point de grammaire, en français et en anglais. Relecture indépendante (non native).
+- Le cours de polonais reste « Bientôt » dans le choix des langues.
+
 ## 0.302.0 — 2026-12-29 — Objets du monde polonais (cours masqué)
 
 - Monde polonais : trois coffres (peint, de la mine, à rayures), le bocal de ćwikła à la place du piment, six accessoires pour Barza et les 16 médailles de boss.

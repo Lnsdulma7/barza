@@ -1,0 +1,243 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "pl",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "pl.fete.andrzejki",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Nuit des prédictions",
+   "en": "Holiday: Fortune-telling night"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-andrzejki"
+  ],
+  "reviewedAt": "2026-12-29",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "Création du pack de la fête du monde polonais. Relecture indépendante (non native) faite : corrections appliquées."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.pl.fete-andrzejki",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "fr": "Nuit des prédictions",
+   "en": "Fortune-telling night",
+   "title": {
+    "fr": "Nuit des prédictions",
+    "en": "Fortune-telling night"
+   },
+   "body": {
+    "fr": "La veille de la Saint-André, on s’amuse à deviner l’avenir. On fait fondre du **wosk** et on le verse dans l’eau à travers l’anneau d’un **klucz**. Puis on lève la forme devant une lampe, et on regarde son **cień** sur le mur. Un bateau ? La **wróżba** dit qu’un voyage, **podróż**, t’attend !",
+    "en": "On the eve of Saint Andrew's Day, people have fun guessing the future. They melt **wosk** and pour it into water through the ring of a **klucz**. Then they hold the shape up to a lamp and look at its **cień** on the wall. A boat? The **wróżba** says that a journey, **podróż**, awaits you!"
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-andrzejki.wosk",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "wosk",
+   "fr": "cire",
+   "en": "wax",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "examples": [
+    {
+     "text": "Lejemy wosk do zimnej wody.",
+     "fr": "Nous versons la cire dans l'eau froide.",
+     "en": "We pour the wax into cold water."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-andrzejki.wrozba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "wróżba",
+   "fr": "prédiction",
+   "en": "fortune, prediction",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "wróżby"
+   },
+   "examples": [
+    {
+     "text": "To tylko wróżba, nie martw się.",
+     "fr": "Ce n'est qu'une prédiction, ne t'inquiète pas.",
+     "en": "It's only a prediction, don't worry."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-andrzejki.cien",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "cień",
+   "fr": "ombre",
+   "en": "shadow",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "cienie"
+   },
+   "examples": [
+    {
+     "text": "Ten cień wygląda jak kot.",
+     "fr": "Cette ombre ressemble à un chat.",
+     "en": "This shadow looks like a cat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-andrzejki.przyszlosc",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "przyszłość",
+   "fr": "avenir",
+   "en": "future",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "examples": [
+    {
+     "text": "Nikt nie zna przyszłości.",
+     "fr": "Personne ne connaît l'avenir.",
+     "en": "Nobody knows the future."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-andrzejki.ksztalt",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "kształt",
+   "fr": "forme",
+   "en": "shape",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "kształty"
+   },
+   "examples": [
+    {
+     "text": "Jaki to kształt?",
+     "fr": "Quelle est cette forme ?",
+     "en": "What shape is it?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-andrzejki.wrozyc",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "wróżyć",
+   "fr": "prédire l'avenir",
+   "en": "to tell fortunes",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "wróżę",
+    "s3": "wróży",
+    "perf": "wywróżyć"
+   },
+   "examples": [
+    {
+     "text": "Ciocia wróży z kart.",
+     "fr": "Ma tante lit l'avenir dans les cartes.",
+     "en": "My aunt tells fortunes with cards."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-andrzejki.co-widzisz-w-tym-ksztalcie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "Co widzisz w tym kształcie?",
+   "fr": "Que vois-tu dans cette forme ?",
+   "en": "What do you see in this shape?",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Popatrz na ścianę, co widzisz w tym kształcie?",
+     "fr": "Regarde le mur, que vois-tu dans cette forme ?",
+     "en": "Look at the wall, what do you see in this shape?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-andrzejki.czeka-cie-podroz",
+   "level": "A2",
+   "tags": [
+    "theme:fete-andrzejki"
+   ],
+   "text": "Czeka cię podróż.",
+   "fr": "Un voyage t'attend.",
+   "en": "A journey awaits you.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Widzę statek: czeka cię podróż.",
+     "fr": "Je vois un bateau : un voyage t'attend.",
+     "en": "I see a ship: a journey awaits you."
+    }
+   ]
+  }
+ ]
+}
