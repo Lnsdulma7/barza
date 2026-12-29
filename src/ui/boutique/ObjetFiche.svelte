@@ -172,6 +172,10 @@
   .px { image-rendering: pixelated; }
   .fiche { display: flex; flex-direction: column; gap: 14px; }
   .top { position: relative; }
+  /* Réserve la place du solde : un nom long passe sur deux lignes au lieu de glisser dessous. */
+  .top :global(.head) { padding-right: 112px; }
+  .top :global(.titles) { min-width: 0; }
+  .top :global(.head h1) { line-height: 1.15; overflow-wrap: anywhere; }
   .bal { position: absolute; right: 0; top: 6px; display: inline-flex; align-items: center; gap: 6px; background: var(--surface); border: 0; border-radius: 999px; padding: 6px 12px; font-weight: 700; color: var(--ocre); font-size: 15px; }
   .stage { background: var(--surface-2); border-radius: var(--radius); padding: 18px; display: flex; flex-direction: column; align-items: center; gap: 10px; min-height: 200px; justify-content: center; }
   .mini { width: 220px; border-radius: 18px; background: var(--bg); color: var(--text); border: 0; display: flex; flex-direction: column; gap: 10px; padding: 14px; }
