@@ -8,7 +8,7 @@ import { newCard } from '../src/engine/srs'
 import { seededRng } from '../src/engine/quiz'
 import type { CardItem } from '../src/engine/packs'
 import type { ScenesFile } from '../src/engine/jour'
-import { buildTrous, buildVendange, JEU_MAX, jeuNote, pickJeu, selectJeuItems, VENDANGE_MAX } from '../src/engine/jeu'
+import { buildTrous, JEU_MAX, jeuNote, selectJeuItems } from '../src/engine/jeu'
 
 const items = (pack as { items: CardItem[] }).items
 const byId = new Map(items.map((i) => [i.id, i]))
@@ -52,18 +52,5 @@ describe('jeu de révision du début', () => {
     const [r] = buildTrous([id], byId, items, scenes, seededRng(1))
     expect(r.who).toBe('cumatra')
     expect(r.answer).toBe('verii')
-  })
-
-  it('la vendange : 5 grappes au plus, traductions toutes différentes', () => {
-    const rounds = buildVendange(items.slice(0, 30).map((i) => i.id), byId, seededRng(3))
-    expect(rounds.length).toBeLessThanOrEqual(VENDANGE_MAX)
-    expect(new Set(rounds.map((r) => r.fr)).size).toBe(rounds.length)
-  })
-
-  it('alterne les jeux d\'un jour à l\'autre et retombe sur « Rejouer la scène » sans assez de grappes', () => {
-    const kinds = new Set(['2026-12-16', '2026-12-17', '2026-12-18', '2026-12-19'].map((d) => pickJeu(d, true)))
-    expect(kinds).toEqual(new Set(['trous', 'vendange']))
-    expect(pickJeu('2026-12-16', false)).toBe('trous')
-    expect(pickJeu('2026-12-17', false)).toBe('trous')
   })
 })
