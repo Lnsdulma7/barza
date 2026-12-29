@@ -1,7 +1,7 @@
 // Lectures pour Mes cartes (R3) et la fiche carte (R4).
 // Pas d'attente de `packsReady` ici : attendre une promesse hors Dexie fait perdre le suivi de liveQuery
 // (l'écran ne se mettrait plus à jour). La synchro des packs écrit dans la base, ce qui relance la requête.
-import { packsOfLang } from '../engine/packs'
+import { estRetenu, packsOfLang } from '../engine/packs'
 import { cardId } from '../engine/srs'
 import { db } from './db'
 
@@ -17,7 +17,7 @@ export async function loadItemDetail(itemId: string) {
     db.reviewLog.where('cardId').anyOf(ids).toArray(),
     db.packs.toArray(),
   ])
-  // Tous les packs : l'identifiant suffit à retrouver l'élément, quelle que soit sa langue.
-  const pack = packs.find((p) => p.data.items.some((it) => it.id === itemId))
+  // Tous les packs (sauf les niveaux retenus) : l'identifiant suffit à retrouver l'élément, quelle que soit sa langue.
+  const pack = packs.find((p) => !estRetenu(p.data) && p.data.items.some((it) => it.id === itemId))
   return { cards, log, pack: pack?.data }
 }

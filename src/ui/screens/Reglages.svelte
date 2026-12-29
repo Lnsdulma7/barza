@@ -156,7 +156,6 @@
         <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></span>
     </button>
     <p class="note">{t('reglages.langueAppriseRecharge')}</p>
-    {#if getTargetLang() !== 'ro'}<p class="note">{t('reglages.langueAppriseApercu')}</p>{/if}
     {#if langChanging}<p class="note" role="status">{t('reglages.langueChange')}</p>{/if}
     <button class="row" onclick={() => (minutesOpen = true)} aria-haspopup="dialog">
       <span class="lbl">{t('minutes.titre')}<small>{t(`minutes.rythme.${minutesNow}`)}</small></span><span class="val">{t('minutes.valeur', { n: minutesNow })}
