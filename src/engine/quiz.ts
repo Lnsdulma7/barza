@@ -3,7 +3,7 @@
 // Décisions (2026-12-09) : types et thèmes mélangés ; thèmes tirés des tags `theme:*` des packs ;
 // réponse juste sauf les diacritiques = « presque juste » (acceptée, sans bonus de combo,
 // l'élément revient plus loin dans la session) ; une erreur ne retire jamais d'XP.
-import { getTargetLang } from './langs'
+import { getTargetLang, getUiLang } from './langs'
 import type { CardItem } from './packs'
 import { revealsAnswer } from './leak'
 import { isNew, type StoredCard } from './srs'
@@ -339,11 +339,17 @@ const THEME_KEYS: Record<string, MessageKey> = {
   [WEAK_THEME]: 'themes.pointsFaibles',
 }
 
-/** Vrai si le thème a un nom dans chaque langue d'interface ; les autres s'affichent avec leur identifiant. */
-export const themeTraduit = (slug: string): boolean => slug in THEME_KEYS
-
 export function themeLabel(slug: string): string {
   return (THEME_KEYS[slug] ? t(THEME_KEYS[slug]) : undefined) ?? slug.charAt(0).toUpperCase() + slug.slice(1).replace(/-/g, ' ')
+}
+
+/**
+ * Thèmes d'un mot à écrire à côté de lui. Un thème sans traduction n'a que son identifiant (« vetements ») : il est omis
+ * hors interface française.
+ */
+export function themesAffiches(item: { tags: string[] }): string[] {
+  const slugs = item.tags.filter((tag) => tag.startsWith('theme:')).map((tag) => tag.slice(6))
+  return slugs.filter((s) => getUiLang() === 'fr' || s in THEME_KEYS).map((s) => themeLabel(s).toLowerCase())
 }
 
 /**

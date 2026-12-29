@@ -12,7 +12,7 @@
   import { onMount } from 'svelte'
   import { Rating } from 'ts-fsrs'
   import type { CardItem } from '../../engine/packs'
-  import { themeOf } from '../../engine/packs'
+  import { themesAffiches } from '../../engine/quiz'
   import {
     advanceSession, currentCardId, newStartedToday, startSession, todayQueue, type SessionState,
   } from '../../engine/queue'
@@ -163,7 +163,7 @@
       jour?.onsave?.($state.snapshot(session) as SessionState)
       answerFeedback(g === Rating.Again ? 'faux' : 'juste')
       if (!before.leech && r.card.leech) showToast(t('session.toastFaible'))
-      else if (r.unlocked) showToast(t('session.toastDebloquee', { source: getUiLang().toUpperCase(), cible: 'RO' }))
+      else if (r.unlocked) showToast(t('session.toastDebloquee', { source: getUiLang().toUpperCase(), cible: getTargetLang().toUpperCase() }))
     } finally {
       flipped = false
       typed = ''
@@ -265,7 +265,7 @@
     <div class="meta">
       {#if card.leech}<span class="badge weak">{t('session.pointFaible')}</span>{/if}
       <span class="muted small12">
-        {isNew(card) ? t('session.nouvelle') : t('session.aRevoir')} · {sens(card.direction)} · {item.level}{themeOf(item) ? ` · ${themeOf(item)}` : ''}
+        {isNew(card) ? t('session.nouvelle') : t('session.aRevoir')} · {sens(card.direction)} · {item.level}{themesAffiches(item)[0] ? ` · ${themesAffiches(item)[0]}` : ''}
       </span>
       <span class="combo"><Combo {since} /></span>
     </div>

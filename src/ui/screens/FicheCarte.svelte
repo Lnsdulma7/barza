@@ -10,7 +10,7 @@
   import { itemHistory, itemStatus, nextDue, statusLabel } from '../../engine/cards-list'
   import { isCardItem, type CardItem } from '../../engine/packs'
   import { formatInterval, isDue } from '../../engine/srs'
-  import { themeLabel, themeTraduit } from '../../engine/quiz'
+  import { themesAffiches } from '../../engine/quiz'
   import { loadItemDetail } from '../../db/cards-data'
   import { resetItem, setSuspended } from '../../db/reviews'
   import { canSpeak, speakTarget } from '../speech'
@@ -57,9 +57,7 @@
       parts.push(item.register && item.register !== 'courant' ? t('fiche.expressionRegistre', { registre: t(`registre.${item.register}`) }) : t('fiche.expression'))
     }
     parts.push(item.level)
-    // Hors interface française, un thème sans traduction est omis : le nom du pack, lui traduit, dit la même chose.
-    const slugs = item.tags.filter((tag) => tag.startsWith('theme:')).map((tag) => tag.slice(6))
-    const themes = slugs.filter((s) => getUiLang() === 'fr' || themeTraduit(s)).map((s) => themeLabel(s).toLowerCase())
+    const themes = themesAffiches(item)
     if (themes.length) parts.push(themes.join(', '))
     parts.push(t('fiche.pack', { titre: packTitle }))
     return parts.join(' · ')
@@ -189,7 +187,7 @@
     <h1 id="reset-title">{reinitTitre[0]}<span lang={langue}>{view.item.text}</span>{reinitTitre[1]}</h1>
     <p class="muted">
       {t('fiche.reinitTexte')}
-      {#if view.hasProd}{t('fiche.reinitProd', { source: getUiLang().toUpperCase(), cible: 'RO' })}{/if}
+      {#if view.hasProd}{t('fiche.reinitProd', { source: getUiLang().toUpperCase(), cible: langue.toUpperCase() })}{/if}
       {t('fiche.reinitHistorique')}
     </p>
     <!-- svelte-ignore a11y_autofocus -->
