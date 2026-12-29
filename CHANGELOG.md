@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.300.0 — 2026-12-29 — Session du jour : plus efficace pour apprendre
+
+- Le jeu des grappes (vendange) est retiré de la session du jour (trop lié à la Moldavie) ; « Rejouer la scène » reste. Le « Jeu du jour » de l'accueil est inchangé. Une session gardée sur la vendange repart sur « Rejouer la scène ».
+- Au jeu du début, les mots les plus fragiles passent d'abord (points faibles, puis plus faible chance de rappel).
+- Nouveau temps « Devine » avant la scène : 2 mots du jour à deviner, rien n'est noté (ni XP, ni cœur, ni carte).
+- Exercices mélangés : jusqu'à 4 exercices (au plus le tiers du budget) sur d'anciens mots fragiles, intercalés parmi ceux des mots du jour ; leur carte est notée à la fin (Bien ou À revoir, jamais Facile).
+- Mots nouveaux adaptés aux 3 dernières sessions (plus si très réussi, moins si difficile, entre 3 et 5 mots, plafond d'une scène) ; nouveau champ facultatif du profil `jourRecent`, aucune migration.
+- Les cartes de fin (rappel actif depuis la 0.293.0) retestent déjà les mots du jour à froid.
+
 ## 0.299.0 — 2026-12-28 — Monde polonais (cours masqué)
 
 - Monde polonais : le voyage de Cracovie à la Lune en 8 étapes, 6 alliés, 8 boss de ville et 8 boss de grammaire, avec leurs dessins et leurs répliques.
