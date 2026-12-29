@@ -1,0 +1,718 @@
+{
+  "version": "0.1.0",
+  "lang": "pl",
+  "title": "Le voyage à travers la Pologne",
+  "reviewNote": "Relecture indépendante (non native) faite et corrigée. Validation native souhaitable.",
+  "note": "Voyage du monde polonais (folklore de Pologne, 8 étapes et 6 alliés). Répliques en polonais standard, sans forme genrée pour l’utilisateur. Sources du folklore : mondes/polonais/monde-polonais.md. Les seuils d’XP sont ceux du voyage roumain.",
+  "reviewedAt": "2026-12-28",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "krakow",
+      "name": "Cracovie",
+      "xp": 0,
+      "tagline": {
+        "fr": "la colline du Wawel",
+        "en": "Wawel Hill"
+      },
+      "intro": {
+        "fr": "Cracovie, au pied du château du Wawel. Halina te tend un anneau de pain encore chaud : ici commence la recherche de ton frère.",
+        "en": "Kraków, at the foot of Wawel Castle. Halina hands you a ring of warm bread: this is where the search for your brother begins."
+      },
+      "allies": [
+        "halina"
+      ],
+      "greeting": {
+        "text": "Dzień dobry! Jestem Halina. Sprzedaję obwarzanki.",
+        "fr": "Bonjour ! Je suis Halina. Je vends des obwarzanki (anneaux de pain).",
+        "en": "Good morning! I am Halina. I sell obwarzanki (ring-shaped breads).",
+        "ally": "halina"
+      },
+      "culture": {
+        "icon": "pl-smok",
+        "title": {
+          "fr": "Le mouton plein de soufre",
+          "en": "The sheep full of sulphur"
+        },
+        "sub": {
+          "fr": "la ruse qui a vaincu le dragon",
+          "en": "the trick that beat the dragon"
+        }
+      },
+      "boss": {
+        "id": "klobuk",
+        "name": "Le Kłobuk",
+        "topic": {
+          "fr": "Mazurie · possessifs",
+          "en": "Masuria · possessives"
+        }
+      }
+    },
+    {
+      "id": "warszawa",
+      "name": "Varsovie",
+      "xp": 1500,
+      "tagline": {
+        "fr": "la vieille ville et les néons",
+        "en": "the old town and the neon signs"
+      },
+      "intro": {
+        "fr": "Varsovie, au bord de la Vistule. Linh rallume un vieux néon en forme de cigogne et te prête un miroir de poche.",
+        "en": "Warsaw, on the Vistula. Linh lights up an old stork-shaped neon sign and lends you a pocket mirror."
+      },
+      "allies": [
+        "linh"
+      ],
+      "greeting": {
+        "text": "Cześć! Jestem Linh. Naprawiam stare neony.",
+        "fr": "Salut ! Je suis Linh. Je répare de vieux néons.",
+        "en": "Hi! I am Linh. I repair old neon signs.",
+        "ally": "linh"
+      },
+      "culture": {
+        "icon": "pl-bazyliszek",
+        "title": {
+          "fr": "Le miroir du Basilic",
+          "en": "The Basilisk’s mirror"
+        },
+        "sub": {
+          "fr": "un regard renvoyé à son propriétaire",
+          "en": "a stare sent back to its owner"
+        }
+      },
+      "boss": {
+        "id": "kaczka",
+        "name": "La Cane d’or",
+        "topic": {
+          "fr": "Varsovie · devoir et pouvoir",
+          "en": "Warsaw · must, may, must not"
+        }
+      }
+    },
+    {
+      "id": "poznan",
+      "name": "Poznań",
+      "xp": 4000,
+      "tagline": {
+        "fr": "l’horloge de l’hôtel de ville",
+        "en": "the town hall clock"
+      },
+      "intro": {
+        "fr": "Poznań, sur la place du marché. Bogdan regarde sa montre : à midi pile, deux chevreaux de métal vont se donner des coups de tête.",
+        "en": "Poznań, on the market square. Bogdan checks his watch: at noon sharp, two metal goats will butt heads."
+      },
+      "allies": [
+        "bogdan"
+      ],
+      "greeting": {
+        "text": "Dzień dobry. Jestem Bogdan. Jestem zegarmistrzem.",
+        "fr": "Bonjour. Je suis Bogdan. Je suis horloger.",
+        "en": "Good morning. I am Bogdan. I am a clockmaker.",
+        "ally": "bogdan"
+      },
+      "culture": {
+        "icon": "pl-koziolki",
+        "title": {
+          "fr": "Les chevreaux de midi",
+          "en": "The noon goats"
+        },
+        "sub": {
+          "fr": "ils sortent chaque jour en haut de la tour",
+          "en": "they come out on the tower every day"
+        }
+      },
+      "boss": {
+        "id": "krasnoludek",
+        "name": "Le Petit Nain",
+        "topic": {
+          "fr": "Wrocław · comparatifs",
+          "en": "Wrocław · comparatives"
+        }
+      }
+    },
+    {
+      "id": "kujawy",
+      "name": "Cujavie",
+      "xp": 8000,
+      "tagline": {
+        "fr": "les blés et le lac Gopło",
+        "en": "wheat fields and Lake Gopło"
+      },
+      "intro": {
+        "fr": "La Cujavie, en plein été. Bogdan est venu avec toi jusqu’aux champs de blé. À midi, mieux vaut chercher un peu d’ombre.",
+        "en": "Kuyavia, in midsummer. Bogdan has come with you as far as the wheat fields. At noon, better look for some shade."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Dzień dobry. Jestem Bogdan. Jestem zegarmistrzem.",
+        "fr": "Bonjour. Je suis Bogdan. Je suis horloger.",
+        "en": "Good morning. I am Bogdan. I am a clockmaker.",
+        "ally": "bogdan"
+      },
+      "culture": {
+        "icon": "pl-poludnica",
+        "title": {
+          "fr": "L’heure de la Dame de midi",
+          "en": "The hour of Lady Midday"
+        },
+        "sub": {
+          "fr": "à midi, on laisse les champs et on se repose",
+          "en": "at noon, you leave the fields and rest"
+        }
+      },
+      "boss": {
+        "id": "goplana",
+        "name": "Goplana",
+        "topic": {
+          "fr": "Lac Gopło · datif et goûts",
+          "en": "Lake Gopło · dative and likes"
+        }
+      }
+    },
+    {
+      "id": "kaszuby",
+      "name": "Cachoubie",
+      "xp": 13000,
+      "tagline": {
+        "fr": "les lacs et les rochers du géant",
+        "en": "the lakes and the giant’s boulders"
+      },
+      "intro": {
+        "fr": "La Cachoubie, ses lacs et ses forêts. Hania t’attend au bord de l’eau avec un kayak et deux gilets de sauvetage.",
+        "en": "Kashubia, its lakes and forests. Hania is waiting for you by the water with a kayak and two life jackets."
+      },
+      "allies": [
+        "hania"
+      ],
+      "greeting": {
+        "text": "Hej! Jestem Hania. Uczę dzieci pływać kajakiem.",
+        "fr": "Salut ! Je suis Hania. J’apprends le kayak aux enfants.",
+        "en": "Hey! I am Hania. I teach children to kayak.",
+        "ally": "hania"
+      },
+      "culture": {
+        "icon": "pl-stolem",
+        "title": {
+          "fr": "Les rochers de Stolem",
+          "en": "Stolem’s boulders"
+        },
+        "sub": {
+          "fr": "le géant les a laissés au bord des lacs",
+          "en": "the giant left them by the lakes"
+        }
+      },
+      "boss": {
+        "id": "flisak",
+        "name": "Le Flotteur de bois",
+        "topic": {
+          "fr": "Toruń · instrumental",
+          "en": "Toruń · instrumental"
+        }
+      }
+    },
+    {
+      "id": "karkonosze",
+      "name": "Karkonosze",
+      "xp": 19000,
+      "tagline": {
+        "fr": "les monts des Géants",
+        "en": "the Giant Mountains"
+      },
+      "intro": {
+        "fr": "Les Karkonosze, dans le vent. Marek t’ouvre la porte de l’observatoire et te sert un thé brûlant.",
+        "en": "The Karkonosze, in the wind. Marek opens the weather station door and pours you some hot tea."
+      },
+      "allies": [
+        "marek"
+      ],
+      "greeting": {
+        "text": "Cześć. Jestem Marek. Mierzę wiatr na Śnieżce.",
+        "fr": "Salut. Je suis Marek. Je mesure le vent sur la Śnieżka.",
+        "en": "Hi. I am Marek. I measure the wind on Śnieżka.",
+        "ally": "marek"
+      },
+      "culture": {
+        "icon": "pl-liczyrzepa",
+        "title": {
+          "fr": "Les navets de l’Esprit des montagnes",
+          "en": "The Mountain Spirit’s turnips"
+        },
+        "sub": {
+          "fr": "il les compte et se trompe toujours",
+          "en": "he counts them and always gets it wrong"
+        }
+      },
+      "boss": {
+        "id": "planetnik",
+        "name": "Le Płanetnik",
+        "topic": {
+          "fr": "Podhale · prépositions de lieu",
+          "en": "Podhale · prepositions of place"
+        }
+      }
+    },
+    {
+      "id": "zabrze",
+      "name": "Zabrze",
+      "xp": 26000,
+      "tagline": {
+        "fr": "la mine Guido",
+        "en": "the Guido mine"
+      },
+      "intro": {
+        "fr": "Zabrze, en Silésie. Staszek te prête un casque : l’ascenseur de la mine descend loin sous la ville.",
+        "en": "Zabrze, in Silesia. Staszek lends you a helmet: the mine lift goes deep below the city."
+      },
+      "allies": [
+        "staszek"
+      ],
+      "greeting": {
+        "text": "Dzień dobry! Jestem Staszek. Byłem górnikiem.",
+        "fr": "Bonjour ! Je suis Staszek. Avant, j’étais mineur de fond.",
+        "en": "Good morning! I am Staszek. I used to be a miner.",
+        "ally": "staszek"
+      },
+      "culture": {
+        "icon": "pl-skarbnik",
+        "title": {
+          "fr": "La lampe du Gardien",
+          "en": "The Guardian’s lamp"
+        },
+        "sub": {
+          "fr": "elle guide les mineurs perdus",
+          "en": "it guides lost miners"
+        }
+      },
+      "boss": {
+        "id": "bebok",
+        "name": "Le Bebok",
+        "topic": {
+          "fr": "Silésie · verbes avec się",
+          "en": "Silesia · verbs with się"
+        }
+      }
+    },
+    {
+      "id": "ksiezyc",
+      "name": "La Lune",
+      "xp": 34000,
+      "tagline": {
+        "fr": "chez Pan Twardowski",
+        "en": "at Pan Twardowski’s"
+      },
+      "intro": {
+        "fr": "La Lune, au bout de la route. Staszek te fait signe d’en bas avec sa lampe : ton frère est tout près.",
+        "en": "The Moon, at the end of the road. Staszek waves to you from below with his lamp: your brother is very close."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Dzień dobry! Jestem Staszek. Byłem górnikiem.",
+        "fr": "Bonjour ! Je suis Staszek. Avant, j’étais mineur de fond.",
+        "en": "Good morning! I am Staszek. I used to be a miner.",
+        "ally": "staszek"
+      },
+      "culture": {
+        "icon": "pl-twardowski",
+        "title": {
+          "fr": "Le magicien de la Lune",
+          "en": "The wizard on the Moon"
+        },
+        "sub": {
+          "fr": "il vit là-haut avec son araignée",
+          "en": "he lives up there with his spider"
+        }
+      },
+      "boss": {
+        "id": "licho",
+        "name": "Le Licho",
+        "topic": {
+          "fr": "Partout · że et żeby",
+          "en": "Everywhere · że and żeby"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "halina",
+      "name": "Halina",
+      "age": {
+        "fr": "68 ans",
+        "en": "68 years old"
+      },
+      "place": {
+        "fr": "Cracovie",
+        "en": "Kraków"
+      },
+      "bio": {
+        "fr": "Elle vend des obwarzanki, des anneaux de pain au pavot. Elle connaît tout le quartier.",
+        "en": "She sells obwarzanki, ring-shaped breads with poppy seeds. She knows the whole neighbourhood."
+      },
+      "register": {
+        "fr": "Oral chaleureux et simple",
+        "en": "Warm, simple speech"
+      },
+      "grammar": {
+        "fr": "Présent, impératif simple, genre des noms",
+        "en": "Present tense, simple imperative, noun gender"
+      },
+      "themes": {
+        "fr": "Pain, marché, vieille ville, météo",
+        "en": "Bread, market, old town, weather"
+      },
+      "voice": {
+        "pitch": 0.92,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Dzień dobry! Jestem Halina. Sprzedaję obwarzanki.",
+          "fr": "Bonjour ! Je suis Halina. Je vends des obwarzanki (anneaux de pain).",
+          "en": "Good morning! I am Halina. I sell obwarzanki (ring-shaped breads)."
+        },
+        {
+          "text": "Proszę, ten obwarzanek jest dla ciebie. Jest jeszcze ciepły.",
+          "fr": "Tiens, cet obwarzanek est pour toi. Il est encore chaud.",
+          "en": "Here, this obwarzanek is for you. It is still warm."
+        },
+        {
+          "text": "Tam jest Wawel. Pod zamkiem mieszka smok.",
+          "fr": "Là-bas, c’est le Wawel. Un dragon habite sous le château.",
+          "en": "Over there is Wawel. A dragon lives under the castle."
+        },
+        {
+          "text": "Nie bój się. On lubi baranki, nie ludzi.",
+          "fr": "N’aie pas peur. Il aime les agneaux, pas les gens.",
+          "en": "Don’t be afraid. He likes lambs, not people."
+        },
+        {
+          "text": "Widziałam dużego ptaka. Leciał do Warszawy.",
+          "fr": "J’ai vu un grand oiseau. Il volait vers Varsovie.",
+          "en": "I saw a big bird. It was flying to Warsaw."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "linh",
+      "name": "Linh",
+      "age": {
+        "fr": "29 ans",
+        "en": "29 years old"
+      },
+      "place": {
+        "fr": "Varsovie",
+        "en": "Warsaw"
+      },
+      "bio": {
+        "fr": "Née à Varsovie, elle répare les vieux néons de la ville. Rapide et drôle.",
+        "en": "Born in Warsaw, she repairs the city’s old neon signs. Quick and funny."
+      },
+      "register": {
+        "fr": "Oral jeune et direct",
+        "en": "Young, direct speech"
+      },
+      "grammar": {
+        "fr": "Accusatif, négation, trzeba et można",
+        "en": "Accusative, negation, trzeba and można"
+      },
+      "themes": {
+        "fr": "Ville, lumière, travail, café",
+        "en": "City, light, work, coffee"
+      },
+      "voice": {
+        "pitch": 1.1,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Cześć! Jestem Linh. Naprawiam stare neony.",
+          "fr": "Salut ! Je suis Linh. Je répare de vieux néons.",
+          "en": "Hi! I am Linh. I repair old neon signs."
+        },
+        {
+          "text": "Masz ochotę na kawę? Znam dobre miejsce.",
+          "fr": "Tu as envie d’un café ? Je connais un bon endroit.",
+          "en": "Do you feel like a coffee? I know a good place."
+        },
+        {
+          "text": "W piwnicy mieszka Bazyliszek. Trzeba mieć lustro!",
+          "fr": "Le Basilic habite dans la cave. Il faut avoir un miroir !",
+          "en": "The Basilisk lives in the cellar. You need a mirror!"
+        },
+        {
+          "text": "Nie patrz mu w oczy, dobrze?",
+          "fr": "Ne le regarde pas dans les yeux, d’accord ?",
+          "en": "Don’t look him in the eye, okay?"
+        },
+        {
+          "text": "Ten neon to bocian. Ładny, prawda?",
+          "fr": "Ce néon, c’est une cigogne. Joli, non ?",
+          "en": "This neon sign is a stork. Pretty, isn’t it?"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "bogdan",
+      "name": "Bogdan",
+      "age": {
+        "fr": "57 ans",
+        "en": "57 years old"
+      },
+      "place": {
+        "fr": "Poznań",
+        "en": "Poznań"
+      },
+      "bio": {
+        "fr": "Horloger, il n’est jamais en retard. Précis, un peu grognon, très serviable.",
+        "en": "A clockmaker, he is never late. Precise, a bit grumpy, very helpful."
+      },
+      "register": {
+        "fr": "Oral poli et précis",
+        "en": "Polite, precise speech"
+      },
+      "grammar": {
+        "fr": "Heure, nombres, comparatifs",
+        "en": "Time, numbers, comparatives"
+      },
+      "themes": {
+        "fr": "Horloges, trains, rendez-vous, hôtel de ville",
+        "en": "Clocks, trains, appointments, town hall"
+      },
+      "voice": {
+        "pitch": 0.88,
+        "rate": 0.95,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Dzień dobry. Jestem Bogdan. Jestem zegarmistrzem.",
+          "fr": "Bonjour. Je suis Bogdan. Je suis horloger.",
+          "en": "Good morning. I am Bogdan. I am a clockmaker."
+        },
+        {
+          "text": "Jest za pięć dwunasta. Szybko, na rynek!",
+          "fr": "Il est midi moins cinq. Vite, sur la place !",
+          "en": "It is five to twelve. Quick, to the market square!"
+        },
+        {
+          "text": "W południe koziołki pokazują się na wieży.",
+          "fr": "À midi, les chevreaux apparaissent en haut de la tour.",
+          "en": "At noon the little goats appear on the tower."
+        },
+        {
+          "text": "Mój zegar jest starszy niż ja.",
+          "fr": "Mon horloge est plus vieille que moi.",
+          "en": "My clock is older than I am."
+        },
+        {
+          "text": "Twój brat był tu wczoraj. Był punktualny!",
+          "fr": "Ton frère était ici hier. Il était à l’heure !",
+          "en": "Your brother was here yesterday. He was on time!"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "hania",
+      "name": "Hania",
+      "age": {
+        "fr": "22 ans",
+        "en": "22 years old"
+      },
+      "place": {
+        "fr": "Cachoubie",
+        "en": "Kashubia"
+      },
+      "bio": {
+        "fr": "Elle apprend le kayak aux enfants sur les lacs. Sportive et rassurante.",
+        "en": "She teaches children to kayak on the lakes. Sporty and reassuring."
+      },
+      "register": {
+        "fr": "Oral jeune et encourageant",
+        "en": "Young, encouraging speech"
+      },
+      "grammar": {
+        "fr": "Instrumental, futur, aspects",
+        "en": "Instrumental, future, aspect"
+      },
+      "themes": {
+        "fr": "Lacs, kayak, forêt, vacances",
+        "en": "Lakes, kayaking, forest, holidays"
+      },
+      "voice": {
+        "pitch": 1.12,
+        "rate": 1.0,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Hej! Jestem Hania. Uczę dzieci pływać kajakiem.",
+          "fr": "Salut ! Je suis Hania. J’apprends le kayak aux enfants.",
+          "en": "Hey! I am Hania. I teach children to kayak."
+        },
+        {
+          "text": "Weź wiosło. Popłyniemy razem przez jezioro.",
+          "fr": "Prends la pagaie. On va traverser le lac ensemble.",
+          "en": "Take the paddle. We will cross the lake together."
+        },
+        {
+          "text": "Widzisz ten wielki kamień? Rzucił go Stolem.",
+          "fr": "Tu vois cette grande pierre ? C’est Stolem qui l’a lancée.",
+          "en": "Do you see that big stone? Stolem threw it."
+        },
+        {
+          "text": "Spokojnie. Najpierw jedna ręka, potem druga.",
+          "fr": "Doucement. D’abord une main, puis l’autre.",
+          "en": "Easy. First one hand, then the other."
+        },
+        {
+          "text": "Jutro będzie ładna pogoda. Zobaczysz całe jezioro.",
+          "fr": "Demain il fera beau. Tu verras tout le lac.",
+          "en": "Tomorrow the weather will be nice. You will see the whole lake."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "marek",
+      "name": "Marek",
+      "age": {
+        "fr": "41 ans",
+        "en": "41 years old"
+      },
+      "place": {
+        "fr": "Karkonosze",
+        "en": "Karkonosze"
+      },
+      "bio": {
+        "fr": "Il mesure le vent au sommet de la Śnieżka. Calme, même dans la tempête.",
+        "en": "He measures the wind at the top of Śnieżka. Calm, even in a storm."
+      },
+      "register": {
+        "fr": "Oral calme et posé",
+        "en": "Calm, steady speech"
+      },
+      "grammar": {
+        "fr": "Mouvement, lieu, nombres et cas",
+        "en": "Motion, place, numbers and cases"
+      },
+      "themes": {
+        "fr": "Vent, neige, sentiers, observatoire",
+        "en": "Wind, snow, trails, weather station"
+      },
+      "voice": {
+        "pitch": 0.94,
+        "rate": 0.92,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Cześć. Jestem Marek. Mierzę wiatr na Śnieżce.",
+          "fr": "Salut. Je suis Marek. Je mesure le vent sur la Śnieżka.",
+          "en": "Hi. I am Marek. I measure the wind on Śnieżka."
+        },
+        {
+          "text": "Załóż czapkę. Na szczycie mocno wieje.",
+          "fr": "Mets un bonnet. Au sommet, ça souffle fort.",
+          "en": "Put on a hat. It is very windy at the top."
+        },
+        {
+          "text": "Duch Gór znowu liczy rzepy. Będzie burza.",
+          "fr": "L’Esprit des montagnes compte encore ses navets. Il va y avoir de l’orage.",
+          "en": "The Mountain Spirit is counting his turnips again. There will be a storm."
+        },
+        {
+          "text": "Idziemy powoli, ale dojdziemy.",
+          "fr": "On marche lentement, mais on arrivera.",
+          "en": "We are walking slowly, but we will get there."
+        },
+        {
+          "text": "Twój brat poleciał na Górny Śląsk, do kopalni.",
+          "fr": "Ton frère s’est envolé vers la Haute-Silésie, vers une mine.",
+          "en": "Your brother flew to Upper Silesia, to a mine."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "staszek",
+      "name": "Staszek",
+      "age": {
+        "fr": "63 ans",
+        "en": "63 years old"
+      },
+      "place": {
+        "fr": "Zabrze",
+        "en": "Zabrze"
+      },
+      "bio": {
+        "fr": "Ancien mineur, il fait visiter la mine et élève des pigeons. Grand cœur et vieilles blagues.",
+        "en": "A former miner, he gives tours of the mine and keeps pigeons. Big heart and old jokes."
+      },
+      "register": {
+        "fr": "Oral familier et généreux",
+        "en": "Familiar, generous speech"
+      },
+      "grammar": {
+        "fr": "Impératif, conditionnel, który",
+        "en": "Imperative, conditional, który"
+      },
+      "themes": {
+        "fr": "Mine, pigeons, famille, souvenirs",
+        "en": "Mine, pigeons, family, memories"
+      },
+      "voice": {
+        "pitch": 0.85,
+        "rate": 0.93,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Dzień dobry! Jestem Staszek. Byłem górnikiem.",
+          "fr": "Bonjour ! Je suis Staszek. Avant, j’étais mineur de fond.",
+          "en": "Good morning! I am Staszek. I used to be a miner."
+        },
+        {
+          "text": "Weź kask i lampę. Zjeżdżamy na dół.",
+          "fr": "Prends un casque et une lampe. On descend.",
+          "en": "Take a helmet and a lamp. We are going down."
+        },
+        {
+          "text": "To mój gołąb, który zawsze wraca do domu.",
+          "fr": "C’est mon pigeon, celui qui rentre toujours à la maison.",
+          "en": "This is my pigeon, the one who always comes home."
+        },
+        {
+          "text": "Skarbnik pomaga tym, którzy słuchają.",
+          "fr": "Le Gardien de la mine aide ceux qui écoutent.",
+          "en": "The Mine Guardian helps those who listen."
+        },
+        {
+          "text": "Gdybym miał skrzydła, poleciałbym z tobą na Księżyc.",
+          "fr": "Si j’avais des ailes, je m’envolerais avec toi vers la Lune.",
+          "en": "If I had wings, I would fly to the Moon with you."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}

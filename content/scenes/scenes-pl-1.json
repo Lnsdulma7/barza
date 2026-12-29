@@ -1,0 +1,997 @@
+{
+  "version": "1.0.0",
+  "pack": "core.pl.a1",
+  "note": "Scènes de la session du jour en polonais (A1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`. Relecture indépendante (non native) faite et corrigée.",
+  "scenes": [
+    {
+      "id": "scene.pl.poznajmy-sie",
+      "title": "Poznajmy się",
+      "where": {
+        "fr": "Sur la grande place de Cracovie",
+        "en": "On the main square in Kraków"
+      },
+      "words": [
+        "exp.pl.salutations.dzien-dobry",
+        "exp.pl.salutations.zapraszam",
+        "exp.pl.salutations.bardzo-mi-milo",
+        "exp.pl.salutations.czesc",
+        "exp.pl.salutations.skad-jestes"
+      ],
+      "lines": [
+        {
+          "who": "halina",
+          "text": "[Dzień dobry]! [Zapraszam]!",
+          "fr": "Bonjour ! Venez, je vous en prie !",
+          "en": "Good morning! Come on over!",
+          "refs": [
+            "exp.pl.salutations.dzien-dobry",
+            "exp.pl.salutations.zapraszam"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "marek",
+          "text": "Dzień dobry, jestem Marek. [Bardzo mi miło].",
+          "fr": "Bonjour, je suis Marek. Enchanté.",
+          "en": "Good morning, I'm Marek. Nice to meet you.",
+          "refs": [
+            "exp.pl.salutations.bardzo-mi-milo"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "[Cześć], Marek! Jestem Hania.",
+          "fr": "Salut, Marek ! Je suis Hania.",
+          "en": "Hi, Marek! I'm Hania.",
+          "refs": [
+            "exp.pl.salutations.czesc"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "marek",
+          "text": "[Skąd jesteś], Haniu?",
+          "fr": "D’où viens-tu, Hania ?",
+          "en": "Where are you from, Hania?",
+          "refs": [
+            "exp.pl.salutations.skad-jestes"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Jestem z Kaszub.",
+          "fr": "Je viens de Cachoubie.",
+          "en": "I'm from Kashubia.",
+          "refs": [],
+          "mood": "parle"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.dziekuje",
+      "title": "Dziękuję!",
+      "where": {
+        "fr": "Devant le chariot d’obwarzanki",
+        "en": "By the obwarzanki cart"
+      },
+      "words": [
+        "exp.pl.salutations.przepraszam",
+        "exp.pl.salutations.prosze",
+        "exp.pl.salutations.dziekuje",
+        "exp.pl.salutations.smacznego",
+        "exp.pl.salutations.do-widzenia"
+      ],
+      "lines": [
+        {
+          "who": "linh",
+          "text": "[Przepraszam], ile kosztuje obwarzanek?",
+          "fr": "Excusez-moi, combien coûte un obwarzanek ?",
+          "en": "Excuse me, how much is an obwarzanek?",
+          "refs": [
+            "exp.pl.salutations.przepraszam"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "Trzy złote. [Proszę].",
+          "fr": "Trois zlotys. Voilà.",
+          "en": "Three zlotys. Here you are.",
+          "refs": [
+            "exp.pl.salutations.prosze"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "[Dziękuję]!",
+          "fr": "Merci !",
+          "en": "Thank you!",
+          "refs": [
+            "exp.pl.salutations.dziekuje"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "halina",
+          "text": "[Smacznego]!",
+          "fr": "Bon appétit !",
+          "en": "Enjoy your meal!",
+          "refs": [
+            "exp.pl.salutations.smacznego"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "linh",
+          "text": "[Do widzenia]!",
+          "fr": "Au revoir !",
+          "en": "Goodbye!",
+          "refs": [
+            "exp.pl.salutations.do-widzenia"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.jak-sie-masz",
+      "title": "Jak się masz?",
+      "where": {
+        "fr": "Dans l’atelier de Bogdan",
+        "en": "In Bogdan's workshop"
+      },
+      "words": [
+        "exp.pl.salutations.jak-sie-masz",
+        "exp.pl.salutations.dobrze-dziekuje",
+        "exp.pl.salutations.wszystko-w-porzadku",
+        "exp.pl.salutations.swietnie",
+        "exp.pl.salutations.na-razie"
+      ],
+      "lines": [
+        {
+          "who": "bogdan",
+          "text": "Cześć, Staszek! [Jak się masz]?",
+          "fr": "Salut, Staszek ! Comment vas-tu ?",
+          "en": "Hi, Staszek! How are you?",
+          "refs": [
+            "exp.pl.salutations.jak-sie-masz"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "[Dobrze, dziękuję]. A ty?",
+          "fr": "Bien, merci. Et toi ?",
+          "en": "Fine, thanks. And you?",
+          "refs": [
+            "exp.pl.salutations.dobrze-dziekuje"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "bogdan",
+          "text": "[Wszystko w porządku]. Mam dużo zegarów.",
+          "fr": "Tout va bien. J’ai beaucoup d’horloges.",
+          "en": "Everything is fine. I have a lot of clocks.",
+          "refs": [
+            "exp.pl.salutations.wszystko-w-porzadku"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "[Świetnie]!",
+          "fr": "Super !",
+          "en": "Great!",
+          "refs": [
+            "exp.pl.salutations.swietnie"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "bogdan",
+          "text": "[Na razie], Staszek!",
+          "fr": "À plus tard, Staszek !",
+          "en": "See you, Staszek!",
+          "refs": [
+            "exp.pl.salutations.na-razie"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.rodzina",
+      "title": "Moja rodzina",
+      "where": {
+        "fr": "Chez Halina, à Cracovie",
+        "en": "At Halina's place in Kraków"
+      },
+      "words": [
+        "voc.pl.famille.rodzina",
+        "voc.pl.famille.corka",
+        "voc.pl.famille.syn",
+        "voc.pl.famille.dziecko",
+        "voc.pl.famille.wnuk"
+      ],
+      "lines": [
+        {
+          "who": "halina",
+          "text": "To jest moja [rodzina].",
+          "fr": "Voici ma famille.",
+          "en": "This is my family.",
+          "refs": [
+            "voc.pl.famille.rodzina"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "hania",
+          "text": "Kto to jest?",
+          "fr": "Qui est-ce ?",
+          "en": "Who is this?",
+          "refs": []
+        },
+        {
+          "who": "halina",
+          "text": "To moja [córka] i mój [syn].",
+          "fr": "C’est ma fille et mon fils.",
+          "en": "This is my daughter and my son.",
+          "refs": [
+            "voc.pl.famille.corka",
+            "voc.pl.famille.syn"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "A to małe [dziecko]?",
+          "fr": "Et ce petit enfant ?",
+          "en": "And this small child?",
+          "refs": [
+            "voc.pl.famille.dziecko"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "halina",
+          "text": "To mój [wnuk]. Ma dwa lata.",
+          "fr": "C’est mon petit-fils. Il a deux ans.",
+          "en": "This is my grandson. He is two years old.",
+          "refs": [
+            "voc.pl.famille.wnuk"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.rodzenstwo",
+      "title": "Brat i siostra",
+      "where": {
+        "fr": "Au bord d’un lac de Cachoubie",
+        "en": "By a Kashubian lake"
+      },
+      "words": [
+        "voc.pl.famille.brat",
+        "voc.pl.famille.siostra",
+        "voc.pl.famille.rodzice",
+        "voc.pl.famille.babcia",
+        "voc.pl.famille.dziadek"
+      ],
+      "lines": [
+        {
+          "who": "hania",
+          "text": "Mam jednego [brata]. Ma na imię Kuba.",
+          "fr": "J’ai un frère. Il s’appelle Kuba.",
+          "en": "I have one brother. His name is Kuba.",
+          "refs": [
+            "voc.pl.famille.brat"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "A ja mam dwie [siostry].",
+          "fr": "Et moi, j’ai deux sœurs.",
+          "en": "And I have two sisters.",
+          "refs": [
+            "voc.pl.famille.siostra"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Moi [rodzice] mieszkają nad jeziorem.",
+          "fr": "Mes parents habitent au bord du lac.",
+          "en": "My parents live by the lake.",
+          "refs": [
+            "voc.pl.famille.rodzice"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "A twoja [babcia]?",
+          "fr": "Et ta grand-mère ?",
+          "en": "And your grandmother?",
+          "refs": [
+            "voc.pl.famille.babcia"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Babcia i [dziadek] też!",
+          "fr": "Ma grand-mère et mon grand-père aussi !",
+          "en": "My grandmother and grandfather too!",
+          "refs": [
+            "voc.pl.famille.dziadek"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.sniadanie",
+      "title": "Śniadanie",
+      "where": {
+        "fr": "Dans la cuisine de Halina",
+        "en": "In Halina's kitchen"
+      },
+      "words": [
+        "voc.pl.nourriture.sniadanie",
+        "voc.pl.nourriture.chleb",
+        "voc.pl.nourriture.ser",
+        "voc.pl.nourriture.kawa",
+        "voc.pl.nourriture.herbata"
+      ],
+      "lines": [
+        {
+          "who": "halina",
+          "text": "Dziś na [śniadanie] są jajka.",
+          "fr": "Aujourd’hui, au petit-déjeuner, il y a des œufs.",
+          "en": "Today there are eggs for breakfast.",
+          "refs": [
+            "voc.pl.nourriture.sniadanie"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "Świetnie! Lubię też [chleb] i [ser].",
+          "fr": "Super ! J’aime aussi le pain et le fromage.",
+          "en": "Great! I also like bread and cheese.",
+          "refs": [
+            "voc.pl.nourriture.chleb",
+            "voc.pl.nourriture.ser"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "halina",
+          "text": "Pijesz [kawę]?",
+          "fr": "Tu bois du café ?",
+          "en": "Do you drink coffee?",
+          "refs": [
+            "voc.pl.nourriture.kawa"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "Nie, rano piję [herbatę].",
+          "fr": "Non, le matin je bois du thé.",
+          "en": "No, in the morning I drink tea.",
+          "refs": [
+            "voc.pl.nourriture.herbata"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.obiad",
+      "title": "Obiad",
+      "where": {
+        "fr": "Dans un petit restaurant de Zabrze",
+        "en": "In a small restaurant in Zabrze"
+      },
+      "words": [
+        "voc.pl.nourriture.glodny",
+        "voc.pl.nourriture.obiad",
+        "voc.pl.nourriture.zupa",
+        "voc.pl.nourriture.pierogi",
+        "voc.pl.nourriture.smaczny"
+      ],
+      "lines": [
+        {
+          "who": "staszek",
+          "text": "Jestem bardzo [głodny].",
+          "fr": "J’ai très faim.",
+          "en": "I am very hungry.",
+          "refs": [
+            "voc.pl.nourriture.glodny"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Ja też! Co jemy na [obiad]?",
+          "fr": "Moi aussi ! Qu’est-ce qu’on mange au déjeuner ?",
+          "en": "Me too! What are we having for lunch?",
+          "refs": [
+            "voc.pl.nourriture.obiad"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "Najpierw [zupa], a potem [pierogi].",
+          "fr": "D’abord une soupe, et ensuite des pierogi.",
+          "en": "First soup, and then pierogi.",
+          "refs": [
+            "voc.pl.nourriture.zupa",
+            "voc.pl.nourriture.pierogi"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Mniam! Te pierogi są bardzo [smaczne].",
+          "fr": "Miam ! Ces pierogi sont très bons.",
+          "en": "Yum! These pierogi are very tasty.",
+          "refs": [
+            "voc.pl.nourriture.smaczny"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.targ",
+      "title": "Na targu",
+      "where": {
+        "fr": "Au marché de Poznań",
+        "en": "At the market in Poznań"
+      },
+      "words": [
+        "voc.pl.nourriture.jablko",
+        "voc.pl.achats.kilogram",
+        "voc.pl.achats.drogi",
+        "exp.pl.achats.wezme-to",
+        "voc.pl.achats.gotowka"
+      ],
+      "lines": [
+        {
+          "who": "bogdan",
+          "text": "Dzień dobry! Ile kosztują [jabłka]?",
+          "fr": "Bonjour ! Combien coûtent les pommes ?",
+          "en": "Good morning! How much are the apples?",
+          "refs": [
+            "voc.pl.nourriture.jablko"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "Pięć złotych za [kilogram].",
+          "fr": "Cinq zlotys le kilo.",
+          "en": "Five zlotys a kilogram.",
+          "refs": [
+            "voc.pl.achats.kilogram"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "To nie jest [drogie]. [Wezmę to]!",
+          "fr": "Ce n’est pas cher. Je le prends !",
+          "en": "That is not expensive. I'll take it!",
+          "refs": [
+            "voc.pl.achats.drogi",
+            "exp.pl.achats.wezme-to"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "halina",
+          "text": "Karta czy [gotówka]?",
+          "fr": "Carte ou espèces ?",
+          "en": "Card or cash?",
+          "refs": [
+            "voc.pl.achats.gotowka"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "Gotówka, proszę.",
+          "fr": "Espèces, s’il vous plaît.",
+          "en": "Cash, please.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.miasto",
+      "title": "Moje miasto",
+      "where": {
+        "fr": "Dans une rue de Varsovie",
+        "en": "On a street in Warsaw"
+      },
+      "words": [
+        "voc.pl.ville.ulica",
+        "voc.pl.ville.sklep",
+        "voc.pl.ville.kino",
+        "voc.pl.ville.muzeum",
+        "voc.pl.ville.centrum"
+      ],
+      "lines": [
+        {
+          "who": "linh",
+          "text": "To jest moja [ulica].",
+          "fr": "C’est ma rue.",
+          "en": "This is my street.",
+          "refs": [
+            "voc.pl.ville.ulica"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "hania",
+          "text": "Jest tu [sklep]?",
+          "fr": "Y a-t-il un magasin ici ?",
+          "en": "Is there a shop here?",
+          "refs": [
+            "voc.pl.ville.sklep"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Tak, i jest też [kino]. Ma ładny neon!",
+          "fr": "Oui, et il y a aussi un cinéma. Il a une belle enseigne au néon !",
+          "en": "Yes, and there is a cinema too. It has a beautiful neon sign!",
+          "refs": [
+            "voc.pl.ville.kino"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "A [muzeum]?",
+          "fr": "Et un musée ?",
+          "en": "And a museum?",
+          "refs": [
+            "voc.pl.ville.muzeum"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Muzeum jest w [centrum].",
+          "fr": "Le musée est dans le centre.",
+          "en": "The museum is in the centre.",
+          "refs": [
+            "voc.pl.ville.centrum"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.jak-dojsc",
+      "title": "Jak dojść do centrum?",
+      "where": {
+        "fr": "Devant la gare de Poznań",
+        "en": "Outside the station in Poznań"
+      },
+      "words": [
+        "exp.pl.ville.jak-dojsc-do-centrum",
+        "exp.pl.ville.idz-prosto",
+        "exp.pl.ville.skrec-w-prawo",
+        "voc.pl.ville.blisko",
+        "voc.pl.ville.pieszo"
+      ],
+      "lines": [
+        {
+          "who": "marek",
+          "text": "Przepraszam, [jak dojść do centrum]?",
+          "fr": "Excuse-moi, comment va-t-on au centre ?",
+          "en": "Excuse me, how do I get to the centre?",
+          "refs": [
+            "exp.pl.ville.jak-dojsc-do-centrum"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "[Idź prosto].",
+          "fr": "Va tout droit.",
+          "en": "Go straight ahead.",
+          "refs": [
+            "exp.pl.ville.idz-prosto"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "A potem?",
+          "fr": "Et ensuite ?",
+          "en": "And then?",
+          "refs": []
+        },
+        {
+          "who": "bogdan",
+          "text": "Potem [skręć w prawo]. To jest [blisko].",
+          "fr": "Ensuite, tourne à droite. C’est tout près.",
+          "en": "Then turn right. It's nearby.",
+          "refs": [
+            "exp.pl.ville.skrec-w-prawo",
+            "voc.pl.ville.blisko"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "Idę [pieszo]. Dziękuję!",
+          "fr": "J’y vais à pied. Merci !",
+          "en": "I'll walk. Thank you!",
+          "refs": [
+            "voc.pl.ville.pieszo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.mieszkanie",
+      "title": "Nowe mieszkanie",
+      "where": {
+        "fr": "Dans le nouvel appartement de Linh",
+        "en": "In Linh's new flat"
+      },
+      "words": [
+        "voc.pl.maison.mieszkanie",
+        "voc.pl.maison.kuchnia",
+        "voc.pl.maison.lazienka",
+        "voc.pl.maison.pokoj",
+        "voc.pl.maison.okno"
+      ],
+      "lines": [
+        {
+          "who": "linh",
+          "text": "To moje nowe [mieszkanie].",
+          "fr": "C’est mon nouvel appartement.",
+          "en": "This is my new flat.",
+          "refs": [
+            "voc.pl.maison.mieszkanie"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "halina",
+          "text": "Jaka ładna [kuchnia]!",
+          "fr": "Quelle jolie cuisine !",
+          "en": "What a nice kitchen!",
+          "refs": [
+            "voc.pl.maison.kuchnia"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Tu jest [łazienka], a tam mój [pokój].",
+          "fr": "Ici c’est la salle de bains, et là-bas ma chambre.",
+          "en": "Here is the bathroom, and over there is my room.",
+          "refs": [
+            "voc.pl.maison.lazienka",
+            "voc.pl.maison.pokoj"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "Masz duże [okno]!",
+          "fr": "Tu as une grande fenêtre !",
+          "en": "You have a big window!",
+          "refs": [
+            "voc.pl.maison.okno"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Tak, widzę cały park.",
+          "fr": "Oui, je vois tout le parc.",
+          "en": "Yes, I can see the whole park.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.pogoda",
+      "title": "Jaka jest pogoda?",
+      "where": {
+        "fr": "Au sommet de la Śnieżka",
+        "en": "On top of Śnieżka"
+      },
+      "words": [
+        "exp.pl.nature.jaka-jest-pogoda",
+        "exp.pl.nature.jest-zimno",
+        "exp.pl.nature.pada-snieg",
+        "voc.pl.nature.wiatr",
+        "exp.pl.nature.swieci-slonce"
+      ],
+      "lines": [
+        {
+          "who": "hania",
+          "text": "[Jaka jest pogoda] w górach?",
+          "fr": "Quel temps fait-il en montagne ?",
+          "en": "What is the weather like in the mountains?",
+          "refs": [
+            "exp.pl.nature.jaka-jest-pogoda"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "[Jest zimno] i [pada śnieg].",
+          "fr": "Il fait froid et il neige.",
+          "en": "It is cold and it's snowing.",
+          "refs": [
+            "exp.pl.nature.jest-zimno",
+            "exp.pl.nature.pada-snieg"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "A [wiatr]?",
+          "fr": "Et le vent ?",
+          "en": "And the wind?",
+          "refs": [
+            "voc.pl.nature.wiatr"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "marek",
+          "text": "Wiatr jest bardzo silny.",
+          "fr": "Le vent est très fort.",
+          "en": "The wind is very strong.",
+          "refs": []
+        },
+        {
+          "who": "hania",
+          "text": "Nad jeziorem [świeci słońce]!",
+          "fr": "Au bord du lac, il y a du soleil !",
+          "en": "By the lake the sun is shining!",
+          "refs": [
+            "exp.pl.nature.swieci-slonce"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.ubrania",
+      "title": "Ciepłe ubranie",
+      "where": {
+        "fr": "Dans un chalet des Karkonosze",
+        "en": "In a mountain hut in the Karkonosze"
+      },
+      "words": [
+        "voc.pl.vetements.kurtka",
+        "voc.pl.vetements.sweter",
+        "voc.pl.vetements.czapka",
+        "voc.pl.vetements.cieply",
+        "voc.pl.vetements.but"
+      ],
+      "lines": [
+        {
+          "who": "marek",
+          "text": "Haniu, gdzie jest twoja [kurtka]?",
+          "fr": "Hania, où est ta veste ?",
+          "en": "Hania, where is your jacket?",
+          "refs": [
+            "voc.pl.vetements.kurtka"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "W domu. Mam tylko [sweter].",
+          "fr": "À la maison. J’ai seulement un pull.",
+          "en": "At home. I only have a jumper.",
+          "refs": [
+            "voc.pl.vetements.sweter"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "To za mało. Weź tę [czapkę].",
+          "fr": "Ce n’est pas assez. Prends ce bonnet.",
+          "en": "That's not enough. Take this hat.",
+          "refs": [
+            "voc.pl.vetements.czapka"
+          ]
+        },
+        {
+          "who": "hania",
+          "text": "Jest bardzo [ciepła]! A twoje [buty]?",
+          "fr": "Il est très chaud ! Et tes chaussures ?",
+          "en": "It's very warm! And your shoes?",
+          "refs": [
+            "voc.pl.vetements.cieply",
+            "voc.pl.vetements.but"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "marek",
+          "text": "Moje buty są dobre na śnieg.",
+          "fr": "Mes chaussures sont bien pour la neige.",
+          "en": "My shoes are good for snow.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.lekarz",
+      "title": "U lekarza",
+      "where": {
+        "fr": "Dans une salle d’attente, à Zabrze",
+        "en": "In a waiting room in Zabrze"
+      },
+      "words": [
+        "exp.pl.corps.zle-sie-czuje",
+        "voc.pl.corps.glowa",
+        "voc.pl.corps.brzuch",
+        "voc.pl.corps.goraczka",
+        "voc.pl.corps.lekarz"
+      ],
+      "lines": [
+        {
+          "who": "staszek",
+          "text": "[Źle się czuję].",
+          "fr": "Je ne me sens pas bien.",
+          "en": "I don't feel well.",
+          "refs": [
+            "exp.pl.corps.zle-sie-czuje"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "Co cię boli?",
+          "fr": "Où as-tu mal ?",
+          "en": "What hurts?",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "staszek",
+          "text": "Boli mnie [głowa] i [brzuch].",
+          "fr": "J’ai mal à la tête et au ventre.",
+          "en": "My head and my stomach hurt.",
+          "refs": [
+            "voc.pl.corps.glowa",
+            "voc.pl.corps.brzuch"
+          ]
+        },
+        {
+          "who": "halina",
+          "text": "Masz [gorączkę]?",
+          "fr": "Tu as de la fièvre ?",
+          "en": "Have you got a temperature?",
+          "refs": [
+            "voc.pl.corps.goraczka"
+          ]
+        },
+        {
+          "who": "staszek",
+          "text": "Tak, trochę. O, jest [lekarz]!",
+          "fr": "Oui, un peu. Ah, voilà le médecin !",
+          "en": "Yes, a little. Oh, here is the doctor!",
+          "refs": [
+            "voc.pl.corps.lekarz"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.dworzec",
+      "title": "Na dworcu",
+      "where": {
+        "fr": "À la gare de Varsovie",
+        "en": "At the station in Warsaw"
+      },
+      "words": [
+        "exp.pl.ville.poprosze-bilet-do-krakowa",
+        "voc.pl.ville.pociag",
+        "voc.pl.ville.peron",
+        "voc.pl.ville.bagaz",
+        "voc.pl.nombres.punktualny"
+      ],
+      "lines": [
+        {
+          "who": "bogdan",
+          "text": "[Poproszę bilet do Krakowa].",
+          "fr": "Un billet pour Cracovie, s’il vous plaît.",
+          "en": "A ticket to Kraków, please.",
+          "refs": [
+            "exp.pl.ville.poprosze-bilet-do-krakowa"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Twój [pociąg] już stoi na peronie!",
+          "fr": "Ton train est déjà à quai !",
+          "en": "Your train is already at the platform!",
+          "refs": [
+            "voc.pl.ville.pociag"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "Który [peron]?",
+          "fr": "Quel quai ?",
+          "en": "Which platform?",
+          "refs": [
+            "voc.pl.ville.peron"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "linh",
+          "text": "Peron drugi. Masz [bagaż]?",
+          "fr": "Quai numéro deux. Tu as des bagages ?",
+          "en": "Platform two. Do you have any luggage?",
+          "refs": [
+            "voc.pl.ville.bagaz"
+          ]
+        },
+        {
+          "who": "bogdan",
+          "text": "Tak. Zawsze jestem [punktualny]!",
+          "fr": "Oui. Je suis toujours à l’heure !",
+          "en": "Yes. I am always on time!",
+          "refs": [
+            "voc.pl.nombres.punktualny"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.pl.po-polsku",
+      "title": "Nowy język",
+      "where": {
+        "fr": "Dans un café de Varsovie",
+        "en": "In a café in Warsaw"
+      },
+      "words": [
+        "voc.pl.ecole.litera",
+        "voc.pl.ecole.trudny",
+        "voc.pl.ecole.latwy",
+        "voc.pl.ecole.slowo",
+        "exp.pl.salutations.prosze-powtorzyc"
+      ],
+      "lines": [
+        {
+          "who": "linh",
+          "text": "Marku, co czytasz?",
+          "fr": "Marek, qu’est-ce que tu lis ?",
+          "en": "Marek, what are you reading?",
+          "refs": []
+        },
+        {
+          "who": "marek",
+          "text": "Uczę się francuskiego. Ta [litera] to „é”.",
+          "fr": "J’apprends le français. Cette lettre, c’est « é ».",
+          "en": "I'm learning French. This letter is \"é\".",
+          "refs": [
+            "voc.pl.ecole.litera"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "linh",
+          "text": "Czy to jest [trudne]?",
+          "fr": "Est-ce que c’est difficile ?",
+          "en": "Is it difficult?",
+          "refs": [
+            "voc.pl.ecole.trudny"
+          ]
+        },
+        {
+          "who": "marek",
+          "text": "Nie, to jest [łatwe]! Znam już jedno [słowo]: „café”. [Proszę powtórzyć]!",
+          "fr": "Non, c’est facile ! Je connais déjà un mot : « café ». Répétez, s’il vous plaît !",
+          "en": "No, it's easy! I already know one word: \"café\". Please repeat!",
+          "refs": [
+            "voc.pl.ecole.latwy",
+            "voc.pl.ecole.slowo",
+            "exp.pl.salutations.prosze-powtorzyc"
+          ]
+        },
+        {
+          "who": "linh",
+          "text": "Café! To ja poproszę jedną kawę.",
+          "fr": "Café ! Alors pour moi, un café, s’il te plaît.",
+          "en": "Café! One coffee for me then, please.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

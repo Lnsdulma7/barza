@@ -14,9 +14,9 @@ describe('leçons de polonais', () => {
     for (const id of PL_THEME_IDS) expect(GRAM_THEMES.some((t) => t.id === id)).toBe(true)
   })
 
-  it('ont six exercices qui donnent une question valide', () => {
+  it('ont au moins six exercices qui donnent une question valide', () => {
     for (const lesson of idx.lessons) {
-      expect(lesson.exercises).toHaveLength(6)
+      expect(lesson.exercises.length, lesson.id).toBeGreaterThanOrEqual(6)
       for (const id of lesson.exercises) {
         const q = toQuestion(idx.exercises.get(id)!, seededRng(1))!
         expect(gradeGram(q, q.answer), id).toBe('juste')

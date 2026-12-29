@@ -1,0 +1,723 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées A2 en polonais (Léo en Pologne). Texte appris sous `text`. Relecture indépendante (non native).",
+  "stories": [
+    {
+      "id": "hist.a2.pl-sniezka",
+      "level": "A2",
+      "title": "Wiatr na Śnieżce",
+      "titleFr": "Le vent sur la Śnieżka",
+      "titleEn": "The wind on Śnieżka",
+      "where": {
+        "fr": "Karkonosze",
+        "en": "Karkonosze"
+      },
+      "ally": "marek",
+      "tags": [
+        "theme:nature"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "En montagne",
+            "en": "In the mountains"
+          },
+          "text": "W sobotę Leo pojechał w góry. Szedł [szlakiem] trzy godziny i był bardzo [zmęczony].",
+          "fr": "Samedi, Léo est allé à la montagne. Il a marché trois heures sur le sentier et il était très fatigué.",
+          "en": "On Saturday Leo went to the mountains. He walked along the trail for three hours and was very tired."
+        },
+        {
+          "who": "marek",
+          "text": "Dzień dobry! Dokąd idziesz bez [czapki]?",
+          "fr": "Bonjour ! Où vas-tu sans bonnet ?",
+          "en": "Hello! Where are you going without a hat?"
+        },
+        {
+          "who": "leo",
+          "text": "Na szczyt! Rano na dole świeciło [słońce].",
+          "fr": "Au sommet ! Ce matin, en bas, il y avait du soleil.",
+          "en": "To the top! This morning the sun was shining down there."
+        },
+        {
+          "who": "marek",
+          "text": "Na dole tak. Ale tutaj [pogoda] zmienia się co pół godziny. Pracuję na szczycie i mierzę [wiatr].",
+          "fr": "En bas, oui. Mais ici, le temps change toutes les demi-heures. Je travaille au sommet et je mesure le vent.",
+          "en": "Down there, yes. But here the weather changes every half hour. I work at the top and measure the wind.",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "Soudain",
+            "en": "Suddenly"
+          },
+          "text": "[Nagle] zrobiło się ciemno i zaczął padać grad. Leo i Marek pobiegli do schroniska.",
+          "fr": "Soudain, il a fait sombre et la grêle s’est mise à tomber. Léo et Marek ont couru jusqu’au refuge.",
+          "en": "Suddenly it got dark and hail began to fall. Leo and Marek ran to the mountain hut."
+        },
+        {
+          "who": "leo",
+          "text": "Skąd ta [burza]?",
+          "fr": "D’où vient cet orage ?",
+          "en": "Where did this storm come from?",
+          "mood": "surpris"
+        },
+        {
+          "who": "marek",
+          "text": "Mój dziadek mówił, że to Duch Gór się [złości], bo nie może policzyć swoich rzep.",
+          "fr": "Mon grand-père disait que c’est l’Esprit des montagnes qui se fâche, parce qu’il n’arrive pas à compter ses navets.",
+          "en": "My grandfather used to say it's the Spirit of the Mountains getting angry because he can't count his turnips."
+        },
+        {
+          "who": "leo",
+          "text": "To pomóżmy mu! Jeden, dwa, trzy...",
+          "fr": "Alors aidons-le ! Un, deux, trois...",
+          "en": "Then let's help him! One, two, three...",
+          "mood": "content"
+        },
+        {
+          "who": "marek",
+          "text": "Widzisz? Już przestało padać. A teraz weź moją drugą czapkę.",
+          "fr": "Tu vois ? Ça s’est déjà arrêté. Et maintenant, prends mon deuxième bonnet.",
+          "en": "See? It has already stopped. And now take my spare hat.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "szlakiem": {
+          "fr": "sentier balisé, itinéraire",
+          "en": "trail",
+          "ref": "voc.pl.hobby.szlak"
+        },
+        "zmęczony": {
+          "fr": "fatigué",
+          "en": "tired",
+          "ref": "voc.pl.corps.zmeczony"
+        },
+        "czapki": {
+          "fr": "bonnet, casquette",
+          "en": "cap, hat",
+          "ref": "voc.pl.vetements.czapka"
+        },
+        "słońce": {
+          "fr": "soleil",
+          "en": "sun",
+          "ref": "voc.pl.nature.slonce"
+        },
+        "pogoda": {
+          "fr": "temps (météo)",
+          "en": "weather",
+          "ref": "voc.pl.nature.pogoda"
+        },
+        "wiatr": {
+          "fr": "vent",
+          "en": "wind",
+          "ref": "voc.pl.nature.wiatr"
+        },
+        "nagle": {
+          "fr": "soudain",
+          "en": "suddenly",
+          "ref": "voc.pl.mots-outils.nagle"
+        },
+        "burza": {
+          "fr": "orage",
+          "en": "storm",
+          "ref": "voc.pl.nature.burza"
+        },
+        "złości": {
+          "fr": "se fâcher",
+          "en": "to get angry",
+          "ref": "voc.pl.emocje.zloscic-sie"
+        }
+      },
+      "questions": [
+        {
+          "q": "Jak długo szedł Leo?",
+          "fr": "Combien de temps Léo a-t-il marché ?",
+          "en": "How long did Leo walk?",
+          "options": [
+            "Trzy godziny.",
+            "Pół godziny.",
+            "Cały dzień.",
+            "Dwie minuty."
+          ],
+          "proof": "trzy godziny"
+        },
+        {
+          "q": "Co robi Marek na szczycie?",
+          "fr": "Que fait Marek au sommet ?",
+          "en": "What does Marek do at the top?",
+          "options": [
+            "Mierzy wiatr.",
+            "Gotuje zupę.",
+            "Sprzedaje czapki.",
+            "Liczy turystów."
+          ],
+          "proof": "mierzę wiatr"
+        },
+        {
+          "q": "Dokąd pobiegli Leo i Marek?",
+          "fr": "Où Léo et Marek ont-ils couru ?",
+          "en": "Where did Leo and Marek run?",
+          "options": [
+            "Do schroniska.",
+            "Na dworzec.",
+            "Do lasu.",
+            "Nad rzekę."
+          ],
+          "proof": "pobiegli do schroniska"
+        },
+        {
+          "q": "Dlaczego Duch Gór się złości?",
+          "fr": "Pourquoi l’Esprit des montagnes se fâche-t-il ?",
+          "en": "Why does the Spirit of the Mountains get angry?",
+          "options": [
+            "Bo nie może policzyć rzep.",
+            "Bo jest głodny.",
+            "Bo zgubił czapkę.",
+            "Bo nie lubi deszczu."
+          ],
+          "proof": "nie może policzyć swoich rzep"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.pl-golab",
+      "level": "A2",
+      "title": "Gołąb Staszka",
+      "titleFr": "Le pigeon de Staszek",
+      "titleEn": "Staszek's pigeon",
+      "where": {
+        "fr": "Zabrze",
+        "en": "Zabrze"
+      },
+      "ally": "staszek",
+      "tags": [
+        "theme:nature"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Chez Staszek",
+            "en": "At Staszek's"
+          },
+          "text": "Leo odwiedził Staszka w Zabrzu. Staszek siedział na [podwórku] i patrzył w [niebo].",
+          "fr": "Léo a rendu visite à Staszek à Zabrze. Staszek était assis dans la cour et regardait le ciel.",
+          "en": "Leo visited Staszek in Zabrze. Staszek was sitting in the courtyard, looking at the sky."
+        },
+        {
+          "who": "leo",
+          "text": "Na co czekasz?",
+          "fr": "Qu’est-ce que tu attends ?",
+          "en": "What are you waiting for?"
+        },
+        {
+          "who": "staszek",
+          "text": "Na gołębia. Wczoraj zawiozłem go do Krakowa. Miał [wrócić] rano, a już jest [późno].",
+          "fr": "Un pigeon. Hier, je l’ai emmené à Cracovie. Il devait revenir ce matin, et il est déjà tard.",
+          "en": "A pigeon. I took him to Kraków yesterday. He was supposed to come back this morning, and it's already late.",
+          "mood": "pensif"
+        },
+        {
+          "who": "leo",
+          "text": "[Nie martw się]. Może odpoczywa.",
+          "fr": "Ne t’inquiète pas. Il se repose peut-être.",
+          "en": "Don't worry. Maybe he's resting."
+        },
+        {
+          "who": "staszek",
+          "text": "Byłem górnikiem przez trzydzieści lat. Pod ziemią nie widać nieba, dlatego pokochałem [ptaki].",
+          "fr": "J’ai été mineur pendant trente ans. Sous terre, on ne voit pas le ciel, c’est pour ça que je me suis mis à aimer les oiseaux.",
+          "en": "I was a miner for thirty years. You can't see the sky underground, and that's why I came to love birds."
+        },
+        {
+          "title": {
+            "fr": "Une ombre",
+            "en": "A shadow"
+          },
+          "text": "Nagle Leo zobaczył mały [czarny] punkt. Punkt robił się coraz większy.",
+          "fr": "Soudain, Léo a vu un petit point noir. Le point devenait de plus en plus grand.",
+          "en": "Suddenly Leo saw a small black dot. The dot was getting bigger and bigger."
+        },
+        {
+          "who": "leo",
+          "text": "Tam! Leci!",
+          "fr": "Là ! Il arrive !",
+          "en": "There! He's coming!",
+          "mood": "content"
+        },
+        {
+          "who": "staszek",
+          "text": "To on! Ale co ma na nodze? To [list]!",
+          "fr": "C’est lui ! Mais qu’est-ce qu’il a à la patte ? Une lettre !",
+          "en": "It's him! But what's that on his leg? It's a letter!",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "La lettre",
+            "en": "The letter"
+          },
+          "text": "Leo rozwinął małą kartkę i przeczytał: „Dałam mu trochę obwarzanka. [Pozdrawiam serdecznie]. Halina”.",
+          "fr": "Léo a déplié le petit papier et a lu : « Je lui ai donné un peu d’obwarzanek. Bien cordialement, Halina. »",
+          "en": "Leo unfolded the small piece of paper and read: \"I gave him a bit of obwarzanek. Kind regards, Halina.\""
+        }
+      ],
+      "words": {
+        "podwórku": {
+          "fr": "cour (d'immeuble)",
+          "en": "yard, courtyard",
+          "ref": "voc.pl.mieszkanie.podworko"
+        },
+        "niebo": {
+          "fr": "ciel",
+          "en": "sky",
+          "ref": "voc.pl.nature.niebo"
+        },
+        "wrócić": {
+          "fr": "revenir",
+          "en": "come back"
+        },
+        "późno": {
+          "fr": "tard",
+          "en": "late",
+          "ref": "voc.pl.nombres.pozno"
+        },
+        "nie martw się": {
+          "fr": "Ne t'inquiète pas.",
+          "en": "Don't worry.",
+          "ref": "exp.pl.emocje.nie-martw-sie"
+        },
+        "ptaki": {
+          "fr": "oiseau",
+          "en": "bird",
+          "ref": "voc.pl.nature.ptak"
+        },
+        "czarny": {
+          "fr": "noir",
+          "en": "black",
+          "ref": "voc.pl.vetements.czarny"
+        },
+        "list": {
+          "fr": "lettre",
+          "en": "letter",
+          "ref": "voc.pl.komunikacja.list"
+        },
+        "pozdrawiam serdecznie": {
+          "fr": "Bien cordialement (fin de message)",
+          "en": "Kind regards",
+          "ref": "exp.pl.komunikacja.pozdrawiam-serdecznie"
+        }
+      },
+      "questions": [
+        {
+          "q": "Gdzie siedział Staszek?",
+          "fr": "Où Staszek était-il assis ?",
+          "en": "Where was Staszek sitting?",
+          "options": [
+            "Na podwórku.",
+            "W kopalni.",
+            "W kuchni.",
+            "Na dworcu."
+          ],
+          "proof": "siedział na podwórku"
+        },
+        {
+          "q": "Skąd wraca gołąb?",
+          "fr": "D’où revient le pigeon ?",
+          "en": "Where is the pigeon coming back from?",
+          "options": [
+            "Z Krakowa.",
+            "Z Warszawy.",
+            "Z Poznania.",
+            "Z gór."
+          ],
+          "proof": "zawiozłem go do Krakowa"
+        },
+        {
+          "q": "Jak długo Staszek był górnikiem?",
+          "fr": "Combien de temps Staszek a-t-il été mineur ?",
+          "en": "How long was Staszek a miner?",
+          "options": [
+            "Trzydzieści lat.",
+            "Trzy lata.",
+            "Dziesięć lat.",
+            "Pięćdziesiąt lat."
+          ],
+          "proof": "przez trzydzieści lat"
+        },
+        {
+          "q": "Kto napisał list?",
+          "fr": "Qui a écrit la lettre ?",
+          "en": "Who wrote the letter?",
+          "options": [
+            "Halina.",
+            "Leo.",
+            "Hania.",
+            "Marek."
+          ],
+          "proof": "Pozdrawiam serdecznie. Halina"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.pl-pociag",
+      "level": "A2",
+      "title": "Zły pociąg",
+      "titleFr": "Le mauvais train",
+      "titleEn": "The wrong train",
+      "where": {
+        "fr": "Varsovie, Poznań",
+        "en": "Warsaw, Poznań"
+      },
+      "ally": "bogdan",
+      "tags": [
+        "theme:voyage"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "À la gare",
+            "en": "At the station"
+          },
+          "text": "Leo chciał pojechać do Krakowa. Biegł, bo miał tylko dwie [minuty]. [Wsiadł] do pociągu i usiadł przy oknie.",
+          "fr": "Léo voulait aller à Cracovie. Il courait, car il n’avait que deux minutes. Il est monté dans le train et s’est assis près de la fenêtre.",
+          "en": "Leo wanted to go to Kraków. He was running because he only had two minutes. He got on the train and sat down by the window."
+        },
+        {
+          "who": "bogdan",
+          "text": "Leo! Co za niespodzianka! Ty też jedziesz do Poznania?",
+          "fr": "Léo ! Quelle surprise ! Tu vas à Poznań, toi aussi ?",
+          "en": "Leo! What a surprise! Are you going to Poznań too?",
+          "mood": "surpris"
+        },
+        {
+          "who": "leo",
+          "text": "Do Poznania? Nie, jadę do Krakowa. Mam [bilet]!",
+          "fr": "À Poznań ? Non, je vais à Cracovie. J’ai un billet !",
+          "en": "To Poznań? No, I'm going to Kraków. I have a ticket!",
+          "mood": "surpris"
+        },
+        {
+          "who": "bogdan",
+          "text": "To jest pociąg do Poznania. Pociąg do Krakowa odjeżdża z innego [peronu].",
+          "fr": "C’est le train pour Poznań. Pour Cracovie, c’est sur un autre quai.",
+          "en": "This is the train to Poznań. The one to Kraków leaves from a different platform."
+        },
+        {
+          "who": "leo",
+          "text": "O nie! Halina czeka na mnie z [obiadem]!",
+          "fr": "Oh non ! Halina m’attend pour le déjeuner !",
+          "en": "Oh no! Halina is waiting for me with lunch!",
+          "mood": "pensif"
+        },
+        {
+          "who": "bogdan",
+          "text": "[Zadzwoń] do niej. A w Poznaniu kupimy ci nowy bilet. Masz trochę czasu?",
+          "fr": "Appelle-la. Et à Poznań, nous t’achèterons un nouveau billet. Tu as un peu de temps ?",
+          "en": "Call her. And in Poznań we'll buy you a new ticket. Do you have some time?",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "Au téléphone",
+            "en": "On the phone"
+          },
+          "text": "Halina wcale nie była [zła]. Śmiała się przez całą rozmowę.",
+          "fr": "Halina n’était pas du tout fâchée. Elle a ri pendant toute la conversation.",
+          "en": "Halina wasn't angry at all. She laughed all through the call."
+        },
+        {
+          "who": "bogdan",
+          "text": "Wiesz, najlepsze [podróże] zaczynają się od pomyłki. Ale tylko raz w roku!",
+          "fr": "Tu sais, les meilleurs voyages commencent par une erreur. Mais une seule fois par an !",
+          "en": "You know, the best journeys begin with a mistake. But only once a year!",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "minuty": {
+          "fr": "minute",
+          "en": "minute",
+          "ref": "voc.pl.nombres.minuta"
+        },
+        "wsiadł": {
+          "fr": "il est monté",
+          "en": "he got on"
+        },
+        "bilet": {
+          "fr": "billet, ticket",
+          "en": "ticket",
+          "ref": "voc.pl.ville.bilet"
+        },
+        "peronu": {
+          "fr": "quai",
+          "en": "platform",
+          "ref": "voc.pl.ville.peron"
+        },
+        "obiadem": {
+          "fr": "déjeuner, repas principal",
+          "en": "lunch, main meal",
+          "ref": "voc.pl.nourriture.obiad"
+        },
+        "zadzwoń": {
+          "fr": "téléphoner, sonner",
+          "en": "to call, ring",
+          "ref": "voc.pl.verbes.dzwonic"
+        },
+        "zła": {
+          "fr": "en colère, mauvais",
+          "en": "angry, bad",
+          "ref": "voc.pl.emocje.zly"
+        },
+        "podróże": {
+          "fr": "voyage",
+          "en": "journey, trip",
+          "ref": "voc.pl.ville.podroz"
+        }
+      },
+      "questions": [
+        {
+          "q": "Dokąd chciał pojechać Leo?",
+          "fr": "Où Léo voulait-il aller ?",
+          "en": "Where did Leo want to go?",
+          "options": [
+            "Do Krakowa.",
+            "Do Poznania.",
+            "Do Warszawy.",
+            "Nad morze."
+          ],
+          "proof": "Leo chciał pojechać do Krakowa"
+        },
+        {
+          "q": "Dokąd jedzie ten pociąg?",
+          "fr": "Où va ce train ?",
+          "en": "Where is this train going?",
+          "options": [
+            "Do Poznania.",
+            "Do Krakowa.",
+            "Do Zabrza.",
+            "Do Gdańska."
+          ],
+          "proof": "To jest pociąg do Poznania"
+        },
+        {
+          "q": "Kto czeka na Leo z obiadem?",
+          "fr": "Qui attend Léo pour le déjeuner ?",
+          "en": "Who is waiting for Leo with lunch?",
+          "options": [
+            "Halina.",
+            "Linh.",
+            "Staszek.",
+            "Jego brat."
+          ],
+          "proof": "Halina czeka na mnie"
+        },
+        {
+          "q": "Jak zareagowała Halina?",
+          "fr": "Comment Halina a-t-elle réagi ?",
+          "en": "How did Halina react?",
+          "options": [
+            "Śmiała się.",
+            "Płakała.",
+            "Była zła.",
+            "Nic nie powiedziała."
+          ],
+          "proof": "Śmiała się"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    },
+    {
+      "id": "hist.a2.pl-neon",
+      "level": "A2",
+      "title": "Stary neon",
+      "titleFr": "Le vieux néon",
+      "titleEn": "The old neon sign",
+      "where": {
+        "fr": "Varsovie",
+        "en": "Warsaw"
+      },
+      "ally": "linh",
+      "tags": [
+        "theme:ville"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Dans l’atelier",
+            "en": "In the workshop"
+          },
+          "text": "Linh znalazła stary neon za [kinem]. Miał kształt ryby, ale nie świecił i był bardzo [brudny].",
+          "fr": "Linh a trouvé un vieux néon derrière le cinéma. Il avait la forme d’un poisson, mais il ne s’allumait pas et il était très sale.",
+          "en": "Linh found an old neon sign behind the cinema. It was shaped like a fish, but it didn't light up and it was very dirty."
+        },
+        {
+          "who": "leo",
+          "text": "Po co ci ta ryba? [Kto] ją jeszcze pamięta?",
+          "fr": "À quoi va te servir ce poisson ? Qui s’en souvient encore ?",
+          "en": "What do you need this fish for? Who still remembers it?"
+        },
+        {
+          "who": "linh",
+          "text": "Kiedyś był tam [sklep] rybny. Mój tata kupował w nim [karpia] na święta.",
+          "fr": "Autrefois, il y avait là-bas une poissonnerie. Mon père y achetait la carpe pour les fêtes.",
+          "en": "There used to be a fish shop there. My dad used to buy the Christmas carp there."
+        },
+        {
+          "who": "leo",
+          "text": "To dla ciebie ważne [wspomnienie].",
+          "fr": "C’est un souvenir important pour toi.",
+          "en": "It's an important memory for you."
+        },
+        {
+          "who": "linh",
+          "text": "Tak. Pomożesz mi go [naprawić]?",
+          "fr": "Oui. Tu m’aides à le réparer ?",
+          "en": "Yes. Will you help me repair it?",
+          "mood": "pensif"
+        },
+        {
+          "title": {
+            "fr": "Trois jours plus tard",
+            "en": "Three days later"
+          },
+          "text": "Pracowali trzy dni. Leo mył szkło, a Linh wymieniała [kable]. W piątek wieczorem włączyli [prąd].",
+          "fr": "Ils ont travaillé trois jours. Léo lavait le verre et Linh changeait les câbles. Vendredi soir, ils ont mis le courant.",
+          "en": "They worked for three days. Leo washed the glass and Linh replaced the cables. On Friday evening they switched on the power."
+        },
+        {
+          "who": "leo",
+          "text": "Świeci! Ryba jest niebieska!",
+          "fr": "Il s’allume ! Le poisson est bleu !",
+          "en": "It's lit up! The fish is blue!",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Dans la rue",
+            "en": "In the street"
+          },
+          "text": "Starsza pani zatrzymała się na [chodniku] i uśmiechnęła się. „Moja ryba wróciła” – powiedziała cicho.",
+          "fr": "Une dame âgée s’est arrêtée sur le trottoir et a souri. « Mon poisson est revenu », a-t-elle dit doucement.",
+          "en": "An elderly lady stopped on the pavement and smiled. \"My fish is back,\" she said quietly."
+        }
+      ],
+      "words": {
+        "kinem": {
+          "fr": "cinéma",
+          "en": "cinema",
+          "ref": "voc.pl.ville.kino"
+        },
+        "brudny": {
+          "fr": "sale",
+          "en": "dirty",
+          "ref": "voc.pl.maison.brudny"
+        },
+        "kto": {
+          "fr": "qui",
+          "en": "who",
+          "ref": "voc.pl.outils.kto"
+        },
+        "sklep": {
+          "fr": "magasin",
+          "en": "shop",
+          "ref": "voc.pl.ville.sklep"
+        },
+        "karpia": {
+          "fr": "carpe",
+          "en": "carp",
+          "ref": "voc.pl.rodzina-swieta.karp"
+        },
+        "wspomnienie": {
+          "fr": "souvenir (mémoire)",
+          "en": "memory",
+          "ref": "voc.pl.rodzina-swieta.wspomnienie"
+        },
+        "naprawić": {
+          "fr": "réparer",
+          "en": "to repair",
+          "ref": "voc.pl.mieszkanie.naprawic"
+        },
+        "kable": {
+          "fr": "câbles",
+          "en": "cables"
+        },
+        "prąd": {
+          "fr": "électricité, courant",
+          "en": "electricity, current",
+          "ref": "voc.pl.mieszkanie.prad"
+        },
+        "chodniku": {
+          "fr": "trottoir",
+          "en": "pavement",
+          "ref": "voc.pl.ville.chodnik"
+        }
+      },
+      "questions": [
+        {
+          "q": "Gdzie Linh znalazła neon?",
+          "fr": "Où Linh a-t-elle trouvé le néon ?",
+          "en": "Where did Linh find the neon sign?",
+          "options": [
+            "Za kinem.",
+            "W muzeum.",
+            "Na dworcu.",
+            "Nad rzeką."
+          ],
+          "proof": "stary neon za kinem"
+        },
+        {
+          "q": "Jaki kształt miał neon?",
+          "fr": "Quelle forme avait le néon ?",
+          "en": "What shape was the neon sign?",
+          "options": [
+            "Ryby.",
+            "Kota.",
+            "Serca.",
+            "Kwiatu."
+          ],
+          "proof": "Miał kształt ryby"
+        },
+        {
+          "q": "Jak długo pracowali?",
+          "fr": "Combien de temps ont-ils travaillé ?",
+          "en": "How long did they work?",
+          "options": [
+            "Trzy dni.",
+            "Trzy godziny.",
+            "Tydzień.",
+            "Cały rok."
+          ],
+          "proof": "Pracowali trzy dni"
+        },
+        {
+          "q": "Jakiego koloru jest ryba?",
+          "fr": "De quelle couleur est le poisson ?",
+          "en": "What colour is the fish?",
+          "options": [
+            "Niebieska.",
+            "Czerwona.",
+            "Zielona.",
+            "Żółta."
+          ],
+          "proof": "Ryba jest niebieska"
+        }
+      ],
+      "review": {
+        "status": "relu-independant",
+        "note": "Relecture indépendante (non native)."
+      }
+    }
+  ]
+}

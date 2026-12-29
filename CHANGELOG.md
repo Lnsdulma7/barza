@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.299.0 — 2026-12-28 — Monde polonais (cours masqué)
+
+- Monde polonais : le voyage de Cracovie à la Lune en 8 étapes, 6 alliés, 8 boss de ville et 8 boss de grammaire, avec leurs dessins et leurs répliques.
+- 15 nouveaux exercices de grammaire (trzeba et można, verbes avec się, instrumental) pour les combats de boss.
+- 47 scènes pour la session du jour et 14 histoires de A1 à B2, en français et en anglais. Relecture indépendante (non native).
+- Le cours de polonais reste « Bientôt » dans le choix des langues.
+
 ## 0.298.0 — 2026-12-28 — Grammaire polonaise A1-B2 (cours masqué)
 
 - Cours de polonais : 55 leçons de grammaire (16 en A1, 14 en A2, 13 en B1, 12 en B2) et 330 exercices, en français et en anglais, rangés en 5 thèmes. Relecture indépendante (non native). Le cours reste « Bientôt » dans le choix des langues.

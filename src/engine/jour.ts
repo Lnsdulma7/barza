@@ -55,7 +55,7 @@ export function plainLine(ro: string): string {
   return ro.replace(/\[([^\]]+)\]/g, '$1')
 }
 
-const ALLIES: AllyId[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial']
+const ALLIES: AllyId[] = ['bunica', 'nanas', 'cumatra', 'andrei', 'nicu', 'lilia', 'peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish', 'carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan', 'greta', 'emre', 'ingrid', 'milena', 'jochen', 'vroni', 'tommaso', 'elda', 'samira', 'gennaro', 'efisio', 'rosalia', 'timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial', 'halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek']
 
 /** Contrôles des scènes (bloquants en test) : éléments existants, crochets ↔ refs, mots couverts, pas de cédille. */
 export function checkScenes(file: ScenesFile, items: Map<string, { id: string }>): string[] {
