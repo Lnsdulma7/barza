@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.b1.laczniki",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Connecteurs et mots de liaison",
       "en": "Connectors and linking words"
     },
     "level": "B1",
     "tags": [
-      "theme:laczniki"
+      "theme:laczniki",
+      "gram:condition",
+      "gram:subordonnee"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -821,6 +828,463 @@
           "fr": "En conséquence, nous avons raté le train.",
           "en": "As a result we missed the train."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.gdyby",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "fr": "Si : jeśli ou gdyby",
+      "en": "If: jeśli or gdyby",
+      "title": {
+        "fr": "Si : jeśli ou gdyby",
+        "en": "If: jeśli or gdyby"
+      },
+      "teaser": "jeśli mam czas · gdybym miał czas",
+      "body": {
+        "fr": "- **Jeśli** + présent ou futur : c'est possible. *Jeśli będzie padać, zostaniemy w domu.*\n- **Gdyby** + forme du passé : on imagine. L'autre moitié de la phrase est au conditionnel : *Gdybym miał czas, poszedłbym do kina.*\n- La terminaison de la personne se colle à *gdyby* : *gdybym*, *gdybyś*, *gdybyśmy*, *gdybyście*.\n- La même phrase avec *gdyby* peut parler d'aujourd'hui ou d'hier : le contexte le dit.\n- Une virgule sépare toujours les deux moitiés.\n\n| | si (imaginé) |\n|---|---|\n| *ja* | *gdybym miał / miała* |\n| *ty* | *gdybyś miał / miała* |\n| *on, ona* | *gdyby miał / miała* |\n| *my* | *gdybyśmy mieli / miały* |\n| *wy* | *gdybyście mieli / miały* |\n| *oni, one* | *gdyby mieli / miały* |",
+        "en": "- **Jeśli** + present or future: it is possible. *Jeśli będzie padać, zostaniemy w domu.*\n- **Gdyby** + past form: you imagine it. The other half of the sentence is in the conditional: *Gdybym miał czas, poszedłbym do kina.*\n- The personal ending is attached to *gdyby*: *gdybym*, *gdybyś*, *gdybyśmy*, *gdybyście*.\n- The same sentence with *gdyby* can be about today (*if I had*) or yesterday (*if I had had*): the context tells you.\n- A comma always separates the two halves.\n\n| | if (imagined) |\n|---|---|\n| *ja* | *gdybym miał / miała* |\n| *ty* | *gdybyś miał / miała* |\n| *on, ona* | *gdyby miał / miała* |\n| *my* | *gdybyśmy mieli / miały* |\n| *wy* | *gdybyście mieli / miały* |\n| *oni, one* | *gdyby mieli / miały* |"
+      },
+      "idea": {
+        "fr": "En français, *si* sert pour tout : *si j'ai le temps*, *si j'avais le temps*. En polonais, le mot change : *jeśli* pour ce qui est possible, *gdyby* pour ce qu'on imagine.",
+        "en": "In English, *if* does both jobs: *if I have time*, *if I had time*. In Polish, the word itself changes: *jeśli* for what is possible, *gdyby* for what you only imagine."
+      },
+      "examples": [
+        {
+          "text": "Jeśli będę miał czas, zadzwonię.",
+          "fr": "Si j'ai le temps, j'appellerai. (homme)",
+          "en": "If I have time, I'll call. (man)"
+        },
+        {
+          "text": "Gdybym miał czas, poszedłbym do kina.",
+          "fr": "Si j'avais le temps, j'irais au cinéma. (homme)",
+          "en": "If I had time, I would go to the movies. (man)"
+        },
+        {
+          "text": "Gdyby Ania znała adres, napisałaby list.",
+          "fr": "Si Ania connaissait l'adresse, elle écrirait une lettre.",
+          "en": "If Ania knew the address, she would write a letter."
+        },
+        {
+          "text": "Gdyby było cieplej, pojechalibyśmy nad morze.",
+          "fr": "S'il faisait plus chaud, nous irions à la mer.",
+          "en": "If it were warmer, we would go to the seaside."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Gdyby* contient déjà *by* : n'ajoute pas *by* au verbe qui suit. On dit *gdybym miał*, pas « gdybym miałbym ». Le *by* du verbe va dans l'autre moitié : *poszedłbym*.",
+        "en": "*Gdyby* already contains *by*, so don't add *by* to the verb that follows. You say *gdybym miał*, not “gdybym miałbym”. The verb with *by* goes in the other half: *poszedłbym*."
+      },
+      "exercises": [
+        "ex.pl.gdyby-01",
+        "ex.pl.gdyby-02",
+        "ex.pl.gdyby-03",
+        "ex.pl.gdyby-04",
+        "ex.pl.gdyby-05",
+        "ex.pl.gdyby-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.gdyby-01",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si ».",
+        "en": "Complete the “if” sentence."
+      },
+      "prompt": "Zadzwonię do ciebie, {{jeśli}} będę miał czas. (jeśli / gdyby)",
+      "fr": "Je t'appellerai si j'ai le temps. (homme)",
+      "en": "I'll call you if I have time. (man)",
+      "accept": {
+        "1": [
+          "jeśli",
+          "jeżeli"
+        ]
+      },
+      "explain": {
+        "fr": "C'est possible, et le verbe est au futur : *jeśli*.",
+        "en": "It is possible, and the verb is in the future: *jeśli*."
+      },
+      "see": [
+        "gram.pl.gdyby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.gdyby-02",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si ».",
+        "en": "Complete the “if” sentence."
+      },
+      "prompt": "Jeśli jutro {{będzie}} padać, zostaniemy w domu. (być)",
+      "fr": "S'il pleut demain, nous resterons à la maison.",
+      "en": "If it rains tomorrow, we'll stay home.",
+      "accept": {
+        "1": [
+          "będzie"
+        ]
+      },
+      "explain": {
+        "fr": "On parle de demain : le polonais met le futur après *jeśli*.",
+        "en": "It is about tomorrow: Polish uses the future after *jeśli*."
+      },
+      "see": [
+        "gram.pl.gdyby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.gdyby-03",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si ».",
+        "en": "Complete the “if” sentence."
+      },
+      "prompt": "Poszedłbym do kina, {{gdybym}} miał czas. (jeśli / gdyby)",
+      "fr": "J'irais au cinéma si j'avais le temps. (homme)",
+      "en": "I would go to the movies if I had time. (man)",
+      "accept": {
+        "1": [
+          "gdybym"
+        ]
+      },
+      "explain": {
+        "fr": "On imagine, et c'est « je » : *gdyby* + *m*.",
+        "en": "It is imagined, and it is “I”: *gdyby* + *m*."
+      },
+      "see": [
+        "gram.pl.gdyby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.gdyby-04",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si ».",
+        "en": "Complete the “if” sentence."
+      },
+      "prompt": "Gdyby Marek miał pieniądze, {{kupiłby}} samochód. (kupić)",
+      "fr": "Si Marek avait de l'argent, il achèterait une voiture.",
+      "en": "If Marek had money, he would buy a car.",
+      "accept": {
+        "1": [
+          "kupiłby"
+        ]
+      },
+      "explain": {
+        "fr": "L'autre moitié est au conditionnel : *kupił* + *by*.",
+        "en": "The other half is in the conditional: *kupił* + *by*."
+      },
+      "see": [
+        "gram.pl.gdyby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.gdyby-05",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si ».",
+        "en": "Complete the “if” sentence."
+      },
+      "prompt": "Gdybym {{znała}} jego numer, zadzwoniłabym. (znać)",
+      "fr": "Si je connaissais son numéro, j'appellerais. (femme)",
+      "en": "If I knew his number, I would call. (woman)",
+      "accept": {
+        "1": [
+          "znała"
+        ]
+      },
+      "explain": {
+        "fr": "Après *gdybym*, la forme du passé, au féminin : *znała*.",
+        "en": "After *gdybym*, the past form, feminine: *znała*."
+      },
+      "see": [
+        "gram.pl.gdyby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.gdyby-06",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si ».",
+        "en": "Complete the “if” sentence."
+      },
+      "prompt": "Co byś zrobił, {{gdybyś}} wygrał dużo pieniędzy? (jeśli / gdyby)",
+      "fr": "Que ferais-tu si tu gagnais beaucoup d'argent ? (à un homme)",
+      "en": "What would you do if you won a lot of money? (to a man)",
+      "accept": {
+        "1": [
+          "gdybyś"
+        ]
+      },
+      "explain": {
+        "fr": "On imagine, et c'est « tu » : *gdyby* + *ś*.",
+        "en": "It is imagined, and it is “you”: *gdyby* + *ś*."
+      },
+      "see": [
+        "gram.pl.gdyby"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.zeby",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "fr": "Je veux que tu viennes : żeby + passé",
+      "en": "I want you to come: żeby + past",
+      "title": {
+        "fr": "Je veux que tu viennes : żeby + passé",
+        "en": "I want you to come: żeby + past"
+      },
+      "teaser": "żebym · żebyś · żeby",
+      "body": {
+        "fr": "- **Żeby** s'emploie après *chcieć* (vouloir), *prosić* (demander), et pour dire « pour que ».\n- Le verbe a la forme du passé, mais le sens n'est **pas** passé.\n- La terminaison de la personne se colle à *żeby* : *żebym*, *żebyś*, *żebyśmy*, *żebyście*.\n- « Pour » + même personne : *żeby* + **infinitif** : *Uczę się, żeby zdać egzamin.*\n- On met une virgule avant *żeby*.\n\n| | que… vienne |\n|---|---|\n| *ja* | *żebym przyszedł / przyszła* |\n| *ty* | *żebyś przyszedł / przyszła* |\n| *on, ona* | *żeby przyszedł / przyszła* |\n| *my* | *żebyśmy przyszli / przyszły* |\n| *wy* | *żebyście przyszli / przyszły* |\n| *oni, one* | *żeby przyszli / przyszły* |",
+        "en": "- **Żeby** is used after *chcieć* (to want), *prosić* (to ask), and to say “so that”.\n- The verb looks like a past, but the meaning is **not** past.\n- The personal ending is attached to *żeby*: *żebym*, *żebyś*, *żebyśmy*, *żebyście*.\n- “In order to”, same person: *żeby* + **infinitive**: *Uczę się, żeby zdać egzamin.*\n- Put a comma before *żeby*.\n\n| | (want) … to come |\n|---|---|\n| *ja* | *żebym przyszedł / przyszła* |\n| *ty* | *żebyś przyszedł / przyszła* |\n| *on, ona* | *żeby przyszedł / przyszła* |\n| *my* | *żebyśmy przyszli / przyszły* |\n| *wy* | *żebyście przyszli / przyszły* |\n| *oni, one* | *żeby przyszli / przyszły* |"
+      },
+      "idea": {
+        "fr": "En français, après *je veux que*, le verbe prend une forme spéciale : *que tu viennes*. En polonais, on met **żeby** + la forme du passé : *Chcę, żebyś przyszedł.*",
+        "en": "In English, you say *I want you to come*. In Polish, you say something like “I want that you came”: **żeby** + the past form: *Chcę, żebyś przyszedł.*"
+      },
+      "examples": [
+        {
+          "text": "Chcę, żebyś przyszedł.",
+          "fr": "Je veux que tu viennes. (à un homme)",
+          "en": "I want you to come. (to a man)"
+        },
+        {
+          "text": "Mama prosi, żeby Ania zrobiła zakupy.",
+          "fr": "Maman demande à Ania de faire les courses.",
+          "en": "Mom is asking Ania to do the shopping."
+        },
+        {
+          "text": "Uczę się polskiego, żeby pracować w Krakowie.",
+          "fr": "J'apprends le polonais pour travailler à Cracovie.",
+          "en": "I'm learning Polish to work in Kraków."
+        },
+        {
+          "text": "Zadzwoniłam do Marka, żeby nam pomógł.",
+          "fr": "J'ai appelé Marek pour qu'il nous aide. (femme)",
+          "en": "I called Marek so that he would help us. (woman)"
+        }
+      ],
+      "pitfall": {
+        "fr": "Si c'est la même personne qui veut et qui agit, *chcieć* prend l'infinitif, sans *żeby* : *Chcę przyjść* (je veux venir), mais *Chcę, żebyś przyszedł* (je veux que tu viennes).",
+        "en": "Don't copy *I want you to*. An infinitive after *chcieć* only works for the same person: *Chcę przyjść* (I want to come). For someone else, you need *żeby*: *Chcę, żebyś przyszedł.*"
+      },
+      "exercises": [
+        "ex.pl.zeby-01",
+        "ex.pl.zeby-02",
+        "ex.pl.zeby-03",
+        "ex.pl.zeby-04",
+        "ex.pl.zeby-05",
+        "ex.pl.zeby-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zeby-01",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *żeby* ou du verbe.",
+        "en": "Complete with the right form of *żeby* or of the verb."
+      },
+      "prompt": "Chcę, żeby Marek {{przyszedł}}. (przyjść)",
+      "fr": "Je veux que Marek vienne.",
+      "en": "I want Marek to come.",
+      "accept": {
+        "1": [
+          "przyszedł"
+        ]
+      },
+      "explain": {
+        "fr": "Après *żeby*, la forme du passé : *przyszedł*.",
+        "en": "After *żeby*, the past form: *przyszedł*."
+      },
+      "see": [
+        "gram.pl.zeby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zeby-02",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *żeby* ou du verbe.",
+        "en": "Complete with the right form of *żeby* or of the verb."
+      },
+      "prompt": "Mama prosi, żeby Ania {{kupiła}} chleb. (kupić)",
+      "fr": "Maman demande à Ania d'acheter du pain.",
+      "en": "Mom is asking Ania to buy bread.",
+      "accept": {
+        "1": [
+          "kupiła"
+        ]
+      },
+      "explain": {
+        "fr": "Forme du passé, au féminin pour Ania : *kupiła*.",
+        "en": "Past form, feminine for Ania: *kupiła*."
+      },
+      "see": [
+        "gram.pl.zeby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zeby-03",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *żeby* ou du verbe.",
+        "en": "Complete with the right form of *żeby* or of the verb."
+      },
+      "prompt": "Chcę, {{żebyś}} mi pomógł. (żeby)",
+      "fr": "Je veux que tu m'aides. (à un homme)",
+      "en": "I want you to help me. (to a man)",
+      "accept": {
+        "1": [
+          "żebyś"
+        ]
+      },
+      "explain": {
+        "fr": "« Tu » : *żeby* + *ś*.",
+        "en": "“You”: *żeby* + *ś*."
+      },
+      "see": [
+        "gram.pl.zeby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zeby-04",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *żeby* ou du verbe.",
+        "en": "Complete with the right form of *żeby* or of the verb."
+      },
+      "prompt": "Uczę się, żeby {{zdać}} egzamin. (zdać)",
+      "fr": "J'étudie pour réussir l'examen.",
+      "en": "I'm studying to pass the exam.",
+      "accept": {
+        "1": [
+          "zdać"
+        ]
+      },
+      "explain": {
+        "fr": "La même personne étudie et réussit : infinitif.",
+        "en": "The same person studies and passes: infinitive."
+      },
+      "see": [
+        "gram.pl.zeby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zeby-05",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *żeby* ou du verbe.",
+        "en": "Complete with the right form of *żeby* or of the verb."
+      },
+      "prompt": "Marku, proszę, żebyś {{zadzwonił}} do Ani. (zadzwonić)",
+      "fr": "Marek, je te demande d'appeler Ania.",
+      "en": "Marek, I'm asking you to call Ania.",
+      "accept": {
+        "1": [
+          "zadzwonił"
+        ]
+      },
+      "explain": {
+        "fr": "Le *ś* est déjà sur *żebyś*, il reste *zadzwonił*.",
+        "en": "The *ś* is already on *żebyś*, so you just need *zadzwonił*."
+      },
+      "see": [
+        "gram.pl.zeby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.zeby-06",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *żeby* ou du verbe.",
+        "en": "Complete with the right form of *żeby* or of the verb."
+      },
+      "prompt": "Szef chce, {{żebyśmy}} pracowali w sobotę. (żeby)",
+      "fr": "Le chef veut que nous travaillions samedi.",
+      "en": "The boss wants us to work on Saturday.",
+      "accept": {
+        "1": [
+          "żebyśmy"
+        ]
+      },
+      "explain": {
+        "fr": "« Nous » : *żeby* + *śmy*.",
+        "en": "“We”: *żeby* + *śmy*."
+      },
+      "see": [
+        "gram.pl.zeby"
       ]
     }
   ]

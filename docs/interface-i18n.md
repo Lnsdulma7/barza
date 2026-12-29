@@ -42,7 +42,7 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 
 ## Gloses du contenu dans les autres langues (v0.281.0)
 - Le contenu d'apprentissage garde son texte appris (`text`, `ro` des répliques) et ses traductions dans des champs frères de `fr` : `en`, `es`, `de`, `it`, `ru`, `ro` (et `titleEn`, `titleEs`… à côté de `titleFr`). Une interface qui n'est ni le français ni la langue apprise lit la glose de sa langue, sinon l'anglais, sinon `fr` (`swapFrForGloss`, `glossData`, `withGlosses`, `gloss()`).
-- Outil : `python3 scripts/gloss_tool.py extract <langue> sortie.json content/<dossier>` liste les textes sans glose ; `inject <langue> traductions.json` écrit le champ à côté de `fr` ; `bump "Traductions …"` monte la version des packs modifiés (sans bump, les installations existantes ne resynchronisent pas le pack).
+- Outil : `python3 scripts/gloss_tool.py extract <langue> sortie.json content/<dossier>` liste les textes sans glose ; `inject <langue> traductions.json sortie.json` écrit le champ à côté de `fr`, après avoir vérifié que chaque texte est resté à sa place (garder l'extraction d'origine, ne pas la refaire entre-temps ; au moindre écart, rien n'est écrit) ; `bump "Traductions …"` monte la version des packs modifiés (sans bump, les installations existantes ne resynchronisent pas le pack).
 - Un fichier de la langue `<langue>.` (pack espagnol avec l'interface espagnole) n'a pas de glose à écrire.
 - Limite : pas de glose `ro` (interface roumaine pour apprendre une autre langue) : la clé `ro` sert déjà de texte appris dans les scènes et les conversations. Une interface roumaine lit donc l'anglais, puis le français, tant qu'un nom de champ dédié n'est pas choisi.
 - Journal des lots de gloses (es, de, it, ru) : 1 scènes et histoires ; 2 marches et conversations ; 3 fêtes (16 packs et skins, packs montés d'une version). Le numéro de version de l'app et le changelog de ces lots sont portés par les PR 335 et 344 ; le lot 3 n'en ajoute pas pour éviter les conflits avec les autres fils.
@@ -52,4 +52,4 @@ Les noms propres (boss, villes, personnages) restent dans le moteur. Les répliq
 - Jamais de forme qui suppose le genre de l'utilisateur (« zrobiłeś », « gotowy »).
 - `lei.ordinal2`/`ordinal3` : caractère invisible (U+2060), le polonais écrit l'ordinal en toutes lettres.
 - Limite : `succesMoteur.*.mesure` n'a que deux formes (1 / plusieurs) : « 302 opanowanych słów » est approximatif.
-- Pas encore de gloses `pl` du contenu : repli sur l'anglais, et sur le français dans les packs d'anglais (qui n'ont pas de glose anglaise).
+- Gloses `pl` du contenu : cours d’anglais, de roumain, d’espagnol, d’italien, d’allemand, de russe et de français complets (v0.297.0).

@@ -144,7 +144,8 @@
   .t { font-size: 16px; font-weight: 700; line-height: 1.3; }
   .s { font-size: 14px; color: var(--text-2); line-height: 1.4; }
   .ro { display: block; font-size: 14px; font-weight: 600; color: var(--ocre); line-height: 1.35; }
-  .dots { display: flex; gap: 5px; }
+  /* 7 points par rangée au plus : un long chapitre laisse sa place au titre sur un petit écran. */
+  .dots { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 5px; max-width: 100px; }
   .dots i { width: 10px; height: 10px; border-radius: 999px; background: var(--surface-2); }
   .dots .on { background: var(--juste, #2f7a28); }
   .dots .half { background: var(--accent-btn); }

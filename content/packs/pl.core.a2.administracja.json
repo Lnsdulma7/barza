@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.a2.administracja",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Administration, banque et temps",
       "en": "Administration, bank and time"
     },
     "level": "A2",
     "tags": [
-      "theme:administracja"
+      "theme:administracja",
+      "gram:modal",
+      "gram:heure"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1861,6 +1868,611 @@
           "fr": "Combien de temps cela prendra-t-il, madame ?",
           "en": "How long will it take, madam?"
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.trzeba-mozna",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "fr": "Il faut, on peut : trzeba, można, muszę, mogę",
+      "en": "Must and can: trzeba, można, muszę, mogę",
+      "title": {
+        "fr": "Il faut, on peut : trzeba, można, muszę, mogę",
+        "en": "Must and can: trzeba, można, muszę, mogę"
+      },
+      "teaser": "trzeba czekać · można płacić · muszę iść",
+      "body": {
+        "fr": "- Pour tout le monde : **trzeba** (il faut) et **można** (on peut). Ces mots ne changent jamais avec la personne.\n- Pour une personne précise : **muszę** (je dois) et **mogę** (je peux). Ces verbes se conjuguent.\n- Après les quatre, on met l'**infinitif** : *Trzeba czekać.* *Mogę czekać.*\n- Avec *nie* : *nie można* (c'est interdit ou impossible), *nie wolno* (c'est interdit), *nie trzeba* (ce n'est pas nécessaire).\n\n| personne | devoir | pouvoir |\n|---|---|---|\n| je | *muszę* | *mogę* |\n| tu | *musisz* | *możesz* |\n| il, elle | *musi* | *może* |\n| nous | *musimy* | *możemy* |\n| vous | *musicie* | *możecie* |\n| ils, elles | *muszą* | *mogą* |",
+        "en": "- For people in general: **trzeba** (you have to, it is necessary) and **można** (you can, it is allowed). These words never change with the person.\n- For a specific person: **muszę** (I have to) and **mogę** (I can). These verbs are conjugated.\n- After all four, use the **infinitive**: *Trzeba czekać.* *Mogę czekać.*\n- With *nie*: *nie można* (it is forbidden or impossible), *nie wolno* (it is forbidden), *nie trzeba* (it is not necessary).\n\n| person | have to | can |\n|---|---|---|\n| I | *muszę* | *mogę* |\n| you (one person) | *musisz* | *możesz* |\n| he, she | *musi* | *może* |\n| we | *musimy* | *możemy* |\n| you (several people) | *musicie* | *możecie* |\n| they | *muszą* | *mogą* |"
+      },
+      "idea": {
+        "fr": "En français, *il faut attendre* vaut pour tout le monde, et *je dois attendre* parle de moi. Le polonais fait la même différence : *trzeba czekać*, *muszę czekać*.",
+        "en": "In English, you can say *you have to wait* about everyone, or *I have to wait* about yourself. Polish uses two different words: *trzeba czekać* for people in general, *muszę czekać* for yourself."
+      },
+      "examples": [
+        {
+          "text": "Trzeba wypełnić formularz.",
+          "fr": "Il faut remplir le formulaire.",
+          "en": "You have to fill out the form."
+        },
+        {
+          "text": "Tutaj można płacić kartą.",
+          "fr": "Ici, on peut payer par carte.",
+          "en": "You can pay by card here."
+        },
+        {
+          "text": "Muszę już iść.",
+          "fr": "Je dois y aller.",
+          "en": "I have to go now."
+        },
+        {
+          "text": "Czy możesz mi pomóc?",
+          "fr": "Tu peux m'aider ?",
+          "en": "Can you help me?"
+        }
+      ],
+      "pitfall": {
+        "fr": "*Nie musisz* ne veut pas dire « tu ne dois pas » (interdit), mais « tu n'as pas besoin de ». Pour interdire, dis *nie wolno*, *nie można* ou *nie możesz*.",
+        "en": "*Nie musisz* does not mean “you must not”. It means “you don't have to”. To forbid something, say *nie wolno*, *nie można* or *nie możesz*."
+      },
+      "exercises": [
+        "ex.pl.trzeba-mozna-01",
+        "ex.pl.trzeba-mozna-02",
+        "ex.pl.trzeba-mozna-03",
+        "ex.pl.trzeba-mozna-04",
+        "ex.pl.trzeba-mozna-05",
+        "ex.pl.trzeba-mozna-06",
+        "ex.pl.trzeba-mozna-07",
+        "ex.pl.trzeba-mozna-08",
+        "ex.pl.trzeba-mozna-09",
+        "ex.pl.trzeba-mozna-10",
+        "ex.pl.trzeba-mozna-11"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-01",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Czy {{mogę}} otworzyć okno? (móc)",
+      "fr": "Je peux ouvrir la fenêtre ?",
+      "en": "Can I open the window?",
+      "accept": {
+        "1": [
+          "mogę"
+        ]
+      },
+      "explain": {
+        "fr": "« Je peux » se dit *mogę*.",
+        "en": "“I can” is *mogę*."
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-02",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Jutro {{muszę}} wcześnie wstać. (musieć)",
+      "fr": "Demain, je dois me lever tôt.",
+      "en": "I have to get up early tomorrow.",
+      "accept": {
+        "1": [
+          "muszę"
+        ]
+      },
+      "explain": {
+        "fr": "« Je dois » se dit *muszę*.",
+        "en": "“I have to” is *muszę*."
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-03",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Tutaj {{można}} parkować.",
+      "fr": "Ici, on peut se garer.",
+      "en": "Parking is allowed here.",
+      "accept": {
+        "1": [
+          "można",
+          "wolno"
+        ]
+      },
+      "explain": {
+        "fr": "C'est permis à tout le monde : *można*. (*Wolno* est aussi possible.)",
+        "en": "It is allowed for everyone: *można*. (*Wolno* is also possible.)"
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-04",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Nie ma chleba, {{trzeba}} iść do sklepu.",
+      "fr": "Il n'y a pas de pain, il faut aller au magasin.",
+      "en": "There's no bread, someone has to go to the store.",
+      "accept": {
+        "1": [
+          "trzeba"
+        ]
+      },
+      "explain": {
+        "fr": "On ne dit pas qui doit y aller : *trzeba* (il faut).",
+        "en": "We don't say who has to go: *trzeba* (it is necessary)."
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-05",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Ania i Marek {{muszą}} dużo pracować. (musieć)",
+      "fr": "Ania et Marek doivent beaucoup travailler.",
+      "en": "Ania and Marek have to work a lot.",
+      "accept": {
+        "1": [
+          "muszą"
+        ]
+      },
+      "explain": {
+        "fr": "Ania et Marek, c'est « ils » : *muszą*.",
+        "en": "Ania and Marek are “they”: *muszą*."
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-06",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "W poniedziałek nie {{możemy}} przyjść. (móc)",
+      "fr": "Lundi, nous ne pouvons pas venir.",
+      "en": "We can't come on Monday.",
+      "accept": {
+        "1": [
+          "możemy"
+        ]
+      },
+      "explain": {
+        "fr": "« Nous pouvons » se dit *możemy*. Le mot *nie* se met devant.",
+        "en": "“We can” is *możemy*. The word *nie* goes in front."
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-07",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Tutaj nie {{wolno}} palić.",
+      "fr": "Ici, il est interdit de fumer.",
+      "en": "Smoking is not allowed here.",
+      "accept": {
+        "1": [
+          "wolno",
+          "można"
+        ]
+      },
+      "explain": {
+        "fr": "Interdit à tout le monde : *nie wolno*. (*Nie można* est aussi possible.)",
+        "en": "Forbidden for everyone: *nie wolno*. (*Nie można* is also possible.)"
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-08",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Nie {{wolno}} karmić ptaków!",
+      "fr": "Il est interdit de nourrir les oiseaux !",
+      "en": "Feeding the birds is not allowed!",
+      "accept": {
+        "1": [
+          "wolno",
+          "można"
+        ]
+      },
+      "explain": {
+        "fr": "Une interdiction se dit *nie wolno* + infinitif. (*Nie można* est aussi possible.)",
+        "en": "A ban is *nie wolno* + infinitive. (*Nie można* is also possible.)"
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-09",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Czy tu {{można}} usiąść?",
+      "fr": "On peut s'asseoir ici ?",
+      "en": "Can people sit here?",
+      "accept": {
+        "1": [
+          "można",
+          "wolno"
+        ]
+      },
+      "explain": {
+        "fr": "Pour demander si c'est permis, sans dire qui : *czy można*. (*Czy wolno* est aussi possible, plus formel.)",
+        "en": "To ask if something is allowed, without saying who: *czy można*. (*Czy wolno* is also possible, but more formal.)"
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-10",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Jest czerwone światło, {{trzeba}} czekać. (trzeba / można)",
+      "fr": "Le feu est rouge, il faut attendre.",
+      "en": "The light is red, you have to wait.",
+      "accept": {
+        "1": [
+          "trzeba"
+        ]
+      },
+      "explain": {
+        "fr": "Une obligation pour tout le monde : *trzeba*.",
+        "en": "An obligation for everyone: *trzeba*."
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.trzeba-mozna-11",
+      "level": "A2",
+      "tags": [
+        "gram:modal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme.",
+        "en": "Complete with the right form."
+      },
+      "prompt": "Nie {{musisz}} płacić, to jest za darmo. (musieć)",
+      "fr": "Tu n'as pas besoin de payer, c'est gratuit.",
+      "en": "You don't have to pay, it's free.",
+      "accept": {
+        "1": [
+          "musisz"
+        ]
+      },
+      "explain": {
+        "fr": "« Tu dois » se dit *musisz*. *Nie musisz* veut dire que ce n'est pas obligatoire.",
+        "en": "“You have to” is *musisz*. *Nie musisz* means that it is not necessary."
+      },
+      "see": [
+        "gram.pl.trzeba-mozna"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.godzina",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "fr": "L'heure : jest ósma, o ósmej",
+      "en": "Telling time: jest ósma, o ósmej",
+      "title": {
+        "fr": "L'heure : jest ósma, o ósmej",
+        "en": "Telling time: jest ósma, o ósmej"
+      },
+      "teaser": "jest ósma · o ósmej · wpół do ósmej",
+      "body": {
+        "fr": "- Pour dire l'heure qu'il est : *jest* + *pierwsza*, *druga*, *trzecia*… *Jest ósma.*\n- Pour dire à quelle heure : **o** + la forme en **-ej**. *O ósmej.*\n- Les minutes après l'heure : **po**. *Dziesięć po ósmej* (8 h 10).\n- Les minutes avant l'heure : **za**. *Za dziesięć ósma* (7 h 50).\n- La demie : **wpół do** + l'heure **suivante**. *Wpół do ósmej* (7 h 30).\n\n| | quelle heure ? | à quelle heure ? |\n|---|---|---|\n| 1 h | *pierwsza* | *o pierwszej* |\n| 2 h | *druga* | *o drugiej* |\n| 3 h | *trzecia* | *o trzeciej* |\n| 5 h | *piąta* | *o piątej* |\n| 7 h | *siódma* | *o siódmej* |\n| 8 h | *ósma* | *o ósmej* |\n| 10 h | *dziesiąta* | *o dziesiątej* |",
+        "en": "- To say what time it is: *jest* + *pierwsza*, *druga*, *trzecia*… *Jest ósma.*\n- To say at what time: **o** + the form in **-ej**. *O ósmej.*\n- Minutes past the hour: **po**. *Dziesięć po ósmej* (8:10).\n- Minutes to the hour: **za**. *Za dziesięć ósma* (7:50).\n- Half past: **wpół do** + the **next** hour. *Wpół do ósmej* (7:30).\n\n| | what time? | at what time? |\n|---|---|---|\n| 1:00 | *pierwsza* | *o pierwszej* |\n| 2:00 | *druga* | *o drugiej* |\n| 3:00 | *trzecia* | *o trzeciej* |\n| 5:00 | *piąta* | *o piątej* |\n| 7:00 | *siódma* | *o siódmej* |\n| 8:00 | *ósma* | *o ósmej* |\n| 10:00 | *dziesiąta* | *o dziesiątej* |"
+      },
+      "idea": {
+        "fr": "En français, on compte les heures : *il est huit heures*. En polonais, on les range : on dit « il est la huitième », *jest ósma*.",
+        "en": "In English, you use plain numbers: *it's eight o'clock*. Polish uses words like *first*, *second*, *eighth*: *jest ósma* means “it is the eighth (hour)”."
+      },
+      "examples": [
+        {
+          "text": "Jest dziesiąta.",
+          "fr": "Il est dix heures.",
+          "en": "It's ten o'clock."
+        },
+        {
+          "text": "Lekcja zaczyna się o dziewiątej.",
+          "fr": "Le cours commence à neuf heures.",
+          "en": "The class starts at nine."
+        },
+        {
+          "text": "Jest wpół do drugiej.",
+          "fr": "Il est une heure et demie.",
+          "en": "It's half past one."
+        },
+        {
+          "text": "Jest za pięć trzecia.",
+          "fr": "Il est trois heures moins cinq.",
+          "en": "It's five to three."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Wpół do ósmej*, c'est 7 h 30, pas 8 h 30 ! On est à mi-chemin vers huit heures.",
+        "en": "*Wpół do ósmej* is 7:30, not 8:30! Think “halfway to eight”."
+      },
+      "exercises": [
+        "ex.pl.godzina-01",
+        "ex.pl.godzina-02",
+        "ex.pl.godzina-03",
+        "ex.pl.godzina-04",
+        "ex.pl.godzina-05",
+        "ex.pl.godzina-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.godzina-01",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète l'heure.",
+        "en": "Complete the time."
+      },
+      "prompt": "Jest {{piąta}} rano.",
+      "fr": "Il est cinq heures du matin.",
+      "en": "It's five in the morning.",
+      "accept": {
+        "1": [
+          "piąta"
+        ]
+      },
+      "explain": {
+        "fr": "On dit « la cinquième » : *piąta*.",
+        "en": "You say “the fifth”: *piąta*."
+      },
+      "see": [
+        "gram.pl.godzina"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.godzina-02",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète l'heure.",
+        "en": "Complete the time."
+      },
+      "prompt": "Film zaczyna się {{o}} siódmej.",
+      "fr": "Le film commence à sept heures.",
+      "en": "The movie starts at seven.",
+      "accept": {
+        "1": [
+          "o"
+        ]
+      },
+      "explain": {
+        "fr": "« À » + une heure se dit *o*.",
+        "en": "“At” + a time is *o*."
+      },
+      "see": [
+        "gram.pl.godzina"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.godzina-03",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète l'heure.",
+        "en": "Complete the time."
+      },
+      "prompt": "Spotykamy się o {{ósmej}} rano.",
+      "fr": "Nous nous retrouvons à huit heures du matin.",
+      "en": "We're meeting at eight in the morning.",
+      "accept": {
+        "1": [
+          "ósmej"
+        ]
+      },
+      "explain": {
+        "fr": "Après *o*, la fin est *-ej* : *ósma* devient *ósmej*.",
+        "en": "After *o*, the ending is *-ej*: *ósma* becomes *ósmej*."
+      },
+      "see": [
+        "gram.pl.godzina"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.godzina-04",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète l'heure.",
+        "en": "Complete the time."
+      },
+      "prompt": "Kończę pracę o {{czwartej}}. (czwarta)",
+      "fr": "Je finis le travail à quatre heures.",
+      "en": "I finish work at four.",
+      "accept": {
+        "1": [
+          "czwartej"
+        ]
+      },
+      "explain": {
+        "fr": "Après *o*, *czwarta* devient *czwartej*.",
+        "en": "After *o*, *czwarta* becomes *czwartej*."
+      },
+      "see": [
+        "gram.pl.godzina"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.godzina-05",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète l'heure.",
+        "en": "Complete the time."
+      },
+      "prompt": "Jest dziesięć {{po}} drugiej.",
+      "fr": "Il est deux heures dix.",
+      "en": "It's ten past two.",
+      "accept": {
+        "1": [
+          "po"
+        ]
+      },
+      "explain": {
+        "fr": "Les minutes après l'heure se disent avec *po*.",
+        "en": "Minutes past the hour use *po*."
+      },
+      "see": [
+        "gram.pl.godzina"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.godzina-06",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète l'heure.",
+        "en": "Complete the time."
+      },
+      "prompt": "Jest wpół do {{siódmej}}.",
+      "fr": "Il est six heures et demie.",
+      "en": "It's half past six.",
+      "accept": {
+        "1": [
+          "siódmej"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *wpół do*, on nomme l'heure suivante : *siódmej*.",
+        "en": "With *wpół do*, you name the next hour: *siódmej*."
+      },
+      "see": [
+        "gram.pl.godzina"
       ]
     }
   ]

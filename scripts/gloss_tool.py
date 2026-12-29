@@ -3,7 +3,8 @@
 langue d'interface, puis réinjecte les traductions. Voir docs/interface-i18n.md (« Gloses du contenu »).
 
   gloss_tool.py extract <lang> <sortie.json> <fichier-ou-dossier>...   → {"<fichier>#<chemin>": {"fr": ..., "en": ...}}
-  gloss_tool.py inject  <lang> <traductions.json>                      → écrit le champ <lang> à côté de `fr`
+  gloss_tool.py inject  <lang> <traductions.json> <extraction.json>    → écrit le champ <lang> à côté de `fr`, après avoir
+                                                                          vérifié que chaque `fr` est encore à la même place
   gloss_tool.py missing <lang> <fichier-ou-dossier>...                 → compte ce qui manque
   gloss_tool.py bump "<note>"                                          → pour chaque pack de content/packs modifié (git),
                                                                           monte la version (patch) et ajoute « Traductions … »
@@ -33,6 +34,14 @@ def walk(node, ptr, lang, out):
     elif isinstance(node, list):
         for i, v in enumerate(node): walk(v, ptr + [i], lang, out)
 
+def find(node, ptr):
+    """Le nœud au bout du chemin, ou None si le chemin n'existe plus."""
+    for p in ptr:
+        if isinstance(node, list): node = node[int(p)] if p.isdigit() and int(p) < len(node) else None
+        elif isinstance(node, dict): node = node.get(p)
+        else: return None
+    return node
+
 def collect(lang, paths):
     res = {}
     for f in files(paths):
@@ -57,26 +66,38 @@ def main():
         print(len(collect(lang, sys.argv[3:])))
     elif cmd == 'inject':
         tr = json.load(open(sys.argv[3], encoding='utf-8'))
+        if len(sys.argv) < 5:
+            sys.exit("inject : donner aussi le fichier d'extraction. Les clés sont des positions : si un mot a été retiré du pack "
+                     "entre-temps, les traductions se décalent d'une ligne (arrivé le 2026-12-28 sur 21 packs).")
+        source = json.load(open(sys.argv[4], encoding='utf-8'))
         byfile = {}
         for key, text in tr.items():
             f, ptr = key.split('#', 1); byfile.setdefault(f, []).append((ptr.split('/'), text))
+        # Tout est vérifié pour tous les fichiers avant d'écrire le premier.
+        for f in byfile:
+            expected = {k for k in source if k.startswith(f + '#')}
+            if expected != {k for k in tr if k.startswith(f + '#')}:
+                sys.exit(f"inject : les traductions et l'extraction ne couvrent pas les mêmes textes pour {f} (extraction refaite ?). Rien n'est écrit.")
+        docs = {}
         for f, items in byfile.items():
-            raw = open(f, encoding='utf-8').read(); d = json.loads(raw)
+            raw = open(f, encoding='utf-8').read(); d = json.loads(raw); docs[f] = (raw, d)
             for ptr, text in items:
-                node = d
-                for p in ptr[:-1]: node = node[int(p)] if isinstance(node, list) else node[p]
-                last = ptr[-1]
+                key = f + '#' + '/'.join(ptr); last = ptr[-1]
+                node = find(d, ptr[:-1])
+                if not isinstance(node, dict) or node.get(last) != source[key]['fr'] or ('text' in source[key] and node.get('text') != source[key]['text']):
+                    sys.exit(f"inject : le contenu a changé depuis l'extraction ({key}). Rien n'est écrit.")
                 tgt = lang if last == 'fr' else 'title' + lang.capitalize()
-                assert isinstance(node, dict) and last in ('fr', 'titleFr'), key
-                # insère la glose juste après `fr` (ou `titleFr`) pour garder le fichier lisible
+                # insère la glose juste après `fr` (ou `titleFr`) pour garder le fichier lisible ; remplace une glose existante
                 new = {}
                 for k, v in node.items():
+                    if k == tgt: continue
                     new[k] = v
                     if k == last: new[tgt] = text
                 node.clear(); node.update(new)
+        for f, (raw, d) in docs.items():
             indent = 2 if raw.startswith('{\n  ') or raw.startswith('[\n  ') else 1 if raw.startswith('{\n ') else 2
-            out = json.dumps(d, ensure_ascii=False, indent=indent) + ('\n' if raw.endswith('\n') else '')
-            open(f, 'w', encoding='utf-8').write(out)
+            with open(f, 'w', encoding='utf-8') as out:
+                out.write(json.dumps(d, ensure_ascii=False, indent=indent) + ('\n' if raw.endswith('\n') else ''))
         print(len(tr), 'textes écrits dans', len(byfile), 'fichiers')
 
 def bump(note):

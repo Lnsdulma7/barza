@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.a1.outils",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Mots-outils : pronoms, prépositions, questions",
       "en": "Function words: pronouns, prepositions, questions"
     },
     "level": "A1",
     "tags": [
-      "theme:outils"
+      "theme:outils",
+      "gram:pronom-sujet",
+      "gram:politesse"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1908,6 +1915,462 @@
           "fr": "C'est votre sac, madame ? – Oui, c'est cela.",
           "en": "Is this your bag, madam? – Yes, it is."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.bez-zaimka",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "fr": "Pas besoin de « je » ou « tu » : mam, masz",
+      "en": "No need for “I” or “you”: mam, masz",
+      "title": {
+        "fr": "Pas besoin de « je » ou « tu » : mam, masz",
+        "en": "No need for “I” or “you”: mam, masz"
+      },
+      "teaser": "mam · masz · mamy",
+      "body": {
+        "fr": "- Le plus souvent, on ne dit pas *ja* (je), *ty* (tu), *my* (nous), *wy* (vous).\n- Regarde la fin du verbe : elle donne la personne.\n- On ajoute le pronom pour comparer ou insister : *Ja piję kawę, a on pije herbatę.*\n- On garde *on* (il) ou *ona* (elle) si on ne sait pas de qui on parle.\n\n| personne | fin du verbe | exemple |\n|---|---|---|\n| je | *-m* ou *-ę* | *mam* (j'ai), *piszę* (j'écris) |\n| tu | *-sz* (mais *jesteś*) | *masz* (tu as) |\n| nous | *-my* | *mamy* (nous avons) |\n| vous (plusieurs amis) | *-cie* | *macie* (vous avez) |",
+        "en": "- Most of the time, you leave out *ja* (I), *ty* (you), *my* (we) and *wy* (you, several people).\n- Look at the end of the verb: it tells you the person.\n- Add the pronoun to compare or insist: *Ja piję kawę, a on pije herbatę.*\n- Keep *on* (he) or *ona* (she) if it isn't clear who you mean.\n\n| person | end of the verb | example |\n|---|---|---|\n| I | *-m* or *-ę* | *mam* (I have), *piszę* (I write) |\n| you (one friend) | *-sz* (but *jesteś*) | *masz* (you have) |\n| we | *-my* | *mamy* (we have) |\n| you (several friends) | *-cie* | *macie* (you have) |"
+      },
+      "idea": {
+        "fr": "En français, il faut dire *je* ou *tu*, car *parle* et *parles* sonnent pareil. En polonais, la fin du verbe dit déjà qui parle : *rozumiem* veut dire « je comprends » à lui tout seul.",
+        "en": "In English, you must say *I* or *we*, because *understand* looks the same for both. In Polish, the end of the verb already tells you who: *rozumiem* means “I understand” all by itself."
+      },
+      "examples": [
+        {
+          "text": "Nie rozumiem.",
+          "fr": "Je ne comprends pas.",
+          "en": "I don't understand."
+        },
+        {
+          "text": "Lubisz kawę?",
+          "fr": "Tu aimes le café ?",
+          "en": "Do you like coffee?"
+        },
+        {
+          "text": "Mieszkamy w Gdańsku.",
+          "fr": "Nous habitons à Gdańsk.",
+          "en": "We live in Gdańsk."
+        },
+        {
+          "text": "Ja piję kawę, a on pije herbatę.",
+          "fr": "Moi, je bois du café, et lui, il boit du thé.",
+          "en": "I'm drinking coffee, and he's drinking tea."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas *ja* devant chaque verbe. *Ja mam, ja lubię, ja mieszkam* : c'est compris, mais on dirait « moi, j'ai, moi, j'aime, moi, j'habite ».",
+        "en": "Don't put *ja* before every verb. *Ja mam, ja lubię, ja mieszkam*: people understand, but it sounds like you are stressing “I” every time."
+      },
+      "exercises": [
+        "ex.pl.bez-zaimka-01",
+        "ex.pl.bez-zaimka-02",
+        "ex.pl.bez-zaimka-03",
+        "ex.pl.bez-zaimka-04",
+        "ex.pl.bez-zaimka-05",
+        "ex.pl.bez-zaimka-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bez-zaimka-01",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste.",
+        "en": "Complete with the verb in the right person, or with the pronoun that adds emphasis."
+      },
+      "prompt": "Nie {{rozumiem}}. (rozumieć)",
+      "fr": "Je ne comprends pas.",
+      "en": "I don't understand.",
+      "accept": {
+        "1": [
+          "rozumiem"
+        ]
+      },
+      "explain": {
+        "fr": "La fin *-m* suffit pour dire « je ».",
+        "en": "The ending *-m* is enough to say “I”."
+      },
+      "see": [
+        "gram.pl.bez-zaimka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bez-zaimka-02",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste.",
+        "en": "Complete with the verb in the right person, or with the pronoun that adds emphasis."
+      },
+      "prompt": "Gdzie {{mieszkasz}}? (mieszkać)",
+      "fr": "Où est-ce que tu habites ?",
+      "en": "Where do you live? (to a friend)",
+      "accept": {
+        "1": [
+          "mieszkasz"
+        ]
+      },
+      "explain": {
+        "fr": "La fin *-sz* suffit pour dire « tu ».",
+        "en": "The ending *-sz* is enough to say “you” to one friend."
+      },
+      "see": [
+        "gram.pl.bez-zaimka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bez-zaimka-03",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste.",
+        "en": "Complete with the verb in the right person, or with the pronoun that adds emphasis."
+      },
+      "prompt": "Dzisiaj {{mamy}} czas. (mieć)",
+      "fr": "Aujourd'hui, nous avons le temps.",
+      "en": "We have time today.",
+      "accept": {
+        "1": [
+          "mamy"
+        ]
+      },
+      "explain": {
+        "fr": "La fin *-my* suffit pour dire « nous ».",
+        "en": "The ending *-my* is enough to say “we”."
+      },
+      "see": [
+        "gram.pl.bez-zaimka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bez-zaimka-04",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste.",
+        "en": "Complete with the verb in the right person, or with the pronoun that adds emphasis."
+      },
+      "prompt": "Czy {{mówicie}} po polsku? (mówić)",
+      "fr": "Vous parlez polonais ? (à plusieurs amis)",
+      "en": "Do you speak Polish? (to several friends)",
+      "accept": {
+        "1": [
+          "mówicie"
+        ]
+      },
+      "explain": {
+        "fr": "La fin *-cie* s'emploie pour plusieurs amis.",
+        "en": "The ending *-cie* is for several friends."
+      },
+      "see": [
+        "gram.pl.bez-zaimka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bez-zaimka-05",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste.",
+        "en": "Complete with the verb in the right person, or with the pronoun that adds emphasis."
+      },
+      "prompt": "Marek pije kawę, a {{ja}} piję herbatę.",
+      "fr": "Marek boit du café, et moi, je bois du thé.",
+      "en": "Marek is drinking coffee, and I'm drinking tea.",
+      "accept": {
+        "1": [
+          "ja"
+        ]
+      },
+      "explain": {
+        "fr": "On compare deux personnes : ici, on dit *ja*.",
+        "en": "You are comparing two people, so here you say *ja*."
+      },
+      "see": [
+        "gram.pl.bez-zaimka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.bez-zaimka-06",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste.",
+        "en": "Complete with the verb in the right person, or with the pronoun that adds emphasis."
+      },
+      "prompt": "Ania jest w pracy, a {{my}} jesteśmy w domu.",
+      "fr": "Ania est au travail, et nous, nous sommes à la maison.",
+      "en": "Ania is at work, and we are at home.",
+      "accept": {
+        "1": [
+          "my"
+        ]
+      },
+      "explain": {
+        "fr": "On compare : ici, on dit *my*.",
+        "en": "You are comparing, so here you say *my*."
+      },
+      "see": [
+        "gram.pl.bez-zaimka"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.pan-pani",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "fr": "Dire « vous » poliment : pan, pani",
+      "en": "Saying “you” politely: pan, pani",
+      "title": {
+        "fr": "Dire « vous » poliment : pan, pani",
+        "en": "Saying “you” politely: pan, pani"
+      },
+      "teaser": "pan ma · pani ma · państwo mają",
+      "body": {
+        "fr": "- À un homme : *pan* + verbe comme pour « il ». *Czy pan mówi po polsku?*\n- À une femme : *pani* + verbe comme pour « elle ». *Gdzie pani mieszka?*\n- À un groupe avec des hommes et des femmes : *państwo* + verbe comme pour « ils ».\n- À un ami, un enfant ou la famille : la forme « tu », *masz*, *jesteś*.\n\n| tu parles à | « vous avez » | « vous êtes » |\n|---|---|---|\n| un homme | *pan ma* | *pan jest* |\n| une femme | *pani ma* | *pani jest* |\n| un couple, un groupe | *państwo mają* | *państwo są* |",
+        "en": "- To a man: *pan* + the “he” form of the verb. *Czy pan mówi po polsku?*\n- To a woman: *pani* + the “she” form of the verb. *Gdzie pani mieszka?*\n- To a group of men and women: *państwo* + the “they” form of the verb.\n- To a friend, a child or family: the friendly “you” form, *masz*, *jesteś*.\n\n| you are talking to | “you have” | “you are” |\n|---|---|---|\n| a man | *pan ma* | *pan jest* |\n| a woman | *pani ma* | *pani jest* |\n| a couple, a group | *państwo mają* | *państwo są* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *vous* à une personne qu'on ne connaît pas. En polonais, on dit plutôt « monsieur » ou « madame » avec le verbe à la forme de *il* ou *elle*, comme un serveur qui demande : « Monsieur désire ? »",
+        "en": "In English, *you* works for everyone. In Polish, you don't talk to a stranger as you talk to a friend. You say “sir” or “madam” with the *he* or *she* form of the verb, as if you were asking “Does the gentleman speak Polish?”"
+      },
+      "examples": [
+        {
+          "text": "Czy pan mówi po angielsku?",
+          "fr": "Vous parlez anglais ? (à un homme)",
+          "en": "Do you speak English? (to a man)"
+        },
+        {
+          "text": "Gdzie pani pracuje?",
+          "fr": "Où travaillez-vous ? (à une femme)",
+          "en": "Where do you work? (to a woman)"
+        },
+        {
+          "text": "Czy państwo mają bilety?",
+          "fr": "Vous avez les billets ? (à un couple)",
+          "en": "Do you have the tickets? (to a couple)"
+        },
+        {
+          "text": "Czy ma pan czas?",
+          "fr": "Vous avez le temps ? (à un homme)",
+          "en": "Do you have time? (to a man)"
+        }
+      ],
+      "pitfall": {
+        "fr": "N'emploie pas la forme en *-cie* pour être poli avec une seule personne. *Macie* s'adresse à plusieurs amis. À un homme que tu ne connais pas, dis *pan ma*.",
+        "en": "With *pan* and *pani*, don't use the friendly form in *-sz*. Say *pan ma*, not *pan masz*, even though you are talking to the person directly."
+      },
+      "exercises": [
+        "ex.pl.pan-pani-01",
+        "ex.pl.pan-pani-02",
+        "ex.pl.pan-pani-03",
+        "ex.pl.pan-pani-04",
+        "ex.pl.pan-pani-05",
+        "ex.pl.pan-pani-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.pan-pani-01",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec pan, pani ou państwo, ou avec la bonne forme du verbe.",
+        "en": "Complete with pan, pani or państwo, or with the right form of the verb."
+      },
+      "prompt": "Czy {{pan}} mówi po polsku?",
+      "fr": "Vous parlez polonais ? (à un homme)",
+      "en": "Do you speak Polish? (to a man you don't know)",
+      "accept": {
+        "1": [
+          "pan"
+        ]
+      },
+      "explain": {
+        "fr": "À un homme, on dit *pan*.",
+        "en": "To a man, you say *pan*."
+      },
+      "see": [
+        "gram.pl.pan-pani"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.pan-pani-02",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec pan, pani ou państwo, ou avec la bonne forme du verbe.",
+        "en": "Complete with pan, pani or państwo, or with the right form of the verb."
+      },
+      "prompt": "Gdzie {{pani}} mieszka?",
+      "fr": "Où habitez-vous ? (à une femme)",
+      "en": "Where do you live? (to a woman you don't know)",
+      "accept": {
+        "1": [
+          "pani"
+        ]
+      },
+      "explain": {
+        "fr": "À une femme, on dit *pani*.",
+        "en": "To a woman, you say *pani*."
+      },
+      "see": [
+        "gram.pl.pan-pani"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.pan-pani-03",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec pan, pani ou państwo, ou avec la bonne forme du verbe.",
+        "en": "Complete with pan, pani or państwo, or with the right form of the verb."
+      },
+      "prompt": "Czy {{państwo}} mają rezerwację?",
+      "fr": "Vous avez une réservation ? (à un couple)",
+      "en": "Do you have a reservation? (to a couple)",
+      "accept": {
+        "1": [
+          "państwo"
+        ]
+      },
+      "explain": {
+        "fr": "À un homme et une femme ensemble, on dit *państwo*.",
+        "en": "To a man and a woman together, you say *państwo*."
+      },
+      "see": [
+        "gram.pl.pan-pani"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.pan-pani-04",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec pan, pani ou państwo, ou avec la bonne forme du verbe.",
+        "en": "Complete with pan, pani or państwo, or with the right form of the verb."
+      },
+      "prompt": "Czy pani {{jest}} z Warszawy? (być)",
+      "fr": "Vous êtes de Varsovie ? (à une femme)",
+      "en": "Are you from Warsaw? (to a woman you don't know)",
+      "accept": {
+        "1": [
+          "jest"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *pani*, le verbe est comme pour « elle » : *jest*.",
+        "en": "With *pani*, use the “she” form: *jest*."
+      },
+      "see": [
+        "gram.pl.pan-pani"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.pan-pani-05",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec pan, pani ou państwo, ou avec la bonne forme du verbe.",
+        "en": "Complete with pan, pani or państwo, or with the right form of the verb."
+      },
+      "prompt": "Co pan {{robi}} jutro? (robić)",
+      "fr": "Que faites-vous demain ? (à un homme)",
+      "en": "What are you doing tomorrow? (to a man you don't know)",
+      "accept": {
+        "1": [
+          "robi"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *pan*, le verbe est comme pour « il » : *robi*.",
+        "en": "With *pan*, use the “he” form: *robi*."
+      },
+      "see": [
+        "gram.pl.pan-pani"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.pan-pani-06",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec pan, pani ou państwo, ou avec la bonne forme du verbe.",
+        "en": "Complete with pan, pani or państwo, or with the right form of the verb."
+      },
+      "prompt": "Czy państwo {{są}} gotowi? (być)",
+      "fr": "Vous êtes prêts ? (à un couple)",
+      "en": "Are you ready? (to a couple you don't know)",
+      "accept": {
+        "1": [
+          "są"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *państwo*, le verbe est comme pour « ils » : *są*.",
+        "en": "With *państwo*, use the “they” form: *są*."
+      },
+      "see": [
+        "gram.pl.pan-pani"
       ]
     }
   ]

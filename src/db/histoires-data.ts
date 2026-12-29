@@ -16,6 +16,10 @@ import histoiresRu1 from '../../content/histoires/histoires-ru-1.json'
 import histoiresRu2 from '../../content/histoires/histoires-ru-2.json'
 import histoiresRu3 from '../../content/histoires/histoires-ru-3.json'
 import histoiresRu4 from '../../content/histoires/histoires-ru-4.json'
+import histoiresPl1 from '../../content/histoires/histoires-pl-1.json'
+import histoiresPl2 from '../../content/histoires/histoires-pl-2.json'
+import histoiresPl3 from '../../content/histoires/histoires-pl-3.json'
+import histoiresPl4 from '../../content/histoires/histoires-pl-4.json'
 import histoiresDe1 from '../../content/histoires/histoires-de-1.json'
 import histoiresDe2 from '../../content/histoires/histoires-de-2.json'
 import histoiresDe3 from '../../content/histoires/histoires-de-3.json'
@@ -26,20 +30,21 @@ import { cardId, isNew, newCard } from '../engine/srs'
 import { dayKey } from '../engine/xp'
 import { db, DEFAULT_PROFILE, type BarzaDB, type Recording } from './db'
 
-/** Texte appris d'un bloc : sous `text` (format neutre) ou `ro` (roumain), lu comme `ro`. */
+/** Texte appris d'un bloc : sous `text` (format neutre) ou `ro` (roumain), lu comme `ro` ; traductions dans la langue d'interface. */
 function storiesOf(files: unknown[]): Story[] {
-  return (files as { stories: { blocks: Record<string, unknown>[] }[] }[]).flatMap((f) =>
+  return (glossData(files) as { stories: { blocks: Record<string, unknown>[] }[] }[]).flatMap((f) =>
     f.stories.map((s) => ({ ...s, blocks: s.blocks.map((b) => ({ ...b, ro: (b.ro ?? b.text) as string })) })),
   ) as unknown as Story[]
 }
 
-export const STORIES_RO = storiesOf(glossData([histoiresB1]))
+export const STORIES_RO = storiesOf([histoiresB1])
 export const STORIES_EN = storiesOf([histoiresEn1, histoiresEn2])
 export const STORIES_ES = storiesOf([histoiresEs1, histoiresEs2, histoiresEs3, histoiresEs4])
 export const STORIES_DE = storiesOf([histoiresDe1, histoiresDe2, histoiresDe3, histoiresDe4])
 export const STORIES_IT = storiesOf([histoiresIt1, histoiresIt2, histoiresIt3, histoiresIt4])
 export const STORIES_RU = storiesOf([histoiresRu1, histoiresRu2, histoiresRu3, histoiresRu4])
-export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'de' ? STORIES_DE : lang === 'it' ? STORIES_IT : lang === 'ru' ? STORIES_RU : lang === 'ro' ? STORIES_RO : [])
+export const STORIES_PL = storiesOf([histoiresPl1, histoiresPl2, histoiresPl3, histoiresPl4])
+export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'de' ? STORIES_DE : lang === 'it' ? STORIES_IT : lang === 'ru' ? STORIES_RU : lang === 'pl' ? STORIES_PL : lang === 'ro' ? STORIES_RO : [])
 
 /** Histoires du monde actif, dans l'ordre de lecture conseillé. */
 export const STORIES: Story[] = storiesOfLang(BOOT_TARGET_LANG)

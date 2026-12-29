@@ -176,6 +176,8 @@
           {#each CITIES as c}<option value={c.id}>{c.name}</option>{/each}
         </select></label>
     {/if}
+    <Switch label={t('reglages.rappelActif')} checked={s.recall !== false} onchange={(e) => save({ recall: e.currentTarget.checked })} />
+    <p class="muted note">{t('reglages.rappelActifAide')}</p>
     <Switch label={t('reglages.silencieux')} checked={s.silent === true} onchange={(e) => save({ silent: e.currentTarget.checked })} />
     <p class="muted note">{t('reglages.silencieuxAide')}</p>
     <Switch label={t('reglages.vibrations')} checked={s.vibrations} onchange={(e) => { const on = e.currentTarget.checked; save({ vibrations: on }); if (on) navigator.vibrate?.(VIBRATIONS.faux) }} />

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b1.mieszkanie",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Logement et technique",
       "en": "Housing and technology"
     },
     "level": "B1",
     "tags": [
-      "theme:mieszkanie"
+      "theme:mieszkanie",
+      "gram:prepositions"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -965,6 +971,234 @@
           "fr": "Enfin, nous avons notre chez-nous.",
           "en": "At last we have our own four walls."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.przyimki-miejsca",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "fr": "Sous, sur, devant : pod, nad, przed, za",
+      "en": "Under, over, in front of: pod, nad, przed, za",
+      "title": {
+        "fr": "Sous, sur, devant : pod, nad, przed, za",
+        "en": "Under, over, in front of: pod, nad, przed, za"
+      },
+      "teaser": "pod stołem · pod stół",
+      "body": {
+        "fr": "- *nad* (au-dessus de), *pod* (sous), *przed* (devant), *za* (derrière).\n- On **est** quelque part (*gdzie?*) : instrumental : au singulier, **-em** au masculin et au neutre, **-ą** au féminin.\n- On **va** quelque part (*dokąd?*) : accusatif : souvent la forme de base, et **-ę** au féminin.\n- *Nad* sert aussi pour la mer, un lac ou une rivière : *nad morzem* (au bord de la mer).\n\n| | on y est | on y va |\n|---|---|---|\n| *stół* | *pod stołem* | *pod stół* |\n| *dom* | *przed domem* | *przed dom* |\n| *szafa* | *za szafą* | *za szafę* |\n| *morze* | *nad morzem* | *nad morze* |",
+        "en": "- *nad* (over, above), *pod* (under), *przed* (in front of), *za* (behind).\n- You **are** somewhere (*gdzie?*): instrumental: in the singular, **-em** for masculine and neuter, **-ą** for feminine.\n- You **go** somewhere (*dokąd?*): accusative: often the basic form, and **-ę** for feminine.\n- *Nad* is also used for the sea, a lake or a river: *nad morzem* (at the seaside).\n\n| | being there | going there |\n|---|---|---|\n| *stół* | *pod stołem* | *pod stół* |\n| *dom* | *przed domem* | *przed dom* |\n| *szafa* | *za szafą* | *za szafę* |\n| *morze* | *nad morzem* | *nad morze* |"
+      },
+      "idea": {
+        "fr": "En français, *sous la table* ne change pas : le chat y dort ou il y va. En polonais, la fin du nom change : *pod stołem* (il y est), *pod stół* (il y va).",
+        "en": "In English, *under the table* stays the same whether the cat sleeps there or runs there. In Polish, the end of the noun changes: *pod stołem* (it is there), *pod stół* (it is going there)."
+      },
+      "examples": [
+        {
+          "text": "Kot śpi pod stołem.",
+          "fr": "Le chat dort sous la table.",
+          "en": "The cat is sleeping under the table."
+        },
+        {
+          "text": "Kot wszedł pod stół.",
+          "fr": "Le chat est allé sous la table.",
+          "en": "The cat went under the table."
+        },
+        {
+          "text": "Samochód stoi przed domem.",
+          "fr": "La voiture est devant la maison.",
+          "en": "The car is in front of the house."
+        },
+        {
+          "text": "Latem jedziemy nad morze.",
+          "fr": "Cet été, nous allons à la mer.",
+          "en": "We're going to the seaside this summer."
+        }
+      ],
+      "pitfall": {
+        "fr": "*À la mer* se dit de deux façons : *Jestem nad morzem* (j'y suis), mais *Jadę nad morze* (j'y vais). Demande-toi toujours : *gdzie?* (où on est) ou *dokąd?* (où on va).",
+        "en": "*Where* hides two questions in Polish: *gdzie?* (where you are) and *dokąd?* (where you are going). So *Jestem nad morzem* (I'm at the seaside), but *Jadę nad morze* (I'm going to the seaside)."
+      },
+      "exercises": [
+        "ex.pl.przyimki-miejsca-01",
+        "ex.pl.przyimki-miejsca-02",
+        "ex.pl.przyimki-miejsca-03",
+        "ex.pl.przyimki-miejsca-04",
+        "ex.pl.przyimki-miejsca-05",
+        "ex.pl.przyimki-miejsca-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyimki-miejsca-01",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme.",
+        "en": "Put the word in parentheses in the right form."
+      },
+      "prompt": "Pies leży pod {{stołem}}. (stół)",
+      "fr": "Le chien est couché sous la table.",
+      "en": "The dog is lying under the table.",
+      "accept": {
+        "1": [
+          "stołem"
+        ]
+      },
+      "explain": {
+        "fr": "Il y est : instrumental, *stołem* (*ó* devient *o*).",
+        "en": "It is there: instrumental, *stołem* (*ó* becomes *o*)."
+      },
+      "see": [
+        "gram.pl.przyimki-miejsca"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyimki-miejsca-02",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme.",
+        "en": "Put the word in parentheses in the right form."
+      },
+      "prompt": "Lampa wisi nad {{łóżkiem}}. (łóżko)",
+      "fr": "La lampe est suspendue au-dessus du lit.",
+      "en": "The lamp hangs over the bed.",
+      "accept": {
+        "1": [
+          "łóżkiem"
+        ]
+      },
+      "explain": {
+        "fr": "Elle y est : instrumental. Après *k*, on écrit *-iem* : *łóżkiem*.",
+        "en": "It is there: instrumental. After *k*, you write *-iem*: *łóżkiem*."
+      },
+      "see": [
+        "gram.pl.przyimki-miejsca"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyimki-miejsca-03",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme.",
+        "en": "Put the word in parentheses in the right form."
+      },
+      "prompt": "Ogród jest za {{szkołą}}. (szkoła)",
+      "fr": "Le jardin est derrière l'école.",
+      "en": "The garden is behind the school.",
+      "accept": {
+        "1": [
+          "szkołą"
+        ]
+      },
+      "explain": {
+        "fr": "Féminin à l'instrumental : *-ą*.",
+        "en": "Feminine in the instrumental: *-ą*."
+      },
+      "see": [
+        "gram.pl.przyimki-miejsca"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyimki-miejsca-04",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme.",
+        "en": "Put the word in parentheses in the right form."
+      },
+      "prompt": "W sobotę jedziemy nad {{morze}}. (morze)",
+      "fr": "Samedi, nous allons à la mer.",
+      "en": "We're going to the seaside on Saturday.",
+      "accept": {
+        "1": [
+          "morze"
+        ]
+      },
+      "explain": {
+        "fr": "On y va : accusatif, *morze* ne change pas.",
+        "en": "You are going there: accusative, *morze* does not change."
+      },
+      "see": [
+        "gram.pl.przyimki-miejsca"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyimki-miejsca-05",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme.",
+        "en": "Put the word in parentheses in the right form."
+      },
+      "prompt": "Czekam na ciebie przed {{kinem}}. (kino)",
+      "fr": "Je t'attends devant le cinéma.",
+      "en": "I'm waiting for you in front of the movie theater.",
+      "accept": {
+        "1": [
+          "kinem"
+        ]
+      },
+      "explain": {
+        "fr": "J'y suis déjà : instrumental, *kinem*.",
+        "en": "I am already there: instrumental, *kinem*."
+      },
+      "see": [
+        "gram.pl.przyimki-miejsca"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyimki-miejsca-06",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme.",
+        "en": "Put the word in parentheses in the right form."
+      },
+      "prompt": "Piłka wpadła pod {{szafę}}. (szafa)",
+      "fr": "Le ballon a roulé sous l'armoire.",
+      "en": "The ball rolled under the wardrobe.",
+      "accept": {
+        "1": [
+          "szafę"
+        ]
+      },
+      "explain": {
+        "fr": "Le ballon change de place : accusatif, *szafę*.",
+        "en": "The ball changes place: accusative, *szafę*."
+      },
+      "see": [
+        "gram.pl.przyimki-miejsca"
       ]
     }
   ]

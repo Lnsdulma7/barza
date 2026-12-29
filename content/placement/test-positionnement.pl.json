@@ -1,0 +1,2214 @@
+{
+ "id": "placement.pl.v1",
+ "version": "1.0.0",
+ "reviewedAt": "2026-12-28",
+ "skills": {
+  "vocab-quotidien": {
+   "fr": "Vocabulaire du quotidien",
+   "de": "Wortschatz des Alltags",
+   "ru": "Повседневная лексика",
+   "it": "Vocabolario quotidiano",
+   "es": "Vocabulario cotidiano",
+   "en": "Everyday vocabulary"
+  },
+  "expressions": {
+   "fr": "Expressions toutes faites",
+   "de": "Feste Redewendungen",
+   "ru": "Устойчивые выражения",
+   "it": "Espressioni fisse",
+   "es": "Expresiones hechas",
+   "en": "Set phrases"
+  },
+  "grammaire-base": {
+   "fr": "Grammaire de base (cas, présent, passé)",
+   "en": "Basic grammar (cases, present, past)",
+   "es": "Gramática básica (casos, presente, pasado)",
+   "de": "Grundgrammatik (Fälle, Präsens, Vergangenheit)",
+   "it": "Grammatica di base (casi, presente, passato)",
+   "ru": "Основы грамматики (падежи, настоящее и прошедшее время)"
+  },
+  "temps-modes": {
+   "fr": "Subordonnées, conditionnel et formes avancées",
+   "en": "Subordinate clauses, conditional and advanced forms",
+   "es": "Subordinadas, condicional y formas avanzadas",
+   "de": "Nebensätze, Konditional und fortgeschrittene Formen",
+   "it": "Subordinate, condizionale e forme avanzate",
+   "ru": "Придаточные, условное наклонение и продвинутые формы"
+  },
+  "ecoute": {
+   "fr": "Compréhension orale",
+   "de": "Hörverstehen",
+   "ru": "Аудирование",
+   "it": "Comprensione orale",
+   "es": "Comprensión auditiva",
+   "en": "Listening"
+  }
+ },
+ "blocks": [
+  {
+   "id": "vocab",
+   "title": {
+    "fr": "Vocabulaire",
+    "en": "Vocabulary",
+    "es": "Vocabulario",
+    "de": "Wortschatz",
+    "it": "Vocabolario",
+    "ru": "Лексика"
+   },
+   "questions": [
+    {
+     "id": "placement.pl.vocab.lazienka",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Ta **łazienka** jest bardzo mała.",
+     "answer": "la salle de bains",
+     "distractors": [
+      "la cuisine",
+      "la chambre",
+      "le jardin"
+     ],
+     "answerEn": "the bathroom",
+     "distractorsEn": [
+      "the kitchen",
+      "the bedroom",
+      "the garden"
+     ],
+     "answerEs": "el cuarto de baño",
+     "distractorsEs": [
+      "la cocina",
+      "el dormitorio",
+      "el jardín"
+     ],
+     "answerDe": "das Badezimmer",
+     "distractorsDe": [
+      "die Küche",
+      "das Schlafzimmer",
+      "der Garten"
+     ],
+     "answerIt": "il bagno",
+     "distractorsIt": [
+      "la cucina",
+      "la camera da letto",
+      "il giardino"
+     ],
+     "answerRu": "ванная",
+     "distractorsRu": [
+      "кухня",
+      "спальня",
+      "сад"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.sasiadka",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Moja **sąsiadka** jest bardzo miła.",
+     "answer": "la voisine",
+     "distractors": [
+      "la cousine",
+      "la collègue",
+      "la tante"
+     ],
+     "answerEn": "the neighbour",
+     "distractorsEn": [
+      "the cousin",
+      "the colleague",
+      "the aunt"
+     ],
+     "answerEs": "la vecina",
+     "distractorsEs": [
+      "la prima",
+      "la compañera de trabajo",
+      "la tía"
+     ],
+     "answerDe": "die Nachbarin",
+     "distractorsDe": [
+      "die Cousine",
+      "die Kollegin",
+      "die Tante"
+     ],
+     "answerIt": "la vicina",
+     "distractorsIt": [
+      "la cugina",
+      "la collega",
+      "la zia"
+     ],
+     "answerRu": "соседка",
+     "distractorsRu": [
+      "двоюродная сестра",
+      "коллега",
+      "тётя"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.tani",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Ten płaszcz jest **tani**.",
+     "answer": "bon marché",
+     "distractors": [
+      "long",
+      "neuf",
+      "chaud"
+     ],
+     "answerEn": "cheap",
+     "distractorsEn": [
+      "long",
+      "new",
+      "warm"
+     ],
+     "answerEs": "barato",
+     "distractorsEs": [
+      "largo",
+      "nuevo",
+      "abrigado"
+     ],
+     "answerDe": "billig",
+     "distractorsDe": [
+      "lang",
+      "neu",
+      "warm"
+     ],
+     "answerIt": "economico",
+     "distractorsIt": [
+      "lungo",
+      "nuovo",
+      "caldo"
+     ],
+     "answerRu": "дешёвый",
+     "distractorsRu": [
+      "длинный",
+      "новый",
+      "тёплый"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.opoznienie",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Informacja o **opóźnieniu** jest na tablicy.",
+     "answer": "le retard",
+     "distractors": [
+      "le départ",
+      "l’arrivée",
+      "la correspondance"
+     ],
+     "answerEn": "the delay",
+     "distractorsEn": [
+      "the departure",
+      "the arrival",
+      "the connection"
+     ],
+     "answerEs": "el retraso",
+     "distractorsEs": [
+      "la salida",
+      "la llegada",
+      "el transbordo"
+     ],
+     "answerDe": "die Verspätung",
+     "distractorsDe": [
+      "die Abfahrt",
+      "die Ankunft",
+      "der Anschluss"
+     ],
+     "answerIt": "il ritardo",
+     "distractorsIt": [
+      "la partenza",
+      "l’arrivo",
+      "la coincidenza"
+     ],
+     "answerRu": "задержка",
+     "distractorsRu": [
+      "отправление",
+      "прибытие",
+      "пересадка"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.naprawic",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Chcę **naprawić** ten stary rower.",
+     "answer": "réparer",
+     "distractors": [
+      "vendre",
+      "acheter",
+      "laver"
+     ],
+     "answerEn": "to repair",
+     "distractorsEn": [
+      "to sell",
+      "to buy",
+      "to wash"
+     ],
+     "answerEs": "reparar",
+     "distractorsEs": [
+      "vender",
+      "comprar",
+      "lavar"
+     ],
+     "answerDe": "reparieren",
+     "distractorsDe": [
+      "verkaufen",
+      "kaufen",
+      "waschen"
+     ],
+     "answerIt": "riparare",
+     "distractorsIt": [
+      "vendere",
+      "comprare",
+      "lavare"
+     ],
+     "answerRu": "починить",
+     "distractorsRu": [
+      "продать",
+      "купить",
+      "помыть"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.zadowolony",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Po egzaminie Marek był bardzo **zadowolony**.",
+     "answer": "content",
+     "distractors": [
+      "fatigué",
+      "triste",
+      "inquiet"
+     ],
+     "answerEn": "pleased",
+     "distractorsEn": [
+      "tired",
+      "sad",
+      "worried"
+     ],
+     "answerEs": "contento",
+     "distractorsEs": [
+      "cansado",
+      "triste",
+      "preocupado"
+     ],
+     "answerDe": "zufrieden",
+     "distractorsDe": [
+      "müde",
+      "traurig",
+      "besorgt"
+     ],
+     "answerIt": "contento",
+     "distractorsIt": [
+      "stanco",
+      "triste",
+      "preoccupato"
+     ],
+     "answerRu": "доволен",
+     "distractorsRu": [
+      "утомлён",
+      "расстроен",
+      "обеспокоен"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.schudla",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "W zeszłym roku moja siostra **schudła**.",
+     "answer": "maigrir",
+     "distractors": [
+      "déménager",
+      "démissionner",
+      "se marier"
+     ],
+     "answerEn": "to lose weight",
+     "distractorsEn": [
+      "to move house",
+      "to resign",
+      "to get married"
+     ],
+     "answerEs": "adelgazar",
+     "distractorsEs": [
+      "mudarse",
+      "dimitir",
+      "casarse"
+     ],
+     "answerDe": "abnehmen",
+     "distractorsDe": [
+      "umziehen",
+      "kündigen",
+      "heiraten"
+     ],
+     "answerIt": "dimagrire",
+     "distractorsIt": [
+      "traslocare",
+      "dimettersi",
+      "sposarsi"
+     ],
+     "answerRu": "похудеть",
+     "distractorsRu": [
+      "переехать",
+      "уволиться",
+      "выйти замуж"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.hydraulik",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Musimy wezwać **hydraulika**.",
+     "answer": "le plombier",
+     "distractors": [
+      "l’électricien",
+      "le serrurier",
+      "le médecin"
+     ],
+     "answerEn": "the plumber",
+     "distractorsEn": [
+      "the electrician",
+      "the locksmith",
+      "the doctor"
+     ],
+     "answerEs": "el fontanero",
+     "distractorsEs": [
+      "el electricista",
+      "el cerrajero",
+      "el médico"
+     ],
+     "answerDe": "der Klempner",
+     "distractorsDe": [
+      "der Elektriker",
+      "der Schlosser",
+      "der Arzt"
+     ],
+     "answerIt": "l’idraulico",
+     "distractorsIt": [
+      "l’elettricista",
+      "il fabbro",
+      "il medico"
+     ],
+     "answerRu": "сантехник",
+     "distractorsRu": [
+      "электрик",
+      "слесарь по замкам",
+      "врач"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.marnowac",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Nie lubię **marnować** jedzenia.",
+     "answer": "gaspiller",
+     "distractors": [
+      "partager",
+      "réchauffer",
+      "commander"
+     ],
+     "answerEn": "to waste",
+     "distractorsEn": [
+      "to share",
+      "to reheat",
+      "to order"
+     ],
+     "answerEs": "desperdiciar",
+     "distractorsEs": [
+      "compartir",
+      "recalentar",
+      "pedir"
+     ],
+     "answerDe": "verschwenden",
+     "distractorsDe": [
+      "teilen",
+      "aufwärmen",
+      "bestellen"
+     ],
+     "answerIt": "sprecare",
+     "distractorsIt": [
+      "condividere",
+      "riscaldare",
+      "ordinare"
+     ],
+     "answerRu": "тратить зря",
+     "distractorsRu": [
+      "делить",
+      "разогревать",
+      "заказывать"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.doceniac",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Szef nie **docenia** jej pracy.",
+     "answer": "apprécier",
+     "distractors": [
+      "comprendre",
+      "critiquer",
+      "surveiller"
+     ],
+     "answerEn": "to appreciate",
+     "distractorsEn": [
+      "to understand",
+      "to criticise",
+      "to supervise"
+     ],
+     "answerEs": "valorar",
+     "distractorsEs": [
+      "entender",
+      "criticar",
+      "supervisar"
+     ],
+     "answerDe": "wertschätzen",
+     "distractorsDe": [
+      "verstehen",
+      "kritisieren",
+      "überwachen"
+     ],
+     "answerIt": "apprezzare",
+     "distractorsIt": [
+      "capire",
+      "criticare",
+      "sorvegliare"
+     ],
+     "answerRu": "ценить",
+     "distractorsRu": [
+      "понимать",
+      "критиковать",
+      "контролировать"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.nieunikniona",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Ta zmiana była **nieunikniona**.",
+     "answer": "inévitable",
+     "distractors": [
+      "inutile",
+      "inattendue",
+      "injuste"
+     ],
+     "answerEn": "inevitable",
+     "distractorsEn": [
+      "unnecessary",
+      "unexpected",
+      "unfair"
+     ],
+     "answerEs": "inevitable",
+     "distractorsEs": [
+      "innecesaria",
+      "inesperada",
+      "injusta"
+     ],
+     "answerDe": "unvermeidlich",
+     "distractorsDe": [
+      "unnötig",
+      "unerwartet",
+      "ungerecht"
+     ],
+     "answerIt": "inevitabile",
+     "distractorsIt": [
+      "inutile",
+      "inaspettata",
+      "ingiusta"
+     ],
+     "answerRu": "неизбежная",
+     "distractorsRu": [
+      "ненужная",
+      "неожиданная",
+      "несправедливая"
+     ]
+    },
+    {
+     "id": "placement.pl.vocab.przeszkoda",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the word in bold mean?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "ru": "Что значит выделенное слово?"
+     },
+     "text": "Pieniądze nie są tu żadną **przeszkodą**.",
+     "answer": "un obstacle",
+     "distractors": [
+      "une preuve",
+      "une garantie",
+      "un but"
+     ],
+     "answerEn": "an obstacle",
+     "distractorsEn": [
+      "proof",
+      "a guarantee",
+      "a goal"
+     ],
+     "answerEs": "un obstáculo",
+     "distractorsEs": [
+      "una prueba",
+      "una garantía",
+      "un objetivo"
+     ],
+     "answerDe": "ein Hindernis",
+     "distractorsDe": [
+      "ein Beweis",
+      "eine Garantie",
+      "ein Ziel"
+     ],
+     "answerIt": "un ostacolo",
+     "distractorsIt": [
+      "una prova",
+      "una garanzia",
+      "uno scopo"
+     ],
+     "answerRu": "препятствие",
+     "distractorsRu": [
+      "доказательство",
+      "гарантия",
+      "цель"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammaire",
+   "title": {
+    "fr": "Grammaire",
+    "en": "Grammar",
+    "es": "Gramática",
+    "de": "Grammatik",
+    "it": "Grammatica",
+    "ru": "Грамматика"
+   },
+   "questions": [
+    {
+     "id": "placement.pl.gram.mieszka",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Ania ____ w Krakowie.",
+     "answer": "mieszka",
+     "distractors": [
+      "mieszkam",
+      "mieszkasz",
+      "mieszkają"
+     ],
+     "fr": "Ania habite à Cracovie.",
+     "en": "Ania lives in Kraków.",
+     "es": "Ania vive en Cracovia.",
+     "de": "Ania wohnt in Krakau.",
+     "it": "Ania abita a Cracovia.",
+     "ru": "Аня живёт в Кракове."
+    },
+    {
+     "id": "placement.pl.gram.moja",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "To jest ____ siostra.",
+     "answer": "moja",
+     "distractors": [
+      "mój",
+      "moje",
+      "moi"
+     ],
+     "fr": "C’est ma sœur.",
+     "en": "This is my sister.",
+     "es": "Esta es mi hermana.",
+     "de": "Das ist meine Schwester.",
+     "it": "Questa è mia sorella.",
+     "ru": "Это моя сестра."
+    },
+    {
+     "id": "placement.pl.gram.kawe",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Rano piję czarną ____.",
+     "answer": "kawę",
+     "distractors": [
+      "kawa",
+      "kawy",
+      "kawą"
+     ],
+     "fr": "Le matin, je bois du café noir.",
+     "en": "In the morning I drink black coffee.",
+     "es": "Por la mañana bebo café solo.",
+     "de": "Morgens trinke ich schwarzen Kaffee.",
+     "it": "La mattina bevo caffè nero.",
+     "ru": "Утром я пью чёрный кофе."
+    },
+    {
+     "id": "placement.pl.gram.samochodu",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Marek nie ma ____.",
+     "answer": "samochodu",
+     "distractors": [
+      "samochód",
+      "samochodem",
+      "samochodzie"
+     ],
+     "fr": "Marek n’a pas de voiture.",
+     "en": "Marek doesn’t have a car.",
+     "es": "Marek no tiene coche.",
+     "de": "Marek hat kein Auto.",
+     "it": "Marek non ha la macchina.",
+     "ru": "У Марека нет машины."
+    },
+    {
+     "id": "placement.pl.gram.byli",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Wczoraj moi rodzice ____ w kinie.",
+     "answer": "byli",
+     "distractors": [
+      "były",
+      "był",
+      "będą"
+     ],
+     "fr": "Hier, mes parents étaient au cinéma.",
+     "en": "Yesterday my parents were at the cinema.",
+     "es": "Ayer mis padres estuvieron en el cine.",
+     "de": "Gestern waren meine Eltern im Kino.",
+     "it": "Ieri i miei genitori erano al cinema.",
+     "ru": "Вчера мои родители были в кино."
+    },
+    {
+     "id": "placement.pl.gram.z-bratem",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Jadę na wakacje z ____.",
+     "answer": "bratem",
+     "distractors": [
+      "brat",
+      "brata",
+      "bratu"
+     ],
+     "fr": "Je pars en vacances avec mon frère.",
+     "en": "I’m going on holiday with my brother.",
+     "es": "Me voy de vacaciones con mi hermano.",
+     "de": "Ich fahre mit meinem Bruder in den Urlaub.",
+     "it": "Vado in vacanza con mio fratello.",
+     "ru": "Я еду в отпуск с братом."
+    },
+    {
+     "id": "placement.pl.gram.zeby-przyszla",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Chcę, żeby Ania ____ do nas jutro.",
+     "answer": "przyszła",
+     "distractors": [
+      "przyjdzie",
+      "przychodzi",
+      "przyjść"
+     ],
+     "fr": "Je veux qu’Ania vienne chez nous demain.",
+     "en": "I want Ania to come to our place tomorrow.",
+     "es": "Quiero que Ania venga a nuestra casa mañana.",
+     "de": "Ich will, dass Ania morgen zu uns kommt.",
+     "it": "Voglio che Ania venga da noi domani.",
+     "ru": "Я хочу, чтобы Аня пришла к нам завтра."
+    },
+    {
+     "id": "placement.pl.gram.ktoremu",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "To jest kolega, ____ pomagam w nauce.",
+     "answer": "któremu",
+     "distractors": [
+      "który",
+      "którego",
+      "którym"
+     ],
+     "fr": "C’est un camarade que j’aide à étudier.",
+     "en": "This is a friend I help with his studies.",
+     "es": "Este es un compañero al que ayudo a estudiar.",
+     "de": "Das ist ein Freund, dem ich beim Lernen helfe.",
+     "it": "Questo è un compagno che aiuto a studiare.",
+     "ru": "Это приятель, которому я помогаю в учёбе."
+    },
+    {
+     "id": "placement.pl.gram.skonczyla-pisac",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Ania wreszcie skończyła ____ ten list.",
+     "answer": "pisać",
+     "distractors": [
+      "napisać",
+      "pisała",
+      "napisała"
+     ],
+     "fr": "Ania a enfin fini d’écrire cette lettre.",
+     "en": "Ania has finally finished writing this letter.",
+     "es": "Ania por fin ha terminado de escribir esta carta.",
+     "de": "Ania hat diesen Brief endlich fertig geschrieben.",
+     "it": "Ania ha finalmente finito di scrivere questa lettera.",
+     "ru": "Аня наконец закончила писать это письмо."
+    },
+    {
+     "id": "placement.pl.gram.gotujac",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "Marek słuchał radia, ____ obiad.",
+     "answer": "gotując",
+     "distractors": [
+      "gotować",
+      "gotowany",
+      "gotowanie"
+     ],
+     "fr": "Marek écoutait la radio en préparant le déjeuner.",
+     "en": "Marek was listening to the radio while cooking lunch.",
+     "es": "Marek escuchaba la radio mientras preparaba la comida.",
+     "de": "Marek hörte Radio, während er das Mittagessen kochte.",
+     "it": "Marek ascoltava la radio mentre preparava il pranzo.",
+     "ru": "Марек слушал радио, готовя обед."
+    },
+    {
+     "id": "placement.pl.gram.zbudowano",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "W 1930 roku ____ tu szkołę.",
+     "answer": "zbudowano",
+     "distractors": [
+      "zbudowana",
+      "zbudowany",
+      "zbudowanie"
+     ],
+     "fr": "En 1930, on a construit une école ici.",
+     "en": "A school was built here in 1930.",
+     "es": "En 1930 se construyó aquí una escuela.",
+     "de": "1930 wurde hier eine Schule gebaut.",
+     "it": "Nel 1930 qui è stata costruita una scuola.",
+     "ru": "В 1930 году здесь построили школу."
+    },
+    {
+     "id": "placement.pl.gram.troje",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence",
+      "es": "Completa la oración",
+      "de": "Vervollständige den Satz",
+      "it": "Completa la frase",
+      "ru": "Дополни предложение"
+     },
+     "text": "W tej rodzinie jest ____ dzieci.",
+     "answer": "troje",
+     "distractors": [
+      "trzy",
+      "trzej",
+      "trzech"
+     ],
+     "fr": "Il y a trois enfants dans cette famille.",
+     "en": "There are three children in this family.",
+     "es": "En esta familia hay tres niños.",
+     "de": "In dieser Familie gibt es drei Kinder.",
+     "it": "In questa famiglia ci sono tre bambini.",
+     "ru": "В этой семье трое детей."
+    }
+   ]
+  },
+  {
+   "id": "expressions",
+   "title": {
+    "fr": "Expressions",
+    "en": "Expressions",
+    "es": "Expresiones",
+    "de": "Ausdrücke",
+    "it": "Espressioni",
+    "ru": "Выражения"
+   },
+   "questions": [
+    {
+     "id": "placement.pl.expr.milego-dnia",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Miłego dnia!**",
+     "answer": "Bonne journée !",
+     "distractors": [
+      "Bonne nuit !",
+      "Bon appétit !",
+      "Bon voyage !"
+     ],
+     "answerEn": "You wish someone a nice day.",
+     "distractorsEn": [
+      "You wish someone a good night.",
+      "You wish someone a good meal.",
+      "You wish someone a good trip."
+     ],
+     "answerEs": "¡Que tengas un buen día!",
+     "distractorsEs": [
+      "¡Buenas noches!",
+      "¡Buen provecho!",
+      "¡Buen viaje!"
+     ],
+     "answerDe": "Schönen Tag!",
+     "distractorsDe": [
+      "Gute Nacht!",
+      "Guten Appetit!",
+      "Gute Reise!"
+     ],
+     "answerIt": "Buona giornata!",
+     "distractorsIt": [
+      "Buona notte!",
+      "Buon appetito!",
+      "Buon viaggio!"
+     ],
+     "answerRu": "Хорошего дня!",
+     "distractorsRu": [
+      "Спокойной ночи!",
+      "Приятного аппетита!",
+      "Счастливого пути!"
+     ]
+    },
+    {
+     "id": "placement.pl.expr.nie-szkodzi",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Nie szkodzi.**",
+     "answer": "Ce n’est pas grave.",
+     "distractors": [
+      "Je ne sais pas.",
+      "Ce n’est pas possible.",
+      "Je ne comprends pas."
+     ],
+     "answerEn": "You say it does not matter.",
+     "distractorsEn": [
+      "You say you do not know.",
+      "You say it is impossible.",
+      "You say you do not understand."
+     ],
+     "answerEs": "No pasa nada.",
+     "distractorsEs": [
+      "No lo sé.",
+      "No es posible.",
+      "No entiendo."
+     ],
+     "answerDe": "Das macht nichts.",
+     "distractorsDe": [
+      "Ich weiß es nicht.",
+      "Das ist nicht möglich.",
+      "Ich verstehe nicht."
+     ],
+     "answerIt": "Non fa niente.",
+     "distractorsIt": [
+      "Non lo so.",
+      "Non è possibile.",
+      "Non capisco."
+     ],
+     "answerRu": "Ничего страшного.",
+     "distractorsRu": [
+      "Я не знаю.",
+      "Это невозможно.",
+      "Я не понимаю."
+     ]
+    },
+    {
+     "id": "placement.pl.expr.co-slychac",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Co słychać?**",
+     "answer": "Quoi de neuf ?",
+     "distractors": [
+      "Qui est là ?",
+      "Qu’est-ce que c’est ?",
+      "Que fais-tu ?"
+     ],
+     "answerEn": "You ask how things are going.",
+     "distractorsEn": [
+      "You ask who is there.",
+      "You ask what something is.",
+      "You ask what someone is doing."
+     ],
+     "answerEs": "¿Qué tal?",
+     "distractorsEs": [
+      "¿Quién es?",
+      "¿Qué es esto?",
+      "¿Qué haces?"
+     ],
+     "answerDe": "Wie geht’s?",
+     "distractorsDe": [
+      "Wer ist da?",
+      "Was ist das?",
+      "Was machst du?"
+     ],
+     "answerIt": "Come va?",
+     "distractorsIt": [
+      "Chi è?",
+      "Che cos’è?",
+      "Che cosa fai?"
+     ],
+     "answerRu": "Как дела?",
+     "distractorsRu": [
+      "Кто там?",
+      "Что это такое?",
+      "Что ты делаешь?"
+     ]
+    },
+    {
+     "id": "placement.pl.expr.rachunek",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Poproszę rachunek.**",
+     "answer": "L’addition, s’il vous plaît.",
+     "distractors": [
+      "La carte, s’il vous plaît.",
+      "Une table, s’il vous plaît.",
+      "De l’eau, s’il vous plaît."
+     ],
+     "answerEn": "You ask for the bill.",
+     "distractorsEn": [
+      "You ask for the menu.",
+      "You ask for a table.",
+      "You ask for some water."
+     ],
+     "answerEs": "La cuenta, por favor.",
+     "distractorsEs": [
+      "La carta, por favor.",
+      "Una mesa, por favor.",
+      "Agua, por favor."
+     ],
+     "answerDe": "Die Rechnung, bitte.",
+     "distractorsDe": [
+      "Die Speisekarte, bitte.",
+      "Einen Tisch, bitte.",
+      "Wasser, bitte."
+     ],
+     "answerIt": "Il conto, per favore.",
+     "distractorsIt": [
+      "Il menù, per favore.",
+      "Un tavolo, per favore.",
+      "Dell’acqua, per favore."
+     ],
+     "answerRu": "Счёт, пожалуйста.",
+     "distractorsRu": [
+      "Меню, пожалуйста.",
+      "Столик, пожалуйста.",
+      "Воды, пожалуйста."
+     ]
+    },
+    {
+     "id": "placement.pl.expr.zle-sie-czuje",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Źle się czuję.**",
+     "answer": "Je ne me sens pas bien.",
+     "distractors": [
+      "J’ai très froid.",
+      "J’ai envie de dormir.",
+      "Je m’ennuie beaucoup."
+     ],
+     "answerEn": "You say you feel unwell.",
+     "distractorsEn": [
+      "You say you are very cold.",
+      "You say you are sleepy.",
+      "You say you are bored."
+     ],
+     "answerEs": "No me encuentro bien.",
+     "distractorsEs": [
+      "Tengo mucho frío.",
+      "Tengo ganas de dormir.",
+      "Me aburro mucho."
+     ],
+     "answerDe": "Ich fühle mich nicht gut.",
+     "distractorsDe": [
+      "Mir ist sehr kalt.",
+      "Ich möchte schlafen.",
+      "Mir ist sehr langweilig."
+     ],
+     "answerIt": "Non mi sento bene.",
+     "distractorsIt": [
+      "Ho molto freddo.",
+      "Ho voglia di dormire.",
+      "Mi annoio molto."
+     ],
+     "answerRu": "Я плохо себя чувствую.",
+     "distractorsRu": [
+      "Мне очень холодно.",
+      "Мне хочется спать.",
+      "Мне очень скучно."
+     ]
+    },
+    {
+     "id": "placement.pl.expr.ochota-na-kawe",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Masz ochotę na kawę?**",
+     "answer": "Ça te dit, un café ?",
+     "distractors": [
+      "Tu as payé le café ?",
+      "Il reste du café ?",
+      "Tu sais faire le café ?"
+     ],
+     "answerEn": "You ask if someone would like a coffee.",
+     "distractorsEn": [
+      "You ask if someone paid for the coffee.",
+      "You ask if there is any coffee left.",
+      "You ask if someone can make coffee."
+     ],
+     "answerEs": "¿Te apetece un café?",
+     "distractorsEs": [
+      "¿Has pagado el café?",
+      "¿Queda café?",
+      "¿Sabes hacer café?"
+     ],
+     "answerDe": "Hast du Lust auf einen Kaffee?",
+     "distractorsDe": [
+      "Hast du den Kaffee bezahlt?",
+      "Ist noch Kaffee da?",
+      "Kannst du Kaffee kochen?"
+     ],
+     "answerIt": "Ti va un caffè?",
+     "distractorsIt": [
+      "Hai pagato il caffè?",
+      "È rimasto del caffè?",
+      "Sai fare il caffè?"
+     ],
+     "answerRu": "Хочешь кофе?",
+     "distractorsRu": [
+      "Кофе уже оплачен?",
+      "Кофе ещё остался?",
+      "Ты умеешь варить кофе?"
+     ]
+    },
+    {
+     "id": "placement.pl.expr.trzymam-kciuki",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Trzymam kciuki!**",
+     "answer": "Je croise les doigts !",
+     "distractors": [
+      "Je tiens ma promesse !",
+      "Je perds patience !",
+      "J’ai mal à la main !"
+     ],
+     "answerEn": "You wish someone luck.",
+     "distractorsEn": [
+      "You say you are keeping your promise.",
+      "You say you are losing patience.",
+      "You say your hand hurts."
+     ],
+     "answerEs": "¡Cruzo los dedos!",
+     "distractorsEs": [
+      "¡Cumplo mi promesa!",
+      "¡Pierdo la paciencia!",
+      "¡Me duele la mano!"
+     ],
+     "answerDe": "Ich drücke die Daumen!",
+     "distractorsDe": [
+      "Ich halte mein Versprechen!",
+      "Ich verliere die Geduld!",
+      "Mir tut die Hand weh!"
+     ],
+     "answerIt": "Incrocio le dita!",
+     "distractorsIt": [
+      "Mantengo la promessa!",
+      "Perdo la pazienza!",
+      "Mi fa male la mano!"
+     ],
+     "answerRu": "Держу кулачки!",
+     "distractorsRu": [
+      "Я держу обещание!",
+      "Я теряю терпение!",
+      "У меня болит рука!"
+     ]
+    },
+    {
+     "id": "placement.pl.expr.nie-moge-sie-doczekac",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Nie mogę się doczekać!**",
+     "answer": "J’ai vraiment hâte !",
+     "distractors": [
+      "Je n’en peux plus !",
+      "Quelle mauvaise surprise !",
+      "Je n’ai pas le temps !"
+     ],
+     "answerEn": "You say you are looking forward to something.",
+     "distractorsEn": [
+      "You say you cannot take any more.",
+      "You say it is a nasty surprise.",
+      "You say you have no time."
+     ],
+     "answerEs": "¡Qué ganas tengo!",
+     "distractorsEs": [
+      "¡No puedo más!",
+      "¡Qué sorpresa más desagradable!",
+      "¡No tengo tiempo!"
+     ],
+     "answerDe": "Ich freue mich schon sehr darauf!",
+     "distractorsDe": [
+      "Ich kann nicht mehr!",
+      "Was für eine böse Überraschung!",
+      "Ich habe keine Zeit!"
+     ],
+     "answerIt": "Non vedo l’ora!",
+     "distractorsIt": [
+      "Non ne posso più!",
+      "Che brutta sorpresa!",
+      "Non ho tempo!"
+     ],
+     "answerRu": "Жду с нетерпением!",
+     "distractorsRu": [
+      "Я больше не могу!",
+      "Какой неприятный сюрприз!",
+      "У меня нет времени!"
+     ]
+    },
+    {
+     "id": "placement.pl.expr.nie-stac-mnie",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Nie stać mnie na to.**",
+     "answer": "Je n’en ai pas les moyens.",
+     "distractors": [
+      "Je n’en ai pas envie.",
+      "Je n’en ai pas besoin.",
+      "Je n’y comprends rien."
+     ],
+     "answerEn": "You say you cannot afford it.",
+     "distractorsEn": [
+      "You say you do not feel like it.",
+      "You say you do not need it.",
+      "You say you do not understand it at all."
+     ],
+     "answerEs": "No me lo puedo permitir.",
+     "distractorsEs": [
+      "No me apetece.",
+      "No lo necesito.",
+      "No entiendo nada."
+     ],
+     "answerDe": "Das kann ich mir nicht leisten.",
+     "distractorsDe": [
+      "Darauf habe ich keine Lust.",
+      "Das brauche ich nicht.",
+      "Davon verstehe ich nichts."
+     ],
+     "answerIt": "Non me lo posso permettere.",
+     "distractorsIt": [
+      "Non ne ho voglia.",
+      "Non ne ho bisogno.",
+      "Non ci capisco niente."
+     ],
+     "answerRu": "Мне это не по карману.",
+     "distractorsRu": [
+      "Мне этого не хочется.",
+      "Мне это не нужно.",
+      "Мне это совсем непонятно."
+     ]
+    },
+    {
+     "id": "placement.pl.expr.jak-z-platka",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "Na razie wszystko **idzie jak z płatka**.",
+     "answer": "Tout marche comme sur des roulettes.",
+     "distractors": [
+      "Tout va de travers.",
+      "Tout avance très lentement.",
+      "Tout coûte de plus en plus cher."
+     ],
+     "answerEn": "Everything is going smoothly.",
+     "distractorsEn": [
+      "Everything is going wrong.",
+      "Everything is moving very slowly.",
+      "Everything is getting more expensive."
+     ],
+     "answerEs": "Todo va sobre ruedas.",
+     "distractorsEs": [
+      "Todo sale mal.",
+      "Todo avanza muy despacio.",
+      "Todo es cada vez más caro."
+     ],
+     "answerDe": "Alles läuft wie am Schnürchen.",
+     "distractorsDe": [
+      "Alles geht schief.",
+      "Alles geht sehr langsam voran.",
+      "Alles wird immer teurer."
+     ],
+     "answerIt": "Tutto va a gonfie vele.",
+     "distractorsIt": [
+      "Tutto va storto.",
+      "Tutto procede molto lentamente.",
+      "Tutto costa sempre di più."
+     ],
+     "answerRu": "Всё идёт как по маслу.",
+     "distractorsRu": [
+      "Всё идёт наперекосяк.",
+      "Всё движется очень медленно.",
+      "Всё становится дороже."
+     ]
+    },
+    {
+     "id": "placement.pl.expr.nie-moja-bajka",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "To **nie moja bajka**.",
+     "answer": "Ce n’est pas mon truc.",
+     "distractors": [
+      "Ce n’est pas ma faute.",
+      "Ce n’est pas mon tour.",
+      "Ce n’est pas mon idée."
+     ],
+     "answerEn": "It is not your kind of thing.",
+     "distractorsEn": [
+      "It is not your fault.",
+      "It is not your turn.",
+      "It is not your idea."
+     ],
+     "answerEs": "No es lo mío.",
+     "distractorsEs": [
+      "No es culpa mía.",
+      "No es mi turno.",
+      "No es idea mía."
+     ],
+     "answerDe": "Das ist nicht mein Ding.",
+     "distractorsDe": [
+      "Das ist nicht meine Schuld.",
+      "Ich bin nicht an der Reihe.",
+      "Das ist nicht meine Idee."
+     ],
+     "answerIt": "Non fa per me.",
+     "distractorsIt": [
+      "Non è colpa mia.",
+      "Non è il mio turno.",
+      "Non è una mia idea."
+     ],
+     "answerRu": "Это не моё.",
+     "distractorsRu": [
+      "Это не моя вина.",
+      "Сейчас не моя очередь.",
+      "Это не моя идея."
+     ]
+    },
+    {
+     "id": "placement.pl.expr.kamien-z-serca",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?",
+      "es": "¿Qué significa esta expresión?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "it": "Che cosa significa questa espressione?",
+      "ru": "Что значит это выражение?"
+     },
+     "text": "**Kamień spadł mi z serca.**",
+     "answer": "Quel soulagement !",
+     "distractors": [
+      "Quelle déception !",
+      "Quelle surprise !",
+      "Quelle honte !"
+     ],
+     "answerEn": "You say you are relieved.",
+     "distractorsEn": [
+      "You say you are disappointed.",
+      "You say you are surprised.",
+      "You say you are ashamed."
+     ],
+     "answerEs": "¡Qué alivio!",
+     "distractorsEs": [
+      "¡Qué decepción!",
+      "¡Qué sorpresa!",
+      "¡Qué vergüenza!"
+     ],
+     "answerDe": "Was für eine Erleichterung!",
+     "distractorsDe": [
+      "Was für eine Enttäuschung!",
+      "Was für eine Überraschung!",
+      "Was für eine Schande!"
+     ],
+     "answerIt": "Che sollievo!",
+     "distractorsIt": [
+      "Che delusione!",
+      "Che sorpresa!",
+      "Che vergogna!"
+     ],
+     "answerRu": "Какое облегчение!",
+     "distractorsRu": [
+      "Какое разочарование!",
+      "Какая неожиданность!",
+      "Какой стыд!"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecoute",
+   "title": {
+    "fr": "Écoute",
+    "en": "Listening",
+    "es": "Escucha",
+    "de": "Hören",
+    "it": "Ascolto",
+    "ru": "Аудирование"
+   },
+   "audio": true,
+   "questions": [
+    {
+     "id": "placement.pl.ecoute.gdzie-przystanek",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Gdzie jest przystanek?",
+     "answer": "Où est l’arrêt de bus ?",
+     "distractors": [
+      "Où est la gare ?",
+      "Quand part le bus ?",
+      "Combien coûte le billet ?"
+     ],
+     "answerEn": "Someone asks where the bus stop is.",
+     "distractorsEn": [
+      "Someone asks where the station is.",
+      "Someone asks when the bus leaves.",
+      "Someone asks the price of a ticket."
+     ],
+     "answerEs": "¿Dónde está la parada?",
+     "distractorsEs": [
+      "¿Dónde está la estación?",
+      "¿Cuándo sale el autobús?",
+      "¿Cuánto cuesta el billete?"
+     ],
+     "answerDe": "Wo ist die Haltestelle?",
+     "distractorsDe": [
+      "Wo ist der Bahnhof?",
+      "Wann fährt der Bus ab?",
+      "Was kostet die Fahrkarte?"
+     ],
+     "answerIt": "Dov’è la fermata?",
+     "distractorsIt": [
+      "Dov’è la stazione?",
+      "Quando parte l’autobus?",
+      "Quanto costa il biglietto?"
+     ],
+     "answerRu": "Где остановка?",
+     "distractorsRu": [
+      "Где вокзал?",
+      "Когда отходит автобус?",
+      "Сколько стоит билет?"
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.chce-mi-sie-pic",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Chce mi się pić.",
+     "answer": "J’ai soif.",
+     "distractors": [
+      "J’ai faim.",
+      "J’ai froid.",
+      "J’ai sommeil."
+     ],
+     "answerEn": "Someone says they are thirsty.",
+     "distractorsEn": [
+      "Someone says they are hungry.",
+      "Someone says they are cold.",
+      "Someone says they are sleepy."
+     ],
+     "answerEs": "Tengo sed.",
+     "distractorsEs": [
+      "Tengo hambre.",
+      "Tengo frío.",
+      "Tengo sueño."
+     ],
+     "answerDe": "Ich habe Durst.",
+     "distractorsDe": [
+      "Ich habe Hunger.",
+      "Mir ist kalt.",
+      "Ich bin müde."
+     ],
+     "answerIt": "Ho sete.",
+     "distractorsIt": [
+      "Ho fame.",
+      "Ho freddo.",
+      "Ho sonno."
+     ],
+     "answerRu": "Я хочу пить.",
+     "distractorsRu": [
+      "Я хочу есть.",
+      "Мне холодно.",
+      "Я хочу спать."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.brat-dwie-siostry",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Mam brata i dwie siostry.",
+     "answer": "J’ai un frère et deux sœurs.",
+     "distractors": [
+      "J’ai deux frères et une sœur.",
+      "J’ai un frère et une sœur.",
+      "J’ai un fils et deux filles."
+     ],
+     "answerEn": "Someone has one brother and two sisters.",
+     "distractorsEn": [
+      "Someone has two brothers and one sister.",
+      "Someone has one brother and one sister.",
+      "Someone has one son and two daughters."
+     ],
+     "answerEs": "Tengo un hermano y dos hermanas.",
+     "distractorsEs": [
+      "Tengo dos hermanos y una hermana.",
+      "Tengo un hermano y una hermana.",
+      "Tengo un hijo y dos hijas."
+     ],
+     "answerDe": "Ich habe einen Bruder und zwei Schwestern.",
+     "distractorsDe": [
+      "Ich habe zwei Brüder und eine Schwester.",
+      "Ich habe einen Bruder und eine Schwester.",
+      "Ich habe einen Sohn und zwei Töchter."
+     ],
+     "answerIt": "Ho un fratello e due sorelle.",
+     "distractorsIt": [
+      "Ho due fratelli e una sorella.",
+      "Ho un fratello e una sorella.",
+      "Ho un figlio e due figlie."
+     ],
+     "answerRu": "У меня есть брат и две сестры.",
+     "distractorsRu": [
+      "У меня два брата и сестра.",
+      "У меня есть брат и сестра.",
+      "У меня сын и две дочери."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.wpol-do-osmej",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Spotkajmy się o wpół do ósmej.",
+     "answer": "Retrouvons-nous à sept heures et demie.",
+     "distractors": [
+      "Retrouvons-nous à huit heures et demie.",
+      "Retrouvons-nous à huit heures.",
+      "Retrouvons-nous à sept heures."
+     ],
+     "answerEn": "Someone suggests meeting at half past seven.",
+     "distractorsEn": [
+      "Someone suggests meeting at half past eight.",
+      "Someone suggests meeting at eight.",
+      "Someone suggests meeting at seven."
+     ],
+     "answerEs": "Quedemos a las siete y media.",
+     "distractorsEs": [
+      "Quedemos a las ocho y media.",
+      "Quedemos a las ocho.",
+      "Quedemos a las siete."
+     ],
+     "answerDe": "Treffen wir uns um halb acht.",
+     "distractorsDe": [
+      "Treffen wir uns um halb neun.",
+      "Treffen wir uns um acht.",
+      "Treffen wir uns um sieben."
+     ],
+     "answerIt": "Vediamoci alle sette e mezza.",
+     "distractorsIt": [
+      "Vediamoci alle otto e mezza.",
+      "Vediamoci alle otto.",
+      "Vediamoci alle sette."
+     ],
+     "answerRu": "Давай встретимся в половине восьмого.",
+     "distractorsRu": [
+      "Давай встретимся в половине девятого.",
+      "Давай встретимся в восемь.",
+      "Давай встретимся в семь."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.spacer-deszcz",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Wczoraj chcieliśmy iść na spacer, ale padał deszcz.",
+     "answer": "Hier, nous voulions nous promener, mais il pleuvait.",
+     "distractors": [
+      "Hier, nous voulions nous promener, mais il faisait trop froid.",
+      "Demain, nous voulons nous promener, mais il va pleuvoir.",
+      "Hier, nous nous sommes promenés, puis il a plu."
+     ],
+     "answerEn": "Yesterday they wanted to go for a walk, but it was raining.",
+     "distractorsEn": [
+      "Yesterday they wanted to go for a walk, but it was too cold.",
+      "Tomorrow they want to go for a walk, but it will rain.",
+      "Yesterday they went for a walk, then it rained."
+     ],
+     "answerEs": "Ayer queríamos dar un paseo, pero llovía.",
+     "distractorsEs": [
+      "Ayer queríamos dar un paseo, pero hacía demasiado frío.",
+      "Mañana queremos dar un paseo, pero va a llover.",
+      "Ayer dimos un paseo y luego llovió."
+     ],
+     "answerDe": "Gestern wollten wir spazieren gehen, aber es regnete.",
+     "distractorsDe": [
+      "Gestern wollten wir spazieren gehen, aber es war zu kalt.",
+      "Morgen wollen wir spazieren gehen, aber es wird regnen.",
+      "Gestern gingen wir spazieren, dann regnete es."
+     ],
+     "answerIt": "Ieri volevamo fare una passeggiata, ma pioveva.",
+     "distractorsIt": [
+      "Ieri volevamo fare una passeggiata, ma faceva troppo freddo.",
+      "Domani vogliamo fare una passeggiata, ma pioverà.",
+      "Ieri abbiamo fatto una passeggiata, poi è piovuto."
+     ],
+     "answerRu": "Вчера мы хотели погулять, но шёл дождь.",
+     "distractorsRu": [
+      "Вчера мы хотели погулять, но было слишком холодно.",
+      "Завтра мы хотим погулять, но будет дождь.",
+      "Вчера мы погуляли, а потом пошёл дождь."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.mowic-wolniej",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Proszę mówić wolniej, słabo znam polski.",
+     "answer": "Parlez plus lentement, je connais mal le polonais.",
+     "distractors": [
+      "Parlez plus fort, je vous entends mal.",
+      "Parlez polonais, je comprends bien.",
+      "Écrivez-le, je ne sais pas l’épeler."
+     ],
+     "answerEn": "Someone asks you to speak more slowly: their Polish is weak.",
+     "distractorsEn": [
+      "Someone asks you to speak louder: they cannot hear well.",
+      "Someone asks you to speak Polish: they understand it well.",
+      "Someone asks you to write it down: they cannot spell it."
+     ],
+     "answerEs": "Hable más despacio, sé poco polaco.",
+     "distractorsEs": [
+      "Hable más alto, le oigo mal.",
+      "Hable en polaco, lo entiendo bien.",
+      "Escríbalo, no sé deletrearlo."
+     ],
+     "answerDe": "Sprechen Sie langsamer, ich kann nur wenig Polnisch.",
+     "distractorsDe": [
+      "Sprechen Sie lauter, ich höre Sie schlecht.",
+      "Sprechen Sie Polnisch, ich verstehe es gut.",
+      "Schreiben Sie es auf, ich kann es nicht buchstabieren."
+     ],
+     "answerIt": "Parli più lentamente, conosco poco il polacco.",
+     "distractorsIt": [
+      "Parli più forte, La sento male.",
+      "Parli in polacco, lo capisco bene.",
+      "Lo scriva, non so come si scrive."
+     ],
+     "answerRu": "Говорите медленнее, я плохо знаю польский.",
+     "distractorsRu": [
+      "Говорите громче, я вас плохо слышу.",
+      "Говорите по-польски, я хорошо понимаю.",
+      "Напишите это, я не знаю, как это пишется."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.gdyby-nie-padalo",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Gdyby nie padało, poszlibyśmy nad jezioro.",
+     "answer": "S’il ne pleuvait pas, nous irions au lac.",
+     "distractors": [
+      "Même s’il pleut, nous irons au lac.",
+      "Quand il ne pleuvra plus, nous irons au lac.",
+      "Il pleuvait, mais nous sommes allés au lac."
+     ],
+     "answerEn": "They would go to the lake if it were not raining.",
+     "distractorsEn": [
+      "They will go to the lake even if it rains.",
+      "They will go to the lake when the rain stops.",
+      "They went to the lake although it was raining."
+     ],
+     "answerEs": "Si no lloviera, iríamos al lago.",
+     "distractorsEs": [
+      "Aunque llueva, iremos al lago.",
+      "Cuando deje de llover, iremos al lago.",
+      "Llovía, pero fuimos al lago."
+     ],
+     "answerDe": "Wenn es nicht regnen würde, würden wir zum See gehen.",
+     "distractorsDe": [
+      "Auch wenn es regnet, gehen wir zum See.",
+      "Wenn es aufhört zu regnen, gehen wir zum See.",
+      "Es regnete, aber wir sind zum See gegangen."
+     ],
+     "answerIt": "Se non piovesse, andremmo al lago.",
+     "distractorsIt": [
+      "Anche se piove, andremo al lago.",
+      "Quando smetterà di piovere, andremo al lago.",
+      "Pioveva, ma siamo andati al lago."
+     ],
+     "answerRu": "Если бы не дождь, мы бы пошли на озеро.",
+     "distractorsRu": [
+      "Даже если будет дождь, мы пойдём на озеро.",
+      "Когда дождь кончится, мы пойдём на озеро.",
+      "Шёл дождь, но мы пошли на озеро."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.czy-sklep-otwarty",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Ania zapytała, czy sklep jest otwarty w niedziele.",
+     "answer": "Ania a demandé si le magasin est ouvert le dimanche.",
+     "distractors": [
+      "Ania a dit que le magasin est ouvert le dimanche.",
+      "Ania a demandé si le magasin est ouvert le samedi.",
+      "Ania a demandé pourquoi le magasin est fermé le dimanche."
+     ],
+     "answerEn": "Ania asked whether the shop is open on Sundays.",
+     "distractorsEn": [
+      "Ania said that the shop is open on Sundays.",
+      "Ania asked whether the shop is open on Saturdays.",
+      "Ania asked why the shop is closed on Sundays."
+     ],
+     "answerEs": "Ania preguntó si la tienda abre los domingos.",
+     "distractorsEs": [
+      "Ania dijo que la tienda abre los domingos.",
+      "Ania preguntó si la tienda abre los sábados.",
+      "Ania preguntó por qué la tienda cierra los domingos."
+     ],
+     "answerDe": "Ania hat gefragt, ob das Geschäft sonntags geöffnet ist.",
+     "distractorsDe": [
+      "Ania hat gesagt, dass das Geschäft sonntags geöffnet ist.",
+      "Ania hat gefragt, ob das Geschäft samstags geöffnet ist.",
+      "Ania hat gefragt, warum das Geschäft sonntags geschlossen ist."
+     ],
+     "answerIt": "Ania ha chiesto se il negozio è aperto la domenica.",
+     "distractorsIt": [
+      "Ania ha detto che il negozio è aperto la domenica.",
+      "Ania ha chiesto se il negozio è aperto il sabato.",
+      "Ania ha chiesto perché il negozio è chiuso la domenica."
+     ],
+     "answerRu": "Аня спросила, открыт ли магазин по воскресеньям.",
+     "distractorsRu": [
+      "Аня сказала, что магазин открыт по воскресеньям.",
+      "Аня спросила, открыт ли магазин по субботам.",
+      "Аня спросила, почему магазин закрыт по воскресеньям."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.od-dwoch-lat",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Uczę się polskiego od dwóch lat.",
+     "answer": "J’apprends le polonais depuis deux ans.",
+     "distractors": [
+      "J’apprends le polonais depuis deux mois.",
+      "Je n’apprends plus le polonais depuis deux ans.",
+      "Je vais apprendre le polonais pendant deux ans."
+     ],
+     "answerEn": "Someone has been learning Polish for two years.",
+     "distractorsEn": [
+      "Someone has been learning Polish for two months.",
+      "Someone stopped learning Polish two years ago.",
+      "Someone is going to learn Polish for two years."
+     ],
+     "answerEs": "Estudio polaco desde hace dos años.",
+     "distractorsEs": [
+      "Estudio polaco desde hace dos meses.",
+      "Dejé de estudiar polaco hace dos años.",
+      "Voy a estudiar polaco durante dos años."
+     ],
+     "answerDe": "Ich lerne seit zwei Jahren Polnisch.",
+     "distractorsDe": [
+      "Ich lerne seit zwei Monaten Polnisch.",
+      "Ich lerne seit zwei Jahren kein Polnisch mehr.",
+      "Ich werde zwei Jahre lang Polnisch lernen."
+     ],
+     "answerIt": "Studio il polacco da due anni.",
+     "distractorsIt": [
+      "Studio il polacco da due mesi.",
+      "Non studio più il polacco da due anni.",
+      "Studierò il polacco per due anni."
+     ],
+     "answerRu": "Я учу польский уже два года.",
+     "distractorsRu": [
+      "Я учу польский уже два месяца.",
+      "Я уже два года не учу польский.",
+      "Я буду учить польский два года."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.mimo-ze-zmeczony",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Mimo że był zmęczony, skończył projekt na czas.",
+     "answer": "Même s’il était fatigué, il a terminé le projet à temps.",
+     "distractors": [
+      "Comme il était fatigué, il n’a pas terminé le projet à temps.",
+      "Il était fatigué parce qu’il avait terminé le projet.",
+      "Il terminera le projet quand il sera moins fatigué."
+     ],
+     "answerEn": "He finished the project on time even though he was tired.",
+     "distractorsEn": [
+      "He did not finish the project on time because he was tired.",
+      "He was tired because he had finished the project.",
+      "He will finish the project when he is less tired."
+     ],
+     "answerEs": "Aunque estaba cansado, terminó el proyecto a tiempo.",
+     "distractorsEs": [
+      "Como estaba cansado, no terminó el proyecto a tiempo.",
+      "Estaba cansado porque había terminado el proyecto.",
+      "Terminará el proyecto cuando esté menos cansado."
+     ],
+     "answerDe": "Obwohl er müde war, hat er das Projekt rechtzeitig beendet.",
+     "distractorsDe": [
+      "Weil er müde war, hat er das Projekt nicht rechtzeitig beendet.",
+      "Er war müde, weil er das Projekt beendet hatte.",
+      "Er wird das Projekt beenden, wenn er weniger müde ist."
+     ],
+     "answerIt": "Anche se era stanco, ha finito il progetto in tempo.",
+     "distractorsIt": [
+      "Siccome era stanco, non ha finito il progetto in tempo.",
+      "Era stanco perché aveva finito il progetto.",
+      "Finirà il progetto quando sarà meno stanco."
+     ],
+     "answerRu": "Хотя он устал, он закончил проект вовремя.",
+     "distractorsRu": [
+      "Он устал и поэтому не закончил проект вовремя.",
+      "Он устал, потому что закончил проект.",
+      "Он закончит проект, когда отдохнёт."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.im-dluzej-mysle",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Im dłużej o tym myślę, tym mniej mi się to podoba.",
+     "answer": "Plus j’y pense, moins ça me plaît.",
+     "distractors": [
+      "Plus j’y pense, plus ça me plaît.",
+      "Moins j’y pense, mieux je me sens.",
+      "J’y pense souvent, parce que ça me plaît."
+     ],
+     "answerEn": "The more they think about it, the less they like it.",
+     "distractorsEn": [
+      "The more they think about it, the more they like it.",
+      "The less they think about it, the better they feel.",
+      "They often think about it because they like it."
+     ],
+     "answerEs": "Cuanto más lo pienso, menos me gusta.",
+     "distractorsEs": [
+      "Cuanto más lo pienso, más me gusta.",
+      "Cuanto menos lo pienso, mejor me siento.",
+      "Lo pienso a menudo porque me gusta."
+     ],
+     "answerDe": "Je länger ich darüber nachdenke, desto weniger gefällt es mir.",
+     "distractorsDe": [
+      "Je länger ich darüber nachdenke, desto besser gefällt es mir.",
+      "Je weniger ich darüber nachdenke, desto besser fühle ich mich.",
+      "Ich denke oft darüber nach, weil es mir gefällt."
+     ],
+     "answerIt": "Più ci penso, meno mi piace.",
+     "distractorsIt": [
+      "Più ci penso, più mi piace.",
+      "Meno ci penso, meglio mi sento.",
+      "Ci penso spesso perché mi piace."
+     ],
+     "answerRu": "Чем дольше я об этом думаю, тем меньше мне это нравится.",
+     "distractorsRu": [
+      "Чем дольше я об этом думаю, тем больше мне это нравится.",
+      "Чем меньше я об этом думаю, тем лучше себя чувствую.",
+      "Я часто об этом думаю, потому что мне это нравится."
+     ]
+    },
+    {
+     "id": "placement.pl.ecoute.podobno-szkola",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning",
+      "es": "Escucha y elige el significado",
+      "de": "Hör zu und wähle die Bedeutung",
+      "it": "Ascolta e scegli il significato",
+      "ru": "Послушай и выбери значение"
+     },
+     "text": "Podobno mają zamknąć tę szkołę.",
+     "answer": "Il paraît qu’on va fermer cette école.",
+     "distractors": [
+      "Il paraît qu’on a déjà fermé cette école.",
+      "À mon avis, il faut fermer cette école.",
+      "Il paraît qu’on va agrandir cette école."
+     ],
+     "answerEn": "Apparently this school is going to be closed.",
+     "distractorsEn": [
+      "Apparently this school has already been closed.",
+      "In the speaker’s opinion, this school should be closed.",
+      "Apparently this school is going to be extended."
+     ],
+     "answerEs": "Dicen que van a cerrar esta escuela.",
+     "distractorsEs": [
+      "Dicen que ya han cerrado esta escuela.",
+      "En mi opinión, hay que cerrar esta escuela.",
+      "Dicen que van a ampliar esta escuela."
+     ],
+     "answerDe": "Diese Schule soll angeblich geschlossen werden.",
+     "distractorsDe": [
+      "Diese Schule wurde angeblich schon geschlossen.",
+      "Meiner Meinung nach muss man diese Schule schließen.",
+      "Diese Schule soll angeblich vergrößert werden."
+     ],
+     "answerIt": "Pare che chiuderanno questa scuola.",
+     "distractorsIt": [
+      "Pare che abbiano già chiuso questa scuola.",
+      "Secondo me bisogna chiudere questa scuola.",
+      "Pare che ingrandiranno questa scuola."
+     ],
+     "answerRu": "Говорят, эту школу собираются закрыть.",
+     "distractorsRu": [
+      "Говорят, эту школу уже закрыли.",
+      "По-моему, эту школу надо закрыть.",
+      "Говорят, эту школу собираются расширить."
+     ]
+    }
+   ]
+  }
+ ]
+}

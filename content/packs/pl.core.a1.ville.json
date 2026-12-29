@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.ville",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Ville et transports",
       "en": "Town and transport"
     },
     "level": "A1",
     "tags": [
-      "theme:ville"
+      "theme:ville",
+      "gram:lieu"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1828,6 +1834,234 @@
           "fr": "Un billet pour Cracovie, s'il vous plaît.",
           "en": "A ticket to Kraków, please."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.w-na-gdzie",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "fr": "Dire où on est : w domu, na dworcu",
+      "en": "Saying where you are: w domu, na dworcu",
+      "title": {
+        "fr": "Dire où on est : w domu, na dworcu",
+        "en": "Saying where you are: w domu, na dworcu"
+      },
+      "teaser": "w domu · w szkole · na dworcu",
+      "body": {
+        "fr": "- *w* : le plus souvent un lieu fermé ou une ville. *W sklepie*, *w Krakowie*.\n- *na* : une surface, et certains lieux à apprendre. *Na dworcu*, *na lotnisku*, *na poczcie*.\n- La fin est souvent *-e*, avec un petit changement juste avant, ou *-u*.\n- Le plus simple : apprends chaque lieu en bloc, avec son petit mot.\n\n| lieu | où ? |\n|---|---|\n| *dom* (maison) | *w domu* |\n| *park* (parc) | *w parku* |\n| *sklep* (magasin) | *w sklepie* |\n| *szkoła* (école) | *w szkole* |\n| *Warszawa* (Varsovie) | *w Warszawie* |\n| *dworzec* (gare) | *na dworcu* |\n| *poczta* (poste) | *na poczcie* |",
+        "en": "- *w*: usually a closed place or a city. *W sklepie*, *w Krakowie*.\n- *na*: a surface, and some places you need to learn. *Na dworcu*, *na lotnisku*, *na poczcie*.\n- The ending is often *-e*, with a small change just before it, or *-u*.\n- The easiest way: learn each place as one block, with its little word.\n\n| place | where? |\n|---|---|\n| *dom* (house, home) | *w domu* |\n| *park* (park) | *w parku* |\n| *sklep* (store) | *w sklepie* |\n| *szkoła* (school) | *w szkole* |\n| *Warszawa* (Warsaw) | *w Warszawie* |\n| *dworzec* (station) | *na dworcu* |\n| *poczta* (post office) | *na poczcie* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *à la gare*, *dans le parc*, *en ville*. En polonais, il y a surtout deux petits mots : *w* (dans, à) et *na* (sur, à). Après eux, la fin du nom change. Cette forme s'appelle le **locatif**.",
+        "en": "In English, you say *in the park*, *at the station*, *at school*. In Polish, two little words do most of the work: *w* (in, at) and *na* (on, at). After them, the end of the noun changes. This form is called the **locative**."
+      },
+      "examples": [
+        {
+          "text": "Jestem w domu.",
+          "fr": "Je suis à la maison.",
+          "en": "I'm at home."
+        },
+        {
+          "text": "Marek pracuje w Krakowie.",
+          "fr": "Marek travaille à Cracovie.",
+          "en": "Marek works in Kraków."
+        },
+        {
+          "text": "Czekamy na dworcu.",
+          "fr": "Nous attendons à la gare.",
+          "en": "We're waiting at the station."
+        },
+        {
+          "text": "Ania jest na poczcie.",
+          "fr": "Ania est à la poste.",
+          "en": "Ania is at the post office."
+        }
+      ],
+      "pitfall": {
+        "fr": "Certains lieux fermés demandent *na*, pas *w* : *na dworcu* (à la gare), *na poczcie* (à la poste), *na lotnisku* (à l'aéroport).",
+        "en": "Some buildings take *na*, not *w*, even when you are inside: *na dworcu* (at the station), *na poczcie* (at the post office), *na lotnisku* (at the airport)."
+      },
+      "exercises": [
+        "ex.pl.w-na-gdzie-01",
+        "ex.pl.w-na-gdzie-02",
+        "ex.pl.w-na-gdzie-03",
+        "ex.pl.w-na-gdzie-04",
+        "ex.pl.w-na-gdzie-05",
+        "ex.pl.w-na-gdzie-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.w-na-gdzie-01",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec w ou na, ou avec la bonne forme du nom.",
+        "en": "Complete with w or na, or with the right form of the noun."
+      },
+      "prompt": "Mieszkam {{w}} Krakowie.",
+      "fr": "J'habite à Cracovie.",
+      "en": "I live in Kraków.",
+      "accept": {
+        "1": [
+          "w"
+        ]
+      },
+      "explain": {
+        "fr": "Avec une ville, on dit *w*.",
+        "en": "With a city, you say *w*."
+      },
+      "see": [
+        "gram.pl.w-na-gdzie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.w-na-gdzie-02",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec w ou na, ou avec la bonne forme du nom.",
+        "en": "Complete with w or na, or with the right form of the noun."
+      },
+      "prompt": "Marek czeka {{na}} dworcu.",
+      "fr": "Marek attend à la gare.",
+      "en": "Marek is waiting at the station.",
+      "accept": {
+        "1": [
+          "na"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *dworzec* (gare), on dit *na*.",
+        "en": "With *dworzec* (station), you say *na*."
+      },
+      "see": [
+        "gram.pl.w-na-gdzie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.w-na-gdzie-03",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec w ou na, ou avec la bonne forme du nom.",
+        "en": "Complete with w or na, or with the right form of the noun."
+      },
+      "prompt": "Jesteśmy w {{parku}}. (park)",
+      "fr": "Nous sommes au parc.",
+      "en": "We're in the park.",
+      "accept": {
+        "1": [
+          "parku"
+        ]
+      },
+      "explain": {
+        "fr": "*Park* finit par *k* : il prend *-u*.",
+        "en": "*Park* ends in *k*: it takes *-u*."
+      },
+      "see": [
+        "gram.pl.w-na-gdzie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.w-na-gdzie-04",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec w ou na, ou avec la bonne forme du nom.",
+        "en": "Complete with w or na, or with the right form of the noun."
+      },
+      "prompt": "Ania pracuje w {{sklepie}}. (sklep)",
+      "fr": "Ania travaille dans un magasin.",
+      "en": "Ania works in a store.",
+      "accept": {
+        "1": [
+          "sklepie"
+        ]
+      },
+      "explain": {
+        "fr": "*Sklep* prend *-ie* : *w sklepie*.",
+        "en": "*Sklep* takes *-ie*: *w sklepie*."
+      },
+      "see": [
+        "gram.pl.w-na-gdzie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.w-na-gdzie-05",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec w ou na, ou avec la bonne forme du nom.",
+        "en": "Complete with w or na, or with the right form of the noun."
+      },
+      "prompt": "Dzieci są w {{szkole}}. (szkoła)",
+      "fr": "Les enfants sont à l'école.",
+      "en": "The children are at school.",
+      "accept": {
+        "1": [
+          "szkole"
+        ]
+      },
+      "explain": {
+        "fr": "*Ł* devient *l* devant *-e* : *w szkole*.",
+        "en": "*Ł* becomes *l* before *-e*: *w szkole*."
+      },
+      "see": [
+        "gram.pl.w-na-gdzie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.w-na-gdzie-06",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec w ou na, ou avec la bonne forme du nom.",
+        "en": "Complete with w or na, or with the right form of the noun."
+      },
+      "prompt": "Mój brat mieszka w {{Warszawie}}. (Warszawa)",
+      "fr": "Mon frère habite à Varsovie.",
+      "en": "My brother lives in Warsaw.",
+      "accept": {
+        "1": [
+          "Warszawie"
+        ]
+      },
+      "explain": {
+        "fr": "*Warszawa* prend *-ie* : *w Warszawie*.",
+        "en": "*Warszawa* takes *-ie*: *w Warszawie*."
+      },
+      "see": [
+        "gram.pl.w-na-gdzie"
       ]
     }
   ]

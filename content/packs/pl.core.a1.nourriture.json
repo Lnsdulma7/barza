@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.nourriture",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Nourriture et boissons",
       "en": "Food and drink"
     },
     "level": "A1",
     "tags": [
-      "theme:nourriture"
+      "theme:nourriture",
+      "gram:accusatif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1807,6 +1813,234 @@
           "fr": "Merci, ce sera tout.",
           "en": "Thank you, that's all."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.biernik",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "fr": "Le nom après le verbe : kawa, piję kawę",
+      "en": "The noun after the verb: kawa, piję kawę",
+      "title": {
+        "fr": "Le nom après le verbe : kawa, piję kawę",
+        "en": "The noun after the verb: kawa, piję kawę"
+      },
+      "teaser": "piję kawę · kupuję chleb · mam kota",
+      "body": {
+        "fr": "- Nom en *-a* : *-a* devient *-ę*. *Zupa* → *Jem zupę.*\n- Homme ou animal, nom masculin en consonne : ajoute *-a*. *Kot* → *Mam kota.*\n- Chose, nom masculin en consonne : le plus souvent, rien ne change. *Kupuję chleb.*\n- Nom neutre : rien ne change. *Lubię mleko.*\n\n| type de nom | nom seul | après le verbe |\n|---|---|---|\n| en *-a* | *kawa* (café) | *Piję kawę.* |\n| homme, animal | *brat* (frère) | *Mam brata.* |\n| chose, masculin | *ser* (fromage) | *Jem ser.* |\n| neutre | *jabłko* (pomme) | *Jem jabłko.* |",
+        "en": "- Noun in *-a*: *-a* becomes *-ę*. *Zupa* → *Jem zupę.*\n- Man or animal, masculine noun ending in a consonant: add *-a*. *Kot* → *Mam kota.*\n- Thing, masculine noun ending in a consonant: usually no change. *Kupuję chleb.*\n- Neuter noun: no change. *Lubię mleko.*\n\n| type of noun | noun alone | after the verb |\n|---|---|---|\n| in *-a* | *kawa* (coffee) | *Piję kawę.* |\n| man, animal | *brat* (brother) | *Mam brata.* |\n| thing, masculine | *ser* (cheese) | *Jem ser.* |\n| neuter | *jabłko* (apple) | *Jem jabłko.* |"
+      },
+      "idea": {
+        "fr": "En français, *le café* reste pareil dans *le café est chaud* et *je bois le café*. En polonais, la fin du nom peut changer quand il reçoit l'action : *kawa*, mais *piję kawę*. Cette forme s'appelle l'**accusatif**.",
+        "en": "In English, *I see him* uses *him*, not *he*. Polish does the same thing with nouns: the ending can change when the noun receives the action. *Kawa* (coffee), but *piję kawę* (I drink coffee). This form is called the **accusative**."
+      },
+      "examples": [
+        {
+          "text": "Piję kawę.",
+          "fr": "Je bois du café.",
+          "en": "I'm drinking coffee."
+        },
+        {
+          "text": "Kupuję chleb i masło.",
+          "fr": "J'achète du pain et du beurre.",
+          "en": "I'm buying bread and butter."
+        },
+        {
+          "text": "Ania ma kota.",
+          "fr": "Ania a un chat.",
+          "en": "Ania has a cat."
+        },
+        {
+          "text": "Znam Marka.",
+          "fr": "Je connais Marek.",
+          "en": "I know Marek."
+        }
+      ],
+      "pitfall": {
+        "fr": "Les hommes et les animaux changent, les choses le plus souvent non : *Mam kota* (chat), mais *Mam samochód* (voiture). Parfois *e* ou *ie* disparaît : *pies* (chien) → *psa*, *Marek* → *Marka*.",
+        "en": "Men and animals change, things usually don't: *Mam kota* (cat), but *Mam samochód* (car). Sometimes *e* or *ie* drops out: *pies* (dog) → *psa*, *Marek* → *Marka*."
+      },
+      "exercises": [
+        "ex.pl.biernik-01",
+        "ex.pl.biernik-02",
+        "ex.pl.biernik-03",
+        "ex.pl.biernik-04",
+        "ex.pl.biernik-05",
+        "ex.pl.biernik-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.biernik-01",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Piję {{wodę}}. (woda)",
+      "fr": "Je bois de l'eau.",
+      "en": "I'm drinking water.",
+      "accept": {
+        "1": [
+          "wodę"
+        ]
+      },
+      "explain": {
+        "fr": "*Woda* finit par *-a* : *-ę*.",
+        "en": "*Woda* ends in *-a*: *-ę*."
+      },
+      "see": [
+        "gram.pl.biernik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.biernik-02",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Kupuję {{ser}}. (ser)",
+      "fr": "J'achète du fromage.",
+      "en": "I'm buying cheese.",
+      "accept": {
+        "1": [
+          "ser"
+        ]
+      },
+      "explain": {
+        "fr": "*Ser* est une chose au masculin : rien ne change.",
+        "en": "*Ser* is a masculine thing: no change."
+      },
+      "see": [
+        "gram.pl.biernik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.biernik-03",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Jemy {{zupę}}. (zupa)",
+      "fr": "Nous mangeons de la soupe.",
+      "en": "We're eating soup.",
+      "accept": {
+        "1": [
+          "zupę"
+        ]
+      },
+      "explain": {
+        "fr": "*Zupa* finit par *-a* : *-ę*.",
+        "en": "*Zupa* ends in *-a*: *-ę*."
+      },
+      "see": [
+        "gram.pl.biernik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.biernik-04",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Czy masz {{brata}}? (brat)",
+      "fr": "Tu as un frère ?",
+      "en": "Do you have a brother? (to a friend)",
+      "accept": {
+        "1": [
+          "brata"
+        ]
+      },
+      "explain": {
+        "fr": "*Brat* est un homme : on ajoute *-a*.",
+        "en": "*Brat* is a man: add *-a*."
+      },
+      "see": [
+        "gram.pl.biernik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.biernik-05",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Lubię {{mleko}}. (mleko)",
+      "fr": "J'aime le lait.",
+      "en": "I like milk.",
+      "accept": {
+        "1": [
+          "mleko"
+        ]
+      },
+      "explain": {
+        "fr": "*Mleko* est neutre : rien ne change.",
+        "en": "*Mleko* is neuter: no change."
+      },
+      "see": [
+        "gram.pl.biernik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.biernik-06",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses.",
+        "en": "Complete with the right form of the noun in parentheses."
+      },
+      "prompt": "Marek ma {{psa}}. (pies)",
+      "fr": "Marek a un chien.",
+      "en": "Marek has a dog.",
+      "accept": {
+        "1": [
+          "psa"
+        ]
+      },
+      "explain": {
+        "fr": "*Pies* est un animal : on ajoute *-a*, et *ie* disparaît.",
+        "en": "*Pies* is an animal: add *-a*, and *ie* drops out."
+      },
+      "see": [
+        "gram.pl.biernik"
       ]
     }
   ]

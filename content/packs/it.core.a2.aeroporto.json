@@ -7,9 +7,10 @@
   ],
   "pack": {
     "id": "it.core.a2.aeroporto",
-    "version": "0.1.1",
+    "version": "0.1.3",
     "title": {
       "fr": "Aéroport et voyage en avion",
+      "pl": "Lotnisko i podróż samolotem",
       "ru": "Аэропорт и полёт на самолёте",
       "de": "Flughafen und Flugreise",
       "es": "Aeropuerto y viaje en avión",
@@ -30,6 +31,16 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Traductions : packs allemands, italiens, russes et français"
+      },
+      {
+        "version": "0.1.2",
+        "date": "2026-12-28",
+        "note": "Traductions : polonais"
+      },
+      {
+        "version": "0.1.3",
+        "date": "2026-12-28",
+        "note": "Corrections du cours : règles, traductions, exemples"
       }
     ]
   },
@@ -43,6 +54,7 @@
       ],
       "text": "volo",
       "fr": "vol",
+      "pl": "lot",
       "ru": "рейс",
       "de": "Flug",
       "es": "vuelo",
@@ -56,6 +68,7 @@
         {
           "text": "Il volo per Napoli parte alle dieci.",
           "fr": "Le vol pour Naples part à dix heures.",
+          "pl": "Lot do Neapolu jest o dziesiątej.",
           "ru": "Рейс в Napoli вылетает в десять часов.",
           "de": "Der Flug nach Neapel geht um zehn Uhr.",
           "es": "El vuelo a Nápoles sale a las diez.",
@@ -72,6 +85,7 @@
       ],
       "text": "imbarco",
       "fr": "embarquement",
+      "pl": "wejście na pokład",
       "ru": "посадка (на рейс)",
       "de": "Boarding, Einsteigen",
       "es": "embarque",
@@ -83,8 +97,9 @@
       "gender": "m",
       "examples": [
         {
-          "text": "L'imbarco è al cancello cinque.",
+          "text": "L'imbarco è al gate cinque.",
           "fr": "L'embarquement est à la porte cinq.",
+          "pl": "Wejście na pokład jest przy bramce numer pięć.",
           "ru": "Посадка у выхода пять.",
           "de": "Das Boarding ist an Gate fünf.",
           "es": "El embarque es en la puerta cinco.",
@@ -102,8 +117,9 @@
       "tags": [
         "theme:aeroporto"
       ],
-      "text": "cancello",
+      "text": "gate",
       "fr": "porte d'embarquement",
+      "pl": "bramka (na lotnisku)",
       "ru": "выход на посадку",
       "de": "Gate, Flugsteig",
       "es": "puerta de embarque",
@@ -115,8 +131,9 @@
       "gender": "m",
       "examples": [
         {
-          "text": "Il cancello è lontano.",
+          "text": "Il gate è lontano.",
           "fr": "La porte d'embarquement est loin.",
+          "pl": "Bramka jest daleko.",
           "ru": "Выход на посадку далеко.",
           "de": "Das Gate ist weit weg.",
           "es": "La puerta de embarque está lejos.",
@@ -133,6 +150,7 @@
       ],
       "text": "controllo",
       "fr": "contrôle",
+      "pl": "kontrola",
       "ru": "проверка, контроль",
       "de": "Kontrolle",
       "es": "control",
@@ -146,6 +164,7 @@
         {
           "text": "Il controllo è molto lento.",
           "fr": "Le contrôle est très lent.",
+          "pl": "Kontrola trwa bardzo długo.",
           "ru": "Проверка идёт очень медленно.",
           "de": "Die Kontrolle dauert sehr lange.",
           "es": "El control es muy lento.",
@@ -162,6 +181,7 @@
       ],
       "text": "ritardo del volo",
       "fr": "retard du vol",
+      "pl": "opóźnienie lotu",
       "ru": "задержка рейса",
       "de": "Flugverspätung",
       "es": "retraso del vuelo",
@@ -175,6 +195,7 @@
         {
           "text": "Il ritardo del volo è di un'ora.",
           "fr": "Le retard du vol est d'une heure.",
+          "pl": "Opóźnienie lotu wynosi godzinę.",
           "ru": "Задержка рейса — один час.",
           "de": "Der Flug hat eine Stunde Verspätung.",
           "es": "El retraso del vuelo es de una hora.",
@@ -191,6 +212,7 @@
       ],
       "text": "posto",
       "fr": "place",
+      "pl": "miejsce",
       "ru": "место",
       "de": "Platz",
       "es": "asiento",
@@ -204,6 +226,7 @@
         {
           "text": "Il mio posto è vicino al finestrino.",
           "fr": "Ma place est près du hublot.",
+          "pl": "Moje miejsce jest przy oknie.",
           "ru": "Моё место у иллюминатора.",
           "de": "Mein Platz ist am Fenster.",
           "es": "Mi asiento está junto a la ventanilla.",
@@ -220,6 +243,7 @@
       ],
       "text": "finestrino",
       "fr": "hublot, vitre",
+      "pl": "okno (w samolocie, pociągu)",
       "ru": "иллюминатор, окно",
       "de": "Flugzeugfenster, Fenster",
       "es": "ventanilla",
@@ -233,6 +257,7 @@
         {
           "text": "Guardo dal finestrino.",
           "fr": "Je regarde par la vitre.",
+          "pl": "Patrzę przez okno.",
           "ru": "Я смотрю в окно.",
           "de": "Ich schaue aus dem Fenster.",
           "es": "Miro por la ventanilla.",
@@ -249,6 +274,7 @@
       ],
       "text": "passeggero",
       "fr": "passager",
+      "pl": "pasażer",
       "ru": "пассажир",
       "de": "Passagier",
       "es": "pasajero",
@@ -262,6 +288,7 @@
         {
           "text": "Il passeggero cerca la sua valigia.",
           "fr": "Le passager cherche sa valise.",
+          "pl": "Pasażer szuka swojej walizki.",
           "ru": "Пассажир ищет свой чемодан.",
           "de": "Der Passagier sucht seinen Koffer.",
           "es": "El pasajero busca su maleta.",
@@ -278,6 +305,7 @@
       ],
       "text": "equipaggio",
       "fr": "équipage",
+      "pl": "załoga",
       "ru": "экипаж",
       "de": "Crew, Besatzung",
       "es": "tripulación",
@@ -291,6 +319,7 @@
         {
           "text": "L'equipaggio è molto gentile.",
           "fr": "L'équipage est très gentil.",
+          "pl": "Załoga jest bardzo miła.",
           "ru": "Экипаж очень любезен.",
           "de": "Die Crew ist sehr freundlich.",
           "es": "La tripulación es muy amable.",
@@ -310,6 +339,7 @@
       ],
       "text": "decollo",
       "fr": "décollage",
+      "pl": "start (samolotu)",
       "ru": "взлёт",
       "de": "Start",
       "es": "despegue",
@@ -323,6 +353,7 @@
         {
           "text": "Il decollo è alle nove.",
           "fr": "Le décollage est à neuf heures.",
+          "pl": "Start jest o dziewiątej.",
           "ru": "Взлёт в девять часов.",
           "de": "Der Start ist um neun Uhr.",
           "es": "El despegue es a las nueve.",
@@ -339,6 +370,7 @@
       ],
       "text": "atterraggio",
       "fr": "atterrissage",
+      "pl": "lądowanie",
       "ru": "приземление",
       "de": "Landung",
       "es": "aterrizaje",
@@ -352,6 +384,7 @@
         {
           "text": "L'atterraggio è difficile con il vento.",
           "fr": "L'atterrissage est difficile avec le vent.",
+          "pl": "Lądowanie przy wietrze jest trudne.",
           "ru": "Приземление при ветре трудное.",
           "de": "Die Landung ist bei Wind schwierig.",
           "es": "El aterrizaje es difícil con el viento.",
@@ -371,6 +404,7 @@
       ],
       "text": "arrivo",
       "fr": "arrivée",
+      "pl": "przylot, przyjazd",
       "ru": "прибытие",
       "de": "Ankunft",
       "es": "llegada",
@@ -384,6 +418,7 @@
         {
           "text": "L'arrivo è previsto alle otto.",
           "fr": "L'arrivée est prévue à huit heures.",
+          "pl": "Przylot jest planowany na ósmą.",
           "ru": "Прибытие ожидается в восемь часов.",
           "de": "Die Ankunft ist für acht Uhr vorgesehen.",
           "es": "La llegada está prevista a las ocho.",
@@ -403,6 +438,7 @@
       ],
       "text": "cambio",
       "fr": "change",
+      "pl": "wymiana (walut)",
       "ru": "обмен валюты",
       "de": "Geldwechsel, Wechsel",
       "es": "cambio de moneda",
@@ -416,6 +452,7 @@
         {
           "text": "Faccio il cambio in banca.",
           "fr": "Je fais le change à la banque.",
+          "pl": "Wymieniam pieniądze w banku.",
           "ru": "Я меняю деньги в банке.",
           "de": "Ich wechsle Geld bei der Bank.",
           "es": "Cambio dinero en el banco.",
@@ -432,6 +469,7 @@
       ],
       "text": "cartina",
       "fr": "carte (plan)",
+      "pl": "mapa, plan",
       "ru": "карта (города)",
       "de": "Karte (Stadtplan)",
       "es": "mapa (plano)",
@@ -445,6 +483,7 @@
         {
           "text": "Guardo la cartina della città.",
           "fr": "Je regarde le plan de la ville.",
+          "pl": "Patrzę na plan miasta.",
           "ru": "Я смотрю карту города.",
           "de": "Ich schaue auf den Stadtplan.",
           "es": "Miro el mapa de la ciudad.",
@@ -461,6 +500,7 @@
       ],
       "text": "guida",
       "fr": "guide",
+      "pl": "przewodnik",
       "ru": "путеводитель",
       "de": "Reiseführer",
       "es": "guía",
@@ -474,6 +514,7 @@
         {
           "text": "Compro una guida di Roma.",
           "fr": "J'achète un guide de Rome.",
+          "pl": "Kupuję przewodnik po Rzymie.",
           "ru": "Я покупаю путеводитель по Roma.",
           "de": "Ich kaufe einen Reiseführer von Rom.",
           "es": "Compro una guía de Roma.",
@@ -490,6 +531,7 @@
       ],
       "text": "crociera",
       "fr": "croisière",
+      "pl": "rejs wycieczkowy",
       "ru": "круиз",
       "de": "Kreuzfahrt",
       "es": "crucero",
@@ -503,6 +545,7 @@
         {
           "text": "Faccio una crociera in estate.",
           "fr": "Je fais une croisière en été.",
+          "pl": "Latem płynę w rejs wycieczkowy.",
           "ru": "Летом я совершаю круиз.",
           "de": "Ich mache im Sommer eine Kreuzfahrt.",
           "es": "Hago un crucero en verano.",
@@ -519,6 +562,7 @@
       ],
       "text": "tenda",
       "fr": "tente",
+      "pl": "namiot",
       "ru": "палатка",
       "de": "Zelt",
       "es": "carpa",
@@ -532,6 +576,7 @@
         {
           "text": "Monto la tenda vicino al lago.",
           "fr": "Je monte la tente près du lac.",
+          "pl": "Rozbijam namiot niedaleko jeziora.",
           "ru": "Я ставлю палатку у озера.",
           "de": "Ich baue das Zelt am See auf.",
           "es": "Armo la carpa cerca del lago.",
@@ -548,6 +593,7 @@
       ],
       "text": "ostello",
       "fr": "auberge de jeunesse",
+      "pl": "hostel, schronisko młodzieżowe",
       "ru": "хостел",
       "de": "Jugendherberge",
       "es": "hostal",
@@ -561,6 +607,7 @@
         {
           "text": "Dormo in un ostello a Firenze.",
           "fr": "Je dors dans une auberge de jeunesse à Florence.",
+          "pl": "Śpię w hostelu we Florencji.",
           "ru": "Я ночую в хостеле в Firenze.",
           "de": "Ich schlafe in einer Jugendherberge in Florenz.",
           "es": "Duermo en un hostal en Florencia.",
@@ -577,6 +624,7 @@
       ],
       "text": "chiave della camera",
       "fr": "clé de la chambre",
+      "pl": "klucz do pokoju",
       "ru": "ключ от номера",
       "de": "Zimmerschlüssel",
       "es": "llave de la habitación",
@@ -590,6 +638,7 @@
         {
           "text": "Lascio la chiave della camera alla reception.",
           "fr": "Je laisse la clé de la chambre à la réception.",
+          "pl": "Zostawiam klucz do pokoju w recepcji.",
           "ru": "Я оставляю ключ от номера на ресепшн.",
           "de": "Ich gebe den Zimmerschlüssel an der Rezeption ab.",
           "es": "Dejo la llave de la habitación en la recepción.",
@@ -606,6 +655,7 @@
       ],
       "text": "atterrare",
       "fr": "atterrir",
+      "pl": "lądować",
       "ru": "приземляться",
       "de": "landen",
       "es": "aterrizar",
@@ -618,6 +668,7 @@
         {
           "text": "L'aereo atterra a mezzogiorno.",
           "fr": "L'avion atterrit à midi.",
+          "pl": "Samolot ląduje w południe.",
           "ru": "Самолёт приземляется в полдень.",
           "de": "Das Flugzeug landet am Mittag.",
           "es": "El avión aterriza al mediodía.",
@@ -637,6 +688,7 @@
       ],
       "text": "decollare",
       "fr": "décoller",
+      "pl": "startować",
       "ru": "взлетать",
       "de": "starten, abheben",
       "es": "despegar",
@@ -649,6 +701,7 @@
         {
           "text": "L'aereo decolla in orario.",
           "fr": "L'avion décolle à l'heure.",
+          "pl": "Samolot startuje o czasie.",
           "ru": "Самолёт взлетает вовремя.",
           "de": "Das Flugzeug startet pünktlich.",
           "es": "El avión despega a tiempo.",
@@ -668,6 +721,7 @@
       ],
       "text": "salutare",
       "fr": "saluer",
+      "pl": "pozdrawiać, witać się",
       "ru": "прощаться, здороваться",
       "de": "grüßen, verabschieden",
       "es": "saludar",
@@ -680,6 +734,7 @@
         {
           "text": "Saluto i miei amici alla stazione.",
           "fr": "Je salue mes amis à la gare.",
+          "pl": "Witam się z przyjaciółmi na dworcu.",
           "ru": "Я прощаюсь с друзьями на вокзале.",
           "de": "Ich verabschiede mich am Bahnhof von meinen Freunden.",
           "es": "Saludo a mis amigos en la estación.",
@@ -699,6 +754,7 @@
       ],
       "text": "fotografare",
       "fr": "photographier",
+      "pl": "fotografować",
       "ru": "фотографировать",
       "de": "fotografieren",
       "es": "fotografiar",
@@ -711,6 +767,7 @@
         {
           "text": "Fotografo il tramonto.",
           "fr": "Je photographie le coucher de soleil.",
+          "pl": "Fotografuję zachód słońca.",
           "ru": "Я фотографирую закат.",
           "de": "Ich fotografiere den Sonnenuntergang.",
           "es": "Fotografío la puesta de sol.",
@@ -730,6 +787,7 @@
       ],
       "text": "Buon volo!",
       "fr": "Bon vol !",
+      "pl": "Dobrego lotu!",
       "ru": "Счастливого полёта!",
       "de": "Guten Flug!",
       "es": "¡Buen vuelo!",
@@ -742,6 +800,7 @@
         {
           "text": "Buon volo e buon viaggio!",
           "fr": "Bon vol et bon voyage !",
+          "pl": "Dobrego lotu i udanej podróży!",
           "ru": "Счастливого полёта и доброго пути!",
           "de": "Guten Flug und gute Reise!",
           "es": "¡Buen vuelo y buen viaje!",
@@ -758,6 +817,7 @@
       ],
       "text": "Il volo è in orario?",
       "fr": "Le vol est-il à l'heure ?",
+      "pl": "Czy lot jest o czasie?",
       "ru": "Рейс вовремя?",
       "de": "Ist der Flug pünktlich?",
       "es": "¿El vuelo sale a tiempo?",
@@ -770,6 +830,7 @@
         {
           "text": "Scusi, il volo è in orario?",
           "fr": "Excusez-moi, le vol est-il à l'heure ?",
+          "pl": "Przepraszam, czy lot jest o czasie?",
           "ru": "Извините, рейс вовремя?",
           "de": "Entschuldigung, ist der Flug pünktlich?",
           "es": "Disculpe, ¿el vuelo sale a tiempo?",
@@ -786,6 +847,7 @@
       ],
       "text": "Dove ritiro i bagagli?",
       "fr": "Où est-ce que je récupère les bagages ?",
+      "pl": "Gdzie odbiorę bagaż?",
       "ru": "Где я могу получить багаж?",
       "de": "Wo hole ich mein Gepäck ab?",
       "es": "¿Dónde recojo el equipaje?",
@@ -798,6 +860,7 @@
         {
           "text": "Scusi, dove ritiro i bagagli?",
           "fr": "Excusez-moi, où est-ce que je récupère les bagages ?",
+          "pl": "Przepraszam, gdzie odbiorę bagaż?",
           "ru": "Извините, где я могу получить багаж?",
           "de": "Entschuldigung, wo hole ich mein Gepäck ab?",
           "es": "Disculpe, ¿dónde recojo el equipaje?",

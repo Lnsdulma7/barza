@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.verbes",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Verbes d'usage courant",
       "en": "Everyday verbs"
     },
     "level": "A1",
     "tags": [
-      "theme:verbes"
+      "theme:verbes",
+      "gram:present"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1688,6 +1694,462 @@
           "fr": "Je dois partir, au revoir !",
           "en": "I have to go now, goodbye!"
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.czasowniki-am",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "fr": "Verbes en -am : czytam, znam, mieszkam",
+      "en": "Verbs in -am: czytam, znam, mieszkam",
+      "title": {
+        "fr": "Verbes en -am : czytam, znam, mieszkam",
+        "en": "Verbs in -am: czytam, znam, mieszkam"
+      },
+      "teaser": "czytam · czytasz · czyta",
+      "body": {
+        "fr": "- Enlève *-ć* : *czytać* → *czyta*. C'est déjà la forme « il, elle ».\n- Ajoute la fin : *-m*, *-sz*, *-my*, *-cie*, *-ją*.\n- Même modèle : *znać* (connaître), *mieszkać* (habiter), *słuchać* (écouter), *grać* (jouer), *czekać* (attendre).\n- Une seule forme pour l'habitude et pour maintenant : *czytam* = « je lis » ou « je suis en train de lire ».\n\n| personne | *czytać* (lire) | *znać* (connaître) |\n|---|---|---|\n| je | *czytam* | *znam* |\n| tu | *czytasz* | *znasz* |\n| il, elle | *czyta* | *zna* |\n| nous | *czytamy* | *znamy* |\n| vous (plusieurs amis) | *czytacie* | *znacie* |\n| ils, elles | *czytają* | *znają* |",
+        "en": "- Take off *-ć*: *czytać* → *czyta*. That is already the “he, she” form.\n- Add the ending: *-m*, *-sz*, *-my*, *-cie*, *-ją*.\n- Same pattern: *znać* (to know a person or place), *mieszkać* (to live), *słuchać* (to listen), *grać* (to play), *czekać* (to wait).\n- There is only one present: *czytam* = “I read” or “I'm reading”.\n\n| person | *czytać* (to read) | *znać* (to know) |\n|---|---|---|\n| I | *czytam* | *znam* |\n| you (one friend) | *czytasz* | *znasz* |\n| he, she | *czyta* | *zna* |\n| we | *czytamy* | *znamy* |\n| you (several friends) | *czytacie* | *znacie* |\n| they | *czytają* | *znają* |"
+      },
+      "idea": {
+        "fr": "Tu connais déjà *mam, masz, ma* (j'ai, tu as, il a). Beaucoup de verbes suivent ce modèle, un peu comme les verbes en *-er* en français. Avec *czytać* (lire), tu dis *czytam, czytasz, czyta*.",
+        "en": "You already know *mam, masz, ma* (I have, you have, he has). Many verbs follow the same pattern. English only adds *-s* (*he reads*), but Polish has a different ending for each person: *czytam, czytasz, czyta*."
+      },
+      "examples": [
+        {
+          "text": "Czytam książkę.",
+          "fr": "Je lis un livre.",
+          "en": "I'm reading a book."
+        },
+        {
+          "text": "Gdzie mieszkasz?",
+          "fr": "Où est-ce que tu habites ?",
+          "en": "Where do you live?"
+        },
+        {
+          "text": "Marek słucha muzyki.",
+          "fr": "Marek écoute de la musique.",
+          "en": "Marek is listening to music."
+        },
+        {
+          "text": "Dzieci grają w piłkę w parku.",
+          "fr": "Les enfants jouent au foot dans le parc.",
+          "en": "The children are playing soccer in the park."
+        }
+      ],
+      "pitfall": {
+        "fr": "Tous les verbes en *-ać* ne suivent pas ce modèle. *Pisać* (écrire) donne *piszę*, pas *pisam*. Apprends toujours la forme « je » avec le verbe.",
+        "en": "Not every verb in *-ać* follows this pattern. *Pisać* (to write) gives *piszę*, not *pisam*. Always learn the “I” form together with the verb."
+      },
+      "exercises": [
+        "ex.pl.czasowniki-am-01",
+        "ex.pl.czasowniki-am-02",
+        "ex.pl.czasowniki-am-03",
+        "ex.pl.czasowniki-am-04",
+        "ex.pl.czasowniki-am-05",
+        "ex.pl.czasowniki-am-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-am-01",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Teraz {{czytam}} gazetę. (czytać)",
+      "fr": "Maintenant, je lis le journal.",
+      "en": "I'm reading the newspaper now.",
+      "accept": {
+        "1": [
+          "czytam"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je » : *czyta* + *-m*.",
+        "en": "For “I”: *czyta* + *-m*."
+      },
+      "see": [
+        "gram.pl.czasowniki-am"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-am-02",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Ania {{mieszka}} w Gdańsku. (mieszkać)",
+      "fr": "Ania habite à Gdańsk.",
+      "en": "Ania lives in Gdańsk.",
+      "accept": {
+        "1": [
+          "mieszka"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « elle », on enlève seulement *-ć* : *mieszka*.",
+        "en": "For “she”, just take off *-ć*: *mieszka*."
+      },
+      "see": [
+        "gram.pl.czasowniki-am"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-am-03",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Czy {{znasz}} Marka? (znać)",
+      "fr": "Tu connais Marek ?",
+      "en": "Do you know Marek? (to a friend)",
+      "accept": {
+        "1": [
+          "znasz"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu » : *zna* + *-sz*.",
+        "en": "For “you” (one friend): *zna* + *-sz*."
+      },
+      "see": [
+        "gram.pl.czasowniki-am"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-am-04",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "W sobotę {{gramy}} w piłkę nożną. (grać)",
+      "fr": "Samedi, nous jouons au football.",
+      "en": "On Saturday we're playing soccer.",
+      "accept": {
+        "1": [
+          "gramy"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous » : *gra* + *-my*.",
+        "en": "For “we”: *gra* + *-my*."
+      },
+      "see": [
+        "gram.pl.czasowniki-am"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-am-05",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Dzieci {{czekają}} na autobus. (czekać)",
+      "fr": "Les enfants attendent le bus.",
+      "en": "The children are waiting for the bus.",
+      "accept": {
+        "1": [
+          "czekają"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « ils » : *czeka* + *-ją*.",
+        "en": "For “they”: *czeka* + *-ją*."
+      },
+      "see": [
+        "gram.pl.czasowniki-am"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-am-06",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Dlaczego nie {{słuchacie}}? (słuchać)",
+      "fr": "Pourquoi vous n'écoutez pas ? (à plusieurs amis)",
+      "en": "Why aren't you listening? (to several friends)",
+      "accept": {
+        "1": [
+          "słuchacie"
+        ]
+      },
+      "explain": {
+        "fr": "Pour plusieurs amis : *słucha* + *-cie*.",
+        "en": "For several friends: *słucha* + *-cie*."
+      },
+      "see": [
+        "gram.pl.czasowniki-am"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.czasowniki-i",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "fr": "Verbes en -ę, -isz : mówię, robię",
+      "en": "Verbs in -ę, -isz: mówię, robię",
+      "title": {
+        "fr": "Verbes en -ę, -isz : mówię, robię",
+        "en": "Verbs in -ę, -isz: mówię, robię"
+      },
+      "teaser": "mówię · mówisz · robię · robisz",
+      "body": {
+        "fr": "- Les fins sont *-ę*, *-isz*, *-i*, *-imy*, *-icie*, *-ą*.\n- Pour « je » et « ils », on garde souvent un *i* devant la fin : *robię*, *robią*.\n- Même modèle : *lubić* (aimer bien) → *lubię*, *lubisz*.\n- Après *cz*, *sz* ou *ż*, on écrit *y* : *uczyć* (enseigner) → *uczę*, *uczysz*.\n\n| personne | *mówić* (parler) | *robić* (faire) |\n|---|---|---|\n| je | *mówię* | *robię* |\n| tu | *mówisz* | *robisz* |\n| il, elle | *mówi* | *robi* |\n| nous | *mówimy* | *robimy* |\n| vous (plusieurs amis) | *mówicie* | *robicie* |\n| ils, elles | *mówią* | *robią* |",
+        "en": "- The endings are *-ę*, *-isz*, *-i*, *-imy*, *-icie*, *-ą*.\n- For “I” and “they”, there is often an *i* before the ending: *robię*, *robią*.\n- Same pattern: *lubić* (to like) → *lubię*, *lubisz*.\n- After *cz*, *sz* or *ż*, you write *y*: *uczyć* (to teach) → *uczę*, *uczysz*.\n\n| person | *mówić* (to speak) | *robić* (to do, to make) |\n|---|---|---|\n| I | *mówię* | *robię* |\n| you (one friend) | *mówisz* | *robisz* |\n| he, she | *mówi* | *robi* |\n| we | *mówimy* | *robimy* |\n| you (several friends) | *mówicie* | *robicie* |\n| they | *mówią* | *robią* |"
+      },
+      "idea": {
+        "fr": "En français, il y a plusieurs familles de verbes : *parler*, *finir*. En polonais aussi. Dans cette famille, on entend *i* presque partout : *mówić* (parler) donne *mówisz, mówi, mówimy*.",
+        "en": "In English, almost all verbs work the same way in the present. In Polish, there are a few families. In this one, you hear *i* almost everywhere: *mówić* (to speak) gives *mówisz, mówi, mówimy*."
+      },
+      "examples": [
+        {
+          "text": "Mówię trochę po polsku.",
+          "fr": "Je parle un peu polonais.",
+          "en": "I speak a little Polish."
+        },
+        {
+          "text": "Co robisz?",
+          "fr": "Qu'est-ce que tu fais ?",
+          "en": "What are you doing?"
+        },
+        {
+          "text": "Ania lubi herbatę.",
+          "fr": "Ania aime le thé.",
+          "en": "Ania likes tea."
+        },
+        {
+          "text": "Robimy obiad.",
+          "fr": "Nous préparons le déjeuner.",
+          "en": "We're making lunch."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mélange pas avec le modèle *piszę, piszesz*. La forme « je » se ressemble, mais ensuite on a *i* : *robisz*, pas *robiesz*, et *robimy*, pas *robiemy*.",
+        "en": "Don't mix this up with *piszę, piszesz*. The “I” form looks alike, but then you need *i*: *robisz*, not *robiesz*, and *robimy*, not *robiemy*."
+      },
+      "exercises": [
+        "ex.pl.czasowniki-i-01",
+        "ex.pl.czasowniki-i-02",
+        "ex.pl.czasowniki-i-03",
+        "ex.pl.czasowniki-i-04",
+        "ex.pl.czasowniki-i-05",
+        "ex.pl.czasowniki-i-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-i-01",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Co {{robisz}} jutro? (robić)",
+      "fr": "Qu'est-ce que tu fais demain ?",
+      "en": "What are you doing tomorrow? (to a friend)",
+      "accept": {
+        "1": [
+          "robisz"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu » : *-isz*, donc *robisz*.",
+        "en": "For “you” (one friend): *-isz*, so *robisz*."
+      },
+      "see": [
+        "gram.pl.czasowniki-i"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-i-02",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Marek {{lubi}} kawę. (lubić)",
+      "fr": "Marek aime le café.",
+      "en": "Marek likes coffee.",
+      "accept": {
+        "1": [
+          "lubi"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il » : *-i*, donc *lubi*.",
+        "en": "For “he”: *-i*, so *lubi*."
+      },
+      "see": [
+        "gram.pl.czasowniki-i"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-i-03",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Nie {{mówię}} po angielsku. (mówić)",
+      "fr": "Je ne parle pas anglais.",
+      "en": "I don't speak English.",
+      "accept": {
+        "1": [
+          "mówię"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je », on garde *i* devant *-ę* : *mówię*.",
+        "en": "For “I”, keep *i* before *-ę*: *mówię*."
+      },
+      "see": [
+        "gram.pl.czasowniki-i"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-i-04",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Dzisiaj {{robimy}} kolację. (robić)",
+      "fr": "Aujourd'hui, nous préparons le dîner.",
+      "en": "We're making dinner today.",
+      "accept": {
+        "1": [
+          "robimy"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous » : *-imy*, donc *robimy*.",
+        "en": "For “we”: *-imy*, so *robimy*."
+      },
+      "see": [
+        "gram.pl.czasowniki-i"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-i-05",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Czy {{lubicie}} czekoladę? (lubić)",
+      "fr": "Vous aimez le chocolat ? (à plusieurs amis)",
+      "en": "Do you like chocolate? (to several friends)",
+      "accept": {
+        "1": [
+          "lubicie"
+        ]
+      },
+      "explain": {
+        "fr": "Pour plusieurs amis : *-icie*, donc *lubicie*.",
+        "en": "For several friends: *-icie*, so *lubicie*."
+      },
+      "see": [
+        "gram.pl.czasowniki-i"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.czasowniki-i-06",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe.",
+        "en": "Complete with the right form of the verb."
+      },
+      "prompt": "Rodzice {{mówią}} po polsku. (mówić)",
+      "fr": "Les parents parlent polonais.",
+      "en": "The parents speak Polish.",
+      "accept": {
+        "1": [
+          "mówią"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « ils », on garde *i* devant *-ą* : *mówią*.",
+        "en": "For “they”, keep *i* before *-ą*: *mówią*."
+      },
+      "see": [
+        "gram.pl.czasowniki-i"
       ]
     }
   ]

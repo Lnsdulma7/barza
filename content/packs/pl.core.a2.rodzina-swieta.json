@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.a2.rodzina-swieta",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Famille élargie, fêtes et projets",
       "en": "Extended family, celebrations and plans"
     },
     "level": "A2",
     "tags": [
-      "theme:rodzina-swieta"
+      "theme:rodzina-swieta",
+      "gram:passe",
+      "gram:futur"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1968,6 +1975,462 @@
           "fr": "À bientôt pour les fêtes chez grand-mère.",
           "en": "See you at Christmas at Grandma's."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.przeszly",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "fr": "Le passé : byłem, byłam",
+      "en": "The past: byłem, byłam",
+      "title": {
+        "fr": "Le passé : byłem, byłam",
+        "en": "The past: byłem, byłam"
+      },
+      "teaser": "byłem · byłam · byli",
+      "body": {
+        "fr": "- Le plus souvent, tu enlèves le **-ć** de l'infinitif et tu ajoutes la terminaison du passé : *czytać* (lire) → *czytałem*, *czytałam*.\n- La terminaison dit **qui** fait l'action et si c'est **un homme ou une femme** : le pronom *ja* n'est pas nécessaire.\n- Au pluriel, *byli* s'emploie dès qu'il y a au moins un homme dans le groupe. Sinon, on dit *były*.\n- Quelques verbes changent un peu plus : *iść* (aller à pied) → *szedłem* (homme), *szłam* (femme).\n\n| | homme | femme |\n|---|---|---|\n| je | *byłem* | *byłam* |\n| tu | *byłeś* | *byłaś* |\n| il, elle | *był* | *była* |\n| nous | *byliśmy* | *byłyśmy* |\n| vous | *byliście* | *byłyście* |\n| ils, elles | *byli* | *były* |",
+        "en": "- Most of the time, you remove **-ć** from the infinitive and add the past ending: *czytać* (to read) → *czytałem*, *czytałam*.\n- The ending tells you **who** is doing the action and whether it is **a man or a woman**: you don't need the pronoun *ja*.\n- In the plural, use *byli* as soon as there is at least one man in the group. Otherwise, use *były*.\n- A few verbs change a little more: *iść* (to go on foot) → *szedłem* (man), *szłam* (woman).\n\n| | man | woman |\n|---|---|---|\n| I | *byłem* | *byłam* |\n| you (one person) | *byłeś* | *byłaś* |\n| he, she | *był* | *była* |\n| we | *byliśmy* | *byłyśmy* |\n| you (several people) | *byliście* | *byłyście* |\n| they | *byli* | *były* |"
+      },
+      "idea": {
+        "fr": "En français, une femme écrit *je suis allée*, avec un *e* de plus. En polonais, cette différence existe avec tous les verbes au passé, et elle s'entend : un homme dit *byłem* (j'étais), une femme dit *byłam*.",
+        "en": "In English, *I was* is the same for everyone. In Polish, the past tense also shows whether the speaker is a man or a woman: a man says *byłem* (I was), a woman says *byłam*."
+      },
+      "examples": [
+        {
+          "text": "Wczoraj byłem w muzeum.",
+          "fr": "Hier, j'étais au musée. (homme)",
+          "en": "Yesterday I was at the museum. (man)"
+        },
+        {
+          "text": "W sobotę byłam w pracy.",
+          "fr": "Samedi, j'étais au travail. (femme)",
+          "en": "On Saturday I was at work. (woman)"
+        },
+        {
+          "text": "Marek mieszkał w Gdańsku.",
+          "fr": "Marek habitait à Gdańsk.",
+          "en": "Marek lived in Gdańsk."
+        },
+        {
+          "text": "Co robiłaś w niedzielę?",
+          "fr": "Qu'est-ce que tu as fait dimanche ? (à une femme)",
+          "en": "What did you do on Sunday? (to a woman)"
+        }
+      ],
+      "pitfall": {
+        "fr": "N'ajoute pas « avoir » ou « être » comme en français : « j'ai lu » se dit en un seul mot, *czytałem* ou *czytałam*. Les formes *mam czytał* et *jestem czytał* n'existent pas.",
+        "en": "Don't add a helping verb as in “I have read” or “I was reading”: Polish uses one word, *czytałem* or *czytałam*. Forms like *mam czytał* or *jestem czytał* don't exist."
+      },
+      "exercises": [
+        "ex.pl.przeszly-01",
+        "ex.pl.przeszly-02",
+        "ex.pl.przeszly-03",
+        "ex.pl.przeszly-04",
+        "ex.pl.przeszly-05",
+        "ex.pl.przeszly-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przeszly-01",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé.",
+        "en": "Put the verb in the past tense."
+      },
+      "prompt": "Wczoraj {{byłem}} w domu. (być)",
+      "fr": "Hier, j'étais à la maison. (homme)",
+      "en": "Yesterday I was at home. (man)",
+      "accept": {
+        "1": [
+          "byłem"
+        ]
+      },
+      "explain": {
+        "fr": "Un homme dit *byłem*.",
+        "en": "A man says *byłem*."
+      },
+      "see": [
+        "gram.pl.przeszly"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przeszly-02",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé.",
+        "en": "Put the verb in the past tense."
+      },
+      "prompt": "W piątek {{byłam}} w kinie. (być)",
+      "fr": "Vendredi, j'étais au cinéma. (femme)",
+      "en": "On Friday I was at the movies. (woman)",
+      "accept": {
+        "1": [
+          "byłam"
+        ]
+      },
+      "explain": {
+        "fr": "Une femme dit *byłam*.",
+        "en": "A woman says *byłam*."
+      },
+      "see": [
+        "gram.pl.przeszly"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przeszly-03",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé.",
+        "en": "Put the verb in the past tense."
+      },
+      "prompt": "Marek {{czytał}} książkę. (czytać)",
+      "fr": "Marek lisait un livre.",
+      "en": "Marek was reading a book.",
+      "accept": {
+        "1": [
+          "czytał"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il », on enlève *-ć* et on ajoute *-ł* : *czytał*.",
+        "en": "For “he”, remove *-ć* and add *-ł*: *czytał*."
+      },
+      "see": [
+        "gram.pl.przeszly"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przeszly-04",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé.",
+        "en": "Put the verb in the past tense."
+      },
+      "prompt": "Ania {{mieszkała}} w Krakowie. (mieszkać)",
+      "fr": "Ania habitait à Cracovie.",
+      "en": "Ania lived in Kraków.",
+      "accept": {
+        "1": [
+          "mieszkała"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « elle », la terminaison est *-ła* : *mieszkała*.",
+        "en": "For “she”, the ending is *-ła*: *mieszkała*."
+      },
+      "see": [
+        "gram.pl.przeszly"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przeszly-05",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé.",
+        "en": "Put the verb in the past tense."
+      },
+      "prompt": "Co {{robiłeś}} wczoraj? (robić)",
+      "fr": "Qu'est-ce que tu as fait hier ? (à un homme)",
+      "en": "What did you do yesterday? (to a man)",
+      "accept": {
+        "1": [
+          "robiłeś"
+        ]
+      },
+      "explain": {
+        "fr": "Quand on dit « tu » à un homme, la terminaison est *-łeś* : *robiłeś*.",
+        "en": "When you talk to a man, the ending is *-łeś*: *robiłeś*."
+      },
+      "see": [
+        "gram.pl.przeszly"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przeszly-06",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au passé.",
+        "en": "Put the verb in the past tense."
+      },
+      "prompt": "Moi rodzice {{pracowali}} w Gdańsku. (pracować)",
+      "fr": "Mes parents travaillaient à Gdańsk.",
+      "en": "My parents worked in Gdańsk.",
+      "accept": {
+        "1": [
+          "pracowali"
+        ]
+      },
+      "explain": {
+        "fr": "Il y a un homme dans le groupe : la terminaison est *-li*, donc *pracowali*.",
+        "en": "There is a man in the group: the ending is *-li*, so *pracowali*."
+      },
+      "see": [
+        "gram.pl.przeszly"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.przyszly-bede",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "fr": "Le futur : będę + infinitif",
+      "en": "The future: będę + infinitive",
+      "title": {
+        "fr": "Le futur : będę + infinitif",
+        "en": "The future: będę + infinitive"
+      },
+      "teaser": "będę pracować · będziesz czytać",
+      "body": {
+        "fr": "- Conjugue *będę*, puis ajoute l'**infinitif** : *Jutro będę pracować.*\n- *Będę* tout seul veut dire « je serai » : *Będę w domu.*\n- On emploie ce futur pour une action qui dure ou qui se répète : *czytać* (lire), *pracować* (travailler), *czekać* (attendre).\n- Tu entendras aussi *będę pracował* (homme) ou *będę pracowała* (femme) : le sens est le même.\n\n| personne | forme | exemple |\n|---|---|---|\n| je | *będę* | *będę czytać* |\n| tu | *będziesz* | *będziesz czytać* |\n| il, elle | *będzie* | *będzie czytać* |\n| nous | *będziemy* | *będziemy czytać* |\n| vous | *będziecie* | *będziecie czytać* |\n| ils, elles | *będą* | *będą czytać* |",
+        "en": "- Conjugate *będę*, then add the **infinitive**: *Jutro będę pracować.*\n- *Będę* on its own means “I will be”: *Będę w domu.*\n- Use this future for an action that lasts or is repeated: *czytać* (to read), *pracować* (to work), *czekać* (to wait).\n- You will also hear *będę pracował* (man) or *będę pracowała* (woman): the meaning is the same.\n\n| person | form | example |\n|---|---|---|\n| I | *będę* | *będę czytać* |\n| you (one person) | *będziesz* | *będziesz czytać* |\n| he, she | *będzie* | *będzie czytać* |\n| we | *będziemy* | *będziemy czytać* |\n| you (several people) | *będziecie* | *będziecie czytać* |\n| they | *będą* | *będą czytać* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *je vais travailler* : un petit verbe, puis l'infinitif. Le polonais fait pareil avec *będę* : *będę pracować*.",
+        "en": "In English, you say *I will work*: a small word, then the verb. Polish does the same with *będę*: *będę pracować*. The difference: *będę* changes with the person."
+      },
+      "examples": [
+        {
+          "text": "Wieczorem będę czytać.",
+          "fr": "Ce soir, je vais lire.",
+          "en": "I will read this evening."
+        },
+        {
+          "text": "W niedzielę będziemy odpoczywać.",
+          "fr": "Dimanche, nous allons nous reposer.",
+          "en": "On Sunday we will rest."
+        },
+        {
+          "text": "Co będziesz robić jutro?",
+          "fr": "Qu'est-ce que tu vas faire demain ?",
+          "en": "What will you do tomorrow?"
+        },
+        {
+          "text": "Jutro będzie zimno.",
+          "fr": "Demain, il fera froid.",
+          "en": "It will be cold tomorrow."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'ajoute pas *być* (être) après *będę*. « Je serai à la maison » se dit *Będę w domu*, jamais *Będę być w domu*.",
+        "en": "Don't add *być* (to be) after *będę*. “I will be at home” is *Będę w domu*, never *Będę być w domu*."
+      },
+      "exercises": [
+        "ex.pl.przyszly-bede-01",
+        "ex.pl.przyszly-bede-02",
+        "ex.pl.przyszly-bede-03",
+        "ex.pl.przyszly-bede-04",
+        "ex.pl.przyszly-bede-05",
+        "ex.pl.przyszly-bede-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-bede-01",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *będę*.",
+        "en": "Complete with the right form of *będę*."
+      },
+      "prompt": "Jutro {{będę}} pracować.",
+      "fr": "Demain, je vais travailler.",
+      "en": "I will work tomorrow.",
+      "accept": {
+        "1": [
+          "będę"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je », on dit *będę*.",
+        "en": "For “I”, you say *będę*."
+      },
+      "see": [
+        "gram.pl.przyszly-bede"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-bede-02",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *będę*.",
+        "en": "Complete with the right form of *będę*."
+      },
+      "prompt": "Kiedy {{będziesz}} w domu?",
+      "fr": "Quand seras-tu à la maison ?",
+      "en": "When will you be home? (to a friend)",
+      "accept": {
+        "1": [
+          "będziesz"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu », on dit *będziesz*. Il n'y a pas d'autre verbe : *będziesz* suffit pour « tu seras ».",
+        "en": "For “you” (one person), you say *będziesz*. No other verb is needed: *będziesz* already means “you will be”."
+      },
+      "see": [
+        "gram.pl.przyszly-bede"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-bede-03",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *będę*.",
+        "en": "Complete with the right form of *będę*."
+      },
+      "prompt": "Marek {{będzie}} czekać na dworcu.",
+      "fr": "Marek va attendre à la gare.",
+      "en": "Marek will wait at the station.",
+      "accept": {
+        "1": [
+          "będzie"
+        ]
+      },
+      "explain": {
+        "fr": "Marek, c'est « il » : *będzie*.",
+        "en": "Marek is “he”: *będzie*."
+      },
+      "see": [
+        "gram.pl.przyszly-bede"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-bede-04",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *będę*.",
+        "en": "Complete with the right form of *będę*."
+      },
+      "prompt": "W sobotę {{będziemy}} sprzątać mieszkanie.",
+      "fr": "Samedi, nous allons nettoyer l'appartement.",
+      "en": "On Saturday we will clean the apartment.",
+      "accept": {
+        "1": [
+          "będziemy"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous », on dit *będziemy*.",
+        "en": "For “we”, you say *będziemy*."
+      },
+      "see": [
+        "gram.pl.przyszly-bede"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-bede-05",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *będę*.",
+        "en": "Complete with the right form of *będę*."
+      },
+      "prompt": "Moje siostry {{będą}} tańczyć na weselu.",
+      "fr": "Mes sœurs vont danser au mariage.",
+      "en": "My sisters will dance at the wedding.",
+      "accept": {
+        "1": [
+          "będą"
+        ]
+      },
+      "explain": {
+        "fr": "Mes sœurs, c'est « elles » : *będą*.",
+        "en": "My sisters are “they”: *będą*."
+      },
+      "see": [
+        "gram.pl.przyszly-bede"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przyszly-bede-06",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *będę*.",
+        "en": "Complete with the right form of *będę*."
+      },
+      "prompt": "Gdzie {{będziecie}} mieszkać?",
+      "fr": "Où allez-vous habiter ? (à deux amis)",
+      "en": "Where will you live? (to two friends)",
+      "accept": {
+        "1": [
+          "będziecie"
+        ]
+      },
+      "explain": {
+        "fr": "Quand on parle à plusieurs amis, on dit *będziecie*.",
+        "en": "When you talk to several friends, you say *będziecie*."
+      },
+      "see": [
+        "gram.pl.przyszly-bede"
       ]
     }
   ]

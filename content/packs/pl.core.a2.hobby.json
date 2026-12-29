@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.hobby",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Loisirs, sport et nature",
       "en": "Hobbies, sport and nature"
     },
     "level": "A2",
     "tags": [
-      "theme:hobby"
+      "theme:hobby",
+      "gram:gouts"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1589,6 +1595,234 @@
           "fr": "Nous allons faire un barbecue chez le voisin.",
           "en": "We're going to a barbecue at the neighbor's."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.lubie-podoba",
+      "level": "A2",
+      "tags": [
+        "gram:gouts"
+      ],
+      "fr": "J'aime, ça me plaît : lubię, podoba mi się",
+      "en": "I like it: lubię, podoba mi się",
+      "title": {
+        "fr": "J'aime, ça me plaît : lubię, podoba mi się",
+        "en": "I like it: lubię, podoba mi się"
+      },
+      "teaser": "lubię kawę · podoba mi się ten film",
+      "body": {
+        "fr": "- **Lubię** : ce que tu aimes en général. Avec un nom : *Lubię kawę.* Avec un infinitif : *Lubię czytać.*\n- **Podoba mi się** : ton impression sur une chose, un lieu, un film. *Podoba mi się ten film.*\n- Avec *podoba mi się*, la chose est le sujet. Si elle est au pluriel, on dit *podobają* : *Podobają mi się te buty.*\n- Pour changer de personne, change *mi* : *mi* (à moi), *ci* (à toi), *mu* (à lui), *jej* (à elle).\n\n| | tes goûts | ton impression |\n|---|---|---|\n| une chose | *Lubię ten sport.* | *Podoba mi się ten dom.* |\n| plusieurs | *Lubię koty.* | *Podobają mi się te domy.* |",
+        "en": "- **Lubię**: what you like in general. With a noun: *Lubię kawę.* With an infinitive: *Lubię czytać.*\n- **Podoba mi się**: your impression of a thing, a place, a movie. *Podoba mi się ten film.*\n- With *podoba mi się*, the thing is the subject, as in “it appeals to me”. If it is plural, use *podobają*: *Podobają mi się te buty.*\n- To change the person, change *mi*: *mi* (to me), *ci* (to you), *mu* (to him), *jej* (to her).\n\n| | your tastes | your impression |\n|---|---|---|\n| one thing | *Lubię ten sport.* | *Podoba mi się ten dom.* |\n| several | *Lubię koty.* | *Podobają mi się te domy.* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *j'aime le café*, mais *cette robe me plaît*. Le polonais a les deux mêmes façons de parler : *lubię* pour tes goûts, *podoba mi się* pour ce qui te plaît quand tu le vois ou l'entends.",
+        "en": "In English, *I like* works for everything: coffee, a dress, a city. Polish has two ways: *lubię* for your usual tastes, and *podoba mi się* for something that appeals to you when you see or hear it."
+      },
+      "examples": [
+        {
+          "text": "Lubię kawę.",
+          "fr": "J'aime le café.",
+          "en": "I like coffee."
+        },
+        {
+          "text": "Ania lubi czytać.",
+          "fr": "Ania aime lire.",
+          "en": "Ania likes reading."
+        },
+        {
+          "text": "Podoba mi się to miasto.",
+          "fr": "Cette ville me plaît.",
+          "en": "I like this city."
+        },
+        {
+          "text": "Podobają mi się twoje buty.",
+          "fr": "Tes chaussures me plaisent.",
+          "en": "I like your shoes."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *lubię*, la fin du nom change souvent : *Lubię tę piosenkę*. Avec *podoba mi się*, le nom garde sa forme de base : *Podoba mi się ta piosenka*.",
+        "en": "After *lubię*, the end of the noun often changes: *Lubię tę piosenkę*. With *podoba mi się*, the noun keeps its basic form: *Podoba mi się ta piosenka*."
+      },
+      "exercises": [
+        "ex.pl.lubie-podoba-01",
+        "ex.pl.lubie-podoba-02",
+        "ex.pl.lubie-podoba-03",
+        "ex.pl.lubie-podoba-04",
+        "ex.pl.lubie-podoba-05",
+        "ex.pl.lubie-podoba-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.lubie-podoba-01",
+      "level": "A2",
+      "tags": [
+        "gram:gouts"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase.",
+        "en": "Complete the sentence."
+      },
+      "prompt": "Bardzo {{lubię}} herbatę. (lubić)",
+      "fr": "J'aime beaucoup le thé.",
+      "en": "I like tea a lot.",
+      "accept": {
+        "1": [
+          "lubię"
+        ]
+      },
+      "explain": {
+        "fr": "C'est un goût en général : *lubię*.",
+        "en": "It is a general taste: *lubię*."
+      },
+      "see": [
+        "gram.pl.lubie-podoba"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.lubie-podoba-02",
+      "level": "A2",
+      "tags": [
+        "gram:gouts"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase.",
+        "en": "Complete the sentence."
+      },
+      "prompt": "Marek {{lubi}} pływać. (lubić)",
+      "fr": "Marek aime nager.",
+      "en": "Marek likes swimming.",
+      "accept": {
+        "1": [
+          "lubi"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il », on dit *lubi*, puis l'infinitif.",
+        "en": "For “he”, you say *lubi*, then the infinitive."
+      },
+      "see": [
+        "gram.pl.lubie-podoba"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.lubie-podoba-03",
+      "level": "A2",
+      "tags": [
+        "gram:gouts"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase.",
+        "en": "Complete the sentence."
+      },
+      "prompt": "Ta sukienka bardzo mi się {{podoba}}. (podobać się)",
+      "fr": "Cette robe me plaît beaucoup.",
+      "en": "I like this dress a lot.",
+      "accept": {
+        "1": [
+          "podoba"
+        ]
+      },
+      "explain": {
+        "fr": "Une seule robe est le sujet : *podoba*.",
+        "en": "One dress is the subject: *podoba*."
+      },
+      "see": [
+        "gram.pl.lubie-podoba"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.lubie-podoba-04",
+      "level": "A2",
+      "tags": [
+        "gram:gouts"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase.",
+        "en": "Complete the sentence."
+      },
+      "prompt": "Te zdjęcia bardzo mi się {{podobają}}. (podobać się)",
+      "fr": "Ces photos me plaisent beaucoup.",
+      "en": "I like these photos a lot.",
+      "accept": {
+        "1": [
+          "podobają"
+        ]
+      },
+      "explain": {
+        "fr": "Les photos sont le sujet, au pluriel : *podobają*.",
+        "en": "The photos are the subject, in the plural: *podobają*."
+      },
+      "see": [
+        "gram.pl.lubie-podoba"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.lubie-podoba-05",
+      "level": "A2",
+      "tags": [
+        "gram:gouts"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase.",
+        "en": "Complete the sentence."
+      },
+      "prompt": "Podoba {{ci}} się ten film?",
+      "fr": "Ce film te plaît ?",
+      "en": "Do you like this movie? (to a friend)",
+      "accept": {
+        "1": [
+          "ci"
+        ]
+      },
+      "explain": {
+        "fr": "« À toi » se dit *ci*.",
+        "en": "“To you” (one friend) is *ci*."
+      },
+      "see": [
+        "gram.pl.lubie-podoba"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.lubie-podoba-06",
+      "level": "A2",
+      "tags": [
+        "gram:gouts"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase.",
+        "en": "Complete the sentence."
+      },
+      "prompt": "Lubię {{muzykę}} i sport. (muzyka)",
+      "fr": "J'aime la musique et le sport.",
+      "en": "I like music and sports.",
+      "accept": {
+        "1": [
+          "muzykę"
+        ]
+      },
+      "explain": {
+        "fr": "Après *lubię*, un nom féminin en *-a* prend *-ę* : *muzyka* devient *muzykę*.",
+        "en": "After *lubię*, a feminine noun in *-a* takes *-ę*: *muzyka* becomes *muzykę*."
+      },
+      "see": [
+        "gram.pl.lubie-podoba"
       ]
     }
   ]

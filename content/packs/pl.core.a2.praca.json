@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.praca",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Travail et métiers",
       "en": "Work and jobs"
     },
     "level": "A2",
     "tags": [
-      "theme:praca"
+      "theme:praca",
+      "gram:instrumental"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1941,6 +1947,379 @@
           "fr": "Le vendredi, je finis à seize heures.",
           "en": "On Friday I finish at four."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.narzednik",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "fr": "Avec qui, quel métier : z bratem, jestem lekarzem",
+      "en": "With whom, what job: z bratem, jestem lekarzem",
+      "title": {
+        "fr": "Avec qui, quel métier : z bratem, jestem lekarzem",
+        "en": "With whom, what job: z bratem, jestem lekarzem"
+      },
+      "teaser": "z siostrą · jestem lekarzem",
+      "body": {
+        "fr": "- Après **z** quand il veut dire « avec » : *z bratem*, *kawa z mlekiem*.\n- Après **być** (être) pour dire un métier ou ce qu'on est : *Marek jest lekarzem.*\n- Masculin et neutre : la fin est **-em**, ou **-iem** après *k* et *g* : *brat* → *bratem*, *mleko* → *mlekiem*.\n- Noms en *-a* : la fin est **-ą** : *siostra* → *siostrą*. C'est vrai aussi pour les noms d'hommes en *-a* : *kolega* → *kolegą*.\n\n| mot | instrumental | exemple |\n|---|---|---|\n| *lekarz* | *lekarzem* | *Jestem lekarzem.* |\n| *mleko* | *mlekiem* | *kawa z mlekiem* |\n| *lekarka* | *lekarką* | *Jestem lekarką.* |\n| *Ania* | *Anią* | *Idę z Anią.* |",
+        "en": "- After **z** when it means “with”: *z bratem*, *kawa z mlekiem*.\n- After **być** (to be) to give a job or say what someone is: *Marek jest lekarzem.*\n- Masculine and neuter: the ending is **-em**, or **-iem** after *k* and *g*: *brat* → *bratem*, *mleko* → *mlekiem*.\n- Nouns in *-a*: the ending is **-ą**: *siostra* → *siostrą*. This is also true for words in *-a* that refer to men: *kolega* → *kolegą*.\n\n| word | instrumental | example |\n|---|---|---|\n| *lekarz* | *lekarzem* | *Jestem lekarzem.* |\n| *mleko* | *mlekiem* | *kawa z mlekiem* |\n| *lekarka* | *lekarką* | *Jestem lekarką.* |\n| *Ania* | *Anią* | *Idę z Anią.* |"
+      },
+      "idea": {
+        "fr": "En français, *avec mon frère* ou *je suis médecin* ne changent pas le nom. En polonais, le nom prend une fin spéciale dans ces deux cas. Cette forme s'appelle l'**instrumental**.",
+        "en": "In English, the noun stays the same in *with my brother* and *he is a doctor*. In Polish, the noun takes a special ending in both cases. This form is called the **instrumental**."
+      },
+      "examples": [
+        {
+          "text": "Marek jest nauczycielem.",
+          "fr": "Marek est professeur.",
+          "en": "Marek is a teacher."
+        },
+        {
+          "text": "Ania jest lekarką.",
+          "fr": "Ania est médecin.",
+          "en": "Ania is a doctor."
+        },
+        {
+          "text": "Idę do kina z kolegą.",
+          "fr": "Je vais au cinéma avec un copain.",
+          "en": "I'm going to the movies with a friend."
+        },
+        {
+          "text": "Poproszę kawę z mlekiem.",
+          "fr": "Un café au lait, s'il vous plaît.",
+          "en": "A coffee with milk, please."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *to jest* (c'est), le nom ne change pas : *To jest lekarz*. Mais avec une personne comme sujet, il change : *Marek jest lekarzem*.",
+        "en": "After *to jest* (this is), the noun does not change: *To jest lekarz*. But when a person is the subject, it does: *Marek jest lekarzem*."
+      },
+      "exercises": [
+        "ex.pl.narzednik-01",
+        "ex.pl.narzednik-02",
+        "ex.pl.narzednik-03",
+        "ex.pl.narzednik-04",
+        "ex.pl.narzednik-05",
+        "ex.pl.narzednik-06",
+        "ex.pl.narzednik-07",
+        "ex.pl.narzednik-08",
+        "ex.pl.narzednik-09",
+        "ex.pl.narzednik-10",
+        "ex.pl.narzednik-11"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-01",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Mieszkam z {{bratem}}. (brat)",
+      "fr": "J'habite avec mon frère.",
+      "en": "I live with my brother.",
+      "accept": {
+        "1": [
+          "bratem"
+        ]
+      },
+      "explain": {
+        "fr": "*Z* veut dire « avec ». *Brat* est masculin : *bratem*.",
+        "en": "*Z* means “with”. *Brat* is masculine: *bratem*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-02",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Rozmawiam z {{siostrą}}. (siostra)",
+      "fr": "Je parle avec ma sœur.",
+      "en": "I'm talking with my sister.",
+      "accept": {
+        "1": [
+          "siostrą"
+        ]
+      },
+      "explain": {
+        "fr": "*Siostra* finit par *-a* : la fin devient *-ą*.",
+        "en": "*Siostra* ends in *-a*: the end becomes *-ą*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-03",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Marek jest {{kucharzem}}. (kucharz)",
+      "fr": "Marek est cuisinier.",
+      "en": "Marek is a cook.",
+      "accept": {
+        "1": [
+          "kucharzem"
+        ]
+      },
+      "explain": {
+        "fr": "Pour un métier après *jest*, on ajoute *-em* au masculin.",
+        "en": "For a job after *jest*, add *-em* in the masculine."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-04",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Ania jest {{studentką}}. (studentka)",
+      "fr": "Ania est étudiante.",
+      "en": "Ania is a student.",
+      "accept": {
+        "1": [
+          "studentką"
+        ]
+      },
+      "explain": {
+        "fr": "*Studentka* finit par *-a* : la fin devient *-ą*.",
+        "en": "*Studentka* ends in *-a*: the end becomes *-ą*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-05",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Piję herbatę z {{cukrem}}. (cukier)",
+      "fr": "Je bois du thé avec du sucre.",
+      "en": "I drink tea with sugar.",
+      "accept": {
+        "1": [
+          "cukrem"
+        ]
+      },
+      "explain": {
+        "fr": "*Cukier* perd son *-ie-* et prend *-em* : *cukrem*.",
+        "en": "*Cukier* loses its *-ie-* and takes *-em*: *cukrem*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-06",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Mój tata jest {{kierowcą}}. (kierowca)",
+      "fr": "Mon père est chauffeur.",
+      "en": "My dad is a driver.",
+      "accept": {
+        "1": [
+          "kierowcą"
+        ]
+      },
+      "explain": {
+        "fr": "*Kierowca* désigne un homme, mais finit par *-a* : on dit *kierowcą*.",
+        "en": "*Kierowca* refers to a man but ends in *-a*: you say *kierowcą*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-07",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Marek jest {{nauczycielem}}. (nauczyciel)",
+      "fr": "Marek est professeur.",
+      "en": "Marek is a teacher.",
+      "accept": {
+        "1": [
+          "nauczycielem"
+        ]
+      },
+      "explain": {
+        "fr": "Après *być*, le métier se met à l'instrumental : au masculin, *-em*.",
+        "en": "After *być*, a job goes in the instrumental: masculine *-em*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-08",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Rozmawiam z {{kolegą}}. (kolega)",
+      "fr": "Je parle avec un collègue.",
+      "en": "I'm talking to a colleague.",
+      "accept": {
+        "1": [
+          "kolegą"
+        ]
+      },
+      "explain": {
+        "fr": "*Kolega* se termine en *-a* : l'instrumental est en *-ą*, même pour un homme.",
+        "en": "*Kolega* ends in *-a*, so the instrumental is *-ą*, even for a man."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-09",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Idę do kina z {{Anią}}. (Ania)",
+      "fr": "Je vais au cinéma avec Ania.",
+      "en": "I'm going to the movies with Ania.",
+      "accept": {
+        "1": [
+          "Anią"
+        ]
+      },
+      "explain": {
+        "fr": "Avec quelqu'un : *z* + instrumental. *Ania* devient *Anią*.",
+        "en": "With someone: *z* + instrumental. *Ania* becomes *Anią*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-10",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Kim jest Ania? Jest {{lekarką}}. (lekarka)",
+      "fr": "Qui est Ania ? Elle est médecin.",
+      "en": "Who is Ania? She's a doctor.",
+      "accept": {
+        "1": [
+          "lekarką"
+        ]
+      },
+      "explain": {
+        "fr": "Après *być*, le métier se met à l'instrumental : *lekarka* devient *lekarką*.",
+        "en": "After *być*, a job goes in the instrumental: *lekarka* becomes *lekarką*."
+      },
+      "see": [
+        "gram.pl.narzednik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.narzednik-11",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à l'instrumental.",
+        "en": "Put the word in parentheses in the instrumental."
+      },
+      "prompt": "Kawę z {{mlekiem}}, proszę. (mleko)",
+      "fr": "Un café au lait, s'il vous plaît.",
+      "en": "A coffee with milk, please.",
+      "accept": {
+        "1": [
+          "mlekiem"
+        ]
+      },
+      "explain": {
+        "fr": "Après *k*, la fin est *-iem* : *mlekiem*.",
+        "en": "After *k*, the ending is *-iem*: *mlekiem*."
+      },
+      "see": [
+        "gram.pl.narzednik"
       ]
     }
   ]

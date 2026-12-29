@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.spoleczenstwo",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Société et institutions",
       "en": "Society and institutions"
     },
     "level": "B2",
     "tags": [
-      "theme:spoleczenstwo"
+      "theme:spoleczenstwo",
+      "gram:impersonnel-sie"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1376,6 +1382,234 @@
           "fr": "Il œuvre au profit de la société.",
           "en": "He works for the benefit of society."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.sie-bezosobowe",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-sie"
+      ],
+      "fr": "On dit, on fait : mówi się, robi się",
+      "en": "People say, you do: mówi się, robi się",
+      "title": {
+        "fr": "On dit, on fait : mówi się, robi się",
+        "en": "People say, you do: mówi się, robi się"
+      },
+      "teaser": "mówi się · jak to się pisze?",
+      "body": {
+        "fr": "- Le verbe reste au **singulier** : *mówi się*, *je się*, *pracuje się*.\n- Au passé, il est au **neutre** : *mówiło się*, *jadło się*.\n- Le complément reste le plus souvent à l'accusatif : *Tę książkę czyta się szybko*.\n- *Się* suit souvent le verbe, mais il peut passer devant : *Jak to się mówi?*\n- La forme en *-no / -to* (*mówiono*) ne parle que du passé. *Się* marche à tous les temps et s'emploie beaucoup à l'oral.\n\n| temps | on fait |\n|---|---|\n| présent | *robi się* |\n| passé | *robiło się* |\n| futur | *będzie się robić* |",
+        "en": "- The verb stays in the **singular**: *mówi się*, *je się*, *pracuje się*.\n- In the past, it's in the **neuter**: *mówiło się*, *jadło się*.\n- The object most often stays in the accusative: *Tę książkę czyta się szybko*.\n- *Się* often follows the verb, but it can also come before it: *Jak to się mówi?*\n- The *-no / -to* form (*mówiono*) only refers to the past. *Się* works in every tense and is very common in speech.\n\n| tense | people do |\n|---|---|\n| present | *robi się* |\n| past | *robiło się* |\n| future | *będzie się robić* |"
+      },
+      "idea": {
+        "fr": "En français, tu dis *on dit*, *on mange*, *ça se lit vite*. En polonais, prends la forme *il* du verbe et ajoute *się* : *mówi się* (on dit).",
+        "en": "In English, you use *people say*, *you eat*, or *they say* when you mean everyone. In Polish, take the *he/she* form of the verb and add *się*: *mówi się* (people say)."
+      },
+      "examples": [
+        {
+          "text": "Jak to się mówi po polsku?",
+          "fr": "Comment dit-on cela en polonais ?",
+          "en": "How do you say that in Polish?"
+        },
+        {
+          "text": "Tutaj się nie pali.",
+          "fr": "Ici, on ne fume pas.",
+          "en": "You don't smoke here."
+        },
+        {
+          "text": "W tej restauracji dobrze się je.",
+          "fr": "Dans ce restaurant, on mange bien.",
+          "en": "The food is good in this restaurant."
+        },
+        {
+          "text": "Kiedyś mówiło się inaczej.",
+          "fr": "Autrefois, on parlait autrement.",
+          "en": "People used to speak differently."
+        }
+      ],
+      "pitfall": {
+        "fr": "Si le verbe a déjà *się* (*uczyć się*, *bać się*), cette tournure ne marche pas : *uczy się* veut dire « il ou elle apprend ». Pour dire « on apprend », utilise *ludzie się uczą* ou *człowiek się uczy*.",
+        "en": "If the verb already has *się* (*uczyć się*, *bać się*), this pattern doesn't work: *uczy się* means “he or she is learning.” To say “people learn,” use *ludzie się uczą* or *człowiek się uczy*."
+      },
+      "exercises": [
+        "ex.pl.sie-bezosobowe-01",
+        "ex.pl.sie-bezosobowe-02",
+        "ex.pl.sie-bezosobowe-03",
+        "ex.pl.sie-bezosobowe-04",
+        "ex.pl.sie-bezosobowe-05",
+        "ex.pl.sie-bezosobowe-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-bezosobowe-01",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-sie"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la bonne forme pour dire « on ».",
+        "en": "Put the verb in the right form to talk about people in general."
+      },
+      "prompt": "Jak to się {{pisze}}? (pisać)",
+      "fr": "Comment ça s'écrit ?",
+      "en": "How do you spell that?",
+      "accept": {
+        "1": [
+          "pisze"
+        ]
+      },
+      "explain": {
+        "fr": "Au présent, forme *il* du verbe + *się* : *pisze się*.",
+        "en": "In the present, the *he/she* form + *się*: *pisze się*."
+      },
+      "see": [
+        "gram.pl.sie-bezosobowe"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-bezosobowe-02",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-sie"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la bonne forme pour dire « on ».",
+        "en": "Put the verb in the right form to talk about people in general."
+      },
+      "prompt": "Tę książkę {{czyta}} się bardzo szybko. (czytać)",
+      "fr": "Ce livre se lit très vite.",
+      "en": "This book is a very quick read.",
+      "accept": {
+        "1": [
+          "czyta"
+        ]
+      },
+      "explain": {
+        "fr": "Le verbe reste au singulier : *czyta się*.",
+        "en": "The verb stays in the singular: *czyta się*."
+      },
+      "see": [
+        "gram.pl.sie-bezosobowe"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-bezosobowe-03",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-sie"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la bonne forme pour dire « on ».",
+        "en": "Put the verb in the right form to talk about people in general."
+      },
+      "prompt": "Latem {{je}} się więcej owoców. (jeść)",
+      "fr": "En été, on mange plus de fruits.",
+      "en": "In summer, people eat more fruit.",
+      "accept": {
+        "1": [
+          "je"
+        ]
+      },
+      "explain": {
+        "fr": "*Jeść* donne *je* à la troisième personne du singulier.",
+        "en": "*Jeść* gives *je* in the third person singular."
+      },
+      "see": [
+        "gram.pl.sie-bezosobowe"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-bezosobowe-04",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-sie"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la bonne forme pour dire « on ».",
+        "en": "Put the verb in the right form to talk about people in general."
+      },
+      "prompt": "W tym biurze {{pracuje}} się od ósmej do szesnastej. (pracować)",
+      "fr": "Dans ce bureau, on travaille de huit heures à seize heures.",
+      "en": "In this office, people work from eight to four.",
+      "accept": {
+        "1": [
+          "pracuje"
+        ]
+      },
+      "explain": {
+        "fr": "On parle de tout le monde, mais le verbe est au singulier : *pracuje się*.",
+        "en": "It's about everyone, but the verb is singular: *pracuje się*."
+      },
+      "see": [
+        "gram.pl.sie-bezosobowe"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-bezosobowe-05",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-sie"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la bonne forme pour dire « on ».",
+        "en": "Put the verb in the right form to talk about people in general."
+      },
+      "prompt": "Dawniej {{pisało}} się więcej listów. (pisać)",
+      "fr": "Autrefois, on écrivait plus de lettres.",
+      "en": "In the past, people wrote more letters.",
+      "accept": {
+        "1": [
+          "pisało"
+        ]
+      },
+      "explain": {
+        "fr": "Au passé, le verbe est au neutre : *pisało się*.",
+        "en": "In the past, the verb is neuter: *pisało się*."
+      },
+      "see": [
+        "gram.pl.sie-bezosobowe"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.sie-bezosobowe-06",
+      "level": "B2",
+      "tags": [
+        "gram:impersonnel-sie"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à la bonne forme pour dire « on ».",
+        "en": "Put the verb in the right form to talk about people in general."
+      },
+      "prompt": "W zeszłym roku dużo {{mówiło}} się o tym filmie. (mówić)",
+      "fr": "L'année dernière, on a beaucoup parlé de ce film.",
+      "en": "People talked about this movie a lot last year.",
+      "accept": {
+        "1": [
+          "mówiło"
+        ]
+      },
+      "explain": {
+        "fr": "Passé, donc neutre : *mówiło się*.",
+        "en": "It's in the past, so neuter: *mówiło się*."
+      },
+      "see": [
+        "gram.pl.sie-bezosobowe"
       ]
     }
   ]

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.maison",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Maison et pièces",
       "en": "Home and rooms"
     },
     "level": "A1",
     "tags": [
-      "theme:maison"
+      "theme:maison",
+      "gram:genre"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1816,6 +1822,234 @@
           "fr": "Enlève tes chaussures dans le couloir.",
           "en": "Take off your shoes in the hall."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.rodzaj",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "fr": "Masculin, féminin, neutre : ten, ta, to",
+      "en": "Masculine, feminine, neuter: ten, ta, to",
+      "title": {
+        "fr": "Masculin, féminin, neutre : ten, ta, to",
+        "en": "Masculine, feminine, neuter: ten, ta, to"
+      },
+      "teaser": "ten dom · ta książka · to okno",
+      "body": {
+        "fr": "- Pas d'article : *dom* veut dire « une maison » ou « la maison ».\n- Fin en consonne : le plus souvent masculin, *dom* (maison).\n- Fin en *-a* : le plus souvent féminin, *książka* (livre).\n- Fin en *-o*, *-e* ou *-ę* : le plus souvent neutre, *okno* (fenêtre).\n- Devant un nom, « ce, cette » suit le genre : *ten*, *ta*, *to*.\n- Mais *to jest* (c'est) ne change pas avec le genre : *To jest dom.*\n\n| genre | fin du nom | « ce, cette » |\n|---|---|---|\n| masculin | consonne | *ten dom*, *ten stół* |\n| féminin | *-a* | *ta książka*, *ta lampa* |\n| neutre | *-o*, *-e*, *-ę* | *to okno*, *to mieszkanie* |",
+        "en": "- No articles: *dom* means “a house” or “the house”.\n- Ends in a consonant: usually masculine, *dom* (house).\n- Ends in *-a*: usually feminine, *książka* (book).\n- Ends in *-o*, *-e* or *-ę*: usually neuter, *okno* (window).\n- Before a noun, the word for “this” follows the gender: *ten*, *ta*, *to*.\n- But *to jest* (this is) doesn't change with the gender: *To jest dom.*\n\n| gender | end of the noun | “this” |\n|---|---|---|\n| masculine | consonant | *ten dom*, *ten stół* |\n| feminine | *-a* | *ta książka*, *ta lampa* |\n| neuter | *-o*, *-e*, *-ę* | *to okno*, *to mieszkanie* |"
+      },
+      "idea": {
+        "fr": "En français, un nom est masculin ou féminin, et l'article le montre : *un*, *une*. En polonais, il n'y a pas d'article, et il y a un troisième genre, le neutre. Le plus souvent, la fin du nom te donne le genre.",
+        "en": "In English, a house or a book is just *it*. In Polish, every noun has a gender: masculine, feminine or neuter. The end of the noun usually tells you which. And there is no word for *a* or *the*."
+      },
+      "examples": [
+        {
+          "text": "To jest dom.",
+          "fr": "C'est une maison.",
+          "en": "This is a house."
+        },
+        {
+          "text": "Ten stół jest duży.",
+          "fr": "Cette table est grande.",
+          "en": "This table is big."
+        },
+        {
+          "text": "Ta książka jest ciekawa.",
+          "fr": "Ce livre est intéressant.",
+          "en": "This book is interesting."
+        },
+        {
+          "text": "To okno jest otwarte.",
+          "fr": "Cette fenêtre est ouverte.",
+          "en": "This window is open."
+        }
+      ],
+      "pitfall": {
+        "fr": "Quelques noms en *-a* désignent un homme et sont masculins : *ten tata* (papa), *ten kolega* (copain). Et quelques noms féminins finissent par une consonne : *ta noc* (nuit).",
+        "en": "A few nouns in *-a* refer to a man and are masculine: *ten tata* (dad), *ten kolega* (buddy). And a few feminine nouns end in a consonant: *ta noc* (night)."
+      },
+      "exercises": [
+        "ex.pl.rodzaj-01",
+        "ex.pl.rodzaj-02",
+        "ex.pl.rodzaj-03",
+        "ex.pl.rodzaj-04",
+        "ex.pl.rodzaj-05",
+        "ex.pl.rodzaj-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rodzaj-01",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec ten, ta ou to (« ce, cette »).",
+        "en": "Complete with ten, ta or to (“this”)."
+      },
+      "prompt": "Czy {{ten}} dom jest duży?",
+      "fr": "Cette maison est grande ?",
+      "en": "Is this house big?",
+      "accept": {
+        "1": [
+          "ten"
+        ]
+      },
+      "explain": {
+        "fr": "*Dom* finit par une consonne : masculin, donc *ten*.",
+        "en": "*Dom* ends in a consonant: masculine, so *ten*."
+      },
+      "see": [
+        "gram.pl.rodzaj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rodzaj-02",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec ten, ta ou to (« ce, cette »).",
+        "en": "Complete with ten, ta or to (“this”)."
+      },
+      "prompt": "Ile kosztuje {{ta}} lampa?",
+      "fr": "Combien coûte cette lampe ?",
+      "en": "How much is this lamp?",
+      "accept": {
+        "1": [
+          "ta"
+        ]
+      },
+      "explain": {
+        "fr": "*Lampa* finit par *-a* : féminin, donc *ta*.",
+        "en": "*Lampa* ends in *-a*: feminine, so *ta*."
+      },
+      "see": [
+        "gram.pl.rodzaj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rodzaj-03",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec ten, ta ou to (« ce, cette »).",
+        "en": "Complete with ten, ta or to (“this”)."
+      },
+      "prompt": "Dlaczego {{to}} okno jest otwarte?",
+      "fr": "Pourquoi cette fenêtre est ouverte ?",
+      "en": "Why is this window open?",
+      "accept": {
+        "1": [
+          "to"
+        ]
+      },
+      "explain": {
+        "fr": "*Okno* finit par *-o* : neutre, donc *to*.",
+        "en": "*Okno* ends in *-o*: neuter, so *to*."
+      },
+      "see": [
+        "gram.pl.rodzaj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rodzaj-04",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec ten, ta ou to (« ce, cette »).",
+        "en": "Complete with ten, ta or to (“this”)."
+      },
+      "prompt": "Ile kosztuje {{ten}} fotel?",
+      "fr": "Combien coûte ce fauteuil ?",
+      "en": "How much is this armchair?",
+      "accept": {
+        "1": [
+          "ten"
+        ]
+      },
+      "explain": {
+        "fr": "*Fotel* finit par une consonne : masculin, donc *ten*.",
+        "en": "*Fotel* ends in a consonant: masculine, so *ten*."
+      },
+      "see": [
+        "gram.pl.rodzaj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rodzaj-05",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec ten, ta ou to (« ce, cette »).",
+        "en": "Complete with ten, ta or to (“this”)."
+      },
+      "prompt": "Czy {{to}} mieszkanie jest drogie?",
+      "fr": "Cet appartement est cher ?",
+      "en": "Is this apartment expensive?",
+      "accept": {
+        "1": [
+          "to"
+        ]
+      },
+      "explain": {
+        "fr": "*Mieszkanie* finit par *-e* : neutre, donc *to*.",
+        "en": "*Mieszkanie* ends in *-e*: neuter, so *to*."
+      },
+      "see": [
+        "gram.pl.rodzaj"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rodzaj-06",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec ten, ta ou to (« ce, cette »).",
+        "en": "Complete with ten, ta or to (“this”)."
+      },
+      "prompt": "Skąd jest {{ten}} kolega?",
+      "fr": "Il est d'où, ce copain ?",
+      "en": "Where is this buddy from?",
+      "accept": {
+        "1": [
+          "ten"
+        ]
+      },
+      "explain": {
+        "fr": "*Kolega* finit par *-a*, mais c'est un homme : *ten*.",
+        "en": "*Kolega* ends in *-a*, but it refers to a man: *ten*."
+      },
+      "see": [
+        "gram.pl.rodzaj"
       ]
     }
   ]

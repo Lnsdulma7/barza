@@ -1,5 +1,50 @@
 # Changelog
 
+## 0.299.0 — 2026-12-28 — Monde polonais (cours masqué)
+
+- Monde polonais : le voyage de Cracovie à la Lune en 8 étapes, 6 alliés, 8 boss de ville et 8 boss de grammaire, avec leurs dessins et leurs répliques.
+- 15 nouveaux exercices de grammaire (trzeba et można, verbes avec się, instrumental) pour les combats de boss.
+- 47 scènes pour la session du jour et 14 histoires de A1 à B2, en français et en anglais. Relecture indépendante (non native).
+- Le cours de polonais reste « Bientôt » dans le choix des langues.
+
+## 0.298.0 — 2026-12-28 — Grammaire polonaise A1-B2 (cours masqué)
+
+- Cours de polonais : 55 leçons de grammaire (16 en A1, 14 en A2, 13 en B1, 12 en B2) et 330 exercices, en français et en anglais, rangés en 5 thèmes. Relecture indépendante (non native). Le cours reste « Bientôt » dans le choix des langues.
+- Test de niveau de polonais : 48 questions de A1 à B2, prêtes pour l'ouverture du cours.
+- Toutes les langues : l'indice entre parenthèses à la fin d'un exercice n'est plus lu à voix haute.
+
+## 0.297.0 — 2026-12-28 — Cours de français en polonais, corrections des cours d'origine
+
+- Tout le cours de français est traduit en polonais (environ 3 900 textes) : tous les cours existent maintenant en polonais. Seuls quelques énoncés du test de niveau restent en anglais, comme dans les autres langues.
+- Environ 800 corrections dans les cours d'espagnol, d'italien, d'allemand, de russe et de français, relevées pendant la traduction en polonais puis revues par un relecteur indépendant (non natif) : règles de grammaire trop générales ou fausses, traductions, exemples, étages russes, titres des packs allemands désormais en français.
+- Aucun identifiant ne change : la progression est conservée.
+
+## 0.296.0 — 2026-12-28 — Cours d'italien, d'allemand et de russe en polonais
+
+- Tout le cours d'italien (environ 10 600 textes), tout le cours d'allemand (environ 10 600) et tout le cours de russe (environ 12 500) sont traduits en polonais : vocabulaire, leçons, exercices, scènes, histoires, fêtes, quête. Relecture indépendante (non native) et rétro-traduction à l'aveugle.
+- Allemand et russe : dans 21 packs de phrases et de vocabulaire A1-C2, les traductions en anglais, espagnol, italien, russe ou allemand étaient décalées d'une ou deux lignes (le français était juste). Elles sont remises en face du bon mot, et l'outil d'injection vérifie maintenant la place de chaque texte.
+
+## 0.295.0 — 2026-12-28 — Cours d'espagnol en polonais, corrections du cours de roumain
+
+- Tout le cours d'espagnol est traduit en polonais (environ 11 200 textes) : vocabulaire, leçons, exercices, scènes, histoires, fêtes, quête. Relecture indépendante (non native) et rétro-traduction à l'aveugle.
+- Cours de roumain, erreurs corrigées dans les 8 langues : drum, bilet, bagaj, vin, palton, tort sont neutres ; « ți le » (féminin ou neutre) et « ți-i » (masculin) ; accord de 12, 21, 22 ; copiii → copiilor ; imparfait des verbes en -ea ; sens de « a călca pe bec » et « a fi la mintea cocoșului » ; orthographe de a semăna, a omorî, proces-verbal ; plusieurs exemples et traductions françaises.
+
+## 0.294.0 — 2026-12-28 — Cours d'anglais et de roumain en polonais
+
+- Tout le cours d'anglais est traduit en polonais : vocabulaire, leçons, exercices, scènes, histoires, visites, fêtes, quête et examen (environ 11 350 textes). Relecture indépendante (non native) et rétro-traduction à l'aveugle du vocabulaire.
+- Tout le cours de roumain aussi : vocabulaire, leçons, glossaire, exercices, scènes, histoires, marchés, fêtes, quête (environ 11 400 textes), et le test de niveau roumain avec ses choix en polonais.
+- Correctif pour toutes les langues d'interface : hors du monde roumain, les scènes, histoires, fêtes, skins, défis de boss et exemples d'examen restaient en français alors que leur traduction existait.
+- Les alliés des mondes autres que roumain ont leur majuscule (« Olly », « Lola »).
+- Grammaire : les points d'un long chapitre passent sur deux rangées et n'écrasent plus son titre.
+- Les autres cours s'affichent encore en anglais quand l'interface est en polonais.
+
+## 0.293.0 — 2026-12-28 — Rappel actif en révision, rétention après 3 semaines
+
+- Réviser : pour les mots, on écrit la réponse avant de la voir. La note est suggérée (juste = Bien, accents manquants = Difficile, faux ou « Je ne sais pas » = À revoir), jamais Facile d'office ; « Changer la note » reste possible. Les phrases gardent le retournement d'un toucher.
+- Réglages : « Écrire la réponse avant de la voir » (activé par défaut) ; désactivé = ancien fonctionnement.
+- Progression : nouvelle ligne « retenus après 3 semaines ou plus sans révision » (le vrai test de la mémoire).
+- Aucune migration : réglage facultatif, journal des révisions inchangé. Le temps de réponse enregistré inclut désormais la saisie.
+
 ## 0.292.0 — 2026-12-28 — Interface en polonais
 
 - L'interface existe en polonais : 4 333 textes, choisis dans Réglages, au premier lancement, ou d'office sur un téléphone en polonais. Relus par une passe indépendante (non native).
@@ -7,6 +52,7 @@
 - Le contenu des cours (traductions des mots, leçons, histoires) s'affiche encore en anglais quand l'interface est en polonais, et en français pour qui apprend l'anglais.
 - Test de niveau : une interface sans choix rédigés (polonais, roumain) montre l'anglais au lieu du français.
 - Le polonais comme langue à apprendre reste « Bientôt ».
+
 
 ## 0.291.0 — 2026-12-28 — Polonais : socle et vocabulaire A1-C2 (langue encore cachée)
 

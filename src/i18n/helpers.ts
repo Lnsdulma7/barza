@@ -57,13 +57,16 @@ export function periodOptions(): { id: Period; label: string }[] {
   return PERIOD_IDS.map((id) => ({ id, label: t(`periodes.${id}` as MessageKey) }))
 }
 
-/** Prénom court d'un allié (ou son identifiant s'il n'est pas dans le catalogue). */
+/** Identifiant écrit comme un prénom (« olly » → « Olly »), pour les alliés absents du catalogue. */
+const prenomDeId = (id: string) => id.charAt(0).toUpperCase() + id.slice(1)
+
+/** Prénom court d'un allié (son identifiant avec une majuscule s'il n'est pas dans le catalogue). */
 export function allyShort(id: string): string {
-  return id in fr.alliesCourt ? t(`alliesCourt.${id}` as MessageKey) : id
+  return id in fr.alliesCourt ? t(`alliesCourt.${id}` as MessageKey) : prenomDeId(id)
 }
 
 /** Nom complet d'un personnage (répétition à voix haute) ; « leo » devient le nom du joueur. */
 export function allyFull(id: string): string {
   if (id === 'leo') return prenomJoueur() ?? t('profil.nom')
-  return id in fr.alliesNom ? t(`alliesNom.${id}` as MessageKey) : id
+  return id in fr.alliesNom ? t(`alliesNom.${id}` as MessageKey) : prenomDeId(id)
 }

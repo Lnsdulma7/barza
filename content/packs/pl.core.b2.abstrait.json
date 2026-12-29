@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.abstrait",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Mots abstraits, verbes préfixés et collocations",
       "en": "Abstract words, prefixed verbs and collocations"
     },
     "level": "B2",
     "tags": [
-      "theme:abstrait"
+      "theme:abstrait",
+      "gram:nom-verbal"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1819,6 +1825,234 @@
           "fr": "Quel que soit le temps, nous partons.",
           "en": "We set off regardless of the weather."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.rzeczownik-odczasownikowy",
+      "level": "B2",
+      "tags": [
+        "gram:nom-verbal"
+      ],
+      "fr": "Un nom fait avec un verbe : czytanie, pisanie",
+      "en": "Nouns made from verbs: czytanie, pisanie",
+      "title": {
+        "fr": "Un nom fait avec un verbe : czytanie, pisanie",
+        "en": "Nouns made from verbs: czytanie, pisanie"
+      },
+      "teaser": "czytać → czytanie · palić → palenie",
+      "body": {
+        "fr": "- Verbes en *-ać* : *-anie* : *czytać* → *czytanie*, *pisać* → *pisanie*.\n- Verbes en *-ić*, *-yć* ou *-eć* : le plus souvent *-enie* : *palić* → *palenie*, *uczyć* → *uczenie*, *powiedzieć* → *powiedzenie*.\n- Certains verbes courts : *-cie* : *pić* → *picie*, *żyć* → *życie*, *wyjść* → *wyjście*.\n- Ces noms sont **neutres** et changent selon le cas, comme *mieszkanie*.\n- Le complément se met au **génitif** : *czytanie książek* (la lecture de livres).\n- Très utile après une préposition : *po przeczytaniu* (après avoir lu), *bez czekania* (sans attendre).\n\n| cas | forme | exemple |\n|---|---|---|\n| nominatif | *czytanie* | *Czytanie jest ważne.* |\n| génitif | *czytania* | *książka do czytania* |\n| instrumental | *czytaniem* | *przed czytaniem* |\n| locatif | *czytaniu* | *po czytaniu* |",
+        "en": "- Verbs in *-ać*: *-anie*: *czytać* → *czytanie*, *pisać* → *pisanie*.\n- Verbs in *-ić*, *-yć*, or *-eć*: most often *-enie*: *palić* → *palenie*, *uczyć* → *uczenie*, *powiedzieć* → *powiedzenie*.\n- Some short verbs: *-cie*: *pić* → *picie*, *żyć* → *życie*, *wyjść* → *wyjście*.\n- These nouns are **neuter** and change with the case, like *mieszkanie*.\n- The object goes in the **genitive**: *czytanie książek* (reading books).\n- Very useful after a preposition: *po przeczytaniu* (after reading), *bez czekania* (without waiting).\n\n| case | form | example |\n|---|---|---|\n| nominative | *czytanie* | *Czytanie jest ważne.* |\n| genitive | *czytania* | *książka do czytania* |\n| instrumental | *czytaniem* | *przed czytaniem* |\n| locative | *czytaniu* | *po czytaniu* |"
+      },
+      "idea": {
+        "fr": "En français, *lire* donne *la lecture* et *attendre* donne *l'attente* : il faut apprendre chaque nom. En polonais, presque tous les verbes donnent un nom de façon régulière : *czytać* → *czytanie*, *czekać* → *czekanie*.",
+        "en": "In English, you add *-ing* to turn a verb into a noun: *reading*, *smoking*. Polish does the same with *-nie* or *-cie*: *czytać* → *czytanie*, *palić* → *palenie*."
+      },
+      "examples": [
+        {
+          "text": "Czytanie książek to moja pasja.",
+          "fr": "Lire des livres, c'est ma passion.",
+          "en": "Reading books is my passion."
+        },
+        {
+          "text": "Palenie szkodzi zdrowiu.",
+          "fr": "Fumer nuit à la santé.",
+          "en": "Smoking is bad for your health."
+        },
+        {
+          "text": "Przed wyjściem z domu zamknij okno.",
+          "fr": "Avant de sortir de la maison, ferme la fenêtre.",
+          "en": "Before leaving the house, close the window."
+        },
+        {
+          "text": "Mam ci coś ważnego do powiedzenia.",
+          "fr": "J'ai quelque chose d'important à te dire.",
+          "en": "I have something important to tell you."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le verbe demande l'accusatif (*czytam gazetę*), mais le nom demande le génitif : *czytanie gazety*, pas *czytanie gazetę*.",
+        "en": "The verb takes the accusative (*czytam gazetę*), but the noun takes the genitive: *czytanie gazety*, not *czytanie gazetę*. Think of “the reading of the newspaper.”"
+      },
+      "exercises": [
+        "ex.pl.rzeczownik-odczasownikowy-01",
+        "ex.pl.rzeczownik-odczasownikowy-02",
+        "ex.pl.rzeczownik-odczasownikowy-03",
+        "ex.pl.rzeczownik-odczasownikowy-04",
+        "ex.pl.rzeczownik-odczasownikowy-05",
+        "ex.pl.rzeczownik-odczasownikowy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rzeczownik-odczasownikowy-01",
+      "level": "B2",
+      "tags": [
+        "gram:nom-verbal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en nom et mets-le au bon cas.",
+        "en": "Turn the verb into a noun and put it in the right case."
+      },
+      "prompt": "Moje hobby to {{pisanie}} wierszy. (pisać)",
+      "fr": "Mon passe-temps, c'est l'écriture de poèmes.",
+      "en": "My hobby is writing poems.",
+      "accept": {
+        "1": [
+          "pisanie"
+        ]
+      },
+      "explain": {
+        "fr": "*Pisać* donne *pisanie*.",
+        "en": "*Pisać* gives *pisanie*."
+      },
+      "see": [
+        "gram.pl.rzeczownik-odczasownikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rzeczownik-odczasownikowy-02",
+      "level": "B2",
+      "tags": [
+        "gram:nom-verbal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en nom et mets-le au bon cas.",
+        "en": "Turn the verb into a noun and put it in the right case."
+      },
+      "prompt": "W tym budynku {{palenie}} jest zabronione. (palić)",
+      "fr": "Il est interdit de fumer dans ce bâtiment.",
+      "en": "Smoking is forbidden in this building.",
+      "accept": {
+        "1": [
+          "palenie"
+        ]
+      },
+      "explain": {
+        "fr": "*Palić* donne *palenie*. Il est neutre : *zabronione*.",
+        "en": "*Palić* gives *palenie*. It's neuter: *zabronione*."
+      },
+      "see": [
+        "gram.pl.rzeczownik-odczasownikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rzeczownik-odczasownikowy-03",
+      "level": "B2",
+      "tags": [
+        "gram:nom-verbal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en nom et mets-le au bon cas.",
+        "en": "Turn the verb into a noun and put it in the right case."
+      },
+      "prompt": "Weszliśmy do muzeum bez {{czekania}}. (czekać)",
+      "fr": "Nous sommes entrés dans le musée sans attendre.",
+      "en": "We got into the museum without waiting.",
+      "accept": {
+        "1": [
+          "czekania"
+        ]
+      },
+      "explain": {
+        "fr": "*Bez* demande le génitif : *czekanie* → *czekania*.",
+        "en": "*Bez* takes the genitive: *czekanie* → *czekania*."
+      },
+      "see": [
+        "gram.pl.rzeczownik-odczasownikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rzeczownik-odczasownikowy-04",
+      "level": "B2",
+      "tags": [
+        "gram:nom-verbal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en nom et mets-le au bon cas.",
+        "en": "Turn the verb into a noun and put it in the right case."
+      },
+      "prompt": "Mam dziś dużo do {{zrobienia}}. (zrobić)",
+      "fr": "J'ai beaucoup à faire aujourd'hui.",
+      "en": "I have a lot to do today.",
+      "accept": {
+        "1": [
+          "zrobienia"
+        ]
+      },
+      "explain": {
+        "fr": "*Do* demande le génitif : *zrobienie* → *zrobienia*.",
+        "en": "*Do* takes the genitive: *zrobienie* → *zrobienia*."
+      },
+      "see": [
+        "gram.pl.rzeczownik-odczasownikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rzeczownik-odczasownikowy-05",
+      "level": "B2",
+      "tags": [
+        "gram:nom-verbal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en nom et mets-le au bon cas.",
+        "en": "Turn the verb into a noun and put it in the right case."
+      },
+      "prompt": "Ania interesuje się {{gotowaniem}}. (gotować)",
+      "fr": "Ania s'intéresse à la cuisine.",
+      "en": "Ania is interested in cooking.",
+      "accept": {
+        "1": [
+          "gotowaniem"
+        ]
+      },
+      "explain": {
+        "fr": "*Interesować się* demande l'instrumental : *gotowaniem*.",
+        "en": "*Interesować się* takes the instrumental: *gotowaniem*."
+      },
+      "see": [
+        "gram.pl.rzeczownik-odczasownikowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.rzeczownik-odczasownikowy-06",
+      "level": "B2",
+      "tags": [
+        "gram:nom-verbal"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Transforme le verbe en nom et mets-le au bon cas.",
+        "en": "Turn the verb into a noun and put it in the right case."
+      },
+      "prompt": "Zadzwoń do mnie po {{przeczytaniu}} tej wiadomości. (przeczytać)",
+      "fr": "Appelle-moi après avoir lu ce message.",
+      "en": "Call me after reading this message.",
+      "accept": {
+        "1": [
+          "przeczytaniu"
+        ]
+      },
+      "explain": {
+        "fr": "*Po* (après) demande le locatif : *przeczytaniu*. Le complément est au génitif : *tej wiadomości*.",
+        "en": "*Po* (after) takes the locative: *przeczytaniu*. The object is in the genitive: *tej wiadomości*."
+      },
+      "see": [
+        "gram.pl.rzeczownik-odczasownikowy"
       ]
     }
   ]

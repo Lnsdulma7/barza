@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.a1.salutations",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Saluer et se présenter",
       "en": "Greetings and introductions"
     },
     "level": "A1",
     "tags": [
-      "theme:salutations"
+      "theme:salutations",
+      "gram:prononciation",
+      "gram:etre"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1456,6 +1463,462 @@
           "fr": "Nous habitons ensemble.",
           "en": "We live together."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.alfabet-czytac",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "fr": "Lire le polonais : ł, ó, sz, cz, ą, ę",
+      "en": "Reading Polish: ł, ó, sz, cz, ą, ę",
+      "title": {
+        "fr": "Lire le polonais : ł, ó, sz, cz, ą, ę",
+        "en": "Reading Polish: ł, ó, sz, cz, ą, ę"
+      },
+      "teaser": "ł · ó · sz · cz · ż · ą · ę",
+      "body": {
+        "fr": "- *ł* se lit comme « ou » dans « oui ». *w* se lit « v ».\n- *ó* et *u* ont le même son : « ou ».\n- *ż* et *rz* ont le plus souvent le même son : « j » de « jour ».\n- *ś* et *ć* sont des sons plus doux que *sz* et *cz* : souris en les disant.\n- *ą* ressemble à « on ». *ę* ressemble à « in », mais à la fin d'un mot on dit le plus souvent un simple « è ».\n\n| lettres | son proche | exemple |\n|---|---|---|\n| *ł* | « ou » de « oui » | *szkoła* (école) |\n| *ó* | « ou » | *stół* (table) |\n| *sz* | « ch » de « chat » | *koszula* (chemise) |\n| *cz* | « tch » | *klucz* (clé) |\n| *ż*, *rz* | « j » de « jour » | *żona* (femme, épouse), *rzeka* (rivière) |\n| *ś*, *ć* | « ch », « tch » très doux | *cześć* (salut) |",
+        "en": "- *ł* sounds like “w” in “water”. *w* sounds like “v”.\n- *ó* and *u* have the same sound: “oo” as in “boot”, but shorter.\n- *ż* and *rz* usually have the same sound: the “s” in “pleasure”.\n- *ś* and *ć* are softer than *sz* and *cz*: smile while you say them.\n- *ą* is close to “on” said through the nose. *ę* is close to “en” said through the nose, but at the end of a word people usually say a plain “e” as in “bet”.\n\n| letters | close sound | example |\n|---|---|---|\n| *ł* | “w” in “water” | *szkoła* (school) |\n| *ó* | “oo” in “boot” | *stół* (table) |\n| *sz* | “sh” in “shop” | *koszula* (shirt) |\n| *cz* | “ch” in “chalk” | *klucz* (key) |\n| *ż*, *rz* | “s” in “pleasure” | *żona* (wife), *rzeka* (river) |\n| *ś*, *ć* | very soft “sh”, “ch” | *cześć* (hi) |"
+      },
+      "idea": {
+        "fr": "En français, *eau*, *au* et *o* se lisent pareil. Le polonais est plus régulier : une lettre ou un groupe de lettres se lit presque toujours de la même façon. Apprends quelques sons, et tu peux lire presque tout.",
+        "en": "In English, *though*, *tough* and *through* all look alike but sound different. Polish is much more regular: a letter or group of letters is almost always read the same way. Learn a few sounds and you can read almost anything."
+      },
+      "examples": [
+        {
+          "text": "Cześć, jestem Ania.",
+          "fr": "Salut, je suis Ania.",
+          "en": "Hi, I'm Ania."
+        },
+        {
+          "text": "Dziękuję bardzo.",
+          "fr": "Merci beaucoup.",
+          "en": "Thank you very much."
+        },
+        {
+          "text": "To jest szkoła.",
+          "fr": "C'est une école.",
+          "en": "This is a school."
+        },
+        {
+          "text": "Gdzie jest mój klucz?",
+          "fr": "Où est ma clé ?",
+          "en": "Where is my key?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas *w* et *ł*. *w* se lit « v » : *woda* (eau) se dit « voda ». C'est *ł* qui donne le son « ou » de « oui ».",
+        "en": "Don't mix up *w* and *ł*. *w* sounds like “v”: *woda* (water) is said “voda”. The English “w” sound is written *ł*."
+      },
+      "exercises": [
+        "ex.pl.alfabet-czytac-01",
+        "ex.pl.alfabet-czytac-02",
+        "ex.pl.alfabet-czytac-03",
+        "ex.pl.alfabet-czytac-04",
+        "ex.pl.alfabet-czytac-05",
+        "ex.pl.alfabet-czytac-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.alfabet-czytac-01",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou les deux lettres qui manquent. Le son est donné entre parenthèses.",
+        "en": "Fill in the missing letter or pair of letters. The sound is given in parentheses."
+      },
+      "prompt": "To jest {{w}}oda.",
+      "fr": "C'est de l'eau. (son « v »)",
+      "en": "This is water. (“v” sound)",
+      "accept": {
+        "1": [
+          "w"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « v » s'écrit *w* en polonais.",
+        "en": "The “v” sound is written *w* in Polish."
+      },
+      "see": [
+        "gram.pl.alfabet-czytac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.alfabet-czytac-02",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou les deux lettres qui manquent. Le son est donné entre parenthèses.",
+        "en": "Fill in the missing letter or pair of letters. The sound is given in parentheses."
+      },
+      "prompt": "To jest szko{{ł}}a.",
+      "fr": "C'est une école. (son « ou » de « oui »)",
+      "en": "This is a school. (“w” sound, as in “water”)",
+      "accept": {
+        "1": [
+          "ł"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « ou » de « oui » s'écrit *ł*.",
+        "en": "The English “w” sound is written *ł*."
+      },
+      "see": [
+        "gram.pl.alfabet-czytac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.alfabet-czytac-03",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou les deux lettres qui manquent. Le son est donné entre parenthèses.",
+        "en": "Fill in the missing letter or pair of letters. The sound is given in parentheses."
+      },
+      "prompt": "To jest ko{{sz}}ula.",
+      "fr": "C'est une chemise. (son « ch » de « chat »)",
+      "en": "This is a shirt. (“sh” sound, as in “shop”)",
+      "accept": {
+        "1": [
+          "sz"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « ch » de « chat » s'écrit *sz*.",
+        "en": "The “sh” sound in “shop” is written *sz*."
+      },
+      "see": [
+        "gram.pl.alfabet-czytac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.alfabet-czytac-04",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou les deux lettres qui manquent. Le son est donné entre parenthèses.",
+        "en": "Fill in the missing letter or pair of letters. The sound is given in parentheses."
+      },
+      "prompt": "To jest klu{{cz}}.",
+      "fr": "C'est une clé. (son « tch »)",
+      "en": "This is a key. (“ch” sound, as in “chalk”)",
+      "accept": {
+        "1": [
+          "cz"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « tch » s'écrit ici *cz*. *ć* est plus doux.",
+        "en": "The “ch” sound is written *cz* here. *ć* is softer."
+      },
+      "see": [
+        "gram.pl.alfabet-czytac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.alfabet-czytac-05",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou les deux lettres qui manquent. Le son est donné entre parenthèses.",
+        "en": "Fill in the missing letter or pair of letters. The sound is given in parentheses."
+      },
+      "prompt": "To jest st{{ó}}ł.",
+      "fr": "C'est une table. (son « ou », mais pas la lettre u)",
+      "en": "This is a table. (“oo” sound, but not the letter u)",
+      "accept": {
+        "1": [
+          "ó"
+        ]
+      },
+      "explain": {
+        "fr": "*ó* et *u* ont le même son. *Stół* s'écrit avec *ó*.",
+        "en": "*ó* and *u* sound the same. *Stół* is spelled with *ó*."
+      },
+      "see": [
+        "gram.pl.alfabet-czytac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.alfabet-czytac-06",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou les deux lettres qui manquent. Le son est donné entre parenthèses.",
+        "en": "Fill in the missing letter or pair of letters. The sound is given in parentheses."
+      },
+      "prompt": "Dzi{{ę}}kuję bardzo.",
+      "fr": "Merci beaucoup. (son proche de « in »)",
+      "en": "Thank you very much. (close to “en”, through the nose)",
+      "accept": {
+        "1": [
+          "ę"
+        ]
+      },
+      "explain": {
+        "fr": "Le son proche de « in » s'écrit *ę*. Le son proche de « on » s'écrit *ą*.",
+        "en": "The sound close to “en” is written *ę*. The one close to “on” is written *ą*."
+      },
+      "see": [
+        "gram.pl.alfabet-czytac"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.byc-present",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "fr": "Être au présent : jestem, jesteś, jest",
+      "en": "To be in the present: jestem, jesteś, jest",
+      "title": {
+        "fr": "Être au présent : jestem, jesteś, jest",
+        "en": "To be in the present: jestem, jesteś, jest"
+      },
+      "teaser": "jestem · jesteś · jest · są",
+      "body": {
+        "fr": "- Pars de *jest* (il est, elle est) et ajoute une terminaison : *jestem*, *jesteś*, *jesteśmy*, *jesteście*.\n- Une seule forme est à part : *są* (ils sont, elles sont).\n- Pour dire « ne pas être », mets *nie* devant : *nie jestem*.\n\n| personne | forme |\n|---|---|\n| je suis | *jestem* |\n| tu es | *jesteś* |\n| il, elle est | *jest* |\n| nous sommes | *jesteśmy* |\n| vous êtes (plusieurs amis) | *jesteście* |\n| ils, elles sont | *są* |",
+        "en": "- Start from *jest* (he is, she is, it is) and add an ending: *jestem*, *jesteś*, *jesteśmy*, *jesteście*.\n- Only one form is different: *są* (they are).\n- To say “not”, put *nie* in front: *nie jestem* (I'm not).\n\n| person | form |\n|---|---|\n| I am | *jestem* |\n| you are (one friend) | *jesteś* |\n| he, she, it is | *jest* |\n| we are | *jesteśmy* |\n| you are (several friends) | *jesteście* |\n| they are | *są* |"
+      },
+      "idea": {
+        "fr": "En français, *être* change beaucoup : *je suis*, *tu es*, *ils sont*. En polonais, *być* (être) est plus simple : presque toutes les formes commencent par *jest*.",
+        "en": "In English, *to be* has three forms: *am*, *are*, *is*. In Polish, *być* (to be) has one form for each person, but almost all of them start with *jest*."
+      },
+      "examples": [
+        {
+          "text": "Jestem w domu.",
+          "fr": "Je suis à la maison.",
+          "en": "I'm at home."
+        },
+        {
+          "text": "Czy jesteś głodny?",
+          "fr": "Tu as faim ? (à un homme)",
+          "en": "Are you hungry? (to a man)"
+        },
+        {
+          "text": "Jesteśmy z Krakowa.",
+          "fr": "Nous sommes de Cracovie.",
+          "en": "We're from Kraków."
+        },
+        {
+          "text": "Ania i Marek są w pracy.",
+          "fr": "Ania et Marek sont au travail.",
+          "en": "Ania and Marek are at work."
+        }
+      ],
+      "pitfall": {
+        "fr": "Avec plusieurs personnes, on ne dit pas *jest* mais *są* : *Marek jest w domu*, mais *Ania i Marek są w domu*.",
+        "en": "With several people, don't use *jest*. Use *są*: *Marek jest w domu*, but *Ania i Marek są w domu*."
+      },
+      "exercises": [
+        "ex.pl.byc-present-01",
+        "ex.pl.byc-present-02",
+        "ex.pl.byc-present-03",
+        "ex.pl.byc-present-04",
+        "ex.pl.byc-present-05",
+        "ex.pl.byc-present-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.byc-present-01",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de być (être).",
+        "en": "Complete with the right form of być (to be)."
+      },
+      "prompt": "Marek {{jest}} w domu.",
+      "fr": "Marek est à la maison.",
+      "en": "Marek is at home.",
+      "accept": {
+        "1": [
+          "jest"
+        ]
+      },
+      "explain": {
+        "fr": "Une seule personne, il ou elle : *jest*.",
+        "en": "One person, he or she: *jest*."
+      },
+      "see": [
+        "gram.pl.byc-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.byc-present-02",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de być (être).",
+        "en": "Complete with the right form of być (to be)."
+      },
+      "prompt": "Dzisiaj {{jestem}} zmęczony.",
+      "fr": "Aujourd'hui, je suis fatigué. (homme)",
+      "en": "I'm tired today. (man)",
+      "accept": {
+        "1": [
+          "jestem"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je », on ajoute *-em* : *jestem*.",
+        "en": "For “I”, add *-em*: *jestem*."
+      },
+      "see": [
+        "gram.pl.byc-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.byc-present-03",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de być (être).",
+        "en": "Complete with the right form of być (to be)."
+      },
+      "prompt": "Skąd {{jesteś}}?",
+      "fr": "Tu es d'où ?",
+      "en": "Where are you from? (to a friend)",
+      "accept": {
+        "1": [
+          "jesteś"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu », on ajoute *-eś* : *jesteś*.",
+        "en": "For “you” (one friend), add *-eś*: *jesteś*."
+      },
+      "see": [
+        "gram.pl.byc-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.byc-present-04",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de być (être).",
+        "en": "Complete with the right form of być (to be)."
+      },
+      "prompt": "Rodzice {{są}} w pracy.",
+      "fr": "Les parents sont au travail.",
+      "en": "The parents are at work.",
+      "accept": {
+        "1": [
+          "są"
+        ]
+      },
+      "explain": {
+        "fr": "*Rodzice* est un pluriel : on dit *są*.",
+        "en": "*Rodzice* is plural: you say *są*."
+      },
+      "see": [
+        "gram.pl.byc-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.byc-present-05",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de być (être).",
+        "en": "Complete with the right form of być (to be)."
+      },
+      "prompt": "Teraz {{jesteśmy}} w Warszawie.",
+      "fr": "Maintenant, nous sommes à Varsovie.",
+      "en": "We're in Warsaw now.",
+      "accept": {
+        "1": [
+          "jesteśmy"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous », on ajoute *-eśmy* : *jesteśmy*.",
+        "en": "For “we”, add *-eśmy*: *jesteśmy*."
+      },
+      "see": [
+        "gram.pl.byc-present"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.byc-present-06",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de być (être).",
+        "en": "Complete with the right form of być (to be)."
+      },
+      "prompt": "Czy {{jesteście}} gotowi?",
+      "fr": "Vous êtes prêts ? (à plusieurs amis)",
+      "en": "Are you ready? (to several friends)",
+      "accept": {
+        "1": [
+          "jesteście"
+        ]
+      },
+      "explain": {
+        "fr": "Pour plusieurs amis, on ajoute *-eście* : *jesteście*.",
+        "en": "For several friends, add *-eście*: *jesteście*."
+      },
+      "see": [
+        "gram.pl.byc-present"
       ]
     }
   ]
