@@ -1,0 +1,277 @@
+{
+ "fetes": [
+  {
+   "id": "sylwester",
+   "ro": "Sylwester",
+   "fr": "Réveillon du Nouvel An (31 décembre)",
+   "en": "New Year's Eve (December 31)",
+   "salut": {
+    "ro": "Szczęśliwego Nowego Roku!",
+    "fr": "Bonne année !",
+    "en": "Happy New Year!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 31
+   },
+   "icone": "pl-sylwester",
+   "pack": "pl.fete.sylwester",
+   "ferie": false
+  },
+  {
+   "id": "trzech-kroli",
+   "ro": "Trzech Króli",
+   "fr": "Les Rois mages (6 janvier)",
+   "en": "Epiphany (January 6)",
+   "salut": {
+    "ro": "Dobrego święta Trzech Króli!",
+    "fr": "Joyeuse fête des Rois !",
+    "en": "Happy Epiphany!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 1,
+    "jour": 6
+   },
+   "icone": "pl-trzech-kroli",
+   "pack": "pl.fete.trzech-kroli",
+   "ferie": true
+  },
+  {
+   "id": "tlusty-czwartek",
+   "ro": "tłusty czwartek",
+   "fr": "Jeudi gras",
+   "en": "Fat Thursday",
+   "salut": {
+    "ro": "Smacznego pączka!",
+    "fr": "Bon beignet !",
+    "en": "Enjoy your doughnut!"
+   },
+   "date": {
+    "type": "paques-occ",
+    "decalage": -52
+   },
+   "icone": "pl-tlusty-czwartek",
+   "pack": "pl.fete.tlusty-czwartek",
+   "ferie": false,
+   "quand": {
+    "fr": "jeudi, date mobile",
+    "en": "Thursday, movable date"
+   }
+  },
+  {
+   "id": "marzanna",
+   "ro": "Marzanna",
+   "fr": "Marzanna, adieu à l’hiver (21 mars)",
+   "en": "Marzanna, goodbye to winter (March 21)",
+   "salut": {
+    "ro": "Żegnaj, zimo!",
+    "fr": "Adieu, l’hiver !",
+    "en": "Goodbye, winter!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 3,
+    "jour": 21
+   },
+   "icone": "pl-marzanna",
+   "pack": "pl.fete.marzanna",
+   "ferie": false
+  },
+  {
+   "id": "wielkanoc",
+   "ro": "Wielkanoc",
+   "fr": "Pâques",
+   "en": "Easter",
+   "salut": {
+    "ro": "Wesołych Świąt Wielkanocnych!",
+    "fr": "Joyeuses Pâques !",
+    "en": "Happy Easter!"
+   },
+   "date": {
+    "type": "paques-occ",
+    "decalage": 0
+   },
+   "icone": "pl-wielkanoc",
+   "pack": "pl.fete.wielkanoc",
+   "ferie": true,
+   "quand": {
+    "fr": "dimanche, date mobile",
+    "en": "Sunday, movable date"
+   }
+  },
+  {
+   "id": "smigus-dyngus",
+   "ro": "śmigus-dyngus",
+   "fr": "Lundi de Pâques, on s’arrose",
+   "en": "Easter Monday, water day",
+   "salut": {
+    "ro": "Mokrego dyngusa!",
+    "fr": "Un lundi bien arrosé !",
+    "en": "Have a wet Monday!"
+   },
+   "date": {
+    "type": "paques-occ",
+    "decalage": 1
+   },
+   "icone": "pl-smigus-dyngus",
+   "pack": "pl.fete.smigus-dyngus",
+   "ferie": true,
+   "quand": {
+    "fr": "lundi, date mobile",
+    "en": "Monday, movable date"
+   }
+  },
+  {
+   "id": "majowka",
+   "ro": "majówka",
+   "fr": "Majówka, le pont de mai (1er au 3 mai)",
+   "en": "Majówka, the May long weekend (May 1 to 3)",
+   "salut": {
+    "ro": "Udanej majówki!",
+    "fr": "Bon pont de mai !",
+    "en": "Have a great May break!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 5,
+    "jour": 1
+   },
+   "icone": "pl-majowka",
+   "pack": "pl.fete.majowka",
+   "ferie": true
+  },
+  {
+   "id": "noc-swietojanska",
+   "ro": "noc świętojańska",
+   "fr": "Nuit de la Saint-Jean (23 juin)",
+   "en": "Midsummer Night (June 23)",
+   "salut": {
+    "ro": "Miłej nocy świętojańskiej!",
+    "fr": "Belle nuit de la Saint-Jean !",
+    "en": "Happy Midsummer Night!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 6,
+    "jour": 23
+   },
+   "icone": "pl-noc-swietojanska",
+   "pack": "pl.fete.noc-swietojanska",
+   "ferie": false
+  },
+  {
+   "id": "wszystkich-swietych",
+   "ro": "Wszystkich Świętych",
+   "fr": "La Toussaint (1er novembre)",
+   "en": "All Saints' Day (November 1)",
+   "salut": {
+    "ro": "Pamiętamy.",
+    "fr": "Nous nous souvenons.",
+    "en": "We remember."
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 11,
+    "jour": 1
+   },
+   "icone": "pl-wszystkich-swietych",
+   "pack": "pl.fete.wszystkich-swietych",
+   "ferie": true
+  },
+  {
+   "id": "swiety-marcin",
+   "ro": "Święty Marcin",
+   "fr": "Saint-Martin à Poznań (11 novembre)",
+   "en": "St. Martin's Day in Poznań (November 11)",
+   "salut": {
+    "ro": "Smacznego rogala!",
+    "fr": "Bon croissant !",
+    "en": "Enjoy your croissant!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 11,
+    "jour": 11
+   },
+   "icone": "pl-swiety-marcin",
+   "pack": "pl.fete.swiety-marcin",
+   "ferie": true
+  },
+  {
+   "id": "andrzejki",
+   "ro": "andrzejki",
+   "fr": "Andrzejki, nuit des prédictions (29 novembre)",
+   "en": "Andrzejki, fortune-telling night (November 29)",
+   "salut": {
+    "ro": "Udanych andrzejek!",
+    "fr": "Bonnes Andrzejki !",
+    "en": "Have a great Andrzejki!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 11,
+    "jour": 29
+   },
+   "icone": "pl-andrzejki",
+   "pack": "pl.fete.andrzejki",
+   "ferie": false
+  },
+  {
+   "id": "wigilia",
+   "ro": "Wigilia",
+   "fr": "Réveillon de Noël (24 décembre)",
+   "en": "Christmas Eve (December 24)",
+   "salut": {
+    "ro": "Wesołych Świąt!",
+    "fr": "Joyeux Noël !",
+    "en": "Merry Christmas!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 24
+   },
+   "icone": "pl-wigilia",
+   "pack": "pl.fete.wigilia",
+   "ferie": true
+  },
+  {
+   "id": "anniversaire",
+   "ro": "Urodziny",
+   "fr": "Ton anniversaire",
+   "en": "Your birthday",
+   "salut": {
+    "ro": "Wszystkiego najlepszego!",
+    "fr": "Joyeux anniversaire !",
+    "en": "Happy birthday!"
+   },
+   "date": {
+    "type": "anniversaire"
+   },
+   "icone": "anniversaire",
+   "pack": "pl.fete.anniversaire",
+   "ferie": false
+  },
+  {
+   "id": "ziua-barza",
+   "ro": "Urodziny Barzy",
+   "fr": "Anniversaire de Barza (9 décembre)",
+   "en": "Barza's birthday (December 9)",
+   "salut": {
+    "ro": "Sto lat, Barza!",
+    "fr": "Joyeux anniversaire, Barza !",
+    "en": "Happy birthday, Barza!"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 9
+   },
+   "icone": "ziua-barza",
+   "pack": "pl.fete.ziua-barza",
+   "ferie": false
+  }
+ ]
+}

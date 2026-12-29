@@ -1,0 +1,248 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "pl",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "pl.fete.trzech-kroli",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Les Rois mages",
+   "en": "Holiday: Epiphany"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-trzech-kroli"
+  ],
+  "reviewedAt": "2026-12-29",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-29",
+    "note": "Création du pack de la fête du monde polonais. Relecture indépendante (non native) faite : corrections appliquées."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.pl.fete-trzech-kroli",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "fr": "Les Rois mages",
+   "en": "Epiphany",
+   "title": {
+    "fr": "Les Rois mages",
+    "en": "Epiphany"
+   },
+   "body": {
+    "fr": "Le 6 janvier, un grand **orszak** traverse les villes : trois rois (chacun est un **król**) à cheval ou à pied, une **gwiazda**, et des enfants avec une **korona** en papier. On chante des **kolędy**. Beaucoup de familles écrivent K+M+B et l’année à la **kreda** sur la porte.",
+    "en": "On January 6 a big **orszak** crosses the towns: three kings (each one a **król**) on horseback or on foot, a **gwiazda**, and children wearing a paper **korona**. People sing **kolędy**. Many families write K+M+B and the year on their door in **kreda**."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-trzech-kroli.krol",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "król",
+   "fr": "roi",
+   "en": "king",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "królowie"
+   },
+   "examples": [
+    {
+     "text": "Król jedzie na koniu.",
+     "fr": "Le roi est à cheval.",
+     "en": "The king is riding a horse."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-trzech-kroli.orszak",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "orszak",
+   "fr": "cortège",
+   "en": "procession",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "orszaki"
+   },
+   "examples": [
+    {
+     "text": "Orszak idzie przez miasto.",
+     "fr": "Le cortège traverse la ville.",
+     "en": "The procession goes through the town."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-trzech-kroli.korona",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "korona",
+   "fr": "couronne",
+   "en": "crown",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "korony"
+   },
+   "examples": [
+    {
+     "text": "Dzieci mają korony z papieru.",
+     "fr": "Les enfants ont des couronnes en papier.",
+     "en": "The children have paper crowns."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-trzech-kroli.koleda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "kolęda",
+   "fr": "chant de Noël",
+   "en": "Christmas carol",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "kolędy"
+   },
+   "examples": [
+    {
+     "text": "Śpiewamy kolędę przy choince.",
+     "fr": "Nous chantons un chant de Noël près du sapin.",
+     "en": "We sing a carol by the Christmas tree."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-trzech-kroli.kreda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "kreda",
+   "fr": "craie",
+   "en": "chalk",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "kredy"
+   },
+   "examples": [
+    {
+     "text": "Tata pisze kredą na drzwiach.",
+     "fr": "Papa écrit à la craie sur la porte.",
+     "en": "Dad writes on the door in chalk."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.pl.fete-trzech-kroli.wielblad",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "wielbłąd",
+   "fr": "chameau",
+   "en": "camel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "wielbłądy"
+   },
+   "examples": [
+    {
+     "text": "W orszaku idzie wielbłąd.",
+     "fr": "Il y a un chameau dans le cortège.",
+     "en": "There is a camel in the procession."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-trzech-kroli.idziemy-na-orszak",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "Idziemy na orszak!",
+   "fr": "On va voir le cortège !",
+   "en": "We're off to the procession!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Ubierz się ciepło, idziemy na orszak!",
+     "fr": "Habille-toi chaudement, on va voir le cortège !",
+     "en": "Dress warmly, we're off to the procession!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.pl.fete-trzech-kroli.kto-niesie-gwiazde",
+   "level": "A2",
+   "tags": [
+    "theme:fete-trzech-kroli"
+   ],
+   "text": "Kto niesie gwiazdę?",
+   "fr": "Qui porte l'étoile ?",
+   "en": "Who is carrying the star?",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Kto niesie gwiazdę w tym roku?",
+     "fr": "Qui porte l'étoile cette année ?",
+     "en": "Who is carrying the star this year?"
+    }
+   ]
+  }
+ ]
+}

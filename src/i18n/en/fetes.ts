@@ -10,6 +10,8 @@ export const calendrierFetes = {
   sousIt: 'Holidays of Italy and birthdays',
   sousRu: 'Holidays of Russia and birthdays',
   noteRu: 'These holidays come from Russia. Orthodox Easter and Maslenitsa change date every year; Christmas is on January 7.',
+  sousPl: 'Polish holidays and birthdays',
+  notePl: 'These holidays come from Poland. Easter, Easter Monday and Fat Thursday change date every year; Christmas begins on the evening of December 24.',
   noteIt: 'These holidays come from Italy. Easter and Shrove Tuesday change date every year; All Saints’ Day and April 25 are quiet, solemn days.',
   souvenirs: { one: 'keepsake', other: 'keepsakes' },
   parAn: 'holidays per year',
