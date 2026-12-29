@@ -1,5 +1,17 @@
 # Changelog
 
+## 0.305.0 — 2026-12-29 — Le polonais s'ouvre (A1 à B2)
+
+- Le polonais se choisit dans la liste des langues à apprendre : 3 298 mots et expressions, 55 leçons, test de niveau, scènes, histoires, voyage et fêtes, de A1 à B2.
+- Les mots de C1 et C2 sont écrits mais tenus à part : aucune carte, aucun affichage, tant que Léo n'a pas donné son accord.
+- Les leçons de polonais suivent un ordre d'apprentissage : l'alphabet d'abord, puis « être », les genres, les cas…
+- Réglages : le message « en anglais, seuls Réviser, Quiz et Grammaire sont disponibles », devenu faux, est retiré.
+- Cours de polonais traduit en espagnol, allemand, italien et russe (12 018 textes par langue, mots de C1 et C2 compris), avec relecture indépendante de chaque langue et contrôle par retour à l'aveugle.
+- Toutes les langues : la fiche d'un mot et le mot touché dans une histoire s'affichent dans la langue de l'interface (ils restaient en français). Un thème sans traduction n'est plus écrit à côté du mot, et le sens d'une carte débloquée cite la bonne langue (« RO » s'affichait partout).
+- Leçons : la mention « Voix roumaine standard », affichée dans tous les cours, devient « Voix standard ».
+- Une soixantaine de corrections dans les phrases polonaises et leurs traductions françaises et anglaises.
+- Contrôle automatique des langues étendu au cours de polonais.
+
 ## 0.304.0 — 2026-12-29 — Ukrainien : socle et vocabulaire A1-C2 (langue encore cachée)
 
 - L'ukrainien (`uk`) devient un code de langue à apprendre seulement : monnaie (hryvnia), guillemets « », lettres propres (ї є і ґ), voix uk-UA, drapeau, phrases de Barza, nom dans les 8 catalogues. Pas de langue d'interface ukrainienne.

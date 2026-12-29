@@ -62,7 +62,7 @@ export const lecon = {
   exemples: 'Exemples · touche un mot',
   rappel: 'Rappel du jour · 3 exercices',
   exercer: 'S’exercer · {n} exercices',
-  voix: 'Voix roumaine standard (synthèse du téléphone)',
+  voix: 'Voix standard (synthèse du téléphone)',
   mot: 'Mot',
   ajouter: 'Ajouter aux révisions',
   ajoute: 'Ajouté aux révisions',

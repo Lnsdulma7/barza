@@ -24,6 +24,7 @@ export const LEARN_LANGS: { code: LangCode; name: string }[] = [
   { code: 'de', name: 'Deutsch' },
   { code: 'it', name: 'Italiano' },
   { code: 'ru', name: 'Русский' },
+  { code: 'pl', name: 'Polski' },
 ]
 
 /** Nom de chaque langue dans sa propre langue (jamais traduit). */

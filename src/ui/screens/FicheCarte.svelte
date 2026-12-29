@@ -10,7 +10,7 @@
   import { itemHistory, itemStatus, nextDue, statusLabel } from '../../engine/cards-list'
   import { isCardItem, type CardItem } from '../../engine/packs'
   import { formatInterval, isDue } from '../../engine/srs'
-  import { themeLabel } from '../../engine/quiz'
+  import { themesAffiches } from '../../engine/quiz'
   import { loadItemDetail } from '../../db/cards-data'
   import { resetItem, setSuspended } from '../../db/reviews'
   import { canSpeak, speakTarget } from '../speech'
@@ -49,15 +49,15 @@
   function describe(item: CardItem, packTitle: string): string {
     const parts: string[] = []
     if (item.type === 'vocab') {
-      let pos: string = item.pos
+      let pos: string = t(`nature.${item.pos}`)
       if (item.gender) pos += ' ' + t(`genre.${item.gender}`)
       if (item.forms && !item.forms.sg && !item.forms.sgDef && item.forms.plDef) pos += ' ' + t('fiche.pluriel')
       parts.push(pos)
     } else {
-      parts.push(item.register && item.register !== 'courant' ? t('fiche.expressionRegistre', { registre: item.register }) : t('fiche.expression'))
+      parts.push(item.register && item.register !== 'courant' ? t('fiche.expressionRegistre', { registre: t(`registre.${item.register}`) }) : t('fiche.expression'))
     }
     parts.push(item.level)
-    const themes = item.tags.filter((tag) => tag.startsWith('theme:')).map((tag) => themeLabel(tag.slice(6)).toLowerCase())
+    const themes = themesAffiches(item)
     if (themes.length) parts.push(themes.join(', '))
     parts.push(t('fiche.pack', { titre: packTitle }))
     return parts.join(' · ')
@@ -187,7 +187,7 @@
     <h1 id="reset-title">{reinitTitre[0]}<span lang={langue}>{view.item.text}</span>{reinitTitre[1]}</h1>
     <p class="muted">
       {t('fiche.reinitTexte')}
-      {#if view.hasProd}{t('fiche.reinitProd', { source: getUiLang().toUpperCase(), cible: 'RO' })}{/if}
+      {#if view.hasProd}{t('fiche.reinitProd', { source: getUiLang().toUpperCase(), cible: langue.toUpperCase() })}{/if}
       {t('fiche.reinitHistorique')}
     </p>
     <!-- svelte-ignore a11y_autofocus -->

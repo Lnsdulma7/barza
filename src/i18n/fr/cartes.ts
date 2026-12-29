@@ -16,6 +16,14 @@ export const commun = {
 
 export const genre = { m: 'masculin', f: 'féminin', n: 'neutre' } as const
 
+/** Nature des mots (champ `pos` des packs). */
+export const nature = {
+  nom: 'nom', verbe: 'verbe', adjectif: 'adjectif', adverbe: 'adverbe', pronom: 'pronom', 'préposition': 'préposition', conjonction: 'conjonction', 'numéral': 'numéral', interjection: 'interjection', autre: 'autre',
+} as const
+
+/** Registre des expressions (champ `register`). */
+export const registre = { familier: 'familier', soutenu: 'soutenu' } as const
+
 /** Étiquettes des formes d'un mot (clés de `forms`). */
 export const formes = {
   sg: 'sing.', sgDef: 'défini', pl: 'pluriel', plDef: 'pl. défini',
