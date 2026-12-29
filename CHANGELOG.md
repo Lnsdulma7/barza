@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.300.0 — 2026-12-29 — Objets du monde polonais (cours masqué)
+
+- Monde polonais : trois coffres (peint, de la mine, à rayures), le bocal de ćwikła à la place du piment, six accessoires pour Barza et les 16 médailles de boss.
+- Correction : les dessins du Płanetnik ne s'affichaient pas. Un contrôle automatique vérifie maintenant tous les dessins.
+- Descriptions pour lecteur d'écran : accessoires corrigés en allemand, en russe, en roumain et en anglais.
+- Le cours de polonais reste « Bientôt » dans le choix des langues.
+
 ## 0.299.0 — 2026-12-28 — Monde polonais (cours masqué)
 
 - Monde polonais : le voyage de Cracovie à la Lune en 8 étapes, 6 alliés, 8 boss de ville et 8 boss de grammaire, avec leurs dessins et leurs répliques.
