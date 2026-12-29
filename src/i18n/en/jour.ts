@@ -73,6 +73,18 @@ export const scene = {
   sEntrainer: 'Let’s practise',
 }
 
+export const devine = {
+  titre: 'Guess before you see',
+  consigne: 'What does it mean? Take a guess, nothing is graded.',
+  mot: 'Word {n} of {total}',
+  aria: 'Your guess',
+  voir: 'See the answer',
+  jeNeSais: 'I don’t know',
+  tuAsEcrit: 'You wrote: “{reponse}”',
+  suivant: 'Next word',
+  versScene: 'See the scene',
+} as const
+
 export const ecouterScene = {
   consigne: 'Listen to the scene without the text',
   indice: '{lieu}',
