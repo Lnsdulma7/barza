@@ -50,8 +50,10 @@
   </div>
   <p class="muted note">{$won ? t('superBossIntro.noteVaincu') : t('superBossIntro.noteNeuf')}</p>
   <div class="grow"></div>
-  <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? t('superBossIntro.unCoeur') : ($won ? t('superBossIntro.revanche') : t('superBossIntro.affronter', { nom: city.superBoss.name }))}</button>
-  <button class="later" onclick={() => go('reviser')}>{t('superBossIntro.reviser')}</button>
+  <div class="actions">
+    <button class="btn block big braise" disabled={!!h && h.count <= 0} onclick={() => (defi = true)}>{h && h.count <= 0 ? t('superBossIntro.unCoeur') : ($won ? t('superBossIntro.revanche') : t('superBossIntro.affronter', { nom: city.superBoss.name }))}</button>
+    <button class="later" onclick={() => go('reviser')}>{t('superBossIntro.reviser')}</button>
+  </div>
 </section>
 {#if defi}
   <DefiDialogue sup bossId={bossId} name={city.superBoss.name} kicker={t('superBossIntro.kickerDefi', { etape: stage.name })} bubbles={defiDialogue(QUETE, city.superBoss, !!$won)} onstart={fight} onskip={() => (defi = false)} />
@@ -71,6 +73,7 @@
   .b { font-weight: 600; text-align: right; } .row { display: flex; align-items: center; gap: 6px; } .thin { font-weight: 500; }
   .note { font-size: 13px; margin: 0; line-height: 1.45; }
   .grow { flex: 1; }
+  .actions { position: sticky; bottom: calc(var(--tabbar-h) + env(safe-area-inset-bottom)); display: flex; flex-direction: column; gap: 4px; padding: 8px 0 6px; background: linear-gradient(to bottom, transparent, var(--bg) 14px); }
   .big { min-height: 60px; font-family: var(--font-title); font-size: 19px; font-weight: 700; }
   .later { min-height: 48px; background: none; border: 0; color: var(--text-2); font: inherit; font-size: 15px; cursor: pointer; }
   .px { image-rendering: pixelated; } .muted { color: var(--text-2); }

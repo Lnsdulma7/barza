@@ -4,6 +4,7 @@
 import { numberRo } from './minijeu'
 import { dayKey, streakMinXp } from './xp'
 import { t, type MessageKey } from '../i18n'
+import { joursDeSuite, phrase } from './phrases-langue'
 
 export interface Celebrations {
   /** La journée vient d'être validée (100 XP) pendant cette séance. */
@@ -53,9 +54,11 @@ export function libelleJour(d: WeekDay, allume = true): string {
   return t('filJoursMoteur.jourEtat', { jour, etat })
 }
 
-/** Bulle de Barza sur la page de série : roumain et traduction. « Șapte zile la rând ! », « două zile », « douăzeci de zile »… */
+/** Bulle de Barza sur la page de série : langue apprise et traduction. « Șapte zile la rând ! », « două zile », « douăzeci de zile »… */
 export function serieMessage(streak: number): { ro: string; fr: string } {
-  if (streak <= 1) return { ro: 'Seria începe azi!', fr: t('filJoursMoteur.serieDemain') }
+  if (streak <= 1) return { ro: phrase('serieDebut'), fr: t('filJoursMoteur.serieDemain') }
+  const suite = joursDeSuite(streak)
+  if (suite) return { ro: suite, fr: t('filJoursMoteur.serieSuite', { n: streak, suivant: streak + 1 }) }
   if (streak > 100) return { ro: `${streak} de zile la rând!`, fr: t('filJoursMoteur.serieSuite', { n: streak, suivant: streak + 1 }) }
   const nr = numberRo(streak).replace(/doi/g, 'două').replace(/unu$/, 'una')
   const cap = nr.charAt(0).toUpperCase() + nr.slice(1)

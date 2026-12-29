@@ -2,7 +2,8 @@
   // R5 · Préparer un quiz (feuille au-dessus de l'onglet Réviser). Maquette validée le 2026-12-09.
   import { t } from '../i18n'
   import { onMount } from 'svelte'
-  import { QUIZ_KINDS, QUIZ_LENGTHS, themeLabel, WEAK_THEME, DEFAULT_QUIZ_CONFIG, type QuizConfig, type QuizKind } from '../engine/quiz'
+  import { themeLabel, themesNommes, WEAK_THEME } from '../engine/themes'
+  import { QUIZ_KINDS, QUIZ_LENGTHS, DEFAULT_QUIZ_CONFIG, type QuizConfig, type QuizKind } from '../engine/quiz'
   import { loadQuizConfig, saveQuizConfig } from '../db/quiz-data'
   import { go } from './router.svelte'
   import { mark } from './escalier/jour.svelte'
@@ -16,7 +17,7 @@
     config = { ...c, themes: c.themes.filter((th) => th === WEAK_THEME ? hasWeak : themes.includes(th)) }
   })
 
-  let allThemes = $derived(hasWeak ? [WEAK_THEME, ...themes] : themes)
+  let allThemes = $derived([...(hasWeak ? [{ slug: WEAK_THEME, label: themeLabel(WEAK_THEME) }] : []), ...themesNommes(themes)])
   let canStart = $derived(config.auto || config.kinds.length > 0)
 
   function toggleKind(k: QuizKind) {
@@ -67,7 +68,7 @@
       <legend class="kicker">{t('quiz.feuille.themes')}</legend>
       <div class="chips">
         {#each allThemes as th}
-          <button class="chip" aria-pressed={config.themes.includes(th)} onclick={() => toggleTheme(th)}>{themeLabel(th)}</button>
+          <button class="chip" aria-pressed={config.themes.includes(th.slug)} onclick={() => toggleTheme(th.slug)}>{th.label}</button>
         {/each}
       </div>
       <span class="small muted">{config.themes.length ? '' : t('quiz.feuille.aucunTheme')}</span>

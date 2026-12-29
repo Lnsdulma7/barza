@@ -12,6 +12,8 @@ export const PHRASE_IDS = [
   'bravo', 'bine', 'nimicAzi',
   'saisonPrintemps', 'saisonEte', 'saisonAutomne', 'saisonHiver',
   'feteDouble', 'feteAttend', 'feteSalutari', 'fetePoste', 'feteCatre', 'feteAcasa', 'fetePrietenii',
+  'journee', 'parfait', 'presqueParfait', 'bienTravaille', 'juste', 'serieAbri', 'flammeReprend', 'themeMaitrise',
+  'achete', 'felicitations', 'bonjourNom', 'serieDebut',
 ] as const
 export type PhraseId = (typeof PHRASE_IDS)[number]
 
@@ -25,6 +27,9 @@ const RO: Record<PhraseId, string> = {
   saisonPrintemps: 'A venit primăvara!', saisonEte: 'Vara e în toi!', saisonAutomne: 'A venit toamna.', saisonHiver: 'Iarna bate la ușă.',
   feteDouble: 'Dublă sărbătoare!', feteAttend: 'Ai primit o felicitare!', feteSalutari: 'Salutări din Moldova!', fetePoste: 'CHIȘINĂU',
   feteCatre: 'Către: {nom}', feteAcasa: 'Acasă', fetePrietenii: 'Prietenii tăi îți urează:',
+  journee: 'Ce ai făcut azi?', parfait: 'Perfect!', presqueParfait: 'Aproape perfect!', bienTravaille: 'Bine lucrat!', juste: 'Bine!',
+  serieAbri: 'Seria ta e la adăpost', flammeReprend: 'Flacăra arde din nou', themeMaitrise: 'Ai stăpânit tema!',
+  achete: 'Cumpărat!', felicitations: 'Felicitări!', bonjourNom: 'Bună ziua, {nom}!', serieDebut: 'Seria începe azi!',
 }
 
 const EN: Record<PhraseId, string> = {
@@ -37,6 +42,9 @@ const EN: Record<PhraseId, string> = {
   saisonPrintemps: 'Spring has come!', saisonEte: 'Summer is in full swing!', saisonAutomne: 'Autumn has come.', saisonHiver: 'Winter is at the door.',
   feteDouble: 'Double celebration!', feteAttend: 'You’ve got a card!', feteSalutari: 'Greetings from Barza’s pond!', fetePoste: 'LONDON',
   feteCatre: 'To: {nom}', feteAcasa: 'Home', fetePrietenii: 'Your friends wish you:',
+  journee: 'What did you do today?', parfait: 'Spot on!', presqueParfait: 'Almost perfect!', bienTravaille: 'Good work!', juste: 'Good!',
+  serieAbri: 'Your streak is safe', flammeReprend: 'The flame is burning again', themeMaitrise: 'Topic mastered!',
+  achete: 'Paid!', felicitations: 'Congratulations!', bonjourNom: 'Hello, {nom}!', serieDebut: 'Your streak starts today!',
 }
 
 const ES: Record<PhraseId, string> = {
@@ -49,6 +57,9 @@ const ES: Record<PhraseId, string> = {
   saisonPrintemps: '¡Ha llegado la primavera!', saisonEte: '¡El verano está en su apogeo!', saisonAutomne: 'Ha llegado el otoño.', saisonHiver: 'El invierno llama a la puerta.',
   feteDouble: '¡Doble fiesta!', feteAttend: '¡Has recibido una felicitación!', feteSalutari: '¡Saludos desde Moldavia!', fetePoste: 'MADRID',
   feteCatre: 'Para: {nom}', feteAcasa: 'En casa', fetePrietenii: 'Tus amigos te desean:',
+  journee: '¿Qué has hecho hoy?', parfait: '¡Perfecto!', presqueParfait: '¡Casi perfecto!', bienTravaille: '¡Buen trabajo!', juste: '¡Bien!',
+  serieAbri: 'Tu racha está a salvo', flammeReprend: 'La llama vuelve a arder', themeMaitrise: '¡Tema dominado!',
+  achete: '¡Comprado!', felicitations: '¡Felicidades!', bonjourNom: '¡Hola, {nom}!', serieDebut: '¡Tu racha empieza hoy!',
 }
 
 const RU: Record<PhraseId, string> = {
@@ -61,6 +72,9 @@ const RU: Record<PhraseId, string> = {
   saisonPrintemps: 'Пришла весна!', saisonEte: 'Лето в разгаре!', saisonAutomne: 'Пришла осень.', saisonHiver: 'Зима стучится в дверь.',
   feteDouble: 'Двойной праздник!', feteAttend: 'Тебе пришла открытка!', feteSalutari: 'Привет из России!', fetePoste: 'МОСКВА',
   feteCatre: 'Кому: {nom}', feteAcasa: 'Дом', fetePrietenii: 'Твои друзья желают тебе:',
+  journee: 'Как прошёл твой день?', parfait: 'Отлично!', presqueParfait: 'Почти идеально!', bienTravaille: 'Молодец!', juste: 'Верно!',
+  serieAbri: 'Твоя серия сохранена', flammeReprend: 'Огонёк снова горит', themeMaitrise: 'Тема освоена!',
+  achete: 'Куплено!', felicitations: 'Поздравляю!', bonjourNom: 'Привет, {nom}!', serieDebut: 'Твоя серия начинается сегодня!',
 }
 
 const FR: Record<PhraseId, string> = {
@@ -73,6 +87,9 @@ const FR: Record<PhraseId, string> = {
   saisonPrintemps: 'Le printemps est arrivé !', saisonEte: 'L’été bat son plein !', saisonAutomne: 'L’automne est arrivé.', saisonHiver: 'L’hiver frappe à la porte.',
   feteDouble: 'Double fête !', feteAttend: 'Tu as reçu une carte !', feteSalutari: 'Salutations de France !', fetePoste: 'PARIS',
   feteCatre: 'Pour : {nom}', feteAcasa: 'À la maison', fetePrietenii: 'Tes amis te souhaitent :',
+  journee: 'Qu’est-ce que tu as fait aujourd’hui ?', parfait: 'Parfait !', presqueParfait: 'Presque parfait !', bienTravaille: 'Bien travaillé !', juste: 'Bien !',
+  serieAbri: 'Ta série est à l’abri', flammeReprend: 'La flamme brûle à nouveau', themeMaitrise: 'Thème maîtrisé !',
+  achete: 'Acheté !', felicitations: 'Félicitations !', bonjourNom: 'Bonjour, {nom} !', serieDebut: 'Ta série commence aujourd’hui !',
 }
 
 const DE: Record<PhraseId, string> = {
@@ -85,6 +102,9 @@ const DE: Record<PhraseId, string> = {
   saisonPrintemps: 'Der Frühling ist da!', saisonEte: 'Der Sommer steht in voller Blüte!', saisonAutomne: 'Der Herbst ist da.', saisonHiver: 'Der Winter klopft an die Tür.',
   feteDouble: 'Doppeltes Fest!', feteAttend: 'Du hast eine Karte bekommen!', feteSalutari: 'Grüße aus Moldau!', fetePoste: 'BREMEN',
   feteCatre: 'An: {nom}', feteAcasa: 'Zu Hause', fetePrietenii: 'Deine Freunde wünschen dir:',
+  journee: 'Was hast du heute gemacht?', parfait: 'Perfekt!', presqueParfait: 'Fast perfekt!', bienTravaille: 'Gut gemacht!', juste: 'Gut!',
+  serieAbri: 'Deine Serie ist in Sicherheit', flammeReprend: 'Die Flamme brennt wieder', themeMaitrise: 'Thema gemeistert!',
+  achete: 'Gekauft!', felicitations: 'Glückwunsch!', bonjourNom: 'Hallo, {nom}!', serieDebut: 'Deine Serie beginnt heute!',
 }
 
 const IT: Record<PhraseId, string> = {
@@ -97,6 +117,9 @@ const IT: Record<PhraseId, string> = {
   saisonPrintemps: 'È arrivata la primavera!', saisonEte: 'L’estate è nel pieno!', saisonAutomne: 'È arrivato l’autunno.', saisonHiver: 'L’inverno bussa alla porta.',
   feteDouble: 'Festa doppia!', feteAttend: 'Hai ricevuto una cartolina!', feteSalutari: 'Saluti dalla Moldavia!', fetePoste: 'ROMA',
   feteCatre: 'Per: {nom}', feteAcasa: 'A casa', fetePrietenii: 'I tuoi amici ti augurano:',
+  journee: 'Che cosa hai fatto oggi?', parfait: 'Perfetto!', presqueParfait: 'Quasi perfetto!', bienTravaille: 'Ottimo lavoro!', juste: 'Bene!',
+  serieAbri: 'La tua serie è al sicuro', flammeReprend: 'La fiamma arde di nuovo', themeMaitrise: 'Ora padroneggi questo tema!',
+  achete: 'Comprato!', felicitations: 'Congratulazioni!', bonjourNom: 'Ciao, {nom}!', serieDebut: 'La tua serie comincia oggi!',
 }
 
 const PL: Record<PhraseId, string> = {
@@ -109,6 +132,9 @@ const PL: Record<PhraseId, string> = {
   saisonPrintemps: 'Przyszła wiosna!', saisonEte: 'Lato w pełni!', saisonAutomne: 'Przyszła jesień.', saisonHiver: 'Zima puka do drzwi.',
   feteDouble: 'Podwójne święto!', feteAttend: 'Masz nową kartkę!', feteSalutari: 'Pozdrowienia z Polski!', fetePoste: 'WARSZAWA',
   feteCatre: 'Do: {nom}', feteAcasa: 'W domu', fetePrietenii: 'Twoi przyjaciele życzą ci:',
+  journee: 'Jak ci minął dzień?', parfait: 'Idealnie!', presqueParfait: 'Prawie idealnie!', bienTravaille: 'Dobra robota!', juste: 'Dobrze!',
+  serieAbri: 'Twoja seria jest bezpieczna', flammeReprend: 'Płomyk znów płonie', themeMaitrise: 'Temat opanowany!',
+  achete: 'Kupione!', felicitations: 'Gratulacje!', bonjourNom: 'Dzień dobry, {nom}!', serieDebut: 'Twoja seria zaczyna się dzisiaj!',
 }
 
 const EL: Record<PhraseId, string> = {
@@ -121,6 +147,9 @@ const EL: Record<PhraseId, string> = {
   saisonPrintemps: 'Ήρθε η άνοιξη!', saisonEte: 'Το καλοκαίρι είναι στο απόγειό του!', saisonAutomne: 'Ήρθε το φθινόπωρο.', saisonHiver: 'Ο χειμώνας χτυπά την πόρτα.',
   feteDouble: 'Διπλή γιορτή!', feteAttend: 'Σου ήρθε μια κάρτα!', feteSalutari: 'Χαιρετίσματα από την Ελλάδα!', fetePoste: 'ΑΘΗΝΑ',
   feteCatre: 'Προς: {nom}', feteAcasa: 'Σπίτι', fetePrietenii: 'Οι φίλοι σου σου εύχονται:',
+  journee: 'Τι έκανες σήμερα;', parfait: 'Τέλεια!', presqueParfait: 'Σχεδόν τέλεια!', bienTravaille: 'Καλή δουλειά!', juste: 'Ωραία!',
+  serieAbri: 'Το σερί σου είναι ασφαλές', flammeReprend: 'Η φλόγα ανάβει ξανά', themeMaitrise: 'Έμαθες όλο το θέμα!',
+  achete: 'Αγοράστηκε!', felicitations: 'Συγχαρητήρια!', bonjourNom: 'Γεια σου, {nom}!', serieDebut: 'Το σερί σου ξεκινά σήμερα!',
 }
 
 const UK: Record<PhraseId, string> = {
@@ -133,6 +162,9 @@ const UK: Record<PhraseId, string> = {
   saisonPrintemps: 'Прийшла весна!', saisonEte: 'Літо в розпалі!', saisonAutomne: 'Прийшла осінь.', saisonHiver: 'Зима стукає у двері.',
   feteDouble: 'Подвійне свято!', feteAttend: 'Тобі прийшла листівка!', feteSalutari: 'Вітання з України!', fetePoste: 'КИЇВ',
   feteCatre: 'Кому: {nom}', feteAcasa: 'Вдома', fetePrietenii: 'Твої друзі тобі бажають:',
+  journee: 'Як минув твій день?', parfait: 'Ідеально!', presqueParfait: 'Майже ідеально!', bienTravaille: 'Гарна робота!', juste: 'Добре!',
+  serieAbri: 'Твоя серія в безпеці', flammeReprend: 'Полум’я знову горить', themeMaitrise: 'Тему опановано!',
+  achete: 'Куплено!', felicitations: 'Вітаємо!', bonjourNom: 'Добрий день, {nom}!', serieDebut: 'Твоя серія починається сьогодні!',
 }
 
 const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, el: EL, uk: UK, fr: FR }
@@ -146,3 +178,47 @@ export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {
 export function pair(id: PhraseId, translation: string): string[] {
   return getUiLang() === getTargetLang() ? [phrase(id)] : [phrase(id), translation]
 }
+
+/** Accord d'un nom compté dans la langue apprise (« 1 день, 2 дня, 5 дней »), d'après les formes données. */
+function accord(lang: LangCode, n: number, formes: Partial<Record<Intl.LDMLPluralRule, string>> & { other: string }): string {
+  return formes[new Intl.PluralRules(lang).select(n)] ?? formes.other
+}
+
+// Le roumain écrit ces nombres en toutes lettres : ses formules restent dans `celebration.ts`, `praise.ts` et le catalogue.
+type Nombre = (n: number) => string
+const JOURS_DE_SUITE: Partial<Record<LangCode, Nombre>> = {
+  en: (n) => `${n} ${accord('en', n, { one: 'day', other: 'days' })} in a row!`,
+  es: (n) => `¡${n} ${accord('es', n, { one: 'día seguido', other: 'días seguidos' })}!`,
+  de: (n) => `${n} ${accord('de', n, { one: 'Tag', other: 'Tage' })} in Folge!`,
+  it: (n) => `${n} ${accord('it', n, { one: 'giorno', other: 'giorni' })} di fila!`,
+  ru: (n) => `${n} ${accord('ru', n, { one: 'день', few: 'дня', other: 'дней' })} подряд!`,
+  pl: (n) => `${n} ${accord('pl', n, { one: 'dzień', other: 'dni' })} z rzędu!`,
+  fr: (n) => `${n} ${accord('fr', n, { one: 'jour', other: 'jours' })} d’affilée !`,
+  el: (n) => `${n} ${accord('el', n, { one: 'μέρα', other: 'μέρες' })} στη σειρά!`,
+  uk: (n) => `${n} ${accord('uk', n, { one: 'день', few: 'дні', other: 'днів' })} поспіль!`,
+}
+/** Bonnes réponses d'affilée : fêtées de 5 en 5, donc toujours au pluriel. */
+const REPONSES_DE_SUITE: Partial<Record<LangCode, Nombre>> = {
+  en: (n) => `${n} in a row!`, es: (n) => `¡${n} seguidas!`, de: (n) => `${n} in Folge!`, it: (n) => `${n} di fila!`, ru: (n) => `${n} подряд!`,
+  pl: (n) => `${n} z rzędu!`, fr: (n) => `${n} d’affilée !`, el: (n) => `${n} στη σειρά!`, uk: (n) => `${n} поспіль!`,
+}
+const NOMBRE_DE_MOTS: Partial<Record<LangCode, Nombre>> = {
+  en: (n) => `${n} ${accord('en', n, { one: 'word', other: 'words' })}!`,
+  es: (n) => `¡${n} ${accord('es', n, { one: 'palabra', other: 'palabras' })}!`,
+  de: (n) => `${n} ${accord('de', n, { one: 'Wort', other: 'Wörter' })}!`,
+  it: (n) => `${n} ${accord('it', n, { one: 'parola', other: 'parole' })}!`,
+  ru: (n) => `${n} ${accord('ru', n, { one: 'слово', few: 'слова', other: 'слов' })}!`,
+  pl: (n) => `${n} ${accord('pl', n, { one: 'słowo', few: 'słowa', other: 'słów' })}!`,
+  fr: (n) => `${n} ${accord('fr', n, { one: 'mot', other: 'mots' })} !`,
+  el: (n) => `${n} ${accord('el', n, { one: 'λέξη', other: 'λέξεις' })}!`,
+  uk: (n) => `${n} ${accord('uk', n, { one: 'слово', few: 'слова', other: 'слів' })}!`,
+}
+
+/** « 7 jours d'affilée » dans la langue apprise ; rien en roumain, qui a sa propre formule. */
+export const joursDeSuite = (n: number, lang: LangCode = getTargetLang()): string | undefined => JOURS_DE_SUITE[lang]?.(n)
+/** « 5 d'affilée » (bonnes réponses) dans la langue apprise ; rien en roumain. */
+export const reponsesDeSuite = (n: number, lang: LangCode = getTargetLang()): string | undefined => REPONSES_DE_SUITE[lang]?.(n)
+/** « 25 mots » dans la langue apprise ; rien en roumain. */
+export const nombreDeMots = (n: number, lang: LangCode = getTargetLang()): string | undefined => NOMBRE_DE_MOTS[lang]?.(n)
+/** L'interface est déjà dans la langue apprise : la traduction répéterait la phrase. */
+export const sansTraduction = (): boolean => getUiLang() === getTargetLang()

@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.308.0 — 2026-12-29 — Plus de textes dans la mauvaise langue
+
+- Filtres du quiz et de Mes cartes, fiches : les thèmes ont un vrai nom, traduit (« Santé et mode de vie » au lieu de « Bienetre »).
+- Boss, étapes et alliés des mondes russe et polonais : noms et répliques dans la langue de l'interface.
+- Restes de roumain retirés des autres cours : journal, phrases de Barza, boutique, trophées, pages de série.
+- Grammaire des fêtes (allemand, italien, russe) et étiquettes de conjugaison traduites dans chaque langue, avec relecture indépendante ; trois questions de fête qui acceptaient deux réponses sont corrigées.
+- Noms longs : la liste de choix ne déborde plus, et le bouton de défi d'un super boss reste visible.
+
 ## 0.307.0 — 2026-12-29 — Monde ukrainien, cours masqué
 
 - Le monde ukrainien est intégré, sans rien rendre visible : le voyage en 8 étapes (Kyiv, Polissia, Podolie, Houtsoulie, Verkhovyna, Dnipro, Odessa, Vyrii), 6 alliés, la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en ukrainien avec traduction française seulement (les autres langues viendront après).

@@ -10,6 +10,7 @@
   import { onDestroy, onMount, tick } from 'svelte'
   import { loadConjContext, loadConjSettings, recordBossWin, recordForm, recordTable, saveConjSettings, type ConjContext } from '../../db/conj-data'
   import {
+    alternanceTexte,
     answerBoss, bossPrompts, choiceQuestion, filterVerbs, gradeForm, pickChoices, pickTables, randomPrompt, slots, startBoss,
     ROULETTE_RELAUNCHES, SPRINT_SECONDS, TENSE_BY_ID,
     type BossState, type ChoiceQuestion, type FormPrompt, type Pair, type Slot,
@@ -632,7 +633,7 @@
         {:else}
           <p class="small14 praise" lang={title?.lang}>{title?.text ?? t('conjSession.tableau.parfait')}</p>
         {/if}
-        {#if current.alternations?.length && ok < cells.length}<p lang="ro" class="muted small12">{t('conjSession.tableau.alternances', { liste: current.alternations.join(' ; ') })}</p>{/if}
+        {#if current.alternations?.length && ok < cells.length}<p lang="ro" class="muted small12">{t('conjSession.tableau.alternances', { liste: current.alternations.map(alternanceTexte).join(' ; ') })}</p>{/if}
         <button class="btn block cj-big" onclick={nextTable}>{t('quiz.correction.continuer')}</button>
       </div>
     {:else}

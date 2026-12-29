@@ -9,6 +9,7 @@
   import type { ArriveePage } from '../../engine/arrivee'
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
+  import { getTargetLang, quoted } from '../../engine/langs'
 
   let { page, rm, audio, titleId, onaction, onlater }: {
     page: Extract<ArriveePage, { kind: 'serie' }>; rm: boolean; audio: ArriveeAudio; titleId: string; onaction: () => void; onlater: () => void
@@ -64,7 +65,7 @@
   <div class="low">
     <div class="num" class:pop={num === n && !rm}>{num}</div>
     <h2 class="lab" id={titleId} tabindex="-1">{t('seriePage.jours')}</h2>
-    <p class="ar-ro ar-in" class:on={show >= 1} lang="ro">« {msg.ro} »</p>
+    <p class="ar-ro ar-in" class:on={show >= 1} lang={getTargetLang()}>{quoted(msg.ro)}</p>
     <div class="week ar-in" class:on={show >= 2} role="list" aria-label={t('seriePage.semaineAria')}>
       {#each page.week as d, i (d.key)}
         <div class="d" role="listitem">

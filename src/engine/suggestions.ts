@@ -4,6 +4,7 @@
 import { lazyFields, msg } from '../i18n/lazy'
 import { BOOT_TARGET_LANG } from './langs'
 import type { AllyId } from './journey'
+import { nomAllie } from './noms-monde'
 export type SugCat = 'gram' | 'conj' | 'quiz' | 'oral'
 export const SUG_MAX = 3
 export const WINDOW_DAYS = 7
@@ -100,103 +101,103 @@ export const DEFI_RO: Record<SugCat, { ally: AllyId; name: string; cat: string; 
 const COULEURS: Record<SugCat, [string, string]> = { gram: ['#3f5fa8', '#5d7cc4'], conj: ['#c8433d', '#dc6a5c'], quiz: ['#b8701a', '#d9892c'], oral: ['#4f7f8a', '#6a9aa4'] }
 
 /** Défis du monde anglais : les alliés du voyage anglais, leurs répliques en anglais (le reste vient du catalogue). */
-const EN_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
-  gram: { ally: 'peggy', name: 'Nan Peggy', ro: 'Love, whose coat is this?', fr: 'Mon petit, à qui est ce manteau ?' },
-  conj: { ally: 'dev', name: 'Dev', ro: 'What were you doing yesterday at this time?', fr: 'Que faisais-tu hier à cette heure-ci ?' },
-  quiz: { ally: 'olly', name: 'Olly', ro: 'Come on, ten questions, quick!', fr: 'Allez, dix questions, vite !' },
-  oral: { ally: 'rosie', name: 'Rosie', ro: 'Listen carefully and say it out loud!', fr: 'Écoute bien et répète à voix haute !' },
+const EN_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string }> = {
+  gram: { ally: 'peggy', name: 'Nan Peggy', ro: 'Love, whose coat is this?' },
+  conj: { ally: 'dev', name: 'Dev', ro: 'What were you doing yesterday at this time?' },
+  quiz: { ally: 'olly', name: 'Olly', ro: 'Come on, ten questions, quick!' },
+  oral: { ally: 'rosie', name: 'Rosie', ro: 'Listen carefully and say it out loud!' },
 }
 export const DEFI_EN = Object.fromEntries(
   (Object.keys(EN_LINES) as SugCat[]).map((k) => [
     k,
     lazyFields(
-      { ally: EN_LINES[k].ally, name: EN_LINES[k].name, ro: EN_LINES[k].ro, fr: EN_LINES[k].fr, couleur: COULEURS[k] },
-      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+      { ally: EN_LINES[k].ally, name: EN_LINES[k].name, ro: EN_LINES[k].ro, couleur: COULEURS[k] },
+      { fr: () => msg(`rappelsMoteur.defi.${k}.fr`), cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
     ),
   ]),
 ) as typeof DEFI_RO
 
 /** Défis du monde espagnol : les alliés du voyage espagnol. */
-const ES_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
-  gram: { ally: 'carmen', name: 'Carmen', ro: '¿De quién es este abrigo, hijo?', fr: 'À qui est ce manteau, mon petit ?' },
-  conj: { ally: 'paco', name: 'Paco', ro: '¿Qué hacías ayer a esta hora?', fr: 'Que faisais-tu hier à cette heure-ci ?' },
-  quiz: { ally: 'lola', name: 'Lola', ro: '¡Venga, diez preguntas, rápido!', fr: 'Allez, dix questions, vite !' },
-  oral: { ally: 'nerea', name: 'Nerea', ro: '¡Escucha bien y repite en voz alta!', fr: 'Écoute bien et répète à voix haute !' },
+const ES_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string }> = {
+  gram: { ally: 'carmen', name: 'Carmen', ro: '¿De quién es este abrigo, hijo?' },
+  conj: { ally: 'paco', name: 'Paco', ro: '¿Qué hacías ayer a esta hora?' },
+  quiz: { ally: 'lola', name: 'Lola', ro: '¡Venga, diez preguntas, rápido!' },
+  oral: { ally: 'nerea', name: 'Nerea', ro: '¡Escucha bien y repite en voz alta!' },
 }
 export const DEFI_ES = Object.fromEntries(
   (Object.keys(ES_LINES) as SugCat[]).map((k) => [
     k,
     lazyFields(
-      { ally: ES_LINES[k].ally, name: ES_LINES[k].name, ro: ES_LINES[k].ro, fr: ES_LINES[k].fr, couleur: COULEURS[k] },
-      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+      { ally: ES_LINES[k].ally, name: ES_LINES[k].name, ro: ES_LINES[k].ro, couleur: COULEURS[k] },
+      { fr: () => msg(`rappelsMoteur.defi.${k}.fr`), cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
     ),
   ]),
 ) as typeof DEFI_RO
 
 /** Défis du monde allemand : les alliés du voyage allemand. */
-const DE_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
-  gram: { ally: 'greta', name: 'Greta', ro: 'Mein Junge, wessen Mantel ist das?', fr: 'Mon garçon, à qui est ce manteau ?' },
-  conj: { ally: 'emre', name: 'Emre', ro: 'Was hast du gestern um diese Zeit gemacht?', fr: 'Qu’as-tu fait hier à cette heure-ci ?' },
-  quiz: { ally: 'jochen', name: 'Jochen', ro: 'Los, zehn Fragen, schnell!', fr: 'Allez, dix questions, vite !' },
-  oral: { ally: 'ingrid', name: 'Ingrid', ro: 'Hör gut zu und sprich laut nach!', fr: 'Écoute bien et répète à voix haute !' },
+const DE_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string }> = {
+  gram: { ally: 'greta', name: 'Greta', ro: 'Mein Junge, wessen Mantel ist das?' },
+  conj: { ally: 'emre', name: 'Emre', ro: 'Was hast du gestern um diese Zeit gemacht?' },
+  quiz: { ally: 'jochen', name: 'Jochen', ro: 'Los, zehn Fragen, schnell!' },
+  oral: { ally: 'ingrid', name: 'Ingrid', ro: 'Hör gut zu und sprich laut nach!' },
 }
 export const DEFI_DE = Object.fromEntries(
   (Object.keys(DE_LINES) as SugCat[]).map((k) => [
     k,
     lazyFields(
-      { ally: DE_LINES[k].ally, name: DE_LINES[k].name, ro: DE_LINES[k].ro, fr: DE_LINES[k].fr, couleur: COULEURS[k] },
-      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+      { ally: DE_LINES[k].ally, name: DE_LINES[k].name, ro: DE_LINES[k].ro, couleur: COULEURS[k] },
+      { fr: () => msg(`rappelsMoteur.defi.${k}.fr`), cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
     ),
   ]),
 ) as typeof DEFI_RO
 
 /** Défis du monde italien : les alliés du voyage italien. */
-const IT_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
-  gram: { ally: 'tommaso', name: 'Tommaso', ro: 'Di chi è questo cappotto, ragazzo?', fr: 'À qui est ce manteau, mon garçon ?' },
-  conj: { ally: 'elda', name: 'Elda', ro: "Che cosa facevi ieri a quest'ora?", fr: 'Que faisais-tu hier à cette heure-ci ?' },
-  quiz: { ally: 'gennaro', name: 'Gennaro', ro: 'Forza, dieci domande, presto!', fr: 'Allez, dix questions, vite !' },
-  oral: { ally: 'samira', name: 'Samira', ro: 'Ascolta bene e ripeti ad alta voce!', fr: 'Écoute bien et répète à voix haute !' },
+const IT_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string }> = {
+  gram: { ally: 'tommaso', name: 'Tommaso', ro: 'Di chi è questo cappotto, ragazzo?' },
+  conj: { ally: 'elda', name: 'Elda', ro: "Che cosa facevi ieri a quest'ora?" },
+  quiz: { ally: 'gennaro', name: 'Gennaro', ro: 'Forza, dieci domande, presto!' },
+  oral: { ally: 'samira', name: 'Samira', ro: 'Ascolta bene e ripeti ad alta voce!' },
 }
 export const DEFI_IT = Object.fromEntries(
   (Object.keys(IT_LINES) as SugCat[]).map((k) => [
     k,
     lazyFields(
-      { ally: IT_LINES[k].ally, name: IT_LINES[k].name, ro: IT_LINES[k].ro, fr: IT_LINES[k].fr, couleur: COULEURS[k] },
-      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+      { ally: IT_LINES[k].ally, name: IT_LINES[k].name, ro: IT_LINES[k].ro, couleur: COULEURS[k] },
+      { fr: () => msg(`rappelsMoteur.defi.${k}.fr`), cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
     ),
   ]),
 ) as typeof DEFI_RO
 
 /** Défis du monde russe : les alliés du voyage russe. */
-const RU_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
-  gram: { ally: 'timofei', name: 'Timofeï', ro: 'Дружок, чей это тулуп?', fr: 'Mon garçon, à qui est ce manteau ?' },
-  conj: { ally: 'zoia', name: 'Zoïa', ro: 'Что ты делал вчера в это время?', fr: 'Que faisais-tu hier à cette heure-ci ?' },
-  quiz: { ally: 'rinat', name: 'Rinat', ro: 'Давай, десять вопросов, быстро!', fr: 'Allez, dix questions, vite !' },
-  oral: { ally: 'arina', name: 'Arina', ro: 'Слушай внимательно и повторяй вслух!', fr: 'Écoute bien et répète à voix haute !' },
+const RU_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string }> = {
+  gram: { ally: 'timofei', name: 'Timofeï', ro: 'Дружок, чей это тулуп?' },
+  conj: { ally: 'zoia', name: 'Zoïa', ro: 'Что ты делал вчера в это время?' },
+  quiz: { ally: 'rinat', name: 'Rinat', ro: 'Давай, десять вопросов, быстро!' },
+  oral: { ally: 'arina', name: 'Arina', ro: 'Слушай внимательно и повторяй вслух!' },
 }
 export const DEFI_RU = Object.fromEntries(
   (Object.keys(RU_LINES) as SugCat[]).map((k) => [
     k,
     lazyFields(
-      { ally: RU_LINES[k].ally, name: RU_LINES[k].name, ro: RU_LINES[k].ro, fr: RU_LINES[k].fr, couleur: COULEURS[k] },
-      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+      { ally: RU_LINES[k].ally, ro: RU_LINES[k].ro, couleur: COULEURS[k] },
+      { name: () => nomAllie(RU_LINES[k].ally, RU_LINES[k].name), fr: () => msg(`rappelsMoteur.defi.${k}.fr`), cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
     ),
   ]),
 ) as typeof DEFI_RO
 
-/** Défis du monde polonais : les alliés du voyage polonais. */
+/** Défis du monde polonais : les alliés du voyage polonais (`fr` : clé de la traduction). */
 const PL_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
-  gram: { ally: 'bogdan', name: 'Bogdan', ro: 'Zagadka: mój, moja czy moje?', fr: 'Devinette : mój, moja ou moje ?' },
-  conj: { ally: 'halina', name: 'Halina', ro: 'Co robisz dziś po południu?', fr: 'Que fais-tu cet après-midi ?' },
-  quiz: { ally: 'linh', name: 'Linh', ro: 'Dziesięć pytań, szybko!', fr: 'Dix questions, vite !' },
-  oral: { ally: 'hania', name: 'Hania', ro: 'Słuchaj uważnie i powtarzaj na głos!', fr: 'Écoute bien et répète à voix haute !' },
+  gram: { ally: 'bogdan', name: 'Bogdan', ro: 'Zagadka: mój, moja czy moje?', fr: 'rappelsMoteur.defi.devinettePl' },
+  conj: { ally: 'halina', name: 'Halina', ro: 'Co robisz dziś po południu?', fr: 'rappelsMoteur.defi.apresMidiPl' },
+  quiz: { ally: 'linh', name: 'Linh', ro: 'Dziesięć pytań, szybko!', fr: 'rappelsMoteur.defi.quiz.fr' },
+  oral: { ally: 'hania', name: 'Hania', ro: 'Słuchaj uważnie i powtarzaj na głos!', fr: 'rappelsMoteur.defi.oral.fr' },
 }
 export const DEFI_PL = Object.fromEntries(
   (Object.keys(PL_LINES) as SugCat[]).map((k) => [
     k,
     lazyFields(
-      { ally: PL_LINES[k].ally, name: PL_LINES[k].name, ro: PL_LINES[k].ro, fr: PL_LINES[k].fr, couleur: COULEURS[k] },
-      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+      { ally: PL_LINES[k].ally, name: PL_LINES[k].name, ro: PL_LINES[k].ro, couleur: COULEURS[k] },
+      { fr: () => msg(PL_LINES[k].fr), cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
     ),
   ]),
 ) as typeof DEFI_RO

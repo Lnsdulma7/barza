@@ -13,6 +13,8 @@
   import front from '../../assets/arrivee/nuages-avant.svg'
   import { Confetti, Timeline } from './anim'
   import type { ArriveeAudio } from './audio'
+  import { getTargetLang, quoted } from '../../engine/langs'
+  import { nombreDeMots, phrase } from '../../engine/phrases-langue'
 
   let { page, rm, audio, titleId, onaction, onlater }: {
     page: Extract<ArriveePage, { kind: 'cap' }>; rm: boolean; audio: ArriveeAudio; titleId: string; onaction: () => void; onlater: () => void
@@ -25,7 +27,7 @@
   const target = theme ? Math.round(theme.pct * 100) : page.cap
   const marks = theme ? [0, 25, 50, 80, 100] : [0, ...CAPS_MOTS.filter((c) => c <= page.cap)]
   const next = CAPS_MOTS.find((c) => c > page.cap)
-  const ro = theme ? t('capPage.themeRo') : RO[page.cap] ? t(RO[page.cap]) : t('capPage.autre', { n: page.cap })
+  const ro = theme ? phrase('themeMaitrise') : nombreDeMots(page.cap) ?? (RO[page.cap] ? t(RO[page.cap]) : t('capPage.autre', { n: page.cap }))
   let e = $state(rm ? 1 : 0)
   let count = $state(rm ? target : 0)
   let show = $state(rm ? 9 : 0)
@@ -98,7 +100,7 @@
   <div class="ar-sheet sh">
     <p class="ar-ov ar-in" class:on={show >= 1}>{theme ? t('capPage.themeMaitrise') : t('capPage.capFranchi')}</p>
     <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1">{theme ? theme.label : t('capPage.altitude')}</h2>
-    <p class="ar-ro ar-in" class:on={show >= 1} lang="ro">« {ro} »</p>
+    <p class="ar-ro ar-in" class:on={show >= 1} lang={getTargetLang()}>{quoted(ro)}</p>
     <div class="st ar-in" class:on={show >= 9}>
       {#if theme}
         <div class="ar-stat"><b>{page.maitrises}</b><span>{t('capPage.maitrisesTotal')}</span></div>

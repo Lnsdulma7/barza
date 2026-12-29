@@ -10,7 +10,7 @@
   import { itemHistory, itemStatus, nextDue, statusLabel } from '../../engine/cards-list'
   import { isCardItem, type CardItem } from '../../engine/packs'
   import { formatInterval, isDue } from '../../engine/srs'
-  import { themesAffiches } from '../../engine/quiz'
+  import { themesAffiches } from '../../engine/themes'
   import { loadItemDetail } from '../../db/cards-data'
   import { resetItem, setSuspended } from '../../db/reviews'
   import { canSpeak, speakTarget } from '../speech'
@@ -57,7 +57,7 @@
       parts.push(item.register && item.register !== 'courant' ? t('fiche.expressionRegistre', { registre: t(`registre.${item.register}`) }) : t('fiche.expression'))
     }
     parts.push(item.level)
-    const themes = themesAffiches(item)
+    const themes = themesAffiches(item).filter((nom) => !packTitle.startsWith(nom)) // le titre du paquet est écrit juste après
     if (themes.length) parts.push(themes.join(', '))
     parts.push(t('fiche.pack', { titre: packTitle }))
     return parts.join(' · ')

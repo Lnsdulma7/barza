@@ -19,6 +19,7 @@ import queteRu from '../../content/quete/quete.ru.json'
 import quetePl from '../../content/quete/quete.pl.json'
 import queteUk from '../../content/quete/quete.uk.json'
 import { normalizeLearned, normalizeQuete, type QueteFile } from '../engine/quete'
+import { queteAvecNoms, voyageAvecNoms } from '../engine/noms-monde'
 import type { VoyageFile } from '../engine/journey'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 
@@ -26,17 +27,17 @@ export const VOYAGE_RO = voyageRo as unknown as VoyageFile
 export const VOYAGE_EN = normalizeLearned(voyageEn) as VoyageFile
 export const VOYAGE_ES = normalizeLearned(voyageEs) as VoyageFile
 export const VOYAGE_DE = normalizeLearned(voyageDe) as VoyageFile
-export const VOYAGE_IT = normalizeLearned(voyageIt) as VoyageFile
-export const VOYAGE_RU = normalizeLearned(voyageRu) as VoyageFile
-export const VOYAGE_PL = normalizeLearned(voyagePl) as VoyageFile
+export const VOYAGE_IT = voyageAvecNoms(normalizeLearned(voyageIt) as VoyageFile)
+export const VOYAGE_RU = voyageAvecNoms(normalizeLearned(voyageRu) as VoyageFile)
+export const VOYAGE_PL = voyageAvecNoms(normalizeLearned(voyagePl) as VoyageFile)
 export const VOYAGE_UK = normalizeLearned(voyageUk) as VoyageFile
 export const QUETE_RO = glossData(queteRo) as unknown as QueteFile
 export const QUETE_EN = normalizeQuete(queteEn)
 export const QUETE_ES = normalizeQuete(queteEs)
 export const QUETE_DE = normalizeQuete(queteDe)
 export const QUETE_IT = normalizeQuete(queteIt)
-export const QUETE_RU = normalizeQuete(queteRu)
-export const QUETE_PL = normalizeQuete(quetePl)
+export const QUETE_RU = queteAvecNoms(normalizeQuete(queteRu))
+export const QUETE_PL = queteAvecNoms(normalizeQuete(quetePl))
 export const QUETE_UK = normalizeQuete(queteUk)
 
 export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : lang === 'es' ? VOYAGE_ES : lang === 'de' ? VOYAGE_DE : lang === 'it' ? VOYAGE_IT : lang === 'ru' ? VOYAGE_RU : lang === 'pl' ? VOYAGE_PL : lang === 'uk' ? VOYAGE_UK : VOYAGE_RO)

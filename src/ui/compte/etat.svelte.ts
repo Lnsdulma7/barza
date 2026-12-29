@@ -1,6 +1,7 @@
 // État du compte à l'écran, gardé dans le stockage local de l'appareil (jamais dans la sauvegarde exportée).
 import { avecNom, compteActif, lireEtat, type EtatCompte } from '../../engine/compte'
 import { t, type MessageKey } from '../../i18n'
+import { phrase, type PhraseId } from '../../engine/phrases-langue'
 
 const CLE = 'barza.compte.apercu'
 
@@ -20,6 +21,8 @@ export const prenomJoueur = (): string | undefined => compteActif(etat)?.prenom 
 
 /** Un message qui contient {nom}, avec ou sans prénom : « Bravo, Ana ! » ou « Bravo ! ». */
 export const avecPrenom = (cle: MessageKey): string => avecNom(t(cle), prenomJoueur())
+/** La même chose pour une phrase de Barza dans la langue apprise. */
+export const phraseAvecPrenom = (id: PhraseId): string => avecNom(phrase(id), prenomJoueur())
 
 export function changerCompte(suite: (e: EtatCompte) => EtatCompte): void {
   etat = suite(etat)

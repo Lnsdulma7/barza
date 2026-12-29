@@ -91,6 +91,14 @@ function alts(v: VerbItem, key: string, i: number): string[] {
   return a ? a.split('|').filter(Boolean) : []
 }
 
+const IMPERATIF_IRREGULIER = 'impératif irrégulier : '
+/** Alternance d'un verbe pour l'affichage. Les paquets écrivent deux remarques en français : elles passent par le catalogue. */
+export function alternanceTexte(a: string): string {
+  if (a.startsWith(IMPERATIF_IRREGULIER)) return msg('conj.verbe.imperatifIrregulier', { forme: a.slice(IMPERATIF_IRREGULIER.length) })
+  if (a.startsWith('radical mănânc-')) return msg('conj.verbe.radicalManca')
+  return a
+}
+
 /** Les cases d'un tableau (6 personnes, ou 4 pour l'impératif : tu, voi, puis négatifs). */
 export function slots(v: VerbItem, t: TenseId): Slot[] {
   if (t === 'imperativ') {

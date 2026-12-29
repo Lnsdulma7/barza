@@ -4,7 +4,8 @@
   // ne bloque rien (pointer-events: none). Animations réduites : tout apparaît sans mouvement ni confettis.
   import { t } from '../../i18n'
   import Cigogne from '../Cigogne.svelte'
-  import { comboRo } from '../../engine/praise'
+  import { getTargetLang } from '../../engine/langs'
+  import { comboTexte } from '../../engine/praise'
   import { confetti } from '../fx/confetti'
 
   let { fire }: { fire: { n: number; id: number } | null } = $props()
@@ -30,7 +31,7 @@
         <div class="flash" aria-hidden="true"></div>
         <div class="rays" aria-hidden="true"></div>
         <div class="bird"><Cigogne humeur="fiere" taille={180} accessoire={null} /></div>
-        <div class="big"><span lang="ro">{comboRo(show.n).toUpperCase().replace('!', ' !')}</span><small>{t('combo.fete', { n: show.n })}</small></div>
+        <div class="big"><span lang={getTargetLang()}>{comboTexte(show.n).toUpperCase()}</span><small>{t('combo.fete', { n: show.n })}</small></div>
         <div class="n" aria-hidden="true">🔥 {show.n}</div>
       </div>
     </div>

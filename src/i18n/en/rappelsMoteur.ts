@@ -6,6 +6,8 @@ export const rappelsMoteur = {
   whyQuiz: '{n} words from “{theme}” missed or overdue.',
   whyOral: 'No speaking aloud for {n} days.',
   defi: {
+    devinettePl: 'Riddle: mój, moja or moje?',
+    apresMidiPl: 'What are you doing this afternoon?',
     gram: { cat: 'Grammar', ro: 'Puiule, al cui e cojocul ăsta?', fr: 'My dear, whose coat is this?', cta: 'Review the lesson' },
     conj: { cat: 'Conjugation', ro: 'Ce făceai ieri la ora asta?', fr: 'What were you doing yesterday at this time?', cta: 'Conjugation sprint' },
     quiz: { cat: 'Quiz', ro: 'Hai, zece întrebări, repede!', fr: 'Come on, ten questions, quick!', cta: 'Targeted quiz' },

@@ -18,6 +18,7 @@ export async function loadItemDetail(itemId: string) {
     db.packs.toArray(),
   ])
   // Tous les packs (sauf les niveaux retenus) : l'identifiant suffit à retrouver l'élément, quelle que soit sa langue.
+  packsOfLang(packs.map((p) => p.data)) // la fiche nomme les thèmes du mot : il faut les paquets de la langue
   const pack = packs.find((p) => !estRetenu(p.data) && p.data.items.some((it) => it.id === itemId))
   return { cards, log, pack: pack && enLangueInterface(pack.data) }
 }

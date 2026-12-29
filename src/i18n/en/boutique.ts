@@ -51,7 +51,6 @@ export const objetFiche = {
   boutique: 'Shop',
   apercuBarza: 'Preview on Barza',
   apercuTheme: 'Preview of the {nom} theme',
-  bonsoir: 'Bună seara, {nom}',
   objectif: 'Daily goal',
   xp: '260 / 400 XP',
   vocabulaire: 'Vocabulary',
@@ -59,7 +58,6 @@ export const objetFiche = {
   ecouter: 'Listen',
   voirConfettis: 'See the confetti',
   autourProfil: 'Around your badge and Barza in the Profile',
-  bulleRo: 'Bună ziua, {nom}!',
   bulleFr: 'Hello, {nom}!',
   toutesScenes: 'In every scene',
   gelReserve: 'A freeze you bought is already waiting in reserve.',
@@ -81,10 +79,8 @@ export const objetFiche = {
 }
 
 export const achatScene = {
-  cumparat: 'Cumpărat!',
   paye: 'PAID · {prix} LEI',
-  felicitari: 'Felicitări!',
-  bon: 'PURCHASE VOUCHER · PIAȚA',
+  bon: 'PURCHASE VOUCHER',
   prix: '{prix} lei',
   belAchat: 'Nice buy, {nom}!',
 }

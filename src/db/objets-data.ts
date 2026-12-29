@@ -28,6 +28,7 @@ import { glossData } from '../engine/gloss'
 import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
 import { feteChestOpen } from '../engine/fetes'
 import { DEFAULT_BIRTHDAY, FETES, parseOccurrence } from './fetes-data'
+import { lazyFields } from '../i18n/lazy'
 
 // Noms dans la langue d'interface.
 const skinsRo = glossData(skinsRoFile)
@@ -48,13 +49,17 @@ const AUTRE_MONDE = ((BOOT_TARGET_LANG === 'en' ? [...skinsRo.skins, ...skinsEs.
 export const SKIN_BY_ID = new Map([...AUTRE_MONDE, ...SKIN_DEFS].map((d) => [d.id, d]))
 
 const SUPER = queteFile.cities.map((c) => c.superBoss)
-export const BOSS_NAMES: Record<string, string> = { spiridus: 'Spiridușul', ...Object.fromEntries(SUPER.map((b) => [b.id, b.name])), ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.name])), ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, b.name])) }
-const BOSS_STAGE: Record<string, string> = {
-  ...Object.fromEntries(STAGES.map((s) => [s.boss.id, s.name])),
-  ...Object.fromEntries([...GRAM_BOSS_BY_ID].map(([k, b]) => [k, b.stageName])),
-  ...Object.fromEntries(CONJ_BOSS_TEMPS.map((b) => [b.id, STAGES.find((s) => s.id === b.stage)?.name ?? ''])),
-  ...Object.fromEntries(queteFile.cities.map((c) => [c.superBoss.id, STAGES.find((s) => s.id === c.stage)?.name ?? ''])),
-}
+type Nomme = { id: string; name: string }
+const nomDeVille = (id: string) => STAGES.find((s) => s.id === id)?.name ?? ''
+/** Table id → nom, chaque nom étant lu dans la langue d'interface à chaque accès. */
+const table = (lignes: [id: string, nom: () => string][]): Record<string, string> => lazyFields({}, Object.fromEntries(lignes))
+export const BOSS_NAMES = table([['spiridus', () => 'Spiridușul'], ...[...SUPER, ...GRAM_BOSS_BY_ID.values(), ...CONJ_BOSS_TEMPS].map((b: Nomme): [string, () => string] => [b.id, () => b.name])])
+const BOSS_STAGE = table([
+  ...STAGES.map((s): [string, () => string] => [s.boss.id, () => s.name]),
+  ...[...GRAM_BOSS_BY_ID.values()].map((b): [string, () => string] => [b.id, () => b.stageName]),
+  ...CONJ_BOSS_TEMPS.map((b): [string, () => string] => [b.id, () => nomDeVille(b.stage)]),
+  ...queteFile.cities.map((c): [string, () => string] => [c.superBoss.id, () => nomDeVille(c.stage)]),
+])
 
 export async function readInventory(base: BarzaDB = db): Promise<Inventory> {
   const p = await base.profile.get('me')

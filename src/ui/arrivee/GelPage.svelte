@@ -15,6 +15,8 @@
   import type { ArriveeAudio } from './audio'
   import { sceneRaw } from './scenes'
   import { xpLive } from '../xp/store'
+  import { getTargetLang } from '../../engine/langs'
+  import { phrase, sansTraduction } from '../../engine/phrases-langue'
 
   let { page, rm, audio, titleId, onaction, onlater }: {
     page: Extract<ArriveePage, { kind: 'gel' }>; rm: boolean; audio: ArriveeAudio; titleId: string; onaction: () => void; onlater: () => void
@@ -85,8 +87,8 @@
   </div>
   <div class="ar-sheet gel">
     <p class="ar-ov ar-in" class:on={show >= 1}>{page.jours > 1 ? (page.jours === 2 ? t('gelPage.deuxGels') : t('gelPage.nGels', { n: page.jours })) : t('gelPage.gelUtilise')}</p>
-    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1" lang="ro">{t('gelPage.titreRo')}</h2>
-    <p class="ar-ro ar-in" class:on={show >= 1}>{t('gelPage.titreFr')}</p>
+    <h2 class="ar-tt ar-in" class:on={show >= 1} id={titleId} tabindex="-1" lang={getTargetLang()}>{phrase('serieAbri')}</h2>
+    {#if !sansTraduction()}<p class="ar-ro ar-in" class:on={show >= 1}>{t('gelPage.titreFr')}</p>{/if}
     <p class="ar-sb ar-in" class:on={show >= 1}>{deux ? t('gelPage.veillePl') : t('gelPage.veilleSg')} {t('gelPage.suite', { seuil, next })}</p>
     <p class="sr">{t('gelPage.sr', { n: page.streak })}</p>
     <div class="ar-actions ar-in" class:on={show >= 9}>

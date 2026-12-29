@@ -7,6 +7,8 @@
   import { t } from '../../i18n'
   import { onDestroy, onMount } from 'svelte'
   import { openChest, syncChests } from '../../db/objets-data'
+  import { getTargetLang } from '../../engine/langs'
+  import { phrase, sansTraduction } from '../../engine/phrases-langue'
   import { LEI_BONUS } from '../../engine/lei'
   import { libelleJour, semaineRecente, serieMessage } from '../../engine/celebration'
   import { chestKeyJour, chestKeySerie, chestLook, coffreDuJour, semainePos, type ChestContent } from '../../engine/objets'
@@ -84,7 +86,7 @@
 <div class="ov" class:blanc={step === 'objectif'} role="dialog" aria-modal="true" aria-label={step === 'objectif' ? t('celebration.ariaObjectif') : step === 'coffre' ? t('celebration.ariaCoffre') : t('celebration.ariaSerie')}>
   {#if step === 'serie'}
     <section class="page s1">
-      <div class="bubble"><b lang="ro">{degel ? t('degel.ro') : msg.ro}</b> {degel ? t('degel.fr') : msg.fr}</div>
+      <div class="bubble"><b lang={getTargetLang()}>{degel ? phrase('flammeReprend') : msg.ro}</b>{#if !sansTraduction()} {degel ? t('degel.fr') : msg.fr}{/if}</div>
       <div class="scene" class:gelee class:bec={degel?.variante === 'D2'} bind:this={scene}>
         <div class="shadow"></div>
         <div class="flame flamme-vive">{@html FLAMME}</div>
