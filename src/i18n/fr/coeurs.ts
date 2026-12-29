@@ -11,15 +11,12 @@ export const coeurPages = {
   vulpita: 'Vulpita',
   vendange: {
     titre: 'Vendange',
-    ro: 'Hai la cules! Doar cuvintele neutre.',
-    fr: 'Viens vendanger ! Seulement les mots neutres.',
     apprend: 'le genre des noms, dans la vigne',
   },
   marche: {
     titre: 'Marché',
-    ro: 'Hai la piață cu mine!',
     fr: 'Viens au marché avec moi !',
-    apprend: 'les prix en lei, dits en toutes lettres',
+    apprend: 'les nombres et les prix, dits en toutes lettres',
   },
 } as const
 

@@ -18,9 +18,9 @@ describe('monnaie selon la langue apprise', () => {
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 couronnes')
     expect(t('lei.pour10')).toBe('Couronnes pour 10 questions')
   })
-  it('ne touche ni au Marché ni aux leçons de roumain', () => {
+  it('ne touche ni aux nombres ni aux leçons de roumain', () => {
     setTargetLang('en'); setUiLang('en')
-    expect(t('jeuDuJour.rends')).toContain('lei')
+    expect(t('jeuDuJour.rends')).not.toContain('lei') // le Marché rend la monnaie du monde appris
     expect(t('tableauNombres.direLei')).toContain('lei')
     expect(t('minijeuMoteur.nombres.unAdix.note' as never)).toContain('doi lei')
   })

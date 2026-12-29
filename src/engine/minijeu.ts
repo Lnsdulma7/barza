@@ -11,6 +11,10 @@ import type { Rng } from './quiz'
 import type { Palier } from './palier'
 import { shuffle } from './quiz'
 import { lazyFields, msg } from '../i18n/lazy'
+import { getTargetLang, type LangCode } from './langs'
+import { langueDuMarche } from './nombres'
+import { estEcarte } from './vendange-ecartes'
+import { vulpitaDit } from './vulpita-phrases'
 
 export type MiniGame = 'vendange' | 'marche'
 
@@ -24,9 +28,9 @@ export function gameOfDay(day: string): MiniGame {
   return dayIndex(day) % 2 === 0 ? 'vendange' : 'marche'
 }
 
-/** Jeu proposé à ce joueur : la vendange se joue à l'oreille, donc le mode « sans écoute ni oral » prend toujours le Marché. */
-export function gameFor(day: string, silent: boolean): MiniGame {
-  return silent ? 'marche' : gameOfDay(day)
+/** Jeu proposé à ce joueur : la vendange se joue à l'oreille, donc le mode « sans écoute ni oral » prend toujours le Marché. L'anglais aussi : ses noms n'ont pas de genre. */
+export function gameFor(day: string, silent: boolean, lang: LangCode = getTargetLang()): MiniGame {
+  return silent || !aLaVendange(lang) ? 'marche' : gameOfDay(day)
 }
 
 // ---------------------------------------------------------------- Vendange
@@ -45,28 +49,45 @@ export interface VendangeRule {
   short: string
   /** « féminin » (accordé avec « grappe », au singulier). */
   adj: string
-  /** Réplique de Vulpita, en roumain. */
+  /** Réplique de Vulpita, dans la langue apprise. */
   ro: string
   /** Exemples de la consigne : « o casă, o carte ». */
   sample: string
 }
 
-const RULE_TEXT: Record<Gender, string> = { f: 'f', m: 'm', n: 'n' }
+/** Genres à attraper dans chaque langue, dans l'ordre de rotation (les trois si rien n'est précisé). */
+const GENRES: Partial<Record<LangCode, Gender[]>> = { en: [], es: ['f', 'm'], it: ['f', 'm'], fr: ['f', 'm'] }
+const genresDe = (lang: LangCode): Gender[] => GENRES[lang] ?? ['f', 'm', 'n']
+
+/** La Vendange n'existe que si les noms de la langue ont un genre. */
+export const aLaVendange = (lang: LangCode = getTargetLang()): boolean => genresDe(lang).length > 0
+
+/** Exemples de la consigne ; en roumain, ils montrent aussi le pluriel, qui révèle le neutre. */
+const EXEMPLES: Partial<Record<LangCode, Partial<Record<Gender, string>>>> = {
+  ro: { f: 'o casă, două case', m: 'un pom, doi pomi', n: 'un scaun, două scaune' },
+  es: { f: 'la casa, la flor', m: 'el libro, el árbol' },
+  de: { f: 'die Lampe, die Tür', m: 'der Tisch, der Baum', n: 'das Haus, das Buch' },
+  it: { f: 'la casa, la chiave', m: 'il libro, il mare' },
+  ru: { f: 'книга, ночь', m: 'стол, день', n: 'окно, море' },
+  pl: { f: 'książka, noc', m: 'stół, dzień', n: 'okno, morze' },
+}
 
 export const VENDANGE_RULES: VendangeRule[] = [
-  { gender: 'f', ro: 'Hai la cules! Doar cuvintele feminine.', sample: 'o casă, două case' },
-  { gender: 'm', ro: 'Hai la cules! Doar cuvintele masculine.', sample: 'un pom, doi pomi' },
-  { gender: 'n', ro: 'Hai la cules! Doar cuvintele neutre.', sample: 'un scaun, două scaune' },
+  { gender: 'f' as const }, { gender: 'm' as const }, { gender: 'n' as const },
 ].map((r) => lazyFields(r, {
-  title: () => msg(`minijeuMoteur.regle.${RULE_TEXT[r.gender as Gender]}.titre`),
-  short: () => msg(`minijeuMoteur.regle.${RULE_TEXT[r.gender as Gender]}.court`),
-  adj: () => msg(`minijeuMoteur.regle.${RULE_TEXT[r.gender as Gender]}.adj`),
+  ro: () => vulpitaDit(r.gender),
+  sample: () => EXEMPLES[getTargetLang()]?.[r.gender] ?? '',
+  title: () => msg(`minijeuMoteur.regle.${r.gender}.titre`),
+  short: () => msg(`minijeuMoteur.regle.${r.gender}.court`),
+  adj: () => msg(`minijeuMoteur.regle.${r.gender}.adj`),
 })) as VendangeRule[]
 
-/** Règle du jour : les jours de Vendange tournent sur féminin, masculin, neutre. */
-export function ruleOfDay(day: string): VendangeRule {
+/** Règle du jour : les jours de Vendange tournent sur les genres de la langue : féminin, masculin, et neutre s'il existe. */
+export function ruleOfDay(day: string, lang: LangCode = getTargetLang()): VendangeRule {
+  const genres = genresDe(lang)
+  const rules = genres.length ? VENDANGE_RULES.filter((r) => genres.includes(r.gender)) : VENDANGE_RULES
   const n = Math.floor(dayIndex(day) / 2)
-  return VENDANGE_RULES[((n % 3) + 3) % 3]
+  return rules[((n % rules.length) + rules.length) % rules.length]
 }
 
 export interface Grape {
@@ -100,11 +121,19 @@ export function fallTime(t: number, tempo = 1): number {
 
 type Noun = CardItem & { text: string; gender: Gender }
 
+/** Au-delà, le mot sortirait de l'écran d'un petit téléphone (« Wettbewerbsvorteil »). */
+const MOT_MAX = 14
+
+/** Les noms allemands s'apprennent avec leur article, qui donnerait la réponse : la grappe ne montre que le nom. */
+const sansArticle = (text: string): string => (getTargetLang() === 'de' ? text.replace(/^(der|die|das) /, '') : text)
+
 export function nounsOf(pool: Iterable<CardItem>): Noun[] {
   const out: Noun[] = []
   for (const it of pool) {
     const v = it as CardItem & { pos?: string; gender?: Gender; text?: string }
-    if (it.type === 'vocab' && !it.deprecated && v.pos === 'nom' && v.gender && v.text && !v.text.includes(' ')) out.push(v as Noun)
+    if (it.type !== 'vocab' || it.deprecated || v.pos !== 'nom' || !v.gender || !v.text) continue
+    const text = sansArticle(v.text)
+    if (!text.includes(' ') && text.length <= MOT_MAX && !estEcarte(text, getTargetLang())) out.push({ ...v, text } as Noun)
   }
   return out
 }
@@ -164,8 +193,19 @@ export function vendangeWon(s: VendangeScore): boolean {
   return s.caught >= VENDANGE_GOAL && s.errors <= VENDANGE_MAX_ERRORS
 }
 
-/** Note « À retenir » pour un nom : « masculin : un pom, doi pomi ». */
+/** Petit mot qui montre le genre devant n'importe quel nom : l'article en allemand, « ce / cette » ailleurs (pas d'élision à gérer). */
+const DEVANT_LE_NOM: Partial<Record<LangCode, Partial<Record<Gender, string>>>> = {
+  es: { f: 'esta', m: 'este' },
+  de: { f: 'die', m: 'der', n: 'das' },
+  it: { f: 'questa', m: 'questo' },
+  ru: { f: 'эта', m: 'этот', n: 'это' },
+  pl: { f: 'ta', m: 'ten', n: 'to' },
+}
+
+/** Note « À retenir » pour un nom : « masculin : un pom, doi pomi », « féminin : esta casa ». */
 export function genderNote(word: string, gender: Gender, plural?: string): string {
+  const lang = getTargetLang()
+  if (lang !== 'ro') return msg('minijeuMoteur.noteGenre', { genre: msg(`genre.${gender}`), ex: `${DEVANT_LE_NOM[lang]?.[gender] ?? ''} ${word}`.trim() })
   const one = gender === 'f' ? 'o' : 'un'
   const two = gender === 'm' ? 'doi' : 'două'
   const ex = plural ? `${one} ${word}, ${two} ${plural}` : `${one} ${word}`
@@ -202,6 +242,19 @@ export function leiRo(n: number): string {
   return n % 100 === 0 || n % 100 >= 20 ? `${w} de lei` : `${w} lei`
 }
 
+/** Nombre en lettres dans la langue apprise. */
+export const nombreEnLettres = (n: number): string => langueDuMarche(getTargetLang())?.nombre(n) ?? numberRo(n)
+
+/** Prix en lettres dans la langue apprise : « treizeci și șapte de lei », « treinta y siete doblones ». */
+export const prixEnLettres = (n: number): string => langueDuMarche(getTargetLang())?.prix(n) ?? leiRo(n)
+
+/** Somme en chiffres avec la monnaie du monde : « 21 lei », « 21 рубль ». */
+export function sommeEnChiffres(n: number): string {
+  const langue = langueDuMarche(getTargetLang())
+  if (langue) return `${n} ${langue.monnaie(n)}`
+  return n === 1 ? msg('marcheJeu.leu') : msg('marcheJeu.lei', { n })
+}
+
 export interface Client {
   /** « Doamna », « Domnul »… */
   who: string
@@ -217,12 +270,16 @@ const WHO = ['Doamna', 'Domnul', 'Bunica', 'Bunelul', 'Fata', 'Băiatul', 'Vecin
 /** `palier` : 1 prix ≤ 30 et peu de pièges, 2 barème d'origine, 3 et 4 plus de pièges (-sprezece / -zeci). */
 export function buildMarche(rng: Rng, count = MARCHE_CLIENTS, palier: Palier = 2): Client[] {
   const trapRate = [0.2, 0.4, 0.6, 0.8][palier - 1]
-  const who = shuffle(WHO, rng)
+  const langue = langueDuMarche(getTargetLang())
+  const pieges = langue?.pieges.flat().filter((p) => palier > 1 || p <= 30)
+  const who = shuffle(langue?.clients ?? WHO, rng)
   const out: Client[] = []
   for (let i = 0; i < count; i++) {
     const trap = rng() < trapRate
     let price: number
-    if (trap) {
+    if (trap && pieges) {
+      price = pieges[Math.floor(rng() * pieges.length)]
+    } else if (trap) {
       const d = 3 + Math.floor(rng() * 6) // 3..8
       price = rng() < 0.5 ? 10 + d : d * 10 // 13..18 ou 30..80
       if (palier === 1 && price > 30) price = 10 + d
@@ -231,8 +288,8 @@ export function buildMarche(rng: Rng, count = MARCHE_CLIENTS, palier: Palier = 2
     }
     const paid = NOTES_PAID.find((p) => p > price && p - price < 50) ?? 100
     const w = who[i % who.length]
-    const paidWord = paid === 100 ? 'o sută' : numberRo(paid)
-    out.push({ who: w, price, paid, line: `Face ${leiRo(price)}. ${w} plătește cu ${paidWord}.` })
+    const line = langue?.replique(langue.prix(price), w, langue.nombre(paid)) ?? `Face ${leiRo(price)}. ${w} plătește cu ${numberRo(paid)}.`
+    out.push({ who: w, price, paid, line })
   }
   return out
 }
@@ -247,6 +304,8 @@ export function marcheWon(right: number): boolean {
 
 /** Nombre qui sonne presque pareil : 13 ↔ 30, 14 ↔ 40… (-sprezece / -zeci). */
 export function confusable(p: number): number | undefined {
+  const langue = langueDuMarche(getTargetLang())
+  if (langue) return langue.pieges.find((x) => x.includes(p))?.find((x) => x !== p)
   if (p >= 12 && p <= 19) return (p - 10) * 10
   if (p >= 20 && p < 100 && p % 10 === 0) return 10 + p / 10
   return undefined
@@ -257,7 +316,7 @@ export function marcheHint(c: Pick<Client, 'price'>): string | undefined {
   const o = confusable(c.price)
   if (o === undefined) return undefined
   const [teen, ten] = c.price < o ? [c.price, o] : [o, c.price]
-  return msg('minijeuMoteur.piege', { dizaine: numberRo(ten), nDizaine: ten, ado: numberRo(teen), nAdo: teen })
+  return msg('minijeuMoteur.piege', { dizaine: nombreEnLettres(ten), nDizaine: ten, ado: nombreEnLettres(teen), nAdo: teen })
 }
 
 // ---------------------------------------------------------------- Tableau des nombres (v0.16.3)
@@ -282,16 +341,22 @@ export interface NombreBloc { title: string; note?: string; rows: NombreLigne[] 
 const FEM: Record<number, string> = { 1: 'una (o)', 2: 'două', 12: 'douăsprezece' }
 
 export function nombresTable(): NombreBloc[] {
-  const row = (n: number): NombreLigne => ({ n, ro: numberRo(n), fem: FEM[n], oral: TEENS_ORAL[n] })
+  const langue = langueDuMarche(getTargetLang())
+  const row = (n: number): NombreLigne => (langue ? { n, ro: langue.nombre(n), fem: langue.feminin[n] } : { n, ro: numberRo(n), fem: FEM[n], oral: TEENS_ORAL[n] })
+  // Les notes expliquent la formation des nombres roumains : elles ne valent que pour le roumain.
+  const note = (cle: string) => (langue ? undefined : msg(`minijeuMoteur.nombres.${cle}.note`))
   return [
-    { title: msg('minijeuMoteur.nombres.unAdix.titre'), note: msg('minijeuMoteur.nombres.unAdix.note'), rows: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(row) },
-    { title: msg('minijeuMoteur.nombres.ados.titre'), note: msg('minijeuMoteur.nombres.ados.note'), rows: [11, 12, 13, 14, 15, 16, 17, 18, 19].map(row) },
-    { title: msg('minijeuMoteur.nombres.dizaines.titre'), note: msg('minijeuMoteur.nombres.dizaines.note'), rows: [20, 30, 40, 50, 60, 70, 80, 90, 100].map(row) },
+    { title: msg('minijeuMoteur.nombres.unAdix.titre'), note: note('unAdix'), rows: [1, 2, 3, 4, 5, 6, 7, 8, 9, 10].map(row) },
+    { title: msg('minijeuMoteur.nombres.ados.titre'), note: note('ados'), rows: [11, 12, 13, 14, 15, 16, 17, 18, 19].map(row) },
+    { title: msg('minijeuMoteur.nombres.dizaines.titre'), note: note('dizaines'), rows: [20, 30, 40, 50, 60, 70, 80, 90, 100].map(row) },
   ]
 }
 
 /** Paires qui se confondent à l'oreille : 13 / 30, 14 / 40… */
 export const PIEGES: [number, number][] = [[13, 30], [14, 40], [15, 50], [16, 60], [17, 70], [18, 80], [19, 90]]
+
+/** Paires à montrer dans le tableau, pour la langue apprise. */
+export const piegesDuTableau = (): [number, number][] => langueDuMarche(getTargetLang())?.pieges ?? PIEGES
 
 /** Règle « de » du prix, avec exemples tirés de leiRo. */
 export const LEI_EXEMPLES = [1, 2, 19, 20, 21, 35, 100]

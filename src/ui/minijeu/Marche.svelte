@@ -1,12 +1,14 @@
 <script lang="ts">
   import { t } from '../../i18n'
-  import type { MessageKey } from '../../i18n'
+  import { getTargetLang } from '../../engine/langs'
+  import { sansTraduction } from '../../engine/phrases-langue'
+  import { vulpitaDit } from '../../engine/vulpita-phrases'
   import SonIcone from '../SonIcone.svelte'
   // J4 · Marché et J5 · correction (lot 14) : Vulpita tient le stand, 8 clients ; le prix est dit et écrit
   // en toutes lettres, jamais en chiffres ; on rend la monnaie en 1, 2, 5, 10, 20, 50 lei. 6 justes pour gagner.
   import { onMount } from 'svelte'
   import { seededRng } from '../../engine/quiz'
-  import { buildMarche, change, COINS, confusable, leiRo, MARCHE_CLIENTS, MARCHE_GOAL, marcheHint, marcheWon, numberRo, type Client } from '../../engine/minijeu'
+  import { buildMarche, change, COINS, confusable, MARCHE_CLIENTS, MARCHE_GOAL, marcheHint, marcheWon, nombreEnLettres, prixEnLettres, sommeEnChiffres, type Client } from '../../engine/minijeu'
   import { answerFeedback } from '../sfx'
   import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { verdictTitle, type Title } from '../../engine/praise'
@@ -38,10 +40,13 @@
   let tableau = $state(false)
   let mood = $state<Humeur>('contente')
   let reaction = $state<{ ro: string; fr: string; id: number } | undefined>()
-  const line = (k: string) => [t(`${k}.ro` as MessageKey), t(`${k}.fr` as MessageKey)] as [string, string]
-  const BRAVO = () => (['bravo1', 'bravo2', 'bravo3', 'bravo4'] as const).map((k) => line(`marcheJeu.${k}`))
-  const OUPS = () => (['oups1', 'oups2', 'oups3'] as const).map((k) => line(`marcheJeu.${k}`))
-  const pickLine = (l: [string, string][]) => l[Math.floor(Math.random() * l.length)]
+  const BRAVO = ['bravo1', 'bravo2', 'bravo3', 'bravo4'] as const
+  const OUPS = ['oups1', 'oups2', 'oups3'] as const
+  /** Une réaction au hasard : la phrase de Vulpita et sa traduction (vide si l'interface est dans la même langue). */
+  const reagir = (ids: typeof BRAVO | typeof OUPS): [string, string] => {
+    const id = ids[Math.floor(Math.random() * ids.length)]
+    return [vulpitaDit(id), sansTraduction() ? '' : t(`marcheJeu.${id}`)]
+  }
 
   let c = $derived(clients[i])
   let total = $derived(COINS.reduce((s, v) => s + v * (sel[v] ?? 0), 0))
@@ -67,7 +72,7 @@
     }
     combo = verdict === 'juste' ? combo + 1 : 0
     title = verdictTitle(verdict, combo)
-    const [ro, fr] = pickLine(verdict === 'juste' ? BRAVO() : OUPS())
+    const [ro, fr] = reagir(verdict === 'juste' ? BRAVO : OUPS)
     reaction = { ro, fr, id: i }
     mood = verdict === 'juste' ? (combo >= 3 ? 'fiere' : 'contente') : 'decue'
     if (isComboMilestone(combo)) fire = { n: combo, id: i }
@@ -89,15 +94,17 @@
     const won = marcheWon(right)
     const retenir: Retenir[] = misses.slice(0, 2).map((m) => {
       const o = confusable(m.price)
-      return { ro: numberRo(m.price), note: o === undefined ? `${m.price}` : t('marcheJeu.confondre', { prix: m.price, ro: numberRo(o), n: o }) }
+      return { ro: nombreEnLettres(m.price), note: o === undefined ? `${m.price}` : t('marcheJeu.confondre', { prix: m.price, ro: nombreEnLettres(o), n: o }) }
     })
     const de = clients.find((x) => x.price >= 20 && x.price % 10 !== 0)
-    if (de && retenir.length < 3) retenir.push({ ro: leiRo(de.price), note: t('marcheJeu.deRegle') })
+    if (getTargetLang() === 'ro' && de && retenir.length < 3) retenir.push({ ro: prixEnLettres(de.price), note: t('marcheJeu.deRegle') })
     onend({ won, parfait: won && right === MARCHE_CLIENTS, sub: `${t('marcheJeu.justesSur', { n: right, total: MARCHE_CLIENTS })}${won ? '' : ` · ${t('marcheJeu.ilEnFallait', { n: MARCHE_GOAL })}`}`, retenir })
   }
 
   const kind = (v: number) => (v < 10 ? 'piece' : 'billet') as 'piece' | 'billet'
-  const unit = (v: number) => (v === 1 ? t('marcheJeu.leu') : t('marcheJeu.lei', { n: v }))
+  const unit = sommeEnChiffres
+  /** Sur les pièces, le nombre seul : « 50 doblones » ne tient pas dans le bouton (le mot reste lu à voix haute et dans le total). */
+  const pieceCourte = (v: number) => (getTargetLang() === 'ro' ? unit(v) : String(v))
 </script>
 
 <section class="marche gf">
@@ -116,19 +123,19 @@
     {/key}
     <div class="bubble">
       <span class="who">{t('marcheJeu.vulpitaAlt')}</span>
-      <span lang="ro" class="line">{c.line}</span>
+      <span lang={getTargetLang()} class="line">{c.line}</span>
       {#if canSpeak()}<button class="listen" onclick={listen}><SonIcone size={18} /> {t('marcheJeu.ecouter')}</button>{/if}
     </div>
   </div>
 
   {#if reaction}
     {#key reaction.id}
-      <div class="react" class:bad={verdict === 'faux'} role="status"><span lang="ro" class="b">{reaction.ro}</span> <span class="muted s13">{reaction.fr}</span></div>
+      <div class="react" class:bad={verdict === 'faux'} role="status"><span lang={getTargetLang()} class="b">{reaction.ro}</span> <span class="muted s13">{reaction.fr}</span></div>
     {/key}
   {/if}
 
   <div class="card rend">
-    <span class="r-l"><span class="label">{t('marcheJeu.tuRends')}</span><b class="sum">{unit(total)}</b></span>
+    <span class="r-l"><span class="label">{t('marcheJeu.tuRends')}</span><b class="sum">{total} <span class="mon">{unit(total).replace(/^\d+ /, '')}</span></b></span>
     <span class="picked">{#each picked.slice(0, 8) as v, k (k)}<img class="px" src={jeuIcon(kind(v))} alt="" width="22" height="22" />{/each}</span>
   </div>
 
@@ -136,7 +143,7 @@
     <div class="grow"></div>
     <div class="feedback faux" role="status">
       <span class="v-title" lang={title?.lang}>{title?.text} · {t('marcheJeu.ilFallait', { unite: unit(change(c)) })}</span>
-      <span lang="ro" class="s14">{c.paid} − {c.price} = <b>{leiRo(change(c))}</b></span>
+      <span lang={getTargetLang()} class="s14">{c.paid} − {c.price} = <b>{prixEnLettres(change(c))}</b></span>
       {#if marcheHint(c)}<span class="muted s13">{marcheHint(c)}</span>{/if}
       <button class="tab-link" onclick={() => (tableau = true)}>{t('marcheJeu.revoir')}</button>
       <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? t('marcheJeu.resultat') : t('marcheJeu.suivant')}</button>
@@ -145,7 +152,7 @@
     <div class="grow"></div>
     <div class="feedback" class:excellent={title?.tone === 'excellent'} role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? 'juste')}>
       <span class="v-title"><span lang={title?.lang}>{title?.text}</span> {unit(change(c))}</span>
-      <span lang="ro" class="s14">{leiRo(change(c))}</span>
+      <span lang={getTargetLang()} class="s14">{prixEnLettres(change(c))}</span>
       <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? t('marcheJeu.resultat') : t('marcheJeu.suivant')}</button>
     </div>
   {:else}
@@ -154,7 +161,7 @@
       {#each COINS as v (v)}
         <button class="coin" class:on={sel[v]} onclick={() => add(v)} aria-label={t('marcheJeu.ajouter', { unite: unit(v) })}>
           {#if sel[v]}<span class="badge">×{sel[v]}</span>{/if}
-          <img class="px" src={jeuIcon(kind(v))} alt="" width="30" height="30" />{unit(v)}
+          <img class="px" src={jeuIcon(kind(v))} alt="" width="30" height="30" />{pieceCourte(v)}
         </button>
       {/each}
     </div>
@@ -186,7 +193,8 @@
   .rend { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; }
   .r-l { display: flex; flex-direction: column; gap: 2px; }
   .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
-  .sum { font-family: var(--font-title); font-size: 26px; }
+  .sum { font-family: var(--font-title); font-size: 26px;  white-space: nowrap; }
+  .mon { font-size: .6em; }
   .picked { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px; max-width: 55%; }
   .coins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .coin { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 64px; padding: 6px 4px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius-s); color: var(--text); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }

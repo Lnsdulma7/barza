@@ -10,15 +10,12 @@ export const coeurPages = {
   vulpita: 'Vulpita',
   vendange: {
     titre: 'Grape harvest',
-    ro: 'Hai la cules! Doar cuvintele neutre.',
-    fr: 'Come and harvest! Only the neuter words.',
     apprend: 'the gender of nouns, in the vineyard',
   },
   marche: {
     titre: 'Market',
-    ro: 'Hai la piață cu mine!',
     fr: 'Come to the market with me!',
-    apprend: 'prices in lei, spelled out in words',
+    apprend: 'numbers and prices, spelled out in words',
   },
 }
 

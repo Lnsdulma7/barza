@@ -2,6 +2,10 @@
   // Pages « regagner un cœur » (v0.45) : à la sortie d'un exercice, avec moins de 3 cœurs, une page plein écran propose le Jeu du jour de Vulpita (+2 cœurs)
   // Règles dans engine/coeur-pages.ts. « Jouer » mène à la page de présentation du jeu.
   import { t } from '../../i18n'
+  import { getTargetLang } from '../../engine/langs'
+  import { ruleOfDay } from '../../engine/minijeu'
+  import { sansTraduction } from '../../engine/phrases-langue'
+  import { vulpitaDit } from '../../engine/vulpita-phrases'
   import { untrack } from 'svelte'
   import { route, go } from '../router.svelte'
   import { onboarding } from '../onboarding/state.svelte'
@@ -29,8 +33,9 @@
     vendange: 'linear-gradient(180deg,#2f6a3e,#4f9a5a)', marche: 'linear-gradient(180deg,#2f5a3a,#6a8a3a)',
   }
   function fiche(g: PageGame): Fiche {
-    if (g === 'vendange') return VULP(t('coeurPages.vendange.titre'), t('coeurPages.vendange.ro'), t('coeurPages.vendange.fr'), t('coeurPages.vendange.apprend'), BG.vendange)
-    return VULP(t('coeurPages.marche.titre'), t('coeurPages.marche.ro'), t('coeurPages.marche.fr'), t('coeurPages.marche.apprend'), BG.marche)
+    const regle = ruleOfDay(dayKey(new Date()))
+    if (g === 'vendange') return VULP(t('coeurPages.vendange.titre'), regle.ro, regle.title, t('coeurPages.vendange.apprend'), BG.vendange)
+    return VULP(t('coeurPages.marche.titre'), vulpitaDit('marche'), sansTraduction() ? '' : t('coeurPages.marche.fr'), t('coeurPages.marche.apprend'), BG.marche)
   }
 
   let page = $state<{ game: PageGame; count: number } | undefined>()
@@ -98,7 +103,7 @@
     <div class="top"><CoeursLigne count={page.count} size={22} /><span class="why">{t('coeurPages.plusQue', { n: page.count })}</span></div>
     <div class="ill"><VulpScene /></div>
     <div class="k">{t('coeurPages.kicker', { kind: f.kind, titre: f.title })} <span class="chip"><img src={objetIcon('coeur')} alt="" width="14" height="14" />+2</span></div>
-    <div class="ro" lang="ro">{f.ro}</div>
+    <div class="ro" lang={getTargetLang()}>{f.ro}</div>
     <div class="fr">{f.fr}</div>
     <div class="ln">{t('coeurPages.avec', { hote: f.host, apprend: f.learns })}</div>
     <div class="grow"></div>

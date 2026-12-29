@@ -173,3 +173,74 @@ describe('mode sans écoute ni oral', () => {
     }
   })
 })
+
+import { afterEach } from 'vitest'
+import { setTargetLang, type LangCode } from '../src/engine/langs'
+import { nombreEnLettres, nounsOf, prixEnLettres, sommeEnChiffres, piegesDuTableau } from '../src/engine/minijeu'
+import { packsOfLang } from '../src/engine/packs'
+import { readdirSync } from 'node:fs'
+describe('Jeu du jour dans la langue apprise', () => {
+  afterEach(() => setTargetLang('ro'))
+  const jours = Array.from({ length: 28 }, (_, i) => `2027-02-${String(i + 1).padStart(2, '0')}`)
+  const PACKS = readdirSync('content/packs').filter((f) => f.endsWith('.json')).map((f) => JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')))
+
+  it.each<[LangCode, number, string, string]>([
+    ['en', 21, 'twenty-one crowns', '21 crowns'], ['es', 21, 'veintiún doblones', '21 doblones'], ['es', 31, 'treinta y un doblones', '31 doblones'],
+    ['de', 21, 'einundzwanzig Mark', '21 Mark'], ['de', 1, 'eine Mark', '1 Mark'], ['it', 28, 'ventotto lire', '28 lire'], ['it', 33, 'trentatré lire', '33 lire'],
+    ['ru', 21, 'двадцать один рубль', '21 рубль'], ['ru', 12, 'двенадцать рублей', '12 рублей'], ['ru', 34, 'тридцать четыре рубля', '34 рубля'],
+    ['pl', 21, 'dwadzieścia jeden złotych', '21 złotych'], ['pl', 22, 'dwadzieścia dwa złote', '22 złote'], ['pl', 13, 'trzynaście złotych', '13 złotych'],
+    ['ro', 21, 'douăzeci și unu de lei', '21 lei'],
+  ])('%s : %i en lettres et en chiffres', (lang, n, lettres, chiffres) => {
+    setTargetLang(lang)
+    expect(prixEnLettres(n)).toBe(lettres)
+    expect(sommeEnChiffres(n)).toBe(chiffres)
+  })
+
+  it.each<LangCode>(['en', 'es', 'de', 'it', 'ru', 'pl'])('Marché (%s) : ni roumain, ni chiffres, monnaie toujours rendable', (lang) => {
+    setTargetLang(lang)
+    const mots = Array.from({ length: 100 }, (_, i) => nombreEnLettres(i + 1))
+    expect(new Set(mots).size).toBe(100)
+    expect(JSON.stringify([mots, nombresTable()])).not.toMatch(/undefined|sprezece|zeci|[șță]/)
+    for (const palier of [1, 2, 3, 4] as const) {
+      for (let seed = 1; seed <= 20; seed++) {
+        for (const c of buildMarche(seededRng(seed), 8, palier)) {
+          expect(change(c)).toBeGreaterThanOrEqual(1)
+          expect(change(c)).toBeLessThanOrEqual(50)
+          expect(c.line).toContain(prixEnLettres(c.price))
+          expect(c.line).not.toMatch(/\d|lei|plătește/)
+          if (palier === 1) expect(c.price).toBeLessThanOrEqual(30)
+        }
+      }
+    }
+    for (const [a, b] of piegesDuTableau()) expect(marcheHint({ price: a })).toContain(nombreEnLettres(b))
+  })
+
+  it.each<LangCode>(['ro', 'en', 'es', 'de', 'it', 'ru', 'pl'])('%s : chaque jeu proposé est jouable et parle la langue apprise', (lang) => {
+    setTargetLang(lang)
+    const mots = indexItems(packsOfLang(PACKS))
+    for (const day of jours) {
+      if (gameFor(day, false) === 'marche') continue
+      const rule = ruleOfDay(day)
+      const grappes = buildVendange(mots.values(), rule, seededRng(1))
+      expect(grappes.filter((g) => g.ok).length, `${day} ${rule.gender}`).toBeGreaterThanOrEqual(15)
+      expect(grappes.some((g) => /^(der|die|das) /.test(g.word))).toBe(false)
+      expect(rule.sample).toBeTruthy()
+      if (lang !== 'ro') expect(rule.ro).not.toContain('cules')
+    }
+    expect(jours.some((d) => gameFor(d, false) === 'vendange')).toBe(lang !== 'en')
+  })
+
+  it('pas de pluriel ni de nom à deux genres dans la vigne', () => {
+    setTargetLang('es')
+    const noms = nounsOf(indexItems(packsOfLang(PACKS)).values()).map((n) => n.text)
+    for (const mot of ['gafas', 'pantalones', 'turista']) expect(noms).not.toContain(mot)
+    expect(noms).toContain('crisis')
+  })
+
+  it('note de genre : le petit mot devant le nom', () => {
+    setTargetLang('es')
+    expect(genderNote('agua', 'f')).toBe('féminin : esta agua')
+    setTargetLang('de')
+    expect(genderNote('Haus', 'n')).toBe('neutre : das Haus')
+  })
+})

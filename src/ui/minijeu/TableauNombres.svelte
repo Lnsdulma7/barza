@@ -2,12 +2,15 @@
   // Tableau de révision des nombres (v0.16.3, demande de Léo du 2026-12-12) : feuille par-dessus le Marché,
   // ouverte depuis l'accueil du jeu et après chaque erreur. La fermer ramène exactement où on était.
   import { t } from '../../i18n'
+  import { getTargetLang } from '../../engine/langs'
   import { onMount } from 'svelte'
-  import { LEI_EXEMPLES, leiRo, nombresTable, numberRo, PIEGES } from '../../engine/minijeu'
+  import { LEI_EXEMPLES, nombreEnLettres, nombresTable, piegesDuTableau, prixEnLettres } from '../../engine/minijeu'
   import { canSpeak, speakTarget } from '../speech'
 
   let { onclose }: { onclose: () => void } = $props()
   const blocs = nombresTable()
+  const pieges = piegesDuTableau()
+  const roumain = getTargetLang() === 'ro'
   let box = $state<HTMLDivElement | undefined>()
   onMount(() => box?.focus({ preventScroll: true }))
   const say = (texte: string) => canSpeak() && speakTarget(texte)
@@ -41,8 +44,8 @@
           {#each b.rows as r (r.n)}
             <button class="row" onclick={() => say(r.ro)}>
               <b class="n">{r.n}</b>
-              <span class="ro" lang="ro">{r.ro}{#if r.fem}<span class="muted">{t('tableauNombres.fem', { n: r.fem })}</span>{/if}</span>
-              {#if r.oral}<span class="oral" lang="ro">{t('tableauNombres.oral', { n: r.oral })}</span>{/if}
+              <span class="ro" lang={getTargetLang()}>{r.ro}{#if r.fem}<span class="muted">{t('tableauNombres.fem', { n: r.fem })}</span>{/if}</span>
+              {#if r.oral}<span class="oral" lang={getTargetLang()}>{t('tableauNombres.oral', { n: r.oral })}</span>{/if}
             </button>
           {/each}
         </div>
@@ -50,22 +53,22 @@
     {/each}
     <section>
       <h3>{t('tableauNombres.pieges')}</h3>
-      <p class="note">{t('tableauNombres.piegesNote')}</p>
+      <p class="note">{roumain ? t('tableauNombres.piegesNote') : t('tableauNombres.piegesNoteAutre')}</p>
       <div class="grid">
-        {#each PIEGES as [a, b] (a)}
-          <button class="row pair" onclick={() => say(`${numberRo(a)}, ${numberRo(b)}`)}>
-            <span><b class="n">{a}</b> <span lang="ro">{numberRo(a)}</span></span>
-            <span><b class="n">{b}</b> <span lang="ro">{numberRo(b)}</span></span>
+        {#each pieges as [a, b] (a)}
+          <button class="row pair" onclick={() => say(`${nombreEnLettres(a)}, ${nombreEnLettres(b)}`)}>
+            <span><b class="n">{a}</b> <span lang={getTargetLang()}>{nombreEnLettres(a)}</span></span>
+            <span><b class="n">{b}</b> <span lang={getTargetLang()}>{nombreEnLettres(b)}</span></span>
           </button>
         {/each}
       </div>
     </section>
     <section>
       <h3>{t('tableauNombres.dire')}</h3>
-      <p class="note">{t('tableauNombres.direA')} {t('tableauNombres.direDouazeci')} <b>{t('tableauNombres.direDe')}</b> {t('tableauNombres.direLei')}</p>
+      {#if roumain}<p class="note">{t('tableauNombres.direA')} {t('tableauNombres.direDouazeci')} <b>{t('tableauNombres.direDe')}</b> {t('tableauNombres.direLei')}</p>{/if}
       <div class="grid">
         {#each LEI_EXEMPLES as n (n)}
-          <button class="row" onclick={() => say(leiRo(n))}><b class="n">{n}</b><span class="ro" lang="ro">{leiRo(n)}</span></button>
+          <button class="row" onclick={() => say(prixEnLettres(n))}><b class="n">{n}</b><span class="ro" lang={getTargetLang()}>{prixEnLettres(n)}</span></button>
         {/each}
       </div>
     </section>
