@@ -2,7 +2,6 @@
 export const degel = {
   aria: 'Your streak restarts',
   // Romanian text (content), kept here with the page.
-  ro: 'Flacăra arde din nou',
   fr: 'Your flame is back.',
 }
 

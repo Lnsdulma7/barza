@@ -49,8 +49,8 @@ export interface Ville { id: string; ville: string; superBoss: { id: string; nam
 
 /** La liste complète, dans l'ordre de la vitrine. */
 export function tropheeDefs(villes: Ville[], miniBoss: { id: string; name: string }[]): TropheeDef[] {
-  const out: TropheeDef[] = villes.map((v) => ({ id: v.superBoss.id, nom: v.superBoss.name, cat: 'super', seuils: SEUILS_BOSS, parfait: true, ville: v.ville }))
-  for (const b of miniBoss) out.push({ id: b.id, nom: b.name, cat: 'boss', seuils: SEUILS_BOSS, parfait: true })
+  const out: TropheeDef[] = villes.map((v) => lazyFields({ id: v.superBoss.id, cat: 'super' as const, seuils: SEUILS_BOSS, parfait: true }, { nom: () => v.superBoss.name, ville: () => v.ville }) as TropheeDef)
+  for (const b of miniBoss) out.push(lazyFields({ id: b.id, cat: 'boss' as const, seuils: SEUILS_BOSS, parfait: true }, { nom: () => b.name }) as TropheeDef)
   for (const id of ['vendange', 'marche']) out.push(lazyFields({ id, cat: 'jeu' as const, seuils: SEUILS_JEU, parfait: true }, { nom: () => msg(`tropheesMoteur.${id}`) }) as TropheeDef)
   for (const id of ['drum', 'placinte', 'cosuri', 'hora']) out.push(lazyFields({ id, cat: 'bonus' as const, seuils: SEUILS_BONUS, parfait: true }, { nom: () => msg(`tropheesMoteur.${id}`) }) as TropheeDef)
   return [...out, ...SPECIAUX]

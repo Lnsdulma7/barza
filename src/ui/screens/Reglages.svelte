@@ -189,7 +189,7 @@
     {/each}
   </div>
   {#if s.themeAuto}<p class="muted note">{t('reglages.themeAutoNote')}</p>{/if}
-  <p class="muted note">{t('reglages.prononciation')}</p>
+  {#if getTargetLang() === 'ro'}<p class="muted note">{t('reglages.prononciation')}</p>{/if}
 
   <h2>{t('convReglages.titre')}</h2>
   <div class="card group">

@@ -1,244 +1,510 @@
 {
- "court": {
-  "novyyGod": "Новый год",
-  "rozhdestvo": "Рождество",
-  "staryyNovyyGod": "Старый Новый год",
-  "kreshchenie": "Крещение",
-  "maslenitsa": "Масленица",
-  "vosmoeMarta": "8 Марта",
-  "kosmonavtiki": "День космонавтики",
-  "pasha": "Пасха",
-  "ivanKupala": "Иван Купала",
-  "denZnaniy": "День знаний",
-  "anniversaire": "Ton anniversaire",
-  "ziuaBarza": "Anniversaire de Barza"
- },
- "gram": {
-  "novyyGod": {
-   "titre": "« С » + instrumental",
-   "ro": "С Новым годом!",
-   "fr": "Bonne année !",
-   "pl": "Szczęśliwego Nowego Roku!",
-   "it": "Buon anno!",
-   "de": "Frohes neues Jahr!",
-   "es": "¡Feliz Año Nuevo!",
-   "en": "Happy New Year!",
-   "explication": "Après « с » pour féliciter, le nom se met à l’instrumental : « год » devient « годом », « Новый » devient « Новым ».",
-   "qRo": "С Новым ___!",
-   "qFr": "Bonne année !",
-   "c1": "годом",
-   "c2": "год",
-   "c3": "года"
+  "court": {
+    "novyyGod": "Новый год",
+    "rozhdestvo": "Рождество",
+    "staryyNovyyGod": "Старый Новый год",
+    "kreshchenie": "Крещение",
+    "maslenitsa": "Масленица",
+    "vosmoeMarta": "8 Марта",
+    "kosmonavtiki": "День космонавтики",
+    "pasha": "Пасха",
+    "ivanKupala": "Иван Купала",
+    "denZnaniy": "День знаний",
+    "anniversaire": {
+      "fr": "Ton anniversaire",
+      "ru": "Твой день рождения",
+      "it": "Il tuo compleanno",
+      "de": "Dein Geburtstag",
+      "es": "Tu cumpleaños",
+      "en": "Your birthday"
+    },
+    "ziuaBarza": {
+      "fr": "Anniversaire de Barza",
+      "ru": "День рождения Barza",
+      "it": "Compleanno di Barza",
+      "de": "Barzas Geburtstag",
+      "es": "Cumpleaños de Barza",
+      "en": "Barza's birthday"
+    }
   },
-  "rozhdestvo": {
-   "titre": "Les dates au génitif",
-   "ro": "Рождество — седьмого января.",
-   "fr": "Noël, c’est le sept janvier.",
-   "pl": "Boże Narodzenie jest siódmego stycznia.",
-   "it": "Natale è il sette gennaio.",
-   "de": "Weihnachten ist am siebten Januar.",
-   "es": "La Navidad es el siete de enero.",
-   "en": "Christmas is on January seventh.",
-   "explication": "Pour une date, le jour est un ordinal et le mois est au génitif : « седьмого января », « первого мая » (l’ordinal est lui aussi au génitif).",
-   "qRo": "Рождество — седьмого ___.",
-   "qFr": "Noël, c’est le sept janvier.",
-   "c1": "января",
-   "c2": "январь",
-   "c3": "январе"
+  "gram": {
+    "novyyGod": {
+      "titre": {
+        "fr": "« С » + instrumental",
+        "pl": "„С” + narzędnik",
+        "it": "«С» + strumentale",
+        "de": "„С“ + Instrumental",
+        "es": "«С» + instrumental",
+        "en": "“С” + instrumental"
+      },
+      "ro": "С Новым годом!",
+      "fr": "Bonne année !",
+      "pl": "Szczęśliwego Nowego Roku!",
+      "it": "Buon anno!",
+      "de": "Frohes neues Jahr!",
+      "es": "¡Feliz Año Nuevo!",
+      "en": "Happy New Year!",
+      "explication": {
+        "fr": "Après « с » pour féliciter, le nom se met à l’instrumental : « год » devient « годом », « Новый » devient « Новым ».",
+        "pl": "W życzeniach po „с” rzeczownik stoi w narzędniku: „год” zmienia się w „годом”, a „Новый” w „Новым”.",
+        "it": "Dopo «с», negli auguri, il nome va allo strumentale: «год» diventa «годом», «Новый» diventa «Новым».",
+        "de": "Bei Glückwünschen steht nach „с“ der Instrumental: „год“ wird zu „годом“, „Новый“ zu „Новым“.",
+        "es": "Para felicitar, después de «с» el sustantivo y su adjetivo van en instrumental: «год» pasa a «годом» y «Новый» pasa a «Новым».",
+        "en": "After “с” in greetings, the noun goes into the instrumental: “год” becomes “годом”, “Новый” becomes “Новым”."
+      },
+      "question": {
+        "ro": "С Новым ___!",
+        "fr": "Bonne année !",
+        "pl": "Szczęśliwego Nowego Roku!",
+        "it": "Buon anno!",
+        "de": "Frohes neues Jahr!",
+        "es": "¡Feliz Año Nuevo!",
+        "en": "Happy New Year!"
+      },
+      "c1": "годом",
+      "c2": "год",
+      "c3": "года"
+    },
+    "rozhdestvo": {
+      "titre": {
+        "fr": "Les dates au génitif",
+        "pl": "Daty w dopełniaczu",
+        "it": "Le date al genitivo",
+        "de": "Das Datum im Genitiv",
+        "es": "Las fechas en genitivo",
+        "en": "Dates in the genitive"
+      },
+      "ro": "Рождество — седьмого января.",
+      "fr": "Noël, c’est le sept janvier.",
+      "pl": "Boże Narodzenie jest siódmego stycznia.",
+      "it": "Natale è il sette gennaio.",
+      "de": "Weihnachten ist am siebten Januar.",
+      "es": "La Navidad es el siete de enero.",
+      "en": "Christmas is on January seventh.",
+      "explication": {
+        "fr": "Pour une date, le jour est un ordinal et le mois est au génitif : « седьмого января », « первого мая » (l’ordinal est lui aussi au génitif).",
+        "pl": "W datach dzień to liczebnik porządkowy, a miesiąc stoi w dopełniaczu: „седьмого января”, „первого мая”. Liczebnik też jest w dopełniaczu, tak jak po polsku.",
+        "it": "In una data, il giorno è un ordinale e il mese va al genitivo: «седьмого января», «первого мая» (anche l’ordinale è al genitivo).",
+        "de": "Beim Datum ist der Tag eine Ordnungszahl und der Monat steht im Genitiv: „седьмого января“, „первого мая“. Auf die Frage „wann?“ steht auch die Ordnungszahl im Genitiv.",
+        "es": "En una fecha, el día es un ordinal y el mes va en genitivo: «седьмого января», «первого мая» (para decir «el día tal», el ordinal también va en genitivo).",
+        "en": "In a date, the day is an ordinal and the month is in the genitive: “седьмого января” (on 7 January), “первого мая” (on 1 May). To say “on” a date, the ordinal is in the genitive too."
+      },
+      "question": {
+        "ro": "Рождество — седьмого ___.",
+        "fr": "Noël, c’est le sept janvier.",
+        "pl": "Boże Narodzenie jest siódmego stycznia.",
+        "it": "Natale è il sette gennaio.",
+        "de": "Weihnachten ist am siebten Januar.",
+        "es": "La Navidad es el siete de enero.",
+        "en": "Christmas is on January seventh."
+      },
+      "c1": "января",
+      "c2": "январь",
+      "c3": "январе"
+    },
+    "staryyNovyyGod": {
+      "titre": {
+        "fr": "L’accord de l’adjectif",
+        "pl": "Zgodność przymiotnika",
+        "it": "L’accordo dell’aggettivo",
+        "de": "Die Angleichung des Adjektivs",
+        "es": "La concordancia del adjetivo",
+        "en": "Adjective agreement"
+      },
+      "ro": "Это старый Новый год.",
+      "fr": "C’est le vieux Nouvel An.",
+      "pl": "To stary Nowy Rok.",
+      "it": "È il Vecchio Capodanno.",
+      "de": "Es ist das Alte Neujahr.",
+      "es": "Es el Año Nuevo Viejo.",
+      "en": "It's the Old New Year.",
+      "explication": {
+        "fr": "L’adjectif s’accorde avec le nom : « Новый год » est masculin, donc « старый ». Pour un nom féminin : « старая ёлка ».",
+        "pl": "Przymiotnik zgadza się z rzeczownikiem: „Новый год” jest rodzaju męskiego, więc „старый”. Z rzeczownikiem żeńskim: „старая ёлка”.",
+        "it": "L’aggettivo concorda con il nome: «Новый год» è maschile, quindi «старый». Con un nome femminile: «старая ёлка».",
+        "de": "Das Adjektiv richtet sich nach dem Nomen: „Новый год“ ist männlich, also „старый“. Bei einem weiblichen Nomen: „старая ёлка“.",
+        "es": "El adjetivo concuerda con el sustantivo: «Новый год» es masculino, por eso «старый». Con un sustantivo femenino: «старая ёлка».",
+        "en": "The adjective agrees with the noun: “Новый год” is masculine, so “старый”. For a feminine noun: “старая ёлка”."
+      },
+      "question": {
+        "ro": "Это ___ Новый год.",
+        "fr": "C’est le vieux Nouvel An.",
+        "pl": "To stary Nowy Rok.",
+        "it": "È il Vecchio Capodanno.",
+        "de": "Es ist das Alte Neujahr.",
+        "es": "Es el Año Nuevo Viejo.",
+        "en": "It's the Old New Year."
+      },
+      "c1": "старый",
+      "c2": "старая",
+      "c3": "старое"
+    },
+    "kreshchenie": {
+      "titre": {
+        "fr": "« В » + prépositif",
+        "pl": "„В” + miejscownik",
+        "it": "«В» + prepositivo",
+        "de": "„В“ + Präpositiv",
+        "es": "«В» + prepositivo",
+        "en": "“В” + prepositional"
+      },
+      "ro": "Вода в проруби холодная.",
+      "fr": "L’eau dans le trou est froide.",
+      "pl": "Woda w przeręblu jest zimna.",
+      "it": "L'acqua nel buco è fredda.",
+      "de": "Das Wasser im Eisloch ist kalt.",
+      "es": "El agua del agujero está fría.",
+      "en": "The water in the hole is cold.",
+      "explication": {
+        "fr": "Pour dire où se trouve quelque chose, on met le nom au prépositif après « в » : « в проруби », « в реке », « в церкви ».",
+        "pl": "Gdy mówimy, gdzie coś jest, po „в” rzeczownik stoi w miejscowniku: „в проруби”, „в реке”, „в церкви”.",
+        "it": "Per dire dove si trova qualcosa, dopo «в» il nome va al prepositivo: «в проруби», «в реке», «в церкви».",
+        "de": "Um zu sagen, wo sich etwas befindet, setzt man das Nomen nach „в“ in den Präpositiv: „в проруби“, „в реке“, „в церкви“.",
+        "es": "Para decir dónde está algo, el sustantivo va en prepositivo después de «в»: «в проруби», «в реке», «в церкви».",
+        "en": "To say where something is, put the noun in the prepositional case after “в”: “в проруби” (in the ice hole), “в реке” (in the river), “в церкви” (in the church)."
+      },
+      "question": {
+        "ro": "Вода в ___ холодная.",
+        "fr": "L’eau dans le trou est froide.",
+        "pl": "Woda w przeręblu jest zimna.",
+        "it": "L'acqua nel buco è fredda.",
+        "de": "Das Wasser im Eisloch ist kalt.",
+        "es": "El agua del agujero está fría.",
+        "en": "The water in the hole is cold."
+      },
+      "c1": "проруби",
+      "c2": "прорубь",
+      "c3": "прорубью"
+    },
+    "maslenitsa": {
+      "titre": {
+        "fr": "Le verbe « печь »",
+        "pl": "Czasownik „печь”",
+        "it": "Il verbo «печь»",
+        "de": "Das Verb „печь“",
+        "es": "El verbo «печь»",
+        "en": "The verb “печь”"
+      },
+      "ro": "Мы печём блины.",
+      "fr": "Nous faisons des crêpes.",
+      "pl": "Smażymy naleśniki.",
+      "it": "Prepariamo le crêpe.",
+      "de": "Wir backen Pfannkuchen.",
+      "es": "Hacemos crepes.",
+      "en": "We are making pancakes.",
+      "explication": {
+        "fr": "« Печь » est irrégulier : я пеку, ты печёшь, он печёт, мы печём, вы печёте, они пекут.",
+        "pl": "„Печь” jest nieregularny: я пеку, ты печёшь, он печёт, мы печём, вы печёте, они пекут.",
+        "it": "«Печь» è irregolare: я пеку, ты печёшь, он печёт, мы печём, вы печёте, они пекут.",
+        "de": "„Печь“ (backen) ist unregelmäßig: я пеку, ты печёшь, он печёт, мы печём, вы печёте, они пекут.",
+        "es": "«Печь» (hornear, hacer) es irregular: я пеку, ты печёшь, он печёт, мы печём, вы печёте, они пекут.",
+        "en": "“Печь” (to bake) is irregular: я пеку, ты печёшь, он печёт, мы печём, вы печёте, они пекут."
+      },
+      "question": {
+        "ro": "Мы ___ блины.",
+        "fr": "Nous faisons des crêpes.",
+        "pl": "Smażymy naleśniki.",
+        "it": "Prepariamo le crêpe.",
+        "de": "Wir backen Pfannkuchen.",
+        "es": "Hacemos crepes.",
+        "en": "We are making pancakes."
+      },
+      "c1": "печём",
+      "c2": "печёшь",
+      "c3": "пекут"
+    },
+    "vosmoeMarta": {
+      "titre": {
+        "fr": "Le datif : à qui ?",
+        "pl": "Celownik: komu?",
+        "it": "Il dativo: a chi?",
+        "de": "Der Dativ: wem?",
+        "es": "El dativo: ¿a quién?",
+        "en": "The dative: to whom?"
+      },
+      "ro": "Мы дарим цветы маме.",
+      "fr": "Nous offrons des fleurs à maman.",
+      "pl": "Dajemy mamie kwiaty.",
+      "it": "Regaliamo dei fiori alla mamma.",
+      "de": "Wir schenken Mama Blumen.",
+      "es": "Le regalamos flores a mamá.",
+      "en": "We give flowers to Mom.",
+      "explication": {
+        "fr": "Pour dire à qui on donne quelque chose, on utilise le datif : « мама » devient « маме », « бабушка » devient « бабушке ».",
+        "pl": "Osoba, której coś dajemy, stoi w celowniku: „мама” zmienia się w „маме”, a „бабушка” w „бабушке”.",
+        "it": "Per dire a chi si regala qualcosa si usa il dativo: «мама» diventa «маме», «бабушка» diventa «бабушке».",
+        "de": "Wem man etwas schenkt, steht wie im Deutschen im Dativ: „мама“ wird zu „маме“, „бабушка“ zu „бабушке“.",
+        "es": "Para decir a quién se le da algo, se usa el dativo: «мама» pasa a «маме», «бабушка» pasa a «бабушке».",
+        "en": "To say who you give something to, use the dative: “мама” becomes “маме”, “бабушка” becomes “бабушке”."
+      },
+      "question": {
+        "ro": "Мы дарим цветы ___.",
+        "fr": "Nous offrons des fleurs à maman.",
+        "pl": "Dajemy mamie kwiaty.",
+        "it": "Regaliamo dei fiori alla mamma.",
+        "de": "Wir schenken Mama Blumen.",
+        "es": "Le regalamos flores a mamá.",
+        "en": "We give flowers to Mom."
+      },
+      "c1": "маме",
+      "c2": "мама",
+      "c3": "маму"
+    },
+    "kosmonavtiki": {
+      "titre": {
+        "fr": "Direction ou lieu ?",
+        "pl": "Kierunek czy miejsce?",
+        "it": "Direzione o luogo?",
+        "de": "Wohin oder wo?",
+        "es": "¿Dirección o lugar?",
+        "en": "Direction or location?"
+      },
+      "ro": "Мы хотим полететь в космос.",
+      "fr": "Nous voulons partir dans l’espace.",
+      "pl": "Chcemy polecieć w kosmos.",
+      "it": "Vogliamo partire nello spazio.",
+      "de": "Wir wollen ins All fliegen.",
+      "es": "Queremos viajar al espacio.",
+      "en": "We want to go into space.",
+      "explication": {
+        "fr": "Après « в », l’accusatif répond à « vers où ? » (but du déplacement) : « в космос ». Le prépositif répond à « où ? » : « в космосе ».",
+        "pl": "Po „в” biernik odpowiada na pytanie „dokąd?” (cel ruchu): „в космос”. Miejscownik odpowiada na pytanie „gdzie?”: „в космосе”.",
+        "it": "Dopo «в», l’accusativo indica la destinazione (verso dove?): «в космос». Il prepositivo indica il luogo (dove?): «в космосе».",
+        "de": "Nach „в“ antwortet der Akkusativ auf „wohin?“: „в космос“. Der Präpositiv antwortet auf „wo?“: „в космосе“.",
+        "es": "Después de «в», el acusativo responde a «¿adónde?» (destino): «в космос». El prepositivo responde a «¿dónde?»: «в космосе».",
+        "en": "After “в”, the accusative answers “where to?” (destination): “в космос” (into space). The prepositional answers “where?”: “в космосе” (in space)."
+      },
+      "question": {
+        "ro": "Мы хотим полететь в ___.",
+        "fr": "Nous voulons partir dans l’espace.",
+        "pl": "Chcemy polecieć w kosmos.",
+        "it": "Vogliamo partire nello spazio.",
+        "de": "Wir wollen ins All fliegen.",
+        "es": "Queremos viajar al espacio.",
+        "en": "We want to go into space."
+      },
+      "c1": "космос",
+      "c2": "космосе",
+      "c3": "космоса"
+    },
+    "pasha": {
+      "titre": {
+        "fr": "L’accord du passé",
+        "pl": "Rodzaj w czasie przeszłym",
+        "it": "L’accordo al passato",
+        "de": "Die Angleichung in der Vergangenheit",
+        "es": "La concordancia en pasado",
+        "en": "Past tense agreement"
+      },
+      "ro": "Бабушка испекла кулич.",
+      "fr": "Grand-mère a fait cuire un gâteau de Pâques.",
+      "pl": "Babcia upiekła kulicz.",
+      "it": "La nonna ha cotto un dolce pasquale.",
+      "de": "Oma hat einen Osterkuchen gebacken.",
+      "es": "La abuela horneó un pan de Pascua.",
+      "en": "Grandma baked an Easter cake.",
+      "explication": {
+        "fr": "Au passé, le verbe s’accorde avec le sujet : féminin en « -ла » (бабушка испекла), masculin le plus souvent en « -л » (читал), qui tombe parfois (дедушка испёк), neutre en « -ло ».",
+        "pl": "W czasie przeszłym czasownik zgadza się z podmiotem: rodzaj żeński na „-ла” (бабушка испекла), męski zwykle na „-л” (читал), które czasem znika (дедушка испёк), nijaki na „-ло”.",
+        "it": "Al passato il verbo concorda con il soggetto: femminile in «-ла» (бабушка испекла), neutro in «-ло», maschile in «-л» (читал), a volte senza (дедушка испёк).",
+        "de": "In der Vergangenheit richtet sich das Verb nach dem Subjekt: weiblich auf „-ла“ (бабушка испекла), sächlich auf „-ло“, männlich meist auf „-л“, hier aber ohne „-л“ (дедушка испёк).",
+        "es": "En pasado, el verbo concuerda con el sujeto: femenino en «-ла» (бабушка испекла), neutro en «-ло». El masculino suele acabar en «-л», pero aquí la pierde (дедушка испёк).",
+        "en": "In the past tense, the verb agrees with the subject: feminine in “-ла” (бабушка испекла), neuter in “-ло”, masculine usually in “-л”, but not here: дедушка испёк."
+      },
+      "question": {
+        "ro": "Бабушка ___ кулич.",
+        "fr": "Grand-mère a fait cuire un gâteau de Pâques.",
+        "pl": "Babcia upiekła kulicz.",
+        "it": "La nonna ha cotto un dolce pasquale.",
+        "de": "Oma hat einen Osterkuchen gebacken.",
+        "es": "La abuela horneó un pan de Pascua.",
+        "en": "Grandma baked an Easter cake."
+      },
+      "c1": "испекла",
+      "c2": "испёк",
+      "c3": "испекло"
+    },
+    "ivanKupala": {
+      "titre": {
+        "fr": "« Через » + accusatif",
+        "pl": "„Через” + biernik",
+        "it": "«Через» + accusativo",
+        "de": "„Через“ + Akkusativ",
+        "es": "«Через» + acusativo",
+        "en": "“Через” + accusative"
+      },
+      "ro": "Дети прыгают через костёр.",
+      "fr": "Les enfants sautent par-dessus le feu.",
+      "pl": "Dzieci skaczą przez ognisko.",
+      "it": "I bambini saltano sopra il fuoco.",
+      "de": "Die Kinder springen über das Feuer.",
+      "es": "Los niños saltan sobre el fuego.",
+      "en": "The children jump over the fire.",
+      "explication": {
+        "fr": "La préposition « через » (par-dessus, à travers) se construit avec l’accusatif : « через костёр », « через реку », « через дорогу ».",
+        "pl": "Przyimek „через” (przez, ponad) łączy się z biernikiem: „через костёр”, „через реку”, „через дорогу”.",
+        "it": "La preposizione «через» (sopra, attraverso) regge l’accusativo: «через костёр», «через реку», «через дорогу».",
+        "de": "Nach der Präposition „через“ (über, durch) steht der Akkusativ: „через костёр“, „через реку“, „через дорогу“.",
+        "es": "La preposición «через» (por encima de, a través de) se construye con acusativo: «через костёр», «через реку», «через дорогу».",
+        "en": "The preposition “через” (over, across, through) takes the accusative: “через костёр”, “через реку”, “через дорогу”."
+      },
+      "question": {
+        "ro": "Дети прыгают через ___.",
+        "fr": "Les enfants sautent par-dessus le feu.",
+        "pl": "Dzieci skaczą przez ognisko.",
+        "it": "I bambini saltano sopra il fuoco.",
+        "de": "Die Kinder springen über das Feuer.",
+        "es": "Los niños saltan sobre el fuego.",
+        "en": "The children jump over the fire."
+      },
+      "c1": "костёр",
+      "c2": "костра",
+      "c3": "костре"
+    },
+    "denZnaniy": {
+      "titre": {
+        "fr": "« В » + accusatif (direction)",
+        "pl": "„В” + biernik (kierunek)",
+        "it": "«В» + accusativo (direzione)",
+        "de": "„В“ + Akkusativ (Richtung)",
+        "es": "«В» + acusativo (dirección)",
+        "en": "“В” + accusative (direction)"
+      },
+      "ro": "Дети идут в первый класс.",
+      "fr": "Les enfants entrent en première année.",
+      "pl": "Dzieci idą do pierwszej klasy.",
+      "it": "I bambini iniziano la prima elementare.",
+      "de": "Die Kinder kommen in die erste Klasse.",
+      "es": "Los niños entran a primer grado.",
+      "en": "The children are starting first grade.",
+      "explication": {
+        "fr": "Pour aller quelque part, « в » se construit avec l’accusatif : « в школу », « в класс », « в город ».",
+        "pl": "Gdy mówimy, dokąd idziemy, po „в” stoi biernik: „в школу”, „в класс”, „в город”.",
+        "it": "Per dire dove si va, «в» regge l’accusativo: «в школу», «в класс», «в город».",
+        "de": "Auf die Frage „wohin?“ steht nach „в“ der Akkusativ, wie bei „in die Schule“: „в школу“, „в класс“, „в город“.",
+        "es": "Para decir adónde se va, «в» se construye con acusativo: «в школу», «в класс», «в город».",
+        "en": "When you are going somewhere, “в” takes the accusative: “в школу” (to school), “в класс”, “в город”."
+      },
+      "question": {
+        "ro": "Дети идут в первый ___.",
+        "fr": "Les enfants entrent en première année.",
+        "pl": "Dzieci idą do pierwszej klasy.",
+        "it": "I bambini iniziano la prima elementare.",
+        "de": "Die Kinder kommen in die erste Klasse.",
+        "es": "Los niños entran a primer grado.",
+        "en": "The children are starting first grade."
+      },
+      "c1": "класс",
+      "c2": "класса",
+      "c3": "классе"
+    },
+    "anniversaire": {
+      "titre": {
+        "fr": "Votre âge",
+        "pl": "Twój wiek",
+        "it": "Dire l’età",
+        "de": "Das Alter angeben",
+        "es": "Tu edad",
+        "en": "Saying your age"
+      },
+      "ro": "Мне десять лет.",
+      "fr": "J’ai dix ans.",
+      "pl": "Mam dziesięć lat.",
+      "it": "Ho dieci anni.",
+      "de": "Ich bin zehn Jahre alt.",
+      "es": "Tengo diez años.",
+      "en": "I'm ten years old.",
+      "explication": {
+        "fr": "Pour l’âge, on met la personne au datif : « мне » (moi), « тебе » (toi), « ему » (lui) + le nombre + « лет » (de 5 à 20 ans ; « год » pour 1 an, « года » pour 2 à 4 ans).",
+        "pl": "Mówiąc o wieku, osobę stawiamy w celowniku: „мне” (ja), „тебе” (ty), „ему” (on) + liczba + „лет” (od 5 do 20 lat; „год” przy 1 roku, „года” przy 2–4 latach).",
+        "it": "Per l’età, la persona va al dativo: «мне» (io), «тебе» (tu), «ему» (lui) + il numero + «лет» (da 5 a 20 anni; «год» per 1 anno, «года» da 2 a 4 anni).",
+        "de": "Beim Alter steht die Person im Dativ: „мне“ (mir), „тебе“ (dir), „ему“ (ihm) + Zahl + „лет“ (von 5 bis 20 Jahren; „год“ bei 1 Jahr, „года“ bei 2 bis 4 Jahren).",
+        "es": "Para la edad, la persona va en dativo: «мне» (a mí), «тебе» (a ti), «ему» (a él) + el número + «лет» (de 5 a 20 años; «год» para 1 año, «года» de 2 a 4 años).",
+        "en": "For age, the person goes into the dative: “мне” (me), “тебе” (you), “ему” (him) + number + “лет” (from 5 to 20; “год” for 1, “года” for 2 to 4)."
+      },
+      "question": {
+        "ro": "___ десять лет.",
+        "fr": "J’ai dix ans.",
+        "pl": "Mam dziesięć lat.",
+        "it": "Ho dieci anni.",
+        "de": "Ich bin zehn Jahre alt.",
+        "es": "Tengo diez años.",
+        "en": "I'm ten years old."
+      },
+      "c1": "Мне",
+      "c2": "Я",
+      "c3": "Меня"
+    },
+    "ziuaBarza": {
+      "titre": {
+        "fr": "« Спасибо за » + accusatif",
+        "pl": "„Спасибо за” + biernik",
+        "it": "«Спасибо за» + accusativo",
+        "de": "„Спасибо за“ + Akkusativ",
+        "es": "«Спасибо за» + acusativo",
+        "en": "“Спасибо за” + accusative"
+      },
+      "ro": "Спасибо за всё!",
+      "fr": "Merci pour tout !",
+      "pl": "Dziękuję za wszystko!",
+      "it": "Grazie per tutto!",
+      "de": "Danke für alles!",
+      "es": "¡Gracias por todo!",
+      "en": "Thank you for everything!",
+      "explication": {
+        "fr": "Pour remercier, on dit « спасибо за » + accusatif : « за цветы », « за подарок », « за всё ».",
+        "pl": "Dziękując za coś, mówimy „спасибо за” + biernik: „за цветы”, „за подарок”, „за всё”.",
+        "it": "Per ringraziare si dice «спасибо за» + accusativo: «за цветы», «за подарок», «за всё».",
+        "de": "Man bedankt sich mit „спасибо за“ + Akkusativ: „за цветы“, „за подарок“, „за всё“.",
+        "es": "Para dar las gracias por algo, se dice «спасибо за» + acusativo: «за цветы», «за подарок», «за всё».",
+        "en": "To say thank you for something, use “спасибо за” + accusative: “за цветы”, “за подарок”, “за всё” (for everything)."
+      },
+      "question": {
+        "ro": "Спасибо за ___!",
+        "fr": "Merci pour tout !",
+        "pl": "Dziękuję za wszystko!",
+        "it": "Grazie per tutto!",
+        "de": "Danke für alles!",
+        "es": "¡Gracias por todo!",
+        "en": "Thank you for everything!"
+      },
+      "c1": "всё",
+      "c2": "всего",
+      "c3": "всём"
+    }
   },
-  "staryyNovyyGod": {
-   "titre": "L’accord de l’adjectif",
-   "ro": "Это старый Новый год.",
-   "fr": "C’est le vieux Nouvel An.",
-   "pl": "To stary Nowy Rok.",
-   "it": "È il Vecchio Capodanno.",
-   "de": "Es ist das Alte Neujahr.",
-   "es": "Es el Año Nuevo Viejo.",
-   "en": "It's the Old New Year.",
-   "explication": "L’adjectif s’accorde avec le nom : « Новый год » est masculin, donc « старый ». Pour un nom féminin : « старая ёлка ».",
-   "qRo": "Это ___ Новый год.",
-   "qFr": "C’est le vieux Nouvel An.",
-   "c1": "старый",
-   "c2": "старая",
-   "c3": "старое"
+  "postaleBarza": {
+    "ro": "Привет, {nom}! Сегодня день рождения Barza! Спасибо, что учишься вместе с нами каждый день.",
+    "fr": "Bonjour {nom}, aujourd’hui c’est l’anniversaire de Barza ! Merci d’apprendre avec nous chaque jour.",
+    "pl": "Cześć, {nom}! Dziś Barza ma urodziny! Dziękujemy, że uczysz się z nami każdego dnia.",
+    "it": "Ciao {nom}, oggi è il compleanno di Barza! Grazie di imparare con noi ogni giorno.",
+    "de": "Hallo {nom}, heute hat Barza Geburtstag! Danke, dass du jeden Tag mit uns lernst.",
+    "es": "Hola {nom}, ¡hoy es el cumpleaños de Barza! Gracias por aprender con nosotros cada día.",
+    "en": "Hello {nom}, today is Barza's birthday! Thank you for learning with us every day.",
+    "signe": "Тимофей, Зоя и вся компания"
   },
-  "kreshchenie": {
-   "titre": "« В » + prépositif",
-   "ro": "Вода в проруби холодная.",
-   "fr": "L’eau dans le trou est froide.",
-   "pl": "Woda w przeręblu jest zimna.",
-   "it": "L'acqua nel buco è fredda.",
-   "de": "Das Wasser im Eisloch ist kalt.",
-   "es": "El agua del agujero está fría.",
-   "en": "The water in the hole is cold.",
-   "explication": "Pour dire où se trouve quelque chose, on met le nom au prépositif après « в » : « в проруби », « в реке », « в церкви ».",
-   "qRo": "Вода в ___ холодная.",
-   "qFr": "L’eau dans le trou est froide.",
-   "c1": "проруби",
-   "c2": "прорубь",
-   "c3": "прорубью"
+  "postaleAnniv": {
+    "ro": "Привет, {nom}! С днём рождения! Желаем тебе чудесного года и много радости с русским языком!",
+    "fr": "Bonjour {nom}, joyeux anniversaire ! Nous te souhaitons une année merveilleuse et beaucoup de plaisir avec le russe !",
+    "pl": "Cześć, {nom}! Wszystkiego najlepszego z okazji urodzin! Życzymy ci cudownego roku i dużo radości z rosyjskiego!",
+    "it": "Ciao {nom}, buon compleanno! Ti auguriamo un anno meraviglioso e tanto divertimento con il russo!",
+    "de": "Hallo {nom}, alles Gute zum Geburtstag! Wir wünschen dir ein wundervolles Jahr und viel Freude mit Russisch!",
+    "es": "Hola {nom}, ¡feliz cumpleaños! ¡Te deseamos un año maravilloso y mucha diversión con el ruso!",
+    "en": "Hello {nom}, happy birthday! We wish you a wonderful year and lots of fun with Russian!",
+    "signe": "Barza"
   },
-  "maslenitsa": {
-   "titre": "Le verbe « печь »",
-   "ro": "Мы печём блины.",
-   "fr": "Nous faisons des crêpes.",
-   "pl": "Smażymy naleśniki.",
-   "it": "Prepariamo le crêpe.",
-   "de": "Wir backen Pfannkuchen.",
-   "es": "Hacemos crepes.",
-   "en": "We are making pancakes.",
-   "explication": "« Печь » est irrégulier : я пеку, ты печёшь, он печёт, мы печём, вы печёте, они пекут.",
-   "qRo": "Мы ___ блины.",
-   "qFr": "Nous faisons des crêpes.",
-   "c1": "печём",
-   "c2": "печёшь",
-   "c3": "пекут"
-  },
-  "vosmoeMarta": {
-   "titre": "Le datif : à qui ?",
-   "ro": "Мы дарим цветы маме.",
-   "fr": "Nous offrons des fleurs à maman.",
-   "pl": "Dajemy mamie kwiaty.",
-   "it": "Regaliamo dei fiori alla mamma.",
-   "de": "Wir schenken Mama Blumen.",
-   "es": "Le regalamos flores a mamá.",
-   "en": "We give flowers to Mom.",
-   "explication": "Pour dire à qui on donne quelque chose, on utilise le datif : « мама » devient « маме », « бабушка » devient « бабушке ».",
-   "qRo": "Мы дарим цветы ___.",
-   "qFr": "Nous offrons des fleurs à maman.",
-   "c1": "маме",
-   "c2": "мама",
-   "c3": "маму"
-  },
-  "kosmonavtiki": {
-   "titre": "Direction ou lieu ?",
-   "ro": "Мы хотим полететь в космос.",
-   "fr": "Nous voulons partir dans l’espace.",
-   "pl": "Chcemy polecieć w kosmos.",
-   "it": "Vogliamo partire nello spazio.",
-   "de": "Wir wollen ins All fliegen.",
-   "es": "Queremos viajar al espacio.",
-   "en": "We want to go into space.",
-   "explication": "Après « в », l’accusatif répond à « vers où ? » (but du déplacement) : « в космос ». Le prépositif répond à « où ? » : « в космосе ».",
-   "qRo": "Мы хотим полететь в ___.",
-   "qFr": "Nous voulons partir dans l’espace.",
-   "c1": "космос",
-   "c2": "космосе",
-   "c3": "космоса"
-  },
-  "pasha": {
-   "titre": "L’accord du passé",
-   "ro": "Бабушка испекла кулич.",
-   "fr": "Grand-mère a fait cuire un gâteau de Pâques.",
-   "pl": "Babcia upiekła kulicz.",
-   "it": "La nonna ha cotto un dolce pasquale.",
-   "de": "Oma hat einen Osterkuchen gebacken.",
-   "es": "La abuela horneó un pan de Pascua.",
-   "en": "Grandma baked an Easter cake.",
-   "explication": "Au passé, le verbe s’accorde avec le sujet : féminin en « -ла » (бабушка испекла), masculin sans terminaison (дедушка испёк), neutre en « -ло ».",
-   "qRo": "Бабушка ___ кулич.",
-   "qFr": "Grand-mère a fait cuire un gâteau de Pâques.",
-   "c1": "испекла",
-   "c2": "испёк",
-   "c3": "испекло"
-  },
-  "ivanKupala": {
-   "titre": "« Через » + accusatif",
-   "ro": "Дети прыгают через костёр.",
-   "fr": "Les enfants sautent par-dessus le feu.",
-   "pl": "Dzieci skaczą przez ognisko.",
-   "it": "I bambini saltano sopra il fuoco.",
-   "de": "Die Kinder springen über das Feuer.",
-   "es": "Los niños saltan sobre el fuego.",
-   "en": "The children jump over the fire.",
-   "explication": "La préposition « через » (par-dessus, à travers) se construit avec l’accusatif : « через костёр », « через реку », « через дорогу ».",
-   "qRo": "Дети прыгают через ___.",
-   "qFr": "Les enfants sautent par-dessus le feu.",
-   "c1": "костёр",
-   "c2": "костра",
-   "c3": "костре"
-  },
-  "denZnaniy": {
-   "titre": "« В » + accusatif (direction)",
-   "ro": "Дети идут в первый класс.",
-   "fr": "Les enfants entrent en première année.",
-   "pl": "Dzieci idą do pierwszej klasy.",
-   "it": "I bambini iniziano la prima elementare.",
-   "de": "Die Kinder kommen in die erste Klasse.",
-   "es": "Los niños entran a primer grado.",
-   "en": "The children are starting first grade.",
-   "explication": "Pour aller quelque part, « в » se construit avec l’accusatif : « в школу », « в класс », « в город ».",
-   "qRo": "Дети идут в первый ___.",
-   "qFr": "Les enfants entrent en première année.",
-   "c1": "класс",
-   "c2": "класса",
-   "c3": "классе"
-  },
-  "anniversaire": {
-   "titre": "Votre âge",
-   "ro": "Мне десять лет.",
-   "fr": "J’ai dix ans.",
-   "pl": "Mam dziesięć lat.",
-   "it": "Ho dieci anni.",
-   "de": "Ich bin zehn Jahre alt.",
-   "es": "Tengo diez años.",
-   "en": "I'm ten years old.",
-   "explication": "Pour l’âge, on met la personne au datif : « мне » (moi), « тебе » (toi), « ему » (lui) + le nombre + « лет » (de 5 à 20 ans ; « год » pour 1 an, « года » pour 2 à 4 ans).",
-   "qRo": "___ десять лет. (moi)",
-   "qFr": "J’ai dix ans.",
-   "c1": "Мне",
-   "c2": "Я",
-   "c3": "Меня"
-  },
-  "ziuaBarza": {
-   "titre": "« Спасибо за » + accusatif",
-   "ro": "Спасибо за всё!",
-   "fr": "Merci pour tout !",
-   "pl": "Dziękuję za wszystko!",
-   "it": "Grazie per tutto!",
-   "de": "Danke für alles!",
-   "es": "¡Gracias por todo!",
-   "en": "Thank you for everything!",
-   "explication": "Pour remercier, on dit « спасибо за » + accusatif : « за цветы », « за подарок », « за всё ».",
-   "qRo": "Спасибо за ___!",
-   "qFr": "Merci pour tout !",
-   "c1": "всё",
-   "c2": "всего",
-   "c3": "всём"
-  }
- },
- "postaleBarza": {
-  "ro": "Привет, {nom}! Сегодня день рождения Barza! Спасибо, что учишься вместе с нами каждый день.",
-  "fr": "Bonjour {nom}, aujourd’hui c’est l’anniversaire de Barza ! Merci d’apprendre avec nous chaque jour.",
-  "pl": "Cześć, {nom}! Dziś Barza ma urodziny! Dziękujemy, że uczysz się z nami każdego dnia.",
-  "it": "Ciao {nom}, oggi è il compleanno di Barza! Grazie di imparare con noi ogni giorno.",
-  "de": "Hallo {nom}, heute hat Barza Geburtstag! Danke, dass du jeden Tag mit uns lernst.",
-  "es": "Hola {nom}, ¡hoy es el cumpleaños de Barza! Gracias por aprender con nosotros cada día.",
-  "en": "Hello {nom}, today is Barza's birthday! Thank you for learning with us every day.",
-  "signe": "Тимофей, Зоя и вся компания"
- },
- "postaleAnniv": {
-  "ro": "Привет, {nom}! С днём рождения! Желаем тебе чудесного года и много радости с русским языком!",
-  "fr": "Bonjour {nom}, joyeux anniversaire ! Nous te souhaitons une année merveilleuse et beaucoup de plaisir avec le russe !",
-  "pl": "Cześć, {nom}! Wszystkiego najlepszego z okazji urodzin! Życzymy ci cudownego roku i dużo radości z rosyjskiego!",
-  "it": "Ciao {nom}, buon compleanno! Ti auguriamo un anno meraviglioso e tanto divertimento con il russo!",
-  "de": "Hallo {nom}, alles Gute zum Geburtstag! Wir wünschen dir ein wundervolles Jahr und viel Freude mit Russisch!",
-  "es": "Hola {nom}, ¡feliz cumpleaños! ¡Te deseamos un año maravilloso y mucha diversión con el ruso!",
-  "en": "Hello {nom}, happy birthday! We wish you a wonderful year and lots of fun with Russian!",
-  "signe": "Barza"
- },
- "troupe": [
-  [
-   "timofei",
-   "С Новым годом!"
-  ],
-  [
-   "zoia",
-   "Споём вместе?"
-  ],
-  [
-   "arina",
-   "С праздниками, друг мой!"
+  "troupe": [
+    [
+      "timofei",
+      "С Новым годом!"
+    ],
+    [
+      "zoia",
+      "Споём вместе?"
+    ],
+    [
+      "arina",
+      "С праздниками, друг мой!"
+    ]
   ]
- ]
 }

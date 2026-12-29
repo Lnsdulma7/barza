@@ -3,7 +3,8 @@
   import { onMount } from 'svelte'
   import { t } from '../../i18n'
   import type { MessageKey } from '../../i18n'
-  import { getUiLang } from '../../engine/langs'
+  import { getTargetLang, getUiLang } from '../../engine/langs'
+  import { phrase, sansTraduction } from '../../engine/phrases-langue'
   import { topicOf } from '../../engine/journal'
   import { listJournal } from '../../db/journal-data'
   import type { JournalEntry } from '../../db/db'
@@ -25,7 +26,7 @@
 
   <div class="hello">
     <img src={allySprite('bunica', 'pensif')} alt="" width="104" height="117" />
-    <div class="bub"><p lang="ro">{t('journal.bulleRo')}</p><small>{t('journal.bulle')}</small></div>
+    <div class="bub"><p lang={getTargetLang()}>{phrase('journee')}</p>{#if !sansTraduction()}<small>{t('journal.bulle')}</small>{/if}</div>
   </div>
 
   <a class="card topic" href="#/lire/journal/nouveau">
@@ -40,7 +41,7 @@
       {#each entries as e (e.id)}
         <li>
           <a class="card row" href={`#/lire/journal/${encodeURIComponent(e.id)}`}>
-            <span class="col"><strong lang="ro" class="title">{e.text.split('\n')[0]}</strong><span class="muted">{date.format(e.updatedAt)}</span></span>
+            <span class="col"><strong lang={getTargetLang()} class="title">{e.text.split('\n')[0]}</strong><span class="muted">{date.format(e.updatedAt)}</span></span>
             <span class="chip" class:done={!!e.correction}>{e.correction ? t('journal.corrige') : t('journal.brouillon')}</span>
           </a>
         </li>

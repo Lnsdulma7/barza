@@ -2,6 +2,7 @@
 import { tx } from '../engine/langs'
 import { indexGrammar, recentMisses } from '../engine/grammar'
 import { TENSE_BY_ID } from '../engine/conj'
+import { themeLabel } from '../engine/themes'
 import { indexItems, themeOf, packsOfLang } from '../engine/packs'
 import { oralOuvert } from '../engine/offre'
 import { conjSignal, gramSignal, oralSignal, quizSignal, WINDOW_DAYS, type Signal } from '../engine/suggestions'
@@ -32,7 +33,7 @@ export async function loadSignals(now = new Date(), base = db): Promise<Signal[]
   const vocab = [...items.values()].map((it) => ({ id: it.id, themes: [themeOf(it)].filter((t): t is string => !!t) }))
   // En retard : déjà révisé et échéance dépassée depuis plus d'un jour.
   const late = new Set(cards.filter((k) => k.reps > 0 && !k.suspended && k.due.getTime() < now.getTime() - DAY).map((k) => k.itemId))
-  const q = quizSignal(vocab, attempts, late, now, (t) => t)
+  const q = quizSignal(vocab, attempts, late, now, (t) => themeLabel(t.replace(/ /g, '-')))
   if (q) out.push(q)
 
   // Pas de rappel « répète à voix haute » tant que l'oral est fermé.

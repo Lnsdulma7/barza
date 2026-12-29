@@ -39,16 +39,16 @@ export const tropheesMoteur = {
   catSpe: { nom: 'Special trophies', aide: 'Specific feats, never time spent.' },
   revanche: { nom: 'The rematch', mesure: 'rematches', aide: 'Beat a boss that beat you the last time you met.' },
   duelp: { nom: 'Perfect duel', mesure: 'flawless duels', aide: 'Win the mini duel 5 out of 5, without the allowed mistake.' },
-  chasse: { nom: 'Hunting board', mesure: 'different mini bosses defeated', aide: 'Have beaten each of the 16 mini bosses at least once.' },
+  chasse: { nom: 'Hunting board', mesure: 'different mini bosses defeated', aide: 'Beat each of the mini bosses at least once.' },
   cle: { nom: 'The keys of the towns', mesure: 'towns freed', aide: 'A town is freed when its super boss and all its Learn bosses are defeated.' },
-  nid: { nom: 'The nest found again', mesure: 'reunions', aide: 'A unique gold piece: the reunion with Cocor in Ungheni.' },
+  nid: { nom: 'The nest found again', mesure: 'reunions', aide: 'A one-of-a-kind gold piece: Barza’s reunion with her brother.' },
   fetes: { nom: 'The full calendar', mesure: 'holidays completed in the year', aide: 'Holidays completed (70% on the first try) in the same year. The best one counts.' },
   vendange: 'Grape harvest',
   marche: 'Market',
-  drum: 'La drum',
-  placinte: 'Plăcintele Bunicii',
-  cosuri: 'Coșurile Tanei',
-  hora: 'Hora perechilor',
+  drum: 'On the road',
+  placinte: 'Bunica’s pastries',
+  cosuri: 'Tania’s baskets',
+  hora: 'The dance of pairs',
 }
 
 export const exploitMoteur = {

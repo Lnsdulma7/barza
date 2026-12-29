@@ -17,7 +17,7 @@
 
   /** formation/emplois (HTML) : ancienne fiche, affichée seulement si la version pas à pas manque. */
   interface Fiche {
-    badges: string[]
+    badges: (Localized | string)[]
     formation: Localized
     emplois: Localized
     exemples: { ro: string; fr: string }[]
@@ -56,7 +56,7 @@
     {/each}
   </div>
 
-  <div class="badges">{#each fiche.badges as b, i}<span class="cj-badge" class:ocre={i === 0}>{b}</span>{/each}</div>
+  <div class="badges">{#each fiche.badges as b, i}<span class="cj-badge" class:ocre={i === 0}>{tx(b)}</span>{/each}</div>
 
   {#if fiche.etapes?.length}
     <div class="sec">

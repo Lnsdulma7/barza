@@ -23,6 +23,8 @@ export const conj = {
     gerondif: 'Gerund',
     aussi: 'also: {formes}',
     alternances: 'Alternations',
+    imperatifIrregulier: 'irregular imperative: {forme}',
+    radicalManca: 'stem mănânc- when stressed, otherwise mânc- (mâncăm, mâncat)',
     aVerifier: 'To be checked by a native speaker: {note}',
     sEntrainer: 'Practise {inf}',
   },

@@ -5,7 +5,8 @@
   import { liveQuery } from 'dexie'
   import { tick } from 'svelte'
   import { buildRows, filterRows, isSeen, seenLabel, statusLabel, STATUS_ORDER, type CardStatus } from '../../engine/cards-list'
-  import { themeLabel, themeSlugs } from '../../engine/quiz'
+  import { themeSlugs } from '../../engine/quiz'
+  import { themesNommes } from '../../engine/themes'
   import { loadCardsContext } from '../../db/cards-data'
   import { cardFilters as f, listView } from '../cards-filter.svelte'
   import PickSheet, { type PickOption } from '../PickSheet.svelte'
@@ -21,7 +22,7 @@
     const count = (s: CardStatus) => rows!.filter((r) => r.status === s).length
     return {
       levels,
-      themes: themeSlugs(rows.map((r) => r.item)),
+      themes: themesNommes(themeSlugs(rows.map((r) => r.item))),
       packs: $ctx.packs.map((p) => ({ id: p.pack.id, title: p.pack.title })),
       statuses: STATUS_ORDER.map((s) => ({ s, n: count(s) })),
       seen: rows.filter(isSeen).length,
@@ -37,7 +38,7 @@
     if (!options) return []
     switch (k) {
       case 'level': return [{ value: '', label: t('mesCartes.tous.niveaux') }, ...options.levels.map((l) => ({ value: l, label: l }))]
-      case 'theme': return [{ value: '', label: t('mesCartes.tous.themes') }, ...options.themes.map((th) => ({ value: th, label: themeLabel(th) }))]
+      case 'theme': return [{ value: '', label: t('mesCartes.tous.themes') }, ...options.themes.map((th) => ({ value: th.slug, label: th.label }))]
       case 'pack': return [{ value: '', label: t('mesCartes.tous.packs') }, ...options.packs.map((p) => ({ value: p.id, label: tx(p.title) }))]
       case 'status': return [{ value: '', label: t('mesCartes.tous.etats') }, { value: 'vus', label: seenLabel(), count: options.seen }, ...options.statuses.map(({ s, n }) => ({ value: s, label: statusLabel(s), count: n }))]
     }
@@ -88,7 +89,7 @@
   {#if options}
     <div class="chips">
       {#snippet chip(label: string, on: boolean)}
-        <span>{label}</span>
+        <span class="nom">{label}</span>
         <svg width="12" height="12" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg>
         {#if on}<span class="sr">{t('mesCartes.filtreActif')}</span>{/if}
       {/snippet}
@@ -153,6 +154,7 @@
   .chip.lead { order: -1; }
   .chips { display: flex; gap: 8px; overflow-x: auto; scrollbar-width: none; margin: 0 -16px; padding: 0 16px; }
   .chip { position: relative; display: inline-flex; align-items: center; gap: 4px; min-height: 40px; padding: 0 12px; border-radius: 999px; font-size: 13px; font-weight: 600; background: var(--surface-2); color: var(--text); border: 0; white-space: nowrap; flex: none; }
+  .chip .nom { max-width: 200px; overflow: hidden; text-overflow: ellipsis; }
   .chip.on { background: var(--ocre); color: #1c140c; }
   .chip { cursor: pointer; font-family: inherit; }
   .chip:focus-visible { outline: 3px solid var(--ocre); outline-offset: 2px; }

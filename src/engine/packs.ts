@@ -3,6 +3,7 @@ import type { CefrLevel, ContentItem, Pack, PhraseItem, VocabItem } from './cont
 import { needsGloss, swapFrForGloss } from './gloss'
 import { getTargetLang, getUiLang, type LangCode } from './langs'
 import { cardId, newCard, type StoredCard } from './srs'
+import { nommerThemes } from './themes'
 
 export type CardItem = VocabItem | PhraseItem
 
@@ -25,6 +26,8 @@ export function estRetenu(pack: Pack): boolean {
  */
 export function packsOfLang(packs: Pack[], lang: LangCode = getTargetLang()): Pack[] {
   const own = packs.filter((p) => p.lang === lang && !estRetenu(p))
+  // Les écrans nomment ensuite les thèmes d'après ces paquets ; les packs d'examen n'ont pas de thème et ne doivent rien effacer.
+  if (lang === getTargetLang() && own.some((p) => p.items.some((it) => it.tags?.some((t) => t.startsWith('theme:'))))) nommerThemes(own)
   return needsGloss(getUiLang(), lang) ? own.map((p) => withGlosses(p)) : own
 }
 

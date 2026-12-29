@@ -12,7 +12,7 @@
   import { onMount } from 'svelte'
   import { Rating } from 'ts-fsrs'
   import type { CardItem } from '../../engine/packs'
-  import { themesAffiches } from '../../engine/quiz'
+  import { themesAffiches } from '../../engine/themes'
   import {
     advanceSession, currentCardId, newStartedToday, startSession, todayQueue, type SessionState,
   } from '../../engine/queue'

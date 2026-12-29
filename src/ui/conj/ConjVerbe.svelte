@@ -3,7 +3,7 @@
   import { t } from '../../i18n'
   import { liveQuery } from 'dexie'
   import { loadConjContext } from '../../db/conj-data'
-  import { groupLabel, slots, TENSE_BY_ID, TENSES, tensesOf, type TenseId } from '../../engine/conj'
+  import { alternanceTexte, groupLabel, slots, TENSE_BY_ID, TENSES, tensesOf, type TenseId } from '../../engine/conj'
   import { highlightAlternation } from '../../engine/conj-display'
   import { isMastered } from '../../engine/skills'
   import { conjSkillId } from '../../engine/conj'
@@ -81,7 +81,7 @@
     {#if verb.alternations?.length}
       <div class="note">
         <span class="nt">{t('conj.verbe.alternances')}</span>
-        {#each verb.alternations as a}<span lang="ro" class="small14">{a}</span>{/each}
+        {#each verb.alternations as a}<span lang="ro" class="small14">{alternanceTexte(a)}</span>{/each}
       </div>
     {/if}
     {#if verb.review?.status && verb.review.status !== 'ok'}

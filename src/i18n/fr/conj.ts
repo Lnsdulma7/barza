@@ -24,6 +24,8 @@ export const conj = {
     gerondif: 'Gérondif',
     aussi: 'aussi : {formes}',
     alternances: 'Alternances',
+    imperatifIrregulier: 'impératif irrégulier : {forme}',
+    radicalManca: 'radical mănânc- quand il est accentué, mânc- sinon (mâncăm, mâncat)',
     aVerifier: 'À vérifier par un natif : {note}',
     sEntrainer: 'S’entraîner sur {inf}',
   },

@@ -7,6 +7,8 @@ export const rappelsMoteur = {
   whyQuiz: '{n} mots de « {theme} » ratés ou en retard.',
   whyOral: 'Pas de répétition à voix haute depuis {n} jours.',
   defi: {
+    devinettePl: 'Devinette : mój, moja ou moje ?',
+    apresMidiPl: 'Que fais-tu cet après-midi ?',
     gram: { cat: 'Grammaire', ro: 'Puiule, al cui e cojocul ăsta?', fr: 'Mon petit, à qui est ce manteau ?', cta: 'Revoir la leçon' },
     conj: { cat: 'Conjugaison', ro: 'Ce făceai ieri la ora asta?', fr: 'Que faisais-tu hier à cette heure-ci ?', cta: 'Sprint de conjugaison' },
     quiz: { cat: 'Quiz', ro: 'Hai, zece întrebări, repede!', fr: 'Allez, dix questions, vite !', cta: 'Quiz ciblé' },

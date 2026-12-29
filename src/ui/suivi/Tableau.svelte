@@ -6,7 +6,8 @@
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
   import { suivi } from './etat.svelte'
-  import { ENFANTS, PAUSE, PHRASES, SEMAINE, TEMPS, type EnfantId } from './exemples'
+  import { phrase } from '../../engine/phrases-langue'
+  import { ENFANTS, PAUSE, SEMAINE, TEMPS, type EnfantId } from './exemples'
 
   let { famille }: { famille: boolean } = $props()
 
@@ -84,7 +85,7 @@
 
   <div class="card bloc aide">
     <b class="petit">{t('suivi.aide')}</b>
-    <b class="phrase" lang={getTargetLang()}>{quoted(PHRASES[getTargetLang()])}</b>
+    <b class="phrase" lang={getTargetLang()}>{quoted(phrase('journee'))}</b>
     <span class="note">{t('suivi.aideTexte', { nom: enfant.nom })}</span>
   </div>
 

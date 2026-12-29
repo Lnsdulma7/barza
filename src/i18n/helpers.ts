@@ -3,6 +3,7 @@ import { prenomJoueur } from '../ui/compte/etat.svelte'
 import { getTargetLang, getUiLang, type LangCode } from '../engine/langs'
 import { t, type MessageKey } from './index'
 import { fr } from './fr'
+import { nomAllie } from '../engine/noms-monde'
 import { PERIOD_IDS, type Period } from '../engine/progress'
 
 /** « RO → FR » (comprendre) ou « FR → RO » (produire), selon la langue d'interface. */
@@ -62,11 +63,11 @@ const prenomDeId = (id: string) => id.charAt(0).toUpperCase() + id.slice(1)
 
 /** Prénom court d'un allié (son identifiant avec une majuscule s'il n'est pas dans le catalogue). */
 export function allyShort(id: string): string {
-  return id in fr.alliesCourt ? t(`alliesCourt.${id}` as MessageKey) : prenomDeId(id)
+  return id in fr.alliesCourt ? t(`alliesCourt.${id}` as MessageKey) : nomAllie(id, prenomDeId(id))
 }
 
 /** Nom complet d'un personnage (répétition à voix haute) ; « leo » devient le nom du joueur. */
 export function allyFull(id: string): string {
   if (id === 'leo') return prenomJoueur() ?? t('profil.nom')
-  return id in fr.alliesNom ? t(`alliesNom.${id}` as MessageKey) : prenomDeId(id)
+  return id in fr.alliesNom ? t(`alliesNom.${id}` as MessageKey) : nomAllie(id, prenomDeId(id))
 }

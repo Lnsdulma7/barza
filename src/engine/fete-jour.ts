@@ -5,11 +5,11 @@
 // Fanfare pour les autres. Une page par fête, rattrapable jusqu'à la fête suivante (seule la plus récente).
 import type { Occurrence } from './fetes'
 import { lazyObject, msg } from '../i18n/lazy'
-import { BOOT_TARGET_LANG } from './langs'
+import { BOOT_TARGET_LANG, tx, type Localized } from './langs'
 import { glossData } from './gloss'
-import textesDe from '../../content/fetes/textes.de.json'
-import textesIt from '../../content/fetes/textes.it.json'
-import textesRu from '../../content/fetes/textes.ru.json'
+import textesDeBruts from '../../content/fetes/textes.de.json'
+import textesItBruts from '../../content/fetes/textes.it.json'
+import textesRuBruts from '../../content/fetes/textes.ru.json'
 import textesPlBruts from '../../content/fetes/textes.pl.json'
 
 /** Le monde anglais a ses propres fêtes (content/fetes/calendrier.en.json) : mêmes mécanismes, autres identifiants. */
@@ -24,6 +24,9 @@ const IT = BOOT_TARGET_LANG === 'it'
 const RU = BOOT_TARGET_LANG === 'ru'
 /** Le monde polonais : même principe (content/fetes/textes.pl.json), avec ses traductions dans la langue d'interface. */
 const PL = BOOT_TARGET_LANG === 'pl'
+const textesDe = glossData(textesDeBruts)
+const textesIt = glossData(textesItBruts)
+const textesRu = glossData(textesRuBruts)
 const textesPl = glossData(textesPlBruts)
 
 export type Carte = 'brodee' | 'postale' | 'troupe'
@@ -147,15 +150,12 @@ const FETE_IDS = EN ? FETE_IDS_EN : ES ? FETE_IDS_ES : DE ? FETE_IDS_DE : IT ? F
 /** Clés des catalogues : le monde anglais a ses sections `courtEn` et `gramEn` (feteMoteur). */
 const SEC = EN ? 'En' : ES ? 'Es' : ''
 
+/** Noms courts des mondes dont les textes sont dans content/fetes. */
+const COURT_CONTENU = (DE ? textesDe.court : IT ? textesIt.court : RU ? textesRu.court : PL ? textesPl.court : undefined) as Record<string, Localized | string> | undefined
+
 /** Nom court pour les boutons (2 lignes au plus). */
-export const FETE_COURT: Record<string, string> = DE
-  ? Object.fromEntries(FETE_IDS.map((id) => [id, (textesDe.court as Record<string, string>)[camel(id)]]))
-  : IT
-  ? Object.fromEntries(FETE_IDS.map((id) => [id, (textesIt.court as Record<string, string>)[camel(id)]]))
-  : RU
-  ? Object.fromEntries(FETE_IDS.map((id) => [id, (textesRu.court as Record<string, string>)[camel(id)]]))
-  : PL
-  ? Object.fromEntries(FETE_IDS.map((id) => [id, (textesPl.court as Record<string, { fr: string }>)[camel(id)].fr]))
+export const FETE_COURT: Record<string, string> = COURT_CONTENU
+  ? Object.fromEntries(FETE_IDS.map((id) => [id, tx(COURT_CONTENU[camel(id)])]))
   : lazyObject(Object.fromEntries(FETE_IDS.map((id) => [id, () => msg(`feteMoteur.court${SEC}.${camel(id)}`)])))
 
 /** Point de grammaire de la fête (étape 2 du menu de fête). */
@@ -168,22 +168,14 @@ export interface FeteGram {
   q: { ro: string; fr: string; choix: [string, string, string] }
 }
 
+/** Point de grammaire d'un monde dont les textes sont dans content/fetes (allemand, italien, russe, polonais). */
+interface GramContenu { titre: Localized; ro: string; fr: string; explication: Localized; question: { ro: string } & Localized; c1: string; c2: string; c3: string }
+const GRAM_CONTENU = (DE ? textesDe.gram : IT ? textesIt.gram : RU ? textesRu.gram : PL ? textesPl.gram : undefined) as unknown as Record<string, GramContenu> | undefined
+
 const feteGram = (id: string): FeteGram => {
-  if (DE) {
-    const g = (textesDe.gram as Record<string, Record<string, string>>)[camel(id)]
-    return { titre: g.titre, ro: g.ro, fr: g.fr, explication: g.explication, q: { ro: g.qRo, fr: g.qFr, choix: [g.c1, g.c2, g.c3] } }
-  }
-  if (IT) {
-    const g = (textesIt.gram as Record<string, Record<string, string>>)[camel(id)]
-    return { titre: g.titre, ro: g.ro, fr: g.fr, explication: g.explication, q: { ro: g.qRo, fr: g.qFr, choix: [g.c1, g.c2, g.c3] } }
-  }
-  if (RU) {
-    const g = (textesRu.gram as Record<string, Record<string, string>>)[camel(id)]
-    return { titre: g.titre, ro: g.ro, fr: g.fr, explication: g.explication, q: { ro: g.qRo, fr: g.qFr, choix: [g.c1, g.c2, g.c3] } }
-  }
-  if (PL) {
-    const g = textesPl.gram[camel(id) as keyof typeof textesPl.gram]
-    return { titre: g.titre.fr, ro: g.ro, fr: g.fr, explication: g.explication.fr, q: { ro: g.question.ro, fr: g.question.fr, choix: [g.c1, g.c2, g.c3] } }
+  if (GRAM_CONTENU) {
+    const g = GRAM_CONTENU[camel(id)]
+    return { titre: tx(g.titre), ro: g.ro, fr: g.fr, explication: tx(g.explication), q: { ro: g.question.ro, fr: tx(g.question), choix: [g.c1, g.c2, g.c3] } }
   }
   const k = `feteMoteur.gram${SEC}.${camel(id)}`
   return lazyObject<FeteGram>({

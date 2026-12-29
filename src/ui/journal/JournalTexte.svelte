@@ -16,6 +16,8 @@
   import { allySprite } from '../voyage/assets'
   import { feedback } from '../sfx'
   import InfoPage from '../conversation/InfoPage.svelte'
+  import { getTargetLang } from '../../engine/langs'
+  import { phrase, sansTraduction } from '../../engine/phrases-langue'
 
   let { id }: { id: string } = $props()
   // « nouveau~vPiata » : un nouveau texte sur le sujet d'une visite de Lire & parler.
@@ -154,15 +156,15 @@
     {@render quit()}
     <div class="hello">
       <img src={allySprite('bunica', 'content')} alt="" width="84" height="94" />
-      <div class="bub"><p lang="ro">{t(`journal.resultat.${verdict === 'bien' ? 'bienRo' : verdict === 'perfect' ? 'perfectRo' : 'presqueRo'}` as MessageKey)}</p><small>{t(`journal.resultat.${verdict}` as MessageKey)}</small></div>
+      <div class="bub"><p lang={getTargetLang()}>{phrase(verdict === 'bien' ? 'bienTravaille' : verdict === 'perfect' ? 'parfait' : 'presqueParfait')}</p>{#if !sansTraduction()}<small>{t(`journal.resultat.${verdict}` as MessageKey)}</small>{/if}</div>
     </div>
-    <p class="txt" lang="ro" aria-label={t('journal.resultat.texteAria')}>
+    <p class="txt" lang={getTargetLang()} aria-label={t('journal.resultat.texteAria')}>
       {#each correction.parts as p}{#if p.from !== undefined}<del><span class="sr">{t('journal.resultat.ancien')}</span>{p.from}</del> <ins>{p.text}</ins>{:else}{p.text}{/if}{/each}
     </p>
     {#if correction.keep.length}
       <h2>{t('journal.resultat.aRetenir')}</h2>
       <ul class="chips">
-        {#each correction.keep as k (k.text)}<li lang="ro">{k.text}<small lang="fr">{k.fr}</small></li>{/each}
+        {#each correction.keep as k (k.text)}<li lang={getTargetLang()}>{k.text}<small lang="fr">{k.fr}</small></li>{/each}
       </ul>
     {/if}
     <div class="foot">
@@ -179,7 +181,7 @@
       {@render quit()}
       <span class="tt">{t(`journal.sujets.${topicKey(prompt)}.titre` as MessageKey)}</span>
     </div>
-    <textarea bind:value={text} lang="ro" maxlength={JOURNAL_MAX_CHARS} placeholder={t('journal.placeholder')} aria-label={t('journal.zoneAria')} autocapitalize="sentences" autocorrect="off" spellcheck="false"></textarea>
+    <textarea bind:value={text} lang={getTargetLang()} maxlength={JOURNAL_MAX_CHARS} placeholder={t('journal.placeholder')} aria-label={t('journal.zoneAria')} autocapitalize="sentences" autocorrect="off" spellcheck="false"></textarea>
     <p class="meta"><span>{t('journal.phrases', { n: sentences })}</span>{#if aiOn && left <= 1}<span>{t('journal.restantes', { n: left })}</span>{/if}</p>
     {#if error}<p class="err" role="alert">{error}</p>{/if}
     {#if !aiOn}<p class="soft">{t('journal.desactive')}</p>{/if}

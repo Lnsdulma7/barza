@@ -3,7 +3,7 @@
 // Décisions (2026-12-09) : types et thèmes mélangés ; thèmes tirés des tags `theme:*` des packs ;
 // réponse juste sauf les diacritiques = « presque juste » (acceptée, sans bonus de combo,
 // l'élément revient plus loin dans la session) ; une erreur ne retire jamais d'XP.
-import { getTargetLang, getUiLang } from './langs'
+import { getTargetLang } from './langs'
 import type { CardItem } from './packs'
 import { revealsAnswer } from './leak'
 import { isNew, type StoredCard } from './srs'
@@ -22,7 +22,8 @@ export const QUIZ_KINDS: { id: QuizKind; labelKey: MessageKey }[] = [
 export const QUIZ_LENGTHS = [10, 20, 30] as const
 
 /** Thème spécial : les éléments dont une carte est un point faible. */
-export const WEAK_THEME = 'points-faibles'
+import { WEAK_THEME } from './themes'
+export { themeLabel, WEAK_THEME } from './themes'
 
 export type Verdict = 'juste' | 'presque' | 'faux'
 
@@ -324,32 +325,6 @@ export function themeSlugs(items: Iterable<CardItem>): string[] {
   const s = new Set<string>()
   for (const it of items) for (const t of it.tags) if (t.startsWith('theme:')) s.add(t.slice(6))
   return [...s].sort()
-}
-
-const THEME_KEYS: Record<string, MessageKey> = {
-  famille: 'themes.famille',
-  politesse: 'themes.politesse',
-  repas: 'themes.repas',
-  marche: 'themes.marche',
-  transport: 'themes.transport',
-  travail: 'themes.travail',
-  sport: 'themes.sport',
-  sante: 'themes.sante',
-  quotidien: 'themes.quotidien',
-  [WEAK_THEME]: 'themes.pointsFaibles',
-}
-
-export function themeLabel(slug: string): string {
-  return (THEME_KEYS[slug] ? t(THEME_KEYS[slug]) : undefined) ?? slug.charAt(0).toUpperCase() + slug.slice(1).replace(/-/g, ' ')
-}
-
-/**
- * Thèmes d'un mot à écrire à côté de lui. Un thème sans traduction n'a que son identifiant (« vetements ») : il est omis
- * hors interface française.
- */
-export function themesAffiches(item: { tags: string[] }): string[] {
-  const slugs = item.tags.filter((tag) => tag.startsWith('theme:')).map((tag) => tag.slice(6))
-  return slugs.filter((s) => getUiLang() === 'fr' || s in THEME_KEYS).map((s) => themeLabel(s).toLowerCase())
 }
 
 /**

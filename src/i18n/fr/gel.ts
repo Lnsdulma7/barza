@@ -2,8 +2,6 @@
 // (gel/Degel.svelte, calendrier/Serie.svelte)
 export const degel = {
   aria: 'Ta série repart',
-  // Texte roumain (contenu), gardé ici avec la page.
-  ro: 'Flacăra arde din nou',
   fr: 'Ta flamme repart.',
 } as const
 

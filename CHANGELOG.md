@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.307.0 — 2026-12-29 — Plus de textes dans la mauvaise langue
+
+- Filtres du quiz et de Mes cartes, fiches : les thèmes ont un vrai nom, traduit (« Santé et mode de vie » au lieu de « Bienetre »).
+- Boss, étapes et alliés des mondes russe et polonais : noms et répliques dans la langue de l'interface.
+- Restes de roumain retirés des autres cours : journal, phrases de Barza, boutique, trophées, pages de série.
+- Grammaire des fêtes (allemand, italien, russe) et étiquettes de conjugaison traduites dans chaque langue, avec relecture indépendante ; trois questions de fête qui acceptaient deux réponses sont corrigées.
+- Noms longs : la liste de choix ne déborde plus, et le bouton de défi d'un super boss reste visible.
+
 ## 0.306.0 — 2026-12-29 — Cours de russe : traductions complétées
 
 - 887 mots et expressions russes (A2 et B2) et leurs exemples n'étaient traduits qu'en français et en polonais : ils le sont aussi en anglais, espagnol, allemand et italien, avec relecture indépendante de chaque langue.

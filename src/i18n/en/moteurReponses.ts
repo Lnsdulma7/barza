@@ -7,8 +7,6 @@ export const praise = {
   juste5: 'That’s it!',
   juste6: 'Very good!',
   juste7: 'Perfect!',
-  bine: 'Bine!',
-  foarteBine: 'Foarte bine!',
   presque1: 'Almost right',
   presque2: 'Off by one accent',
   presque3: 'Right, except the accents',
@@ -48,6 +46,7 @@ export const themes = {
   sport: 'Sport',
   sante: 'Health',
   quotidien: 'Daily life',
+  culture: 'Culture',
   pointsFaibles: 'My weak spots',
 }
 
