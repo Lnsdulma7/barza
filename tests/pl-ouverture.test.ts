@@ -4,7 +4,7 @@ import { describe, expect, it } from 'vitest'
 import type { Pack } from '../src/engine/content-types'
 import { LEARN_LANGS } from '../src/engine/langs'
 import { indexGrammar } from '../src/engine/grammar'
-import { cardsToCreate, estRetenu, packsOfLang } from '../src/engine/packs'
+import { cardsToCreate, estRetenu, packsOfLang, withGlosses } from '../src/engine/packs'
 
 const packs = readdirSync('content/packs')
   .filter((f) => f.startsWith('pl.') || f.startsWith('ru.core.c1'))
@@ -35,5 +35,23 @@ describe('ouverture du polonais', () => {
     expect(lecons.slice(0, 2).map((l) => l.id)).toEqual(['gram.pl.alfabet-czytac', 'gram.pl.byc-present'])
     const niveaux = lecons.map((l) => l.level)
     expect(niveaux).toEqual([...niveaux].sort())
+  })
+  it('tout le contenu polonais est traduit en anglais, espagnol, allemand, italien et russe', () => {
+    const manque: string[] = []
+    const visiter = (n: unknown, ou: string) => {
+      if (!n || typeof n !== 'object') return
+      const o = n as Record<string, unknown>
+      if (typeof o.fr === 'string' && o.fr) for (const l of ['en', 'es', 'de', 'it', 'ru']) if (!o[l]) manque.push(`${ou}.${l}`)
+      for (const [c, v] of Object.entries(o)) visiter(v, `${ou}.${c}`)
+    }
+    for (const p of pl) visiter(p.items, p.pack.id)
+    expect(manque).toEqual([])
+  })
+  it("un pack s'affiche dans la langue de l'interface", () => {
+    const verbes = pl.find((p) => p.pack.id === 'pl.core.a1.verbes')!
+    const klasc = (p: Pack) => (p.items.find((i) => i.id === 'voc.pl.verbes.klasc') as { fr: string }).fr
+    expect(klasc(verbes)).toBe('poser, mettre à plat')
+    expect(klasc(withGlosses(verbes, 'es'))).not.toBe(klasc(verbes))
+    expect(klasc(withGlosses(verbes, 'es'))).not.toBe(klasc(withGlosses(verbes, 'en')))
   })
 })

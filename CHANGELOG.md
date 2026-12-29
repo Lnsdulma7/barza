@@ -7,6 +7,8 @@
 - Les leçons de polonais suivent un ordre d'apprentissage : l'alphabet d'abord, puis « être », les genres, les cas…
 - Réglages : le message « en anglais, seuls Réviser, Quiz et Grammaire sont disponibles », devenu faux, est retiré.
 - Cours de polonais traduit en espagnol, allemand, italien et russe (12 018 textes par langue, mots de C1 et C2 compris), avec relecture indépendante de chaque langue et contrôle par retour à l'aveugle.
+- Toutes les langues : la fiche d'un mot et le mot touché dans une histoire s'affichent dans la langue de l'interface (ils restaient en français).
+- Leçons : la mention « Voix roumaine standard », affichée dans tous les cours, devient « Voix standard ».
 - Une soixantaine de corrections dans les phrases polonaises et leurs traductions françaises et anglaises.
 - Contrôle automatique des langues étendu au cours de polonais.
 

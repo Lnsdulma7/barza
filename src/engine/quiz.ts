@@ -339,6 +339,9 @@ const THEME_KEYS: Record<string, MessageKey> = {
   [WEAK_THEME]: 'themes.pointsFaibles',
 }
 
+/** Vrai si le thème a un nom dans chaque langue d'interface ; les autres s'affichent avec leur identifiant. */
+export const themeTraduit = (slug: string): boolean => slug in THEME_KEYS
+
 export function themeLabel(slug: string): string {
   return (THEME_KEYS[slug] ? t(THEME_KEYS[slug]) : undefined) ?? slug.charAt(0).toUpperCase() + slug.slice(1).replace(/-/g, ' ')
 }

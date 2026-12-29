@@ -10,7 +10,7 @@
   import { itemHistory, itemStatus, nextDue, statusLabel } from '../../engine/cards-list'
   import { isCardItem, type CardItem } from '../../engine/packs'
   import { formatInterval, isDue } from '../../engine/srs'
-  import { themeLabel } from '../../engine/quiz'
+  import { themeLabel, themeTraduit } from '../../engine/quiz'
   import { loadItemDetail } from '../../db/cards-data'
   import { resetItem, setSuspended } from '../../db/reviews'
   import { canSpeak, speakTarget } from '../speech'
@@ -49,15 +49,17 @@
   function describe(item: CardItem, packTitle: string): string {
     const parts: string[] = []
     if (item.type === 'vocab') {
-      let pos: string = item.pos
+      let pos: string = t(`nature.${item.pos}`)
       if (item.gender) pos += ' ' + t(`genre.${item.gender}`)
       if (item.forms && !item.forms.sg && !item.forms.sgDef && item.forms.plDef) pos += ' ' + t('fiche.pluriel')
       parts.push(pos)
     } else {
-      parts.push(item.register && item.register !== 'courant' ? t('fiche.expressionRegistre', { registre: item.register }) : t('fiche.expression'))
+      parts.push(item.register && item.register !== 'courant' ? t('fiche.expressionRegistre', { registre: t(`registre.${item.register}`) }) : t('fiche.expression'))
     }
     parts.push(item.level)
-    const themes = item.tags.filter((tag) => tag.startsWith('theme:')).map((tag) => themeLabel(tag.slice(6)).toLowerCase())
+    // Hors interface française, un thème sans traduction est omis : le nom du pack, lui traduit, dit la même chose.
+    const slugs = item.tags.filter((tag) => tag.startsWith('theme:')).map((tag) => tag.slice(6))
+    const themes = slugs.filter((s) => getUiLang() === 'fr' || themeTraduit(s)).map((s) => themeLabel(s).toLowerCase())
     if (themes.length) parts.push(themes.join(', '))
     parts.push(t('fiche.pack', { titre: packTitle }))
     return parts.join(' · ')

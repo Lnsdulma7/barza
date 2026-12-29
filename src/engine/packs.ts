@@ -44,6 +44,9 @@ export function withGlosses(pack: Pack, ui: string = getUiLang()): Pack {
   }
   return out
 }
+/** Le pack avec ses traductions dans la langue d'interface, quelle que soit la langue apprise. */
+export const enLangueInterface = (pack: Pack): Pack => (needsGloss(getUiLang(), pack.lang) ? withGlosses(pack) : pack)
+
 /** Ancien nom (interface anglaise). */
 export const withEnglishGlosses = (pack: Pack): Pack => withGlosses(pack, 'en')
 
