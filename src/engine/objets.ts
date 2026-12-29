@@ -22,7 +22,7 @@ export const OBJET_IDS: ObjetId[] = ['potion-verte', 'potion', 'plume', 'bouclie
 
 /** Clé du catalogue d'un objet : `potion-verte` → `potionVerte`. */
 // Monde anglais : le piment (ardei) devient le pot de moutarde anglaise, même effet.
-const objetKey = (id: string) => (id === 'ardei' && BOOT_TARGET_LANG === 'en' ? 'moutarde' : id === 'ardei' && BOOT_TARGET_LANG === 'es' ? 'pimenton' : id === 'ardei' && BOOT_TARGET_LANG === 'de' ? 'raifort' : id === 'ardei' && BOOT_TARGET_LANG === 'it' ? 'huile' : id === 'ardei' && BOOT_TARGET_LANG === 'ru' ? 'sbiten' : id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase()))
+const objetKey = (id: string) => (id === 'ardei' && BOOT_TARGET_LANG === 'en' ? 'moutarde' : id === 'ardei' && BOOT_TARGET_LANG === 'es' ? 'pimenton' : id === 'ardei' && BOOT_TARGET_LANG === 'de' ? 'raifort' : id === 'ardei' && BOOT_TARGET_LANG === 'it' ? 'huile' : id === 'ardei' && BOOT_TARGET_LANG === 'ru' ? 'sbiten' : id === 'ardei' && BOOT_TARGET_LANG === 'pl' ? 'cwikla' : id.replace(/-(\w)/g, (_, c: string) => c.toUpperCase()))
 
 const PIMENT_OBJETS = new Set<ObjetId>(['sablier', 'ardei', 'clochette', 'aiguille', 'miroir'])
 

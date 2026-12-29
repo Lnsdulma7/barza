@@ -66,6 +66,12 @@ if (BOOT_TARGET_LANG === 'ru' && ICONS.sbiten) {
   ICONS.coffre = ICONS['ru-coffre']
   ICONS['coffre-ouvert'] = ICONS['ru-coffre-ouvert']
 }
+// Monde polonais : le bocal de ćwikła prend la place du piment.
+if (BOOT_TARGET_LANG === 'pl' && ICONS.cwikla) {
+  ICONS.ardei = ICONS.cwikla
+  ICONS.coffre = ICONS['pl-coffre']
+  ICONS['coffre-ouvert'] = ICONS['pl-coffre-ouvert']
+}
 // Monde italien : l'huile pimentée prend la place du piment.
 if (BOOT_TARGET_LANG === 'it' && ICONS.huile) {
   ICONS.ardei = ICONS.huile

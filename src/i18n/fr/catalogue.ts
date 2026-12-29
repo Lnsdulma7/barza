@@ -49,6 +49,12 @@ export const catalogue = {
   accSamovar: { nom: 'Petit samovar', desc: 'Un petit samovar fumant, comme celui de Zoïa à Koukoboï.' },
   accPlumefeu: { nom: 'Plume de l’Oiseau de feu', desc: 'Une plume qui brille comme celles de l’Oiseau de feu de Palekh.' },
   accAccordeon: { nom: 'Accordéon', desc: 'Un accordéon, comme celui de Rinat à Palekh.' },
+  accBonnetnain: { nom: 'Bonnet du Petit Nain', desc: 'Un bonnet rouge à pompon doré, comme celui du Petit Nain de Wrocław.' },
+  accCasquemineur: { nom: 'Casque à lampe', desc: 'Un casque avec sa lampe, pour descendre dans la mine Guido à Zabrze.' },
+  accNenuphars: { nom: 'Couronne de nénuphars', desc: 'Une couronne de nénuphars, comme celle de Goplana à Kruszwica.' },
+  accObwarzanki: { nom: 'Guirlande d’obwarzanki', desc: 'Des obwarzanki enfilés sur une ficelle, comme ceux de Halina à Cracovie.' },
+  accNeon: { nom: 'Étoile au néon', desc: 'Une étoile au néon rose, comme celle que Linh a réparée à Varsovie.' },
+  accNavet: { nom: 'Navet des montagnes', desc: 'Un navet de l’Esprit des montagnes, qui compte et recompte ses navets.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -132,6 +138,12 @@ export const accessoires = {
   samovar: { nom: 'Petit samovar', avec: 'son petit samovar' },
   plumefeu: { nom: 'Plume de l’Oiseau de feu', avec: 'sa plume de feu' },
   accordeon: { nom: 'Accordéon', avec: 'son accordéon' },
+  bonnetnain: { nom: 'Bonnet du Petit Nain', avec: 'son bonnet de nain' },
+  casquemineur: { nom: 'Casque à lampe', avec: 'son casque à lampe' },
+  nenuphars: { nom: 'Couronne de nénuphars', avec: 'sa couronne de nénuphars' },
+  obwarzanki: { nom: 'Guirlande d’obwarzanki', avec: 'sa guirlande d’obwarzanki' },
+  neon: { nom: 'Étoile au néon', avec: 'son étoile au néon' },
+  navet: { nom: 'Navet des montagnes', avec: 'son navet' },
 } as const
 
 export const objets = {
@@ -148,6 +160,7 @@ export const objets = {
   raifort: { nom: 'Pot de raifort', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   huile: { nom: 'Huile pimentée', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   sbiten: { nom: 'Tasse de sbiten', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  cwikla: { nom: 'Bocal de ćwikła', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   moutarde: { nom: 'Pot de moutarde', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   clochette: { nom: 'Clochette', court: 'Voix seule : le mot {cible} n’est pas écrit.', effet: 'Voix seule : le mot {cible} n’est pas écrit. +30 % d’XP.' },
   aiguille: { nom: 'Aiguille', court: 'Diacritiques exigés : « presque juste » compte faux.', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },

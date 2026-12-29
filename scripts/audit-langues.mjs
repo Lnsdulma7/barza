@@ -21,6 +21,22 @@ const DETECT = {
 /** Langues interdites pour un texte non marqué : le français hors interface française, le roumain hors apprentissage du roumain. */
 const forbidden = (ui, target) => [ui !== 'fr' && 'fr', target !== 'ro' && ui !== 'ro' && 'ro'].filter(Boolean)
 
+/**
+ * Au premier lancement, l'app peut se recharger toute seule (langue détectée) pendant que le script lit la page : sur une
+ * machine lente, la lecture tombe au mauvais moment. On attend alors la page rechargée et on recommence.
+ */
+async function evaluer(page, fn, arg) {
+  for (let essai = 1; ; essai++) {
+    try {
+      return await page.evaluate(fn, arg)
+    } catch (e) {
+      if (essai === 3 || !/context was destroyed|navigation/i.test(String(e))) throw e
+      await page.waitForLoadState('load')
+      await page.waitForTimeout(1500)
+    }
+  }
+}
+
 const browser = await chromium.launch(process.env.CHROME_PATH ? { executablePath: process.env.CHROME_PATH, args: ['--no-sandbox'] } : { channel: 'chrome' })
 let total = 0
 const report = []
@@ -28,7 +44,7 @@ for (const [ui, target] of COMBOS) {
   const ctx = await browser.newContext({ viewport: { width: 390, height: 800 } })
   const page = await ctx.newPage()
   await page.goto(BASE); await page.waitForTimeout(1500)
-  await page.evaluate(async ([u, tg]) => {
+  await evaluer(page, async ([u, tg]) => {
     const db = await new Promise((r) => { const o = indexedDB.open('barza'); o.onsuccess = () => r(o.result) })
     const tx = db.transaction(['settings', 'profile'], 'readwrite')
     tx.objectStore('profile').put({ id: 'me', onboarding: { version: 1 } })
@@ -41,7 +57,7 @@ for (const [ui, target] of COMBOS) {
   const bad = forbidden(ui, target)
   for (const r of ROUTES) {
     await page.goto(`${BASE}#/${r}`); await page.waitForTimeout(1500)
-    const lines = await page.evaluate(() => {
+    const lines = await evaluer(page, () => {
       const out = []
       for (const e of document.querySelectorAll('body *')) {
         if (e.children.length || !e.textContent.trim()) continue
