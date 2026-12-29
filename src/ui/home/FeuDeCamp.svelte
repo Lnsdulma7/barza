@@ -154,7 +154,13 @@
     etangPluie: 'Jak pięknie pada deszcz!', plage: 'Jaki ciepły piasek!', etangAutomne: 'Ile liści!',
     lavandes: 'Jak pięknie pachnie lawenda!', chasse: 'Jaki piękny zachód słońca!', ecole: 'Patrz, motyl!',
   }
-  const paire = (cle: string): string[] => [getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  // Ukrainien : même principe.
+  const UK_REACTIONS: Record<string, string> = {
+    gadili: 'Лоскотно!', au: 'Ай!', fraza: 'Ще одне речення?', feu: 'Як гарно біля вогнища!', etangGele: 'Який товстий лід!',
+    etangPluie: 'Як гарно йде дощ!', plage: 'Який теплий пісок!', etangAutomne: 'Скільки листя!',
+    lavandes: 'Як гарно пахне лаванда!', chasse: 'Який гарний захід сонця!', ecole: 'Дивись, метелик!',
+  }
+  const paire = (cle: string): string[] => [getTargetLang() === 'uk' && UK_REACTIONS[cle] ? UK_REACTIONS[cle] : getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',

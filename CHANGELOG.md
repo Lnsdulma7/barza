@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.307.0 — 2026-12-29 — Monde ukrainien, cours masqué
+
+- Le monde ukrainien est intégré, sans rien rendre visible : le voyage en 8 étapes (Kyiv, Polissia, Podolie, Houtsoulie, Verkhovyna, Dnipro, Odessa, Vyrii), 6 alliés, la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en ukrainien avec traduction française seulement (les autres langues viendront après).
+- 96 dessins origami (boss, alliés, icônes de culture), validés par Léo sur planche.
+- Textes relus par des relecteurs indépendants (non natifs) et corrigés ; une relecture humaine ukrainienne reste souhaitable.
+- L'ukrainien n'est toujours pas dans la liste des langues à apprendre.
+- Pas encore de leçons de grammaire ukrainiennes : les boss d'Apprendre ne sont pas encore reliés à des leçons.
+
 ## 0.306.0 — 2026-12-29 — Cours de russe : traductions complétées
 
 - 887 mots et expressions russes (A2 et B2) et leurs exemples n'étaient traduits qu'en français et en polonais : ils le sont aussi en anglais, espagnol, allemand et italien, avec relecture indépendante de chaque langue.
