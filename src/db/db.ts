@@ -90,6 +90,8 @@ export interface Profile {
   hearts?: import('../engine/hearts').HeartsState
   /** Chemin du jour (session du jour → 2 leçons → quiz), remis à zéro chaque jour. */
   chemin?: import('../engine/jour').CheminState
+  /** Part de réponses justes du premier coup des dernières sessions du jour (3 au plus) : adapte le nombre de mots nouveaux. */
+  jourRecent?: number[]
   /** Objets bonus et coffres pas encore ouverts (v0.14). Absent = sac vide. */
   objets?: import('../engine/objets').Inventory
   /** Histoires graduées (v0.16) : reprise, mots touchés, meilleur score. Absent = rien lu. */

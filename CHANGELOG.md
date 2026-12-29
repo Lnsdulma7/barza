@@ -1,11 +1,27 @@
 # Changelog
 
-## 0.299.0 — 2026-12-28 — Grec : socle et vocabulaire A1-C2 (langue encore cachée)
+## 0.301.0 — 2026-12-29 — Grec : socle et vocabulaire A1-C2 (langue encore cachée)
 
 - Le grec (`el`) devient un code de langue à apprendre seulement : monnaie (euro), guillemets « », lettres accentuées, voix el-GR, drapeau, phrases de Barza, nom dans les catalogues. Pas de langue d'interface grecque.
 - Contrôle du contenu : schéma des packs, dictionnaire grec (Hunspell), règles « pas de lettre latine » et homoglyphes, lexique `el.txt`.
 - Vocabulaire grec A1 à C2 : 41 packs, 4 543 entrées uniques (A1 918, A2 616, B1 646, B2 689, C1 707, C2 967), relecture indépendante par lot (non native), rétro-traduction à l'aveugle et vérification web partielle.
 - Pas encore proposé dans l'app. C1/C2 à ne pas mettre en ligne sans l'accord de Léo.
+
+## 0.300.0 — 2026-12-29 — Session du jour : plus efficace pour apprendre
+
+- Le jeu des grappes (vendange) est retiré de la session du jour (trop lié à la Moldavie) ; « Rejouer la scène » reste. Le « Jeu du jour » de l'accueil est inchangé. Une session gardée sur la vendange repart sur « Rejouer la scène ».
+- Au jeu du début, les mots les plus fragiles passent d'abord (points faibles, puis plus faible chance de rappel).
+- Nouveau temps « Devine » avant la scène : 2 mots du jour à deviner, rien n'est noté (ni XP, ni cœur, ni carte).
+- Exercices mélangés : jusqu'à 4 exercices (au plus le tiers du budget) sur d'anciens mots fragiles, intercalés parmi ceux des mots du jour ; leur carte est notée à la fin (Bien ou À revoir, jamais Facile).
+- Mots nouveaux adaptés aux 3 dernières sessions (plus si très réussi, moins si difficile, entre 3 et 5 mots, plafond d'une scène) ; nouveau champ facultatif du profil `jourRecent`, aucune migration.
+- Les cartes de fin (rappel actif depuis la 0.293.0) retestent déjà les mots du jour à froid.
+
+## 0.299.0 — 2026-12-28 — Monde polonais (cours masqué)
+
+- Monde polonais : le voyage de Cracovie à la Lune en 8 étapes, 6 alliés, 8 boss de ville et 8 boss de grammaire, avec leurs dessins et leurs répliques.
+- 15 nouveaux exercices de grammaire (trzeba et można, verbes avec się, instrumental) pour les combats de boss.
+- 47 scènes pour la session du jour et 14 histoires de A1 à B2, en français et en anglais. Relecture indépendante (non native).
+- Le cours de polonais reste « Bientôt » dans le choix des langues.
 
 ## 0.298.0 — 2026-12-28 — Grammaire polonaise A1-B2 (cours masqué)
 

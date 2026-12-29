@@ -23,6 +23,10 @@ import scenesRu1 from '../../content/scenes/scenes-ru-1.json'
 import scenesRu2 from '../../content/scenes/scenes-ru-2.json'
 import scenesRu3 from '../../content/scenes/scenes-ru-3.json'
 import scenesRu4 from '../../content/scenes/scenes-ru-4.json'
+import scenesPl1 from '../../content/scenes/scenes-pl-1.json'
+import scenesPl2 from '../../content/scenes/scenes-pl-2.json'
+import scenesPl3 from '../../content/scenes/scenes-pl-3.json'
+import scenesPl4 from '../../content/scenes/scenes-pl-4.json'
 import { themesDesRaisons } from '../engine/themes-raisons'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
@@ -37,6 +41,7 @@ import { Rating } from 'ts-fsrs'
 import { db, type BarzaDB } from './db'
 import { loadReviewContext } from './review-data'
 import { recordReview } from './reviews'
+import { adaptFresh, pushRecent } from '../engine/jour-efficacite'
 
 /** Scènes d'une langue apprise : le texte appris est sous `text` (format neutre) ou `ro` (roumain), lu comme `ro` ; traductions dans la langue d'interface. */
 function scenesOf(files: unknown[]): ScenesFile['scenes'] {
@@ -55,7 +60,8 @@ export const SCENES_ES = scenesOf([scenesEs1, scenesEs2, scenesEs3, scenesEs4])
 export const SCENES_DE = scenesOf([scenesDe1, scenesDe2, scenesDe3, scenesDe4])
 export const SCENES_IT = scenesOf([scenesIt1, scenesIt2, scenesIt3, scenesIt4])
 export const SCENES_RU = scenesOf([scenesRu1, scenesRu2, scenesRu3, scenesRu4])
-export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : lang === 'es' ? SCENES_ES : lang === 'de' ? SCENES_DE : lang === 'it' ? SCENES_IT : lang === 'ru' ? SCENES_RU : SCENES_RO)
+export const SCENES_PL = scenesOf([scenesPl1, scenesPl2, scenesPl3, scenesPl4])
+export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : lang === 'es' ? SCENES_ES : lang === 'de' ? SCENES_DE : lang === 'it' ? SCENES_IT : lang === 'ru' ? SCENES_RU : lang === 'pl' ? SCENES_PL : SCENES_RO)
 
 /** Scènes du monde actif, dans l'ordre de jeu. */
 export const SCENES = scenesOfLang(BOOT_TARGET_LANG)
@@ -73,8 +79,16 @@ export async function loadJour(warmup: boolean, now = new Date()) {
   const niveaux = new Map<string, string>()
   for (const { data } of await db.packs.toArray()) for (const i of data.items) niveaux.set(i.id, data.pack.level)
   const budget = focusBudget(planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now))), priorites)
-  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh, themes: themesDesRaisons(profile?.raisons), niveau: (id) => niveaux.get(id) })
+  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: adaptFresh(budget.fresh, profile?.jourRecent), themes: themesDesRaisons(profile?.raisons), niveau: (id) => niveaux.get(id) })
   return { ctx, plan, budget, priorites }
+}
+
+/** Garde le résultat de la session du jour (part de réponses justes du premier coup) pour adapter la suite. */
+export async function recordJourResult(good: number, base: BarzaDB = db) {
+  await base.transaction('rw', base.profile, async () => {
+    const cur = await base.profile.get('me')
+    if (cur) await base.profile.put({ ...cur, jourRecent: pushRecent(cur.jourRecent, good) })
+  })
 }
 
 /** Réponse à un exercice : tentative (XP, note de fin) et journal d'erreurs. Le planning est noté en fin d'exercices. */
