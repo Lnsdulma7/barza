@@ -12,7 +12,6 @@ interface Saved<T> { v: number; day: string; data: T }
 /** Avancement à l'intérieur d'un temps (question en cours, erreurs…), rendu au composant à la reprise. */
 export interface ExercicesProgress { i: number; right: number; missed: string[]; skipped: string[]; skippedCount: number; refused: boolean; combo: number; found: number[]; pairMiss: boolean; /** Grammaire : [justes, réponses] par leçon, pour noter son rappel. */ lessons?: Record<string, [number, number]> }
 export interface TrousProgress { i: number; wrong: number[]; misses: Record<string, number>; firstTry: number; combo: number }
-export interface VendangeProgress { queue: number[]; gone: number[]; back: number[]; misses: Record<string, number> }
 export interface ParlerProgress { i: number; said: number }
 
 export function saveJour<T>(data: T, now = new Date(), lang: LangCode = BOOT_TARGET_LANG) {

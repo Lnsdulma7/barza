@@ -41,6 +41,7 @@ import { Rating } from 'ts-fsrs'
 import { db, type BarzaDB } from './db'
 import { loadReviewContext } from './review-data'
 import { recordReview } from './reviews'
+import { adaptFresh, pushRecent } from '../engine/jour-efficacite'
 
 /** Scènes d'une langue apprise : le texte appris est sous `text` (format neutre) ou `ro` (roumain), lu comme `ro` ; traductions dans la langue d'interface. */
 function scenesOf(files: unknown[]): ScenesFile['scenes'] {
@@ -78,8 +79,16 @@ export async function loadJour(warmup: boolean, now = new Date()) {
   const niveaux = new Map<string, string>()
   for (const { data } of await db.packs.toArray()) for (const i of data.items) niveaux.set(i.id, data.pack.level)
   const budget = focusBudget(planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now))), priorites)
-  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: budget.fresh, themes: themesDesRaisons(profile?.raisons), niveau: (id) => niveaux.get(id) })
+  const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: adaptFresh(budget.fresh, profile?.jourRecent), themes: themesDesRaisons(profile?.raisons), niveau: (id) => niveaux.get(id) })
   return { ctx, plan, budget, priorites }
+}
+
+/** Garde le résultat de la session du jour (part de réponses justes du premier coup) pour adapter la suite. */
+export async function recordJourResult(good: number, base: BarzaDB = db) {
+  await base.transaction('rw', base.profile, async () => {
+    const cur = await base.profile.get('me')
+    if (cur) await base.profile.put({ ...cur, jourRecent: pushRecent(cur.jourRecent, good) })
+  })
 }
 
 /** Réponse à un exercice : tentative (XP, note de fin) et journal d'erreurs. Le planning est noté en fin d'exercices. */
