@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.304.0 — 2026-12-29 — Ukrainien : socle et vocabulaire A1-C2 (langue encore cachée)
+
+- L'ukrainien (`uk`) devient un code de langue à apprendre seulement : monnaie (hryvnia), guillemets « », lettres propres (ї є і ґ), voix uk-UA, drapeau, phrases de Barza, nom dans les 8 catalogues. Pas de langue d'interface ukrainienne.
+- Contrôle du contenu : schéma des packs, dictionnaire ukrainien (Hunspell), règles « pas de lettre russe (ы э ъ ё) ni latine » et homoglyphes, lexique `uk.txt`. Le contrôle « l'exemple contient le mot » reconnaît désormais le radical des verbes réfléchis en -ся.
+- Vocabulaire ukrainien A1 à C2 : 92 packs, 4 971 entrées uniques (A1 1 176, A2 719, B1 758, B2 783, C1 769, C2 766), relecture indépendante par niveau (non native, calques du russe chassés), rétro-traduction à l'aveugle comparée, formes (pluriel, génitif, aspect) vérifiées sur le Wiktionnaire anglais pour les mots simples qui y figurent.
+- Pas encore proposé dans l'app : ni choix de langue apprise (textes et monde à venir). C1/C2 à ne pas mettre en ligne sans l'accord de Léo.
+
 ## 0.303.0 — 2026-12-29 — Fêtes du monde polonais (cours masqué)
 
 - Monde polonais : 12 fêtes avec leur icône (Sylwester, Trzech Króli, tłusty czwartek, Marzanna, Wielkanoc, śmigus-dyngus, majówka, noc świętojańska, Wszystkich Świętych, Święty Marcin, andrzejki, Wigilia), plus ton anniversaire et celui de Barza.

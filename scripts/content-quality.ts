@@ -14,6 +14,7 @@ import dictIt from 'dictionary-it'
 import dictRu from 'dictionary-ru'
 import dictPl from 'dictionary-pl'
 import dictEl from 'dictionary-el'
+import dictUk from 'dictionary-uk'
 import type { Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
 
@@ -24,7 +25,7 @@ export interface QualityReport { errors: QualityProblem[]; warnings: QualityProb
 // le dictionnaire italien, que la version en JavaScript pur (nspell) ne savait pas traiter.
 const { Nodehun } = createRequire(import.meta.url)('nodehun') as typeof import('nodehun')
 type Dict = { aff: Uint8Array; dic: Uint8Array }
-const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt, ru: dictRu, pl: dictPl, el: dictEl }
+const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt, ru: dictRu, pl: dictPl, el: dictEl, uk: dictUk }
 
 type Speller = InstanceType<typeof Nodehun>
 const spellers = new Map<LangCode, Speller | null>()
@@ -107,6 +108,7 @@ const TYPO: Partial<Record<LangCode, TypoRule[]>> = {
   de: [...COMMON, NO_SPACE_BEFORE],
   pl: [...COMMON, NO_SPACE_BEFORE],
   el: [...COMMON, NO_SPACE_BEFORE, { name: 'lettre latine dans un mot grec', bad: /[\p{Script=Greek}][A-Za-z]|[A-Za-z][\p{Script=Greek}]/u, why: 'lettre latine mêlée à des lettres grecques dans un même mot (homoglyphe : a, o, e, v, n…)' }],
+  uk: [...COMMON, NO_SPACE_BEFORE, { name: 'lettre latine dans un mot ukrainien', bad: /[\p{Script=Cyrillic}][A-Za-z]|[A-Za-z][\p{Script=Cyrillic}]/u, why: 'lettre latine mêlée à des lettres cyrilliques dans un même mot (homoglyphe : a, e, o, p, c, x, i…)' }],
   ru: [...COMMON, NO_SPACE_BEFORE, { name: 'lettre latine dans un mot russe', bad: /[\p{Script=Cyrillic}][A-Za-z]|[A-Za-z][\p{Script=Cyrillic}]/u, why: 'lettre latine mêlée à des lettres cyrilliques dans un même mot (homoglyphe : a, e, o, p, c, x…)' }],
 }
 
@@ -150,6 +152,9 @@ function exampleContainsWord(item: { text: string; forms?: Record<string, string
   // Une élision (« l’eau », « j’aime ») colle le mot à son voisin : on compare aussi les morceaux de part et d'autre de l'apostrophe.
   const tokens = new Set((norm(example).match(WORD) ?? []).flatMap((t) => [t, ...t.split(/['’]/)]))
   const entries = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)]
+  // Verbes réfléchis slaves (russe, ukrainien : -ся) : le radical suffit, la terminaison réfléchie et la personne changent à chaque forme.
+  const stems = entries.flatMap(significant).filter((w) => /[\p{Script=Cyrillic}]{6,}ся$/u.test(w)).map((w) => w.slice(0, -2)).map((w) => w.slice(0, Math.max(4, Math.min(5, w.length - 3))))
+  if (stems.some((st) => [...tokens].some((t) => t.startsWith(st)))) return true
   return entries.flatMap(significant).flatMap((w) => [w, ...w.split(/['’]/)]).some((w) => tokens.has(w) || (w.length >= 4 && [...tokens].some((t) => t.startsWith(w.slice(0, Math.max(3, w.length - 2))))))
 }
 
