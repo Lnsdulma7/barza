@@ -135,7 +135,7 @@
   {/if}
 
   <div class="card rend">
-    <span class="r-l"><span class="label">{t('marcheJeu.tuRends')}</span><b class="sum">{unit(total)}</b></span>
+    <span class="r-l"><span class="label">{t('marcheJeu.tuRends')}</span><b class="sum">{total} <span class="mon">{unit(total).replace(/^\d+ /, '')}</span></b></span>
     <span class="picked">{#each picked.slice(0, 8) as v, k (k)}<img class="px" src={jeuIcon(kind(v))} alt="" width="22" height="22" />{/each}</span>
   </div>
 
@@ -193,7 +193,8 @@
   .rend { display: flex; justify-content: space-between; align-items: center; padding: 10px 14px; }
   .r-l { display: flex; flex-direction: column; gap: 2px; }
   .label { font-size: 13px; font-weight: 700; color: var(--text-2); }
-  .sum { font-family: var(--font-title); font-size: 26px; }
+  .sum { font-family: var(--font-title); font-size: 26px;  white-space: nowrap; }
+  .mon { font-size: .6em; }
   .picked { display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 2px; max-width: 55%; }
   .coins { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; }
   .coin { position: relative; display: flex; flex-direction: column; align-items: center; gap: 2px; min-height: 64px; padding: 6px 4px; background: var(--surface); border: 1.5px solid var(--line); border-radius: var(--radius-s); color: var(--text); font: inherit; font-weight: 700; font-size: 14px; cursor: pointer; }
