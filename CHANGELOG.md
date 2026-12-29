@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.306.0 — 2026-12-29 — Cours de russe : traductions complétées
+
+- 887 mots et expressions russes (A2 et B2) et leurs exemples n'étaient traduits qu'en français et en polonais : ils le sont aussi en anglais, espagnol, allemand et italien, avec relecture indépendante de chaque langue.
+- Une vingtaine de corrections dans les phrases russes et leurs traductions françaises.
+
 ## 0.305.0 — 2026-12-29 — Le polonais s'ouvre (A1 à B2)
 
 - Le polonais se choisit dans la liste des langues à apprendre : 3 298 mots et expressions, 55 leçons, test de niveau, scènes, histoires, voyage et fêtes, de A1 à B2.
