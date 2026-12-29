@@ -18,4 +18,5 @@ export const langues = {
   it: 'italien',
   ru: 'russe',
   pl: 'polonais',
+  uk: 'ukrainien',
 } as const

@@ -1,0 +1,1623 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "uk",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "uk.core.a2.restoran",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Ukrainien A2 : restoran",
+   "en": "Ukrainian A2: restoran"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:restoran"
+  ],
+  "reviewedAt": "2026-12-29",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-29",
+    "note": "Création : 67 entrées de niveau A2 (ukrainien standard)."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2026-12-29",
+    "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : genres, formes, calques du russe, traductions et exemples corrigés ; rétro-traduction à l'aveugle comparée ; formes vérifiées sur le Wiktionnaire anglais (échantillon complet des mots simples)."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.ofitsiantka",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "офіціантка",
+   "fr": "serveuse",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "офіціантки",
+    "gen": "офіціантки"
+   },
+   "examples": [
+    {
+     "text": "Офіціантка запитала, що ми будемо пити.",
+     "fr": "La serveuse a demandé ce que nous allions boire."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.meniu",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "меню",
+   "fr": "menu, carte",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "gen": "меню"
+   },
+   "examples": [
+    {
+     "text": "Можна подивитися меню?",
+     "fr": "Peut-on voir la carte ?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.zamovlennia",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "замовлення",
+   "fr": "commande",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "pl": "замовлення",
+    "gen": "замовлення"
+   },
+   "examples": [
+    {
+     "text": "Ваше замовлення буде готове за десять хвилин.",
+     "fr": "Votre commande sera prête dans dix minutes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.rakhunok",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "рахунок",
+   "fr": "addition, compte",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "рахунки",
+    "gen": "рахунку"
+   },
+   "examples": [
+    {
+     "text": "Принесіть, будь ласка, рахунок.",
+     "fr": "Apportez-nous l'addition, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.chaiovi",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "чайові",
+   "fr": "pourboire",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "gen": "чайових"
+   },
+   "examples": [
+    {
+     "text": "Ми залишили чайові офіціантові.",
+     "fr": "Nous avons laissé un pourboire au serveur."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.stolyk",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "столик",
+   "fr": "petite table, table (au restaurant)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "столики",
+    "gen": "столика"
+   },
+   "examples": [
+    {
+     "text": "Ми забронювали столик на вісім годин.",
+     "fr": "Nous avons réservé une table pour huit heures."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.portsiia",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "порція",
+   "fr": "portion",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "порції",
+    "gen": "порції"
+   },
+   "examples": [
+    {
+     "text": "Ця порція завелика для мене.",
+     "fr": "Cette portion est trop grande pour moi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.zakuska",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "закуска",
+   "fr": "entrée, amuse-gueule",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "закуски",
+    "gen": "закуски"
+   },
+   "examples": [
+    {
+     "text": "На закуску я візьму салат.",
+     "fr": "En entrée, je prendrai une salade."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.desert",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "десерт",
+   "fr": "dessert",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "десерти",
+    "gen": "десерту"
+   },
+   "examples": [
+    {
+     "text": "На десерт у нас є морозиво.",
+     "fr": "Comme dessert, nous avons de la glace."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.holubets",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "голубець",
+   "fr": "chou farci (holoubtsi)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "голубці",
+    "gen": "голубця"
+   },
+   "examples": [
+    {
+     "text": "Голубці — це страва з капусти й м'яса.",
+     "fr": "Les holoubtsi (choux farcis) sont un plat de chou et de viande."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.mlynets",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "млинець",
+   "fr": "crêpe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "млинці",
+    "gen": "млинця"
+   },
+   "examples": [
+    {
+     "text": "На сніданок вона пекла млинці.",
+     "fr": "Au petit-déjeuner, elle faisait des crêpes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.strava",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "страва",
+   "fr": "plat, mets",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "страви",
+    "gen": "страви"
+   },
+   "examples": [
+    {
+     "text": "Це традиційна українська страва.",
+     "fr": "C'est un plat ukrainien traditionnel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.svynyna",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "свинина",
+   "fr": "porc (viande)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "gen": "свинини"
+   },
+   "examples": [
+    {
+     "text": "Він не їсть свинину.",
+     "fr": "Il ne mange pas de porc."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.ialovychyna",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "яловичина",
+   "fr": "bœuf (viande)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "gen": "яловичини"
+   },
+   "examples": [
+    {
+     "text": "Яловичина тут дуже смачна.",
+     "fr": "Le bœuf est très bon ici."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.smetana",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "сметана",
+   "fr": "crème aigre, smetana",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "gen": "сметани"
+   },
+   "examples": [
+    {
+     "text": "До борщу подають сметану.",
+     "fr": "On sert de la smetana avec le bortsch."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.servetka",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "серветка",
+   "fr": "serviette en papier",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "серветки",
+    "gen": "серветки"
+   },
+   "examples": [
+    {
+     "text": "Подай мені серветку.",
+     "fr": "Passe-moi une serviette en papier."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.zamovliaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "замовляти",
+   "fr": "commander",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "замовляю",
+    "s3": "замовляє",
+    "perf": "замовити"
+   },
+   "examples": [
+    {
+     "text": "Ми часто замовляємо піцу.",
+     "fr": "Nous commandons souvent une pizza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.zamovyty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "замовити",
+   "fr": "commander (une fois)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "замовлю",
+    "s3": "замовить",
+    "perf": "замовляти"
+   },
+   "examples": [
+    {
+     "text": "Я хочу замовити каву.",
+     "fr": "Je veux commander un café."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.smakuvaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "смакувати",
+   "fr": "avoir bon goût, plaire au goût",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "смакую",
+    "s3": "смакує"
+   },
+   "examples": [
+    {
+     "text": "Цей борщ дуже смакує.",
+     "fr": "Ce bortsch est vraiment bon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.kushtuvaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "куштувати",
+   "fr": "goûter, déguster",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "куштую",
+    "s3": "куштує",
+    "perf": "скуштувати"
+   },
+   "examples": [
+    {
+     "text": "Хочете скуштувати наш пиріг?",
+     "fr": "Voulez-vous goûter notre gâteau ?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.obidaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "обідати",
+   "fr": "déjeuner",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "обідаю",
+    "s3": "обідає",
+    "perf": "пообідати"
+   },
+   "examples": [
+    {
+     "text": "Ми обідаємо о першій годині.",
+     "fr": "Nous déjeunons à treize heures."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.vecheriaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "вечеряти",
+   "fr": "dîner",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "вечеряю",
+    "s3": "вечеряє",
+    "perf": "повечеряти"
+   },
+   "examples": [
+    {
+     "text": "Сьогодні ми вечеряємо вдома.",
+     "fr": "Ce soir, nous dînons à la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.snidaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "снідати",
+   "fr": "prendre le petit-déjeuner",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "снідаю",
+    "s3": "снідає",
+    "perf": "поснідати"
+   },
+   "examples": [
+    {
+     "text": "Вранці я снідаю дуже швидко.",
+     "fr": "Le matin, je prends mon petit-déjeuner très vite."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.hostryi",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "гострий",
+   "fr": "épicé, piquant ; pointu, aigu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "f": "гостра"
+   },
+   "examples": [
+    {
+     "text": "Я люблю гострі страви.",
+     "fr": "J'aime les plats épicés."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.vehetarianskyi",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "вегетаріанський",
+   "fr": "végétarien",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "f": "вегетаріанська"
+   },
+   "examples": [
+    {
+     "text": "У вас є вегетаріанські страви?",
+     "fr": "Avez-vous des plats végétariens ?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.smachno",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "смачно",
+   "fr": "bon (savoureusement)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "Тут завжди смачно готують.",
+     "fr": "Ici, on cuisine toujours bien."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.smachnoho",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Смачного!",
+   "fr": "Bon appétit !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Смачного, діти, сідайте до столу!",
+     "fr": "Bon appétit, les enfants, à table !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.pryiemnoho-apetytu",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Приємного апетиту!",
+   "fr": "Bon appétit !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Приємного апетиту вам усім!",
+     "fr": "Bon appétit à tous !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.ia-khochu-zabroniuvaty-stolyk",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Я хочу забронювати столик.",
+   "fr": "Je voudrais réserver une table.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Я хочу забронювати столик на трьох.",
+     "fr": "Je voudrais réserver une table pour trois."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.shcho-vy-poradyte",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Що ви порадите?",
+   "fr": "Que conseillez-vous ?",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Що ви порадите на другу страву?",
+     "fr": "Que conseillez-vous comme plat principal ?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.tse-duzhe-smachno",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Це дуже смачно.",
+   "fr": "C'est très bon.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Це дуже смачно, дякую!",
+     "fr": "C'est très bon, merci !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.rakhunok-bud-laska",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Рахунок, будь ласка.",
+   "fr": "L'addition, s'il vous plaît.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Рахунок, будь ласка, ми поспішаємо.",
+     "fr": "L'addition, s'il vous plaît, nous sommes pressés."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.idalnia",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "їдальня",
+   "fr": "cantine, self-service",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "їдальні",
+    "gen": "їдальні"
+   },
+   "examples": [
+    {
+     "text": "Ми обідаємо в університетській їдальні.",
+     "fr": "Nous déjeunons à la cantine de l'université."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.pitseriia",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "піцерія",
+   "fr": "pizzeria",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "піцерії",
+    "gen": "піцерії"
+   },
+   "examples": [
+    {
+     "text": "Біля нашого дому є піцерія.",
+     "fr": "Il y a une pizzeria près de chez nous."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.pitsa",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "піца",
+   "fr": "pizza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "піци",
+    "gen": "піци"
+   },
+   "examples": [
+    {
+     "text": "Ми замовили велику піцу.",
+     "fr": "Nous avons commandé une grande pizza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.hamburher",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "гамбургер",
+   "fr": "hamburger",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "гамбургери",
+    "gen": "гамбургера"
+   },
+   "examples": [
+    {
+     "text": "Діти люблять гамбургери.",
+     "fr": "Les enfants aiment les hamburgers."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.hrechka",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "гречка",
+   "fr": "sarrasin",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "gen": "гречки"
+   },
+   "examples": [
+    {
+     "text": "На вечерю ми їмо гречку з грибами.",
+     "fr": "Au dîner, nous mangeons du sarrasin aux champignons."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.kovbaska",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "ковбаска",
+   "fr": "petite saucisse",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "ковбаски",
+    "gen": "ковбаски"
+   },
+   "examples": [
+    {
+     "text": "Ми смажимо ковбаски на вогні.",
+     "fr": "Nous faisons griller des saucisses sur le feu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.kotleta",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "котлета",
+   "fr": "croquette de viande, côtelette",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "котлети",
+    "gen": "котлети"
+   },
+   "examples": [
+    {
+     "text": "Мама приготувала котлети з картоплею.",
+     "fr": "Maman a préparé des croquettes de viande avec des pommes de terre."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.shashlyk",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "шашлик",
+   "fr": "brochette",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "шашлики",
+    "gen": "шашлику"
+   },
+   "examples": [
+    {
+     "text": "У неділю ми смажимо шашлик.",
+     "fr": "Le dimanche, nous faisons des brochettes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.mandaryn",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "мандарин",
+   "fr": "mandarine",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "мандарини",
+    "gen": "мандарина"
+   },
+   "examples": [
+    {
+     "text": "На Новий рік у нас завжди мандарини.",
+     "fr": "Au Nouvel An, nous avons toujours des mandarines."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.horikh",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "горіх",
+   "fr": "noix",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "горіхи",
+    "gen": "горіха"
+   },
+   "examples": [
+    {
+     "text": "У салаті є волоські горіхи.",
+     "fr": "Il y a des noix dans la salade."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.otset",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "оцет",
+   "fr": "vinaigre",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "gen": "оцту"
+   },
+   "examples": [
+    {
+     "text": "Заправ салат олією й оцтом.",
+     "fr": "Assaisonne la salade avec de l'huile et du vinaigre."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.kysil",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "кисіль",
+   "fr": "kisil (boisson épaisse aux fruits)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "gen": "киселю"
+   },
+   "examples": [
+    {
+     "text": "Діти п'ють ягідний кисіль.",
+     "fr": "Les enfants boivent du kisil aux baies."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.kvas",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "квас",
+   "fr": "kvas",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "gen": "квасу"
+   },
+   "examples": [
+    {
+     "text": "Влітку я п'ю холодний квас.",
+     "fr": "En été, je bois du kvas bien frais."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.mineralna-voda",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "мінеральна вода",
+   "fr": "eau minérale",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "gen": "мінеральної води"
+   },
+   "examples": [
+    {
+     "text": "Принесіть мінеральну воду без газу.",
+     "fr": "Apportez-nous de l'eau minérale plate."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.inhrediient",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "інгредієнт",
+   "fr": "ingrédient",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "інгредієнти",
+    "gen": "інгредієнта"
+   },
+   "examples": [
+    {
+     "text": "Основний інгредієнт тут — гриби.",
+     "fr": "L'ingrédient principal ici, ce sont les champignons."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.dukhovka",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "духовка",
+   "fr": "four",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "духовки",
+    "gen": "духовки"
+   },
+   "examples": [
+    {
+     "text": "Постав пиріг у духовку.",
+     "fr": "Mets la tarte au four."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.lozhechka",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "ложечка",
+   "fr": "petite cuillère",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "ложечки",
+    "gen": "ложечки"
+   },
+   "examples": [
+    {
+     "text": "Помішай чай ложечкою.",
+     "fr": "Remue le thé avec une petite cuillère."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.kelykh",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "келих",
+   "fr": "verre à pied, coupe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "келихи",
+    "gen": "келиха"
+   },
+   "examples": [
+    {
+     "text": "Він підняв келих за наше здоров'я.",
+     "fr": "Il a levé son verre à notre santé."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.kukhol",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "кухоль",
+   "fr": "chope, grande tasse",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "кухлі",
+    "gen": "кухля"
+   },
+   "examples": [
+    {
+     "text": "Я п'ю чай із великого кухля.",
+     "fr": "Je bois mon thé dans une grande tasse."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.vychavliuvaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "вичавлювати",
+   "fr": "presser (jus)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "вичавлюю",
+    "s3": "вичавлює",
+    "perf": "вичавити"
+   },
+   "examples": [
+    {
+     "text": "Вона вичавлює сік із лимона.",
+     "fr": "Elle presse le jus d'un citron."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.zmishuvaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "змішувати",
+   "fr": "mélanger",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "змішую",
+    "s3": "змішує",
+    "perf": "змішати"
+   },
+   "examples": [
+    {
+     "text": "Змішайте борошно з молоком.",
+     "fr": "Mélangez la farine avec le lait."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.dodavaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "додавати",
+   "fr": "ajouter",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "додаю",
+    "s3": "додає",
+    "perf": "додати"
+   },
+   "examples": [
+    {
+     "text": "Додайте до супу трохи солі.",
+     "fr": "Ajoutez un peu de sel à la soupe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.solyty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "солити",
+   "fr": "saler",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "солю",
+    "s3": "солить",
+    "perf": "посолити"
+   },
+   "examples": [
+    {
+     "text": "Не соли суп занадто сильно.",
+     "fr": "Ne sale pas trop la soupe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.mishaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "мішати",
+   "fr": "remuer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "мішаю",
+    "s3": "мішає",
+    "perf": "помішати"
+   },
+   "examples": [
+    {
+     "text": "Мішайте суп ложкою.",
+     "fr": "Remuez la soupe avec une cuillère."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.nalyvaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "наливати",
+   "fr": "verser",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "наливаю",
+    "s3": "наливає",
+    "perf": "налити"
+   },
+   "examples": [
+    {
+     "text": "Налий мені, будь ласка, води.",
+     "fr": "Verse-moi de l'eau, s'il te plaît."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.pryhoshchaty",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "пригощати",
+   "fr": "offrir à manger, régaler",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "пригощаю",
+    "s3": "пригощає",
+    "perf": "пригостити"
+   },
+   "examples": [
+    {
+     "text": "Бабуся пригощає нас пирогами.",
+     "fr": "Grand-mère nous régale de tartes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.sytyi",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "ситий",
+   "fr": "rassasié",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "f": "сита"
+   },
+   "examples": [
+    {
+     "text": "Дякую, я вже ситий.",
+     "fr": "Merci, je suis déjà rassasié."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.zhyrnyi",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "жирний",
+   "fr": "gras",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "f": "жирна"
+   },
+   "examples": [
+    {
+     "text": "Ця страва занадто жирна.",
+     "fr": "Ce plat est trop gras."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.restoran.smazhenyi",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "смажений",
+   "fr": "frit, rôti",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "f": "смажена"
+   },
+   "examples": [
+    {
+     "text": "Смажена риба дуже смачна.",
+     "fr": "Le poisson frit est très bon."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.stolyk-na-dvokh-bud-laska",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Столик на двох, будь ласка.",
+   "fr": "Une table pour deux, s'il vous plaît.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Столик на двох біля вікна, будь ласка.",
+     "fr": "Une table pour deux près de la fenêtre, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.prynesit-nam-meniu",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Принесіть нам меню.",
+   "fr": "Apportez-nous la carte.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Принесіть нам меню й воду.",
+     "fr": "Apportez-nous la carte et de l'eau."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.bez-tsukru-bud-laska",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Без цукру, будь ласка.",
+   "fr": "Sans sucre, s'il vous plaît.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Каву без цукру, будь ласка.",
+     "fr": "Un café sans sucre, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.ia-na-diieti",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Я на дієті.",
+   "fr": "Je suis au régime.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Я на дієті, тому не їм солодкого.",
+     "fr": "Je suis au régime, donc je ne mange pas de sucreries."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.meni-z-soboiu",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "Мені з собою.",
+   "fr": "À emporter.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Дві кави мені з собою, будь ласка.",
+     "fr": "Deux cafés à emporter, s'il vous plaît."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.restoran.za-vashe-zdorovia",
+   "level": "A2",
+   "tags": [
+    "theme:restoran"
+   ],
+   "text": "За ваше здоров'я!",
+   "fr": "À votre santé !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Підніміть келихи: за ваше здоров'я!",
+     "fr": "Levez vos verres : à votre santé !"
+    }
+   ]
+  }
+ ]
+}
