@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.300.0 — 2026-12-29 — Ukrainien : socle et vocabulaire A1-C2 (langue encore cachée)
+
+- L'ukrainien (`uk`) devient un code de langue à apprendre seulement : monnaie (hryvnia), guillemets « », lettres propres (ї є і ґ), voix uk-UA, drapeau, phrases de Barza, nom dans les 7 catalogues. Pas de langue d'interface ukrainienne.
+- Contrôle du contenu : schéma des packs, dictionnaire ukrainien (Hunspell), règles « pas de lettre russe (ы э ъ ё) ni latine » et homoglyphes, lexique `uk.txt`. Le contrôle « l'exemple contient le mot » reconnaît désormais le radical des verbes réfléchis en -ся.
+- Vocabulaire ukrainien A1 à C2 : 92 packs, 4 976 entrées uniques (A1 1 176, A2 719, B1 759, B2 784, C1 772, C2 766), relecture indépendante par niveau (non native, calques du russe chassés), rétro-traduction à l'aveugle comparée, formes (pluriel, génitif, aspect) vérifiées sur le Wiktionnaire anglais pour les mots simples qui y figurent.
+- Pas encore proposé dans l'app : ni choix de langue apprise (textes et monde à venir). C1/C2 à ne pas mettre en ligne sans l'accord de Léo.
+
 ## 0.299.0 — 2026-12-28 — Monde polonais (cours masqué)
 
 - Monde polonais : le voyage de Cracovie à la Lune en 8 étapes, 6 alliés, 8 boss de ville et 8 boss de grammaire, avec leurs dessins et leurs répliques.
