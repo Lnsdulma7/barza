@@ -26,14 +26,14 @@ import { cardId, isNew, newCard } from '../engine/srs'
 import { dayKey } from '../engine/xp'
 import { db, DEFAULT_PROFILE, type BarzaDB, type Recording } from './db'
 
-/** Texte appris d'un bloc : sous `text` (format neutre) ou `ro` (roumain), lu comme `ro`. */
+/** Texte appris d'un bloc : sous `text` (format neutre) ou `ro` (roumain), lu comme `ro` ; traductions dans la langue d'interface. */
 function storiesOf(files: unknown[]): Story[] {
-  return (files as { stories: { blocks: Record<string, unknown>[] }[] }[]).flatMap((f) =>
+  return (glossData(files) as { stories: { blocks: Record<string, unknown>[] }[] }[]).flatMap((f) =>
     f.stories.map((s) => ({ ...s, blocks: s.blocks.map((b) => ({ ...b, ro: (b.ro ?? b.text) as string })) })),
   ) as unknown as Story[]
 }
 
-export const STORIES_RO = storiesOf(glossData([histoiresB1]))
+export const STORIES_RO = storiesOf([histoiresB1])
 export const STORIES_EN = storiesOf([histoiresEn1, histoiresEn2])
 export const STORIES_ES = storiesOf([histoiresEs1, histoiresEs2, histoiresEs3, histoiresEs4])
 export const STORIES_DE = storiesOf([histoiresDe1, histoiresDe2, histoiresDe3, histoiresDe4])

@@ -7,14 +7,16 @@
   ],
   "pack": {
     "id": "pl.core.b1.relacje",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Relations et sentiments",
       "en": "Relationships and feelings"
     },
     "level": "B1",
     "tags": [
-      "theme:relacje"
+      "theme:relacje",
+      "gram:relatif",
+      "gram:genres-pluriels"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +29,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "2 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -745,6 +752,462 @@
           "fr": "Il s'est mis en colère pour un motif futile.",
           "en": "He flew into a rage over a trivial reason."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.ktory",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "fr": "Qui, que, où : który, która, które",
+      "en": "Who, which, that: który, która, które",
+      "title": {
+        "fr": "Qui, que, où : który, która, które",
+        "en": "Who, which, that: który, która, które"
+      },
+      "teaser": "który · którą · w którym",
+      "body": {
+        "fr": "- Le **genre** et le nombre viennent du nom placé avant : *książka* → *która*.\n- Le **cas** vient du rôle dans la deuxième partie : *książka, która jest ciekawa* (sujet), *książka, którą czytam* (objet).\n- La préposition se place devant : *dom, w którym mieszkam* (la maison où j'habite).\n- Pour un groupe avec au moins un homme, le sujet est *którzy* : *ludzie, którzy…*\n- Une virgule se met toujours avant *który*, ou avant sa préposition.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| sujet | *który* | *która* | *które* | *którzy / które* |\n| objet | *którego / który* | *którą* | *które* | *których / które* |\n| après *w* | *którym* | *której* | *którym* | *których* |\n\nÀ l'objet masculin, *którego* vaut pour une personne ou un animal, *który* pour une chose.",
+        "en": "- The **gender** and number come from the noun before it: *książka* → *która*.\n- The **case** comes from its role in the second part: *książka, która jest ciekawa* (subject), *książka, którą czytam* (object).\n- A preposition goes in front: *dom, w którym mieszkam* (the house I live in).\n- For a group with at least one man, the subject form is *którzy*: *ludzie, którzy…*\n- There is always a comma before *który*, or before its preposition.\n\n| | masculine | feminine | neuter | plural |\n|---|---|---|---|---|\n| subject | *który* | *która* | *które* | *którzy / które* |\n| object | *którego / który* | *którą* | *które* | *których / które* |\n| after *w* | *którym* | *której* | *którym* | *których* |\n\nAs a masculine object, *którego* is for a person or an animal, *który* for a thing."
+      },
+      "idea": {
+        "fr": "En français, *qui* devient *que* ou *dont* selon son rôle. En polonais, un seul mot, *który*, mais il change de forme comme un adjectif : *kolega, który…*, *koleżanka, która…*",
+        "en": "In English, you pick *who* for people and *which* for things. In Polish, *który* does both, but it changes its form like an adjective: *kolega, który…*, *koleżanka, która…*"
+      },
+      "examples": [
+        {
+          "text": "To jest kolega, który mieszka w Krakowie.",
+          "fr": "C'est un ami qui habite à Cracovie.",
+          "en": "This is a friend who lives in Kraków."
+        },
+        {
+          "text": "Książka, którą czytam, jest ciekawa.",
+          "fr": "Le livre que je lis est intéressant.",
+          "en": "The book I'm reading is interesting."
+        },
+        {
+          "text": "To jest dom, w którym mieszkam.",
+          "fr": "C'est la maison où j'habite.",
+          "en": "This is the house I live in."
+        },
+        {
+          "text": "Znam ludzi, którzy mówią po polsku.",
+          "fr": "Je connais des gens qui parlent polonais.",
+          "en": "I know people who speak Polish."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Que* ne se traduit pas toujours par la même forme : c'est le verbe qui décide. *Książka, którą czytam* (*czytać* + accusatif), mais *książka, której szukam* (*szukać* + génitif).",
+        "en": "In English, you can drop the word: *the book I'm reading*. In Polish, you can't: *książka, którą czytam*. And the preposition never goes to the end: *dom, w którym mieszkam*."
+      },
+      "exercises": [
+        "ex.pl.ktory-01",
+        "ex.pl.ktory-02",
+        "ex.pl.ktory-03",
+        "ex.pl.ktory-04",
+        "ex.pl.ktory-05",
+        "ex.pl.ktory-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.ktory-01",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *który*.",
+        "en": "Complete with the right form of *który*."
+      },
+      "prompt": "Mam brata, {{który}} mieszka w Gdańsku.",
+      "fr": "J'ai un frère qui habite à Gdańsk.",
+      "en": "I have a brother who lives in Gdańsk.",
+      "accept": {
+        "1": [
+          "który"
+        ]
+      },
+      "explain": {
+        "fr": "*Brat* est masculin, et c'est lui qui habite : *który*.",
+        "en": "*Brat* is masculine, and he is the one who lives there: *który*."
+      },
+      "see": [
+        "gram.pl.ktory"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.ktory-02",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *który*.",
+        "en": "Complete with the right form of *który*."
+      },
+      "prompt": "Mam koleżankę, {{która}} mówi po polsku.",
+      "fr": "J'ai une amie qui parle polonais.",
+      "en": "I have a friend who speaks Polish. (woman)",
+      "accept": {
+        "1": [
+          "która"
+        ]
+      },
+      "explain": {
+        "fr": "*Koleżanka* est féminin et sujet de *mówi* : *która*.",
+        "en": "*Koleżanka* is feminine and the subject of *mówi*: *która*."
+      },
+      "see": [
+        "gram.pl.ktory"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.ktory-03",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *który*.",
+        "en": "Complete with the right form of *który*."
+      },
+      "prompt": "Kawa, {{którą}} piję, jest zimna.",
+      "fr": "Le café que je bois est froid.",
+      "en": "The coffee I'm drinking is cold.",
+      "accept": {
+        "1": [
+          "którą"
+        ]
+      },
+      "explain": {
+        "fr": "*Kawa* est féminin et objet de *piję* : *którą*.",
+        "en": "*Kawa* is feminine and the object of *piję*: *którą*."
+      },
+      "see": [
+        "gram.pl.ktory"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.ktory-04",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *który*.",
+        "en": "Complete with the right form of *który*."
+      },
+      "prompt": "To jest miasto, w {{którym}} mieszkam.",
+      "fr": "C'est la ville où j'habite.",
+      "en": "This is the city I live in.",
+      "accept": {
+        "1": [
+          "którym"
+        ]
+      },
+      "explain": {
+        "fr": "*Miasto* est neutre, après *w* : *którym*.",
+        "en": "*Miasto* is neuter, after *w*: *którym*."
+      },
+      "see": [
+        "gram.pl.ktory"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.ktory-05",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *który*.",
+        "en": "Complete with the right form of *który*."
+      },
+      "prompt": "Mam przyjaciół, {{którzy}} lubią góry.",
+      "fr": "J'ai des amis qui aiment la montagne.",
+      "en": "I have friends who like the mountains.",
+      "accept": {
+        "1": [
+          "którzy"
+        ]
+      },
+      "explain": {
+        "fr": "*Przyjaciele* : pluriel avec au moins un homme, sujet : *którzy*.",
+        "en": "*Przyjaciele*: plural with at least one man, subject: *którzy*."
+      },
+      "see": [
+        "gram.pl.ktory"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.ktory-06",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *który*.",
+        "en": "Complete with the right form of *który*."
+      },
+      "prompt": "To jest szkoła, do {{której}} chodzi Ania.",
+      "fr": "C'est l'école où va Ania.",
+      "en": "This is the school Ania goes to.",
+      "accept": {
+        "1": [
+          "której"
+        ]
+      },
+      "explain": {
+        "fr": "*Do* demande le génitif, au féminin : *której*.",
+        "en": "*Do* needs the genitive, feminine here: *której*."
+      },
+      "see": [
+        "gram.pl.ktory"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.meskoosobowy",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "fr": "Ils ou elles : oni zrobili, one zrobiły",
+      "en": "They: oni zrobili, one zrobiły",
+      "title": {
+        "fr": "Ils ou elles : oni zrobili, one zrobiły",
+        "en": "They: oni zrobili, one zrobiły"
+      },
+      "teaser": "oni byli · one były",
+      "body": {
+        "fr": "- Au moins un homme : *oni*, passé en **-li** : *oni zrobili*.\n- Tout le reste : *one*, passé en **-ły** : *one zrobiły*.\n- C'est pareil pour « nous » et « vous » : *byliśmy / byłyśmy*, *byliście / byłyście*.\n- Les adjectifs et les petits mots changent aussi : *ci nowi studenci*, *te nowe studentki*.\n- Parfois, une voyelle change : *mieć* → *mieli*, *miały*.\n\n| | au moins un homme | tout le reste |\n|---|---|---|\n| ils, elles | *oni* | *one* |\n| étaient | *byli* | *były* |\n| avaient | *mieli* | *miały* |\n| mes | *moi* | *moje* |\n| nouveaux | *nowi* | *nowe* |",
+        "en": "- At least one man: *oni*, past in **-li**: *oni zrobili*.\n- All the rest: *one*, past in **-ły**: *one zrobiły*.\n- The same goes for “we” and “you”: *byliśmy / byłyśmy*, *byliście / byłyście*.\n- Adjectives and small words change too: *ci nowi studenci*, *te nowe studentki*.\n- Sometimes a vowel changes: *mieć* → *mieli*, *miały*.\n\n| | at least one man | all the rest |\n|---|---|---|\n| they | *oni* | *one* |\n| were | *byli* | *były* |\n| had | *mieli* | *miały* |\n| my | *moi* | *moje* |\n| new | *nowi* | *nowe* |"
+      },
+      "idea": {
+        "fr": "En français, *ils* s'emploie dès qu'il y a un homme dans le groupe. Le polonais fait pareil avec *oni*, mais tout le reste (femmes, enfants, animaux, objets) est *one*. Et le verbe au passé change aussi.",
+        "en": "In English, *they* covers everyone and everything. Polish has two words: *oni* for a group with at least one man, *one* for all the rest (women, children, animals, things). The past form of the verb changes too."
+      },
+      "examples": [
+        {
+          "text": "Moi bracia mieszkali w Krakowie.",
+          "fr": "Mes frères habitaient à Cracovie.",
+          "en": "My brothers lived in Kraków."
+        },
+        {
+          "text": "Moje siostry mieszkały w Gdańsku.",
+          "fr": "Mes sœurs habitaient à Gdańsk.",
+          "en": "My sisters lived in Gdańsk."
+        },
+        {
+          "text": "Ania i Marek kupili dom.",
+          "fr": "Ania et Marek ont acheté une maison.",
+          "en": "Ania and Marek bought a house."
+        },
+        {
+          "text": "Dzieci bawiły się w parku.",
+          "fr": "Les enfants jouaient dans le parc.",
+          "en": "The children were playing in the park."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Les enfants* et *les chiens* donnent *ils* en français, mais *one* en polonais : *dzieci spały*, *psy spały*. La forme en *-li* est réservée aux groupes avec un homme.",
+        "en": "*Children* are people, but *dzieci* goes with *one*: *dzieci spały*, just like *psy spały* (the dogs slept). The *-li* form is only for groups with a man."
+      },
+      "exercises": [
+        "ex.pl.meskoosobowy-01",
+        "ex.pl.meskoosobowy-02",
+        "ex.pl.meskoosobowy-03",
+        "ex.pl.meskoosobowy-04",
+        "ex.pl.meskoosobowy-05",
+        "ex.pl.meskoosobowy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.meskoosobowy-01",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme (verbes au passé).",
+        "en": "Put the word in parentheses in the right form (verbs in the past)."
+      },
+      "prompt": "Marek i Ania {{byli}} w kinie. (być)",
+      "fr": "Marek et Ania étaient au cinéma.",
+      "en": "Marek and Ania were at the movies.",
+      "accept": {
+        "1": [
+          "byli"
+        ]
+      },
+      "explain": {
+        "fr": "Il y a un homme dans le groupe : *byli*.",
+        "en": "There is a man in the group: *byli*."
+      },
+      "see": [
+        "gram.pl.meskoosobowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.meskoosobowy-02",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme (verbes au passé).",
+        "en": "Put the word in parentheses in the right form (verbs in the past)."
+      },
+      "prompt": "Moje siostry {{były}} w domu. (być)",
+      "fr": "Mes sœurs étaient à la maison.",
+      "en": "My sisters were at home.",
+      "accept": {
+        "1": [
+          "były"
+        ]
+      },
+      "explain": {
+        "fr": "Que des femmes : *były*.",
+        "en": "Only women: *były*."
+      },
+      "see": [
+        "gram.pl.meskoosobowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.meskoosobowy-03",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme (verbes au passé).",
+        "en": "Put the word in parentheses in the right form (verbs in the past)."
+      },
+      "prompt": "Te psy {{spały}} w ogrodzie. (spać)",
+      "fr": "Ces chiens dormaient dans le jardin.",
+      "en": "These dogs were sleeping in the garden.",
+      "accept": {
+        "1": [
+          "spały"
+        ]
+      },
+      "explain": {
+        "fr": "Des animaux : *-ły*, donc *spały*.",
+        "en": "Animals: *-ły*, so *spały*."
+      },
+      "see": [
+        "gram.pl.meskoosobowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.meskoosobowy-04",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme (verbes au passé).",
+        "en": "Put the word in parentheses in the right form (verbs in the past)."
+      },
+      "prompt": "Koledzy {{mieli}} dużo pracy. (mieć)",
+      "fr": "Les collègues avaient beaucoup de travail.",
+      "en": "The coworkers had a lot of work.",
+      "accept": {
+        "1": [
+          "mieli"
+        ]
+      },
+      "explain": {
+        "fr": "*Koledzy* contient au moins un homme : *mieli*, avec *e*.",
+        "en": "*Koledzy* includes at least one man: *mieli*, with *e*."
+      },
+      "see": [
+        "gram.pl.meskoosobowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.meskoosobowy-05",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme (verbes au passé).",
+        "en": "Put the word in parentheses in the right form (verbs in the past)."
+      },
+      "prompt": "Dzieci {{jadły}} lody. (jeść)",
+      "fr": "Les enfants mangeaient des glaces.",
+      "en": "The children were eating ice cream.",
+      "accept": {
+        "1": [
+          "jadły"
+        ]
+      },
+      "explain": {
+        "fr": "*Dzieci* va avec *one* : *jadły*.",
+        "en": "*Dzieci* goes with *one*: *jadły*."
+      },
+      "see": [
+        "gram.pl.meskoosobowy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.meskoosobowy-06",
+      "level": "B1",
+      "tags": [
+        "gram:genres-pluriels"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses à la bonne forme (verbes au passé).",
+        "en": "Put the word in parentheses in the right form (verbs in the past)."
+      },
+      "prompt": "Moi {{nowi}} sąsiedzi są bardzo mili. (nowy)",
+      "fr": "Mes nouveaux voisins sont très gentils.",
+      "en": "My new neighbors are very nice.",
+      "accept": {
+        "1": [
+          "nowi"
+        ]
+      },
+      "explain": {
+        "fr": "Comme *moi* et *mili*, l'adjectif prend la forme avec un homme : *nowi*.",
+        "en": "Like *moi* and *mili*, the adjective takes the form for a group with a man: *nowi*."
+      },
+      "see": [
+        "gram.pl.meskoosobowy"
       ]
     }
   ]

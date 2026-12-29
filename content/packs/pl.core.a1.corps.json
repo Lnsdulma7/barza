@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.corps",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Corps et santé",
       "en": "Body and health"
     },
     "level": "A1",
     "tags": [
-      "theme:corps"
+      "theme:corps",
+      "gram:douleur"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1659,6 +1665,234 @@
           "fr": "Je suis allergique aux noix.",
           "en": "I am allergic to nuts."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.boli-mnie",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "fr": "J'ai mal : boli mnie, bolą mnie",
+      "en": "It hurts: boli mnie, bolą mnie",
+      "title": {
+        "fr": "J'ai mal : boli mnie, bolą mnie",
+        "en": "It hurts: boli mnie, bolą mnie"
+      },
+      "teaser": "boli mnie głowa · bolą mnie nogi",
+      "body": {
+        "fr": "- Une partie du corps : *boli*. *Boli mnie głowa.*\n- Plusieurs : *bolą*. *Bolą mnie nogi.*\n- La personne qui a mal : *mnie* (me), *cię* (te).\n- La partie du corps garde sa forme de base : *głowa*, *brzuch*, *ząb*.\n- Pour demander : *Co cię boli?* (Où as-tu mal ?)\n\n| | j'ai mal | tu as mal |\n|---|---|---|\n| à la tête | *Boli mnie głowa.* | *Boli cię głowa.* |\n| aux jambes | *Bolą mnie nogi.* | *Bolą cię nogi.* |",
+        "en": "- One body part: *boli*. *Boli mnie głowa.*\n- Several: *bolą*. *Bolą mnie nogi.*\n- The person in pain: *mnie* (me), *cię* (you, to a friend).\n- The body part keeps its basic form: *głowa*, *brzuch*, *ząb*.\n- To ask: *Co cię boli?* (What hurts?)\n\n| | mine | yours |\n|---|---|---|\n| head | *Boli mnie głowa.* | *Boli cię głowa.* |\n| legs | *Bolą mnie nogi.* | *Bolą cię nogi.* |"
+      },
+      "idea": {
+        "fr": "En français, tu dis *j'ai mal à la tête*. En polonais, c'est la tête qui agit : *Boli mnie głowa*, mot à mot « me fait mal la tête ».",
+        "en": "In English, you say *my head hurts*. Polish is close: *Boli mnie głowa*, word for word “hurts me head”. The person is *me*, and you don't need *my*."
+      },
+      "examples": [
+        {
+          "text": "Boli mnie głowa.",
+          "fr": "J'ai mal à la tête.",
+          "en": "My head hurts."
+        },
+        {
+          "text": "Bolą mnie nogi.",
+          "fr": "J'ai mal aux jambes.",
+          "en": "My legs hurt."
+        },
+        {
+          "text": "Co cię boli?",
+          "fr": "Où as-tu mal ?",
+          "en": "What hurts?"
+        },
+        {
+          "text": "Czy boli cię brzuch?",
+          "fr": "Tu as mal au ventre ?",
+          "en": "Does your stomach hurt?"
+        }
+      ],
+      "pitfall": {
+        "fr": "*Plecy* (le dos) est toujours au pluriel en polonais. On dit donc *Bolą mnie plecy*, pas *Boli mnie plecy*.",
+        "en": "*Plecy* (back) is always plural in Polish. So you say *Bolą mnie plecy*, not *Boli mnie plecy*."
+      },
+      "exercises": [
+        "ex.pl.boli-mnie-01",
+        "ex.pl.boli-mnie-02",
+        "ex.pl.boli-mnie-03",
+        "ex.pl.boli-mnie-04",
+        "ex.pl.boli-mnie-05",
+        "ex.pl.boli-mnie-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.boli-mnie-01",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec boli, bolą, mnie ou cię.",
+        "en": "Complete with boli, bolą, mnie or cię."
+      },
+      "prompt": "Od rana {{boli}} mnie głowa.",
+      "fr": "J'ai mal à la tête depuis ce matin.",
+      "en": "My head has been hurting since this morning.",
+      "accept": {
+        "1": [
+          "boli"
+        ]
+      },
+      "explain": {
+        "fr": "*Głowa* : une seule partie du corps, donc *boli*.",
+        "en": "*Głowa* is one body part, so *boli*."
+      },
+      "see": [
+        "gram.pl.boli-mnie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.boli-mnie-02",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec boli, bolą, mnie ou cię.",
+        "en": "Complete with boli, bolą, mnie or cię."
+      },
+      "prompt": "Dzisiaj {{bolą}} mnie nogi.",
+      "fr": "Aujourd'hui, j'ai mal aux jambes.",
+      "en": "My legs hurt today.",
+      "accept": {
+        "1": [
+          "bolą"
+        ]
+      },
+      "explain": {
+        "fr": "*Nogi* est un pluriel : *bolą*.",
+        "en": "*Nogi* is plural: *bolą*."
+      },
+      "see": [
+        "gram.pl.boli-mnie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.boli-mnie-03",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec boli, bolą, mnie ou cię.",
+        "en": "Complete with boli, bolą, mnie or cię."
+      },
+      "prompt": "Boli {{mnie}} ząb.",
+      "fr": "J'ai mal à une dent.",
+      "en": "My tooth hurts.",
+      "accept": {
+        "1": [
+          "mnie"
+        ]
+      },
+      "explain": {
+        "fr": "C'est moi qui ai mal : *mnie*.",
+        "en": "I'm the one in pain: *mnie*."
+      },
+      "see": [
+        "gram.pl.boli-mnie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.boli-mnie-04",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec boli, bolą, mnie ou cię.",
+        "en": "Complete with boli, bolą, mnie or cię."
+      },
+      "prompt": "Czy boli {{cię}} kolano?",
+      "fr": "Tu as mal au genou ?",
+      "en": "Does your knee hurt? (to a friend)",
+      "accept": {
+        "1": [
+          "cię"
+        ]
+      },
+      "explain": {
+        "fr": "C'est toi qui as mal : *cię*.",
+        "en": "You are the one in pain: *cię*."
+      },
+      "see": [
+        "gram.pl.boli-mnie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.boli-mnie-05",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec boli, bolą, mnie ou cię.",
+        "en": "Complete with boli, bolą, mnie or cię."
+      },
+      "prompt": "Czy {{bolą}} cię oczy?",
+      "fr": "Tu as mal aux yeux ?",
+      "en": "Do your eyes hurt? (to a friend)",
+      "accept": {
+        "1": [
+          "bolą"
+        ]
+      },
+      "explain": {
+        "fr": "*Oczy* est le pluriel de *oko* (œil) : *bolą*.",
+        "en": "*Oczy* is the plural of *oko* (eye): *bolą*."
+      },
+      "see": [
+        "gram.pl.boli-mnie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.boli-mnie-06",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec boli, bolą, mnie ou cię.",
+        "en": "Complete with boli, bolą, mnie or cię."
+      },
+      "prompt": "Bardzo {{bolą}} mnie plecy.",
+      "fr": "J'ai très mal au dos.",
+      "en": "My back hurts a lot.",
+      "accept": {
+        "1": [
+          "bolą"
+        ]
+      },
+      "explain": {
+        "fr": "*Plecy* est toujours au pluriel : *bolą*.",
+        "en": "*Plecy* is always plural: *bolą*."
+      },
+      "see": [
+        "gram.pl.boli-mnie"
       ]
     }
   ]

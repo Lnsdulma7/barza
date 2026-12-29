@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a1.vetements",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Vêtements et couleurs",
       "en": "Clothes and colours"
     },
     "level": "A1",
     "tags": [
-      "theme:vetements"
+      "theme:vetements",
+      "gram:adjectif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1458,6 +1464,234 @@
           "fr": "J'ai de nouvelles chaussures.",
           "en": "I have new shoes."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.przymiotnik",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "fr": "Accorder l'adjectif : nowy, nowa, nowe",
+      "en": "Matching the adjective: nowy, nowa, nowe",
+      "title": {
+        "fr": "Accorder l'adjectif : nowy, nowa, nowe",
+        "en": "Matching the adjective: nowy, nowa, nowe"
+      },
+      "teaser": "nowy sweter · nowa kurtka · nowe buty",
+      "body": {
+        "fr": "- Masculin : *-y*, parfois *-i* (*drogi*, *tani*). *Nowy sweter* (pull).\n- Féminin : *-a*. *Nowa kurtka* (veste).\n- Neutre : *-e*. *Nowe ubranie* (vêtement).\n- Pluriel des choses, des animaux et des femmes : *-e*. *Nowe buty* (chaussures).\n- L'adjectif se place le plus souvent devant le nom.\n\n| masculin | féminin | neutre et pluriel |\n|---|---|---|\n| *nowy* (nouveau, neuf) | *nowa* | *nowe* |\n| *ładny* (joli) | *ładna* | *ładne* |\n| *drogi* (cher) | *droga* | *drogie* |\n| *tani* (pas cher) | *tania* | *tanie* |",
+        "en": "- Masculine: *-y*, sometimes *-i* (*drogi*, *tani*). *Nowy sweter* (sweater).\n- Feminine: *-a*. *Nowa kurtka* (jacket).\n- Neuter: *-e*. *Nowe ubranie* (piece of clothing).\n- Plural for things, animals and women: *-e*. *Nowe buty* (shoes).\n- The adjective usually goes before the noun, as in English.\n\n| masculine | feminine | neuter and plural |\n|---|---|---|\n| *nowy* (new) | *nowa* | *nowe* |\n| *ładny* (pretty) | *ładna* | *ładne* |\n| *drogi* (expensive) | *droga* | *drogie* |\n| *tani* (cheap) | *tania* | *tanie* |"
+      },
+      "idea": {
+        "fr": "En français, l'adjectif s'accorde avec le nom : *petit*, *petite*. En polonais, c'est pareil, avec trois genres : *mały*, *mała*, *małe* (petit, petite, neutre).",
+        "en": "In English, *new* never changes: *a new sweater*, *new shoes*. In Polish, the adjective changes with the gender of the noun: *nowy sweter*, *nowa kurtka*, *nowe ubranie*."
+      },
+      "examples": [
+        {
+          "text": "To jest nowy sweter.",
+          "fr": "C'est un nouveau pull.",
+          "en": "This is a new sweater."
+        },
+        {
+          "text": "Ta sukienka jest ładna.",
+          "fr": "Cette robe est jolie.",
+          "en": "This dress is pretty."
+        },
+        {
+          "text": "To mieszkanie jest małe.",
+          "fr": "Cet appartement est petit.",
+          "en": "This apartment is small."
+        },
+        {
+          "text": "Te buty są drogie.",
+          "fr": "Ces chaussures sont chères.",
+          "en": "These shoes are expensive."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *k* et *g*, on n'écrit pas *y* mais *i* : *drogi*, *krótki* (court). Et devant *-e*, on ajoute ce *i* : *drogie*, *krótkie*. Mais au féminin : *droga*, *krótka*.",
+        "en": "After *k* and *g*, you write *i*, not *y*: *drogi*, *krótki* (short). Before *-e*, you add that *i* too: *drogie*, *krótkie*. But the feminine is *droga*, *krótka*."
+      },
+      "exercises": [
+        "ex.pl.przymiotnik-01",
+        "ex.pl.przymiotnik-02",
+        "ex.pl.przymiotnik-03",
+        "ex.pl.przymiotnik-04",
+        "ex.pl.przymiotnik-05",
+        "ex.pl.przymiotnik-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przymiotnik-01",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses.",
+        "en": "Complete with the right form of the adjective in parentheses."
+      },
+      "prompt": "Ta koszula jest {{nowa}}. (nowy)",
+      "fr": "Cette chemise est neuve.",
+      "en": "This shirt is new.",
+      "accept": {
+        "1": [
+          "nowa"
+        ]
+      },
+      "explain": {
+        "fr": "*Koszula* est féminin : *-a*.",
+        "en": "*Koszula* is feminine: *-a*."
+      },
+      "see": [
+        "gram.pl.przymiotnik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przymiotnik-02",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses.",
+        "en": "Complete with the right form of the adjective in parentheses."
+      },
+      "prompt": "To okno jest {{duże}}. (duży)",
+      "fr": "Cette fenêtre est grande.",
+      "en": "This window is big.",
+      "accept": {
+        "1": [
+          "duże"
+        ]
+      },
+      "explain": {
+        "fr": "*Okno* est neutre : *-e*.",
+        "en": "*Okno* is neuter: *-e*."
+      },
+      "see": [
+        "gram.pl.przymiotnik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przymiotnik-03",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses.",
+        "en": "Complete with the right form of the adjective in parentheses."
+      },
+      "prompt": "To jest {{ciepła}} kurtka. (ciepły)",
+      "fr": "C'est une veste chaude.",
+      "en": "This is a warm jacket.",
+      "accept": {
+        "1": [
+          "ciepła"
+        ]
+      },
+      "explain": {
+        "fr": "*Kurtka* est féminin : *-a*.",
+        "en": "*Kurtka* is feminine: *-a*."
+      },
+      "see": [
+        "gram.pl.przymiotnik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przymiotnik-04",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses.",
+        "en": "Complete with the right form of the adjective in parentheses."
+      },
+      "prompt": "Te rękawiczki są {{czarne}}. (czarny)",
+      "fr": "Ces gants sont noirs.",
+      "en": "These gloves are black.",
+      "accept": {
+        "1": [
+          "czarne"
+        ]
+      },
+      "explain": {
+        "fr": "Pluriel d'une chose : *-e*.",
+        "en": "Plural of a thing: *-e*."
+      },
+      "see": [
+        "gram.pl.przymiotnik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przymiotnik-05",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses.",
+        "en": "Complete with the right form of the adjective in parentheses."
+      },
+      "prompt": "Ta spódnica jest {{krótka}}. (krótki)",
+      "fr": "Cette jupe est courte.",
+      "en": "This skirt is short.",
+      "accept": {
+        "1": [
+          "krótka"
+        ]
+      },
+      "explain": {
+        "fr": "*Spódnica* est féminin : *krótka*, sans *i*.",
+        "en": "*Spódnica* is feminine: *krótka*, with no *i*."
+      },
+      "see": [
+        "gram.pl.przymiotnik"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.przymiotnik-06",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses.",
+        "en": "Complete with the right form of the adjective in parentheses."
+      },
+      "prompt": "Te spodnie są {{drogie}}. (drogi)",
+      "fr": "Ce pantalon est cher.",
+      "en": "These pants are expensive.",
+      "accept": {
+        "1": [
+          "drogie"
+        ]
+      },
+      "explain": {
+        "fr": "*Spodnie* est toujours au pluriel, et *g* demande *i* devant *-e* : *drogie*.",
+        "en": "*Spodnie* is always plural, and *g* needs *i* before *-e*: *drogie*."
+      },
+      "see": [
+        "gram.pl.przymiotnik"
       ]
     }
   ]

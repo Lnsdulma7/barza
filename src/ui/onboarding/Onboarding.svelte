@@ -28,7 +28,7 @@
   import { db, DEFAULT_PROFILE, requestPersistence } from '../../db/db'
   import { finishOnboarding, hasProgress, patchProfile, saveDailyMinutes, savePlacement, crediterTestEntree } from '../../db/onboarding'
   import { feterTest } from '../celebration/host.svelte'
-  import { startLevelFromRessenti, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
+  import { startLevelFromRessenti, startsAtA1, type PlacementResult as Result, type Ressenti as RessentiNiveau } from '../../engine/placement'
   import { raisonsDuTest, type RaisonChoix } from '../../engine/parcours'
   import { DEFAULT_MINUTES, minutesFor, type Minutes } from '../../engine/minutes'
   import { dayKey } from '../../engine/xp'
@@ -178,7 +178,7 @@
 {:else if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : chosenTarget === 'en' || chosenTarget === 'es' || chosenTarget === 'de' || chosenTarget === 'it' || chosenTarget === 'ru' ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
+  <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
 {:else if etape === 'bravo'}
   <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}

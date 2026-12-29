@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.b2.idiomy",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Locutions et tournures courantes",
       "en": "Idioms and common expressions"
     },
     "level": "B2",
     "tags": [
-      "theme:idiomy"
+      "theme:idiomy",
+      "gram:souhait"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1327,6 +1333,234 @@
           "fr": "Il fait tout de travers.",
           "en": "He does everything the wrong way round."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.oby-niech",
+      "level": "B2",
+      "tags": [
+        "gram:souhait"
+      ],
+      "fr": "Qu'il vienne, pourvu que : niech, oby",
+      "en": "Let him, I hope: niech, oby",
+      "title": {
+        "fr": "Qu'il vienne, pourvu que : niech, oby",
+        "en": "Let him, I hope: niech, oby"
+      },
+      "teaser": "niech przyjdzie · oby nie padało",
+      "body": {
+        "fr": "- **Niech** + présent ou futur perfectif : une consigne ou une proposition pour *il*, *elle*, *ils* : *Niech Marek zadzwoni.*\n- Avec *pan* / *pani*, c'est un impératif poli : *Niech pani usiądzie.*\n- **Oby** + forme du passé : un souhait, même pour l'avenir : *Oby jutro nie padało!*\n- Pour *je*, *tu*, *nous*, *vous*, la terminaison se colle à *oby* : *obym*, *obyś*, *obyśmy*, *obyście* : *Obyś miał rację!*\n- *Bodajby* a le même sens que *oby*, mais il est vieilli ou littéraire. Il suffit de le reconnaître.\n\n| idée | mot | verbe |\n|---|---|---|\n| consigne | *niech* | *przyjdzie* |\n| souhait | *oby* | *przyszedł*, *przyszła* |",
+        "en": "- **Niech** + present or perfective future: an instruction or a suggestion for *he*, *she*, *they*: *Niech Marek zadzwoni.*\n- With *pan* / *pani*, it's a polite command: *Niech pani usiądzie.*\n- **Oby** + past form: a wish, even about the future: *Oby jutro nie padało!*\n- For *I*, *you*, *we*, the ending attaches to *oby*: *obym*, *obyś*, *obyśmy*, *obyście* (plural *you*): *Obyś miał rację!*\n- *Bodajby* means the same as *oby*, but it's dated or literary. You only need to recognize it.\n\n| idea | word | verb |\n|---|---|---|\n| instruction | *niech* | *przyjdzie* |\n| wish | *oby* | *przyszedł*, *przyszła* |"
+      },
+      "idea": {
+        "fr": "En français, *qu'il entre !* donne une consigne à quelqu'un d'autre et *pourvu qu'il fasse beau !* exprime un souhait. En polonais, il y a un petit mot pour chaque idée : *niech* et *oby*.",
+        "en": "In English, *have him call me* gives an instruction for someone else, and *I hope it's sunny* expresses a wish. Polish has one little word for each idea: *niech* and *oby*."
+      },
+      "examples": [
+        {
+          "text": "Niech Marek zadzwoni jutro.",
+          "fr": "Que Marek appelle demain.",
+          "en": "Have Marek call tomorrow."
+        },
+        {
+          "text": "Niech pani usiądzie.",
+          "fr": "Asseyez-vous, madame.",
+          "en": "Please have a seat, ma'am."
+        },
+        {
+          "text": "Oby jutro nie padało!",
+          "fr": "Pourvu qu'il ne pleuve pas demain !",
+          "en": "I hope it doesn't rain tomorrow!"
+        },
+        {
+          "text": "Obyś miała rację!",
+          "fr": "Pourvu que tu aies raison ! (à une femme)",
+          "en": "I hope you're right! (to a woman)"
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *oby*, utilise la forme du passé, même si tu parles de demain : *Oby Marek zdał egzamin!* (Pourvu que Marek réussisse l'examen !). Après *niech*, c'est l'inverse : jamais le passé.",
+        "en": "After *oby*, use the past form, even if you're talking about tomorrow: *Oby Marek zdał egzamin!* (I hope Marek passes the exam!). After *niech*, it's the opposite: never the past."
+      },
+      "exercises": [
+        "ex.pl.oby-niech-01",
+        "ex.pl.oby-niech-02",
+        "ex.pl.oby-niech-03",
+        "ex.pl.oby-niech-04",
+        "ex.pl.oby-niech-05",
+        "ex.pl.oby-niech-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.oby-niech-01",
+      "level": "B2",
+      "tags": [
+        "gram:souhait"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec niech, oby ou la bonne forme du verbe.",
+        "en": "Complete with niech, oby, or the right form of the verb."
+      },
+      "prompt": "Jeśli Ania ma czas, {{niech}} przyjdzie. (niech / oby)",
+      "fr": "Si Ania a le temps, qu'elle vienne.",
+      "en": "If Ania has time, have her come over.",
+      "accept": {
+        "1": [
+          "niech"
+        ]
+      },
+      "explain": {
+        "fr": "C'est une proposition pour Ania, avec un futur : *niech*.",
+        "en": "It's a suggestion for Ania, with a future form: *niech*."
+      },
+      "see": [
+        "gram.pl.oby-niech"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.oby-niech-02",
+      "level": "B2",
+      "tags": [
+        "gram:souhait"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec niech, oby ou la bonne forme du verbe.",
+        "en": "Complete with niech, oby, or the right form of the verb."
+      },
+      "prompt": "Niech Marek {{zadzwoni}} do mnie wieczorem. (zadzwonić)",
+      "fr": "Que Marek m'appelle ce soir.",
+      "en": "Have Marek call me tonight.",
+      "accept": {
+        "1": [
+          "zadzwoni"
+        ]
+      },
+      "explain": {
+        "fr": "Après *niech*, futur perfectif à la forme *il* : *zadzwoni*.",
+        "en": "After *niech*, use the perfective future, *he* form: *zadzwoni*."
+      },
+      "see": [
+        "gram.pl.oby-niech"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.oby-niech-03",
+      "level": "B2",
+      "tags": [
+        "gram:souhait"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec niech, oby ou la bonne forme du verbe.",
+        "en": "Complete with niech, oby, or the right form of the verb."
+      },
+      "prompt": "Niech pan chwilę {{poczeka}}. (poczekać)",
+      "fr": "Attendez un instant, monsieur.",
+      "en": "Please wait a moment, sir.",
+      "accept": {
+        "1": [
+          "poczeka"
+        ]
+      },
+      "explain": {
+        "fr": "Impératif poli : *niech pan* + forme *il*.",
+        "en": "Polite command: *niech pan* + the *he* form."
+      },
+      "see": [
+        "gram.pl.oby-niech"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.oby-niech-04",
+      "level": "B2",
+      "tags": [
+        "gram:souhait"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec niech, oby ou la bonne forme du verbe.",
+        "en": "Complete with niech, oby, or the right form of the verb."
+      },
+      "prompt": "Oby jutro {{było}} ciepło! (być)",
+      "fr": "Pourvu qu'il fasse chaud demain !",
+      "en": "I hope it's warm tomorrow!",
+      "accept": {
+        "1": [
+          "było"
+        ]
+      },
+      "explain": {
+        "fr": "Après *oby*, forme du passé. Sans sujet, c'est le neutre : *było*.",
+        "en": "After *oby*, use the past form. With no subject, it's neuter: *było*."
+      },
+      "see": [
+        "gram.pl.oby-niech"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.oby-niech-05",
+      "level": "B2",
+      "tags": [
+        "gram:souhait"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec niech, oby ou la bonne forme du verbe.",
+        "en": "Complete with niech, oby, or the right form of the verb."
+      },
+      "prompt": "Oby pociąg się nie {{spóźnił}}! (spóźnić się)",
+      "fr": "Pourvu que le train n'ait pas de retard !",
+      "en": "I hope the train isn't late!",
+      "accept": {
+        "1": [
+          "spóźnił"
+        ]
+      },
+      "explain": {
+        "fr": "Après *oby*, forme du passé. *Pociąg* est masculin : *spóźnił*.",
+        "en": "After *oby*, use the past form. *Pociąg* is masculine: *spóźnił*."
+      },
+      "see": [
+        "gram.pl.oby-niech"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.oby-niech-06",
+      "level": "B2",
+      "tags": [
+        "gram:souhait"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec niech, oby ou la bonne forme du verbe.",
+        "en": "Complete with niech, oby, or the right form of the verb."
+      },
+      "prompt": "Egzamin jest trudny, {{oby}} Marek go zdał! (niech / oby)",
+      "fr": "L'examen est difficile, pourvu que Marek le réussisse !",
+      "en": "The exam is hard, I hope Marek passes it!",
+      "accept": {
+        "1": [
+          "oby"
+        ]
+      },
+      "explain": {
+        "fr": "C'est un souhait, et le verbe est au passé : *oby*.",
+        "en": "It's a wish, and the verb is in the past form: *oby*."
+      },
+      "see": [
+        "gram.pl.oby-niech"
       ]
     }
   ]

@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.restauracja",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Restaurant et cuisine",
       "en": "Restaurant and cooking"
     },
     "level": "A2",
     "tags": [
-      "theme:restauracja"
+      "theme:restauracja",
+      "gram:genitif"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1353,6 +1359,234 @@
           "fr": "Mes compliments au chef, c'était délicieux.",
           "en": "Compliments to the chef, it was delicious."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.dopelniacz",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "fr": "Dire « de » : książka Marka, szklanka wody",
+      "en": "Saying “of”: książka Marka, szklanka wody",
+      "title": {
+        "fr": "Dire « de » : książka Marka, szklanka wody",
+        "en": "Saying “of”: książka Marka, szklanka wody"
+      },
+      "teaser": "dom brata · szklanka wody",
+      "body": {
+        "fr": "- Pour dire à qui est une chose : *książka Marka* (le livre de Marek).\n- Après une quantité : *szklanka wody* (un verre d'eau), *kilogram sera*, *dużo czasu* (beaucoup de temps), *mało*, *trochę*.\n- Nom féminin en *-a* : la fin devient le plus souvent **-y** (*mama* → *mamy*), ou **-i** après *k* et *g* (*matka* → *matki*).\n- Nom neutre en *-o* : la fin devient **-a** (*mleko* → *mleka*).\n- Nom masculin : le plus souvent **-a** pour une personne ou un animal (*brat* → *brata*). Pour une chose, c'est **-u** ou **-a** : apprends la forme avec le mot.\n\n| mot | génitif | exemple |\n|---|---|---|\n| *siostra* | *siostry* | *pokój siostry* |\n| *brat* | *brata* | *dom brata* |\n| *mleko* | *mleka* | *butelka mleka* |\n| *cukier* | *cukru* | *łyżka cukru* |\n| *chleb* | *chleba* | *trochę chleba* |",
+        "en": "- To say who owns something: *książka Marka* (Marek's book).\n- After a quantity: *szklanka wody* (a glass of water), *kilogram sera*, *dużo czasu* (a lot of time), *mało*, *trochę*.\n- Feminine noun in *-a*: the end most often becomes **-y** (*mama* → *mamy*), or **-i** after *k* and *g* (*matka* → *matki*).\n- Neuter noun in *-o*: the end becomes **-a** (*mleko* → *mleka*).\n- Masculine noun: most often **-a** for a person or an animal (*brat* → *brata*). For a thing, it is **-u** or **-a**: learn the form with the word.\n\n| word | genitive | example |\n|---|---|---|\n| *siostra* | *siostry* | *pokój siostry* |\n| *brat* | *brata* | *dom brata* |\n| *mleko* | *mleka* | *butelka mleka* |\n| *cukier* | *cukru* | *łyżka cukru* |\n| *chleb* | *chleba* | *trochę chleba* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *le livre de Marek* et *un verre d'eau*, avec le petit mot *de*. En polonais, il n'y a pas de petit mot : c'est la fin du nom qui change. Cette forme s'appelle le **génitif**.",
+        "en": "In English, you say *Marek's book* and *a glass of water*. In Polish, there is no *'s* and no *of*: the end of the noun changes instead. This form is called the **genitive**."
+      },
+      "examples": [
+        {
+          "text": "To jest książka Marka.",
+          "fr": "C'est le livre de Marek.",
+          "en": "This is Marek's book."
+        },
+        {
+          "text": "Gdzie jest pokój siostry?",
+          "fr": "Où est la chambre de ma sœur ?",
+          "en": "Where is my sister's room?"
+        },
+        {
+          "text": "Poproszę butelkę mleka.",
+          "fr": "Une bouteille de lait, s'il vous plaît.",
+          "en": "A bottle of milk, please."
+        },
+        {
+          "text": "Mam dużo pracy.",
+          "fr": "J'ai beaucoup de travail.",
+          "en": "I have a lot of work."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne traduis pas « de ». *Książka Marka*, c'est le livre de Marek. Avec *od*, le sens change : *książka od Marka*, c'est un livre reçu de Marek.",
+        "en": "Watch the order: in English the owner comes first (*Marek's book*), but in Polish the owner normally comes second: *książka Marka*."
+      },
+      "exercises": [
+        "ex.pl.dopelniacz-01",
+        "ex.pl.dopelniacz-02",
+        "ex.pl.dopelniacz-03",
+        "ex.pl.dopelniacz-04",
+        "ex.pl.dopelniacz-05",
+        "ex.pl.dopelniacz-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.dopelniacz-01",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au génitif.",
+        "en": "Put the word in parentheses in the genitive."
+      },
+      "prompt": "To jest telefon {{mamy}}. (mama)",
+      "fr": "C'est le téléphone de maman.",
+      "en": "This is Mom's phone.",
+      "accept": {
+        "1": [
+          "mamy"
+        ]
+      },
+      "explain": {
+        "fr": "*Mama* est féminin en *-a* : la fin devient *-y*.",
+        "en": "*Mama* is feminine in *-a*: the end becomes *-y*."
+      },
+      "see": [
+        "gram.pl.dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.dopelniacz-02",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au génitif.",
+        "en": "Put the word in parentheses in the genitive."
+      },
+      "prompt": "To jest pokój {{brata}}. (brat)",
+      "fr": "C'est la chambre de mon frère.",
+      "en": "This is my brother's room.",
+      "accept": {
+        "1": [
+          "brata"
+        ]
+      },
+      "explain": {
+        "fr": "*Brat* désigne une personne : on ajoute *-a*.",
+        "en": "*Brat* is a person: add *-a*."
+      },
+      "see": [
+        "gram.pl.dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.dopelniacz-03",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au génitif.",
+        "en": "Put the word in parentheses in the genitive."
+      },
+      "prompt": "Poproszę szklankę {{wody}}. (woda)",
+      "fr": "Un verre d'eau, s'il vous plaît.",
+      "en": "A glass of water, please.",
+      "accept": {
+        "1": [
+          "wody"
+        ]
+      },
+      "explain": {
+        "fr": "*Szklanka* donne une quantité : *woda* devient *wody*.",
+        "en": "*Szklanka* gives a quantity: *woda* becomes *wody*."
+      },
+      "see": [
+        "gram.pl.dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.dopelniacz-04",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au génitif.",
+        "en": "Put the word in parentheses in the genitive."
+      },
+      "prompt": "Kupuję kilogram {{cukru}}. (cukier)",
+      "fr": "J'achète un kilo de sucre.",
+      "en": "I'm buying a kilogram of sugar.",
+      "accept": {
+        "1": [
+          "cukru"
+        ]
+      },
+      "explain": {
+        "fr": "*Cukier* perd son *-ie-* et prend *-u* : *cukru*.",
+        "en": "*Cukier* loses its *-ie-* and takes *-u*: *cukru*."
+      },
+      "see": [
+        "gram.pl.dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.dopelniacz-05",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au génitif.",
+        "en": "Put the word in parentheses in the genitive."
+      },
+      "prompt": "Dzisiaj mam mało {{czasu}}. (czas)",
+      "fr": "Aujourd'hui, j'ai peu de temps.",
+      "en": "I don't have much time today.",
+      "accept": {
+        "1": [
+          "czasu"
+        ]
+      },
+      "explain": {
+        "fr": "Après *mało*, on met le génitif : *czas* devient *czasu*.",
+        "en": "After *mało*, use the genitive: *czas* becomes *czasu*."
+      },
+      "see": [
+        "gram.pl.dopelniacz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.dopelniacz-06",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot entre parenthèses au génitif.",
+        "en": "Put the word in parentheses in the genitive."
+      },
+      "prompt": "Gdzie jest samochód {{Marka}}? (Marek)",
+      "fr": "Où est la voiture de Marek ?",
+      "en": "Where is Marek's car?",
+      "accept": {
+        "1": [
+          "Marka"
+        ]
+      },
+      "explain": {
+        "fr": "*Marek* perd son *-e-* et prend *-a* : *Marka*.",
+        "en": "*Marek* loses its *-e-* and takes *-a*: *Marka*."
+      },
+      "see": [
+        "gram.pl.dopelniacz"
       ]
     }
   ]

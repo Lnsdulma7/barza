@@ -8,8 +8,10 @@ import { tx } from '../src/engine/langs'
 type Json = Record<string, any> // contenu JSON brut
 const read = (f: string): Json => JSON.parse(readFileSync(f, 'utf8'))
 /** Retire les traductions ajoutées après la conversion (clé « en ») : le test ne compare que le texte français d'origine. */
-const GLOSS_KEYS = new Set(['en', 'es', 'de', 'it', 'ru', 'titleEn', 'titleEs', 'titleDe', 'titleIt', 'titleRu'])
-const withoutEn = (v: unknown): unknown => Array.isArray(v) ? v.map(withoutEn) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => !GLOSS_KEYS.has(k)).map(([k, x]) => [k, withoutEn(x)])) : v
+const GLOSS_KEYS = new Set(['en', 'es', 'de', 'it', 'ru', 'titleEn', 'titleEs', 'titleDe', 'titleIt', 'titleRu', 'titlePl'])
+/** `pl` est le polonais à côté d'un texte français, mais le pluriel dans `forms` : retiré seulement si l'objet a aussi `fr`. */
+const isGlossKey = (k: string, o: object) => GLOSS_KEYS.has(k) || (k === 'pl' && 'fr' in o)
+const withoutEn = (v: unknown): unknown => Array.isArray(v) ? v.map(withoutEn) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).filter(([k]) => !isGlossKey(k, v)).map(([k, x]) => [k, withoutEn(x)])) : v
 /** Retire aussi la montée de version qui publie les traductions anglaises (entrée de changelog « Traductions … »). */
 const withoutEnRelease = (v: Json): Json => {
   const out = withoutEn(v) as Json

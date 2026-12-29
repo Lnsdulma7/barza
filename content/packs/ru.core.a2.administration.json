@@ -7,9 +7,10 @@
   ],
   "pack": {
     "id": "ru.core.a2.administration",
-    "version": "0.1.3",
+    "version": "0.1.5",
     "title": {
       "fr": "Administration et démarches",
+      "pl": "Urząd i formalności",
       "it": "Amministrazione e pratiche",
       "de": "Behörden und Formalitäten",
       "es": "Trámites",
@@ -41,6 +42,16 @@
         "version": "0.1.3",
         "date": "2026-12-27",
         "note": "Doublons retirés (mots déjà présents dans un pack de niveau inférieur) : 5."
+      },
+      {
+        "version": "0.1.4",
+        "date": "2026-12-28",
+        "note": "Traductions : polonais"
+      },
+      {
+        "version": "0.1.5",
+        "date": "2026-12-28",
+        "note": "Corrections du cours : règles, traductions, exemples"
       }
     ]
   },
@@ -54,6 +65,7 @@
       ],
       "text": "анкета",
       "fr": "formulaire",
+      "pl": "formularz, ankieta",
       "it": "modulo",
       "de": "Formular, Fragebogen",
       "es": "formulario",
@@ -67,6 +79,7 @@
         {
           "text": "Заполните анкету.",
           "fr": "Remplissez le formulaire.",
+          "pl": "Proszę wypełnić formularz.",
           "it": "Compili il modulo.",
           "de": "Füllen Sie das Formular aus.",
           "es": "Complete el formulario.",
@@ -83,6 +96,7 @@
       ],
       "text": "фамилия",
       "fr": "nom de famille",
+      "pl": "nazwisko",
       "it": "cognome",
       "de": "Nachname",
       "es": "apellido",
@@ -96,6 +110,7 @@
         {
           "text": "Какая у вас фамилия?",
           "fr": "Quel est votre nom de famille ?",
+          "pl": "Jakie jest pana nazwisko?",
           "it": "Qual è il suo cognome?",
           "de": "Wie lautet Ihr Nachname?",
           "es": "¿Cuál es su apellido?",
@@ -112,6 +127,7 @@
       ],
       "text": "имя",
       "fr": "prénom",
+      "pl": "imię",
       "it": "nome",
       "de": "Vorname",
       "es": "nombre",
@@ -125,6 +141,7 @@
         {
           "text": "Как ваше имя?",
           "fr": "Quel est votre prénom ?",
+          "pl": "Jak ma pan na imię?",
           "it": "Qual è il suo nome?",
           "de": "Wie lautet Ihr Vorname?",
           "es": "¿Cuál es su nombre?",
@@ -141,6 +158,7 @@
       ],
       "text": "дата рождения",
       "fr": "date de naissance",
+      "pl": "data urodzenia",
       "it": "data di nascita",
       "de": "Geburtsdatum",
       "es": "fecha de nacimiento",
@@ -154,6 +172,7 @@
         {
           "text": "Какая у вас дата рождения?",
           "fr": "Quelle est votre date de naissance ?",
+          "pl": "Jaka jest pana data urodzenia?",
           "it": "Qual è la sua data di nascita?",
           "de": "Wie lautet Ihr Geburtsdatum?",
           "es": "¿Cuál es su fecha de nacimiento?",
@@ -170,6 +189,7 @@
       ],
       "text": "подпись",
       "fr": "signature",
+      "pl": "podpis",
       "it": "firma",
       "de": "Unterschrift",
       "es": "firma",
@@ -183,6 +203,7 @@
         {
           "text": "Здесь нужна подпись.",
           "fr": "Il faut une signature ici.",
+          "pl": "Tu potrzebny jest podpis.",
           "it": "Qui serve una firma.",
           "de": "Hier ist eine Unterschrift nötig.",
           "es": "Aquí se necesita una firma.",
@@ -199,6 +220,7 @@
       ],
       "text": "очередь",
       "fr": "file d'attente",
+      "pl": "kolejka",
       "it": "coda",
       "de": "Warteschlange",
       "es": "fila",
@@ -212,6 +234,7 @@
         {
           "text": "Здесь большая очередь.",
           "fr": "Il y a une longue file ici.",
+          "pl": "Tu jest długa kolejka.",
           "it": "Qui c'è una lunga coda.",
           "de": "Hier gibt es eine lange Schlange.",
           "es": "Aquí hay una fila larga.",
@@ -228,6 +251,7 @@
       ],
       "text": "открыт",
       "fr": "ouvert",
+      "pl": "otwarty",
       "it": "aperto",
       "de": "geöffnet",
       "es": "abierto",
@@ -243,6 +267,7 @@
         {
           "text": "Банк открыт.",
           "fr": "La banque est ouverte.",
+          "pl": "Bank jest otwarty.",
           "it": "La banca è aperta.",
           "de": "Die Bank ist geöffnet.",
           "es": "El banco está abierto.",
@@ -259,6 +284,7 @@
       ],
       "text": "закрыт",
       "fr": "fermé",
+      "pl": "zamknięty",
       "it": "chiuso",
       "de": "geschlossen",
       "es": "cerrado",
@@ -274,6 +300,7 @@
         {
           "text": "Почта закрыта.",
           "fr": "La poste est fermée.",
+          "pl": "Poczta jest zamknięta.",
           "it": "La posta è chiusa.",
           "de": "Die Post ist geschlossen.",
           "es": "El correo está cerrado.",
@@ -290,6 +317,7 @@
       ],
       "text": "можно",
       "fr": "on peut, il est permis",
+      "pl": "można, wolno",
       "it": "si può, è permesso",
       "de": "man kann, es ist erlaubt",
       "es": "se puede, está permitido",
@@ -301,10 +329,11 @@
       "examples": [
         {
           "text": "Здесь можно сидеть.",
-          "fr": "Ici on peut s'asseoir.",
-          "it": "Qui ci si può sedere.",
+          "fr": "Ici on peut rester assis.",
+          "pl": "Tu można siedzieć.",
+          "it": "Qui si può stare seduti.",
           "de": "Hier kann man sitzen.",
-          "es": "Aquí se puede sentar uno.",
+          "es": "Aquí se puede estar sentado.",
           "en": "You can sit here."
         }
       ]
@@ -318,6 +347,7 @@
       ],
       "text": "нельзя",
       "fr": "il est interdit, on ne peut pas",
+      "pl": "nie wolno, nie można",
       "it": "è vietato, non si può",
       "de": "es ist verboten, man darf nicht",
       "es": "está prohibido, no se puede",
@@ -330,6 +360,7 @@
         {
           "text": "Здесь нельзя курить.",
           "fr": "Ici il est interdit de fumer.",
+          "pl": "Tu nie wolno palić.",
           "it": "Qui è vietato fumare.",
           "de": "Hier ist Rauchen verboten.",
           "es": "Aquí está prohibido fumar.",
@@ -346,6 +377,7 @@
       ],
       "text": "нужно",
       "fr": "il faut, il est nécessaire",
+      "pl": "trzeba, należy",
       "it": "bisogna, è necessario",
       "de": "man muss, es ist nötig",
       "es": "hace falta, es necesario",
@@ -358,6 +390,7 @@
         {
           "text": "Мне нужно работать.",
           "fr": "Il faut que je travaille.",
+          "pl": "Muszę pracować.",
           "it": "Devo lavorare.",
           "de": "Ich muss arbeiten.",
           "es": "Tengo que trabajar.",
@@ -374,6 +407,7 @@
       ],
       "text": "надо",
       "fr": "il faut (courant)",
+      "pl": "trzeba (potocznie)",
       "it": "bisogna (di uso comune)",
       "de": "man muss (gängig)",
       "es": "hay que (corriente)",
@@ -386,6 +420,7 @@
         {
           "text": "Мне надо идти.",
           "fr": "Il faut que j'y aille.",
+          "pl": "Muszę iść.",
           "it": "Devo andare.",
           "de": "Ich muss gehen.",
           "es": "Tengo que irme.",
@@ -402,6 +437,7 @@
       ],
       "text": "заполнить",
       "fr": "remplir (un formulaire)",
+      "pl": "wypełnić (formularz)",
       "it": "compilare (un modulo)",
       "de": "ausfüllen (ein Formular)",
       "es": "llenar (un formulario)",
@@ -417,6 +453,7 @@
         {
           "text": "Мне надо заполнить анкету.",
           "fr": "Il faut que je remplisse le formulaire.",
+          "pl": "Muszę wypełnić formularz.",
           "it": "Devo compilare il modulo.",
           "de": "Ich muss das Formular ausfüllen.",
           "es": "Tengo que llenar el formulario.",
@@ -433,6 +470,7 @@
       ],
       "text": "Ваш паспорт, пожалуйста.",
       "fr": "Votre passeport, s'il vous plaît.",
+      "pl": "Poproszę pana paszport.",
       "it": "Il suo passaporto, per favore.",
       "de": "Ihren Reisepass, bitte.",
       "es": "Su pasaporte, por favor.",
@@ -445,6 +483,7 @@
         {
           "text": "Здравствуйте! Ваш паспорт, пожалуйста.",
           "fr": "Bonjour ! Votre passeport, s'il vous plaît.",
+          "pl": "Dzień dobry! Poproszę pana paszport.",
           "it": "Buongiorno! Il suo passaporto, per favore.",
           "de": "Guten Tag! Ihren Reisepass, bitte.",
           "es": "¡Buenos días! Su pasaporte, por favor.",
@@ -461,6 +500,7 @@
       ],
       "text": "Где мне подписать?",
       "fr": "Où dois-je signer ?",
+      "pl": "Gdzie mam podpisać?",
       "it": "Dove devo firmare?",
       "de": "Wo muss ich unterschreiben?",
       "es": "¿Dónde tengo que firmar?",
@@ -473,6 +513,7 @@
         {
           "text": "Извините, где мне подписать?",
           "fr": "Excusez-moi, où dois-je signer ?",
+          "pl": "Przepraszam, gdzie mam podpisać?",
           "it": "Mi scusi, dove devo firmare?",
           "de": "Entschuldigung, wo muss ich unterschreiben?",
           "es": "Disculpe, ¿dónde tengo que firmar?",
@@ -489,6 +530,7 @@
       ],
       "text": "До какого часа вы работаете?",
       "fr": "Jusqu'à quelle heure êtes-vous ouverts ?",
+      "pl": "Do której jest otwarte?",
       "it": "Fino a che ora siete aperti?",
       "de": "Bis wie viel Uhr haben Sie geöffnet?",
       "es": "¿Hasta qué hora atienden?",
@@ -501,6 +543,7 @@
         {
           "text": "Скажите, до какого часа вы работаете?",
           "fr": "Dites-moi, jusqu'à quelle heure êtes-vous ouverts ?",
+          "pl": "Proszę powiedzieć, do której jest otwarte.",
           "it": "Mi dica, fino a che ora siete aperti?",
           "de": "Sagen Sie mir bitte, bis wie viel Uhr haben Sie geöffnet?",
           "es": "Dígame, ¿hasta qué hora atienden?",
@@ -516,12 +559,14 @@
         "gram:obligation"
       ],
       "fr": "« Il faut », « on peut » : нужно, надо, можно",
+      "pl": "„Trzeba”, „można”: нужно, надо, можно",
       "it": "«Bisogna», «si può»: нужно, надо, можно",
       "de": "»Man muss«, »man kann«: нужно, надо, можно",
       "es": "«Hay que», «se puede»: нужно, надо, можно",
       "en": "«One must», «one may»: нужно, надо, можно",
       "title": {
         "fr": "« Il faut », « on peut » : нужно, надо, можно",
+        "pl": "„Trzeba”, „można”: нужно, надо, можно",
         "it": "«Bisogna», «si può»: нужно, надо, можно",
         "de": "»Man muss«, »man kann«: нужно, надо, можно",
         "es": "«Hay que», «se puede»: нужно, надо, можно",
@@ -529,14 +574,16 @@
       },
       "teaser": "мне надо идти · здесь можно",
       "body": {
-        "fr": "- Quatre petits mots très utiles se placent **avant un infinitif** : **можно** (on peut, c'est permis), **нельзя** (c'est interdit), **нужно** et **надо** (il faut).\n- La personne est au **datif** : *Мне надо идти.* (« À moi il faut aller. »), *Тебе нужно работать.*\n- Sans personne, c'est général : *Здесь можно сидеть.* (« Ici on peut s'asseoir. »)\n- Au passé on ajoute *было* : *Мне надо было идти.* ; au futur *будет*.\n- Attention : *не надо* / *не нужно* veut dire « ce n'est pas nécessaire », alors que *нельзя* veut dire « c'est interdit ».\n\n| | sens |\n|---|---|\n| *можно* | on peut |\n| *нельзя* | c'est interdit |\n| *нужно / надо* | il faut |",
-        "it": "- Quattro paroline molto utili si mettono **prima di un infinito**: **можно** (si può, è permesso), **нельзя** (è vietato), **нужно** e **надо** (bisogna).\n- La persona è al **dativo**: *Мне надо идти.* («A me bisogna andare.»), *Тебе нужно работать.*\n- Senza persona è generale: *Здесь можно сидеть.* («Qui si può sedere.»)\n- Al passato si aggiunge *было*: *Мне надо было идти.*; al futuro *будет*.\n- Attenzione: *не надо* / *не нужно* significa «non è necessario», mentre *нельзя* significa «è vietato».\n\n| | significato |\n|---|---|\n| *можно* | si può |\n| *нельзя* | è vietato |\n| *нужно / надо* | bisogna |",
+        "fr": "- Quatre petits mots très utiles se placent **avant un infinitif** : **можно** (on peut, c'est permis), **нельзя** (c'est interdit), **нужно** et **надо** (il faut).\n- La personne est au **datif** : *Мне надо идти.* (« À moi il faut aller. »), *Тебе нужно работать.*\n- Sans personne, c'est général : *Здесь можно сидеть.* (« Ici on peut rester assis. »)\n- Au passé on ajoute *было* : *Мне надо было идти.* ; au futur *будет*.\n- Attention : *не надо* / *не нужно* veut dire « ce n'est pas nécessaire », alors que *нельзя* veut dire « c'est interdit ».\n\n| | sens |\n|---|---|\n| *можно* | on peut |\n| *нельзя* | c'est interdit |\n| *нужно / надо* | il faut |",
+        "pl": "- Cztery bardzo przydatne słówka stoją **przed bezokolicznikiem**: **можно** (można, wolno), **нельзя** (nie wolno), **нужно** i **надо** (trzeba).\n- Osoba stoi w **celowniku**: *Мне надо идти.* (dosłownie „Mnie trzeba iść”, czyli „Muszę iść”), *Тебе нужно работать.*\n- Bez osoby zdanie ma sens ogólny: *Здесь можно сидеть.* („Tu można siedzieć.”)\n- W czasie przeszłym dodaje się *было*: *Мне надо было идти.*; w czasie przyszłym *будет*.\n- Uwaga: *не надо* / *не нужно* znaczy „nie trzeba”, a *нельзя* znaczy „nie wolno”.\n\n| | znaczenie |\n|---|---|\n| *можно* | można |\n| *нельзя* | nie wolno |\n| *нужно / надо* | trzeba |",
+        "it": "- Quattro paroline molto utili si mettono **prima di un infinito**: **можно** (si può, è permesso), **нельзя** (è vietato), **нужно** e **надо** (bisogna).\n- La persona è al **dativo**: *Мне надо идти.* («A me bisogna andare.»), *Тебе нужно работать.*\n- Senza persona è generale: *Здесь можно сидеть.* («Qui si può stare seduti.»)\n- Al passato si aggiunge *было*: *Мне надо было идти.*; al futuro *будет*.\n- Attenzione: *не надо* / *не нужно* significa «non è necessario», mentre *нельзя* significa «è vietato».\n\n| | significato |\n|---|---|\n| *можно* | si può |\n| *нельзя* | è vietato |\n| *нужно / надо* | bisogna |",
         "de": "- Vier sehr nützliche kleine Wörter stehen **vor einem Infinitiv**: **можно** (man kann, es ist erlaubt), **нельзя** (es ist verboten), **нужно** und **надо** (man muss).\n- Die Person steht im **Dativ**: *Мне надо идти.* (»Mir ist nötig zu gehen.«), *Тебе нужно работать.*\n- Ohne Person ist es allgemein: *Здесь можно сидеть.* (»Hier kann man sitzen.«)\n- In der Vergangenheit fügt man *было* hinzu: *Мне надо было идти.*; in der Zukunft *будет*.\n- Achtung: *не надо* / *не нужно* bedeutet »es ist nicht nötig«, während *нельзя* »es ist verboten« bedeutet.\n\n| | Bedeutung |\n|---|---|\n| *можно* | man kann |\n| *нельзя* | es ist verboten |\n| *нужно / надо* | man muss |",
-        "es": "- Cuatro palabritas muy útiles se colocan **antes de un infinitivo**: **можно** (se puede, está permitido), **нельзя** (está prohibido), **нужно** y **надо** (hay que).\n- La persona va en **dativo**: *Мне надо идти.* («A mí hay que ir.»), *Тебе нужно работать.*\n- Sin persona, es general: *Здесь можно сидеть.* («Aquí se puede sentar uno.»)\n- En pasado se añade *было*: *Мне надо было идти.*; en futuro *будет*.\n- Atención: *не надо* / *не нужно* significa «no es necesario», mientras que *нельзя* significa «está prohibido».\n\n| | sentido |\n|---|---|\n| *можно* | se puede |\n| *нельзя* | está prohibido |\n| *нужно / надо* | hay que |",
+        "es": "- Cuatro palabritas muy útiles se colocan **antes de un infinitivo**: **можно** (se puede, está permitido), **нельзя** (está prohibido), **нужно** y **надо** (hay que).\n- La persona va en **dativo**: *Мне надо идти.* («A mí hay que ir.»), *Тебе нужно работать.*\n- Sin persona, es general: *Здесь можно сидеть.* («Aquí se puede estar sentado.»)\n- En pasado se añade *было*: *Мне надо было идти.*; en futuro *будет*.\n- Atención: *не надо* / *не нужно* significa «no es necesario», mientras que *нельзя* significa «está prohibido».\n\n| | sentido |\n|---|---|\n| *можно* | se puede |\n| *нельзя* | está prohibido |\n| *нужно / надо* | hay que |",
         "en": "- Four very useful little words go **before an infinitive**: **можно** (one may, it's allowed), **нельзя** (it's forbidden), **нужно** and **надо** (one must).\n- The person is in the **dative**: *Мне надо идти.* («To me it's necessary to go.»), *Тебе нужно работать.*\n- Without a person, it's general: *Здесь можно сидеть.* («Here one may sit.»)\n- In the past, you add *было*: *Мне надо было идти.*; in the future *будет*.\n- Careful: *не надо* / *не нужно* means «it's not necessary», whereas *нельзя* means «it's forbidden».\n\n| | meaning |\n|---|---|\n| *можно* | one may |\n| *нельзя* | it's forbidden |\n| *нужно / надо* | one must |"
       },
       "idea": {
         "fr": "En français, on a *il faut*, *on peut*, *il est interdit*. En russe, ce sont des petits mots invariables suivis d'un infinitif : *нужно*, *можно*, *нельзя*. Pas de conjugaison, juste le datif pour dire qui doit.",
+        "pl": "Po polsku mamy *trzeba*, *można*, *nie wolno*. W rosyjskim też są to nieodmienne słówka z bezokolicznikiem: *нужно*, *можно*, *нельзя*. Różnica: tam, gdzie po polsku mówisz *muszę*, *musisz*, rosyjski zwykle nie odmienia czasownika, tylko wskazuje osobę celownikiem: *мне нужно*, *тебе нужно*.",
         "it": "In italiano si ha *bisogna*, *si può*, *è vietato*. In russo sono paroline invariabili seguite da un infinito: *нужно*, *можно*, *нельзя*. Nessuna coniugazione, solo il dativo per dire chi deve.",
         "de": "Im Deutschen gibt es *man muss*, *man kann*, *es ist verboten*. Im Russischen sind es unveränderliche kleine Wörter, auf die ein Infinitiv folgt: *нужно*, *можно*, *нельзя*. Keine Konjugation, nur der Dativ, um zu sagen, wer muss.",
         "es": "En español tenemos *hay que*, *se puede*, *está prohibido*. En ruso son palabritas invariables seguidas de un infinitivo: *нужно*, *можно*, *нельзя*. Sin conjugación, solo el dativo para decir quién debe.",
@@ -545,15 +592,17 @@
       "examples": [
         {
           "text": "Здесь можно сидеть.",
-          "fr": "Ici on peut s'asseoir.",
-          "it": "Qui ci si può sedere.",
+          "fr": "Ici on peut rester assis.",
+          "pl": "Tu można siedzieć.",
+          "it": "Qui si può stare seduti.",
           "de": "Hier kann man sitzen.",
-          "es": "Aquí uno puede sentarse.",
+          "es": "Aquí se puede estar sentado.",
           "en": "You can sit here."
         },
         {
           "text": "Здесь нельзя курить.",
           "fr": "Ici il est interdit de fumer.",
+          "pl": "Tu nie wolno palić.",
           "it": "Qui è vietato fumare.",
           "de": "Hier ist Rauchen verboten.",
           "es": "Aquí está prohibido fumar.",
@@ -562,6 +611,7 @@
         {
           "text": "Мне надо идти.",
           "fr": "Il faut que j'y aille.",
+          "pl": "Muszę iść.",
           "it": "Devo andare.",
           "de": "Ich muss gehen.",
           "es": "Tengo que irme.",
@@ -570,6 +620,7 @@
         {
           "text": "Тебе нужно работать.",
           "fr": "Il faut que tu travailles.",
+          "pl": "Musisz pracować.",
           "it": "Devi lavorare.",
           "de": "Du musst arbeiten.",
           "es": "Tienes que trabajar.",
@@ -578,6 +629,7 @@
       ],
       "pitfall": {
         "fr": "Après ces mots, le verbe reste à l'infinitif et la personne est au datif : *мне надо идти*, pas *я надо иду*.",
+        "pl": "Po tych słowach czasownik zostaje w bezokoliczniku, a osoba stoi w celowniku: *мне надо идти*, nie *я надо иду*.",
         "it": "Dopo queste parole il verbo resta all'infinito e la persona è al dativo: *мне надо идти*, non *я надо иду*.",
         "de": "Nach diesen Wörtern bleibt das Verb im Infinitiv und die Person steht im Dativ: *мне надо идти*, nicht *я надо иду*.",
         "es": "Después de estas palabras, el verbo queda en infinitivo y la persona va en dativo: *мне надо идти*, no *я надо иду*.",
@@ -605,16 +657,18 @@
       "kind": "cloze",
       "instruction": {
         "fr": "Complète avec le mot qui convient.",
+        "pl": "Uzupełnij odpowiednim słowem.",
         "it": "Completa con la parola giusta.",
         "de": "Ergänze mit dem passenden Wort.",
         "es": "Completa con la palabra adecuada.",
         "en": "Complete with the right word."
       },
       "prompt": "Здесь {{можно}} сидеть.",
-      "fr": "Ici on peut s'asseoir.",
-      "it": "Qui ci si può sedere.",
+      "fr": "Ici on peut rester assis.",
+      "pl": "Tu można siedzieć.",
+      "it": "Qui si può stare seduti.",
       "de": "Hier kann man sitzen.",
-      "es": "Aquí uno puede sentarse.",
+      "es": "Aquí se puede estar sentado.",
       "en": "You can sit here.",
       "accept": {
         "1": [
@@ -623,6 +677,7 @@
       },
       "explain": {
         "fr": "*Можно* : c'est permis.",
+        "pl": "*Можно*: wolno, można.",
         "it": "*Можно*: è permesso.",
         "de": "*Можно*: Es ist erlaubt.",
         "es": "*Можно*: está permitido.",
@@ -642,6 +697,7 @@
       "kind": "cloze",
       "instruction": {
         "fr": "Complète avec le mot qui convient.",
+        "pl": "Uzupełnij odpowiednim słowem.",
         "it": "Completa con la parola giusta.",
         "de": "Ergänze mit dem passenden Wort.",
         "es": "Completa con la palabra adecuada.",
@@ -649,6 +705,7 @@
       },
       "prompt": "Здесь {{нельзя}} курить.",
       "fr": "Ici il est interdit de fumer.",
+      "pl": "Tu nie wolno palić.",
       "it": "Qui è vietato fumare.",
       "de": "Hier ist Rauchen verboten.",
       "es": "Aquí está prohibido fumar.",
@@ -660,6 +717,7 @@
       },
       "explain": {
         "fr": "*Нельзя* : c'est interdit.",
+        "pl": "*Нельзя*: nie wolno.",
         "it": "*Нельзя*: è vietato.",
         "de": "*Нельзя*: Es ist verboten.",
         "es": "*Нельзя*: está prohibido.",
@@ -679,6 +737,7 @@
       "kind": "cloze",
       "instruction": {
         "fr": "Complète avec le mot qui convient.",
+        "pl": "Uzupełnij odpowiednim słowem.",
         "it": "Completa con la parola giusta.",
         "de": "Ergänze mit dem passenden Wort.",
         "es": "Completa con la palabra adecuada.",
@@ -686,6 +745,7 @@
       },
       "prompt": "{{Мне}} надо идти.",
       "fr": "Il faut que j'y aille.",
+      "pl": "Muszę iść.",
       "it": "Devo andare.",
       "de": "Ich muss gehen.",
       "es": "Tengo que irme.",
@@ -697,6 +757,7 @@
       },
       "explain": {
         "fr": "« À moi » : *мне*.",
+        "pl": "„Mnie, mi”: *мне*.",
         "it": "«A me»: *мне*.",
         "de": "»Mir«: *мне*.",
         "es": "«A mí»: *мне*.",
@@ -716,6 +777,7 @@
       "kind": "cloze",
       "instruction": {
         "fr": "Complète avec le mot qui convient.",
+        "pl": "Uzupełnij odpowiednim słowem.",
         "it": "Completa con la parola giusta.",
         "de": "Ergänze mit dem passenden Wort.",
         "es": "Completa con la palabra adecuada.",
@@ -723,6 +785,7 @@
       },
       "prompt": "Тебе {{нужно}} работать.",
       "fr": "Il faut que tu travailles.",
+      "pl": "Musisz pracować.",
       "it": "Devi lavorare.",
       "de": "Du musst arbeiten.",
       "es": "Tienes que trabajar.",
@@ -735,6 +798,7 @@
       },
       "explain": {
         "fr": "*Нужно* ou *надо* : il faut.",
+        "pl": "*Нужно* lub *надо*: trzeba.",
         "it": "*Нужно* o *надо*: bisogna.",
         "de": "*Нужно* oder *надо*: Man muss.",
         "es": "*Нужно* o *надо*: hay que.",
@@ -754,6 +818,7 @@
       "kind": "cloze",
       "instruction": {
         "fr": "Complète avec le mot qui convient.",
+        "pl": "Uzupełnij odpowiednim słowem.",
         "it": "Completa con la parola giusta.",
         "de": "Ergänze mit dem passenden Wort.",
         "es": "Completa con la palabra adecuada.",
@@ -761,6 +826,7 @@
       },
       "prompt": "Нам {{надо}} заполнить анкету.",
       "fr": "Il faut que nous remplissions le formulaire.",
+      "pl": "Musimy wypełnić formularz.",
       "it": "Dobbiamo compilare il modulo.",
       "de": "Wir müssen das Formular ausfüllen.",
       "es": "Tenemos que llenar el formulario.",
@@ -773,6 +839,7 @@
       },
       "explain": {
         "fr": "*Надо* ou *нужно* : il faut.",
+        "pl": "*Надо* lub *нужно*: trzeba.",
         "it": "*Надо* o *нужно*: bisogna.",
         "de": "*Надо* oder *нужно*: Man muss.",
         "es": "*Надо* o *нужно*: hay que.",
@@ -792,6 +859,7 @@
       "kind": "cloze",
       "instruction": {
         "fr": "Complète avec le mot qui convient.",
+        "pl": "Uzupełnij odpowiednim słowem.",
         "it": "Completa con la parola giusta.",
         "de": "Ergänze mit dem passenden Wort.",
         "es": "Completa con la palabra adecuada.",
@@ -799,6 +867,7 @@
       },
       "prompt": "Вчера мне {{надо}} было работать.",
       "fr": "Hier, il fallait que je travaille.",
+      "pl": "Wczoraj musiałem pracować.",
       "it": "Ieri dovevo lavorare.",
       "de": "Gestern musste ich arbeiten.",
       "es": "Ayer tenía que trabajar.",
@@ -811,6 +880,7 @@
       },
       "explain": {
         "fr": "Au passé : *надо было* ou *нужно было*.",
+        "pl": "W czasie przeszłym: *надо было* lub *нужно было*.",
         "it": "Al passato: *надо было* o *нужно было*.",
         "de": "In der Vergangenheit: *надо было* oder *нужно было*.",
         "es": "En pasado: *надо было* o *нужно было*.",

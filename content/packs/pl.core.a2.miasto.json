@@ -7,14 +7,15 @@
   ],
   "pack": {
     "id": "pl.core.a2.miasto",
-    "version": "0.1.1",
+    "version": "0.2.0",
     "title": {
       "fr": "Ville et directions",
       "en": "City and directions"
     },
     "level": "A2",
     "tags": [
-      "theme:miasto"
+      "theme:miasto",
+      "gram:mouvement"
     ],
     "reviewedAt": "2026-12-28",
     "changelog": [
@@ -27,6 +28,11 @@
         "version": "0.1.1",
         "date": "2026-12-28",
         "note": "Relecture indépendante (agent relecteur, non natif, sans accès au contexte de production) : formes, sens fr/en, exemples, orthographe anglaise américaine corrigés ; doutes consignés pour une validation native."
+      },
+      {
+        "version": "0.2.0",
+        "date": "2026-12-28",
+        "note": "1 leçon(s) de grammaire et leurs exercices, relus par une passe indépendante (non native)."
       }
     ]
   },
@@ -1703,6 +1709,234 @@
           "fr": "Je descends au prochain arrêt, laissez-moi passer.",
           "en": "I get off at the next stop, please let me through."
         }
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.pl.isc-jechac",
+      "level": "A2",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "fr": "Aller : iść, chodzić, jechać, jeździć",
+      "en": "To go: iść, chodzić, jechać, jeździć",
+      "title": {
+        "fr": "Aller : iść, chodzić, jechać, jeździć",
+        "en": "To go: iść, chodzić, jechać, jeździć"
+      },
+      "teaser": "idę · chodzę · jadę · jeżdżę",
+      "body": {
+        "fr": "- À pied, un trajet précis : **iść**. *Idę do sklepu.*\n- À pied, une habitude : **chodzić**. *Często chodzę do kina.*\n- En véhicule, un trajet précis : **jechać**. *Jadę do Krakowa.*\n- En véhicule, une habitude : **jeździć**. *Często jeżdżę do Krakowa.*\n- Pour un trajet prévu bientôt, on garde *idę* ou *jadę* : *Jutro jadę do Gdańska.*\n\n| | *iść* | *chodzić* | *jechać* | *jeździć* |\n|---|---|---|---|---|\n| je | *idę* | *chodzę* | *jadę* | *jeżdżę* |\n| tu | *idziesz* | *chodzisz* | *jedziesz* | *jeździsz* |\n| il, elle | *idzie* | *chodzi* | *jedzie* | *jeździ* |\n| nous | *idziemy* | *chodzimy* | *jedziemy* | *jeździmy* |\n| vous | *idziecie* | *chodzicie* | *jedziecie* | *jeździcie* |\n| ils, elles | *idą* | *chodzą* | *jadą* | *jeżdżą* |",
+        "en": "- On foot, one specific trip: **iść**. *Idę do sklepu.*\n- On foot, a habit: **chodzić**. *Często chodzę do kina.*\n- By vehicle, one specific trip: **jechać**. *Jadę do Krakowa.*\n- By vehicle, a habit: **jeździć**. *Często jeżdżę do Krakowa.*\n- For a trip planned soon, keep *idę* or *jadę*: *Jutro jadę do Gdańska.*\n\n| | *iść* | *chodzić* | *jechać* | *jeździć* |\n|---|---|---|---|---|\n| I | *idę* | *chodzę* | *jadę* | *jeżdżę* |\n| you (one person) | *idziesz* | *chodzisz* | *jedziesz* | *jeździsz* |\n| he, she | *idzie* | *chodzi* | *jedzie* | *jeździ* |\n| we | *idziemy* | *chodzimy* | *jedziemy* | *jeździmy* |\n| you (several people) | *idziecie* | *chodzicie* | *jedziecie* | *jeździcie* |\n| they | *idą* | *chodzą* | *jadą* | *jeżdżą* |"
+      },
+      "idea": {
+        "fr": "En français, *je vais* sert pour tout. En polonais, tu te poses deux questions : à pied ou en véhicule ? Un trajet précis ou une habitude ?",
+        "en": "In English, *I go* works for everything, but you already separate *I'm going* (now) from *I go* (often). Polish does this with two different verbs, and it also separates going on foot from going by vehicle."
+      },
+      "examples": [
+        {
+          "text": "Idę na przystanek.",
+          "fr": "Je vais à l'arrêt de bus.",
+          "en": "I'm going to the bus stop."
+        },
+        {
+          "text": "Codziennie chodzę do parku.",
+          "fr": "Je vais au parc tous les jours.",
+          "en": "I go to the park every day."
+        },
+        {
+          "text": "Jedziemy autobusem do centrum.",
+          "fr": "Nous allons au centre en bus.",
+          "en": "We're taking the bus downtown."
+        },
+        {
+          "text": "Ania często jeździ na rowerze.",
+          "fr": "Ania fait souvent du vélo.",
+          "en": "Ania often rides a bike."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour aller dans une autre ville, dis *jadę*, pas *idę*. *Idę do Krakowa* veut dire que tu y vas à pied !",
+        "en": "To go to another city, say *jadę*, not *idę*. *Idę do Krakowa* means you are walking there!"
+      },
+      "exercises": [
+        "ex.pl.isc-jechac-01",
+        "ex.pl.isc-jechac-02",
+        "ex.pl.isc-jechac-03",
+        "ex.pl.isc-jechac-04",
+        "ex.pl.isc-jechac-05",
+        "ex.pl.isc-jechac-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.isc-jechac-01",
+      "level": "A2",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et conjugue-le.",
+        "en": "Choose the right verb and conjugate it."
+      },
+      "prompt": "Teraz {{idę}} do sklepu. (iść / chodzić)",
+      "fr": "Là, je vais au magasin, à pied.",
+      "en": "I'm walking to the store now.",
+      "accept": {
+        "1": [
+          "idę"
+        ]
+      },
+      "explain": {
+        "fr": "Un trajet précis, à pied, maintenant : *idę*.",
+        "en": "One specific trip, on foot, now: *idę*."
+      },
+      "see": [
+        "gram.pl.isc-jechac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.isc-jechac-02",
+      "level": "A2",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et conjugue-le.",
+        "en": "Choose the right verb and conjugate it."
+      },
+      "prompt": "Codziennie {{chodzę}} do pracy pieszo. (iść / chodzić)",
+      "fr": "Je vais au travail à pied tous les jours.",
+      "en": "I walk to work every day.",
+      "accept": {
+        "1": [
+          "chodzę"
+        ]
+      },
+      "explain": {
+        "fr": "*Codziennie* montre une habitude : *chodzę*.",
+        "en": "*Codziennie* shows a habit: *chodzę*."
+      },
+      "see": [
+        "gram.pl.isc-jechac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.isc-jechac-03",
+      "level": "A2",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et conjugue-le.",
+        "en": "Choose the right verb and conjugate it."
+      },
+      "prompt": "Jutro {{jedziemy}} pociągiem do Krakowa. (jechać / jeździć)",
+      "fr": "Demain, nous allons à Cracovie en train.",
+      "en": "We're going to Kraków by train tomorrow.",
+      "accept": {
+        "1": [
+          "jedziemy"
+        ]
+      },
+      "explain": {
+        "fr": "Un trajet précis, en train : *jedziemy*.",
+        "en": "One specific trip, by train: *jedziemy*."
+      },
+      "see": [
+        "gram.pl.isc-jechac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.isc-jechac-04",
+      "level": "A2",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et conjugue-le.",
+        "en": "Choose the right verb and conjugate it."
+      },
+      "prompt": "Marek często {{jeździ}} do Gdańska. (jechać / jeździć)",
+      "fr": "Marek va souvent à Gdańsk.",
+      "en": "Marek often goes to Gdańsk.",
+      "accept": {
+        "1": [
+          "jeździ"
+        ]
+      },
+      "explain": {
+        "fr": "*Często* montre une habitude, en véhicule : *jeździ*.",
+        "en": "*Często* shows a habit, by vehicle: *jeździ*."
+      },
+      "see": [
+        "gram.pl.isc-jechac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.isc-jechac-05",
+      "level": "A2",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et conjugue-le.",
+        "en": "Choose the right verb and conjugate it."
+      },
+      "prompt": "Cześć, dokąd teraz {{idziesz}}? (iść / chodzić)",
+      "fr": "Salut, où vas-tu, là ?",
+      "en": "Hi, where are you going now?",
+      "accept": {
+        "1": [
+          "idziesz"
+        ]
+      },
+      "explain": {
+        "fr": "Un trajet précis, maintenant : *idziesz*.",
+        "en": "One specific trip, now: *idziesz*."
+      },
+      "see": [
+        "gram.pl.isc-jechac"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.pl.isc-jechac-06",
+      "level": "A2",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe et conjugue-le.",
+        "en": "Choose the right verb and conjugate it."
+      },
+      "prompt": "Moi rodzice co roku {{jeżdżą}} nad morze. (jechać / jeździć)",
+      "fr": "Mes parents vont à la mer chaque année.",
+      "en": "My parents go to the seaside every year.",
+      "accept": {
+        "1": [
+          "jeżdżą"
+        ]
+      },
+      "explain": {
+        "fr": "*Co roku* (chaque année) montre une habitude : *jeżdżą*.",
+        "en": "*Co roku* (every year) shows a habit: *jeżdżą*."
+      },
+      "see": [
+        "gram.pl.isc-jechac"
       ]
     }
   ]

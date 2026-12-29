@@ -4,12 +4,12 @@
   // Résultat du test de positionnement (planche parcours4, écran 13) : niveau de départ, ce que l'apprenant disait savoir,
   // puis une jauge par bloc mesuré. Écrit et oral ne sont pas mesurés : on ne les affiche pas.
   import './onboarding.css'
-  import { ressentiCecr, type NiveauBloc, type PlacementResult, type Ressenti } from '../../engine/placement'
+  import { ressentiCecr, startsAtA1, type NiveauBloc, type PlacementResult, type Ressenti } from '../../engine/placement'
 
   let { result, ressenti, lang = 'ro', onNext }: { result: PlacementResult; ressenti?: Ressenti; lang?: string; onNext: () => void } = $props()
 
   // Échelle de la jauge : test roumain A2 (sous le plancher) à C1, test anglais A1 à B2.
-  const ECHELLE: NiveauBloc[] = lang === 'en' || lang === 'es' || lang === 'de' || lang === 'it' || lang === 'ru' ? ['A1', 'A2', 'B1', 'B2'] : ['A2', 'B1', 'B2', 'C1']
+  const ECHELLE: NiveauBloc[] = startsAtA1(lang) ? ['A1', 'A2', 'B1', 'B2'] : ['A2', 'B1', 'B2', 'C1']
   const part = (l: NiveauBloc) => `${((ECHELLE.indexOf(l) + 1) / ECHELLE.length) * 100}%`
 </script>
 

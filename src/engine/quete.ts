@@ -2,7 +2,7 @@
 // Cocor de ville en ville. Chaque ville a un super boss (garde la sortie) et un boss d'Apprendre.
 // Les textes viennent de content/quete/quete.json. Moteur pur, sans accès à la base.
 import type { Line } from './journey'
-import type { Localized } from './langs'
+import { gloss, type Localized } from './langs'
 
 export type BossMoodKey = 'defi' | 'moqueur' | 'touche' | 'vaincu'
 export interface BossLines { defi: Line; moqueur: Line; touche: Line; vaincu: Line }
@@ -50,9 +50,9 @@ export interface DefiBubble { who: 'boss' | 'barza'; ro: string; fr: string }
 export function defiDialogue(q: QueteFile, boss: QueteBoss, replay = false): DefiBubble[] {
   const first = replay ? boss.lines.moqueur : boss.lines.defi
   return [
-    { who: 'boss', ro: first.ro, fr: first.fr },
-    { who: 'barza', ro: q.story.defiBarza.ro, fr: q.story.defiBarza.fr },
-    { who: 'boss', ro: q.story.defiBoss.ro, fr: q.story.defiBoss.fr },
+    { who: 'boss', ro: first.ro, fr: gloss(first) },
+    { who: 'barza', ro: q.story.defiBarza.ro, fr: gloss(q.story.defiBarza) },
+    { who: 'boss', ro: q.story.defiBoss.ro, fr: gloss(q.story.defiBoss) },
   ]
 }
 
