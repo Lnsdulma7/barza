@@ -2,6 +2,7 @@
   // J2 · Vendange (lot 14) : des grappes tombent ; toucher celles dont le mot suit la règle du jour.
   // 60 s, 12 grappes pour gagner, 3 erreurs au plus (une bonne grappe laissée tomber ne compte pas).
   import { t } from '../../i18n'
+  import { getTargetLang } from '../../engine/langs'
   import { onDestroy, onMount, untrack } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import type { VocabItem } from '../../engine/content-types'
@@ -133,7 +134,7 @@
       >
         {#if h}<span class="tag">{h.ok ? '+1' : '✕'}</span>{/if}
         <img class="px" src={jeuIcon('grappe')} alt="" width="40" height="40" />
-        <span class="word" lang="ro">{g.word}</span>
+        <span class="word" lang={getTargetLang()}>{g.word}</span>
       </button>
     {/each}
   </div>

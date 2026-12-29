@@ -1,6 +1,6 @@
 // Game of the day (Grape harvest and Market): home card, instructions, games, end and number table.
 export const carteJeu = {
-  titreMarche: 'Give change in lei',
+  titreMarche: 'Give the change',
   vendange: 'Grape harvest',
   marche: 'Market',
   compact: 'Game of the day · +2',
@@ -18,13 +18,11 @@ export const carteJeu = {
 }
 
 export const jeuDuJour = {
-  demainMarche: 'Tomorrow: the Market, with prices in lei.',
+  demainMarche: 'Tomorrow: the Market, with prices to listen to.',
   demainVendange: 'Tomorrow: the Grape harvest, with nouns.',
-  accrocheMarche: 'Bună ziua! Ajută-mă la tarabă.',
   palierDebloque: '★ {palier} unlocked!',
   quitter: 'Quit',
   fait: 'done',
-  gataRo: 'Gata pe azi! Ne vedem mâine la piață.',
   titreMarche: 'Give change',
   finiAujourdhui: 'That’s it for today! See you tomorrow at the market.',
   toucheGrappes: 'Tap the bunches whose word is {mot}',
@@ -35,7 +33,7 @@ export const jeuDuJour = {
   annonce: 'Vulpita announces the price and the customer’s banknote',
   enLettres: 'spelled out in words',
   ecoute: '. Listen or read.',
-  rends: 'Give change: coins and banknotes from 1 to 50 lei.',
+  rends: 'Give change: coins and banknotes from 1 to 50.',
   clients: '{n} customers',
   ilEnFaut: 'you need {goal} correct to win. No timer.',
   plusUnCoeur: '+2 hearts',
@@ -64,13 +62,13 @@ export const vendangeJeu = {
 }
 
 export const marcheJeu = {
-  bravo1: { ro: 'Exact, mulțumesc!', fr: 'Exactly, thank you!' },
-  bravo2: { ro: 'Bravo!', fr: 'Bravo!' },
-  bravo3: { ro: 'Perfect, așa e!', fr: 'Perfect, that’s it!' },
-  bravo4: { ro: 'Ai socotit bine!', fr: 'You counted well!' },
-  oups1: { ro: 'Hm, nu chiar…', fr: 'Hmm, not quite…' },
-  oups2: { ro: 'Mai socotește o dată!', fr: 'Count once more!' },
-  oups3: { ro: 'Hai că poți!', fr: 'Come on, you can do it!' },
+  bravo1: 'Exactly, thank you!',
+  bravo2: 'Bravo!',
+  bravo3: 'Perfect, that’s it!',
+  bravo4: 'You counted well!',
+  oups1: 'Hmm, not quite…',
+  oups2: 'Count again!',
+  oups3: 'Come on, you can do it!',
   confondre: '{prix}, not to be confused with {ro} ({n})',
   deRegle: '“de” from 20',
   justesSur: { one: '{n} correct out of {total}', other: '{n} correct out of {total}' },
@@ -119,6 +117,7 @@ export const tableauNombres = {
   oral: 'spoken: {n}',
   pieges: 'Traps for the ear',
   piegesNote: '“-sprezece” (11 to 19) against “-zeci” (tens): listen to the end of the word.',
+  piegesNoteAutre: 'These numbers sound alike: listen closely.',
   dire: 'Saying a price',
   direA: '1 leu, then lei. From 20, we add “de”:',
   direDouazeci: 'douăzeci',

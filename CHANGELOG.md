@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.309.0 — 2026-12-29 — Le Jeu du jour parle la langue apprise
+
+- Marché : les prix, la monnaie, les clients et les phrases de Vulpița sont dans la langue apprise (« twenty-one crowns », « двадцать один рубль ») ; ils restaient en roumain dans tous les cours. Le tableau des nombres suit aussi.
+- Vendange : la consigne et ses exemples sont dans la langue apprise. En anglais, où les noms n'ont pas de genre, c'est toujours le Marché ; en allemand, les noms tombent sans leur article ; en espagnol et en italien, plus de jour « neutre » vide.
+- Les pluriels et les noms à deux genres (« gafas », « turista ») ne tombent plus dans la vigne.
+
 ## 0.308.0 — 2026-12-29 — Plus de textes dans la mauvaise langue
 
 - Filtres du quiz et de Mes cartes, fiches : les thèmes ont un vrai nom, traduit (« Santé et mode de vie » au lieu de « Bienetre »).

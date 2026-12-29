@@ -1,7 +1,7 @@
 // Jeu du jour (Vendange et Marché) : carte d'accueil, consigne, parties, fin et tableau des nombres.
 // (minijeu/CarteJeu.svelte, JeuDuJour.svelte, Vendange.svelte, Marche.svelte, Fin.svelte, TableauNombres.svelte)
 export const carteJeu = {
-  titreMarche: 'Rends la monnaie en lei',
+  titreMarche: 'Rends la monnaie',
   vendange: 'Vendange',
   marche: 'Marché',
   compact: 'Jeu du jour · +2',
@@ -19,13 +19,11 @@ export const carteJeu = {
 } as const
 
 export const jeuDuJour = {
-  demainMarche: 'Demain : le Marché, avec les prix en lei.',
+  demainMarche: 'Demain : le Marché, avec ses prix à écouter.',
   demainVendange: 'Demain : la Vendange, avec les noms.',
-  accrocheMarche: 'Bună ziua! Ajută-mă la tarabă.',
   palierDebloque: '★ {palier} débloqué !',
   quitter: 'Quitter',
   fait: 'fait',
-  gataRo: 'Gata pe azi! Ne vedem mâine la piață.',
   titreMarche: 'Rends la monnaie',
   finiAujourdhui: 'C’est fini pour aujourd’hui ! On se voit demain au marché.',
   toucheGrappes: 'Touche les grappes dont le mot est {mot}',
@@ -36,7 +34,7 @@ export const jeuDuJour = {
   annonce: 'Vulpita annonce le prix et le billet du client',
   enLettres: 'en toutes lettres',
   ecoute: '. Écoute ou lis.',
-  rends: 'Rends la monnaie : pièces et billets de 1 à 50 lei.',
+  rends: 'Rends la monnaie : pièces et billets de 1 à 50.',
   clients: '{n} clients',
   ilEnFaut: 'il en faut {goal} justes pour gagner. Pas de chrono.',
   plusUnCoeur: '+2 cœurs',
@@ -65,13 +63,13 @@ export const vendangeJeu = {
 } as const
 
 export const marcheJeu = {
-  bravo1: { ro: 'Exact, mulțumesc!', fr: 'Exact, merci !' },
-  bravo2: { ro: 'Bravo!', fr: 'Bravo !' },
-  bravo3: { ro: 'Perfect, așa e!', fr: 'Parfait, c’est ça !' },
-  bravo4: { ro: 'Ai socotit bine!', fr: 'Tu as bien compté !' },
-  oups1: { ro: 'Hm, nu chiar…', fr: 'Hum, pas tout à fait…' },
-  oups2: { ro: 'Mai socotește o dată!', fr: 'Recompte encore une fois !' },
-  oups3: { ro: 'Hai că poți!', fr: 'Allez, tu peux le faire !' },
+  bravo1: 'Exact, merci !',
+  bravo2: 'Bravo !',
+  bravo3: 'Parfait, c’est ça !',
+  bravo4: 'Tu as bien compté !',
+  oups1: 'Hum, pas tout à fait…',
+  oups2: 'Compte encore une fois !',
+  oups3: 'Allez, tu peux le faire !',
   confondre: '{prix}, à ne pas confondre avec {ro} ({n})',
   deRegle: '« de » à partir de 20',
   justesSur: { one: '{n} juste sur {total}', other: '{n} justes sur {total}' },
@@ -120,6 +118,7 @@ export const tableauNombres = {
   oral: 'oral : {n}',
   pieges: 'Pièges à l’oreille',
   piegesNote: 'Le « -sprezece » (11 à 19) contre le « -zeci » (dizaines) : écoute la fin du mot.',
+  piegesNoteAutre: 'Ces nombres se ressemblent à l’oreille : écoute-les bien.',
   dire: 'Dire un prix',
   direA: '1 leu, puis lei. À partir de 20, on ajoute « de » :',
   direDouazeci: 'douăzeci',

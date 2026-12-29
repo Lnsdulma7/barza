@@ -3,14 +3,16 @@
   // Vendange et Marché alternent un jour sur deux. Victoire = +2 cœurs une fois par jour, même au-delà de 5.
   // Rejouable sans limite ; jamais de cœur perdu ; ni XP ni lei.
   import { t } from '../../i18n'
-  import { quoted } from '../../engine/langs'
+  import { getTargetLang, quoted } from '../../engine/langs'
+  import { vulpitaDit } from '../../engine/vulpita-phrases'
   import { loadReviewContext } from '../../db/review-data'
   import { winMinigame } from '../../db/hearts-data'
   import { winTrophee, type TropheeUp } from '../../db/trophees-data'
-  import { gameOfDay, MARCHE_CLIENTS, MARCHE_GOAL, ruleOfDay, VENDANGE_GOAL, VENDANGE_MAX_ERRORS, type MiniGame } from '../../engine/minijeu'
+  import { aLaVendange, gameFor,  MARCHE_CLIENTS, MARCHE_GOAL, ruleOfDay, VENDANGE_GOAL, VENDANGE_MAX_ERRORS, type MiniGame } from '../../engine/minijeu'
   import { dayKey } from '../../engine/xp'
   import type { CardItem } from '../../engine/packs'
   import { go } from '../router.svelte'
+  import { silentLive } from '../silent'
   import { feedback } from '../sfx'
   import { objetIcon } from '../coeurs/store'
   import { jeuIcon, type Retenir } from './assets'
@@ -32,9 +34,12 @@
 
   const today = dayKey(new Date())
   // Écran recréé à chaque changement d'adresse ({#key}) : le jeu est fixé à l'ouverture.
-  const game: MiniGame = untrack(() => (force === 'vendange' || force === 'marche' ? force : gameOfDay(today)))
+  const game: MiniGame = untrack(() => ((force === 'vendange' && aLaVendange()) || force === 'marche' ? force : gameFor(today, false)))
   const rule = ruleOfDay(today)
-  const other = game === 'vendange' ? t('jeuDuJour.demainMarche') : t('jeuDuJour.demainVendange')
+  const lendemain = new Date()
+  lendemain.setDate(lendemain.getDate() + 1)
+  const silent = silentLive()
+  let other = $derived(gameFor(dayKey(lendemain), !!$silent) === 'marche' ? t('jeuDuJour.demainMarche') : t('jeuDuJour.demainVendange'))
 
   let phase = $state<'consigne' | 'jeu' | 'fin'>('consigne')
   let round = $state(0)
@@ -78,7 +83,7 @@
   const hearts = heartsLive
   let fait = $derived(!!$hearts && !minigameAvailable($hearts.state, today))
   // Vulpita récite sa phrase d'accroche à l'oral, comme l'allié du jeu bonus (500 ms après l'arrivée).
-  const accroche = game === 'vendange' ? rule.ro : t('jeuDuJour.accrocheMarche')
+  const accroche = game === 'vendange' ? rule.ro : vulpitaDit('stand')
   onMount(() => {
     void feedback('vulpita')
     setTimeout(() => speakTarget(accroche), 500)
@@ -109,17 +114,17 @@
       {#if game === 'vendange'}
         <span class="label">{t('jeuDuJour.jeuDuJourFait', { nom: t('carteJeu.vendange') })}{fait ? ` · ${t('jeuDuJour.fait')}` : ''}</span>
         <h1>{rule.title}</h1>
-        <span lang="ro" class="muted s15">{quoted(fait ? t('jeuDuJour.gataRo') : rule.ro, 'ro')}</span>
+        <span lang={getTargetLang()} class="muted s15">{quoted(fait ? vulpitaDit('fini') : rule.ro)}</span>
       {:else}
         <span class="label">{t('jeuDuJour.jeuDuJourFait', { nom: t('carteJeu.marche') })}{fait ? ` · ${t('jeuDuJour.fait')}` : ''}</span>
         <h1>{t('jeuDuJour.titreMarche')}</h1>
-        <span lang="ro" class="muted s15">{quoted(fait ? t('jeuDuJour.gataRo') : t('jeuDuJour.accrocheMarche'), 'ro')}</span>
+        <span lang={getTargetLang()} class="muted s15">{quoted(fait ? vulpitaDit('fini') : vulpitaDit('stand'))}</span>
       {/if}
       {#if fait}<span class="muted s13">{t('jeuDuJour.finiAujourdhui')}</span>{/if}
     </div>
     <div class="card rules">
       {#if game === 'vendange'}
-        <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.toucheGrappes', { mot: rule.adj })}</b> (<span lang="ro">{rule.sample}</span>){t('jeuDuJour.laisseAutres')}</span></div>
+        <div class="r"><span class="ic"><img class="px" src={jeuIcon('grappe')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.toucheGrappes', { mot: rule.adj })}</b> (<span lang={getTargetLang()}>{rule.sample}</span>){t('jeuDuJour.laisseAutres')}</span></div>
         <div class="r"><span class="ic"><b class="big">60</b></span><span>{t('jeuDuJour.soixante')}</span></div>
         <div class="r"><span class="ic"><img class="px" src={jeuIcon('panier')} alt="" width="24" height="24" /></span><span><b>{t('jeuDuJour.grappesGoal', { n: VENDANGE_GOAL })}</b> {t('jeuDuJour.pourGagner', { max: VENDANGE_MAX_ERRORS })}</span></div>
       {:else}
