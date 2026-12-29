@@ -1,12 +1,19 @@
 # Changelog
 
-## 0.301.0 — 2026-12-29 — Objets du monde polonais (cours masqué)
+## 0.302.0 — 2026-12-29 — Objets du monde polonais (cours masqué)
 
 - Monde polonais : trois coffres (peint, de la mine, à rayures), le bocal de ćwikła à la place du piment, six accessoires pour Barza et les 16 médailles de boss.
 - Correction : les dessins du Płanetnik ne s'affichaient pas. Un contrôle automatique vérifie maintenant tous les dessins.
 - Descriptions pour lecteur d'écran : accessoires corrigés en allemand, en russe, en roumain et en anglais.
 - Le cours de polonais reste « Bientôt » dans le choix des langues.
 - Boutique : le nom d'un objet long passe sur deux lignes au lieu de glisser sous le solde.
+
+## 0.301.0 — 2026-12-29 — Grec : socle et vocabulaire A1-C2 (langue encore cachée)
+
+- Le grec (`el`) devient un code de langue à apprendre seulement : monnaie (euro), guillemets « », lettres accentuées, voix el-GR, drapeau, phrases de Barza, nom dans les catalogues. Pas de langue d'interface grecque.
+- Contrôle du contenu : schéma des packs, dictionnaire grec (Hunspell), règles « pas de lettre latine » et homoglyphes, lexique `el.txt`.
+- Vocabulaire grec A1 à C2 : 41 packs, 4 543 entrées uniques (A1 918, A2 616, B1 646, B2 689, C1 707, C2 967), relecture indépendante par lot (non native), rétro-traduction à l'aveugle et vérification web partielle.
+- Pas encore proposé dans l'app. C1/C2 à ne pas mettre en ligne sans l'accord de Léo.
 
 ## 0.300.0 — 2026-12-29 — Session du jour : plus efficace pour apprendre
 

@@ -1,0 +1,1415 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "el",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "el.core.a2.sante",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Santé et corps",
+      "en": "Health and body"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sante"
+    ],
+    "reviewedAt": "2026-12-28",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-28",
+        "note": "Création : vocabulaire grec A2 (grec moderne standard, dimotiki)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-28",
+        "note": "Relecture indépendante (relecteurs sans contexte de production, non natifs) : corrections appliquées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.giatros",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η γιατρός",
+      "fr": "la doctoresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η γιατρός είναι πολύ ευγενική.",
+          "fr": "La doctoresse est très aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.odontiatros",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο οδοντίατρος",
+      "fr": "le dentiste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πάω στον οδοντίατρο.",
+          "fr": "Je vais chez le dentiste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.iatreio",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το ιατρείο",
+      "fr": "le cabinet médical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το ιατρείο ανοίγει στις εννιά.",
+          "fr": "Le cabinet ouvre à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.chapi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το χάπι",
+      "fr": "le comprimé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Παίρνω ένα χάπι το πρωί.",
+          "fr": "Je prends un comprimé le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.antiviotiko",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το αντιβιοτικό",
+      "fr": "l'antibiotique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο γιατρός γράφει αντιβιοτικό.",
+          "fr": "Le médecin prescrit un antibiotique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.allergia",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η αλλεργία",
+      "fr": "l'allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω αλλεργία στη γύρη.",
+          "fr": "J'ai une allergie au pollen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.gripi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η γρίπη",
+      "fr": "la grippe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω γρίπη και πυρετό.",
+          "fr": "J'ai la grippe et de la fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.naytia",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η ναυτία",
+      "fr": "la nausée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω ναυτία.",
+          "fr": "J'ai la nausée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ponolaimos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο πονόλαιμος",
+      "fr": "le mal de gorge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω πονόλαιμο.",
+          "fr": "J'ai mal à la gorge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ponokefalos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο πονοκέφαλος",
+      "fr": "le mal de tête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω πονοκέφαλο από το πρωί.",
+          "fr": "J'ai mal à la tête depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ponos-sto-stomachi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο πόνος στο στομάχι",
+      "fr": "le mal au ventre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω πόνο στο στομάχι.",
+          "fr": "J'ai mal au ventre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.trayma",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το τραύμα",
+      "fr": "la blessure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το τραύμα είναι μικρό.",
+          "fr": "La blessure est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.kopsimo",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το κόψιμο",
+      "fr": "la coupure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχω ένα κόψιμο στο δάχτυλο.",
+          "fr": "J'ai une coupure au doigt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.katagma",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το κάταγμα",
+      "fr": "la fracture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχει κάταγμα στο πόδι.",
+          "fr": "Il a une fracture à la jambe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.atychima",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το ατύχημα",
+      "fr": "l'accident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έγινε ένα ατύχημα στον δρόμο.",
+          "fr": "Il y a eu un accident dans la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.asthenoforo",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το ασθενοφόρο",
+      "fr": "l'ambulance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το ασθενοφόρο έρχεται.",
+          "fr": "L'ambulance arrive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.epeigonta",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "τα επείγοντα",
+      "fr": "les urgences",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πάμε στα επείγοντα.",
+          "fr": "Nous allons aux urgences."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.therapeia",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η θεραπεία",
+      "fr": "le traitement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η θεραπεία διαρκεί μια εβδομάδα.",
+          "fr": "Le traitement dure une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.anapaysi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η ανάπαυση",
+      "fr": "le repos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Χρειάζεσαι ανάπαυση.",
+          "fr": "Tu as besoin de repos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ypnos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο ύπνος",
+      "fr": "le sommeil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Ο ύπνος είναι σημαντικός.",
+          "fr": "Le sommeil est important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.stomachi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το στομάχι",
+      "fr": "l'estomac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το στομάχι μου πονάει.",
+          "fr": "Mon estomac me fait mal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.aima",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το αίμα",
+      "fr": "le sang",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το αίμα είναι κόκκινο.",
+          "fr": "Le sang est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.pneymonas",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο πνεύμονας",
+      "fr": "le poumon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Οι πνεύμονες δουλεύουν.",
+          "fr": "Les poumons fonctionnent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.dachtylo-toy-podioy",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το δάχτυλο του ποδιού",
+      "fr": "l'orteil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πονάει το δάχτυλο του ποδιού μου.",
+          "fr": "Mon orteil me fait mal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.mesi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η μέση",
+      "fr": "le bas du dos, la taille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Με πονάει η μέση.",
+          "fr": "J'ai mal au bas du dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.agkonas",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο αγκώνας",
+      "fr": "le coude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Χτύπησα τον αγκώνα μου.",
+          "fr": "Je me suis cogné le coude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.frydi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το φρύδι",
+      "fr": "le sourcil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Έχει χοντρά φρύδια.",
+          "fr": "Il a de gros sourcils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.vlefaro",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το βλέφαρο",
+      "fr": "la paupière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το βλέφαρό μου πρήζεται.",
+          "fr": "Ma paupière gonfle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ygieini",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η υγιεινή",
+      "fr": "l'hygiène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η υγιεινή είναι σημαντική.",
+          "fr": "L'hygiène est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.gymnastirio",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το γυμναστήριο",
+      "fr": "la salle de sport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Πηγαίνω στο γυμναστήριο.",
+          "fr": "Je vais à la salle de sport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.diaita",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η δίαιτα",
+      "fr": "le régime",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Κάνω δίαιτα.",
+          "fr": "Je suis un régime."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.varos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το βάρος",
+      "fr": "le poids",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το βάρος μου είναι εξήντα κιλά.",
+          "fr": "Mon poids est de soixante kilos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ypsos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το ύψος",
+      "fr": "la taille (hauteur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Το ύψος του είναι ένα ογδόντα.",
+          "fr": "Il mesure un mètre quatre-vingts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.egkymosyni",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η εγκυμοσύνη",
+      "fr": "la grossesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Η εγκυμοσύνη διαρκεί εννέα μήνες.",
+          "fr": "La grossesse dure neuf mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.emvolio",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το εμβόλιο",
+      "fr": "le vaccin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Παίρνω το εμβόλιο.",
+          "fr": "Je reçois le vaccin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.thermometro",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "το θερμόμετρο",
+      "fr": "le thermomètre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Μετράω με το θερμόμετρο.",
+          "fr": "Je mesure avec le thermomètre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.aloifi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η αλοιφή",
+      "fr": "la pommade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Βάζω αλοιφή στο χέρι.",
+          "fr": "Je mets de la pommade sur la main."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.epidesmos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ο επίδεσμος",
+      "fr": "le pansement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Βάζω έναν επίδεσμο.",
+          "fr": "Je mets un pansement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.maska",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "η μάσκα",
+      "fr": "le masque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Φοράω μάσκα.",
+          "fr": "Je porte un masque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.gyalia-oraseos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "τα γυαλιά οράσεως",
+      "fr": "les lunettes de vue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "Χρειάζομαι γυαλιά οράσεως.",
+          "fr": "J'ai besoin de lunettes de vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.traymatismenos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "τραυματισμένος",
+      "fr": "blessé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Ο παίκτης είναι τραυματισμένος.",
+          "fr": "Le joueur est blessé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.zalismenos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ζαλισμένος",
+      "fr": "étourdi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Νιώθω ζαλισμένος.",
+          "fr": "Je me sens étourdi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.prismenos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "πρησμένος",
+      "fr": "enflé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Το πόδι μου είναι πρησμένο.",
+          "fr": "Mon pied est enflé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.sovaros",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "σοβαρός",
+      "fr": "grave, sérieux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Η κατάσταση είναι σοβαρή.",
+          "fr": "La situation est grave."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.xiros",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ξηρός",
+      "fr": "sec",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "Έχω ξηρό δέρμα.",
+          "fr": "J'ai la peau sèche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ponaei",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "πονάει",
+      "fr": "faire mal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Πονάει το πόδι μου.",
+          "fr": "Mon pied me fait mal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.vicho",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "βήχω",
+      "fr": "tousser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Βήχω όλη νύχτα.",
+          "fr": "Je tousse toute la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.fternizomai",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "φτερνίζομαι",
+      "fr": "éternuer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Φτερνίζομαι συνέχεια.",
+          "fr": "J'éternue sans cesse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.exetazo",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "εξετάζω",
+      "fr": "examiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ο γιατρός με εξετάζει.",
+          "fr": "Le médecin m'examine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.therapeyo",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "θεραπεύω",
+      "fr": "soigner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ο γιατρός θεραπεύει τον ασθενή.",
+          "fr": "Le médecin soigne le patient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.ginomai-kala",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "γίνομαι καλά",
+      "fr": "guérir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Γίνομαι καλά σιγά σιγά.",
+          "fr": "Je guéris peu à peu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.pefto",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "πέφτω",
+      "fr": "tomber",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Πέφτω στον δρόμο.",
+          "fr": "Je tombe dans la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.spao",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "σπάω",
+      "fr": "casser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Σπάω το χέρι μου.",
+          "fr": "Je me casse le bras."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.kovomai",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "κόβομαι",
+      "fr": "se couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Κόβομαι με το μαχαίρι.",
+          "fr": "Je me coupe avec le couteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.kaigomai",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "καίγομαι",
+      "fr": "se brûler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Καίγομαι στον ήλιο.",
+          "fr": "Je prends un coup de soleil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.anapneo",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "αναπνέω",
+      "fr": "respirer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Αναπνέω βαθιά.",
+          "fr": "Je respire profondément."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.idrono",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ιδρώνω",
+      "fr": "transpirer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ιδρώνω στη ζέστη.",
+          "fr": "Je transpire à la chaleur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.kryono",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "κρυώνω",
+      "fr": "avoir froid",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Κρυώνω πολύ.",
+          "fr": "J'ai très froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.zestainomai",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "ζεσταίνομαι",
+      "fr": "avoir chaud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Ζεσταίνομαι εδώ μέσα.",
+          "fr": "J'ai chaud ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.pascho",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "πάσχω",
+      "fr": "souffrir de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Πάσχω από αλλεργία.",
+          "fr": "Je souffre d'une allergie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.gymnazomai",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "γυμνάζομαι",
+      "fr": "faire de l'exercice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Γυμνάζομαι τρεις φορές την εβδομάδα.",
+          "fr": "Je fais de l'exercice trois fois par semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.prosecho",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "προσέχω",
+      "fr": "faire attention",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Προσέχω την υγεία μου.",
+          "fr": "Je fais attention à ma santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.el.sante.pairno-farmako",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "παίρνω φάρμακο",
+      "fr": "prendre un médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "Παίρνω φάρμακο κάθε βράδυ.",
+          "fr": "Je prends un médicament chaque soir."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.sante.poy-ponas",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Πού πονάς;",
+      "fr": "Où as-tu mal ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Πες μου, πού πονάς;",
+          "fr": "Dis-moi, où as-tu mal ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.sante.prepei-na-pao-ston-giatro",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Πρέπει να πάω στον γιατρό.",
+      "fr": "Je dois aller chez le médecin.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Δεν νιώθω καλά, πρέπει να πάω στον γιατρό.",
+          "fr": "Je ne me sens pas bien, je dois aller chez le médecin."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.sante.echo-pyreto",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Έχω πυρετό.",
+      "fr": "J'ai de la fièvre.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Έχω πυρετό από χθες.",
+          "fr": "J'ai de la fièvre depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.sante.kali-anarrosi",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Καλή ανάρρωση!",
+      "fr": "Bon rétablissement !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Καλή ανάρρωση, σύντομα θα είσαι καλά.",
+          "fr": "Bon rétablissement, tu seras bientôt guéri."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.sante.fonaxte-asthenoforo",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Φωνάξτε ασθενοφόρο!",
+      "fr": "Appelez une ambulance !",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Φωνάξτε ασθενοφόρο, γρήγορα!",
+          "fr": "Appelez une ambulance, vite !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.el.sante.eimai-allergikos",
+      "level": "A2",
+      "tags": [
+        "theme:sante"
+      ],
+      "text": "Είμαι αλλεργικός.",
+      "fr": "Je suis allergique.",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Είμαι αλλεργικός στις φράουλες.",
+          "fr": "Je suis allergique aux fraises."
+        }
+      ]
+    }
+  ]
+}
