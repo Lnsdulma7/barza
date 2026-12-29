@@ -1,0 +1,925 @@
+{
+  "version": "1.0.0",
+  "pack": "core.uk.a1",
+  "note": "Scènes de la session du jour en ukrainien (A1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`.",
+  "scenes": [
+    {
+      "id": "scene.uk.poznaiomymosia",
+      "title": "Знайомство",
+      "where": {
+        "fr": "Au marché aux fleurs de Kyiv"
+      },
+      "words": [
+        "exp.uk.salutations.dobryi-den",
+        "exp.uk.salutations.laskavo-prosymo",
+        "exp.uk.salutations.pryiemno-poznaiomytysia",
+        "exp.uk.salutations.meni-tezh-pryiemno",
+        "exp.uk.presentation.zvidky-ty"
+      ],
+      "lines": [
+        {
+          "who": "oksana",
+          "text": "[Добрий день]! [Ласкаво просимо]!",
+          "fr": "Bonjour ! Bienvenue !",
+          "refs": [
+            "exp.uk.salutations.dobryi-den",
+            "exp.uk.salutations.laskavo-prosymo"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taras",
+          "text": "Добрий день. Мене звати Тарас. [Приємно познайомитися].",
+          "fr": "Bonjour. Je m'appelle Taras. Enchanté.",
+          "refs": [
+            "exp.uk.salutations.pryiemno-poznaiomytysia"
+          ]
+        },
+        {
+          "who": "oksana",
+          "text": "Мене звати Оксана. [Мені теж приємно]. [Звідки ти]?",
+          "fr": "Je m'appelle Oksana. Moi aussi, enchantée. D'où viens-tu ?",
+          "refs": [
+            "exp.uk.salutations.meni-tezh-pryiemno",
+            "exp.uk.presentation.zvidky-ty"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taras",
+          "text": "Я з Полісся.",
+          "fr": "Je viens de Polissia.",
+          "refs": [],
+          "mood": "parle"
+        },
+        {
+          "who": "oksana",
+          "text": "Полісся! Це далеко.",
+          "fr": "Polissia ! C'est loin.",
+          "refs": [],
+          "mood": "surpris"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.kvity",
+      "title": "Квіти",
+      "where": {
+        "fr": "Devant l'étal d'Oksana, à Kyiv"
+      },
+      "words": [
+        "exp.uk.ecole.chym-mozhu-dopomohty",
+        "voc.uk.nature.troianda",
+        "exp.uk.nombres.skilky-tse-koshtuie",
+        "exp.uk.ecole.ia-beru-tse",
+        "exp.uk.salutations.diakuiu"
+      ],
+      "lines": [
+        {
+          "who": "oksana",
+          "text": "[Чим можу допомогти]?",
+          "fr": "En quoi puis-je t'aider ?",
+          "refs": [
+            "exp.uk.ecole.chym-mozhu-dopomohty"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dmytro",
+          "text": "Я хочу [троянди]. [Скільки це коштує]?",
+          "fr": "Je voudrais des roses. Combien ça coûte ?",
+          "refs": [
+            "voc.uk.nature.troianda",
+            "exp.uk.nombres.skilky-tse-koshtuie"
+          ]
+        },
+        {
+          "who": "oksana",
+          "text": "Десять гривень. Ось, будь ласка.",
+          "fr": "Dix hryvnias. Voilà.",
+          "refs": [],
+          "mood": "parle"
+        },
+        {
+          "who": "dmytro",
+          "text": "Гаразд, [я беру це].",
+          "fr": "D'accord, je prends ça.",
+          "refs": [
+            "exp.uk.ecole.ia-beru-tse"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "oksana",
+          "text": "[Дякую]! Гарного дня!",
+          "fr": "Merci ! Bonne journée !",
+          "refs": [
+            "exp.uk.salutations.diakuiu"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.rodyna",
+      "title": "Моя родина",
+      "where": {
+        "fr": "Sous les marronniers de Kyiv"
+      },
+      "words": [
+        "exp.uk.famille.tse-moia-rodyna",
+        "exp.uk.famille.skilky-u-tebe-ditei",
+        "voc.uk.famille.syn",
+        "voc.uk.famille.donka",
+        "voc.uk.famille.onuka"
+      ],
+      "lines": [
+        {
+          "who": "oksana",
+          "text": "Дивись, [це моя родина]!",
+          "fr": "Regarde, c'est ma famille !",
+          "refs": [
+            "exp.uk.famille.tse-moia-rodyna"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dmytro",
+          "text": "[Скільки у тебе дітей]?",
+          "fr": "Combien d'enfants as-tu ?",
+          "refs": [
+            "exp.uk.famille.skilky-u-tebe-ditei"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "oksana",
+          "text": "У мене [син] і [донька].",
+          "fr": "J'ai un fils et une fille.",
+          "refs": [
+            "voc.uk.famille.syn",
+            "voc.uk.famille.donka"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dmytro",
+          "text": "А це хто?",
+          "fr": "Et ça, qui est-ce ?",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "oksana",
+          "text": "Це моя [онука]. Вона дуже весела!",
+          "fr": "C'est ma petite-fille. Elle est très gaie !",
+          "refs": [
+            "voc.uk.famille.onuka"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.lis",
+      "title": "У лісі",
+      "where": {
+        "fr": "Dans la forêt de Polissia"
+      },
+      "words": [
+        "exp.uk.salutations.pryvit",
+        "voc.uk.nature.lis",
+        "voc.uk.nature.ptakh",
+        "voc.uk.corps.dyvytysia",
+        "voc.uk.nature.leleka"
+      ],
+      "lines": [
+        {
+          "who": "taras",
+          "text": "[Привіт], Дмитре! Ми в [лісі].",
+          "fr": "Salut, Dmytro ! Nous sommes dans la forêt.",
+          "refs": [
+            "exp.uk.salutations.pryvit",
+            "voc.uk.nature.lis"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dmytro",
+          "text": "Що ти робиш?",
+          "fr": "Que fais-tu ?",
+          "refs": []
+        },
+        {
+          "who": "taras",
+          "text": "Я бачу [птахів].",
+          "fr": "Je vois des oiseaux.",
+          "refs": [
+            "voc.uk.nature.ptakh"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "taras",
+          "text": "[Дивись], там [лелека]!",
+          "fr": "Regarde, là-bas, une cigogne !",
+          "refs": [
+            "voc.uk.corps.dyvytysia",
+            "voc.uk.nature.leleka"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "dmytro",
+          "text": "Він гарний!",
+          "fr": "Il est beau !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.pohoda",
+      "title": "Яка погода?",
+      "where": {
+        "fr": "Au bord du marais, en Polissia"
+      },
+      "words": [
+        "exp.uk.nature.iaka-sohodni-pohoda",
+        "exp.uk.nature.ide-doshch",
+        "voc.uk.nature.tuman",
+        "voc.uk.nature.kholodno",
+        "voc.uk.temps.osin"
+      ],
+      "lines": [
+        {
+          "who": "ibrahim",
+          "text": "[Яка сьогодні погода]?",
+          "fr": "Quel temps fait-il aujourd'hui ?",
+          "refs": [
+            "exp.uk.nature.iaka-sohodni-pohoda"
+          ]
+        },
+        {
+          "who": "taras",
+          "text": "Ой, [іде дощ]! І [туман].",
+          "fr": "Oh, il pleut ! Et il y a du brouillard.",
+          "refs": [
+            "exp.uk.nature.ide-doshch",
+            "voc.uk.nature.tuman"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "ibrahim",
+          "text": "Брр, [холодно]!",
+          "fr": "Brr, il fait froid !",
+          "refs": [
+            "voc.uk.nature.kholodno"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "taras",
+          "text": "Так, зараз [осінь]. Але ліс дуже гарний.",
+          "fr": "Oui, c'est l'automne. Mais la forêt est très belle.",
+          "refs": [
+            "voc.uk.temps.osin"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.urok",
+      "title": "Урок",
+      "where": {
+        "fr": "Dans la classe d'Iryna, en Podolie"
+      },
+      "words": [
+        "exp.uk.salutations.dobroho-ranku",
+        "voc.uk.ecole.urok",
+        "voc.uk.maison.zoshyt",
+        "voc.uk.maison.ruchka",
+        "voc.uk.ecole.doshka"
+      ],
+      "lines": [
+        {
+          "who": "iryna",
+          "text": "[Доброго ранку], Тарасе! Сьогодні [урок] української мови.",
+          "fr": "Bonjour, Taras ! Aujourd'hui, cours d'ukrainien.",
+          "refs": [
+            "exp.uk.salutations.dobroho-ranku",
+            "voc.uk.ecole.urok"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taras",
+          "text": "Доброго ранку, Ірино.",
+          "fr": "Bonjour, Iryna.",
+          "refs": []
+        },
+        {
+          "who": "iryna",
+          "text": "Де твій [зошит] і [ручка]?",
+          "fr": "Où sont ton cahier et ton stylo ?",
+          "refs": [
+            "voc.uk.maison.zoshyt",
+            "voc.uk.maison.ruchka"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "taras",
+          "text": "Ось мій зошит і ручка.",
+          "fr": "Voici mon cahier et mon stylo.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "iryna",
+          "text": "Добре. Дивись на [дошку].",
+          "fr": "Bien. Regarde le tableau.",
+          "refs": [
+            "voc.uk.ecole.doshka"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.lichba",
+      "title": "Лічба",
+      "where": {
+        "fr": "Devant le tableau de la classe"
+      },
+      "words": [
+        "exp.uk.nombres.porakhui-do-desiaty",
+        "voc.uk.nombres.odyn",
+        "voc.uk.nombres.dva",
+        "voc.uk.nombres.try",
+        "voc.uk.nombres.desiat"
+      ],
+      "lines": [
+        {
+          "who": "iryna",
+          "text": "[Порахуй до десяти], Тарасе.",
+          "fr": "Compte jusqu'à dix, Taras.",
+          "refs": [
+            "exp.uk.nombres.porakhui-do-desiaty"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "taras",
+          "text": "[Один], [два], [три], чотири, п'ять…",
+          "fr": "Un, deux, trois, quatre, cinq…",
+          "refs": [
+            "voc.uk.nombres.odyn",
+            "voc.uk.nombres.dva",
+            "voc.uk.nombres.try"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "taras",
+          "text": "Шість, сім, вісім, дев'ять, [десять]!",
+          "fr": "Six, sept, huit, neuf, dix !",
+          "refs": [
+            "voc.uk.nombres.desiat"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "iryna",
+          "text": "Дуже добре!",
+          "fr": "Très bien !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.hodyna",
+      "title": "Котра година?",
+      "where": {
+        "fr": "Dans le couloir de l'école, en Podolie"
+      },
+      "words": [
+        "exp.uk.temps.kotra-hodyna",
+        "exp.uk.temps.zaraz-tretia-hodyna",
+        "exp.uk.temps.iakyi-sohodni-den",
+        "voc.uk.temps.piatnytsia",
+        "voc.uk.temps.zavtra"
+      ],
+      "lines": [
+        {
+          "who": "taras",
+          "text": "[Котра година]?",
+          "fr": "Quelle heure est-il ?",
+          "refs": [
+            "exp.uk.temps.kotra-hodyna"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "iryna",
+          "text": "[Зараз третя година].",
+          "fr": "Il est trois heures.",
+          "refs": [
+            "exp.uk.temps.zaraz-tretia-hodyna"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taras",
+          "text": "[Який сьогодні день]?",
+          "fr": "Quel jour sommes-nous aujourd'hui ?",
+          "refs": [
+            "exp.uk.temps.iakyi-sohodni-den"
+          ]
+        },
+        {
+          "who": "iryna",
+          "text": "Сьогодні [п'ятниця]. [Завтра] субота!",
+          "fr": "Aujourd'hui, c'est vendredi. Demain, c'est samedi !",
+          "refs": [
+            "voc.uk.temps.piatnytsia",
+            "voc.uk.temps.zavtra"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "taras",
+          "text": "Чудово!",
+          "fr": "Super !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.sad",
+      "title": "Сад",
+      "where": {
+        "fr": "Dans le verger du village, en Podolie"
+      },
+      "words": [
+        "voc.uk.maison.sad",
+        "voc.uk.nourriture.iabluko",
+        "voc.uk.nourriture.hrusha",
+        "voc.uk.nourriture.vyshnia",
+        "voc.uk.nourriture.smachnyi"
+      ],
+      "lines": [
+        {
+          "who": "iryna",
+          "text": "Це наш [сад].",
+          "fr": "Voici notre verger.",
+          "refs": [
+            "voc.uk.maison.sad"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dmytro",
+          "text": "О, [яблука]!",
+          "fr": "Oh, des pommes !",
+          "refs": [
+            "voc.uk.nourriture.iabluko"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "iryna",
+          "text": "І [груші], і [вишні]. Бери!",
+          "fr": "Et des poires, et des cerises. Prends-en !",
+          "refs": [
+            "voc.uk.nourriture.hrusha",
+            "voc.uk.nourriture.vyshnia"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dmytro",
+          "text": "Дякую! Вони дуже [смачні].",
+          "fr": "Merci ! Elles sont très bonnes.",
+          "refs": [
+            "voc.uk.nourriture.smachnyi"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.hora",
+      "title": "На горі",
+      "where": {
+        "fr": "Sur un pâturage des Carpates, en Houtsoulie"
+      },
+      "words": [
+        "exp.uk.salutations.dobryi-vechir",
+        "voc.uk.nature.hora",
+        "voc.uk.nature.vivtsia",
+        "voc.uk.nourriture.moloko",
+        "voc.uk.nourriture.syr"
+      ],
+      "lines": [
+        {
+          "who": "dmytro",
+          "text": "[Добрий вечір], Тарасе! Ми на [горі].",
+          "fr": "Bonsoir, Taras ! Nous sommes sur la montagne.",
+          "refs": [
+            "exp.uk.salutations.dobryi-vechir",
+            "voc.uk.nature.hora"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taras",
+          "text": "Тут багато [овець]!",
+          "fr": "Il y a beaucoup de moutons ici !",
+          "refs": [
+            "voc.uk.nature.vivtsia"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "dmytro",
+          "text": "Вони дають [молоко]. Я роблю [сир].",
+          "fr": "Ils donnent du lait. Je fais du fromage.",
+          "refs": [
+            "voc.uk.nourriture.moloko",
+            "voc.uk.nourriture.syr"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "taras",
+          "text": "Це дуже смачно!",
+          "fr": "C'est très bon !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.kholodno",
+      "title": "Холодно!",
+      "where": {
+        "fr": "Près de la bergerie de Dmytro"
+      },
+      "words": [
+        "exp.uk.corps.meni-kholodno",
+        "voc.uk.vetements.shapka",
+        "voc.uk.vetements.svetr",
+        "voc.uk.nature.teplo",
+        "voc.uk.vetements.kurtka"
+      ],
+      "lines": [
+        {
+          "who": "ibrahim",
+          "text": "[Мені холодно]!",
+          "fr": "J'ai froid !",
+          "refs": [
+            "exp.uk.corps.meni-kholodno"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dmytro",
+          "text": "Ось [шапка]. Ось [светр].",
+          "fr": "Voici un bonnet. Voici un pull.",
+          "refs": [
+            "voc.uk.vetements.shapka",
+            "voc.uk.vetements.svetr"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "ibrahim",
+          "text": "Дякую! Тепер [тепло].",
+          "fr": "Merci ! Maintenant, il fait chaud.",
+          "refs": [
+            "voc.uk.nature.teplo"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dmytro",
+          "text": "І ось [куртка]. У горах холодно.",
+          "fr": "Et voici une veste. Il fait froid en montagne.",
+          "refs": [
+            "voc.uk.vetements.kurtka"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "ibrahim",
+          "text": "Тепер добре!",
+          "fr": "Maintenant, ça va bien !",
+          "refs": [],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.kaviarnia",
+      "title": "У кав'ярні",
+      "where": {
+        "fr": "Dans un café au bord du Dnipro"
+      },
+      "words": [
+        "voc.uk.ville.kaviarnia",
+        "exp.uk.nourriture.meni-bud-laska-kavu",
+        "voc.uk.nourriture.chai",
+        "exp.uk.salutations.smachnoho",
+        "voc.uk.nourriture.hariachyi"
+      ],
+      "lines": [
+        {
+          "who": "sofiia",
+          "text": "Привіт, Ібрагіме! Це гарна [кав'ярня].",
+          "fr": "Salut, Ibrahim ! C'est un joli café.",
+          "refs": [
+            "voc.uk.ville.kaviarnia"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "ibrahim",
+          "text": "[Мені, будь ласка, каву]. А ти?",
+          "fr": "Un café pour moi, s'il vous plaît. Et toi ?",
+          "refs": [
+            "exp.uk.nourriture.meni-bud-laska-kavu"
+          ]
+        },
+        {
+          "who": "sofiia",
+          "text": "Я хочу [чай].",
+          "fr": "Je veux du thé.",
+          "refs": [
+            "voc.uk.nourriture.chai"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "sofiia",
+          "text": "[Смачного], Ібрагіме!",
+          "fr": "Bon appétit, Ibrahim !",
+          "refs": [
+            "exp.uk.salutations.smachnoho"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "ibrahim",
+          "text": "Ой, кава [гаряча]!",
+          "fr": "Oh, le café est brûlant !",
+          "refs": [
+            "voc.uk.nourriture.hariachyi"
+          ],
+          "mood": "surpris"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.riukzak",
+      "title": "Рюкзак",
+      "where": {
+        "fr": "Sur le quai du Dnipro"
+      },
+      "words": [
+        "voc.uk.ecole.studentka",
+        "voc.uk.verbes.vchytysia",
+        "voc.uk.presentation.lviv",
+        "voc.uk.maison.riukzak",
+        "voc.uk.maison.knyzhka"
+      ],
+      "lines": [
+        {
+          "who": "taras",
+          "text": "Ти [студентка]?",
+          "fr": "Tu es étudiante ?",
+          "refs": [
+            "voc.uk.ecole.studentka"
+          ]
+        },
+        {
+          "who": "sofiia",
+          "text": "Так. Я [вчуся] у [Львові].",
+          "fr": "Oui. J'étudie à Lviv.",
+          "refs": [
+            "voc.uk.verbes.vchytysia",
+            "voc.uk.presentation.lviv"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taras",
+          "text": "Що в [рюкзаку]?",
+          "fr": "Qu'y a-t-il dans ton sac à dos ?",
+          "refs": [
+            "voc.uk.maison.riukzak"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "sofiia",
+          "text": "Це моя [книжка]. І словник.",
+          "fr": "C'est mon livre. Et un dictionnaire.",
+          "refs": [
+            "voc.uk.maison.knyzhka"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "taras",
+          "text": "Цікаво!",
+          "fr": "Intéressant !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.more",
+      "title": "Море",
+      "where": {
+        "fr": "Sur la plage d'Odessa"
+      },
+      "words": [
+        "voc.uk.nature.more",
+        "voc.uk.nature.pliazh",
+        "voc.uk.nourriture.ryba",
+        "voc.uk.nature.soniachno",
+        "voc.uk.nature.viter"
+      ],
+      "lines": [
+        {
+          "who": "ibrahim",
+          "text": "Дмитре, це [море]!",
+          "fr": "Dmytro, voici la mer !",
+          "refs": [
+            "voc.uk.nature.more"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dmytro",
+          "text": "Яке воно велике!",
+          "fr": "Qu'elle est grande !",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "ibrahim",
+          "text": "Я щодня на [пляжі]. Я люблю [рибу].",
+          "fr": "Je suis tous les jours sur la plage. J'aime le poisson.",
+          "refs": [
+            "voc.uk.nature.pliazh",
+            "voc.uk.nourriture.ryba"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dmytro",
+          "text": "Сьогодні [сонячно]!",
+          "fr": "Aujourd'hui, il y a du soleil !",
+          "refs": [
+            "voc.uk.nature.soniachno"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "ibrahim",
+          "text": "Так, але є [вітер].",
+          "fr": "Oui, mais il y a du vent.",
+          "refs": [
+            "voc.uk.nature.viter"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.obid",
+      "title": "Обід",
+      "where": {
+        "fr": "Dans la cabane d'Ibrahim, près du port"
+      },
+      "words": [
+        "exp.uk.nourriture.ia-khochu-isty",
+        "exp.uk.nourriture.proshu-do-stolu",
+        "voc.uk.nourriture.sup",
+        "voc.uk.nourriture.khlib",
+        "exp.uk.nourriture.shche-chaiu"
+      ],
+      "lines": [
+        {
+          "who": "dmytro",
+          "text": "[Я хочу їсти]!",
+          "fr": "J'ai faim !",
+          "refs": [
+            "exp.uk.nourriture.ia-khochu-isty"
+          ]
+        },
+        {
+          "who": "ibrahim",
+          "text": "[Прошу до столу]! Ось [суп] і [хліб].",
+          "fr": "À table ! Voici de la soupe et du pain.",
+          "refs": [
+            "exp.uk.nourriture.proshu-do-stolu",
+            "voc.uk.nourriture.sup",
+            "voc.uk.nourriture.khlib"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "dmytro",
+          "text": "Дякую, дуже смачно!",
+          "fr": "Merci, c'est très bon !",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "ibrahim",
+          "text": "[Ще чаю]?",
+          "fr": "Encore du thé ?",
+          "refs": [
+            "exp.uk.nourriture.shche-chaiu"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "dmytro",
+          "text": "Так, будь ласка.",
+          "fr": "Oui, s'il te plaît.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.uk.proshchannia",
+      "title": "До зустрічі!",
+      "where": {
+        "fr": "Sur le quai du port d'Odessa"
+      },
+      "words": [
+        "voc.uk.temps.vzhe",
+        "exp.uk.salutations.shchaslyvoi-dorohy",
+        "exp.uk.salutations.do-zustrichi",
+        "exp.uk.salutations.harnoho-dnia",
+        "exp.uk.salutations.buvai"
+      ],
+      "lines": [
+        {
+          "who": "taras",
+          "text": "Я їду далі.",
+          "fr": "Je continue mon voyage.",
+          "refs": [],
+          "mood": "pensif"
+        },
+        {
+          "who": "ibrahim",
+          "text": "[Вже]? Добре. [Щасливої дороги]!",
+          "fr": "Déjà ? D'accord. Bonne route !",
+          "refs": [
+            "voc.uk.temps.vzhe",
+            "exp.uk.salutations.shchaslyvoi-dorohy"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "taras",
+          "text": "Дякую, Ібрагіме! [До зустрічі]!",
+          "fr": "Merci, Ibrahim ! À bientôt !",
+          "refs": [
+            "exp.uk.salutations.do-zustrichi"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "ibrahim",
+          "text": "[Гарного дня], Тарасе!",
+          "fr": "Bonne journée, Taras !",
+          "refs": [
+            "exp.uk.salutations.harnoho-dnia"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taras",
+          "text": "[Бувай]!",
+          "fr": "Salut !",
+          "refs": [
+            "exp.uk.salutations.buvai"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

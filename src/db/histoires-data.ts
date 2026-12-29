@@ -20,6 +20,10 @@ import histoiresPl1 from '../../content/histoires/histoires-pl-1.json'
 import histoiresPl2 from '../../content/histoires/histoires-pl-2.json'
 import histoiresPl3 from '../../content/histoires/histoires-pl-3.json'
 import histoiresPl4 from '../../content/histoires/histoires-pl-4.json'
+import histoiresUk1 from '../../content/histoires/histoires-uk-1.json'
+import histoiresUk2 from '../../content/histoires/histoires-uk-2.json'
+import histoiresUk3 from '../../content/histoires/histoires-uk-3.json'
+import histoiresUk4 from '../../content/histoires/histoires-uk-4.json'
 import histoiresDe1 from '../../content/histoires/histoires-de-1.json'
 import histoiresDe2 from '../../content/histoires/histoires-de-2.json'
 import histoiresDe3 from '../../content/histoires/histoires-de-3.json'
@@ -44,7 +48,8 @@ export const STORIES_DE = storiesOf([histoiresDe1, histoiresDe2, histoiresDe3, h
 export const STORIES_IT = storiesOf([histoiresIt1, histoiresIt2, histoiresIt3, histoiresIt4])
 export const STORIES_RU = storiesOf([histoiresRu1, histoiresRu2, histoiresRu3, histoiresRu4])
 export const STORIES_PL = storiesOf([histoiresPl1, histoiresPl2, histoiresPl3, histoiresPl4])
-export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'de' ? STORIES_DE : lang === 'it' ? STORIES_IT : lang === 'ru' ? STORIES_RU : lang === 'pl' ? STORIES_PL : lang === 'ro' ? STORIES_RO : [])
+export const STORIES_UK = storiesOf([histoiresUk1, histoiresUk2, histoiresUk3, histoiresUk4])
+export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'de' ? STORIES_DE : lang === 'it' ? STORIES_IT : lang === 'ru' ? STORIES_RU : lang === 'pl' ? STORIES_PL : lang === 'uk' ? STORIES_UK : lang === 'ro' ? STORIES_RO : [])
 
 /** Histoires du monde actif, dans l'ordre de lecture conseillé. */
 export const STORIES: Story[] = storiesOfLang(BOOT_TARGET_LANG)

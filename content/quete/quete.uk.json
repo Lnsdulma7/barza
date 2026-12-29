@@ -1,0 +1,505 @@
+{
+  "version": "0.1.0",
+  "lang": "uk",
+  "note": "Quête de Barza dans le monde ukrainien. Répliques en ukrainien standard (orthographe 2019), tutoiement, sans forme genrée pour l’utilisateur. Répliques des boss d’Apprendre : celles de boss-uk2-a/b.js (APP_UK_META), les trois autres humeurs sont de nouvelles répliques.",
+  "review": {
+    "status": "doute",
+    "note": "Relecture indépendante (non native) faite et corrigée. Validation native souhaitable."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "Я шукаю брата. Ти мене пропустиш?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?"
+    },
+    "defiBoss": {
+      "text": "Тоді покажи, що ти вмієш!",
+      "fr": "Alors montre-moi ce que tu sais !"
+    },
+    "finale": {
+      "text": "Ось ти де! Я теж тепер говорю українською.",
+      "fr": "Te voilà ! Moi aussi, je parle ukrainien maintenant."
+    }
+  },
+  "cities": [
+    {
+      "stage": "kyiv",
+      "superBoss": {
+        "id": "lysagora",
+        "name": "La Sorcière de Lysa Hora",
+        "lines": {
+          "defi": {
+            "text": "Я відьма з Лисої гори. Ти знаєш абетку?",
+            "fr": "Je suis la sorcière de Lysa Hora. Tu connais l’alphabet ?"
+          },
+          "moqueur": {
+            "text": "Ні! Гора — вона, а ліс — він. Ха-ха!",
+            "fr": "Non ! Une montagne, c’est « elle », et une forêt, c’est « il ». Ha, ha !"
+          },
+          "touche": {
+            "text": "Ой! Моя мітла!",
+            "fr": "Aïe ! Mon balai !"
+          },
+          "vaincu": {
+            "text": "Браво! Твій брат полетів на Полісся.",
+            "fr": "Bravo ! Ton frère s’est envolé vers la Polissia."
+          }
+        },
+        "place": {
+          "fr": "la colline de Lysa Hora"
+        }
+      },
+      "apprendreBoss": {
+        "id": "rukavychka",
+        "name": "La Moufle",
+        "lines": {
+          "defi": {
+            "text": "Це мій дім! Ні, це наш дім!",
+            "fr": "C’est ma maison ! Non, c’est notre maison !"
+          },
+          "moqueur": {
+            "text": "Ні, ні! Це не твій дім, це наш!",
+            "fr": "Non, non ! Ce n’est pas ta maison, c’est la nôtre !"
+          },
+          "touche": {
+            "text": "Ой! Це твоя рукавичка, а це моя.",
+            "fr": "Oh ! Ça, c’est ta moufle, et ça, c’est la mienne."
+          },
+          "vaincu": {
+            "text": "Браво! Заходь у наш дім. Ми твої друзі!",
+            "fr": "Bravo ! Entre dans notre maison. Nous sommes tes amis !"
+          }
+        },
+        "topic": {
+          "fr": "Kyiv · possessifs"
+        }
+      },
+      "souvenir": {
+        "id": "kashtan",
+        "title": {
+          "fr": "Une feuille de marronnier de Kyiv"
+        }
+      }
+    },
+    {
+      "stage": "polissia",
+      "superBoss": {
+        "id": "mavka",
+        "name": "La Mavka",
+        "lines": {
+          "defi": {
+            "text": "Я мавка. Я бачу ліс. А що ти бачиш?",
+            "fr": "Je suis la mavka. Je vois la forêt. Et toi, que vois-tu ?"
+          },
+          "moqueur": {
+            "text": "Ні! Ти кажеш «бачу річка». Треба «бачу річку»!",
+            "fr": "Non ! Tu dis « бачу річка ». Il faut « бачу річку » !"
+          },
+          "touche": {
+            "text": "Ох! Ти бачиш мене. Я бачу тебе.",
+            "fr": "Oh ! Tu me vois. Je te vois."
+          },
+          "vaincu": {
+            "text": "Браво! Ти знаєш відмінки. Твій брат полетів на Поділля.",
+            "fr": "Bravo ! Tu connais les cas. Ton frère s’est envolé vers la Podolie."
+          }
+        },
+        "place": {
+          "fr": "la forêt de Polissia"
+        }
+      },
+      "apprendreBoss": {
+        "id": "lisovyk",
+        "name": "Le Lisovyk",
+        "lines": {
+          "defi": {
+            "text": "Тут не можна свистіти! Треба йти тихо.",
+            "fr": "Ici, il ne faut pas siffler ! Il faut marcher doucement."
+          },
+          "moqueur": {
+            "text": "Ш-ш! Не можна свистіти! Ха-ха!",
+            "fr": "Chut ! On ne peut pas siffler ! Ha, ha !"
+          },
+          "touche": {
+            "text": "Ох! Тепер можна: ти йдеш тихо.",
+            "fr": "Oh ! Maintenant, c’est permis : tu marches doucement."
+          },
+          "vaincu": {
+            "text": "Добре! Тут можна ходити. Треба слухати ліс.",
+            "fr": "Bien ! Ici, on peut se promener. Il faut écouter la forêt."
+          }
+        },
+        "topic": {
+          "fr": "Polissia · треба, можна, не можна"
+        }
+      },
+      "souvenir": {
+        "id": "vinok",
+        "title": {
+          "fr": "Une couronne de fleurs"
+        }
+      }
+    },
+    {
+      "stage": "podillia",
+      "superBoss": {
+        "id": "vovkulak",
+        "name": "Le Vovkulak",
+        "lines": {
+          "defi": {
+            "text": "Я вовкулака. Зараз ніч. Котра година?",
+            "fr": "Je suis le vovkulak. C’est la nuit. Quelle heure est-il ?"
+          },
+          "moqueur": {
+            "text": "Ні! Ще не п'ята година. Ха-ха!",
+            "fr": "Non ! Il n’est pas encore cinq heures. Ha, ha !"
+          },
+          "touche": {
+            "text": "Ой! Одна, дві, три зірки! Я рахую.",
+            "fr": "Oh ! Une, deux, trois étoiles ! Je compte."
+          },
+          "vaincu": {
+            "text": "Добре! Рівно дванадцята. Твій брат полетів на Гуцульщину.",
+            "fr": "Bien ! Il est minuit pile. Ton frère s’est envolé vers la Houtsoulie."
+          }
+        },
+        "place": {
+          "fr": "le village de Podolie"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kotyhoroshko",
+        "name": "Kotyhoroshko",
+        "lines": {
+          "defi": {
+            "text": "Я менший за тебе, але сильніший!",
+            "fr": "Je suis plus petit que toi, mais plus fort !"
+          },
+          "moqueur": {
+            "text": "Ха-ха! У тебе вищий зріст, але я сильніший!",
+            "fr": "Ha, ha ! Tu es plus grand, mais je suis plus fort !"
+          },
+          "touche": {
+            "text": "Ого! У тебе теж є сила.",
+            "fr": "Oh là là ! Toi aussi, tu as de la force."
+          },
+          "vaincu": {
+            "text": "Браво! Ти знаєш більше, а я біжу швидше. Ми друзі!",
+            "fr": "Bravo ! Tu en sais plus et je cours plus vite. Nous sommes amis !"
+          }
+        },
+        "topic": {
+          "fr": "Podolie · comparatifs"
+        }
+      },
+      "souvenir": {
+        "id": "hlechyk",
+        "title": {
+          "fr": "Un petit pot d’argile"
+        }
+      }
+    },
+    {
+      "stage": "hutsulshchyna",
+      "superBoss": {
+        "id": "chuhaister",
+        "name": "Le Tchouhaïster",
+        "lines": {
+          "defi": {
+            "text": "Я Чугайстер. У мене багато пісень, але немає друзів. А в тебе?",
+            "fr": "Je suis le Tchouhaïster. J’ai beaucoup de chansons, mais pas d’amis. Et toi ?"
+          },
+          "moqueur": {
+            "text": "Ні! Не «багато пісні», а «багато пісень»!",
+            "fr": "Non ! Pas « багато пісні », mais « багато пісень » !"
+          },
+          "touche": {
+            "text": "Ох! У тебе багато слів.",
+            "fr": "Oh ! Tu as beaucoup de mots."
+          },
+          "vaincu": {
+            "text": "Тепер у мене є друг — ти! Твій брат полетів на Верховину.",
+            "fr": "Maintenant j’ai un ami : toi ! Ton frère s’est envolé vers la Verkhovyna."
+          }
+        },
+        "place": {
+          "fr": "les prés des Carpates"
+        }
+      },
+      "apprendreBoss": {
+        "id": "mykyta",
+        "name": "Le Renard Mykyta",
+        "lines": {
+          "defi": {
+            "text": "Мені подобається твій сир. А тобі?",
+            "fr": "Ton fromage me plaît. Et à toi ?"
+          },
+          "moqueur": {
+            "text": "Хі-хі! Тобі не подобається мій сир?",
+            "fr": "Hi, hi ! Mon fromage ne te plaît pas ?"
+          },
+          "touche": {
+            "text": "Ой! Тобі подобається мій хвіст?",
+            "fr": "Oh ! Ma queue te plaît ?"
+          },
+          "vaincu": {
+            "text": "Браво! Тобі подобається сир, а мені — твоя відповідь.",
+            "fr": "Bravo ! Toi, tu aimes le fromage, et moi, j’aime ta réponse."
+          }
+        },
+        "topic": {
+          "fr": "Houtsoulie · datif et goûts (мені подобається)"
+        }
+      },
+      "souvenir": {
+        "id": "kyptar",
+        "title": {
+          "fr": "Un gilet de mouton brodé"
+        }
+      }
+    },
+    {
+      "stage": "verkhovyna",
+      "superBoss": {
+        "id": "molfar",
+        "name": "Le Molfar",
+        "lines": {
+          "defi": {
+            "text": "Я мольфар. Завтра я буду читати. А ти що будеш робити?",
+            "fr": "Je suis le molfar. Demain, je lirai. Et toi, que feras-tu ?"
+          },
+          "moqueur": {
+            "text": "Ні! «Буду прочитати» — так не кажуть. Ха-ха!",
+            "fr": "Non ! On ne dit pas « буду прочитати ». Ha, ha !"
+          },
+          "touche": {
+            "text": "Ого! «Я прочитаю» — це добре.",
+            "fr": "Oh ! « Я прочитаю », c’est bien."
+          },
+          "vaincu": {
+            "text": "Браво! Ти знаєш майбутнє. Твій брат полетів до Дніпра.",
+            "fr": "Bravo ! Tu connais le futur. Ton frère s’est envolé vers le Dnipro."
+          }
+        },
+        "place": {
+          "fr": "la haute vallée"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kotsky",
+        "name": "Pan Kotsky",
+        "lines": {
+          "defi": {
+            "text": "Я — пан Коцький, з хвостом і з шапкою!",
+            "fr": "Je suis monsieur Kotsky, avec une queue et un bonnet !"
+          },
+          "moqueur": {
+            "text": "Ні! Не «з хвіст», а «з хвостом»! Ха-ха!",
+            "fr": "Non ! Pas « з хвіст », mais « з хвостом » ! Ha, ha !"
+          },
+          "touche": {
+            "text": "Ох! Ти з шапкою, а я з хвостом!",
+            "fr": "Oh ! Toi, tu es avec un bonnet, et moi avec une queue !"
+          },
+          "vaincu": {
+            "text": "Браво! З таким голосом тобі пасує моя шапка!",
+            "fr": "Bravo ! Avec une voix pareille, mon bonnet te va bien !"
+          }
+        },
+        "topic": {
+          "fr": "Verkhovyna · instrumental"
+        }
+      },
+      "souvenir": {
+        "id": "trembita",
+        "title": {
+          "fr": "Une mini trembita"
+        }
+      }
+    },
+    {
+      "stage": "dnipro",
+      "superBoss": {
+        "id": "vodianyk",
+        "name": "Le Vodianyk",
+        "lines": {
+          "defi": {
+            "text": "Я водяник. Ти йдеш чи пливеш до того берега?",
+            "fr": "Je suis le vodianyk. Tu marches ou tu nages jusqu’à l’autre rive ?"
+          },
+          "moqueur": {
+            "text": "Ні! Риби не ходять, а плавають! Ха-ха!",
+            "fr": "Non ! Les poissons ne marchent pas, ils nagent ! Ha, ha !"
+          },
+          "touche": {
+            "text": "Буль-буль! Ти правильно кажеш.",
+            "fr": "Glou-glou ! Tu parles correctement."
+          },
+          "vaincu": {
+            "text": "Добре! Можеш іти. Твій брат полетів до Одеси.",
+            "fr": "Bien ! Tu peux passer. Ton frère s’est envolé vers Odessa."
+          }
+        },
+        "place": {
+          "fr": "le Dnipro"
+        }
+      },
+      "apprendreBoss": {
+        "id": "ivasyk",
+        "name": "Ivasyk-Telesyk",
+        "lines": {
+          "defi": {
+            "text": "Я на річці. Птах над човном, риба під човном, весло біля мене!",
+            "fr": "Je suis sur la rivière. L’oiseau est au-dessus de la barque, le poisson en dessous, la rame près de moi !"
+          },
+          "moqueur": {
+            "text": "Ні! Риба не над човном, а під човном!",
+            "fr": "Non ! Le poisson n’est pas au-dessus de la barque, mais en dessous !"
+          },
+          "touche": {
+            "text": "Ой! Я на річці, а ти — на березі.",
+            "fr": "Oh ! Moi, je suis sur la rivière, et toi, sur la rive."
+          },
+          "vaincu": {
+            "text": "Браво! Тепер я знаю: де птах, де риба, де весло.",
+            "fr": "Bravo ! Maintenant je sais : où est l’oiseau, où est le poisson, où est la rame."
+          }
+        },
+        "topic": {
+          "fr": "Dnipro · prépositions de lieu"
+        }
+      },
+      "souvenir": {
+        "id": "chovnyk",
+        "title": {
+          "fr": "Une barque en bois"
+        }
+      }
+    },
+    {
+      "stage": "odesa",
+      "superBoss": {
+        "id": "rusalka",
+        "name": "La Roussalka",
+        "lines": {
+          "defi": {
+            "text": "Я русалка. Я б співала цілий день. Співай зі мною!",
+            "fr": "Je suis la roussalka. Je chanterais toute la journée. Chante avec moi !"
+          },
+          "moqueur": {
+            "text": "Ні! Не мовчи! Співай голосніше!",
+            "fr": "Non ! Ne te tais pas ! Chante plus fort !"
+          },
+          "touche": {
+            "text": "Ох! Я б ще слухала цю пісню.",
+            "fr": "Oh ! J’écouterais encore cette chanson."
+          },
+          "vaincu": {
+            "text": "Браво! Іди далі. Твій брат полетів до Вирію.",
+            "fr": "Bravo ! Continue. Ton frère s’est envolé vers Vyrii."
+          }
+        },
+        "place": {
+          "fr": "la côte d’Odessa"
+        }
+      },
+      "apprendreBoss": {
+        "id": "shchedryk",
+        "name": "L’Hirondelle Shchedryk",
+        "lines": {
+          "defi": {
+            "text": "Я вмиваюся і одягаюся. А ти вмиваєшся?",
+            "fr": "Je me lave et je m’habille. Et toi, tu te laves ?"
+          },
+          "moqueur": {
+            "text": "Ні! Не «ти вмиваюся», а «ти вмиваєшся»!",
+            "fr": "Non ! Pas « ти вмиваюся », mais « ти вмиваєшся » !"
+          },
+          "touche": {
+            "text": "Ой! Я вмиваюся, а ти одягаєшся.",
+            "fr": "Oh ! Moi, je me lave, et toi, tu t’habilles."
+          },
+          "vaincu": {
+            "text": "Браво! Нехай новий рік буде добрим!",
+            "fr": "Bravo ! Que la nouvelle année soit bonne !"
+          }
+        },
+        "topic": {
+          "fr": "Odessa · verbes en -ся"
+        }
+      },
+      "souvenir": {
+        "id": "rakushka",
+        "title": {
+          "fr": "Un coquillage"
+        }
+      }
+    },
+    {
+      "stage": "vyrii",
+      "superBoss": {
+        "id": "zmiy",
+        "name": "Le Zmiy",
+        "lines": {
+          "defi": {
+            "text": "Я Змій, і ця брама зачинена. Як ти мене покличеш?",
+            "fr": "Je suis Zmiy, et cette porte est fermée. Comment vas-tu m’appeler ?"
+          },
+          "moqueur": {
+            "text": "Ні! Кличуть так: «Зміє!» Ха-ха!",
+            "fr": "Non ! On appelle ainsi : « Зміє ! » Ha, ha !"
+          },
+          "touche": {
+            "text": "Ох! Брама вже відчинена!",
+            "fr": "Oh ! La porte est déjà ouverte !"
+          },
+          "vaincu": {
+            "text": "Браво! Іди, твій брат чекає. Він там, у Вирії!",
+            "fr": "Bravo ! Va, ton frère t’attend. Il est là, à Vyrii !"
+          }
+        },
+        "place": {
+          "fr": "la porte de Vyrii"
+        }
+      },
+      "apprendreBoss": {
+        "id": "sova",
+        "name": "La Chouette sage",
+        "lines": {
+          "defi": {
+            "text": "Я бачу, що ти вчишся. Читай, щоб знати більше!",
+            "fr": "Je vois que tu apprends. Lis pour en savoir plus !"
+          },
+          "moqueur": {
+            "text": "Ні! Не «щоб», а «що»! Думай!",
+            "fr": "Non ! Pas « щоб », mais « що » ! Réfléchis !"
+          },
+          "touche": {
+            "text": "Ух! Я думаю, що ти вже знаєш багато.",
+            "fr": "Hou ! Je pense que tu en sais déjà beaucoup."
+          },
+          "vaincu": {
+            "text": "Браво! Ти читаєш, щоб знати. Мудрий шлях!",
+            "fr": "Bravo ! Tu lis pour savoir. Un sage chemin !"
+          }
+        },
+        "topic": {
+          "fr": "Vyrii · що, щоб"
+        }
+      },
+      "souvenir": {
+        "id": "pero",
+        "title": {
+          "fr": "Une plume de cigogne"
+        }
+      }
+    }
+  ]
+}

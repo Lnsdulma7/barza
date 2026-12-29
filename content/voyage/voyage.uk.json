@@ -1,0 +1,604 @@
+{
+  "version": "0.1.0",
+  "lang": "uk",
+  "title": "Le voyage à travers l’Ukraine",
+  "reviewNote": "Relecture indépendante (non native) faite et corrigée. Validation native souhaitable.",
+  "note": "Voyage du monde ukrainien (folklore ukrainien « selon le conte », 8 étapes et 6 alliés). Répliques en ukrainien standard (orthographe 2019), tutoiement, sans forme genrée pour l’utilisateur. Source : BIBLE.md du monde ukrainien. Les seuils d’XP sont ceux du voyage polonais.",
+  "reviewedAt": "2026-12-29",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "kyiv",
+      "name": "Kyiv",
+      "xp": 0,
+      "tagline": {
+        "fr": "la colline de Lysa Hora"
+      },
+      "intro": {
+        "fr": "Kyiv, sous les marronniers. Oksana te tend une fleur du marché : ici commence la recherche de ton frère."
+      },
+      "allies": [
+        "oksana"
+      ],
+      "greeting": {
+        "text": "Добрий день! Я Оксана. Я продаю квіти.",
+        "fr": "Bonjour ! Je suis Oksana. Je vends des fleurs.",
+        "ally": "oksana"
+      },
+      "culture": {
+        "icon": "uk-lysagora",
+        "title": {
+          "fr": "Le sabbat de Lysa Hora"
+        },
+        "sub": {
+          "fr": "selon la tradition, des sorcières s’y retrouvent la nuit"
+        }
+      },
+      "boss": {
+        "id": "rukavychka",
+        "name": "La Moufle",
+        "topic": {
+          "fr": "Kyiv · possessifs"
+        }
+      }
+    },
+    {
+      "id": "polissia",
+      "name": "Polissia",
+      "xp": 1500,
+      "tagline": {
+        "fr": "les marais et la forêt"
+      },
+      "intro": {
+        "fr": "La Polissia, entre forêts et marais. Taras te tend ses jumelles : ici, on cherche les oiseaux en silence."
+      },
+      "allies": [
+        "taras"
+      ],
+      "greeting": {
+        "text": "Привіт! Я Тарас. Я працюю в лісі.",
+        "fr": "Salut ! Je suis Taras. Je travaille dans la forêt.",
+        "ally": "taras"
+      },
+      "culture": {
+        "icon": "uk-mavka",
+        "title": {
+          "fr": "La Mavka"
+        },
+        "sub": {
+          "fr": "selon le conte, un esprit de la forêt"
+        }
+      },
+      "boss": {
+        "id": "lisovyk",
+        "name": "Le Lisovyk",
+        "topic": {
+          "fr": "Polissia · треба, можна, не можна"
+        }
+      }
+    },
+    {
+      "id": "podillia",
+      "name": "Podolie",
+      "xp": 4000,
+      "tagline": {
+        "fr": "les collines et les villages"
+      },
+      "intro": {
+        "fr": "La Podolie, ses collines et ses villages. Iryna ouvre la porte de l’école : ici, on apprend à compter les heures."
+      },
+      "allies": [
+        "iryna"
+      ],
+      "greeting": {
+        "text": "Добрий день! Я Ірина. Я вчителька.",
+        "fr": "Bonjour ! Je suis Iryna. Je suis institutrice.",
+        "ally": "iryna"
+      },
+      "culture": {
+        "icon": "uk-vovkulak",
+        "title": {
+          "fr": "Le Vovkulak"
+        },
+        "sub": {
+          "fr": "selon la tradition, un homme-loup des légendes"
+        }
+      },
+      "boss": {
+        "id": "kotyhoroshko",
+        "name": "Kotyhoroshko",
+        "topic": {
+          "fr": "Podolie · comparatifs"
+        }
+      }
+    },
+    {
+      "id": "hutsulshchyna",
+      "name": "Houtsoulie",
+      "xp": 8000,
+      "tagline": {
+        "fr": "les Carpates et les prés"
+      },
+      "intro": {
+        "fr": "La Houtsoulie, dans les Carpates. Dmytro souffle dans sa trembita : les moutons descendent de la montagne."
+      },
+      "allies": [
+        "dmytro"
+      ],
+      "greeting": {
+        "text": "Вітаю! Я Дмитро. Я пасу овець у горах.",
+        "fr": "Salut ! Je suis Dmytro. Je garde les moutons dans la montagne.",
+        "ally": "dmytro"
+      },
+      "culture": {
+        "icon": "uk-chuhaister",
+        "title": {
+          "fr": "Le Tchouhaïster"
+        },
+        "sub": {
+          "fr": "selon la tradition, un esprit des montagnes qui aime danser"
+        }
+      },
+      "boss": {
+        "id": "mykyta",
+        "name": "Le Renard Mykyta",
+        "topic": {
+          "fr": "Houtsoulie · datif et goûts (мені подобається)"
+        }
+      }
+    },
+    {
+      "id": "verkhovyna",
+      "name": "Verkhovyna",
+      "xp": 13000,
+      "tagline": {
+        "fr": "les hautes vallées"
+      },
+      "intro": {
+        "fr": "La Verkhovyna, au cœur des hautes vallées. Dmytro t’a suivi jusqu’ici : le vent y est frais, et les sentiers sont longs."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Вітаю! Я Дмитро. Я пасу овець у горах.",
+        "fr": "Salut ! Je suis Dmytro. Je garde les moutons dans la montagne.",
+        "ally": "dmytro"
+      },
+      "culture": {
+        "icon": "uk-molfar",
+        "title": {
+          "fr": "Le Molfar"
+        },
+        "sub": {
+          "fr": "selon la tradition, un sage des Carpates qui connaît les herbes"
+        }
+      },
+      "boss": {
+        "id": "kotsky",
+        "name": "Pan Kotsky",
+        "topic": {
+          "fr": "Verkhovyna · instrumental"
+        }
+      }
+    },
+    {
+      "id": "dnipro",
+      "name": "Dnipro",
+      "xp": 19000,
+      "tagline": {
+        "fr": "le grand fleuve"
+      },
+      "intro": {
+        "fr": "Le Dnipro, large et lent. Sofiia t’attend sur le quai avec son sac à dos : le bac part dans une minute."
+      },
+      "allies": [
+        "sofiia"
+      ],
+      "greeting": {
+        "text": "Привіт! Я Софія. Я студентка зі Львова.",
+        "fr": "Salut ! Je suis Sofiia. Je suis étudiante, je viens de Lviv.",
+        "ally": "sofiia"
+      },
+      "culture": {
+        "icon": "uk-vodianyk",
+        "title": {
+          "fr": "Le Vodianyk"
+        },
+        "sub": {
+          "fr": "selon le conte, l’esprit qui vit dans l’eau"
+        }
+      },
+      "boss": {
+        "id": "ivasyk",
+        "name": "Ivasyk-Telesyk",
+        "topic": {
+          "fr": "Dnipro · prépositions de lieu"
+        }
+      }
+    },
+    {
+      "id": "odesa",
+      "name": "Odessa",
+      "xp": 26000,
+      "tagline": {
+        "fr": "le port et la mer"
+      },
+      "intro": {
+        "fr": "Odessa, au bord de la mer. Ibrahim répare son filet sur le quai et te fait signe de t’asseoir."
+      },
+      "allies": [
+        "ibrahim"
+      ],
+      "greeting": {
+        "text": "Добрий день! Я Ібрагім. Я рибалка.",
+        "fr": "Bonjour ! Je suis Ibrahim. Je suis pêcheur.",
+        "ally": "ibrahim"
+      },
+      "culture": {
+        "icon": "uk-rusalka",
+        "title": {
+          "fr": "La Roussalka"
+        },
+        "sub": {
+          "fr": "selon la tradition, une nymphe qui chante près de l’eau"
+        }
+      },
+      "boss": {
+        "id": "shchedryk",
+        "name": "L’Hirondelle Shchedryk",
+        "topic": {
+          "fr": "Odessa · verbes en -ся"
+        }
+      }
+    },
+    {
+      "id": "vyrii",
+      "name": "Vyrii",
+      "xp": 34000,
+      "tagline": {
+        "fr": "le pays des oiseaux d’hiver"
+      },
+      "intro": {
+        "fr": "Vyrii, le pays où les oiseaux passent l’hiver, selon la croyance. Ibrahim t’a accompagné jusqu’au bout de la route : ton frère est tout près."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Добрий день! Я Ібрагім. Я рибалка.",
+        "fr": "Bonjour ! Je suis Ibrahim. Je suis pêcheur.",
+        "ally": "ibrahim"
+      },
+      "culture": {
+        "icon": "uk-zmiy",
+        "title": {
+          "fr": "Le Zmiy"
+        },
+        "sub": {
+          "fr": "selon le conte, un serpent ailé qui garde la porte de Vyrii"
+        }
+      },
+      "boss": {
+        "id": "sova",
+        "name": "La Chouette sage",
+        "topic": {
+          "fr": "Vyrii · що, щоб"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "oksana",
+      "name": "Oksana",
+      "age": {
+        "fr": "66 ans"
+      },
+      "place": {
+        "fr": "Kyiv"
+      },
+      "bio": {
+        "fr": "Elle vend des fleurs au marché. Elle sourit à tout le monde et connaît tous les marronniers."
+      },
+      "register": {
+        "fr": "Oral chaleureux et simple"
+      },
+      "grammar": {
+        "fr": "Présent, impératif simple, genre des noms"
+      },
+      "themes": {
+        "fr": "Fleurs, marché, marronniers, météo"
+      },
+      "voice": {
+        "pitch": 0.92,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Добрий день! Я Оксана. Я продаю квіти.",
+          "fr": "Bonjour ! Je suis Oksana. Je vends des fleurs."
+        },
+        {
+          "text": "Ось, візьми квітку. Вона для тебе.",
+          "fr": "Tiens, prends une fleur. Elle est pour toi."
+        },
+        {
+          "text": "Подивись, які гарні каштани! Тут їх багато.",
+          "fr": "Regarde, quels beaux marronniers ! Il y en a beaucoup ici."
+        },
+        {
+          "text": "Сьогодні тепло. Купи квіти, будь ласка!",
+          "fr": "Aujourd’hui, il fait doux. Achète des fleurs, s’il te plaît !"
+        },
+        {
+          "text": "Я бачила великого птаха. Він летів до лісу.",
+          "fr": "J’ai vu un grand oiseau. Il volait vers la forêt."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "taras",
+      "name": "Taras",
+      "age": {
+        "fr": "29 ans"
+      },
+      "place": {
+        "fr": "Polissia"
+      },
+      "bio": {
+        "fr": "Forestier, il observe les oiseaux avec ses jumelles et note tout dans un carnet."
+      },
+      "register": {
+        "fr": "Oral jeune et direct"
+      },
+      "grammar": {
+        "fr": "Passé, devoir et pouvoir"
+      },
+      "themes": {
+        "fr": "Forêt, oiseaux, marais, saisons"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Привіт! Я Тарас. Я працюю в лісі.",
+          "fr": "Salut ! Je suis Taras. Je travaille dans la forêt."
+        },
+        {
+          "text": "Дивись у бінокль! Там летить чапля.",
+          "fr": "Regarde dans les jumelles ! Là-bas, un héron vole."
+        },
+        {
+          "text": "Вчора ми бачили лелек на болоті. Їх було п'ять.",
+          "fr": "Hier, nous avons vu des cigognes au marais. Elles étaient cinq."
+        },
+        {
+          "text": "Треба йти тихо. Птахи бояться шуму.",
+          "fr": "Il faut marcher doucement. Les oiseaux ont peur du bruit."
+        },
+        {
+          "text": "Восени птахи летять до Вирію. Так кажуть.",
+          "fr": "À l’automne, les oiseaux s’envolent vers Vyrii. C’est ce qu’on dit."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "iryna",
+      "name": "Iryna",
+      "age": {
+        "fr": "57 ans"
+      },
+      "place": {
+        "fr": "Podolie"
+      },
+      "bio": {
+        "fr": "Institutrice patiente, avec ses lunettes, son cahier et sa craie. Elle explique toujours deux fois."
+      },
+      "register": {
+        "fr": "Oral poli et patient"
+      },
+      "grammar": {
+        "fr": "Nombres, heure, comparatifs"
+      },
+      "themes": {
+        "fr": "École, village, horaires, fruits"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 0.92,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Добрий день! Я Ірина. Я вчителька.",
+          "fr": "Bonjour ! Je suis Iryna. Je suis institutrice."
+        },
+        {
+          "text": "Урок починається о восьмій годині.",
+          "fr": "Le cours commence à huit heures."
+        },
+        {
+          "text": "Сьогодні яблука дешевші, ніж учора.",
+          "fr": "Aujourd’hui, les pommes sont moins chères qu’hier."
+        },
+        {
+          "text": "Котра зараз година? Пів на десяту.",
+          "fr": "Quelle heure est-il ? Neuf heures et demie."
+        },
+        {
+          "text": "Твій брат був тут о третій годині. Він сидів на даху школи.",
+          "fr": "Ton frère était ici à trois heures. Il était assis sur le toit de l’école."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "dmytro",
+      "name": "Dmytro",
+      "age": {
+        "fr": "41 ans"
+      },
+      "place": {
+        "fr": "Houtsoulie (Carpates)"
+      },
+      "bio": {
+        "fr": "Berger en gilet de mouton brodé, il joue de la trembita pour appeler ses bêtes. Calme comme la montagne."
+      },
+      "register": {
+        "fr": "Oral calme et posé"
+      },
+      "grammar": {
+        "fr": "Génitif, datif"
+      },
+      "themes": {
+        "fr": "Montagne, moutons, fromage, musique"
+      },
+      "voice": {
+        "pitch": 0.85,
+        "rate": 0.93,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Вітаю! Я Дмитро. Я пасу овець у горах.",
+          "fr": "Salut ! Je suis Dmytro. Je garde les moutons dans la montagne."
+        },
+        {
+          "text": "У мене багато овець і трохи сиру. Хочеш?",
+          "fr": "J’ai beaucoup de moutons et un peu de fromage. Tu en veux ?"
+        },
+        {
+          "text": "Послухай трембіту! Вона грає для гір.",
+          "fr": "Écoute la trembita ! Elle joue pour les montagnes."
+        },
+        {
+          "text": "Мені подобається тиша гір. А тобі?",
+          "fr": "J’aime le silence des montagnes. Et toi ?"
+        },
+        {
+          "text": "Іди за вівцями, і ти знайдеш стежку.",
+          "fr": "Suis les moutons et tu trouveras le sentier."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "sofiia",
+      "name": "Sofiia",
+      "age": {
+        "fr": "22 ans"
+      },
+      "place": {
+        "fr": "Dnipro (étudiante de Lviv en visite)"
+      },
+      "bio": {
+        "fr": "Étudiante de Lviv, en voyage sur le Dnipro avec un sac à dos, un livre et un café à la main."
+      },
+      "register": {
+        "fr": "Oral jeune et enthousiaste"
+      },
+      "grammar": {
+        "fr": "Verbes de mouvement, prépositions de lieu"
+      },
+      "themes": {
+        "fr": "Études, voyage, ville, café"
+      },
+      "voice": {
+        "pitch": 1.12,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Привіт! Я Софія. Я студентка зі Львова.",
+          "fr": "Salut ! Je suis Sofiia. Je suis étudiante, je viens de Lviv."
+        },
+        {
+          "text": "Я їду паромом до міста. А ти куди йдеш?",
+          "fr": "Je vais en ville en bac. Et toi, où vas-tu ?"
+        },
+        {
+          "text": "Ходімо в кафе біля мосту! Там смачна кава.",
+          "fr": "Allons au café près du pont ! Le café y est bon."
+        },
+        {
+          "text": "Моя книга лежить на столі, а рюкзак під столом.",
+          "fr": "Mon livre est sur la table et mon sac à dos est sous la table."
+        },
+        {
+          "text": "Я їхала до Дніпра цілу ніч. А твій брат летів над рікою.",
+          "fr": "J’ai voyagé vers le Dnipro toute la nuit. Et ton frère volait au-dessus du fleuve."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "ibrahim",
+      "name": "Ibrahim",
+      "age": {
+        "fr": "35 ans"
+      },
+      "place": {
+        "fr": "Odessa"
+      },
+      "bio": {
+        "fr": "Pêcheur du port d’Odessa, avec son bonnet et son filet. Il sourit toujours en parlant."
+      },
+      "register": {
+        "fr": "Oral familier et généreux"
+      },
+      "grammar": {
+        "fr": "Impératif, conditionnel, verbes en -ся"
+      },
+      "themes": {
+        "fr": "Mer, poisson, port, repas"
+      },
+      "voice": {
+        "pitch": 0.88,
+        "rate": 0.97,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Добрий день! Я Ібрагім. Я рибалка.",
+          "fr": "Bonjour ! Je suis Ibrahim. Je suis pêcheur."
+        },
+        {
+          "text": "Іди сюди! Сядь і поїж з нами.",
+          "fr": "Viens ici ! Assieds-toi et mange avec nous."
+        },
+        {
+          "text": "Якби я мав човен, я б плив далеко.",
+          "fr": "Si j’avais un bateau, je naviguerais loin."
+        },
+        {
+          "text": "Я прокидаюся рано і вмиваюся морською водою.",
+          "fr": "Je me réveille tôt et je me lave à l’eau de mer."
+        },
+        {
+          "text": "Подивись на небо! Птахи летять далеко, до Вирію. Так кажуть.",
+          "fr": "Regarde le ciel ! Les oiseaux volent loin, vers Vyrii. C’est ce qu’on dit."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}
