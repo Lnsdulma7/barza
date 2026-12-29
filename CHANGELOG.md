@@ -1,12 +1,21 @@
 # Changelog
 
-## 0.304.0 — 2026-12-29 — Le polonais s'ouvre (A1 à B2)
+## 0.305.0 — 2026-12-29 — Le polonais s'ouvre (A1 à B2)
 
 - Le polonais se choisit dans la liste des langues à apprendre : 3 298 mots et expressions, 55 leçons, test de niveau, scènes, histoires, voyage et fêtes, de A1 à B2.
 - Les mots de C1 et C2 sont écrits mais tenus à part : aucune carte, aucun affichage, tant que Léo n'a pas donné son accord.
 - Les leçons de polonais suivent un ordre d'apprentissage : l'alphabet d'abord, puis « être », les genres, les cas…
 - Réglages : le message « en anglais, seuls Réviser, Quiz et Grammaire sont disponibles », devenu faux, est retiré.
-- Contrôle automatique des langues étendu au cours de polonais (interface française et anglaise).
+- Cours de polonais traduit en espagnol, allemand, italien et russe (12 018 textes par langue, mots de C1 et C2 compris), avec relecture indépendante de chaque langue et contrôle par retour à l'aveugle.
+- Une soixantaine de corrections dans les phrases polonaises et leurs traductions françaises et anglaises.
+- Contrôle automatique des langues étendu au cours de polonais.
+
+## 0.304.0 — 2026-12-29 — Ukrainien : socle et vocabulaire A1-C2 (langue encore cachée)
+
+- L'ukrainien (`uk`) devient un code de langue à apprendre seulement : monnaie (hryvnia), guillemets « », lettres propres (ї є і ґ), voix uk-UA, drapeau, phrases de Barza, nom dans les 8 catalogues. Pas de langue d'interface ukrainienne.
+- Contrôle du contenu : schéma des packs, dictionnaire ukrainien (Hunspell), règles « pas de lettre russe (ы э ъ ё) ni latine » et homoglyphes, lexique `uk.txt`. Le contrôle « l'exemple contient le mot » reconnaît désormais le radical des verbes réfléchis en -ся.
+- Vocabulaire ukrainien A1 à C2 : 92 packs, 4 971 entrées uniques (A1 1 176, A2 719, B1 758, B2 783, C1 769, C2 766), relecture indépendante par niveau (non native, calques du russe chassés), rétro-traduction à l'aveugle comparée, formes (pluriel, génitif, aspect) vérifiées sur le Wiktionnaire anglais pour les mots simples qui y figurent.
+- Pas encore proposé dans l'app : ni choix de langue apprise (textes et monde à venir). C1/C2 à ne pas mettre en ligne sans l'accord de Léo.
 
 ## 0.303.0 — 2026-12-29 — Fêtes du monde polonais (cours masqué)
 

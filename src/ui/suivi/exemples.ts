@@ -32,4 +32,5 @@ export const PHRASES: Record<LangCode, string> = {
   ru: 'Как прошёл твой день?',
   pl: 'Jak ci minął dzień?',
   el: 'Τι έκανες σήμερα;',
+  uk: 'Як минув твій день?',
 }
