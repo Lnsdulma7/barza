@@ -17,6 +17,9 @@ const bars = (cols: string[], vertical: boolean, weights: number[] = cols.map(()
 const UNION =
   '<svg viewBox="0 0 60 30" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="30" fill="#012169"/><path d="M0 0L60 30M60 0L0 30" stroke="#fff" stroke-width="6"/><path d="M0 0L60 30M60 0L0 30" stroke="#C8102E" stroke-width="2"/><path d="M30 0v30M0 15h60" stroke="#fff" stroke-width="10"/><path d="M30 0v30M0 15h60" stroke="#C8102E" stroke-width="6"/></svg>'
 
+const TANZANIE =
+  '<svg viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="40" fill="#00A3DD"/><path d="M0 0H60L0 40Z" fill="#1EB53A"/><path d="M0 40L60 0" stroke="#FCD116" stroke-width="12"/><path d="M0 40L60 0" stroke="#000" stroke-width="8"/></svg>'
+
 export const FLAGS: Record<LangCode, string> = {
   ro: bars(['#002B7F', '#FCD116', '#CE1126'], true),
   en: UNION,
@@ -28,4 +31,5 @@ export const FLAGS: Record<LangCode, string> = {
   pl: bars(['#FFFFFF', '#DC143C'], false),
   el: bars(['#0D5EAF', '#FFFFFF', '#0D5EAF', '#FFFFFF', '#0D5EAF', '#FFFFFF', '#0D5EAF', '#FFFFFF', '#0D5EAF'], false),
   uk: bars(['#0057B7', '#FFD700'], false),
+  sw: TANZANIE,
 }

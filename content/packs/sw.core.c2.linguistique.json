@@ -1,0 +1,822 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "sw",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "sw.core.c2.linguistique",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Grammaire et terminologie linguistique",
+      "en": "Grammar and linguistic terminology"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:linguistique"
+    ],
+    "reviewedAt": "2026-12-30",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-30",
+        "note": "Création : 33 entrées de niveau C2 (swahili standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-30",
+        "note": "Relecture indépendante (relecteur sans contexte de production, non natif) : classes nominales, formes verbales, exemples et traductions corrigés ; quasi-doublons retirés ; vérifications ponctuelles sur le Wiktionnaire anglais."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.ngeli",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "ngeli",
+      "fr": "classe nominale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "ngeli"
+      },
+      "examples": [
+        {
+          "text": "Katika Kiswahili, kila nomino ina ngeli yake, na ngeli huamua viambishi vya vivumishi na vitenzi katika sentensi.",
+          "fr": "En swahili, chaque nom a sa classe nominale, et la classe détermine les accords des adjectifs et des verbes dans la phrase."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.nomino",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "nomino",
+      "fr": "nom (catégorie grammaticale)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "nomino"
+      },
+      "examples": [
+        {
+          "text": "Neno mtoto ni nomino ya ngeli ya kwanza, na wingi wake ni watoto katika ngeli ya pili.",
+          "fr": "Le mot mtoto est un nom de la première classe, et son pluriel watoto est de la deuxième classe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kitenzi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kitenzi",
+      "fr": "verbe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "vitenzi"
+      },
+      "examples": [
+        {
+          "text": "Kitenzi cha Kiswahili kina kiambishi cha nafsi mwanzoni, kisha kiambishi cha wakati, na mwishowe shina la kitenzi chenyewe.",
+          "fr": "Le verbe swahili comporte un préfixe de personne au début, puis un préfixe de temps, et enfin le radical verbal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kivumishi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kivumishi",
+      "fr": "adjectif, déterminant du nom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "vivumishi"
+      },
+      "examples": [
+        {
+          "text": "Kivumishi hukubaliana na nomino kwa ngeli, kama vile mtoto mzuri na watoto wazuri katika sentensi nyingi.",
+          "fr": "L'adjectif s'accorde avec le nom selon la classe, comme mtoto mzuri et watoto wazuri dans beaucoup de phrases."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kielezi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kielezi",
+      "fr": "adverbe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "vielezi"
+      },
+      "examples": [
+        {
+          "text": "Kielezi cha namna kinaeleza jinsi kitendo kinavyofanyika, kwa mfano vizuri katika sentensi anaimba vizuri kila jioni.",
+          "fr": "L'adverbe de manière indique comment l'action se fait, par exemple vizuri dans la phrase anaimba vizuri."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kiwakilishi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kiwakilishi",
+      "fr": "pronom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "viwakilishi"
+      },
+      "examples": [
+        {
+          "text": "Kiwakilishi huchukua nafasi ya nomino ili kuepuka kurudia neno lilelile mara nyingi ndani ya sentensi moja.",
+          "fr": "Le pronom remplace un nom afin d'éviter de répéter le même mot plusieurs fois dans une même phrase."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kiunganishi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kiunganishi",
+      "fr": "conjonction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "viunganishi"
+      },
+      "examples": [
+        {
+          "text": "Kiunganishi, kama vile \"na\" au \"au\", huunganisha maneno au sentensi, hivyo kufanya maelezo yawe laini zaidi.",
+          "fr": "Une conjonction, comme « na » ou « au », relie des mots ou des phrases, rendant ainsi l'exposé plus fluide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kihusishi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kihusishi",
+      "fr": "préposition, mot relationnel (ex. kwa, katika)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "vihusishi"
+      },
+      "examples": [
+        {
+          "text": "Kihusishi kama kwa au katika huonyesha uhusiano kati ya maneno mawili, kwa mfano ndani ya nyumba.",
+          "fr": "Une préposition comme kwa ou katika indique le lien entre deux mots, par exemple dans la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kihisishi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kihisishi",
+      "fr": "interjection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "vihisishi"
+      },
+      "examples": [
+        {
+          "text": "Kihisishi kama lo au ee huonyesha hisia ya ghafla, na mara nyingi hufuatwa na alama ya mshangao.",
+          "fr": "Une interjection comme lo ou ee exprime une émotion soudaine et est souvent suivie d'un point d'exclamation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kiambishi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kiambishi",
+      "fr": "affixe (préfixe ou suffixe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "viambishi"
+      },
+      "examples": [
+        {
+          "text": "Kiambishi awali cha nafsi ya kwanza ni ni-, kama katika neno nimesoma.",
+          "fr": "Le préfixe de première personne est ni-, comme dans le mot nimesoma (j'ai lu)."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.mzizi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "mzizi",
+      "fr": "racine (d'une plante ; d'un mot)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "m-mi",
+        "pl": "mizizi"
+      },
+      "examples": [
+        {
+          "text": "Mzizi wa neno upendo ni penda, ambao hutumika katika maneno mengi yenye maana inayohusiana na mahaba.",
+          "fr": "La racine du mot upendo est penda, qui sert dans de nombreux mots au sens lié à l'amour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kauli",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kauli",
+      "fr": "voix verbale ; déclaration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "kauli"
+      },
+      "examples": [
+        {
+          "text": "Kauli ya kutendwa hubadilisha sentensi tendaji kuwa tendwa, kwa mfano alipiga mpira hugeuka kuwa mpira ulipigwa.",
+          "fr": "La voix passive transforme la phrase active en phrase passive, par exemple alipiga mpira devient mpira ulipigwa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.njeo",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "njeo",
+      "fr": "temps verbal (tiroir, marque temporelle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "njeo"
+      },
+      "examples": [
+        {
+          "text": "Njeo ya wakati uliopita huonyeshwa na kiambishi li-, kama katika alisoma, na ile ya wakati ujao ni ta-.",
+          "fr": "Le temps du passé est marqué par le préfixe li-, comme dans alisoma, tandis que celui du futur est ta-."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.ukanushi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "ukanushi",
+      "fr": "négation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "u"
+      },
+      "examples": [
+        {
+          "text": "Ukanushi wa kitenzi hufanywa kwa kiambishi ha- mwanzoni na mabadiliko ya mwisho wa neno, kama katika hasomi.",
+          "fr": "La négation du verbe se fait par le préfixe ha- au début et un changement à la fin du mot, comme dans hasomi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.umoja",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "umoja",
+      "fr": "singulier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "u"
+      },
+      "examples": [
+        {
+          "text": "Neno kitabu liko katika umoja, na linapokuwa wingi hubadilika na kuwa vitabu kulingana na kanuni za ngeli.",
+          "fr": "Le mot kitabu est au singulier, et quand il passe au pluriel il devient vitabu selon les règles des classes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.wingi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "wingi",
+      "fr": "pluriel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "u"
+      },
+      "examples": [
+        {
+          "text": "Wingi wa neno mtu ni watu, na wingi wa neno kiti ni viti.",
+          "fr": "Le pluriel du mot mtu est watu, et celui du mot kiti est viti."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kishazi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kishazi",
+      "fr": "proposition, clause",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "vishazi"
+      },
+      "examples": [
+        {
+          "text": "Sentensi changamano ina kishazi huru na kishazi tegemezi, kama vile alisema kwamba atakuja kesho asubuhi.",
+          "fr": "La phrase complexe comporte une proposition principale et une subordonnée, comme alisema kwamba atakuja kesho asubuhi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kirai",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kirai",
+      "fr": "syntagme, groupe de mots",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "virai"
+      },
+      "examples": [
+        {
+          "text": "Kirai nomino kinaweza kuwa na neno moja au zaidi, kwa mfano mtoto mdogo mwenye furaha kubwa.",
+          "fr": "Un syntagme nominal peut contenir un ou plusieurs mots, par exemple mtoto mdogo mwenye furaha kubwa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.sentensi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "sentensi",
+      "fr": "phrase",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "sentensi"
+      },
+      "examples": [
+        {
+          "text": "Sentensi fupi hueleweka kwa urahisi, ilhali sentensi ndefu yenye vishazi vingi huhitaji uangalifu zaidi wa msomaji.",
+          "fr": "Une phrase courte se comprend facilement, alors qu'une longue phrase à nombreuses propositions demande plus d'attention du lecteur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.silabi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "silabi",
+      "fr": "syllabe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "silabi"
+      },
+      "examples": [
+        {
+          "text": "Neno mwalimu lina silabi tatu, ambazo ni mwa, li na mu, na mkazo uko kwenye silabi ya pili.",
+          "fr": "Le mot mwalimu a trois syllabes, mwa, li et mu, et son accent tombe sur l'avant-dernière syllabe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.irabu",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "irabu",
+      "fr": "voyelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "irabu"
+      },
+      "examples": [
+        {
+          "text": "Kiswahili kina irabu tano, ambazo ni a, e, i, o na u, na zote hutamkwa waziwazi.",
+          "fr": "Le swahili compte cinq voyelles, a, e, i, o et u, toutes prononcées clairement dans chaque mot."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.konsonanti",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "konsonanti",
+      "fr": "consonne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "konsonanti"
+      },
+      "examples": [
+        {
+          "text": "Konsonanti kama ng' na ny ni vigumu kwa wageni wanaojifunza kutamka, ingawa mazoezi huleta ufasaha.",
+          "fr": "Des consonnes comme ng' et ny sont difficiles à prononcer pour les étrangers, bien que la pratique apporte l'aisance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kamusi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kamusi",
+      "fr": "dictionnaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "kamusi"
+      },
+      "examples": [
+        {
+          "text": "Kamusi ya Kiswahili sanifu huonyesha maana, ngeli na mifano ya matumizi ya kila neno linalopatikana ndani yake.",
+          "fr": "Le dictionnaire de swahili standard indique le sens, la classe et des exemples d'emploi de chaque mot qu'il contient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kisawe",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kisawe",
+      "fr": "synonyme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "visawe"
+      },
+      "examples": [
+        {
+          "text": "Neno haraka lina visawe kadhaa, kama vile upesi, hivyo mwandishi anaweza kuchagua kinachofaa muktadha.",
+          "fr": "Le mot haraka a plusieurs synonymes, de sorte que l'auteur peut choisir celui qui convient au contexte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kinyume",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kinyume",
+      "fr": "antonyme, contraire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "vinyume"
+      },
+      "examples": [
+        {
+          "text": "Kinyume cha neno kubwa ni dogo, na kinyume cha neno nzuri ni mbaya katika matumizi ya kawaida.",
+          "fr": "Le contraire du mot kubwa est dogo, et celui de nzuri est mbaya dans l'usage courant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.tahajia",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "tahajia",
+      "fr": "orthographe, épellation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "tahajia"
+      },
+      "examples": [
+        {
+          "text": "Tahajia ya Kiswahili ni rahisi kwa sababu maneno huandikwa kama yanavyotamkwa, na hakuna herufi zisizotamkwa.",
+          "fr": "L'orthographe du swahili est simple parce que les mots s'écrivent comme ils se prononcent, sans lettres muettes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.mnyambuliko",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "mnyambuliko",
+      "fr": "dérivation verbale (extensions du verbe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "m-mi",
+        "pl": "minyambuliko"
+      },
+      "examples": [
+        {
+          "text": "Mnyambuliko wa kitenzi soma hutoa maneno kama somea, somwa na somesha, ambayo kila moja lina maana tofauti.",
+          "fr": "La dérivation du verbe soma donne des mots comme somea, somwa et somesha, dont chacun a un sens différent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kiima",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kiima",
+      "fr": "sujet grammatical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "viima"
+      },
+      "examples": [
+        {
+          "text": "Kiima ni sehemu ya sentensi inayotaja anayefanya kitendo, kama vile mwalimu katika sentensi mwalimu anafundisha vizuri.",
+          "fr": "Le sujet est la partie de la phrase qui nomme celui qui fait l'action, comme mwalimu dans mwalimu anafundisha vizuri."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kiarifu",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kiarifu",
+      "fr": "prédicat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ki-vi",
+        "pl": "viarifu"
+      },
+      "examples": [
+        {
+          "text": "Kiarifu cha sentensi hueleza kinachofanywa na kiima, mara nyingi huwa kitenzi pamoja na vitu vingine vinavyokifuata.",
+          "fr": "Le prédicat de la phrase dit ce que fait le sujet, souvent un verbe accompagné de ses compléments."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.kunyambua",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "kunyambua",
+      "fr": "conjuguer, dériver (un verbe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "nyambua",
+        "prez": "ananyambua",
+        "passe": "alinyambua",
+        "futur": "atanyambua",
+        "neg": "hanyambui"
+      },
+      "examples": [
+        {
+          "text": "Mwalimu aliwaambia wanafunzi kunyambua kitenzi kwa nafsi zote, kuanzia nafsi ya kwanza hadi ya tatu wingi.",
+          "fr": "Le maître demanda aux élèves de conjuguer le verbe à toutes les personnes, de la première à la troisième du pluriel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.mwanaisimu",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "mwanaisimu",
+      "fr": "linguiste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "m-wa",
+        "pl": "wanaisimu"
+      },
+      "examples": [
+        {
+          "text": "Mwanaisimu huyo alichunguza lahaja za pwani kwa miaka kumi, kisha akaandika kitabu kuhusu mabadiliko ya sauti katika lugha.",
+          "fr": "Ce linguiste étudia les dialectes de la côte pendant dix ans, puis écrivit un livre sur les changements de sons dans la langue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.isimu",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "isimu",
+      "fr": "linguistique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n"
+      },
+      "examples": [
+        {
+          "text": "Isimu ni taaluma inayochunguza lugha, ikijumuisha sauti, maumbo ya maneno, sentensi na maana zake katika jamii mbalimbali.",
+          "fr": "La linguistique est la discipline qui étudie la langue, incluant les sons, la forme des mots, les phrases et leur sens."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.linguistique.alama-za-uandishi",
+      "level": "C2",
+      "tags": [
+        "theme:linguistique"
+      ],
+      "text": "alama za uandishi",
+      "fr": "signes de ponctuation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Alama za uandishi kama nukta na koma husaidia msomaji kuelewa mpangilio wa mawazo katika maandishi marefu.",
+          "fr": "Les signes de ponctuation comme le point et la virgule aident le lecteur à comprendre l'organisation des idées dans un long texte."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,663 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "sw",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "sw.core.a2.directions",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Orientation, lieux et indications",
+      "en": "Directions, places and instructions"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:directions"
+    ],
+    "reviewedAt": "2026-12-30",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-30",
+        "note": "Création : 28 entrées de niveau A2 (swahili standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-30",
+        "note": "Relecture indépendante (relecteur sans contexte de production, non natif) : classes nominales, formes verbales, exemples et traductions corrigés ; quasi-doublons retirés ; vérifications ponctuelles sur le Wiktionnaire anglais."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kona",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kona",
+      "fr": "coin, angle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "kona"
+      },
+      "examples": [
+        {
+          "text": "Benki iko kwenye kona ile.",
+          "fr": "La banque est à ce coin-là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.stendi",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "stendi",
+      "fr": "gare routière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "stendi"
+      },
+      "examples": [
+        {
+          "text": "Stendi ya mabasi iko mjini.",
+          "fr": "La gare routière est en ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.ramani",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "ramani",
+      "fr": "carte, plan",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "ramani"
+      },
+      "examples": [
+        {
+          "text": "Nina ramani ya mji huu.",
+          "fr": "J'ai un plan de cette ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.humu",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "humu",
+      "fr": "ici dedans",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Humu ndani kuna joto sana.",
+          "fr": "Ici à l'intérieur il fait très chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.humo",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "humo",
+      "fr": "là-dedans",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Weka kitabu humo kwenye mfuko.",
+          "fr": "Mets le livre là-dedans, dans le sac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.mle",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "mle",
+      "fr": "dedans (là-bas)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Mle chumbani mna mtu.",
+          "fr": "Dans cette chambre-là il y a quelqu'un."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.mkabala",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "mkabala",
+      "fr": "en face",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Hoteli iko mkabala na benki.",
+          "fr": "L'hôtel est en face de la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kuzunguka",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kuzunguka",
+      "fr": "faire le tour, tourner autour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "zunguka",
+        "prez": "anazunguka",
+        "passe": "alizunguka",
+        "futur": "atazunguka",
+        "neg": "hazunguki"
+      },
+      "examples": [
+        {
+          "text": "Zunguka jengo hili upande wa nyuma.",
+          "fr": "Fais le tour de ce bâtiment par l'arrière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kuvuka",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kuvuka",
+      "fr": "traverser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "vuka",
+        "prez": "anavuka",
+        "passe": "alivuka",
+        "futur": "atavuka",
+        "neg": "havuki"
+      },
+      "examples": [
+        {
+          "text": "Vuka barabara kwa uangalifu.",
+          "fr": "Traverse la route avec prudence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kupita",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kupita",
+      "fr": "passer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "pita",
+        "prez": "anapita",
+        "passe": "alipita",
+        "futur": "atapita",
+        "neg": "hapiti"
+      },
+      "examples": [
+        {
+          "text": "Pita mbele ya kituo cha polisi.",
+          "fr": "Passe devant le commissariat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kugeuka",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kugeuka",
+      "fr": "tourner, se retourner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "geuka",
+        "prez": "anageuka",
+        "passe": "aligeuka",
+        "futur": "atageuka",
+        "neg": "hageuki"
+      },
+      "examples": [
+        {
+          "text": "Geuka kulia kwenye kona ya pili.",
+          "fr": "Tourne à droite au deuxième coin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kupinda",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kupinda",
+      "fr": "tourner, plier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "pinda",
+        "prez": "anapinda",
+        "passe": "alipinda",
+        "futur": "atapinda",
+        "neg": "hapindi"
+      },
+      "examples": [
+        {
+          "text": "Pinda kushoto baada ya daraja.",
+          "fr": "Tourne à gauche après le pont."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kuelekea",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kuelekea",
+      "fr": "se diriger vers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "elekea",
+        "prez": "anaelekea",
+        "passe": "alielekea",
+        "futur": "ataelekea",
+        "neg": "haelekei"
+      },
+      "examples": [
+        {
+          "text": "Basi hili linaelekea kaskazini mwa nchi.",
+          "fr": "Ce bus se dirige vers le nord du pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kufuata",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kufuata",
+      "fr": "suivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "fuata",
+        "prez": "anafuata",
+        "passe": "alifuata",
+        "futur": "atafuata",
+        "neg": "hafuati"
+      },
+      "examples": [
+        {
+          "text": "Fuata barabara hii hadi kituoni.",
+          "fr": "Suis cette route jusqu'à la station."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.directions.kupotea",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kupotea",
+      "fr": "se perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "potea",
+        "prez": "anapotea",
+        "passe": "alipotea",
+        "futur": "atapotea",
+        "neg": "hapotei"
+      },
+      "examples": [
+        {
+          "text": "Watalii wawili walipotea msituni jana.",
+          "fr": "Deux touristes se sont perdus dans la forêt hier."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.moja-kwa-moja",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "moja kwa moja",
+      "fr": "tout droit, directement",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nenda moja kwa moja hadi sokoni.",
+          "fr": "Va tout droit jusqu'au marché."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.njia-panda",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "njia panda",
+      "fr": "carrefour",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Subiri kwenye njia panda.",
+          "fr": "Attends au carrefour."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.taa-za-barabarani",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "taa za barabarani",
+      "fr": "feux de circulation",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Pinda kushoto kwenye taa za barabarani.",
+          "fr": "Tourne à gauche aux feux."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.uwanja-wa-ndege",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "uwanja wa ndege",
+      "fr": "aéroport",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Uwanja wa ndege uko mbali na mji.",
+          "fr": "L'aéroport est loin de la ville."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.kituo-cha-polisi",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "kituo cha polisi",
+      "fr": "commissariat",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Kituo cha polisi kiko karibu na posta.",
+          "fr": "Le commissariat est près de la poste."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.duka-la-dawa",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "duka la dawa",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Duka la dawa limefungwa leo.",
+          "fr": "La pharmacie est fermée aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.upande-wa-kulia",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "upande wa kulia",
+      "fr": "côté droit",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Choo kiko upande wa kulia.",
+          "fr": "Les toilettes sont du côté droit."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.nimepotea-njia",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "Nimepotea njia",
+      "fr": "Je suis perdu",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Samahani sana, nimepotea njia hapa.",
+          "fr": "Excusez-moi, je suis perdu."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.naomba-kuuliza-njia",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "Naomba kuuliza njia",
+      "fr": "Je voudrais demander mon chemin",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Samahani, naomba kuuliza njia ya kwenda posta.",
+          "fr": "Excusez-moi, je voudrais demander le chemin de la poste."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.ni-umbali-gani",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "Ni umbali gani?",
+      "fr": "C'est à quelle distance ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ni umbali gani kutoka hapa hadi stendi?",
+          "fr": "C'est à quelle distance d'ici à la gare routière ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.ni-dakika-tano-kwa-miguu",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "Ni dakika tano kwa miguu",
+      "fr": "C'est à cinq minutes à pied",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Ni dakika tano kwa miguu kutoka hapa.",
+          "fr": "C'est à cinq minutes à pied d'ici."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.shuka-kituo-kijacho",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "Shuka kituo kijacho",
+      "fr": "Descends au prochain arrêt",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Shuka kituo kijacho, kisha tembea kidogo.",
+          "fr": "Descends au prochain arrêt, puis marche un peu."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.directions.unaweza-kunionyesha-ramani",
+      "level": "A2",
+      "tags": [
+        "theme:directions"
+      ],
+      "text": "Unaweza kunionyesha ramani?",
+      "fr": "Peux-tu me montrer la carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Unaweza kunionyesha ramani ya mji?",
+          "fr": "Peux-tu me montrer le plan de la ville ?"
+        }
+      ]
+    }
+  ]
+}

@@ -56,6 +56,10 @@ describe('monnaie selon la langue apprise', () => {
     setTargetLang('uk'); setUiLang('fr')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 hryvnias')
   })
+  it('passe aux shillings en swahili', () => {
+    setTargetLang('sw'); setUiLang('fr')
+    expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 shillings')
+  })
   it('passe aux marks en allemand', () => {
     setTargetLang('de'); setUiLang('fr')
     expect(t('objetFiche.acheter', { n: 300 })).toBe('Acheter pour 300 marks')
