@@ -30,3 +30,37 @@ export function makeUpdateChecker(reg: UpdatableRegistration, { minGapMs = 5 * 6
     }
   }
 }
+
+/** Vrai si la version `latest` (« 0.309.0 ») est plus récente que `current`. */
+export function isNewerVersion(latest: string, current: string): boolean {
+  const a = latest.split('.').map(Number)
+  const b = current.split('.').map(Number)
+  for (let i = 0; i < Math.max(a.length, b.length); i++) {
+    const d = (a[i] ?? 0) - (b[i] ?? 0)
+    if (d !== 0) return d > 0
+  }
+  return false
+}
+
+/** Dernière version en ligne, lue sans passer par le cache (null hors connexion ou en cas d'erreur). */
+export async function fetchLatestVersion(baseUrl: string): Promise<string | null> {
+  try {
+    const res = await fetch(`${baseUrl}version.json?t=${Date.now()}`, { cache: 'no-store' })
+    if (!res.ok) return null
+    const data = (await res.json()) as { version?: unknown }
+    return typeof data.version === 'string' ? data.version : null
+  } catch {
+    return null
+  }
+}
+
+/**
+ * Réparation : retire le service worker et vide les caches de l'app, puis recharge depuis le réseau.
+ * La progression (IndexedDB) n'est pas touchée. À n'appeler qu'en ligne : la version se retélécharge ensuite.
+ */
+export async function repairApp(): Promise<void> {
+  const regs = (await navigator.serviceWorker?.getRegistrations?.()) ?? []
+  await Promise.all(regs.map((r) => r.unregister()))
+  if ('caches' in globalThis) await Promise.all((await caches.keys()).map((k) => caches.delete(k)))
+  location.reload()
+}

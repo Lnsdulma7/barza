@@ -23,6 +23,15 @@ export const updatePrompt = {
   maj: 'Mettre à jour',
   plusTard: 'Plus tard',
   horsLigne: 'Barza fonctionne maintenant hors-ligne.',
+  titre: 'Mise à jour',
+  chercher: 'Chercher une mise à jour',
+  recherche: 'Recherche…',
+  aJour: 'Barza est à jour.',
+  horsConnexion: 'Pas de connexion : impossible de vérifier.',
+  telechargement: 'La version {version} se télécharge. Reviens dans une minute.',
+  bloquee: "La version {version} est en ligne, mais ton téléphone n’arrive pas à l’installer.",
+  reparer: 'Réparer et recharger',
+  reparerNote: 'Ta progression est conservée.',
 } as const
 
 export const album = {
