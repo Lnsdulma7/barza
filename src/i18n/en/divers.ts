@@ -21,6 +21,15 @@ export const updatePrompt = {
   maj: 'Update',
   plusTard: 'Later',
   horsLigne: 'Barza now works offline.',
+  titre: 'Update',
+  chercher: 'Check for updates',
+  recherche: 'Checking…',
+  aJour: 'Barza is up to date.',
+  horsConnexion: "No connection: can’t check.",
+  telechargement: 'Version {version} is downloading. Come back in a minute.',
+  bloquee: "Version {version} is online, but your phone can’t install it.",
+  reparer: 'Repair and reload',
+  reparerNote: 'Your progress is kept.',
 }
 
 export const album = {

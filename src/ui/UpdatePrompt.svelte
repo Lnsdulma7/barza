@@ -1,10 +1,12 @@
 <script lang="ts">
   import { t } from '../i18n'
   import { registerSW } from 'virtual:pwa-register'
-  import { makeUpdateChecker } from './sw-update'
+  import { fetchLatestVersion, isNewerVersion, makeUpdateChecker, repairApp } from './sw-update'
 
   let needRefresh = $state(false)
   let offlineReady = $state(false)
+  /** Version plus récente en ligne que le service worker n'a pas réussi à installer (sinon null). */
+  let blocked = $state<string | null>(null)
 
   const HOUR_MS = 60 * 60 * 1000
 
@@ -13,9 +15,16 @@
     onRegisteredSW(_url, reg) {
       if (!reg) return
       const check = makeUpdateChecker(reg)
-      void check()
-      setInterval(() => void check(), HOUR_MS)
-      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') void check() })
+      // Après une recherche : si une version plus récente est en ligne et que rien n'est prêt au bout de 2 minutes, l'installation est bloquée.
+      const checkAndWatch = async () => {
+        if (!(await check())) return
+        const latest = await fetchLatestVersion(import.meta.env.BASE_URL)
+        if (!latest || !isNewerVersion(latest, __APP_VERSION__)) { blocked = null; return }
+        setTimeout(() => { if (!needRefresh) blocked = latest }, 2 * 60_000)
+      }
+      void checkAndWatch()
+      setInterval(() => void checkAndWatch(), HOUR_MS)
+      document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'visible') void checkAndWatch() })
     },
     onNeedRefresh() { needRefresh = true },
     onOfflineReady() {
@@ -31,6 +40,15 @@
     <div class="row">
       <button class="btn" onclick={() => updateSW(true)}>{t('updatePrompt.maj')}</button>
       <button class="btn secondary" onclick={() => (needRefresh = false)}>{t('updatePrompt.plusTard')}</button>
+    </div>
+  </div>
+{:else if blocked}
+  <div class="toast card" role="status">
+    <p><strong>{t('updatePrompt.bloquee', { version: blocked })}</strong></p>
+    <p class="muted small12">{t('updatePrompt.reparerNote')}</p>
+    <div class="row">
+      <button class="btn" onclick={() => void repairApp()}>{t('updatePrompt.reparer')}</button>
+      <button class="btn secondary" onclick={() => (blocked = null)}>{t('updatePrompt.plusTard')}</button>
     </div>
   </div>
 {:else if offlineReady}

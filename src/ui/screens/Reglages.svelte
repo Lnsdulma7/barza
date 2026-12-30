@@ -19,6 +19,7 @@
   import { exportAll, downloadBackup, importAll } from '../../db/backup-io'
   import { clearJour } from '../jour/reprise'
   import { isNativeApp } from '../../platform/native'
+  import MiseAJour from './MiseAJour.svelte'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import Switch from '../kit/Switch.svelte'
@@ -271,6 +272,8 @@
   {#if priorites}
     <div class="plein"><Priorites bind:valeur={priorites} onsuite={savePriorites} onfermer={() => (priorites = null)} /></div>
   {/if}
+
+  {#if !isNativeApp()}<MiseAJour />{/if}
 
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
 </section>
