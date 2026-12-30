@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.316.0 — 2026-12-30 — Monde grec : voyage, quête, scènes, histoires, dessins (langue masquée)
+
+- Voyage en 8 étapes (Athènes, Météores, Zagori, Pélion, Corfou, Crète, Cyclades, Mani), 6 alliés, 8 boss de folklore et 8 boss d'Apprendre, 47 scènes du Jeu du jour et 14 histoires, en grec avec traduction française.
+- 96 dessins origami validés par Léo.
+- Textes relus par un relecteur indépendant (non natif) : 9 corrections. Faits de folklore non vérifiés sur source savante, validation humaine grecque souhaitable.
+- Le grec reste masqué.
+
 ## 0.315.0 — 2026-12-30 — Ukrainien : cours traduit en 6 langues (langue masquée)
 
 - Le cours d'ukrainien (vocabulaire A1 à C2, leçons, test de niveau, voyage, quête, scènes, histoires, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais : 13 013 textes par langue.

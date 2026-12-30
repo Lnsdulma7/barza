@@ -19,7 +19,9 @@ export type RuAllyId = 'timofei' | 'zoia' | 'arina' | 'rinat' | 'olga' | 'aial'
 export type PlAllyId = 'halina' | 'linh' | 'bogdan' | 'hania' | 'marek' | 'staszek'
 /** Alliés du monde ukrainien (voyage.uk.json). */
 export type UkAllyId = 'oksana' | 'taras' | 'iryna' | 'dmytro' | 'sofiia' | 'ibrahim'
-export type AllyId = RoAllyId | EnAllyId | EsAllyId | DeAllyId | ItAllyId | RuAllyId | PlAllyId | UkAllyId
+/** Alliés du monde grec (voyage.el.json). */
+export type ElAllyId = 'eleni' | 'stavros' | 'yannis' | 'despina' | 'manolis' | 'katerina'
+export type AllyId = RoAllyId | EnAllyId | EsAllyId | DeAllyId | ItAllyId | RuAllyId | PlAllyId | UkAllyId | ElAllyId
 export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
 export const EN_ALLY_IDS: EnAllyId[] = ['peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
 export const ES_ALLY_IDS: EsAllyId[] = ['carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan']
@@ -28,6 +30,7 @@ export const IT_ALLY_IDS: ItAllyId[] = ['tommaso', 'elda', 'samira', 'gennaro', 
 export const RU_ALLY_IDS: RuAllyId[] = ['timofei', 'zoia', 'arina', 'rinat', 'olga', 'aial']
 export const PL_ALLY_IDS: PlAllyId[] = ['halina', 'linh', 'bogdan', 'hania', 'marek', 'staszek']
 export const UK_ALLY_IDS: UkAllyId[] = ['oksana', 'taras', 'iryna', 'dmytro', 'sofiia', 'ibrahim']
+export const EL_ALLY_IDS: ElAllyId[] = ['eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina']
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
 /** Icônes de culture du monde anglais (assets/icones/en-<nom>.svg). */
   | 'horloge' | 'bois' | 'arc' | 'peniche' | 'pont' | 'phare' | 'mur' | 'chardon'
@@ -43,6 +46,8 @@ export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
   | 'pl-smok' | 'pl-bazyliszek' | 'pl-koziolki' | 'pl-poludnica' | 'pl-stolem' | 'pl-liczyrzepa' | 'pl-skarbnik' | 'pl-twardowski'
 /** Icônes de culture du monde ukrainien (assets/icones/uk-<nom>.svg). */
   | 'uk-lysagora' | 'uk-mavka' | 'uk-vovkulak' | 'uk-chuhaister' | 'uk-molfar' | 'uk-vodianyk' | 'uk-rusalka' | 'uk-zmiy'
+/** Icônes de culture du monde grec (assets/icones/el-<nom>.svg). */
+  | 'el-kallikantzaros' | 'el-drakos' | 'el-neraida' | 'el-vrykolakas' | 'el-stoicheio' | 'el-lamia' | 'el-gorgona' | 'el-charos'
 
 export interface Line { ro: string; fr: string; region?: { code: string; note: Localized } }
 export interface Stage {
@@ -117,7 +122,7 @@ const RO_SPACE = /\s[!?:;]/
 export function validateVoyage(v: VoyageFile): string[] {
   const errs: string[] = []
   const allyIds = new Set(v.allies.map((a) => a.id))
-  const expected: AllyId[] = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : v.allies.some((a) => (ES_ALLY_IDS as string[]).includes(a.id)) ? ES_ALLY_IDS : v.allies.some((a) => (DE_ALLY_IDS as string[]).includes(a.id)) ? DE_ALLY_IDS : v.allies.some((a) => (IT_ALLY_IDS as string[]).includes(a.id)) ? IT_ALLY_IDS : v.allies.some((a) => (RU_ALLY_IDS as string[]).includes(a.id)) ? RU_ALLY_IDS : v.allies.some((a) => (PL_ALLY_IDS as string[]).includes(a.id)) ? PL_ALLY_IDS : v.allies.some((a) => (UK_ALLY_IDS as string[]).includes(a.id)) ? UK_ALLY_IDS : ALLY_IDS
+  const expected: AllyId[] = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : v.allies.some((a) => (ES_ALLY_IDS as string[]).includes(a.id)) ? ES_ALLY_IDS : v.allies.some((a) => (DE_ALLY_IDS as string[]).includes(a.id)) ? DE_ALLY_IDS : v.allies.some((a) => (IT_ALLY_IDS as string[]).includes(a.id)) ? IT_ALLY_IDS : v.allies.some((a) => (RU_ALLY_IDS as string[]).includes(a.id)) ? RU_ALLY_IDS : v.allies.some((a) => (PL_ALLY_IDS as string[]).includes(a.id)) ? PL_ALLY_IDS : v.allies.some((a) => (UK_ALLY_IDS as string[]).includes(a.id)) ? UK_ALLY_IDS : v.allies.some((a) => (EL_ALLY_IDS as string[]).includes(a.id)) ? EL_ALLY_IDS : ALLY_IDS
   for (const id of expected) if (!allyIds.has(id)) errs.push(`allié manquant : ${id}`)
   if (v.stages[0]?.xp !== 0) errs.push('la première étape doit être à 0 XP')
   const seen = new Set<string>()

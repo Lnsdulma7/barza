@@ -109,8 +109,19 @@ export const MINI_BOSSES_UK: MiniBoss[] = [
   { id: 'shchedryk', name: 'L’Hirondelle Shchedryk' },
   { id: 'sova', name: 'La Chouette sage' },
 ]
+/** Monde grec : les 8 boss d'Apprendre de la quête grecque. */
+export const MINI_BOSSES_EL: MiniBoss[] = [
+  { id: 'karagiozis', name: 'Karagiozis' },
+  { id: 'chelona', name: 'La Tortue d’Ésope' },
+  { id: 'martis', name: 'Martis' },
+  { id: 'koukouvagia', name: 'La Chouette' },
+  { id: 'tzitzikas', name: 'La Cigale' },
+  { id: 'kavouras', name: 'Le Petit Crabe' },
+  { id: 'meltemi', name: 'Le Meltémi' },
+  { id: 'moira', name: 'La Moira' },
+]
 /** Mini boss du monde actif ; le cycle du duel s'adapte à leur nombre et ignore les identifiants de l'autre monde. */
-export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : BOOT_TARGET_LANG === 'it' ? MINI_BOSSES_IT : BOOT_TARGET_LANG === 'ru' ? MINI_BOSSES_RU.map(bossNomme) : BOOT_TARGET_LANG === 'pl' ? MINI_BOSSES_PL.map(bossNomme) : BOOT_TARGET_LANG === 'uk' ? MINI_BOSSES_UK : MINI_BOSSES_RO
+export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : BOOT_TARGET_LANG === 'it' ? MINI_BOSSES_IT : BOOT_TARGET_LANG === 'ru' ? MINI_BOSSES_RU.map(bossNomme) : BOOT_TARGET_LANG === 'pl' ? MINI_BOSSES_PL.map(bossNomme) : BOOT_TARGET_LANG === 'uk' ? MINI_BOSSES_UK : BOOT_TARGET_LANG === 'el' ? MINI_BOSSES_EL : MINI_BOSSES_RO
 export const MINI_BOSS_BY_ID = new Map(MINI_BOSSES.map((b) => [b.id, b]))
 
 /** État gardé dans le profil. `cycle` : ordre mélangé en cours ; `pos` : prochain boss à tirer. */

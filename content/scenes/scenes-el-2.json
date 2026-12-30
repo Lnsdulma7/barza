@@ -1,0 +1,832 @@
+{
+  "version": "1.0.0",
+  "pack": "core.el.a2",
+  "note": "Scènes de la session du jour en grec (A2) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`. Traductions : français uniquement.",
+  "scenes": [
+    {
+      "id": "scene.el.agora-athinas",
+      "title": "Στη λαϊκή αγορά",
+      "where": {
+        "fr": "Au marché d’Athènes"
+      },
+      "words": [
+        "exp.el.achats-argent.poso-kanei-ayto",
+        "exp.el.achats-argent.kanei-deka-eyro",
+        "voc.el.achats-argent.metrita",
+        "voc.el.achats-argent.resta",
+        "voc.el.achats-argent.apodeixi"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Καλημέρα, Ελένη! Τι ωραία σταφύλια! [Πόσο κάνει αυτό;]",
+          "fr": "Bonjour, Eleni ! Quels beaux raisins ! Combien ça coûte ?",
+          "refs": [
+            "exp.el.achats-argent.poso-kanei-ayto"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "eleni",
+          "text": "[Κάνει δέκα ευρώ.] Είναι φρέσκα από σήμερα το πρωί.",
+          "fr": "Ça fait dix euros. Ils sont frais de ce matin.",
+          "refs": [
+            "exp.el.achats-argent.kanei-deka-eyro"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Έχω μόνο [μετρητά]. Ορίστε είκοσι ευρώ.",
+          "fr": "J’ai seulement de l’argent liquide. Tiens, vingt euros.",
+          "refs": [
+            "voc.el.achats-argent.metrita"
+          ]
+        },
+        {
+          "who": "eleni",
+          "text": "Ευχαριστώ, κορίτσι μου. Να και τα [ρέστα] σου.",
+          "fr": "Merci, ma petite. Et voilà ta monnaie.",
+          "refs": [
+            "voc.el.achats-argent.resta"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "eleni",
+          "text": "Θέλεις [απόδειξη];",
+          "fr": "Tu veux un reçu ?",
+          "refs": [
+            "voc.el.achats-argent.apodeixi"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Όχι, ευχαριστώ. Τα σταφύλια θα τελειώσουν σήμερα!",
+          "fr": "Non, merci. Les raisins seront finis aujourd’hui !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.foremata-kritis",
+      "title": "Το φόρεμα στη βιτρίνα",
+      "where": {
+        "fr": "Dans une rue commerçante de Crète"
+      },
+      "words": [
+        "voc.el.achats-argent.vitrina",
+        "voc.el.achats-argent.dokimastirio",
+        "exp.el.achats-argent.mporo-na-to-dokimaso",
+        "exp.el.achats-argent.einai-poly-akrivo",
+        "exp.el.achats-argent.tha-to-paro"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Μανώλη, κοίτα αυτό το φόρεμα στη [βιτρίνα]!",
+          "fr": "Manolis, regarde cette robe dans la vitrine !",
+          "refs": [
+            "voc.el.achats-argent.vitrina"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "manolis",
+          "text": "Είναι πολύ όμορφο! Μπες μέσα και ρώτα: [Μπορώ να το δοκιμάσω;]",
+          "fr": "Elle est très belle ! Entre et demande : Puis-je l’essayer ?",
+          "refs": [
+            "exp.el.achats-argent.mporo-na-to-dokimaso"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Το δοκίμασα στο [δοκιμαστήριο]. Μου πάει πολύ. [Είναι πολύ ακριβό.]",
+          "fr": "Je l’ai essayée dans la cabine d’essayage. Elle me va très bien. C’est trop cher.",
+          "refs": [
+            "voc.el.achats-argent.dokimastirio",
+            "exp.el.achats-argent.einai-poly-akrivo"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "manolis",
+          "text": "Σου πάει υπέροχα, Κατερίνα! Αξίζει.",
+          "fr": "Elle te va à merveille, Katerina ! Elle en vaut la peine.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Έχεις δίκιο. [Θα το πάρω]!",
+          "fr": "Tu as raison. Je la prends !",
+          "refs": [
+            "exp.el.achats-argent.tha-to-paro"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.taverna-athinas",
+      "title": "Στην ταβέρνα",
+      "where": {
+        "fr": "Dans une taverne d’Athènes"
+      },
+      "words": [
+        "voc.el.restaurant.katalogos",
+        "voc.el.restaurant.moysakas",
+        "voc.el.restaurant.choriatiki",
+        "voc.el.restaurant.tzatziki",
+        "exp.el.restaurant.stin-ygeia-sas"
+      ],
+      "lines": [
+        {
+          "who": "eleni",
+          "text": "Κατερίνα, δες τον [κατάλογο]. Εγώ θέλω [μουσακά].",
+          "fr": "Katerina, regarde le menu. Moi, je veux de la moussaka.",
+          "refs": [
+            "voc.el.restaurant.katalogos",
+            "voc.el.restaurant.moysakas"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Εγώ θα πάρω μια [χωριάτικη] και λίγο [τζατζίκι].",
+          "fr": "Moi, je prendrai une salade grecque et un peu de tzatziki.",
+          "refs": [
+            "voc.el.restaurant.choriatiki",
+            "voc.el.restaurant.tzatziki"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "eleni",
+          "text": "Ωραία επιλογή! Το φαγητό θα έρθει σε λίγο.",
+          "fr": "Bon choix ! Le repas arrivera dans un instant.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Και για τον Λέο πατάτες τηγανητές;",
+          "fr": "Et pour Léo, des frites ?",
+          "refs": [],
+          "mood": "pensif"
+        },
+        {
+          "who": "eleni",
+          "text": "Ναι! Τα ποτήρια ψηλά! [Στην υγειά σας!]",
+          "fr": "Oui ! Verres en l’air ! À votre santé !",
+          "refs": [
+            "exp.el.restaurant.stin-ygeia-sas"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.psarotaverna-kritis",
+      "title": "Ψάρι στο λιμάνι",
+      "where": {
+        "fr": "Dans une taverne de poisson en Crète"
+      },
+      "words": [
+        "voc.el.restaurant.fresko-psari",
+        "voc.el.restaurant.chtapodi",
+        "voc.el.restaurant.kalamari",
+        "voc.el.restaurant.tiganitos",
+        "exp.el.restaurant.itan-yperocho"
+      ],
+      "lines": [
+        {
+          "who": "manolis",
+          "text": "Σε αυτή την ταβέρνα έχουν πάντα [φρέσκο ψάρι].",
+          "fr": "Dans cette taverne, ils ont toujours du poisson frais.",
+          "refs": [
+            "voc.el.restaurant.fresko-psari"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Εγώ θέλω [χταπόδι] στα κάρβουνα.",
+          "fr": "Moi, je veux du poulpe grillé au charbon.",
+          "refs": [
+            "voc.el.restaurant.chtapodi"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "manolis",
+          "text": "Εγώ θα φάω [καλαμάρι]. Το προτιμώ [τηγανητό].",
+          "fr": "Moi, je mangerai du calmar. Je le préfère frit.",
+          "refs": [
+            "voc.el.restaurant.kalamari",
+            "voc.el.restaurant.tiganitos"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Φάγαμε πολύ! [Ήταν υπέροχο.]",
+          "fr": "Nous avons beaucoup mangé ! C’était délicieux.",
+          "refs": [
+            "exp.el.restaurant.itan-yperocho"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "manolis",
+          "text": "Ναι, τώρα πάμε για έναν περίπατο στο λιμάνι.",
+          "fr": "Oui, maintenant allons faire une promenade au port.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.ponokefalos-piliou",
+      "title": "Ένας πονοκέφαλος",
+      "where": {
+        "fr": "Dans la maison de Despina, au Pélion"
+      },
+      "words": [
+        "voc.el.sante.ponokefalos",
+        "voc.el.sante.thermometro",
+        "exp.el.sante.echo-pyreto",
+        "voc.el.sante.chapi",
+        "voc.el.sante.anapaysi"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Δέσποινα, δεν νιώθω καλά. Έχω [πονοκέφαλο] από το πρωί.",
+          "fr": "Despina, je ne me sens pas bien. J’ai mal à la tête depuis ce matin.",
+          "refs": [
+            "voc.el.sante.ponokefalos"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "despina",
+          "text": "Βάλε το [θερμόμετρο] και κάτσε εδώ.",
+          "fr": "Mets le thermomètre et assieds-toi ici.",
+          "refs": [
+            "voc.el.sante.thermometro"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "[Έχω πυρετό]. Τριάντα οκτώ και μισό.",
+          "fr": "J’ai de la fièvre. Trente-huit et demi.",
+          "refs": [
+            "exp.el.sante.echo-pyreto"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "despina",
+          "text": "Πάρε ένα [χάπι] και ξάπλωσε. Χρειάζεσαι [ανάπαυση].",
+          "fr": "Prends un comprimé et allonge-toi. Tu as besoin de repos.",
+          "refs": [
+            "voc.el.sante.chapi",
+            "voc.el.sante.anapaysi"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Ευχαριστώ, Δέσποινα. Θα κοιμηθώ λίγο.",
+          "fr": "Merci, Despina. Je vais dormir un peu.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.kopsimo-zagoriou",
+      "title": "Ένα μικρό κόψιμο",
+      "where": {
+        "fr": "Sur un sentier du Zagori"
+      },
+      "words": [
+        "voc.el.sante.pefto",
+        "voc.el.sante.kopsimo",
+        "voc.el.sante.aloifi",
+        "voc.el.sante.epidesmos",
+        "voc.el.sante.prosecho"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Γιάννη, βοήθησέ με! [Έπεσα] στο μονοπάτι.",
+          "fr": "Yannis, aide-moi ! Je suis tombée sur le sentier.",
+          "refs": [
+            "voc.el.sante.pefto"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "yannis",
+          "text": "Πού πονάς; Δείξε μου.",
+          "fr": "Où as-tu mal ? Montre-moi.",
+          "refs": [],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Στο χέρι. Έχω ένα μικρό [κόψιμο].",
+          "fr": "À la main. J’ai une petite coupure.",
+          "refs": [
+            "voc.el.sante.kopsimo"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "yannis",
+          "text": "Δεν είναι σοβαρό. Βάλε λίγη [αλοιφή] και έναν [επίδεσμο].",
+          "fr": "Ce n’est pas grave. Mets un peu de pommade et un pansement.",
+          "refs": [
+            "voc.el.sante.aloifi",
+            "voc.el.sante.epidesmos"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "yannis",
+          "text": "Την επόμενη φορά [πρόσεχε] στις πέτρες.",
+          "fr": "La prochaine fois, fais attention aux pierres.",
+          "refs": [
+            "voc.el.sante.prosecho"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.limani-athinas",
+      "title": "Στο λιμάνι",
+      "where": {
+        "fr": "Au port d’Athènes"
+      },
+      "words": [
+        "voc.el.voyage.aposkeyes",
+        "voc.el.voyage.dromologio",
+        "voc.el.voyage.kathysterisi",
+        "voc.el.voyage.thesi",
+        "exp.el.voyage.kalo-taxidi"
+      ],
+      "lines": [
+        {
+          "who": "eleni",
+          "text": "Κατερίνα, έχεις όλες τις [αποσκευές] σου;",
+          "fr": "Katerina, tu as tous tes bagages ?",
+          "refs": [
+            "voc.el.voyage.aposkeyes"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Ναι, και κοίταξα το [δρομολόγιο]. Το πλοίο φεύγει σε λίγο.",
+          "fr": "Oui, et j’ai regardé l’horaire. Le bateau part bientôt.",
+          "refs": [
+            "voc.el.voyage.dromologio"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "eleni",
+          "text": "Υπάρχει καμία [καθυστέρηση];",
+          "fr": "Y a-t-il du retard ?",
+          "refs": [
+            "voc.el.voyage.kathysterisi"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "katerina",
+          "text": "Όχι, καμία. Έχω [θέση] δίπλα στο παράθυρο.",
+          "fr": "Non, aucun. J’ai une place près de la fenêtre.",
+          "refs": [
+            "voc.el.voyage.thesi"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "eleni",
+          "text": "Ωραία! [Καλό ταξίδι!] Να μου γράψεις.",
+          "fr": "Parfait ! Bon voyage ! Écris-moi.",
+          "refs": [
+            "exp.el.voyage.kalo-taxidi"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.xenodocheio-meteoron",
+      "title": "Στη ρεσεψιόν",
+      "where": {
+        "fr": "À la réception d’un hôtel, aux Météores"
+      },
+      "words": [
+        "voc.el.voyage.resepsion",
+        "voc.el.voyage.diklino",
+        "voc.el.voyage.thea",
+        "voc.el.voyage.diamoni",
+        "exp.el.voyage.echo-kanei-kratisi"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Σταύρο, είμαστε στη [ρεσεψιόν]. Πού είναι το δωμάτιο;",
+          "fr": "Stavros, nous sommes à la réception. Où est la chambre ?",
+          "refs": [
+            "voc.el.voyage.resepsion"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "stavros",
+          "text": "[Έχω κάνει κράτηση] για ένα [δίκλινο] με [θέα] στους βράχους.",
+          "fr": "J’ai réservé une chambre double avec vue sur les rochers.",
+          "refs": [
+            "exp.el.voyage.echo-kanei-kratisi",
+            "voc.el.voyage.diklino",
+            "voc.el.voyage.thea"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Τέλεια! Η [διαμονή] μας εδώ θα είναι υπέροχη.",
+          "fr": "Parfait ! Notre séjour ici sera magnifique.",
+          "refs": [
+            "voc.el.voyage.diamoni"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "stavros",
+          "text": "Ναι, αλλά αύριο ξυπνάμε νωρίς για την αναρρίχηση.",
+          "fr": "Oui, mais demain on se lève tôt pour l’escalade.",
+          "refs": [],
+          "mood": "parle"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.scholeio-piliou",
+      "title": "Μάθημα στο σχολείο",
+      "where": {
+        "fr": "À l’école de Despina, au Pélion"
+      },
+      "words": [
+        "voc.el.travail-etudes.mathima-ellinikon",
+        "voc.el.travail-etudes.grammatiki",
+        "voc.el.travail-etudes.askisi",
+        "voc.el.travail-etudes.lathos",
+        "voc.el.travail-etudes.diorthosi"
+      ],
+      "lines": [
+        {
+          "who": "despina",
+          "text": "Σήμερα έχουμε [μάθημα ελληνικών], Κατερίνα.",
+          "fr": "Aujourd’hui, nous avons cours de grec, Katerina.",
+          "refs": [
+            "voc.el.travail-etudes.mathima-ellinikon"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Η [γραμματική] είναι δύσκολη για τον Λέο.",
+          "fr": "La grammaire est difficile pour Léo.",
+          "refs": [
+            "voc.el.travail-etudes.grammatiki"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "despina",
+          "text": "Κάνε αυτή την [άσκηση]. Δεν πειράζει αν κάνεις [λάθος].",
+          "fr": "Fais cet exercice. Ce n’est pas grave si tu fais une erreur.",
+          "refs": [
+            "voc.el.travail-etudes.askisi",
+            "voc.el.travail-etudes.lathos"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "Μετά κάνουμε μαζί τη [διόρθωση].",
+          "fr": "Ensuite, nous faisons la correction ensemble.",
+          "refs": [
+            "voc.el.travail-etudes.diorthosi"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Ωραία ιδέα! Έτσι μαθαίνουμε καλύτερα.",
+          "fr": "Bonne idée ! Comme ça, nous apprenons mieux.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.syntenteyxi-athinas",
+      "title": "Η συνέντευξη",
+      "where": {
+        "fr": "Chez Eleni, à Athènes"
+      },
+      "words": [
+        "voc.el.travail-etudes.synenteyxi",
+        "voc.el.travail-etudes.viografiko",
+        "exp.el.travail-etudes.mporeis-na-me-voithiseis",
+        "voc.el.travail-etudes.scholi",
+        "voc.el.travail-etudes.ergasia"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Ελένη, αύριο έχω [συνέντευξη] για μια δουλειά.",
+          "fr": "Eleni, demain j’ai un entretien pour un travail.",
+          "refs": [
+            "voc.el.travail-etudes.synenteyxi"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "eleni",
+          "text": "Μπράβο! Έχεις έτοιμο το [βιογραφικό] σου;",
+          "fr": "Bravo ! Ton CV est-il prêt ?",
+          "refs": [
+            "voc.el.travail-etudes.viografiko"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Όχι ακόμα. [Μπορείς να με βοηθήσεις;]",
+          "fr": "Pas encore. Peux-tu m’aider ?",
+          "refs": [
+            "exp.el.travail-etudes.mporeis-na-me-voithiseis"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "eleni",
+          "text": "Φυσικά. Γράψε πρώτα τη [σχολή] σου και μετά την [εργασία] που έκανες το καλοκαίρι.",
+          "fr": "Bien sûr. Écris d’abord ton école, puis le travail que tu as fait cet été.",
+          "refs": [
+            "voc.el.travail-etudes.scholi",
+            "voc.el.travail-etudes.ergasia"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Ευχαριστώ! Είσαι η καλύτερη.",
+          "fr": "Merci ! Tu es la meilleure.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.roytina-zagoriou",
+      "title": "Η ρουτίνα του βοσκού",
+      "where": {
+        "fr": "Dans un village du Zagori"
+      },
+      "words": [
+        "voc.el.vie-quotidienne.roytina",
+        "voc.el.vie-quotidienne.xypnitiri",
+        "voc.el.vie-quotidienne.sikonomai",
+        "voc.el.vie-quotidienne.ntynomai",
+        "voc.el.vie-quotidienne.synitheia"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Γιάννη, πώς είναι η [ρουτίνα] σου;",
+          "fr": "Yannis, comment est ta routine ?",
+          "refs": [
+            "voc.el.vie-quotidienne.roytina"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "yannis",
+          "text": "Το [ξυπνητήρι] χτυπάει πολύ νωρίς.",
+          "fr": "Le réveil sonne très tôt.",
+          "refs": [
+            "voc.el.vie-quotidienne.xypnitiri"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "yannis",
+          "text": "[Σηκώνομαι], [ντύνομαι] και βγαίνω στα πρόβατα.",
+          "fr": "Je me lève, je m’habille et je sors vers les moutons.",
+          "refs": [
+            "voc.el.vie-quotidienne.sikonomai",
+            "voc.el.vie-quotidienne.ntynomai"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Εγώ δεν ξυπνάω νωρίς. Έχω άλλη ρουτίνα!",
+          "fr": "Moi, je ne me réveille pas tôt. J’ai une autre routine !",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "yannis",
+          "text": "Είναι η [συνήθειά] μου. Μου αρέσει.",
+          "fr": "C’est mon habitude. Ça me plaît.",
+          "refs": [
+            "voc.el.vie-quotidienne.synitheia"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.pezoporia-meteoron",
+      "title": "Πεζοπορία στους βράχους",
+      "where": {
+        "fr": "Sur un sentier des Météores"
+      },
+      "words": [
+        "voc.el.loisirs-nature.kano-pezoporia",
+        "voc.el.loisirs-nature.vrachos",
+        "voc.el.loisirs-nature.fysi",
+        "voc.el.loisirs-nature.koilada",
+        "voc.el.loisirs-nature.spilia"
+      ],
+      "lines": [
+        {
+          "who": "stavros",
+          "text": "Σήμερα [κάνουμε πεζοπορία] ανάμεσα στους [βράχους].",
+          "fr": "Aujourd’hui, nous faisons de la randonnée entre les rochers.",
+          "refs": [
+            "voc.el.loisirs-nature.kano-pezoporia",
+            "voc.el.loisirs-nature.vrachos"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Τι ωραία [φύση]! Βλέπω μια μεγάλη [κοιλάδα].",
+          "fr": "Quelle belle nature ! Je vois une grande vallée.",
+          "refs": [
+            "voc.el.loisirs-nature.fysi",
+            "voc.el.loisirs-nature.koilada"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "stavros",
+          "text": "Κοίτα εκεί πέρα. Βλέπω μια [σπηλιά].",
+          "fr": "Regarde là-bas. Je vois une grotte.",
+          "refs": [
+            "voc.el.loisirs-nature.spilia"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "katerina",
+          "text": "Πάμε να τη δούμε από κοντά;",
+          "fr": "On va la voir de plus près ?",
+          "refs": [],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.paralia-kykladon",
+      "title": "Στην παραλία",
+      "where": {
+        "fr": "Sur une plage des Cyclades"
+      },
+      "words": [
+        "exp.el.loisirs-nature.pame-sti-thalassa",
+        "voc.el.loisirs-nature.kano-mpanio",
+        "voc.el.loisirs-nature.kolpos",
+        "voc.el.loisirs-nature.ammos",
+        "voc.el.loisirs-nature.kyma"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "[Πάμε στη θάλασσα!] Ο ήλιος είναι δυνατός σήμερα.",
+          "fr": "Allons à la mer ! Le soleil est fort aujourd’hui.",
+          "refs": [
+            "exp.el.loisirs-nature.pame-sti-thalassa"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "manolis",
+          "text": "Ναι! Θέλω να [κάνω μπάνιο] σε αυτόν τον [κόλπο].",
+          "fr": "Oui ! Je veux me baigner dans cette baie.",
+          "refs": [
+            "voc.el.loisirs-nature.kano-mpanio",
+            "voc.el.loisirs-nature.kolpos"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Η [άμμος] καίει, αλλά το νερό είναι δροσερό.",
+          "fr": "Le sable brûle, mais l’eau est fraîche.",
+          "refs": [
+            "voc.el.loisirs-nature.ammos"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "manolis",
+          "text": "Και σήμερα δεν έχει μεγάλα [κύματα].",
+          "fr": "Et aujourd’hui, il n’y a pas de grosses vagues.",
+          "refs": [
+            "voc.el.loisirs-nature.kyma"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.stin-mani",
+      "title": "Επιτέλους στη Μάνη",
+      "where": {
+        "fr": "Au cap, dans le Magne"
+      },
+      "words": [
+        "voc.el.connecteurs.epiteloys",
+        "voc.el.connecteurs.molis",
+        "voc.el.connecteurs.kapote",
+        "voc.el.connecteurs.pantoy",
+        "voc.el.connecteurs.toylachiston"
+      ],
+      "lines": [
+        {
+          "who": "eleni",
+          "text": "[Επιτέλους] φτάσαμε στη Μάνη!",
+          "fr": "Enfin, nous sommes arrivés dans le Magne !",
+          "refs": [
+            "voc.el.connecteurs.epiteloys"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "[Μόλις] κατεβήκαμε από το λεωφορείο, μύρισα τη θάλασσα.",
+          "fr": "Dès que nous sommes descendus du bus, j’ai senti la mer.",
+          "refs": [
+            "voc.el.connecteurs.molis"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "eleni",
+          "text": "[Κάποτε] ερχόμουν εδώ το καλοκαίρι.",
+          "fr": "Autrefois, je venais ici l’été.",
+          "refs": [
+            "voc.el.connecteurs.kapote"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "katerina",
+          "text": "Βλέπω πέτρες [παντού] και τη θάλασσα πίσω τους.",
+          "fr": "Je vois des pierres partout, et la mer derrière.",
+          "refs": [
+            "voc.el.connecteurs.pantoy"
+          ],
+          "mood": "parle"
+        },
+        {
+          "who": "eleni",
+          "text": "Έλα, πάμε να πιούμε [τουλάχιστον] έναν καφέ!",
+          "fr": "Viens, allons boire au moins un café !",
+          "refs": [
+            "voc.el.connecteurs.toylachiston"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

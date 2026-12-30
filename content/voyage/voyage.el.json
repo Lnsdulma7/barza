@@ -1,0 +1,603 @@
+{
+  "version": "0.1.0",
+  "lang": "el",
+  "title": "Le voyage à travers la Grèce",
+  "reviewNote": "Relecture indépendante (non native) à faire. Validation native souhaitable.",
+  "note": "Voyage du monde grec (folklore grec « selon le conte », 8 étapes et 6 alliés). Répliques en grec moderne (orthographe monotonique), tutoiement, sans forme genrée pour l’utilisateur. Source : BIBLE.md du monde grec. Les seuils d’XP sont ceux des autres voyages.",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "athenes",
+      "name": "Athènes",
+      "xp": 0,
+      "tagline": {
+        "fr": "le marché aux fruits"
+      },
+      "intro": {
+        "fr": "Athènes, au marché. Eleni te tend une pêche : ici commence la recherche de ton frère."
+      },
+      "allies": [
+        "eleni"
+      ],
+      "greeting": {
+        "text": "Καλημέρα! Είμαι η Ελένη. Πουλάω φρούτα.",
+        "fr": "Bonjour ! Je suis Eleni. Je vends des fruits.",
+        "ally": "eleni"
+      },
+      "culture": {
+        "icon": "el-kallikantzaros",
+        "title": {
+          "fr": "Les Kallikantzaroi"
+        },
+        "sub": {
+          "fr": "selon le conte, des lutins farceurs qui sortent en hiver"
+        }
+      },
+      "boss": {
+        "id": "karagiozis",
+        "name": "Karagiozis",
+        "topic": {
+          "fr": "Athènes · goûts (μου αρέσει, μου αρέσουν)"
+        }
+      }
+    },
+    {
+      "id": "meteores",
+      "name": "Météores",
+      "xp": 1500,
+      "tagline": {
+        "fr": "les rochers qui touchent le ciel"
+      },
+      "intro": {
+        "fr": "Les Météores, entre ciel et rochers. Stavros accroche sa corde : ici, on regarde le monde d’en haut."
+      },
+      "allies": [
+        "stavros"
+      ],
+      "greeting": {
+        "text": "Γεια σου! Είμαι ο Σταύρος. Είμαι οδηγός αναρρίχησης.",
+        "fr": "Salut ! Je suis Stavros. Je suis guide d’escalade.",
+        "ally": "stavros"
+      },
+      "culture": {
+        "icon": "el-drakos",
+        "title": {
+          "fr": "Le Drakos"
+        },
+        "sub": {
+          "fr": "dans les contes, un ogre très fort mais pas très malin (pas un dragon)"
+        }
+      },
+      "boss": {
+        "id": "chelona",
+        "name": "La Tortue d’Ésope",
+        "topic": {
+          "fr": "Météores · comparatifs (πιο αργή από…)"
+        }
+      }
+    },
+    {
+      "id": "zagori",
+      "name": "Zagori",
+      "xp": 4000,
+      "tagline": {
+        "fr": "les ponts de pierre et les sources"
+      },
+      "intro": {
+        "fr": "Le Zagori, ses ponts de pierre et ses sources froides. Yannis conduit ses brebis : ici, on parle peu et on écoute beaucoup."
+      },
+      "allies": [
+        "yannis"
+      ],
+      "greeting": {
+        "text": "Καλησπέρα. Είμαι ο Γιάννης. Έχω πρόβατα.",
+        "fr": "Bonsoir. Je suis Yannis. J’ai des brebis.",
+        "ally": "yannis"
+      },
+      "culture": {
+        "icon": "el-neraida",
+        "title": {
+          "fr": "La Néréide"
+        },
+        "sub": {
+          "fr": "selon la légende, une fée des sources qui aime danser"
+        }
+      },
+      "boss": {
+        "id": "martis",
+        "name": "Martis",
+        "topic": {
+          "fr": "Zagori · dates, heure et météo"
+        }
+      }
+    },
+    {
+      "id": "pilio",
+      "name": "Pélion",
+      "xp": 8000,
+      "tagline": {
+        "fr": "les villages sous les châtaigniers"
+      },
+      "intro": {
+        "fr": "Le Pélion, ses villages et ses châtaigniers. Despina t’attend devant l’école : chaque pierre a son histoire."
+      },
+      "allies": [
+        "despina"
+      ],
+      "greeting": {
+        "text": "Καλημέρα! Είμαι η Δέσποινα. Είμαι δασκάλα σε ένα χωριό του Πηλίου.",
+        "fr": "Bonjour ! Je suis Despina. Je suis institutrice dans un village du Pélion.",
+        "ally": "despina"
+      },
+      "culture": {
+        "icon": "el-vrykolakas",
+        "title": {
+          "fr": "Le Vrykolakas"
+        },
+        "sub": {
+          "fr": "dans le folklore, un revenant qui ne frappe qu’une fois à la porte"
+        }
+      },
+      "boss": {
+        "id": "koukouvagia",
+        "name": "La Chouette",
+        "topic": {
+          "fr": "Pélion · possessifs (μου, σου, του, της)"
+        }
+      }
+    },
+    {
+      "id": "kerkyra",
+      "name": "Corfou",
+      "xp": 13000,
+      "tagline": {
+        "fr": "les oliviers et la vieille maison"
+      },
+      "intro": {
+        "fr": "Corfou, entre mer et oliviers. Pas d’allié ici, mais Katerina passe par là avec son café frappé."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Γεια σου! Η Κέρκυρα έχει ελιές παντού. Κι εγώ έχω φραπέ!",
+        "fr": "Salut ! Corfou a des oliviers partout. Et moi, j’ai un frappé !",
+        "ally": "katerina"
+      },
+      "culture": {
+        "icon": "el-stoicheio",
+        "title": {
+          "fr": "Le Stoicheio"
+        },
+        "sub": {
+          "fr": "selon la croyance, un esprit gardien de la maison, en forme de serpent"
+        }
+      },
+      "boss": {
+        "id": "tzitzikas",
+        "name": "La Cigale",
+        "topic": {
+          "fr": "Corfou · θέλω, μπορώ, πρέπει + να"
+        }
+      }
+    },
+    {
+      "id": "kriti",
+      "name": "Crète",
+      "xp": 19000,
+      "tagline": {
+        "fr": "la montagne et la lyra"
+      },
+      "intro": {
+        "fr": "La Crète, ses montagnes et ses fêtes. Manolis accorde sa lyra : trois cordes suffisent pour une soirée."
+      },
+      "allies": [
+        "manolis"
+      ],
+      "greeting": {
+        "text": "Γεια σου! Είμαι ο Μανώλης. Παίζω λύρα.",
+        "fr": "Salut ! Je suis Manolis. Je joue de la lyra.",
+        "ally": "manolis"
+      },
+      "culture": {
+        "icon": "el-lamia",
+        "title": {
+          "fr": "La Lamia"
+        },
+        "sub": {
+          "fr": "dans les contes, une ogresse si désordonnée qu’on dit « le ménage de la Lamia »"
+        }
+      },
+      "boss": {
+        "id": "kavouras",
+        "name": "Le Petit Crabe",
+        "topic": {
+          "fr": "Crète · prépositions de lieu (πάνω, κάτω, δίπλα)"
+        }
+      }
+    },
+    {
+      "id": "kyklades",
+      "name": "Cyclades",
+      "xp": 26000,
+      "tagline": {
+        "fr": "les bateaux et le vent"
+      },
+      "intro": {
+        "fr": "Les Cyclades, la mer et le vent. Katerina prend le bateau du matin, un café frappé à la main."
+      },
+      "allies": [
+        "katerina"
+      ],
+      "greeting": {
+        "text": "Γεια! Είμαι η Κατερίνα. Είμαι φοιτήτρια στην Αθήνα.",
+        "fr": "Salut ! Je suis Katerina. Je suis étudiante à Athènes.",
+        "ally": "katerina"
+      },
+      "culture": {
+        "icon": "el-gorgona",
+        "title": {
+          "fr": "La Gorgona"
+        },
+        "sub": {
+          "fr": "selon la légende, une sirène qui demande aux marins si le roi Alexandre vit"
+        }
+      },
+      "boss": {
+        "id": "meltemi",
+        "name": "Le Meltémi",
+        "topic": {
+          "fr": "Cyclades · verbes en -ομαι, -άμαι"
+        }
+      }
+    },
+    {
+      "id": "mani",
+      "name": "Mani",
+      "xp": 34000,
+      "tagline": {
+        "fr": "le cap Ténare, au bout de la terre"
+      },
+      "intro": {
+        "fr": "La Mani, le cap Ténare : ici s’arrête la terre. Pas d’allié, mais Eleni est venue te voir."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Καλώς ήρθες στη Μάνη! Ήρθα με το λεωφορείο, με ένα καλάθι ροδάκινα.",
+        "fr": "Bienvenue en Mani ! Je suis venue en bus, avec un panier de pêches.",
+        "ally": "eleni"
+      },
+      "culture": {
+        "icon": "el-charos",
+        "title": {
+          "fr": "Le Charos"
+        },
+        "sub": {
+          "fr": "dans le folklore, un cavalier du bout de la terre ; ici, il tient une plume de cigogne"
+        }
+      },
+      "boss": {
+        "id": "moira",
+        "name": "La Moira",
+        "topic": {
+          "fr": "Mani · ότι, αν, για να"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "eleni",
+      "name": "Eleni",
+      "age": {
+        "fr": "67 ans"
+      },
+      "place": {
+        "fr": "Athènes"
+      },
+      "bio": {
+        "fr": "Marchande de fruits. Elle connaît le prénom de chaque client, et sa pêche préférée."
+      },
+      "register": {
+        "fr": "Oral chaleureux et simple"
+      },
+      "grammar": {
+        "fr": "Présent, impératif simple, genre des noms"
+      },
+      "themes": {
+        "fr": "Fruits, marché, clients, voyage des oiseaux"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Καλημέρα! Είμαι η Ελένη. Πουλάω φρούτα.",
+          "fr": "Bonjour ! Je suis Eleni. Je vends des fruits."
+        },
+        {
+          "text": "Πάρε ένα ροδάκινο. Είναι για σένα.",
+          "fr": "Prends une pêche. Elle est pour toi."
+        },
+        {
+          "text": "Κοίτα πόσα φρούτα έχω! Μήλα, πορτοκάλια και σύκα.",
+          "fr": "Regarde combien de fruits j’ai ! Des pommes, des oranges et des figues."
+        },
+        {
+          "text": "Ξέρω το όνομα κάθε πελάτη μου. Εσένα πώς σε λένε;",
+          "fr": "Je connais le prénom de chacun de mes clients. Et toi, comment tu t’appelles ?"
+        },
+        {
+          "text": "Χθες είδα ένα μεγάλο πουλί πάνω από την αγορά. Πέταξε προς τα Μετέωρα.",
+          "fr": "Hier, j’ai vu un grand oiseau au-dessus du marché. Il s’est envolé vers les Météores."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "stavros",
+      "name": "Stavros",
+      "age": {
+        "fr": "42 ans"
+      },
+      "place": {
+        "fr": "Météores"
+      },
+      "bio": {
+        "fr": "Guide d’escalade. Il n’a peur de rien, sauf d’oublier son goûter."
+      },
+      "register": {
+        "fr": "Oral direct et énergique"
+      },
+      "grammar": {
+        "fr": "Présent, adjectifs, γιατί (parce que)"
+      },
+      "themes": {
+        "fr": "Rochers, escalade, météo, goûter"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Γεια σου! Είμαι ο Σταύρος. Είμαι οδηγός αναρρίχησης.",
+          "fr": "Salut ! Je suis Stavros. Je suis guide d’escalade."
+        },
+        {
+          "text": "Εδώ τα βράχια είναι ψηλά και πολύ παλιά.",
+          "fr": "Ici, les rochers sont hauts et très vieux."
+        },
+        {
+          "text": "Δεν φοβάμαι τα ύψη. Φοβάμαι μόνο να ξεχάσω το κολατσιό μου!",
+          "fr": "Je n’ai pas peur des hauteurs. J’ai seulement peur d’oublier mon goûter !"
+        },
+        {
+          "text": "Σήμερα ανεβαίνουμε το πρωί, γιατί το απόγευμα φυσάει.",
+          "fr": "Aujourd’hui, on monte le matin, parce que l’après-midi il y a du vent."
+        },
+        {
+          "text": "Από εδώ ψηλά βλέπεις όλη την πεδιάδα. Χθες είδα έναν πελαργό. Πετούσε προς το Ζαγόρι.",
+          "fr": "D’ici, tout en haut, on voit toute la plaine. Hier, j’ai vu une cigogne. Elle volait vers le Zagori."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "yannis",
+      "name": "Yannis",
+      "age": {
+        "fr": "58 ans"
+      },
+      "place": {
+        "fr": "Zagori"
+      },
+      "bio": {
+        "fr": "Berger. Il parle peu, mais ses brebis l’écoutent."
+      },
+      "register": {
+        "fr": "Oral calme et posé"
+      },
+      "grammar": {
+        "fr": "Futur, négation, pluriels"
+      },
+      "themes": {
+        "fr": "Brebis, montagne, ponts de pierre, sources"
+      },
+      "voice": {
+        "pitch": 0.82,
+        "rate": 0.9,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Καλησπέρα. Είμαι ο Γιάννης. Έχω πρόβατα.",
+          "fr": "Bonsoir. Je suis Yannis. J’ai des brebis."
+        },
+        {
+          "text": "Μιλάω λίγο, αλλά τα πρόβατά μου με ακούνε.",
+          "fr": "Je parle peu, mais mes brebis m’écoutent."
+        },
+        {
+          "text": "Το Ζαγόρι έχει πέτρινα γεφύρια και κρύες πηγές.",
+          "fr": "Le Zagori a des ponts de pierre et des sources froides."
+        },
+        {
+          "text": "Αύριο θα ανέβω στο βουνό με τα πρόβατα. Θα έρθεις μαζί μου;",
+          "fr": "Demain, je monterai à la montagne avec les brebis. Tu viendras avec moi ?"
+        },
+        {
+          "text": "Χθες το βράδυ είδα έναν πελαργό κοντά στο ποτάμι. Μάλλον ήταν ο αδερφός σου. Μετά πέταξε προς το Πήλιο.",
+          "fr": "Hier soir, j’ai vu une cigogne près de la rivière. C’était sans doute ton frère. Ensuite, il s’est envolé vers le Pélion."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "despina",
+      "name": "Despina",
+      "age": {
+        "fr": "52 ans"
+      },
+      "place": {
+        "fr": "Pélion"
+      },
+      "bio": {
+        "fr": "Institutrice. Elle a une histoire pour chaque pierre du village."
+      },
+      "register": {
+        "fr": "Oral poli et patient"
+      },
+      "grammar": {
+        "fr": "Heure, génitif, passé simple"
+      },
+      "themes": {
+        "fr": "École, village, châtaignes, histoires"
+      },
+      "voice": {
+        "pitch": 0.98,
+        "rate": 0.92,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Καλημέρα! Είμαι η Δέσποινα. Είμαι δασκάλα σε ένα χωριό του Πηλίου.",
+          "fr": "Bonjour ! Je suis Despina. Je suis institutrice dans un village du Pélion."
+        },
+        {
+          "text": "Το σχολείο ξεκινά στις οκτώ, αλλά εγώ φτάνω πάντα στις επτά και μισή.",
+          "fr": "L’école commence à huit heures, mais moi, j’arrive toujours à sept heures et demie."
+        },
+        {
+          "text": "Κάθε πέτρα του χωριού έχει μια ιστορία. Θέλεις να σου πω μία;",
+          "fr": "Chaque pierre du village a une histoire. Tu veux que je t’en raconte une ?"
+        },
+        {
+          "text": "Το φθινόπωρο οι μαθητές μου πηγαίνουν στο δάσος και μαζεύουν κάστανα.",
+          "fr": "À l’automne, mes élèves vont dans la forêt et ramassent des châtaignes."
+        },
+        {
+          "text": "Χθες ένας πελαργός κάθισε στη στέγη του σχολείου. Μετά πέταξε πάνω από τη θάλασσα, προς την Κέρκυρα.",
+          "fr": "Hier, une cigogne s’est posée sur le toit de l’école. Ensuite, elle a volé au-dessus de la mer, vers Corfou."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "manolis",
+      "name": "Manolis",
+      "age": {
+        "fr": "35 ans"
+      },
+      "place": {
+        "fr": "Crète"
+      },
+      "bio": {
+        "fr": "Joueur de lyra. Donne-lui trois cordes, il te rend une fête."
+      },
+      "register": {
+        "fr": "Oral familier et joyeux"
+      },
+      "grammar": {
+        "fr": "Futur, impératif, subjonctif simple"
+      },
+      "themes": {
+        "fr": "Musique, fêtes, cuisine crétoise, mer"
+      },
+      "voice": {
+        "pitch": 0.88,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Γεια σου! Είμαι ο Μανώλης. Παίζω λύρα.",
+          "fr": "Salut ! Je suis Manolis. Je joue de la lyra."
+        },
+        {
+          "text": "Η λύρα έχει μόνο τρεις χορδές, αλλά φτιάχνει ολόκληρο γλέντι!",
+          "fr": "La lyra n’a que trois cordes, mais elle fait toute une fête !"
+        },
+        {
+          "text": "Στην Κρήτη τρώμε ντάκο, ελιές και τυρί. Θέλεις να δοκιμάσεις;",
+          "fr": "En Crète, on mange du dakos, des olives et du fromage. Tu veux goûter ?"
+        },
+        {
+          "text": "Το βράδυ έρχονται οι φίλοι μου, τραγουδάμε και χορεύουμε ως τα μεσάνυχτα.",
+          "fr": "Le soir, mes amis viennent, on chante et on danse jusqu’à minuit."
+        },
+        {
+          "text": "Θα σου παίξω ένα τραγούδι για τον δρόμο. Ο αδερφός σου πέταξε προς τις Κυκλάδες.",
+          "fr": "Je te jouerai une chanson pour la route. Ton frère s’est envolé vers les Cyclades."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "katerina",
+      "name": "Katerina",
+      "age": {
+        "fr": "24 ans"
+      },
+      "place": {
+        "fr": "Cyclades (étudiante d’Athènes)"
+      },
+      "bio": {
+        "fr": "Étudiante d’Athènes. Un café frappé à la main, elle prend tous les bateaux."
+      },
+      "register": {
+        "fr": "Oral jeune et enthousiaste"
+      },
+      "grammar": {
+        "fr": "Passé, subordonnées, conditionnel simple"
+      },
+      "themes": {
+        "fr": "Études, bateaux, îles, café frappé"
+      },
+      "voice": {
+        "pitch": 1.12,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Γεια! Είμαι η Κατερίνα. Είμαι φοιτήτρια στην Αθήνα.",
+          "fr": "Salut ! Je suis Katerina. Je suis étudiante à Athènes."
+        },
+        {
+          "text": "Πίνω φραπέ όλη μέρα και παίρνω όλα τα καράβια!",
+          "fr": "Je bois du frappé toute la journée et je prends tous les bateaux !"
+        },
+        {
+          "text": "Αν θέλεις να γνωρίσεις τα νησιά, πάρε το πρωινό καράβι. Η θάλασσα είναι ήρεμη όταν δεν φυσάει μελτέμι.",
+          "fr": "Si tu veux découvrir les îles, prends le bateau du matin. La mer est calme quand le meltémi ne souffle pas."
+        },
+        {
+          "text": "Χθες έχασα το καράβι, γιατί έτρεχα να βρω καφέ. Τώρα πρέπει να περιμένω ως το βράδυ.",
+          "fr": "Hier, j’ai raté le bateau parce que je courais chercher un café. Maintenant, je dois attendre jusqu’au soir."
+        },
+        {
+          "text": "Η Ελένη θα σε περιμένει στη Μάνη, εκεί που τελειώνει η στεριά. Ο αδερφός σου πέταξε προς τα εκεί.",
+          "fr": "Eleni t’attendra en Mani, là où la terre s’arrête. Ton frère s’est envolé par là."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}

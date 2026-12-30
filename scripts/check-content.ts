@@ -111,6 +111,15 @@ if (voyageUkErrs.length) {
 }
 console.log(`✓ voyage ukrainien valide : ${voyageUk.stages.length} étapes, ${voyageUk.allies.length} alliés.`)
 
+// Voyage grec : mêmes contrôles (6 alliés propres au monde grec).
+const voyageEl = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.el.json', 'utf8'))) as VoyageFile
+const voyageElErrs = validateVoyage(voyageEl)
+if (voyageElErrs.length) {
+  for (const e of voyageElErrs) console.error(`✗ [voyage el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage grec valide : ${voyageEl.stages.length} étapes, ${voyageEl.allies.length} alliés.`)
+
 // Quête de Barza (v0.17) : 8 villes alignées sur le voyage, répliques complètes, diacritiques.
 import { normalizeQuete, validateQuete, type QueteFile } from '../src/engine/quete.ts'
 const quete: QueteFile = JSON.parse(readFileSync('content/quete/quete.json', 'utf8'))
@@ -173,6 +182,14 @@ if (queteUkErrs.length) {
   process.exit(1)
 }
 console.log(`✓ quête ukrainienne valide : ${queteUk.cities.length} villes, ${queteUk.cities.length * 2} boss.`)
+
+const queteEl = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.el.json', 'utf8')))
+const queteElErrs = validateQuete(queteEl, voyageEl.stages.map((s) => s.id))
+if (queteElErrs.length) {
+  for (const e of queteElErrs) console.error(`✗ [quête el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête grecque valide : ${queteEl.cities.length} villes, ${queteEl.cities.length * 2} boss.`)
 
 // Fêtes (v0.13) : calendrier cohérent avec les packs des fêtes.
 import { validateCalendrier, type CalendrierFile } from '../src/engine/fetes.ts'

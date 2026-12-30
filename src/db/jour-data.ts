@@ -32,6 +32,10 @@ import scenesUk1 from '../../content/scenes/scenes-uk-1.json'
 import scenesUk2 from '../../content/scenes/scenes-uk-2.json'
 import scenesUk3 from '../../content/scenes/scenes-uk-3.json'
 import scenesUk4 from '../../content/scenes/scenes-uk-4.json'
+import scenesEl1 from '../../content/scenes/scenes-el-1.json'
+import scenesEl2 from '../../content/scenes/scenes-el-2.json'
+import scenesEl3 from '../../content/scenes/scenes-el-3.json'
+import scenesEl4 from '../../content/scenes/scenes-el-4.json'
 import { themesDesRaisons } from '../engine/themes-raisons'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
@@ -67,7 +71,8 @@ export const SCENES_IT = scenesOf([scenesIt1, scenesIt2, scenesIt3, scenesIt4])
 export const SCENES_RU = scenesOf([scenesRu1, scenesRu2, scenesRu3, scenesRu4])
 export const SCENES_PL = scenesOf([scenesPl1, scenesPl2, scenesPl3, scenesPl4])
 export const SCENES_UK = scenesOf([scenesUk1, scenesUk2, scenesUk3, scenesUk4])
-export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : lang === 'es' ? SCENES_ES : lang === 'de' ? SCENES_DE : lang === 'it' ? SCENES_IT : lang === 'ru' ? SCENES_RU : lang === 'pl' ? SCENES_PL : lang === 'uk' ? SCENES_UK : SCENES_RO)
+export const SCENES_EL = scenesOf([scenesEl1, scenesEl2, scenesEl3, scenesEl4])
+export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : lang === 'es' ? SCENES_ES : lang === 'de' ? SCENES_DE : lang === 'it' ? SCENES_IT : lang === 'ru' ? SCENES_RU : lang === 'pl' ? SCENES_PL : lang === 'uk' ? SCENES_UK : lang === 'el' ? SCENES_EL : SCENES_RO)
 
 /** Scènes du monde actif, dans l'ordre de jeu. */
 export const SCENES = scenesOfLang(BOOT_TARGET_LANG)

@@ -1,0 +1,823 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées A1 en grec (Léo en Grèce). Texte appris sous `text`, traduction française sous `fr`. Relecture indépendante (non native) à faire.",
+  "stories": [
+    {
+      "id": "hist.a1.el-athina",
+      "level": "A1",
+      "title": "Τα μήλα της Ελένης",
+      "titleFr": "Les pommes d'Eleni",
+      "where": {
+        "fr": "Athènes"
+      },
+      "ally": "eleni",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Au marché"
+          },
+          "text": "Η Αθήνα είναι μεγάλη [πόλη]. Σήμερα το [πρωί] ο Λέο είναι στη [λαϊκή]. Εκεί η Ελένη [πουλάει] [φρούτα].",
+          "fr": "Athènes est une grande ville. Ce matin, Léo est au marché de quartier. Là, Eleni vend des fruits."
+        },
+        {
+          "who": "leo",
+          "text": "[Καλημέρα]! Τι όμορφα [μήλα]!",
+          "fr": "Bonjour ! Quelles belles pommes !",
+          "mood": "content"
+        },
+        {
+          "who": "eleni",
+          "text": "Καλημέρα! Με λένε Ελένη. [Πώς σε λένε;]",
+          "fr": "Bonjour ! Je m'appelle Eleni. Comment t'appelles-tu ?",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Με λένε Λέο. Είμαι από τη Γαλλία. [Θέλω] ένα [κιλό] μήλα, [παρακαλώ].",
+          "fr": "Je m'appelle Léo. Je viens de France. Je voudrais un kilo de pommes, s'il te plaît."
+        },
+        {
+          "who": "eleni",
+          "text": "Ορίστε! Θέλεις και [πορτοκάλια]; Είναι [φρέσκα] σήμερα.",
+          "fr": "Voilà ! Tu veux aussi des oranges ? Elles sont fraîches aujourd'hui.",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Ναι, ευχαριστώ! [Πόσο κάνει;]",
+          "fr": "Oui, merci ! Combien ça coûte ?"
+        },
+        {
+          "who": "eleni",
+          "text": "Για σένα είναι [φτηνά]!",
+          "fr": "Pour toi, c'est bon marché !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Un petit coup de main"
+          },
+          "text": "Ξαφνικά [βρέχει]. Η Ελένη δεν έχει [ομπρέλα]. Ο Λέο [ανοίγει] την ομπρέλα του.",
+          "fr": "Soudain, il pleut. Eleni n'a pas de parapluie. Léo ouvre son parapluie."
+        },
+        {
+          "who": "eleni",
+          "text": "Ευχαριστώ πολύ, Λέο! Η ομπρέλα σου είναι [μεγάλη].",
+          "fr": "Merci beaucoup, Léo ! Ton parapluie est grand.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "[Αντίο], Ελένη! [Τα λέμε σύντομα]!",
+          "fr": "Au revoir, Eleni ! À bientôt !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "πόλη": {
+          "fr": "ville",
+          "ref": "voc.el.ville.poli"
+        },
+        "πρωί": {
+          "fr": "matin",
+          "ref": "voc.el.temps.proi"
+        },
+        "λαϊκή": {
+          "fr": "marché de quartier",
+          "ref": "voc.el.ville.laiki"
+        },
+        "πουλάει": {
+          "fr": "vend (vendre)",
+          "ref": "voc.el.base.poylao"
+        },
+        "φρούτα": {
+          "fr": "fruits",
+          "ref": "voc.el.nourriture.froyto"
+        },
+        "καλημέρα": {
+          "fr": "bonjour (le matin)",
+          "ref": "exp.el.salutations.kalimera"
+        },
+        "μήλα": {
+          "fr": "pommes",
+          "ref": "voc.el.nourriture.milo"
+        },
+        "πώς σε λένε;": {
+          "fr": "comment t'appelles-tu ?",
+          "ref": "exp.el.salutations.pos-se-lene"
+        },
+        "θέλω": {
+          "fr": "je veux",
+          "ref": "voc.el.base.thelo"
+        },
+        "κιλό": {
+          "fr": "kilo",
+          "ref": "voc.el.nombres.kilo"
+        },
+        "παρακαλώ": {
+          "fr": "s'il te plaît",
+          "ref": "voc.el.salutations.parakalo"
+        },
+        "πορτοκάλια": {
+          "fr": "oranges",
+          "ref": "voc.el.nourriture.portokali"
+        },
+        "φρέσκα": {
+          "fr": "frais, fraîches",
+          "ref": "voc.el.nourriture.freskos"
+        },
+        "πόσο κάνει;": {
+          "fr": "combien ça coûte ?",
+          "ref": "exp.el.salutations.poso-kanei"
+        },
+        "φτηνά": {
+          "fr": "bon marché",
+          "ref": "voc.el.base.ftinos"
+        },
+        "βρέχει": {
+          "fr": "il pleut",
+          "ref": "voc.el.temps.vrechei"
+        },
+        "ομπρέλα": {
+          "fr": "parapluie",
+          "ref": "voc.el.vetements-animaux.omprela"
+        },
+        "ανοίγει": {
+          "fr": "ouvre (ouvrir)",
+          "ref": "voc.el.maison.anoigo"
+        },
+        "μεγάλη": {
+          "fr": "grande",
+          "ref": "voc.el.famille.megalos"
+        },
+        "αντίο": {
+          "fr": "au revoir",
+          "ref": "exp.el.salutations.antio"
+        },
+        "τα λέμε σύντομα": {
+          "fr": "à bientôt",
+          "ref": "exp.el.salutations.ta-leme-syntoma"
+        }
+      },
+      "questions": [
+        {
+          "q": "Πού είναι ο Λέο;",
+          "fr": "Où est Léo ?",
+          "options": [
+            "Στη λαϊκή.",
+            "Στο σχολείο.",
+            "Στην παραλία.",
+            "Στο σπίτι."
+          ],
+          "proof": "ο Λέο είναι στη λαϊκή"
+        },
+        {
+          "q": "Τι πουλάει η Ελένη;",
+          "fr": "Que vend Eleni ?",
+          "options": [
+            "Φρούτα.",
+            "Ψάρια.",
+            "Ρούχα.",
+            "Βιβλία."
+          ],
+          "proof": "η Ελένη πουλάει φρούτα"
+        },
+        {
+          "q": "Από πού είναι ο Λέο;",
+          "fr": "D'où vient Léo ?",
+          "options": [
+            "Από τη Γαλλία.",
+            "Από την Αθήνα.",
+            "Από την Κρήτη.",
+            "Από την Ιταλία."
+          ],
+          "proof": "Είμαι από τη Γαλλία"
+        },
+        {
+          "q": "Τι ανοίγει ο Λέο;",
+          "fr": "Qu'ouvre Léo ?",
+          "options": [
+            "Την ομπρέλα.",
+            "Την πόρτα.",
+            "Το παράθυρο.",
+            "Το βιβλίο."
+          ],
+          "proof": "Ο Λέο ανοίγει την ομπρέλα του"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture indépendante (non native) à faire."
+      }
+    },
+    {
+      "id": "hist.a1.el-meteora",
+      "level": "A1",
+      "title": "Στα βράχια με τον Σταύρο",
+      "titleFr": "Sur les rochers avec Stavros",
+      "where": {
+        "fr": "Les Météores"
+      },
+      "ally": "stavros",
+      "tags": [
+        "theme:loisirs"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Aux Météores"
+          },
+          "text": "Ο Λέο είναι στα Μετέωρα. Εδώ οι [βράχοι] είναι πολύ [ψηλοί]. Ο Σταύρος [δουλεύει] εδώ. Αγαπάει το [βουνό].",
+          "fr": "Léo est aux Météores. Ici, les rochers sont très hauts. Stavros travaille ici. Il aime la montagne."
+        },
+        {
+          "who": "stavros",
+          "text": "[Καλημέρα], Λέο! Είμαι ο Σταύρος. [Χαίρω πολύ]!",
+          "fr": "Bonjour, Léo ! Je suis Stavros. Enchanté !",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Χαίρω πολύ, Σταύρο! [Τι δουλειά κάνεις;]",
+          "fr": "Enchanté, Stavros ! Que fais-tu comme travail ?"
+        },
+        {
+          "who": "stavros",
+          "text": "Δείχνω τον δρόμο στους ανθρώπους. [Μου αρέσει] να [ανεβαίνω].",
+          "fr": "Je montre le chemin aux gens. J'aime monter.",
+          "mood": "parle"
+        },
+        {
+          "who": "stavros",
+          "text": "Έλα [μαζί] μου!",
+          "fr": "Viens avec moi !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "La montée"
+          },
+          "text": "Ο Λέο είναι [κουρασμένος] αλλά [χαρούμενος]. Ο ήλιος λάμπει.",
+          "fr": "Léo est fatigué mais content. Le soleil brille."
+        },
+        {
+          "who": "leo",
+          "text": "Τι [ωραία] θέα! Και η Μπάρζα [πετάει] πάνω από τα [σύννεφα].",
+          "fr": "Quelle belle vue ! Et Barza vole au-dessus des nuages.",
+          "mood": "surpris"
+        },
+        {
+          "who": "stavros",
+          "text": "Ναι! Τώρα [ξεκουραζόμαστε] λίγο. Θέλεις [νερό];",
+          "fr": "Oui ! Maintenant, on se repose un peu. Tu veux de l'eau ?"
+        },
+        {
+          "who": "leo",
+          "text": "Ευχαριστώ, Σταύρο! Τα Μετέωρα είναι [υπέροχα].",
+          "fr": "Merci, Stavros ! Les Météores sont merveilleux.",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "βράχοι": {
+          "fr": "rochers"
+        },
+        "ψηλοί": {
+          "fr": "hauts, grands",
+          "ref": "voc.el.couleurs-corps.psilos"
+        },
+        "δουλεύει": {
+          "fr": "travaille (travailler)",
+          "ref": "voc.el.base.doyleyo"
+        },
+        "βουνό": {
+          "fr": "montagne",
+          "ref": "voc.el.ville.voyno"
+        },
+        "καλημέρα": {
+          "fr": "bonjour (le matin)",
+          "ref": "exp.el.salutations.kalimera"
+        },
+        "χαίρω πολύ": {
+          "fr": "enchanté",
+          "ref": "exp.el.salutations.chairo-poly"
+        },
+        "τι δουλειά κάνεις;": {
+          "fr": "que fais-tu comme travail ?",
+          "ref": "exp.el.metiers-loisirs.ti-doyleia-kaneis"
+        },
+        "μου αρέσει": {
+          "fr": "j'aime, ça me plaît",
+          "ref": "voc.el.base.moy-aresei"
+        },
+        "ανεβαίνω": {
+          "fr": "je monte (monter)",
+          "ref": "voc.el.ville.anevaino"
+        },
+        "μαζί": {
+          "fr": "ensemble, avec",
+          "ref": "voc.el.base.mazi"
+        },
+        "κουρασμένος": {
+          "fr": "fatigué",
+          "ref": "voc.el.base.koyrasmenos"
+        },
+        "χαρούμενος": {
+          "fr": "content, joyeux",
+          "ref": "voc.el.base.charoymenos"
+        },
+        "ωραία": {
+          "fr": "beau, belle",
+          "ref": "voc.el.base.oraios"
+        },
+        "πετάει": {
+          "fr": "vole (voler)",
+          "ref": "voc.el.vetements-animaux.petao"
+        },
+        "σύννεφα": {
+          "fr": "nuages",
+          "ref": "voc.el.temps.synnefo"
+        },
+        "ξεκουραζόμαστε": {
+          "fr": "nous nous reposons",
+          "ref": "voc.el.base.xekoyrazomai"
+        },
+        "νερό": {
+          "fr": "eau",
+          "ref": "voc.el.nourriture.nero"
+        },
+        "υπέροχα": {
+          "fr": "merveilleux",
+          "ref": "voc.el.metiers-loisirs.yperochos"
+        }
+      },
+      "questions": [
+        {
+          "q": "Πού είναι ο Λέο;",
+          "fr": "Où est Léo ?",
+          "options": [
+            "Στα Μετέωρα.",
+            "Στην Αθήνα.",
+            "Στην Κρήτη.",
+            "Στο Πήλιο."
+          ],
+          "proof": "Ο Λέο είναι στα Μετέωρα"
+        },
+        {
+          "q": "Τι αρέσει στον Σταύρο;",
+          "fr": "Qu'est-ce qui plaît à Stavros ?",
+          "options": [
+            "Να ανεβαίνει.",
+            "Να κολυμπάει.",
+            "Να τραγουδάει.",
+            "Να ψωνίζει."
+          ],
+          "proof": "Μου αρέσει να ανεβαίνω"
+        },
+        {
+          "q": "Πώς είναι ο Λέο;",
+          "fr": "Comment est Léo ?",
+          "options": [
+            "Κουρασμένος αλλά χαρούμενος.",
+            "Άρρωστος και λυπημένος.",
+            "Πεινασμένος και μόνος.",
+            "Έτοιμος και δυνατός."
+          ],
+          "proof": "Ο Λέο είναι κουρασμένος αλλά χαρούμενος"
+        },
+        {
+          "q": "Ποιος πετάει πάνω από τα σύννεφα;",
+          "fr": "Qui vole au-dessus des nuages ?",
+          "options": [
+            "Η Μπάρζα.",
+            "Ο Σταύρος.",
+            "Ο Λέο.",
+            "Ένας σκύλος."
+          ],
+          "proof": "η Μπάρζα πετάει πάνω από τα σύννεφα"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture indépendante (non native) à faire."
+      }
+    },
+    {
+      "id": "hist.a1.el-zagori",
+      "level": "A1",
+      "title": "Το πρόβατο του Γιάννη",
+      "titleFr": "Le mouton de Yannis",
+      "where": {
+        "fr": "Le Zagori"
+      },
+      "ally": "yannis",
+      "tags": [
+        "theme:animaux"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Au village"
+          },
+          "text": "Ο Λέο είναι στο Ζαγόρι. Το [χωριό] είναι [ήσυχο]. Ο Γιάννης έχει [πρόβατα] και κατσίκες στο βουνό.",
+          "fr": "Léo est dans le Zagori. Le village est calme. Yannis a des moutons et des chèvres dans la montagne."
+        },
+        {
+          "who": "leo",
+          "text": "[Γεια σου], Γιάννη! Έχεις πολλά [ζώα]!",
+          "fr": "Salut, Yannis ! Tu as beaucoup d'animaux !",
+          "mood": "content"
+        },
+        {
+          "who": "yannis",
+          "text": "[Καλώς ήρθες], Λέο! Έχω και έναν [σκύλο]. Είναι [καλός]!",
+          "fr": "Bienvenue, Léo ! J'ai aussi un chien. Il est gentil !",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Πού [πηγαίνεις] τώρα;",
+          "fr": "Où vas-tu maintenant ?"
+        },
+        {
+          "who": "yannis",
+          "text": "Πάω στο ποτάμι. Τα πρόβατα [διψάνε]. Έλα μαζί μου!",
+          "fr": "Je vais à la rivière. Les moutons ont soif. Viens avec moi !",
+          "mood": "parle"
+        },
+        {
+          "title": {
+            "fr": "À la rivière"
+          },
+          "text": "Ο Γιάννης και ο Λέο [περπατάνε] στο ποτάμι. Τα πρόβατα [πίνουν] [νερό]. Ξαφνικά ένα μικρό πρόβατο [τρέχει] μακριά. Ο Γιάννης [ψάχνει] παντού.",
+          "fr": "Yannis et Léo marchent jusqu'à la rivière. Les moutons boivent de l'eau. Soudain, un petit mouton court au loin. Yannis le cherche partout."
+        },
+        {
+          "who": "leo",
+          "text": "Γιάννη, το πρόβατο είναι [εκεί]! Είναι [πίσω] από τη μεγάλη πέτρα!",
+          "fr": "Yannis, le mouton est là ! Il est derrière la grosse pierre !",
+          "mood": "surpris"
+        },
+        {
+          "who": "yannis",
+          "text": "Ευχαριστώ πολύ, Λέο! Σήμερα έχουμε [τυρί] και [ψωμί] για σένα.",
+          "fr": "Merci beaucoup, Léo ! Aujourd'hui, nous avons du fromage et du pain pour toi.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Le soir"
+          },
+          "text": "Το [βράδυ] ο Λέο τρώει τυρί και ψωμί. Η Μπάρζα [κοιμάται] κοντά στα πρόβατα.",
+          "fr": "Le soir, Léo mange du fromage et du pain. Barza dort près des moutons."
+        }
+      ],
+      "words": {
+        "χωριό": {
+          "fr": "village",
+          "ref": "voc.el.ville.chorio"
+        },
+        "ήσυχο": {
+          "fr": "calme",
+          "ref": "voc.el.base.isychos"
+        },
+        "πρόβατα": {
+          "fr": "moutons",
+          "ref": "voc.el.vetements-animaux.provato"
+        },
+        "γεια σου": {
+          "fr": "salut",
+          "ref": "exp.el.salutations.geia-soy"
+        },
+        "ζώα": {
+          "fr": "animaux",
+          "ref": "voc.el.vetements-animaux.zoo"
+        },
+        "καλώς ήρθες": {
+          "fr": "bienvenue",
+          "ref": "exp.el.salutations.kalos-irthes"
+        },
+        "σκύλο": {
+          "fr": "chien",
+          "ref": "voc.el.vetements-animaux.skylos"
+        },
+        "καλός": {
+          "fr": "gentil, bon",
+          "ref": "voc.el.base.kalos"
+        },
+        "πηγαίνεις": {
+          "fr": "tu vas (aller)",
+          "ref": "voc.el.ville.pigaino"
+        },
+        "διψάνε": {
+          "fr": "ont soif (avoir soif)",
+          "ref": "voc.el.nourriture.dipsao"
+        },
+        "περπατάνε": {
+          "fr": "marchent (marcher)",
+          "ref": "voc.el.ville.perpatao"
+        },
+        "πίνουν": {
+          "fr": "boivent (boire)",
+          "ref": "voc.el.nourriture.pino"
+        },
+        "νερό": {
+          "fr": "eau",
+          "ref": "voc.el.nourriture.nero"
+        },
+        "τρέχει": {
+          "fr": "court (courir)",
+          "ref": "voc.el.vetements-animaux.trecho"
+        },
+        "ψάχνει": {
+          "fr": "cherche (chercher)",
+          "ref": "voc.el.maison.psachno"
+        },
+        "εκεί": {
+          "fr": "là",
+          "ref": "voc.el.ville.ekei"
+        },
+        "πίσω": {
+          "fr": "derrière",
+          "ref": "voc.el.ville.piso"
+        },
+        "τυρί": {
+          "fr": "fromage",
+          "ref": "voc.el.nourriture.tyri"
+        },
+        "ψωμί": {
+          "fr": "pain",
+          "ref": "voc.el.nourriture.psomi"
+        },
+        "βράδυ": {
+          "fr": "soir",
+          "ref": "voc.el.temps.vrady"
+        },
+        "κοιμάται": {
+          "fr": "dort (dormir)",
+          "ref": "voc.el.maison.koimamai"
+        }
+      },
+      "questions": [
+        {
+          "q": "Τι έχει ο Γιάννης;",
+          "fr": "Qu'a Yannis ?",
+          "options": [
+            "Πρόβατα και κατσίκες.",
+            "Αγελάδες και άλογα.",
+            "Γάτες και πουλιά.",
+            "Κότες και πάπιες."
+          ],
+          "proof": "Ο Γιάννης έχει πρόβατα και κατσίκες"
+        },
+        {
+          "q": "Πού πάει ο Γιάννης;",
+          "fr": "Où va Yannis ?",
+          "options": [
+            "Στο ποτάμι.",
+            "Στο σχολείο.",
+            "Στην παραλία.",
+            "Στην πόλη."
+          ],
+          "proof": "Πάω στο ποτάμι"
+        },
+        {
+          "q": "Πού είναι το πρόβατο;",
+          "fr": "Où est le mouton ?",
+          "options": [
+            "Πίσω από τη μεγάλη πέτρα.",
+            "Μέσα στο σπίτι.",
+            "Δίπλα στο ποτάμι.",
+            "Πάνω στο βουνό."
+          ],
+          "proof": "Είναι πίσω από τη μεγάλη πέτρα"
+        },
+        {
+          "q": "Τι τρώει ο Λέο το βράδυ;",
+          "fr": "Que mange Léo le soir ?",
+          "options": [
+            "Τυρί και ψωμί.",
+            "Ψάρι και ρύζι.",
+            "Πίτσα και σαλάτα.",
+            "Κρέας και πατάτες."
+          ],
+          "proof": "ο Λέο τρώει τυρί και ψωμί"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture indépendante (non native) à faire."
+      }
+    },
+    {
+      "id": "hist.a1.el-pilio",
+      "level": "A1",
+      "title": "Ο κήπος της Δέσποινας",
+      "titleFr": "Le jardin de Despina",
+      "where": {
+        "fr": "Le Pélion"
+      },
+      "ally": "despina",
+      "tags": [
+        "theme:maison"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Au Pélion"
+          },
+          "text": "Ο Λέο είναι στο Πήλιο. Είναι [απόγευμα]. Η Δέσποινα είναι [δασκάλα] και έχει ένα μικρό σπίτι.",
+          "fr": "Léo est au Pélion. C'est l'après-midi. Despina est institutrice et a une petite maison."
+        },
+        {
+          "who": "despina",
+          "text": "[Καλησπέρα], Λέο! [Καλώς ήρθες] στο σπίτι μου.",
+          "fr": "Bonsoir, Léo ! Bienvenue chez moi.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Καλησπέρα, Δέσποινα! Τι ωραίος [κήπος]!",
+          "fr": "Bonsoir, Despina ! Quel beau jardin !",
+          "mood": "surpris"
+        },
+        {
+          "who": "despina",
+          "text": "Ευχαριστώ! Έχω [ντομάτες] και αγγούρια.",
+          "fr": "Merci ! J'ai des tomates et des concombres.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "Μου αρέσουν οι ντομάτες! [Μπορώ] να [δοκιμάσω];",
+          "fr": "J'aime les tomates ! Je peux goûter ?"
+        },
+        {
+          "who": "despina",
+          "text": "[Βεβαίως]! Ορίστε. Είναι [γλυκιά].",
+          "fr": "Bien sûr ! Tiens. Elle est sucrée.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Une petite leçon"
+          },
+          "text": "Μετά η Δέσποινα [γράφει] μια [λέξη] στο [τετράδιο]. Ο Λέο διαβάζει τη λέξη δυνατά.",
+          "fr": "Ensuite, Despina écrit un mot dans le cahier. Léo lit le mot à voix haute."
+        },
+        {
+          "who": "despina",
+          "text": "[Πολύ καλά]! Τώρα μια [ερώτηση]: πού είναι η Μπάρζα;",
+          "fr": "Très bien ! Maintenant une question : où est Barza ?",
+          "mood": "parle"
+        },
+        {
+          "who": "leo",
+          "text": "Η Μπάρζα είναι [πάνω] στο σπίτι!",
+          "fr": "Barza est sur la maison !",
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "[Σωστά]! Πολύ ωραία.",
+          "fr": "Exact ! Très bien.",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Sur le départ"
+          },
+          "text": "Ο Λέο είναι [χαρούμενος]. Η Δέσποινα του δίνει μία ντομάτα για τον δρόμο.",
+          "fr": "Léo est content. Despina lui donne une tomate pour la route."
+        }
+      ],
+      "words": {
+        "απόγευμα": {
+          "fr": "après-midi",
+          "ref": "voc.el.temps.apogeyma"
+        },
+        "δασκάλα": {
+          "fr": "institutrice",
+          "ref": "voc.el.metiers-loisirs.daskalos"
+        },
+        "καλησπέρα": {
+          "fr": "bonsoir",
+          "ref": "exp.el.salutations.kalispera"
+        },
+        "καλώς ήρθες": {
+          "fr": "bienvenue",
+          "ref": "exp.el.salutations.kalos-irthes"
+        },
+        "κήπος": {
+          "fr": "jardin",
+          "ref": "voc.el.maison.kipos"
+        },
+        "ντομάτες": {
+          "fr": "tomates",
+          "ref": "voc.el.nourriture.ntomata"
+        },
+        "μπορώ": {
+          "fr": "je peux",
+          "ref": "voc.el.base.mporo"
+        },
+        "δοκιμάσω": {
+          "fr": "goûter, essayer",
+          "ref": "voc.el.nourriture.dokimazo"
+        },
+        "βεβαίως": {
+          "fr": "bien sûr",
+          "ref": "exp.el.salutations.vevaios"
+        },
+        "γλυκιά": {
+          "fr": "sucrée, douce",
+          "ref": "voc.el.nourriture.glykos"
+        },
+        "γράφει": {
+          "fr": "écrit (écrire)",
+          "ref": "voc.el.base.grafo"
+        },
+        "λέξη": {
+          "fr": "mot",
+          "ref": "voc.el.metiers-loisirs.lexi"
+        },
+        "τετράδιο": {
+          "fr": "cahier",
+          "ref": "voc.el.metiers-loisirs.tetradio"
+        },
+        "πολύ καλά": {
+          "fr": "très bien",
+          "ref": "voc.el.base.poly-kala"
+        },
+        "ερώτηση": {
+          "fr": "question",
+          "ref": "voc.el.metiers-loisirs.erotisi"
+        },
+        "πάνω": {
+          "fr": "en haut, dessus",
+          "ref": "voc.el.ville.pano"
+        },
+        "σωστά": {
+          "fr": "exact, correct",
+          "ref": "voc.el.base.sostos"
+        },
+        "χαρούμενος": {
+          "fr": "content, joyeux",
+          "ref": "voc.el.base.charoymenos"
+        }
+      },
+      "questions": [
+        {
+          "q": "Τι είναι η Δέσποινα;",
+          "fr": "Quel est le métier de Despina ?",
+          "options": [
+            "Δασκάλα.",
+            "Γιατρός.",
+            "Μάγειρας.",
+            "Ψαράς."
+          ],
+          "proof": "Η Δέσποινα είναι δασκάλα"
+        },
+        {
+          "q": "Τι έχει η Δέσποινα στον κήπο;",
+          "fr": "Qu'a Despina dans son jardin ?",
+          "options": [
+            "Ντομάτες και αγγούρια.",
+            "Μήλα και αχλάδια.",
+            "Καρότα και πατάτες.",
+            "Πορτοκάλια και λεμόνια."
+          ],
+          "proof": "Έχω ντομάτες και αγγούρια"
+        },
+        {
+          "q": "Πού γράφει η Δέσποινα τη λέξη;",
+          "fr": "Où Despina écrit-elle le mot ?",
+          "options": [
+            "Στο τετράδιο.",
+            "Στον τοίχο.",
+            "Στο χαρτί του Λέο.",
+            "Στον πίνακα."
+          ],
+          "proof": "γράφει μια λέξη στο τετράδιο"
+        },
+        {
+          "q": "Πού είναι η Μπάρζα;",
+          "fr": "Où est Barza ?",
+          "options": [
+            "Πάνω στο σπίτι.",
+            "Μέσα στον κήπο.",
+            "Στο τραπέζι.",
+            "Δίπλα στο ποτάμι."
+          ],
+          "proof": "Η Μπάρζα είναι πάνω στο σπίτι"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture indépendante (non native) à faire."
+      }
+    }
+  ]
+}
