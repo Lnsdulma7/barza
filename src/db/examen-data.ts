@@ -1,5 +1,6 @@
 // Préparation d'examen côté base locale : un état par langue apprise, dans le profil (donc sauvegardé avec lui ;
 // champ facultatif, sans changement de schéma).
+import { readPacks } from './packs-cache'
 import Dexie, { liveQuery } from 'dexie'
 import { EN_SUBJECTS, loadExamPacks } from '../content/examen'
 import { completeStep, subjectFromConfig, subjectsFromGrammar, type ExamState, type ExamStep, type Results, type Subject } from '../engine/examen'
@@ -19,7 +20,7 @@ export async function loadExam(base: BarzaDB = db): Promise<ExamContext> {
   const state = profile?.examen?.[lang]
   try {
     if (lang === 'en') return { state, subjects: EN_SUBJECTS.map(subjectFromConfig), idx: indexGrammar(packsOfLang(await Dexie.waitFor(loadExamPacks()), 'en')) }
-    const idx = indexGrammar(packsOfLang((await base.packs.toArray()).map((p) => p.data)))
+    const idx = indexGrammar(packsOfLang((await readPacks(base)).map((p) => p.data)))
     return { state, subjects: lang === 'ro' ? subjectsFromGrammar(idx, t('examen.grammaire')) : [], idx }
   } catch (e) {
     // Contenu illisible (fichier manquant après une mise à jour…) : l'accueil garde sa session normale.

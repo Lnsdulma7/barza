@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.312.1 — 2026-12-30 — L'app ne rame plus
+
+- Cause : chaque écran relisait en entier les packs de contenu (≈ 28 Mo dans la base du téléphone) puis les copiait, et recommençait à chaque réponse. Les packs sont maintenant gardés en mémoire et relus seulement quand un pack change.
+- Mesure (téléphone simulé, processeur 4× plus lent) : premier passage sur Révisions, 1,8 s de blocage → 0 ; Profil 1,9 s → 0.
+
 ## 0.311.0 — 2026-12-30 — Les objets de la boutique dans ta langue
 
 - Boutique, vestiaire, profil et succès : hors du cours de roumain, les noms moldaves sont traduits dans la langue de l'interface (« Iarnă » devient « Hiver », « Călător » devient « Voyageur »). Le cours de roumain garde les siens, et un titre déjà acheté ou porté reste acquis.
