@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.316.2 — 2026-12-30 — Diagnostic : rapport conservé
+
+- Le rapport du diagnostic de fluidité reste affiché dans Réglages, même si on a quitté l'écran pendant la mesure.
+
 ## 0.316.1 — 2026-12-30 — Diagnostic de fluidité
 
 - Réglages : « Diagnostic de fluidité ». Pendant 45 secondes, l'app note ce qui bloque l'écran (images/s, blocages et fonctions en cause) et la taille des données, puis propose un rapport à copier. Rien n'est envoyé.
