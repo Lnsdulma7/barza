@@ -11,8 +11,9 @@ export type Accessoire = 'fluier' | 'batista' | 'spice' | 'sac' | 'chapeau' | 'l
   | 'arlequin' | 'couronneroses' | 'plongee' | 'glace' | 'moka' | 'tambourin'
   | 'kokochnik' | 'bonnetarina' | 'besicles' | 'samovar' | 'plumefeu' | 'accordeon'
   | 'bonnetnain' | 'casquemineur' | 'nenuphars' | 'obwarzanki' | 'neon' | 'navet'
+  | 'vinok' | 'bryl' | 'kapelyukh' | 'jumelles' | 'gerdan' | 'knyha'
 
-const BASE: Record<Exclude<Accessoire, 'fluier' | 'batista' | 'spice' | 'casquette' | 'bonnet' | 'houx' | 'chene' | 'tasse' | 'marron' | 'hautdeforme' | 'txapela' | 'suroit' | 'eventail' | 'churros' | 'guitare' | 'grelots' | 'chapeauplume' | 'casquevelo' | 'bretzel' | 'coucou' | 'oreiller' | 'arlequin' | 'couronneroses' | 'plongee' | 'glace' | 'moka' | 'tambourin' | 'kokochnik' | 'bonnetarina' | 'besicles' | 'samovar' | 'plumefeu' | 'accordeon' | 'bonnetnain' | 'casquemineur' | 'nenuphars' | 'obwarzanki' | 'neon' | 'navet'>, { nom: string; avec?: string }> = {
+const BASE: Record<Exclude<Accessoire, 'fluier' | 'batista' | 'spice' | 'casquette' | 'bonnet' | 'houx' | 'chene' | 'tasse' | 'marron' | 'hautdeforme' | 'txapela' | 'suroit' | 'eventail' | 'churros' | 'guitare' | 'grelots' | 'chapeauplume' | 'casquevelo' | 'bretzel' | 'coucou' | 'oreiller' | 'arlequin' | 'couronneroses' | 'plongee' | 'glace' | 'moka' | 'tambourin' | 'kokochnik' | 'bonnetarina' | 'besicles' | 'samovar' | 'plumefeu' | 'accordeon' | 'bonnetnain' | 'casquemineur' | 'nenuphars' | 'obwarzanki' | 'neon' | 'navet' | 'vinok' | 'bryl' | 'kapelyukh' | 'jumelles' | 'gerdan' | 'knyha'>, { nom: string; avec?: string }> = {
   sac: lazyFields({}, { nom: () => msg('accessoires.sac.nom'), avec: () => undefined }),
   chapeau: lazyFields({}, { nom: () => msg('accessoires.chapeau.nom'), avec: () => msg('accessoires.chapeau.avec') }),
   lunettes: lazyFields({}, { nom: () => msg('accessoires.lunettes.nom'), avec: () => msg('accessoires.lunettes.avec') }),

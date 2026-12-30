@@ -33,7 +33,7 @@ export interface Objet {
   nuancier?: string[]
   lang?: 'ro'
   /** Objet d'un seul monde (absent = tous les mondes). */
-  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl'
+  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl' | 'uk'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -115,6 +115,13 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:obwarzanki', rayon: 'cigogne', slot: 'accessoire', value: 'obwarzanki', prix: 350, icone: 'obwarzanki', monde: 'pl' }, 'accObwarzanki'),
   std({ id: 'acc:neon', rayon: 'cigogne', slot: 'accessoire', value: 'neon', prix: 350, icone: 'neon', monde: 'pl' }, 'accNeon'),
   std({ id: 'acc:navet', rayon: 'cigogne', slot: 'accessoire', value: 'navet', prix: 350, icone: 'navet', monde: 'pl' }, 'accNavet'),
+  // Monde ukrainien : les six accessoires de Barza.
+  std({ id: 'acc:vinok', rayon: 'cigogne', slot: 'accessoire', value: 'vinok', prix: 350, icone: 'vinok', monde: 'uk' }, 'accVinok'),
+  std({ id: 'acc:bryl', rayon: 'cigogne', slot: 'accessoire', value: 'bryl', prix: 350, icone: 'bryl', monde: 'uk' }, 'accBryl'),
+  std({ id: 'acc:kapelyukh', rayon: 'cigogne', slot: 'accessoire', value: 'kapelyukh', prix: 350, icone: 'kapelyukh', monde: 'uk' }, 'accKapelyukh'),
+  std({ id: 'acc:jumelles', rayon: 'cigogne', slot: 'accessoire', value: 'jumelles', prix: 350, icone: 'jumelles', monde: 'uk' }, 'accJumelles'),
+  std({ id: 'acc:gerdan', rayon: 'cigogne', slot: 'accessoire', value: 'gerdan', prix: 350, icone: 'gerdan', monde: 'uk' }, 'accGerdan'),
+  std({ id: 'acc:knyha', rayon: 'cigogne', slot: 'accessoire', value: 'knyha', prix: 350, icone: 'knyha', monde: 'uk' }, 'accKnyha'),
 ]
 /** Catalogue du monde actif : les objets des autres mondes n'y sont pas. */
 export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.monde === BOOT_TARGET_LANG)

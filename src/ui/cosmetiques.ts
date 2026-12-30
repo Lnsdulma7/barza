@@ -46,6 +46,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   obwarzanki: lazyFields({}, { nom: () => msg('accessoires.obwarzanki.nom'), avec: () => msg('accessoires.obwarzanki.avec') }),
   neon: lazyFields({}, { nom: () => msg('accessoires.neon.nom'), avec: () => msg('accessoires.neon.avec') }),
   navet: lazyFields({}, { nom: () => msg('accessoires.navet.nom'), avec: () => msg('accessoires.navet.avec') }),
+  vinok: lazyFields({}, { nom: () => msg('accessoires.vinok.nom'), avec: () => msg('accessoires.vinok.avec') }),
+  bryl: lazyFields({}, { nom: () => msg('accessoires.bryl.nom'), avec: () => msg('accessoires.bryl.avec') }),
+  kapelyukh: lazyFields({}, { nom: () => msg('accessoires.kapelyukh.nom'), avec: () => msg('accessoires.kapelyukh.avec') }),
+  jumelles: lazyFields({}, { nom: () => msg('accessoires.jumelles.nom'), avec: () => msg('accessoires.jumelles.avec') }),
+  gerdan: lazyFields({}, { nom: () => msg('accessoires.gerdan.nom'), avec: () => msg('accessoires.gerdan.avec') }),
+  knyha: lazyFields({}, { nom: () => msg('accessoires.knyha.nom'), avec: () => msg('accessoires.knyha.avec') }),
+  // Monde ukrainien : couronne de fleurs, chapeau de paille, chapeau houtsoule, jumelles, collier gerdan, livre.
   // Monde polonais : bonnet du Petit Nain, casque à lampe, couronne de nénuphars, guirlande d'obwarzanki, étoile au néon, navet des montagnes.
   // Monde russe : kokochnik de givre, bonnet à pompon, lunettes du Chat savant, petit samovar, plume de l'Oiseau de feu, accordéon.
   // Monde italien : béret d'Arlequin, couronne de roses, masque et tuba, cornet de glace, cafetière moka, tambourin.

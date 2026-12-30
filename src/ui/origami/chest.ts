@@ -38,6 +38,12 @@ import plBossCorps from '../../assets/objets/coffre/pl-boss-corps.svg?url'
 import plBossCouvercle from '../../assets/objets/coffre/pl-boss-couvercle.svg?url'
 import plFeteCorps from '../../assets/objets/coffre/pl-fete-corps.svg?url'
 import plFeteCouvercle from '../../assets/objets/coffre/pl-fete-couvercle.svg?url'
+import ukCorps from '../../assets/objets/coffre/uk-corps.svg?url'
+import ukCouvercle from '../../assets/objets/coffre/uk-couvercle.svg?url'
+import ukBossCorps from '../../assets/objets/coffre/uk-boss-corps.svg?url'
+import ukBossCouvercle from '../../assets/objets/coffre/uk-boss-couvercle.svg?url'
+import ukFeteCorps from '../../assets/objets/coffre/uk-fete-corps.svg?url'
+import ukFeteCouvercle from '../../assets/objets/coffre/uk-fete-couvercle.svg?url'
 import corps from '../../assets/objets/coffre/corps.svg?url'
 import couvercle from '../../assets/objets/coffre/couvercle.svg?url'
 import pieces from '../../assets/objets/coffre/pieces.svg?url'
@@ -51,6 +57,11 @@ export interface ChestImages { corps: string; couvercle: string; pieces: string;
 
 /** Les calques d'un coffre, du plus bas au plus haut : lueur, corps, pièces (visibles à l'ouverture), couvercle. */
 export function chestImages(look: ChestLook): ChestImages {
+  if (BOOT_TARGET_LANG === 'uk') {
+    if (look === 'boss') return { corps: ukBossCorps, couvercle: ukBossCouvercle, pieces, lueur }
+    if (look === 'fete') return { corps: ukFeteCorps, couvercle: ukFeteCouvercle, pieces, lueur }
+    return { corps: ukCorps, couvercle: ukCouvercle, pieces, lueur }
+  }
   if (BOOT_TARGET_LANG === 'pl') {
     if (look === 'boss') return { corps: plBossCorps, couvercle: plBossCouvercle, pieces, lueur }
     if (look === 'fete') return { corps: plFeteCorps, couvercle: plFeteCouvercle, pieces, lueur }

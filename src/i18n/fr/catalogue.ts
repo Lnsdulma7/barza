@@ -55,6 +55,12 @@ export const catalogue = {
   accObwarzanki: { nom: 'Guirlande d’obwarzanki', desc: 'Des obwarzanki enfilés sur une ficelle, comme ceux de Halina à Cracovie.' },
   accNeon: { nom: 'Étoile au néon', desc: 'Une étoile au néon rose, comme celle que Linh a réparée à Varsovie.' },
   accNavet: { nom: 'Navet des montagnes', desc: 'Un navet de l’Esprit des montagnes, qui compte et recompte ses navets.' },
+  accVinok: { nom: 'Couronne de fleurs', desc: 'Une couronne de fleurs à rubans, comme celle d’Oksana à Kyiv.' },
+  accBryl: { nom: 'Chapeau de paille', desc: 'Un chapeau de paille à ruban rouge et coquelicot, comme celui d’Iryna en Podolie.' },
+  accKapelyukh: { nom: 'Chapeau houtsoule', desc: 'Un chapeau houtsoule en feutre noir, orné de perles et d’une plume, comme celui de Dmytro en Houtsoulie.' },
+  accJumelles: { nom: 'Jumelles', desc: 'Des jumelles pour guetter les oiseaux, comme celles de Taras en Polissia.' },
+  accGerdan: { nom: 'Collier gerdan', desc: 'Un large collier de perles houtsoule, le gerdan, comme à Verkhovyna.' },
+  accKnyha: { nom: 'Livre peint', desc: 'Un livre à couverture peinte façon Petrykivka, comme celui de Sofiia à Dnipro.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -144,6 +150,12 @@ export const accessoires = {
   obwarzanki: { nom: 'Guirlande d’obwarzanki', avec: 'sa guirlande d’obwarzanki' },
   neon: { nom: 'Étoile au néon', avec: 'son étoile au néon' },
   navet: { nom: 'Navet des montagnes', avec: 'son navet' },
+  vinok: { nom: 'Couronne de fleurs', avec: 'sa couronne de fleurs' },
+  bryl: { nom: 'Chapeau de paille', avec: 'son chapeau de paille' },
+  kapelyukh: { nom: 'Chapeau houtsoule', avec: 'son chapeau houtsoule' },
+  jumelles: { nom: 'Jumelles', avec: 'ses jumelles' },
+  gerdan: { nom: 'Collier gerdan', avec: 'son collier gerdan' },
+  knyha: { nom: 'Livre peint', avec: 'son livre peint' },
 } as const
 
 export const objets = {
@@ -161,6 +173,7 @@ export const objets = {
   huile: { nom: 'Huile pimentée', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   sbiten: { nom: 'Tasse de sbiten', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   cwikla: { nom: 'Bocal de ćwikła', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  ail: { nom: 'Bocal d’ail mariné', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   moutarde: { nom: 'Pot de moutarde', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   clochette: { nom: 'Clochette', court: 'Voix seule : le mot {cible} n’est pas écrit.', effet: 'Voix seule : le mot {cible} n’est pas écrit. +30 % d’XP.' },
   aiguille: { nom: 'Aiguille', court: 'Diacritiques exigés : « presque juste » compte faux.', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },
