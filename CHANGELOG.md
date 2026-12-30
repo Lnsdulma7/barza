@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.317.0 — 2026-12-30 — Ukrainien : C1 et C2 ouverts
+
+- L'ukrainien est maintenant disponible de A1 à C2 (les niveaux C1 et C2 étaient retenus).
+- Contrôle automatique de grammaire (LanguageTool) sur 6 312 phrases d'ukrainien : aucune faute confirmée.
+- Rétro-traduction à l'aveugle de 2 160 traductions (en, es, de, it, ru, pl) : un seul écart de sens, corrigé (« открытие » devenu « торжественное открытие »).
+- Exemples russes à la première ou deuxième personne rendus neutres (« нашёл(а) », « рад(а) »).
+
 ## 0.316.1 — 2026-12-30 — Diagnostic de fluidité
 
 - Réglages : « Diagnostic de fluidité ». Pendant 45 secondes, l'app note ce qui bloque l'écran (images/s, blocages et fonctions en cause) et la taille des données, puis propose un rapport à copier. Rien n'est envoyé.
