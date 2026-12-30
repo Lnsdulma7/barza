@@ -1,5 +1,6 @@
 // Cœurs (v0.13) côté base : état dans `profile.hearts` (pas de nouvelle version Dexie ni de sauvegarde).
 // Les révisions FSRS ne coûtent jamais de cœur (VALIDÉ par Léo) : seuls quiz, grammaire, conjugaisons et boss appellent loseHeart.
+import { readCards } from './packs-cache'
 import { add, changerRegles, initial, lose, minigameAvailable, minigameWin, recoveryAttempt, regen, type HeartsState, type Regles } from '../engine/hearts'
 import { buildQuiz, DEFAULT_QUIZ_CONFIG, shuffle, seededRng, addToReviews, type Question, type Verdict } from '../engine/quiz'
 import { dayKey } from '../engine/xp'
@@ -71,7 +72,7 @@ export async function buildRecovery(items: Map<string, CardItem>, seed = Date.no
   const ranked = [...misses.entries()].sort((a, b) => b[1] - a[1]).map(([id]) => id)
   let ids = ranked.slice(0, 5)
   if (ids.length < 5) {
-    const seen = new Set((await base.cards.toArray()).map((c) => c.itemId))
+    const seen = new Set((await readCards(base)).map((c) => c.itemId))
     const fill = shuffle([...seen].filter((id) => items.has(id) && !ids.includes(id) && !items.get(id)!.deprecated), rng)
     ids = [...ids, ...fill].slice(0, 5)
   }

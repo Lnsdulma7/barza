@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.314.1 — 2026-12-30 — Démarrage allégé
+
+- À chaque lancement, l'app réécrivait les 1 125 packs de contenu (≈ 28 Mo) dans la base du téléphone, ce qui bloquait la base et relançait tous les écrans : elle ne touche plus qu'aux packs qui ont vraiment besoin d'une conversion.
+- La table des cartes était relue 9 à 13 fois à l'ouverture ; elle l'est une seule fois, partagée entre les écrans.
+- Les packs installés sont lus une seule fois au démarrage.
+- Mesure (téléphone simulé, processeur 4× plus lent, 30 000 lignes d'historique) : ouverture 6,7 s → 2,9 s, premier passage sur Révisions 1,1 s de blocage → 0, aucune écriture aux lancements suivants.
+
 ## 0.314.0 — 2026-12-30 — Monde ukrainien : grammaire, test de niveau, objets et fêtes (langue masquée)
 
 - Grammaire d'ukrainien A1 à B2 : 55 leçons avec exercices, rattachées aux 8 boss d'Apprendre, et un test de niveau (banque de 48 questions, 10 posées au premier lancement).

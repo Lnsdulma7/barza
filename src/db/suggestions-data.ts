@@ -1,5 +1,5 @@
 // Signaux de faiblesse des 7 derniers jours, pour les pages de suggestion (engine/suggestions.ts). Lecture seule.
-import { readPacks } from './packs-cache'
+import { readCards, readPacks } from './packs-cache'
 import { tx } from '../engine/langs'
 import { indexGrammar, recentMisses } from '../engine/grammar'
 import { TENSE_BY_ID } from '../engine/conj'
@@ -16,7 +16,7 @@ export async function loadSignals(now = new Date(), base = db): Promise<Signal[]
   const [packs, attempts, cards, recs] = await Promise.all([
     readPacks(base),
     base.attempts.where('at').above(from).toArray(),
-    base.cards.toArray(),
+    readCards(base),
     base.recordings.toArray(),
   ])
   const data = packsOfLang(packs.map((p) => p.data))
