@@ -1,12 +1,25 @@
 # Changelog
 
-## 0.317.0 — 2026-12-30 — Monde swahili, cours masqué
+## 0.318.0 — 2026-12-30 — Monde swahili, cours masqué
 
 - Le monde swahili est intégré, sans rien rendre visible : le voyage en 8 étapes (Dar es Salaam, Bagamoyo, Tanga, Zanzibar, Dodoma, Mwanza, Moshi, Serengeti), 6 alliés (Mama Neema, Juma, Baba Saidi, Bi Zawadi, Mzee Ally, Amina), la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en swahili avec traduction française seulement.
 - 88 dessins origami (boss et alliés) repris tels quels des planches validées par Léo, plus 8 icônes de culture tirées des boss de ville.
 - Textes relus par leur auteur puis par deux relecteurs indépendants (non natifs, quelques vérifications sur le Wiktionnaire anglais) : 6 corrections, quelques doutes notés. Aucune relecture par un locuteur natif : elle reste souhaitable avant l'ouverture du cours.
 - Le swahili n'est toujours pas dans la liste des langues à apprendre.
 - Pas encore de leçons de grammaire swahilies : les boss d'Apprendre ne sont pas encore reliés à des leçons.
+
+## 0.317.0 — 2026-12-30 — Ukrainien : C1 et C2 ouverts
+
+- L'ukrainien est maintenant disponible de A1 à C2 (les niveaux C1 et C2 étaient retenus).
+- Contrôle automatique de grammaire (LanguageTool) sur 6 312 phrases d'ukrainien : aucune faute confirmée.
+- Rétro-traduction à l'aveugle de 2 160 traductions (en, es, de, it, ru, pl) : un seul écart de sens, corrigé.
+- Exemples russes à la première ou deuxième personne rendus neutres (« нашёл(а) », « рад(а) »).
+
+## 0.316.4 — 2026-12-30 — Lancement allégé
+
+- À chaque ouverture, l'app rechargeait les 1 125 fichiers de contenu (plus de 1 150 requêtes) pour vérifier leur installation. Elle ne le fait plus que la première fois après une mise à jour, un changement de langue apprise ou une importation de sauvegarde.
+- L'accueil ne lit plus que les contenus de la langue apprise (≈ 2,5 Mo) au lieu des 11 langues (28 Mo) : l'XP, la tuile Ta route et les écrans arrivent plus vite, et la mémoire utilisée est divisée par deux dans mon test (269 → 123 Mo).
+- Le diagnostic de fluidité (Réglages) affiche aussi les 6 derniers lancements : premier affichage, app montée, packs prêts.
 
 ## 0.316.3 — 2026-12-30 — Diagnostic : écran par écran
 

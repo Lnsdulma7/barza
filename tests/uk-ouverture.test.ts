@@ -1,4 +1,4 @@
-// Ouverture du cours d'ukrainien : A1 à B2 en ligne, C1 et C2 retenus jusqu'à l'accord de Léo.
+// Ouverture du cours d'ukrainien : A1 à C2 en ligne (C1 et C2 ouverts à la demande de Léo, 2026-12-30).
 import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Pack } from '../src/engine/content-types'
@@ -17,18 +17,15 @@ describe("ouverture de l'ukrainien", () => {
   it("l'ukrainien fait partie des langues à apprendre", () => {
     expect(LEARN_LANGS.map((l) => l.code)).toContain('uk')
   })
-  it('les packs C1 et C2 ukrainiens ne donnent ni carte ni affichage', () => {
-    const avances = uk.filter((p) => ['C1', 'C2'].includes(p.pack.level))
-    expect(avances.length).toBeGreaterThan(0)
-    for (const p of avances) {
-      expect(estRetenu(p), p.pack.id).toBe(true)
-      expect(cardsToCreate(p, new Set(), new Date()), p.pack.id).toEqual([])
+  it('les six niveaux, de A1 à C2, sont en ligne et donnent des cartes', () => {
+    for (const niveau of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
+      const pack = uk.find((p) => p.pack.level === niveau && p.items.some((i) => i.type === 'vocab'))!
+      expect(estRetenu(pack), pack.pack.id).toBe(false)
+      expect(cardsToCreate(pack, new Set(), new Date()).length, pack.pack.id).toBeGreaterThan(0)
     }
-    expect(new Set(packsOfLang(packs, 'uk').map((p) => p.pack.level))).toEqual(new Set(['A1', 'A2', 'B1', 'B2']))
+    expect(new Set(packsOfLang(packs, 'uk').map((p) => p.pack.level))).toEqual(new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']))
   })
-  it('les niveaux A1 à B2 donnent des cartes, et les autres langues ne changent pas', () => {
-    const a1 = uk.find((p) => p.pack.level === 'A1' && p.items.some((i) => i.type === 'vocab'))!
-    expect(cardsToCreate(a1, new Set(), new Date()).length).toBeGreaterThan(0)
+  it('les autres langues ne changent pas', () => {
     expect(packs.filter((p) => p.lang === 'ru').some(estRetenu)).toBe(false)
   })
   it('55 leçons de grammaire, du niveau le plus bas au plus haut', () => {

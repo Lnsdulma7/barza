@@ -2,17 +2,32 @@
 // puis fige l'XP des journées terminées (v0.11 ; la première fois, tout l'historique).
 import { loadEmbeddedPacks } from '../content/embedded'
 import { loadTargetLang } from '../i18n/ui-lang'
+import { getTargetLang } from '../engine/langs'
+import { db } from './db'
+import { PACKS_SYNC_KEY } from './packs-sync'
+import { marquerLancement } from '../lancement'
+import { APP_VERSION } from '../app-version'
 import { syncEmbeddedPacks } from './reviews'
 import { freezePastDays } from './xp-data'
 import { markFetesStart, syncFetePacks } from './fetes-data'
 
+/**
+ * Les 1 125 packs embarqués ne changent qu'avec une nouvelle version de l'app : on ne les recharge (≈ 1 150 requêtes,
+ * ≈ 200 Mo de mémoire) que la première fois après une mise à jour, un changement de langue apprise ou une importation.
+ */
+async function syncEmbedded(): Promise<void> {
+  const marque = `${APP_VERSION}|${getTargetLang()}`
+  if (!import.meta.env.DEV && localStorage.getItem(PACKS_SYNC_KEY) === marque && (await db.packs.count()) > 0) return
+  await syncEmbeddedPacks(await loadEmbeddedPacks())
+  localStorage.setItem(PACKS_SYNC_KEY, marque)
+}
+
 // Packs des fêtes (v0.13) d'abord : ceux dont j'ai des cartes doivent être installés avant la création des cartes.
 export const packsReady: Promise<void> = loadTargetLang()
   .then(() => syncFetePacks())
-  .then(() => loadEmbeddedPacks())
-  .then((packs) => syncEmbeddedPacks(packs))
+  .then(syncEmbedded)
   .then(() => markFetesStart())
-  .then(() => undefined)
+  .then(() => marquerLancement('packs'))
   .catch((err) => console.error('Installation des packs impossible', err))
 
 function freeze() {

@@ -15,8 +15,8 @@ import { readPacks } from './packs-cache'
 export async function syncEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date()) {
   let created = 0
   await base.transaction('rw', [base.packs, base.cards], async () => {
-    // Une seule lecture des packs installés (partagée avec les écrans), au lieu d'une lecture par pack puis d'une de plus.
-    const byId = new Map<string, InstalledPack>((await readPacks(base)).map((p) => [p.id, p]))
+    // Une seule lecture des packs installés (toutes langues : on compare chacun à sa version embarquée), au lieu d'une lecture par pack puis d'une de plus.
+    const byId = new Map<string, InstalledPack>((await readPacks(base, 'toutes')).map((p) => [p.id, p]))
     for (const pack of packs) {
       const installed = byId.get(pack.pack.id)
       if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion) {
