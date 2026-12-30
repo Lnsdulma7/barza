@@ -1,6 +1,7 @@
 // XP côté base locale : événements tirés de l'historique, jours figés dans `xpLog`, objectif et série.
 // Voir engine/xp.ts pour le barème. Ne modifie jamais les cartes, les compétences ni l'historique.
-import { readCards, readPacks } from './packs-cache'
+import { langOfItemId, readCards, readPacks } from './packs-cache'
+import { getTargetLang, type LangCode } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { startOfDay } from '../engine/queue'
 import { isMastered, skillId } from '../engine/skills'
@@ -20,26 +21,28 @@ export function levelIndex(packs: Pack[]): Map<string, string> {
   return m
 }
 
-// Les packs pèsent lourd : l'index des niveaux n'est recalculé que si la liste des packs change.
+// Les packs pèsent lourd : l'index des niveaux n'est recalculé que si la liste des packs lus change. Seules les langues qui
+// apparaissent dans l'historique (et la langue apprise) sont lues : un mot d'une autre langue garde son niveau.
 const levelCache = new WeakMap<BarzaDB, { sig: string; levels: Map<string, string> }>()
-async function cachedLevels(base: BarzaDB): Promise<Map<string, string>> {
-  const sig = (await base.packs.toCollection().primaryKeys()).join('|') + '#' + (await base.packs.count())
+async function cachedLevels(base: BarzaDB, langs: readonly LangCode[]): Promise<Map<string, string>> {
+  const wanted = [...new Set([getTargetLang(), ...langs])].sort()
+  const sig = wanted.join(',') + '#' + (await base.packs.toCollection().primaryKeys()).join('|')
   const hit = levelCache.get(base)
   if (hit && hit.sig === sig) return hit.levels
-  const levels = levelIndex((await readPacks(base)).map((p) => p.data))
+  const levels = levelIndex((await readPacks(base, wanted)).map((p) => p.data))
   levelCache.set(base, { sig, levels })
   return levels
 }
 
 /** Tous les événements d'XP de l'historique, à partir de `since` (inclus) s'il est donné. */
 export async function collectEvents(base: BarzaDB = db, since?: Date): Promise<XpEvent[]> {
-  const [log, attempts, levels, cards, skills] = await Promise.all([
+  const [log, attempts, cards, skills] = await Promise.all([
     base.reviewLog.orderBy('reviewedAt').toArray(),
     since ? base.attempts.where('at').aboveOrEqual(since).toArray() : base.attempts.toArray(),
-    cachedLevels(base),
     readCards(base),
     base.skills.where('kind').equals('conj').toArray(),
   ])
+  const levels = await cachedLevels(base, [...new Set([...log.map((l) => langOfItemId(l.cardId)), ...attempts.map((a) => langOfItemId(a.itemId))])])
   // « Maîtrisé » = même seuil que Mes cartes (stabilité ≥ 21 jours), état actuel.
   const masteredItems = new Set(cards.filter((c) => c.direction === 'rec' && c.state === State.Review && c.stability >= SKILL_MASTERED_DAYS).map((c) => c.itemId))
   const masteredConj = new Set(skills.filter((s) => isMastered(s)).map((s) => s.id))

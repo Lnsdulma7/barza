@@ -1,6 +1,7 @@
 // Diagnostic de fluidité : enregistre pendant quelques dizaines de secondes ce qui bloque l'écran, puis fabrique un rapport
 // texte à copier. Rien n'est envoyé nulle part : le rapport reste sur le téléphone jusqu'à ce qu'on le colle.
 import { db } from '../db/db'
+import { lancementsRecents } from '../lancement'
 
 const DUREE_S = 45
 
@@ -101,6 +102,8 @@ export async function lancerDiagnostic(onTick: (restant: number) => void): Promi
     `Lenteurs de réaction (>100 ms) : ${evenements.length}`,
     ...[...evenements].sort((a, b) => b.ms - a.ms).slice(0, 10).map((e) => `  t=${e.at}s ${e.ecran} ${e.type} ${e.ms} ms sur ${e.cible}`),
     `Données : ${tables}`,
+    `Derniers lancements (ms depuis le début du chargement) :`,
+    ...lancementsRecents().map((l) => `  ${l}`),
   ]
   return { texte: lignes.join('\n') }
 }

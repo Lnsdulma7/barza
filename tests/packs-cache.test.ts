@@ -42,3 +42,22 @@ describe('readCards', () => {
     expect((await readCards(base)).length).toBe(2)
   })
 })
+
+describe('readPacks par langue', () => {
+  it('ne lit que la langue apprise, les fêtes et les importations, ou les langues demandées', async () => {
+    const { packLangOfId, langOfItemId } = await import('../src/db/packs-cache')
+    expect(packLangOfId('core.b1.famille')).toBe('ro')
+    expect(packLangOfId('en.core.a2.voyage')).toBe('en')
+    expect(packLangOfId('fete.martisor')).toBeUndefined()
+    expect(langOfItemId('voc.loisirs.hobby')).toBe('ro')
+    expect(langOfItemId('voc.en.argent.money')).toBe('en')
+    const base = new BarzaDB(`pl-${Math.random()}`)
+    for (const id of ['core.a1.animale', 'en.core.a2.voyage', 'de.core.a1.haus', 'fete.martisor']) await base.packs.put(installed(id, '1'))
+    expect((await readPacks(base, ['ro'])).map((p) => p.id).sort()).toEqual(['core.a1.animale', 'fete.martisor'])
+    expect((await readPacks(base, ['en'])).map((p) => p.id).sort()).toEqual(['en.core.a2.voyage', 'fete.martisor'])
+    expect((await readPacks(base, ['ro', 'de'])).map((p) => p.id).sort()).toEqual(['core.a1.animale', 'de.core.a1.haus', 'fete.martisor'])
+    expect((await readPacks(base, 'toutes')).length).toBe(4)
+    await base.packs.put(installed('en.core.a2.autre', '1'))
+    expect((await readPacks(base, ['en'])).length).toBe(3)
+  })
+})

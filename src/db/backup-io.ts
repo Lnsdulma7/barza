@@ -1,4 +1,5 @@
 // Lien entre la base Dexie et le fichier de sauvegarde.
+import { PACKS_SYNC_KEY } from './packs-sync'
 import Dexie from 'dexie'
 import { buildBackup, parseBackup, type BackupFile } from './backup'
 import { db, type BarzaDB, type InstalledPack, type Profile } from './db'
@@ -52,6 +53,8 @@ export async function importAll(text: string, base: BarzaDB = db) {
       await base.skills.bulkPut(rows('skills'))
     },
   )
+  // La prochaine ouverture revérifie les packs et crée les cartes manquantes.
+  try { localStorage.removeItem(PACKS_SYNC_KEY) } catch { /* stockage indisponible : la synchronisation se refera d'elle-même */ }
   // Les signalements s'ajoutent à ceux de l'appareil (jamais d'écrasement).
   const locaux = lire()
   const fusion = fusionner(locaux, rows('signalements'))
