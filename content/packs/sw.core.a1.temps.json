@@ -1,0 +1,1016 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "sw",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "sw.core.a1.temps",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Le temps, les jours et la météo",
+      "en": "Time, days and weather"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:temps"
+    ],
+    "reviewedAt": "2026-12-30",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-30",
+        "note": "Création : 46 entrées de niveau A1 (swahili standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-30",
+        "note": "Relecture indépendante (relecteur sans contexte de production, non natif) : classes nominales, formes verbales, exemples et traductions corrigés ; quasi-doublons retirés ; vérifications ponctuelles sur le Wiktionnaire anglais."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jumatatu",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Jumatatu",
+      "fr": "lundi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Jumatatu naenda shuleni.",
+          "fr": "Le lundi, je vais à l'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jumanne",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Jumanne",
+      "fr": "mardi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Jumanne mama anaenda sokoni.",
+          "fr": "Le mardi, maman va au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jumatano",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Jumatano",
+      "fr": "mercredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Jumatano tuna kazi nyingi.",
+          "fr": "Le mercredi, nous avons beaucoup de travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.alhamisi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Alhamisi",
+      "fr": "jeudi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Alhamisi ni siku ya soko.",
+          "fr": "Le jeudi est jour de marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.ijumaa",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Ijumaa",
+      "fr": "vendredi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Ijumaa tunakula wali.",
+          "fr": "Le vendredi, nous mangeons du riz."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jumamosi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Jumamosi",
+      "fr": "samedi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Jumamosi hakuna shule.",
+          "fr": "Le samedi, il n'y a pas d'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jumapili",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Jumapili",
+      "fr": "dimanche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Jumapili tunakwenda kanisani.",
+          "fr": "Le dimanche, nous allons à l'église."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.januari",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Januari",
+      "fr": "janvier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Januari ni mwezi wa kwanza.",
+          "fr": "Janvier est le premier mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.februari",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Februari",
+      "fr": "février",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Februari ni mwezi mfupi.",
+          "fr": "Février est un mois court."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.machi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Machi",
+      "fr": "mars",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Machi kuna mvua.",
+          "fr": "En mars, il y a de la pluie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.aprili",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Aprili",
+      "fr": "avril",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Aprili kuna mvua nyingi.",
+          "fr": "En avril, il y a beaucoup de pluie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.mei",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Mei",
+      "fr": "mai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Mei ni mwezi wa tano.",
+          "fr": "Mai est le cinquième mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.juni",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Juni",
+      "fr": "juin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Juni kuna baridi kidogo.",
+          "fr": "En juin, il fait un peu froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.julai",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Julai",
+      "fr": "juillet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Julai ni mwezi wa saba.",
+          "fr": "Juillet est le septième mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.agosti",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Agosti",
+      "fr": "août",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Agosti ni mwezi wa nane.",
+          "fr": "Août est le huitième mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.septemba",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Septemba",
+      "fr": "septembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Septemba ni mwezi wa tisa.",
+          "fr": "Septembre est le neuvième mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.oktoba",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Oktoba",
+      "fr": "octobre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Oktoba ni mwezi wa kumi.",
+          "fr": "Octobre est le dixième mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.novemba",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Novemba",
+      "fr": "novembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Novemba ni mwezi wa kumi na moja.",
+          "fr": "Novembre est le onzième mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.desemba",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Desemba",
+      "fr": "décembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "Desemba ni mwezi wa kumi na mbili.",
+          "fr": "Décembre est le douzième mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.siku",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "siku",
+      "fr": "jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "siku"
+      },
+      "examples": [
+        {
+          "text": "Leo ni siku nzuri.",
+          "fr": "Aujourd'hui est un beau jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.wiki",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "wiki",
+      "fr": "semaine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "wiki"
+      },
+      "examples": [
+        {
+          "text": "Wiki ina siku saba.",
+          "fr": "La semaine a sept jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.mwezi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "mwezi",
+      "fr": "mois, lune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "m-mi",
+        "pl": "miezi"
+      },
+      "examples": [
+        {
+          "text": "Mwezi huu una mvua.",
+          "fr": "Ce mois-ci, il y a de la pluie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.mwaka",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "mwaka",
+      "fr": "année, an",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "m-mi",
+        "pl": "miaka"
+      },
+      "examples": [
+        {
+          "text": "Mwaka una miezi kumi na miwili.",
+          "fr": "L'année a douze mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.dakika",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "dakika",
+      "fr": "minute",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "dakika"
+      },
+      "examples": [
+        {
+          "text": "Subiri dakika tano.",
+          "fr": "Attends cinq minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.tarehe",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "tarehe",
+      "fr": "date, jour du mois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "tarehe"
+      },
+      "examples": [
+        {
+          "text": "Leo ni tarehe ngapi?",
+          "fr": "Quel jour du mois sommes-nous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.leo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "leo",
+      "fr": "aujourd'hui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Leo ni Jumapili.",
+          "fr": "Aujourd'hui, c'est dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jana",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "jana",
+      "fr": "hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Jana nilikuwa nyumbani.",
+          "fr": "Hier j'étais à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.kesho",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "kesho",
+      "fr": "demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Kesho tutaonana.",
+          "fr": "Demain, nous nous verrons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.juzi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "juzi",
+      "fr": "avant-hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Juzi nilikwenda sokoni.",
+          "fr": "Avant-hier, je suis allé au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.sasa",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "sasa",
+      "fr": "maintenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Sasa ninakula.",
+          "fr": "Maintenant je mange."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.baadaye",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "baadaye",
+      "fr": "plus tard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Tutaonana baadaye.",
+          "fr": "À plus tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.asubuhi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "asubuhi",
+      "fr": "le matin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Naamka asubuhi.",
+          "fr": "Je me lève le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.mchana",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "mchana",
+      "fr": "à midi, l'après-midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Mchana tunakula wali.",
+          "fr": "À midi, nous mangeons du riz."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jioni",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "jioni",
+      "fr": "le soir (fin d'après-midi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Jioni naenda sokoni.",
+          "fr": "Le soir, je vais au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.usiku",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "usiku",
+      "fr": "la nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "Usiku tunalala.",
+          "fr": "La nuit, nous dormons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.mvua",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "mvua",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "n-n",
+        "pl": "mvua"
+      },
+      "examples": [
+        {
+          "text": "Leo kuna mvua nyingi.",
+          "fr": "Aujourd'hui, il y a beaucoup de pluie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.jua",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "jua",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ji-ma",
+        "pl": "majua"
+      },
+      "examples": [
+        {
+          "text": "Jua linawaka leo.",
+          "fr": "Le soleil brille aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.upepo",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "upepo",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "u-n",
+        "pl": "pepo"
+      },
+      "examples": [
+        {
+          "text": "Kuna upepo mwingi.",
+          "fr": "Il y a beaucoup de vent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.wingu",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "wingu",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ji-ma",
+        "pl": "mawingu"
+      },
+      "examples": [
+        {
+          "text": "Hakuna wingu leo.",
+          "fr": "Il n'y a pas de nuage aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.joto",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "joto",
+      "fr": "chaleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "ji-ma"
+      },
+      "examples": [
+        {
+          "text": "Leo kuna joto sana.",
+          "fr": "Aujourd'hui, il fait très chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.msimu",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "msimu",
+      "fr": "saison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "forms": {
+        "cl": "m-mi",
+        "pl": "misimu"
+      },
+      "examples": [
+        {
+          "text": "Huu ni msimu wa mvua.",
+          "fr": "C'est la saison des pluies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.kuchelewa",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "kuchelewa",
+      "fr": "être en retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "chelewa",
+        "prez": "anachelewa",
+        "passe": "alichelewa",
+        "futur": "atachelewa",
+        "neg": "hachelewi"
+      },
+      "examples": [
+        {
+          "text": "Mwanafunzi anachelewa.",
+          "fr": "L'élève est en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.temps.kusubiri",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "kusubiri",
+      "fr": "attendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "subiri",
+        "prez": "anasubiri",
+        "passe": "alisubiri",
+        "futur": "atasubiri",
+        "neg": "hasubiri"
+      },
+      "examples": [
+        {
+          "text": "Ninakusubiri hapa.",
+          "fr": "Je t'attends ici."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.temps.saa-ngapi",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Saa ngapi?",
+      "fr": "Quelle heure est-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Samahani, saa ngapi?",
+          "fr": "Excusez-moi, quelle heure est-il ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.temps.leo-ni-siku-gani",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Leo ni siku gani?",
+      "fr": "Quel jour sommes-nous ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Leo ni siku gani? Ni Jumatatu.",
+          "fr": "Quel jour sommes-nous ? C'est lundi."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.temps.hali-ya-hewa-ikoje",
+      "level": "A1",
+      "tags": [
+        "theme:temps"
+      ],
+      "text": "Hali ya hewa ikoje?",
+      "fr": "Quel temps fait-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Tanga, hali ya hewa ikoje?",
+          "fr": "À Tanga, quel temps fait-il ?"
+        }
+      ]
+    }
+  ]
+}

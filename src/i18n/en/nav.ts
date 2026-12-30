@@ -20,4 +20,5 @@ export const langues = {
   pl: 'Polish',
   el: 'Greek',
   uk: 'Ukrainian',
+  sw: 'Swahili',
 }
