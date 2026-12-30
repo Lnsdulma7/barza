@@ -10,7 +10,7 @@
 
   const pause = liveQuery(async () => {
     // Seulement le test de la langue apprise : celui d'une autre langue attend qu'on y revienne.
-    return Object.keys(pauseOf(getTargetLang(), (await db.profile.get('me'))?.testEnPause)).length
+    return Object.keys(await pauseOf(getTargetLang(), (await db.profile.get('me'))?.testEnPause)).length
   })
   let faites = $derived($pause ?? 0)
   // Environ 10 s par question restante, arrondi à la minute supérieure.

@@ -11,6 +11,8 @@
     "check:content": "tsx scripts/check-content.ts",
     "check:grammar": "bash scripts/check-grammar.sh",
     "audit:langues": "node scripts/audit-langues.mjs",
+    "audit:perf": "node scripts/audit-perf.mjs",
+    "check:bundle": "node scripts/check-bundle.mjs",
     "check:frequence": "python3 scripts/check-frequence.py",
     "check:retro": "tsx scripts/retro-traduction.ts",
     "test": "vitest run",

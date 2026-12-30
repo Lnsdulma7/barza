@@ -75,6 +75,9 @@ export function langOfItemId(id: string): LangCode {
   return (LANGS as readonly string[]).includes(second) && second !== 'ro' ? (second as LangCode) : 'ro'
 }
 
+/** Numéro qui change à chaque écriture dans la table des packs : sert à invalider ce qu'on calcule à partir d'elle. */
+export const packsGeneration = (base: BarzaDB): number => packsEntryOf(base).generation
+
 const packsEntries = new WeakMap<BarzaDB, { byLangs: Map<string, Promise<InstalledPack[]>>; generation: number }>()
 
 function packsEntryOf(base: BarzaDB) {
@@ -100,16 +103,18 @@ function packsEntryOf(base: BarzaDB) {
 /**
  * Les packs installés de la langue apprise (ou des langues demandées), mis en mémoire.
  * `'toutes'` relit tout sans garder le résultat (installation des packs, sauvegarde). Les objets rendus sont partagés : ne
- * jamais les modifier. Reste compatible avec `liveQuery` : la lecture des clés relance la requête quand la table change.
+ * jamais les modifier. Reste compatible avec `liveQuery` : le comptage relance la requête quand la table change.
  */
 export async function readPacks(base: BarzaDB, langs: PacksLangs = [getTargetLang()]): Promise<InstalledPack[]> {
   if (langs === 'toutes') return base.packs.toArray()
   const entry = packsEntryOf(base)
   const key = [...langs].sort().join(',')
-  const keys = (await base.packs.toCollection().primaryKeys()) as string[]
+  // Suivi pour liveQuery : un simple comptage couvre toute la table (la requête repart à chaque changement), sans relire 1 125 clés.
+  await base.packs.count()
   let pending = entry.byLangs.get(key)
   if (!pending) {
     const generation = entry.generation
+    const keys = (await base.packs.toCollection().primaryKeys()) as string[]
     const wanted = keys.filter((id) => {
       const lang = packLangOfId(id)
       return lang === undefined || langs.includes(lang)

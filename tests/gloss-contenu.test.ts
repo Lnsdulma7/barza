@@ -5,8 +5,8 @@ import { afterEach, describe, expect, it, vi } from 'vitest'
 async function sceneTexts(ui: string): Promise<string> {
   vi.resetModules()
   vi.stubGlobal('localStorage', { getItem: (k: string) => (k === 'storklang.uiLang' ? ui : null), setItem: () => {}, removeItem: () => {} })
-  const { SCENES_RO } = await import('../src/db/jour-data')
-  return JSON.stringify(SCENES_RO)
+  const { scenesOfLang } = await import('../src/db/jour-data')
+  return JSON.stringify(await scenesOfLang('ro'))
 }
 
 afterEach(() => vi.unstubAllGlobals())

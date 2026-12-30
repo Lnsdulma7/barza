@@ -1,0 +1,37 @@
+name: Performance
+
+# Garde-fous contre les lenteurs : poids du code chargé au lancement, et coût réel de chaque écran (requêtes, octets,
+# lectures de la base, blocages) pour le roumain, l'anglais et chaque langue dont le contenu change dans la PR.
+# Échoue si un budget de scripts/check-bundle.mjs ou scripts/audit-perf.budgets.mjs est dépassé.
+on:
+  pull_request:
+    paths: ['src/**', 'content/**', 'scripts/**', 'package.json', 'vite.config.ts', '.github/workflows/performance.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  performance:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run build
+      - run: npm run check:bundle
+      # Langues à mesurer : roumain, anglais, et celles dont un fichier de contenu change (jusqu'à 3).
+      - id: langues
+        run: |
+          base="origin/${{ github.base_ref || 'main' }}"
+          extra=$(git diff --name-only "$base...HEAD" -- content | grep -oE '[.-](en|es|de|it|ru|pl|uk|el|sw|fr)[.-]' | tr -d '.-' | sort -u | grep -vxE 'ro|en' | head -3 | paste -sd, -)
+          echo "liste=ro,en${extra:+,$extra}" >> "$GITHUB_OUTPUT"
+      - run: npx vite preview --port 4173 &
+      - run: |
+          sleep 5
+          npm run audit:perf -- --seulement=${{ steps.langues.outputs.liste }}

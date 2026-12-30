@@ -8,7 +8,7 @@ const all = test_.blocks.flatMap((b) => b.questions)
 describe('test de positionnement ukrainien', () => {
   it('est celui que l’app propose pour le ukrainien', async () => {
     const { placementOf } = await import('../src/ui/onboarding/placement-data')
-    expect(placementOf('uk').id).toBe('placement.uk.v1')
+    expect((await placementOf('uk')).id).toBe('placement.uk.v1')
   })
   it('est bien formé', () => expect(checkPlacementTest(test_)).toEqual([]))
   it('couvre A1 à B2 avec 3 questions par niveau et par bloc', () => {
