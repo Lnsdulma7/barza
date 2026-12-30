@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.313.0 — 2026-12-30 — Swahili : socle et vocabulaire A1 à C2 (langue masquée)
+
+- Le swahili (code `sw`) est ajouté comme langue à apprendre seulement, comme le grec et l'ukrainien : 4 055 entrées (A1 703, A2 657, B1 608, B2 670, C1 714, C2 703), glosées en français. Il reste masqué : il n'apparaît pas dans le choix de langue.
+- Noms avec classe et pluriel, verbes avec radical et formes (présent, passé, futur, négatif), adjectifs avec leur pluriel humain ; expressions, proverbes (methali) et idiomes (nahau).
+- Contrôles : orthographe swahili sans accent ni lettre étrangère, radical cherché dans le verbe conjugué, drapeau de la Tanzanie, voix `sw-TZ`, phrases de Barza, monnaie (shilingi), nom de la langue dans les 8 interfaces.
+- Relecture indépendante (12 relecteurs, non natifs), rétro-traduction à l'aveugle des 4 055 mots et phrases, vérifications ponctuelles sur le Wiktionnaire anglais.
+
+
 ## 0.311.0 — 2026-12-30 — Les objets de la boutique dans ta langue
 
 - Boutique, vestiaire, profil et succès : hors du cours de roumain, les noms moldaves sont traduits dans la langue de l'interface (« Iarnă » devient « Hiver », « Călător » devient « Voyageur »). Le cours de roumain garde les siens, et un titre déjà acheté ou porté reste acquis.
