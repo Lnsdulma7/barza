@@ -1,0 +1,2656 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "uk",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "uk.core.b1.hramatyka",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Grammaire ukrainienne B1"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:hramatyka"
+    ],
+    "reviewedAt": "2026-12-30",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-30",
+        "note": "Création : 13 leçons de grammaire et leurs exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-30",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans contexte de production) : 13 corrections ; formes vérifiées sur le Wiktionnaire quand possible ; validation native souhaitable."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.uk.vydy",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "fr": "Deux verbes pour une action : робити, зробити",
+      "title": {
+        "fr": "Deux verbes pour une action : робити, зробити"
+      },
+      "teaser": "читати · прочитати · робити · зробити",
+      "body": {
+        "fr": "- Presque chaque verbe a deux formes, deux *вид* (aspects) : *недоконаний вид* (imperfectif) et *доконаний вид* (perfectif).\n- **Imperfectif** : l'action dure, se répète ou se passe en ce moment. *Я читаю книжку.* *Щодня роблю зарядку.*\n- **Perfectif** : l'action est finie, on voit le résultat, ou elle arrive une seule fois. *Ми прочитали книжку.*\n- Le perfectif n'a pas de présent : *зроблю* veut dire « je ferai ». Le futur de l'imperfectif se fait avec *буду* : *буду робити*.\n- La paire se forme souvent avec un préfixe (*писати → написати*) ou une autre fin (*купувати → купити*).\n\n| *недоконаний* | *доконаний* |\n|---|---|\n| *робити* | *зробити* |\n| *писати* | *написати* |\n| *читати* | *прочитати* |\n| *купувати* | *купити* |\n| *відкривати* | *відкрити* |\n| *брати* | *взяти* |"
+      },
+      "idea": {
+        "fr": "En français, *il lisait* et *il lut* se distinguent par le temps. En ukrainien, le temps est le même (*читав*, *прочитав*) : c'est le verbe qui change, selon que l'action dure ou qu'elle est finie."
+      },
+      "examples": [
+        {
+          "text": "Щодня я п'ю каву.",
+          "fr": "Chaque jour, je bois du café."
+        },
+        {
+          "text": "Вчора ми довго читали книжку.",
+          "fr": "Hier, nous avons lu le livre longtemps."
+        },
+        {
+          "text": "Ми прочитали книжку за годину.",
+          "fr": "Nous avons lu le livre en une heure."
+        },
+        {
+          "text": "Завтра я зроблю це завдання.",
+          "fr": "Demain, je ferai cet exercice."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le perfectif n'a pas de présent : *Я напишу* ne veut pas dire « j'écris », mais « j'écrirai ». Et on ne dit jamais *буду написати* : *буду* va avec l'imperfectif (*буду писати*)."
+      },
+      "exercises": [
+        "ex.uk.vydy-01",
+        "ex.uk.vydy-02",
+        "ex.uk.vydy-03",
+        "ex.uk.vydy-04",
+        "ex.uk.vydy-05",
+        "ex.uk.vydy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vydy-01",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe."
+      },
+      "prompt": "Вчора ми довго {{читали}} книжку. (читати / прочитати)",
+      "fr": "Hier, nous avons lu le livre pendant longtemps.",
+      "accept": {
+        "1": [
+          "читали"
+        ]
+      },
+      "explain": {
+        "fr": "*Довго* : l'action dure, donc l'imperfectif *читали*."
+      },
+      "see": [
+        "gram.uk.vydy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vydy-02",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe."
+      },
+      "prompt": "Марко швидко {{написав}} лист і пішов додому. (писати / написати)",
+      "fr": "Marko a vite écrit la lettre et est rentré chez lui.",
+      "accept": {
+        "1": [
+          "написав"
+        ]
+      },
+      "explain": {
+        "fr": "Une action finie, suivie d'une autre : perfectif *написав*."
+      },
+      "see": [
+        "gram.uk.vydy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vydy-03",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe."
+      },
+      "prompt": "Щоранку я {{п'ю}} каву. (пити / випити)",
+      "fr": "Chaque matin, je bois du café.",
+      "accept": {
+        "1": [
+          "п'ю"
+        ]
+      },
+      "explain": {
+        "fr": "*Щоранку* : action répétée, donc l'imperfectif au présent *п'ю*. *Вип'ю* serait un futur."
+      },
+      "see": [
+        "gram.uk.vydy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vydy-04",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe."
+      },
+      "prompt": "Завтра я {{куплю}} квиток. (купувати / купити)",
+      "fr": "Demain, j'achèterai un billet.",
+      "accept": {
+        "1": [
+          "куплю"
+        ]
+      },
+      "explain": {
+        "fr": "Un seul billet, une seule fois : perfectif. Au présent, *куплю* veut dire « j'achèterai »."
+      },
+      "see": [
+        "gram.uk.vydy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vydy-05",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe."
+      },
+      "prompt": "Діти щойно {{зробили}} домашнє завдання. (робити / зробити)",
+      "fr": "Les enfants viennent de finir leurs devoirs.",
+      "accept": {
+        "1": [
+          "зробили"
+        ]
+      },
+      "explain": {
+        "fr": "*Щойно* : l'action est finie, perfectif *зробили*."
+      },
+      "see": [
+        "gram.uk.vydy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vydy-06",
+      "level": "B1",
+      "tags": [
+        "gram:aspect"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon verbe."
+      },
+      "prompt": "Що ти {{робиш}} зараз? (робити / зробити)",
+      "fr": "Que fais-tu maintenant ?",
+      "accept": {
+        "1": [
+          "робиш"
+        ]
+      },
+      "explain": {
+        "fr": "*Зараз* : l'action est en cours, imperfectif *робиш*."
+      },
+      "see": [
+        "gram.uk.vydy"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.davalnyi",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "fr": "À qui ? Le datif : Маркові, мамі, дітям",
+      "title": {
+        "fr": "À qui ? Le datif : Маркові, мамі, дітям"
+      },
+      "teaser": "даю Маркові · допомагаю мамі",
+      "body": {
+        "fr": "- Le datif (*давальний відмінок*) répond à *кому? чому?* (à qui ? à quoi ?). Il sert pour la personne qui reçoit, qu'on aide ou qu'on appelle.\n- Verbes courants : *давати*, *допомагати*, *дзвонити*, *телефонувати*, *писати*, *казати*, *дякувати*, *радити*.\n- Féminin en *-а* : la fin devient *-і* (*мама → мамі*). Après *-я* : *Марія → Марії*, *бабуся → бабусі*.\n- Masculin : *-ові* ou *-у* (*Марко → Маркові* ou *Марку*). Pluriel : *-ам* ou *-ям*.\n- Pronoms : *мені, тобі, йому, їй, нам, вам, їм*.\n\n| *називний* | *давальний* |\n|---|---|\n| *брат* | *братові*, *брату* |\n| *мама* | *мамі* |\n| *сестра* | *сестрі* |\n| *Марія* | *Марії* |\n| *діти* | *дітям* |\n| *друзі* | *друзям* |"
+      },
+      "idea": {
+        "fr": "En français, *à* et *pour* introduisent la personne (*j'aide à ma mère* n'existe pas, mais *je donne à Marc*). En ukrainien, aucun petit mot : c'est la fin du nom qui dit « à qui »."
+      },
+      "examples": [
+        {
+          "text": "Я допомагаю мамі.",
+          "fr": "J'aide ma mère."
+        },
+        {
+          "text": "Ми дзвонимо бабусі.",
+          "fr": "Nous appelons notre grand-mère."
+        },
+        {
+          "text": "Вона дає книжку братові.",
+          "fr": "Elle donne le livre à son frère."
+        },
+        {
+          "text": "Він дякує друзям.",
+          "fr": "Il remercie ses amis."
+        }
+      ],
+      "pitfall": {
+        "fr": "On ne met pas *до* avant le datif : *дзвоню мамі*, pas « дзвоню до мамі ». Et attention aux verbes qui veulent le datif (*допомагати*, *дякувати*) alors qu'en français on dit « aider quelqu'un »."
+      },
+      "exercises": [
+        "ex.uk.davalnyi-01",
+        "ex.uk.davalnyi-02",
+        "ex.uk.davalnyi-03",
+        "ex.uk.davalnyi-04",
+        "ex.uk.davalnyi-05",
+        "ex.uk.davalnyi-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.davalnyi-01",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au datif."
+      },
+      "prompt": "Я допомагаю {{мамі}}. (мама)",
+      "fr": "J'aide maman.",
+      "accept": {
+        "1": [
+          "мамі"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* au datif : *-а* devient *-і*."
+      },
+      "see": [
+        "gram.uk.davalnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.davalnyi-02",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au datif."
+      },
+      "prompt": "Ми дзвонимо {{бабусі}}. (бабуся)",
+      "fr": "Nous appelons mamie.",
+      "accept": {
+        "1": [
+          "бабусі"
+        ]
+      },
+      "explain": {
+        "fr": "*Бабуся* au datif : *-я* devient *-і*."
+      },
+      "see": [
+        "gram.uk.davalnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.davalnyi-03",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au datif."
+      },
+      "prompt": "Вона дає книжку {{братові}}. (брат)",
+      "fr": "Elle donne le livre à son frère.",
+      "accept": {
+        "1": [
+          "братові",
+          "брату"
+        ]
+      },
+      "explain": {
+        "fr": "Masculin : *братові* ou *брату*, les deux sont corrects."
+      },
+      "see": [
+        "gram.uk.davalnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.davalnyi-04",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au datif."
+      },
+      "prompt": "Він дякує {{друзям}}. (друзі)",
+      "fr": "Il remercie ses amis.",
+      "accept": {
+        "1": [
+          "друзям"
+        ]
+      },
+      "explain": {
+        "fr": "Pluriel au datif : *-ам* / *-ям*."
+      },
+      "see": [
+        "gram.uk.davalnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.davalnyi-05",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au datif."
+      },
+      "prompt": "Я купую подарунок {{сестрі}}. (сестра)",
+      "fr": "J'achète un cadeau pour ma sœur.",
+      "accept": {
+        "1": [
+          "сестрі"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* au datif : *сестрі*."
+      },
+      "see": [
+        "gram.uk.davalnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.davalnyi-06",
+      "level": "B1",
+      "tags": [
+        "gram:datif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le mot au datif."
+      },
+      "prompt": "Я пишу листа {{Марії}}. (Марія)",
+      "fr": "J'écris une lettre à Maria.",
+      "accept": {
+        "1": [
+          "Марії"
+        ]
+      },
+      "explain": {
+        "fr": "*Марія* au datif : *Марії*."
+      },
+      "see": [
+        "gram.uk.davalnyi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.yakby",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "fr": "Si : якщо ou якби",
+      "title": {
+        "fr": "Si : якщо ou якби"
+      },
+      "teaser": "якщо маю час · якби мав час",
+      "body": {
+        "fr": "- **Якщо** + présent ou futur : c'est possible. *Якщо завтра буде дощ, ми залишимося вдома.*\n- **Якби** + forme du passé : on imagine. L'autre moitié de la phrase a aussi *би* (*б*) : *Якби ми мали час, ми пішли б у кіно.*\n- *Якби* contient déjà *би* ; le verbe de la moitié « alors » le reprend : *пішли б*.\n- *Б* après une voyelle, *би* après une consonne : *ми б*, *він би*.\n- La même phrase avec *якби* peut parler d'aujourd'hui ou d'hier : le contexte le dit.\n- Une virgule sépare toujours les deux moitiés.\n\n| | si (imaginé) |\n|---|---|\n| *я* | *якби я мав / мала* |\n| *ти* | *якби ти мав / мала* |\n| *він, вона* | *якби він мав / вона мала* |\n| *ми* | *якби ми мали* |\n| *ви* | *якби ви мали* |\n| *вони* | *якби вони мали* |"
+      },
+      "idea": {
+        "fr": "En français, *si* sert pour tout : *si j'ai le temps*, *si j'avais le temps*. En ukrainien, le mot change : *якщо* pour ce qui est possible, *якби* pour ce qu'on imagine."
+      },
+      "examples": [
+        {
+          "text": "Якщо буде час, я зателефоную.",
+          "fr": "S'il y a du temps, j'appellerai."
+        },
+        {
+          "text": "Якби ми мали час, ми пішли б у кіно.",
+          "fr": "Si nous avions le temps, nous irions au cinéma."
+        },
+        {
+          "text": "Якби Оля знала адресу, вона написала б листа.",
+          "fr": "Si Olia connaissait l'adresse, elle écrirait une lettre."
+        },
+        {
+          "text": "Якби було тепліше, ми поїхали б на море.",
+          "fr": "S'il faisait plus chaud, nous irions à la mer."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Якби* contient déjà *би* : ne l'ajoute pas au verbe de la première moitié. On dit *якби ми мали*, pas « якби ми мали б ». Le *б* va dans l'autre moitié : *ми пішли б*."
+      },
+      "exercises": [
+        "ex.uk.yakby-01",
+        "ex.uk.yakby-02",
+        "ex.uk.yakby-03",
+        "ex.uk.yakby-04",
+        "ex.uk.yakby-05",
+        "ex.uk.yakby-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakby-01",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si »."
+      },
+      "prompt": "Ми залишимося вдома, {{якщо}} завтра буде дощ. (якщо / якби)",
+      "fr": "Nous resterons à la maison s'il pleut demain.",
+      "accept": {
+        "1": [
+          "якщо"
+        ]
+      },
+      "explain": {
+        "fr": "C'est possible et le verbe est au futur : *якщо*."
+      },
+      "see": [
+        "gram.uk.yakby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakby-02",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si »."
+      },
+      "prompt": "Ми поїхали б на море, {{якби}} було тепліше. (якщо / якби)",
+      "fr": "Nous irions à la mer s'il faisait plus chaud.",
+      "accept": {
+        "1": [
+          "якби"
+        ]
+      },
+      "explain": {
+        "fr": "On imagine, et l'autre moitié a *б* : *якби*."
+      },
+      "see": [
+        "gram.uk.yakby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakby-03",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si »."
+      },
+      "prompt": "Пиши мені, {{якщо}} в тебе будуть питання. (якщо / якби)",
+      "fr": "Écris-moi si tu as des questions.",
+      "accept": {
+        "1": [
+          "якщо"
+        ]
+      },
+      "explain": {
+        "fr": "Une possibilité réelle : *якщо*."
+      },
+      "see": [
+        "gram.uk.yakby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakby-04",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si »."
+      },
+      "prompt": "Якби Оля знала адресу, вона {{написала}} б листа. (написати)",
+      "fr": "Si Olia connaissait l'adresse, elle écrirait une lettre.",
+      "accept": {
+        "1": [
+          "написала"
+        ]
+      },
+      "explain": {
+        "fr": "Après *якби*, l'autre moitié a le passé + *б* : *написала б*."
+      },
+      "see": [
+        "gram.uk.yakby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakby-05",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si »."
+      },
+      "prompt": "Якби ми мали гроші, ми {{купили}} б машину. (купити)",
+      "fr": "Si nous avions de l'argent, nous achèterions une voiture.",
+      "accept": {
+        "1": [
+          "купили"
+        ]
+      },
+      "explain": {
+        "fr": "Passé pluriel *купили* + *б* (après voyelle)."
+      },
+      "see": [
+        "gram.uk.yakby"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakby-06",
+      "level": "B1",
+      "tags": [
+        "gram:condition"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase en « si »."
+      },
+      "prompt": "Якби в нас {{було}} більше часу, ми частіше ходили б у кіно. (бути)",
+      "fr": "Si nous avions plus de temps, nous irions plus souvent au cinéma.",
+      "accept": {
+        "1": [
+          "було"
+        ]
+      },
+      "explain": {
+        "fr": "Tournure impersonnelle (*в нас було … часу*) : le verbe est au neutre, *було*, sans *б* après *якби*."
+      },
+      "see": [
+        "gram.uk.yakby"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.yakyi",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "fr": "Qui, que, où : який, що, де",
+      "title": {
+        "fr": "Qui, que, où : який, що, де"
+      },
+      "teaser": "який · яка · яке · які",
+      "body": {
+        "fr": "- *Який* relie deux phrases. Il s'accorde en genre et en nombre avec le nom qu'il remplace, et son cas vient de son rôle dans la deuxième phrase.\n- *Що* est plus court et ne change pas, mais seulement au nominatif ou à l'accusatif : *книжка, що я читаю*.\n- Après une préposition, il faut *який* : *місто, в якому ми живемо*.\n- *Де* pour un lieu où l'on est, *куди* pour un lieu où l'on va.\n- Une virgule précède toujours le mot.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *який* | *яка* | *яке* | *які* |\n| accusatif | *який / якого* | *яку* | *яке* | *які / яких* |\n| locatif | *в якому* | *в якій* | *в якому* | *в яких* |\n| instrumental | *яким* | *якою* | *яким* | *якими* |"
+      },
+      "idea": {
+        "fr": "En français, *qui*, *que*, *dans lequel*, *où* sont des mots différents. En ukrainien, *який* fait presque tout, avec la fin de l'adjectif."
+      },
+      "examples": [
+        {
+          "text": "Це жінка, яка працює в банку.",
+          "fr": "C'est la femme qui travaille à la banque."
+        },
+        {
+          "text": "Книжка, яку я читаю, цікава.",
+          "fr": "Le livre que je lis est intéressant."
+        },
+        {
+          "text": "Місто, в якому ми живемо, велике.",
+          "fr": "La ville où nous habitons est grande."
+        },
+        {
+          "text": "Ось місто, куди ми їдемо влітку.",
+          "fr": "Voici la ville où nous allons l'été."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne répète pas le pronom : *книжка, яку я читаю*, pas « книжка, яку я її читаю ». Et après une préposition, *що* est impossible : on dit *в якому*, pas « в що »."
+      },
+      "exercises": [
+        "ex.uk.yakyi-01",
+        "ex.uk.yakyi-02",
+        "ex.uk.yakyi-03",
+        "ex.uk.yakyi-04",
+        "ex.uk.yakyi-05",
+        "ex.uk.yakyi-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakyi-01",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon mot relatif."
+      },
+      "prompt": "Це жінка, {{яка}} працює в банку. (який)",
+      "fr": "C'est la femme qui travaille à la banque.",
+      "accept": {
+        "1": [
+          "яка",
+          "котра",
+          "що"
+        ]
+      },
+      "explain": {
+        "fr": "*Жінка* est féminin et sujet : *яка*. *Що* est aussi possible."
+      },
+      "see": [
+        "gram.uk.yakyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakyi-02",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon mot relatif."
+      },
+      "prompt": "Книжка, {{яку}} я читаю, цікава. (який)",
+      "fr": "Le livre que je lis est intéressant.",
+      "accept": {
+        "1": [
+          "яку",
+          "котру",
+          "що"
+        ]
+      },
+      "explain": {
+        "fr": "*Книжка* est féminin, et c'est le complément direct : accusatif *яку*."
+      },
+      "see": [
+        "gram.uk.yakyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakyi-03",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon mot relatif."
+      },
+      "prompt": "Місто, в {{якому}} ми живемо, дуже велике. (який)",
+      "fr": "La ville où nous habitons est très grande.",
+      "accept": {
+        "1": [
+          "якому",
+          "котрому"
+        ]
+      },
+      "explain": {
+        "fr": "*Місто* est neutre, après *в* le locatif : *якому*."
+      },
+      "see": [
+        "gram.uk.yakyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakyi-04",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon mot relatif."
+      },
+      "prompt": "Це подруга, з {{якою}} я вчуся. (який)",
+      "fr": "C'est l'amie avec qui j'étudie.",
+      "accept": {
+        "1": [
+          "якою",
+          "котрою"
+        ]
+      },
+      "explain": {
+        "fr": "*Подруга* est féminin, après *з* l'instrumental : *якою*."
+      },
+      "see": [
+        "gram.uk.yakyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakyi-05",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon mot relatif."
+      },
+      "prompt": "Чоловік, {{який}} стоїть біля дверей, — мій батько. (який)",
+      "fr": "L'homme qui se tient près de la porte est mon père.",
+      "accept": {
+        "1": [
+          "який",
+          "котрий",
+          "що"
+        ]
+      },
+      "explain": {
+        "fr": "*Чоловік* est masculin et sujet : *який*."
+      },
+      "see": [
+        "gram.uk.yakyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.yakyi-06",
+      "level": "B1",
+      "tags": [
+        "gram:relatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Choisis le bon mot relatif."
+      },
+      "prompt": "Ось місто, {{куди}} ми їдемо влітку. (де / куди)",
+      "fr": "Voici la ville où nous allons l'été.",
+      "accept": {
+        "1": [
+          "куди"
+        ]
+      },
+      "explain": {
+        "fr": "On va vers la ville : *куди*. *Де* dirait où l'on se trouve."
+      },
+      "see": [
+        "gram.uk.yakyi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.chyslivnyky-vidminky",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "fr": "Deux, trois, cinq personnes : два, три, п'ять",
+      "title": {
+        "fr": "Deux, trois, cinq personnes : два, три, п'ять"
+      },
+      "teaser": "для двох · з трьома · п'яти",
+      "body": {
+        "fr": "- *Два, три, чотири* changent de forme aux cas. *Два* a un féminin : *дві*.\n- Après une préposition ou un verbe, on décline : *для двох людей*, *з трьома друзями*.\n- Pour les gens et les animaux, l'accusatif prend la forme du génitif : *я бачу двох учнів*.\n- *П'ять* et les suivants : *п'яти* au génitif, au datif, au locatif. Pour des personnes, on dit plutôt *п'ятьох* (génitif).\n- Le nom suit le même cas, au pluriel : *з трьома друзями*.\n\n| *називний* | *два / дві* | *три* | *чотири* |\n|---|---|---|---|\n| *родовий* | *двох* | *трьох* | *чотирьох* |\n| *давальний* | *двом* | *трьом* | *чотирьом* |\n| *орудний* | *двома* | *трьома* | *чотирма* |"
+      },
+      "idea": {
+        "fr": "En français, *deux*, *trois* ne changent jamais : *avec deux amis*, *pour trois personnes*. En ukrainien, le nombre prend la fin du cas, comme un adjectif."
+      },
+      "examples": [
+        {
+          "text": "Столик для двох людей.",
+          "fr": "Une table pour deux personnes."
+        },
+        {
+          "text": "Я йду в кіно з трьома друзями.",
+          "fr": "Je vais au cinéma avec trois amis."
+        },
+        {
+          "text": "Ми допомагаємо чотирьом дітям.",
+          "fr": "Nous aidons quatre enfants."
+        },
+        {
+          "text": "У нас немає п'яти хвилин.",
+          "fr": "Nous n'avons pas cinq minutes."
+        }
+      ],
+      "pitfall": {
+        "fr": "On ne laisse pas *два* ou *три* au nominatif après une préposition : *з три друзями* est faux, on dit *з трьома друзями*. Le nom doit suivre au même cas."
+      },
+      "exercises": [
+        "ex.uk.chyslivnyky-vidminky-01",
+        "ex.uk.chyslivnyky-vidminky-02",
+        "ex.uk.chyslivnyky-vidminky-03",
+        "ex.uk.chyslivnyky-vidminky-04",
+        "ex.uk.chyslivnyky-vidminky-05",
+        "ex.uk.chyslivnyky-vidminky-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chyslivnyky-vidminky-01",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nombre au bon cas."
+      },
+      "prompt": "Це столик для {{двох}} людей. (два)",
+      "fr": "C'est une table pour deux personnes.",
+      "accept": {
+        "1": [
+          "двох"
+        ]
+      },
+      "explain": {
+        "fr": "Après *для*, le génitif : *двох*."
+      },
+      "see": [
+        "gram.uk.chyslivnyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chyslivnyky-vidminky-02",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nombre au bon cas."
+      },
+      "prompt": "Я йду в кіно з {{трьома}} друзями. (три)",
+      "fr": "Je vais au cinéma avec trois amis.",
+      "accept": {
+        "1": [
+          "трьома"
+        ]
+      },
+      "explain": {
+        "fr": "Après *з* (avec), l'instrumental : *трьома*."
+      },
+      "see": [
+        "gram.uk.chyslivnyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chyslivnyky-vidminky-03",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nombre au bon cas."
+      },
+      "prompt": "Ми дзвонимо {{двом}} подругам. (дві)",
+      "fr": "Nous appelons deux amies.",
+      "accept": {
+        "1": [
+          "двом"
+        ]
+      },
+      "explain": {
+        "fr": "*Дзвонити* veut le datif : *двом*, pour les deux genres."
+      },
+      "see": [
+        "gram.uk.chyslivnyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chyslivnyky-vidminky-04",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nombre au bon cas."
+      },
+      "prompt": "У нас немає {{п'яти}} квитків. (п'ять)",
+      "fr": "Nous n'avons pas cinq billets.",
+      "accept": {
+        "1": [
+          "п'яти"
+        ]
+      },
+      "explain": {
+        "fr": "Après *немає*, le génitif : *п'яти*."
+      },
+      "see": [
+        "gram.uk.chyslivnyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chyslivnyky-vidminky-05",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nombre au bon cas."
+      },
+      "prompt": "Вони живуть у кімнаті з {{двома}} вікнами. (два)",
+      "fr": "Ils vivent dans une pièce à deux fenêtres.",
+      "accept": {
+        "1": [
+          "двома"
+        ]
+      },
+      "explain": {
+        "fr": "Après *з*, l'instrumental : *двома*."
+      },
+      "see": [
+        "gram.uk.chyslivnyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chyslivnyky-vidminky-06",
+      "level": "B1",
+      "tags": [
+        "gram:numeraux"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nombre au bon cas."
+      },
+      "prompt": "Ми допомагаємо {{чотирьом}} дітям. (чотири)",
+      "fr": "Nous aidons quatre enfants.",
+      "accept": {
+        "1": [
+          "чотирьом"
+        ]
+      },
+      "explain": {
+        "fr": "*Допомагати* veut le datif : *чотирьом*."
+      },
+      "see": [
+        "gram.uk.chyslivnyky-vidminky"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.prykmetnyk-vidminky",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif-cas"
+      ],
+      "fr": "Les fins de l'adjectif aux cas",
+      "title": {
+        "fr": "Les fins de l'adjectif aux cas"
+      },
+      "teaser": "новий · нового · новій · новою",
+      "body": {
+        "fr": "- L'adjectif (*прикметник*) s'accorde avec le nom en genre, en nombre et en **cas**. Il prend les fins des cas.\n- Masculin et neutre : génitif *-ого*, datif et locatif *-ому*, instrumental *-им*.\n- Féminin : génitif *-ої*, datif et locatif *-ій*, accusatif *-у*, instrumental *-ою*.\n- Pluriel : génitif *-их*, datif *-им*, instrumental *-ими*, locatif *-их*.\n- Accusatif d'un animé masculin = génitif : *бачу нового друга*.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| *називний* | *новий* | *нова* | *нове* | *нові* |\n| *родовий* | *нового* | *нової* | *нового* | *нових* |\n| *давальний* | *новому* | *новій* | *новому* | *новим* |\n| *знахідний* | *новий / нового* | *нову* | *нове* | *нові / нових* |\n| *орудний* | *новим* | *новою* | *новим* | *новими* |\n| *місцевий* | *на новому* | *на новій* | *на новому* | *на нових* |"
+      },
+      "idea": {
+        "fr": "En français, l'adjectif ne change que pour le genre et le nombre (*nouveau*, *nouvelle*). En ukrainien, il porte aussi la marque du cas, et suit le nom."
+      },
+      "examples": [
+        {
+          "text": "Я бачу нову книжку.",
+          "fr": "Je vois un nouveau livre."
+        },
+        {
+          "text": "Це подарунок для доброго друга.",
+          "fr": "C'est un cadeau pour un bon ami."
+        },
+        {
+          "text": "Ми розмовляємо з молодою вчителькою.",
+          "fr": "Nous parlons avec une jeune enseignante."
+        },
+        {
+          "text": "Я живу у великому місті.",
+          "fr": "J'habite dans une grande ville."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le nom et l'adjectif prennent le même cas : *з молодою вчителькою*, pas « з молода вчителькою ». Si tu changes l'un, change l'autre."
+      },
+      "exercises": [
+        "ex.uk.prykmetnyk-vidminky-01",
+        "ex.uk.prykmetnyk-vidminky-02",
+        "ex.uk.prykmetnyk-vidminky-03",
+        "ex.uk.prykmetnyk-vidminky-04",
+        "ex.uk.prykmetnyk-vidminky-05",
+        "ex.uk.prykmetnyk-vidminky-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-vidminky-01",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets l'adjectif au bon cas."
+      },
+      "prompt": "Я бачу {{нову}} книжку. (новий)",
+      "fr": "Je vois un nouveau livre.",
+      "accept": {
+        "1": [
+          "нову"
+        ]
+      },
+      "explain": {
+        "fr": "*Книжка* est féminin, accusatif : *нову*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-vidminky-02",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets l'adjectif au bon cas."
+      },
+      "prompt": "Це подарунок для {{доброго}} друга. (добрий)",
+      "fr": "C'est un cadeau pour un bon ami.",
+      "accept": {
+        "1": [
+          "доброго"
+        ]
+      },
+      "explain": {
+        "fr": "Après *для*, génitif masculin : *доброго*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-vidminky-03",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets l'adjectif au bon cas."
+      },
+      "prompt": "Ми розмовляємо з {{молодою}} вчителькою. (молодий)",
+      "fr": "Nous parlons avec une jeune enseignante.",
+      "accept": {
+        "1": [
+          "молодою"
+        ]
+      },
+      "explain": {
+        "fr": "Après *з*, instrumental féminin : *молодою*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-vidminky-04",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets l'adjectif au bon cas."
+      },
+      "prompt": "Я живу у {{великому}} місті. (великий)",
+      "fr": "J'habite dans une grande ville.",
+      "accept": {
+        "1": [
+          "великому"
+        ]
+      },
+      "explain": {
+        "fr": "*Місто* est neutre, après *в* le locatif : *великому*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-vidminky-05",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets l'adjectif au bon cas."
+      },
+      "prompt": "Ми допомагаємо {{старим}} людям. (старий)",
+      "fr": "Nous aidons les personnes âgées.",
+      "accept": {
+        "1": [
+          "старим"
+        ]
+      },
+      "explain": {
+        "fr": "*Допомагати* veut le datif ; au pluriel : *старим*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-vidminky-06",
+      "level": "B1",
+      "tags": [
+        "gram:adjectif-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets l'adjectif au bon cas."
+      },
+      "prompt": "У нас немає {{чистих}} склянок. (чистий)",
+      "fr": "Nous n'avons pas de verres propres.",
+      "accept": {
+        "1": [
+          "чистих"
+        ]
+      },
+      "explain": {
+        "fr": "Après *немає*, génitif pluriel : *чистих*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk-vidminky"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.nepriama-mova",
+      "level": "B1",
+      "tags": [
+        "gram:discours-rapporte"
+      ],
+      "fr": "Il dit que, je demande si : що, чи",
+      "title": {
+        "fr": "Il dit que, je demande si : що, чи"
+      },
+      "teaser": "каже, що… · питає, чи…",
+      "body": {
+        "fr": "- Discours indirect (*непряма мова*) : une virgule, puis un mot de liaison.\n- **Що** pour une affirmation : *Марко каже, що він працює.*\n- **Чи** pour une question à laquelle on répond oui ou non : *Оля питає, чи ти прийдеш.*\n- Une question avec un mot interrogatif garde ce mot : *Вона питає, де ти живеш.*\n- Le temps du verbe ne change pas : on garde celui de la phrase d'origine.\n\n| discours direct | discours indirect |\n|---|---|\n| *Я люблю каву.* | *Він каже, що він любить каву.* |\n| *Ти прийдеш?* | *Вона питає, чи ти прийдеш.* |\n| *Де ти живеш?* | *Вона питає, де ти живеш.* |\n| *Скільки це коштує?* | *Він питає, скільки це коштує.* |"
+      },
+      "idea": {
+        "fr": "En français, on change les temps (*il a dit qu'il était fatigué*). En ukrainien, rien de tel : le verbe garde sa forme, comme dans les mots de départ."
+      },
+      "examples": [
+        {
+          "text": "Марко каже, що він сьогодні працює.",
+          "fr": "Marko dit qu'il travaille aujourd'hui."
+        },
+        {
+          "text": "Оля питає, чи ти прийдеш завтра.",
+          "fr": "Olia demande si tu viendras demain."
+        },
+        {
+          "text": "Я не знаю, де вона живе.",
+          "fr": "Je ne sais pas où elle habite."
+        },
+        {
+          "text": "Лікар сказав, що нам треба відпочити.",
+          "fr": "Le médecin a dit qu'il nous faut du repos."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour « si » dans une question indirecte, on dit *чи*, jamais *якщо* : *питає, чи ти прийдеш*. Et *що* ne s'emploie pas pour une question."
+      },
+      "exercises": [
+        "ex.uk.nepriama-mova-01",
+        "ex.uk.nepriama-mova-02",
+        "ex.uk.nepriama-mova-03",
+        "ex.uk.nepriama-mova-04",
+        "ex.uk.nepriama-mova-05",
+        "ex.uk.nepriama-mova-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nepriama-mova-01",
+      "level": "B1",
+      "tags": [
+        "gram:discours-rapporte"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au discours indirect."
+      },
+      "prompt": "Марко каже, {{що}} він сьогодні працює. (що / чи)",
+      "fr": "Marko dit qu'il travaille aujourd'hui.",
+      "accept": {
+        "1": [
+          "що"
+        ]
+      },
+      "explain": {
+        "fr": "Une affirmation : *що*."
+      },
+      "see": [
+        "gram.uk.nepriama-mova"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nepriama-mova-02",
+      "level": "B1",
+      "tags": [
+        "gram:discours-rapporte"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au discours indirect."
+      },
+      "prompt": "Оля питає, {{чи}} ти прийдеш завтра. (що / чи)",
+      "fr": "Olia demande si tu viendras demain.",
+      "accept": {
+        "1": [
+          "чи"
+        ]
+      },
+      "explain": {
+        "fr": "Une question oui ou non : *чи*."
+      },
+      "see": [
+        "gram.uk.nepriama-mova"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nepriama-mova-03",
+      "level": "B1",
+      "tags": [
+        "gram:discours-rapporte"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au discours indirect."
+      },
+      "prompt": "Вона питає, {{де}} ти живеш. (Де ти живеш?)",
+      "fr": "Elle demande où tu habites.",
+      "accept": {
+        "1": [
+          "де"
+        ]
+      },
+      "explain": {
+        "fr": "Le mot interrogatif de la question reste : *де*."
+      },
+      "see": [
+        "gram.uk.nepriama-mova"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nepriama-mova-04",
+      "level": "B1",
+      "tags": [
+        "gram:discours-rapporte"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au discours indirect."
+      },
+      "prompt": "Лікар сказав, {{що}} нам треба відпочити. (що / чи)",
+      "fr": "Le médecin a dit qu'il nous faut du repos.",
+      "accept": {
+        "1": [
+          "що"
+        ]
+      },
+      "explain": {
+        "fr": "Une affirmation : *що*."
+      },
+      "see": [
+        "gram.uk.nepriama-mova"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nepriama-mova-05",
+      "level": "B1",
+      "tags": [
+        "gram:discours-rapporte"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au discours indirect."
+      },
+      "prompt": "Він питає, {{скільки}} це коштує. (Скільки це коштує?)",
+      "fr": "Il demande combien ça coûte.",
+      "accept": {
+        "1": [
+          "скільки"
+        ]
+      },
+      "explain": {
+        "fr": "Le mot interrogatif reste : *скільки*."
+      },
+      "see": [
+        "gram.uk.nepriama-mova"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nepriama-mova-06",
+      "level": "B1",
+      "tags": [
+        "gram:discours-rapporte"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase au discours indirect."
+      },
+      "prompt": "Вона питає, {{чому}} діти не сплять. (Чому діти не сплять?)",
+      "fr": "Elle demande pourquoi les enfants ne dorment pas.",
+      "accept": {
+        "1": [
+          "чому"
+        ]
+      },
+      "explain": {
+        "fr": "Le mot interrogatif reste : *чому*."
+      },
+      "see": [
+        "gram.uk.nepriama-mova"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.pryystavky-rukhu",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "fr": "Arriver, sortir, partir : прийти, вийти, поїхати",
+      "title": {
+        "fr": "Arriver, sortir, partir : прийти, вийти, поїхати"
+      },
+      "teaser": "прийти · вийти · поїхати",
+      "body": {
+        "fr": "- Les verbes de mouvement prennent un préfixe qui dit la direction : *при-* arriver, *ви-* sortir, *по-* partir, *за-* passer chez quelqu'un, *до-* aller jusqu'à.\n- Avec un préfixe, le verbe devient perfectif : *прийти*, *вийти*. Pour dire l'habitude, on prend l'imperfectif : *приходити*, *виходити*.\n- À pied : *-йти* (*прийти*). En véhicule : *-їхати* (*приїхати*).\n- Passé : *прийшов, прийшла, прийшли*. Futur : *прийду, приїду*.\n\n| | à pied | en véhicule |\n|---|---|---|\n| *при-* (arriver) | *прийти* | *приїхати* |\n| *ви-* (sortir) | *вийти* | *виїхати* |\n| *по-* (partir) | *піти* | *поїхати* |\n| *за-* (passer) | *зайти* | *заїхати* |\n| *до-* (jusqu'à) | *дійти* | *доїхати* |"
+      },
+      "idea": {
+        "fr": "En français, *arriver*, *sortir*, *partir* sont trois verbes différents. En ukrainien, c'est *йти* ou *їхати* avec un préfixe."
+      },
+      "examples": [
+        {
+          "text": "Завтра до нас приїде бабуся.",
+          "fr": "Demain, grand-mère viendra chez nous."
+        },
+        {
+          "text": "Вона вийшла з дому й зачинила двері.",
+          "fr": "Elle est sortie de la maison et a fermé la porte."
+        },
+        {
+          "text": "Хочеш зайти до нас на каву?",
+          "fr": "Tu veux passer chez nous prendre un café ?"
+        },
+        {
+          "text": "Він дійшов до станції за десять хвилин.",
+          "fr": "Il est arrivé à la gare en dix minutes."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour « arriver jusqu'à la gare, jusqu'au bout du trajet », on dit *дійти до станції* ; *прийти до* se dit surtout d'une personne chez qui l'on vient. Et *піти* ne se dit que de la marche : en voiture, c'est *поїхати*."
+      },
+      "exercises": [
+        "ex.uk.pryystavky-rukhu-01",
+        "ex.uk.pryystavky-rukhu-02",
+        "ex.uk.pryystavky-rukhu-03",
+        "ex.uk.pryystavky-rukhu-04",
+        "ex.uk.pryystavky-rukhu-05",
+        "ex.uk.pryystavky-rukhu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryystavky-rukhu-01",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon verbe de mouvement."
+      },
+      "prompt": "Завтра до нас {{приїде}} бабуся. (приїхати / виїхати)",
+      "fr": "Demain, grand-mère viendra chez nous.",
+      "accept": {
+        "1": [
+          "приїде"
+        ]
+      },
+      "explain": {
+        "fr": "Elle arrive en véhicule : *приїхати*, 3e personne *приїде*."
+      },
+      "see": [
+        "gram.uk.pryystavky-rukhu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryystavky-rukhu-02",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon verbe de mouvement."
+      },
+      "prompt": "Вона {{вийшла}} з будинку й зачинила двері. (вийти / зайти)",
+      "fr": "Elle est sortie de la maison et a fermé la porte.",
+      "accept": {
+        "1": [
+          "вийшла"
+        ]
+      },
+      "explain": {
+        "fr": "Elle sort : *вийти*, passé féminin *вийшла*."
+      },
+      "see": [
+        "gram.uk.pryystavky-rukhu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryystavky-rukhu-03",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon verbe de mouvement."
+      },
+      "prompt": "Діти вже {{прийшли}} додому. (прийти)",
+      "fr": "Les enfants sont déjà rentrés à la maison.",
+      "accept": {
+        "1": [
+          "прийшли"
+        ]
+      },
+      "explain": {
+        "fr": "Arriver à pied : *прийти*, passé pluriel *прийшли*."
+      },
+      "see": [
+        "gram.uk.pryystavky-rukhu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryystavky-rukhu-04",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon verbe de mouvement."
+      },
+      "prompt": "Завтра ми {{поїдемо}} до Львова. (поїхати)",
+      "fr": "Demain, nous irons à Lviv.",
+      "accept": {
+        "1": [
+          "поїдемо"
+        ]
+      },
+      "explain": {
+        "fr": "*Поїхати* au futur, 1re personne du pluriel : *поїдемо*."
+      },
+      "see": [
+        "gram.uk.pryystavky-rukhu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryystavky-rukhu-05",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon verbe de mouvement."
+      },
+      "prompt": "Хочеш {{зайти}} до нас на каву? (зайти / вийти)",
+      "fr": "Tu veux passer chez nous prendre un café ?",
+      "accept": {
+        "1": [
+          "зайти"
+        ]
+      },
+      "explain": {
+        "fr": "Passer chez quelqu'un : *зайти*."
+      },
+      "see": [
+        "gram.uk.pryystavky-rukhu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryystavky-rukhu-06",
+      "level": "B1",
+      "tags": [
+        "gram:mouvement"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon verbe de mouvement."
+      },
+      "prompt": "Він {{дійшов}} до станції за десять хвилин. (дійти)",
+      "fr": "Il est arrivé à la gare en dix minutes.",
+      "accept": {
+        "1": [
+          "дійшов"
+        ]
+      },
+      "explain": {
+        "fr": "Aller jusqu'à un lieu : *дійти*, passé masculin *дійшов*."
+      },
+      "see": [
+        "gram.uk.pryystavky-rukhu"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.pryimennyky-mistsia",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "fr": "Sous, sur, devant : під, над, перед, за",
+      "title": {
+        "fr": "Sous, sur, devant : під, над, перед, за"
+      },
+      "teaser": "під столом · під стіл",
+      "body": {
+        "fr": "- *Під* (sous) et *за* (derrière) répondent à deux questions. *Над* (au-dessus), *перед* (devant) et *між* (entre) prennent presque toujours l'instrumental.\n- **Où ?** (*де?*) : l'instrumental. *Кіт під столом.*\n- **Où vers ?** (*куди?*) : l'accusatif. *Кіт біжить під стіл.* Pour *над* et *перед*, pas de changement.\n- Le nom et son adjectif prennent le même cas.\n- Féminin : instrumental *-ою / -ею*, accusatif *-у / -ю*. Pluriel : instrumental *-ами / -ями*.\n\n| | де ? (instrumental) | куди ? (accusatif) |\n|---|---|---|\n| *під* | *під столом* | *під стіл* |\n| *над* | *над ліжком* | *над ліжком* (inchangé) |\n| *перед* | *перед будинком* | *перед будинком* (inchangé) |\n| *за* | *за шафою* | *за шафу* |"
+      },
+      "idea": {
+        "fr": "En français, *sous la table* se dit pareil que l'on soit dessous ou que l'on y aille. En ukrainien, la fin du nom change : l'instrumental pour rester, l'accusatif pour aller."
+      },
+      "examples": [
+        {
+          "text": "Кіт спить під столом.",
+          "fr": "Le chat dort sous la table."
+        },
+        {
+          "text": "Кіт біжить під стіл.",
+          "fr": "Le chat court sous la table."
+        },
+        {
+          "text": "Над ліжком висить картина.",
+          "fr": "Un tableau est accroché au-dessus du lit."
+        },
+        {
+          "text": "Вона кладе ключі під подушку.",
+          "fr": "Elle met les clés sous l'oreiller."
+        }
+      ],
+      "pitfall": {
+        "fr": "*Над* et *перед* gardent l'instrumental même quand on bouge (*біжить перед будинком*). Et ne confonds pas les deux questions : *де ключі?* donne *за шафою*, mais *куди кладеш ключі?* donne *за шафу*."
+      },
+      "exercises": [
+        "ex.uk.pryimennyky-mistsia-01",
+        "ex.uk.pryimennyky-mistsia-02",
+        "ex.uk.pryimennyky-mistsia-03",
+        "ex.uk.pryimennyky-mistsia-04",
+        "ex.uk.pryimennyky-mistsia-05",
+        "ex.uk.pryimennyky-mistsia-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryimennyky-mistsia-01",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Кіт спить під {{столом}}. (стіл)",
+      "fr": "Le chat dort sous la table.",
+      "accept": {
+        "1": [
+          "столом"
+        ]
+      },
+      "explain": {
+        "fr": "Où il se trouve : instrumental *столом*."
+      },
+      "see": [
+        "gram.uk.pryimennyky-mistsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryimennyky-mistsia-02",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Кіт біжить під {{стіл}}. (стіл)",
+      "fr": "Le chat court sous la table.",
+      "accept": {
+        "1": [
+          "стіл"
+        ]
+      },
+      "explain": {
+        "fr": "Il y va : accusatif *стіл*."
+      },
+      "see": [
+        "gram.uk.pryimennyky-mistsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryimennyky-mistsia-03",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Над {{ліжком}} висить картина. (ліжко)",
+      "fr": "Un tableau est accroché au-dessus du lit.",
+      "accept": {
+        "1": [
+          "ліжком"
+        ]
+      },
+      "explain": {
+        "fr": "Où il se trouve : instrumental *ліжком*."
+      },
+      "see": [
+        "gram.uk.pryimennyky-mistsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryimennyky-mistsia-04",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Машина стоїть перед {{будинком}}. (будинок)",
+      "fr": "La voiture est devant l'immeuble.",
+      "accept": {
+        "1": [
+          "будинком"
+        ]
+      },
+      "explain": {
+        "fr": "Où elle se trouve : instrumental *будинком*."
+      },
+      "see": [
+        "gram.uk.pryimennyky-mistsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryimennyky-mistsia-05",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Вона кладе ключі під {{подушку}}. (подушка)",
+      "fr": "Elle met les clés sous l'oreiller.",
+      "accept": {
+        "1": [
+          "подушку"
+        ]
+      },
+      "explain": {
+        "fr": "Elle les y met : accusatif *подушку*."
+      },
+      "see": [
+        "gram.uk.pryimennyky-mistsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.pryimennyky-mistsia-06",
+      "level": "B1",
+      "tags": [
+        "gram:prepositions"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le nom au bon cas."
+      },
+      "prompt": "Ключі лежать за {{шафою}}. (шафа)",
+      "fr": "Les clés sont derrière l'armoire.",
+      "accept": {
+        "1": [
+          "шафою"
+        ]
+      },
+      "explain": {
+        "fr": "Où elles se trouvent : instrumental *шафою*."
+      },
+      "see": [
+        "gram.uk.pryimennyky-mistsia"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.umovnyi",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "fr": "Je voudrais : хотів би, хотіла б",
+      "title": {
+        "fr": "Je voudrais : хотів би, хотіла б"
+      },
+      "teaser": "хотів би · хотіла б · могли б",
+      "body": {
+        "fr": "- Le conditionnel (*умовний спосіб*) = verbe au passé + particule *би* ou *б*. *Хотів би*, *хотіла б*, *хотіли б*.\n- *Б* après une voyelle, *би* après une consonne : *він хотів би*, *вона хотіла б*.\n- La particule peut se déplacer : *я б хотіла*, *я хотіла б*.\n- Pour être poli : *Чи не могли б ви допомогти?* *Я хотів би замовити столик.*\n- On l'utilise aussi pour les souhaits et les conseils : *Ви б відпочили.*\n\n| | « vouloir » |\n|---|---|\n| *я* | *хотів би / хотіла б* |\n| *ти* | *хотів би / хотіла б* |\n| *він* | *хотів би* |\n| *вона* | *хотіла б* |\n| *ми, ви, вони* | *хотіли б* |"
+      },
+      "idea": {
+        "fr": "En français, le conditionnel a ses propres fins (*je voudrais*). En ukrainien, on prend le passé et on ajoute *би* ou *б* : le passé s'accorde avec le genre de la personne."
+      },
+      "examples": [
+        {
+          "text": "Ми хотіли б замовити столик.",
+          "fr": "Nous voudrions réserver une table."
+        },
+        {
+          "text": "Вона хотіла б води.",
+          "fr": "Elle voudrait de l'eau."
+        },
+        {
+          "text": "Чи не могли б ви допомогти?",
+          "fr": "Pourriez-vous m'aider ?"
+        },
+        {
+          "text": "Він купив би цю книжку, якби мав гроші.",
+          "fr": "Il achèterait ce livre s'il avait de l'argent."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas avec le futur : *я хотів би* (je voudrais) n'est pas *я захочу* (je voudrai). Et n'oublie pas *би* : *хотів* tout seul veut dire « il voulait »."
+      },
+      "exercises": [
+        "ex.uk.umovnyi-01",
+        "ex.uk.umovnyi-02",
+        "ex.uk.umovnyi-03",
+        "ex.uk.umovnyi-04",
+        "ex.uk.umovnyi-05",
+        "ex.uk.umovnyi-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.umovnyi-01",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel."
+      },
+      "prompt": "Ми {{хотіли}} б замовити столик. (хотіти)",
+      "fr": "Nous voudrions réserver une table.",
+      "accept": {
+        "1": [
+          "хотіли"
+        ]
+      },
+      "explain": {
+        "fr": "Passé pluriel *хотіли* + *б*."
+      },
+      "see": [
+        "gram.uk.umovnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.umovnyi-02",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel."
+      },
+      "prompt": "Вона хотіла {{б}} води. (б / би)",
+      "fr": "Elle voudrait de l'eau.",
+      "accept": {
+        "1": [
+          "б"
+        ]
+      },
+      "explain": {
+        "fr": "*Хотіла* finit par une voyelle : *б*."
+      },
+      "see": [
+        "gram.uk.umovnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.umovnyi-03",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel."
+      },
+      "prompt": "Чи не {{могли}} б ви допомогти? (могти)",
+      "fr": "Pourriez-vous m'aider ?",
+      "accept": {
+        "1": [
+          "могли"
+        ]
+      },
+      "explain": {
+        "fr": "Politesse avec *ви* : passé pluriel *могли* + *б*."
+      },
+      "see": [
+        "gram.uk.umovnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.umovnyi-04",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel."
+      },
+      "prompt": "Ми {{пішли}} б у кіно, але вже пізно. (піти)",
+      "fr": "Nous irions au cinéma, mais il est déjà tard.",
+      "accept": {
+        "1": [
+          "пішли"
+        ]
+      },
+      "explain": {
+        "fr": "Passé pluriel *пішли* + *б*."
+      },
+      "see": [
+        "gram.uk.umovnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.umovnyi-05",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel."
+      },
+      "prompt": "Він {{купив}} би цю книжку, якби мав гроші. (купити)",
+      "fr": "Il achèterait ce livre s'il avait de l'argent.",
+      "accept": {
+        "1": [
+          "купив"
+        ]
+      },
+      "explain": {
+        "fr": "Passé masculin *купив* + *би*."
+      },
+      "see": [
+        "gram.uk.umovnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.umovnyi-06",
+      "level": "B1",
+      "tags": [
+        "gram:conditionnel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe au conditionnel."
+      },
+      "prompt": "Він хотів {{би}} чаю. (б / би)",
+      "fr": "Il voudrait du thé.",
+      "accept": {
+        "1": [
+          "би"
+        ]
+      },
+      "explain": {
+        "fr": "*Хотів* finit par une consonne : *би*."
+      },
+      "see": [
+        "gram.uk.umovnyi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.maibutnie-zov",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "fr": "Je ferai, une fois : зроблю, напишу, куплю",
+      "title": {
+        "fr": "Je ferai, une fois : зроблю, напишу, куплю"
+      },
+      "teaser": "зроблю · напишу · куплю",
+      "body": {
+        "fr": "- Le futur « simple » (*майбутній час*) se forme avec un verbe perfectif : il a les fins du présent, mais il parle de l'avenir.\n- Il dit : une action qui sera finie, une seule fois, avec un résultat. *Завтра я зроблю це завдання.*\n- Pour une action qui dure ou qui se répète, on prend *буду* + infinitif imperfectif : *буду робити*.\n- Les fins sont celles du présent : *-у/-ю, -еш/-иш, -е/-ить, -емо/-имо, -ете/-ите, -уть/-ять*.\n\n| | *зробити* | *написати* | *купити* |\n|---|---|---|---|\n| *я* | *зроблю* | *напишу* | *куплю* |\n| *ти* | *зробиш* | *напишеш* | *купиш* |\n| *він, вона* | *зробить* | *напише* | *купить* |\n| *ми* | *зробимо* | *напишемо* | *купимо* |\n| *ви* | *зробите* | *напишете* | *купите* |\n| *вони* | *зроблять* | *напишуть* | *куплять* |"
+      },
+      "idea": {
+        "fr": "En français, un seul futur : *je ferai*. En ukrainien, deux : *зроблю* (je ferai, une fois, jusqu'au bout) et *буду робити* (je ferai, je serai en train de faire)."
+      },
+      "examples": [
+        {
+          "text": "Завтра я зроблю це завдання.",
+          "fr": "Demain, je ferai cet exercice."
+        },
+        {
+          "text": "Увечері ми напишемо листа.",
+          "fr": "Ce soir, nous écrirons une lettre."
+        },
+        {
+          "text": "Вона купить хліб по дорозі.",
+          "fr": "Elle achètera du pain en chemin."
+        },
+        {
+          "text": "Вони приїдуть о п'ятій.",
+          "fr": "Ils arriveront à cinq heures."
+        }
+      ],
+      "pitfall": {
+        "fr": "Le perfectif n'a pas de présent : *зроблю* ne veut pas dire « je fais ». Et on ne combine pas *буду* avec le perfectif : *буду зробити* est faux."
+      },
+      "exercises": [
+        "ex.uk.maibutnie-zov-01",
+        "ex.uk.maibutnie-zov-02",
+        "ex.uk.maibutnie-zov-03",
+        "ex.uk.maibutnie-zov-04",
+        "ex.uk.maibutnie-zov-05",
+        "ex.uk.maibutnie-zov-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-zov-01",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe perfectif au futur."
+      },
+      "prompt": "Завтра я {{зроблю}} це завдання. (зробити)",
+      "fr": "Demain, je ferai cet exercice.",
+      "accept": {
+        "1": [
+          "зроблю"
+        ]
+      },
+      "explain": {
+        "fr": "*Зробити* à la 1re personne : *зроблю*."
+      },
+      "see": [
+        "gram.uk.maibutnie-zov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-zov-02",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe perfectif au futur."
+      },
+      "prompt": "Увечері ми {{напишемо}} листа. (написати)",
+      "fr": "Ce soir, nous écrirons une lettre.",
+      "accept": {
+        "1": [
+          "напишемо"
+        ]
+      },
+      "explain": {
+        "fr": "*Написати*, 1re personne du pluriel : *напишемо*."
+      },
+      "see": [
+        "gram.uk.maibutnie-zov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-zov-03",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe perfectif au futur."
+      },
+      "prompt": "Вона {{купить}} хліб по дорозі. (купити)",
+      "fr": "Elle achètera du pain en chemin.",
+      "accept": {
+        "1": [
+          "купить"
+        ]
+      },
+      "explain": {
+        "fr": "*Купити*, 3e personne : *купить*."
+      },
+      "see": [
+        "gram.uk.maibutnie-zov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-zov-04",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe perfectif au futur."
+      },
+      "prompt": "Я {{прочитаю}} цю книжку за тиждень. (прочитати)",
+      "fr": "Je lirai ce livre en une semaine.",
+      "accept": {
+        "1": [
+          "прочитаю"
+        ]
+      },
+      "explain": {
+        "fr": "*Прочитати*, 1re personne : *прочитаю*."
+      },
+      "see": [
+        "gram.uk.maibutnie-zov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-zov-05",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe perfectif au futur."
+      },
+      "prompt": "Вони {{приїдуть}} о п'ятій. (приїхати)",
+      "fr": "Ils arriveront à cinq heures.",
+      "accept": {
+        "1": [
+          "приїдуть"
+        ]
+      },
+      "explain": {
+        "fr": "*Приїхати*, 3e personne du pluriel : *приїдуть*."
+      },
+      "see": [
+        "gram.uk.maibutnie-zov"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-zov-06",
+      "level": "B1",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe perfectif au futur."
+      },
+      "prompt": "Ти {{скажеш}} йому правду? (сказати)",
+      "fr": "Tu lui diras la vérité ?",
+      "accept": {
+        "1": [
+          "скажеш"
+        ]
+      },
+      "explain": {
+        "fr": "*Сказати*, 2e personne : *скажеш*."
+      },
+      "see": [
+        "gram.uk.maibutnie-zov"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.nakaz",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "fr": "Fais ! Lis ! : роби, читай",
+      "title": {
+        "fr": "Fais ! Lis ! : роби, читай"
+      },
+      "teaser": "читай · роби · пиши",
+      "body": {
+        "fr": "- L'impératif (*наказовий спосіб*) se forme à partir de la 3e personne du pluriel du présent : *читають → читай*, *роблять → роби*, *пишуть → пиши*.\n- Pour *ти* : *-й* après une voyelle (*читай*), *-и* après une consonne (*роби*, *пиши*).\n- Pour *ви* : *-іть* ou *-йте* (*робіть*, *читайте*). Pour *ми* : *-імо* ou *-ймо* (*робімо*, *читаймо*).\n- Pour interdire, on prend en général *не* + impératif imperfectif : *Не роби цього!*\n- Ajoute *будь ласка* pour être poli.\n\n| | *ти* | *ви* | *ми* |\n|---|---|---|---|\n| *читати* | *читай* | *читайте* | *читаймо* |\n| *робити* | *роби* | *робіть* | *робімо* |\n| *писати* | *пиши* | *пишіть* | *пишімо* |\n| *сказати* | *скажи* | *скажіть* | *скажімо* |"
+      },
+      "idea": {
+        "fr": "En français, l'impératif ressemble au présent (*tu lis* → *lis*). En ukrainien, on part de la forme *вони* : le *-ть* tombe, et une fin courte reste."
+      },
+      "examples": [
+        {
+          "text": "Будь ласка, читай уважно.",
+          "fr": "Lis attentivement, s'il te plaît."
+        },
+        {
+          "text": "Діти, пишіть у зошиті.",
+          "fr": "Les enfants, écrivez dans le cahier."
+        },
+        {
+          "text": "Мамо, скажи, де ключі.",
+          "fr": "Maman, dis-moi où sont les clés."
+        },
+        {
+          "text": "Уже пізно, ходімо додому!",
+          "fr": "Il est déjà tard, rentrons à la maison !"
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour dire « ne fais pas », on garde en général l'imperfectif : *Не пиши*, pas « Не напиши ». Et ne confonds pas *ти* et *ви* : *роби* à un ami, *робіть* à plusieurs personnes ou en vouvoyant."
+      },
+      "exercises": [
+        "ex.uk.nakaz-01",
+        "ex.uk.nakaz-02",
+        "ex.uk.nakaz-03",
+        "ex.uk.nakaz-04",
+        "ex.uk.nakaz-05",
+        "ex.uk.nakaz-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nakaz-01",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "Будь ласка, {{читай}} уважно. (читати, ти)",
+      "fr": "Lis attentivement, s'il te plaît.",
+      "accept": {
+        "1": [
+          "читай"
+        ]
+      },
+      "explain": {
+        "fr": "*Ти* : le radical finit par une voyelle, donc *-й* : *читай*."
+      },
+      "see": [
+        "gram.uk.nakaz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nakaz-02",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "Діти, {{пишіть}} у зошиті. (писати, ви)",
+      "fr": "Les enfants, écrivez dans le cahier.",
+      "accept": {
+        "1": [
+          "пишіть"
+        ]
+      },
+      "explain": {
+        "fr": "*Ви* : *-іть* : *пишіть*."
+      },
+      "see": [
+        "gram.uk.nakaz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nakaz-03",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "Марку, {{роби}} домашнє завдання! (робити, ти)",
+      "fr": "Marko, fais tes devoirs !",
+      "accept": {
+        "1": [
+          "роби"
+        ]
+      },
+      "explain": {
+        "fr": "*Ти* : le radical finit par une consonne, donc *-и* : *роби*."
+      },
+      "see": [
+        "gram.uk.nakaz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nakaz-04",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "Мамо, {{скажи}}, де ключі. (сказати, ти)",
+      "fr": "Maman, dis-moi où sont les clés.",
+      "accept": {
+        "1": [
+          "скажи"
+        ]
+      },
+      "explain": {
+        "fr": "*Ти* : *скажи*."
+      },
+      "see": [
+        "gram.uk.nakaz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nakaz-05",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "Не {{пиши}} йому сьогодні. (писати, ти)",
+      "fr": "Ne lui écris pas aujourd'hui.",
+      "accept": {
+        "1": [
+          "пиши"
+        ]
+      },
+      "explain": {
+        "fr": "Pour interdire, on garde l'imperfectif : *пиши*."
+      },
+      "see": [
+        "gram.uk.nakaz"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nakaz-06",
+      "level": "B1",
+      "tags": [
+        "gram:imperatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Mets le verbe à l'impératif."
+      },
+      "prompt": "Уже пізно, {{ходімо}} додому! (ходити, ми)",
+      "fr": "Il est déjà tard, rentrons à la maison !",
+      "accept": {
+        "1": [
+          "ходімо"
+        ]
+      },
+      "explain": {
+        "fr": "*Ми* : *-імо* : *ходімо*."
+      },
+      "see": [
+        "gram.uk.nakaz"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.shchob",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "fr": "Je veux que tu viennes : щоб + passé",
+      "title": {
+        "fr": "Je veux que tu viennes : щоб + passé"
+      },
+      "teaser": "щоб ти прийшов · щоб ми прийшли",
+      "body": {
+        "fr": "- *Щоб* sert pour un souhait, un ordre ou un but.\n- Si le sujet change, on dit *щоб* + passé : *Я хочу, щоб ти прийшов.* Le passé ne parle pas d'hier : il marque le souhait.\n- Si le sujet reste le même, on garde l'infinitif : *Я хочу піти.* *Я вчуся, щоб знайти роботу.*\n- La virgule précède *щоб*.\n- Il s'accorde avec le genre de la personne : *щоб ти прийшов / прийшла*, *щоб ми прийшли*.\n\n| | sujets différents | même sujet |\n|---|---|---|\n| souhait | *Мама хоче, щоб ми прийшли.* | *Мама хоче піти.* |\n| but | *Я кажу, щоб ви знали.* | *Я вчуся, щоб знайти роботу.* |"
+      },
+      "idea": {
+        "fr": "En français, *je veux que tu viennes* demande le subjonctif. En ukrainien, pas de mode spécial : *щоб* + forme du passé."
+      },
+      "examples": [
+        {
+          "text": "Мама хоче, щоб ми прийшли раніше.",
+          "fr": "Maman veut que nous venions plus tôt."
+        },
+        {
+          "text": "Діти прибрали, щоб мама була рада.",
+          "fr": "Les enfants ont rangé pour que maman soit contente."
+        },
+        {
+          "text": "Я вчуся, щоб знайти хорошу роботу.",
+          "fr": "J'étudie pour trouver un bon travail."
+        },
+        {
+          "text": "Вона хоче піти на концерт.",
+          "fr": "Elle veut aller au concert."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *щоб*, pas de futur : *хочу, щоб ти прийшов*, pas « щоб ти прийдеш ». Et ne confonds pas *що* (que) et *щоб* (pour que)."
+      },
+      "exercises": [
+        "ex.uk.shchob-01",
+        "ex.uk.shchob-02",
+        "ex.uk.shchob-03",
+        "ex.uk.shchob-04",
+        "ex.uk.shchob-05",
+        "ex.uk.shchob-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.shchob-01",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec щоб ou le bon verbe."
+      },
+      "prompt": "Мама хоче, {{щоб}} ми прийшли раніше. (що / щоб)",
+      "fr": "Maman veut que nous venions plus tôt.",
+      "accept": {
+        "1": [
+          "щоб"
+        ]
+      },
+      "explain": {
+        "fr": "Un souhait sur quelqu'un d'autre : *щоб* + passé."
+      },
+      "see": [
+        "gram.uk.shchob"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.shchob-02",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec щоб ou le bon verbe."
+      },
+      "prompt": "Мама хоче, щоб діти {{прибрали}} в кімнаті. (прибрати)",
+      "fr": "Maman veut que les enfants rangent la chambre.",
+      "accept": {
+        "1": [
+          "прибрали"
+        ]
+      },
+      "explain": {
+        "fr": "Après *щоб*, le passé pluriel : *прибрали*."
+      },
+      "see": [
+        "gram.uk.shchob"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.shchob-03",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec щоб ou le bon verbe."
+      },
+      "prompt": "Він просить, щоб ми йому {{допомогли}}. (допомогти)",
+      "fr": "Il demande que nous l'aidions.",
+      "accept": {
+        "1": [
+          "допомогли"
+        ]
+      },
+      "explain": {
+        "fr": "Après *щоб*, le passé pluriel : *допомогли*."
+      },
+      "see": [
+        "gram.uk.shchob"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.shchob-04",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec щоб ou le bon verbe."
+      },
+      "prompt": "Я вчуся, щоб {{знайти}} хорошу роботу. (знайти)",
+      "fr": "J'étudie pour trouver un bon travail.",
+      "accept": {
+        "1": [
+          "знайти"
+        ]
+      },
+      "explain": {
+        "fr": "Même sujet : on garde l'infinitif *знайти*."
+      },
+      "see": [
+        "gram.uk.shchob"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.shchob-05",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec щоб ou le bon verbe."
+      },
+      "prompt": "Вона хоче {{піти}} на концерт. (піти)",
+      "fr": "Elle veut aller au concert.",
+      "accept": {
+        "1": [
+          "піти"
+        ]
+      },
+      "explain": {
+        "fr": "Même sujet, pas de *щоб* : l'infinitif *піти*."
+      },
+      "see": [
+        "gram.uk.shchob"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.shchob-06",
+      "level": "B1",
+      "tags": [
+        "gram:subordonnee"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase avec щоб ou le bon verbe."
+      },
+      "prompt": "Мені потрібно, щоб ви {{підписали}} цей документ. (підписати)",
+      "fr": "J'ai besoin que vous signiez ce document.",
+      "accept": {
+        "1": [
+          "підписали"
+        ]
+      },
+      "explain": {
+        "fr": "Après *щоб*, le passé pluriel : *підписали*."
+      },
+      "see": [
+        "gram.uk.shchob"
+      ]
+    }
+  ]
+}

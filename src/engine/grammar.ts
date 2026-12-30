@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -62,6 +62,15 @@ const PL_THEMES: Record<string, string[]> = {
   plmode: ['rozkazujacy', 'przypuszczajacy', 'gdyby', 'zeby', 'oby-niech'],
 }
 
+/** Thèmes des leçons d'ukrainien (`gram.uk.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
+const UK_THEMES: Record<string, string[]> = {
+  ukbase: ['alfavit-chytannia', 'buty-teper', 'bez-zaimennyka', 'rid', 'vy-pane', 'miy-moya', 'maty', 'dii-ayu', 'dii-eshy', 'dii-ysh', 'prykmetnyk', 'chysla', 'boliat', 'hodyna', 'mnozhyna', 'liubliu-podobaietsia', 'sia', 'porivniannia', 'svii', 'treba-mozhna'],
+  ukcas: ['znakhidnyi', 'nemaie', 'de-v-na', 'do-z-vid', 'rodovyi', 'orudnyi', 'zaimennyky-vidminky', 'davalnyi', 'chyslivnyky-vidminky', 'prykmetnyk-vidminky', 'pryimennyky-mistsia', 'klychnyi'],
+  uktemps: ['ity-yikhaty', 'mynulyi', 'maibutnie-budu', 'vydy', 'pryystavky-rukhu', 'maibutnie-zov'],
+  ukmode: ['yakby', 'umovnyi', 'nakaz', 'shchob', 'nekhai-oby'],
+  ukstructures: ['yakyi', 'nepriama-mova', 'bezosobovi-no-to', 'khoch-popry', 'chym-tym', 'diieprykmetnyk', 'diiepryslivnyk', 'imennyk-vid-diieslova', 'sia-bezosobove', 'strazhdalnyi-stan', 'poriadok-sliv', 'zbirni'],
+}
+
 /** Thèmes des leçons de français (`gram.fr.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const FR_THEMES: Record<string, string[]> = {
   frbase: [],
@@ -81,6 +90,7 @@ export function themeOfLesson(id: string): string {
   if (theme === 'fr') return Object.entries(FR_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'frstructures'
   if (theme === 'ru') return Object.entries(RU_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'rustructures'
   if (theme === 'pl') return Object.entries(PL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'plstructures'
+  if (theme === 'uk') return Object.entries(UK_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'ukstructures'
   if (theme === 'de') return Object.entries(DE_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'destructuren'
   if (theme === 'it') return Object.entries(IT_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'itstrutture'
   return theme ?? 'divers'
@@ -95,6 +105,16 @@ export function themeTitle(id: string): string {
  * vocabulaire. Une leçon absente de la liste passe à la fin.
  */
 const ORDRE_LECONS: Record<string, string[]> = {
+  uk: [
+    // A1
+    'alfavit-chytannia', 'buty-teper', 'vy-pane', 'bez-zaimennyka', 'rid', 'miy-moya', 'maty', 'dii-ayu', 'dii-ysh', 'dii-eshy', 'znakhidnyi', 'nemaie', 'prykmetnyk', 'chysla', 'de-v-na', 'boliat',
+    // A2
+    'liubliu-podobaietsia', 'treba-mozhna', 'sia', 'mnozhyna', 'orudnyi', 'rodovyi', 'do-z-vid', 'hodyna', 'ity-yikhaty', 'mynulyi', 'maibutnie-budu', 'porivniannia', 'svii', 'zaimennyky-vidminky',
+    // B1
+    'vydy', 'maibutnie-zov', 'nakaz', 'davalnyi', 'pryimennyky-mistsia', 'yakyi', 'shchob', 'pryystavky-rukhu', 'nepriama-mova', 'yakby', 'umovnyi', 'chyslivnyky-vidminky', 'prykmetnyk-vidminky',
+    // B2
+    'sia-bezosobove', 'strazhdalnyi-stan', 'bezosobovi-no-to', 'imennyk-vid-diieslova', 'diieprykmetnyk', 'diiepryslivnyk', 'khoch-popry', 'chym-tym', 'nekhai-oby', 'poriadok-sliv', 'klychnyi', 'zbirni',
+  ],
   pl: [
     // A1
     'alfabet-czytac', 'byc-present', 'pan-pani', 'bez-zaimka', 'rodzaj', 'moj-moja', 'miec', 'czasowniki-am', 'czasowniki-i', 'czasowniki-e', 'biernik', 'nie-dopelniacz', 'przymiotnik', 'liczby', 'w-na-gdzie', 'boli-mnie',

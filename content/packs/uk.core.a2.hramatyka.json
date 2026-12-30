@@ -1,0 +1,3248 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "uk",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "uk.core.a2.hramatyka",
+    "version": "0.1.2",
+    "title": {
+      "fr": "Grammaire ukrainienne A2"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:hramatyka"
+    ],
+    "reviewedAt": "2026-12-30",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-30",
+        "note": "Création : 14 leçons de grammaire et leurs exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-30",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans contexte de production) : 25 corrections ; formes vérifiées sur le Wiktionnaire quand possible ; validation native souhaitable."
+      },
+      {
+        "version": "0.1.2",
+        "date": "2026-12-30",
+        "note": "15 exercices de plus pour trois leçons (boss de grammaire), contrôlés ; relecture indépendante non refaite sur ces exercices."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.uk.do-z-vid",
+      "level": "A2",
+      "tags": [
+        "gram:do-z-vid"
+      ],
+      "fr": "Aller à, venir de : до, з, від",
+      "title": {
+        "fr": "Aller à, venir de : до, з, від"
+      },
+      "teaser": "до школи · з Києва · від мами",
+      "body": {
+        "fr": "- **До** (vers, jusqu'à) se place avant un nom au génitif (*родовий відмінок*) : *до школи*, *до Львова*, *до лікаря*.\n- **З** (de, en venant d'un lieu) se place aussi avant le génitif : *з Києва*, *з дому*, *з роботи*. Devant deux consonnes, on peut dire **зі** : *зі школи*. On dit aussi **із**.\n- **Від** (de la part de, de chez une personne) se place avant le génitif d'une personne : *від мами*, *від брата*.\n- Le génitif : un nom masculin prend **-а** (*брат* → *брата*, *Львів* → *Львова*), un nom féminin en *-а* prend **-и** (*школа* → *школи*, *мама* → *мами*).\n\n| je vais… | je viens… |\n|---|---|\n| *до школи* (à l'école) | *зі школи* (de l'école) |\n| *до Львова* (à Lviv) | *зі Львова* (de Lviv) |\n| *до мами* (chez maman) | *від мами* (de chez maman) |\n| *до лікаря* (chez le médecin) | *від лікаря* (de chez le médecin) |"
+      },
+      "idea": {
+        "fr": "En français, *à* et *de* sont des petits mots qui ne changent pas le nom. En ukrainien, **до**, **з** et **від** exigent que le nom change de fin : on dit *до школи*, jamais *до школа*."
+      },
+      "examples": [
+        {
+          "text": "Я йду до школи.",
+          "fr": "Je vais à l'école."
+        },
+        {
+          "text": "Він приїхав зі Львова.",
+          "fr": "Il est venu de Lviv."
+        },
+        {
+          "text": "Лист від мами.",
+          "fr": "Une lettre de maman."
+        },
+        {
+          "text": "Ми йдемо до лікаря.",
+          "fr": "Nous allons chez le médecin."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour une personne, on utilise **до** pour aller chez elle et **від** pour en venir : *іду до лікаря*, *іду від лікаря*. Ne dis pas *з лікаря*."
+      },
+      "exercises": [
+        "ex.uk.do-z-vid-01",
+        "ex.uk.do-z-vid-02",
+        "ex.uk.do-z-vid-03",
+        "ex.uk.do-z-vid-04",
+        "ex.uk.do-z-vid-05",
+        "ex.uk.do-z-vid-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.do-z-vid-01",
+      "level": "A2",
+      "tags": [
+        "gram:do-z-vid"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми йдемо до {{школи}}. (школа)",
+      "fr": "Nous allons à l'école.",
+      "accept": {
+        "1": [
+          "школи"
+        ]
+      },
+      "explain": {
+        "fr": "*Школа* (nominatif) devient *школи* après *до* : la fin *-а* se change en *-и*."
+      },
+      "see": [
+        "gram.uk.do-z-vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.do-z-vid-02",
+      "level": "A2",
+      "tags": [
+        "gram:do-z-vid"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я їду до {{Львова}}. (Львів)",
+      "fr": "Je vais à Lviv.",
+      "accept": {
+        "1": [
+          "Львова"
+        ]
+      },
+      "explain": {
+        "fr": "*Львів* prend **-а** au génitif : *до Львова*."
+      },
+      "see": [
+        "gram.uk.do-z-vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.do-z-vid-03",
+      "level": "A2",
+      "tags": [
+        "gram:do-z-vid"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона йде {{до}} лікаря. (vers)",
+      "fr": "Elle va chez le médecin.",
+      "accept": {
+        "1": [
+          "до"
+        ]
+      },
+      "explain": {
+        "fr": "Pour aller vers quelqu'un, on dit **до** + génitif."
+      },
+      "see": [
+        "gram.uk.do-z-vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.do-z-vid-04",
+      "level": "A2",
+      "tags": [
+        "gram:do-z-vid"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мій брат приїхав {{із}} Львова. (de)",
+      "fr": "Mon frère est venu de Lviv.",
+      "accept": {
+        "1": [
+          "із",
+          "зі"
+        ]
+      },
+      "explain": {
+        "fr": "Pour venir d'une ville, on dit **із** (ou **зі**) + génitif."
+      },
+      "see": [
+        "gram.uk.do-z-vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.do-z-vid-05",
+      "level": "A2",
+      "tags": [
+        "gram:do-z-vid"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я йду {{від}} лікаря додому. (de chez)",
+      "fr": "Je rentre de chez le médecin.",
+      "accept": {
+        "1": [
+          "від"
+        ]
+      },
+      "explain": {
+        "fr": "Pour quitter quelqu'un, on dit **від** + génitif."
+      },
+      "see": [
+        "gram.uk.do-z-vid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.do-z-vid-06",
+      "level": "A2",
+      "tags": [
+        "gram:do-z-vid"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це подарунок від {{брата}}. (брат)",
+      "fr": "C'est un cadeau de mon frère.",
+      "accept": {
+        "1": [
+          "брата"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* prend **-а** au génitif : *від брата*."
+      },
+      "see": [
+        "gram.uk.do-z-vid"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.rodovyi",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "fr": "Dire « de » : книга Марка, склянка води",
+      "title": {
+        "fr": "Dire « de » : книга Марка, склянка води"
+      },
+      "teaser": "книга Марка · склянка води",
+      "body": {
+        "fr": "- Pour dire « de » (possession, quantité), on met le second nom au génitif (*родовий відмінок*) et on le place **après** le premier : *книга Марка* (le livre de Marc), *склянка води* (un verre d'eau).\n- Nom masculin : on ajoute **-а** (ou **-я** après une consonne molle) : *Марк* → *Марка*, *брат* → *брата*.\n- Nom féminin en *-а* : **-и** : *вода* → *води*, *мама* → *мами*. En *-я* : **-і** : *Оля* → *Олі*.\n- Nom neutre en *-о* : **-а** : *молоко* → *молока*.\n\n| nominatif | génitif | exemple |\n|---|---|---|\n| *Марк* (m.) | *Марка* | *книга Марка* |\n| *вода* (f.) | *води* | *склянка води* |\n| *мама* (f.) | *мами* | *телефон мами* |\n| *Оля* (f.) | *Олі* | *дім Олі* |\n| *молоко* (n.) | *молока* | *ціна молока* |"
+      },
+      "idea": {
+        "fr": "En français, *de* relie deux noms sans les changer : *le livre de Marc*. En ukrainien, il n'y a pas de petit mot : c'est la **fin du second nom** qui dit « de »."
+      },
+      "examples": [
+        {
+          "text": "Це книга Марка.",
+          "fr": "C'est le livre de Marc."
+        },
+        {
+          "text": "Я п'ю склянку води.",
+          "fr": "Je bois un verre d'eau."
+        },
+        {
+          "text": "Ось телефон мами.",
+          "fr": "Voici le téléphone de maman."
+        },
+        {
+          "text": "Це дім Олі.",
+          "fr": "C'est la maison d'*Оля*."
+        }
+      ],
+      "pitfall": {
+        "fr": "L'ordre est le même qu'en français : le nom possédé d'abord, puis le génitif : *книга Марка*. *Марка книга* existe, mais met *Марка* en valeur."
+      },
+      "exercises": [
+        "ex.uk.rodovyi-01",
+        "ex.uk.rodovyi-02",
+        "ex.uk.rodovyi-03",
+        "ex.uk.rodovyi-04",
+        "ex.uk.rodovyi-05",
+        "ex.uk.rodovyi-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rodovyi-01",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це книга {{Марка}}. (Марк)",
+      "fr": "C'est le livre de Marc.",
+      "accept": {
+        "1": [
+          "Марка"
+        ]
+      },
+      "explain": {
+        "fr": "*Марк* prend **-а** au génitif."
+      },
+      "see": [
+        "gram.uk.rodovyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rodovyi-02",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я п'ю склянку {{води}}. (вода)",
+      "fr": "Je bois un verre d'eau.",
+      "accept": {
+        "1": [
+          "води"
+        ]
+      },
+      "explain": {
+        "fr": "*Вода* devient *води* : **-а** → **-и**."
+      },
+      "see": [
+        "gram.uk.rodovyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rodovyi-03",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це телефон {{мами}}. (мама)",
+      "fr": "C'est le téléphone de maman.",
+      "accept": {
+        "1": [
+          "мами"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* devient *мами* au génitif."
+      },
+      "see": [
+        "gram.uk.rodovyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rodovyi-04",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ось чашка {{кави}}. (кава)",
+      "fr": "Voici une tasse de café.",
+      "accept": {
+        "1": [
+          "кави"
+        ]
+      },
+      "explain": {
+        "fr": "*Кава* devient *кави* au génitif."
+      },
+      "see": [
+        "gram.uk.rodovyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rodovyi-05",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це дім {{Олі}}. (Оля)",
+      "fr": "C'est la maison d'*Оля*.",
+      "accept": {
+        "1": [
+          "Олі"
+        ]
+      },
+      "explain": {
+        "fr": "Les noms féminins en *-я* prennent **-і** : *Оля* → *Олі*."
+      },
+      "see": [
+        "gram.uk.rodovyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rodovyi-06",
+      "level": "A2",
+      "tags": [
+        "gram:genitif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це ціна {{молока}}. (молоко)",
+      "fr": "C'est le prix du lait.",
+      "accept": {
+        "1": [
+          "молока"
+        ]
+      },
+      "explain": {
+        "fr": "Les noms neutres en *-о* prennent **-а** : *молоко* → *молока*."
+      },
+      "see": [
+        "gram.uk.rodovyi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.hodyna",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "fr": "L'heure : котра година, о восьмій",
+      "title": {
+        "fr": "L'heure : котра година, о восьмій"
+      },
+      "teaser": "Котра година? · о восьмій",
+      "body": {
+        "fr": "- Pour demander l'heure : **Котра година?**.\n- Pour répondre, on utilise un nombre ordinal féminin, car *година* (heure) est féminin : *Зараз восьма година.* (Il est huit heures.)\n- Pour dire « à telle heure », on met **о** + l'ordinal au locatif : *о восьмій* (à huit heures).\n- Pour dire « et demie », on dit **пів на** + l'ordinal à l'accusatif : *пів на дев'яту* (huit heures et demie, littéralement « moitié vers la neuvième »).\n\n| heure | il est… | à… |\n|---|---|---|\n| 1 | *перша* | *о першій* |\n| 3 | *третя* | *о третій* |\n| 5 | *п'ята* | *о п'ятій* |\n| 7 | *сьома* | *о сьомій* |\n| 8 | *восьма* | *о восьмій* |\n| 9 | *дев'ята* | *о дев'ятій* |\n| 10 | *десята* | *о десятій* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *il est huit heures* avec un nombre cardinal. En ukrainien, on dit presque « la huitième heure » : *восьма година*, avec un ordinal."
+      },
+      "examples": [
+        {
+          "text": "Котра зараз година?",
+          "fr": "Quelle heure est-il maintenant ?"
+        },
+        {
+          "text": "Зараз восьма година.",
+          "fr": "Il est huit heures."
+        },
+        {
+          "text": "Урок починається о дев'ятій.",
+          "fr": "Le cours commence à neuf heures."
+        },
+        {
+          "text": "Ми вечеряємо пів на сьому.",
+          "fr": "Nous dînons à six heures et demie."
+        }
+      ],
+      "pitfall": {
+        "fr": "Pour « à huit heures », n'utilise pas *восьма* : on dit **о восьмій**. Et *пів на дев'яту* veut dire 8 h 30, pas 9 h 30."
+      },
+      "exercises": [
+        "ex.uk.hodyna-01",
+        "ex.uk.hodyna-02",
+        "ex.uk.hodyna-03",
+        "ex.uk.hodyna-04",
+        "ex.uk.hodyna-05",
+        "ex.uk.hodyna-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.hodyna-01",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Котра}} зараз година? (quelle)",
+      "fr": "Quelle heure est-il maintenant ?",
+      "accept": {
+        "1": [
+          "котра"
+        ]
+      },
+      "explain": {
+        "fr": "On demande l'heure avec **котра** *година*."
+      },
+      "see": [
+        "gram.uk.hodyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.hodyna-02",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Зараз {{восьма}} година. (8)",
+      "fr": "Il est huit heures.",
+      "accept": {
+        "1": [
+          "восьма"
+        ]
+      },
+      "explain": {
+        "fr": "*Година* est féminin : on utilise l'ordinal féminin *восьма*."
+      },
+      "see": [
+        "gram.uk.hodyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.hodyna-03",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Урок починається о {{дев'ятій}}. (9)",
+      "fr": "Le cours commence à neuf heures.",
+      "accept": {
+        "1": [
+          "дев'ятій"
+        ]
+      },
+      "explain": {
+        "fr": "Après **о**, l'ordinal est au locatif : *дев'ята* → *дев'ятій*."
+      },
+      "see": [
+        "gram.uk.hodyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.hodyna-04",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми обідаємо о {{першій}}. (1)",
+      "fr": "Nous déjeunons à une heure.",
+      "accept": {
+        "1": [
+          "першій"
+        ]
+      },
+      "explain": {
+        "fr": "Après **о**, l'ordinal est au locatif : *перша* → *першій*."
+      },
+      "see": [
+        "gram.uk.hodyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.hodyna-05",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Зараз пів на {{п'яту}}. (5)",
+      "fr": "Il est quatre heures et demie.",
+      "accept": {
+        "1": [
+          "п'яту"
+        ]
+      },
+      "explain": {
+        "fr": "Après *пів на*, l'ordinal est à l'accusatif : *п'ята* → *п'яту*. *Пів на п'яту* = 4 h 30."
+      },
+      "see": [
+        "gram.uk.hodyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.hodyna-06",
+      "level": "A2",
+      "tags": [
+        "gram:heure"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Фільм починається о {{десятій}}. (10)",
+      "fr": "Le film commence à dix heures.",
+      "accept": {
+        "1": [
+          "десятій"
+        ]
+      },
+      "explain": {
+        "fr": "Après **о**, l'ordinal est au locatif : *десята* → *десятій*."
+      },
+      "see": [
+        "gram.uk.hodyna"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.ity-yikhaty",
+      "level": "A2",
+      "tags": [
+        "gram:aller"
+      ],
+      "fr": "Aller : іти, ходити, їхати, їздити",
+      "title": {
+        "fr": "Aller : іти, ходити, їхати, їздити"
+      },
+      "teaser": "іду · ходжу · їду · їжджу",
+      "body": {
+        "fr": "- L'ukrainien a deux verbes pour « aller » à pied et deux pour « aller » en véhicule.\n- **Іти** et **їхати** : un trajet précis, en ce moment ou une seule fois (*Зараз я йду до школи.*, *Завтра ми їдемо до Львова.*).\n- **Ходити** et **їздити** : une habitude ou des allers-retours (*Щодня я ходжу до школи.*, *Він часто їздить до Києва.*).\n- *Іти* / *ходити* : à pied. *Їхати* / *їздити* : en transport (voiture, train, bus).\n\n| | *іти* (à pied) | *ходити* | *їхати* (en véhicule) | *їздити* |\n|---|---|---|---|---|\n| *я* | *іду* (*йду*) | *ходжу* | *їду* | *їжджу* |\n| *ти* | *ідеш* (*йдеш*) | *ходиш* | *їдеш* | *їздиш* |\n| *він, вона* | *іде* | *ходить* | *їде* | *їздить* |\n| *ми* | *ідемо* | *ходимо* | *їдемо* | *їздимо* |\n| *ви* | *ідете* | *ходите* | *їдете* | *їздите* |\n| *вони* | *ідуть* | *ходять* | *їдуть* | *їздять* |"
+      },
+      "idea": {
+        "fr": "Le français dit *aller* pour tout. L'ukrainien demande deux questions : à pied ou en véhicule, et une fois ou souvent ?"
+      },
+      "examples": [
+        {
+          "text": "Я йду до школи.",
+          "fr": "Je vais à l'école (à pied, maintenant)."
+        },
+        {
+          "text": "Щодня я ходжу до школи.",
+          "fr": "Je vais à l'école tous les jours."
+        },
+        {
+          "text": "Завтра ми їдемо до Львова.",
+          "fr": "Demain, nous allons à Lviv."
+        },
+        {
+          "text": "Він часто їздить до Києва.",
+          "fr": "Il va souvent à Kyiv."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Я ходжу до школи* pour un trajet qui se passe maintenant : on dit *Я йду до школи*. *Ходити* et *їздити* servent pour l'habitude."
+      },
+      "exercises": [
+        "ex.uk.ity-yikhaty-01",
+        "ex.uk.ity-yikhaty-02",
+        "ex.uk.ity-yikhaty-03",
+        "ex.uk.ity-yikhaty-04",
+        "ex.uk.ity-yikhaty-05",
+        "ex.uk.ity-yikhaty-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.ity-yikhaty-01",
+      "level": "A2",
+      "tags": [
+        "gram:aller"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Зараз я {{йду}} до школи. (іти)",
+      "fr": "En ce moment, je vais à l'école.",
+      "accept": {
+        "1": [
+          "йду",
+          "іду"
+        ]
+      },
+      "explain": {
+        "fr": "Trajet en cours, à pied : **іти** (*я йду* ou *я іду*)."
+      },
+      "see": [
+        "gram.uk.ity-yikhaty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.ity-yikhaty-02",
+      "level": "A2",
+      "tags": [
+        "gram:aller"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Щодня я {{ходжу}} до школи. (ходити)",
+      "fr": "Tous les jours, je vais à l'école.",
+      "accept": {
+        "1": [
+          "ходжу"
+        ]
+      },
+      "explain": {
+        "fr": "Habitude, à pied : **ходити** (*я ходжу*)."
+      },
+      "see": [
+        "gram.uk.ity-yikhaty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.ity-yikhaty-03",
+      "level": "A2",
+      "tags": [
+        "gram:aller"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Завтра ми {{їдемо}} до Львова. (їхати)",
+      "fr": "Demain, nous allons à Lviv.",
+      "accept": {
+        "1": [
+          "їдемо"
+        ]
+      },
+      "explain": {
+        "fr": "Un seul trajet, en véhicule : **їхати** (*ми їдемо*)."
+      },
+      "see": [
+        "gram.uk.ity-yikhaty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.ity-yikhaty-04",
+      "level": "A2",
+      "tags": [
+        "gram:aller"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Він часто {{їздить}} до Києва. (їздити)",
+      "fr": "Il va souvent à Kyiv.",
+      "accept": {
+        "1": [
+          "їздить"
+        ]
+      },
+      "explain": {
+        "fr": "Habitude, en véhicule : **їздити** (*він їздить*)."
+      },
+      "see": [
+        "gram.uk.ity-yikhaty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.ity-yikhaty-05",
+      "level": "A2",
+      "tags": [
+        "gram:aller"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Куди ти {{йдеш}}? (іти)",
+      "fr": "Où vas-tu ?",
+      "accept": {
+        "1": [
+          "йдеш",
+          "ідеш"
+        ]
+      },
+      "explain": {
+        "fr": "Trajet en cours, à pied : *ти ідеш* ou *ти йдеш*."
+      },
+      "see": [
+        "gram.uk.ity-yikhaty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.ity-yikhaty-06",
+      "level": "A2",
+      "tags": [
+        "gram:aller"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вони щороку {{їздять}} до моря. (їздити)",
+      "fr": "Ils vont à la mer chaque année.",
+      "accept": {
+        "1": [
+          "їздять"
+        ]
+      },
+      "explain": {
+        "fr": "Habitude, en véhicule : *вони їздять*."
+      },
+      "see": [
+        "gram.uk.ity-yikhaty"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.mnozhyna",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "fr": "Le pluriel",
+      "title": {
+        "fr": "Le pluriel"
+      },
+      "teaser": "книги · студенти · друзі",
+      "body": {
+        "fr": "- Le pluriel (*множина*) se forme en changeant la fin du mot.\n- Masculin : le plus souvent **-и** (*студент* → *студенти*, *брат* → *брати*) ou **-і** après une consonne molle.\n- Féminin en *-а* : **-и** (*книга* → *книги*, *кімната* → *кімнати*).\n- Neutre en *-о* : **-а** (*вікно* → *вікна*, *яблуко* → *яблука*).\n- Quelques mots changent la consonne : *друг* → *друзі*, *хлопець* → *хлопці*.\n\n| singulier | pluriel |\n|---|---|\n| *студент* | *студенти* |\n| *брат* | *брати* |\n| *книга* | *книги* |\n| *кімната* | *кімнати* |\n| *вікно* | *вікна* |\n| *яблуко* | *яблука* |\n| *друг* | *друзі* |"
+      },
+      "idea": {
+        "fr": "En français, on ajoute un *s* qu'on n'entend presque jamais. En ukrainien, la fin change vraiment et s'entend : *книга* → *книги*."
+      },
+      "examples": [
+        {
+          "text": "Це мої книги.",
+          "fr": "Ce sont mes livres."
+        },
+        {
+          "text": "Мої брати живуть у Львові.",
+          "fr": "Mes frères vivent à Lviv."
+        },
+        {
+          "text": "Ми купуємо яблука.",
+          "fr": "Nous achetons des pommes."
+        },
+        {
+          "text": "Це мої друзі.",
+          "fr": "Ce sont mes amis."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne forme pas *друг* → *другі* : la consonne change (*друзі*). Retiens ces mots à part."
+      },
+      "exercises": [
+        "ex.uk.mnozhyna-01",
+        "ex.uk.mnozhyna-02",
+        "ex.uk.mnozhyna-03",
+        "ex.uk.mnozhyna-04",
+        "ex.uk.mnozhyna-05",
+        "ex.uk.mnozhyna-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mnozhyna-01",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це мої {{книги}}. (книга)",
+      "fr": "Ce sont mes livres.",
+      "accept": {
+        "1": [
+          "книги"
+        ]
+      },
+      "explain": {
+        "fr": "Les noms féminins en *-а* prennent **-и** au pluriel."
+      },
+      "see": [
+        "gram.uk.mnozhyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mnozhyna-02",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У класі нові {{студенти}}. (студент)",
+      "fr": "Il y a de nouveaux étudiants dans la classe.",
+      "accept": {
+        "1": [
+          "студенти"
+        ]
+      },
+      "explain": {
+        "fr": "Les noms masculins prennent le plus souvent **-и** au pluriel."
+      },
+      "see": [
+        "gram.uk.mnozhyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mnozhyna-03",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми купуємо {{яблука}}. (яблуко)",
+      "fr": "Nous achetons des pommes.",
+      "accept": {
+        "1": [
+          "яблука"
+        ]
+      },
+      "explain": {
+        "fr": "Les noms neutres en *-о* prennent **-а** au pluriel."
+      },
+      "see": [
+        "gram.uk.mnozhyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mnozhyna-04",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мої {{брати}} живуть у Львові. (брат)",
+      "fr": "Mes frères vivent à Lviv.",
+      "accept": {
+        "1": [
+          "брати"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* devient *брати* au pluriel."
+      },
+      "see": [
+        "gram.uk.mnozhyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mnozhyna-05",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "У нас дві {{кімнати}}. (кімната)",
+      "fr": "Nous avons deux pièces.",
+      "accept": {
+        "1": [
+          "кімнати"
+        ]
+      },
+      "explain": {
+        "fr": "*Кімната* devient *кімнати* : **-а** → **-и**."
+      },
+      "see": [
+        "gram.uk.mnozhyna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mnozhyna-06",
+      "level": "A2",
+      "tags": [
+        "gram:pluriel"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це мої {{друзі}}. (друг)",
+      "fr": "Ce sont mes amis.",
+      "accept": {
+        "1": [
+          "друзі"
+        ]
+      },
+      "explain": {
+        "fr": "*Друг* a un pluriel irrégulier : *друзі* (*г* devient *з*)."
+      },
+      "see": [
+        "gram.uk.mnozhyna"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.liubliu-podobaietsia",
+      "level": "A2",
+      "tags": [
+        "gram:aimer"
+      ],
+      "fr": "J'aime, ça me plaît : люблю, подобається",
+      "title": {
+        "fr": "J'aime, ça me plaît : люблю, подобається"
+      },
+      "teaser": "люблю каву · мені подобається",
+      "body": {
+        "fr": "- **Любити** (aimer) se conjugue normalement avec un sujet : *Я люблю каву.* *Вона любить читати.*\n- **Подобатися** (plaire) a pour sujet la chose qui plaît. La personne qui aime se met au datif (*давальний відмінок*) : *Мені подобається цей фільм.* (Ce film me plaît.)\n- Le verbe s'accorde avec la chose : *подобається* (un seul), *подобаються* (plusieurs) : *Мені подобаються ці книги.*\n\n| personne | datif |\n|---|---|\n| *я* | *мені* |\n| *ти* | *тобі* |\n| *він* | *йому* |\n| *вона* | *їй* |\n| *ми* | *нам* |\n| *ви* | *вам* |\n| *вони* | *їм* |"
+      },
+      "idea": {
+        "fr": "En français, *j'aime ce film* et *ce film me plaît* sont deux phrases possibles. En ukrainien aussi : *Я люблю цей фільм* ou *Мені подобається цей фільм*. Avec *подобатися*, c'est le film qui est le sujet."
+      },
+      "examples": [
+        {
+          "text": "Я люблю каву.",
+          "fr": "J'aime le café."
+        },
+        {
+          "text": "Мені подобається цей фільм.",
+          "fr": "Ce film me plaît."
+        },
+        {
+          "text": "Їй подобаються ці книги.",
+          "fr": "Ces livres lui plaisent."
+        },
+        {
+          "text": "Вона любить читати.",
+          "fr": "Elle aime lire."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Я подобаюся кава*. Avec *подобатися*, la personne est au datif (*мені*) et la chose au nominatif."
+      },
+      "exercises": [
+        "ex.uk.liubliu-podobaietsia-01",
+        "ex.uk.liubliu-podobaietsia-02",
+        "ex.uk.liubliu-podobaietsia-03",
+        "ex.uk.liubliu-podobaietsia-04",
+        "ex.uk.liubliu-podobaietsia-05",
+        "ex.uk.liubliu-podobaietsia-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.liubliu-podobaietsia-01",
+      "level": "A2",
+      "tags": [
+        "gram:aimer"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я {{люблю}} каву. (любити)",
+      "fr": "J'aime le café.",
+      "accept": {
+        "1": [
+          "люблю"
+        ]
+      },
+      "explain": {
+        "fr": "*Любити* à la 1re personne : *я люблю*."
+      },
+      "see": [
+        "gram.uk.liubliu-podobaietsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.liubliu-podobaietsia-02",
+      "level": "A2",
+      "tags": [
+        "gram:aimer"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мені {{подобається}} цей фільм. (подобатися)",
+      "fr": "Ce film me plaît.",
+      "accept": {
+        "1": [
+          "подобається"
+        ]
+      },
+      "explain": {
+        "fr": "Un seul film : le verbe est au singulier, *подобається*."
+      },
+      "see": [
+        "gram.uk.liubliu-podobaietsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.liubliu-podobaietsia-03",
+      "level": "A2",
+      "tags": [
+        "gram:aimer"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мені {{подобаються}} ці книги. (подобатися)",
+      "fr": "Ces livres me plaisent.",
+      "accept": {
+        "1": [
+          "подобаються"
+        ]
+      },
+      "explain": {
+        "fr": "Plusieurs livres : le verbe est au pluriel, *подобаються*."
+      },
+      "see": [
+        "gram.uk.liubliu-podobaietsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.liubliu-podobaietsia-04",
+      "level": "A2",
+      "tags": [
+        "gram:aimer"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона {{любить}} читати. (любити)",
+      "fr": "Elle aime lire.",
+      "accept": {
+        "1": [
+          "любить"
+        ]
+      },
+      "explain": {
+        "fr": "*Любити* à la 3e personne : *вона любить*."
+      },
+      "see": [
+        "gram.uk.liubliu-podobaietsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.liubliu-podobaietsia-05",
+      "level": "A2",
+      "tags": [
+        "gram:aimer"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Йому}} подобається футбол. (він)",
+      "fr": "Le football lui plaît.",
+      "accept": {
+        "1": [
+          "йому"
+        ]
+      },
+      "explain": {
+        "fr": "Le datif de *він* est *йому*."
+      },
+      "see": [
+        "gram.uk.liubliu-podobaietsia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.liubliu-podobaietsia-06",
+      "level": "A2",
+      "tags": [
+        "gram:aimer"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вони {{люблять}} музику. (любити)",
+      "fr": "Ils aiment la musique.",
+      "accept": {
+        "1": [
+          "люблять"
+        ]
+      },
+      "explain": {
+        "fr": "*Любити* à la 3e personne du pluriel : *вони люблять*."
+      },
+      "see": [
+        "gram.uk.liubliu-podobaietsia"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.orudnyi",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "fr": "Avec qui, quel métier : з братом, лікарем",
+      "title": {
+        "fr": "Avec qui, quel métier : з братом, лікарем"
+      },
+      "teaser": "з братом · працюю лікарем",
+      "body": {
+        "fr": "- L'instrumental (*орудний відмінок*) s'emploie après **з** (avec) : *з братом*, *з мамою*.\n- Il s'emploie aussi pour dire son métier avec *працювати* (travailler comme) : *Він працює лікарем.* Au présent, avec *бути* omis, on reste au nominatif : *Він лікар.*\n- Masculin : **-ом** (ou **-ем**) : *брат* → *братом*, *лікар* → *лікарем*.\n- Féminin en *-а* : **-ою** : *мама* → *мамою*, *подруга* → *подругою*.\n\n| nominatif | instrumental |\n|---|---|\n| *брат* | *з братом* |\n| *друг* | *з другом* |\n| *мама* | *з мамою* |\n| *подруга* | *з подругою* |\n| *лікар* | *працює лікарем* |\n| *вчителька* | *працює вчителькою* |"
+      },
+      "idea": {
+        "fr": "En français, *avec* et *comme* n'ont aucun effet sur le nom. En ukrainien, **з** change la fin du nom : *з братом*, et un métier prend la même fin quand on dit où l'on travaille : *працює лікарем*."
+      },
+      "examples": [
+        {
+          "text": "Я йду в кіно з братом.",
+          "fr": "Je vais au cinéma avec mon frère."
+        },
+        {
+          "text": "Вона гуляє з подругою.",
+          "fr": "Elle se promène avec son amie."
+        },
+        {
+          "text": "Він працює лікарем.",
+          "fr": "Il travaille comme médecin."
+        },
+        {
+          "text": "Ми п'ємо чай з лимоном.",
+          "fr": "Nous buvons du thé au citron."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après **з** (avec), n'oublie pas de changer la fin : *з братом*, pas *з брат*. Ne confonds pas avec **з** + génitif (*з Києва*, de Kyiv)."
+      },
+      "exercises": [
+        "ex.uk.orudnyi-01",
+        "ex.uk.orudnyi-02",
+        "ex.uk.orudnyi-03",
+        "ex.uk.orudnyi-04",
+        "ex.uk.orudnyi-05",
+        "ex.uk.orudnyi-06",
+        "ex.uk.orudnyi-07",
+        "ex.uk.orudnyi-08",
+        "ex.uk.orudnyi-09",
+        "ex.uk.orudnyi-10",
+        "ex.uk.orudnyi-11"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-01",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я йду в кіно з {{братом}}. (брат)",
+      "fr": "Je vais au cinéma avec mon frère.",
+      "accept": {
+        "1": [
+          "братом"
+        ]
+      },
+      "explain": {
+        "fr": "Après **з** (avec), *брат* devient *братом*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-02",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона гуляє з {{подругою}}. (подруга)",
+      "fr": "Elle se promène avec son amie.",
+      "accept": {
+        "1": [
+          "подругою"
+        ]
+      },
+      "explain": {
+        "fr": "Les noms féminins en *-а* prennent **-ою** à l'instrumental."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-03",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Він працює {{лікарем}}. (лікар)",
+      "fr": "Il travaille comme médecin.",
+      "accept": {
+        "1": [
+          "лікарем"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *працювати*, le métier est à l'instrumental : *лікар* → *лікарем*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-04",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми п'ємо чай з {{лимоном}}. (лимон)",
+      "fr": "Nous buvons du thé au citron.",
+      "accept": {
+        "1": [
+          "лимоном"
+        ]
+      },
+      "explain": {
+        "fr": "Après **з** (avec), *лимон* devient *лимоном*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-05",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Моя мама працює {{вчителькою}}. (вчителька)",
+      "fr": "Ma mère travaille comme enseignante.",
+      "accept": {
+        "1": [
+          "вчителькою"
+        ]
+      },
+      "explain": {
+        "fr": "*Вчителька* devient *вчителькою* après *працювати*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-06",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я говорю з {{мамою}}. (мама)",
+      "fr": "Je parle avec maman.",
+      "accept": {
+        "1": [
+          "мамою"
+        ]
+      },
+      "explain": {
+        "fr": "Après **з** (avec), *мама* devient *мамою*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-07",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я п'ю каву з {{молоком}}. (молоко)",
+      "fr": "Je bois du café au lait.",
+      "accept": {
+        "1": [
+          "молоком"
+        ]
+      },
+      "explain": {
+        "fr": "Après **з** (avec), *молоко* devient *молоком*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-08",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мій тато працює {{інженером}}. (інженер)",
+      "fr": "Mon père travaille comme ingénieur.",
+      "accept": {
+        "1": [
+          "інженером"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *працювати*, le métier est à l'instrumental : *інженер* → *інженером*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-09",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона йде в парк з {{сестрою}}. (сестра)",
+      "fr": "Elle va au parc avec sa sœur.",
+      "accept": {
+        "1": [
+          "сестрою"
+        ]
+      },
+      "explain": {
+        "fr": "Les noms féminins en *-а* prennent **-ою** : *сестра* → *сестрою*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-10",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми розмовляємо з {{другом}}. (друг)",
+      "fr": "Nous parlons avec un ami.",
+      "accept": {
+        "1": [
+          "другом"
+        ]
+      },
+      "explain": {
+        "fr": "Après **з** (avec), *друг* devient *другом*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.orudnyi-11",
+      "level": "A2",
+      "tags": [
+        "gram:instrumental"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Моя сестра працює {{лікаркою}}. (лікарка)",
+      "fr": "Ma sœur travaille comme médecin.",
+      "accept": {
+        "1": [
+          "лікаркою"
+        ]
+      },
+      "explain": {
+        "fr": "*Лікарка* devient *лікаркою* après *працювати*."
+      },
+      "see": [
+        "gram.uk.orudnyi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.mynulyi",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "fr": "Le passé : був, була",
+      "title": {
+        "fr": "Le passé : був, була"
+      },
+      "teaser": "був · була · було · були",
+      "body": {
+        "fr": "- Le passé (*минулий час*) se forme à partir de l'infinitif en remplaçant **-ти** par une fin qui dépend du genre et du nombre : **-в** (masculin), **-ла** (féminin), **-ло** (neutre), **-ли** (pluriel).\n- Le verbe ne change pas selon la personne : *я читав* (un homme), *я читала* (une femme), *ти читав*, *вона читала*, *ми читали*.\n- *Бути* au passé : *був*, *була*, *було*, *були*.\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| *бути* | *був* | *була* | *було* | *були* |\n| *читати* | *читав* | *читала* | *читало* | *читали* |\n| *робити* | *робив* | *робила* | *робило* | *робили* |\n| *грати* | *грав* | *грала* | *грало* | *грали* |"
+      },
+      "idea": {
+        "fr": "En français, le passé composé varie avec la personne (*j'ai lu*, *tu as lu*). En ukrainien, c'est le **genre** du sujet qui compte : *він читав*, *вона читала*."
+      },
+      "examples": [
+        {
+          "text": "Вчора мій брат був удома.",
+          "fr": "Hier, mon frère était à la maison."
+        },
+        {
+          "text": "Моя мама читала книгу.",
+          "fr": "Ma mère lisait un livre."
+        },
+        {
+          "text": "Діти грали в дворі.",
+          "fr": "Les enfants jouaient dans la cour."
+        },
+        {
+          "text": "Вчора було холодно.",
+          "fr": "Hier, il faisait froid."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'utilise pas *був* après un sujet féminin : *Оля була вдома*. Le verbe suit le sujet : *Марко був*, *Оля була*, *діти були*."
+      },
+      "exercises": [
+        "ex.uk.mynulyi-01",
+        "ex.uk.mynulyi-02",
+        "ex.uk.mynulyi-03",
+        "ex.uk.mynulyi-04",
+        "ex.uk.mynulyi-05",
+        "ex.uk.mynulyi-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mynulyi-01",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вчора мій брат {{був}} удома. (бути)",
+      "fr": "Hier, mon frère était à la maison.",
+      "accept": {
+        "1": [
+          "був"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet masculin : *був*."
+      },
+      "see": [
+        "gram.uk.mynulyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mynulyi-02",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Моя мама {{читала}} книгу. (читати)",
+      "fr": "Ma mère lisait un livre.",
+      "accept": {
+        "1": [
+          "читала"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet féminin : on ajoute **-ла** : *читала*."
+      },
+      "see": [
+        "gram.uk.mynulyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mynulyi-03",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Діти {{грали}} в дворі. (грати)",
+      "fr": "Les enfants jouaient dans la cour.",
+      "accept": {
+        "1": [
+          "грали"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet pluriel : on ajoute **-ли** : *грали*."
+      },
+      "see": [
+        "gram.uk.mynulyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mynulyi-04",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вчора {{було}} холодно. (бути)",
+      "fr": "Hier, il faisait froid.",
+      "accept": {
+        "1": [
+          "було"
+        ]
+      },
+      "explain": {
+        "fr": "Sans sujet précis, on utilise le neutre : *було*."
+      },
+      "see": [
+        "gram.uk.mynulyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mynulyi-05",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Антон {{робив}} уроки. (робити)",
+      "fr": "Antoine faisait ses devoirs.",
+      "accept": {
+        "1": [
+          "робив"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet masculin : **-в** : *робив*."
+      },
+      "see": [
+        "gram.uk.mynulyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.mynulyi-06",
+      "level": "A2",
+      "tags": [
+        "gram:passe"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Оля {{писала}} лист. (писати)",
+      "fr": "Olia écrivait une lettre.",
+      "accept": {
+        "1": [
+          "писала"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet féminin : **-ла** : *писала*."
+      },
+      "see": [
+        "gram.uk.mynulyi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.maibutnie-budu",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "fr": "Le futur : буду + infinitif",
+      "title": {
+        "fr": "Le futur : буду + infinitif"
+      },
+      "teaser": "буду читати · будеш · буде",
+      "body": {
+        "fr": "- Pour dire ce qu'on fera avec un verbe qui exprime une action en cours ou habituelle, on utilise **бути** au futur (*буду*, *будеш*…) suivi de l'infinitif : *Я буду читати.*\n- On peut aussi dire *Я буду вдома* avec *бути* seul.\n- *Буде дощ* signifie « il y aura de la pluie ».\n\n| | *бути* au futur | exemple |\n|---|---|---|\n| *я* | *буду* | *Я буду читати.* |\n| *ти* | *будеш* | *Ти будеш читати.* |\n| *він, вона* | *буде* | *Вона буде читати.* |\n| *ми* | *будемо* | *Ми будемо читати.* |\n| *ви* | *будете* | *Ви будете читати.* |\n| *вони* | *будуть* | *Вони будуть читати.* |"
+      },
+      "idea": {
+        "fr": "En français, *je vais lire* (futur proche) ressemble à ça. En ukrainien, on ne dit pas « aller », on dit *буду* : « je serai lire », c'est-à-dire *Я буду читати*."
+      },
+      "examples": [
+        {
+          "text": "Завтра я буду вдома.",
+          "fr": "Demain, je serai à la maison."
+        },
+        {
+          "text": "Ми будемо вечеряти о сьомій.",
+          "fr": "Nous dînerons à sept heures."
+        },
+        {
+          "text": "Що ти будеш робити завтра?",
+          "fr": "Que feras-tu demain ?"
+        },
+        {
+          "text": "Завтра буде дощ.",
+          "fr": "Demain, il pleuvra."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'ajoute pas *буду* avant un verbe déjà conjugué : *Я буду читати*, pas *Я буду читаю*. Après *буду*, il y a l'infinitif."
+      },
+      "exercises": [
+        "ex.uk.maibutnie-budu-01",
+        "ex.uk.maibutnie-budu-02",
+        "ex.uk.maibutnie-budu-03",
+        "ex.uk.maibutnie-budu-04",
+        "ex.uk.maibutnie-budu-05",
+        "ex.uk.maibutnie-budu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-budu-01",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Завтра я {{буду}} вдома. (бути)",
+      "fr": "Demain, je serai à la maison.",
+      "accept": {
+        "1": [
+          "буду"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *я*, le futur de *бути* est *буду*."
+      },
+      "see": [
+        "gram.uk.maibutnie-budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-budu-02",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми {{будемо}} вечеряти о сьомій. (бути)",
+      "fr": "Nous dînerons à sept heures.",
+      "accept": {
+        "1": [
+          "будемо"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ми*, le futur de *бути* est *будемо*."
+      },
+      "see": [
+        "gram.uk.maibutnie-budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-budu-03",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона {{буде}} працювати в Львові. (бути)",
+      "fr": "Elle travaillera à Lviv.",
+      "accept": {
+        "1": [
+          "буде"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *вона*, le futur de *бути* est *буде*."
+      },
+      "see": [
+        "gram.uk.maibutnie-budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-budu-04",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Що ти {{будеш}} робити завтра? (бути)",
+      "fr": "Que feras-tu demain ?",
+      "accept": {
+        "1": [
+          "будеш"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ти*, le futur de *бути* est *будеш*."
+      },
+      "see": [
+        "gram.uk.maibutnie-budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-budu-05",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вони {{будуть}} грати в футбол. (бути)",
+      "fr": "Ils joueront au football.",
+      "accept": {
+        "1": [
+          "будуть"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *вони*, le futur de *бути* est *будуть*."
+      },
+      "see": [
+        "gram.uk.maibutnie-budu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maibutnie-budu-06",
+      "level": "A2",
+      "tags": [
+        "gram:futur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Завтра {{буде}} дощ. (бути)",
+      "fr": "Demain, il pleuvra.",
+      "accept": {
+        "1": [
+          "буде"
+        ]
+      },
+      "explain": {
+        "fr": "Pour un phénomène (pluie, froid), on utilise la 3e personne : *буде*."
+      },
+      "see": [
+        "gram.uk.maibutnie-budu"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.sia",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "fr": "Les verbes pronominaux",
+      "title": {
+        "fr": "Les verbes pronominaux"
+      },
+      "teaser": "одягаюся · вчуся · повертається",
+      "body": {
+        "fr": "- Beaucoup de verbes ukrainiens ont une particule **-ся** à la fin. Elle marque un verbe pronominal : *одягатися* (s'habiller), *вмиватися* (se laver le visage), *вчитися* (étudier), *повертатися* (rentrer).\n- On garde **-ся** après une consonne (*вмивається*, *повертаються*) et on met **-сь** après une voyelle (*одягаюся* → *одягаюсь* à l'oral).\n- Les terminaisons sont celles du verbe : *одягаюся*, *одягаєшся*, *одягається*, *одягаємося*, *одягаєтеся*, *одягаються*.\n\n| | *одягатися* | *вчитися* |\n|---|---|---|\n| *я* | *одягаюся* | *вчуся* |\n|---|---|---|\n| *ти* | *одягаєшся* | *вчишся* |\n| *він, вона* | *одягається* | *вчиться* |\n| *ми* | *одягаємося* | *вчимося* |\n| *ви* | *одягаєтеся* | *вчитеся* |\n| *вони* | *одягаються* | *вчаться* |"
+      },
+      "idea": {
+        "fr": "Le français a des verbes pronominaux avec *se* devant le verbe : *je m'habille*. En ukrainien, la particule vient **après** le verbe : *я одягаюся*."
+      },
+      "examples": [
+        {
+          "text": "Я одягаюся о сьомій.",
+          "fr": "Je m'habille à sept heures."
+        },
+        {
+          "text": "Він вмивається вранці.",
+          "fr": "Il se lave le matin."
+        },
+        {
+          "text": "Ми вчимося в університеті.",
+          "fr": "Nous étudions à l'université."
+        },
+        {
+          "text": "Діти граються в дворі.",
+          "fr": "Les enfants jouent dans la cour."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne sépare pas **-ся** du verbe : *Я одягаюся*, pas *Я ся одягаю*. Et à l'infinitif on écrit **-тися** (*вмиватися*) et à la 3e personne du présent **-ється** ou **-ається** (*він вмивається*)."
+      },
+      "exercises": [
+        "ex.uk.sia-01",
+        "ex.uk.sia-02",
+        "ex.uk.sia-03",
+        "ex.uk.sia-04",
+        "ex.uk.sia-05",
+        "ex.uk.sia-06",
+        "ex.uk.sia-07",
+        "ex.uk.sia-08",
+        "ex.uk.sia-09",
+        "ex.uk.sia-10",
+        "ex.uk.sia-11"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-01",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я {{одягаюся}} о сьомій. (одягатися)",
+      "fr": "Je m'habille à sept heures.",
+      "accept": {
+        "1": [
+          "одягаюся"
+        ]
+      },
+      "explain": {
+        "fr": "1re personne : *я одягаюся*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-02",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Він {{вмивається}} вранці. (вмиватися)",
+      "fr": "Il se lave le matin.",
+      "accept": {
+        "1": [
+          "вмивається"
+        ]
+      },
+      "explain": {
+        "fr": "3e personne : **-ється** (*він вмивається*)."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-03",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми {{вчимося}} в університеті. (вчитися)",
+      "fr": "Nous étudions à l'université.",
+      "accept": {
+        "1": [
+          "вчимося"
+        ]
+      },
+      "explain": {
+        "fr": "*Вчитися* à la 1re personne du pluriel : *ми вчимося*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-04",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона {{повертається}} додому о шостій. (повертатися)",
+      "fr": "Elle rentre à la maison à six heures.",
+      "accept": {
+        "1": [
+          "повертається"
+        ]
+      },
+      "explain": {
+        "fr": "3e personne : *вона повертається*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-05",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ти {{смієшся}}? (сміятися)",
+      "fr": "Tu ris ?",
+      "accept": {
+        "1": [
+          "смієшся"
+        ]
+      },
+      "explain": {
+        "fr": "2e personne : *ти смієшся*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-06",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Діти {{граються}} в дворі. (гратися)",
+      "fr": "Les enfants jouent dans la cour.",
+      "accept": {
+        "1": [
+          "граються"
+        ]
+      },
+      "explain": {
+        "fr": "3e personne du pluriel : *вони граються*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-07",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я {{вмиваюся}} холодною водою. (вмиватися)",
+      "fr": "Je me lave à l'eau froide.",
+      "accept": {
+        "1": [
+          "вмиваюся"
+        ]
+      },
+      "explain": {
+        "fr": "1re personne : *я вмиваюся*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-08",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми {{повертаємося}} додому ввечері. (повертатися)",
+      "fr": "Nous rentrons à la maison le soir.",
+      "accept": {
+        "1": [
+          "повертаємося"
+        ]
+      },
+      "explain": {
+        "fr": "1re personne du pluriel : *ми повертаємося*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-09",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ви {{одягаєтеся}} тепло? (одягатися)",
+      "fr": "Vous vous habillez chaudement ?",
+      "accept": {
+        "1": [
+          "одягаєтеся"
+        ]
+      },
+      "explain": {
+        "fr": "2e personne du pluriel : *ви одягаєтеся*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-10",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ти {{вчишся}} в школі? (вчитися)",
+      "fr": "Tu étudies à l'école ?",
+      "accept": {
+        "1": [
+          "вчишся"
+        ]
+      },
+      "explain": {
+        "fr": "*Вчитися* à la 2e personne : *ти вчишся*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.sia-11",
+      "level": "A2",
+      "tags": [
+        "gram:sia"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона {{сміється}} голосно. (сміятися)",
+      "fr": "Elle rit fort.",
+      "accept": {
+        "1": [
+          "сміється"
+        ]
+      },
+      "explain": {
+        "fr": "3e personne : *вона сміється*."
+      },
+      "see": [
+        "gram.uk.sia"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.porivniannia",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "fr": "Comparer : дешевший, кращий, ніж",
+      "title": {
+        "fr": "Comparer : дешевший, кращий, ніж"
+      },
+      "teaser": "дешевший · кращий · ніж",
+      "body": {
+        "fr": "- Pour comparer, on ajoute **-ший** ou **-іший** à l'adjectif : *старий* → *старший*, *новий* → *новіший*, *дешевий* → *дешевший*.\n- Une consonne peut changer : *дорогий* → *дорожчий*.\n- La fin s'accorde comme pour tout adjectif : *дешевший* (m.), *дешевша* (f.), *дешевше* (n.), *дешевші* (pl.).\n- « Que » se dit **ніж** : *Цей телефон дорожчий, ніж той.*\n- Quelques formes irrégulières : *добрий* → *кращий*, *поганий* → *гірший*, *великий* → *більший*, *малий* → *менший*.\n\n| adjectif | plus… |\n|---|---|\n| *дешевий* (pas cher) | *дешевший* |\n| *дорогий* (cher) | *дорожчий* |\n| *новий* (nouveau) | *новіший* |\n| *старий* (vieux, âgé) | *старший* |\n| *молодий* (jeune) | *молодший* |\n| *добрий* (bon) | *кращий* |\n| *великий* (grand) | *більший* |"
+      },
+      "idea": {
+        "fr": "En français, on ajoute *plus* : *plus cher*. En ukrainien, on change la fin de l'adjectif : *дорогий* → *дорожчий*. Le français a aussi des formes à part : *bon* → *meilleur*."
+      },
+      "examples": [
+        {
+          "text": "Цей телефон дорожчий, ніж той.",
+          "fr": "Ce téléphone est plus cher que celui-là."
+        },
+        {
+          "text": "Ця кава дешевша, ніж та.",
+          "fr": "Ce café est moins cher que celui-là."
+        },
+        {
+          "text": "Моя сестра молодша, ніж я.",
+          "fr": "Ma sœur est plus jeune que moi."
+        },
+        {
+          "text": "Ця кімната більша.",
+          "fr": "Cette pièce est plus grande."
+        }
+      ],
+      "pitfall": {
+        "fr": "N'ajoute pas *більш* partout comme « plus » en français. « Plus cher » se dit *дорожчий*, pas *більш дорогий*."
+      },
+      "exercises": [
+        "ex.uk.porivniannia-01",
+        "ex.uk.porivniannia-02",
+        "ex.uk.porivniannia-03",
+        "ex.uk.porivniannia-04",
+        "ex.uk.porivniannia-05",
+        "ex.uk.porivniannia-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.porivniannia-01",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Цей телефон {{дорожчий}}, ніж той. (дорогий)",
+      "fr": "Ce téléphone est plus cher que celui-là.",
+      "accept": {
+        "1": [
+          "дорожчий"
+        ]
+      },
+      "explain": {
+        "fr": "*Дорогий* devient *дорожчий* : *г* se change en *жч*."
+      },
+      "see": [
+        "gram.uk.porivniannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.porivniannia-02",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ця кава {{дешевша}}, ніж та. (дешевий)",
+      "fr": "Ce café est moins cher que celui-là.",
+      "accept": {
+        "1": [
+          "дешевша"
+        ]
+      },
+      "explain": {
+        "fr": "*Кава* est féminin : *дешевший* → *дешевша*."
+      },
+      "see": [
+        "gram.uk.porivniannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.porivniannia-03",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ця книга {{краща}}, ніж та. (добрий)",
+      "fr": "Ce livre est meilleur que celui-là.",
+      "accept": {
+        "1": [
+          "краща"
+        ]
+      },
+      "explain": {
+        "fr": "*Добрий* a une forme à part : *кращий*, au féminin *краща*."
+      },
+      "see": [
+        "gram.uk.porivniannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.porivniannia-04",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мій брат {{старший}}, ніж я. (старий)",
+      "fr": "Mon frère est plus âgé que moi.",
+      "accept": {
+        "1": [
+          "старший"
+        ]
+      },
+      "explain": {
+        "fr": "*Старий* donne *старший*."
+      },
+      "see": [
+        "gram.uk.porivniannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.porivniannia-05",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ця кімната {{більша}}, ніж та. (великий)",
+      "fr": "Cette pièce est plus grande que celle-là.",
+      "accept": {
+        "1": [
+          "більша"
+        ]
+      },
+      "explain": {
+        "fr": "*Великий* a une forme à part : *більший*, au féminin *більша*."
+      },
+      "see": [
+        "gram.uk.porivniannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.porivniannia-06",
+      "level": "A2",
+      "tags": [
+        "gram:comparatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Моя сестра {{молодша}}, ніж я. (молодий)",
+      "fr": "Ma sœur est plus jeune que moi.",
+      "accept": {
+        "1": [
+          "молодша"
+        ]
+      },
+      "explain": {
+        "fr": "*Молодий* donne *молодший*, au féminin *молодша*."
+      },
+      "see": [
+        "gram.uk.porivniannia"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.svii",
+      "level": "A2",
+      "tags": [
+        "gram:svii"
+      ],
+      "fr": "Son propre : свій, своя",
+      "title": {
+        "fr": "Son propre : свій, своя"
+      },
+      "teaser": "свій · своя · своє · свої",
+      "body": {
+        "fr": "- **Свій** (son propre, mon propre…) renvoie au **sujet** de la phrase : *Оля любить свою роботу.* (Olia aime son propre travail.)\n- Il s'accorde avec le nom comme *мій* : *свій* (m.), *своя* (f.), *своє* (n.), *свої* (pl.).\n- À l'accusatif, un nom masculin animé prend *свого* : *Він любить свого брата.*\n- Pour la 3e personne, **його**, **її**, **їх** désignent quelqu'un d'autre : *Він любить його брата.* (le frère d'un autre).\n\n| | masculin | féminin | neutre | pluriel |\n|---|---|---|---|---|\n| nominatif | *свій* | *своя* | *своє* | *свої* |\n| accusatif (inanimé) | *свій* | *свою* | *своє* | *свої* |\n| accusatif (masculin animé) | *свого* | *свою* | *своє* | *своїх* |"
+      },
+      "idea": {
+        "fr": "En français, *son* peut désigner le sien ou celui d'un autre : *Marc aime son frère*. En ukrainien, **свій** dit clairement « le sien » ; **його** dit « celui d'un autre »."
+      },
+      "examples": [
+        {
+          "text": "Оля любить свою роботу.",
+          "fr": "Olia aime son travail."
+        },
+        {
+          "text": "Він любить свого брата.",
+          "fr": "Il aime son frère."
+        },
+        {
+          "text": "Ми любимо своє місто.",
+          "fr": "Nous aimons notre ville."
+        },
+        {
+          "text": "Вона бере свої книги.",
+          "fr": "Elle prend ses livres."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas *його* quand tu parles du sujet lui-même : *Він любить свого брата* (son propre frère), pas *Він любить його брата* (le frère d'un autre)."
+      },
+      "exercises": [
+        "ex.uk.svii-01",
+        "ex.uk.svii-02",
+        "ex.uk.svii-03",
+        "ex.uk.svii-04",
+        "ex.uk.svii-05",
+        "ex.uk.svii-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.svii-01",
+      "level": "A2",
+      "tags": [
+        "gram:svii"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Оля любить {{свою}} роботу. (свій)",
+      "fr": "Olia aime son travail.",
+      "accept": {
+        "1": [
+          "свою"
+        ]
+      },
+      "explain": {
+        "fr": "*Робота* est féminin, à l'accusatif : *свою*."
+      },
+      "see": [
+        "gram.uk.svii"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.svii-02",
+      "level": "A2",
+      "tags": [
+        "gram:svii"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Він любить {{свого}} брата. (свій)",
+      "fr": "Il aime son frère.",
+      "accept": {
+        "1": [
+          "свого"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est masculin animé, à l'accusatif : *свого*."
+      },
+      "see": [
+        "gram.uk.svii"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.svii-03",
+      "level": "A2",
+      "tags": [
+        "gram:svii"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вони продають {{свій}} будинок. (свій)",
+      "fr": "Ils vendent leur maison.",
+      "accept": {
+        "1": [
+          "свій"
+        ]
+      },
+      "explain": {
+        "fr": "*Будинок* est masculin inanimé : l'accusatif est comme le nominatif, *свій*."
+      },
+      "see": [
+        "gram.uk.svii"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.svii-04",
+      "level": "A2",
+      "tags": [
+        "gram:svii"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми любимо {{своє}} місто. (свій)",
+      "fr": "Nous aimons notre ville.",
+      "accept": {
+        "1": [
+          "своє"
+        ]
+      },
+      "explain": {
+        "fr": "*Місто* est neutre : *своє*."
+      },
+      "see": [
+        "gram.uk.svii"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.svii-05",
+      "level": "A2",
+      "tags": [
+        "gram:svii"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона бере {{свої}} книги. (свій)",
+      "fr": "Elle prend ses livres.",
+      "accept": {
+        "1": [
+          "свої"
+        ]
+      },
+      "explain": {
+        "fr": "*Книги* est au pluriel : *свої*."
+      },
+      "see": [
+        "gram.uk.svii"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.svii-06",
+      "level": "A2",
+      "tags": [
+        "gram:svii"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Він гуляє зі {{своєю}} собакою. (свій)",
+      "fr": "Il se promène avec son chien.",
+      "accept": {
+        "1": [
+          "своєю"
+        ]
+      },
+      "explain": {
+        "fr": "Après **з**, un nom féminin est à l'instrumental : *зі своєю собакою*."
+      },
+      "see": [
+        "gram.uk.svii"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.treba-mozhna",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "fr": "Il faut, on peut : треба, можна, мушу, можу",
+      "title": {
+        "fr": "Il faut, on peut : треба, можна, мушу, можу"
+      },
+      "teaser": "треба · можна · мушу · можу",
+      "body": {
+        "fr": "- **Треба** (il faut) et **можна** (on peut, c'est permis) ne changent jamais. Après eux, on met l'infinitif : *Треба працювати.* *Тут можна сидіти.*\n- La personne concernée se met au datif : *Мені треба працювати.* (Il me faut travailler.) *Нам треба купити хліб.*\n- **Не можна** (il est interdit) : *Тут не можна курити.*\n- **Мушу** (je dois) et **можу** (je peux) se conjuguent : *я мушу*, *ти мусиш* ; *я можу*, *ти можеш*, *вона може*.\n\n| | *мусити* (devoir) | *могти* (pouvoir) |\n|---|---|---|\n| *я* | *мушу* | *можу* |\n| *ти* | *мусиш* | *можеш* |\n| *він, вона* | *мусить* | *може* |\n| *ми* | *мусимо* | *можемо* |\n| *ви* | *мусите* | *можете* |\n| *вони* | *мусять* | *можуть* |"
+      },
+      "idea": {
+        "fr": "En français, *il faut* aussi ne change pas : *il faut partir*. L'ukrainien fait comme lui avec **треба**, et ajoute la personne au datif : *мені треба*."
+      },
+      "examples": [
+        {
+          "text": "Мені треба працювати.",
+          "fr": "Il me faut travailler."
+        },
+        {
+          "text": "Тут можна сидіти?",
+          "fr": "On peut s'asseoir ici ?"
+        },
+        {
+          "text": "Тут не можна курити.",
+          "fr": "Il est interdit de fumer ici."
+        },
+        {
+          "text": "Ти можеш допомогти?",
+          "fr": "Peux-tu aider ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne conjugue pas **треба** et **можна** : on dit *Мені треба йти*, *Нам треба йти*, jamais *Я треблю*."
+      },
+      "exercises": [
+        "ex.uk.treba-mozhna-01",
+        "ex.uk.treba-mozhna-02",
+        "ex.uk.treba-mozhna-03",
+        "ex.uk.treba-mozhna-04",
+        "ex.uk.treba-mozhna-05",
+        "ex.uk.treba-mozhna-06",
+        "ex.uk.treba-mozhna-07",
+        "ex.uk.treba-mozhna-08",
+        "ex.uk.treba-mozhna-09",
+        "ex.uk.treba-mozhna-10",
+        "ex.uk.treba-mozhna-11"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-01",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Мені {{треба}} працювати. (il faut)",
+      "fr": "Il me faut travailler.",
+      "accept": {
+        "1": [
+          "треба",
+          "потрібно"
+        ]
+      },
+      "explain": {
+        "fr": "**Треба** est invariable, suivi de l'infinitif."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-02",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Тут {{можна}} сидіти? (on peut)",
+      "fr": "On peut s'asseoir ici ?",
+      "accept": {
+        "1": [
+          "можна"
+        ]
+      },
+      "explain": {
+        "fr": "Pour demander si c'est permis, on dit **можна**."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-03",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я {{мушу}} йти додому. (devoir)",
+      "fr": "Je dois rentrer à la maison.",
+      "accept": {
+        "1": [
+          "мушу"
+        ]
+      },
+      "explain": {
+        "fr": "*Мусити* à la 1re personne : *я мушу*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-04",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ти {{можеш}} допомогти? (pouvoir)",
+      "fr": "Peux-tu aider ?",
+      "accept": {
+        "1": [
+          "можеш"
+        ]
+      },
+      "explain": {
+        "fr": "*Могти* à la 2e personne : *ти можеш*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-05",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона не {{може}} говорити. (pouvoir)",
+      "fr": "Elle ne peut pas parler.",
+      "accept": {
+        "1": [
+          "може"
+        ]
+      },
+      "explain": {
+        "fr": "*Могти* à la 3e personne : *вона може*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-06",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Тут {{не можна}} курити. (interdit)",
+      "fr": "Il est interdit de fumer ici.",
+      "accept": {
+        "1": [
+          "не можна"
+        ]
+      },
+      "explain": {
+        "fr": "Pour dire que c'est interdit, on dit **не можна**."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-07",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми {{мусимо}} почекати. (devoir)",
+      "fr": "Nous devons attendre.",
+      "accept": {
+        "1": [
+          "мусимо"
+        ]
+      },
+      "explain": {
+        "fr": "*Мусити* à la 1re personne du pluriel : *ми мусимо*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-08",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ви {{можете}} відкрити вікно. (pouvoir)",
+      "fr": "Vous pouvez ouvrir la fenêtre.",
+      "accept": {
+        "1": [
+          "можете"
+        ]
+      },
+      "explain": {
+        "fr": "*Могти* à la 2e personne du pluriel : *ви можете*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-09",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вони {{мусять}} вчитися. (devoir)",
+      "fr": "Ils doivent étudier.",
+      "accept": {
+        "1": [
+          "мусять"
+        ]
+      },
+      "explain": {
+        "fr": "*Мусити* à la 3e personne du pluriel : *вони мусять*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-10",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Нам {{треба}} купити хліб. (il faut)",
+      "fr": "Il nous faut acheter du pain.",
+      "accept": {
+        "1": [
+          "треба",
+          "потрібно"
+        ]
+      },
+      "explain": {
+        "fr": "**Треба** est invariable ; la personne est au datif : *нам треба*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.treba-mozhna-11",
+      "level": "A2",
+      "tags": [
+        "gram:devoir-pouvoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ми {{можемо}} піти в кіно. (pouvoir)",
+      "fr": "Nous pouvons aller au cinéma.",
+      "accept": {
+        "1": [
+          "можемо"
+        ]
+      },
+      "explain": {
+        "fr": "*Могти* à la 1re personne du pluriel : *ми можемо*."
+      },
+      "see": [
+        "gram.uk.treba-mozhna"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.zaimennyky-vidminky",
+      "level": "A2",
+      "tags": [
+        "gram:pronoms-cas"
+      ],
+      "fr": "Les pronoms aux cas : мене, його, йому",
+      "title": {
+        "fr": "Les pronoms aux cas : мене, його, йому"
+      },
+      "teaser": "мене · тебе · його · йому",
+      "body": {
+        "fr": "- Les pronoms personnels changent de forme selon leur rôle dans la phrase. À l'accusatif (complément direct), ils ont la même forme qu'au génitif : *Я бачу **тебе**.*\n- Au datif (à qui ?) : *Дай **мені** воду.* *Я телефоную **їй**.*\n- Après une préposition, les pronoms de la 3e personne prennent un **н-** : *для нього* (pour lui), *до неї* (vers elle), *з ним* (avec lui).\n\n| nominatif | accusatif | datif | après préposition |\n|---|---|---|---|\n| *я* | *мене* | *мені* | *до мене* |\n| *ти* | *тебе* | *тобі* | *до тебе* |\n| *він* | *його* | *йому* | *до нього* |\n| *вона* | *її* | *їй* | *до неї* |\n| *ми* | *нас* | *нам* | *до нас* |\n| *ви* | *вас* | *вам* | *до вас* |\n| *вони* | *їх* | *їм* | *до них* |"
+      },
+      "idea": {
+        "fr": "En français, *me*, *te*, *lui* se placent avant le verbe. En ukrainien, le pronom se place le plus souvent après le verbe, comme un nom : *Я бачу тебе*, et il a des formes qui lui sont propres."
+      },
+      "examples": [
+        {
+          "text": "Ти бачиш мене?",
+          "fr": "Tu me vois ?"
+        },
+        {
+          "text": "Дай мені воду.",
+          "fr": "Donne-moi de l'eau."
+        },
+        {
+          "text": "Це подарунок для нього.",
+          "fr": "C'est un cadeau pour lui."
+        },
+        {
+          "text": "Я телефоную їй.",
+          "fr": "Je lui téléphone."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *для його* : après une préposition, la 3e personne prend **н-** : *для нього*, *до неї*, *з ними*."
+      },
+      "exercises": [
+        "ex.uk.zaimennyky-vidminky-01",
+        "ex.uk.zaimennyky-vidminky-02",
+        "ex.uk.zaimennyky-vidminky-03",
+        "ex.uk.zaimennyky-vidminky-04",
+        "ex.uk.zaimennyky-vidminky-05",
+        "ex.uk.zaimennyky-vidminky-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.zaimennyky-vidminky-01",
+      "level": "A2",
+      "tags": [
+        "gram:pronoms-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ти бачиш {{мене}}? (я)",
+      "fr": "Tu me vois ?",
+      "accept": {
+        "1": [
+          "мене"
+        ]
+      },
+      "explain": {
+        "fr": "À l'accusatif, *я* devient *мене*."
+      },
+      "see": [
+        "gram.uk.zaimennyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.zaimennyky-vidminky-02",
+      "level": "A2",
+      "tags": [
+        "gram:pronoms-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я знаю {{його}}. (він)",
+      "fr": "Je le connais.",
+      "accept": {
+        "1": [
+          "його"
+        ]
+      },
+      "explain": {
+        "fr": "À l'accusatif, *він* devient *його*."
+      },
+      "see": [
+        "gram.uk.zaimennyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.zaimennyky-vidminky-03",
+      "level": "A2",
+      "tags": [
+        "gram:pronoms-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Дай {{мені}} воду. (я)",
+      "fr": "Donne-moi de l'eau.",
+      "accept": {
+        "1": [
+          "мені"
+        ]
+      },
+      "explain": {
+        "fr": "Au datif, *я* devient *мені*."
+      },
+      "see": [
+        "gram.uk.zaimennyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.zaimennyky-vidminky-04",
+      "level": "A2",
+      "tags": [
+        "gram:pronoms-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Я телефоную {{їй}}. (вона)",
+      "fr": "Je lui téléphone.",
+      "accept": {
+        "1": [
+          "їй"
+        ]
+      },
+      "explain": {
+        "fr": "Au datif, *вона* devient *їй*."
+      },
+      "see": [
+        "gram.uk.zaimennyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.zaimennyky-vidminky-05",
+      "level": "A2",
+      "tags": [
+        "gram:pronoms-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Це подарунок для {{нього}}. (він)",
+      "fr": "C'est un cadeau pour lui.",
+      "accept": {
+        "1": [
+          "нього"
+        ]
+      },
+      "explain": {
+        "fr": "Après une préposition, *його* devient *нього* (avec **н-**)."
+      },
+      "see": [
+        "gram.uk.zaimennyky-vidminky"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.zaimennyky-vidminky-06",
+      "level": "A2",
+      "tags": [
+        "gram:pronoms-cas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Вона любить {{нас}}. (ми)",
+      "fr": "Elle nous aime.",
+      "accept": {
+        "1": [
+          "нас"
+        ]
+      },
+      "explain": {
+        "fr": "À l'accusatif, *ми* devient *нас*."
+      },
+      "see": [
+        "gram.uk.zaimennyky-vidminky"
+      ]
+    }
+  ]
+}

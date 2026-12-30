@@ -5,11 +5,12 @@ import dataDe from '../../../content/placement/test-positionnement.de.json'
 import dataIt from '../../../content/placement/test-positionnement.it.json'
 import dataRu from '../../../content/placement/test-positionnement.ru.json'
 import dataPl from '../../../content/placement/test-positionnement.pl.json'
+import dataUk from '../../../content/placement/test-positionnement.uk.json'
 import dataEn from '../../../content/placement/test-positionnement.en.json'
 import { inUiLang, normalizePlacementTest, type Outcome, type PlacementTest } from '../../engine/placement'
 import { getUiLang, type LangCode } from '../../engine/langs'
 
-const DATA: Partial<Record<LangCode, unknown>> = { en: dataEn, es: dataEs, de: dataDe, it: dataIt, ru: dataRu, pl: dataPl }
+const DATA: Partial<Record<LangCode, unknown>> = { en: dataEn, es: dataEs, de: dataDe, it: dataIt, ru: dataRu, pl: dataPl, uk: dataUk }
 
 /** Une langue sans test (le français) garde celui du roumain, comme avant. */
 export function placementOf(lang: LangCode): PlacementTest {

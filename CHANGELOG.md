@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.310.0 — 2026-12-30 — Grammaire et test de niveau d'ukrainien, cours masqué
+
+- 55 leçons de grammaire d'ukrainien (A1 à B2, 5 thèmes) avec leurs exercices, dans un ordre d'apprentissage : lire l'alphabet, « être », les genres, les cas, le passé, l'aspect…
+- Test de niveau d'ukrainien (A1 à B2, 48 questions), traduit en français seulement pour l'instant.
+- Les 8 boss d'Apprendre ukrainiens sont reliés à leurs leçons.
+- Textes relus par des relecteurs indépendants (non natifs), formes vérifiées sur le Wiktionnaire quand c'était possible ; une relecture humaine ukrainienne reste souhaitable.
+- L'ukrainien n'est toujours pas dans la liste des langues à apprendre.
+
 ## 0.309.0 — 2026-12-29 — Le Jeu du jour parle la langue apprise
 
 - Marché : les prix, la monnaie, les clients et les phrases de Vulpița sont dans la langue apprise (« twenty-one crowns », « двадцать один рубль ») ; ils restaient en roumain dans tous les cours. Le tableau des nombres suit aussi.

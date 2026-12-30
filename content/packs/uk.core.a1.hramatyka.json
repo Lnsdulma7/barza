@@ -1,0 +1,3250 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "uk",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "uk.core.a1.hramatyka",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Grammaire ukrainienne A1"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:grammaire"
+    ],
+    "reviewedAt": "2026-12-30",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-30",
+        "note": "Création : 16 leçons de grammaire et leurs exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-30",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans contexte de production) : 3 corrections ; formes vérifiées sur le Wiktionnaire quand possible ; validation native souhaitable."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.uk.alfavit-chytannia",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "fr": "Lire l'ukrainien : ї є ю я щ ь",
+      "title": {
+        "fr": "Lire l'ukrainien : ї є ю я щ ь"
+      },
+      "teaser": "ї · є · ю · я · щ · ь · ' · і / и",
+      "body": {
+        "fr": "- L'alphabet ukrainien a 33 lettres. Beaucoup ressemblent au français : *а, к, м, о, т* se lisent comme chez nous.\n- *є, ю, я, ї* sont des voyelles « doubles » : un petit « y » devant la voyelle (*є* = « ié », *ю* = « iou », *я* = « ia », *ї* = « yi »).\n- *щ* se lit « chtch ». *ь* (signe doux) ne se prononce pas : il adoucit la consonne devant lui. L'apostrophe *'* sépare deux sons : *м'ясо* se dit « m-iasso ».\n- *і* se lit « i » comme dans « ici ». *и* est un son entre « i » et « é » : *син* (fils), *ми* (nous).\n- *г* se lit « h » aspiré. *х* est le « j » espagnol ou le « ch » allemand de *Bach*. *в* se lit « v » et *й* « y ».\n\n| lettre | son proche | exemple |\n|---|---|---|\n| *ї* | « yi » | *їжа* (nourriture) |\n| *є* | « ié » | *Європа* (Europe) |\n| *ю* | « iou » | *люблю* (j'aime) |\n| *я* | « ia » | *моя* (ma) |\n| *щ* | « chtch » | *борщ* (bortsch) |\n| *ь* | adoucit la consonne | *день* (jour) |\n| *'* | sépare les sons | *м'ясо* (viande) |\n| *і*, *и* | « i » ; entre « i » et « é » | *ліс* (forêt), *син* (fils) |"
+      },
+      "idea": {
+        "fr": "En français, une même lettre peut se lire de plusieurs façons (*c* dans *cacao* et *cinéma*). En ukrainien, chaque lettre a un son très régulier : si tu connais les lettres, tu sais lire. Seules quelques paires demandent de l'attention : *і* et *и*, *ї* et *й*."
+      },
+      "examples": [
+        {
+          "text": "Це їжа.",
+          "fr": "C'est de la nourriture."
+        },
+        {
+          "text": "Я люблю борщ.",
+          "fr": "J'aime le bortsch."
+        },
+        {
+          "text": "Це м'ясо.",
+          "fr": "C'est de la viande."
+        },
+        {
+          "text": "Мій син удома.",
+          "fr": "Mon fils est à la maison."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas *і* (« i ») et *и* (entre « i » et « é »), ni *ї* (« yi ») et *й* (« y »). *Син* (fils) s'écrit avec *и*, *ліс* (forêt) avec *і*."
+      },
+      "exercises": [
+        "ex.uk.alfavit-chytannia-01",
+        "ex.uk.alfavit-chytannia-02",
+        "ex.uk.alfavit-chytannia-03",
+        "ex.uk.alfavit-chytannia-04",
+        "ex.uk.alfavit-chytannia-05",
+        "ex.uk.alfavit-chytannia-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.alfavit-chytannia-01",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Це {{ї}}жа. (son « yi »)",
+      "fr": "C'est de la nourriture.",
+      "accept": {
+        "1": [
+          "ї"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « yi » s'écrit *ї*, avec deux points."
+      },
+      "see": [
+        "gram.uk.alfavit-chytannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.alfavit-chytannia-02",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "М{{'}}ясо смачне. (le signe qui sépare les sons)",
+      "fr": "La viande est bonne.",
+      "accept": {
+        "1": [
+          "'"
+        ]
+      },
+      "explain": {
+        "fr": "L'apostrophe droite *'* sépare *м* et *я* : *м'ясо*."
+      },
+      "see": [
+        "gram.uk.alfavit-chytannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.alfavit-chytannia-03",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Це бор{{щ}}. (son « chtch »)",
+      "fr": "C'est du bortsch.",
+      "accept": {
+        "1": [
+          "щ"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « chtch » s'écrit *щ* : *борщ*."
+      },
+      "see": [
+        "gram.uk.alfavit-chytannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.alfavit-chytannia-04",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Сьогодні гарний ден{{ь}}. (la lettre qui adoucit la consonne)",
+      "fr": "Aujourd'hui, c'est une belle journée.",
+      "accept": {
+        "1": [
+          "ь"
+        ]
+      },
+      "explain": {
+        "fr": "Le signe doux *ь* termine *день* ; on ne le prononce pas."
+      },
+      "see": [
+        "gram.uk.alfavit-chytannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.alfavit-chytannia-05",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Це мій с{{и}}н. (son entre « i » et « é », pas la lettre і)",
+      "fr": "C'est mon fils.",
+      "accept": {
+        "1": [
+          "и"
+        ]
+      },
+      "explain": {
+        "fr": "*Син* s'écrit avec *и*, pas avec *і*."
+      },
+      "see": [
+        "gram.uk.alfavit-chytannia"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.alfavit-chytannia-06",
+      "level": "A1",
+      "tags": [
+        "gram:prononciation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Я чита{{ю}} книжку. (son « iou »)",
+      "fr": "Je lis un livre.",
+      "accept": {
+        "1": [
+          "ю"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « iou » à la fin de *читаю* s'écrit *ю*."
+      },
+      "see": [
+        "gram.uk.alfavit-chytannia"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.buty-teper",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "fr": "Être au présent : Я студент",
+      "title": {
+        "fr": "Être au présent : Я студент"
+      },
+      "teaser": "Я студент · Це мій брат · Тут є парк",
+      "body": {
+        "fr": "- Au présent, l'ukrainien n'utilise presque jamais le verbe *бути* (être). On met seulement le sujet et le nom : *Я студент.*\n- Pour montrer ou présenter, on dit *Це* (c'est, ce sont) : *Це мій брат.*\n- Pour dire qu'une chose existe ou qu'elle est quelque part, on dit *є* (il y a) : *Тут є парк.*\n- Un nom de métier a une forme pour une femme : *студент*, *студентка*.\n\n| personne | phrase |\n|---|---|\n| je suis | *Я студент.* |\n| tu es | *Ти студент.* |\n| il est | *Він студент.* |\n| elle est | *Вона студентка.* |\n| nous sommes | *Ми студенти.* |\n| vous êtes | *Ви студенти.* |\n| ils, elles sont | *Вони студенти.* |"
+      },
+      "idea": {
+        "fr": "En français, tu ne peux pas dire « Je étudiant » : il faut *suis*. En ukrainien, au présent, le verbe « être » est absent : *Я студент* se lit « moi étudiant ». C'est comme un tiret entre les deux mots."
+      },
+      "examples": [
+        {
+          "text": "Я студент.",
+          "fr": "Je suis étudiant."
+        },
+        {
+          "text": "Це мій брат.",
+          "fr": "C'est mon frère."
+        },
+        {
+          "text": "Тут є парк.",
+          "fr": "Il y a un parc ici."
+        },
+        {
+          "text": "Вони вдома.",
+          "fr": "Ils sont à la maison."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mets pas *є* entre le sujet et le nom. On ne dit pas *Я є студент* : dis *Я студент*."
+      },
+      "exercises": [
+        "ex.uk.buty-teper-01",
+        "ex.uk.buty-teper-02",
+        "ex.uk.buty-teper-03",
+        "ex.uk.buty-teper-04",
+        "ex.uk.buty-teper-05",
+        "ex.uk.buty-teper-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.buty-teper-01",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque : un pronom, *це*, *є* ou la bonne forme du nom."
+      },
+      "prompt": "Привіт, {{я}} Марко. (je)",
+      "fr": "Salut, je suis Marko.",
+      "accept": {
+        "1": [
+          "я"
+        ]
+      },
+      "explain": {
+        "fr": "« Je » se dit *я*, et le verbe « être » ne s'ajoute pas."
+      },
+      "see": [
+        "gram.uk.buty-teper"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.buty-teper-02",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque : un pronom, *це*, *є* ou la bonne forme du nom."
+      },
+      "prompt": "{{Це}} мій брат. (présentation)",
+      "fr": "C'est mon frère.",
+      "accept": {
+        "1": [
+          "це"
+        ]
+      },
+      "explain": {
+        "fr": "Pour présenter quelqu'un, on dit *це*."
+      },
+      "see": [
+        "gram.uk.buty-teper"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.buty-teper-03",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque : un pronom, *це*, *є* ou la bonne forme du nom."
+      },
+      "prompt": "Ми {{студенти}}. (студент)",
+      "fr": "Nous sommes étudiants.",
+      "accept": {
+        "1": [
+          "студенти"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ми*, le nom est au pluriel : *студенти*."
+      },
+      "see": [
+        "gram.uk.buty-teper"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.buty-teper-04",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque : un pronom, *це*, *є* ou la bonne forme du nom."
+      },
+      "prompt": "У місті {{є}} парк. (il y a)",
+      "fr": "Dans la ville, il y a un parc.",
+      "accept": {
+        "1": [
+          "є"
+        ]
+      },
+      "explain": {
+        "fr": "Pour dire qu'une chose existe, on dit *є*."
+      },
+      "see": [
+        "gram.uk.buty-teper"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.buty-teper-05",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque : un pronom, *це*, *є* ou la bonne forme du nom."
+      },
+      "prompt": "Вона {{студентка}}. (студент au féminin)",
+      "fr": "Elle est étudiante.",
+      "accept": {
+        "1": [
+          "студентка"
+        ]
+      },
+      "explain": {
+        "fr": "Pour une femme, *студент* devient *студентка*."
+      },
+      "see": [
+        "gram.uk.buty-teper"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.buty-teper-06",
+      "level": "A1",
+      "tags": [
+        "gram:etre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque : un pronom, *це*, *є* ou la bonne forme du nom."
+      },
+      "prompt": "Вони {{тут}}. (ici)",
+      "fr": "Ils sont ici.",
+      "accept": {
+        "1": [
+          "тут"
+        ]
+      },
+      "explain": {
+        "fr": "*Тут* veut dire « ici ». Aucun verbe n'est nécessaire."
+      },
+      "see": [
+        "gram.uk.buty-teper"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.bez-zaimennyka",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "fr": "Pas besoin de « je » : маю, маєш",
+      "title": {
+        "fr": "Pas besoin de « je » : маю, маєш"
+      },
+      "teaser": "маю · маєш · маємо",
+      "body": {
+        "fr": "- La terminaison du verbe montre déjà la personne. On peut donc ne pas dire *я*, *ти*, *ми* : *Маю час.* (J'ai le temps.)\n- On ajoute le pronom pour insister ou pour comparer : *Ти не знаєш, а я знаю.* (Toi, tu ne sais pas, mais moi je sais.)\n- Avec la forme *ви*, le verbe prend *-ете*, *-єте* : *Ви маєте час?*\n\n| personne | pronom | *мати* (avoir) |\n|---|---|---|\n| je | *я* | *маю* |\n| tu | *ти* | *маєш* |\n| il, elle | *він, вона* | *має* |\n| nous | *ми* | *маємо* |\n| vous | *ви* | *маєте* |\n| ils, elles | *вони* | *мають* |"
+      },
+      "idea": {
+        "fr": "En français, tu dois dire *je*, *tu*, *nous*, parce que *parle* ou *parles* ne dit pas qui parle. En ukrainien, *говорю* ne peut être que « je parle » : le pronom est donc un peu de trop, comme en espagnol ou en italien."
+      },
+      "examples": [
+        {
+          "text": "Не розумію.",
+          "fr": "Je ne comprends pas."
+        },
+        {
+          "text": "Що читаєш?",
+          "fr": "Que lis-tu ?"
+        },
+        {
+          "text": "Маємо час.",
+          "fr": "Nous avons le temps."
+        },
+        {
+          "text": "Ти не знаєш, а я знаю.",
+          "fr": "Toi, tu ne sais pas, mais moi je sais."
+        }
+      ],
+      "pitfall": {
+        "fr": "Si tu mets *я* ou *ти* à chaque phrase, tes phrases sonnent lourdes. Utilise le pronom seulement pour insister : *Я знаю, а ти ні.*"
+      },
+      "exercises": [
+        "ex.uk.bez-zaimennyka-01",
+        "ex.uk.bez-zaimennyka-02",
+        "ex.uk.bez-zaimennyka-03",
+        "ex.uk.bez-zaimennyka-04",
+        "ex.uk.bez-zaimennyka-05",
+        "ex.uk.bez-zaimennyka-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.bez-zaimennyka-01",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste."
+      },
+      "prompt": "Не {{розумію}}. (розуміти)",
+      "fr": "Je ne comprends pas.",
+      "accept": {
+        "1": [
+          "розумію"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je », la forme *розумію* suffit, sans *я*."
+      },
+      "see": [
+        "gram.uk.bez-zaimennyka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.bez-zaimennyka-02",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste."
+      },
+      "prompt": "Що {{читаєш}}? (читати)",
+      "fr": "Que lis-tu ?",
+      "accept": {
+        "1": [
+          "читаєш"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu », on ajoute *-єш* : *читаєш*."
+      },
+      "see": [
+        "gram.uk.bez-zaimennyka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.bez-zaimennyka-03",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste."
+      },
+      "prompt": "{{Маємо}} час. (мати)",
+      "fr": "Nous avons le temps.",
+      "accept": {
+        "1": [
+          "маємо"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous », on ajoute *-ємо* : *маємо*."
+      },
+      "see": [
+        "gram.uk.bez-zaimennyka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.bez-zaimennyka-04",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste."
+      },
+      "prompt": "Де {{живете}}? (жити, ви)",
+      "fr": "Où habitez-vous ?",
+      "accept": {
+        "1": [
+          "живете"
+        ]
+      },
+      "explain": {
+        "fr": "Pour *ви*, on ajoute *-ете* : *живете*."
+      },
+      "see": [
+        "gram.uk.bez-zaimennyka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.bez-zaimennyka-05",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste."
+      },
+      "prompt": "Ти не знаєш, а {{я}} знаю. (je, pour insister)",
+      "fr": "Toi, tu ne sais pas, mais moi je sais.",
+      "accept": {
+        "1": [
+          "я"
+        ]
+      },
+      "explain": {
+        "fr": "On ajoute *я* ici pour opposer « moi » à « toi »."
+      },
+      "see": [
+        "gram.uk.bez-zaimennyka"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.bez-zaimennyka-06",
+      "level": "A1",
+      "tags": [
+        "gram:pronom-sujet"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le verbe à la bonne personne, ou avec le pronom qui insiste."
+      },
+      "prompt": "Тут усі {{знають}} Оксану. (знати)",
+      "fr": "Ici tout le monde connaît Oksana.",
+      "accept": {
+        "1": [
+          "знають"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *усі* (tout le monde), le verbe est à la forme « ils » : *знають*."
+      },
+      "see": [
+        "gram.uk.bez-zaimennyka"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.rid",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "fr": "Masculin, féminin, neutre : цей, ця, це",
+      "title": {
+        "fr": "Masculin, féminin, neutre : цей, ця, це"
+      },
+      "teaser": "цей дім · ця книжка · це вікно",
+      "body": {
+        "fr": "- Chaque nom ukrainien est masculin, féminin ou neutre. Il n'y a pas d'article : on utilise *цей, ця, це* (ce, cette) pour montrer.\n- Masculin : le nom finit le plus souvent par une consonne : *дім* (maison), *стіл* (table).\n- Féminin : le nom finit le plus souvent par *-а* ou *-я* : *книжка* (livre), *вулиця* (rue).\n- Neutre : le nom finit le plus souvent par *-о* ou *-е* : *вікно* (fenêtre), *море* (mer).\n- Au pluriel, il n'y a qu'une forme : *ці*.\n\n| genre | mot | exemple |\n|---|---|---|\n| masculin | *цей* | *цей дім* |\n| féminin | *ця* | *ця книжка* |\n| neutre | *це* | *це вікно* |\n| pluriel | *ці* | *ці діти* |"
+      },
+      "idea": {
+        "fr": "En français, le nom a deux genres et un article (*le*, *la*, *un*). En ukrainien, il n'y a pas d'article, mais il y a trois genres. Le genre se voit à la fin du nom, et le mot qui le précède s'accorde avec lui."
+      },
+      "examples": [
+        {
+          "text": "Цей дім великий.",
+          "fr": "Cette maison est grande."
+        },
+        {
+          "text": "Ця книжка нова.",
+          "fr": "Ce livre est nouveau."
+        },
+        {
+          "text": "Це вікно відчинене.",
+          "fr": "Cette fenêtre est ouverte."
+        },
+        {
+          "text": "Ці діти вдома.",
+          "fr": "Ces enfants sont à la maison."
+        }
+      ],
+      "pitfall": {
+        "fr": "Il ne faut pas se fier au français : *вікно* (fenêtre) est neutre, et *книжка* est féminin alors que *livre* est masculin. Apprends chaque nom avec son *цей / ця / це*."
+      },
+      "exercises": [
+        "ex.uk.rid-01",
+        "ex.uk.rid-02",
+        "ex.uk.rid-03",
+        "ex.uk.rid-04",
+        "ex.uk.rid-05",
+        "ex.uk.rid-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rid-01",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec цей, ця, це ou ці (« ce, cette, ces »)."
+      },
+      "prompt": "Чи {{цей}} дім великий? (ce)",
+      "fr": "Cette maison est-elle grande ?",
+      "accept": {
+        "1": [
+          "цей"
+        ]
+      },
+      "explain": {
+        "fr": "*Дім* est masculin : *цей дім*."
+      },
+      "see": [
+        "gram.uk.rid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rid-02",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec цей, ця, це ou ці (« ce, cette, ces »)."
+      },
+      "prompt": "Чи {{ця}} книжка нова? (cette)",
+      "fr": "Ce livre est-il nouveau ?",
+      "accept": {
+        "1": [
+          "ця"
+        ]
+      },
+      "explain": {
+        "fr": "*Книжка* finit par *-а* : c'est un féminin, donc *ця*."
+      },
+      "see": [
+        "gram.uk.rid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rid-03",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec цей, ця, це ou ці (« ce, cette, ces »)."
+      },
+      "prompt": "Чи {{це}} вікно нове? (ce)",
+      "fr": "Cette fenêtre est-elle nouvelle ?",
+      "accept": {
+        "1": [
+          "це"
+        ]
+      },
+      "explain": {
+        "fr": "*Вікно* finit par *-о* : c'est un neutre, donc *це*."
+      },
+      "see": [
+        "gram.uk.rid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rid-04",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec цей, ця, це ou ці (« ce, cette, ces »)."
+      },
+      "prompt": "Ось {{ця}} вулиця. (cette)",
+      "fr": "Voici cette rue.",
+      "accept": {
+        "1": [
+          "ця"
+        ]
+      },
+      "explain": {
+        "fr": "*Вулиця* finit par *-я* : c'est un féminin, donc *ця*."
+      },
+      "see": [
+        "gram.uk.rid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rid-05",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec цей, ця, це ou ці (« ce, cette, ces »)."
+      },
+      "prompt": "Чи {{ці}} діти вдома? (ces)",
+      "fr": "Ces enfants sont-ils à la maison ?",
+      "accept": {
+        "1": [
+          "ці"
+        ]
+      },
+      "explain": {
+        "fr": "*Діти* est un pluriel : on dit *ці*."
+      },
+      "see": [
+        "gram.uk.rid"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.rid-06",
+      "level": "A1",
+      "tags": [
+        "gram:genre"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec цей, ця, це ou ці (« ce, cette, ces »)."
+      },
+      "prompt": "Скільки коштує {{цей}} стіл? (ce)",
+      "fr": "Combien coûte cette table ?",
+      "accept": {
+        "1": [
+          "цей"
+        ]
+      },
+      "explain": {
+        "fr": "*Стіл* est masculin : *цей стіл*."
+      },
+      "see": [
+        "gram.uk.rid"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.vy-pane",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "fr": "Vouvoyer : ви, пане, пані",
+      "title": {
+        "fr": "Vouvoyer : ви, пане, пані"
+      },
+      "teaser": "ви · пане Іване · пані Ольго",
+      "body": {
+        "fr": "- Avec un inconnu, une personne âgée ou dans un cadre officiel, on dit *ви* (vous) et on prend la forme du verbe en *-ете*, *-єте* : *Ви маєте час?*\n- *Ви* sert aussi pour plusieurs personnes. Dans une lettre à une seule personne, on l'écrit *Ви*.\n- Pour appeler quelqu'un avec respect : *пане* (monsieur) + prénom, et *пані* (madame) + prénom. Le prénom change de forme : *пане Іване*, *пані Ольго*.\n- Avec ses amis et sa famille, on dit *ти*.\n\n| situation | *ти* (amis) | *ви* (poli) |\n|---|---|---|\n| tu as, vous avez | *ти маєш* | *ви маєте* |\n| tu lis, vous lisez | *ти читаєш* | *ви читаєте* |\n| tu sais, vous savez | *ти знаєш* | *ви знаєте* |\n| monsieur | | *пане Іване* |\n| madame | | *пані Ольго* |"
+      },
+      "idea": {
+        "fr": "Le français a *tu* et *vous*, et l'ukrainien aussi : *ти* et *ви*. Si tu connais bien *tu* et *vous*, tu sais déjà la règle. En plus, on ajoute *пане* ou *пані* et le prénom : c'est comme « Monsieur Ivan », mais le prénom prend une terminaison spéciale."
+      },
+      "examples": [
+        {
+          "text": "Добрий день, пане Іване.",
+          "fr": "Bonjour, monsieur Ivan."
+        },
+        {
+          "text": "Пані Ольго, ви маєте час?",
+          "fr": "Madame Olga, avez-vous le temps ?"
+        },
+        {
+          "text": "Що ви читаєте?",
+          "fr": "Que lisez-vous ?"
+        },
+        {
+          "text": "Дякую, пані Ольго.",
+          "fr": "Merci, madame Olga."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *ти* à un inconnu : c'est impoli. Et n'oublie pas la forme du verbe : avec *ви*, on dit *маєте*, pas *маєш*."
+      },
+      "exercises": [
+        "ex.uk.vy-pane-01",
+        "ex.uk.vy-pane-02",
+        "ex.uk.vy-pane-03",
+        "ex.uk.vy-pane-04",
+        "ex.uk.vy-pane-05",
+        "ex.uk.vy-pane-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vy-pane-01",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec пане, пані ou ви, ou avec la bonne forme du verbe."
+      },
+      "prompt": "Добрий день, {{пані}} Ольго. (madame)",
+      "fr": "Bonjour, madame Olga.",
+      "accept": {
+        "1": [
+          "пані"
+        ]
+      },
+      "explain": {
+        "fr": "Pour une femme, on dit *пані* + prénom."
+      },
+      "see": [
+        "gram.uk.vy-pane"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vy-pane-02",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec пане, пані ou ви, ou avec la bonne forme du verbe."
+      },
+      "prompt": "Дякую, {{пане}} Іване. (monsieur)",
+      "fr": "Merci, monsieur Ivan.",
+      "accept": {
+        "1": [
+          "пане"
+        ]
+      },
+      "explain": {
+        "fr": "Pour appeler un homme, on dit *пане* + prénom."
+      },
+      "see": [
+        "gram.uk.vy-pane"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vy-pane-03",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec пане, пані ou ви, ou avec la bonne forme du verbe."
+      },
+      "prompt": "Пані Ольго, чи {{ви}} знаєте Марка? (vous, poli)",
+      "fr": "Madame Olga, connaissez-vous Marko ?",
+      "accept": {
+        "1": [
+          "ви"
+        ]
+      },
+      "explain": {
+        "fr": "Pour vouvoyer, on dit *ви*."
+      },
+      "see": [
+        "gram.uk.vy-pane"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vy-pane-04",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec пане, пані ou ви, ou avec la bonne forme du verbe."
+      },
+      "prompt": "Пане Іване, що ви {{читаєте}}? (читати)",
+      "fr": "Monsieur Ivan, que lisez-vous ?",
+      "accept": {
+        "1": [
+          "читаєте"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ви*, le verbe prend *-єте* : *читаєте*."
+      },
+      "see": [
+        "gram.uk.vy-pane"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vy-pane-05",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec пане, пані ou ви, ou avec la bonne forme du verbe."
+      },
+      "prompt": "Пані Ольго, де ви {{працюєте}}? (працювати)",
+      "fr": "Madame Olga, où travaillez-vous ?",
+      "accept": {
+        "1": [
+          "працюєте"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ви*, le verbe prend *-єте* : *працюєте*."
+      },
+      "see": [
+        "gram.uk.vy-pane"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.vy-pane-06",
+      "level": "A1",
+      "tags": [
+        "gram:politesse"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec пане, пані ou ви, ou avec la bonne forme du verbe."
+      },
+      "prompt": "Пане Іване, ви {{маєте}} час? (мати)",
+      "fr": "Monsieur Ivan, avez-vous le temps ?",
+      "accept": {
+        "1": [
+          "маєте"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *ви*, on dit *маєте*."
+      },
+      "see": [
+        "gram.uk.vy-pane"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.miy-moya",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "fr": "Mon, ma, mes : мій, моя, моє, мої",
+      "title": {
+        "fr": "Mon, ma, mes : мій, моя, моє, мої"
+      },
+      "teaser": "мій брат · моя сестра · моє місто · мої батьки",
+      "body": {
+        "fr": "- *Мій* (mon) s'accorde avec le nom qui suit : masculin, féminin, neutre ou pluriel.\n- *Твій* (ton) suit le même modèle.\n- Le genre du possesseur n'a pas d'importance : une femme dit aussi *мій брат*.\n\n| nom | *мій* (mon) | *твій* (ton) |\n|---|---|---|\n| masculin | *мій брат* | *твій брат* |\n| féminin | *моя сестра* | *твоя сестра* |\n| neutre | *моє місто* | *твоє місто* |\n| pluriel | *мої батьки* | *твої батьки* |"
+      },
+      "idea": {
+        "fr": "En français, *mon* et *ma* changent selon le nom : *mon frère*, *ma sœur*, *mes parents*. L'ukrainien fait de même, mais avec quatre formes, parce qu'il a aussi le neutre : *мій, моя, моє, мої*."
+      },
+      "examples": [
+        {
+          "text": "Це мій брат.",
+          "fr": "C'est mon frère."
+        },
+        {
+          "text": "Це моя сестра.",
+          "fr": "C'est ma sœur."
+        },
+        {
+          "text": "Моє місто мале.",
+          "fr": "Ma ville est petite."
+        },
+        {
+          "text": "Де твої батьки?",
+          "fr": "Où sont tes parents ?"
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne confonds pas *мій* (mon) avec *моя* (ma) : le possessif suit le nom, pas la personne. *Це моя брат* est faux : dis *мій брат*."
+      },
+      "exercises": [
+        "ex.uk.miy-moya-01",
+        "ex.uk.miy-moya-02",
+        "ex.uk.miy-moya-03",
+        "ex.uk.miy-moya-04",
+        "ex.uk.miy-moya-05",
+        "ex.uk.miy-moya-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.miy-moya-01",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de мій (mon) ou твій (ton)."
+      },
+      "prompt": "Це {{моя}} мама. (ma)",
+      "fr": "C'est ma mère.",
+      "accept": {
+        "1": [
+          "моя"
+        ]
+      },
+      "explain": {
+        "fr": "*Мама* est féminin : *моя*."
+      },
+      "see": [
+        "gram.uk.miy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.miy-moya-02",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de мій (mon) ou твій (ton)."
+      },
+      "prompt": "Це {{мій}} брат. (mon)",
+      "fr": "C'est mon frère.",
+      "accept": {
+        "1": [
+          "мій"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est masculin : *мій*."
+      },
+      "see": [
+        "gram.uk.miy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.miy-moya-03",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de мій (mon) ou твій (ton)."
+      },
+      "prompt": "Чи це {{твоє}} вікно? (ta)",
+      "fr": "Est-ce ta fenêtre ?",
+      "accept": {
+        "1": [
+          "твоє"
+        ]
+      },
+      "explain": {
+        "fr": "*Вікно* est neutre : *твоє*."
+      },
+      "see": [
+        "gram.uk.miy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.miy-moya-04",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de мій (mon) ou твій (ton)."
+      },
+      "prompt": "Це {{мої}} батьки. (mes)",
+      "fr": "Ce sont mes parents.",
+      "accept": {
+        "1": [
+          "мої"
+        ]
+      },
+      "explain": {
+        "fr": "*Батьки* est un pluriel : *мої*."
+      },
+      "see": [
+        "gram.uk.miy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.miy-moya-05",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de мій (mon) ou твій (ton)."
+      },
+      "prompt": "Ось {{твій}} телефон. (ton)",
+      "fr": "Voici ton téléphone.",
+      "accept": {
+        "1": [
+          "твій"
+        ]
+      },
+      "explain": {
+        "fr": "*Телефон* est masculin : *твій*."
+      },
+      "see": [
+        "gram.uk.miy-moya"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.miy-moya-06",
+      "level": "A1",
+      "tags": [
+        "gram:possessif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de мій (mon) ou твій (ton)."
+      },
+      "prompt": "Де {{твоя}} сумка? (ta)",
+      "fr": "Où est ton sac ?",
+      "accept": {
+        "1": [
+          "твоя"
+        ]
+      },
+      "explain": {
+        "fr": "*Сумка* est féminin : *твоя*."
+      },
+      "see": [
+        "gram.uk.miy-moya"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.maty",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "fr": "Avoir : У мене є…",
+      "title": {
+        "fr": "Avoir : У мене є…"
+      },
+      "teaser": "У мене є сестра · маю · мають",
+      "body": {
+        "fr": "- La façon la plus courante de dire « j'ai » est *У мене є* + nom : *У мене є сестра.* (Chez moi il y a une sœur.)\n- On peut aussi dire *маю* (j'ai) + nom : *Я маю час.* Le nom prend la forme de l'objet (ici, un nom féminin en *-а* devient *-у* : *маю сестру*).\n- Après *у*, le pronom change de forme : *мене, тебе, нього, неї, нас, вас, них*.\n- Après une préposition, *він* et *вона* prennent un *н-* : *у нього*, *у неї*.\n\n| personne | *У … є* | *мати* (avoir) |\n|---|---|---|\n| je | *у мене є* | *маю* |\n| tu | *у тебе є* | *маєш* |\n| il | *у нього є* | *має* |\n| elle | *у неї є* | *має* |\n| nous | *у нас є* | *маємо* |\n| vous | *у вас є* | *маєте* |\n| ils, elles | *у них є* | *мають* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *j'ai un frère*. En ukrainien, on dit le plus souvent « chez moi il y a un frère » : *У мене є брат.* C'est la même tournure qu'en latin : *mihi est* (à moi est). Le verbe *мати* existe, mais il est moins fréquent dans la vie de tous les jours."
+      },
+      "examples": [
+        {
+          "text": "У мене є сестра.",
+          "fr": "J'ai une sœur."
+        },
+        {
+          "text": "У тебе є час?",
+          "fr": "As-tu le temps ?"
+        },
+        {
+          "text": "У нього є машина.",
+          "fr": "Il a une voiture."
+        },
+        {
+          "text": "Вони мають дім.",
+          "fr": "Ils ont une maison."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *у*, n'écris pas *у він* ni *у я* : dis *у нього*, *у мене*. Et le *н-* de *нього* et *неї* est obligatoire."
+      },
+      "exercises": [
+        "ex.uk.maty-01",
+        "ex.uk.maty-02",
+        "ex.uk.maty-03",
+        "ex.uk.maty-04",
+        "ex.uk.maty-05",
+        "ex.uk.maty-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maty-01",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom, є, ou la bonne forme de мати (avoir)."
+      },
+      "prompt": "У мене {{є}} брат. (il y a)",
+      "fr": "J'ai un frère.",
+      "accept": {
+        "1": [
+          "є"
+        ]
+      },
+      "explain": {
+        "fr": "On dit *у мене є* : chez moi il y a."
+      },
+      "see": [
+        "gram.uk.maty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maty-02",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom, є, ou la bonne forme de мати (avoir)."
+      },
+      "prompt": "У {{тебе}} є час? (toi, tu)",
+      "fr": "As-tu le temps ?",
+      "accept": {
+        "1": [
+          "тебе"
+        ]
+      },
+      "explain": {
+        "fr": "Après *у*, *ти* devient *тебе*."
+      },
+      "see": [
+        "gram.uk.maty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maty-03",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom, є, ou la bonne forme de мати (avoir)."
+      },
+      "prompt": "У {{нього}} є машина. (він)",
+      "fr": "Il a une voiture.",
+      "accept": {
+        "1": [
+          "нього"
+        ]
+      },
+      "explain": {
+        "fr": "Après *у*, *він* devient *нього*, avec *н-*."
+      },
+      "see": [
+        "gram.uk.maty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maty-04",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom, є, ou la bonne forme de мати (avoir)."
+      },
+      "prompt": "У {{нас}} є дім. (ми)",
+      "fr": "Nous avons une maison.",
+      "accept": {
+        "1": [
+          "нас"
+        ]
+      },
+      "explain": {
+        "fr": "Après *у*, *ми* devient *нас*."
+      },
+      "see": [
+        "gram.uk.maty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maty-05",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom, є, ou la bonne forme de мати (avoir)."
+      },
+      "prompt": "Я {{маю}} час. (мати)",
+      "fr": "J'ai le temps.",
+      "accept": {
+        "1": [
+          "маю"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je », *мати* donne *маю*."
+      },
+      "see": [
+        "gram.uk.maty"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.maty-06",
+      "level": "A1",
+      "tags": [
+        "gram:avoir"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon pronom, є, ou la bonne forme de мати (avoir)."
+      },
+      "prompt": "Вони {{мають}} машину. (мати)",
+      "fr": "Ils ont une voiture.",
+      "accept": {
+        "1": [
+          "мають"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « ils », *мати* donne *мають*."
+      },
+      "see": [
+        "gram.uk.maty"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.dii-ayu",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "fr": "Verbes comme читаю, знаю",
+      "title": {
+        "fr": "Verbes comme читаю, знаю"
+      },
+      "teaser": "читаю · читаєш · читає · читають",
+      "body": {
+        "fr": "- Enlève *-ти* de l'infinitif : *читати* → *чита-*. Ajoute la fin : *-ю*, *-єш*, *-є*, *-ємо*, *-єте*, *-ють*.\n- Même modèle : *знати* (connaître), *гуляти* (se promener), *слухати* (écouter), *грати* (jouer), *чекати* (attendre).\n- Une seule forme pour l'habitude et pour maintenant : *читаю* = « je lis » ou « je suis en train de lire ».\n\n| personne | *читати* (lire) | *знати* (connaître) |\n|---|---|---|\n| je | *читаю* | *знаю* |\n| tu | *читаєш* | *знаєш* |\n| il, elle | *читає* | *знає* |\n| nous | *читаємо* | *знаємо* |\n| vous | *читаєте* | *знаєте* |\n| ils, elles | *читають* | *знають* |"
+      },
+      "idea": {
+        "fr": "En français, les verbes en *-er* suivent presque tous le même modèle : *je chante, tu chantes*. L'ukrainien a aussi un grand modèle, celui des verbes en *-ати* et *-яти* : *читаю, читаєш, читає*. Apprends-le, et tu connais des dizaines de verbes."
+      },
+      "examples": [
+        {
+          "text": "Я читаю книжку.",
+          "fr": "Je lis un livre."
+        },
+        {
+          "text": "Ти знаєш Оксану?",
+          "fr": "Connais-tu Oksana ?"
+        },
+        {
+          "text": "Мама чекає вдома.",
+          "fr": "Maman attend à la maison."
+        },
+        {
+          "text": "Вони грають у футбол.",
+          "fr": "Ils jouent au football."
+        }
+      ],
+      "pitfall": {
+        "fr": "Tous les verbes en *-ати* ne suivent pas ce modèle. *Писати* (écrire) donne *пишу*, pas *писаю*. Apprends toujours la forme « je » avec le verbe."
+      },
+      "exercises": [
+        "ex.uk.dii-ayu-01",
+        "ex.uk.dii-ayu-02",
+        "ex.uk.dii-ayu-03",
+        "ex.uk.dii-ayu-04",
+        "ex.uk.dii-ayu-05",
+        "ex.uk.dii-ayu-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ayu-01",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Я {{читаю}} книжку. (читати)",
+      "fr": "Je lis un livre.",
+      "accept": {
+        "1": [
+          "читаю"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je », on ajoute *-ю* : *читаю*."
+      },
+      "see": [
+        "gram.uk.dii-ayu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ayu-02",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ти {{знаєш}} Оксану? (знати)",
+      "fr": "Connais-tu Oksana ?",
+      "accept": {
+        "1": [
+          "знаєш"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu », on ajoute *-єш* : *знаєш*."
+      },
+      "see": [
+        "gram.uk.dii-ayu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ayu-03",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Мама {{чекає}} вдома. (чекати)",
+      "fr": "Maman attend à la maison.",
+      "accept": {
+        "1": [
+          "чекає"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « elle », on ajoute *-є* : *чекає*."
+      },
+      "see": [
+        "gram.uk.dii-ayu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ayu-04",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ми {{гуляємо}} в парку. (гуляти)",
+      "fr": "Nous nous promenons dans le parc.",
+      "accept": {
+        "1": [
+          "гуляємо"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous », on ajoute *-ємо* : *гуляємо*."
+      },
+      "see": [
+        "gram.uk.dii-ayu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ayu-05",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ви {{слухаєте}} музику? (слухати)",
+      "fr": "Écoutez-vous de la musique ?",
+      "accept": {
+        "1": [
+          "слухаєте"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « vous », on ajoute *-єте* : *слухаєте*."
+      },
+      "see": [
+        "gram.uk.dii-ayu"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ayu-06",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Вони {{грають}} у футбол. (грати)",
+      "fr": "Ils jouent au football.",
+      "accept": {
+        "1": [
+          "грають"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « ils », on ajoute *-ють* : *грають*."
+      },
+      "see": [
+        "gram.uk.dii-ayu"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.dii-eshy",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "fr": "Verbes comme пишу, працюю",
+      "title": {
+        "fr": "Verbes comme пишу, працюю"
+      },
+      "teaser": "пишу · пишеш · працюю · працюєш",
+      "body": {
+        "fr": "- Certains verbes changent leur radical : *писати* → *пиш-* (*пишу, пишеш, пише*). La terminaison de « je » est *-у* ou *-ю*, et celle de « ils » est *-уть* ou *-ють*.\n- Les verbes en *-ювати* et *-увати* (*працювати*, *купувати*, *дякувати*) perdent *-ва-* : *працюю, працюєш, працює*.\n- Pour ces verbes, il faut apprendre la forme « je » avec l'infinitif.\n\n| personne | *писати* (écrire) | *працювати* (travailler) |\n|---|---|---|\n| je | *пишу* | *працюю* |\n| tu | *пишеш* | *працюєш* |\n| il, elle | *пише* | *працює* |\n| nous | *пишемо* | *працюємо* |\n| vous | *пишете* | *працюєте* |\n| ils, elles | *пишуть* | *працюють* |\n\nMême modèle : *купувати* (acheter) → *купую*, *малювати* (dessiner) → *малюю*, *дякувати* (remercier) → *дякую*."
+      },
+      "idea": {
+        "fr": "En français, *écrire* devient *j'écris* : le radical change. En ukrainien, c'est pareil avec *писати* : *пишу, пишеш*. Ce n'est pas *писаю*. Pour *працювати* aussi : *працюю*, pas *працюваю*."
+      },
+      "examples": [
+        {
+          "text": "Я пишу лист.",
+          "fr": "J'écris une lettre."
+        },
+        {
+          "text": "Ти працюєш у банку?",
+          "fr": "Travailles-tu dans une banque ?"
+        },
+        {
+          "text": "Дякую!",
+          "fr": "Merci !"
+        },
+        {
+          "text": "Діти пишуть у зошиті.",
+          "fr": "Les enfants écrivent dans un cahier."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne forme pas *писаю* ni *працюваю*. Pour « ils », dis *вони пишуть* et *вони працюють*."
+      },
+      "exercises": [
+        "ex.uk.dii-eshy-01",
+        "ex.uk.dii-eshy-02",
+        "ex.uk.dii-eshy-03",
+        "ex.uk.dii-eshy-04",
+        "ex.uk.dii-eshy-05",
+        "ex.uk.dii-eshy-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-eshy-01",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Я {{пишу}} лист. (писати)",
+      "fr": "J'écris une lettre.",
+      "accept": {
+        "1": [
+          "пишу"
+        ]
+      },
+      "explain": {
+        "fr": "*Писати* donne *пишу* pour « je »."
+      },
+      "see": [
+        "gram.uk.dii-eshy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-eshy-02",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ти {{працюєш}} у банку? (працювати)",
+      "fr": "Travailles-tu dans une banque ?",
+      "accept": {
+        "1": [
+          "працюєш"
+        ]
+      },
+      "explain": {
+        "fr": "*Працювати* donne *працюєш* pour « tu »."
+      },
+      "see": [
+        "gram.uk.dii-eshy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-eshy-03",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Марко {{пише}} книжку. (писати)",
+      "fr": "Marko écrit un livre.",
+      "accept": {
+        "1": [
+          "пише"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il », *писати* donne *пише*."
+      },
+      "see": [
+        "gram.uk.dii-eshy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-eshy-04",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ми {{працюємо}} разом. (працювати)",
+      "fr": "Nous travaillons ensemble.",
+      "accept": {
+        "1": [
+          "працюємо"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous », *працювати* donne *працюємо*."
+      },
+      "see": [
+        "gram.uk.dii-eshy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-eshy-05",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ви {{купуєте}} хліб? (купувати)",
+      "fr": "Achetez-vous du pain ?",
+      "accept": {
+        "1": [
+          "купуєте"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « vous », *купувати* donne *купуєте*."
+      },
+      "see": [
+        "gram.uk.dii-eshy"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-eshy-06",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Діти {{пишуть}} у зошиті. (писати)",
+      "fr": "Les enfants écrivent dans un cahier.",
+      "accept": {
+        "1": [
+          "пишуть"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « ils », *писати* donne *пишуть*."
+      },
+      "see": [
+        "gram.uk.dii-eshy"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.dii-ysh",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "fr": "Verbes comme говорю, роблю",
+      "title": {
+        "fr": "Verbes comme говорю, роблю"
+      },
+      "teaser": "говорю · говориш · роблю · робиш",
+      "body": {
+        "fr": "- Beaucoup de verbes en *-ити* ont les fins : *-ю* (ou *-у*), *-иш*, *-ить*, *-имо*, *-ите*, *-ять* (ou *-ать*).\n- Après *б, п, в, м, ф*, un *-л-* s'ajoute à « je » et « ils » : *роблю, роблять*, *люблю, люблять*.\n- Pour « ils », la fin est *-ять* (ou *-ать*) : *говорять, роблять*.\n\n| personne | *говорити* (parler) | *робити* (faire) |\n|---|---|---|\n| je | *говорю* | *роблю* |\n| tu | *говориш* | *робиш* |\n| il, elle | *говорить* | *робить* |\n| nous | *говоримо* | *робимо* |\n| vous | *говорите* | *робите* |\n| ils, elles | *говорять* | *роблять* |\n\nMême modèle : *любити* (aimer) → *люблю, любиш*."
+      },
+      "idea": {
+        "fr": "Tu connais déjà *читаю, читаєш*. Les verbes en *-ити* ont une autre série de fins, avec *и* : *говорю, говориш, говорить*. En français aussi, il y a plusieurs séries : *chanter* et *finir* ne se conjuguent pas pareil."
+      },
+      "examples": [
+        {
+          "text": "Я говорю українською.",
+          "fr": "Je parle ukrainien."
+        },
+        {
+          "text": "Що ти робиш завтра?",
+          "fr": "Que fais-tu demain ?"
+        },
+        {
+          "text": "Вона любить каву.",
+          "fr": "Elle aime le café."
+        },
+        {
+          "text": "Вони говорять швидко.",
+          "fr": "Ils parlent vite."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne mélange pas les deux séries : *Він читає* (série en *-є*), mais *Він говорить* (série en *-ить*). Pas de *він говоре*."
+      },
+      "exercises": [
+        "ex.uk.dii-ysh-01",
+        "ex.uk.dii-ysh-02",
+        "ex.uk.dii-ysh-03",
+        "ex.uk.dii-ysh-04",
+        "ex.uk.dii-ysh-05",
+        "ex.uk.dii-ysh-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ysh-01",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Що ти {{робиш}} завтра? (робити)",
+      "fr": "Que fais-tu demain ?",
+      "accept": {
+        "1": [
+          "робиш"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « tu », on ajoute *-иш* : *робиш*."
+      },
+      "see": [
+        "gram.uk.dii-ysh"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ysh-02",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Я {{говорю}} українською. (говорити)",
+      "fr": "Je parle ukrainien.",
+      "accept": {
+        "1": [
+          "говорю"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « je », on ajoute *-ю* : *говорю*."
+      },
+      "see": [
+        "gram.uk.dii-ysh"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ysh-03",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Він {{говорить}} швидко. (говорити)",
+      "fr": "Il parle vite.",
+      "accept": {
+        "1": [
+          "говорить"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « il », on ajoute *-ить* : *говорить*."
+      },
+      "see": [
+        "gram.uk.dii-ysh"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ysh-04",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Що ми {{робимо}} сьогодні? (робити)",
+      "fr": "Que faisons-nous aujourd'hui ?",
+      "accept": {
+        "1": [
+          "робимо"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « nous », on ajoute *-имо* : *робимо*."
+      },
+      "see": [
+        "gram.uk.dii-ysh"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ysh-05",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Ви {{говорите}} англійською? (говорити)",
+      "fr": "Parlez-vous anglais ?",
+      "accept": {
+        "1": [
+          "говорите"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « vous », on ajoute *-ите* : *говорите*."
+      },
+      "see": [
+        "gram.uk.dii-ysh"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.dii-ysh-06",
+      "level": "A1",
+      "tags": [
+        "gram:present"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe."
+      },
+      "prompt": "Вони {{люблять}} каву. (любити)",
+      "fr": "Ils aiment le café.",
+      "accept": {
+        "1": [
+          "люблять"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « ils », *любити* donne *люблять*, avec *-л-*."
+      },
+      "see": [
+        "gram.uk.dii-ysh"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.znakhidnyi",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "fr": "Le nom après le verbe : п'ю каву",
+      "title": {
+        "fr": "Le nom après le verbe : п'ю каву"
+      },
+      "teaser": "кава → п'ю каву · брат → бачу брата",
+      "body": {
+        "fr": "- Quand le nom reçoit l'action du verbe, sa fin peut changer. Cette forme s'appelle l'accusatif (*знахідний відмінок*).\n- Les féminins en *-а* prennent *-у* : *кава* → *каву*. Ceux en *-я* prennent *-ю* : *Марія* → *Марію*.\n- Les masculins qui désignent des choses et les neutres ne changent pas : *хліб*, *молоко*.\n- Les masculins qui désignent des personnes ou des animaux prennent *-а* ou *-я* : *брат* → *брата*.\n\n| type de nom | nom seul | après le verbe |\n|---|---|---|\n| féminin en *-а* | *кава* (café) | *п'ю каву* |\n| féminin en *-ка* | *книжка* (livre) | *читаю книжку* |\n| féminin en *-я* | *Марія* | *знаю Марію* |\n| masculin (chose) | *хліб* (pain) | *купую хліб* |\n| masculin (personne) | *брат* (frère) | *бачу брата* |\n| neutre | *молоко* (lait) | *п'ю молоко* |"
+      },
+      "idea": {
+        "fr": "En français, *le café* reste *le café*, que tu le boives ou qu'il soit sur la table. En ukrainien, la forme change selon son rôle : *Кава гаряча* (le café est chaud), mais *Я п'ю каву*. En français, seuls les pronoms changent : *il* devient *le* (*je le vois*). En ukrainien, les noms changent aussi."
+      },
+      "examples": [
+        {
+          "text": "Я п'ю каву.",
+          "fr": "Je bois du café."
+        },
+        {
+          "text": "Мама читає книжку.",
+          "fr": "Maman lit un livre."
+        },
+        {
+          "text": "Я бачу брата.",
+          "fr": "Je vois mon frère."
+        },
+        {
+          "text": "Ми купуємо хліб.",
+          "fr": "Nous achetons du pain."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne garde pas la forme du dictionnaire. *Я п'ю кава* est faux : dis *Я п'ю каву*. Et pour un frère, n'oublie pas le *-а* : *бачу брата*."
+      },
+      "exercises": [
+        "ex.uk.znakhidnyi-01",
+        "ex.uk.znakhidnyi-02",
+        "ex.uk.znakhidnyi-03",
+        "ex.uk.znakhidnyi-04",
+        "ex.uk.znakhidnyi-05",
+        "ex.uk.znakhidnyi-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.znakhidnyi-01",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Я п'ю {{каву}}. (кава)",
+      "fr": "Je bois du café.",
+      "accept": {
+        "1": [
+          "каву"
+        ]
+      },
+      "explain": {
+        "fr": "Un féminin en *-а* prend *-у* : *каву*."
+      },
+      "see": [
+        "gram.uk.znakhidnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.znakhidnyi-02",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Мама читає {{книжку}}. (книжка)",
+      "fr": "Maman lit un livre.",
+      "accept": {
+        "1": [
+          "книжку"
+        ]
+      },
+      "explain": {
+        "fr": "Un féminin en *-а* prend *-у* : *книжку*."
+      },
+      "see": [
+        "gram.uk.znakhidnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.znakhidnyi-03",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Ми купуємо {{хліб}}. (хліб)",
+      "fr": "Nous achetons du pain.",
+      "accept": {
+        "1": [
+          "хліб"
+        ]
+      },
+      "explain": {
+        "fr": "Un masculin qui désigne une chose ne change pas."
+      },
+      "see": [
+        "gram.uk.znakhidnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.znakhidnyi-04",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Я бачу {{брата}}. (брат)",
+      "fr": "Je vois mon frère.",
+      "accept": {
+        "1": [
+          "брата"
+        ]
+      },
+      "explain": {
+        "fr": "Un masculin qui désigne une personne prend *-а*."
+      },
+      "see": [
+        "gram.uk.znakhidnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.znakhidnyi-05",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Я знаю {{Оксану}}. (Оксана)",
+      "fr": "Je connais Oksana.",
+      "accept": {
+        "1": [
+          "Оксану"
+        ]
+      },
+      "explain": {
+        "fr": "Un féminin en *-а* prend *-у* : *Оксану*."
+      },
+      "see": [
+        "gram.uk.znakhidnyi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.znakhidnyi-06",
+      "level": "A1",
+      "tags": [
+        "gram:accusatif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Він знає {{Марію}}. (Марія)",
+      "fr": "Il connaît Maria.",
+      "accept": {
+        "1": [
+          "Марію"
+        ]
+      },
+      "explain": {
+        "fr": "Un féminin en *-я* prend *-ю* : *Марію*."
+      },
+      "see": [
+        "gram.uk.znakhidnyi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.nemaie",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "fr": "Dire « pas de » : немає часу",
+      "title": {
+        "fr": "Dire « pas de » : немає часу"
+      },
+      "teaser": "є час → немає часу",
+      "body": {
+        "fr": "- Pour dire « il n'y a pas de », on dit *немає* + le nom au génitif : *Немає часу.*\n- Pour dire « je n'ai pas de », on dit *У мене немає* + génitif : *У мене немає сестри.*\n- Le génitif (*родовий відмінок*) change la fin du nom : *-а* → *-и*, masculin → *-а* ou *-у*, neutre → *-а*.\n- Pour un masculin, la fin *-а* ou *-у* est à apprendre mot par mot.\n\n| type de nom | nom seul | après *немає* |\n|---|---|---|\n| féminin en *-а* | *вода* (eau) | *немає води* |\n| féminin en *-а* | *сестра* (sœur) | *немає сестри* |\n| féminin en *-а* | *кава* (café) | *немає кави* |\n| neutre | *молоко* (lait) | *немає молока* |\n| masculin en *-у* | *час* (temps) | *немає часу* |\n| masculin en *-а* | *хліб* (pain) | *немає хліба* |"
+      },
+      "idea": {
+        "fr": "En français, *j'ai du temps* devient *je n'ai pas de temps* : *du* change en *de*. En ukrainien, quelque chose change aussi, mais c'est la fin du nom : *є час*, mais *немає часу*. Cette forme s'appelle le **génitif**."
+      },
+      "examples": [
+        {
+          "text": "Немає часу.",
+          "fr": "Il n'y a pas de temps."
+        },
+        {
+          "text": "У мене немає сестри.",
+          "fr": "Je n'ai pas de sœur."
+        },
+        {
+          "text": "Вдома немає молока.",
+          "fr": "Il n'y a pas de lait à la maison."
+        },
+        {
+          "text": "У магазині немає хліба.",
+          "fr": "Il n'y a pas de pain au magasin."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *немає*, ne garde pas la forme de la phrase positive. *У мене є сестра* devient *У мене немає сестри*, pas *немає сестра*."
+      },
+      "exercises": [
+        "ex.uk.nemaie-01",
+        "ex.uk.nemaie-02",
+        "ex.uk.nemaie-03",
+        "ex.uk.nemaie-04",
+        "ex.uk.nemaie-05",
+        "ex.uk.nemaie-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nemaie-01",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У мене немає {{часу}}. (час)",
+      "fr": "Je n'ai pas le temps.",
+      "accept": {
+        "1": [
+          "часу"
+        ]
+      },
+      "explain": {
+        "fr": "*Час* prend *-у* après *немає*."
+      },
+      "see": [
+        "gram.uk.nemaie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nemaie-02",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У нас немає {{води}}. (вода)",
+      "fr": "Nous n'avons pas d'eau.",
+      "accept": {
+        "1": [
+          "води"
+        ]
+      },
+      "explain": {
+        "fr": "*Вода* devient *води* après *немає*."
+      },
+      "see": [
+        "gram.uk.nemaie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nemaie-03",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Тут немає {{кави}}. (кава)",
+      "fr": "Il n'y a pas de café ici.",
+      "accept": {
+        "1": [
+          "кави"
+        ]
+      },
+      "explain": {
+        "fr": "*Кава* devient *кави* après *немає*."
+      },
+      "see": [
+        "gram.uk.nemaie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nemaie-04",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У мене немає {{сестри}}. (сестра)",
+      "fr": "Je n'ai pas de sœur.",
+      "accept": {
+        "1": [
+          "сестри"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* devient *сестри* après *немає*."
+      },
+      "see": [
+        "gram.uk.nemaie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nemaie-05",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Вдома немає {{молока}}. (молоко)",
+      "fr": "Il n'y a pas de lait à la maison.",
+      "accept": {
+        "1": [
+          "молока"
+        ]
+      },
+      "explain": {
+        "fr": "*Молоко* devient *молока* après *немає*."
+      },
+      "see": [
+        "gram.uk.nemaie"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.nemaie-06",
+      "level": "A1",
+      "tags": [
+        "gram:negation"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У магазині немає {{хліба}}. (хліб)",
+      "fr": "Il n'y a pas de pain au magasin.",
+      "accept": {
+        "1": [
+          "хліба"
+        ]
+      },
+      "explain": {
+        "fr": "*Хліб* prend *-а* après *немає*."
+      },
+      "see": [
+        "gram.uk.nemaie"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.prykmetnyk",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "fr": "Accorder l'adjectif : новий, нова, нове",
+      "title": {
+        "fr": "Accorder l'adjectif : новий, нова, нове"
+      },
+      "teaser": "новий дім · нова книжка · нове вікно",
+      "body": {
+        "fr": "- L'adjectif s'accorde avec le nom : même genre, même nombre.\n- Pour la plupart des adjectifs, la fin est *-ий* au masculin, *-а* au féminin, *-е* au neutre et *-і* au pluriel.\n- On le met avant le nom : *новий дім*. Ou après *бути* sous-entendu : *Дім новий.*\n\n| genre | *новий* (nouveau) | *великий* (grand) |\n|---|---|---|\n| masculin | *новий дім* | *великий дім* |\n| féminin | *нова книжка* | *велика книжка* |\n| neutre | *нове вікно* | *велике вікно* |\n| pluriel | *нові книжки* | *великі книжки* |"
+      },
+      "idea": {
+        "fr": "En français, on ajoute *-e* pour le féminin et *-s* pour le pluriel : *nouveau, nouvelle, nouveaux*. En ukrainien, le principe est le même, mais il y a quatre formes, parce qu'il y a aussi le neutre."
+      },
+      "examples": [
+        {
+          "text": "Це новий будинок.",
+          "fr": "C'est une nouvelle maison."
+        },
+        {
+          "text": "Ця кімната велика.",
+          "fr": "Cette pièce est grande."
+        },
+        {
+          "text": "Це нове місто.",
+          "fr": "C'est une nouvelle ville."
+        },
+        {
+          "text": "Ці яблука смачні.",
+          "fr": "Ces pommes sont bonnes."
+        }
+      ],
+      "pitfall": {
+        "fr": "L'adjectif suit le nom, pas la personne qui parle : *нова книжка*, que tu sois un homme ou une femme."
+      },
+      "exercises": [
+        "ex.uk.prykmetnyk-01",
+        "ex.uk.prykmetnyk-02",
+        "ex.uk.prykmetnyk-03",
+        "ex.uk.prykmetnyk-04",
+        "ex.uk.prykmetnyk-05",
+        "ex.uk.prykmetnyk-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-01",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses."
+      },
+      "prompt": "Це {{новий}} будинок. (новий)",
+      "fr": "C'est une nouvelle maison.",
+      "accept": {
+        "1": [
+          "новий"
+        ]
+      },
+      "explain": {
+        "fr": "*Будинок* est masculin : *новий*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-02",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses."
+      },
+      "prompt": "Ця кімната {{велика}}. (великий)",
+      "fr": "Cette pièce est grande.",
+      "accept": {
+        "1": [
+          "велика"
+        ]
+      },
+      "explain": {
+        "fr": "*Кімната* est féminin : *велика*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-03",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses."
+      },
+      "prompt": "Чи це {{нове}} місто? (новий)",
+      "fr": "Est-ce une nouvelle ville ?",
+      "accept": {
+        "1": [
+          "нове"
+        ]
+      },
+      "explain": {
+        "fr": "*Місто* est neutre : *нове*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-04",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses."
+      },
+      "prompt": "Мої батьки {{молоді}}. (молодий)",
+      "fr": "Mes parents sont jeunes.",
+      "accept": {
+        "1": [
+          "молоді"
+        ]
+      },
+      "explain": {
+        "fr": "*Батьки* est un pluriel : *молоді*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-05",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses."
+      },
+      "prompt": "Ця вулиця {{гарна}}. (гарний)",
+      "fr": "Cette rue est belle.",
+      "accept": {
+        "1": [
+          "гарна"
+        ]
+      },
+      "explain": {
+        "fr": "*Вулиця* est féminin : *гарна*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.prykmetnyk-06",
+      "level": "A1",
+      "tags": [
+        "gram:adjectif"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif entre parenthèses."
+      },
+      "prompt": "Ці яблука {{смачні}}. (смачний)",
+      "fr": "Ces pommes sont bonnes.",
+      "accept": {
+        "1": [
+          "смачні"
+        ]
+      },
+      "explain": {
+        "fr": "*Яблука* est un pluriel : *смачні*."
+      },
+      "see": [
+        "gram.uk.prykmetnyk"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.chysla",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "fr": "Compter : два квитки, п'ять квитків",
+      "title": {
+        "fr": "Compter : два квитки, п'ять квитків"
+      },
+      "teaser": "один квиток · два квитки · п'ять квитків",
+      "body": {
+        "fr": "- *Один* (un) s'accorde avec le nom : *один брат*, *одна сестра*, *одне вікно*. Le nom reste au singulier.\n- *Два, три, чотири* (2, 3, 4) sont suivis du pluriel : *два квитки*. Pour un féminin, *два* devient *дві* : *дві кави*.\n- À partir de *п'ять* (5), le nom est au génitif pluriel : *п'ять квитків*.\n- Les masculins prennent *-ів* au génitif pluriel : *брат* → *братів*, *квиток* → *квитків*.\n\n| nombre | exemple |\n|---|---|\n| 1 | *один квиток* (billet) |\n| 2 | *два квитки*, *дві кави* |\n| 3 | *три квитки* |\n| 4 | *чотири квитки* |\n| 5 | *п'ять квитків* |\n| 10 | *десять квитків* |"
+      },
+      "idea": {
+        "fr": "En français, après un nombre, le nom est au pluriel : *deux billets*, *cinq billets*. En ukrainien, la forme change à partir de cinq : *два квитки*, mais *п'ять квитків*."
+      },
+      "examples": [
+        {
+          "text": "У мене є один брат.",
+          "fr": "J'ai un frère."
+        },
+        {
+          "text": "Дві кави, будь ласка.",
+          "fr": "Deux cafés, s'il vous plaît."
+        },
+        {
+          "text": "Мені потрібні два квитки.",
+          "fr": "Il me faut deux billets."
+        },
+        {
+          "text": "У нього п'ять братів.",
+          "fr": "Il a cinq frères."
+        }
+      ],
+      "pitfall": {
+        "fr": "Après *п'ять* et plus, n'utilise pas le nominatif pluriel. Dis *п'ять квитків*, pas *п'ять квитки*."
+      },
+      "exercises": [
+        "ex.uk.chysla-01",
+        "ex.uk.chysla-02",
+        "ex.uk.chysla-03",
+        "ex.uk.chysla-04",
+        "ex.uk.chysla-05",
+        "ex.uk.chysla-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chysla-01",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У мене є {{один}} брат. (1)",
+      "fr": "J'ai un frère.",
+      "accept": {
+        "1": [
+          "один"
+        ]
+      },
+      "explain": {
+        "fr": "*Брат* est masculin : *один*."
+      },
+      "see": [
+        "gram.uk.chysla"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chysla-02",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У мене є {{дві}} сестри. (2)",
+      "fr": "J'ai deux sœurs.",
+      "accept": {
+        "1": [
+          "дві"
+        ]
+      },
+      "explain": {
+        "fr": "*Сестра* est féminin : *дві*."
+      },
+      "see": [
+        "gram.uk.chysla"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chysla-03",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Мені потрібні два {{квитки}}. (квиток)",
+      "fr": "Il me faut deux billets.",
+      "accept": {
+        "1": [
+          "квитки"
+        ]
+      },
+      "explain": {
+        "fr": "Après *два*, le nom est au pluriel : *квитки*."
+      },
+      "see": [
+        "gram.uk.chysla"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chysla-04",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "Дві {{кави}}, будь ласка. (кава)",
+      "fr": "Deux cafés, s'il vous plaît.",
+      "accept": {
+        "1": [
+          "кави"
+        ]
+      },
+      "explain": {
+        "fr": "Après *дві*, le nom est au pluriel : *кави*."
+      },
+      "see": [
+        "gram.uk.chysla"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chysla-05",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У нас п'ять {{квитків}}. (квиток)",
+      "fr": "Nous avons cinq billets.",
+      "accept": {
+        "1": [
+          "квитків"
+        ]
+      },
+      "explain": {
+        "fr": "Après *п'ять*, un masculin prend *-ів* : *квитків*."
+      },
+      "see": [
+        "gram.uk.chysla"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.chysla-06",
+      "level": "A1",
+      "tags": [
+        "gram:nombres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon nombre ou la bonne forme du nom entre parenthèses."
+      },
+      "prompt": "У нього п'ять {{братів}}. (брат)",
+      "fr": "Il a cinq frères.",
+      "accept": {
+        "1": [
+          "братів"
+        ]
+      },
+      "explain": {
+        "fr": "Après *п'ять*, un masculin prend *-ів* : *братів*."
+      },
+      "see": [
+        "gram.uk.chysla"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.de-v-na",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "fr": "Dire où on est : у місті, на вокзалі",
+      "title": {
+        "fr": "Dire où on est : у місті, на вокзалі"
+      },
+      "teaser": "у місті · у школі · на вокзалі",
+      "body": {
+        "fr": "- Pour dire où on est, on utilise *у* (ou *в*) ou *на*, puis le nom au locatif (*місцевий відмінок*).\n- Le plus souvent, *у* veut dire « dans » : *у місті*, *у школі*. *На* veut dire « sur » ou « à » : *на вокзалі*, *на роботі*.\n- Le locatif finit en général par *-і* : *місто* → *у місті*, *школа* → *у школі*, *робота* → *на роботі*.\n- On choisit *у* après une consonne et *в* après une voyelle, pour que la phrase sonne bien : *Я живу в Києві*, *Вони живуть у Києві*.\n\n| nom seul | où ? |\n|---|---|\n| *місто* (ville) | *у місті* |\n| *школа* (école) | *у школі* |\n| *Київ* | *у Києві* |\n| *Львів* | *у Львові* |\n| *вокзал* (gare) | *на вокзалі* |\n| *робота* (travail) | *на роботі* |"
+      },
+      "idea": {
+        "fr": "En français, *à Paris*, *dans la ville*, *sur la route* : la préposition change, mais pas le nom. En ukrainien, le nom change aussi : *місто* → *у місті*. Cette forme s'appelle le **locatif**. Et on dit *на* pour la gare, le travail, la rue."
+      },
+      "examples": [
+        {
+          "text": "Вони живуть у Львові.",
+          "fr": "Ils habitent à Lviv."
+        },
+        {
+          "text": "Мій син у школі.",
+          "fr": "Mon fils est à l'école."
+        },
+        {
+          "text": "Мама на роботі.",
+          "fr": "Maman est au travail."
+        },
+        {
+          "text": "Ми на вокзалі.",
+          "fr": "Nous sommes à la gare."
+        }
+      ],
+      "pitfall": {
+        "fr": "On ne dit pas *в роботі* pour « au travail » : c'est *на роботі*. Et le nom change : *у місто* est faux, dis *у місті*."
+      },
+      "exercises": [
+        "ex.uk.de-v-na-01",
+        "ex.uk.de-v-na-02",
+        "ex.uk.de-v-na-03",
+        "ex.uk.de-v-na-04",
+        "ex.uk.de-v-na-05",
+        "ex.uk.de-v-na-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.de-v-na-01",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec у ou на, ou avec la bonne forme du nom."
+      },
+      "prompt": "Мої батьки живуть {{у}} Львові. (dans)",
+      "fr": "Mes parents habitent à Lviv.",
+      "accept": {
+        "1": [
+          "у"
+        ]
+      },
+      "explain": {
+        "fr": "Pour une ville, on dit *у* (après une consonne, ici *живуть*) + locatif."
+      },
+      "see": [
+        "gram.uk.de-v-na"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.de-v-na-02",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec у ou на, ou avec la bonne forme du nom."
+      },
+      "prompt": "Вони живуть у {{Львові}}. (Львів)",
+      "fr": "Ils habitent à Lviv.",
+      "accept": {
+        "1": [
+          "Львові"
+        ]
+      },
+      "explain": {
+        "fr": "*Львів* donne *у Львові* au locatif."
+      },
+      "see": [
+        "gram.uk.de-v-na"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.de-v-na-03",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec у ou на, ou avec la bonne forme du nom."
+      },
+      "prompt": "Ми {{на}} вокзалі. (à la gare)",
+      "fr": "Nous sommes à la gare.",
+      "accept": {
+        "1": [
+          "на"
+        ]
+      },
+      "explain": {
+        "fr": "On dit *на вокзалі*."
+      },
+      "see": [
+        "gram.uk.de-v-na"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.de-v-na-04",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec у ou на, ou avec la bonne forme du nom."
+      },
+      "prompt": "Мій син у {{школі}}. (школа)",
+      "fr": "Mon fils est à l'école.",
+      "accept": {
+        "1": [
+          "школі"
+        ]
+      },
+      "explain": {
+        "fr": "*Школа* devient *школі* au locatif."
+      },
+      "see": [
+        "gram.uk.de-v-na"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.de-v-na-05",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec у ou на, ou avec la bonne forme du nom."
+      },
+      "prompt": "Мама на {{роботі}}. (робота)",
+      "fr": "Maman est au travail.",
+      "accept": {
+        "1": [
+          "роботі"
+        ]
+      },
+      "explain": {
+        "fr": "*Робота* devient *роботі* au locatif."
+      },
+      "see": [
+        "gram.uk.de-v-na"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.de-v-na-06",
+      "level": "A1",
+      "tags": [
+        "gram:lieu"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec у ou на, ou avec la bonne forme du nom."
+      },
+      "prompt": "Ми живемо в {{місті}}. (місто)",
+      "fr": "Nous habitons en ville.",
+      "accept": {
+        "1": [
+          "місті"
+        ]
+      },
+      "explain": {
+        "fr": "*Місто* devient *місті* au locatif."
+      },
+      "see": [
+        "gram.uk.de-v-na"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.uk.boliat",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "fr": "J'ai mal : мені болить, болять",
+      "title": {
+        "fr": "J'ai mal : мені болить, болять"
+      },
+      "teaser": "болить голова · болять ноги",
+      "body": {
+        "fr": "- Pour dire « j'ai mal », on dit *Мені болить* + le nom qui fait mal : *Мені болить голова.* (À moi fait mal la tête.)\n- Si la partie du corps est au pluriel, le verbe devient *болять* : *Мені болять ноги.*\n- On peut aussi dire *У мене болить голова.*\n- Le pronom est au datif : *мені, тобі, йому, їй, нам, вам, їм*.\n\n| personne | pronom | exemple |\n|---|---|---|\n| je | *мені* | *Мені болить голова.* |\n| tu | *тобі* | *Тобі болить горло?* |\n| il | *йому* | *Йому болять зуби.* |\n| elle | *їй* | *Їй болить спина.* |\n| nous | *нам* | *Нам болить голова.* |\n| vous | *вам* | *Вам болять ноги?* |\n| ils, elles | *їм* | *Їм болять руки.* |"
+      },
+      "idea": {
+        "fr": "En français, on dit *j'ai mal à la tête* : c'est toi le sujet. En ukrainien, la tête est le sujet, et tu es la personne à qui elle fait mal : *Мені болить голова* (à moi fait mal la tête). Le verbe s'accorde avec ce qui fait mal : *болить* au singulier, *болять* au pluriel."
+      },
+      "examples": [
+        {
+          "text": "Мені болить голова.",
+          "fr": "J'ai mal à la tête."
+        },
+        {
+          "text": "Тобі болить горло?",
+          "fr": "As-tu mal à la gorge ?"
+        },
+        {
+          "text": "Йому болять зуби.",
+          "fr": "Il a mal aux dents."
+        },
+        {
+          "text": "Їй болить спина.",
+          "fr": "Elle a mal au dos."
+        }
+      ],
+      "pitfall": {
+        "fr": "Ne dis pas *Я болить*. Le sujet du verbe est la partie du corps : *болить голова*, *болять ноги*."
+      },
+      "exercises": [
+        "ex.uk.boliat-01",
+        "ex.uk.boliat-02",
+        "ex.uk.boliat-03",
+        "ex.uk.boliat-04",
+        "ex.uk.boliat-05",
+        "ex.uk.boliat-06"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.boliat-01",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec болить, болять, ou le bon pronom (мені, тобі, їй)."
+      },
+      "prompt": "{{Мені}} болить голова. (à moi)",
+      "fr": "J'ai mal à la tête.",
+      "accept": {
+        "1": [
+          "мені"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « à moi », on dit *мені*."
+      },
+      "see": [
+        "gram.uk.boliat"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.boliat-02",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec болить, болять, ou le bon pronom (мені, тобі, їй)."
+      },
+      "prompt": "Мені {{болить}} живіт. (боліти)",
+      "fr": "J'ai mal au ventre.",
+      "accept": {
+        "1": [
+          "болить"
+        ]
+      },
+      "explain": {
+        "fr": "*Живіт* est au singulier : *болить*."
+      },
+      "see": [
+        "gram.uk.boliat"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.boliat-03",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec болить, болять, ou le bon pronom (мені, тобі, їй)."
+      },
+      "prompt": "Мені {{болять}} ноги. (боліти)",
+      "fr": "J'ai mal aux jambes.",
+      "accept": {
+        "1": [
+          "болять"
+        ]
+      },
+      "explain": {
+        "fr": "*Ноги* est au pluriel : *болять*."
+      },
+      "see": [
+        "gram.uk.boliat"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.boliat-04",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec болить, болять, ou le bon pronom (мені, тобі, їй)."
+      },
+      "prompt": "{{Тобі}} болить горло? (à toi)",
+      "fr": "As-tu mal à la gorge ?",
+      "accept": {
+        "1": [
+          "тобі"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « à toi », on dit *тобі*."
+      },
+      "see": [
+        "gram.uk.boliat"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.boliat-05",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec болить, болять, ou le bon pronom (мені, тобі, їй)."
+      },
+      "prompt": "Йому {{болять}} зуби. (боліти)",
+      "fr": "Il a mal aux dents.",
+      "accept": {
+        "1": [
+          "болять"
+        ]
+      },
+      "explain": {
+        "fr": "*Зуби* est au pluriel : *болять*."
+      },
+      "see": [
+        "gram.uk.boliat"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.uk.boliat-06",
+      "level": "A1",
+      "tags": [
+        "gram:douleur"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec болить, болять, ou le bon pronom (мені, тобі, їй)."
+      },
+      "prompt": "{{Їй}} болить спина. (à elle)",
+      "fr": "Elle a mal au dos.",
+      "accept": {
+        "1": [
+          "їй"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « à elle », on dit *їй*."
+      },
+      "see": [
+        "gram.uk.boliat"
+      ]
+    }
+  ]
+}
