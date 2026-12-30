@@ -6,6 +6,7 @@ import { getTargetLang } from '../engine/langs'
 import { db } from './db'
 import { PACKS_SYNC_KEY } from './packs-sync'
 import { marquerLancement } from '../lancement'
+import { APP_VERSION } from '../app-version'
 import { syncEmbeddedPacks } from './reviews'
 import { freezePastDays } from './xp-data'
 import { markFetesStart, syncFetePacks } from './fetes-data'
@@ -15,7 +16,7 @@ import { markFetesStart, syncFetePacks } from './fetes-data'
  * ≈ 200 Mo de mémoire) que la première fois après une mise à jour, un changement de langue apprise ou une importation.
  */
 async function syncEmbedded(): Promise<void> {
-  const marque = `${typeof __APP_VERSION__ === 'undefined' ? 'dev' : __APP_VERSION__}|${getTargetLang()}`
+  const marque = `${APP_VERSION}|${getTargetLang()}`
   if (!import.meta.env.DEV && localStorage.getItem(PACKS_SYNC_KEY) === marque && (await db.packs.count()) > 0) return
   await syncEmbeddedPacks(await loadEmbeddedPacks())
   localStorage.setItem(PACKS_SYNC_KEY, marque)

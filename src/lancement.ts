@@ -1,3 +1,4 @@
+import { APP_VERSION } from './app-version'
 // Mesure du démarrage : à chaque ouverture, on note en ms depuis le début du chargement quand le premier affichage a lieu,
 // quand l'app est montée et quand les packs sont prêts. Les 6 derniers lancements sont gardés pour le diagnostic de fluidité.
 const CLE = 'barza.lancements'
@@ -16,7 +17,7 @@ function enregistrer(fcp: number, lcp: number): void {
   const nav = performance.getEntriesByType('navigation')[0] as PerformanceNavigationTiming | undefined
   const ligne = [
     new Date().toISOString().slice(5, 16),
-    `v${__APP_VERSION__}`,
+    `v${APP_VERSION}`,
     nav?.type ?? '?',
     `réponse ${Math.round(nav?.responseEnd ?? 0)}`,
     `1er affichage ${fcp}`,
