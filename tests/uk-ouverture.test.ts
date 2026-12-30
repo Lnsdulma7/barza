@@ -9,7 +9,7 @@ import { langueDuMarche } from '../src/engine/nombres'
 import { estEcarte } from '../src/engine/vendange-ecartes'
 
 const packs = readdirSync('content/packs')
-  .filter((f) => f.startsWith('uk.') || f.startsWith('pl.core.c1') || f.startsWith('ru.core.c1'))
+  .filter((f) => f.startsWith('uk.') || f.startsWith('ru.core.c1'))
   .map((f) => JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')) as Pack)
 const uk = packs.filter((p) => p.lang === 'uk')
 
@@ -60,7 +60,7 @@ describe("ouverture de l'ukrainien", () => {
     expect(m.nombre(21)).toBe('двадцять один')
     expect(m.nombre(100)).toBe('сто')
     expect([1, 2, 5, 21, 22, 25].map((n) => m.monnaie(n))).toEqual(['гривня', 'гривні', 'гривень', 'гривня', 'гривні', 'гривень'])
-    expect(m.prix(2)).toBe('два гривні')
+    expect([1, 2, 12, 21, 22, 100].map((n) => m.prix(n))).toEqual(['одна гривня', 'дві гривні', 'дванадцять гривень', 'двадцять одна гривня', 'двадцять дві гривні', 'сто гривень'])
   })
   it('la Vendange écarte les noms sans genre net', () => {
     expect(estEcarte('окуляри', 'uk')).toBe(true)

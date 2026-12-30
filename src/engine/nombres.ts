@@ -26,7 +26,7 @@ const unite = (n: number) => n % 10
 /** 13 et 30, 14 et 40… : la fin du mot fait la différence. */
 const FIN_DU_MOT: [number, number][] = [[13, 30], [14, 40], [15, 50], [16, 60], [17, 70], [18, 80], [19, 90]]
 /** Russe : « четырнадцать » et « сорок » n'ont rien en commun, « двенадцать » et « двадцать » si. */
-const FIN_DU_MOT_RUSSE: [number, number][] = [[12, 20], ...FIN_DU_MOT.filter(([ado]) => ado !== 14 && ado !== 19)]
+const FIN_DU_MOT_SLAVE_EST: [number, number][] = [[12, 20], ...FIN_DU_MOT.filter(([ado]) => ado !== 14 && ado !== 19)]
 /** Espagnol et italien : ce sont surtout les dizaines 60 et 70 qui se ressemblent (« sesenta », « setenta »). */
 const SOIXANTE_SOIXANTE_DIX: [number, number][] = [[13, 30], [60, 70], [62, 72], [63, 73], [65, 75], [66, 76], [67, 77]]
 
@@ -90,6 +90,8 @@ const UK_PETITS = [
 ]
 const UK_DIZAINES = ['', '', 'двадцять', 'тридцять', 'сорок', "п'ятдесят", 'шістдесят', 'сімдесят', 'вісімдесят', "дев'яносто"]
 const ukrainien = slave(UK_PETITS, UK_DIZAINES, 'сто')
+/** « гривня » est féminin : « одна », « дві », « двадцять одна » (le dernier mot seulement ; « дванадцять » ne change pas). */
+const ukrainienDevantNom = (n: number) => ukrainien(n).replace(/(^| )один$/, '$1одна').replace(/(^| )два$/, '$1дві')
 const russe = slave(RU_PETITS, RU_DIZAINES, 'сто')
 const polonais = slave(PL_PETITS, PL_DIZAINES, 'sto')
 
@@ -149,7 +151,7 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     clients: ['Женщина', 'Мужчина', 'Бабушка', 'Дедушка', 'Девочка', 'Мальчик', 'Соседка', 'Водитель'],
     replique: (prix, client, billet) => `С вас ${prix}. ${client} даёт ${billet}.`,
     feminin: { 1: 'одна', 2: 'две' },
-    pieges: FIN_DU_MOT_RUSSE,
+    pieges: FIN_DU_MOT_SLAVE_EST,
   }),
   pl: langue({
     nombre: polonais,
@@ -161,11 +163,12 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
   }),
   uk: langue({
     nombre: ukrainien,
+    devantNom: ukrainienDevantNom,
     monnaie: (n) => HRYVNIA[accordSlave(n, true)],
     clients: ['Пані', 'Пан', 'Бабуся', 'Дідусь', 'Дівчинка', 'Хлопчик', 'Сусідка', 'Водій'],
     replique: (prix, client, billet) => `З вас ${prix}. ${client} дає ${billet}.`,
     feminin: { 1: 'одна', 2: 'дві' },
-    pieges: FIN_DU_MOT_RUSSE,
+    pieges: FIN_DU_MOT_SLAVE_EST,
   }),
 }
 
