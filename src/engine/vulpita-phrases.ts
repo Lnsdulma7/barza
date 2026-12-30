@@ -110,6 +110,21 @@ const PHRASES: Partial<Record<LangCode, Partial<Record<VulpitaPhraseId, string>>
     oups2: 'Policz jeszcze raz!',
     oups3: 'No dalej, dasz radę!',
   },
+  uk: {
+    f: 'Ходімо збирати виноград! Тільки слова жіночого роду.',
+    m: 'Ходімо збирати виноград! Тільки слова чоловічого роду.',
+    n: 'Ходімо збирати виноград! Тільки слова середнього роду.',
+    stand: 'Привіт! Допоможи мені за прилавком.',
+    fini: 'На сьогодні все! До завтра на ринку.',
+    marche: 'Ходи зі мною на ринок!',
+    bravo1: 'Так, дякую!',
+    bravo2: 'Молодець!',
+    bravo3: 'Чудово, саме так!',
+    bravo4: 'Добре пораховано!',
+    oups1: 'Гм, не зовсім…',
+    oups2: 'Порахуй ще раз!',
+    oups3: 'Давай, ти зможеш!',
+  },
 }
 
 /** Phrase de Vulpita ; une langue pas encore équipée garde le roumain. */

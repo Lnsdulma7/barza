@@ -1,8 +1,15 @@
 # Changelog
 
-## 0.315.1 — 2026-12-30 — Diagnostic de fluidité
+## 0.316.1 — 2026-12-30 — Diagnostic de fluidité
 
 - Réglages : « Diagnostic de fluidité ». Pendant 45 secondes, l'app note ce qui bloque l'écran (images/s, blocages et fonctions en cause) et la taille des données, puis propose un rapport à copier. Rien n'est envoyé.
+
+## 0.316.0 — 2026-12-30 — Cours d'ukrainien ouvert de A1 à B2
+
+- L'ukrainien rejoint les langues à apprendre : vocabulaire, 55 leçons, test de niveau, voyage, quête, scènes, histoires, fêtes, objets, traduits en 6 langues. Les niveaux C1 et C2 restent masqués.
+- Jeu du jour en ukrainien : le Marché compte en ukrainien (hryvnias accordées), la Vendange et Vulpița parlent ukrainien.
+- Noms des boss et des étapes ukrainiens traduits dans les 8 langues d'interface.
+- Genre corrigé pour 11 noms (par exemple « розлучення », « прізвище »).
 
 ## 0.315.0 — 2026-12-30 — Ukrainien : cours traduit en 6 langues (langue masquée)
 

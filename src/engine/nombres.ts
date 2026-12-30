@@ -26,7 +26,7 @@ const unite = (n: number) => n % 10
 /** 13 et 30, 14 et 40… : la fin du mot fait la différence. */
 const FIN_DU_MOT: [number, number][] = [[13, 30], [14, 40], [15, 50], [16, 60], [17, 70], [18, 80], [19, 90]]
 /** Russe : « четырнадцать » et « сорок » n'ont rien en commun, « двенадцать » et « двадцать » si. */
-const FIN_DU_MOT_RUSSE: [number, number][] = [[12, 20], ...FIN_DU_MOT.filter(([ado]) => ado !== 14 && ado !== 19)]
+const FIN_DU_MOT_SLAVE_EST: [number, number][] = [[12, 20], ...FIN_DU_MOT.filter(([ado]) => ado !== 14 && ado !== 19)]
 /** Espagnol et italien : ce sont surtout les dizaines 60 et 70 qui se ressemblent (« sesenta », « setenta »). */
 const SOIXANTE_SOIXANTE_DIX: [number, number][] = [[13, 30], [60, 70], [62, 72], [63, 73], [65, 75], [66, 76], [67, 77]]
 
@@ -85,6 +85,13 @@ const slave = (petits: string[], dizaines: string[], cent: string) => (n: number
   if (n < 20) return petits[n]
   return unite(n) ? `${dizaines[dizaine(n)]} ${petits[unite(n)]}` : dizaines[dizaine(n)]
 }
+const UK_PETITS = [
+  'нуль', 'один', 'два', 'три', 'чотири', "п'ять", 'шість', 'сім', 'вісім', "дев'ять", 'десять', 'одинадцять', 'дванадцять', 'тринадцять', 'чотирнадцять', "п'ятнадцять", 'шістнадцять', 'сімнадцять', 'вісімнадцять', "дев'ятнадцять",
+]
+const UK_DIZAINES = ['', '', 'двадцять', 'тридцять', 'сорок', "п'ятдесят", 'шістдесят', 'сімдесят', 'вісімдесят', "дев'яносто"]
+const ukrainien = slave(UK_PETITS, UK_DIZAINES, 'сто')
+/** « гривня » est féminin : « одна », « дві », « двадцять одна » (le dernier mot seulement ; « дванадцять » ne change pas). */
+const ukrainienDevantNom = (n: number) => ukrainien(n).replace(/(^| )один$/, '$1одна').replace(/(^| )два$/, '$1дві')
 const russe = slave(RU_PETITS, RU_DIZAINES, 'сто')
 const polonais = slave(PL_PETITS, PL_DIZAINES, 'sto')
 
@@ -94,6 +101,7 @@ function accordSlave(n: number, vingtEtUnSingulier: boolean): Accord {
   return unite(n) >= 2 && unite(n) <= 4 && dizaine(n) !== 1 ? 'few' : 'autre'
 }
 const ROUBLE: Record<Accord, string> = { one: 'рубль', few: 'рубля', autre: 'рублей' }
+const HRYVNIA: Record<Accord, string> = { one: 'гривня', few: 'гривні', autre: 'гривень' }
 const ZLOTY: Record<Accord, string> = { one: 'złoty', few: 'złote', autre: 'złotych' }
 
 function langue(l: Omit<LangueDuMarche, 'prix'> & { devantNom?: (n: number) => string }): LangueDuMarche {
@@ -143,7 +151,7 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     clients: ['Женщина', 'Мужчина', 'Бабушка', 'Дедушка', 'Девочка', 'Мальчик', 'Соседка', 'Водитель'],
     replique: (prix, client, billet) => `С вас ${prix}. ${client} даёт ${billet}.`,
     feminin: { 1: 'одна', 2: 'две' },
-    pieges: FIN_DU_MOT_RUSSE,
+    pieges: FIN_DU_MOT_SLAVE_EST,
   }),
   pl: langue({
     nombre: polonais,
@@ -152,6 +160,15 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     replique: (prix, client, billet) => `To będzie ${prix}. ${client} daje ${billet}.`,
     feminin: { 1: 'jedna', 2: 'dwie' },
     pieges: FIN_DU_MOT,
+  }),
+  uk: langue({
+    nombre: ukrainien,
+    devantNom: ukrainienDevantNom,
+    monnaie: (n) => HRYVNIA[accordSlave(n, true)],
+    clients: ['Пані', 'Пан', 'Бабуся', 'Дідусь', 'Дівчинка', 'Хлопчик', 'Сусідка', 'Водій'],
+    replique: (prix, client, billet) => `З вас ${prix}. ${client} дає ${billet}.`,
+    feminin: { 1: 'одна', 2: 'дві' },
+    pieges: FIN_DU_MOT_SLAVE_EST,
   }),
 }
 
