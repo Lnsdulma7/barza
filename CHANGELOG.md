@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.310.1 — 2026-12-30 — Tuile de Gerilă
+
+- La tuile de Gerilă n'annonce plus que le plus-que-parfait (le présomptif n'est pas dans le boss), dans toutes les langues.
+
 ## 0.310.0 — 2026-12-30 — Gerilă, le boss du plus-que-parfait
 
 - Gerilă (Ungheni) n'est plus « bientôt » : 20 formes du plus-que-parfait à taper, sur les 22 verbes fréquents qui ont ce temps, 3 erreurs au plus, coffre à la 1re victoire. Le temps lui-même était déjà dans Conjugaisons.
