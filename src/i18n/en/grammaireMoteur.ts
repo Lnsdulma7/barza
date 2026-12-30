@@ -88,5 +88,6 @@ export const grammaireMoteur = {
     mosene: { title: 'Moș Ene and the imperfect', topic: 'imperfect', introRo: 'Pe vremea mea, nu era ca azi…', introFr: 'In my day, it wasn’t like today…' },
     praslea: { title: 'Prâslea and the 3 futures', topic: 'the 3 futures', introRo: 'Mâine voi merge mai departe. Și tu?', introFr: 'Tomorrow I’ll go further. And you?' },
     baba: { title: 'Baba and the imperative', topic: 'imperative', introRo: 'Fă ce-ți spun! Hai, vino încoace!', introFr: 'Do what I tell you! Come on, come here!' },
+    gerila: { title: 'Gerilă and the pluperfect', topic: 'pluperfect', introRo: 'Plecasem deja când ai ajuns!', introFr: 'I had already left when you arrived!' },
   },
 }
