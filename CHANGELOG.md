@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.316.4 — 2026-12-30 — Lancement allégé
+
+- À chaque ouverture, l'app rechargeait les 1 125 fichiers de contenu (plus de 1 150 requêtes) pour vérifier leur installation. Elle ne le fait plus que la première fois après une mise à jour, un changement de langue apprise ou une importation de sauvegarde.
+- Le diagnostic de fluidité (Réglages) affiche aussi les 6 derniers lancements : premier affichage, app montée, packs prêts.
+
 ## 0.316.3 — 2026-12-30 — Diagnostic : écran par écran
 
 - Le rapport du diagnostic de fluidité indique l'écran de chaque blocage, la part script / rendu, les écrans les plus lourds et les touches les plus lentes avec l'élément touché.
