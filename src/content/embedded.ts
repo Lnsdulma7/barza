@@ -2,6 +2,8 @@
 // En développement seulement, le mini jeu d'exemple de content/demo/ est ajouté.
 // Chargés à la demande (import dynamique) : ils pèsent ≈ 3 Mo et ne doivent pas ralentir le premier affichage.
 import type { Pack } from '../engine/content-types'
+import type { LangCode } from '../engine/langs'
+import { packLangOfId } from '../db/packs-cache'
 
 const real = import.meta.glob<Pack>('/content/packs/*.json', { import: 'default' })
 const demo = import.meta.env.DEV || import.meta.env.VITE_DEMO === '1'
@@ -9,9 +11,27 @@ const demo = import.meta.env.DEV || import.meta.env.VITE_DEMO === '1'
   : {}
 
 let cache: Promise<Pack[]> | undefined
+const byLang = new Map<LangCode, Promise<Pack[]>>()
 
 /** Tous les packs embarqués (chargés une seule fois, puis gardés en mémoire). */
 export function loadEmbeddedPacks(): Promise<Pack[]> {
   cache ??= Promise.all([...Object.values(real), ...Object.values(demo)].map((load) => load()))
   return cache
+}
+
+/**
+ * Les packs embarqués d'une seule langue (plus les fêtes et autres packs sans langue) : le nom du fichier porte la langue,
+ * comme l'identifiant installé. Évite de charger les 1 100 fichiers quand un écran n'a besoin que de la langue apprise.
+ */
+export function loadEmbeddedPacksOfLang(lang: LangCode): Promise<Pack[]> {
+  let hit = byLang.get(lang)
+  if (!hit) {
+    const wanted = Object.entries({ ...real, ...demo }).filter(([path]) => {
+      const owner = packLangOfId(path.split('/').pop()!)
+      return owner === undefined || owner === lang
+    })
+    hit = Promise.all(wanted.map(([, load]) => load()))
+    byLang.set(lang, hit)
+  }
+  return hit
 }

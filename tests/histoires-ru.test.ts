@@ -8,8 +8,8 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('ru.core
   for (const it of JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')).items as { id: string }[]) ids.add(it.id)
 }
 
-describe('histoires russes', () => {
-  const stories = storiesOfLang('ru')
+describe('histoires russes', async () => {
+  const stories = await storiesOfLang('ru')
   it('histoires valides (mots, renvois, questions, preuves)', () => {
     expect(stories).toHaveLength(14)
     expect(checkStories({ version: '1.0.0', stories } as never, ids)).toEqual([])
