@@ -4,8 +4,12 @@
 
 - L'ukrainien est maintenant disponible de A1 à C2 (les niveaux C1 et C2 étaient retenus).
 - Contrôle automatique de grammaire (LanguageTool) sur 6 312 phrases d'ukrainien : aucune faute confirmée.
-- Rétro-traduction à l'aveugle de 2 160 traductions (en, es, de, it, ru, pl) : un seul écart de sens, corrigé (« открытие » devenu « торжественное открытие »).
+- Rétro-traduction à l'aveugle de 2 160 traductions (en, es, de, it, ru, pl) : un seul écart de sens, corrigé.
 - Exemples russes à la première ou deuxième personne rendus neutres (« нашёл(а) », « рад(а) »).
+
+## 0.316.2 — 2026-12-30 — Diagnostic : rapport conservé
+
+- Le rapport du diagnostic de fluidité reste affiché dans Réglages, même si on a quitté l'écran pendant la mesure.
 
 ## 0.316.1 — 2026-12-30 — Diagnostic de fluidité
 
