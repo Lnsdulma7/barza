@@ -98,6 +98,7 @@ export const xpFin = {
   raifort: 'Horseradish bonus',
   sbiten: 'Sbiten bonus',
   cwikla: 'Ćwikła bonus',
+  ail: 'Pickled garlic bonus',
   huile: 'Chili oil bonus',
   pimenton: 'Pimentón bonus',
   reduite: 'Reduced XP: already seen today or mastered ({n})',

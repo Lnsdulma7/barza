@@ -54,6 +54,12 @@ export const catalogue = {
   accObwarzanki: { nom: 'String of obwarzanki', desc: 'Obwarzanki threaded on a string, like Halina’s in Kraków.' },
   accNeon: { nom: 'Neon star', desc: 'A pink neon star, like the one Linh repaired in Warsaw.' },
   accNavet: { nom: 'Mountain turnip', desc: 'A turnip from the Mountain Spirit, who counts his turnips again and again.' },
+  accVinok: { nom: 'Flower crown', desc: 'A flower crown with ribbons, like Oksana’s in Kyiv.' },
+  accBryl: { nom: 'Straw hat', desc: 'A straw hat with a red ribbon and a poppy, like Iryna’s in Podillia.' },
+  accKapelyukh: { nom: 'Hutsul hat', desc: 'A black felt Hutsul hat with beads and a feather, like Dmytro’s in Hutsulshchyna.' },
+  accJumelles: { nom: 'Binoculars', desc: 'Binoculars for watching birds, like Taras’s in Polissia.' },
+  accGerdan: { nom: 'Gerdan necklace', desc: 'A wide Hutsul beaded necklace, the gerdan, as in Verkhovyna.' },
+  accKnyha: { nom: 'Painted book', desc: 'A book with a Petrykivka-painted cover, like Sofiia’s in Dnipro.' },
   accSpice: { nom: 'Wheat crown', desc: 'A crown of wheat ears, as at harvest.' },
   gel: { nom: 'Streak freeze', desc: 'Protects your streak on a day you can’t play, after the freezes you earned. Only one bought in reserve.' },
   suffixeTenue: 'Visible in every scene.',
@@ -143,6 +149,12 @@ export const accessoires = {
   obwarzanki: { nom: 'String of obwarzanki', avec: 'a string of obwarzanki' },
   neon: { nom: 'Neon star', avec: 'a neon star' },
   navet: { nom: 'Mountain turnip', avec: 'a turnip' },
+  vinok: { nom: 'Flower crown', avec: 'a flower crown' },
+  bryl: { nom: 'Straw hat', avec: 'a straw hat' },
+  kapelyukh: { nom: 'Hutsul hat', avec: 'a Hutsul hat' },
+  jumelles: { nom: 'Binoculars', avec: 'binoculars' },
+  gerdan: { nom: 'Gerdan necklace', avec: 'a gerdan necklace' },
+  knyha: { nom: 'Painted book', avec: 'a painted book' },
 }
 
 export const objets = {
@@ -160,6 +172,7 @@ export const objets = {
   huile: { nom: 'Chili oil', court: 'Everything must be typed, no choices offered.', effet: 'Everything must be typed, no choices offered. +50% XP.' },
   sbiten: { nom: 'Cup of sbiten', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   cwikla: { nom: 'Jar of ćwikła', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
+  ail: { nom: 'Jar of pickled garlic', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   moutarde: { nom: 'Mustard pot', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   clochette: { nom: 'Little bell', court: 'Voice only: the {cible} word isn’t written.', effet: 'Voice only: the {cible} word isn’t written. +30% XP.' },
   aiguille: { nom: 'Needle', court: 'Diacritics required: “almost right” counts wrong.', effet: 'Diacritics required: “almost right” counts wrong. +30% XP.' },

@@ -1,0 +1,228 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "uk",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "uk.fete.rizdvo",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Noël"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-rizdvo"
+  ],
+  "reviewedAt": "2026-12-30",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-30",
+    "note": "Création du pack de la fête du monde ukrainien. Relecture indépendante (non native) faite : 1 corrections appliquées."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.uk.fete-rizdvo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "fr": "Noël",
+   "title": {
+    "fr": "Noël"
+   },
+   "body": {
+    "fr": "Le 25 décembre, c’est **Різдво**, Noël. On se salue avec **Христос народився!** et l’on répond **Славімо Його!** Selon la tradition, des groupes vont de maison en maison chanter les **колядки** et reçoivent des friandises. Sous la poutre, on suspend un **павук** en **солома** : on dit que l’araignée porte bonheur à la maison. On installe aussi une **ялинка**. Depuis la réforme du calendrier de 2023, la date a changé dans certaines Églises : beaucoup de familles gardent l’ancienne date : le 7 janvier."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-rizdvo.koliadka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "колядка",
+   "fr": "chant de Noël (koliadka)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "колядки"
+   },
+   "examples": [
+    {
+     "text": "Діти співають колядку.",
+     "fr": "Les enfants chantent une koliadka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-rizdvo.pavuk",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "павук",
+   "fr": "araignée",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "павуки",
+    "gen": "павука"
+   },
+   "examples": [
+    {
+     "text": "Під стелею висить павук із соломи.",
+     "fr": "Sous le plafond est suspendue une araignée de paille."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-rizdvo.soloma",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "солома",
+   "fr": "paille",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "gen": "соломи"
+   },
+   "examples": [
+    {
+     "text": "Павук зроблений із соломи.",
+     "fr": "L'araignée est faite de paille."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-rizdvo.yalynka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "ялинка",
+   "fr": "sapin (de Noël)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "ялинки"
+   },
+   "examples": [
+    {
+     "text": "Ми прикрашаємо ялинку.",
+     "fr": "Nous décorons le sapin."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-rizdvo.koliaduvaty",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "колядувати",
+   "fr": "chanter des koliadky (de porte en porte)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "колядую",
+    "s3": "колядує"
+   },
+   "examples": [
+    {
+     "text": "Ми йдемо колядувати до сусідів.",
+     "fr": "Nous allons chanter des koliadky chez les voisins."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-rizdvo.rizdviana",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "різдвяний",
+   "fr": "de Noël",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "f": "різдвяна"
+   },
+   "examples": [
+    {
+     "text": "Це різдвяна пісня.",
+     "fr": "C'est un chant de Noël."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.fete-rizdvo.khrystos-narodyvsia",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "Христос народився!",
+   "fr": "Le Christ est né ! (salut de Noël)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "soutenu",
+   "examples": [
+    {
+     "text": "Христос народився! — Славімо Його!",
+     "fr": "Le Christ est né ! — Glorifions-le !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.fete-rizdvo.slavimo-yoho",
+   "level": "A2",
+   "tags": [
+    "theme:fete-rizdvo"
+   ],
+   "text": "Славімо Його!",
+   "fr": "Glorifions-le ! (réponse au salut de Noël)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "soutenu",
+   "examples": [
+    {
+     "text": "Христос народився! — Славімо Його!",
+     "fr": "Le Christ est né ! — Glorifions-le !"
+    }
+   ]
+  }
+ ]
+}
