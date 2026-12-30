@@ -1,5 +1,6 @@
 // XP côté base locale : événements tirés de l'historique, jours figés dans `xpLog`, objectif et série.
 // Voir engine/xp.ts pour le barème. Ne modifie jamais les cartes, les compétences ni l'historique.
+import { readPacks } from './packs-cache'
 import type { Pack } from '../engine/content-types'
 import { startOfDay } from '../engine/queue'
 import { isMastered, skillId } from '../engine/skills'
@@ -25,7 +26,7 @@ async function cachedLevels(base: BarzaDB): Promise<Map<string, string>> {
   const sig = (await base.packs.toCollection().primaryKeys()).join('|') + '#' + (await base.packs.count())
   const hit = levelCache.get(base)
   if (hit && hit.sig === sig) return hit.levels
-  const levels = levelIndex((await base.packs.toArray()).map((p) => p.data))
+  const levels = levelIndex((await readPacks(base)).map((p) => p.data))
   levelCache.set(base, { sig, levels })
   return levels
 }

@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.313.1 — 2026-12-30 — L'app ne rame plus
+
+- Cause : chaque écran relisait en entier les packs de contenu (≈ 28 Mo dans la base du téléphone) puis les copiait, et recommençait à chaque réponse. Les packs sont maintenant gardés en mémoire et relus seulement quand un pack change.
+- Mesure (téléphone simulé, processeur 4× plus lent) : premier passage sur Révisions, 1,8 s de blocage → 0 ; Profil 1,9 s → 0.
+
 ## 0.313.0 — 2026-12-30 — Swahili : socle et vocabulaire A1 à C2 (langue masquée)
 
 - Le swahili (code `sw`) est ajouté comme langue à apprendre seulement, comme le grec et l'ukrainien : 4 055 entrées (A1 703, A2 657, B1 608, B2 670, C1 714, C2 703), glosées en français. Il reste masqué : il n'apparaît pas dans le choix de langue.
