@@ -29,6 +29,11 @@
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
   import { refundRetired } from './db/lei-data'
   import { installPress } from './ui/fx/press'
+  /** Écrans de Lire : les histoires de la langue apprise se chargent à la demande, on les attend avant d'afficher. */
+  async function loadLire<T>(load: () => Promise<T>): Promise<T> {
+    const [m] = await Promise.all([load(), import('./db/histoires-data').then((d) => d.storiesReady)])
+    return m
+  }
 
   checkOnboarding()
   void refundRetired()
@@ -220,9 +225,9 @@
     {/if}
   {:else if route.tab === 'lire'}
     {#if route.sub === 'histoires'}
-      {#await import('./ui/lire/Histoires.svelte') then m}<m.default  />{/await}
+      {#await loadLire(() => import('./ui/lire/Histoires.svelte')) then m}<m.default  />{/await}
     {:else if route.sub.startsWith('histoire/')}
-      {#key route.sub}{#await import('./ui/lire/Lecteur.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(9))} />{/await}{/key}
+      {#key route.sub}{#await loadLire(() => import('./ui/lire/Lecteur.svelte')) then m}<m.default id={decodeURIComponent(route.sub.slice(9))} />{/await}{/key}
     {:else if route.sub === 'journal'}
       {#await import('./ui/journal/Journal.svelte') then m}<m.default  />{/await}
     {:else if route.sub.startsWith('journal/')}
@@ -230,9 +235,9 @@
     {:else if route.sub.startsWith('conversation/') && (plusActif() || CONVERSATION_GUIDEE_OUVERTE)}
       {#key route.sub}{#await import('./ui/conversation/Conversation.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(13))} />{/await}{/key}
     {:else if oralOuvert() && route.sub.startsWith('repeter/')}
-      {#key route.sub}{#await import('./ui/lire/Repeter.svelte') then m}<m.default id={decodeURIComponent(route.sub.slice(8))} />{/await}{/key}
+      {#key route.sub}{#await loadLire(() => import('./ui/lire/Repeter.svelte')) then m}<m.default id={decodeURIComponent(route.sub.slice(8))} />{/await}{/key}
     {:else}
-      {#await import('./ui/lire/LireParler.svelte') then m}<m.default  />{/await}
+      {#await loadLire(() => import('./ui/lire/LireParler.svelte')) then m}<m.default  />{/await}
     {/if}
   {:else if route.tab === 'social'}
     {#key route.sub}{#await import('./ui/social/Social.svelte') then m}<m.default sub={route.sub} />{/await}{/key}

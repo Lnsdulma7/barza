@@ -19,7 +19,8 @@ describe('contenus du monde anglais dans une interface polonaise', () => {
 
   it('scènes, histoires, calendrier et skins', async () => {
     const { SCENES } = await import('../src/db/jour-data')
-    const { STORIES } = await import('../src/db/histoires-data')
+    const { STORIES, storiesReady } = await import('../src/db/histoires-data')
+    await storiesReady
     const { FETES } = await import('../src/db/fetes-data')
     const { SKIN_DEFS } = await import('../src/db/objets-data')
     expect(SCENES[0].lines[0].fr).toBe(scenesBrutes.scenes[0].lines[0].pl)
