@@ -1,6 +1,7 @@
 // Succès (v0.15) côté base locale : mesures tirées de l'historique, badges donnés une seule fois
 // (achievement `succes:<id>:<niveau>`) avec leurs lei (`lei:succes`, même clé). Les accessoires d'exploit
 // se déduisent des badges (voir exploitAccessories). Pas de nouvelle table ni de migration.
+import { readCards } from './packs-cache'
 import { itemStatus } from '../engine/cards-list'
 import { bossAchievement } from '../engine/boss'
 import { isMastered } from '../engine/skills'
@@ -19,7 +20,7 @@ export async function computeStats(now = new Date(), base: BarzaDB = db): Promis
   const [xp, log, cards, conjSkills, achievements, profile, events, gram, journey, sprint] = await Promise.all([
     loadXpContext(now, base),
     base.xpLog.toArray(),
-    base.cards.toArray(),
+    readCards(base),
     base.skills.where('kind').equals('conj').toArray(),
     base.achievements.toArray(),
     base.profile.get('me'),

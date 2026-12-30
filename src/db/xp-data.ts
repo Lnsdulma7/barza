@@ -1,6 +1,6 @@
 // XP côté base locale : événements tirés de l'historique, jours figés dans `xpLog`, objectif et série.
 // Voir engine/xp.ts pour le barème. Ne modifie jamais les cartes, les compétences ni l'historique.
-import { readPacks } from './packs-cache'
+import { readCards, readPacks } from './packs-cache'
 import type { Pack } from '../engine/content-types'
 import { startOfDay } from '../engine/queue'
 import { isMastered, skillId } from '../engine/skills'
@@ -37,7 +37,7 @@ export async function collectEvents(base: BarzaDB = db, since?: Date): Promise<X
     base.reviewLog.orderBy('reviewedAt').toArray(),
     since ? base.attempts.where('at').aboveOrEqual(since).toArray() : base.attempts.toArray(),
     cachedLevels(base),
-    base.cards.toArray(),
+    readCards(base),
     base.skills.where('kind').equals('conj').toArray(),
   ])
   // « Maîtrisé » = même seuil que Mes cartes (stabilité ≥ 21 jours), état actuel.
