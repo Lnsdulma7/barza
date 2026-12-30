@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.310.0 — 2026-12-30 — Gerilă, le boss du plus-que-parfait
+
+- Gerilă (Ungheni) n'est plus « bientôt » : 20 formes du plus-que-parfait à taper, sur les 22 verbes fréquents qui ont ce temps, 3 erreurs au plus, coffre à la 1re victoire. Le temps lui-même était déjà dans Conjugaisons.
+
 ## 0.309.0 — 2026-12-29 — Le Jeu du jour parle la langue apprise
 
 - Marché : les prix, la monnaie, les clients et les phrases de Vulpița sont dans la langue apprise (« twenty-one crowns », « двадцать один рубль ») ; ils restaient en roumain dans tous les cours. Le tableau des nombres suit aussi.
