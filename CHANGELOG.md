@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.315.1 — 2026-12-30 — Diagnostic de fluidité
+
+- Réglages : « Diagnostic de fluidité ». Pendant 45 secondes, l'app note ce qui bloque l'écran (images/s, blocages et fonctions en cause) et la taille des données, puis propose un rapport à copier. Rien n'est envoyé.
+
 ## 0.315.0 — 2026-12-30 — Ukrainien : cours traduit en 6 langues (langue masquée)
 
 - Le cours d'ukrainien (vocabulaire A1 à C2, leçons, test de niveau, voyage, quête, scènes, histoires, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais : 13 013 textes par langue.

@@ -20,6 +20,7 @@
   import { clearJour } from '../jour/reprise'
   import { isNativeApp } from '../../platform/native'
   import MiseAJour from './MiseAJour.svelte'
+  import Diagnostic from './Diagnostic.svelte'
   import { parseBackup, type ParsedBackup } from '../../db/backup'
   import { disableReminders, enableReminders, reminderSupport, showExampleReminder, type ReminderSupport } from '../reminders'
   import Switch from '../kit/Switch.svelte'
@@ -274,6 +275,8 @@
   {/if}
 
   {#if !isNativeApp()}<MiseAJour />{/if}
+
+  <Diagnostic />
 
   <p class="muted note center">{t('reglages.version', { version: __APP_VERSION__ })}</p>
 </section>
