@@ -15,6 +15,7 @@
   import { heartsLive, hhmm, objetIcon } from '../coeurs/store'
   import { skinIcon } from '../skins/store'
   import Icone from '../boutique/Icone.svelte'
+  import { titreAffiche } from '../../engine/boutique'
   import PixIco from '../progress/PixIco.svelte'
   import { lookLive as look } from '../look'
   import { allySprite } from '../voyage/assets'
@@ -77,7 +78,7 @@
   <div class="ph">
     <div class="cadre-p" class:cadre-brode={$look.cadre === 'brode'} class:cadre-dore={$look.cadre === 'dore'} class:cadre-vigne={$look.cadre === 'vigne'}><Cigogne humeur="fiere" taille={112} touchable /></div>
     <h1>{prenomJoueur() ?? t('compte.monProfil')}</h1>
-    {#if $profile?.look?.titre}<span class="tit" lang="ro">« {$profile.look.titre} »</span>{/if}
+    {#if $profile?.look?.titre}{@const titre = titreAffiche($profile.look.titre)}<span class="tit" lang={titre.lang}>{titre.nom}</span>{/if}
     {#if $journey}
       <span class="rang">{palierLabel($journey.palier)}</span>
       {#if $journey.next}<span class="bar" aria-hidden="true"><span style:width="{Math.round($journey.next.ratio * 100)}%"></span></span>{/if}

@@ -16,6 +16,13 @@ export default defineConfig({
   build: native ? { outDir: 'dist-native', emptyOutDir: true } : undefined,
   plugins: [
     svelte(),
+    // version.json : lu hors du cache pour savoir si une version plus récente est en ligne (voir src/ui/sw-update.ts).
+    {
+      name: 'barza-version-json',
+      generateBundle() {
+        if (!native) this.emitFile({ type: 'asset', fileName: 'version.json', source: JSON.stringify({ version: pkg.version }) })
+      },
+    },
     VitePWA({
       disable: native,
       // « prompt » : l'app affiche « Nouvelle version disponible » au lieu de se mettre à jour seule.
@@ -46,6 +53,8 @@ export default defineConfig({
         globPatterns: ['**/*.{js,css,html,svg,png,webp,woff2,json,pack}', '**/encourager-*.bin'],
         // Le paquet principal dépasse 2 Mio (v0.36), puis 4 Mio (v0.222 : le contenu des packs y est embarqué) :
         // il doit rester dans le cache hors-ligne. À terme, sortir les packs dans des morceaux chargés à la demande.
+        // version.json doit toujours venir du réseau : il ne va pas dans le cache hors-ligne.
+        globIgnores: ['**/version.json'],
         maximumFileSizeToCacheInBytes: 8 * 1024 * 1024,
       },
     }),
