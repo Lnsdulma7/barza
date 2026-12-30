@@ -88,5 +88,6 @@ export const grammaireMoteur = {
     mosene: { title: 'Moș Ene et l’imparfait', topic: 'imparfait', introRo: 'Pe vremea mea, nu era ca azi…', introFr: 'De mon temps, ce n’était pas comme aujourd’hui…' },
     praslea: { title: 'Prâslea et les 3 futurs', topic: 'les 3 futurs', introRo: 'Mâine voi merge mai departe. Și tu?', introFr: 'Demain j’irai plus loin. Et toi ?' },
     baba: { title: 'Baba et l’impératif', topic: 'impératif', introRo: 'Fă ce-ți spun! Hai, vino încoace!', introFr: 'Fais ce que je te dis ! Allez, viens ici !' },
+    gerila: { title: 'Gerilă et le plus-que-parfait', topic: 'plus-que-parfait', introRo: 'Plecasem deja când ai ajuns!', introFr: 'J’étais déjà parti quand tu es arrivé !' },
   },
 } as const

@@ -38,6 +38,9 @@ export const CONJ_BOSS_TEMPS: ConjBossTemps[] = [
     tenses: ['viitor'], keep: () => true }),
   conjBoss({ id: 'baba', name: 'Baba', stage: 'saharna',
     tenses: ['imperativ'], keep: (v) => !!v.forms.imperativ }),
+  // Seuls les verbes très fréquents du pack ont le plus-que-parfait (22) : le boss pioche parmi eux.
+  conjBoss({ id: 'gerila', name: 'Gerilă', stage: 'ungheni',
+    tenses: ['plusCaPerfect'], keep: (v) => !!v.forms.plusCaPerfect }),
 ]
 
 export const CONJ_BOSS_TEMPS_BY_ID = new Map(CONJ_BOSS_TEMPS.map((b) => [b.id, b]))
