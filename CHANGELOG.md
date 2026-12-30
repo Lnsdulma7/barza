@@ -1,12 +1,16 @@
 # Changelog
 
-## 0.310.0 — 2026-12-30 — Grammaire et test de niveau d'ukrainien, cours masqué
+## 0.311.0 — 2026-12-30 — Grammaire et test de niveau d'ukrainien, cours masqué
 
 - 55 leçons de grammaire d'ukrainien (A1 à B2, 5 thèmes) avec leurs exercices, dans un ordre d'apprentissage : lire l'alphabet, « être », les genres, les cas, le passé, l'aspect…
 - Test de niveau d'ukrainien (A1 à B2, 48 questions), traduit en français seulement pour l'instant.
 - Les 8 boss d'Apprendre ukrainiens sont reliés à leurs leçons.
 - Textes relus par des relecteurs indépendants (non natifs), formes vérifiées sur le Wiktionnaire quand c'était possible ; une relecture humaine ukrainienne reste souhaitable.
 - L'ukrainien n'est toujours pas dans la liste des langues à apprendre.
+
+## 0.310.0 — 2026-12-30 — Gerilă, le boss du plus-que-parfait
+
+- Gerilă (Ungheni) n'est plus « bientôt » : 20 formes du plus-que-parfait à taper, sur les 22 verbes fréquents qui ont ce temps, 3 erreurs au plus, coffre à la 1re victoire. Le temps lui-même était déjà dans Conjugaisons.
 
 ## 0.309.0 — 2026-12-29 — Le Jeu du jour parle la langue apprise
 
