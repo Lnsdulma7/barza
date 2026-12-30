@@ -29,6 +29,8 @@ export const boutiqueVestiaire = {
 } as const
 
 export const vestiaire = {
+  themeBroderie: 'Broderie',
+  themeIvoire: 'Ivoire (clair)',
   titre: 'Vestiaire',
   changer: 'Changer',
   boutique: 'Boutique',

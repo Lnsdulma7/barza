@@ -28,6 +28,8 @@ export const boutiqueVestiaire = {
 }
 
 export const vestiaire = {
+  themeBroderie: 'Embroidery',
+  themeIvoire: 'Ivory (light)',
   titre: 'Wardrobe',
   changer: 'Change',
   boutique: 'Shop',
