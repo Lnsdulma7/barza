@@ -11,6 +11,8 @@ export const calendrierFetes = {
   noteRu: 'Les fêtes viennent de Russie. Pâques orthodoxe et Maslenitsa changent de date chaque année ; Noël est le 7 janvier.',
   sousPl: 'Fêtes de Pologne et anniversaires',
   notePl: 'Les fêtes viennent de Pologne. Pâques, le lundi de Pâques et le Jeudi gras changent de date chaque année ; Noël se fête dès le soir du 24 décembre.',
+  sousUk: 'Fêtes d’Ukraine et anniversaires',
+  noteUk: 'Les fêtes viennent d’Ukraine. Pâques orthodoxe et Masnytsia changent de date chaque année ; depuis la réforme du calendrier de 2023, Noël est le 25 décembre, mais beaucoup de familles gardent le 7 janvier.',
   noteIt: 'Les fêtes viennent d’Italie. Pâques et le Mardi gras changent de date chaque année ; Ognissanti et le 25 avril sont des fêtes sobres.',
   noteEs: 'Les fêtes viennent d’Espagne. Pâques change de date chaque année ; Todos los Santos est une fête sobre.',
   sousEn: 'Fêtes du monde anglais et anniversaires',

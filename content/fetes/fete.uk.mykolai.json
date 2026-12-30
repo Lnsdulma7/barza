@@ -1,0 +1,255 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "uk",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "uk.fete.mykolai",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : La Saint-Nicolas"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-mykolai"
+  ],
+  "reviewedAt": "2026-12-30",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-30",
+    "note": "Création du pack de la fête du monde ukrainien. Relecture indépendante (non native) faite : corrections appliquées."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.uk.fete-mykolai",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "fr": "La Saint-Nicolas",
+   "title": {
+    "fr": "La Saint-Nicolas"
+   },
+   "body": {
+    "fr": "Le 6 décembre, c’est la fête de **Святий Миколай**, Saint Nicolas. Selon la tradition, il passe pendant la nuit et laisse un petit **подарунок** sous la **подушка** des enfants qui ont été **слухняні** : quelques **цукерки**, un **мандарин**, parfois un petit jouet. Beaucoup d’enfants lui écrivent d’abord un **лист**. Le matin, on regarde vite sous l’oreiller ! Certaines familles gardent l’ancienne date, le 19 décembre."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-mykolai.podushka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "подушка",
+   "fr": "oreiller",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "подушки"
+   },
+   "examples": [
+    {
+     "text": "Подарунок лежить під подушкою.",
+     "fr": "Le cadeau est sous l'oreiller."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-mykolai.podarunok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "подарунок",
+   "fr": "cadeau",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "подарунки",
+    "gen": "подарунка"
+   },
+   "examples": [
+    {
+     "text": "Це подарунок для тебе.",
+     "fr": "C'est un cadeau pour toi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-mykolai.tsukerka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "цукерка",
+   "fr": "bonbon",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "цукерки"
+   },
+   "examples": [
+    {
+     "text": "У мене є одна цукерка.",
+     "fr": "J'ai un bonbon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-mykolai.mandaryn",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "мандарин",
+   "fr": "mandarine",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "мандарини",
+    "gen": "мандарина"
+   },
+   "examples": [
+    {
+     "text": "Мандарин солодкий і смачний.",
+     "fr": "La mandarine est sucrée et bonne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-mykolai.lyst",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "лист",
+   "fr": "lettre (écrite)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "листи",
+    "gen": "листа"
+   },
+   "examples": [
+    {
+     "text": "Я пишу листа Миколаю.",
+     "fr": "J'écris une lettre à Nicolas."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-mykolai.klasty",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "класти",
+   "fr": "poser, mettre",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "кладу",
+    "s3": "кладе",
+    "perf": "покласти"
+   },
+   "examples": [
+    {
+     "text": "Миколай кладе подарунок під подушку.",
+     "fr": "Nicolas met un cadeau sous l'oreiller."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-mykolai.slukhnianyi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "слухняний",
+   "fr": "obéissant, sage",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "forms": {
+    "f": "слухняна"
+   },
+   "examples": [
+    {
+     "text": "Вона дуже слухняна дівчинка.",
+     "fr": "C'est une petite fille très sage."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.fete-mykolai.podushka-p",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "Що там під подушкою?",
+   "fr": "Qu'y a-t-il sous l'oreiller ?",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Ранок! Що там під подушкою?",
+     "fr": "C'est le matin ! Qu'y a-t-il sous l'oreiller ?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.fete-mykolai.z-dnem-mykolaia",
+   "level": "A2",
+   "tags": [
+    "theme:fete-mykolai"
+   ],
+   "text": "З Днем Святого Миколая!",
+   "fr": "Bonne fête de Saint Nicolas !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "З Днем Святого Миколая, малеча!",
+     "fr": "Bonne fête de Saint Nicolas, les enfants !"
+    }
+   ]
+  }
+ ]
+}
