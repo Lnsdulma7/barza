@@ -1,6 +1,7 @@
 // Grammaire côté base locale : lecture des leçons et de leur état, enregistrement des réponses,
 // carte de rappel espacé de chaque leçon (table `skills`, kind « lecon »).
 // Pas d'attente de `packsReady` (voir cards-data.ts) : la requête reste suivie par liveQuery.
+import { readPacks } from './packs-cache'
 import { chrono } from '../engine/chrono'
 import {
   GRAM_ATTEMPT, indexGrammar, latestByExercise, lessonGrade, lessonProgress, recentMisses, shouldGradeLesson,
@@ -19,7 +20,7 @@ const RECENT_DAYS = 30
 
 export async function loadGrammarContext(now = new Date(), base: BarzaDB = db) {
   const [packs, attempts, profile, skills] = await Promise.all([
-    base.packs.toArray(),
+    readPacks(base),
     base.attempts.where('itemId').startsWith('ex.').toArray(),
     base.profile.get('me'),
     base.skills.where('kind').equals('lecon').toArray(),
@@ -93,6 +94,6 @@ export async function recordLessonResult(lessonId: string, rate: number, now = n
 
 /** Une leçon de grammaire par son ID (feuille « Comprendre pourquoi » : on ne charge pas tout le contexte). */
 export async function loadLesson(id: string, base: BarzaDB = db) {
-  const packs = await base.packs.toArray()
+  const packs = await readPacks(base)
   return indexGrammar(packsOfLang(packs.map((p) => p.data))).lessonById.get(id)
 }

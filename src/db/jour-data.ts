@@ -1,5 +1,6 @@
 // Session du jour en 5 temps (v0.26 : jeu, scène, exercices, cartes, bilan) : plan, scènes faites, réponses aux exercices, notation des mots
 // nouveaux et chemin du jour. Scène faite = ligne `achievements` « scene:<id> ».
+import { readPacks } from './packs-cache'
 import scenes1 from '../../content/scenes/scenes-1.json'
 import scenes2 from '../../content/scenes/scenes-2.json'
 import scenes3 from '../../content/scenes/scenes-3.json'
@@ -82,7 +83,7 @@ export async function loadJour(warmup: boolean, now = new Date()) {
   // Budget du jour en minutes : nombre de cartes dues, de mots nouveaux, d'exercices, de compréhension et de répliques à dire.
   const priorites = profile?.priorites
   const niveaux = new Map<string, string>()
-  for (const { data } of await db.packs.toArray()) for (const i of data.items) niveaux.set(i.id, data.pack.level)
+  for (const { data } of await readPacks(db)) for (const i of data.items) niveaux.set(i.id, data.pack.level)
   const budget = focusBudget(planMinutes(minutesFor({ ...DEFAULT_PROFILE, ...profile }, dayKey(now))), priorites)
   const plan = planJour(ctx.cards, now, { scenes: SCENES, doneScenes: done, liveItems: ctx.liveItems, warmup, dueMax: budget.due, freshMax: adaptFresh(budget.fresh, profile?.jourRecent), themes: themesDesRaisons(profile?.raisons), niveau: (id) => niveaux.get(id) })
   return { ctx, plan, budget, priorites }
