@@ -1,5 +1,15 @@
 # Changelog
 
+## 0.311.0 — 2026-12-30 — Les objets de la boutique dans ta langue
+
+- Boutique, vestiaire, profil et succès : hors du cours de roumain, les noms moldaves sont traduits dans la langue de l'interface (« Iarnă » devient « Hiver », « Călător » devient « Voyageur »). Le cours de roumain garde les siens, et un titre déjà acheté ou porté reste acquis.
+- Vestiaire : « Damier », « Bois », « Broderie » et « Ivoire » ne restent plus en français dans les autres langues.
+- Boutique : un nom long ne déborde plus de sa tuile.
+
+## 0.310.0 — 2026-12-30 — Gerilă, le boss du plus-que-parfait
+
+- Gerilă (Ungheni) n'est plus « bientôt » : 20 formes du plus-que-parfait à taper, sur les 22 verbes fréquents qui ont ce temps, 3 erreurs au plus, coffre à la 1re victoire. Le temps lui-même était déjà dans Conjugaisons.
+
 ## 0.309.0 — 2026-12-29 — Le Jeu du jour parle la langue apprise
 
 - Marché : les prix, la monnaie, les clients et les phrases de Vulpița sont dans la langue apprise (« twenty-one crowns », « двадцать один рубль ») ; ils restaient en roumain dans tous les cours. Le tableau des nombres suit aussi.
