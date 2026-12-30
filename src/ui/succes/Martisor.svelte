@@ -2,6 +2,8 @@
   // V2 · Le mărțișor du 1er mars (lot 16, VALIDÉ) : une fois par an, à la première ouverture de mars.
   // Il se porte tout le mois ; en avril, Barza le range seul (voir Cigogne.svelte).
   import { t } from '../../i18n'
+  import { msg } from '../../i18n/lazy'
+  import { getTargetLang } from '../../engine/langs'
   import { onMount } from 'svelte'
   import { db } from '../../db/db'
   import { wear } from '../../db/boutique-data'
@@ -24,12 +26,12 @@
 </script>
 
 {#if show}
-  <div class="over" role="dialog" aria-modal="true" aria-label={t('martisor.aria')}>
+  <div class="over" role="dialog" aria-modal="true" aria-label={msg('martisor.aria')}>
     <div class="in">
-      <span class="label">{t('martisor.kicker')}</span>
+      <span class="label">{msg('martisor.kicker')}</span>
       <Cigogne humeur="fiere" taille={170} accessoire="martisor" />
-      <h1>{t('martisor.titre')}</h1>
-      <span lang="ro" class="ro">{t('martisor.voeux')}</span>
+      <h1>{msg('martisor.titre')}</h1>
+      {#if getTargetLang() === 'ro'}<span lang="ro" class="ro">{t('martisor.voeux')}</span>{/if}
       <p class="muted">{t('martisor.texte')}</p>
     </div>
     <div class="acts">

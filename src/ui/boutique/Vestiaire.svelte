@@ -4,7 +4,8 @@
   import { t } from '../../i18n'
   import type { MessageKey } from '../../i18n'
   import { wear, wearable } from '../../db/boutique-data'
-  import { CATALOGUE, OPTIONNELS, type Emplacement } from '../../engine/boutique'
+  import { msg } from '../../i18n/lazy'
+  import { CATALOGUE, OPTIONNELS, titreAffiche, type Emplacement } from '../../engine/boutique'
   import { ACCESSOIRES } from '../accessoires'
   import Cigogne from '../Cigogne.svelte'
   import SubHead from '../progress/SubHead.svelte'
@@ -32,7 +33,7 @@
     { slot: 'tenue_nicu', icone: 'caciula' },
     { slot: 'tenue_bunica', icone: 'tenue' },
   ]
-  const slotLabel = (slot: Emplacement) => t(`vestiaire.slot.${slot}` as MessageKey)
+  const slotLabel = (slot: Emplacement) => msg(`vestiaire.slot.${slot}`)
   const slotVide = (slot: Emplacement) => t(`vestiaire.vide.${slot}` as MessageKey)
   let open = $state<Emplacement | null>(null)
   const current = (slot: Emplacement) => (slot === 'accessoire' ? $shop?.accessory : $shop?.look[slot])
@@ -55,7 +56,7 @@
         {@const options = wearable(s.slot, $shop)}
         <div class="slot">
           <Icone objet={iconOf(s.slot, v)} size={36} />
-          <span class="st"><span class="muted s12">{slotLabel(s.slot)}</span><b lang={s.slot === 'titre' ? 'ro' : undefined}>{s.slot === 'titre' && v ? `« ${v} »` : nameOf(s.slot, v) ?? slotVide(s.slot)}</b></span>
+          <span class="st"><span class="muted s12">{slotLabel(s.slot)}</span><b lang={s.slot === 'titre' && v ? titreAffiche(v).lang : undefined}>{s.slot === 'titre' && v ? titreAffiche(v).nom : nameOf(s.slot, v) ?? slotVide(s.slot)}</b></span>
           {#if options.length > (OPTIONNELS.includes(s.slot) ? 0 : 1)}
             <button class="chg" aria-expanded={open === s.slot} onclick={() => (open = open === s.slot ? null : s.slot)}>{t('vestiaire.changer')}</button>
           {:else}

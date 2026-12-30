@@ -98,7 +98,7 @@
   .shelf.fit { grid-auto-columns: calc((100% - 16px) / 3); overflow-x: visible; }
   .shelf > :global(*) { scroll-snap-align: start; }
   .item { padding: 10px 6px; display: flex; flex-direction: column; align-items: center; gap: 6px; text-align: center; color: var(--text); text-decoration: none; min-height: 44px; }
-  .nom { font-size: 13px; font-weight: 600; line-height: 1.2; }
+  .nom { font-size: 13px; font-weight: 600; line-height: 1.2; max-width: 100%; overflow-wrap: break-word; hyphens: auto; }
   .p { display: inline-flex; align-items: center; gap: 4px; font-size: 13px; font-weight: 700; color: var(--ocre); }
   .p.cher { color: var(--text-2); }
   .acquis { font-size: 12px; font-weight: 700; color: var(--juste); }
