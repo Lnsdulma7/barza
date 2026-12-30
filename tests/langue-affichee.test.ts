@@ -2,7 +2,7 @@
 // boss, phrases de Barza (série, combo, caps de mots).
 import { readdirSync, readFileSync } from 'node:fs'
 import { join } from 'node:path'
-import { afterEach, describe, expect, it } from 'vitest'
+import { afterEach, beforeAll, describe, expect, it } from 'vitest'
 import { PL_GRAM_BOSSES } from '../src/engine/boss-pl'
 import { RU_GRAM_BOSSES } from '../src/engine/boss-ru'
 import { ES_GRAM_BOSSES } from '../src/engine/boss-es'
@@ -16,7 +16,14 @@ import { themeLabel, themesAffiches, themesNommes } from '../src/engine/themes'
 import { themeSlugs, seededRng } from '../src/engine/quiz'
 import { alternanceTexte } from '../src/engine/conj'
 import { nomsBoss } from '../src/i18n/fr/nomsMonde'
-import { registerAllCatalogs } from '../src/i18n/catalogs'
+import { loadCatalog, registerAllCatalogs } from '../src/i18n/catalogs'
+import { fr } from '../src/i18n/fr'
+import { catalogs, findMessage, t, type MessageKey } from '../src/i18n'
+import { msg } from '../src/i18n/lazy'
+import { REMPLACEMENTS } from '../src/i18n/noms-moldaves'
+import { CATALOGUE, titreAffiche } from '../src/engine/boutique'
+import { ACCESSOIRES } from '../src/ui/accessoires'
+import { ACCESSOIRES_EXPLOIT } from '../src/db/succes-data'
 import { QUETE_PL, QUETE_RU } from '../src/db/world'
 import type { CardItem } from '../src/engine/packs'
 
@@ -112,5 +119,52 @@ describe('textes de contenu', () => {
     setUiLang('en')
     expect(alternanceTexte('impératif irrégulier : vino')).toBe('irregular imperative: vino')
     expect(alternanceTexte('d → z (vezi)')).toBe('d → z (vezi)')
+  })
+})
+
+describe('noms moldaves des objets (boutique, vestiaire, profil, succès)', () => {
+  const UI = ['fr', 'en', 'es', 'de', 'it', 'ru', 'pl', 'ro'] as LangCode[]
+  beforeAll(async () => { for (const l of UI) await loadCatalog(l) })
+  const noms = () => [...CATALOGUE.flatMap((o) => [o.nom, o.desc]), ...Object.values(ACCESSOIRES).flatMap((a) => [a.nom, a.avec ?? '']), ...Object.values(ACCESSOIRES_EXPLOIT).map((a) => a.nom),
+    ...['vestiaire.slot.tenue_bunica', 'martisor.aria', 'martisor.titre', 'martisor.kicker', 'exploitMoteur.martisorOrigine'].map((cle) => msg(cle))]
+  const MOLDAVE = /[ăâîșțȚ]|cozonac|fluier|ghiocel|bunica|bunici|\bie\b/i
+
+  it('le cours de roumain les garde', () => {
+    setTargetLang('ro')
+    expect(CATALOGUE.find((o) => o.id === 'theme:iarna')!.nom).toBe('Iarnă')
+    expect(ACCESSOIRES.fluier.nom).toBe('Fluier')
+    expect(titreAffiche('Călător')).toEqual({ nom: '« Călător »', lang: 'ro' })
+    for (const cle of Object.keys(REMPLACEMENTS)) expect(msg(cle), cle).toBe(t(cle as MessageKey))
+  })
+  it.each(UI.filter((l) => l !== 'ro'))('les autres cours les traduisent (interface %s)', (ui) => {
+    setTargetLang('pl')
+    setUiLang(ui)
+    // « ie », « â » et « î » existent en français, « gospodarz » en polonais : on ne cherche que des mots entiers et moldaves.
+    const re = ui === 'fr' ? /[ășțȚ]|cozonac|fluier|ghiocel|bunica/i : ui === 'pl' ? /[ăâîșțȚ]|cozonac|fluier|ghiocel|bunic/i : MOLDAVE
+    expect(noms().filter((n) => re.test(n))).toEqual([])
+  })
+  it('un titre déjà porté reste enregistré en roumain et s’affiche traduit', () => {
+    setTargetLang('en')
+    expect(titreAffiche('Călător')).toEqual({ nom: '« Voyageur »', lang: undefined })
+    setUiLang('de')
+    expect(titreAffiche('Călător').nom).toBe('„Reisender“')
+    setUiLang('ro')
+    expect(titreAffiche('Călător').nom).toBe('„Călător”')
+    expect(CATALOGUE.find((o) => o.id === 'titre:calator')!.value).toBe('Călător')
+  })
+  it('chaque remplacement vise une clé existante, traduite partout', () => {
+    for (const [cle, autre] of Object.entries(REMPLACEMENTS)) {
+      expect(findMessage(fr, cle), cle).toBeTruthy()
+      for (const ui of UI) expect(findMessage(catalogs[ui] as never, `horsRoumain.${autre}`), `${ui} ${autre}`).toBeTruthy()
+    }
+  })
+  it('aucun écran ne lit ces clés sans passer par msg()', () => {
+    const racine = join(import.meta.dirname, '../src')
+    for (const f of readdirSync(racine, { recursive: true }) as string[]) {
+      if (!/\.(svelte|ts)$/.test(f) || f.startsWith('i18n')) continue
+      const code = readFileSync(join(racine, f), 'utf8')
+      expect(code, f).not.toContain('t(`vestiaire.slot.')
+      for (const cle of Object.keys(REMPLACEMENTS)) expect(code.includes(` t('${cle}'`) || code.includes(`{t('${cle}'`), `${f} : ${cle}`).toBe(false)
+    }
   })
 })

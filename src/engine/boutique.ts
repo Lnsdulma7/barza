@@ -5,7 +5,7 @@
 
 import { BULLES, CADRES, CONFETTIS, CRIS_BOUTIQUE, TENUES, THEME_VARA } from '../ui/cosmetiques'
 import { lazyFields, msg } from '../i18n/lazy'
-import { BOOT_TARGET_LANG } from './langs'
+import { BOOT_TARGET_LANG, getTargetLang, quoted } from './langs'
 
 export const CADRE_COULEURS = { brode: ['#EF6A5C', '#E9B872', '#17120F'], dore: ['#E9B872', '#f6d38a', '#17120F'], vigne: ['#3A6446', '#A9DDB0', '#17120F'] }
 export const BULLE_COULEURS = { papier: ['#f6eee4', '#d9ccb8', '#24160f'], brodee: ['#2D2420', '#EF6A5C', '#F6EEE4'], bois: ['#6e452c', '#E9B872', '#F6EEE4'] }
@@ -41,6 +41,10 @@ const std = (base: Omit<Objet, 'nom' | 'desc'>, cle: string): Objet => lazyField
 /** Objet dont le nom et la description viennent d'une autre table lazy (cosmétiques). */
 const from = (base: Omit<Objet, 'nom' | 'desc'>, nom: () => string, desc: () => string): Objet => lazyFields(base, { nom, desc }) as Objet
 
+/** Titre du profil : son nom n'est en roumain que dans le cours de roumain. */
+const titre = (base: Omit<Objet, 'nom' | 'desc' | 'lang'>, cle: string): Objet =>
+  Object.defineProperty(std(base, cle), 'lang', { get: () => (getTargetLang() === 'ro' ? 'ro' : undefined), enumerable: true, configurable: true })
+
 const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:chapeau', rayon: 'cigogne', slot: 'accessoire', value: 'chapeau', prix: 350, icone: 'chapeau' }, 'accChapeau'),
   std({ id: 'acc:lunettes', rayon: 'cigogne', slot: 'accessoire', value: 'lunettes', prix: 350, icone: 'lunettes' }, 'accLunettes'),
@@ -53,11 +57,11 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'frise:epis', rayon: 'frise', slot: 'frise', value: 'epis', prix: 500, icone: 'frise' }, 'friseEpis'),
   std({ id: 'timbre:tambal', rayon: 'sons', slot: 'timbre', value: 'tambal', prix: 700, icone: 'notes' }, 'timbreTambal'),
   std({ id: 'timbre:cloche', rayon: 'sons', slot: 'timbre', value: 'cloche', prix: 700, icone: 'notes' }, 'timbreCloche'),
-  std({ id: 'titre:ucenic', rayon: 'titre', slot: 'titre', value: 'Ucenic', prix: 150, icone: 'titre', lang: 'ro' }, 'titreUcenic'),
-  std({ id: 'titre:calator', rayon: 'titre', slot: 'titre', value: 'Călător', prix: 150, icone: 'titre', lang: 'ro' }, 'titreCalator'),
-  std({ id: 'titre:vorbaret', rayon: 'titre', slot: 'titre', value: 'Vorbăreț', prix: 150, icone: 'titre', lang: 'ro' }, 'titreVorbaret'),
-  std({ id: 'titre:povestitor', rayon: 'titre', slot: 'titre', value: 'Povestitor', prix: 150, icone: 'titre', lang: 'ro' }, 'titrePovestitor'),
-  std({ id: 'titre:gospodar', rayon: 'titre', slot: 'titre', value: 'Gospodar', prix: 150, icone: 'titre', lang: 'ro' }, 'titreGospodar'),
+  titre({ id: 'titre:ucenic', rayon: 'titre', slot: 'titre', value: 'Ucenic', prix: 150, icone: 'titre' }, 'titreUcenic'),
+  titre({ id: 'titre:calator', rayon: 'titre', slot: 'titre', value: 'Călător', prix: 150, icone: 'titre' }, 'titreCalator'),
+  titre({ id: 'titre:vorbaret', rayon: 'titre', slot: 'titre', value: 'Vorbăreț', prix: 150, icone: 'titre' }, 'titreVorbaret'),
+  titre({ id: 'titre:povestitor', rayon: 'titre', slot: 'titre', value: 'Povestitor', prix: 150, icone: 'titre' }, 'titrePovestitor'),
+  titre({ id: 'titre:gospodar', rayon: 'titre', slot: 'titre', value: 'Gospodar', prix: 150, icone: 'titre' }, 'titreGospodar'),
   // Lot 20 : accessoires de Barza en plus (350).
   std({ id: 'acc:fluier', rayon: 'cigogne', slot: 'accessoire', value: 'fluier', prix: 350, icone: 'fluier' }, 'accFluier'),
   std({ id: 'acc:batista', rayon: 'cigogne', slot: 'accessoire', value: 'batista', prix: 350, icone: 'batista' }, 'accBatista'),
@@ -114,6 +118,12 @@ const CATALOGUE_TOUS: Objet[] = [
 ]
 /** Catalogue du monde actif : les objets des autres mondes n'y sont pas. */
 export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.monde === BOOT_TARGET_LANG)
+
+/** Titre porté, tel qu'il s'affiche sous le nom (guillemets compris). `value` est la valeur enregistrée, toujours en roumain. */
+export function titreAffiche(value: string): { nom: string; lang?: 'ro' } {
+  const o = CATALOGUE.find((x) => x.slot === 'titre' && x.value === value)
+  return o ? { nom: o.nom, lang: o.lang } : { nom: quoted(value, 'ro'), lang: 'ro' }
+}
 
 export const BY_ID = new Map(CATALOGUE.map((o) => [o.id, o]))
 

@@ -1,12 +1,10 @@
 # Changelog
 
-## 0.311.0 — 2026-12-30 — Grammaire et test de niveau d'ukrainien, cours masqué
+## 0.311.0 — 2026-12-30 — Les objets de la boutique dans ta langue
 
-- 55 leçons de grammaire d'ukrainien (A1 à B2, 5 thèmes) avec leurs exercices, dans un ordre d'apprentissage : lire l'alphabet, « être », les genres, les cas, le passé, l'aspect…
-- Test de niveau d'ukrainien (A1 à B2, 48 questions), traduit en français seulement pour l'instant.
-- Les 8 boss d'Apprendre ukrainiens sont reliés à leurs leçons.
-- Textes relus par des relecteurs indépendants (non natifs), formes vérifiées sur le Wiktionnaire quand c'était possible ; une relecture humaine ukrainienne reste souhaitable.
-- L'ukrainien n'est toujours pas dans la liste des langues à apprendre.
+- Boutique, vestiaire, profil et succès : hors du cours de roumain, les noms moldaves sont traduits dans la langue de l'interface (« Iarnă » devient « Hiver », « Călător » devient « Voyageur »). Le cours de roumain garde les siens, et un titre déjà acheté ou porté reste acquis.
+- Vestiaire : « Damier », « Bois », « Broderie » et « Ivoire » ne restent plus en français dans les autres langues.
+- Boutique : un nom long ne déborde plus de sa tuile.
 
 ## 0.310.0 — 2026-12-30 — Gerilă, le boss du plus-que-parfait
 
