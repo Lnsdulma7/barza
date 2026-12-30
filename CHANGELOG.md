@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.314.0 — 2026-12-30 — Monde ukrainien : grammaire, test de niveau, objets et fêtes (langue masquée)
+
+- Grammaire d'ukrainien A1 à B2 : 55 leçons avec exercices, rattachées aux 8 boss d'Apprendre, et un test de niveau (banque de 48 questions, 10 posées au premier lancement).
+- Objets : coffres du jour, de boss et de fête, bocal d'ail, piments et aneth, 6 accessoires de Barza (vinok, bryl, kapelyukh, jumelles, gerdan, knyha) et 16 effigies de trophées. Le Zmiy perd ses trois pointes dorées.
+- 12 fêtes ukrainiennes (Saint Nicolas, Sviatyi vechir, Rizdvo, Shchedryi vechir, Masnytsia, Velykden, vychyvanka, Kupala, Medovyi Spas, Pokrova, journée de l'écriture, Andriïvski vechornytsi), leurs 14 packs de mots, textes, skins et icônes. Dates : Pâques orthodoxe, Noël le 25 décembre ; autres fêtes à l'ancienne date, à vérifier avec un natif.
+- Relecture indépendante (non native) de tout le contenu, revue de code sans point bloquant. L'ukrainien reste masqué.
+
 ## 0.313.1 — 2026-12-30 — L'app ne rame plus
 
 - Cause : chaque écran relisait en entier les packs de contenu (≈ 28 Mo dans la base du téléphone) puis les copiait, et recommençait à chaque réponse. Les packs sont maintenant gardés en mémoire et relus seulement quand un pack change.
