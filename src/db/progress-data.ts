@@ -1,6 +1,6 @@
 // Lectures et écritures de la progression (M0 à M3).
 // Pas d'attente de `packsReady` (voir cards-data.ts) : la requête reste suivie par liveQuery.
-import { readPacks } from './packs-cache'
+import { readCards, readPacks } from './packs-cache'
 import { glossData } from '../engine/gloss'
 import goalsFile from '../../content/cecr/objectifs-cecr.json'
 import { indexGrammar } from '../engine/grammar'
@@ -14,7 +14,7 @@ export const CANDO_GOALS = glossData(goalsFile).goals as CanDoGoal[]
 export async function loadProgressContext(base: BarzaDB = db) {
   const [packs, cards, log, attempts, canDo, profile] = await Promise.all([
     readPacks(base),
-    base.cards.toArray(),
+    readCards(base),
     base.reviewLog.toArray(),
     base.attempts.toArray(),
     base.canDo.toArray(),

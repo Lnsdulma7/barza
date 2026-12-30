@@ -261,7 +261,11 @@ export class BarzaDB extends Dexie {
     this.on('ready', (vip) =>
       vip.transaction('rw', ['packs'], (tx) =>
         tx.table('packs').toCollection().modify((r: { data?: unknown }) => {
-          if (r.data && typeof r.data === 'object' && Array.isArray((r.data as { items?: unknown }).items)) r.data = convertPack(r.data as Record<string, unknown>)
+          // `false` = ligne laissée telle quelle : sans cela Dexie réécrivait les 1 000 packs (≈ 28 Mo) à chaque lancement.
+          if (!r.data || typeof r.data !== 'object' || !Array.isArray((r.data as { items?: unknown }).items)) return false
+          const converted = convertPack(r.data as Record<string, unknown>)
+          if (converted === r.data) return false
+          r.data = converted
         }))
         .catch((err) => console.error('Conversion des packs au format 3 impossible', err)))
     // Un niveau estimé par langue apprise : un ancien résultat A1/A2 (test anglais) quitte le champ du roumain.

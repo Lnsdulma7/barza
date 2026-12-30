@@ -5,7 +5,8 @@ import { getTargetLang } from '../engine/langs'
 import { cardsToCreate, compareSemver } from '../engine/packs'
 import { cardId, review, type Grade, type StoredCard } from '../engine/srs'
 import { makeScheduler, resetCard } from '../engine/srs'
-import { db, type BarzaDB } from './db'
+import { db, type BarzaDB, type InstalledPack } from './db'
+import { readPacks } from './packs-cache'
 
 /**
  * Installe ou met à jour les packs embarqués, puis crée les cartes manquantes.
@@ -14,14 +15,18 @@ import { db, type BarzaDB } from './db'
 export async function syncEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date()) {
   let created = 0
   await base.transaction('rw', [base.packs, base.cards], async () => {
+    // Une seule lecture des packs installés (partagée avec les écrans), au lieu d'une lecture par pack puis d'une de plus.
+    const byId = new Map<string, InstalledPack>((await readPacks(base)).map((p) => [p.id, p]))
     for (const pack of packs) {
-      const installed = await base.packs.get(pack.pack.id)
+      const installed = byId.get(pack.pack.id)
       if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion) {
         if (installed?.source === 'importé' && compareSemver(installed.version, pack.pack.version) > 0) continue
-        await base.packs.put({ id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack })
+        const row: InstalledPack = { id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack }
+        await base.packs.put(row)
+        byId.set(row.id, row)
       }
     }
-    const all = await base.packs.toArray()
+    const all = [...byId.values()]
     const existing = new Set((await base.cards.toCollection().primaryKeys()) as string[])
     // Cartes créées seulement pour la langue apprise ; changer de langue relance cette synchronisation.
     for (const p of all.filter((x) => x.data.lang === getTargetLang())) {

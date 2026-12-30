@@ -1,5 +1,5 @@
 // Lectures pour les écrans de révision (requêtes Dexie réutilisées par l'accueil et l'onglet Réviser).
-import { readPacks } from './packs-cache'
+import { readCards, readPacks } from './packs-cache'
 import { indexItems, packsOfLang } from '../engine/packs'
 import { startOfDay } from '../engine/queue'
 import { db, DEFAULT_PROFILE, DEFAULT_SETTINGS } from './db'
@@ -8,7 +8,7 @@ import { packsReady } from './startup'
 export async function loadReviewContext(now = new Date()) {
   await packsReady
   const [cards, packs, todayLog, settings, profile] = await Promise.all([
-    db.cards.toArray(),
+    readCards(db),
     readPacks(db),
     db.reviewLog.where('reviewedAt').aboveOrEqual(startOfDay(now)).toArray(),
     db.settings.get('me'),
