@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.315.0 — 2026-12-30 — Ukrainien : cours traduit en 6 langues (langue masquée)
+
+- Le cours d'ukrainien (vocabulaire A1 à C2, leçons, test de niveau, voyage, quête, scènes, histoires, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais : 13 013 textes par langue.
+- Chaque traduction a été relue par un relecteur indépendant (non natif) : environ 1 700 corrections de sens, de grammaire et de forme.
+- Dictionnaires de contrôle complétés (noms propres, mots ukrainiens translittérés). La langue reste masquée.
+
 ## 0.314.1 — 2026-12-30 — Démarrage allégé
 
 - À chaque lancement, l'app réécrivait les 1 125 packs de contenu (≈ 28 Mo) dans la base du téléphone, ce qui bloquait la base et relançait tous les écrans : elle ne touche plus qu'aux packs qui ont vraiment besoin d'une conversion.
