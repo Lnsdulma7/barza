@@ -30,7 +30,7 @@ export const VOYAGE_DE = normalizeLearned(voyageDe) as VoyageFile
 export const VOYAGE_IT = voyageAvecNoms(normalizeLearned(voyageIt) as VoyageFile)
 export const VOYAGE_RU = voyageAvecNoms(normalizeLearned(voyageRu) as VoyageFile)
 export const VOYAGE_PL = voyageAvecNoms(normalizeLearned(voyagePl) as VoyageFile)
-export const VOYAGE_UK = normalizeLearned(voyageUk) as VoyageFile
+export const VOYAGE_UK = voyageAvecNoms(normalizeLearned(voyageUk) as VoyageFile)
 export const QUETE_RO = glossData(queteRo) as unknown as QueteFile
 export const QUETE_EN = normalizeQuete(queteEn)
 export const QUETE_ES = normalizeQuete(queteEs)
@@ -38,7 +38,7 @@ export const QUETE_DE = normalizeQuete(queteDe)
 export const QUETE_IT = normalizeQuete(queteIt)
 export const QUETE_RU = queteAvecNoms(normalizeQuete(queteRu))
 export const QUETE_PL = queteAvecNoms(normalizeQuete(quetePl))
-export const QUETE_UK = normalizeQuete(queteUk)
+export const QUETE_UK = queteAvecNoms(normalizeQuete(queteUk))
 
 export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : lang === 'es' ? VOYAGE_ES : lang === 'de' ? VOYAGE_DE : lang === 'it' ? VOYAGE_IT : lang === 'ru' ? VOYAGE_RU : lang === 'pl' ? VOYAGE_PL : lang === 'uk' ? VOYAGE_UK : VOYAGE_RO)
 export const queteOfLang = (lang: LangCode): QueteFile => (lang === 'en' ? QUETE_EN : lang === 'es' ? QUETE_ES : lang === 'de' ? QUETE_DE : lang === 'it' ? QUETE_IT : lang === 'ru' ? QUETE_RU : lang === 'pl' ? QUETE_PL : lang === 'uk' ? QUETE_UK : QUETE_RO)

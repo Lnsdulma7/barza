@@ -24,7 +24,7 @@ import { REMPLACEMENTS } from '../src/i18n/noms-moldaves'
 import { CATALOGUE, titreAffiche } from '../src/engine/boutique'
 import { ACCESSOIRES } from '../src/ui/accessoires'
 import { ACCESSOIRES_EXPLOIT } from '../src/db/succes-data'
-import { QUETE_PL, QUETE_RU } from '../src/db/world'
+import { QUETE_PL, QUETE_RU, QUETE_UK } from '../src/db/world'
 import type { CardItem } from '../src/engine/packs'
 
 registerAllCatalogs()
@@ -62,9 +62,9 @@ describe('noms des thèmes', () => {
   })
 })
 
-describe('boss des mondes russe et polonais', () => {
+describe('boss des mondes russe, polonais et ukrainien', () => {
   it('ont tous un nom au catalogue', () => {
-    const ids = [QUETE_RU, QUETE_PL].flatMap((q) => q.cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id]))
+    const ids = [QUETE_RU, QUETE_PL, QUETE_UK].flatMap((q) => q.cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id]))
     expect(Object.keys(nomsBoss).sort()).toEqual([...ids].sort())
   })
   it('nom, titre et répliques suivent la langue d’interface', () => {
@@ -75,6 +75,7 @@ describe('boss des mondes russe et polonais', () => {
     expect(leshi.title).toBe('The Leshy · comparatives')
     expect(leshi.intro.fr).toMatch(/^In the forest/)
     expect(QUETE_RU.cities[0].superBoss.name).toBe('The Learned Cat')
+    expect(QUETE_UK.cities[0].superBoss.name).toBe('The Witch of Lysa Hora')
     expect(PL_GRAM_BOSSES.find((b) => b.id === 'kaczka')!.name).toBe('The Golden Duck')
     expect(ES_GRAM_BOSSES[0].name).toBe('El Trasgu')
   })

@@ -85,6 +85,11 @@ const slave = (petits: string[], dizaines: string[], cent: string) => (n: number
   if (n < 20) return petits[n]
   return unite(n) ? `${dizaines[dizaine(n)]} ${petits[unite(n)]}` : dizaines[dizaine(n)]
 }
+const UK_PETITS = [
+  'нуль', 'один', 'два', 'три', 'чотири', "п'ять", 'шість', 'сім', 'вісім', "дев'ять", 'десять', 'одинадцять', 'дванадцять', 'тринадцять', 'чотирнадцять', "п'ятнадцять", 'шістнадцять', 'сімнадцять', 'вісімнадцять', "дев'ятнадцять",
+]
+const UK_DIZAINES = ['', '', 'двадцять', 'тридцять', 'сорок', "п'ятдесят", 'шістдесят', 'сімдесят', 'вісімдесят', "дев'яносто"]
+const ukrainien = slave(UK_PETITS, UK_DIZAINES, 'сто')
 const russe = slave(RU_PETITS, RU_DIZAINES, 'сто')
 const polonais = slave(PL_PETITS, PL_DIZAINES, 'sto')
 
@@ -94,6 +99,7 @@ function accordSlave(n: number, vingtEtUnSingulier: boolean): Accord {
   return unite(n) >= 2 && unite(n) <= 4 && dizaine(n) !== 1 ? 'few' : 'autre'
 }
 const ROUBLE: Record<Accord, string> = { one: 'рубль', few: 'рубля', autre: 'рублей' }
+const HRYVNIA: Record<Accord, string> = { one: 'гривня', few: 'гривні', autre: 'гривень' }
 const ZLOTY: Record<Accord, string> = { one: 'złoty', few: 'złote', autre: 'złotych' }
 
 function langue(l: Omit<LangueDuMarche, 'prix'> & { devantNom?: (n: number) => string }): LangueDuMarche {
@@ -152,6 +158,14 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     replique: (prix, client, billet) => `To będzie ${prix}. ${client} daje ${billet}.`,
     feminin: { 1: 'jedna', 2: 'dwie' },
     pieges: FIN_DU_MOT,
+  }),
+  uk: langue({
+    nombre: ukrainien,
+    monnaie: (n) => HRYVNIA[accordSlave(n, true)],
+    clients: ['Пані', 'Пан', 'Бабуся', 'Дідусь', 'Дівчинка', 'Хлопчик', 'Сусідка', 'Водій'],
+    replique: (prix, client, billet) => `З вас ${prix}. ${client} дає ${billet}.`,
+    feminin: { 1: 'одна', 2: 'дві' },
+    pieges: FIN_DU_MOT_RUSSE,
   }),
 }
 

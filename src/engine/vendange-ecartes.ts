@@ -30,6 +30,10 @@ const ECARTES: Partial<Record<LangCode, ReadonlySet<string>>> = {
     skarpetki soczewki spodnie studia urodziny usta wakacje wczasy wiadomości witaminy wybory wymagania wąsy włosy zajęcia zakupy
     zasoby zawody ziemniaki zęby ćwiczenia łyżwy ścieki śmieci światła święta żniwa życzenia
     pijaczyna zawalidroga`),
+  uk: mots(`
+    деруни чайові двері гроші вибори труднощі груди ліки сходи меблі сльози сутінки макарони стосунки ревнощі вареники налисники
+    голубці Карпати відходи лижі шахи штани джинси шорти рукавички чоботи кросівки шкарпетки окуляри батьки діти рідні люди канікули
+    колега суддя нероба скнара гульвіса рибалка собака лелека базікало`),
 }
 
 export const estEcarte = (mot: string, lang: LangCode): boolean => ECARTES[lang]?.has(mot) ?? false
