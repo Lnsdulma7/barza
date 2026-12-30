@@ -1,37 +1,6 @@
 // Histoires graduées (v0.16) côté base locale : progression (profil), réponses aux questions (attempts → XP),
 // lei de première lecture (xpLog), et ajout des mots touchés aux révisions (cartes « picked »).
 import { glossData } from '../engine/gloss'
-import histoiresB1 from '../../content/histoires/histoires-b1-1.json'
-import histoiresEn1 from '../../content/histoires/histoires-en-1.json'
-import histoiresEn2 from '../../content/histoires/histoires-en-2.json'
-import histoiresEs1 from '../../content/histoires/histoires-es-1.json'
-import histoiresEs2 from '../../content/histoires/histoires-es-2.json'
-import histoiresEs3 from '../../content/histoires/histoires-es-3.json'
-import histoiresEs4 from '../../content/histoires/histoires-es-4.json'
-import histoiresIt1 from '../../content/histoires/histoires-it-1.json'
-import histoiresIt2 from '../../content/histoires/histoires-it-2.json'
-import histoiresIt3 from '../../content/histoires/histoires-it-3.json'
-import histoiresIt4 from '../../content/histoires/histoires-it-4.json'
-import histoiresRu1 from '../../content/histoires/histoires-ru-1.json'
-import histoiresRu2 from '../../content/histoires/histoires-ru-2.json'
-import histoiresRu3 from '../../content/histoires/histoires-ru-3.json'
-import histoiresRu4 from '../../content/histoires/histoires-ru-4.json'
-import histoiresPl1 from '../../content/histoires/histoires-pl-1.json'
-import histoiresPl2 from '../../content/histoires/histoires-pl-2.json'
-import histoiresPl3 from '../../content/histoires/histoires-pl-3.json'
-import histoiresPl4 from '../../content/histoires/histoires-pl-4.json'
-import histoiresUk1 from '../../content/histoires/histoires-uk-1.json'
-import histoiresUk2 from '../../content/histoires/histoires-uk-2.json'
-import histoiresUk3 from '../../content/histoires/histoires-uk-3.json'
-import histoiresUk4 from '../../content/histoires/histoires-uk-4.json'
-import histoiresSw1 from '../../content/histoires/histoires-sw-1.json'
-import histoiresSw2 from '../../content/histoires/histoires-sw-2.json'
-import histoiresSw3 from '../../content/histoires/histoires-sw-3.json'
-import histoiresSw4 from '../../content/histoires/histoires-sw-4.json'
-import histoiresDe1 from '../../content/histoires/histoires-de-1.json'
-import histoiresDe2 from '../../content/histoires/histoires-de-2.json'
-import histoiresDe3 from '../../content/histoires/histoires-de-3.json'
-import histoiresDe4 from '../../content/histoires/histoires-de-4.json'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { addableRefs, questionExercise, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
 import { cardId, isNew, newCard } from '../engine/srs'
@@ -45,19 +14,26 @@ function storiesOf(files: unknown[]): Story[] {
   ) as unknown as Story[]
 }
 
-export const STORIES_RO = storiesOf([histoiresB1])
-export const STORIES_EN = storiesOf([histoiresEn1, histoiresEn2])
-export const STORIES_ES = storiesOf([histoiresEs1, histoiresEs2, histoiresEs3, histoiresEs4])
-export const STORIES_DE = storiesOf([histoiresDe1, histoiresDe2, histoiresDe3, histoiresDe4])
-export const STORIES_IT = storiesOf([histoiresIt1, histoiresIt2, histoiresIt3, histoiresIt4])
-export const STORIES_RU = storiesOf([histoiresRu1, histoiresRu2, histoiresRu3, histoiresRu4])
-export const STORIES_PL = storiesOf([histoiresPl1, histoiresPl2, histoiresPl3, histoiresPl4])
-export const STORIES_UK = storiesOf([histoiresUk1, histoiresUk2, histoiresUk3, histoiresUk4])
-export const STORIES_SW = storiesOf([histoiresSw1, histoiresSw2, histoiresSw3, histoiresSw4])
-export const storiesOfLang = (lang: LangCode): Story[] => (lang === 'en' ? STORIES_EN : lang === 'es' ? STORIES_ES : lang === 'de' ? STORIES_DE : lang === 'it' ? STORIES_IT : lang === 'ru' ? STORIES_RU : lang === 'pl' ? STORIES_PL : lang === 'uk' ? STORIES_UK : lang === 'sw' ? STORIES_SW : lang === 'ro' ? STORIES_RO : [])
+// Les histoires pèsent près de 1 Mo pour toutes les langues : on ne charge que celles du monde actif (import à la demande).
+const FILES: Partial<Record<LangCode, () => Promise<unknown[]>>> = {
+  ro: () => Promise.all([import('../../content/histoires/histoires-b1-1.json')]),
+  en: () => Promise.all([1, 2].map((n) => import(`../../content/histoires/histoires-en-${n}.json`))),
+  es: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-es-${n}.json`))),
+  de: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-de-${n}.json`))),
+  it: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-it-${n}.json`))),
+  ru: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-ru-${n}.json`))),
+  pl: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-pl-${n}.json`))),
+  uk: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-uk-${n}.json`))),
+  sw: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-sw-${n}.json`))),
+}
+export async function storiesOfLang(lang: LangCode): Promise<Story[]> {
+  const load = FILES[lang]
+  return load ? storiesOf((await load()).map((m) => (m as { default: unknown }).default)) : []
+}
 
-/** Histoires du monde actif, dans l'ordre de lecture conseillé. */
-export const STORIES: Story[] = storiesOfLang(BOOT_TARGET_LANG)
+/** Histoires du monde actif, dans l'ordre de lecture conseillé. Remplies par `storiesReady` : l'attendre avant de les lire. */
+export const STORIES: Story[] = []
+export const storiesReady: Promise<void> = storiesOfLang(BOOT_TARGET_LANG).then((list) => { STORIES.push(...list) })
 export const storyById = (id: string) => STORIES.find((s) => s.id === id)
 
 export async function loadStoriesProgress(base: BarzaDB = db): Promise<Record<string, StoryProgress>> {

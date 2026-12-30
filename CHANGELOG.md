@@ -8,6 +8,11 @@
 - Le swahili n'est toujours pas dans la liste des langues à apprendre.
 - Pas encore de leçons de grammaire swahilies : les boss d'Apprendre ne sont pas encore reliés à des leçons.
 
+## 0.317.1 — 2026-12-30 — Lire & parler sans attente
+
+- La page Lire chargeait à chaque ouverture les 1 125 contenus de toutes les langues et 1 Mo d'histoires de toutes les langues : elle ne charge plus que ceux de la langue apprise (dans mon test, 0,8 s de blocage devient 0,08 s).
+- Au lancement, le calcul de l'XP était refait une dizaine de fois en parallèle (accueil, route, succès, boutique…) : il est maintenant fait une seule fois et partagé, ce qui allège l'accueil et le profil.
+
 ## 0.317.0 — 2026-12-30 — Ukrainien : C1 et C2 ouverts
 
 - L'ukrainien est maintenant disponible de A1 à C2 (les niveaux C1 et C2 étaient retenus).

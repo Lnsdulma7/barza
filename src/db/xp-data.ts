@@ -34,8 +34,44 @@ async function cachedLevels(base: BarzaDB, langs: readonly LangCode[]): Promise<
   return levels
 }
 
+/**
+ * Au lancement, une dizaine d'écrans demandent en même temps le même calcul (accueil, route, succès, boutique…) : chacun
+ * relisait tout l'historique. Les appels qui arrivent pendant qu'un calcul identique est en cours partagent son résultat ;
+ * une écriture dans l'historique l'invalide, et rien n'est gardé une fois le calcul fini.
+ */
+const WATCHED = ['reviewLog', 'attempts', 'xpLog', 'cards', 'skills', 'profile', 'packs', 'canDo'] as const
+const shared = new WeakMap<BarzaDB, { version: number; pending: Map<string, Promise<unknown>> }>()
+function sharedOf(base: BarzaDB) {
+  let entry = shared.get(base)
+  if (entry) return entry
+  const created = { version: 0, pending: new Map<string, Promise<unknown>>() }
+  const bump = () => { created.version++; created.pending.clear() }
+  const onWrite = (trans: { on: (event: string, cb: () => void) => unknown }) => { bump(); trans.on('complete', bump); trans.on('abort', bump) }
+  for (const name of WATCHED) {
+    const table = (base as unknown as Record<string, { hook: (...a: unknown[]) => void }>)[name]
+    table.hook('creating', function (_k: unknown, _o: unknown, trans: never) { onWrite(trans) })
+    table.hook('updating', function (_m: unknown, _k: unknown, _o: unknown, trans: never) { onWrite(trans) })
+    table.hook('deleting', function (_k: unknown, _o: unknown, trans: never) { onWrite(trans) })
+  }
+  shared.set(base, created)
+  return created
+}
+function once<T>(base: BarzaDB, key: string, compute: () => Promise<T>): Promise<T> {
+  const entry = sharedOf(base)
+  const hit = entry.pending.get(key)
+  if (hit) return hit as Promise<T>
+  const version = entry.version
+  const run = compute().finally(() => { if (entry.version === version && entry.pending.get(key) === run) entry.pending.delete(key) })
+  entry.pending.set(key, run)
+  return run
+}
+
 /** Tous les événements d'XP de l'historique, à partir de `since` (inclus) s'il est donné. */
-export async function collectEvents(base: BarzaDB = db, since?: Date): Promise<XpEvent[]> {
+export function collectEvents(base: BarzaDB = db, since?: Date): Promise<XpEvent[]> {
+  return once(base, `events|${since?.getTime() ?? ''}`, () => computeEvents(base, since))
+}
+
+async function computeEvents(base: BarzaDB, since?: Date): Promise<XpEvent[]> {
   const [log, attempts, cards, skills] = await Promise.all([
     base.reviewLog.orderBy('reviewedAt').toArray(),
     since ? base.attempts.where('at').aboveOrEqual(since).toArray() : base.attempts.toArray(),
@@ -120,7 +156,11 @@ export interface XpContext {
 }
 
 /** Tout ce qu'affichent l'accueil, la fin de session et le profil. */
-export async function loadXpContext(now = new Date(), base: BarzaDB = db): Promise<XpContext> {
+export function loadXpContext(now = new Date(), base: BarzaDB = db): Promise<XpContext> {
+  return once(base, `ctx|${dayKey(now)}|${Math.floor(now.getTime() / 60000)}`, () => computeXpContext(now, base))
+}
+
+async function computeXpContext(now: Date, base: BarzaDB): Promise<XpContext> {
   const start = startOfDay(now)
   const [entries, todayEvents, profile] = await Promise.all([
     base.xpLog.toArray(),

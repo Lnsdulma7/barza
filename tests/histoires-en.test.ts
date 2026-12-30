@@ -8,8 +8,8 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('en.core
   for (const it of JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')).items as { id: string }[]) ids.add(it.id)
 }
 
-describe('histoires anglaises', () => {
-  const stories = storiesOfLang('en')
+describe('histoires anglaises', async () => {
+  const stories = await storiesOfLang('en')
   it('10 histoires valides (mots, renvois, questions, preuves)', () => {
     expect(stories).toHaveLength(10)
     expect(checkStories({ version: '1.0.0', stories } as never, ids)).toEqual([])
@@ -20,8 +20,8 @@ describe('histoires anglaises', () => {
       expect(Object.values(s.words).some((w) => w.ref)).toBe(true)
     }
   })
-  it('le roumain garde ses 8 histoires, les autres langues n’en ont pas', () => {
-    expect(storiesOfLang('ro')).toHaveLength(8)
-    expect(storiesOfLang('fr')).toHaveLength(0)
+  it('le roumain garde ses 8 histoires, les autres langues n’en ont pas', async () => {
+    expect(await storiesOfLang('ro')).toHaveLength(8)
+    expect(await storiesOfLang('fr')).toHaveLength(0)
   })
 })
