@@ -167,7 +167,22 @@ const UK: Record<PhraseId, string> = {
   achete: 'Куплено!', felicitations: 'Вітаємо!', bonjourNom: 'Добрий день, {nom}!', serieDebut: 'Твоя серія починається сьогодні!',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, el: EL, uk: UK, fr: FR }
+const SW: Record<PhraseId, string> = {
+  salutMatin: 'Habari za asubuhi', salutJour: 'Habari za mchana', salutSoir: 'Habari za jioni',
+  bulleConjugaison: 'Hongera! Vitenzi?', bulleGrammaire: 'Hongera! Sarufi?', bulleQuiz: 'Jaribio la haraka?', bulleFini: 'Hiyo inatosha leo!',
+  bulleFlamme: 'Moto umelala.', bulleRetour: 'Karibu tena!', bulleEncore: 'Haya, kidogo tu!', bulleDebut: 'Tuanze!',
+  defiEssais: 'Haya, tuyakusanye yote!',
+  reviseDebut: 'Turudie!', reviseLecon: 'Na somo moja zaidi!', reviseVerbes: 'Sasa vitenzi!', reviseFin: 'Vizuri sana!',
+  bravo: 'Hongera, {nom}!', bine: 'Vizuri, {nom}!', nimicAzi: 'Hakuna leo',
+  saisonPrintemps: 'Machipuo yamefika!', saisonEte: 'Kiangazi kimekolea!', saisonAutomne: 'Vuli imefika.', saisonHiver: 'Majira ya baridi yanabisha hodi.',
+  feteDouble: 'Sikukuu mbili!', feteAttend: 'Umepata kadi!', feteSalutari: 'Salamu kutoka Tanzania!', fetePoste: 'ZANZIBAR',
+  feteCatre: 'Kwa: {nom}', feteAcasa: 'Nyumbani', fetePrietenii: 'Marafiki zako wanakutakia:',
+  journee: 'Ulifanya nini leo?', parfait: 'Kamilifu!', presqueParfait: 'Karibu kamilifu!', bienTravaille: 'Kazi nzuri!', juste: 'Sawa!',
+  serieAbri: 'Mfululizo wako uko salama', flammeReprend: 'Moto umewaka tena', themeMaitrise: 'Umeimudu mada hii!',
+  achete: 'Imenunuliwa!', felicitations: 'Hongera!', bonjourNom: 'Habari, {nom}!', serieDebut: 'Mfululizo wako unaanza leo!',
+}
+
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, el: EL, uk: UK, sw: SW, fr: FR }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {
@@ -196,11 +211,12 @@ const JOURS_DE_SUITE: Partial<Record<LangCode, Nombre>> = {
   fr: (n) => `${n} ${accord('fr', n, { one: 'jour', other: 'jours' })} d’affilée !`,
   el: (n) => `${n} ${accord('el', n, { one: 'μέρα', other: 'μέρες' })} στη σειρά!`,
   uk: (n) => `${n} ${accord('uk', n, { one: 'день', few: 'дні', other: 'днів' })} поспіль!`,
+  sw: (n) => `Siku ${n} mfululizo!`,
 }
 /** Bonnes réponses d'affilée : fêtées de 5 en 5, donc toujours au pluriel. */
 const REPONSES_DE_SUITE: Partial<Record<LangCode, Nombre>> = {
   en: (n) => `${n} in a row!`, es: (n) => `¡${n} seguidas!`, de: (n) => `${n} in Folge!`, it: (n) => `${n} di fila!`, ru: (n) => `${n} подряд!`,
-  pl: (n) => `${n} z rzędu!`, fr: (n) => `${n} d’affilée !`, el: (n) => `${n} στη σειρά!`, uk: (n) => `${n} поспіль!`,
+  pl: (n) => `${n} z rzędu!`, fr: (n) => `${n} d’affilée !`, el: (n) => `${n} στη σειρά!`, uk: (n) => `${n} поспіль!`, sw: (n) => `${n} mfululizo!`,
 }
 const NOMBRE_DE_MOTS: Partial<Record<LangCode, Nombre>> = {
   en: (n) => `${n} ${accord('en', n, { one: 'word', other: 'words' })}!`,
@@ -212,6 +228,7 @@ const NOMBRE_DE_MOTS: Partial<Record<LangCode, Nombre>> = {
   fr: (n) => `${n} ${accord('fr', n, { one: 'mot', other: 'mots' })} !`,
   el: (n) => `${n} ${accord('el', n, { one: 'λέξη', other: 'λέξεις' })}!`,
   uk: (n) => `${n} ${accord('uk', n, { one: 'слово', few: 'слова', other: 'слів' })}!`,
+  sw: (n) => `Maneno ${n}!`,
 }
 
 /** « 7 jours d'affilée » dans la langue apprise ; rien en roumain, qui a sa propre formule. */

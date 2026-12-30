@@ -153,6 +153,9 @@ function exampleContainsWord(item: { text: string; forms?: Record<string, string
   const tokens = new Set((norm(example).match(WORD) ?? []).flatMap((t) => [t, ...t.split(/['’]/)]))
   const entries = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)]
   // Verbes réfléchis slaves (russe, ukrainien : -ся) : le radical suffit, la terminaison réfléchie et la personne changent à chaque forme.
+  // Swahili : le radical (forms.tema) se glisse dans le mot (ni-na-soma, wa-li-soma, m-zuri, ki-zuri) : il suffit qu'un mot de l'exemple le contienne.
+  const tema = (item.forms as Record<string, string> | undefined)?.tema
+  if (tema && tema.length >= 2 && [...tokens].some((t) => t.includes(norm(tema)))) return true
   const stems = entries.flatMap(significant).filter((w) => /[\p{Script=Cyrillic}]{6,}ся$/u.test(w)).map((w) => w.slice(0, -2)).map((w) => w.slice(0, Math.max(4, Math.min(5, w.length - 3))))
   if (stems.some((st) => [...tokens].some((t) => t.startsWith(st)))) return true
   return entries.flatMap(significant).flatMap((w) => [w, ...w.split(/['’]/)]).some((w) => tokens.has(w) || (w.length >= 4 && [...tokens].some((t) => t.startsWith(w.slice(0, Math.max(3, w.length - 2))))))

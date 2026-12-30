@@ -1,0 +1,223 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "sw",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "sw.core.c2.vitendawili",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Devinettes et formules traditionnelles",
+      "en": "Riddles and traditional formulas"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:vitendawili"
+    ],
+    "reviewedAt": "2026-12-30",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-30",
+        "note": "Création : 8 entrées de niveau C2 (swahili standard)."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-30",
+        "note": "Relecture indépendante (relecteur sans contexte de production, non natif) : classes nominales, formes verbales, exemples et traductions corrigés ; quasi-doublons retirés ; vérifications ponctuelles sur le Wiktionnaire anglais."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.sw.vitendawili.kutega-kitendawili",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "kutega kitendawili",
+      "fr": "poser une devinette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "tega",
+        "prez": "anatega",
+        "passe": "alitega",
+        "futur": "atatega",
+        "neg": "hatega"
+      },
+      "examples": [
+        {
+          "text": "Bibi huwa anapenda kutega kitendawili kwa wajukuu wake kabla ya kusimulia hadithi ya usiku.",
+          "fr": "Grand-mère aime poser une devinette à ses petits-enfants avant de raconter l'histoire du soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.vitendawili.kutegua-kitendawili",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "kutegua kitendawili",
+      "fr": "résoudre une devinette, trouver la réponse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "tegua",
+        "prez": "anategua",
+        "passe": "alitegua",
+        "futur": "atategua",
+        "neg": "hategui"
+      },
+      "examples": [
+        {
+          "text": "Ni nani ataweza kutegua kitendawili hiki ambacho hakuna aliyekijibu kwa zaidi ya saa nzima?",
+          "fr": "Qui saura résoudre cette devinette à laquelle personne n'a répondu depuis plus d'une heure ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.vitendawili.kitendawili-tega",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "Kitendawili! Tega!",
+      "fr": "Devinette ! Pose-la ! (formule d'ouverture : l'auditoire invite à poser la devinette)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mwalimu aliposema kitendawili, watoto wote wakajibu kwa sauti moja kitendawili, tega, wakisubiri swali lake.",
+          "fr": "Quand le maître dit kitendawili, tous les enfants répondirent en chœur : tega, attendant sa question."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.vitendawili.nipe-mji",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "Nipe mji",
+      "fr": "Donne-moi la ville (je donne ma langue au chat, dis-moi la réponse)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Nimeshindwa kabisa kujua jibu lako, kwa hiyo nakwambia tu nipe mji ili unieleze.",
+          "fr": "Je suis tout à fait incapable de trouver ta réponse, alors je te dis simplement nipe mji pour que tu me l'expliques."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.vitendawili.mji-wako",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "Mji wako",
+      "fr": "La ville est à toi (réponse de celui qui pose la devinette : tu as abandonné, voici la réponse)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Alipokubali kushindwa, mtegaji akamjibu kwa tabasamu mji wako, kisha akamwambia jibu sahihi la kitendawili.",
+          "fr": "Lorsqu'il admit sa défaite, celui qui posait la devinette lui répondit en souriant mji wako, puis lui donna la bonne réponse."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.sw.vitendawili.nyumba-yangu-haina-mlango",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "Nyumba yangu haina mlango",
+      "fr": "Ma maison n'a pas de porte (réponse : yai, l'œuf)",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "Mtoto alimuuliza babu nyumba yangu haina mlango, kisha akacheka alipogundua kwamba jibu lake ni yai.",
+          "fr": "L'enfant demanda à son grand-père nyumba yangu haina mlango, puis rit en découvrant que la réponse était yai, l'œuf."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.vitendawili.kufumbua",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "kufumbua",
+      "fr": "déchiffrer, dénouer (une énigme)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "fumbua",
+        "prez": "anafumbua",
+        "passe": "alifumbua",
+        "futur": "atafumbua",
+        "neg": "hafumbui"
+      },
+      "examples": [
+        {
+          "text": "Aliweza kufumbua fumbo hilo gumu baada ya kutafakari kwa saa kadhaa mfululizo bila kuchoka.",
+          "fr": "Il parvint à déchiffrer cette énigme difficile après plusieurs heures de réflexion sans relâche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.sw.vitendawili.kufumba",
+      "level": "C2",
+      "tags": [
+        "theme:vitendawili"
+      ],
+      "text": "kufumba",
+      "fr": "fermer (les yeux) ; poser des énigmes, parler par énigmes (kufumba mafumbo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "forms": {
+        "tema": "fumba",
+        "prez": "anafumba",
+        "passe": "alifumba",
+        "futur": "atafumba",
+        "neg": "hafumbi"
+      },
+      "examples": [
+        {
+          "text": "Mzee huyo hupenda kufumba mafumbo yake, hivyo vijana hulazimika kutafakari ili kuelewa alichokusudia.",
+          "fr": "Ce vieil homme aime parler par énigmes, si bien que les jeunes doivent réfléchir pour comprendre ce qu'il voulait dire."
+        }
+      ]
+    }
+  ]
+}

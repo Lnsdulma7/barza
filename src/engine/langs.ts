@@ -1,7 +1,7 @@
 // Langues de Barza (décision du 2026-12-20) : codes ISO 639-1, mêmes codes pour la langue apprise,
 // la langue de l'interface et les clés des textes du contenu (`{ "ro": "socru", "fr": "beau-père" }`).
 
-export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru', 'pl', 'el', 'uk'] as const
+export const LANGS = ['ro', 'en', 'fr', 'es', 'de', 'it', 'ru', 'pl', 'el', 'uk', 'sw'] as const
 export type LangCode = (typeof LANGS)[number]
 
 /** Langues d'interface disponibles aujourd'hui, avec leur nom dans leur propre langue (jamais traduit). */
@@ -28,7 +28,7 @@ export const LEARN_LANGS: { code: LangCode; name: string }[] = [
 ]
 
 /** Nom de chaque langue dans sa propre langue (jamais traduit). */
-export const LANG_NAMES: Record<LangCode, string> = { ro: 'Română', en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', it: 'Italiano', ru: 'Русский', pl: 'Polski', el: 'Ελληνικά', uk: 'Українська' }
+export const LANG_NAMES: Record<LangCode, string> = { ro: 'Română', en: 'English', fr: 'Français', es: 'Español', de: 'Deutsch', it: 'Italiano', ru: 'Русский', pl: 'Polski', el: 'Ελληνικά', uk: 'Українська', sw: 'Kiswahili' }
 
 /**
  * Langue d'interface à proposer au premier lancement : la première langue du téléphone que l'app propose,
@@ -166,12 +166,13 @@ const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
   ru: { en: 'roubles', fr: 'roubles', es: 'rublos', de: 'Rubel', it: 'rubli', ru: 'рублей', ro: 'ruble', pl: 'rubli', uk: 'рублів' },
   pl: { en: 'zlotys', fr: 'zlotys', es: 'eslotis', de: 'Zloty', it: 'zloty', ru: 'злотых', ro: 'zloți', pl: 'złotych', el: 'ζλότι', uk: 'злотих' },
   uk: { en: 'hryvnias', fr: 'hryvnias', es: 'grivnas', de: 'Hrywnja', it: 'grivne', ru: 'гривны', ro: 'hrivne', pl: 'hrywien', uk: 'гривень' },
+  sw: { en: 'shillings', fr: 'shillings', es: 'chelines', de: 'Schilling', it: 'scellini', ru: 'шиллинги', ro: 'șilingi', pl: 'szylingów', sw: 'shilingi' },
   el: { en: 'euros', fr: 'euros', es: 'euros', de: 'Euro', it: 'euro', ru: 'евро', ro: 'euro', pl: 'euro', el: 'ευρώ', uk: 'євро' },
 }
 
 /** Guillemets d'une citation écrite dans la langue `lang` : „ ” en roumain et allemand, « » en français, espagnol, italien et russe, “ ” en anglais. */
 export function quoted(text: string, lang: LangCode = currentTargetLang): string {
-  const q: Partial<Record<LangCode, [string, string]>> = { ro: ['„', '”'], de: ['„', '“'], fr: ['« ', ' »'], es: ['«', '»'], it: ['«', '»'], ru: ['«', '»'], pl: ['„', '”'], el: ['«', '»'], uk: ['«', '»'] }
+  const q: Partial<Record<LangCode, [string, string]>> = { ro: ['„', '”'], de: ['„', '“'], fr: ['« ', ' »'], es: ['«', '»'], it: ['«', '»'], ru: ['«', '»'], pl: ['„', '”'], el: ['«', '»'], uk: ['«', '»'], sw: ['“', '”'] }
   const [open, close] = q[lang] ?? ['“', '”']
   return `${open}${text}${close}`
 }
@@ -196,4 +197,5 @@ export const SPECIAL_LETTERS: Partial<Record<LangCode, readonly string[]>> = {
   pl: ['ą', 'ć', 'ę', 'ł', 'ń', 'ó', 'ś', 'ź', 'ż'],
   el: ['ά', 'έ', 'ή', 'ί', 'ό', 'ύ', 'ώ', 'ϊ', 'ϋ'],
   uk: ['ї', 'є', 'і', 'ґ'],
+  sw: [],
 }
