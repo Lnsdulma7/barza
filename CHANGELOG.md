@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.316.3 — 2026-12-30 — Diagnostic : écran par écran
+
+- Le rapport du diagnostic de fluidité indique l'écran de chaque blocage, la part script / rendu, les écrans les plus lourds et les touches les plus lentes avec l'élément touché.
+
 ## 0.316.2 — 2026-12-30 — Diagnostic : rapport conservé
 
 - Le rapport du diagnostic de fluidité reste affiché dans Réglages, même si on a quitté l'écran pendant la mesure.
