@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.317.0 — 2026-12-30 — Ukrainien : C1 et C2 ouverts
+
+- L'ukrainien est maintenant disponible de A1 à C2 (les niveaux C1 et C2 étaient retenus).
+- Contrôle automatique de grammaire (LanguageTool) sur 6 312 phrases d'ukrainien : aucune faute confirmée.
+- Rétro-traduction à l'aveugle de 2 160 traductions (en, es, de, it, ru, pl) : un seul écart de sens, corrigé.
+- Exemples russes à la première ou deuxième personne rendus neutres (« нашёл(а) », « рад(а) »).
+
 ## 0.316.4 — 2026-12-30 — Lancement allégé
 
 - À chaque ouverture, l'app rechargeait les 1 125 fichiers de contenu (plus de 1 150 requêtes) pour vérifier leur installation. Elle ne le fait plus que la première fois après une mise à jour, un changement de langue apprise ou une importation de sauvegarde.
