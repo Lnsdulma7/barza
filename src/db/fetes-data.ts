@@ -10,6 +10,7 @@ import calendrierDe from '../../content/fetes/calendrier.de.json'
 import calendrierIt from '../../content/fetes/calendrier.it.json'
 import calendrierRu from '../../content/fetes/calendrier.ru.json'
 import calendrierPl from '../../content/fetes/calendrier.pl.json'
+import calendrierUk from '../../content/fetes/calendrier.uk.json'
 import { BOOT_TARGET_LANG } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { feteAchievement, latestFeteDay, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
@@ -18,7 +19,7 @@ import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engi
 import { db, type BarzaDB } from './db'
 
 /** Calendrier du monde choisi au démarrage (l'appli se recharge quand on change de langue apprise) : roumain, ou anglais. */
-export const CALENDRIER = glossData(BOOT_TARGET_LANG === 'en' ? calendrierEn : BOOT_TARGET_LANG === 'es' ? calendrierEs : BOOT_TARGET_LANG === 'de' ? calendrierDe : BOOT_TARGET_LANG === 'it' ? calendrierIt : BOOT_TARGET_LANG === 'ru' ? calendrierRu : BOOT_TARGET_LANG === 'pl' ? calendrierPl : calendrierRo) as CalendrierFile
+export const CALENDRIER = glossData(BOOT_TARGET_LANG === 'en' ? calendrierEn : BOOT_TARGET_LANG === 'es' ? calendrierEs : BOOT_TARGET_LANG === 'de' ? calendrierDe : BOOT_TARGET_LANG === 'it' ? calendrierIt : BOOT_TARGET_LANG === 'ru' ? calendrierRu : BOOT_TARGET_LANG === 'pl' ? calendrierPl : BOOT_TARGET_LANG === 'uk' ? calendrierUk : calendrierRo) as CalendrierFile
 export const FETES: Fete[] = CALENDRIER.fetes
 
 const files = import.meta.glob<Pack>('/content/fetes/fete.*.json', { eager: true, import: 'default' })

@@ -1,0 +1,247 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "uk",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "uk.fete.anniversaire",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Ton anniversaire"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-anniversaire"
+  ],
+  "reviewedAt": "2026-12-30",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-30",
+    "note": "Création du pack de la fête du monde ukrainien. Relecture indépendante (non native) faite : corrections appliquées."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.uk.fete-anniversaire",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "fr": "Ton anniversaire",
+   "title": {
+    "fr": "Ton anniversaire"
+   },
+   "body": {
+    "fr": "Aujourd’hui, c’est ton **день народження** ! En Ukraine, on apporte un **торт** avec des **свічки**, on fait un vœu et on souffle. Selon la tradition, les invités chantent souvent **Многая літа**, qui veut dire « de nombreuses années » : c’est ce qu’on te souhaite. Beaucoup de gens fêtent aussi leurs **іменини**, le jour de leur prénom."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-anniversaire.imenyny",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "іменини",
+   "fr": "fête du prénom (jour du saint patron)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "Сьогодні іменини в сусідки.",
+     "fr": "Aujourd'hui, c'est la fête de la voisine."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-anniversaire.svichka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "свічка",
+   "fr": "bougie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "свічки"
+   },
+   "examples": [
+    {
+     "text": "На торті п'ять свічок.",
+     "fr": "Il y a cinq bougies sur le gâteau."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-anniversaire.tort",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "торт",
+   "fr": "gâteau (de fête)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "торти",
+    "gen": "торта"
+   },
+   "examples": [
+    {
+     "text": "Мама пече торт.",
+     "fr": "Maman fait un gâteau."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-anniversaire.kulka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "кулька",
+   "fr": "ballon (gonflable)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "кульки"
+   },
+   "examples": [
+    {
+     "text": "У дитини червона кулька.",
+     "fr": "L'enfant a un ballon rouge."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-anniversaire.siurpryz",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "сюрприз",
+   "fr": "surprise",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "m",
+   "forms": {
+    "pl": "сюрпризи",
+    "gen": "сюрпризу"
+   },
+   "examples": [
+    {
+     "text": "У мене для тебе сюрприз.",
+     "fr": "J'ai une surprise pour toi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.uk.fete-anniversaire.zaduvaty",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "задувати",
+   "fr": "souffler (une bougie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "задуваю",
+    "s3": "задуває",
+    "perf": "задути"
+   },
+   "examples": [
+    {
+     "text": "Задуй усі свічки!",
+     "fr": "Souffle toutes les bougies !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.fete-anniversaire.z-dnem-narodzhennia",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "З днем народження!",
+   "fr": "Joyeux anniversaire !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "З днем народження, люба Оксано!",
+     "fr": "Joyeux anniversaire, chère Oksana !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.fete-anniversaire.zahadai-bazhannia",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Загадай бажання!",
+   "fr": "Fais un vœu !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Заплющ очі й загадай бажання!",
+     "fr": "Ferme les yeux et fais un vœu !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.uk.fete-anniversaire.mnohaia-lita",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Многая літа!",
+   "fr": "Longue vie ! (chant de fête, « de nombreuses années »)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "soutenu",
+   "examples": [
+    {
+     "text": "Усі співають: Многая літа!",
+     "fr": "Tout le monde chante : Longue vie !"
+    }
+   ]
+  }
+ ]
+}
