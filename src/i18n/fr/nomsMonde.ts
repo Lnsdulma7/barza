@@ -32,6 +32,22 @@ export const nomsBoss = {
   bebok: 'Le Bebok',
   twardowski: 'Pan Twardowski',
   licho: 'Le Licho',
+  lysagora: 'La Sorcière de Lysa Hora',
+  mavka: 'La Mavka',
+  vovkulak: 'Le Vovkulak',
+  chuhaister: 'Le Tchouhaïster',
+  molfar: 'Le Molfar',
+  vodianyk: 'Le Vodianyk',
+  rusalka: 'La Roussalka',
+  zmiy: 'Le Zmiy',
+  rukavychka: 'La Moufle',
+  lisovyk: 'Le Lisovyk',
+  kotyhoroshko: 'Kotyhoroshko',
+  mykyta: 'Le Renard Mykyta',
+  kotsky: 'Pan Kotsky',
+  ivasyk: 'Ivasyk-Telesyk',
+  shchedryk: 'L’Hirondelle Shchedryk',
+  sova: 'La Chouette sage',
 } as const
 
 export const nomsEtapes = {
@@ -59,6 +75,9 @@ export const nomsEtapes = {
   karkonosze: 'Karkonosze',
   zabrze: 'Zabrze',
   ksiezyc: 'La Lune',
+  podillia: 'Podolie',
+  hutsulshchyna: 'Houtsoulie',
+  odesa: 'Odessa',
 } as const
 
 export const nomsAllies = {

@@ -70,6 +70,7 @@ const EXEMPLES: Partial<Record<LangCode, Partial<Record<Gender, string>>>> = {
   it: { f: 'la casa, la chiave', m: 'il libro, il mare' },
   ru: { f: 'книга, ночь', m: 'стол, день', n: 'окно, море' },
   pl: { f: 'książka, noc', m: 'stół, dzień', n: 'okno, morze' },
+  uk: { f: 'книга, ніч', m: 'стіл, день', n: 'вікно, море' },
 }
 
 export const VENDANGE_RULES: VendangeRule[] = [
@@ -200,6 +201,7 @@ const DEVANT_LE_NOM: Partial<Record<LangCode, Partial<Record<Gender, string>>>> 
   it: { f: 'questa', m: 'questo' },
   ru: { f: 'эта', m: 'этот', n: 'это' },
   pl: { f: 'ta', m: 'ten', n: 'to' },
+  uk: { f: 'ця', m: 'цей', n: 'це' },
 }
 
 /** Note « À retenir » pour un nom : « masculin : un pom, doi pomi », « féminin : esta casa ». */

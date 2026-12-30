@@ -110,7 +110,7 @@ export const MINI_BOSSES_UK: MiniBoss[] = [
   { id: 'sova', name: 'La Chouette sage' },
 ]
 /** Mini boss du monde actif ; le cycle du duel s'adapte à leur nombre et ignore les identifiants de l'autre monde. */
-export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : BOOT_TARGET_LANG === 'it' ? MINI_BOSSES_IT : BOOT_TARGET_LANG === 'ru' ? MINI_BOSSES_RU.map(bossNomme) : BOOT_TARGET_LANG === 'pl' ? MINI_BOSSES_PL.map(bossNomme) : BOOT_TARGET_LANG === 'uk' ? MINI_BOSSES_UK : MINI_BOSSES_RO
+export const MINI_BOSSES: MiniBoss[] = BOOT_TARGET_LANG === 'en' ? MINI_BOSSES_EN : BOOT_TARGET_LANG === 'es' ? MINI_BOSSES_ES : BOOT_TARGET_LANG === 'de' ? MINI_BOSSES_DE : BOOT_TARGET_LANG === 'it' ? MINI_BOSSES_IT : BOOT_TARGET_LANG === 'ru' ? MINI_BOSSES_RU.map(bossNomme) : BOOT_TARGET_LANG === 'pl' ? MINI_BOSSES_PL.map(bossNomme) : BOOT_TARGET_LANG === 'uk' ? MINI_BOSSES_UK.map(bossNomme) : MINI_BOSSES_RO
 export const MINI_BOSS_BY_ID = new Map(MINI_BOSSES.map((b) => [b.id, b]))
 
 /** État gardé dans le profil. `cycle` : ordre mélangé en cours ; `pos` : prochain boss à tirer. */

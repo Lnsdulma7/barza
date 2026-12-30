@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.316.0 — 2026-12-30 — Cours d'ukrainien ouvert de A1 à B2
+
+- L'ukrainien rejoint les langues à apprendre : vocabulaire, 55 leçons, test de niveau, voyage, quête, scènes, histoires, fêtes, objets, traduits en 6 langues. Les niveaux C1 et C2 restent masqués.
+- Jeu du jour en ukrainien : le Marché compte en ukrainien (hryvnias accordées), la Vendange et Vulpița parlent ukrainien.
+- Noms des boss et des étapes ukrainiens traduits dans les 8 langues d'interface.
+- Genre corrigé pour 11 noms (par exemple « розлучення », « прізвище »).
+
 ## 0.315.0 — 2026-12-30 — Ukrainien : cours traduit en 6 langues (langue masquée)
 
 - Le cours d'ukrainien (vocabulaire A1 à C2, leçons, test de niveau, voyage, quête, scènes, histoires, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais : 13 013 textes par langue.
