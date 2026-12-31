@@ -61,6 +61,12 @@ export const catalogue = {
   accJumelles: { nom: 'Jumelles', desc: 'Des jumelles pour guetter les oiseaux, comme celles de Taras en Polissia.' },
   accGerdan: { nom: 'Collier gerdan', desc: 'Un large collier de perles houtsoule, le gerdan, comme à Verkhovyna.' },
   accKnyha: { nom: 'Livre peint', desc: 'Un livre à couverture peinte façon Petrykivka, comme celui de Sofiia à Dnipro.' },
+  accOlivier: { nom: 'Couronne d’olivier', desc: 'Une couronne de rameaux d’olivier, comme celle d’Eleni à Athènes.' },
+  accCasquegrimpe: { nom: 'Casque d’escalade', desc: 'Un casque d’escalade, comme celui de Stavros aux Météores.' },
+  accKasketo: { nom: 'Casquette de pêcheur', desc: 'Une casquette de pêcheur en laine, comme celle de Katerina dans les Cyclades.' },
+  accLyra: { nom: 'Lyra crétoise', desc: 'Une lyra crétoise, petit violon à trois cordes, comme celle de Manolis en Crète.' },
+  accTagari: { nom: 'Besace tissée', desc: 'Une besace tissée, le tagari, comme celle de Despina au Pélion.' },
+  accGlitsa: { nom: 'Bâton de berger', desc: 'Un bâton de berger, la glitsa, comme celui de Yannis au Zagori.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -156,6 +162,12 @@ export const accessoires = {
   jumelles: { nom: 'Jumelles', avec: 'ses jumelles' },
   gerdan: { nom: 'Collier gerdan', avec: 'son collier gerdan' },
   knyha: { nom: 'Livre peint', avec: 'son livre peint' },
+  olivier: { nom: 'Couronne d’olivier', avec: 'sa couronne d’olivier' },
+  casquegrimpe: { nom: 'Casque d’escalade', avec: 'son casque d’escalade' },
+  kasketo: { nom: 'Casquette de pêcheur', avec: 'sa casquette de pêcheur' },
+  lyra: { nom: 'Lyra crétoise', avec: 'sa lyra' },
+  tagari: { nom: 'Besace tissée', avec: 'sa besace tissée' },
+  glitsa: { nom: 'Bâton de berger', avec: 'son bâton de berger' },
 } as const
 
 export const objets = {
@@ -174,6 +186,7 @@ export const objets = {
   sbiten: { nom: 'Tasse de sbiten', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   cwikla: { nom: 'Bocal de ćwikła', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   ail: { nom: 'Bocal d’ail mariné', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  tyrokafteri: { nom: 'Pot de tyrokafteri', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   moutarde: { nom: 'Pot de moutarde', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   clochette: { nom: 'Clochette', court: 'Voix seule : le mot {cible} n’est pas écrit.', effet: 'Voix seule : le mot {cible} n’est pas écrit. +30 % d’XP.' },
   aiguille: { nom: 'Aiguille', court: 'Diacritiques exigés : « presque juste » compte faux.', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },

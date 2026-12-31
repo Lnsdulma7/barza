@@ -8,6 +8,7 @@ import voyageIt from '../../content/voyage/voyage.it.json'
 import voyageRu from '../../content/voyage/voyage.ru.json'
 import voyagePl from '../../content/voyage/voyage.pl.json'
 import voyageUk from '../../content/voyage/voyage.uk.json'
+import voyageEl from '../../content/voyage/voyage.el.json'
 import voyageSw from '../../content/voyage/voyage.sw.json'
 import { glossData } from '../engine/gloss'
 import queteRo from '../../content/quete/quete.json'
@@ -18,6 +19,7 @@ import queteIt from '../../content/quete/quete.it.json'
 import queteRu from '../../content/quete/quete.ru.json'
 import quetePl from '../../content/quete/quete.pl.json'
 import queteUk from '../../content/quete/quete.uk.json'
+import queteEl from '../../content/quete/quete.el.json'
 import queteSw from '../../content/quete/quete.sw.json'
 import { normalizeLearned, normalizeQuete, type QueteFile } from '../engine/quete'
 import { queteAvecNoms, voyageAvecNoms } from '../engine/noms-monde'
@@ -32,6 +34,7 @@ export const VOYAGE_IT = voyageAvecNoms(normalizeLearned(voyageIt) as VoyageFile
 export const VOYAGE_RU = voyageAvecNoms(normalizeLearned(voyageRu) as VoyageFile)
 export const VOYAGE_PL = voyageAvecNoms(normalizeLearned(voyagePl) as VoyageFile)
 export const VOYAGE_UK = voyageAvecNoms(normalizeLearned(voyageUk) as VoyageFile)
+export const VOYAGE_EL = voyageAvecNoms(normalizeLearned(voyageEl) as VoyageFile)
 export const VOYAGE_SW = voyageAvecNoms(normalizeLearned(voyageSw) as VoyageFile)
 export const QUETE_RO = glossData(queteRo) as unknown as QueteFile
 export const QUETE_EN = normalizeQuete(queteEn)
@@ -41,10 +44,11 @@ export const QUETE_IT = normalizeQuete(queteIt)
 export const QUETE_RU = queteAvecNoms(normalizeQuete(queteRu))
 export const QUETE_PL = queteAvecNoms(normalizeQuete(quetePl))
 export const QUETE_UK = queteAvecNoms(normalizeQuete(queteUk))
+export const QUETE_EL = queteAvecNoms(normalizeQuete(queteEl))
 export const QUETE_SW = queteAvecNoms(normalizeQuete(queteSw))
 
-export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : lang === 'es' ? VOYAGE_ES : lang === 'de' ? VOYAGE_DE : lang === 'it' ? VOYAGE_IT : lang === 'ru' ? VOYAGE_RU : lang === 'pl' ? VOYAGE_PL : lang === 'uk' ? VOYAGE_UK : lang === 'sw' ? VOYAGE_SW : VOYAGE_RO)
-export const queteOfLang = (lang: LangCode): QueteFile => (lang === 'en' ? QUETE_EN : lang === 'es' ? QUETE_ES : lang === 'de' ? QUETE_DE : lang === 'it' ? QUETE_IT : lang === 'ru' ? QUETE_RU : lang === 'pl' ? QUETE_PL : lang === 'uk' ? QUETE_UK : lang === 'sw' ? QUETE_SW : QUETE_RO)
+export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : lang === 'es' ? VOYAGE_ES : lang === 'de' ? VOYAGE_DE : lang === 'it' ? VOYAGE_IT : lang === 'ru' ? VOYAGE_RU : lang === 'pl' ? VOYAGE_PL : lang === 'uk' ? VOYAGE_UK : lang === 'sw' ? VOYAGE_SW : lang === 'el' ? VOYAGE_EL : VOYAGE_RO)
+export const queteOfLang = (lang: LangCode): QueteFile => (lang === 'en' ? QUETE_EN : lang === 'es' ? QUETE_ES : lang === 'de' ? QUETE_DE : lang === 'it' ? QUETE_IT : lang === 'ru' ? QUETE_RU : lang === 'pl' ? QUETE_PL : lang === 'uk' ? QUETE_UK : lang === 'sw' ? QUETE_SW : lang === 'el' ? QUETE_EL : QUETE_RO)
 
 /** Voyage et quête du monde actif. */
 export const WORLD_VOYAGE = voyageOf(BOOT_TARGET_LANG)

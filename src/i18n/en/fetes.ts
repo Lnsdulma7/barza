@@ -14,6 +14,8 @@ export const calendrierFetes = {
   notePl: 'These holidays come from Poland. Easter, Easter Monday and Fat Thursday change date every year; Christmas begins on the evening of December 24.',
   sousUk: 'Ukrainian holidays and birthdays',
   noteUk: 'These holidays come from Ukraine. Orthodox Easter and Masnytsia change date every year; since the 2023 calendar reform Christmas is on December 25, but many families keep January 7.',
+  sousEl: 'Greek holidays and birthdays',
+  noteEl: 'These holidays come from Greece. Orthodox Easter, Tsiknopempti and Kathara Deftera change date every year; Christmas is on December 25.',
   noteIt: 'These holidays come from Italy. Easter and Shrove Tuesday change date every year; All Saints’ Day and April 25 are quiet, solemn days.',
   souvenirs: { one: 'keepsake', other: 'keepsakes' },
   parAn: 'holidays per year',

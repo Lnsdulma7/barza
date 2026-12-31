@@ -33,7 +33,7 @@ export interface Objet {
   nuancier?: string[]
   lang?: 'ro'
   /** Objet d'un seul monde (absent = tous les mondes). */
-  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl' | 'uk'
+  monde?: 'en' | 'es' | 'de' | 'it' | 'ru' | 'pl' | 'uk' | 'el'
 }
 
 /** Objet de la boutique dont le nom et la description sont lus dans le catalogue (`catalogue.<clé>.nom`). */
@@ -122,6 +122,12 @@ const CATALOGUE_TOUS: Objet[] = [
   std({ id: 'acc:jumelles', rayon: 'cigogne', slot: 'accessoire', value: 'jumelles', prix: 350, icone: 'jumelles', monde: 'uk' }, 'accJumelles'),
   std({ id: 'acc:gerdan', rayon: 'cigogne', slot: 'accessoire', value: 'gerdan', prix: 350, icone: 'gerdan', monde: 'uk' }, 'accGerdan'),
   std({ id: 'acc:knyha', rayon: 'cigogne', slot: 'accessoire', value: 'knyha', prix: 350, icone: 'knyha', monde: 'uk' }, 'accKnyha'),
+  std({ id: 'acc:olivier', rayon: 'cigogne', slot: 'accessoire', value: 'olivier', prix: 350, icone: 'olivier', monde: 'el' }, 'accOlivier'),
+  std({ id: 'acc:casquegrimpe', rayon: 'cigogne', slot: 'accessoire', value: 'casquegrimpe', prix: 350, icone: 'casquegrimpe', monde: 'el' }, 'accCasquegrimpe'),
+  std({ id: 'acc:kasketo', rayon: 'cigogne', slot: 'accessoire', value: 'kasketo', prix: 350, icone: 'kasketo', monde: 'el' }, 'accKasketo'),
+  std({ id: 'acc:lyra', rayon: 'cigogne', slot: 'accessoire', value: 'lyra', prix: 350, icone: 'lyra', monde: 'el' }, 'accLyra'),
+  std({ id: 'acc:tagari', rayon: 'cigogne', slot: 'accessoire', value: 'tagari', prix: 350, icone: 'tagari', monde: 'el' }, 'accTagari'),
+  std({ id: 'acc:glitsa', rayon: 'cigogne', slot: 'accessoire', value: 'glitsa', prix: 350, icone: 'glitsa', monde: 'el' }, 'accGlitsa'),
 ]
 /** Catalogue du monde actif : les objets des autres mondes n'y sont pas. */
 export const CATALOGUE: Objet[] = CATALOGUE_TOUS.filter((o) => !o.monde || o.monde === BOOT_TARGET_LANG)

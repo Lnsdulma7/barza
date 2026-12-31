@@ -71,6 +71,7 @@ const EXEMPLES: Partial<Record<LangCode, Partial<Record<Gender, string>>>> = {
   ru: { f: 'книга, ночь', m: 'стол, день', n: 'окно, море' },
   pl: { f: 'książka, noc', m: 'stół, dzień', n: 'okno, morze' },
   uk: { f: 'книга, ніч', m: 'стіл, день', n: 'вікно, море' },
+  el: { f: 'η γυναίκα, η νύχτα', m: 'ο δρόμος, ο ήλιος', n: 'το παιδί, το βιβλίο' },
 }
 
 export const VENDANGE_RULES: VendangeRule[] = [
@@ -128,9 +129,18 @@ const MOT_MAX = 14
 /** Les noms allemands s'apprennent avec leur article, qui donnerait la réponse : la grappe ne montre que le nom. */
 const sansArticle = (text: string): string => (getTargetLang() === 'de' ? text.replace(/^(der|die|das) /, '') : text)
 
+/** Les noms grecs s'apprennent avec leur article (« η γυναίκα »), qui donne le genre : la grappe ne montre que le nom. Pluriels (« τα », « οι ») écartés. */
+const GENRE_GREC: Record<string, Gender> = { ο: 'm', η: 'f', το: 'n' }
+function nomGrec(v: { gender?: Gender; text?: string }): void {
+  const m = /^(ο|η|το) (\S+)$/.exec(v.text ?? '')
+  if (m) { v.gender = GENRE_GREC[m[1]]; v.text = m[2] } else v.gender = undefined
+}
+
 export function nounsOf(pool: Iterable<CardItem>): Noun[] {
   const out: Noun[] = []
-  for (const it of pool) {
+  for (const it0 of pool) {
+    const it = getTargetLang() === 'el' && it0.type === 'vocab' ? ({ ...it0 } as CardItem) : it0
+    if (getTargetLang() === 'el') nomGrec(it as { gender?: Gender; text?: string })
     const v = it as CardItem & { pos?: string; gender?: Gender; text?: string }
     if (it.type !== 'vocab' || it.deprecated || v.pos !== 'nom' || !v.gender || !v.text) continue
     const text = sansArticle(v.text)
@@ -202,6 +212,7 @@ const DEVANT_LE_NOM: Partial<Record<LangCode, Partial<Record<Gender, string>>>> 
   ru: { f: 'эта', m: 'этот', n: 'это' },
   pl: { f: 'ta', m: 'ten', n: 'to' },
   uk: { f: 'ця', m: 'цей', n: 'це' },
+  el: { f: 'η', m: 'ο', n: 'το' },
 }
 
 /** Note « À retenir » pour un nom : « masculin : un pom, doi pomi », « féminin : esta casa ». */

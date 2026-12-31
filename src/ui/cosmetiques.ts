@@ -52,6 +52,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   jumelles: lazyFields({}, { nom: () => msg('accessoires.jumelles.nom'), avec: () => msg('accessoires.jumelles.avec') }),
   gerdan: lazyFields({}, { nom: () => msg('accessoires.gerdan.nom'), avec: () => msg('accessoires.gerdan.avec') }),
   knyha: lazyFields({}, { nom: () => msg('accessoires.knyha.nom'), avec: () => msg('accessoires.knyha.avec') }),
+  olivier: lazyFields({}, { nom: () => msg('accessoires.olivier.nom'), avec: () => msg('accessoires.olivier.avec') }),
+  casquegrimpe: lazyFields({}, { nom: () => msg('accessoires.casquegrimpe.nom'), avec: () => msg('accessoires.casquegrimpe.avec') }),
+  kasketo: lazyFields({}, { nom: () => msg('accessoires.kasketo.nom'), avec: () => msg('accessoires.kasketo.avec') }),
+  lyra: lazyFields({}, { nom: () => msg('accessoires.lyra.nom'), avec: () => msg('accessoires.lyra.avec') }),
+  tagari: lazyFields({}, { nom: () => msg('accessoires.tagari.nom'), avec: () => msg('accessoires.tagari.avec') }),
+  glitsa: lazyFields({}, { nom: () => msg('accessoires.glitsa.nom'), avec: () => msg('accessoires.glitsa.avec') }),
+  // Monde grec : couronne d'olivier, casque d'escalade, casquette de pêcheur, lyra, besace tissée, bâton de berger.
   // Monde ukrainien : couronne de fleurs, chapeau de paille, chapeau houtsoule, jumelles, collier gerdan, livre.
   // Monde polonais : bonnet du Petit Nain, casque à lampe, couronne de nénuphars, guirlande d'obwarzanki, étoile au néon, navet des montagnes.
   // Monde russe : kokochnik de givre, bonnet à pompon, lunettes du Chat savant, petit samovar, plume de l'Oiseau de feu, accordéon.

@@ -14,7 +14,7 @@ import org.languagetool.Languages;
  * contrôlée par scripts/content-quality.ts, et les règles de style produisent trop de faux positifs sur des phrases isolées.
  */
 public class Check {
-  private static final Map<String, String> CODES = Map.of("en", "en-US", "fr", "fr", "es", "es", "it", "it", "de", "de-DE", "uk", "uk-UA");
+  private static final Map<String, String> CODES = Map.of("en", "en-US", "fr", "fr", "es", "es", "it", "it", "de", "de-DE", "uk", "uk-UA", "el", "el");
   private static final Set<String> IGNORED_CATEGORIES = Set.of("STYLE", "TYPOGRAPHY", "TYPOS", "REDUNDANCY", "PUNCTUATION", "CASING", "COLLOQUIALISMS", "WIKIPEDIA", "PLAIN_ENGLISH", "STYLE_ENGLISH");
 
   private static final Set<String> IGNORED_RULES = Set.of("POINTS_SUSPENSIONS_SPACE");

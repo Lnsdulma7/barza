@@ -1,0 +1,1287 @@
+{
+  "version": "0.1.0",
+  "lang": "el",
+  "title": "Le voyage à travers la Grèce",
+  "reviewNote": "Relecture indépendante (non native) à faire. Validation native souhaitable.",
+  "note": "Voyage du monde grec (folklore grec « selon le conte », 8 étapes et 6 alliés). Répliques en grec moderne (orthographe monotonique), tutoiement, sans forme genrée pour l’utilisateur. Source : BIBLE.md du monde grec. Les seuils d’XP sont ceux des autres voyages.",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "athenes",
+      "name": "Athènes",
+      "xp": 0,
+      "tagline": {
+        "fr": "le marché aux fruits",
+        "pl": "targ owocowy",
+        "ru": "фруктовый рынок",
+        "it": "il mercato della frutta",
+        "de": "der Obstmarkt",
+        "es": "el mercado de frutas",
+        "en": "the fruit market"
+      },
+      "intro": {
+        "fr": "Athènes, au marché. Eleni te tend une pêche : ici commence la recherche de ton frère.",
+        "pl": "Ateny, na targu. Eleni podaje ci brzoskwinię: tu zaczyna się poszukiwanie twojego brata.",
+        "ru": "Афины, рынок. Элени протягивает тебе персик: здесь начинаются поиски твоего брата.",
+        "it": "Atene, al mercato. Eleni ti porge una pesca: qui comincia la ricerca di tuo fratello.",
+        "de": "Athen, auf dem Markt. Eleni reicht dir einen Pfirsich: Hier beginnt die Suche nach deinem Bruder.",
+        "es": "Atenas, en el mercado. Eleni te tiende un melocotón: aquí empieza la búsqueda de tu hermano.",
+        "en": "Athens, at the market. Eleni hands you a peach: this is where the search for your brother begins."
+      },
+      "allies": [
+        "eleni"
+      ],
+      "greeting": {
+        "text": "Καλημέρα! Είμαι η Ελένη. Πουλάω φρούτα.",
+        "fr": "Bonjour ! Je suis Eleni. Je vends des fruits.",
+        "pl": "Dzień dobry! Jestem Eleni. Sprzedaję owoce.",
+        "ru": "Здравствуйте! Я Элени. Я продаю фрукты.",
+        "it": "Buongiorno! Sono Eleni. Vendo frutta.",
+        "de": "Hallo! Ich bin Eleni. Ich verkaufe Obst.",
+        "es": "¡Buenos días! Soy Eleni. Vendo fruta.",
+        "en": "Good morning! I'm Eleni. I sell fruit.",
+        "ally": "eleni"
+      },
+      "culture": {
+        "icon": "el-kallikantzaros",
+        "title": {
+          "fr": "Les Kallikantzaroi",
+          "pl": "Kallikantzaroi",
+          "ru": "Каликанзары",
+          "it": "I Kallikantzaroi",
+          "de": "Die Kallikantzaroi",
+          "es": "Los Kallikantzaroi",
+          "en": "The Kallikantzaroi"
+        },
+        "sub": {
+          "fr": "selon le conte, des lutins farceurs qui sortent en hiver",
+          "pl": "według baśni psotne skrzaty, które wychodzą zimą",
+          "ru": "согласно сказке, проказливые духи, выходящие зимой",
+          "it": "secondo il racconto, folletti burloni che escono in inverno",
+          "de": "laut dem Märchen Schelme von Kobolden, die im Winter hervorkommen",
+          "es": "según el cuento, duendes bromistas que salen en invierno",
+          "en": "according to the tale, mischievous goblins who come out in winter"
+        }
+      },
+      "boss": {
+        "id": "karagiozis",
+        "name": "Karagiozis",
+        "topic": {
+          "fr": "Athènes · goûts (μου αρέσει, μου αρέσουν)",
+          "pl": "Ateny · upodobania (μου αρέσει, μου αρέσουν)",
+          "ru": "Афины · вкусы (μου αρέσει, μου αρέσουν)",
+          "it": "Atene · gusti (μου αρέσει, μου αρέσουν)",
+          "de": "Athen · Vorlieben (μου αρέσει, μου αρέσουν)",
+          "es": "Atenas · gustos (μου αρέσει, μου αρέσουν)",
+          "en": "Athens · likes (μου αρέσει, μου αρέσουν)"
+        }
+      }
+    },
+    {
+      "id": "meteores",
+      "name": "Météores",
+      "xp": 1500,
+      "tagline": {
+        "fr": "les rochers qui touchent le ciel",
+        "pl": "skały dotykające nieba",
+        "ru": "скалы, касающиеся неба",
+        "it": "le rocce che toccano il cielo",
+        "de": "die Felsen, die den Himmel berühren",
+        "es": "las rocas que tocan el cielo",
+        "en": "the rocks that touch the sky"
+      },
+      "intro": {
+        "fr": "Les Météores, entre ciel et rochers. Stavros accroche sa corde : ici, on regarde le monde d’en haut.",
+        "pl": "Meteory, między niebem a skałami. Stavros zaczepia linę: tu patrzy się na świat z góry.",
+        "ru": "Метеоры, между небом и скалами. Ставрос закрепляет верёвку: здесь на мир смотрят сверху.",
+        "it": "Le Meteore, tra cielo e rocce. Stavros aggancia la sua corda: qui si guarda il mondo dall'alto.",
+        "de": "Die Meteora, zwischen Himmel und Felsen. Stavros befestigt sein Seil: Hier schaut man von oben auf die Welt.",
+        "es": "Las Meteora, entre el cielo y las rocas. Stavros engancha su cuerda: aquí se mira el mundo desde arriba.",
+        "en": "The Meteora, between sky and rock. Stavros hooks up his rope: here, you look at the world from above."
+      },
+      "allies": [
+        "stavros"
+      ],
+      "greeting": {
+        "text": "Γεια σου! Είμαι ο Σταύρος. Είμαι οδηγός αναρρίχησης.",
+        "fr": "Salut ! Je suis Stavros. Je suis guide d’escalade.",
+        "pl": "Cześć! Jestem Stavros. Jestem przewodnikiem wspinaczkowym.",
+        "ru": "Привет! Я Ставрос. Я инструктор по скалолазанию.",
+        "it": "Ciao! Sono Stavros. Sono una guida di arrampicata.",
+        "de": "Hallo! Ich bin Stavros. Ich bin Kletterführer.",
+        "es": "¡Hola! Soy Stavros. Soy guía de escalada.",
+        "en": "Hi! I'm Stavros. I'm a climbing guide.",
+        "ally": "stavros"
+      },
+      "culture": {
+        "icon": "el-drakos",
+        "title": {
+          "fr": "Le Drakos",
+          "pl": "Drakos",
+          "ru": "Дракос",
+          "it": "Il Drakos",
+          "de": "Der Drakos",
+          "es": "El Drakos",
+          "en": "The Drakos"
+        },
+        "sub": {
+          "fr": "dans les contes, un ogre très fort mais pas très malin (pas un dragon)",
+          "pl": "w baśniach ogr bardzo silny, ale niezbyt mądry (nie smok)",
+          "ru": "в сказках, очень сильный, но не очень умный великан-людоед (не дракон)",
+          "it": "nei racconti, un orco fortissimo ma non molto furbo (non un drago)",
+          "de": "in den Märchen ein sehr starker, aber nicht sehr schlauer Menschenfresser (kein Drache)",
+          "es": "en los cuentos, un ogro muy fuerte pero no muy listo (no un dragón)",
+          "en": "in tales, a very strong but not very clever ogre (not a dragon)"
+        }
+      },
+      "boss": {
+        "id": "chelona",
+        "name": "La Tortue d’Ésope",
+        "topic": {
+          "fr": "Météores · comparatifs (πιο αργή από…)",
+          "pl": "Meteory · stopień wyższy (πιο αργή από…)",
+          "ru": "Метеоры · сравнительная степень (πιο αργή από…)",
+          "it": "Meteore · comparativi (πιο αργή από…)",
+          "de": "Meteora · Komparative (πιο αργή από…)",
+          "es": "Meteora · comparativos (πιο αργή από…)",
+          "en": "Meteora · comparatives (πιο αργή από…)"
+        }
+      }
+    },
+    {
+      "id": "zagori",
+      "name": "Zagori",
+      "xp": 4000,
+      "tagline": {
+        "fr": "les ponts de pierre et les sources",
+        "pl": "kamienne mosty i źródła",
+        "ru": "каменные мосты и родники",
+        "it": "i ponti di pietra e le sorgenti",
+        "de": "die Steinbrücken und die Quellen",
+        "es": "los puentes de piedra y las fuentes",
+        "en": "the stone bridges and the springs"
+      },
+      "intro": {
+        "fr": "Le Zagori, ses ponts de pierre et ses sources froides. Yannis conduit ses brebis : ici, on parle peu et on écoute beaucoup.",
+        "pl": "Zagori, jego kamienne mosty i zimne źródła. Yannis prowadzi owce: tu mówi się mało, a słucha dużo.",
+        "ru": "Загори, его каменные мосты и холодные родники. Яннис гонит своих овец: здесь мало говорят и много слушают.",
+        "it": "Lo Zagori, i suoi ponti di pietra e le sue sorgenti fredde. Yannis conduce le sue pecore: qui si parla poco e si ascolta molto.",
+        "de": "Das Zagori, seine Steinbrücken und seine kalten Quellen. Yannis führt seine Schafe: Hier spricht man wenig und hört viel zu.",
+        "es": "El Zagori, con sus puentes de piedra y sus fuentes frías. Yannis conduce a sus ovejas: aquí se habla poco y se escucha mucho.",
+        "en": "Zagori, its stone bridges and cold springs. Yannis is leading his sheep: here, people talk little and listen a lot."
+      },
+      "allies": [
+        "yannis"
+      ],
+      "greeting": {
+        "text": "Καλησπέρα. Είμαι ο Γιάννης. Έχω πρόβατα.",
+        "fr": "Bonsoir. Je suis Yannis. J’ai des brebis.",
+        "pl": "Dobry wieczór. Jestem Yannis. Mam owce.",
+        "ru": "Добрый вечер. Я Яннис. У меня есть овцы.",
+        "it": "Buonasera. Sono Yannis. Ho delle pecore.",
+        "de": "Guten Abend. Ich bin Yannis. Ich habe Schafe.",
+        "es": "Buenas tardes. Soy Yannis. Tengo ovejas.",
+        "en": "Good evening. I'm Yannis. I have sheep.",
+        "ally": "yannis"
+      },
+      "culture": {
+        "icon": "el-neraida",
+        "title": {
+          "fr": "La Néréide",
+          "pl": "Nereida",
+          "ru": "Нереида",
+          "it": "La Nereide",
+          "de": "Die Nereide",
+          "es": "La Nereida",
+          "en": "The Nereid"
+        },
+        "sub": {
+          "fr": "selon la légende, une fée des sources qui aime danser",
+          "pl": "według legendy wróżka źródeł, która lubi tańczyć",
+          "ru": "согласно легенде, фея родников, которая любит танцевать",
+          "it": "secondo la leggenda, una fata delle sorgenti che ama ballare",
+          "de": "laut der Legende eine Quellfee, die gern tanzt",
+          "es": "según la leyenda, un hada de las fuentes a la que le gusta bailar",
+          "en": "according to legend, a spring fairy who loves to dance"
+        }
+      },
+      "boss": {
+        "id": "martis",
+        "name": "Martis",
+        "topic": {
+          "fr": "Zagori · dates, heure et météo",
+          "pl": "Zagori · daty, godzina i pogoda",
+          "ru": "Загори · даты, время и погода",
+          "it": "Zagori · date, ora e meteo",
+          "de": "Zagori · Daten, Uhrzeit und Wetter",
+          "es": "Zagori · fechas, hora y tiempo",
+          "en": "Zagori · dates, time and weather"
+        }
+      }
+    },
+    {
+      "id": "pilio",
+      "name": "Pélion",
+      "xp": 8000,
+      "tagline": {
+        "fr": "les villages sous les châtaigniers",
+        "pl": "wsie pod kasztanowcami",
+        "ru": "деревни под каштанами",
+        "it": "i villaggi sotto i castagni",
+        "de": "die Dörfer unter den Kastanienbäumen",
+        "es": "los pueblos bajo los castaños",
+        "en": "the villages beneath the chestnut trees"
+      },
+      "intro": {
+        "fr": "Le Pélion, ses villages et ses châtaigniers. Despina t’attend devant l’école : chaque pierre a son histoire.",
+        "pl": "Pelion, jego wsie i kasztanowce. Despina czeka na ciebie przed szkołą: każdy kamień ma swoją historię.",
+        "ru": "Пелион, его деревни и каштаны. Деспина ждёт тебя у школы: у каждого камня своя история.",
+        "it": "Il Pelio, i suoi villaggi e i suoi castagni. Despina ti aspetta davanti alla scuola: ogni pietra ha la sua storia.",
+        "de": "Das Pilion, seine Dörfer und seine Kastanienbäume. Despina erwartet dich vor der Schule: Jeder Stein hat seine Geschichte.",
+        "es": "El Pelión, con sus pueblos y sus castaños. Despina te espera delante de la escuela: cada piedra tiene su historia.",
+        "en": "Pelion, its villages and its chestnut trees. Despina is waiting for you in front of the school: every stone has its story."
+      },
+      "allies": [
+        "despina"
+      ],
+      "greeting": {
+        "text": "Καλημέρα! Είμαι η Δέσποινα. Είμαι δασκάλα σε ένα χωριό του Πηλίου.",
+        "fr": "Bonjour ! Je suis Despina. Je suis institutrice dans un village du Pélion.",
+        "pl": "Dzień dobry! Jestem Despina. Jestem nauczycielką we wsi na Pelionie.",
+        "ru": "Здравствуйте! Я Деспина. Я учительница в деревне на Пелионе.",
+        "it": "Buongiorno! Sono Despina. Sono maestra in un villaggio del Pelio.",
+        "de": "Hallo! Ich bin Despina. Ich bin Grundschullehrerin in einem Dorf des Pilion.",
+        "es": "¡Buenos días! Soy Despina. Soy maestra en un pueblo del Pelión.",
+        "en": "Good morning! I'm Despina. I'm a teacher in a village in Pelion.",
+        "ally": "despina"
+      },
+      "culture": {
+        "icon": "el-vrykolakas",
+        "title": {
+          "fr": "Le Vrykolakas",
+          "pl": "Vrykolakas",
+          "ru": "Врикулакас",
+          "it": "Il Vrykolakas",
+          "de": "Der Vrykolakas",
+          "es": "El Vrykolakas",
+          "en": "The Vrykolakas"
+        },
+        "sub": {
+          "fr": "dans le folklore, un revenant qui ne frappe qu’une fois à la porte",
+          "pl": "w folklorze upiór, który puka do drzwi tylko raz",
+          "ru": "в фольклоре, мертвец-выходец, который стучит в дверь только один раз",
+          "it": "nel folklore, un revenant che bussa alla porta una volta sola",
+          "de": "im Volksglauben ein Wiedergänger, der nur ein einziges Mal an die Tür klopft",
+          "es": "en el folclore, un aparecido que solo llama una vez a la puerta",
+          "en": "in folklore, a revenant who knocks on the door only once"
+        }
+      },
+      "boss": {
+        "id": "koukouvagia",
+        "name": "La Chouette",
+        "topic": {
+          "fr": "Pélion · possessifs (μου, σου, του, της)",
+          "pl": "Pelion · zaimki dzierżawcze (μου, σου, του, της)",
+          "ru": "Пелион · притяжательные (μου, σου, του, της)",
+          "it": "Pelio · possessivi (μου, σου, του, της)",
+          "de": "Pilion · Possessiva (μου, σου, του, της)",
+          "es": "Pelión · posesivos (μου, σου, του, της)",
+          "en": "Pelion · possessives (μου, σου, του, της)"
+        }
+      }
+    },
+    {
+      "id": "kerkyra",
+      "name": "Corfou",
+      "xp": 13000,
+      "tagline": {
+        "fr": "les oliviers et la vieille maison",
+        "pl": "drzewa oliwne i stary dom",
+        "ru": "оливковые деревья и старый дом",
+        "it": "gli ulivi e la vecchia casa",
+        "de": "die Olivenbäume und das alte Haus",
+        "es": "los olivos y la casa vieja",
+        "en": "the olive trees and the old house"
+      },
+      "intro": {
+        "fr": "Corfou, entre mer et oliviers. Pas d’allié ici, mais Katerina passe par là avec son café frappé.",
+        "pl": "Korfu, między morzem a gajami oliwnymi. Tu nie ma sojusznika, ale Katerina przechodzi tędy ze swoją kawą frappé.",
+        "ru": "Корфу, между морем и оливковыми деревьями. Союзника здесь нет, но мимо проходит Катерина со своим фраппе.",
+        "it": "Corfù, tra mare e ulivi. Nessun alleato qui, ma Katerina passa di qui con il suo caffè frappé.",
+        "de": "Korfu, zwischen Meer und Olivenbäumen. Hier gibt es keine Verbündeten, aber Katerina kommt mit ihrem Eiskaffee vorbei.",
+        "es": "Corfú, entre el mar y los olivos. Aquí no hay aliado, pero Katerina pasa por allí con su café frappé.",
+        "en": "Corfu, between sea and olive trees. No ally here, but Katerina is passing by with her iced coffee."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Γεια σου! Η Κέρκυρα έχει ελιές παντού. Κι εγώ έχω φραπέ!",
+        "fr": "Salut ! Corfou a des oliviers partout. Et moi, j’ai un frappé !",
+        "pl": "Cześć! Na Korfu wszędzie rosną drzewa oliwne. A ja mam frappé!",
+        "ru": "Привет! На Корфу повсюду оливковые деревья. А у меня есть фраппе!",
+        "it": "Ciao! Corfù ha ulivi dappertutto. E io ho un frappé!",
+        "de": "Hallo! Korfu hat überall Olivenbäume. Und ich habe einen Frappé!",
+        "es": "¡Hola! Corfú tiene olivos por todas partes. ¡Y yo tengo un frappé!",
+        "en": "Hi! Corfu has olive trees everywhere. And I have a frappé!",
+        "ally": "katerina"
+      },
+      "culture": {
+        "icon": "el-stoicheio",
+        "title": {
+          "fr": "Le Stoicheio",
+          "pl": "Stoicheio",
+          "ru": "Стихейо",
+          "it": "Lo Stoicheio",
+          "de": "Das Stoicheio",
+          "es": "El Stoicheio",
+          "en": "The Stoicheio"
+        },
+        "sub": {
+          "fr": "selon la croyance, un esprit gardien de la maison, en forme de serpent",
+          "pl": "według wierzeń duch opiekuńczy domu w postaci węża",
+          "ru": "согласно поверью, дух-хранитель дома в виде змеи",
+          "it": "secondo la credenza, uno spirito custode della casa, a forma di serpente",
+          "de": "laut dem Volksglauben ein Schutzgeist des Hauses in Gestalt einer Schlange",
+          "es": "según la creencia, un espíritu guardián de la casa, con forma de serpiente",
+          "en": "according to belief, a guardian spirit of the house, in the form of a snake"
+        }
+      },
+      "boss": {
+        "id": "tzitzikas",
+        "name": "La Cigale",
+        "topic": {
+          "fr": "Corfou · θέλω, μπορώ, πρέπει + να",
+          "pl": "Korfu · θέλω, μπορώ, πρέπει + να",
+          "ru": "Корфу · θέλω, μπορώ, πρέπει + να",
+          "it": "Corfù · θέλω, μπορώ, πρέπει + να",
+          "de": "Korfu · θέλω, μπορώ, πρέπει + να",
+          "es": "Corfú · θέλω, μπορώ, πρέπει + να",
+          "en": "Corfu · θέλω, μπορώ, πρέπει + να"
+        }
+      }
+    },
+    {
+      "id": "kriti",
+      "name": "Crète",
+      "xp": 19000,
+      "tagline": {
+        "fr": "la montagne et la lyra",
+        "pl": "góra i lira",
+        "ru": "гора и лира",
+        "it": "la montagna e la lyra",
+        "de": "das Gebirge und die Lyra",
+        "es": "la montaña y la lira",
+        "en": "the mountain and the lyra"
+      },
+      "intro": {
+        "fr": "La Crète, ses montagnes et ses fêtes. Manolis accorde sa lyra : trois cordes suffisent pour une soirée.",
+        "pl": "Kreta, jej góry i zabawy. Manolis stroi swoją lirę: trzy struny wystarczą na cały wieczór.",
+        "ru": "Крит, его горы и праздники. Манолис настраивает лиру: для вечера хватит трёх струн.",
+        "it": "Creta, le sue montagne e le sue feste. Manolis accorda la sua lyra: tre corde bastano per una serata.",
+        "de": "Kreta, seine Berge und seine Feste. Manolis stimmt seine Lyra: Drei Saiten genügen für einen Abend.",
+        "es": "Creta, con sus montañas y sus fiestas. Manolis afina su lira: tres cuerdas bastan para una velada.",
+        "en": "Crete, its mountains and its festivities. Manolis is tuning his lyra: three strings are enough for an evening."
+      },
+      "allies": [
+        "manolis"
+      ],
+      "greeting": {
+        "text": "Γεια σου! Είμαι ο Μανώλης. Παίζω λύρα.",
+        "fr": "Salut ! Je suis Manolis. Je joue de la lyra.",
+        "pl": "Cześć! Jestem Manolis. Gram na lirze.",
+        "ru": "Привет! Я Манолис. Я играю на лире.",
+        "it": "Ciao! Sono Manolis. Suono la lyra.",
+        "de": "Hallo! Ich bin Manolis. Ich spiele die Lyra.",
+        "es": "¡Hola! Soy Manolis. Toco la lira.",
+        "en": "Hi! I'm Manolis. I play the lyra.",
+        "ally": "manolis"
+      },
+      "culture": {
+        "icon": "el-lamia",
+        "title": {
+          "fr": "La Lamia",
+          "pl": "Lamia",
+          "ru": "Ламия",
+          "it": "La Lamia",
+          "de": "Die Lamia",
+          "es": "La Lamia",
+          "en": "The Lamia"
+        },
+        "sub": {
+          "fr": "dans les contes, une ogresse si désordonnée qu’on dit « le ménage de la Lamia »",
+          "pl": "w baśniach ogrzyca tak nieporządna, że mówi się « porządki Lamii »",
+          "ru": "в сказках, великанша-людоедка, настолько неряшливая, что говорят «уборка у Ламии»",
+          "it": "nei racconti, un'orchessa così disordinata che si dice « il disordine della Lamia »",
+          "de": "in den Märchen eine Menschenfresserin, die so unordentlich ist, dass man von der „Lamia-Wirtschaft“ spricht",
+          "es": "en los cuentos, una ogresa tan desordenada que se habla de «el desorden de la Lamia»",
+          "en": "in tales, an ogress so messy that people say « the Lamia's housekeeping »"
+        }
+      },
+      "boss": {
+        "id": "kavouras",
+        "name": "Le Petit Crabe",
+        "topic": {
+          "fr": "Crète · prépositions de lieu (πάνω, κάτω, δίπλα)",
+          "pl": "Kreta · przyimki miejsca (πάνω, κάτω, δίπλα)",
+          "ru": "Крит · предлоги места (πάνω, κάτω, δίπλα)",
+          "it": "Creta · preposizioni di luogo (πάνω, κάτω, δίπλα)",
+          "de": "Kreta · Ortspräpositionen (πάνω, κάτω, δίπλα)",
+          "es": "Creta · preposiciones de lugar (πάνω, κάτω, δίπλα)",
+          "en": "Crete · prepositions of place (πάνω, κάτω, δίπλα)"
+        }
+      }
+    },
+    {
+      "id": "kyklades",
+      "name": "Cyclades",
+      "xp": 26000,
+      "tagline": {
+        "fr": "les bateaux et le vent",
+        "pl": "statki i wiatr",
+        "ru": "корабли и ветер",
+        "it": "le barche e il vento",
+        "de": "die Schiffe und der Wind",
+        "es": "los barcos y el viento",
+        "en": "the boats and the wind"
+      },
+      "intro": {
+        "fr": "Les Cyclades, la mer et le vent. Katerina prend le bateau du matin, un café frappé à la main.",
+        "pl": "Cyklady, morze i wiatr. Katerina wsiada na poranny statek z kawą frappé w ręku.",
+        "ru": "Киклады, море и ветер. Катерина садится на утренний корабль с фраппе в руке.",
+        "it": "Le Cicladi, il mare e il vento. Katerina prende la barca del mattino, con un caffè frappé in mano.",
+        "de": "Die Kykladen, das Meer und der Wind. Katerina nimmt das Morgenschiff, einen Eiskaffee in der Hand.",
+        "es": "Las Cícladas, el mar y el viento. Katerina toma el barco de la mañana, con un café frappé en la mano.",
+        "en": "The Cyclades, the sea and the wind. Katerina takes the morning boat, an iced coffee in hand."
+      },
+      "allies": [
+        "katerina"
+      ],
+      "greeting": {
+        "text": "Γεια! Είμαι η Κατερίνα. Είμαι φοιτήτρια στην Αθήνα.",
+        "fr": "Salut ! Je suis Katerina. Je suis étudiante à Athènes.",
+        "pl": "Cześć! Jestem Katerina. Jestem studentką w Atenach.",
+        "ru": "Привет! Я Катерина. Я студентка в Афинах.",
+        "it": "Ciao! Sono Katerina. Sono studentessa ad Atene.",
+        "de": "Hallo! Ich bin Katerina. Ich studiere in Athen.",
+        "es": "¡Hola! Soy Katerina. Soy estudiante en Atenas.",
+        "en": "Hi! I'm Katerina. I'm a student in Athens.",
+        "ally": "katerina"
+      },
+      "culture": {
+        "icon": "el-gorgona",
+        "title": {
+          "fr": "La Gorgona",
+          "pl": "Gorgona",
+          "ru": "Горгона",
+          "it": "La Gorgona",
+          "de": "Die Gorgona",
+          "es": "La Gorgona",
+          "en": "The Gorgona"
+        },
+        "sub": {
+          "fr": "selon la légende, une sirène qui demande aux marins si le roi Alexandre vit",
+          "pl": "według legendy syrena, która pyta żeglarzy, czy król Aleksander żyje",
+          "ru": "согласно легенде, сирена, которая спрашивает моряков, жив ли царь Александр",
+          "it": "secondo la leggenda, una sirena che chiede ai marinai se il re Alessandro è vivo",
+          "de": "laut der Legende eine Meerjungfrau, die Seeleute fragt, ob König Alexander lebt",
+          "es": "según la leyenda, una sirena que pregunta a los marineros si el rey Alejandro vive",
+          "en": "according to legend, a mermaid who asks sailors whether King Alexander is alive"
+        }
+      },
+      "boss": {
+        "id": "meltemi",
+        "name": "Le Meltémi",
+        "topic": {
+          "fr": "Cyclades · verbes en -ομαι, -άμαι",
+          "pl": "Cyklady · czasowniki na -ομαι, -άμαι",
+          "ru": "Киклады · глаголы на -ομαι, -άμαι",
+          "it": "Cicladi · verbi in -ομαι, -άμαι",
+          "de": "Kykladen · Verben auf -ομαι, -άμαι",
+          "es": "Cícladas · verbos en -ομαι, -άμαι",
+          "en": "Cyclades · verbs in -ομαι, -άμαι"
+        }
+      }
+    },
+    {
+      "id": "mani",
+      "name": "Mani",
+      "xp": 34000,
+      "tagline": {
+        "fr": "le cap Ténare, au bout de la terre",
+        "pl": "przylądek Tenaron, na końcu ziemi",
+        "ru": "мыс Тенар, на краю земли",
+        "it": "il capo Tenaro, in fondo alla terra",
+        "de": "das Kap Tainaron, am Ende der Welt",
+        "es": "el cabo Ténaro, en el fin de la tierra",
+        "en": "Cape Tainaron, at the end of the earth"
+      },
+      "intro": {
+        "fr": "La Mani, le cap Ténare : ici s’arrête la terre. Pas d’allié, mais Eleni est venue te voir.",
+        "pl": "Mani, przylądek Tenaron: tu kończy się ziemia. Nie ma sojusznika, ale Eleni przyjechała cię zobaczyć.",
+        "ru": "Мани, мыс Тенар: здесь кончается земля. Союзника нет, но Элени пришла повидаться с тобой.",
+        "it": "La Mani, il capo Tenaro: qui finisce la terra. Nessun alleato, ma Eleni è venuta a trovarti.",
+        "de": "Die Mani, das Kap Tainaron: Hier endet die Erde. Keine Verbündeten, aber Eleni ist gekommen, um dich zu sehen.",
+        "es": "La Mani, el cabo Ténaro: aquí se acaba la tierra. No hay aliado, pero Eleni ha venido a verte.",
+        "en": "Mani, Cape Tainaron: here the land ends. No ally, but Eleni has come to see you."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Καλώς ήρθες στη Μάνη! Ήρθα με το λεωφορείο, με ένα καλάθι ροδάκινα.",
+        "fr": "Bienvenue en Mani ! Je suis venue en bus, avec un panier de pêches.",
+        "pl": "Witaj w Mani! Przyjechałam autobusem, z koszykiem brzoskwiń.",
+        "ru": "Добро пожаловать в Мани! Я приехала на автобусе, с корзиной персиков.",
+        "it": "Ti do il benvenuto in Mani! Sono venuta in autobus, con un cesto di pesche.",
+        "de": "Willkommen in der Mani! Ich bin mit dem Bus gekommen, mit einem Korb voller Pfirsiche.",
+        "es": "¡Bienvenido a Mani! He venido en autobús, con una cesta de melocotones.",
+        "en": "Welcome to Mani! I came by bus, with a basket of peaches.",
+        "ally": "eleni"
+      },
+      "culture": {
+        "icon": "el-charos",
+        "title": {
+          "fr": "Le Charos",
+          "pl": "Charos",
+          "ru": "Харос",
+          "it": "Il Charos",
+          "de": "Der Charos",
+          "es": "El Charos",
+          "en": "The Charos"
+        },
+        "sub": {
+          "fr": "dans le folklore, un cavalier du bout de la terre ; ici, il tient une plume de cigogne",
+          "pl": "w folklorze jeździec z końca ziemi; tu trzyma bocianie pióro",
+          "ru": "в фольклоре, всадник с края земли; здесь он держит аистиное перо",
+          "it": "nel folklore, un cavaliere dell'estremo confine della terra; qui tiene una piuma di cicogna",
+          "de": "im Volksglauben ein Reiter vom Ende der Welt; hier hält er eine Storchenfeder",
+          "es": "en el folclore, un jinete del fin de la tierra; aquí sostiene una pluma de cigüeña",
+          "en": "in folklore, a rider from the end of the earth; here, he holds a stork feather"
+        }
+      },
+      "boss": {
+        "id": "moira",
+        "name": "La Moira",
+        "topic": {
+          "fr": "Mani · ότι, αν, για να",
+          "pl": "Mani · ότι, αν, για να",
+          "ru": "Мани · ότι, αν, για να",
+          "it": "Mani · ότι, αν, για να",
+          "de": "Mani · ότι, αν, για να",
+          "es": "Mani · ότι, αν, για να",
+          "en": "Mani · ότι, αν, για να"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "eleni",
+      "name": "Eleni",
+      "age": {
+        "fr": "67 ans",
+        "pl": "67 lat",
+        "ru": "67 лет",
+        "it": "67 anni",
+        "de": "67 Jahre",
+        "es": "67 años",
+        "en": "67 years old"
+      },
+      "place": {
+        "fr": "Athènes",
+        "pl": "Ateny",
+        "ru": "Афины",
+        "it": "Atene",
+        "de": "Athen",
+        "es": "Atenas",
+        "en": "Athens"
+      },
+      "bio": {
+        "fr": "Marchande de fruits. Elle connaît le prénom de chaque client, et sa pêche préférée.",
+        "pl": "Sprzedawczyni owoców. Zna imię każdego klienta i swoją ulubioną brzoskwinię.",
+        "ru": "Продавщица фруктов. Она знает имя каждого покупателя и свой любимый персик.",
+        "it": "Fruttivendola. Conosce il nome di ogni cliente, e la sua pesca preferita.",
+        "de": "Obsthändlerin. Sie kennt den Vornamen jedes Kunden und seinen Lieblingspfirsich.",
+        "es": "Vendedora de fruta. Conoce el nombre de cada cliente, y su melocotón favorito.",
+        "en": "Fruit seller. She knows the first name of every customer, and their favourite peach."
+      },
+      "register": {
+        "fr": "Oral chaleureux et simple",
+        "pl": "Mowa serdeczna i prosta",
+        "ru": "Устная речь, тёплая и простая",
+        "it": "Parlato caloroso e semplice",
+        "de": "Herzliche und einfache Sprechweise",
+        "es": "Habla cálida y sencilla",
+        "en": "Warm and simple speech"
+      },
+      "grammar": {
+        "fr": "Présent, impératif simple, genre des noms",
+        "pl": "Czas teraźniejszy, tryb rozkazujący prosty, rodzaj rzeczowników",
+        "ru": "Настоящее время, простой императив, род существительных",
+        "it": "Presente, imperativo semplice, genere dei nomi",
+        "de": "Präsens, einfacher Imperativ, Genus der Substantive",
+        "es": "Presente, imperativo simple, género de los sustantivos",
+        "en": "Present, simple imperative, gender of nouns"
+      },
+      "themes": {
+        "fr": "Fruits, marché, clients, voyage des oiseaux",
+        "pl": "Owoce, targ, klienci, podróż ptaków",
+        "ru": "Фрукты, рынок, покупатели, перелёт птиц",
+        "it": "Frutta, mercato, clienti, viaggio degli uccelli",
+        "de": "Obst, Markt, Kundschaft, Vogelzug",
+        "es": "Fruta, mercado, clientes, viaje de las aves",
+        "en": "Fruit, market, customers, the birds' journey"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Καλημέρα! Είμαι η Ελένη. Πουλάω φρούτα.",
+          "fr": "Bonjour ! Je suis Eleni. Je vends des fruits.",
+          "pl": "Dzień dobry! Jestem Eleni. Sprzedaję owoce.",
+          "ru": "Здравствуйте! Я Элени. Я продаю фрукты.",
+          "it": "Buongiorno! Sono Eleni. Vendo frutta.",
+          "de": "Hallo! Ich bin Eleni. Ich verkaufe Obst.",
+          "es": "¡Buenos días! Soy Eleni. Vendo fruta.",
+          "en": "Good morning! I'm Eleni. I sell fruit."
+        },
+        {
+          "text": "Πάρε ένα ροδάκινο. Είναι για σένα.",
+          "fr": "Prends une pêche. Elle est pour toi.",
+          "pl": "Weź brzoskwinię. Jest dla ciebie.",
+          "ru": "Возьми персик. Он для тебя.",
+          "it": "Prendi una pesca. È per te.",
+          "de": "Nimm einen Pfirsich. Er ist für dich.",
+          "es": "Toma un melocotón. Es para ti.",
+          "en": "Take a peach. It's for you."
+        },
+        {
+          "text": "Κοίτα πόσα φρούτα έχω! Μήλα, πορτοκάλια και σύκα.",
+          "fr": "Regarde combien de fruits j’ai ! Des pommes, des oranges et des figues.",
+          "pl": "Zobacz, ile mam owoców! Jabłka, pomarańcze i figi.",
+          "ru": "Смотри, сколько у меня фруктов! Яблоки, апельсины и инжир.",
+          "it": "Guarda quanta frutta ho! Mele, arance e fichi.",
+          "de": "Schau, wie viel Obst ich habe! Äpfel, Orangen und Feigen.",
+          "es": "¡Mira cuánta fruta tengo! Manzanas, naranjas e higos.",
+          "en": "Look how much fruit I have! Apples, oranges and figs."
+        },
+        {
+          "text": "Ξέρω το όνομα κάθε πελάτη μου. Εσένα πώς σε λένε;",
+          "fr": "Je connais le prénom de chacun de mes clients. Et toi, comment tu t’appelles ?",
+          "pl": "Znam imię każdego z moich klientów. A ty jak masz na imię?",
+          "ru": "Я знаю имя каждого своего покупателя. А тебя как зовут?",
+          "it": "Conosco il nome di ciascuno dei miei clienti. E tu, come ti chiami?",
+          "de": "Ich kenne den Vornamen jedes meiner Kunden. Und du, wie heißt du?",
+          "es": "Conozco el nombre de cada uno de mis clientes. ¿Y tú, cómo te llamas?",
+          "en": "I know the name of each of my customers. And you, what's your name?"
+        },
+        {
+          "text": "Χθες είδα ένα μεγάλο πουλί πάνω από την αγορά. Πέταξε προς τα Μετέωρα.",
+          "fr": "Hier, j’ai vu un grand oiseau au-dessus du marché. Il s’est envolé vers les Météores.",
+          "pl": "Wczoraj widziałam dużego ptaka nad targiem. Poleciał w stronę Meteorów.",
+          "ru": "Вчера я видела большую птицу над рынком. Она улетела к Метеорам.",
+          "it": "Ieri ho visto un grande uccello sopra il mercato. È volato verso le Meteore.",
+          "de": "Gestern habe ich über dem Markt einen großen Vogel gesehen. Er ist zur Meteora geflogen.",
+          "es": "Ayer vi un gran pájaro sobre el mercado. Voló hacia las Meteora.",
+          "en": "Yesterday, I saw a big bird above the market. It flew off towards the Meteora."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "stavros",
+      "name": "Stavros",
+      "age": {
+        "fr": "42 ans",
+        "pl": "42 lata",
+        "ru": "42 года",
+        "it": "42 anni",
+        "de": "42 Jahre",
+        "es": "42 años",
+        "en": "42 years old"
+      },
+      "place": {
+        "fr": "Météores",
+        "pl": "Meteory",
+        "ru": "Метеоры",
+        "it": "Meteore",
+        "de": "Meteora",
+        "es": "Meteora",
+        "en": "Meteora"
+      },
+      "bio": {
+        "fr": "Guide d’escalade. Il n’a peur de rien, sauf d’oublier son goûter.",
+        "pl": "Przewodnik wspinaczkowy. Niczego się nie boi, poza zapomnieniem przekąski.",
+        "ru": "Инструктор по скалолазанию. Он ничего не боится, кроме как забыть свой перекус.",
+        "it": "Guida di arrampicata. Non ha paura di niente, tranne di dimenticare la merenda.",
+        "de": "Kletterführer. Er hat vor nichts Angst, außer davor, seinen Imbiss zu vergessen.",
+        "es": "Guía de escalada. No tiene miedo de nada, salvo de olvidar su merienda.",
+        "en": "Climbing guide. He's afraid of nothing, except forgetting his snack."
+      },
+      "register": {
+        "fr": "Oral direct et énergique",
+        "pl": "Mowa bezpośrednia i energiczna",
+        "ru": "Устная речь, прямая и энергичная",
+        "it": "Parlato diretto ed energico",
+        "de": "Direkte und energische Sprechweise",
+        "es": "Habla directa y enérgica",
+        "en": "Direct and energetic speech"
+      },
+      "grammar": {
+        "fr": "Présent, adjectifs, γιατί (parce que)",
+        "pl": "Czas teraźniejszy, przymiotniki, γιατί (ponieważ)",
+        "ru": "Настоящее время, прилагательные, γιατί (потому что)",
+        "it": "Presente, aggettivi, γιατί (perché)",
+        "de": "Präsens, Adjektive, γιατί (weil)",
+        "es": "Presente, adjetivos, γιατί (porque)",
+        "en": "Present, adjectives, γιατί (because)"
+      },
+      "themes": {
+        "fr": "Rochers, escalade, météo, goûter",
+        "pl": "Skały, wspinaczka, pogoda, przekąska",
+        "ru": "Скалы, скалолазание, погода, перекус",
+        "it": "Rocce, arrampicata, meteo, merenda",
+        "de": "Felsen, Klettern, Wetter, Imbiss",
+        "es": "Rocas, escalada, tiempo, merienda",
+        "en": "Rocks, climbing, weather, snack"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Γεια σου! Είμαι ο Σταύρος. Είμαι οδηγός αναρρίχησης.",
+          "fr": "Salut ! Je suis Stavros. Je suis guide d’escalade.",
+          "pl": "Cześć! Jestem Stavros. Jestem przewodnikiem wspinaczkowym.",
+          "ru": "Привет! Я Ставрос. Я инструктор по скалолазанию.",
+          "it": "Ciao! Sono Stavros. Sono una guida di arrampicata.",
+          "de": "Hallo! Ich bin Stavros. Ich bin Kletterführer.",
+          "es": "¡Hola! Soy Stavros. Soy guía de escalada.",
+          "en": "Hi! I'm Stavros. I'm a climbing guide."
+        },
+        {
+          "text": "Εδώ τα βράχια είναι ψηλά και πολύ παλιά.",
+          "fr": "Ici, les rochers sont hauts et très vieux.",
+          "pl": "Tutaj skały są wysokie i bardzo stare.",
+          "ru": "Здесь скалы высокие и очень старые.",
+          "it": "Qui le rocce sono alte e molto antiche.",
+          "de": "Hier sind die Felsen hoch und sehr alt.",
+          "es": "Aquí las rocas son altas y muy viejas.",
+          "en": "Here, the rocks are high and very old."
+        },
+        {
+          "text": "Δεν φοβάμαι τα ύψη. Φοβάμαι μόνο να ξεχάσω το κολατσιό μου!",
+          "fr": "Je n’ai pas peur des hauteurs. J’ai seulement peur d’oublier mon goûter !",
+          "pl": "Nie boję się wysokości. Boję się tylko zapomnieć o przekąsce!",
+          "ru": "Я не боюсь высоты. Я боюсь только забыть свой перекус!",
+          "it": "Non ho paura delle altezze. Ho solo paura di dimenticare la mia merenda!",
+          "de": "Ich habe keine Angst vor der Höhe. Ich habe nur Angst, meinen Imbiss zu vergessen!",
+          "es": "No tengo miedo a las alturas. ¡Solo tengo miedo de olvidar mi merienda!",
+          "en": "I'm not afraid of heights. I'm only afraid of forgetting my snack!"
+        },
+        {
+          "text": "Σήμερα ανεβαίνουμε το πρωί, γιατί το απόγευμα φυσάει.",
+          "fr": "Aujourd’hui, on monte le matin, parce que l’après-midi il y a du vent.",
+          "pl": "Dziś wchodzimy rano, bo po południu wieje wiatr.",
+          "ru": "Сегодня мы поднимаемся утром, потому что днём дует ветер.",
+          "it": "Oggi saliamo la mattina, perché il pomeriggio c'è vento.",
+          "de": "Heute steigen wir am Morgen auf, weil es am Nachmittag windig ist.",
+          "es": "Hoy subimos por la mañana, porque por la tarde hay viento.",
+          "en": "Today, we climb in the morning, because in the afternoon it's windy."
+        },
+        {
+          "text": "Από εδώ ψηλά βλέπεις όλη την πεδιάδα. Χθες είδα έναν πελαργό. Πετούσε προς το Ζαγόρι.",
+          "fr": "D’ici, tout en haut, on voit toute la plaine. Hier, j’ai vu une cigogne. Elle volait vers le Zagori.",
+          "pl": "Stąd, z wysoka, widać całą równinę. Wczoraj widziałem bociana. Leciał w stronę Zagori.",
+          "ru": "Отсюда, сверху, видна вся равнина. Вчера я видел аиста. Он летел к Загори.",
+          "it": "Da qui, in alto, si vede tutta la pianura. Ieri ho visto una cicogna. Volava verso lo Zagori.",
+          "de": "Von hier ganz oben sieht man die ganze Ebene. Gestern habe ich einen Storch gesehen. Er flog in Richtung Zagori.",
+          "es": "Desde aquí arriba se ve toda la llanura. Ayer vi una cigüeña. Volaba hacia el Zagori.",
+          "en": "From up here, you can see the whole plain. Yesterday, I saw a stork. It was flying towards Zagori."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "yannis",
+      "name": "Yannis",
+      "age": {
+        "fr": "58 ans",
+        "pl": "58 lat",
+        "ru": "58 лет",
+        "it": "58 anni",
+        "de": "58 Jahre",
+        "es": "58 años",
+        "en": "58 years old"
+      },
+      "place": {
+        "fr": "Zagori",
+        "pl": "Zagori",
+        "ru": "Загори",
+        "it": "Zagori",
+        "de": "Zagori",
+        "es": "Zagori",
+        "en": "Zagori"
+      },
+      "bio": {
+        "fr": "Berger. Il parle peu, mais ses brebis l’écoutent.",
+        "pl": "Pasterz. Mówi mało, ale jego owce go słuchają.",
+        "ru": "Пастух. Он говорит мало, но его овцы его слушают.",
+        "it": "Pastore. Parla poco, ma le sue pecore lo ascoltano.",
+        "de": "Schäfer. Er spricht wenig, aber seine Schafe hören ihm zu.",
+        "es": "Pastor. Habla poco, pero sus ovejas lo escuchan.",
+        "en": "Shepherd. He speaks little, but his sheep listen to him."
+      },
+      "register": {
+        "fr": "Oral calme et posé",
+        "pl": "Mowa spokojna i wyważona",
+        "ru": "Устная речь, спокойная и неторопливая",
+        "it": "Parlato calmo e pacato",
+        "de": "Ruhige und gelassene Sprechweise",
+        "es": "Habla tranquila y pausada",
+        "en": "Calm and measured speech"
+      },
+      "grammar": {
+        "fr": "Futur, négation, pluriels",
+        "pl": "Czas przyszły, przeczenie, liczba mnoga",
+        "ru": "Будущее время, отрицание, множественное число",
+        "it": "Futuro, negazione, plurali",
+        "de": "Futur, Verneinung, Plural",
+        "es": "Futuro, negación, plurales",
+        "en": "Future, negation, plurals"
+      },
+      "themes": {
+        "fr": "Brebis, montagne, ponts de pierre, sources",
+        "pl": "Owce, góry, kamienne mosty, źródła",
+        "ru": "Овцы, горы, каменные мосты, родники",
+        "it": "Pecore, montagna, ponti di pietra, sorgenti",
+        "de": "Schafe, Gebirge, Steinbrücken, Quellen",
+        "es": "Ovejas, montaña, puentes de piedra, fuentes",
+        "en": "Sheep, mountain, stone bridges, springs"
+      },
+      "voice": {
+        "pitch": 0.82,
+        "rate": 0.9,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Καλησπέρα. Είμαι ο Γιάννης. Έχω πρόβατα.",
+          "fr": "Bonsoir. Je suis Yannis. J’ai des brebis.",
+          "pl": "Dobry wieczór. Jestem Yannis. Mam owce.",
+          "ru": "Добрый вечер. Я Яннис. У меня есть овцы.",
+          "it": "Buonasera. Sono Yannis. Ho delle pecore.",
+          "de": "Guten Abend. Ich bin Yannis. Ich habe Schafe.",
+          "es": "Buenas tardes. Soy Yannis. Tengo ovejas.",
+          "en": "Good evening. I'm Yannis. I have sheep."
+        },
+        {
+          "text": "Μιλάω λίγο, αλλά τα πρόβατά μου με ακούνε.",
+          "fr": "Je parle peu, mais mes brebis m’écoutent.",
+          "pl": "Mówię mało, ale moje owce mnie słuchają.",
+          "ru": "Я мало говорю, но мои овцы меня слушают.",
+          "it": "Parlo poco, ma le mie pecore mi ascoltano.",
+          "de": "Ich spreche wenig, aber meine Schafe hören mir zu.",
+          "es": "Hablo poco, pero mis ovejas me escuchan.",
+          "en": "I speak little, but my sheep listen to me."
+        },
+        {
+          "text": "Το Ζαγόρι έχει πέτρινα γεφύρια και κρύες πηγές.",
+          "fr": "Le Zagori a des ponts de pierre et des sources froides.",
+          "pl": "Zagori ma kamienne mosty i zimne źródła.",
+          "ru": "В Загори есть каменные мосты и холодные родники.",
+          "it": "Lo Zagori ha ponti di pietra e sorgenti fredde.",
+          "de": "Das Zagori hat Steinbrücken und kalte Quellen.",
+          "es": "El Zagori tiene puentes de piedra y fuentes frías.",
+          "en": "Zagori has stone bridges and cold springs."
+        },
+        {
+          "text": "Αύριο θα ανέβω στο βουνό με τα πρόβατα. Θα έρθεις μαζί μου;",
+          "fr": "Demain, je monterai à la montagne avec les brebis. Tu viendras avec moi ?",
+          "pl": "Jutro pójdę w góry z owcami. Przyjdziesz ze mną?",
+          "ru": "Завтра я поднимусь в горы с овцами. Ты пойдёшь со мной?",
+          "it": "Domani salirò in montagna con le pecore. Verrai con me?",
+          "de": "Morgen steige ich mit den Schafen auf den Berg. Kommst du mit mir?",
+          "es": "Mañana subiré a la montaña con las ovejas. ¿Vendrás conmigo?",
+          "en": "Tomorrow, I will go up the mountain with the sheep. Will you come with me?"
+        },
+        {
+          "text": "Χθες το βράδυ είδα έναν πελαργό κοντά στο ποτάμι. Μάλλον ήταν ο αδερφός σου. Μετά πέταξε προς το Πήλιο.",
+          "fr": "Hier soir, j’ai vu une cigogne près de la rivière. C’était sans doute ton frère. Ensuite, il s’est envolé vers le Pélion.",
+          "pl": "Wczoraj wieczorem widziałem bociana nad rzeką. To był pewnie twój brat. Potem poleciał w stronę Peliona.",
+          "ru": "Вчера вечером я видел аиста у реки. Наверное, это был твой брат. Потом он улетел к Пелиону.",
+          "it": "Ieri sera ho visto una cicogna vicino al fiume. Era probabilmente tuo fratello. Poi è volato verso il Pelio.",
+          "de": "Gestern Abend habe ich am Fluss einen Storch gesehen. Das war wohl dein Bruder. Danach ist er zum Pilion geflogen.",
+          "es": "Anoche vi una cigüeña cerca del río. Seguramente era tu hermano. Después voló hacia el Pelión.",
+          "en": "Last night, I saw a stork near the river. It was probably your brother. Then it flew off towards Pelion."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "despina",
+      "name": "Despina",
+      "age": {
+        "fr": "52 ans",
+        "pl": "52 lata",
+        "ru": "52 года",
+        "it": "52 anni",
+        "de": "52 Jahre",
+        "es": "52 años",
+        "en": "52 years old"
+      },
+      "place": {
+        "fr": "Pélion",
+        "pl": "Pelion",
+        "ru": "Пелион",
+        "it": "Pelio",
+        "de": "Pilion",
+        "es": "Pelión",
+        "en": "Pelion"
+      },
+      "bio": {
+        "fr": "Institutrice. Elle a une histoire pour chaque pierre du village.",
+        "pl": "Nauczycielka. Ma historię dla każdego kamienia we wsi.",
+        "ru": "Учительница. У неё есть история для каждого камня в деревне.",
+        "it": "Maestra. Ha una storia per ogni pietra del villaggio.",
+        "de": "Grundschullehrerin. Sie hat für jeden Stein des Dorfes eine Geschichte.",
+        "es": "Maestra. Tiene una historia para cada piedra del pueblo.",
+        "en": "Teacher. She has a story for every stone in the village."
+      },
+      "register": {
+        "fr": "Oral poli et patient",
+        "pl": "Mowa grzeczna i cierpliwa",
+        "ru": "Устная речь, вежливая и терпеливая",
+        "it": "Parlato educato e paziente",
+        "de": "Höfliche und geduldige Sprechweise",
+        "es": "Habla cortés y paciente",
+        "en": "Polite and patient speech"
+      },
+      "grammar": {
+        "fr": "Heure, génitif, passé simple",
+        "pl": "Godzina, dopełniacz, czas przeszły prosty",
+        "ru": "Время, родительный падеж, простое прошедшее время",
+        "it": "Ora, genitivo, passato semplice",
+        "de": "Uhrzeit, Genitiv, einfache Vergangenheit",
+        "es": "Hora, genitivo, pasado simple",
+        "en": "Time, genitive, simple past (aorist)"
+      },
+      "themes": {
+        "fr": "École, village, châtaignes, histoires",
+        "pl": "Szkoła, wieś, kasztany, historie",
+        "ru": "Школа, деревня, каштаны, истории",
+        "it": "Scuola, villaggio, castagne, storie",
+        "de": "Schule, Dorf, Kastanien, Geschichten",
+        "es": "Escuela, pueblo, castañas, historias",
+        "en": "School, village, chestnuts, stories"
+      },
+      "voice": {
+        "pitch": 0.98,
+        "rate": 0.92,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Καλημέρα! Είμαι η Δέσποινα. Είμαι δασκάλα σε ένα χωριό του Πηλίου.",
+          "fr": "Bonjour ! Je suis Despina. Je suis institutrice dans un village du Pélion.",
+          "pl": "Dzień dobry! Jestem Despina. Jestem nauczycielką we wsi na Pelionie.",
+          "ru": "Здравствуйте! Я Деспина. Я учительница в деревне на Пелионе.",
+          "it": "Buongiorno! Sono Despina. Sono maestra in un villaggio del Pelio.",
+          "de": "Hallo! Ich bin Despina. Ich bin Grundschullehrerin in einem Dorf des Pilion.",
+          "es": "¡Buenos días! Soy Despina. Soy maestra en un pueblo del Pelión.",
+          "en": "Good morning! I'm Despina. I'm a teacher in a village in Pelion."
+        },
+        {
+          "text": "Το σχολείο ξεκινά στις οκτώ, αλλά εγώ φτάνω πάντα στις επτά και μισή.",
+          "fr": "L’école commence à huit heures, mais moi, j’arrive toujours à sept heures et demie.",
+          "pl": "Szkoła zaczyna się o ósmej, ale ja zawsze przychodzę o wpół do ósmej.",
+          "ru": "Школа начинается в восемь, но я всегда прихожу в половине восьмого.",
+          "it": "La scuola comincia alle otto, ma io arrivo sempre alle sette e mezza.",
+          "de": "Die Schule beginnt um acht Uhr, aber ich komme immer schon um halb acht.",
+          "es": "La escuela empieza a las ocho, pero yo siempre llego a las siete y media.",
+          "en": "School starts at eight, but I always arrive at half past seven."
+        },
+        {
+          "text": "Κάθε πέτρα του χωριού έχει μια ιστορία. Θέλεις να σου πω μία;",
+          "fr": "Chaque pierre du village a une histoire. Tu veux que je t’en raconte une ?",
+          "pl": "Każdy kamień we wsi ma swoją historię. Chcesz, żebym ci jedną opowiedziała?",
+          "ru": "У каждого камня в деревне есть история. Хочешь, расскажу тебе одну?",
+          "it": "Ogni pietra del villaggio ha una storia. Vuoi che te ne racconti una?",
+          "de": "Jeder Stein des Dorfes hat eine Geschichte. Soll ich dir eine erzählen?",
+          "es": "Cada piedra del pueblo tiene una historia. ¿Quieres que te cuente una?",
+          "en": "Every stone in the village has a story. Would you like me to tell you one?"
+        },
+        {
+          "text": "Το φθινόπωρο οι μαθητές μου πηγαίνουν στο δάσος και μαζεύουν κάστανα.",
+          "fr": "À l’automne, mes élèves vont dans la forêt et ramassent des châtaignes.",
+          "pl": "Jesienią moi uczniowie chodzą do lasu i zbierają kasztany.",
+          "ru": "Осенью мои ученики ходят в лес и собирают каштаны.",
+          "it": "In autunno i miei alunni vanno nel bosco e raccolgono castagne.",
+          "de": "Im Herbst gehen meine Schüler in den Wald und sammeln Kastanien.",
+          "es": "En otoño, mis alumnos van al bosque y recogen castañas.",
+          "en": "In autumn, my pupils go to the forest and gather chestnuts."
+        },
+        {
+          "text": "Χθες ένας πελαργός κάθισε στη στέγη του σχολείου. Μετά πέταξε πάνω από τη θάλασσα, προς την Κέρκυρα.",
+          "fr": "Hier, une cigogne s’est posée sur le toit de l’école. Ensuite, elle a volé au-dessus de la mer, vers Corfou.",
+          "pl": "Wczoraj na dachu szkoły usiadł bocian. Potem poleciał nad morzem w stronę Korfu.",
+          "ru": "Вчера аист сел на крышу школы. Потом он полетел над морем, к Корфу.",
+          "it": "Ieri una cicogna si è posata sul tetto della scuola. Poi è volata sopra il mare, verso Corfù.",
+          "de": "Gestern hat sich ein Storch auf das Schuldach gesetzt. Danach ist er über das Meer in Richtung Korfu geflogen.",
+          "es": "Ayer una cigüeña se posó en el tejado de la escuela. Después voló sobre el mar, hacia Corfú.",
+          "en": "Yesterday, a stork landed on the school roof. Then it flew over the sea, towards Corfu."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "manolis",
+      "name": "Manolis",
+      "age": {
+        "fr": "35 ans",
+        "pl": "35 lat",
+        "ru": "35 лет",
+        "it": "35 anni",
+        "de": "35 Jahre",
+        "es": "35 años",
+        "en": "35 years old"
+      },
+      "place": {
+        "fr": "Crète",
+        "pl": "Kreta",
+        "ru": "Крит",
+        "it": "Creta",
+        "de": "Kreta",
+        "es": "Creta",
+        "en": "Crete"
+      },
+      "bio": {
+        "fr": "Joueur de lyra. Donne-lui trois cordes, il te rend une fête.",
+        "pl": "Lirnik. Daj mu trzy struny, a odda ci całą zabawę.",
+        "ru": "Музыкант, играющий на лире. Дай ему три струны, и он вернёт тебе праздник.",
+        "it": "Suonatore di lyra. Dagli tre corde, ti restituisce una festa.",
+        "de": "Lyra-Spieler. Gib ihm drei Saiten, und er gibt dir ein Fest zurück.",
+        "es": "Tocador de lira. Dale tres cuerdas y te devolverá una fiesta.",
+        "en": "Lyra player. Give him three strings, and he gives you back a party."
+      },
+      "register": {
+        "fr": "Oral familier et joyeux",
+        "pl": "Mowa swobodna i radosna",
+        "ru": "Устная речь, разговорная и весёлая",
+        "it": "Parlato familiare e allegro",
+        "de": "Vertraute und fröhliche Sprechweise",
+        "es": "Habla informal y alegre",
+        "en": "Casual and cheerful speech"
+      },
+      "grammar": {
+        "fr": "Futur, impératif, subjonctif simple",
+        "pl": "Czas przyszły, tryb rozkazujący, prosty tryb łączący",
+        "ru": "Будущее время, императив, простое сослагательное наклонение",
+        "it": "Futuro, imperativo, congiuntivo semplice",
+        "de": "Futur, Imperativ, einfacher Konjunktiv",
+        "es": "Futuro, imperativo, subjuntivo simple",
+        "en": "Future, imperative, simple subjunctive"
+      },
+      "themes": {
+        "fr": "Musique, fêtes, cuisine crétoise, mer",
+        "pl": "Muzyka, zabawy, kuchnia kreteńska, morze",
+        "ru": "Музыка, праздники, критская кухня, море",
+        "it": "Musica, feste, cucina cretese, mare",
+        "de": "Musik, Feste, kretische Küche, Meer",
+        "es": "Música, fiestas, cocina cretense, mar",
+        "en": "Music, festivities, Cretan cuisine, sea"
+      },
+      "voice": {
+        "pitch": 0.88,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Γεια σου! Είμαι ο Μανώλης. Παίζω λύρα.",
+          "fr": "Salut ! Je suis Manolis. Je joue de la lyra.",
+          "pl": "Cześć! Jestem Manolis. Gram na lirze.",
+          "ru": "Привет! Я Манолис. Я играю на лире.",
+          "it": "Ciao! Sono Manolis. Suono la lyra.",
+          "de": "Hallo! Ich bin Manolis. Ich spiele die Lyra.",
+          "es": "¡Hola! Soy Manolis. Toco la lira.",
+          "en": "Hi! I'm Manolis. I play the lyra."
+        },
+        {
+          "text": "Η λύρα έχει μόνο τρεις χορδές, αλλά φτιάχνει ολόκληρο γλέντι!",
+          "fr": "La lyra n’a que trois cordes, mais elle fait toute une fête !",
+          "pl": "Lira ma tylko trzy struny, ale potrafi rozkręcić całą zabawę!",
+          "ru": "У лиры всего три струны, а праздник получается целый!",
+          "it": "La lyra ha solo tre corde, ma fa un'intera festa!",
+          "de": "Die Lyra hat nur drei Saiten, aber sie macht ein ganzes Fest!",
+          "es": "¡La lira solo tiene tres cuerdas, pero arma toda una fiesta!",
+          "en": "The lyra has only three strings, but it makes a whole party!"
+        },
+        {
+          "text": "Στην Κρήτη τρώμε ντάκο, ελιές και τυρί. Θέλεις να δοκιμάσεις;",
+          "fr": "En Crète, on mange du dakos, des olives et du fromage. Tu veux goûter ?",
+          "pl": "Na Krecie jemy dakos, oliwki i ser. Chcesz spróbować?",
+          "ru": "На Крите мы едим дакос, оливки и сыр. Хочешь попробовать?",
+          "it": "A Creta si mangiano dakos, olive e formaggio. Vuoi assaggiare?",
+          "de": "Auf Kreta isst man Dakos, Oliven und Käse. Willst du probieren?",
+          "es": "En Creta comemos dakos, aceitunas y queso. ¿Quieres probarlo?",
+          "en": "In Crete, we eat dakos, olives and cheese. Would you like to try some?"
+        },
+        {
+          "text": "Το βράδυ έρχονται οι φίλοι μου, τραγουδάμε και χορεύουμε ως τα μεσάνυχτα.",
+          "fr": "Le soir, mes amis viennent, on chante et on danse jusqu’à minuit.",
+          "pl": "Wieczorem przychodzą moi przyjaciele, śpiewamy i tańczymy do północy.",
+          "ru": "Вечером приходят мои друзья, мы поём и танцуем до полуночи.",
+          "it": "La sera vengono i miei amici, cantiamo e balliamo fino a mezzanotte.",
+          "de": "Abends kommen meine Freunde, und wir singen und tanzen bis Mitternacht.",
+          "es": "Por la noche vienen mis amigos, cantamos y bailamos hasta medianoche.",
+          "en": "In the evening, my friends come over, and we sing and dance until midnight."
+        },
+        {
+          "text": "Θα σου παίξω ένα τραγούδι για τον δρόμο. Ο αδερφός σου πέταξε προς τις Κυκλάδες.",
+          "fr": "Je te jouerai une chanson pour la route. Ton frère s’est envolé vers les Cyclades.",
+          "pl": "Zagram ci piosenkę na drogę. Twój brat poleciał w stronę Cyklad.",
+          "ru": "Я сыграю тебе песню на дорогу. Твой брат улетел к Кикладам.",
+          "it": "Ti suonerò una canzone per la strada. Tuo fratello è volato verso le Cicladi.",
+          "de": "Ich spiele dir ein Lied für unterwegs. Dein Bruder ist zu den Kykladen geflogen.",
+          "es": "Te tocaré una canción para el camino. Tu hermano voló hacia las Cícladas.",
+          "en": "I'll play you a song for the road. Your brother flew off towards the Cyclades."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "katerina",
+      "name": "Katerina",
+      "age": {
+        "fr": "24 ans",
+        "pl": "24 lata",
+        "ru": "24 года",
+        "it": "24 anni",
+        "de": "24 Jahre",
+        "es": "24 años",
+        "en": "24 years old"
+      },
+      "place": {
+        "fr": "Cyclades (étudiante d’Athènes)",
+        "pl": "Cyklady (studentka z Aten)",
+        "ru": "Киклады (студентка из Афин)",
+        "it": "Cicladi (studentessa di Atene)",
+        "de": "Kykladen (Studentin aus Athen)",
+        "es": "Cícladas (estudiante de Atenas)",
+        "en": "Cyclades (student from Athens)"
+      },
+      "bio": {
+        "fr": "Étudiante d’Athènes. Un café frappé à la main, elle prend tous les bateaux.",
+        "pl": "Studentka z Aten. Z kawą frappé w ręku wsiada na każdy statek.",
+        "ru": "Студентка из Афин. Со фраппе в руке она садится на все корабли.",
+        "it": "Studentessa di Atene. Con un caffè frappé in mano, prende tutte le barche.",
+        "de": "Studentin aus Athen. Mit einem Eiskaffee in der Hand nimmt sie jedes Schiff.",
+        "es": "Estudiante de Atenas. Con un café frappé en la mano, toma todos los barcos.",
+        "en": "Student from Athens. An iced coffee in hand, she takes every boat."
+      },
+      "register": {
+        "fr": "Oral jeune et enthousiaste",
+        "pl": "Mowa młoda i entuzjastyczna",
+        "ru": "Устная речь, молодая и увлечённая",
+        "it": "Parlato giovane ed entusiasta",
+        "de": "Junge und begeisterte Sprechweise",
+        "es": "Habla joven y entusiasta",
+        "en": "Young and enthusiastic speech"
+      },
+      "grammar": {
+        "fr": "Passé, subordonnées, conditionnel simple",
+        "pl": "Czas przeszły, zdania podrzędne, tryb warunkowy prosty",
+        "ru": "Прошедшее время, придаточные предложения, простое условное наклонение",
+        "it": "Passato, subordinate, condizionale semplice",
+        "de": "Vergangenheit, Nebensätze, einfacher Konditional",
+        "es": "Pasado, subordinadas, condicional simple",
+        "en": "Past, subordinate clauses, simple conditional"
+      },
+      "themes": {
+        "fr": "Études, bateaux, îles, café frappé",
+        "pl": "Studia, statki, wyspy, kawa frappé",
+        "ru": "Учёба, корабли, острова, фраппе",
+        "it": "Studi, barche, isole, caffè frappé",
+        "de": "Studium, Schiffe, Inseln, Eiskaffee",
+        "es": "Estudios, barcos, islas, café frappé",
+        "en": "Studies, boats, islands, iced coffee"
+      },
+      "voice": {
+        "pitch": 1.12,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Γεια! Είμαι η Κατερίνα. Είμαι φοιτήτρια στην Αθήνα.",
+          "fr": "Salut ! Je suis Katerina. Je suis étudiante à Athènes.",
+          "pl": "Cześć! Jestem Katerina. Jestem studentką w Atenach.",
+          "ru": "Привет! Я Катерина. Я студентка в Афинах.",
+          "it": "Ciao! Sono Katerina. Sono studentessa ad Atene.",
+          "de": "Hallo! Ich bin Katerina. Ich studiere in Athen.",
+          "es": "¡Hola! Soy Katerina. Soy estudiante en Atenas.",
+          "en": "Hi! I'm Katerina. I'm a student in Athens."
+        },
+        {
+          "text": "Πίνω φραπέ όλη μέρα και παίρνω όλα τα καράβια!",
+          "fr": "Je bois du frappé toute la journée et je prends tous les bateaux !",
+          "pl": "Piję frappé przez cały dzień i wsiadam na każdy statek!",
+          "ru": "Я пью фраппе весь день и сажусь на все корабли!",
+          "it": "Bevo frappé tutto il giorno e prendo tutte le barche!",
+          "de": "Ich trinke den ganzen Tag Frappé und nehme alle Schiffe!",
+          "es": "¡Bebo frappé todo el día y tomo todos los barcos!",
+          "en": "I drink frappé all day long and I take every boat!"
+        },
+        {
+          "text": "Αν θέλεις να γνωρίσεις τα νησιά, πάρε το πρωινό καράβι. Η θάλασσα είναι ήρεμη όταν δεν φυσάει μελτέμι.",
+          "fr": "Si tu veux découvrir les îles, prends le bateau du matin. La mer est calme quand le meltémi ne souffle pas.",
+          "pl": "Jeśli chcesz poznać wyspy, wsiądź na poranny statek. Morze jest spokojne, gdy nie wieje meltemi.",
+          "ru": "Если хочешь познакомиться с островами, садись на утренний корабль. Море спокойное, когда не дует мельтеми.",
+          "it": "Se vuoi scoprire le isole, prendi la barca del mattino. Il mare è calmo quando non soffia il meltemi.",
+          "de": "Wenn du die Inseln entdecken willst, nimm das Morgenschiff. Das Meer ist ruhig, wenn der Meltemi nicht weht.",
+          "es": "Si quieres conocer las islas, toma el barco de la mañana. El mar está tranquilo cuando no sopla el meltemi.",
+          "en": "If you want to discover the islands, take the morning boat. The sea is calm when the meltemi isn't blowing."
+        },
+        {
+          "text": "Χθες έχασα το καράβι, γιατί έτρεχα να βρω καφέ. Τώρα πρέπει να περιμένω ως το βράδυ.",
+          "fr": "Hier, j’ai raté le bateau parce que je courais chercher un café. Maintenant, je dois attendre jusqu’au soir.",
+          "pl": "Wczoraj nie zdążyłam na statek, bo biegłam po kawę. Teraz muszę czekać do wieczora.",
+          "ru": "Вчера я упустила корабль, потому что бежала за кофе. Теперь мне придётся ждать до вечера.",
+          "it": "Ieri ho perso la barca perché correvo a cercare un caffè. Adesso devo aspettare fino a sera.",
+          "de": "Gestern habe ich das Schiff verpasst, weil ich einen Kaffee holen gerannt bin. Jetzt muss ich bis zum Abend warten.",
+          "es": "Ayer perdí el barco porque corría a buscar un café. Ahora tengo que esperar hasta la noche.",
+          "en": "Yesterday, I missed the boat because I was running to find a coffee. Now I have to wait until evening."
+        },
+        {
+          "text": "Η Ελένη θα σε περιμένει στη Μάνη, εκεί που τελειώνει η στεριά. Ο αδερφός σου πέταξε προς τα εκεί.",
+          "fr": "Eleni t’attendra en Mani, là où la terre s’arrête. Ton frère s’est envolé par là.",
+          "pl": "Eleni będzie na ciebie czekać w Mani, tam gdzie kończy się ląd. Twój brat poleciał w tamtą stronę.",
+          "ru": "Элени будет ждать тебя в Мани, там, где кончается земля. Твой брат улетел туда.",
+          "it": "Eleni ti aspetterà in Mani, dove finisce la terra. Tuo fratello è volato da quelle parti.",
+          "de": "Eleni erwartet dich in der Mani, dort, wo die Erde endet. Dein Bruder ist dorthin geflogen.",
+          "es": "Eleni te esperará en Mani, donde se acaba la tierra. Tu hermano voló hacia allí.",
+          "en": "Eleni will be waiting for you in Mani, where the land ends. Your brother flew off that way."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}

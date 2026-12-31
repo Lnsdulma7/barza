@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'swbase', 'swclasses', 'swtemps', 'swmode', 'swstructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'swbase', 'swclasses', 'swtemps', 'swmode', 'swstructures', 'elbase', 'elcas', 'eltemps', 'elmode', 'elstructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -71,6 +71,15 @@ const UK_THEMES: Record<string, string[]> = {
   ukstructures: ['yakyi', 'nepriama-mova', 'bezosobovi-no-to', 'khoch-popry', 'chym-tym', 'diieprykmetnyk', 'diiepryslivnyk', 'imennyk-vid-diieslova', 'sia-bezosobove', 'strazhdalnyi-stan', 'poriadok-sliv', 'zbirni'],
 }
 
+/** Thèmes des leçons de grec (`gram.el.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
+const EL_THEMES: Record<string, string[]> = {
+  elbase: ['alfavito', 'eimai', 'arthro-genos', 'arthro-aoristo', 'echo', 'rimata-o', 'rimata-ao', 'plithyntikos', 'epitheto', 'ktitika', 'arithmoi', 'ora-meres', 'erotimatika', 'arnisi', 'sygkritika', 'imerominia-kairos', 'epirrimata', 'ypertatiko'],
+  elcas: ['aitiatiki', 'prothesis-se-apo', 'geniki', 'antonymies', 'prothesis-topou', 'deiktikes', 'syndyasmos-klitikon', 'plithyntikos-anomala', 'geniki-plithyntiki'],
+  eltemps: ['aoristos', 'anomala-aoristou', 'mellontas', 'paratatikos', 'rimata-omai', 'paratatikos-aoristos', 'parakeimenos', 'stigmiaios-synechis'],
+  elmode: ['mou-aresei', 'theloboro-na', 'ypotaktiki-na', 'prostaktiki', 'synthiki-an', 'ypo-protasi-eicha'],
+  elstructures: ['oti-pos', 'schetiki-pou', 'syndesmoi', 'arnisi-kanenas', 'pathitiki-foni', 'metochi-menos', 'ontas', 'aplo-apodosi', 'taxi-lexeon', 'schetiki-opoios', 'apoteleso', 'aitia-epeidi', 'paragogi', 'aoristos-ypotaktiki'],
+}
+
 /** Thèmes des leçons de swahili (`gram.sw.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const SW_THEMES: Record<string, string[]> = {
   swbase: ['matamshi', 'ni-si', 'salamu', 'viwakilishi', 'swali', 'kiambishi-nafsi', 'kuwa-na', 'nambari', 'saa'],
@@ -101,6 +110,7 @@ export function themeOfLesson(id: string): string {
   if (theme === 'pl') return Object.entries(PL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'plstructures'
   if (theme === 'uk') return Object.entries(UK_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'ukstructures'
   if (theme === 'sw') return Object.entries(SW_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'swstructures'
+  if (theme === 'el') return Object.entries(EL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'elstructures'
   if (theme === 'de') return Object.entries(DE_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'destructuren'
   if (theme === 'it') return Object.entries(IT_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'itstrutture'
   return theme ?? 'divers'
@@ -115,6 +125,16 @@ export function themeTitle(id: string): string {
  * vocabulaire. Une leçon absente de la liste passe à la fin.
  */
 const ORDRE_LECONS: Record<string, string[]> = {
+  el: [
+    // A1
+    'alfavito', 'eimai', 'arthro-genos', 'arthro-aoristo', 'echo', 'rimata-o', 'rimata-ao', 'aitiatiki', 'plithyntikos', 'epitheto', 'ktitika', 'arithmoi', 'ora-meres', 'erotimatika', 'arnisi', 'prothesis-se-apo',
+    // A2
+    'mou-aresei', 'theloboro-na', 'geniki', 'antonymies', 'aoristos', 'anomala-aoristou', 'mellontas', 'paratatikos', 'sygkritika', 'prothesis-topou', 'rimata-omai', 'imerominia-kairos', 'deiktikes', 'epirrimata',
+    // B1
+    'ypotaktiki-na', 'prostaktiki', 'oti-pos', 'schetiki-pou', 'paratatikos-aoristos', 'parakeimenos', 'syndyasmos-klitikon', 'synthiki-an', 'plithyntikos-anomala', 'geniki-plithyntiki', 'syndesmoi', 'arnisi-kanenas', 'stigmiaios-synechis',
+    // B2
+    'pathitiki-foni', 'ypo-protasi-eicha', 'metochi-menos', 'ontas', 'aplo-apodosi', 'taxi-lexeon', 'ypertatiko', 'schetiki-opoios', 'apoteleso', 'aitia-epeidi', 'paragogi', 'aoristos-ypotaktiki',
+  ],
   sw: [
     // A1
     'matamshi', 'ni-si', 'salamu', 'viwakilishi', 'swali', 'm-wa', 'ki-vi', 'm-mi', 'ji-ma', 'n-n', 'u-u', 'kiambishi-nafsi', 'na-sasa', 'kuwa-na', 'nambari', 'saa',

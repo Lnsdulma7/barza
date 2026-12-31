@@ -111,6 +111,23 @@ if (voyageUkErrs.length) {
 }
 console.log(`✓ voyage ukrainien valide : ${voyageUk.stages.length} étapes, ${voyageUk.allies.length} alliés.`)
 
+// Voyage grec : mêmes contrôles (6 alliés propres au monde grec).
+const voyageEl = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.el.json', 'utf8'))) as VoyageFile
+const voyageElErrs = validateVoyage(voyageEl)
+if (voyageElErrs.length) {
+  for (const e of voyageElErrs) console.error(`✗ [voyage el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage grec valide : ${voyageEl.stages.length} étapes, ${voyageEl.allies.length} alliés.`)
+
+const queteEl = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.el.json', 'utf8')))
+const queteElErrs = validateQuete(queteEl, voyageEl.stages.map((s) => s.id))
+if (queteElErrs.length) {
+  for (const e of queteElErrs) console.error(`✗ [quête el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête grecque valide : ${queteEl.cities.length} villes, ${queteEl.cities.length * 2} boss.`)
+
 // Voyage swahili : mêmes contrôles (6 alliés propres au monde swahili).
 const voyageSw = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.sw.json', 'utf8'))) as VoyageFile
 const voyageSwErrs = validateVoyage(voyageSw)
@@ -308,6 +325,19 @@ if (calUkErrs.length) {
   process.exit(1)
 }
 console.log(`✓ calendrier des fêtes ukrainien valide : ${calendrierUk.fetes.length} fête(s), ${skinDefsUk.length} skin(s).`)
+
+// Monde grec : même contrôle que le polonais (skins seulement pour les deux fêtes partagées).
+const calendrierEl: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.el.json'), 'utf8'))
+const calElErrs = validateCalendrier(calendrierEl, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierEl.fetes) if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calElErrs.push(`icône de fête manquante : ${f.id}`)
+const skinDefsEl: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.el.json'), 'utf8')).skins
+calElErrs.push(...validateSkins(skinDefsEl, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsEl) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calElErrs.push(`icône manquante : ${d.id}`)
+if (calElErrs.length) {
+  for (const e of calElErrs) console.error(`✗ [fêtes el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes grec valide : ${calendrierEl.fetes.length} fête(s), ${skinDefsEl.length} skin(s).`)
 
 // Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
 import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'
