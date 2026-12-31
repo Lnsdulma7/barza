@@ -1,4 +1,4 @@
-// Ouverture du cours de grec : A1 à B2 en ligne, C1 et C2 retenus jusqu'à l'accord de Léo.
+// Ouverture du cours de grec : A1 à C2 en ligne (C1 et C2 ouverts à la demande de Léo, 2026-12-31).
 import { readdirSync, readFileSync } from 'node:fs'
 import { afterEach, describe, expect, it } from 'vitest'
 import type { Pack } from '../src/engine/content-types'
@@ -17,14 +17,11 @@ describe('ouverture du grec', () => {
   it('le grec fait partie des langues à apprendre', () => {
     expect(LEARN_LANGS.map((l) => l.code)).toContain('el')
   })
-  it('A1 à B2 sont en ligne et donnent des cartes, C1 et C2 sont retenus', () => {
-    for (const niveau of ['A1', 'A2', 'B1', 'B2']) {
+  it('les six niveaux sont en ligne et donnent des cartes', () => {
+    for (const niveau of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
       const pack = packs.find((p) => p.pack.level === niveau && p.items.some((i) => i.type === 'vocab'))!
       expect(estRetenu(pack), pack.pack.id).toBe(false)
       expect(cardsToCreate(pack, new Set(), new Date()).length, pack.pack.id).toBeGreaterThan(0)
-    }
-    for (const niveau of ['C1', 'C2']) {
-      expect(packs.filter((p) => p.pack.level === niveau).every(estRetenu), niveau).toBe(true)
     }
   })
   it('55 leçons de grammaire, du niveau le plus bas au plus haut', () => {

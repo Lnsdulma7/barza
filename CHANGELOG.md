@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.324.0 — 2026-12-31 — Grec : C1 et C2 ouverts, vérifications complétées
+
+- Le grec est ouvert de A1 à C2 (accord de Léo).
+- Vérifications ajoutées : rétro-traduction aveugle de 1 440 traductions (6 langues, 1 erreur déjà corrigée), 1 025 des 1 351 mots C1/C2 confirmés sur le Wiktionnaire anglais, les 326 autres relus par un relecteur indépendant (2 corrections : « εκτόνωσε », exemple de « μυζήθρα »).
+- Pas fait : relecture par un locuteur natif, vérification web des idiomes un par un.
+
 ## 0.323.0 — 2026-12-31 — Grec : cours ouvert de A1 à B2 (C1 et C2 retenus)
 
 - Le grec rejoint les langues à apprendre (Ελληνικά), de A1 à B2. C1 et C2 restent masqués en attendant l'accord de Léo.
