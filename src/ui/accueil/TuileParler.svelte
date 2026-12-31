@@ -14,7 +14,6 @@
   const parler = () => { if (ouverte) go('lire', 'conversation/conv.lilia.piata') }
 </script>
 
-<h2 class="lab" use:reveal>{t('accueil.pourToi')}</h2>
 <div class="carte" class:voile={!ouverte} use:reveal>
   <div class="txt">
     <span class="kicker">{t('accueil.parlerKicker')} <Etiquette>{t('accueil.ia')}</Etiquette></span>
@@ -34,7 +33,6 @@
 </div>
 
 <style>
-  .lab { margin: 34px 0 -4px; font-size: 17px; font-weight: 700; line-height: 1.45; color: var(--text); }
   .carte { position: relative; overflow: hidden; display: flex; align-items: center; gap: 12px; padding: 16px; border-radius: 18px; background: var(--surface); }
   .txt { flex: 1; min-width: 0; display: flex; flex-direction: column; align-items: flex-start; gap: 6px; }
   .kicker { display: flex; align-items: center; gap: 8px; font-size: 12px; font-weight: 800; color: var(--juste); }
