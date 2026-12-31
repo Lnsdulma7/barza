@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.319.0 — 2026-12-31 — Grammaire et test de niveau de swahili A1-B2, cours masqué
+
+- 53 leçons de grammaire swahilie (A1 à B2) en 5 thèmes (bases, classes et accords, temps et négation, demander et supposer, relier et dériver) et 430 exercices (phrases à trous avec ou sans choix, questions à choix, mots à remettre en ordre). Elles couvrent les classes nominales, l'accord des adjectifs, les possessifs et démonstratifs, les préfixes de sujet et d'objet, les temps, la négation, l'impératif, le subjonctif, les verbes dérivés, les relatifs, les locatifs, les conditionnels (-ki-, -nge-, -ngali-), la comparaison, les nombres, l'heure, les salutations, les questions et les connecteurs. Français seul.
+- Test de niveau de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2 comme pour l'ukrainien.
+- Les 8 boss d'Apprendre de la quête swahilie sont reliés à leurs leçons (classes nominales, préfixes sujet et objet, locatifs, temps, négation, adjectifs et possessifs, applicatif et passif, relatifs), chacun avec plus de 10 exercices.
+- Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
+- Textes relus par trois relecteurs indépendants (non natifs, vérifications sur le Wiktionnaire anglais) : une trentaine de corrections (règles, exemples, distracteurs, réponses ambiguës). Aucune relecture native, elle reste souhaitable avant l'ouverture. Le contrôle de grammaire automatique (LanguageTool) n'existe pas pour le swahili.
+
 ## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
 
 - Code chargé au lancement : 3,5 Mo → 2,8 Mo. Le voyage, la quête et les boss ne sont plus chargés que pour la langue apprise (≈ 600 Ko évités) ; le dessin d'un accessoire de Barza n'est chargé que s'il est porté (≈ 640 Ko évités, un fichier par accessoire).

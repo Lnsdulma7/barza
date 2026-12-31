@@ -1,0 +1,4009 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "sw",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "sw.core.a2.sarufi",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Grammaire swahilie A2",
+   "en": "Swahili Grammar A2"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:grammaire"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 14 leçons de grammaire swahilie (A2) et leurs 118 exercices, en français seul."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2026-12-31",
+    "note": "Relecture indépendante faite le 2026-12-31 par des relecteurs distincts de l'auteur (non natifs, vérifications sur le Wiktionnaire anglais) : corrections de classes, d'explications françaises, de distracteurs et de réponses ambiguës. Aucune validation par un locuteur natif : elle reste souhaitable avant l'ouverture."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "lesson",
+   "id": "gram.sw.kivumishi",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "fr": "L'adjectif s'accorde avec le nom",
+   "title": {
+    "fr": "L'adjectif s'accorde avec le nom"
+   },
+   "teaser": "mtoto mzuri · kitabu kizuri · nyumba nzuri",
+   "body": {
+    "fr": "- L'adjectif se place **après** le nom et prend le préfixe de la classe du nom. L'adjectif *-zuri* (beau, bon) devient : *mtoto **m**zuri*, *watoto **wa**zuri*, *mti **m**zuri*, *miti **mi**zuri*, *kitabu **ki**zuri*, *vitabu **vi**zuri*, *nyumba **n**zuri*.\n- Selon la première lettre de l'adjectif, le préfixe s'adapte : *-refu* donne *mrefu*, *wa-refu* → *warefu*, *kirefu*, *virefu*, *ndefu* ; *-pya* donne *mpya*, *wapya*, *kipya*, *vipya*, *mpya* (classe n) ; *-dogo* donne *mdogo*, *wadogo*, *kidogo*, *vidogo*, *ndogo*.\n- Les noms de la classe 5 (*gari*, *tunda*) n'ont souvent pas de préfixe au singulier : *gari zuri*, *gari kubwa*, *gari dogo*, mais *gari jipya* (neuf) et au pluriel *magari mazuri*.\n- *-kubwa* (grand) est facile : *mtoto mkubwa*, *kitabu kikubwa*, *nyumba kubwa*, *magari makubwa*.\n\n| classe | *-zuri* | *-kubwa* | *-dogo* |\n|---|---|---|---|\n| 1 *mtoto* | *mzuri* | *mkubwa* | *mdogo* |\n| 2 *watoto* | *wazuri* | *wakubwa* | *wadogo* |\n| 7 *kitabu* | *kizuri* | *kikubwa* | *kidogo* |\n| 8 *vitabu* | *vizuri* | *vikubwa* | *vidogo* |\n| 9 *nyumba* | *nzuri* | *kubwa* | *ndogo* |\n| 6 *magari* | *mazuri* | *makubwa* | *madogo* |"
+   },
+   "idea": {
+    "fr": "En français, l'adjectif ne change que pour le genre et le nombre (« beau », « belle », « beaux »). En swahili, il porte le même préfixe que le nom : on entend la classe deux fois, *kitabu kizuri*."
+   },
+   "pitfall": {
+    "fr": "Ne répète pas le préfixe du nom tel quel : on dit *nyumba nzuri* (pas *nyumba zuri*) et *mtoto mzuri* (pas *mtoto zuri*)."
+   },
+   "examples": [
+    {
+     "text": "Mtoto mzuri anacheza.",
+     "fr": "Le bel enfant joue."
+    },
+    {
+     "text": "Kitabu kizuri kiko mezani.",
+     "fr": "Le beau livre est sur la table."
+    },
+    {
+     "text": "Nyumba kubwa iko mjini.",
+     "fr": "La grande maison est en ville."
+    },
+    {
+     "text": "Magari mapya yako hapa.",
+     "fr": "Les voitures neuves sont ici."
+    }
+   ],
+   "exercises": [
+    "ex.sw.kivumishi-01",
+    "ex.sw.kivumishi-02",
+    "ex.sw.kivumishi-03",
+    "ex.sw.kivumishi-04",
+    "ex.sw.kivumishi-05",
+    "ex.sw.kivumishi-06",
+    "ex.sw.kivumishi-07",
+    "ex.sw.kivumishi-08",
+    "ex.sw.kivumishi-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-01",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "cloze",
+   "prompt": "Mtoto {{mzuri}} anacheza. (beau)",
+   "fr": "Le bel enfant joue.",
+   "accept": {
+    "1": [
+     "mzuri"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 1 : *m-zuri*."
+   },
+   "options": [
+    "mzuri",
+    "wazuri",
+    "nzuri",
+    "kizuri"
+   ],
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-02",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "cloze",
+   "prompt": "Watoto {{wazuri}} wanacheza. (beaux)",
+   "fr": "Les beaux enfants jouent.",
+   "accept": {
+    "1": [
+     "wazuri"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 2 : *wa-zuri*."
+   },
+   "options": [
+    "mzuri",
+    "wazuri",
+    "vizuri",
+    "nzuri"
+   ],
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-03",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "cloze",
+   "prompt": "Kitabu {{kizuri}} kiko mezani. (beau)",
+   "fr": "Le beau livre est sur la table.",
+   "accept": {
+    "1": [
+     "kizuri"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 7 : *ki-zuri*."
+   },
+   "options": [
+    "kizuri",
+    "vizuri",
+    "mzuri",
+    "nzuri"
+   ],
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-04",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "cloze",
+   "prompt": "Vitabu {{vizuri}} viko mezani. (beaux)",
+   "fr": "Les beaux livres sont sur la table.",
+   "accept": {
+    "1": [
+     "vizuri"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 8 : *vi-zuri*."
+   },
+   "options": [
+    "kizuri",
+    "vizuri",
+    "wazuri",
+    "mazuri"
+   ],
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-05",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "cloze",
+   "prompt": "Nyumba {{kubwa}} iko mjini. (grande)",
+   "fr": "La grande maison est en ville.",
+   "accept": {
+    "1": [
+     "kubwa"
+    ]
+   },
+   "explain": {
+    "fr": "*-kubwa* ne change pas avec la classe 9."
+   },
+   "options": [
+    "kubwa",
+    "mkubwa",
+    "kikubwa",
+    "nkubwa"
+   ],
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-06",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "cloze",
+   "prompt": "Nina gari {{jipya}}. (neuf)",
+   "fr": "J'ai une voiture neuve.",
+   "accept": {
+    "1": [
+     "jipya"
+    ]
+   },
+   "explain": {
+    "fr": "*-pya* à la classe 5 devient *jipya*."
+   },
+   "options": [
+    "jipya",
+    "mpya",
+    "kipya",
+    "pya"
+   ],
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-07",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "cloze",
+   "prompt": "Miti {{mirefu}} iko shambani. (hauts)",
+   "fr": "Les grands arbres sont dans le champ.",
+   "accept": {
+    "1": [
+     "mirefu"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 4 : *mi-refu*."
+   },
+   "options": [
+    "mirefu",
+    "mrefu",
+    "ndefu",
+    "warefu"
+   ],
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-08",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle expression est correcte pour « petite maison » ?",
+   "accept": {
+    "1": [
+     "nyumba ndogo"
+    ]
+   },
+   "options": [
+    "nyumba ndogo",
+    "nyumba dogo",
+    "nyumba kidogo",
+    "nyumba mdogo"
+   ],
+   "explain": {
+    "fr": "*-dogo* devient *ndogo* à la classe 9."
+   },
+   "fr": "Une petite maison.",
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kivumishi-09",
+   "level": "A2",
+   "tags": [
+    "gram:kivumishi"
+   ],
+   "kind": "order",
+   "prompt": "Kitabu kidogo kiko mezani.",
+   "fr": "Le petit livre est sur la table.",
+   "accept": {
+    "1": [
+     "Kitabu kidogo kiko mezani."
+    ]
+   },
+   "explain": {
+    "fr": "Nom, adjectif, puis verbe, tous en *ki-*."
+   },
+   "see": [
+    "gram.sw.kivumishi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.viashiria",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "fr": "Ce, cette, ces : huyu, hiki, hii",
+   "title": {
+    "fr": "Ce, cette, ces : huyu, hiki, hii"
+   },
+   "teaser": "huyu · hawa · hiki · hivi · yule",
+   "body": {
+    "fr": "- Le démonstratif suit le nom et prend la forme de sa classe. Pour « celui-ci, ce… -ci » (proche) : *mtoto **huyu***, *watoto **hawa***, *mti **huu***, *miti **hii***, *kitabu **hiki***, *vitabu **hivi***, *nyumba **hii***, *nyumba **hizi***, *gari **hili***, *magari **haya***.\n- Pour « celui-là » (loin) : *mtoto **yule***, *watoto **wale***, *mti **ule***, *miti **ile***, *kitabu **kile***, *vitabu **vile***, *nyumba **ile***, *nyumba **zile***, *gari **lile***, *magari **yale***.\n- Employé seul, il devient un pronom : *Hiki ni kitabu* (ceci est un livre), *Hawa ni walimu* (ceux-ci sont des enseignants).\n- Il existe une troisième série *huyo, hao, huo, hicho…* pour « celui dont on parle » : *mtoto huyo*. Pour le début, retiens les deux séries proche et lointain.\n\n| classe | proche | lointain |\n|---|---|---|\n| 1 *mtoto* | *huyu* | *yule* |\n| 2 *watoto* | *hawa* | *wale* |\n| 7 *kitabu* | *hiki* | *kile* |\n| 8 *vitabu* | *hivi* | *vile* |\n| 9 *nyumba* | *hii* | *ile* |\n| 6 *magari* | *haya* | *yale* |"
+   },
+   "idea": {
+    "fr": "Le français a seulement « ce, cette, ces » avec « -ci » et « -là ». En swahili, la forme change avec la classe du nom, comme l'adjectif."
+   },
+   "pitfall": {
+    "fr": "Le démonstratif se place après le nom : *kitabu hiki* (ce livre), jamais *hiki kitabu* pour une phrase simple."
+   },
+   "examples": [
+    {
+     "text": "Mtoto huyu ni mwalimu.",
+     "fr": "Cet enfant est enseignant."
+    },
+    {
+     "text": "Kitabu hiki ni kizuri.",
+     "fr": "Ce livre est bon."
+    },
+    {
+     "text": "Nyumba ile ni kubwa.",
+     "fr": "Cette maison-là est grande."
+    },
+    {
+     "text": "Watoto wale wanacheza.",
+     "fr": "Ces enfants-là jouent."
+    }
+   ],
+   "exercises": [
+    "ex.sw.viashiria-01",
+    "ex.sw.viashiria-02",
+    "ex.sw.viashiria-03",
+    "ex.sw.viashiria-04",
+    "ex.sw.viashiria-05",
+    "ex.sw.viashiria-06",
+    "ex.sw.viashiria-07",
+    "ex.sw.viashiria-08",
+    "ex.sw.viashiria-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-01",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "cloze",
+   "prompt": "Mtoto {{huyu}} anacheza. (ce)",
+   "fr": "Cet enfant joue.",
+   "accept": {
+    "1": [
+     "huyu"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 1, proche : *huyu*."
+   },
+   "options": [
+    "huyu",
+    "hawa",
+    "hiki",
+    "hii"
+   ],
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-02",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "cloze",
+   "prompt": "Watoto {{hawa}} wanacheza. (ces)",
+   "fr": "Ces enfants jouent.",
+   "accept": {
+    "1": [
+     "hawa"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 2, proche : *hawa*."
+   },
+   "options": [
+    "huyu",
+    "hawa",
+    "hivi",
+    "haya"
+   ],
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-03",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "cloze",
+   "prompt": "Kitabu {{hiki}} ni kizuri. (ce)",
+   "fr": "Ce livre est bon.",
+   "accept": {
+    "1": [
+     "hiki"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 7, proche : *hiki*."
+   },
+   "options": [
+    "hiki",
+    "hivi",
+    "huyu",
+    "hili"
+   ],
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-04",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "cloze",
+   "prompt": "Vitabu {{hivi}} ni vizuri. (ces)",
+   "fr": "Ces livres sont bons.",
+   "accept": {
+    "1": [
+     "hivi"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 8, proche : *hivi*."
+   },
+   "options": [
+    "hiki",
+    "hivi",
+    "hizi",
+    "haya"
+   ],
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-05",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "cloze",
+   "prompt": "Nyumba {{hii}} ni kubwa. (cette)",
+   "fr": "Cette maison est grande.",
+   "accept": {
+    "1": [
+     "hii"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 9, proche : *hii*."
+   },
+   "options": [
+    "hii",
+    "hizi",
+    "hili",
+    "huu"
+   ],
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-06",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "cloze",
+   "prompt": "Magari {{haya}} ni mapya. (ces)",
+   "fr": "Ces voitures sont neuves.",
+   "accept": {
+    "1": [
+     "haya"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 6, proche : *haya*."
+   },
+   "options": [
+    "haya",
+    "hili",
+    "hizi",
+    "hawa"
+   ],
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-07",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "cloze",
+   "prompt": "Mtoto {{yule}} anasoma. (celui-là, loin)",
+   "fr": "Cet enfant-là lit.",
+   "accept": {
+    "1": [
+     "yule"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 1, loin : *yule*."
+   },
+   "options": [
+    "yule",
+    "huyu",
+    "wale",
+    "kile"
+   ],
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-08",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle forme veut dire « ce livre-là » (loin) ?",
+   "accept": {
+    "1": [
+     "kitabu kile"
+    ]
+   },
+   "options": [
+    "kitabu kile",
+    "kitabu hiki",
+    "kitabu yule",
+    "kitabu vile"
+   ],
+   "explain": {
+    "fr": "Classe 7, loin : *kile*."
+   },
+   "fr": "Ce livre-là.",
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.viashiria-09",
+   "level": "A2",
+   "tags": [
+    "gram:viashiria"
+   ],
+   "kind": "order",
+   "prompt": "Kiti hiki ni kizuri.",
+   "fr": "Cette chaise est belle.",
+   "accept": {
+    "1": [
+     "Kiti hiki ni kizuri."
+    ]
+   },
+   "explain": {
+    "fr": "Nom, démonstratif, puis *ni*, puis l'adjectif."
+   },
+   "see": [
+    "gram.sw.viashiria"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.a-unganifu",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "fr": "De : cha, ya, wa, la, vya",
+   "title": {
+    "fr": "De : cha, ya, wa, la, vya"
+   },
+   "teaser": "kitabu cha mwalimu · nyumba ya baba",
+   "body": {
+    "fr": "- Pour dire « de » entre deux noms, on emploie **-a** avec le préfixe de la classe du premier nom : *kitabu **cha** mwalimu* (le livre de l'enseignant), *nyumba **ya** baba* (la maison de papa).\n- Les formes : classe 1 **wa**, classe 2 **wa**, classe 3 **wa**, classe 4 **ya**, classe 5 **la**, classe 6 **ya**, classe 7 **cha**, classe 8 **vya**, classe 9 **ya**, classe 10 **za**, classe 11 **wa**.\n- Exemples : *mtoto wa mama* (l'enfant de maman), *watoto wa mwalimu*, *mlango wa nyumba* (la porte de la maison), *gari la daktari*, *magari ya shule*, *vitabu vya watoto*, *funguo za nyumba*.\n- Le même *-a* sert à exprimer la matière ou l'usage : *kikombe cha chai* (une tasse à thé), *mkate wa ngano* (un pain de blé), *nyumba ya mawe* (une maison en pierre).\n\n| classe | exemple |\n|---|---|\n| 1 | *mtoto wa mwalimu* |\n| 3 | *mlango wa nyumba* |\n| 5 | *gari la daktari* |\n| 7 | *kitabu cha mwalimu* |\n| 8 | *vitabu vya watoto* |\n| 9 | *nyumba ya baba* |\n| 10 | *funguo za nyumba* |"
+   },
+   "idea": {
+    "fr": "En français, « de » ne change jamais (« le livre de l'enseignant »). En swahili, le petit mot « de » prend la classe du nom qui précède : *cha* pour un livre, *ya* pour une maison."
+   },
+   "pitfall": {
+    "fr": "Ne dis pas *kitabu wa mwalimu* : le « de » s'accorde avec *kitabu* (classe 7), donc *cha*. Et pour *funguo* (clés), c'est *za*."
+   },
+   "examples": [
+    {
+     "text": "Kitabu cha mwalimu kiko mezani.",
+     "fr": "Le livre de l'enseignant est sur la table."
+    },
+    {
+     "text": "Nyumba ya baba ni kubwa.",
+     "fr": "La maison de papa est grande."
+    },
+    {
+     "text": "Gari la daktari ni jipya.",
+     "fr": "La voiture du médecin est neuve."
+    },
+    {
+     "text": "Funguo za nyumba zimepotea.",
+     "fr": "Les clés de la maison sont perdues."
+    }
+   ],
+   "exercises": [
+    "ex.sw.a-unganifu-01",
+    "ex.sw.a-unganifu-02",
+    "ex.sw.a-unganifu-03",
+    "ex.sw.a-unganifu-04",
+    "ex.sw.a-unganifu-05",
+    "ex.sw.a-unganifu-06",
+    "ex.sw.a-unganifu-07",
+    "ex.sw.a-unganifu-08",
+    "ex.sw.a-unganifu-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-01",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Kitabu {{cha}} mwalimu kiko mezani.",
+   "fr": "Le livre de l'enseignant est sur la table.",
+   "accept": {
+    "1": [
+     "cha"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 7 : *cha*."
+   },
+   "options": [
+    "cha",
+    "ya",
+    "wa",
+    "vya"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-02",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Nyumba {{ya}} baba ni kubwa.",
+   "fr": "La maison de papa est grande.",
+   "accept": {
+    "1": [
+     "ya"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 9 : *ya*."
+   },
+   "options": [
+    "ya",
+    "za",
+    "cha",
+    "la"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-03",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Gari {{la}} daktari ni jipya.",
+   "fr": "La voiture du médecin est neuve.",
+   "accept": {
+    "1": [
+     "la"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 5 : *la*."
+   },
+   "options": [
+    "la",
+    "ya",
+    "wa",
+    "cha"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-04",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Watoto {{wa}} mwalimu wanacheza.",
+   "fr": "Les enfants de l'enseignant jouent.",
+   "accept": {
+    "1": [
+     "wa"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 2 : *wa*."
+   },
+   "options": [
+    "wa",
+    "ya",
+    "vya",
+    "za"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-05",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Vitabu {{vya}} watoto viko hapa.",
+   "fr": "Les livres des enfants sont ici.",
+   "accept": {
+    "1": [
+     "vya"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 8 : *vya*."
+   },
+   "options": [
+    "vya",
+    "cha",
+    "ya",
+    "za"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-06",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Mlango {{wa}} nyumba umefungwa.",
+   "fr": "La porte de la maison est fermée.",
+   "accept": {
+    "1": [
+     "wa"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 3 : *wa*."
+   },
+   "options": [
+    "wa",
+    "ya",
+    "la",
+    "cha"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-07",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Maziwa {{ya}} ng'ombe ni mazuri.",
+   "fr": "Le lait de vache est bon.",
+   "accept": {
+    "1": [
+     "ya"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 6 : *ya*."
+   },
+   "options": [
+    "ya",
+    "wa",
+    "la",
+    "za"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-08",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Funguo {{za}} nyumba zimepotea.",
+   "fr": "Les clés de la maison sont perdues.",
+   "accept": {
+    "1": [
+     "za"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 10 : *za*."
+   },
+   "options": [
+    "za",
+    "ya",
+    "vya",
+    "wa"
+   ],
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.a-unganifu-09",
+   "level": "A2",
+   "tags": [
+    "gram:a-unganifu"
+   ],
+   "kind": "order",
+   "prompt": "Mlango wa nyumba umefunguliwa.",
+   "fr": "La porte de la maison est ouverte.",
+   "accept": {
+    "1": [
+     "Mlango wa nyumba umefunguliwa."
+    ]
+   },
+   "explain": {
+    "fr": "*Mlango wa nyumba* : le « de » suit le nom de classe 3."
+   },
+   "see": [
+    "gram.sw.a-unganifu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.vimiliki",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "fr": "Mon, ton, son : wangu, wako, wake",
+   "title": {
+    "fr": "Mon, ton, son : wangu, wako, wake"
+   },
+   "teaser": "kitabu changu · nyumba yako · gari lake",
+   "body": {
+    "fr": "- Le possessif suit le nom, comme l'adjectif, et prend sa classe. Les six formes de base : **-angu** (mon), **-ako** (ton), **-ake** (son, sa), **-etu** (notre), **-enu** (votre), **-ao** (leur).\n- On colle le préfixe de classe : classe 1 *wa-* : *mtoto wangu* ; classe 7 *cha-* : *kitabu changu* ; classe 8 *vya-* : *vitabu vyako* ; classe 9 *ya-* : *nyumba yake* ; classe 10 *za-* : *nyumba zetu* ; classe 5 *la-* : *gari letu* ; classe 6 *ya-* : *magari yao* ; classe 3 *wa-* : *mti wangu*.\n- Même phrase, quatre possessions : *kitabu changu*, *vitabu vyangu*, *nyumba yangu*, *gari langu*.\n- Pour *wako, wake, wetu, wenu, wao* : même méthode, seuls changent le préfixe de la classe et le début *-ako*, *-ake*, *-etu*, *-enu*, *-ao*.\n\n| classe | mon | ton | notre |\n|---|---|---|---|\n| 1 *mtoto* | *wangu* | *wako* | *wetu* |\n| 5 *gari* | *langu* | *lako* | *letu* |\n| 7 *kitabu* | *changu* | *chako* | *chetu* |\n| 8 *vitabu* | *vyangu* | *vyako* | *vyetu* |\n| 9 *nyumba* | *yangu* | *yako* | *yetu* |\n| 10 *nyumba* | *zangu* | *zako* | *zetu* |"
+   },
+   "idea": {
+    "fr": "Le français emploie « mon, ma, mes » devant le nom et accorde avec la chose possédée. Le swahili place le possessif après le nom et accorde aussi avec la chose possédée, jamais avec le possesseur."
+   },
+   "pitfall": {
+    "fr": "Le possessif s'accorde avec le **nom possédé**, pas avec la personne : *kitabu changu* (mon livre), *kitabu chake* (son livre), même préfixe *cha-* dans les deux cas."
+   },
+   "examples": [
+    {
+     "text": "Kitabu changu kiko hapa.",
+     "fr": "Mon livre est ici."
+    },
+    {
+     "text": "Nyumba yetu ni kubwa.",
+     "fr": "Notre maison est grande."
+    },
+    {
+     "text": "Gari lake ni jipya.",
+     "fr": "Sa voiture est neuve."
+    },
+    {
+     "text": "Watoto wao wanacheza.",
+     "fr": "Leurs enfants jouent."
+    }
+   ],
+   "exercises": [
+    "ex.sw.vimiliki-01",
+    "ex.sw.vimiliki-02",
+    "ex.sw.vimiliki-03",
+    "ex.sw.vimiliki-04",
+    "ex.sw.vimiliki-05",
+    "ex.sw.vimiliki-06",
+    "ex.sw.vimiliki-07",
+    "ex.sw.vimiliki-08",
+    "ex.sw.vimiliki-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-01",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "cloze",
+   "prompt": "Kitabu {{changu}} kiko hapa. (mon)",
+   "fr": "Mon livre est ici.",
+   "accept": {
+    "1": [
+     "changu"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 7 : *cha* + *ngu*."
+   },
+   "options": [
+    "changu",
+    "wangu",
+    "yangu",
+    "vyangu"
+   ],
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-02",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "cloze",
+   "prompt": "Vitabu {{vyako}} viko mezani. (tes)",
+   "fr": "Tes livres sont sur la table.",
+   "accept": {
+    "1": [
+     "vyako"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 8 : *vya* + *ko*."
+   },
+   "options": [
+    "vyako",
+    "chako",
+    "zako",
+    "yako"
+   ],
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-03",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "cloze",
+   "prompt": "Nyumba {{yake}} ni kubwa. (sa)",
+   "fr": "Sa maison est grande.",
+   "accept": {
+    "1": [
+     "yake"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 9 : *ya* + *ke*."
+   },
+   "options": [
+    "yake",
+    "zake",
+    "wake",
+    "chake"
+   ],
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-04",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "cloze",
+   "prompt": "Nyumba {{zetu}} ni nzuri. (nos)",
+   "fr": "Nos maisons sont belles.",
+   "accept": {
+    "1": [
+     "zetu"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 10 : *za* + *etu*."
+   },
+   "options": [
+    "zetu",
+    "yetu",
+    "vyetu",
+    "wetu"
+   ],
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-05",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "cloze",
+   "prompt": "Gari {{letu}} ni kubwa. (notre)",
+   "fr": "Notre voiture est grande.",
+   "accept": {
+    "1": [
+     "letu"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 5 : *la* + *etu*."
+   },
+   "options": [
+    "letu",
+    "yetu",
+    "chetu",
+    "wetu"
+   ],
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-06",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "cloze",
+   "prompt": "Mtoto {{wenu}} yuko wapi? (votre)",
+   "fr": "Où est votre enfant ?",
+   "accept": {
+    "1": [
+     "wenu"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 1 : *wa* + *enu*."
+   },
+   "options": [
+    "wenu",
+    "wetu",
+    "yenu",
+    "zenu"
+   ],
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-07",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "cloze",
+   "prompt": "Magari {{yao}} ni mapya. (leurs)",
+   "fr": "Leurs voitures sont neuves.",
+   "accept": {
+    "1": [
+     "yao"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 6 : *ya* + *ao*."
+   },
+   "options": [
+    "yao",
+    "zao",
+    "wao",
+    "lao"
+   ],
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-08",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « mon arbre » (*mti*, classe 3) ?",
+   "accept": {
+    "1": [
+     "mti wangu"
+    ]
+   },
+   "options": [
+    "mti wangu",
+    "mti yangu",
+    "mti changu",
+    "mti langu"
+   ],
+   "explain": {
+    "fr": "Classe 3 : *wa* + *ngu*."
+   },
+   "fr": "Mon arbre.",
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.vimiliki-09",
+   "level": "A2",
+   "tags": [
+    "gram:vimiliki"
+   ],
+   "kind": "order",
+   "prompt": "Baba yangu ana gari jipya.",
+   "fr": "Mon père a une voiture neuve.",
+   "accept": {
+    "1": [
+     "Baba yangu ana gari jipya."
+    ]
+   },
+   "explain": {
+    "fr": "*Baba yangu* : possessif après le nom."
+   },
+   "see": [
+    "gram.sw.vimiliki"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.li-zamani",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "fr": "Le passé : -li-",
+   "title": {
+    "fr": "Le passé : -li-"
+   },
+   "teaser": "nilisoma · alipika · walifika",
+   "body": {
+    "fr": "- Le passé d'une action terminée se forme avec **-li-** : préfixe du sujet + *-li-* + radical : *ni-li-soma* (j'ai lu), *a-li-pika* (il a cuisiné), *tu-li-fika* (nous sommes arrivés), *wa-li-cheza* (ils ont joué).\n- Pour dire quand : **jana** (hier), **juzi** (avant-hier), **wiki iliyopita** (la semaine dernière), **mwaka jana** (l'année dernière).\n- Les verbes d'une syllabe gardent *ku-* : *nilikula* (j'ai mangé), *tulikunywa* (nous avons bu).\n- Le verbe « être » au passé se dit **kuwa** : *nilikuwa mgonjwa* (j'étais malade), *walikuwa nyumbani* (ils étaient à la maison).\n\n| présent | passé |\n|---|---|\n| *ninasoma* (je lis) | *nilisoma* (j'ai lu) |\n| *anapika* (il cuisine) | *alipika* (il a cuisiné) |\n| *tunafika* (nous arrivons) | *tulifika* (nous sommes arrivés) |\n| *wanacheza* (ils jouent) | *walicheza* (ils ont joué) |"
+   },
+   "idea": {
+    "fr": "Le français a plusieurs passés (passé composé, imparfait, passé simple). Le swahili n'a ici qu'un seul marqueur, *-li-*, qui dit « c'est fini » ; le contexte (*jana*, *juzi*) précise quand."
+   },
+   "pitfall": {
+    "fr": "Ne mélange pas *-li-* (passé) et *-me-* (résultat présent) : *nilisoma jana* (j'ai lu hier) mais *nimesoma* (j'ai lu, c'est fait)."
+   },
+   "examples": [
+    {
+     "text": "Jana nilisoma kitabu.",
+     "fr": "Hier j'ai lu un livre."
+    },
+    {
+     "text": "Mama alipika wali.",
+     "fr": "Maman a cuisiné du riz."
+    },
+    {
+     "text": "Tulifika Dar es Salaam juzi.",
+     "fr": "Nous sommes arrivés à Dar es Salaam avant-hier."
+    },
+    {
+     "text": "Nilikuwa mgonjwa jana.",
+     "fr": "J'étais malade hier."
+    }
+   ],
+   "exercises": [
+    "ex.sw.li-zamani-01",
+    "ex.sw.li-zamani-02",
+    "ex.sw.li-zamani-03",
+    "ex.sw.li-zamani-04",
+    "ex.sw.li-zamani-05",
+    "ex.sw.li-zamani-06",
+    "ex.sw.li-zamani-07",
+    "ex.sw.li-zamani-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-01",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Jana mimi ni{{li}}soma kitabu. (j'ai lu)",
+   "fr": "Hier j'ai lu un livre.",
+   "accept": {
+    "1": [
+     "li"
+    ]
+   },
+   "explain": {
+    "fr": "Passé : préfixe + *-li-* + radical."
+   },
+   "options": [
+    "li",
+    "na",
+    "ta",
+    "me"
+   ],
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-02",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Juzi wao wa{{li}}fika Dar es Salaam. (sont arrivés)",
+   "fr": "Avant-hier ils sont arrivés à Dar es Salaam.",
+   "accept": {
+    "1": [
+     "li"
+    ]
+   },
+   "explain": {
+    "fr": "*-li-* pour une action passée."
+   },
+   "options": [
+    "li",
+    "na",
+    "ta",
+    "me"
+   ],
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-03",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama ali{{pika}} wali jana. (a cuisiné)",
+   "fr": "Maman a cuisiné du riz hier.",
+   "accept": {
+    "1": [
+     "pika"
+    ]
+   },
+   "explain": {
+    "fr": "Le radical de *kupika* est *pika*."
+   },
+   "options": [
+    "pika",
+    "kupika",
+    "pikia",
+    "pikwa"
+   ],
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-04",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Jana tuli{{ona}} ndege kubwa. (avons vu)",
+   "fr": "Hier nous avons vu un grand oiseau.",
+   "accept": {
+    "1": [
+     "ona"
+    ]
+   },
+   "explain": {
+    "fr": "Radical de *kuona* : *ona*."
+   },
+   "options": [
+    "ona",
+    "kuona",
+    "onea",
+    "onwa"
+   ],
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-05",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Jana nili{{kuwa}} mgonjwa. (j'étais)",
+   "fr": "Hier j'étais malade.",
+   "accept": {
+    "1": [
+     "kuwa"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe « être » au passé se dit *kuwa*."
+   },
+   "options": [
+    "kuwa",
+    "wa",
+    "ni",
+    "si"
+   ],
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-06",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Nous avons mangé » ?",
+   "accept": {
+    "1": [
+     "Tulikula."
+    ]
+   },
+   "options": [
+    "Tulikula.",
+    "Tunakula.",
+    "Tutakula.",
+    "Tumekula."
+   ],
+   "explain": {
+    "fr": "*tu-li-ku-la* : *kula* garde *ku-* avec *-li-*."
+   },
+   "fr": "Nous avons mangé.",
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-07",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "choice",
+   "prompt": "Quel mot montre que la phrase est au passé ?",
+   "accept": {
+    "1": [
+     "jana"
+    ]
+   },
+   "options": [
+    "jana",
+    "kesho",
+    "leo",
+    "sasa"
+   ],
+   "explain": {
+    "fr": "*Jana* veut dire « hier »."
+   },
+   "fr": "Hier.",
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.li-zamani-08",
+   "level": "A2",
+   "tags": [
+    "gram:li-zamani"
+   ],
+   "kind": "order",
+   "prompt": "Jana tulisoma kitabu kipya.",
+   "fr": "Hier nous avons lu un nouveau livre.",
+   "accept": {
+    "1": [
+     "Jana tulisoma kitabu kipya."
+    ]
+   },
+   "explain": {
+    "fr": "*jana*, puis le verbe en *-li-*."
+   },
+   "see": [
+    "gram.sw.li-zamani"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.ta-baadaye",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "fr": "Le futur : -ta-",
+   "title": {
+    "fr": "Le futur : -ta-"
+   },
+   "teaser": "nitasoma · atapika · tutafika",
+   "body": {
+    "fr": "- Le futur se forme avec **-ta-** : préfixe du sujet + *-ta-* + radical : *ni-ta-soma* (je lirai), *a-ta-pika* (il cuisinera), *tu-ta-fika* (nous arriverons), *wa-ta-kuja* (ils viendront).\n- Pour dire quand : **kesho** (demain), **kesho kutwa** (après-demain), **wiki ijayo** (la semaine prochaine), **mwaka ujao** (l'année prochaine), **baadaye** (plus tard).\n- Les verbes d'une syllabe gardent *ku-* : *nitakula* (je mangerai), *utakunywa* (tu boiras), *watakuja* (ils viendront).\n- Pour demander : *Utafika lini ?* (quand arriveras-tu ?), *Utakula nini ?* (que mangeras-tu ?).\n\n| présent | futur |\n|---|---|\n| *ninasoma* | *nitasoma* (je lirai) |\n| *anapika* | *atapika* (il cuisinera) |\n| *tunafika* | *tutafika* (nous arriverons) |\n| *wanakuja* | *watakuja* (ils viendront) |"
+   },
+   "idea": {
+    "fr": "Le français forme le futur en changeant la fin du verbe (« lirai »). Le swahili ajoute un petit marqueur au milieu : *-ta-*. Le radical, lui, ne bouge pas."
+   },
+   "pitfall": {
+    "fr": "*-ta-* ne se confond pas avec *-na-* ni *-li-* : on lit le temps au milieu du mot. *Nitasoma* (futur) ≠ *ninasoma* (présent) ≠ *nilisoma* (passé)."
+   },
+   "examples": [
+    {
+     "text": "Kesho nitasoma kitabu.",
+     "fr": "Demain je lirai un livre."
+    },
+    {
+     "text": "Mama atapika wali.",
+     "fr": "Maman cuisinera du riz."
+    },
+    {
+     "text": "Wiki ijayo tutafika Zanzibar.",
+     "fr": "La semaine prochaine nous arriverons à Zanzibar."
+    },
+    {
+     "text": "Utakula nini?",
+     "fr": "Que mangeras-tu ?"
+    }
+   ],
+   "exercises": [
+    "ex.sw.ta-baadaye-01",
+    "ex.sw.ta-baadaye-02",
+    "ex.sw.ta-baadaye-03",
+    "ex.sw.ta-baadaye-04",
+    "ex.sw.ta-baadaye-05",
+    "ex.sw.ta-baadaye-06",
+    "ex.sw.ta-baadaye-07",
+    "ex.sw.ta-baadaye-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-01",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Kesho mimi ni{{ta}}soma kitabu. (je lirai)",
+   "fr": "Demain je lirai un livre.",
+   "accept": {
+    "1": [
+     "ta"
+    ]
+   },
+   "explain": {
+    "fr": "Futur : préfixe + *-ta-* + radical."
+   },
+   "options": [
+    "ta",
+    "li",
+    "na",
+    "me"
+   ],
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-02",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Wiki ijayo tu{{ta}}fika Zanzibar. (nous arriverons)",
+   "fr": "La semaine prochaine nous arriverons à Zanzibar.",
+   "accept": {
+    "1": [
+     "ta"
+    ]
+   },
+   "explain": {
+    "fr": "*-ta-* pour une action à venir."
+   },
+   "options": [
+    "ta",
+    "li",
+    "na",
+    "me"
+   ],
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-03",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama a{{ta}}pika wali kesho. (cuisinera)",
+   "fr": "Maman cuisinera du riz demain.",
+   "accept": {
+    "1": [
+     "ta"
+    ]
+   },
+   "explain": {
+    "fr": "*-ta-* pour le futur."
+   },
+   "options": [
+    "ta",
+    "li",
+    "na",
+    "me"
+   ],
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-04",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Wao wa{{ta}}kuja kesho. (ils viendront)",
+   "fr": "Ils viendront demain.",
+   "accept": {
+    "1": [
+     "ta"
+    ]
+   },
+   "explain": {
+    "fr": "Pour *kuja*, le *ku-* reste avec *-ta-*."
+   },
+   "options": [
+    "ta",
+    "li",
+    "na",
+    "me"
+   ],
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-05",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Utakula {{nini}} kesho? (que)",
+   "fr": "Que mangeras-tu demain ?",
+   "accept": {
+    "1": [
+     "nini"
+    ]
+   },
+   "explain": {
+    "fr": "*Nini* signifie « quoi »."
+   },
+   "options": [
+    "nini",
+    "nani",
+    "wapi",
+    "lini"
+   ],
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-06",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je lirai » ?",
+   "accept": {
+    "1": [
+     "Nitasoma."
+    ]
+   },
+   "options": [
+    "Nitasoma.",
+    "Ninasoma.",
+    "Nilisoma.",
+    "Nimesoma."
+   ],
+   "explain": {
+    "fr": "Futur : *ni-ta-soma*."
+   },
+   "fr": "Je lirai.",
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-07",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "choice",
+   "prompt": "Quel mot montre que la phrase est au futur ?",
+   "accept": {
+    "1": [
+     "kesho"
+    ]
+   },
+   "options": [
+    "kesho",
+    "jana",
+    "juzi",
+    "leo"
+   ],
+   "explain": {
+    "fr": "*Kesho* veut dire « demain »."
+   },
+   "fr": "Demain.",
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.ta-baadaye-08",
+   "level": "A2",
+   "tags": [
+    "gram:ta-baadaye"
+   ],
+   "kind": "order",
+   "prompt": "Kesho tutafika Zanzibar.",
+   "fr": "Demain nous arriverons à Zanzibar.",
+   "accept": {
+    "1": [
+     "Kesho tutafika Zanzibar."
+    ]
+   },
+   "explain": {
+    "fr": "*kesho*, puis *tu-ta-fika*, puis le lieu."
+   },
+   "see": [
+    "gram.sw.ta-baadaye"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.me-timilifu",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "fr": "Le parfait : -me-",
+   "title": {
+    "fr": "Le parfait : -me-"
+   },
+   "teaser": "nimefika · amechoka · wamekula",
+   "body": {
+    "fr": "- **-me-** exprime une action terminée dont **le résultat compte maintenant** : *ni-me-fika* (je suis arrivé : me voici), *a-me-choka* (il est fatigué), *wa-me-kula* (ils ont mangé : ils sont rassasiés), *mvua i-me-nyesha* (il a plu : le sol est mouillé).\n- Il dit l'état présent qui découle de l'action : *nimechoka* = « je suis fatigué ». Pour la simple action passée, on emploie *-li-* : *nilichoka jana*.\n- Les verbes d'une syllabe gardent *ku-* : *nimekula* (j'ai mangé), *amekunywa* (il a bu).\n- Pour dire « déjà », on ajoute *-sha-* après *-me-* (*Nimeshakula*, j'ai déjà mangé) ou le mot *tayari* (*Nimekula tayari*).\n\n| temps | exemple | sens |\n|---|---|---|\n| *-na-* | *anakula* | il mange |\n| *-li-* | *alikula* | il a mangé (hier) |\n| *-ta-* | *atakula* | il mangera |\n| *-me-* | *amekula* | il a mangé (c'est fait) |"
+   },
+   "idea": {
+    "fr": "Le passé composé français sert pour les deux idées (« j'ai mangé » hier, « j'ai mangé » à l'instant). Le swahili sépare : *-li-* raconte le passé, *-me-* montre le résultat présent."
+   },
+   "pitfall": {
+    "fr": "*Nimechoka* veut dire « je suis fatigué » (maintenant), pas « j'étais fatigué ». Pour hier, on dit *nilichoka*."
+   },
+   "examples": [
+    {
+     "text": "Nimefika!",
+     "fr": "Je suis arrivé !"
+    },
+    {
+     "text": "Mama amechoka.",
+     "fr": "Maman est fatiguée."
+    },
+    {
+     "text": "Wameshakula.",
+     "fr": "Ils ont déjà mangé."
+    },
+    {
+     "text": "Mvua imenyesha.",
+     "fr": "Il a plu."
+    }
+   ],
+   "exercises": [
+    "ex.sw.me-timilifu-01",
+    "ex.sw.me-timilifu-02",
+    "ex.sw.me-timilifu-03",
+    "ex.sw.me-timilifu-04",
+    "ex.sw.me-timilifu-05",
+    "ex.sw.me-timilifu-06",
+    "ex.sw.me-timilifu-07",
+    "ex.sw.me-timilifu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-01",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Ni{{me}}fika! (je suis arrivé)",
+   "fr": "Je suis arrivé !",
+   "accept": {
+    "1": [
+     "me"
+    ]
+   },
+   "explain": {
+    "fr": "*-me-* : l'action est faite, on est là."
+   },
+   "options": [
+    "me",
+    "na",
+    "li",
+    "ta"
+   ],
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-02",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Wageni wa{{me}}kula chakula. (ont mangé : ils sont rassasiés)",
+   "fr": "Les invités ont mangé.",
+   "accept": {
+    "1": [
+     "me"
+    ]
+   },
+   "explain": {
+    "fr": "*-me-* : le repas est fini."
+   },
+   "options": [
+    "me",
+    "na",
+    "li",
+    "ta"
+   ],
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-03",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama a{{me}}choka sana. (est fatiguée)",
+   "fr": "Maman est très fatiguée.",
+   "accept": {
+    "1": [
+     "me"
+    ]
+   },
+   "explain": {
+    "fr": "*-me-choka* = « est fatigué »."
+   },
+   "options": [
+    "me",
+    "na",
+    "li",
+    "ta"
+   ],
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-04",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Mvua i{{me}}nyesha. (a plu : le sol est mouillé)",
+   "fr": "Il a plu.",
+   "accept": {
+    "1": [
+     "me"
+    ]
+   },
+   "explain": {
+    "fr": "*-me-* : la pluie est tombée, le sol est mouillé."
+   },
+   "options": [
+    "me",
+    "na",
+    "li",
+    "ta"
+   ],
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-05",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "cloze",
+   "prompt": "Watoto wamekula {{chakula}}. (nourriture)",
+   "fr": "Les enfants ont mangé de la nourriture.",
+   "accept": {
+    "1": [
+     "chakula"
+    ]
+   },
+   "explain": {
+    "fr": "*Chakula* = nourriture."
+   },
+   "options": [
+    "chakula",
+    "kula",
+    "pika",
+    "soma"
+   ],
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-06",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je suis fatigué » ?",
+   "accept": {
+    "1": [
+     "Nimechoka."
+    ]
+   },
+   "options": [
+    "Nimechoka.",
+    "Nilichoka.",
+    "Nitachoka.",
+    "Sikuchoka."
+   ],
+   "explain": {
+    "fr": "*-me-* donne l'état présent."
+   },
+   "fr": "Je suis fatigué.",
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-07",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "choice",
+   "prompt": "Quel marqueur dit « c'est fait, et on en voit le résultat » ?",
+   "accept": {
+    "1": [
+     "-me-"
+    ]
+   },
+   "options": [
+    "-me-",
+    "-li-",
+    "-ta-",
+    "-na-"
+   ],
+   "explain": {
+    "fr": "*-me-* est le parfait."
+   },
+   "fr": "Le parfait : action faite, résultat présent.",
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.me-timilifu-08",
+   "level": "A2",
+   "tags": [
+    "gram:me-timilifu"
+   ],
+   "kind": "order",
+   "prompt": "Wageni wamefika nyumbani.",
+   "fr": "Les invités sont arrivés à la maison.",
+   "accept": {
+    "1": [
+     "Wageni wamefika nyumbani."
+    ]
+   },
+   "explain": {
+    "fr": "Sujet, *wa-me-fika*, puis le lieu."
+   },
+   "see": [
+    "gram.sw.me-timilifu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.amri",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "fr": "Donner un ordre : soma, someni, usisome",
+   "title": {
+    "fr": "Donner un ordre : soma, someni, usisome"
+   },
+   "teaser": "soma! · someni! · usisome!",
+   "body": {
+    "fr": "- L'impératif au singulier est le **radical** du verbe : *soma !* (lis), *andika !* (écris), *fungua !* (ouvre), *pika !* (cuisine).\n- Au pluriel, on ajoute **-ni** et le **-a** final devient **-e** : *someni !* (lisez), *andikeni !* (écrivez), *fungueni !* (ouvrez).\n- Pour interdire, on emploie **u-si-** (singulier) ou **m-si-** (pluriel) devant le radical dont la fin devient **-e** : *usilale !* (ne dors pas), *msilale !* (ne dormez pas), *usifungue mlango !* (n'ouvre pas la porte).\n- Pour être poli, on ajoute *tafadhali* : *Tafadhali, soma.* Le verbe *kuja* est irrégulier à l'impératif : *njoo !* (viens), *njooni !* (venez).\n- Pour « allons-y », on dit *twende !*.\n\n| singulier | pluriel | négatif (tu) | négatif (vous) |\n|---|---|---|---|\n| *soma !* | *someni !* | *usisome !* | *msisome !* |\n| *andika !* | *andikeni !* | *usiandike !* | *msiandike !* |\n| *lala !* | *laleni !* | *usilale !* | *msilale !* |\n| *njoo !* | *njooni !* | *usije !* | *msije !* |"
+   },
+   "idea": {
+    "fr": "En français, l'impératif a trois formes (« lis », « lisons », « lisez »). En swahili, il y en a deux, selon qu'on parle à une personne ou à plusieurs, et la négation a ses propres formes avec *-si-*."
+   },
+   "pitfall": {
+    "fr": "Ne dis pas *usilala* : après *-si-*, le verbe finit en *-e* (*usilale*)."
+   },
+   "examples": [
+    {
+     "text": "Soma kitabu hiki!",
+     "fr": "Lis ce livre !"
+    },
+    {
+     "text": "Someni kitabu hiki!",
+     "fr": "Lisez ce livre !"
+    },
+    {
+     "text": "Njoo hapa!",
+     "fr": "Viens ici !"
+    },
+    {
+     "text": "Usilale darasani!",
+     "fr": "Ne dors pas en classe !"
+    }
+   ],
+   "exercises": [
+    "ex.sw.amri-01",
+    "ex.sw.amri-02",
+    "ex.sw.amri-03",
+    "ex.sw.amri-04",
+    "ex.sw.amri-05",
+    "ex.sw.amri-06",
+    "ex.sw.amri-07",
+    "ex.sw.amri-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-01",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "cloze",
+   "prompt": "{{Soma}} kitabu hiki! (lis)",
+   "fr": "Lis ce livre !",
+   "accept": {
+    "1": [
+     "Soma"
+    ]
+   },
+   "explain": {
+    "fr": "Singulier : le radical seul."
+   },
+   "options": [
+    "Soma",
+    "Someni",
+    "Usisome",
+    "Kusoma"
+   ],
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-02",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "cloze",
+   "prompt": "{{Someni}} kitabu hiki, watoto! (lisez)",
+   "fr": "Lisez ce livre, les enfants !",
+   "accept": {
+    "1": [
+     "Someni"
+    ]
+   },
+   "explain": {
+    "fr": "Pluriel : *-a* devient *-e* et on ajoute *-ni*."
+   },
+   "options": [
+    "Soma",
+    "Someni",
+    "Msisome",
+    "Anasoma"
+   ],
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-03",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "cloze",
+   "prompt": "{{Njoo}} hapa! (viens)",
+   "fr": "Viens ici !",
+   "accept": {
+    "1": [
+     "Njoo"
+    ]
+   },
+   "explain": {
+    "fr": "Forme irrégulière de *kuja* au singulier."
+   },
+   "options": [
+    "Njoo",
+    "Njooni",
+    "Kuja",
+    "Anakuja"
+   ],
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-04",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "cloze",
+   "prompt": "{{Usilale}} darasani! (ne dors pas)",
+   "fr": "Ne dors pas en classe !",
+   "accept": {
+    "1": [
+     "Usilale"
+    ]
+   },
+   "explain": {
+    "fr": "*u-si-* + radical en *-e*."
+   },
+   "options": [
+    "Usilale",
+    "Lala",
+    "Msilale",
+    "Usilala"
+   ],
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-05",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "cloze",
+   "prompt": "{{Msilale}} darasani! (ne dormez pas)",
+   "fr": "Ne dormez pas en classe !",
+   "accept": {
+    "1": [
+     "Msilale"
+    ]
+   },
+   "explain": {
+    "fr": "*m-si-* pour plusieurs personnes."
+   },
+   "options": [
+    "Msilale",
+    "Usilale",
+    "Laleni",
+    "Msilala"
+   ],
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-06",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "cloze",
+   "prompt": "Tafadhali, {{fungua}} mlango. (ouvre)",
+   "fr": "S'il te plaît, ouvre la porte.",
+   "accept": {
+    "1": [
+     "fungua"
+    ]
+   },
+   "explain": {
+    "fr": "Singulier : le radical."
+   },
+   "options": [
+    "fungua",
+    "fungueni",
+    "usifungue",
+    "kufungua"
+   ],
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-07",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Écrivez ! » à plusieurs personnes ?",
+   "accept": {
+    "1": [
+     "Andikeni!"
+    ]
+   },
+   "options": [
+    "Andikeni!",
+    "Andika!",
+    "Usiandike!",
+    "Msiandike!"
+   ],
+   "explain": {
+    "fr": "Pluriel : *andik-e-ni*."
+   },
+   "fr": "Écrivez !",
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.amri-08",
+   "level": "A2",
+   "tags": [
+    "gram:amri"
+   ],
+   "kind": "order",
+   "prompt": "Tafadhali, funga mlango.",
+   "fr": "S'il te plaît, ferme la porte.",
+   "accept": {
+    "1": [
+     "Tafadhali, funga mlango."
+    ]
+   },
+   "explain": {
+    "fr": "*Tafadhali*, puis l'impératif."
+   },
+   "see": [
+    "gram.sw.amri"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.mahali-ni",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "fr": "Les lieux : nyumbani, sokoni, mjini",
+   "title": {
+    "fr": "Les lieux : nyumbani, sokoni, mjini"
+   },
+   "teaser": "nyumba → nyumbani · soko → sokoni",
+   "body": {
+    "fr": "- Pour dire « à, dans, vers » un lieu, on ajoute **-ni** à la fin du nom : *nyumba* → *nyumbani* (à la maison), *shule* → *shuleni* (à l'école), *soko* → *sokoni* (au marché), *mji* → *mjini* (en ville), *shamba* → *shambani* (au champ), *jiko* → *jikoni* (à la cuisine).\n- Un seul suffixe sert pour aller, être ou venir : *Ninakwenda sokoni* (je vais au marché), *Niko sokoni* (je suis au marché), *Ninatoka sokoni* (je viens du marché).\n- Le *-ni* ne change pas la voyelle finale : *shule* → *shuleni*, *bahari* → *baharini*, *duka* → *dukani*.\n- Pas de *-ni* pour les noms de villes et de pays : *Ninakwenda Dodoma*, *Anaishi Tanzania*.\n\n| nom | lieu |\n|---|---|\n| *nyumba* | *nyumbani* (à la maison) |\n| *shule* | *shuleni* (à l'école) |\n| *soko* | *sokoni* (au marché) |\n| *mji* | *mjini* (en ville) |\n| *shamba* | *shambani* (au champ) |\n| *bahari* | *baharini* (en mer) |"
+   },
+   "idea": {
+    "fr": "Le français emploie une préposition (« à », « dans », « en »). Le swahili ajoute un seul suffixe, *-ni*, à la fin du nom, qui remplace toutes ces prépositions."
+   },
+   "pitfall": {
+    "fr": "N'ajoute pas *-ni* aux villes : on dit *Ninakwenda Dodoma*, pas *Dodomani*. Ne confonds pas non plus *nyumba* (la maison) et *nyumbani* (à la maison)."
+   },
+   "examples": [
+    {
+     "text": "Ninakwenda sokoni.",
+     "fr": "Je vais au marché."
+    },
+    {
+     "text": "Watoto wako shuleni.",
+     "fr": "Les enfants sont à l'école."
+    },
+    {
+     "text": "Mama anapika jikoni.",
+     "fr": "Maman cuisine à la cuisine."
+    },
+    {
+     "text": "Baba anafanya kazi mjini.",
+     "fr": "Papa travaille en ville."
+    }
+   ],
+   "exercises": [
+    "ex.sw.mahali-ni-01",
+    "ex.sw.mahali-ni-02",
+    "ex.sw.mahali-ni-03",
+    "ex.sw.mahali-ni-04",
+    "ex.sw.mahali-ni-05",
+    "ex.sw.mahali-ni-06",
+    "ex.sw.mahali-ni-07",
+    "ex.sw.mahali-ni-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-01",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "cloze",
+   "prompt": "Ninakwenda {{sokoni}}. (marché)",
+   "fr": "Je vais au marché.",
+   "accept": {
+    "1": [
+     "sokoni"
+    ]
+   },
+   "explain": {
+    "fr": "*soko* + *-ni* = *sokoni*."
+   },
+   "options": [
+    "sokoni",
+    "soko",
+    "kwa soko",
+    "sokoli"
+   ],
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-02",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "cloze",
+   "prompt": "Watoto wako {{shuleni}}. (école)",
+   "fr": "Les enfants sont à l'école.",
+   "accept": {
+    "1": [
+     "shuleni"
+    ]
+   },
+   "explain": {
+    "fr": "*shule* + *-ni* = *shuleni*."
+   },
+   "options": [
+    "shuleni",
+    "shule",
+    "shulani",
+    "kwa shule"
+   ],
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-03",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama anapika {{jikoni}}. (cuisine)",
+   "fr": "Maman cuisine dans la cuisine.",
+   "accept": {
+    "1": [
+     "jikoni"
+    ]
+   },
+   "explain": {
+    "fr": "*jiko* + *-ni* = *jikoni*."
+   },
+   "options": [
+    "jikoni",
+    "jiko",
+    "jikani",
+    "kwa jiko"
+   ],
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-04",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "cloze",
+   "prompt": "Baba anafanya kazi {{mjini}}. (ville)",
+   "fr": "Papa travaille en ville.",
+   "accept": {
+    "1": [
+     "mjini"
+    ]
+   },
+   "explain": {
+    "fr": "*mji* + *-ni* = *mjini*."
+   },
+   "options": [
+    "mjini",
+    "mji",
+    "mjani",
+    "kwa mji"
+   ],
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-05",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "cloze",
+   "prompt": "Samaki wako {{baharini}}. (mer)",
+   "fr": "Les poissons sont dans la mer.",
+   "accept": {
+    "1": [
+     "baharini"
+    ]
+   },
+   "explain": {
+    "fr": "*bahari* + *-ni* = *baharini*."
+   },
+   "options": [
+    "baharini",
+    "bahari",
+    "baharani",
+    "kwa bahari"
+   ],
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-06",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "cloze",
+   "prompt": "Tunakwenda {{ziwani}}. (lac)",
+   "fr": "Nous allons au lac.",
+   "accept": {
+    "1": [
+     "ziwani"
+    ]
+   },
+   "explain": {
+    "fr": "*ziwa* + *-ni* = *ziwani*."
+   },
+   "options": [
+    "ziwani",
+    "ziwa",
+    "ziweni",
+    "kwa ziwa"
+   ],
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-07",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "choice",
+   "prompt": "Que veut dire *nyumbani* ?",
+   "accept": {
+    "1": [
+     "à la maison"
+    ]
+   },
+   "options": [
+    "à la maison",
+    "la maison",
+    "une maison",
+    "des maisons"
+   ],
+   "explain": {
+    "fr": "Le suffixe *-ni* indique le lieu."
+   },
+   "fr": "*Nyumbani* : à la maison.",
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.mahali-ni-08",
+   "level": "A2",
+   "tags": [
+    "gram:mahali-ni"
+   ],
+   "kind": "order",
+   "prompt": "Baba anafanya kazi mjini.",
+   "fr": "Papa travaille en ville.",
+   "accept": {
+    "1": [
+     "Baba anafanya kazi mjini."
+    ]
+   },
+   "explain": {
+    "fr": "Sujet, verbe, complément, puis le lieu en *-ni*."
+   },
+   "see": [
+    "gram.sw.mahali-ni"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.kiambishi-tendwa",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "fr": "L'objet dans le verbe : ninakuona",
+   "title": {
+    "fr": "L'objet dans le verbe : ninakuona"
+   },
+   "teaser": "ninakuona · ananipenda · anamwita",
+   "body": {
+    "fr": "- Le complément d'objet se met **dans le verbe**, juste avant le radical, par un préfixe d'objet. Pour les personnes : **-ni-** (me), **-ku-** (te), **-m-** ou **-mw-** (le, la), **-tu-** (nous), **-wa-** (les).\n- Exemples : *ninakuona* (je te vois), *ananipenda* (il m'aime), *anamwita* (il l'appelle), *wanatupenda* (ils nous aiment), *tunawaona* (nous les voyons).\n- **-m-** devant un radical qui commence par une consonne (*anampenda*, *ninamjua*), **-mw-** devant une voyelle (*anamwita*, *anamwona*).\n- Pour les choses, on reprend le préfixe de la classe : *-ki-* (*ninakisoma* : je le lis, un livre), *-vi-* (*ninavisoma*), *-i-* (*anaipenda* nyumba), *-zi-* (*anazipenda*), *-li-* (*analiona gari*), *-ya-* (*anayasoma magazeti*), *-u-* (*anauona mti*).\n- Avec une personne, ce préfixe est obligatoire : *Ninamwona mtoto*. Avec une chose, il est facultatif : *Ninasoma kitabu* ou *Ninakisoma kitabu*.\n\n| objet | préfixe | exemple |\n|---|---|---|\n| me | *-ni-* | *ananipenda* |\n| te | *-ku-* | *ninakuona* |\n| le, la (personne) | *-m-* / *-mw-* | *anampenda*, *anamwita* |\n| nous | *-tu-* | *anatupenda* |\n| les (personnes) | *-wa-* | *tunawaona* |\n| le (livre) | *-ki-* | *ninakisoma* |"
+   },
+   "idea": {
+    "fr": "En français, le pronom objet se place avant le verbe (« je te vois »). En swahili, il se glisse **dans** le mot, entre le temps et le radical : *ni-na-ku-ona*."
+   },
+   "pitfall": {
+    "fr": "Ne confonds pas *-ku-* (te) avec le *ku-* de l'infinitif ou des verbes d'une syllabe : *ninakula* (je mange) n'a pas d'objet, alors que *ninakuona* veut dire « je te vois »."
+   },
+   "examples": [
+    {
+     "text": "Ninakuona.",
+     "fr": "Je te vois."
+    },
+    {
+     "text": "Mama ananipenda.",
+     "fr": "Maman m'aime."
+    },
+    {
+     "text": "Baba anamwita mtoto.",
+     "fr": "Papa appelle l'enfant."
+    },
+    {
+     "text": "Ninakisoma kitabu hiki.",
+     "fr": "Je lis ce livre."
+    }
+   ],
+   "exercises": [
+    "ex.sw.kiambishi-tendwa-01",
+    "ex.sw.kiambishi-tendwa-02",
+    "ex.sw.kiambishi-tendwa-03",
+    "ex.sw.kiambishi-tendwa-04",
+    "ex.sw.kiambishi-tendwa-05",
+    "ex.sw.kiambishi-tendwa-06",
+    "ex.sw.kiambishi-tendwa-07",
+    "ex.sw.kiambishi-tendwa-08",
+    "ex.sw.kiambishi-tendwa-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-01",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama ana{{ni}}penda. (moi)",
+   "fr": "Maman m'aime.",
+   "accept": {
+    "1": [
+     "ni"
+    ]
+   },
+   "explain": {
+    "fr": "Objet « me » : *-ni-* juste avant le radical."
+   },
+   "options": [
+    "ni",
+    "ku",
+    "m",
+    "tu"
+   ],
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-02",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "cloze",
+   "prompt": "Mimi nina{{ku}}ona. (toi)",
+   "fr": "Je te vois.",
+   "accept": {
+    "1": [
+     "ku"
+    ]
+   },
+   "explain": {
+    "fr": "Objet « te » : *-ku-*."
+   },
+   "options": [
+    "ni",
+    "ku",
+    "m",
+    "tu"
+   ],
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-03",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "cloze",
+   "prompt": "Baba ana{{m}}penda mtoto. (le)",
+   "fr": "Papa aime l'enfant.",
+   "accept": {
+    "1": [
+     "m"
+    ]
+   },
+   "explain": {
+    "fr": "Objet de la 3e personne : *-m-* devant une consonne."
+   },
+   "options": [
+    "m",
+    "mw",
+    "wa",
+    "ku"
+   ],
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-04",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama ana{{mw}}ita mtoto. (l')",
+   "fr": "Maman appelle l'enfant.",
+   "accept": {
+    "1": [
+     "mw"
+    ]
+   },
+   "explain": {
+    "fr": "Devant une voyelle (*ita*), on emploie *-mw-*."
+   },
+   "options": [
+    "mw",
+    "m",
+    "wa",
+    "ni"
+   ],
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-05",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "cloze",
+   "prompt": "Sisi tuna{{wa}}ona watoto. (les)",
+   "fr": "Nous voyons les enfants.",
+   "accept": {
+    "1": [
+     "wa"
+    ]
+   },
+   "explain": {
+    "fr": "Objet pluriel de personnes : *-wa-*."
+   },
+   "options": [
+    "wa",
+    "m",
+    "tu",
+    "ku"
+   ],
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-06",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "cloze",
+   "prompt": "Kitabu hiki ni kizuri, nina{{ki}}soma kila siku. (le)",
+   "fr": "Ce livre est bon, je le lis tous les jours.",
+   "accept": {
+    "1": [
+     "ki"
+    ]
+   },
+   "explain": {
+    "fr": "Objet de la classe 7 : *-ki-*."
+   },
+   "options": [
+    "ki",
+    "vi",
+    "i",
+    "li"
+   ],
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-07",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "cloze",
+   "prompt": "Vitabu hivi ni vizuri, nina{{vi}}soma. (les)",
+   "fr": "Ces livres sont bons, je les lis.",
+   "accept": {
+    "1": [
+     "vi"
+    ]
+   },
+   "explain": {
+    "fr": "Objet de la classe 8 : *-vi-*."
+   },
+   "options": [
+    "ki",
+    "vi",
+    "zi",
+    "wa"
+   ],
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-08",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je te vois » ?",
+   "accept": {
+    "1": [
+     "Ninakuona."
+    ]
+   },
+   "options": [
+    "Ninakuona.",
+    "Ananiona.",
+    "Unaniona.",
+    "Ninamwona."
+   ],
+   "explain": {
+    "fr": "*ni-na-ku-ona*."
+   },
+   "fr": "Je te vois.",
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kiambishi-tendwa-09",
+   "level": "A2",
+   "tags": [
+    "gram:kiambishi-tendwa"
+   ],
+   "kind": "choice",
+   "prompt": "Que veut dire *Anatupenda* ?",
+   "accept": {
+    "1": [
+     "Il nous aime."
+    ]
+   },
+   "options": [
+    "Il nous aime.",
+    "Il t'aime.",
+    "Il les aime.",
+    "Il m'aime."
+   ],
+   "explain": {
+    "fr": "*-tu-* est l'objet « nous »."
+   },
+   "fr": "*Anatupenda* : il nous aime.",
+   "see": [
+    "gram.sw.kiambishi-tendwa"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.kukanusha-sasa",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "fr": "La négation au présent : sisomi, hasomi",
+   "title": {
+    "fr": "La négation au présent : sisomi, hasomi"
+   },
+   "teaser": "sisomi · hasomi · hatusomi",
+   "body": {
+    "fr": "- La négation au présent supprime *-na-* et change la dernière lettre du radical : **-a** devient **-i**. On met le préfixe négatif du sujet devant : **si-** (je ne… pas), **hu-** (tu ne… pas), **ha-** (il ne… pas), **hatu-** (nous ne… pas), **ham-** (vous ne… pas), **hawa-** (ils ne… pas).\n- *Ninasoma* → **sisomi**, *anapika* → **hapiki**, *tunacheza* → **hatuchezi**, *wanaandika* → **hawaandiki**.\n- Cette leçon traite les personnes. Pour les choses, on place *ha-* devant le préfixe de leur classe (voir *hakiko*, *haviko* dans la leçon sur les lieux).\n- On peut renforcer avec *kamwe* (jamais) : *Sisomi kamwe*.\n\n| personne | négatif | exemple |\n|---|---|---|\n| je | *si-* | *sisomi* |\n| tu | *hu-* | *husomi* |\n| il, elle | *ha-* | *hasomi* |\n| nous | *hatu-* | *hatusomi* |\n| vous | *ham-* | *hamsomi* |\n| ils, elles | *hawa-* | *hawasomi* |"
+   },
+   "idea": {
+    "fr": "Le français nie avec « ne… pas » autour du verbe. En swahili, la négation est dans le verbe lui-même : le préfixe change (*si-*, *hu-*, *ha-*…) et la fin du radical passe de *-a* à *-i*."
+   },
+   "pitfall": {
+    "fr": "Ne garde pas *-na-* dans une négation : *hasomi* (il ne lit pas), pas *hanasoma*."
+   },
+   "examples": [
+    {
+     "text": "Sisomi leo.",
+     "fr": "Je ne lis pas aujourd'hui."
+    },
+    {
+     "text": "Mama hapiki nyumbani.",
+     "fr": "Maman ne cuisine pas à la maison."
+    },
+    {
+     "text": "Hatuchezi nje.",
+     "fr": "Nous ne jouons pas dehors."
+    },
+    {
+     "text": "Hawaandiki barua.",
+     "fr": "Ils n'écrivent pas de lettre."
+    }
+   ],
+   "exercises": [
+    "ex.sw.kukanusha-sasa-01",
+    "ex.sw.kukanusha-sasa-02",
+    "ex.sw.kukanusha-sasa-03",
+    "ex.sw.kukanusha-sasa-04",
+    "ex.sw.kukanusha-sasa-05",
+    "ex.sw.kukanusha-sasa-06",
+    "ex.sw.kukanusha-sasa-07",
+    "ex.sw.kukanusha-sasa-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-01",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "cloze",
+   "prompt": "Mimi {{sisomi}} leo. (je ne lis pas)",
+   "fr": "Je ne lis pas aujourd'hui.",
+   "accept": {
+    "1": [
+     "sisomi"
+    ]
+   },
+   "explain": {
+    "fr": "Négation du présent : *si-* + radical en *-i*."
+   },
+   "options": [
+    "sisomi",
+    "sinasoma",
+    "sikusoma",
+    "sitasoma"
+   ],
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-02",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama {{hapiki}} nyumbani. (ne cuisine pas)",
+   "fr": "Maman ne cuisine pas à la maison.",
+   "accept": {
+    "1": [
+     "hapiki"
+    ]
+   },
+   "explain": {
+    "fr": "*ha-* + *piki* (*pika* devient *piki*)."
+   },
+   "options": [
+    "hapiki",
+    "hapika",
+    "hakupika",
+    "hatapika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-03",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "cloze",
+   "prompt": "Sisi {{hatuchezi}} nje leo. (ne jouons pas)",
+   "fr": "Nous ne jouons pas dehors aujourd'hui.",
+   "accept": {
+    "1": [
+     "hatuchezi"
+    ]
+   },
+   "explain": {
+    "fr": "*hatu-* + *chezi*."
+   },
+   "options": [
+    "hatuchezi",
+    "hatucheza",
+    "hatukucheza",
+    "hatutacheza"
+   ],
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-04",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "cloze",
+   "prompt": "Wao {{hawaandiki}} barua. (n'écrivent pas)",
+   "fr": "Ils n'écrivent pas de lettre.",
+   "accept": {
+    "1": [
+     "hawaandiki"
+    ]
+   },
+   "explain": {
+    "fr": "*hawa-* + *andiki*."
+   },
+   "options": [
+    "hawaandiki",
+    "hawaandika",
+    "hawakuandika",
+    "hawataandika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-05",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "cloze",
+   "prompt": "Wewe {{husomi}} kitabu hiki. (tu ne lis pas)",
+   "fr": "Tu ne lis pas ce livre.",
+   "accept": {
+    "1": [
+     "husomi"
+    ]
+   },
+   "explain": {
+    "fr": "*hu-* + *somi*."
+   },
+   "options": [
+    "husomi",
+    "hasomi",
+    "sisomi",
+    "hamsomi"
+   ],
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-06",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "cloze",
+   "prompt": "Ninyi {{hamsomi}} kitabu hiki. (vous ne lisez pas)",
+   "fr": "Vous ne lisez pas ce livre.",
+   "accept": {
+    "1": [
+     "hamsomi"
+    ]
+   },
+   "explain": {
+    "fr": "*ham-* + *somi*."
+   },
+   "options": [
+    "hamsomi",
+    "hawasomi",
+    "husomi",
+    "hatusomi"
+   ],
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-07",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il ne chante pas » ?",
+   "accept": {
+    "1": [
+     "Haimbi."
+    ]
+   },
+   "options": [
+    "Haimbi.",
+    "Haimba.",
+    "Hakuimba.",
+    "Hataimba."
+   ],
+   "explain": {
+    "fr": "*ha-* + *imbi* (*imba* devient *imbi*)."
+   },
+   "fr": "Il ne chante pas.",
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-sasa-08",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-sasa"
+   ],
+   "kind": "order",
+   "prompt": "Mama hapiki chakula leo.",
+   "fr": "Maman ne cuisine pas aujourd'hui.",
+   "accept": {
+    "1": [
+     "Mama hapiki chakula leo."
+    ]
+   },
+   "explain": {
+    "fr": "*ha-piki* : sujet, négation et verbe en un mot."
+   },
+   "see": [
+    "gram.sw.kukanusha-sasa"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.kukanusha-zamani",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "fr": "La négation au passé : sikusoma, hakusoma",
+   "title": {
+    "fr": "La négation au passé : sikusoma, hakusoma"
+   },
+   "teaser": "sikusoma · hakupika · hatukufika",
+   "body": {
+    "fr": "- Pour nier un passé en *-li-*, on remplace *-li-* par **-ku-** et on met le préfixe négatif devant. La fin du radical **ne change pas** : *nilisoma* → **sikusoma**, *alipika* → **hakupika**, *tulifika* → **hatukufika**, *walikuja* → **hawakuja**.\n- Les préfixes négatifs sont les mêmes qu'au présent : *si-*, *hu-*, *ha-*, *hatu-*, *ham-*, *hawa-*.\n- Pour les verbes d'une syllabe, le *ku-* de l'infinitif sert déjà : *nilikula* → **sikula**, *alikunywa* → **hakunywa**, *walikuja* → **hawakuja**.\n- Pour dire « jamais », on ajoute *kamwe* : *Sikusoma kamwe*.\n\n| présent | passé | négatif du passé |\n|---|---|---|\n| *ninasoma* | *nilisoma* | *sikusoma* |\n| *anapika* | *alipika* | *hakupika* |\n| *tunafika* | *tulifika* | *hatukufika* |\n| *wanakula* | *walikula* | *hawakula* |"
+   },
+   "idea": {
+    "fr": "Le français nie le passé avec « ne… pas » autour de l'auxiliaire. Le swahili échange *-li-* contre *-ku-* et ne touche pas à la fin du radical (contrairement au présent où *-a* devient *-i*)."
+   },
+   "pitfall": {
+    "fr": "Ne confonds pas *hakusoma* (il n'a pas lu) avec *hasomi* (il ne lit pas) : le passé garde le *-a* final, le présent le change en *-i*."
+   },
+   "examples": [
+    {
+     "text": "Sikusoma jana.",
+     "fr": "Je n'ai pas lu hier."
+    },
+    {
+     "text": "Hakupika jana.",
+     "fr": "Il n'a pas cuisiné hier."
+    },
+    {
+     "text": "Hatukufika jana.",
+     "fr": "Nous ne sommes pas arrivés hier."
+    },
+    {
+     "text": "Sikula nyama.",
+     "fr": "Je n'ai pas mangé de viande."
+    }
+   ],
+   "exercises": [
+    "ex.sw.kukanusha-zamani-01",
+    "ex.sw.kukanusha-zamani-02",
+    "ex.sw.kukanusha-zamani-03",
+    "ex.sw.kukanusha-zamani-04",
+    "ex.sw.kukanusha-zamani-05",
+    "ex.sw.kukanusha-zamani-06",
+    "ex.sw.kukanusha-zamani-07",
+    "ex.sw.kukanusha-zamani-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-01",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Jana mimi {{sikusoma}}. (je n'ai pas lu)",
+   "fr": "Hier je n'ai pas lu.",
+   "accept": {
+    "1": [
+     "sikusoma"
+    ]
+   },
+   "explain": {
+    "fr": "*si-* + *-ku-* + radical."
+   },
+   "options": [
+    "sikusoma",
+    "sisomi",
+    "sitasoma",
+    "sijasoma"
+   ],
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-02",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Yeye {{hakupika}} jana. (n'a pas cuisiné)",
+   "fr": "Il n'a pas cuisiné hier.",
+   "accept": {
+    "1": [
+     "hakupika"
+    ]
+   },
+   "explain": {
+    "fr": "*ha-* + *-ku-* + radical."
+   },
+   "options": [
+    "hakupika",
+    "hapiki",
+    "hatapika",
+    "hajapika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-03",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Sisi {{hatukufika}} jana. (ne sommes pas arrivés)",
+   "fr": "Nous ne sommes pas arrivés hier.",
+   "accept": {
+    "1": [
+     "hatukufika"
+    ]
+   },
+   "explain": {
+    "fr": "*hatu-* + *-ku-* + radical."
+   },
+   "options": [
+    "hatukufika",
+    "hatufiki",
+    "hatutafika",
+    "hatujafika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-04",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Wao {{hawakuja}} jana. (ne sont pas venus)",
+   "fr": "Ils ne sont pas venus hier.",
+   "accept": {
+    "1": [
+     "hawakuja"
+    ]
+   },
+   "explain": {
+    "fr": "*hawa-* + *kuja* : le *ku-* est déjà là."
+   },
+   "options": [
+    "hawakuja",
+    "hawaji",
+    "hawatakuja",
+    "hawajaja"
+   ],
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-05",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Wewe {{hukuandika}} barua. (tu n'as pas écrit)",
+   "fr": "Tu n'as pas écrit de lettre.",
+   "accept": {
+    "1": [
+     "hukuandika"
+    ]
+   },
+   "explain": {
+    "fr": "*hu-* + *-ku-* + radical."
+   },
+   "options": [
+    "hukuandika",
+    "huandiki",
+    "hutaandika",
+    "hujaandika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-06",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "cloze",
+   "prompt": "Mimi {{sikula}} nyama jana. (je n'ai pas mangé)",
+   "fr": "Je n'ai pas mangé de viande hier.",
+   "accept": {
+    "1": [
+     "sikula"
+    ]
+   },
+   "explain": {
+    "fr": "*kula* a une syllabe : le *ku-* sert de marque, d'où *si-kula*."
+   },
+   "options": [
+    "sikula",
+    "sili",
+    "sitakula",
+    "sijala"
+   ],
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-07",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il n'a pas lu » (hier) ?",
+   "accept": {
+    "1": [
+     "Hakusoma."
+    ]
+   },
+   "options": [
+    "Hakusoma.",
+    "Hasomi.",
+    "Hatasoma.",
+    "Hajasoma."
+   ],
+   "explain": {
+    "fr": "*ha-ku-soma*."
+   },
+   "fr": "Il n'a pas lu.",
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-zamani-08",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-zamani"
+   ],
+   "kind": "order",
+   "prompt": "Watoto hawakuja shuleni jana.",
+   "fr": "Les enfants ne sont pas venus à l'école hier.",
+   "accept": {
+    "1": [
+     "Watoto hawakuja shuleni jana."
+    ]
+   },
+   "explain": {
+    "fr": "*hawa-kuja* : négation du passé de *kuja*."
+   },
+   "see": [
+    "gram.sw.kukanusha-zamani"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.kukanusha-baadaye",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "fr": "La négation au futur : sitasoma, hatasoma",
+   "title": {
+    "fr": "La négation au futur : sitasoma, hatasoma"
+   },
+   "teaser": "sitasoma · hatapika · hatutafika",
+   "body": {
+    "fr": "- Pour nier le futur, on garde **-ta-** et on remplace seulement le préfixe par sa forme négative. Le radical **ne change pas** : *nitasoma* → **sitasoma**, *atapika* → **hatapika**, *tutafika* → **hatutafika**, *watakuja* → **hawatakuja**.\n- Préfixes : *si-*, *hu-*, *ha-*, *hatu-*, *ham-*, *hawa-*, comme au présent et au passé.\n- Pour dire « jamais » : *Sitasoma kamwe*. Pour dire « pas encore » : *bado* avec le parfait négatif (voir plus loin).\n\n| affirmatif | négatif |\n|---|---|\n| *nitasoma* | *sitasoma* |\n| *utasoma* | *hutasoma* |\n| *atasoma* | *hatasoma* |\n| *tutasoma* | *hatutasoma* |\n| *mtasoma* | *hamtasoma* |\n| *watasoma* | *hawatasoma* |"
+   },
+   "idea": {
+    "fr": "Au futur, la négation est la plus simple des trois : on garde *-ta-* et on ne modifie que le préfixe du début. En français, c'est le même « ne… pas » qui entoure le verbe."
+   },
+   "pitfall": {
+    "fr": "Ne dis pas *sitasomi* : le futur négatif ne change pas la fin du radical. Seul le présent négatif a le *-i* final."
+   },
+   "examples": [
+    {
+     "text": "Kesho sitasoma.",
+     "fr": "Demain je ne lirai pas."
+    },
+    {
+     "text": "Mama hatapika kesho.",
+     "fr": "Maman ne cuisinera pas demain."
+    },
+    {
+     "text": "Hatutafika leo.",
+     "fr": "Nous n'arriverons pas aujourd'hui."
+    },
+    {
+     "text": "Hawatakuja kesho.",
+     "fr": "Ils ne viendront pas demain."
+    }
+   ],
+   "exercises": [
+    "ex.sw.kukanusha-baadaye-01",
+    "ex.sw.kukanusha-baadaye-02",
+    "ex.sw.kukanusha-baadaye-03",
+    "ex.sw.kukanusha-baadaye-04",
+    "ex.sw.kukanusha-baadaye-05",
+    "ex.sw.kukanusha-baadaye-06",
+    "ex.sw.kukanusha-baadaye-07",
+    "ex.sw.kukanusha-baadaye-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-01",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Kesho mimi {{sitasoma}}. (je ne lirai pas)",
+   "fr": "Demain je ne lirai pas.",
+   "accept": {
+    "1": [
+     "sitasoma"
+    ]
+   },
+   "explain": {
+    "fr": "*si-* + *-ta-* + radical."
+   },
+   "options": [
+    "sitasoma",
+    "sisomi",
+    "sikusoma",
+    "sijasoma"
+   ],
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-02",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Yeye {{hatakuja}} kesho. (ne viendra pas)",
+   "fr": "Il ne viendra pas demain.",
+   "accept": {
+    "1": [
+     "hatakuja"
+    ]
+   },
+   "explain": {
+    "fr": "*ha-* + *-ta-* + *kuja*."
+   },
+   "options": [
+    "hatakuja",
+    "haji",
+    "hakuja",
+    "hajaja"
+   ],
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-03",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Sisi {{hatutafika}} leo. (n'arriverons pas)",
+   "fr": "Nous n'arriverons pas aujourd'hui.",
+   "accept": {
+    "1": [
+     "hatutafika"
+    ]
+   },
+   "explain": {
+    "fr": "*hatu-* + *-ta-* + radical."
+   },
+   "options": [
+    "hatutafika",
+    "hatufiki",
+    "hatukufika",
+    "hatujafika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-04",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Wao {{hawatacheza}} nje. (ne joueront pas)",
+   "fr": "Ils ne joueront pas dehors.",
+   "accept": {
+    "1": [
+     "hawatacheza"
+    ]
+   },
+   "explain": {
+    "fr": "*hawa-* + *-ta-* + radical."
+   },
+   "options": [
+    "hawatacheza",
+    "hawachezi",
+    "hawakucheza",
+    "hawajacheza"
+   ],
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-05",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Wewe {{hutaandika}} barua. (tu n'écriras pas)",
+   "fr": "Tu n'écriras pas de lettre.",
+   "accept": {
+    "1": [
+     "hutaandika"
+    ]
+   },
+   "explain": {
+    "fr": "*hu-* + *-ta-* + radical."
+   },
+   "options": [
+    "hutaandika",
+    "huandiki",
+    "hukuandika",
+    "hujaandika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-06",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "cloze",
+   "prompt": "Ninyi {{hamtapika}} wali. (vous ne cuisinerez pas)",
+   "fr": "Vous ne cuisinerez pas de riz.",
+   "accept": {
+    "1": [
+     "hamtapika"
+    ]
+   },
+   "explain": {
+    "fr": "*ham-* + *-ta-* + radical."
+   },
+   "options": [
+    "hamtapika",
+    "hampiki",
+    "hamkupika",
+    "hamjapika"
+   ],
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-07",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je ne mangerai pas » ?",
+   "accept": {
+    "1": [
+     "Sitakula."
+    ]
+   },
+   "options": [
+    "Sitakula.",
+    "Sikula.",
+    "Sili.",
+    "Sijala."
+   ],
+   "explain": {
+    "fr": "*si-ta-kula*."
+   },
+   "fr": "Je ne mangerai pas.",
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.kukanusha-baadaye-08",
+   "level": "A2",
+   "tags": [
+    "gram:kukanusha-baadaye"
+   ],
+   "kind": "order",
+   "prompt": "Kesho hatutapika wali.",
+   "fr": "Demain nous ne cuisinerons pas de riz.",
+   "accept": {
+    "1": [
+     "Kesho hatutapika wali."
+    ]
+   },
+   "explain": {
+    "fr": "*hatu-ta-pika* : négation du futur."
+   },
+   "see": [
+    "gram.sw.kukanusha-baadaye"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.sw.po-ko-mo",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "fr": "Où est-il ? niko, yuko, wako, kuna",
+   "title": {
+    "fr": "Où est-il ? niko, yuko, wako, kuna"
+   },
+   "teaser": "niko · yuko · wako · kiko · kuna",
+   "body": {
+    "fr": "- Pour dire où se trouve quelqu'un ou quelque chose, on emploie **-ko** : *niko* (je suis), *uko* (tu es), *yuko* (il, elle est), *tuko* (nous sommes), *mko* (vous êtes), *wako* (ils sont). *Mama yuko jikoni* (maman est à la cuisine).\n- Pour les choses, on prend le préfixe de classe : *kitabu **kiko** mezani*, *vitabu **viko** mezani*, *nyumba **iko** mjini*, *nyumba **ziko** mjini*, *gari **liko** hapa*, *magari **yako** barabarani*, *mti **uko** shambani*.\n- Il y a aussi **-po** (lieu précis, connu : *Mama yupo hapa*) et **-mo** (à l'intérieur : *Mtoto yumo chumbani*).\n- Pour nier : *siko*, *huko*, *hayuko*, *hatuko*, *hamko*, *hawako* ; pour les choses : *haiko*, *hakiko*, *haviko*.\n- Pour « il y a », on emploie **kuna** (lieu large), **pana** (lieu précis), **mna** (à l'intérieur) : *Kuna chai* (il y a du thé), *Hakuna chai* (il n'y a pas de thé).\n\n| personne | être quelque part | ne pas y être |\n|---|---|---|\n| je | *niko* | *siko* |\n| tu | *uko* | *huko* |\n| il, elle | *yuko* | *hayuko* |\n| nous | *tuko* | *hatuko* |\n| ils, elles | *wako* | *hawako* |"
+   },
+   "idea": {
+    "fr": "Le français a un seul « être » pour l'identité et le lieu. Le swahili sépare : *ni* pour dire ce qu'on est, *-ko* pour dire où on est."
+   },
+   "pitfall": {
+    "fr": "Ne dis pas *Mama ni jikoni* pour « maman est à la cuisine » : on dit *Mama yuko jikoni*. *Ni* sert à l'identité (*Mama ni mwalimu*)."
+   },
+   "examples": [
+    {
+     "text": "Mama yuko jikoni.",
+     "fr": "Maman est à la cuisine."
+    },
+    {
+     "text": "Watoto wako shuleni.",
+     "fr": "Les enfants sont à l'école."
+    },
+    {
+     "text": "Kitabu kiko mezani.",
+     "fr": "Le livre est sur la table."
+    },
+    {
+     "text": "Kuna chai.",
+     "fr": "Il y a du thé."
+    }
+   ],
+   "exercises": [
+    "ex.sw.po-ko-mo-01",
+    "ex.sw.po-ko-mo-02",
+    "ex.sw.po-ko-mo-03",
+    "ex.sw.po-ko-mo-04",
+    "ex.sw.po-ko-mo-05",
+    "ex.sw.po-ko-mo-06",
+    "ex.sw.po-ko-mo-07",
+    "ex.sw.po-ko-mo-08",
+    "ex.sw.po-ko-mo-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-01",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "cloze",
+   "prompt": "Mimi {{niko}} nyumbani. (je suis)",
+   "fr": "Je suis à la maison.",
+   "accept": {
+    "1": [
+     "niko"
+    ]
+   },
+   "explain": {
+    "fr": "*-ko* pour le lieu : *ni-ko*."
+   },
+   "options": [
+    "niko",
+    "ni",
+    "nina",
+    "ninako"
+   ],
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-02",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "cloze",
+   "prompt": "Mama {{yuko}} jikoni. (est)",
+   "fr": "Maman est à la cuisine.",
+   "accept": {
+    "1": [
+     "yuko"
+    ]
+   },
+   "explain": {
+    "fr": "*yu-ko* pour « il, elle »."
+   },
+   "options": [
+    "yuko",
+    "uko",
+    "wako",
+    "ni"
+   ],
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-03",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "cloze",
+   "prompt": "Watoto {{wako}} shuleni. (sont)",
+   "fr": "Les enfants sont à l'école.",
+   "accept": {
+    "1": [
+     "wako"
+    ]
+   },
+   "explain": {
+    "fr": "*wa-ko* pour « ils »."
+   },
+   "options": [
+    "wako",
+    "yuko",
+    "viko",
+    "ni"
+   ],
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-04",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "cloze",
+   "prompt": "Kitabu {{kiko}} mezani. (est)",
+   "fr": "Le livre est sur la table.",
+   "accept": {
+    "1": [
+     "kiko"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 7 : *ki-ko*."
+   },
+   "options": [
+    "kiko",
+    "viko",
+    "uko",
+    "iko"
+   ],
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-05",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "cloze",
+   "prompt": "Vitabu {{viko}} mezani. (sont)",
+   "fr": "Les livres sont sur la table.",
+   "accept": {
+    "1": [
+     "viko"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 8 : *vi-ko*."
+   },
+   "options": [
+    "kiko",
+    "viko",
+    "ziko",
+    "yako"
+   ],
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-06",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "cloze",
+   "prompt": "Magari {{yako}} barabarani. (sont)",
+   "fr": "Les voitures sont sur la route.",
+   "accept": {
+    "1": [
+     "yako"
+    ]
+   },
+   "explain": {
+    "fr": "Classe 6 : *ya-ko*."
+   },
+   "options": [
+    "yako",
+    "liko",
+    "viko",
+    "ziko"
+   ],
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-07",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "cloze",
+   "prompt": "Baba {{hayuko}} nyumbani. (n'est pas)",
+   "fr": "Papa n'est pas à la maison.",
+   "accept": {
+    "1": [
+     "hayuko"
+    ]
+   },
+   "explain": {
+    "fr": "Négation de *yuko* : *hayuko*."
+   },
+   "options": [
+    "hayuko",
+    "hana",
+    "siko",
+    "hatuko"
+   ],
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-08",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il y a du thé » ?",
+   "accept": {
+    "1": [
+     "Kuna chai."
+    ]
+   },
+   "options": [
+    "Kuna chai.",
+    "Yuko chai.",
+    "Ni chai.",
+    "Wana chai."
+   ],
+   "explain": {
+    "fr": "*Kuna* signifie « il y a » dans un lieu large."
+   },
+   "fr": "Il y a du thé.",
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.sw.po-ko-mo-09",
+   "level": "A2",
+   "tags": [
+    "gram:po-ko-mo"
+   ],
+   "kind": "order",
+   "prompt": "Baba yuko kazini.",
+   "fr": "Papa est au travail.",
+   "accept": {
+    "1": [
+     "Baba yuko kazini."
+    ]
+   },
+   "explain": {
+    "fr": "*yuko* + le lieu en *-ni*."
+   },
+   "see": [
+    "gram.sw.po-ko-mo"
+   ]
+  }
+ ]
+}
