@@ -326,6 +326,19 @@ if (calUkErrs.length) {
 }
 console.log(`✓ calendrier des fêtes ukrainien valide : ${calendrierUk.fetes.length} fête(s), ${skinDefsUk.length} skin(s).`)
 
+// Monde grec : même contrôle que le polonais (skins seulement pour les deux fêtes partagées).
+const calendrierEl: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.el.json'), 'utf8'))
+const calElErrs = validateCalendrier(calendrierEl, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierEl.fetes) if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calElErrs.push(`icône de fête manquante : ${f.id}`)
+const skinDefsEl: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.el.json'), 'utf8')).skins
+calElErrs.push(...validateSkins(skinDefsEl, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsEl) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calElErrs.push(`icône manquante : ${d.id}`)
+if (calElErrs.length) {
+  for (const e of calElErrs) console.error(`✗ [fêtes el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes grec valide : ${calendrierEl.fetes.length} fête(s), ${skinDefsEl.length} skin(s).`)
+
 // Glossaire (v0.13) : chaque [[terme]] d'une leçon ou d'une fiche de temps existe.
 import { checkGlossary, GLOSSARY } from '../src/engine/glossary.ts'
 const fiches = JSON.parse(readFileSync('content/conjugaisons/fiches-temps.json', 'utf8'))

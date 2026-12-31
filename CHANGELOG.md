@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.321.0 — 2026-12-31 — Monde grec : objets et 12 fêtes (langue masquée)
+
+- Objets : trois coffres (bois peint à l'olivier, noyer sculpté, étoffe tissée), le pot de tyrokafteri qui remplace le piment, six accessoires (couronne d'olivier, casque d'escalade, casquette de pêcheur, lyra, besace tissée, bâton de berger) et 16 médailles de boss. Tous validés par Léo.
+- 12 fêtes grecques (Nouvel An, Journée de la langue grecque, Tsiknopempti, 1er mars, Kathara Deftera, Pâques orthodoxe, 1er mai, Klidonas, 15 août, Saint-Dimitri, Journée de l'olivier, Noël) avec icônes, mini-leçons, cartes de vœux et skins des fêtes partagées ; 14 packs de vocabulaire en 7 langues de glose.
+- Textes écrits puis contrôlés (check:content, tests). Relecture indépendante non native ; plusieurs coutumes (Klidonas, vassilopita, 9 février, 26 novembre) vérifiées seulement par titres de recherche. Validation humaine grecque souhaitable.
+- Le grec reste masqué.
+
 ## 0.320.0 — 2026-12-31 — Grec : 55 leçons de grammaire et test de niveau (langue masquée)
 
 - 55 leçons de grammaire grecque de A1 à B2 (16 + 14 + 13 + 12), chacune avec au moins 7 exercices, rangées par thème et dans un ordre d'apprentissage.
