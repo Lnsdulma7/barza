@@ -53,7 +53,23 @@ function restore(el: HTMLElement) {
 
 function dropClip(el: HTMLElement, c: Element) { c.remove(); restore(el) }
 
-const removeAfter = (a: Animation, e: Element) => a.finished.then(() => e.remove(), () => e.remove())
+const removeAfter = (a: Animation, e: Element) => { own(a); return a.finished.then(() => e.remove(), () => e.remove()) }
+
+// Animations lancées par les effets : coupées net au défilement ou au changement de page, pour qu'aucune lueur (posée à une place
+// fixe de l'écran, au format de la tuile) ne reste derrière une tuile qui a bougé (demande de Léo, 2026-12-31).
+const mesAnims = new Set<Animation>()
+function own(a: Animation): Animation {
+  mesAnims.add(a)
+  const off = () => { mesAnims.delete(a) }
+  a.finished.then(off, off)
+  return a
+}
+function killFx() {
+  for (const a of mesAnims) a.cancel()
+  mesAnims.clear()
+  layer?.replaceChildren()
+  document.querySelectorAll<HTMLElement>('span[data-press]').forEach((c) => { const el = c.parentElement; c.remove(); if (el) restore(el) })
+}
 
 function isFilled(el: HTMLElement): boolean {
   const bg = getComputedStyle(el).backgroundColor
@@ -149,28 +165,28 @@ function up(p: Press, inside: boolean) {
   const clip = p.clip
   if (clip) {
     const fade = clip.firstElementChild?.animate([{ opacity: 1 }, { opacity: 0 }], { duration: kind === 'braise' ? 520 : 240, fill: 'forwards' })
-    if (fade) fade.finished.then(() => dropClip(el, clip), () => dropClip(el, clip))
+    if (fade) own(fade).finished.then(() => dropClip(el, clip), () => dropClip(el, clip))
     else dropClip(el, clip)
   }
   if (!inside || kind === 'lueur') return
   if (kind === 'braise') {
-    el.animate([
+    own(el.animate([
       { transform: 'scale(.95)', filter: 'brightness(1.5) saturate(1.3)', boxShadow: `0 0 26px 8px ${P.g3}` },
       { transform: 'scale(1.05)', filter: 'brightness(1.2)', boxShadow: `0 0 40px 14px ${P.g4}`, offset: 0.35 },
       { transform: 'scale(1)', filter: 'none', boxShadow: '0 0 0 0 transparent' },
-    ], { duration: 560, easing: 'ease-out' })
+    ], { duration: 560, easing: 'ease-out' }))
     const ring = span(ensureLayer(), { left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: getComputedStyle(el).borderRadius, boxShadow: `0 0 0 3px ${P.ring}, 0 0 22px 6px ${P.g1}` })
     removeAfter(ring.animate([{ transform: 'scale(1)', opacity: 1 }, { transform: 'scale(1.25,1.6)', opacity: 0 }], { duration: 520, easing: 'ease-out' }), ring)
     sparks(r, P.sparks)
   } else {
-    el.animate([
+    own(el.animate([
       { transform: 'perspective(500px) rotateX(10deg) scale(.96)' },
       { transform: 'perspective(500px) rotateX(-8deg) scale(1.04)', offset: 0.4 },
       { transform: 'perspective(500px) rotateX(0) scale(1)' },
-    ], { duration: 520, easing: 'ease-out' })
+    ], { duration: 520, easing: 'ease-out' }))
     const box = clipBox(el)
     const sw = span(box, { top: '0', bottom: '0', width: '40%', left: '-40%', background: `linear-gradient(112deg,transparent 0 40%,${isFilled(el) ? 'rgba(255,255,255,.6)' : 'rgba(196,64,47,.18)'} 50%,transparent 60%)` })
-    const a = sw.animate([{ transform: 'translateX(0)' }, { transform: `translateX(${r.width * 1.5}px)` }], { duration: 480, easing: 'cubic-bezier(.3,0,.2,1)' })
+    const a = own(sw.animate([{ transform: 'translateX(0)' }, { transform: `translateX(${r.width * 1.5}px)` }], { duration: 480, easing: 'cubic-bezier(.3,0,.2,1)' }))
     a.finished.then(() => dropClip(el, box), () => dropClip(el, box))
     facets(el, r)
   }
@@ -215,11 +231,15 @@ export function installPress(): () => void {
   addEventListener('pointerup', onUp, true)
   addEventListener('pointercancel', onUp, true)
   addEventListener('keydown', onKey, true)
+  // Défilement, retour ou changement de page : plus aucune lueur ne doit rester.
+  const onMove = () => { if (!cur) killFx() }
+  for (const ev of ['scroll', 'wheel', 'touchmove', 'hashchange', 'popstate'] as const) addEventListener(ev, onMove, { capture: true, passive: true })
   return () => {
     removeEventListener('pointerdown', onDown, true)
     removeEventListener('pointerup', onUp, true)
     removeEventListener('pointercancel', onUp, true)
     removeEventListener('keydown', onKey, true)
+    for (const ev of ['scroll', 'wheel', 'touchmove', 'hashchange', 'popstate'] as const) removeEventListener(ev, onMove, { capture: true })
     layer?.remove()
     layer = undefined
   }

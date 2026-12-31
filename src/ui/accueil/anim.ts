@@ -177,6 +177,10 @@ export async function grosCta(cta: HTMLElement): Promise<void> {
     { transform: 'translateX(-140%) skewX(-18deg)' }, { transform: 'translateX(340%) skewX(-18deg)' },
   ], { duration: 900, delay: 350, easing: 'cubic-bezier(.5,0,.3,1)' }, box)
   setTimeout(() => { box.remove(); boites = boites.filter((b) => b !== box) }, 1400)
+  // vague : l'anneau qui s'élargit autour du bouton (rendue plus douce qu'avant)
+  puce({ left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: rad, boxShadow: '0 0 0 2px #ff7a3c, 0 0 16px 4px rgba(255,90,40,.55)' }, [
+    { transform: 'scale(1)', opacity: 0.9 }, { transform: 'scale(1.08,1.35)', opacity: 0 },
+  ], { duration: 700, delay: 300, fill: 'backwards' })
   // quelques braises qui montent du bouton
   setTimeout(() => { if (ecoute) eclats(cta.getBoundingClientRect(), 7, ['#ffd27a', '#ff8a3c', '#ff6a2a'], 90) }, 320)
   if (arr) suivre(arr.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(6px)' }, { transform: 'translateX(0)' }], { duration: 420, delay: 900, iterations: 2, easing: 'ease-in-out' }))
