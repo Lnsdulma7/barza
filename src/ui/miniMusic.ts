@@ -273,7 +273,11 @@ speechHooks.start = () => setDuck(true)
 speechHooks.end = () => setDuck(false)
 
 /** À appeler à l'initialisation d'un écran de mini-jeu : la musique dure autant que l'écran. */
+/** Délai avant la musique : la page s'affiche d'abord, la synthèse (réverbération, boucle) ne bloque pas l'entrée. */
+const DELAI_MUSIQUE = 450
+
 export function useMiniMusic(id: MiniMusicId) {
-  onMount(() => void startMiniMusic(id))
-  onDestroy(() => stopMiniMusic())
+  let t: ReturnType<typeof setTimeout> | undefined
+  onMount(() => { t = setTimeout(() => void startMiniMusic(id), DELAI_MUSIQUE) })
+  onDestroy(() => { clearTimeout(t); stopMiniMusic() })
 }

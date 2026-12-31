@@ -45,7 +45,6 @@
   </div>
   <div class="pied">
     <button class="btn block" onclick={continuer}>{t('plus.rappel.commencer')}</button>
-    <p class="res">{t('plus.resilie')}</p>
   </div>
 </div>
 
@@ -69,5 +68,4 @@
   .fil b { display: block; font-size: 16px; line-height: 1.35; }
   .fil small { display: block; font-size: 14px; color: var(--text-2); line-height: 1.4; }
   .pied { display: flex; flex-direction: column; gap: 10px; padding-top: 12px; }
-  .res { margin: 0; font-size: 14px; line-height: 1.45; color: var(--text-2); text-align: center; text-wrap: balance; }
 </style>
