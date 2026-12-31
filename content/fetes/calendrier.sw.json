@@ -1,0 +1,271 @@
+{
+ "fetes": [
+  {
+   "id": "mwaka-mpya",
+   "ro": "Mwaka Mpya",
+   "fr": "Le Nouvel An",
+   "salut": {
+    "ro": "Heri ya Mwaka Mpya!",
+    "fr": "Bonne année !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 1,
+    "jour": 1
+   },
+   "icone": "sw-mwaka-mpya",
+   "pack": "sw.fete.mwaka-mpya",
+   "ferie": true
+  },
+  {
+   "id": "wanyamapori",
+   "ro": "Siku ya Wanyamapori Duniani",
+   "fr": "La Journée de la vie sauvage",
+   "salut": {
+    "ro": "Heri ya Siku ya Wanyamapori!",
+    "fr": "Bonne Journée de la vie sauvage !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 3,
+    "jour": 3
+   },
+   "icone": "sw-wanyamapori",
+   "pack": "sw.fete.wanyamapori",
+   "ferie": false
+  },
+  {
+   "id": "idd-el-fitr",
+   "ro": "Idd el-Fitr",
+   "fr": "L’Aïd el-Fitr",
+   "salut": {
+    "ro": "Idd Mubarak!",
+    "fr": "Joyeux Aïd !"
+   },
+   "date": {
+    "type": "table",
+    "dates": {
+     "2027": "03-09",
+     "2028": "02-26",
+     "2029": "02-14",
+     "2030": "02-04",
+     "2031": "01-24",
+     "2032": "01-14"
+    }
+   },
+   "quand": {
+    "fr": "date lunaire, à un jour près"
+   },
+   "icone": "sw-idd-el-fitr",
+   "pack": "sw.fete.idd-el-fitr",
+   "ferie": true
+  },
+  {
+   "id": "pasaka",
+   "ro": "Pasaka",
+   "fr": "Pâques",
+   "salut": {
+    "ro": "Heri ya Pasaka!",
+    "fr": "Joyeuses Pâques !"
+   },
+   "date": {
+    "type": "paques-occ",
+    "decalage": 0
+   },
+   "quand": {
+    "fr": "dimanche, date mobile (Pâques occidental)"
+   },
+   "icone": "sw-pasaka",
+   "pack": "sw.fete.pasaka",
+   "ferie": true
+  },
+  {
+   "id": "wafanyakazi",
+   "ro": "Mei Mosi (Siku ya Wafanyakazi)",
+   "fr": "Le Premier Mai",
+   "salut": {
+    "ro": "Heri ya Mei Mosi!",
+    "fr": "Bon Premier Mai !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 5,
+    "jour": 1
+   },
+   "icone": "sw-wafanyakazi",
+   "pack": "sw.fete.wafanyakazi",
+   "ferie": true
+  },
+  {
+   "id": "mama",
+   "ro": "Siku ya Mama",
+   "fr": "La fête des Mères",
+   "salut": {
+    "ro": "Heri ya Siku ya Mama!",
+    "fr": "Bonne fête des Mères !"
+   },
+   "date": {
+    "type": "jour-du-mois",
+    "mois": 5,
+    "jour": 0,
+    "rang": 2
+   },
+   "quand": {
+    "fr": "deuxième dimanche de mai"
+   },
+   "icone": "sw-mama",
+   "pack": "sw.fete.mama",
+   "ferie": false
+  },
+  {
+   "id": "idd-el-hajj",
+   "ro": "Idd el-Hajj",
+   "fr": "L’Aïd el-Hajj (Aïd el-Kébir)",
+   "salut": {
+    "ro": "Heri ya Idd el-Hajj!",
+    "fr": "Bonne fête de l’Aïd el-Hajj !"
+   },
+   "date": {
+    "type": "table",
+    "dates": {
+     "2027": "05-16",
+     "2028": "05-05",
+     "2029": "04-24",
+     "2030": "04-13",
+     "2031": "04-02",
+     "2032": "03-22"
+    }
+   },
+   "quand": {
+    "fr": "date lunaire, à un jour près"
+   },
+   "icone": "sw-idd-el-hajj",
+   "pack": "sw.fete.idd-el-hajj",
+   "ferie": true
+  },
+  {
+   "id": "kiswahili",
+   "ro": "Siku ya Kiswahili Duniani",
+   "fr": "La Journée du swahili",
+   "salut": {
+    "ro": "Heri ya Siku ya Kiswahili!",
+    "fr": "Bonne Journée du swahili !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 7,
+    "jour": 7
+   },
+   "icone": "sw-kiswahili",
+   "pack": "sw.fete.kiswahili",
+   "ferie": true
+  },
+  {
+   "id": "mwaka-kogwa",
+   "ro": "Mwaka Kogwa",
+   "fr": "Mwaka Kogwa (nouvel an de Makunduchi)",
+   "salut": {
+    "ro": "Heri ya Mwaka Kogwa!",
+    "fr": "Bon Mwaka Kogwa !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 7,
+    "jour": 23
+   },
+   "quand": {
+    "fr": "vers le 23 juillet (date approximative)"
+   },
+   "icone": "sw-mwaka-kogwa",
+   "pack": "sw.fete.mwaka-kogwa",
+   "ferie": false
+  },
+  {
+   "id": "nane-nane",
+   "ro": "Nane Nane (Sikukuu ya Wakulima)",
+   "fr": "Nane Nane, la fête des agriculteurs",
+   "salut": {
+    "ro": "Heri ya Nane Nane!",
+    "fr": "Bon Nane Nane !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 8,
+    "jour": 8
+   },
+   "icone": "sw-nane-nane",
+   "pack": "sw.fete.nane-nane",
+   "ferie": true
+  },
+  {
+   "id": "ndege-wanaohama",
+   "ro": "Siku ya Ndege Wanaohama Duniani",
+   "fr": "La Journée des oiseaux migrateurs",
+   "salut": {
+    "ro": "Heri ya Siku ya Ndege Wanaohama!",
+    "fr": "Bonne Journée des oiseaux migrateurs !"
+   },
+   "date": {
+    "type": "jour-du-mois",
+    "mois": 10,
+    "jour": 6,
+    "rang": 2
+   },
+   "quand": {
+    "fr": "deuxième samedi d’octobre"
+   },
+   "icone": "sw-ndege-wanaohama",
+   "pack": "sw.fete.ndege-wanaohama",
+   "ferie": false
+  },
+  {
+   "id": "krismasi",
+   "ro": "Krismasi",
+   "fr": "Noël",
+   "salut": {
+    "ro": "Heri ya Krismasi!",
+    "fr": "Joyeux Noël !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 25
+   },
+   "icone": "sw-krismasi",
+   "pack": "sw.fete.krismasi",
+   "ferie": true
+  },
+  {
+   "id": "anniversaire",
+   "ro": "Siku ya Kuzaliwa",
+   "fr": "Ton anniversaire",
+   "salut": {
+    "ro": "Heri ya siku ya kuzaliwa!",
+    "fr": "Joyeux anniversaire !"
+   },
+   "date": {
+    "type": "anniversaire"
+   },
+   "icone": "anniversaire",
+   "pack": "sw.fete.anniversaire",
+   "ferie": false
+  },
+  {
+   "id": "ziua-barza",
+   "ro": "Siku ya Kuzaliwa ya Barza",
+   "fr": "Anniversaire de Barza",
+   "salut": {
+    "ro": "Heri ya siku ya kuzaliwa, Barza!",
+    "fr": "Joyeux anniversaire, Barza !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 9
+   },
+   "icone": "ziua-barza",
+   "pack": "sw.fete.ziua-barza",
+   "ferie": false
+  }
+ ]
+}

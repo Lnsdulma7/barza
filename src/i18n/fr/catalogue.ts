@@ -61,6 +61,12 @@ export const catalogue = {
   accJumelles: { nom: 'Jumelles', desc: 'Des jumelles pour guetter les oiseaux, comme celles de Taras en Polissia.' },
   accGerdan: { nom: 'Collier gerdan', desc: 'Un large collier de perles houtsoule, le gerdan, comme à Verkhovyna.' },
   accKnyha: { nom: 'Livre peint', desc: 'Un livre à couverture peinte façon Petrykivka, comme celui de Sofiia à Dnipro.' },
+  accKilemba: { nom: 'Kanga noué', desc: 'Un kanga noué sur la tête, comme celui de Mama Neema à Dar es Salaam.' },
+  accKofialapwani: { nom: 'Chapeau de paille', desc: 'Un chapeau de paille effrangé, au ruban de kanga, comme celui de Baba Saidi à Tanga.' },
+  accKofia: { nom: 'Kofia brodée', desc: 'Une calotte brodée, la kofia, comme celle de Mzee Ally à Dodoma.' },
+  accDau: { nom: 'Petit boutre', desc: 'Un petit boutre à voile latine, le dau, comme celui de Juma à Bagamoyo.' },
+  accArdoise: { nom: 'Ardoise d’école', desc: 'Une ardoise et sa craie, comme celles de Bi Zawadi à Zanzibar.' },
+  accJumellesamina: { nom: 'Jumelles d’Amina', desc: 'Des jumelles de cuir à courroie de kanga, comme celles d’Amina dans le Serengeti.' },
   accSpice: { nom: 'Coroniță d’épis', desc: 'Une couronne d’épis de blé, comme à la moisson.' },
   gel: { nom: 'Gel de série', desc: 'Protège ta série un jour où tu ne peux pas jouer, après les gels gagnés. Un seul acheté en réserve.' },
   suffixeTenue: 'Visible dans toutes les scènes.',
@@ -156,6 +162,12 @@ export const accessoires = {
   jumelles: { nom: 'Jumelles', avec: 'ses jumelles' },
   gerdan: { nom: 'Collier gerdan', avec: 'son collier gerdan' },
   knyha: { nom: 'Livre peint', avec: 'son livre peint' },
+  kilemba: { nom: 'Kanga noué', avec: 'son kanga noué' },
+  kofialapwani: { nom: 'Chapeau de paille', avec: 'son chapeau de paille' },
+  kofia: { nom: 'Kofia brodée', avec: 'sa kofia brodée' },
+  dau: { nom: 'Petit boutre', avec: 'son petit boutre' },
+  ardoise: { nom: 'Ardoise d’école', avec: 'son ardoise' },
+  jumellesamina: { nom: 'Jumelles d’Amina', avec: 'ses jumelles' },
 } as const
 
 export const objets = {
@@ -174,6 +186,7 @@ export const objets = {
   sbiten: { nom: 'Tasse de sbiten', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   cwikla: { nom: 'Bocal de ćwikła', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   ail: { nom: 'Bocal d’ail mariné', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
+  achari: { nom: 'Achari ya embe', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   moutarde: { nom: 'Pot de moutarde', court: 'Tout à taper, aucun choix proposé.', effet: 'Tout à taper, aucun choix proposé. +50 % d’XP.' },
   clochette: { nom: 'Clochette', court: 'Voix seule : le mot {cible} n’est pas écrit.', effet: 'Voix seule : le mot {cible} n’est pas écrit. +30 % d’XP.' },
   aiguille: { nom: 'Aiguille', court: 'Diacritiques exigés : « presque juste » compte faux.', effet: 'Diacritiques exigés : « presque juste » compte faux. +30 % d’XP.' },
