@@ -125,6 +125,18 @@ const PHRASES: Partial<Record<LangCode, Partial<Record<VulpitaPhraseId, string>>
     oups2: 'Μέτρα ξανά!',
     oups3: 'Έλα, μπορείς!',
   },
+  sw: {
+    stand: 'Hujambo! Nisaidie kwenye kibanda changu.',
+    fini: 'Basi kwa leo! Tuonane kesho sokoni.',
+    marche: 'Njoo sokoni pamoja nami!',
+    bravo1: 'Sawa kabisa, asante!',
+    bravo2: 'Hongera!',
+    bravo3: 'Safi, ndivyo hivyo!',
+    bravo4: 'Umehesabu vizuri!',
+    oups1: 'Hmm, si hivyo…',
+    oups2: 'Hesabu tena!',
+    oups3: 'Haya, unaweza!',
+  },
   uk: {
     f: 'Ходімо збирати виноград! Тільки слова жіночого роду.',
     m: 'Ходімо збирати виноград! Тільки слова чоловічого роду.',

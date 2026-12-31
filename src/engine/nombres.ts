@@ -98,6 +98,15 @@ const EL_PETITS = [
 const EL_DIZAINES = ['', '', 'είκοσι', 'τριάντα', 'σαράντα', 'πενήντα', 'εξήντα', 'εβδομήντα', 'ογδόντα', 'ενενήντα']
 /** « ευρώ » est neutre : « ένα », « δύο », « τρία », « τέσσερα » (formes neutres, aussi dans « είκοσι ένα »). */
 const grec = slave(EL_PETITS, EL_DIZAINES, 'εκατό')
+const SW_PETITS = ['sifuri', 'moja', 'mbili', 'tatu', 'nne', 'tano', 'sita', 'saba', 'nane', 'tisa', 'kumi']
+const SW_DIZAINES = ['', '', 'ishirini', 'thelathini', 'arobaini', 'hamsini', 'sitini', 'sabini', 'themanini', 'tisini']
+/** « kumi na tatu » (13), « ishirini na tano » (25), « mia moja » (100). Les formes de 1 à 9 sont celles qui vont avec « shilingi » (classes 9/10, invariables). */
+function swahili(n: number): string {
+  if (n === 100) return 'mia moja'
+  if (n <= 10) return SW_PETITS[n]
+  const d = n < 20 ? 'kumi' : SW_DIZAINES[dizaine(n)]
+  return unite(n) ? `${d} na ${SW_PETITS[unite(n)]}` : d
+}
 const russe = slave(RU_PETITS, RU_DIZAINES, 'сто')
 const polonais = slave(PL_PETITS, PL_DIZAINES, 'sto')
 
@@ -110,9 +119,9 @@ const ROUBLE: Record<Accord, string> = { one: 'рубль', few: 'рубля', a
 const HRYVNIA: Record<Accord, string> = { one: 'гривня', few: 'гривні', autre: 'гривень' }
 const ZLOTY: Record<Accord, string> = { one: 'złoty', few: 'złote', autre: 'złotych' }
 
-function langue(l: Omit<LangueDuMarche, 'prix'> & { devantNom?: (n: number) => string }): LangueDuMarche {
+function langue(l: Omit<LangueDuMarche, 'prix'> & { devantNom?: (n: number) => string; monnaieAvant?: boolean }): LangueDuMarche {
   const devant = l.devantNom ?? l.nombre
-  return { ...l, prix: (n) => `${devant(n)} ${l.monnaie(n)}` }
+  return { ...l, prix: (n) => (l.monnaieAvant ? `${l.monnaie(n)} ${devant(n)}` : `${devant(n)} ${l.monnaie(n)}`) }
 }
 
 const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
@@ -175,6 +184,15 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     replique: (prix, client, billet) => `З вас ${prix}. ${client} дає ${billet}.`,
     feminin: { 1: 'одна', 2: 'дві' },
     pieges: FIN_DU_MOT_SLAVE_EST,
+  }),
+  sw: langue({
+    nombre: swahili,
+    monnaieAvant: true,
+    monnaie: () => 'shilingi',
+    clients: ['Mama', 'Baba', 'Bibi', 'Babu', 'Msichana', 'Mvulana', 'Jirani', 'Dereva'],
+    replique: (prix, client, billet) => `Ni ${prix}. ${client} anatoa ${billet}.`,
+    feminin: {},
+    pieges: [[4, 8], [6, 7], [30, 80], [60, 70], [70, 90]],
   }),
   el: langue({
     nombre: grec,
