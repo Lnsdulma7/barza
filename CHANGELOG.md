@@ -5,7 +5,7 @@
 - Marché : les nombres de 0 à 100 en toutes lettres (sifuri, moja… kumi, kumi na moja… ishirini, thelathini… mia moja), prix en « shilingi » placée avant le nombre (« shilingi ishirini na tano »), 8 clients (Mama, Baba, Bibi, Babu, Msichana, Mvulana, Jirani, Dereva), réplique « Ni … ». Pièges à l'oreille : nne/nane (4/8), sita/saba (6/7), thelathini/themanini (30/80), sitini/sabini (60/70), sabini/tisini (70/90). Les formes de 1 à 9 sont celles qui vont avec « shilingi » (classes 9/10, invariables) ; « mbili », « tatu »… changeraient devant un nom d'une autre classe, ce que le Marché n'a pas à montrer.
 - Vendange : pas de Vendange en swahili (les noms ont des classes, pas de genre), comme en anglais ; le Jeu du jour joue le Marché.
 - Vulpița parle swahili (accueil au stand, fin de jeu, invitation, bravos et encouragements).
-- Doutes à lever avec un locuteur natif : « mia moja » pour 100 (« mia » seul se dit aussi), « anatoa » pour « tend le billet », « Basi kwa leo ! » et « Haya, unaweza ! ». Aucun relecteur indépendant disponible dans cette session : relecture non faite.
+- Doutes à lever avec un locuteur natif : « mia moja » pour 100 (« mia » seul se dit aussi), « anatoa » pour « tend le billet », « Basi kwa leo ! » et « Haya, unaweza ! ». Relu par un relecteur indépendant non natif (aucune correction nécessaire), sans validation native.
 - Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
 
 ## 0.325.0 — 2026-12-31 — Monde swahili : objets et fêtes (langue masquée)
