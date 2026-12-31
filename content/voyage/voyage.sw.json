@@ -1,0 +1,604 @@
+{
+  "version": "0.1.0",
+  "lang": "sw",
+  "title": "Le voyage à travers la Tanzanie",
+  "reviewNote": "Relecture par l’auteur seulement (non natif). Validation native indispensable.",
+  "note": "Voyage du monde swahili (folklore swahili « selon le conte », 8 étapes et 6 alliés). Répliques en swahili standard, orthographe sans accent, tutoiement. Source : monde-swahili.md. Les seuils d’XP sont ceux du voyage polonais et ukrainien.",
+  "reviewedAt": "2026-12-30",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "dar-es-salaam",
+      "name": "Dar es Salaam",
+      "xp": 0,
+      "tagline": {
+        "fr": "le port et la mangrove"
+      },
+      "intro": {
+        "fr": "Dar es Salaam, au bord de l’océan Indien. Mama Neema te tend une tasse de thé : ici commence la recherche de ton frère."
+      },
+      "allies": [
+        "neema"
+      ],
+      "greeting": {
+        "text": "Hujambo! Mimi ni Mama Neema. Ninapika chakula.",
+        "fr": "Bonjour ! Je suis Mama Neema. Je fais la cuisine.",
+        "ally": "neema"
+      },
+      "culture": {
+        "icon": "sw-zimwi",
+        "title": {
+          "fr": "Le Zimwi"
+        },
+        "sub": {
+          "fr": "selon les contes, un ogre qui ne quitte jamais son tambour"
+        }
+      },
+      "boss": {
+        "id": "kenge",
+        "name": "Le Varan Kenge",
+        "topic": {
+          "fr": "Dar es Salaam · classes nominales"
+        }
+      }
+    },
+    {
+      "id": "bagamoyo",
+      "name": "Bagamoyo",
+      "xp": 1500,
+      "tagline": {
+        "fr": "la vieille côte"
+      },
+      "intro": {
+        "fr": "Bagamoyo, ses plages et ses chantiers de boutres. Juma te montre son atelier : l’odeur du bois frais flotte partout."
+      },
+      "allies": [
+        "juma"
+      ],
+      "greeting": {
+        "text": "Hujambo! Mimi ni Juma. Natengeneza dau hapa Bagamoyo.",
+        "fr": "Bonjour ! Je suis Juma. Je construis des boutres ici, à Bagamoyo.",
+        "ally": "juma"
+      },
+      "culture": {
+        "icon": "sw-sungura",
+        "title": {
+          "fr": "Sungura Mjanja"
+        },
+        "sub": {
+          "fr": "selon les contes, le lièvre rusé qui trompe plus fort que lui"
+        }
+      },
+      "boss": {
+        "id": "kibwengo",
+        "name": "Le Kibwengo",
+        "topic": {
+          "fr": "Bagamoyo · préfixes de sujet et d’objet"
+        }
+      }
+    },
+    {
+      "id": "tanga",
+      "name": "Tanga",
+      "xp": 4000,
+      "tagline": {
+        "fr": "les embarcadères et la mer"
+      },
+      "intro": {
+        "fr": "Tanga, face à la mer. Baba Saidi répare son filet sur le quai : le vent sent le sel."
+      },
+      "allies": [
+        "saidi"
+      ],
+      "greeting": {
+        "text": "Hujambo! Naitwa Saidi. Mimi ni mvuvi.",
+        "fr": "Bonjour ! Je m’appelle Saidi. Je suis pêcheur.",
+        "ally": "saidi"
+      },
+      "culture": {
+        "icon": "sw-jini",
+        "title": {
+          "fr": "Le Jini"
+        },
+        "sub": {
+          "fr": "selon la tradition, un génie de la côte qui sort d’une vieille cafetière"
+        }
+      },
+      "boss": {
+        "id": "kima",
+        "name": "Le Singe Kima",
+        "topic": {
+          "fr": "Tanga · locatifs en -ni"
+        }
+      }
+    },
+    {
+      "id": "zanzibar",
+      "name": "Zanzibar",
+      "xp": 8000,
+      "tagline": {
+        "fr": "Stone Town, ses ruelles et son marché"
+      },
+      "intro": {
+        "fr": "Zanzibar, dans les ruelles de Stone Town. Bi Zawadi t’emmène au marché : ça sent le girofle et le pain chaud."
+      },
+      "allies": [
+        "zawadi"
+      ],
+      "greeting": {
+        "text": "Hujambo! Mimi ni Bi Zawadi, mwalimu wa shule ya msingi.",
+        "fr": "Bonjour ! Je suis Bi Zawadi, institutrice d’école primaire.",
+        "ally": "zawadi"
+      },
+      "culture": {
+        "icon": "sw-nguva",
+        "title": {
+          "fr": "La Nguva"
+        },
+        "sub": {
+          "fr": "selon la tradition, une sirène de la côte"
+        }
+      },
+      "boss": {
+        "id": "kobe",
+        "name": "La Tortue Kobe",
+        "topic": {
+          "fr": "Zanzibar · temps (-li-, -na-, -ta-, -me-)"
+        }
+      }
+    },
+    {
+      "id": "dodoma",
+      "name": "Dodoma",
+      "xp": 13000,
+      "tagline": {
+        "fr": "la plaine des baobabs"
+      },
+      "intro": {
+        "fr": "Dodoma, au cœur du pays. Mzee Ally t’attend sous un baobab : il a une histoire pour chaque voyageur."
+      },
+      "allies": [
+        "ally"
+      ],
+      "greeting": {
+        "text": "Hujambo, mwanangu! Mimi ni Mzee Ally, msimulizi wa hadithi za zamani.",
+        "fr": "Bonjour, mon enfant ! Je suis Mzee Ally, conteur d’histoires d’autrefois.",
+        "ally": "ally"
+      },
+      "culture": {
+        "icon": "sw-mbuyu",
+        "title": {
+          "fr": "L’esprit du baobab"
+        },
+        "sub": {
+          "fr": "selon le conte, un esprit qui compte les saisons"
+        }
+      },
+      "boss": {
+        "id": "fisi",
+        "name": "La Hyène Fisi",
+        "topic": {
+          "fr": "Dodoma · négation"
+        }
+      }
+    },
+    {
+      "id": "mwanza",
+      "name": "Mwanza",
+      "xp": 19000,
+      "tagline": {
+        "fr": "le lac Victoria"
+      },
+      "intro": {
+        "fr": "Mwanza, au bord du lac Victoria. Juma t’a suivi jusqu’ici : les pirogues glissent sur l’eau calme."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Hujambo! Mimi ni Juma. Nimekuja Mwanza kukusaidia.",
+        "fr": "Bonjour ! Je suis Juma. Je suis venu à Mwanza pour t’aider.",
+        "ally": "juma"
+      },
+      "culture": {
+        "icon": "sw-nunda",
+        "title": {
+          "fr": "Le Nunda"
+        },
+        "sub": {
+          "fr": "selon les contes, un monstre toujours affamé"
+        }
+      },
+      "boss": {
+        "id": "kinyonga",
+        "name": "Le Caméléon Kinyonga",
+        "topic": {
+          "fr": "Mwanza · adjectifs et possessifs accordés"
+        }
+      }
+    },
+    {
+      "id": "moshi",
+      "name": "Moshi",
+      "xp": 26000,
+      "tagline": {
+        "fr": "au pied du Kilimandjaro"
+      },
+      "intro": {
+        "fr": "Moshi, au pied du Kilimandjaro. Mzee Ally est venu avec toi : il te montre le sommet blanc de la main."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "Hujambo, mwanangu! Mimi ni Mzee Ally, msimulizi wa hadithi za zamani.",
+        "fr": "Bonjour, mon enfant ! Je suis Mzee Ally, conteur d’histoires d’autrefois.",
+        "ally": "ally"
+      },
+      "culture": {
+        "icon": "sw-joka",
+        "title": {
+          "fr": "Le Joka"
+        },
+        "sub": {
+          "fr": "selon la tradition, un grand serpent du lac"
+        }
+      },
+      "boss": {
+        "id": "kanga",
+        "name": "La Pintade Kanga",
+        "topic": {
+          "fr": "Moshi · verbes dérivés (-ea, -wa)"
+        }
+      }
+    },
+    {
+      "id": "serengeti",
+      "name": "Serengeti",
+      "xp": 34000,
+      "tagline": {
+        "fr": "la grande savane"
+      },
+      "intro": {
+        "fr": "Le Serengeti, la grande savane. Amina, garde du parc, t’accueille : des cigognes blanches y passent l’hiver, ton frère est tout près."
+      },
+      "allies": [
+        "amina"
+      ],
+      "greeting": {
+        "text": "Karibu Serengeti! Mimi ni Amina, mlinzi wa hifadhi hii.",
+        "fr": "Bienvenue au Serengeti ! Je suis Amina, garde de ce parc.",
+        "ally": "amina"
+      },
+      "culture": {
+        "icon": "sw-mngwa",
+        "title": {
+          "fr": "Le Mngwa"
+        },
+        "sub": {
+          "fr": "selon la légende, un grand félin que nul n’a vu de près"
+        }
+      },
+      "boss": {
+        "id": "kakakuona",
+        "name": "Le Pangolin Kakakuona",
+        "topic": {
+          "fr": "Serengeti · relatifs (amba-, -ye-)"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "neema",
+      "name": "Mama Neema",
+      "age": {
+        "fr": "62 ans"
+      },
+      "place": {
+        "fr": "Dar es Salaam"
+      },
+      "bio": {
+        "fr": "Elle tient une cantine de rue près du port, la mama lishe de tout le quartier. Elle appelle chacun « mwanangu »."
+      },
+      "register": {
+        "fr": "Oral chaleureux et simple"
+      },
+      "grammar": {
+        "fr": "Présent, impératif simple, nombres"
+      },
+      "themes": {
+        "fr": "Cuisine, port, thé, marché"
+      },
+      "voice": {
+        "pitch": 0.92,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Hujambo! Mimi ni Mama Neema. Ninapika chakula.",
+          "fr": "Bonjour ! Je suis Mama Neema. Je fais la cuisine."
+        },
+        {
+          "text": "Karibu! Chai na andazi viko tayari.",
+          "fr": "Bienvenue ! Le thé et les beignets sont prêts."
+        },
+        {
+          "text": "Leo kuna ugali na samaki. Wewe una njaa?",
+          "fr": "Aujourd’hui, il y a de l’ugali et du poisson. As-tu faim ?"
+        },
+        {
+          "text": "Tazama bahari! Meli nyingi zinaingia bandarini.",
+          "fr": "Regarde la mer ! Beaucoup de bateaux entrent dans le port."
+        },
+        {
+          "text": "Jana nimeona ndege mkubwa mweupe. Alikuwa anaelekea kusini.",
+          "fr": "Hier, j’ai vu un grand oiseau blanc. Il allait vers le sud."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "juma",
+      "name": "Juma",
+      "age": {
+        "fr": "28 ans"
+      },
+      "place": {
+        "fr": "Bagamoyo"
+      },
+      "bio": {
+        "fr": "Charpentier de boutres, il travaille le bois face à la mer et connaît chaque planche de ses bateaux."
+      },
+      "register": {
+        "fr": "Oral jeune et direct"
+      },
+      "grammar": {
+        "fr": "Passé et futur, condition avec -ki-, verbes dérivés"
+      },
+      "themes": {
+        "fr": "Bateaux, mer, bois, lac"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 1,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Hujambo! Mimi ni Juma. Natengeneza dau hapa Bagamoyo.",
+          "fr": "Bonjour ! Je suis Juma. Je construis des boutres ici, à Bagamoyo."
+        },
+        {
+          "text": "Kila asubuhi ninaenda baharini kabla ya jua kuchomoza.",
+          "fr": "Chaque matin, je vais en mer avant le lever du soleil."
+        },
+        {
+          "text": "Jana nilimwona ndege mkubwa mweupe akiruka juu ya mashua yangu.",
+          "fr": "Hier, j’ai vu un grand oiseau blanc voler au-dessus de mon bateau."
+        },
+        {
+          "text": "Ukitaka kusafiri hadi Mwanza, utahitaji siku mbili kwa basi.",
+          "fr": "Si tu veux voyager jusqu’à Mwanza, il te faudra deux jours en bus."
+        },
+        {
+          "text": "Ziwa Victoria ni kubwa sana; wavuvi wengi bado wanatumia mitumbwi, kama babu zetu walivyofanya.",
+          "fr": "Le lac Victoria est très grand ; beaucoup de pêcheurs utilisent encore des pirogues, comme l’ont fait nos grands-pères."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "saidi",
+      "name": "Baba Saidi",
+      "age": {
+        "fr": "49 ans"
+      },
+      "place": {
+        "fr": "Tanga"
+      },
+      "bio": {
+        "fr": "Pêcheur de Tanga, il part chaque nuit en mer et rentre avec le soleil. Il parle peu, mais il raconte bien."
+      },
+      "register": {
+        "fr": "Oral posé"
+      },
+      "grammar": {
+        "fr": "Présent, passé, futur, négation"
+      },
+      "themes": {
+        "fr": "Pêche, mer, vent, filets"
+      },
+      "voice": {
+        "pitch": 0.85,
+        "rate": 0.92,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Hujambo! Naitwa Saidi. Mimi ni mvuvi.",
+          "fr": "Bonjour ! Je m’appelle Saidi. Je suis pêcheur."
+        },
+        {
+          "text": "Kila usiku ninaenda baharini na mashua yangu ndogo.",
+          "fr": "Chaque nuit, je vais en mer avec ma petite barque."
+        },
+        {
+          "text": "Jana nilivua samaki wengi, lakini upepo ulikuwa mkali.",
+          "fr": "Hier, j’ai pêché beaucoup de poissons, mais le vent était fort."
+        },
+        {
+          "text": "Kesho tukipata mvua, hatutaenda baharini; tutatengeneza nyavu nyumbani.",
+          "fr": "Demain, s’il pleut, nous n’irons pas en mer ; nous réparerons les filets à la maison."
+        },
+        {
+          "text": "Nimeona ndege wakubwa wakipita juu ya pwani. Wanakwenda mbali.",
+          "fr": "J’ai vu de grands oiseaux passer au-dessus de la côte. Ils vont loin."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "zawadi",
+      "name": "Bi Zawadi",
+      "age": {
+        "fr": "55 ans"
+      },
+      "place": {
+        "fr": "Zanzibar"
+      },
+      "bio": {
+        "fr": "Institutrice patiente de Stone Town, elle aime les contes et explique toujours deux fois."
+      },
+      "register": {
+        "fr": "Oral poli et patient"
+      },
+      "grammar": {
+        "fr": "Classes nominales, temps, relatifs simples"
+      },
+      "themes": {
+        "fr": "École, contes, vieille ville, marché"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 0.92,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Hujambo! Mimi ni Bi Zawadi, mwalimu wa shule ya msingi.",
+          "fr": "Bonjour ! Je suis Bi Zawadi, institutrice d’école primaire."
+        },
+        {
+          "text": "Wanafunzi wangu wanapenda hadithi, hasa za wanyama.",
+          "fr": "Mes élèves aiment les histoires, surtout celles d’animaux."
+        },
+        {
+          "text": "Jana tulisoma kuhusu kobe na simba darasani.",
+          "fr": "Hier, nous avons lu en classe une histoire de tortue et de lion."
+        },
+        {
+          "text": "Mji Mkongwe una njia nyembamba, na milango yake ya mbao ni maarufu.",
+          "fr": "La vieille ville a des ruelles étroites, et ses portes en bois sont célèbres."
+        },
+        {
+          "text": "Ukitaka kujifunza vizuri, soma kila siku, hata dakika kumi tu.",
+          "fr": "Si tu veux bien apprendre, lis chaque jour, même dix minutes seulement."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "ally",
+      "name": "Mzee Ally",
+      "age": {
+        "fr": "72 ans"
+      },
+      "place": {
+        "fr": "Dodoma"
+      },
+      "bio": {
+        "fr": "Conteur de Dodoma, il s’assoit sous le baobab de la place et fait rire, puis réfléchir."
+      },
+      "register": {
+        "fr": "Oral soutenu de conteur"
+      },
+      "grammar": {
+        "fr": "Subjonctif, relatifs, passif"
+      },
+      "themes": {
+        "fr": "Contes, baobab, montagne, mémoire"
+      },
+      "voice": {
+        "pitch": 0.8,
+        "rate": 0.85,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "Hujambo, mwanangu! Mimi ni Mzee Ally, msimulizi wa hadithi za zamani.",
+          "fr": "Bonjour, mon enfant ! Je suis Mzee Ally, conteur d’histoires d’autrefois."
+        },
+        {
+          "text": "Chini ya mbuyu huu nimesimulia hadithi kwa miaka mingi.",
+          "fr": "Sous ce baobab, j’ai raconté des histoires pendant de nombreuses années."
+        },
+        {
+          "text": "Hadithi nzuri haichoshi kamwe; kila mara msikilizaji hupata funzo jipya.",
+          "fr": "Une bonne histoire ne lasse jamais ; chaque fois, l’auditeur y trouve une nouvelle leçon."
+        },
+        {
+          "text": "Mlima Kilimanjaro unaonekana kutoka mbali, ingawa mara nyingi mawingu hukifunika kilele chake.",
+          "fr": "Le Kilimandjaro se voit de loin, bien que les nuages couvrent souvent son sommet."
+        },
+        {
+          "text": "Nimejifunza kwamba anayesikiliza kwa makini hujifunza mengi kuliko anayesema sana.",
+          "fr": "J’ai appris que celui qui écoute avec attention apprend plus que celui qui parle beaucoup."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "amina",
+      "name": "Amina",
+      "age": {
+        "fr": "38 ans"
+      },
+      "place": {
+        "fr": "Serengeti"
+      },
+      "bio": {
+        "fr": "Garde du parc du Serengeti, elle suit les troupeaux en voiture ouverte et compte les oiseaux qui passent l’hiver."
+      },
+      "register": {
+        "fr": "Oral précis et soutenu"
+      },
+      "grammar": {
+        "fr": "Subordonnées, connecteurs, relatifs, concordance des temps"
+      },
+      "themes": {
+        "fr": "Savane, migrations, protection, oiseaux"
+      },
+      "voice": {
+        "pitch": 1,
+        "rate": 1,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "Karibu Serengeti! Mimi ni Amina, mlinzi wa hifadhi hii.",
+          "fr": "Bienvenue au Serengeti ! Je suis Amina, garde de ce parc."
+        },
+        {
+          "text": "Kila mwaka nyumbu wengi huhama kufuata mvua na nyasi mpya.",
+          "fr": "Chaque année, de nombreux gnous migrent en suivant la pluie et l’herbe nouvelle."
+        },
+        {
+          "text": "Wakati wa baridi barani Ulaya, ndege wakubwa weupe huja hapa kutafuta joto.",
+          "fr": "Quand c’est l’hiver en Europe, de grands oiseaux blancs viennent ici chercher la chaleur."
+        },
+        {
+          "text": "Ingawa kazi yangu ni ngumu, ninafurahi kwa kuwa ninalinda viumbe ambavyo havina mbadala.",
+          "fr": "Même si mon travail est difficile, je suis heureuse, car je protège des êtres vivants qui n’ont pas de remplaçant."
+        },
+        {
+          "text": "Ukimtafuta kaka yako, tembea kwa uangalifu, kwa maana savana ni pana na maajabu yake hayaonekani kwa haraka.",
+          "fr": "Si tu cherches ton frère, avance avec prudence, car la savane est vaste et ses merveilles ne se montrent pas vite."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}

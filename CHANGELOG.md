@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.318.0 — 2026-12-30 — Monde swahili, cours masqué
+
+- Le monde swahili est intégré, sans rien rendre visible : le voyage en 8 étapes (Dar es Salaam, Bagamoyo, Tanga, Zanzibar, Dodoma, Mwanza, Moshi, Serengeti), 6 alliés (Mama Neema, Juma, Baba Saidi, Bi Zawadi, Mzee Ally, Amina), la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en swahili avec traduction française seulement.
+- 88 dessins origami (boss et alliés) repris tels quels des planches validées par Léo, plus 8 icônes de culture tirées des boss de ville.
+- Textes relus par leur auteur puis par deux relecteurs indépendants (non natifs, quelques vérifications sur le Wiktionnaire anglais) : 6 corrections, quelques doutes notés. Aucune relecture par un locuteur natif : elle reste souhaitable avant l'ouverture du cours.
+- Le swahili n'est toujours pas dans la liste des langues à apprendre.
+- Pas encore de leçons de grammaire swahilies : les boss d'Apprendre ne sont pas encore reliés à des leçons.
+
 ## 0.317.2 — 2026-12-30 — Audit de performance et garde-fous
 
 - Lancement : la conversion des 1 125 contenus installés ne se refait plus à chaque ouverture (elle recopiait 28 Mo) ; dans mon test, le travail de démarrage passe de 5,5 s à 3,9 s simulées, et l'accueil affiche ses tuiles en 0,5 s au lieu de 2 s.
