@@ -7,11 +7,31 @@ signalés. Avertissements seulement : un mot de thème précis (une ville, un pl
 """
 import json, re, sys, os
 from pathlib import Path
-from wordfreq import zipf_frequency
+import math
+from wordfreq import zipf_frequency, get_frequency_dict
+
+# Japonais : MeCab n'est pas installable ici ; janome (même dictionnaire ipadic) découpe le texte et on cherche chaque
+# mot dans la table de wordfreq (échelle Zipf = log10(fréquence) + 9). Un mot composé inconnu prend le plus rare de ses éléments.
+_JA = {}
+def zipf_ja(text: str) -> float:
+    if not _JA:
+        from janome.tokenizer import Tokenizer
+        _JA['d'] = get_frequency_dict('ja', 'large')
+        _JA['t'] = Tokenizer()
+    d, t = _JA['d'], _JA['t']
+    z = lambda w: math.log10(d[w]) + 9 if w in d else 0.0
+    if text.endswith('する') and len(text) > 2:
+        text = text[:-2]
+    if z(text):
+        return z(text)
+    parts = [tok for tok in t.tokenize(text) if tok.part_of_speech.split(',')[0] in ('名詞', '動詞', '形容詞', '副詞')]
+    return min((max(z(p.surface), z(p.base_form)) for p in parts), default=9.0)
 
 # Seuil minimal de fréquence par niveau (en dessous : à relire). Valeurs d'amorçage, à ajuster avec l'expérience.
 MIN_ZIPF = {'A1': 3.6, 'A2': 3.3, 'B1': 3.0, 'B2': 2.6}
 EXAMPLE_MIN = {'A1': 2.8, 'A2': 2.6}
+# Japonais : la table de wordfreq vient du web et des journaux, où les mois, les nombres et le vocabulaire du quotidien sortent plus bas qu'en Europe.
+MIN_ZIPF_JA = {'A1': 2.9, 'A2': 2.5, 'B1': 2.0, 'B2': 1.6}
 WORD = re.compile(r"[^\W\d_]+(?:['’-][^\W\d_]+)*", re.U)
 
 def known_names(path: Path) -> set[str]:
@@ -23,8 +43,18 @@ warnings = []
 for f in sorted(Path('content/packs').glob('*.json')):
     pack = json.loads(f.read_text(encoding='utf8'))
     lang = pack['lang']
-    # Japonais : wordfreq a besoin de MeCab (ipadic), qu'on n'installe pas ; la fréquence du japonais n'est donc pas contrôlée.
-    if lang in ('ro', 'ja') or 'items' not in pack:
+    if lang == 'ro' or 'items' not in pack:
+        continue
+    if lang == 'ja':  # pas de lexique de noms propres japonais : les mots composés sont jugés sur leur élément le plus rare
+        for item in pack['items']:
+            if item['type'] != 'vocab' or item.get('level') not in MIN_ZIPF_JA:
+                continue
+            core = re.sub(r'[（(][^)）]*[)）]', '', item['text']).strip()
+            if not re.search(r'[一-龥ァ-ヶ]', core):
+                continue
+            zf = zipf_ja(core)
+            if zf < MIN_ZIPF_JA[item['level']]:
+                warnings.append(f"[{pack['pack']['id']}] {item['id']} : « {item['text']} » est rare ({zf:.1f}) pour le niveau {item['level']}")
         continue
     names = known_names(Path(f'content/lexique/{lang}.txt'))
     for item in pack['items']:

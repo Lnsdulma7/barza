@@ -38,7 +38,7 @@ jobs:
           fi
       - if: steps.contenu.outputs.modifie == 'oui'
         run: npm run check:grammar
-      - run: pip install wordfreq==3.1.1
+      - run: pip install wordfreq==3.1.1 janome
       - run: npm run check:frequence
       # Textes dans la mauvaise langue sur les écrans (français en interface anglaise, roumain en apprenant l'anglais) : informatif.
       - run: npm run build
