@@ -41,8 +41,8 @@ describe('leçons de swahili', () => {
     expect(niveaux).toEqual([...niveaux].sort())
   })
 
-  it('restent masquées : le swahili n’est pas dans les langues à apprendre', async () => {
+  it('sont en ligne : le swahili est dans les langues à apprendre', async () => {
     const { LEARN_LANGS } = await import('../src/engine/langs')
-    expect(LEARN_LANGS.map((l) => l.code)).not.toContain('sw')
+    expect(LEARN_LANGS.map((l) => l.code)).toContain('sw')
   })
 })

@@ -64,6 +64,22 @@ export const nomsBoss = {
   kavouras: 'The Little Crab',
   meltemi: 'The Meltemi',
   moira: 'The Moira',
+  zimwi: 'The Zimwi',
+  sungura: 'Sungura Mjanja',
+  jini: 'The Jini',
+  nguva: 'The Nguva',
+  mbuyu: 'The Spirit of the Baobab',
+  nunda: 'The Nunda',
+  joka: 'The Joka',
+  mngwa: 'The Mngwa',
+  kenge: 'Kenge the Monitor Lizard',
+  kibwengo: 'The Kibwengo',
+  kima: 'Kima the Monkey',
+  kobe: 'Kobe the Tortoise',
+  fisi: 'Fisi the Hyena',
+  kinyonga: 'Kinyonga the Chameleon',
+  kanga: 'Kanga the Guineafowl',
+  kakakuona: 'Kakakuona the Pangolin',
 }
 
 export const nomsEtapes = {
@@ -102,6 +118,14 @@ export const nomsEtapes = {
   kriti: 'Crete',
   kyklades: 'The Cyclades',
   mani: 'Mani',
+  'dar-es-salaam': 'Dar es Salaam',
+  bagamoyo: 'Bagamoyo',
+  tanga: 'Tanga',
+  zanzibar: 'Zanzibar',
+  dodoma: 'Dodoma',
+  mwanza: 'Mwanza',
+  moshi: 'Moshi',
+  serengeti: 'Serengeti',
 }
 
 export const nomsAllies = {

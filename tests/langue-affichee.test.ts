@@ -24,7 +24,7 @@ import { REMPLACEMENTS } from '../src/i18n/noms-moldaves'
 import { CATALOGUE, titreAffiche } from '../src/engine/boutique'
 import { ACCESSOIRES } from '../src/ui/accessoires'
 import { ACCESSOIRES_EXPLOIT } from '../src/db/succes-data'
-import { QUETE_PL, QUETE_RU, QUETE_UK, QUETE_EL } from '../src/db/world-all'
+import { QUETE_PL, QUETE_RU, QUETE_UK, QUETE_EL, QUETE_SW } from '../src/db/world-all'
 import type { CardItem } from '../src/engine/packs'
 
 registerAllCatalogs()
@@ -64,7 +64,7 @@ describe('noms des thèmes', () => {
 
 describe('boss des mondes russe, polonais et ukrainien', () => {
   it('ont tous un nom au catalogue', () => {
-    const ids = [QUETE_RU, QUETE_PL, QUETE_UK, QUETE_EL].flatMap((q) => q.cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id]))
+    const ids = [QUETE_RU, QUETE_PL, QUETE_UK, QUETE_EL, QUETE_SW].flatMap((q) => q.cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id]))
     expect(Object.keys(nomsBoss).sort()).toEqual([...ids].sort())
   })
   it('nom, titre et répliques suivent la langue d’interface', () => {

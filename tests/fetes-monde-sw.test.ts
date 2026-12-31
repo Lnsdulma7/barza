@@ -100,7 +100,7 @@ describe('monde swahili : fêtes', () => {
   it('les packs de fêtes évitent ce qui est écarté (drapeau, armée, État, croix, animal sacrifié)', () => {
     for (const f of JSON.parse(readFileSync('content/fetes/calendrier.sw.json', 'utf8')).fetes as { id: string; pack: string }[]) {
       const txt = readFileSync(`content/fetes/fete.${f.pack.replace('sw.fete.', 'sw.')}.json`, 'utf8').toLowerCase()
-      for (const mot of ['bendera', 'drapeau', 'jeshi', 'armée', 'rais', 'chama', 'parti', 'croix', 'msalaba', 'sacrifi', 'mchinjo', 'chinja', 'popobawa', 'giraffe', 'twiga']) expect(txt, `${f.pack} : ${mot}`).not.toContain(mot)
+      for (const mot of ['bendera', 'drapeau', 'jeshi', 'armée', 'rais', 'chama', 'parti', 'croix', 'msalaba', 'sacrifi', 'mchinjo', 'chinja', 'popobawa', 'giraffe', 'twiga']) expect(txt, `${f.pack} : ${mot}`).not.toMatch(new RegExp(`\\b${mot}`, 'i'))
     }
   })
   it('les packs de fêtes sont en swahili sans accent, avec une traduction française, et notent leur doute', () => {

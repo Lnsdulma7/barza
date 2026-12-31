@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.327.0 — 2026-12-31 — Swahili : cours ouvert de A1 à B2 (C1 et C2 retenus), traduit en 6 langues
+
+- Le swahili rejoint les langues à apprendre (Kiswahili), de A1 à B2. C1 et C2 (1 417 mots) restent masqués en attendant l'accord de Léo.
+- Tout le cours swahili (vocabulaire, 53 leçons, test de niveau, voyage, quête, scènes, histoires, fêtes, objets) est traduit en anglais, espagnol, allemand, italien, russe et polonais (10 764 à 10 893 textes par langue), avec relecture indépendante non native : 12 relecteurs, 6 600 textes relus avec rétro-traduction à l'aveugle, environ 1,3 % corrigés (formes genrées, faux sens, calques, tutoiement).
+- Noms des 16 boss et des 8 étapes traduits dans les 8 langues d'interface.
+- Le Jeu du jour (Marché, Vulpița) était déjà en swahili depuis la 0.326.0.
+- Pas fait : relecture par un locuteur natif, contrôle de grammaire automatique (pas d'outil pour le swahili), contrôle de fréquence (pas de liste), idiomes un par un.
+
 ## 0.326.0 — 2026-12-31 — Jeu du jour en swahili (langue masquée)
 
 - Marché : les nombres de 0 à 100 en toutes lettres (sifuri, moja… kumi, kumi na moja… ishirini, thelathini… mia moja), prix en « shilingi » placée avant le nombre (« shilingi ishirini na tano »), 8 clients (Mama, Baba, Bibi, Babu, Msichana, Mvulana, Jirani, Dereva), réplique « Ni … ». Pièges à l'oreille : nne/nane (4/8), sita/saba (6/7), thelathini/themanini (30/80), sitini/sabini (60/70), sabini/tisini (70/90). Les formes de 1 à 9 sont celles qui vont avec « shilingi » (classes 9/10, invariables) ; « mbili », « tatu »… changeraient devant un nom d'une autre classe, ce que le Marché n'a pas à montrer.
