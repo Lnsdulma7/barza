@@ -2,7 +2,7 @@ import { describe, expect, it } from 'vitest'
 import { existsSync, readFileSync } from 'node:fs'
 import { DE_ALLY_IDS, validateVoyage, type VoyageFile } from '../src/engine/journey'
 import { normalizeLearned, normalizeQuete } from '../src/engine/quete'
-import { voyageOf, queteOfLang, VOYAGE_DE, QUETE_DE } from '../src/db/world'
+import { voyageOf, queteOfLang, VOYAGE_DE, QUETE_DE } from '../src/db/world-all'
 
 const queteDe = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.de.json', 'utf8')))
 

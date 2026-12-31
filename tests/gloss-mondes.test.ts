@@ -30,7 +30,7 @@ describe('contenus du monde anglais dans une interface polonaise', () => {
   })
 
   it('dialogue de défi des boss', async () => {
-    const { WORLD_QUETE } = await import('../src/db/world')
+    const { WORLD_QUETE } = await import('../src/db/world-all')
     const { defiDialogue } = await import('../src/engine/quete')
     const ligne = WORLD_QUETE.cities[0].superBoss.lines.defi as { pl?: string }
     expect(ligne.pl).toBeTruthy()
