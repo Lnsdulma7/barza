@@ -1,0 +1,505 @@
+{
+  "version": "0.1.0",
+  "lang": "sw",
+  "note": "Quête de Barza dans le monde swahili. Répliques en swahili standard, orthographe sans accent, tutoiement. Répliques de défi des boss d’Apprendre : celles de APP_SW_META (apprendre-swahili.md), les trois autres humeurs sont de nouvelles répliques.",
+  "review": {
+    "status": "doute",
+    "note": "Relecture par l’auteur seulement (non natif). Validation native indispensable."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "Ninamtafuta kaka yangu. Utaniruhusu nipite?",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?"
+    },
+    "defiBoss": {
+      "text": "Basi nionyeshe unachojua!",
+      "fr": "Alors montre-moi ce que tu sais !"
+    },
+    "finale": {
+      "text": "Uko hapa! Mimi pia sasa nasema Kiswahili.",
+      "fr": "Te voilà ! Moi aussi, je parle swahili maintenant."
+    }
+  },
+  "cities": [
+    {
+      "stage": "dar-es-salaam",
+      "superBoss": {
+        "id": "zimwi",
+        "name": "Le Zimwi",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Zimwi. Unasalimiaje mtu?",
+            "fr": "Je suis le Zimwi. Comment salues-tu quelqu’un ?"
+          },
+          "moqueur": {
+            "text": "Hapana! Kwa mzee unasema « Shikamoo », si « Hujambo ». Ha ha!",
+            "fr": "Non ! À un ancien, on dit « Shikamoo », pas « Hujambo ». Ha, ha !"
+          },
+          "touche": {
+            "text": "Aa! Ngoma yangu!",
+            "fr": "Aïe ! Mon tambour !"
+          },
+          "vaincu": {
+            "text": "Hongera! Kaka yako amekwenda Bagamoyo.",
+            "fr": "Bravo ! Ton frère est parti vers Bagamoyo."
+          }
+        },
+        "place": {
+          "fr": "le port de Dar es Salaam"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kenge",
+        "name": "Le Varan Kenge",
+        "lines": {
+          "defi": {
+            "text": "Mtu mmoja, watu wawili; kitu kimoja, vitu viwili!",
+            "fr": "Une personne, deux personnes ; une chose, deux choses !"
+          },
+          "moqueur": {
+            "text": "Hapana! Si « kitu wawili », ni « vitu viwili ». Ha ha!",
+            "fr": "Non ! Pas « kitu wawili », mais « vitu viwili ». Ha, ha !"
+          },
+          "touche": {
+            "text": "Aa! Unajua! Mtu mzuri, watu wazuri.",
+            "fr": "Aïe ! Tu sais ! Une belle personne, de belles personnes."
+          },
+          "vaincu": {
+            "text": "Hongera! Umeelewa ngeli za majina. Karibu!",
+            "fr": "Bravo ! Tu as compris les classes des noms. Sois le bienvenu !"
+          }
+        },
+        "topic": {
+          "fr": "Dar es Salaam · classes nominales"
+        }
+      },
+      "souvenir": {
+        "id": "kikapu",
+        "title": {
+          "fr": "Un petit panier tressé"
+        }
+      }
+    },
+    {
+      "stage": "bagamoyo",
+      "superBoss": {
+        "id": "sungura",
+        "name": "Sungura Mjanja",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Sungura Mjanja. Nina mawazo mengi! Unaweza kuhesabu hadi kumi?",
+            "fr": "Je suis Sungura Mjanja. J’ai plein d’idées ! Peux-tu compter jusqu’à dix ?"
+          },
+          "moqueur": {
+            "text": "Hapana! Baada ya saba ni nane, si sita. Ha ha!",
+            "fr": "Non ! Après sept vient huit, pas six. Ha, ha !"
+          },
+          "touche": {
+            "text": "Lo! Umenishinda kwa hesabu.",
+            "fr": "Oh ! Tu m’as battu au calcul."
+          },
+          "vaincu": {
+            "text": "Hongera! Kaka yako amekwenda Tanga, kando ya bahari.",
+            "fr": "Bravo ! Ton frère est parti vers Tanga, au bord de la mer."
+          }
+        },
+        "place": {
+          "fr": "la vieille côte de Bagamoyo"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kibwengo",
+        "name": "Le Kibwengo",
+        "lines": {
+          "defi": {
+            "text": "Mimi ninakuona. Je, wewe unaniona?",
+            "fr": "Moi, je te vois. Et toi, tu me vois ?"
+          },
+          "moqueur": {
+            "text": "Hapana! Si « ninaona wewe », bali « ninakuona ». Hee hee!",
+            "fr": "Non ! Pas « ninaona wewe », mais « ninakuona ». Hi, hi !"
+          },
+          "touche": {
+            "text": "Hee! Umeniona nyuma ya kanga yangu!",
+            "fr": "Eh ! Tu m’as vu derrière mon kanga !"
+          },
+          "vaincu": {
+            "text": "Hongera! Unajua ni-na-ku-ona. Nenda salama, rafiki!",
+            "fr": "Bravo ! Tu connais ni-na-ku-ona. Va en paix, ami !"
+          }
+        },
+        "topic": {
+          "fr": "Bagamoyo · préfixes de sujet et d’objet"
+        }
+      },
+      "souvenir": {
+        "id": "kauri",
+        "title": {
+          "fr": "Un coquillage cauri"
+        }
+      }
+    },
+    {
+      "stage": "tanga",
+      "superBoss": {
+        "id": "jini",
+        "name": "Le Jini",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Jini wa pwani. Niambie: unatoka wapi, na unaenda wapi?",
+            "fr": "Je suis le Jini de la côte. Dis-moi : d’où viens-tu et où vas-tu ?"
+          },
+          "moqueur": {
+            "text": "Hapana! « Wapi » ni swali. Jibu ni mahali: « Natoka Ulaya ». Ha ha!",
+            "fr": "Non ! « Wapi » est une question. La réponse est un lieu : « Natoka Ulaya ». Ha, ha !"
+          },
+          "touche": {
+            "text": "Aa! Birika langu!",
+            "fr": "Aïe ! Ma théière !"
+          },
+          "vaincu": {
+            "text": "Hongera! Kaka yako amekwenda Zanzibar, kisiwani.",
+            "fr": "Bravo ! Ton frère est parti vers Zanzibar, sur l’île."
+          }
+        },
+        "place": {
+          "fr": "les embarcadères de Tanga"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kima",
+        "name": "Le Singe Kima",
+        "lines": {
+          "defi": {
+            "text": "Moyo wangu uko mtini, si baharini!",
+            "fr": "Mon cœur est dans l’arbre, pas dans la mer !"
+          },
+          "moqueur": {
+            "text": "Hapana! Si « moyo wangu uko mti ». Sema « mtini »! Ki ki ki!",
+            "fr": "Non ! Pas « moyo wangu uko mti ». Dis « mtini » ! Hi, hi, hi !"
+          },
+          "touche": {
+            "text": "Eh! Umegundua ujanja wangu!",
+            "fr": "Eh ! Tu as découvert ma ruse !"
+          },
+          "vaincu": {
+            "text": "Hongera! Sasa unajua kusema mahali: mtini, nyumbani, sokoni!",
+            "fr": "Bravo ! Maintenant tu sais dire où : dans l’arbre, à la maison, au marché !"
+          }
+        },
+        "topic": {
+          "fr": "Tanga · locatifs en -ni"
+        }
+      },
+      "souvenir": {
+        "id": "wavu",
+        "title": {
+          "fr": "Un morceau de filet de pêche"
+        }
+      }
+    },
+    {
+      "stage": "zanzibar",
+      "superBoss": {
+        "id": "nguva",
+        "name": "La Nguva",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Nguva. Ninapenda kuimba. Je, wewe unapenda nini?",
+            "fr": "Je suis la Nguva. J’aime chanter. Et toi, qu’aimes-tu ?"
+          },
+          "moqueur": {
+            "text": "Hapana! Jibu lako ni fupi sana. Sema sentensi nzima!",
+            "fr": "Non ! Ta réponse est trop courte. Fais une phrase entière !"
+          },
+          "touche": {
+            "text": "Ee! Umeimba vizuri sana.",
+            "fr": "Oh ! Tu as très bien chanté."
+          },
+          "vaincu": {
+            "text": "Hongera! Kaka yako yuko Dodoma, chini ya mbuyu.",
+            "fr": "Bravo ! Ton frère est à Dodoma, sous le baobab."
+          }
+        },
+        "place": {
+          "fr": "la plage de Stone Town"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kobe",
+        "name": "La Tortue Kobe",
+        "lines": {
+          "defi": {
+            "text": "Nilianza jana, ninatembea leo, nitafika kesho. Umechoka?",
+            "fr": "J’ai commencé hier, je marche aujourd’hui, j’arriverai demain. Tu es fatigué ?"
+          },
+          "moqueur": {
+            "text": "Hapana! « Nitafika » ni kesho. Jana ni « nilifika ». Ha ha!",
+            "fr": "Non ! « Nitafika », c’est demain. Hier, c’est « nilifika ». Ha, ha !"
+          },
+          "touche": {
+            "text": "Aa! Umenipita, na mimi nimejitahidi!",
+            "fr": "Oh ! Tu m’as dépassé, et pourtant j’ai fait de mon mieux !"
+          },
+          "vaincu": {
+            "text": "Hongera! Sasa unajua jana, leo na kesho. Endelea polepole!",
+            "fr": "Bravo ! Maintenant tu connais hier, aujourd’hui et demain. Continue doucement !"
+          }
+        },
+        "topic": {
+          "fr": "Zanzibar · temps (-li-, -na-, -ta-, -me-)"
+        }
+      },
+      "souvenir": {
+        "id": "karafuu",
+        "title": {
+          "fr": "Un clou de girofle"
+        }
+      }
+    },
+    {
+      "stage": "dodoma",
+      "superBoss": {
+        "id": "mbuyu",
+        "name": "L’esprit du baobab",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Mzimu wa Mbuyu. Nimeona misimu mingi na wasafiri wengi. Umetoka wapi, na unataka nini?",
+            "fr": "Je suis l’esprit du baobab. J’ai vu beaucoup de saisons et beaucoup de voyageurs. D’où viens-tu, et que veux-tu ?"
+          },
+          "moqueur": {
+            "text": "Hapana! Hujaeleza kwa nini unasafiri. Eleza sababu zako!",
+            "fr": "Non ! Tu n’as pas expliqué pourquoi tu voyages. Explique tes raisons !"
+          },
+          "touche": {
+            "text": "Aa! Mizizi yangu imetikisika!",
+            "fr": "Aïe ! Mes racines ont tremblé !"
+          },
+          "vaincu": {
+            "text": "Hongera! Kaka yako amekwenda Mwanza, karibu na ziwa.",
+            "fr": "Bravo ! Ton frère est parti vers Mwanza, près du lac."
+          }
+        },
+        "place": {
+          "fr": "la plaine des baobabs de Dodoma"
+        }
+      },
+      "apprendreBoss": {
+        "id": "fisi",
+        "name": "La Hyène Fisi",
+        "lines": {
+          "defi": {
+            "text": "Sikula nyama! Sijala, na sitakula!",
+            "fr": "Je n’ai pas mangé la viande ! Je n’ai pas encore mangé, et je ne mangerai pas !"
+          },
+          "moqueur": {
+            "text": "Hapana! Si « sinakula ». Ni « sikula », « sijala », « sitakula »! Hee hee!",
+            "fr": "Non ! Pas « sinakula ». C’est « sikula », « sijala », « sitakula » ! Hi, hi !"
+          },
+          "touche": {
+            "text": "Ee! Umeona mfupa wangu mgongoni!",
+            "fr": "Eh ! Tu as vu mon os dans mon dos !"
+          },
+          "vaincu": {
+            "text": "Hongera! Sasa unajua kukataa: sili, sikula, sitakula!",
+            "fr": "Bravo ! Maintenant tu sais dire non : sili, sikula, sitakula !"
+          }
+        },
+        "topic": {
+          "fr": "Dodoma · négation"
+        }
+      },
+      "souvenir": {
+        "id": "mbegu",
+        "title": {
+          "fr": "Une graine de baobab"
+        }
+      }
+    },
+    {
+      "stage": "mwanza",
+      "superBoss": {
+        "id": "nunda",
+        "name": "Le Nunda",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Nunda, na siku zote nina njaa. Nieleze ulichokula jana na utakachokula kesho.",
+            "fr": "Je suis le Nunda, et j’ai toujours faim. Dis-moi ce que tu as mangé hier et ce que tu mangeras demain."
+          },
+          "moqueur": {
+            "text": "Hapana! Umesema kidogo mno. Nina njaa ya sentensi ndefu!",
+            "fr": "Non ! Tu en as dit trop peu. J’ai faim de longues phrases !"
+          },
+          "touche": {
+            "text": "Aa! Kitambaa changu kimefunguka!",
+            "fr": "Aïe ! Ma serviette s’est dénouée !"
+          },
+          "vaincu": {
+            "text": "Hongera! Kaka yako amekwenda Moshi, chini ya mlima.",
+            "fr": "Bravo ! Ton frère est parti vers Moshi, au pied de la montagne."
+          }
+        },
+        "place": {
+          "fr": "le lac Victoria"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kinyonga",
+        "name": "Le Caméléon Kinyonga",
+        "lines": {
+          "defi": {
+            "text": "Kiti changu kizuri, kofia yangu nzuri, mti wangu mzuri!",
+            "fr": "Ma belle chaise, mon beau chapeau, mon bel arbre !"
+          },
+          "moqueur": {
+            "text": "Hapana! Si « kiti changu nzuri ». Maneno hubadilika kama rangi yangu! Ha ha!",
+            "fr": "Non ! Pas « kiti changu nzuri ». Les mots changent comme ma couleur ! Ha, ha !"
+          },
+          "touche": {
+            "text": "Aa! Rangi zangu zimechanganyika!",
+            "fr": "Oh ! Mes couleurs se sont mélangées !"
+          },
+          "vaincu": {
+            "text": "Hongera! Umefanya maneno yote yaendane vizuri. Wewe ni kinyonga mpya!",
+            "fr": "Bravo ! Tu as fait bien s’accorder tous les mots. Tu es un nouveau caméléon !"
+          }
+        },
+        "topic": {
+          "fr": "Mwanza · adjectifs et possessifs accordés"
+        }
+      },
+      "souvenir": {
+        "id": "jiwe",
+        "title": {
+          "fr": "Un galet du lac Victoria"
+        }
+      }
+    },
+    {
+      "stage": "moshi",
+      "superBoss": {
+        "id": "joka",
+        "name": "Le Joka",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Joka wa ziwa. Ukinikuta, utasema nini? Eleza kwa nini umefika hapa.",
+            "fr": "Je suis le Joka du lac. Si tu me croises, que diras-tu ? Explique pourquoi tu es venu ici."
+          },
+          "moqueur": {
+            "text": "Hapana! Jibu lako halina sababu. Tumia « kwa sababu »!",
+            "fr": "Non ! Ta réponse n’a pas de raison. Utilise « kwa sababu » !"
+          },
+          "touche": {
+            "text": "Aa! Umenigusa kwenye mkia!",
+            "fr": "Aïe ! Tu m’as touché la queue !"
+          },
+          "vaincu": {
+            "text": "Hongera! Mlima uko wazi kwako. Kaka yako yuko Serengeti!",
+            "fr": "Bravo ! La montagne t’est ouverte. Ton frère est au Serengeti !"
+          }
+        },
+        "place": {
+          "fr": "le lac au pied du Kilimandjaro"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kanga",
+        "name": "La Pintade Kanga",
+        "lines": {
+          "defi": {
+            "text": "Mama alinishonea nguo hii. Ilishonwa vizuri!",
+            "fr": "Maman m’a cousu cet habit. Il a été bien cousu !"
+          },
+          "moqueur": {
+            "text": "Hapana! Si « alinishona »: ni « alinishonea »! Kuk kuk kuk!",
+            "fr": "Non ! Pas « alinishona » : « alinishonea » ! Cot, cot, cot !"
+          },
+          "touche": {
+            "text": "Ee! Umeng'oa unyoya wangu!",
+            "fr": "Eh ! Tu m’as arraché une plume !"
+          },
+          "vaincu": {
+            "text": "Hongera! Unajua kushona, kushonea na kushonwa. Safari njema!",
+            "fr": "Bravo ! Tu connais coudre, coudre pour et être cousu. Bon voyage !"
+          }
+        },
+        "topic": {
+          "fr": "Moshi · verbes dérivés (-ea, -wa)"
+        }
+      },
+      "souvenir": {
+        "id": "kahawa",
+        "title": {
+          "fr": "Un grain de café du Kilimandjaro"
+        }
+      }
+    },
+    {
+      "stage": "serengeti",
+      "superBoss": {
+        "id": "mngwa",
+        "name": "Le Mngwa",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni Mngwa. Hakuna aliyeniona kwa karibu, lakini wote wanazungumza kunihusu. Je, wewe una hadithi gani ya kusimulia?",
+            "fr": "Je suis le Mngwa. Personne ne m’a vu de près, mais tout le monde parle de moi. Et toi, quelle histoire as-tu à raconter ?"
+          },
+          "moqueur": {
+            "text": "Hapana! Hadithi yako ni fupi kuliko kivuli changu. Jaribu tena!",
+            "fr": "Non ! Ton histoire est plus courte que mon ombre. Essaie encore !"
+          },
+          "touche": {
+            "text": "Aa! Umeshika kivuli changu!",
+            "fr": "Aïe ! Tu as attrapé mon ombre !"
+          },
+          "vaincu": {
+            "text": "Hongera! Hapa ndipo ndege weupe hupumzika, na hapa kaka yako anakusubiri.",
+            "fr": "Bravo ! C’est ici que les oiseaux blancs se reposent, et ici que ton frère t’attend."
+          }
+        },
+        "place": {
+          "fr": "la savane du Serengeti"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kakakuona",
+        "name": "Le Pangolin Kakakuona",
+        "lines": {
+          "defi": {
+            "text": "Mimi ni mnyama ambaye anajikunja. Anayenitafuta hanioni!",
+            "fr": "Je suis un animal qui se roule en boule. Celui qui me cherche ne me voit pas !"
+          },
+          "moqueur": {
+            "text": "Hapana! « Ambaye » huja baada ya nomino, na « -ye- » huingia ndani ya kitenzi! Ha ha!",
+            "fr": "Non ! « Ambaye » vient après le nom, et « -ye- » se glisse dans le verbe ! Ha, ha !"
+          },
+          "touche": {
+            "text": "Ee! Nimejikunja, lakini umenigundua!",
+            "fr": "Eh ! Je me suis roulé en boule, mais tu m’as découvert !"
+          },
+          "vaincu": {
+            "text": "Hongera! Nasema mavuno mema: umemaliza safari ndefu.",
+            "fr": "Bravo ! J’annonce une bonne récolte : tu as terminé un long voyage."
+          }
+        },
+        "topic": {
+          "fr": "Serengeti · relatifs (amba-, -ye-)"
+        }
+      },
+      "souvenir": {
+        "id": "pero",
+        "title": {
+          "fr": "Une plume de cigogne"
+        }
+      }
+    }
+  ]
+}

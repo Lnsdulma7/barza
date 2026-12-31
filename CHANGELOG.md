@@ -1,10 +1,19 @@
 # Changelog
 
-## 0.317.3 — 2026-12-31 — Démarrage allégé : monde actif et accessoire porté seulement
+## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
 
 - Code chargé au lancement : 3,5 Mo → 2,8 Mo. Le voyage, la quête et les boss ne sont plus chargés que pour la langue apprise (≈ 600 Ko évités) ; le dessin d'un accessoire de Barza n'est chargé que s'il est porté (≈ 640 Ko évités, un fichier par accessoire).
 - Budgets de poids resserrés (démarrage 3 000 Ko, une pièce 400 Ko).
-- Mots installés allégés pour toutes les langues : on ne garde que le français, l'anglais, la langue d'interface et la langue du pack (les fichiers de contenu ne changent pas). Accueil en ukrainien : blocage simulé 127 ms → 38-54 ms. Les mots sont recopiés par lots de 40 fichiers (mémoire basse) derrière une page « Je prépare tes mots… » affichée à chaque mise à jour et à chaque changement de langue d'interface, au lieu d'un écran blanc ; cartes et progression intactes. Première mise à jour vers cette version : ≈ 17 s simulées (processeur ralenti 4 fois), car tous les mots sont réécrits allégés une fois.
+- Mots installés allégés pour toutes les langues : on ne garde que le français, l'anglais, la langue d'interface et la langue du pack (les fichiers de contenu ne changent pas). Accueil en ukrainien : blocage simulé 127 ms → 38-54 ms.
+- Les mots sont recopiés par lots de 40 fichiers (mémoire basse) derrière une page « Je prépare tes mots… » affichée à chaque mise à jour et à chaque changement de langue d'interface, au lieu d'un écran blanc ; cartes et progression intactes. Première mise à jour vers cette version : ≈ 17 s simulées (processeur ralenti 4 fois), car tous les mots sont réécrits allégés une fois.
+
+## 0.318.0 — 2026-12-30 — Monde swahili, cours masqué
+
+- Le monde swahili est intégré, sans rien rendre visible : le voyage en 8 étapes (Dar es Salaam, Bagamoyo, Tanga, Zanzibar, Dodoma, Mwanza, Moshi, Serengeti), 6 alliés (Mama Neema, Juma, Baba Saidi, Bi Zawadi, Mzee Ally, Amina), la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en swahili avec traduction française seulement.
+- 88 dessins origami (boss et alliés) repris tels quels des planches validées par Léo, plus 8 icônes de culture tirées des boss de ville.
+- Textes relus par leur auteur puis par deux relecteurs indépendants (non natifs, quelques vérifications sur le Wiktionnaire anglais) : 6 corrections, quelques doutes notés. Aucune relecture par un locuteur natif : elle reste souhaitable avant l'ouverture du cours.
+- Le swahili n'est toujours pas dans la liste des langues à apprendre.
+- Pas encore de leçons de grammaire swahilies : les boss d'Apprendre ne sont pas encore reliés à des leçons.
 
 ## 0.317.2 — 2026-12-30 — Audit de performance et garde-fous
 
