@@ -54,3 +54,13 @@ describe('contrôle du contenu japonais', () => {
     expect(checkRubyJa({ id: 'a', text: 'ありがとう', examples: [{ text: '私は学生です。' }] })).toHaveLength(1)
   })
 })
+
+import { kanaQuiz } from '../src/engine/ecritures-ja'
+describe('entraînement kana', () => {
+  it('10 questions, 4 choix distincts dont la bonne réponse', () => {
+    const qs = kanaQuiz('katakana', 10)
+    expect(qs).toHaveLength(10)
+    expect(new Set(qs.map((q) => q.kana)).size).toBe(10)
+    for (const q of qs) { expect(q.choices).toHaveLength(4); expect(new Set(q.choices).size).toBe(4); expect(q.choices).toContain(q.answer); expect(/[ァ-ヶ]/.test(q.kana)).toBe(true) }
+  })
+})

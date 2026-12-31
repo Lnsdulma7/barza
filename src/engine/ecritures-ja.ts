@@ -2,7 +2,7 @@
 // Choix de Léo (2026-12-31) : kanji avec furigana et romaji masquables ; la réponse est acceptée en kana, en romaji ou en kanji.
 // Rien ici ne touche à l'écran : le moteur est testé à part (tests/ecritures-ja.test.ts).
 
-import type { Verdict } from './quiz'
+import { shuffle, type Rng, type Verdict } from './quiz'
 
 // ————— Tableaux de kana —————
 
@@ -232,4 +232,33 @@ export function gradeJa(input: string, accepted: string[]): Verdict {
   const loose = (x: string) => kanaToRomaji(x).replace(/ou/g, 'o').replace(/([aiueo])\1/g, '$1')
   if (accepted.some((a) => loose(normalizeJa(a)) === loose(typed))) return 'presque'
   return 'faux'
+}
+
+// ————— Entraînement aux kana —————
+
+export type Syllabaire = 'hiragana' | 'katakana'
+
+export interface KanaQuestion {
+  /** Signe montré. */
+  kana: string
+  /** Romaji attendu. */
+  answer: string
+  /** Quatre romaji, la bonne réponse comprise, dans l'ordre d'affichage. */
+  choices: string[]
+}
+
+/** Syllabes d'entraînement d'un syllabaire (base, voisés et contractés), avec leur romaji. */
+export function kanaPool(s: Syllabaire, withYoon = true): [string, string][] {
+  const list = withYoon ? [...BASE_KANA, ...YOON_KANA] : [...BASE_KANA]
+  // を, ぢ et づ se lisent comme お, じ et ず : ils gardent leur place dans le tableau mais pas dans l'entraînement (réponse ambiguë).
+  return list.filter(([k]) => !'をぢづ'.includes(k)).map(([k, r]) => [s === 'katakana' ? toKatakana(k) : k, r])
+}
+
+/** `n` questions « quel romaji ? » sans doublon, avec trois mauvais choix tirés au hasard (jamais le même romaji). */
+export function kanaQuiz(s: Syllabaire, n: number, rng: Rng = Math.random): KanaQuestion[] {
+  const pool = kanaPool(s)
+  return shuffle(pool, rng).slice(0, n).map(([kana, answer]) => {
+    const others = [...new Set(shuffle(pool, rng).map(([, r]) => r).filter((r) => r !== answer))].slice(0, 3)
+    return { kana, answer, choices: shuffle([answer, ...others], rng) }
+  })
 }
