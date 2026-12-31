@@ -13,6 +13,15 @@ const demo = import.meta.env.DEV || import.meta.env.VITE_DEMO === '1'
 let cache: Promise<Pack[]> | undefined
 const byLang = new Map<LangCode, Promise<Pack[]>>()
 
+/**
+ * Les packs embarqués, par lots de `taille` fichiers chargés à la demande : l'installation les traite un lot après l'autre
+ * pour ne jamais garder les 1 100 packs en mémoire d'un coup.
+ */
+export async function* packsEmbarquesParLots(taille = 40): AsyncGenerator<Pack[]> {
+  const chargeurs = [...Object.values(real), ...Object.values(demo)]
+  for (let i = 0; i < chargeurs.length; i += taille) yield Promise.all(chargeurs.slice(i, i + taille).map((load) => load()))
+}
+
 /** Tous les packs embarqués (chargés une seule fois, puis gardés en mémoire). */
 export function loadEmbeddedPacks(): Promise<Pack[]> {
   cache ??= Promise.all([...Object.values(real), ...Object.values(demo)].map((load) => load()))

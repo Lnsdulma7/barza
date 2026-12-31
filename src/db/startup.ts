@@ -1,6 +1,7 @@
 // Au démarrage : installe les packs embarqués et crée les cartes manquantes (idempotent),
 // puis fige l'XP des journées terminées (v0.11 ; la première fois, tout l'historique).
-import { loadEmbeddedPacks } from '../content/embedded'
+import { packsEmbarquesParLots } from '../content/embedded'
+import { preparation } from '../ui/preparation.svelte'
 import { loadTargetLang } from '../i18n/ui-lang'
 import { getTargetLang, getUiLang } from '../engine/langs'
 import { allegerPack } from '../content/gloss-slim'
@@ -8,7 +9,7 @@ import { db } from './db'
 import { PACKS_SYNC_KEY } from './packs-sync'
 import { marquerLancement } from '../lancement'
 import { APP_VERSION } from '../app-version'
-import { syncEmbeddedPacks } from './reviews'
+import { createMissingCards, installEmbeddedPacks } from './reviews'
 import { freezePastDays } from './xp-data'
 import { markFetesStart, syncFetePacks } from './fetes-data'
 
@@ -21,7 +22,15 @@ async function syncEmbedded(): Promise<void> {
   const ui = getUiLang()
   const marque = `${APP_VERSION}|${getTargetLang()}|${ui}`
   if (!import.meta.env.DEV && localStorage.getItem(PACKS_SYNC_KEY) === marque && (await db.packs.count()) > 0) return
-  await syncEmbeddedPacks((await loadEmbeddedPacks()).map((p) => allegerPack(p, ui)), db, new Date(), ui)
+  // Les packs sont installés par lots (mémoire basse), derrière la page « Je prépare tes mots… ».
+  preparation.active = true
+  try {
+    const now = new Date()
+    for await (const lot of packsEmbarquesParLots()) await installEmbeddedPacks(lot.map((p) => allegerPack(p, ui)), db, now, ui)
+    await createMissingCards(db, now)
+  } finally {
+    preparation.active = false
+  }
   localStorage.setItem(PACKS_SYNC_KEY, marque)
 }
 

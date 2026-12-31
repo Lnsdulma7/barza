@@ -1,21 +1,12 @@
 <script lang="ts">
-  // Page de quelques secondes après un changement de langue d'interface : les mots installés sont recopiés avec les
-  // traductions de la nouvelle langue (voir content/gloss-slim.ts). Elle disparaît d'elle-même quand c'est prêt.
+  // Page affichée pendant que les mots embarqués sont recopiés dans la base du téléphone : premier lancement après
+  // une mise à jour, ou changement de langue d'interface (voir content/gloss-slim.ts). Elle disparaît toute seule.
   import { t } from '../i18n'
   import Cigogne from './Cigogne.svelte'
-  import { packsReady } from '../db/startup'
-  import { PREPARATION_KEY } from '../db/packs-sync'
-
-  let visible = $state(localStorage.getItem(PREPARATION_KEY) === '1')
-  if (visible) {
-    packsReady.finally(() => {
-      localStorage.removeItem(PREPARATION_KEY)
-      visible = false
-    })
-  }
+  import { preparation } from './preparation.svelte'
 </script>
 
-{#if visible}
+{#if preparation.active}
   <div class="prep" role="status" aria-live="polite">
     <Cigogne humeur="encourage" taille={120} />
     <h1>{t('preparation.titre')}</h1>

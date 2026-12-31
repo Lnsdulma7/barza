@@ -4,7 +4,6 @@
 import { db, DEFAULT_SETTINGS } from '../db/db'
 import { BOOT_TARGET_LANG, BOOT_UI_LANG, DEFAULT_TARGET_LANG, DEFAULT_UI_LANG, detectUiLang, isLangCode, setTargetLang, setUiLang, type LangCode } from '../engine/langs'
 import { loadCatalog, registerAllCatalogs } from './catalogs'
-import { PREPARATION_KEY } from '../db/packs-sync'
 
 /** Langue d'interface choisie dans les réglages, ou la langue par défaut (français). */
 async function readUiLang(): Promise<LangCode> {
@@ -88,7 +87,6 @@ export async function changeUiLang(lang: LangCode): Promise<void> {
   const cur = await db.settings.get('me')
   if (cur) await db.settings.update('me', { uiLang: lang })
   else await db.settings.put({ ...DEFAULT_SETTINGS, uiLang: lang })
-  try { localStorage.setItem(PREPARATION_KEY, '1') } catch { /* pas de stockage : pas de page de préparation */ }
   location.reload()
 }
 
