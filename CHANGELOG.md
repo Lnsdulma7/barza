@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.319.0 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
+## 0.320.0 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
 
 - Le japonais (`ja`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix ja-JP, schéma des packs.
 - Moteur d'écritures (`src/engine/ecritures-ja.ts`) : tableaux hiragana/katakana, conversion romaji ↔ kana (Hepburn et Kunrei, petit っ, ん, voyelles longues), furigana écrits `食[た]べる` dans un champ `ruby` du mot et des exemples, correction d'une réponse tapée en kana, romaji ou kanji (« presque » si seule la longueur d'une voyelle ou le syllabaire diffère).
@@ -11,6 +11,13 @@
 - Vocabulaire japonais A2 : 817 entrées en 22 thèmes (voyage, santé, travail, sentiments, fêtes et culture, verbes, adverbes…), relu par 4 relecteurs indépendants non natifs : une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés.
 - Vocabulaire japonais B1 : 807 entrées en 20 thèmes (actualités, politique, environnement, technologie, santé, travail, verbes composés, adverbes et onomatopées, expressions figées, géographie du Japon…), relu par 4 relecteurs indépendants non natifs : environ 150 corrections (lectures, exemples, traductions) et 40 doublons supprimés.
 - Pas encore : B2 à C2, la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
+## 0.319.0 — 2026-12-31 — Grammaire et test de niveau de swahili A1-B2, cours masqué
+
+- 53 leçons de grammaire swahilie (A1 à B2) en 5 thèmes (bases, classes et accords, temps et négation, demander et supposer, relier et dériver) et 430 exercices (phrases à trous avec ou sans choix, questions à choix, mots à remettre en ordre). Elles couvrent les classes nominales, l'accord des adjectifs, les possessifs et démonstratifs, les préfixes de sujet et d'objet, les temps, la négation, l'impératif, le subjonctif, les verbes dérivés, les relatifs, les locatifs, les conditionnels (-ki-, -nge-, -ngali-), la comparaison, les nombres, l'heure, les salutations, les questions et les connecteurs. Français seul.
+- Test de niveau de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2 comme pour l'ukrainien.
+- Les 8 boss d'Apprendre de la quête swahilie sont reliés à leurs leçons (classes nominales, préfixes sujet et objet, locatifs, temps, négation, adjectifs et possessifs, applicatif et passif, relatifs), chacun avec plus de 10 exercices.
+- Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
+- Textes relus par trois relecteurs indépendants (non natifs, vérifications sur le Wiktionnaire anglais) : une trentaine de corrections (règles, exemples, distracteurs, réponses ambiguës). Aucune relecture native, elle reste souhaitable avant l'ouverture. Le contrôle de grammaire automatique (LanguageTool) n'existe pas pour le swahili.
 
 ## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
 

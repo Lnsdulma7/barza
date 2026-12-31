@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'swbase', 'swclasses', 'swtemps', 'swmode', 'swstructures', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -71,6 +71,15 @@ const UK_THEMES: Record<string, string[]> = {
   ukstructures: ['yakyi', 'nepriama-mova', 'bezosobovi-no-to', 'khoch-popry', 'chym-tym', 'diieprykmetnyk', 'diiepryslivnyk', 'imennyk-vid-diieslova', 'sia-bezosobove', 'strazhdalnyi-stan', 'poriadok-sliv', 'zbirni'],
 }
 
+/** Thèmes des leçons de swahili (`gram.sw.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
+const SW_THEMES: Record<string, string[]> = {
+  swbase: ['matamshi', 'ni-si', 'salamu', 'viwakilishi', 'swali', 'kiambishi-nafsi', 'kuwa-na', 'nambari', 'saa'],
+  swclasses: ['m-wa', 'ki-vi', 'm-mi', 'ji-ma', 'n-n', 'u-u', 'kivumishi', 'viashiria', 'a-unganifu', 'vimiliki', 'mahali-ni', 'kiambishi-tendwa', 'po-ko-mo', 'pa-ku-mu', 'ote-enyewe-ingine'],
+  swtemps: ['na-sasa', 'li-zamani', 'ta-baadaye', 'me-timilifu', 'kukanusha-sasa', 'kukanusha-zamani', 'kukanusha-baadaye', 'ja-bado', 'hu-mazoea', 'ka-hadithi', 'ki-wakati', 'kuwa-mchanganyiko', 'po-wakati'],
+  swmode: ['amri', 'ki-sharti', 'nge-ngali', 'e-ili'],
+  swstructures: ['kulinganisha', 'amba', 'ye-o', 'tendea', 'tendwa', 'sababisha', 'tendana', 'tendeka', 'ji-nafsi', 'rejeshi-hasi', 'viunganishi', 'ndiye-ndicho'],
+}
+
 /** Thèmes des leçons de français (`gram.fr.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const FR_THEMES: Record<string, string[]> = {
   frbase: [],
@@ -91,6 +100,7 @@ export function themeOfLesson(id: string): string {
   if (theme === 'ru') return Object.entries(RU_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'rustructures'
   if (theme === 'pl') return Object.entries(PL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'plstructures'
   if (theme === 'uk') return Object.entries(UK_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'ukstructures'
+  if (theme === 'sw') return Object.entries(SW_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'swstructures'
   if (theme === 'de') return Object.entries(DE_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'destructuren'
   if (theme === 'it') return Object.entries(IT_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'itstrutture'
   return theme ?? 'divers'
@@ -105,6 +115,16 @@ export function themeTitle(id: string): string {
  * vocabulaire. Une leçon absente de la liste passe à la fin.
  */
 const ORDRE_LECONS: Record<string, string[]> = {
+  sw: [
+    // A1
+    'matamshi', 'ni-si', 'salamu', 'viwakilishi', 'swali', 'm-wa', 'ki-vi', 'm-mi', 'ji-ma', 'n-n', 'u-u', 'kiambishi-nafsi', 'na-sasa', 'kuwa-na', 'nambari', 'saa',
+    // A2
+    'kivumishi', 'viashiria', 'a-unganifu', 'vimiliki', 'li-zamani', 'ta-baadaye', 'me-timilifu', 'amri', 'mahali-ni', 'kiambishi-tendwa', 'kukanusha-sasa', 'kukanusha-zamani', 'kukanusha-baadaye', 'po-ko-mo',
+    // B1
+    'pa-ku-mu', 'ja-bado', 'hu-mazoea', 'ka-hadithi', 'ki-sharti', 'nge-ngali', 'e-ili', 'kulinganisha', 'amba', 'ye-o', 'tendea', 'tendwa', 'ki-wakati',
+    // B2
+    'sababisha', 'tendana', 'tendeka', 'ji-nafsi', 'rejeshi-hasi', 'ote-enyewe-ingine', 'kuwa-mchanganyiko', 'viunganishi', 'ndiye-ndicho', 'po-wakati',
+  ],
   uk: [
     // A1
     'alfavit-chytannia', 'buty-teper', 'vy-pane', 'bez-zaimennyka', 'rid', 'miy-moya', 'maty', 'dii-ayu', 'dii-ysh', 'dii-eshy', 'znakhidnyi', 'nemaie', 'prykmetnyk', 'chysla', 'de-v-na', 'boliat',
