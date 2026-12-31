@@ -9,11 +9,10 @@
   import Plus from '../Plus.svelte'
 
   let { subjects, disponibles }: { subjects: Subject[]; /** Nombre de sujets écrits dans cette langue : on n'en propose pas plus. */ disponibles: number } = $props()
-  let soon = $state(false)
 
   function add() {
     if (examensPlusOuverts()) go('accueil', 'examen/ajout')
-    else soon = true
+    else go('accueil', 'plus')
   }
   const next = () => {
     const i = nextLevelIndex(subjects, 0)
@@ -46,7 +45,6 @@
     </button>
   {/if}
 {/each}
-{#if soon}<p class="muted" role="status">{t('examen.notions.plusSeulement')}</p>{/if}
 <div class="grow"></div>
 <button class="exam-cta" onclick={next}>{t('examen.continuer')}</button>
 

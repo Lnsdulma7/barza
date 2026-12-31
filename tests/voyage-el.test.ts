@@ -3,7 +3,7 @@ import { existsSync, readFileSync } from 'node:fs'
 import { EL_ALLY_IDS, validateVoyage, type VoyageFile } from '../src/engine/journey'
 import { normalizeLearned, normalizeQuete } from '../src/engine/quete'
 import { MINI_BOSSES_EL } from '../src/engine/duel'
-import { voyageOf, queteOfLang, VOYAGE_EL, QUETE_EL } from '../src/db/world'
+import { voyageOf, queteOfLang, VOYAGE_EL, QUETE_EL } from '../src/db/world-all'
 
 const queteEl = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.el.json', 'utf8')))
 

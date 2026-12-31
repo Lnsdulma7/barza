@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import { voyageOf, queteOfLang, VOYAGE_EN, VOYAGE_RO, QUETE_EN, QUETE_RO, WORLD_VOYAGE } from '../src/db/world'
+import { voyageOf, queteOfLang, VOYAGE_EN, VOYAGE_RO, QUETE_EN, QUETE_RO, WORLD_VOYAGE } from '../src/db/world-all'
 import { bootTargetLang } from '../src/engine/langs'
 
 describe('monde de la langue apprise', () => {
