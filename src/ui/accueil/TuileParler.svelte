@@ -24,12 +24,12 @@
   </div>
   <img src={allySprite('lilia', 'content')} alt="" width="92" height="104" />
   {#if !ouverte}
-    <div class="cache" role="note">
+    <a class="cache" href="#/accueil/plus">
       <span class="pastille">
         <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2.5"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
         {t('accueil.parlerDecouvrir')} <Plus />
       </span>
-    </div>
+    </a>
   {/if}
 </div>
 
@@ -42,7 +42,7 @@
   .sous { font-size: 14px; color: var(--text-2); }
   .go { margin-top: 4px; min-height: 44px; padding: 0 22px; border: 0; border-radius: 999px; background: var(--vigne-text); color: var(--vigne-bg); font: inherit; font-size: 15px; font-weight: 700; cursor: pointer; }
   .go:active { transform: scale(.95); }
-  .cache { position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-end; padding: 0 14px 20px; background: color-mix(in srgb, var(--bg) 52%, transparent); }
+  .cache { text-decoration: none; position: absolute; inset: 0; display: flex; align-items: flex-end; justify-content: flex-end; padding: 0 14px 20px; background: color-mix(in srgb, var(--bg) 52%, transparent); }
   .pastille { display: inline-flex; align-items: center; gap: 7px; min-height: 36px; padding: 0 16px; border-radius: 999px; background: var(--surface); box-shadow: 0 2px 10px rgba(0, 0, 0, .12); font-size: 14px; font-weight: 800; color: var(--text-2); border: 1px solid var(--card-line, var(--surface-2)); }
   .go:disabled { cursor: not-allowed; background: var(--surface-2); color: var(--text-2); box-shadow: none; }
   .go:disabled:active { transform: none; }

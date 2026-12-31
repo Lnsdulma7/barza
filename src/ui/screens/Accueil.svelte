@@ -340,9 +340,6 @@
       </a>
     {/if}
 
-    <!-- Offre avec IA (roumain seulement : Lilia et le niveau affiché sont ceux du roumain). -->
-    {#if cible === 'ro'}<TuileParler />{/if}
-
     <div class="tiles" use:reveal>
       <button class="tile rev" onclick={() => go('reviser', counts.due > 0 ? 'revoir' : counts.fresh > 0 ? 'nouveaux' : '')}>
         <span class="t-lab">{t('accueil.tuile.aRevoir')}</span>
@@ -351,6 +348,9 @@
       </button>
       <StageStrip tile />
     </div>
+
+    <!-- Offre avec IA (roumain seulement : Lilia et le niveau affiché sont ceux du roumain). -->
+    {#if cible === 'ro'}<TuileParler />{/if}
     <span class="lab" use:reveal>{t('accueil.pourLePlaisir')}</span>
     <div class="sec jeuSec" use:reveal><CarteJeu /></div>
     {#if cible === 'ro'}
