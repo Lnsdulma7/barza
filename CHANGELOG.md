@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.322.0 — 2026-12-31 — Grec : traductions du cours en six langues (langue masquée)
+
+- Les 11 664 textes français du cours de grec (mots, exemples, 55 leçons, test de niveau, voyage, quête, scènes, histoires) sont traduits en anglais, espagnol, allemand, italien, russe et polonais, par six traducteurs puis un relecteur indépendant (non natif) par langue : 750 textes relus chacun, 157 corrections. Contrôles automatiques : marques, guillemets, dictionnaires.
+- Relecture sur échantillon seulement : l'erreur la plus fréquente trouvée est une formulation genrée pour l'utilisateur ou un calque du français ; il peut en rester dans le reste. Pas de relecture par un locuteur natif.
+- Le grec reste masqué.
+
 ## 0.321.0 — 2026-12-31 — Monde grec : objets et 12 fêtes (langue masquée)
 
 - Objets : trois coffres (bois peint à l'olivier, noyer sculpté, étoffe tissée), le pot de tyrokafteri qui remplace le piment, six accessoires (couronne d'olivier, casque d'escalade, casquette de pêcheur, lyra, besace tissée, bâton de berger) et 16 médailles de boss. Tous validés par Léo.
