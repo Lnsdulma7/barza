@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.319.0 — 2026-12-31 — Grammaire et test de niveau de swahili A1-B2, cours masqué
+
+- 53 leçons de grammaire swahilie (A1 à B2) en 5 thèmes (bases, classes et accords, temps et négation, demander et supposer, relier et dériver) et 430 exercices (phrases à trous avec ou sans choix, questions à choix, mots à remettre en ordre). Elles couvrent les classes nominales, l'accord des adjectifs, les possessifs et démonstratifs, les préfixes de sujet et d'objet, les temps, la négation, l'impératif, le subjonctif, les verbes dérivés, les relatifs, les locatifs, les conditionnels (-ki-, -nge-, -ngali-), la comparaison, les nombres, l'heure, les salutations, les questions et les connecteurs. Français seul.
+- Test de niveau de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2 comme pour l'ukrainien.
+- Les 8 boss d'Apprendre de la quête swahilie sont reliés à leurs leçons (classes nominales, préfixes sujet et objet, locatifs, temps, négation, adjectifs et possessifs, applicatif et passif, relatifs), chacun avec plus de 10 exercices.
+- Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
+- Textes rédigés et relus par leur auteur seul (quelques vérifications sur le Wiktionnaire anglais) : aucune relecture indépendante ni native, elle reste nécessaire avant l'ouverture. Le contrôle de grammaire automatique (LanguageTool) n'existe pas pour le swahili.
+
 ## 0.318.0 — 2026-12-30 — Monde swahili, cours masqué
 
 - Le monde swahili est intégré, sans rien rendre visible : le voyage en 8 étapes (Dar es Salaam, Bagamoyo, Tanga, Zanzibar, Dodoma, Mwanza, Moshi, Serengeti), 6 alliés (Mama Neema, Juma, Baba Saidi, Bi Zawadi, Mzee Ally, Amina), la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en swahili avec traduction française seulement.

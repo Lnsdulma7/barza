@@ -1,0 +1,1131 @@
+{
+ "id": "placement.sw.v1",
+ "version": "1.0.0",
+ "reviewedAt": "2026-12-31",
+ "skills": {
+  "vocab-quotidien": {
+   "fr": "Vocabulaire du quotidien",
+   "pl": "Słownictwo codzienne",
+   "ru": "Повседневная лексика",
+   "it": "Vocabolario quotidiano",
+   "de": "Alltagswortschatz",
+   "es": "Vocabulario cotidiano",
+   "en": "Everyday vocabulary"
+  },
+  "expressions": {
+   "fr": "Expressions toutes faites",
+   "pl": "Gotowe zwroty",
+   "ru": "Готовые выражения",
+   "it": "Espressioni fisse",
+   "de": "Feste Wendungen",
+   "es": "Expresiones hechas",
+   "en": "Ready-made expressions"
+  },
+  "grammaire-base": {
+   "fr": "Grammaire de base (classes, accords, présent)",
+   "en": "Basic grammar (noun classes, agreement, present)",
+   "es": "Gramática básica (clases, concordancia, presente)",
+   "de": "Grundgrammatik (Klassen, Angleichung, Präsens)",
+   "it": "Grammatica di base (classi, accordo, presente)",
+   "pl": "Gramatyka podstawowa (klasy, zgoda, czas teraźniejszy)",
+   "ru": "Базовая грамматика (классы, согласование, настоящее время)"
+  },
+  "temps-modes": {
+   "fr": "Subordonnées, conditionnel et formes avancées",
+   "pl": "Zdania podrzędne, tryb warunkowy i formy zaawansowane",
+   "ru": "Придаточные предложения, условное наклонение и продвинутые формы",
+   "it": "Subordinate, condizionale e forme avanzate",
+   "de": "Nebensätze, Konditional und fortgeschrittene Formen",
+   "es": "Subordinadas, condicional y formas avanzadas",
+   "en": "Subordinate clauses, conditional and advanced forms"
+  },
+  "ecoute": {
+   "fr": "Compréhension orale",
+   "pl": "Rozumienie ze słuchu",
+   "ru": "Аудирование",
+   "it": "Comprensione orale",
+   "de": "Hörverstehen",
+   "es": "Comprensión auditiva",
+   "en": "Listening comprehension"
+  }
+ },
+ "blocks": [
+  {
+   "id": "vocab",
+   "title": {
+    "fr": "Vocabulaire",
+    "pl": "Słownictwo",
+    "ru": "Лексика",
+    "it": "Vocabolario",
+    "de": "Wortschatz",
+    "es": "Vocabulario",
+    "en": "Vocabulary"
+   },
+   "questions": [
+    {
+     "id": "placement.sw.vocab.kitabu",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Nina **kitabu** kipya.",
+     "answer": "un livre",
+     "distractors": [
+      "une chaise",
+      "un stylo",
+      "une porte"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.wali",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Mama anapika **wali**.",
+     "answer": "le riz",
+     "distractors": [
+      "le pain",
+      "la viande",
+      "l'eau"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.maji",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Ninakunywa **maji**.",
+     "answer": "l'eau",
+     "distractors": [
+      "le lait",
+      "le thé",
+      "le riz"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.shule",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Mtoto anakwenda **shule**.",
+     "answer": "l'école",
+     "distractors": [
+      "le marché",
+      "la maison",
+      "l'hôpital"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.matunda",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Tunanunua **matunda** sokoni.",
+     "answer": "des fruits",
+     "distractors": [
+      "des légumes",
+      "des vêtements",
+      "des livres"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.basi",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Baba anasafiri kwa **basi**.",
+     "answer": "le bus",
+     "distractors": [
+      "l'avion",
+      "le bateau",
+      "le vélo"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.dawa",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Daktari ananipa **dawa**.",
+     "answer": "le médicament",
+     "distractors": [
+      "la facture",
+      "le conseil",
+      "la lettre"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.barabara",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Serikali imejenga **barabara** mpya.",
+     "answer": "la route",
+     "distractors": [
+      "le pont",
+      "l'école",
+      "l'hôpital"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.shamba",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Mkulima analima **shamba** lake.",
+     "answer": "le champ",
+     "distractors": [
+      "la boutique",
+      "la rivière",
+      "la forêt"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.uamuzi",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Tunahitaji **uamuzi** wa haraka.",
+     "answer": "la décision",
+     "distractors": [
+      "la permission",
+      "l'erreur",
+      "la réunion"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.faida",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Kampuni ina **faida** kubwa mwaka huu.",
+     "answer": "le bénéfice",
+     "distractors": [
+      "la perte",
+      "le salaire",
+      "l'impôt"
+     ]
+    },
+    {
+     "id": "placement.sw.vocab.mazingira",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "pl": "Co znaczy pogrubione słowo?",
+      "ru": "Что означает слово, выделенное жирным?",
+      "it": "Che cosa significa la parola in grassetto?",
+      "de": "Was bedeutet das fett gedruckte Wort?",
+      "es": "¿Qué significa la palabra en negrita?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "Ni muhimu kulinda **mazingira**.",
+     "answer": "l'environnement",
+     "distractors": [
+      "la santé",
+      "la culture",
+      "l'économie"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammaire",
+   "title": {
+    "fr": "Grammaire",
+    "pl": "Gramatyka",
+    "ru": "Грамматика",
+    "it": "Grammatica",
+    "de": "Grammatik",
+    "es": "Gramática",
+    "en": "Grammar"
+   },
+   "questions": [
+    {
+     "id": "placement.sw.grammaire.ni",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Mimi ____ mwalimu.",
+     "answer": "ni",
+     "distractors": [
+      "yuko",
+      "ana",
+      "wa"
+     ],
+     "fr": "Je suis enseignant."
+    },
+    {
+     "id": "placement.sw.grammaire.changu",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Kitabu ____ kiko mezani.",
+     "answer": "changu",
+     "distractors": [
+      "wangu",
+      "yangu",
+      "vyangu"
+     ],
+     "fr": "Mon livre est sur la table."
+    },
+    {
+     "id": "placement.sw.grammaire.tuna",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Sisi ____ kitabu kimoja.",
+     "answer": "tuna",
+     "distractors": [
+      "wana",
+      "nina",
+      "mna"
+     ],
+     "fr": "Nous avons un livre."
+    },
+    {
+     "id": "placement.sw.grammaire.nilinunua",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Jana mimi ____ matunda sokoni.",
+     "answer": "nilinunua",
+     "distractors": [
+      "ninanunua",
+      "nitanunua",
+      "sinunui"
+     ],
+     "fr": "Hier j'ai acheté des fruits au marché."
+    },
+    {
+     "id": "placement.sw.grammaire.mdogo",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Mtoto ____ anacheza nje.",
+     "answer": "mdogo",
+     "distractors": [
+      "wadogo",
+      "kidogo",
+      "ndogo"
+     ],
+     "fr": "Le petit enfant joue dehors."
+    },
+    {
+     "id": "placement.sw.grammaire.tutafika",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Kesho sisi ____ Zanzibar.",
+     "answer": "tutafika",
+     "distractors": [
+      "tulifika",
+      "tumefika",
+      "hatufiki"
+     ],
+     "fr": "Demain nous arriverons à Zanzibar."
+    },
+    {
+     "id": "placement.sw.grammaire.utajifunza",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Ukisoma kila siku, ____ haraka.",
+     "answer": "utajifunza",
+     "distractors": [
+      "ulijifunza",
+      "umejifunza",
+      "hukujifunza"
+     ],
+     "fr": "Si tu lis tous les jours, tu apprendras vite."
+    },
+    {
+     "id": "placement.sw.grammaire.nipike",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Mama anataka ____ wali.",
+     "answer": "nipike",
+     "distractors": [
+      "ninapika",
+      "nilipika",
+      "nitapika"
+     ],
+     "fr": "Maman veut que je cuisine du riz."
+    },
+    {
+     "id": "placement.sw.grammaire.ambacho",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Kitabu ____ nilinunua ni kizuri.",
+     "answer": "ambacho",
+     "distractors": [
+      "ambaye",
+      "ambavyo",
+      "ambalo"
+     ],
+     "fr": "Le livre que j'ai acheté est bon."
+    },
+    {
+     "id": "placement.sw.grammaire.ningenunua",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Ningekuwa na pesa, ____ gari.",
+     "answer": "ningenunua",
+     "distractors": [
+      "nitanunua",
+      "ninanunua",
+      "nilinunua"
+     ],
+     "fr": "Si j'avais de l'argent, j'achèterais une voiture."
+    },
+    {
+     "id": "placement.sw.grammaire.kiliandikwa",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Kitabu hiki ____ na mwalimu.",
+     "answer": "kiliandikwa",
+     "distractors": [
+      "kiliandika",
+      "kilimwandikia",
+      "kinaandika"
+     ],
+     "fr": "Ce livre a été écrit par l'enseignant."
+    },
+    {
+     "id": "placement.sw.grammaire.analisha",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "pl": "Uzupełnij zdanie",
+      "ru": "Дополни предложение",
+      "it": "Completa la frase",
+      "de": "Ergänze den Satz",
+      "es": "Completa la oración",
+      "en": "Complete the sentence"
+     },
+     "text": "Mama ____ mtoto uji.",
+     "answer": "analisha",
+     "distractors": [
+      "anakula",
+      "analiwa",
+      "anakulia"
+     ],
+     "fr": "Maman fait manger de la bouillie à l'enfant."
+    }
+   ]
+  },
+  {
+   "id": "expressions",
+   "title": {
+    "fr": "Expressions",
+    "pl": "Wyrażenia",
+    "ru": "Выражения",
+    "it": "Espressioni",
+    "de": "Ausdrücke",
+    "es": "Expresiones",
+    "en": "Expressions"
+   },
+   "questions": [
+    {
+     "id": "placement.sw.expressions.habari-asubuhi",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Habari za asubuhi?**",
+     "answer": "Comment ça va ce matin ?",
+     "distractors": [
+      "Où vas-tu ce matin ?",
+      "Qu'as-tu mangé ce matin ?",
+      "Quelle heure est-il ?"
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.karibu",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Karibu!**",
+     "answer": "Bienvenue !",
+     "distractors": [
+      "Au revoir !",
+      "Pardon !",
+      "Merci !"
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.asante-sana",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Asante sana.**",
+     "answer": "Merci beaucoup.",
+     "distractors": [
+      "Bonne nuit.",
+      "Excusez-moi.",
+      "À demain."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.pole-sana",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Pole sana.**",
+     "answer": "Je suis vraiment désolé pour toi.",
+     "distractors": [
+      "Merci beaucoup.",
+      "Bonne chance.",
+      "Bon appétit."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.naomba-maji",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Samahani, naomba maji.**",
+     "answer": "Excusez-moi, je voudrais de l'eau.",
+     "distractors": [
+      "Excusez-moi, où est l'eau ?",
+      "Merci, j'ai de l'eau.",
+      "Bonjour, voici de l'eau."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.tutaonana",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Tutaonana kesho.**",
+     "answer": "On se voit demain.",
+     "distractors": [
+      "Nous nous sommes vus hier.",
+      "Je ne te verrai pas.",
+      "Voyons-nous maintenant."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.hakuna-shida",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Hakuna shida.**",
+     "answer": "Pas de problème.",
+     "distractors": [
+      "Il n'y a pas d'école.",
+      "Je n'ai pas faim.",
+      "Il n'y a personne."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.nimefurahi",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Nimefurahi kukutana nawe.**",
+     "answer": "Enchanté de te rencontrer.",
+     "distractors": [
+      "Je suis fâché contre toi.",
+      "J'ai hâte de partir.",
+      "Je me souviens de toi."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.bila-shaka",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Bila shaka.**",
+     "answer": "Sans aucun doute.",
+     "distractors": [
+      "Sans importance.",
+      "À bientôt.",
+      "Pas du tout."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.bahati-mbaya",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Kwa bahati mbaya**",
+     "answer": "Malheureusement",
+     "distractors": [
+      "Heureusement",
+      "Évidemment",
+      "Tout à fait"
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.haraka-haraka",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Haraka haraka haina baraka.**",
+     "answer": "Il ne sert à rien de se précipiter.",
+     "distractors": [
+      "Le temps, c'est de l'argent.",
+      "Les murs ont des oreilles.",
+      "L'habit ne fait pas le moine."
+     ]
+    },
+    {
+     "id": "placement.sw.expressions.usumbufu",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "pl": "Co znaczy to wyrażenie?",
+      "ru": "Что означает это выражение?",
+      "it": "Che cosa significa questa espressione?",
+      "de": "Was bedeutet dieser Ausdruck?",
+      "es": "¿Qué significa esta expresión?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**Samahani kwa usumbufu.**",
+     "answer": "Excusez-moi pour le dérangement.",
+     "distractors": [
+      "Merci pour votre aide.",
+      "Bienvenue chez nous.",
+      "Félicitations pour la nouvelle."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecoute",
+   "title": {
+    "fr": "Écoute",
+    "pl": "Słuchanie",
+    "ru": "Слушай",
+    "it": "Ascolta",
+    "de": "Hören",
+    "es": "Escucha",
+    "en": "Listening"
+   },
+   "audio": true,
+   "questions": [
+    {
+     "id": "placement.sw.ecoute.habari-yako",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Habari yako?",
+     "answer": "Comment vas-tu ?",
+     "distractors": [
+      "Comment t'appelles-tu ?",
+      "Où habites-tu ?",
+      "Quel âge as-tu ?"
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.jina-langu",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Jina langu ni Amina.",
+     "answer": "Je m'appelle Amina.",
+     "distractors": [
+      "Ma maman s'appelle Amina.",
+      "Je suis de Zanzibar.",
+      "Je cherche Amina."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.napenda-chai",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Ninapenda chai.",
+     "answer": "J'aime le thé.",
+     "distractors": [
+      "Je bois du lait.",
+      "Je n'aime pas le thé.",
+      "Je prépare du thé."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.sokoni-kesho",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Tunakwenda sokoni kesho asubuhi.",
+     "answer": "Nous allons au marché demain matin.",
+     "distractors": [
+      "Nous sommes allés au marché hier matin.",
+      "Nous revenons du marché ce soir.",
+      "Nous restons à la maison demain."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.wali-samaki",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Mama amepika wali na samaki.",
+     "answer": "Maman a cuisiné du riz et du poisson.",
+     "distractors": [
+      "Maman va acheter du riz et du poisson.",
+      "Maman n'a pas cuisiné aujourd'hui.",
+      "Maman mange du riz sans poisson."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.basi-saa-mbili",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Basi linaondoka saa mbili asubuhi.",
+     "answer": "Le bus part à 8 h du matin.",
+     "distractors": [
+      "Le bus arrive à 8 h du matin.",
+      "Le bus part à 2 h de l'après-midi.",
+      "Le bus est parti hier."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.ukifika-zanzibar",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Ukifika Zanzibar, utaona bahari nzuri.",
+     "answer": "Si tu arrives à Zanzibar, tu verras une belle mer.",
+     "distractors": [
+      "Quand tu es arrivé à Zanzibar, tu as vu la mer.",
+      "Si tu étais à Zanzibar, tu verrais la mer.",
+      "Tu n'arriveras pas à Zanzibar."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.hajafika-bado",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Hajafika bado, lakini atafika leo jioni.",
+     "answer": "Il n'est pas encore arrivé, mais il arrivera ce soir.",
+     "distractors": [
+      "Il est déjà arrivé, mais il repartira ce soir.",
+      "Il n'arrivera pas ce soir.",
+      "Il est arrivé hier soir."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.wanaocheza",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Watoto wanaocheza nje ni wadogo zangu.",
+     "answer": "Les enfants qui jouent dehors sont mes cadets.",
+     "distractors": [
+      "Les enfants jouent dehors parce que je les ai appelés.",
+      "Mes cadets ne jouent pas dehors.",
+      "Les enfants ont joué dehors hier."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.ningekuwa-na-muda",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Ningekuwa na muda, ningekusaidia.",
+     "answer": "Si j'avais le temps, je t'aiderais.",
+     "distractors": [
+      "Je t'ai aidé quand j'avais le temps.",
+      "Comme j'ai le temps, je vais t'aider.",
+      "Je n'ai pas le temps, donc je ne viens pas."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.alipofika",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Alipofika, tulikuwa tumeshakula.",
+     "answer": "Quand il est arrivé, nous avions déjà mangé.",
+     "distractors": [
+      "Quand il arrivera, nous aurons déjà mangé.",
+      "Il est arrivé pendant que nous mangions.",
+      "Nous mangerons dès qu'il arrivera."
+     ]
+    },
+    {
+     "id": "placement.sw.ecoute.ingawa-mdogo",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "pl": "Posłuchaj i wybierz znaczenie",
+      "ru": "Послушай и выбери значение",
+      "it": "Ascolta e scegli il significato",
+      "de": "Höre zu und wähle die Bedeutung",
+      "es": "Escucha y elige el significado",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "Ingawa ni mdogo, ana nguvu nyingi.",
+     "answer": "Bien qu'il soit petit, il est très fort.",
+     "distractors": [
+      "Comme il est petit, il est fatigué.",
+      "Il est petit mais il n'a pas de force.",
+      "Il est fort parce qu'il est grand."
+     ]
+    }
+   ]
+  }
+ ]
+}
