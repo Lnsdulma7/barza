@@ -166,7 +166,13 @@
     etangPluie: 'Mvua inanyesha vizuri sana!', plage: 'Mchanga una joto!', etangAutomne: 'Majani mengi!',
     lavandes: 'Lavenda inanukia vizuri!', chasse: 'Machweo mazuri sana!', ecole: 'Tazama, kipepeo!',
   }
-  const paire = (cle: string): string[] => [getTargetLang() === 'sw' && SW_REACTIONS[cle] ? SW_REACTIONS[cle] : getTargetLang() === 'uk' && UK_REACTIONS[cle] ? UK_REACTIONS[cle] : getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  // Grec : même principe.
+  const EL_REACTIONS: Record<string, string> = {
+    gadili: 'Γαργαλιέμαι!', au: 'Αχ!', fraza: 'Άλλη μία φράση;', feu: 'Τι ωραία που είναι δίπλα στη φωτιά!', etangGele: 'Τι χοντρός πάγος!',
+    etangPluie: 'Τι ωραία που βρέχει!', plage: 'Τι ζεστή άμμος!', etangAutomne: 'Πόσα φύλλα!',
+    lavandes: 'Τι ωραία μυρίζει η λεβάντα!', chasse: 'Τι όμορφο ηλιοβασίλεμα!', ecole: 'Κοίτα, μια πεταλούδα!',
+  }
+  const paire = (cle: string): string[] => [getTargetLang() === 'el' && EL_REACTIONS[cle] ? EL_REACTIONS[cle] : getTargetLang() === 'sw' && SW_REACTIONS[cle] ? SW_REACTIONS[cle] : getTargetLang() === 'uk' && UK_REACTIONS[cle] ? UK_REACTIONS[cle] : getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',

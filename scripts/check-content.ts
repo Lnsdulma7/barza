@@ -111,6 +111,23 @@ if (voyageUkErrs.length) {
 }
 console.log(`✓ voyage ukrainien valide : ${voyageUk.stages.length} étapes, ${voyageUk.allies.length} alliés.`)
 
+// Voyage grec : mêmes contrôles (6 alliés propres au monde grec).
+const voyageEl = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.el.json', 'utf8'))) as VoyageFile
+const voyageElErrs = validateVoyage(voyageEl)
+if (voyageElErrs.length) {
+  for (const e of voyageElErrs) console.error(`✗ [voyage el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage grec valide : ${voyageEl.stages.length} étapes, ${voyageEl.allies.length} alliés.`)
+
+const queteEl = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.el.json', 'utf8')))
+const queteElErrs = validateQuete(queteEl, voyageEl.stages.map((s) => s.id))
+if (queteElErrs.length) {
+  for (const e of queteElErrs) console.error(`✗ [quête el] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête grecque valide : ${queteEl.cities.length} villes, ${queteEl.cities.length * 2} boss.`)
+
 // Voyage swahili : mêmes contrôles (6 alliés propres au monde swahili).
 const voyageSw = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.sw.json', 'utf8'))) as VoyageFile
 const voyageSwErrs = validateVoyage(voyageSw)

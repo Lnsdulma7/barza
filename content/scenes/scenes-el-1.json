@@ -1,0 +1,880 @@
+{
+  "version": "1.0.0",
+  "pack": "core.el.a1",
+  "note": "Scènes de la session du jour en grec (A1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`.",
+  "scenes": [
+    {
+      "id": "scene.el.gnorimia",
+      "title": "Γνωριμία",
+      "where": {
+        "fr": "Au marché de quartier, à Athènes"
+      },
+      "words": [
+        "exp.el.salutations.kalimera",
+        "exp.el.salutations.pos-se-lene",
+        "exp.el.salutations.me-lene-anna",
+        "exp.el.salutations.chairo-poly",
+        "exp.el.salutations.apo-poy-eisai"
+      ],
+      "lines": [
+        {
+          "who": "eleni",
+          "text": "[Καλημέρα]! [Πώς σε λένε;]",
+          "fr": "Bonjour ! Comment t'appelles-tu ?",
+          "refs": [
+            "exp.el.salutations.kalimera",
+            "exp.el.salutations.pos-se-lene"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "stavros",
+          "text": "Καλημέρα! [Με λένε Σταύρο]. Εσένα;",
+          "fr": "Bonjour ! Je m'appelle Stavros. Et toi ?",
+          "refs": [
+            "exp.el.salutations.me-lene-anna"
+          ]
+        },
+        {
+          "who": "eleni",
+          "text": "Με λένε Ελένη. [Χαίρω πολύ]!",
+          "fr": "Je m'appelle Eleni. Enchantée !",
+          "refs": [
+            "exp.el.salutations.chairo-poly"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "stavros",
+          "text": "Χαίρω πολύ!",
+          "fr": "Enchanté !",
+          "refs": []
+        },
+        {
+          "who": "eleni",
+          "text": "[Από πού είσαι;]",
+          "fr": "D'où es-tu ?",
+          "refs": [
+            "exp.el.salutations.apo-poy-eisai"
+          ]
+        },
+        {
+          "who": "stavros",
+          "text": "Είμαι από τα Μετέωρα.",
+          "fr": "Je viens des Météores.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.el.sti-laiki",
+      "title": "Στη λαϊκή",
+      "where": {
+        "fr": "Chez Eleni, au marché de fruits d'Athènes"
+      },
+      "words": [
+        "voc.el.nourriture.milo",
+        "voc.el.nourriture.portokali",
+        "voc.el.nombres.kilo",
+        "exp.el.salutations.poso-kanei",
+        "exp.el.salutations.eycharisto-poly"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Καλημέρα! Θέλω ένα [κιλό] [μήλα] και [πορτοκάλια].",
+          "fr": "Bonjour ! Je voudrais un kilo de pommes et des oranges.",
+          "refs": [
+            "voc.el.nombres.kilo",
+            "voc.el.nourriture.milo",
+            "voc.el.nourriture.portokali"
+          ]
+        },
+        {
+          "who": "eleni",
+          "text": "Ορίστε! Είναι φρέσκα σήμερα.",
+          "fr": "Voilà ! Elles sont fraîches aujourd'hui.",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "[Πόσο κάνει;]",
+          "fr": "Combien ça coûte ?",
+          "refs": [
+            "exp.el.salutations.poso-kanei"
+          ]
+        },
+        {
+          "who": "eleni",
+          "text": "Για σένα είναι φτηνά!",
+          "fr": "Pour toi, c'est bon marché !",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "[Ευχαριστώ πολύ], Ελένη!",
+          "fr": "Merci beaucoup, Eleni !",
+          "refs": [
+            "exp.el.salutations.eycharisto-poly"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.sto-voyno",
+      "title": "Στο βουνό",
+      "where": {
+        "fr": "Au pied des rochers des Météores"
+      },
+      "words": [
+        "voc.el.ville.voyno",
+        "voc.el.ville.perpatao",
+        "voc.el.base.koyrasmenos",
+        "voc.el.nourriture.nero",
+        "voc.el.temps.ilios"
+      ],
+      "lines": [
+        {
+          "who": "stavros",
+          "text": "Καλημέρα! Σήμερα [περπατάμε] στο [βουνό].",
+          "fr": "Bonjour ! Aujourd'hui, on marche dans la montagne.",
+          "refs": [
+            "voc.el.ville.perpatao",
+            "voc.el.ville.voyno"
+          ]
+        },
+        {
+          "who": "despina",
+          "text": "Ο [ήλιος] είναι δυνατός και είμαι [κουρασμένη].",
+          "fr": "Le soleil est fort et je suis fatiguée.",
+          "refs": [
+            "voc.el.temps.ilios",
+            "voc.el.base.koyrasmenos"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "stavros",
+          "text": "Έχω [νερό] για σένα. Ορίστε!",
+          "fr": "J'ai de l'eau pour toi. Tiens !",
+          "refs": [
+            "voc.el.nourriture.nero"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "Ευχαριστώ, Σταύρο!",
+          "fr": "Merci, Stavros !",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.el.tin-ora",
+      "title": "Νωρίς το πρωί",
+      "where": {
+        "fr": "Au départ d'un sentier, aux Météores"
+      },
+      "words": [
+        "exp.el.salutations.ti-ora-einai",
+        "voc.el.nombres.exi",
+        "voc.el.temps.proi",
+        "voc.el.temps.noris",
+        "voc.el.temps.mesimeri"
+      ],
+      "lines": [
+        {
+          "who": "despina",
+          "text": "[Τι ώρα είναι;]",
+          "fr": "Quelle heure est-il ?",
+          "refs": [
+            "exp.el.salutations.ti-ora-einai"
+          ]
+        },
+        {
+          "who": "stavros",
+          "text": "Είναι [έξι] το [πρωί].",
+          "fr": "Il est six heures du matin.",
+          "refs": [
+            "voc.el.nombres.exi",
+            "voc.el.temps.proi"
+          ]
+        },
+        {
+          "who": "despina",
+          "text": "Είναι πολύ [νωρίς]!",
+          "fr": "Il est bien tôt !",
+          "refs": [
+            "voc.el.temps.noris"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "stavros",
+          "text": "Ναι! Ξεκινάμε τώρα, γιατί το [μεσημέρι] κάνει ζέστη.",
+          "fr": "Oui ! On part maintenant, parce qu'à midi il fait chaud.",
+          "refs": [
+            "voc.el.temps.mesimeri"
+          ]
+        },
+        {
+          "who": "despina",
+          "text": "Εντάξει, πάμε!",
+          "fr": "D'accord, allons-y !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.ta-zoa",
+      "title": "Τα ζώα του Γιάννη",
+      "where": {
+        "fr": "Sur un pâturage du Zagori"
+      },
+      "words": [
+        "voc.el.vetements-animaux.provato",
+        "voc.el.vetements-animaux.katsika",
+        "voc.el.vetements-animaux.skylos",
+        "voc.el.vetements-animaux.gavgizo",
+        "voc.el.vetements-animaux.taizo"
+      ],
+      "lines": [
+        {
+          "who": "yannis",
+          "text": "Καλημέρα! Αυτά είναι τα [πρόβατα] και αυτές είναι οι [κατσίκες].",
+          "fr": "Bonjour ! Ça, ce sont les moutons, et ça, ce sont les chèvres.",
+          "refs": [
+            "voc.el.vetements-animaux.provato",
+            "voc.el.vetements-animaux.katsika"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "Και αυτός ποιος είναι;",
+          "fr": "Et lui, qui est-ce ?",
+          "refs": []
+        },
+        {
+          "who": "yannis",
+          "text": "Αυτός είναι ο [σκύλος] μου. [Γαβγίζει] πολύ!",
+          "fr": "Lui, c'est mon chien. Il aboie beaucoup !",
+          "refs": [
+            "voc.el.vetements-animaux.skylos",
+            "voc.el.vetements-animaux.gavgizo"
+          ]
+        },
+        {
+          "who": "despina",
+          "text": "Τι κάνεις τώρα;",
+          "fr": "Que fais-tu maintenant ?",
+          "refs": []
+        },
+        {
+          "who": "yannis",
+          "text": "Κάθε πρωί [ταΐζω] τα ζώα.",
+          "fr": "Tous les matins, je nourris les animaux.",
+          "refs": [
+            "voc.el.vetements-animaux.taizo"
+          ],
+          "mood": "parle"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.vrechei",
+      "title": "Βρέχει στο Ζαγόρι",
+      "where": {
+        "fr": "Dans un village du Zagori, sous la pluie"
+      },
+      "words": [
+        "voc.el.temps.vrechei",
+        "voc.el.temps.kryo",
+        "voc.el.temps.synnefo",
+        "voc.el.vetements-animaux.mpoyfan",
+        "voc.el.vetements-animaux.omprela"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Ένα μεγάλο [σύννεφο] έρχεται!",
+          "fr": "Un gros nuage arrive !",
+          "refs": [
+            "voc.el.temps.synnefo"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "yannis",
+          "text": "Σήμερα [βρέχει] και κάνει [κρύο].",
+          "fr": "Aujourd'hui, il pleut et il fait froid.",
+          "refs": [
+            "voc.el.temps.vrechei",
+            "voc.el.temps.kryo"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Δεν έχω [μπουφάν]!",
+          "fr": "Je n'ai pas de blouson !",
+          "refs": [
+            "voc.el.vetements-animaux.mpoyfan"
+          ]
+        },
+        {
+          "who": "yannis",
+          "text": "Πάρε αυτό και την [ομπρέλα] μου.",
+          "fr": "Prends celui-ci et mon parapluie.",
+          "refs": [
+            "voc.el.vetements-animaux.omprela"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.sto-scholeio",
+      "title": "Στο σχολείο",
+      "where": {
+        "fr": "Dans la classe de Despina, au Pélion"
+      },
+      "words": [
+        "voc.el.ville.scholeio",
+        "voc.el.metiers-loisirs.mathitis",
+        "voc.el.metiers-loisirs.tetradio",
+        "voc.el.maison.molyvi",
+        "voc.el.metiers-loisirs.mathima"
+      ],
+      "lines": [
+        {
+          "who": "despina",
+          "text": "Καλημέρα, Γιάννη! Καλώς ήρθες στο [σχολείο].",
+          "fr": "Bonjour, Yannis ! Bienvenue à l'école.",
+          "refs": [
+            "voc.el.ville.scholeio"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "yannis",
+          "text": "Καλημέρα, Δέσποινα. Ο εγγονός μου είναι [μαθητής] εδώ.",
+          "fr": "Bonjour, Despina. Mon petit-fils est élève ici.",
+          "refs": [
+            "voc.el.metiers-loisirs.mathitis"
+          ]
+        },
+        {
+          "who": "despina",
+          "text": "Ναι! Ο μικρός γράφει στο [τετράδιο] με [μολύβι].",
+          "fr": "Oui ! Le petit écrit dans son cahier avec un crayon.",
+          "refs": [
+            "voc.el.metiers-loisirs.tetradio",
+            "voc.el.maison.molyvi"
+          ]
+        },
+        {
+          "who": "yannis",
+          "text": "Έχετε [μάθημα] τώρα;",
+          "fr": "Vous avez cours maintenant ?",
+          "refs": [
+            "voc.el.metiers-loisirs.mathima"
+          ]
+        },
+        {
+          "who": "despina",
+          "text": "Ναι, και ξεκινάμε σε ένα λεπτό.",
+          "fr": "Oui, et on commence dans une minute.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.el.to-spiti",
+      "title": "Το σπίτι της Δέσποινας",
+      "where": {
+        "fr": "Chez Despina, au Pélion"
+      },
+      "words": [
+        "voc.el.maison.spiti",
+        "voc.el.maison.kipos",
+        "voc.el.maison.koyzina",
+        "voc.el.maison.trapezi",
+        "voc.el.maison.mpalkoni"
+      ],
+      "lines": [
+        {
+          "who": "despina",
+          "text": "Αυτό είναι το [σπίτι] μου.",
+          "fr": "Voici ma maison.",
+          "refs": [
+            "voc.el.maison.spiti"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Έχει [κήπο];",
+          "fr": "Il y a un jardin ?",
+          "refs": [
+            "voc.el.maison.kipos"
+          ]
+        },
+        {
+          "who": "despina",
+          "text": "Ναι, και μια μεγάλη [κουζίνα].",
+          "fr": "Oui, et une grande cuisine.",
+          "refs": [
+            "voc.el.maison.koyzina"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Ωραία! Και έχει [τραπέζι] στο [μπαλκόνι];",
+          "fr": "Super ! Et il y a une table sur le balcon ?",
+          "refs": [
+            "voc.el.maison.trapezi",
+            "voc.el.maison.mpalkoni"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "Φυσικά! Έλα να φάμε εκεί.",
+          "fr": "Bien sûr ! Viens, on va manger là.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.el.sto-limani",
+      "title": "Στο λιμάνι",
+      "where": {
+        "fr": "Sur le quai du port de Corfou"
+      },
+      "words": [
+        "voc.el.ville.limani",
+        "voc.el.ville.ploio",
+        "voc.el.ville.eisitirio",
+        "voc.el.grammaire.pote",
+        "voc.el.ville.feygo"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Είμαστε στο [λιμάνι]. Εκεί είναι το [πλοίο]!",
+          "fr": "On est au port. Le bateau est là-bas !",
+          "refs": [
+            "voc.el.ville.limani",
+            "voc.el.ville.ploio"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "Έχεις [εισιτήριο];",
+          "fr": "Tu as un billet ?",
+          "refs": [
+            "voc.el.ville.eisitirio"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Ναι, το έχω εδώ.",
+          "fr": "Oui, je l'ai ici.",
+          "refs": []
+        },
+        {
+          "who": "despina",
+          "text": "[Πότε] [φεύγει] το πλοίο;",
+          "fr": "Quand part le bateau ?",
+          "refs": [
+            "voc.el.grammaire.pote",
+            "voc.el.ville.feygo"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Σε λίγο!",
+          "fr": "Dans un moment !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.paralia",
+      "title": "Στην παραλία",
+      "where": {
+        "fr": "Sur une plage de Corfou"
+      },
+      "words": [
+        "voc.el.ville.paralia",
+        "voc.el.ville.thalassa",
+        "voc.el.vetements-animaux.kolympao",
+        "voc.el.vetements-animaux.magio",
+        "voc.el.nourriture.zestos"
+      ],
+      "lines": [
+        {
+          "who": "katerina",
+          "text": "Πάμε στην [παραλία]; Η [θάλασσα] είναι [ζεστή]!",
+          "fr": "On va à la plage ? La mer est chaude !",
+          "refs": [
+            "voc.el.ville.paralia",
+            "voc.el.ville.thalassa",
+            "voc.el.nourriture.zestos"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "stavros",
+          "text": "Δεν έχω [μαγιό].",
+          "fr": "Je n'ai pas de maillot de bain.",
+          "refs": [
+            "voc.el.vetements-animaux.magio"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Δεν πειράζει! Εγώ [κολυμπάω] και εσύ κάθεσαι στην άμμο.",
+          "fr": "Ce n'est pas grave ! Moi, je nage et toi, tu restes assis sur le sable.",
+          "refs": [
+            "voc.el.vetements-animaux.kolympao"
+          ]
+        },
+        {
+          "who": "stavros",
+          "text": "Καλή ιδέα!",
+          "fr": "Bonne idée !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.moysiki",
+      "title": "Μουσική στην Κρήτη",
+      "where": {
+        "fr": "Dans la cour d'une taverne, en Crète"
+      },
+      "words": [
+        "voc.el.metiers-loisirs.moysiki",
+        "voc.el.metiers-loisirs.tragoydi",
+        "voc.el.base.tragoydao",
+        "voc.el.metiers-loisirs.choros",
+        "voc.el.metiers-loisirs.chara"
+      ],
+      "lines": [
+        {
+          "who": "manolis",
+          "text": "Καλησπέρα! Θέλεις ένα [τραγούδι];",
+          "fr": "Bonsoir ! Tu veux une chanson ?",
+          "refs": [
+            "voc.el.metiers-loisirs.tragoydi"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Ναι! Μου αρέσει η [μουσική].",
+          "fr": "Oui ! J'aime la musique.",
+          "refs": [
+            "voc.el.metiers-loisirs.moysiki"
+          ]
+        },
+        {
+          "who": "manolis",
+          "text": "Παίζω λύρα και [τραγουδάω].",
+          "fr": "Je joue de la lyra et je chante.",
+          "refs": [
+            "voc.el.base.tragoydao"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Και μετά [χορός]!",
+          "fr": "Et après, on danse !",
+          "refs": [
+            "voc.el.metiers-loisirs.choros"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "manolis",
+          "text": "Ναι! Είναι μεγάλη [χαρά]!",
+          "fr": "Oui ! C'est une grande joie !",
+          "refs": [
+            "voc.el.metiers-loisirs.chara"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.sti-taverna",
+      "title": "Στην ταβέρνα",
+      "where": {
+        "fr": "Dans une taverne, en Crète"
+      },
+      "words": [
+        "voc.el.ville.taverna",
+        "voc.el.nourriture.salata",
+        "voc.el.nourriture.elaiolado",
+        "exp.el.salutations.kali-orexi",
+        "exp.el.nourriture.einai-poly-nostimo"
+      ],
+      "lines": [
+        {
+          "who": "manolis",
+          "text": "Καλώς ήρθατε στην [ταβέρνα]!",
+          "fr": "Bienvenue à la taverne !",
+          "refs": [
+            "voc.el.ville.taverna"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Θέλω μια [σαλάτα] με [ελαιόλαδο], παρακαλώ.",
+          "fr": "Je voudrais une salade à l'huile d'olive, s'il vous plaît.",
+          "refs": [
+            "voc.el.nourriture.salata",
+            "voc.el.nourriture.elaiolado"
+          ]
+        },
+        {
+          "who": "manolis",
+          "text": "Ορίστε! [Καλή όρεξη]!",
+          "fr": "Voilà ! Bon appétit !",
+          "refs": [
+            "exp.el.salutations.kali-orexi"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "[Είναι πολύ νόστιμο]!",
+          "fr": "C'est très bon !",
+          "refs": [
+            "exp.el.nourriture.einai-poly-nostimo"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.kafes",
+      "title": "Ένας καφές",
+      "where": {
+        "fr": "Dans un café du port, sur une île des Cyclades"
+      },
+      "words": [
+        "voc.el.nourriture.kafes",
+        "voc.el.nourriture.kryos",
+        "voc.el.nourriture.gala",
+        "voc.el.nourriture.zachari",
+        "voc.el.nourriture.pino"
+      ],
+      "lines": [
+        {
+          "who": "despina",
+          "text": "Τι [πίνεις];",
+          "fr": "Que bois-tu ?",
+          "refs": [
+            "voc.el.nourriture.pino"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Έναν [κρύο] [καφέ] με [γάλα], χωρίς [ζάχαρη].",
+          "fr": "Un café froid avec du lait, sans sucre.",
+          "refs": [
+            "voc.el.nourriture.kryos",
+            "voc.el.nourriture.kafes",
+            "voc.el.nourriture.gala",
+            "voc.el.nourriture.zachari"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "Εγώ θέλω ένα τσάι.",
+          "fr": "Moi, je veux un thé.",
+          "refs": []
+        },
+        {
+          "who": "katerina",
+          "text": "Ωραία! Καλή όρεξη!",
+          "fr": "Super ! Bon appétit !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.chromata",
+      "title": "Τα χρώματα",
+      "where": {
+        "fr": "Sur le petit port d'une île des Cyclades"
+      },
+      "words": [
+        "voc.el.ville.nisi",
+        "voc.el.couleurs-corps.chroma",
+        "voc.el.couleurs-corps.kokkinos",
+        "voc.el.couleurs-corps.kitrinos",
+        "voc.el.couleurs-corps.prasinos"
+      ],
+      "lines": [
+        {
+          "who": "manolis",
+          "text": "Κοίτα τις βάρκες στο [νησί]!",
+          "fr": "Regarde les barques sur l'île !",
+          "refs": [
+            "voc.el.ville.nisi"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "katerina",
+          "text": "Μία είναι [κόκκινη], μία [κίτρινη] και μία [πράσινη].",
+          "fr": "Une est rouge, une jaune et une verte.",
+          "refs": [
+            "voc.el.couleurs-corps.kokkinos",
+            "voc.el.couleurs-corps.kitrinos",
+            "voc.el.couleurs-corps.prasinos"
+          ]
+        },
+        {
+          "who": "manolis",
+          "text": "Ποιο [χρώμα] σου αρέσει;",
+          "fr": "Quelle couleur aimes-tu ?",
+          "refs": [
+            "voc.el.couleurs-corps.chroma"
+          ]
+        },
+        {
+          "who": "katerina",
+          "text": "Μου αρέσει η κόκκινη.",
+          "fr": "J'aime la rouge.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.i-oikogeneia",
+      "title": "Η οικογένεια",
+      "where": {
+        "fr": "Au cap Ténare, dans le Magne"
+      },
+      "words": [
+        "voc.el.famille.oikogeneia",
+        "voc.el.famille.gios",
+        "voc.el.famille.kori",
+        "voc.el.famille.moro",
+        "voc.el.famille.giagia"
+      ],
+      "lines": [
+        {
+          "who": "eleni",
+          "text": "Κοίτα τη φωτογραφία! Αυτή είναι η [οικογένειά] μου.",
+          "fr": "Regarde la photo ! Voici ma famille.",
+          "refs": [
+            "voc.el.famille.oikogeneia"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "yannis",
+          "text": "Ποιος είναι αυτός;",
+          "fr": "Qui est-ce ?",
+          "refs": []
+        },
+        {
+          "who": "eleni",
+          "text": "Είναι ο [γιος] μου. Και αυτή είναι η [κόρη] μου.",
+          "fr": "C'est mon fils. Et elle, c'est ma fille.",
+          "refs": [
+            "voc.el.famille.gios",
+            "voc.el.famille.kori"
+          ]
+        },
+        {
+          "who": "yannis",
+          "text": "Και το [μωρό];",
+          "fr": "Et le bébé ?",
+          "refs": [
+            "voc.el.famille.moro"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "eleni",
+          "text": "Είναι το μωρό της κόρης μου. Εγώ είμαι η [γιαγιά]!",
+          "fr": "C'est le bébé de ma fille. Moi, je suis la grand-mère !",
+          "refs": [
+            "voc.el.famille.giagia"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.el.antio",
+      "title": "Αντίο",
+      "where": {
+        "fr": "Au cap Ténare, au coucher du soleil"
+      },
+      "words": [
+        "exp.el.salutations.sygcharitiria",
+        "exp.el.salutations.kali-tychi",
+        "exp.el.salutations.ta-leme-syntoma",
+        "exp.el.salutations.antio",
+        "exp.el.salutations.kalinychta"
+      ],
+      "lines": [
+        {
+          "who": "stavros",
+          "text": "[Συγχαρητήρια]! Είμαστε στο τέλος του ταξιδιού.",
+          "fr": "Félicitations ! Nous voici au bout du voyage.",
+          "refs": [
+            "exp.el.salutations.sygcharitiria"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "eleni",
+          "text": "[Καλή τύχη], Λέο και Μπάρζα!",
+          "fr": "Bonne chance, Léo et Barza !",
+          "refs": [
+            "exp.el.salutations.kali-tychi"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "despina",
+          "text": "[Τα λέμε σύντομα]!",
+          "fr": "À bientôt !",
+          "refs": [
+            "exp.el.salutations.ta-leme-syntoma"
+          ]
+        },
+        {
+          "who": "eleni",
+          "text": "[Αντίο] και [καληνύχτα]!",
+          "fr": "Au revoir et bonne nuit !",
+          "refs": [
+            "exp.el.salutations.antio",
+            "exp.el.salutations.kalinychta"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

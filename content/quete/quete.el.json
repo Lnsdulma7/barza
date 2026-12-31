@@ -1,0 +1,505 @@
+{
+  "version": "0.1.0",
+  "lang": "el",
+  "note": "Quête de Barza dans le monde grec. Répliques en grec moderne (orthographe monotonique), tutoiement, sans forme genrée pour l’utilisateur. Répliques des boss d’Apprendre : la réplique « defi » est celle de APP_EL_META (boss-el2-b.js), les trois autres humeurs sont de nouvelles répliques.",
+  "review": {
+    "status": "doute",
+    "note": "Relecture indépendante (non native) à faire. Validation native souhaitable."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le grand vol de Cocor"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "Ψάχνω τον αδερφό μου. Θα με αφήσεις να περάσω;",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?"
+    },
+    "defiBoss": {
+      "text": "Τότε δείξε μου τι ξέρεις!",
+      "fr": "Alors montre-moi ce que tu sais !"
+    },
+    "finale": {
+      "text": "Να πού είσαι! Κι εγώ μιλάω ελληνικά τώρα.",
+      "fr": "Te voilà ! Moi aussi, je parle grec maintenant."
+    }
+  },
+  "cities": [
+    {
+      "stage": "athenes",
+      "superBoss": {
+        "id": "kallikantzaros",
+        "name": "Le Kallikantzaros",
+        "lines": {
+          "defi": {
+            "text": "Πριονίζω το δέντρο της γης όλο τον χρόνο! Εσύ ξέρεις το αλφάβητο;",
+            "fr": "Je scie l’arbre de la terre toute l’année ! Et toi, tu connais l’alphabet ?"
+          },
+          "moqueur": {
+            "text": "Όχι! Ο ήλιος, η σελήνη, το αστέρι: ο, η, το. Μην τα μπερδεύεις!",
+            "fr": "Non ! Le soleil, la lune, l’étoile : o, i, to. Ne les mélange pas !"
+          },
+          "touche": {
+            "text": "Αχ! Το πριόνι μου!",
+            "fr": "Aïe ! Ma scie !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Ο αδερφός σου πέταξε στα Μετέωρα, στους ψηλούς βράχους.",
+            "fr": "Bravo ! Ton frère s’est envolé vers les Météores, sur les hauts rochers."
+          }
+        },
+        "place": {
+          "fr": "les ruelles d’Athènes, la nuit"
+        }
+      },
+      "apprendreBoss": {
+        "id": "karagiozis",
+        "name": "Karagiozis",
+        "lines": {
+          "defi": {
+            "text": "Μου αρέσουν οι κεφτέδες! Εσένα σου αρέσουν;",
+            "fr": "J’aime les boulettes ! Et toi, tu les aimes ?"
+          },
+          "moqueur": {
+            "text": "Λάθος! Ένας κεφτές: μου αρέσει. Πολλοί κεφτέδες: μου αρέσουν!",
+            "fr": "Faux ! Une boulette : μου αρέσει. Plusieurs boulettes : μου αρέσουν !"
+          },
+          "touche": {
+            "text": "Ωχ! Τα αστεία μου δεν σου αρέσουν;",
+            "fr": "Aïe ! Mes blagues ne te plaisent pas ?"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Σου αρέσει να κερδίζεις, το βλέπω!",
+            "fr": "Bravo ! Tu aimes gagner, je le vois !"
+          }
+        },
+        "topic": {
+          "fr": "Athènes · goûts (μου αρέσει, μου αρέσουν)"
+        }
+      },
+      "souvenir": {
+        "id": "komboloi",
+        "title": {
+          "fr": "Un komboloi (chapelet de perles pour passer le temps)"
+        }
+      }
+    },
+    {
+      "stage": "meteores",
+      "superBoss": {
+        "id": "drakos",
+        "name": "Le Drakos",
+        "lines": {
+          "defi": {
+            "text": "Εγώ είμαι ο Δράκος και σηκώνω βράχους! Δείξε μου: ποιος σηκώνει τον βράχο;",
+            "fr": "Moi, je suis le Drakos et je soulève des rochers ! Montre-moi : qui soulève le rocher ?"
+          },
+          "moqueur": {
+            "text": "Λάθος! Ο Δράκος σηκώνει τον βράχο. Ο βράχος δεν σηκώνει τον Δράκο!",
+            "fr": "Faux ! Le Drakos soulève le rocher. Le rocher ne soulève pas le Drakos !"
+          },
+          "touche": {
+            "text": "Αχ! Ο βράχος έπεσε στο πόδι μου!",
+            "fr": "Aïe ! Le rocher m’est tombé sur le pied !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Νίκησες τον Δράκο! Ο αδερφός σου πέταξε στο Ζαγόρι, στις πηγές.",
+            "fr": "Bravo ! Tu as battu le Drakos ! Ton frère s’est envolé vers le Zagori, vers les sources."
+          }
+        },
+        "place": {
+          "fr": "les rochers des Météores"
+        }
+      },
+      "apprendreBoss": {
+        "id": "chelona",
+        "name": "La Tortue d’Ésope",
+        "lines": {
+          "defi": {
+            "text": "Είμαι πιο αργή από σένα, αλλά φτάνω πρώτη!",
+            "fr": "Je suis plus lente que toi, mais j’arrive la première !"
+          },
+          "moqueur": {
+            "text": "Όχι! Ο λαγός είναι πιο γρήγορος από μένα, αλλά εγώ είμαι πιο έξυπνη!",
+            "fr": "Non ! Le lièvre est plus rapide que moi, mais moi, je suis plus maligne !"
+          },
+          "touche": {
+            "text": "Ωχ! Τρέχεις πιο γρήγορα από μένα!",
+            "fr": "Aïe ! Tu cours plus vite que moi !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Σήμερα η γραμμή του τερματισμού είναι δική σου!",
+            "fr": "Bravo ! Aujourd’hui, la ligne d’arrivée est à toi !"
+          }
+        },
+        "topic": {
+          "fr": "Météores · comparatifs (πιο αργή από…)"
+        }
+      },
+      "souvenir": {
+        "id": "briki",
+        "title": {
+          "fr": "Un briki (petite cafetière en cuivre pour le café grec)"
+        }
+      }
+    },
+    {
+      "stage": "zagori",
+      "superBoss": {
+        "id": "neraida",
+        "name": "La Néréide",
+        "lines": {
+          "defi": {
+            "text": "Είμαι η Νεράιδα και χορεύω στην πηγή. Μετράς μαζί μου; Ένα, δύο, τρία…",
+            "fr": "Je suis la Néréide et je danse à la source. Tu comptes avec moi ? Un, deux, trois…"
+          },
+          "moqueur": {
+            "text": "Λάθος! Στις δέκα χορεύω, όχι στις έντεκα. Μετράς πολύ αργά!",
+            "fr": "Faux ! À dix heures je danse, pas à onze. Tu comptes trop lentement !"
+          },
+          "touche": {
+            "text": "Ωχ! Ο χορός μου σταμάτησε!",
+            "fr": "Oh ! Ma danse s’est arrêtée !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Μέτρησες σωστά! Ο αδερφός σου πέταξε στο Πήλιο, στα χωριά με τις καστανιές.",
+            "fr": "Bravo ! Tu as bien compté ! Ton frère s’est envolé vers le Pélion, vers les villages aux châtaigniers."
+          }
+        },
+        "place": {
+          "fr": "les sources du Zagori"
+        }
+      },
+      "apprendreBoss": {
+        "id": "martis",
+        "name": "Martis",
+        "lines": {
+          "defi": {
+            "text": "Στη μία έχει ήλιο, στις δύο χιονίζει!",
+            "fr": "À une heure, il y a du soleil, à deux heures, il neige !"
+          },
+          "moqueur": {
+            "text": "Λάθος! Τον Μάρτη ο καιρός αλλάζει κάθε ώρα. Στις τρεις βρέχει!",
+            "fr": "Faux ! En mars, le temps change à chaque heure. À trois heures, il pleut !"
+          },
+          "touche": {
+            "text": "Ωχ! Ο ήλιος μου έφυγε!",
+            "fr": "Aïe ! Mon soleil est parti !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Τον Απρίλιο έχει μόνο ήλιο. Πήγαινε στο καλό!",
+            "fr": "Bravo ! En avril, il n’y a que du soleil. Va, bonne route !"
+          }
+        },
+        "topic": {
+          "fr": "Zagori · dates, heure et météo"
+        }
+      },
+      "souvenir": {
+        "id": "gefyri",
+        "title": {
+          "fr": "Un petit pont de pierre en miniature"
+        }
+      }
+    },
+    {
+      "stage": "pilio",
+      "superBoss": {
+        "id": "vrykolakas",
+        "name": "Le Vrykolakas",
+        "lines": {
+          "defi": {
+            "text": "Χτυπάω την πόρτα μόνο μία φορά! Ποιανού είναι αυτή η πόρτα;",
+            "fr": "Je ne frappe à la porte qu’une seule fois ! À qui est cette porte ?"
+          },
+          "moqueur": {
+            "text": "Λάθος! Η πόρτα του σπιτιού, όχι «η πόρτα το σπίτι». Και δύο πόρτες, όχι «δύο πόρτα»!",
+            "fr": "Faux ! La porte de la maison, pas « η πόρτα το σπίτι ». Et deux portes, pas « δύο πόρτα » !"
+          },
+          "touche": {
+            "text": "Αχ! Η πόρτα με χτύπησε!",
+            "fr": "Aïe ! La porte m’a frappé !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Τα νησιά σε περιμένουν. Ο αδερφός σου πέταξε προς την Κέρκυρα.",
+            "fr": "Bravo ! Les îles t’attendent. Ton frère s’est envolé vers Corfou."
+          }
+        },
+        "place": {
+          "fr": "les ruelles d’un village du Pélion"
+        }
+      },
+      "apprendreBoss": {
+        "id": "koukouvagia",
+        "name": "La Chouette",
+        "lines": {
+          "defi": {
+            "text": "Τα παιδιά μου είναι τα πιο όμορφα του σχολείου!",
+            "fr": "Mes enfants sont les plus beaux de l’école !"
+          },
+          "moqueur": {
+            "text": "Λάθος! Λέμε «το βιβλίο μου», όχι «μου βιβλίο». Το βιβλίο μου, το βιβλίο σου!",
+            "fr": "Faux ! On dit « το βιβλίο μου », pas « μου βιβλίο ». Mon livre, ton livre !"
+          },
+          "touche": {
+            "text": "Αχ! Το φτερό μου!",
+            "fr": "Aïe ! Mon aile !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Το σχολείο μου έχει πάντα μια θέση για σένα.",
+            "fr": "Bravo ! Mon école a toujours une place pour toi."
+          }
+        },
+        "topic": {
+          "fr": "Pélion · possessifs (μου, σου, του, της)"
+        }
+      },
+      "souvenir": {
+        "id": "kastana",
+        "title": {
+          "fr": "Un petit sac de châtaignes"
+        }
+      }
+    },
+    {
+      "stage": "kerkyra",
+      "superBoss": {
+        "id": "stoicheio",
+        "name": "Le Stoicheio",
+        "lines": {
+          "defi": {
+            "text": "Φυλάω αυτό το σπίτι και ανοίγω μόνο σε όποιον ρωτάει σωστά. Ρώτα με!",
+            "fr": "Je garde cette maison et je n’ouvre qu’à celui qui demande correctement. Demande-moi !"
+          },
+          "moqueur": {
+            "text": "Λάθος! Χθες έφαγα ένα μήλο, σήμερα τρώω ένα μήλο, αύριο θα φάω ένα μήλο.",
+            "fr": "Faux ! Hier, j’ai mangé une pomme, aujourd’hui, je mange une pomme, demain, je mangerai une pomme."
+          },
+          "touche": {
+            "text": "Ωχ! Η ουρά μου!",
+            "fr": "Aïe ! Ma queue !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Ρώτησες σωστά, η πόρτα ανοίγει. Ο αδερφός σου πέταξε προς την Κρήτη.",
+            "fr": "Bravo ! Tu as bien demandé, la porte s’ouvre. Ton frère s’est envolé vers la Crète."
+          }
+        },
+        "place": {
+          "fr": "la vieille maison de Corfou"
+        }
+      },
+      "apprendreBoss": {
+        "id": "tzitzikas",
+        "name": "La Cigale",
+        "lines": {
+          "defi": {
+            "text": "Δεν θέλω να δουλέψω, θέλω να τραγουδήσω!",
+            "fr": "Je ne veux pas travailler, je veux chanter !"
+          },
+          "moqueur": {
+            "text": "Λάθος! Λέμε «θέλω να τραγουδήσω», όχι «θέλω τραγουδάω»!",
+            "fr": "Faux ! On dit « θέλω να τραγουδήσω », pas « θέλω τραγουδάω » !"
+          },
+          "touche": {
+            "text": "Ωχ! Έχασα τη φωνή μου!",
+            "fr": "Aïe ! J’ai perdu ma voix !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Εγώ πρέπει να δουλέψω φέτος, εσύ μπορείς να συνεχίσεις!",
+            "fr": "Bravo ! Moi, je dois travailler cette année, toi, tu peux continuer !"
+          }
+        },
+        "topic": {
+          "fr": "Corfou · θέλω, μπορώ, πρέπει + να"
+        }
+      },
+      "souvenir": {
+        "id": "koutali",
+        "title": {
+          "fr": "Une cuillère en bois d’olivier"
+        }
+      }
+    },
+    {
+      "stage": "kriti",
+      "superBoss": {
+        "id": "lamia",
+        "name": "La Lamia",
+        "lines": {
+          "defi": {
+            "text": "Το σπίτι μου είναι χάλια! Πού είναι το κλειδί; Το είδες;",
+            "fr": "Ma maison est un vrai désordre ! Où est la clé ? Tu l’as vue ?"
+          },
+          "moqueur": {
+            "text": "Λάθος! Το κλειδί; Το βλέπω! Και «μου το δίνεις», όχι «δίνεις μου το»!",
+            "fr": "Faux ! La clé ? Je la vois ! Et « μου το δίνεις » (tu me la donnes), pas « δίνεις μου το » !"
+          },
+          "touche": {
+            "text": "Αχ! Σκόνταψα πάνω στα πράγματά μου!",
+            "fr": "Aïe ! J’ai trébuché sur mes affaires !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Θα τα μαζέψω όλα. Ο αδερφός σου πέταξε προς τις Κυκλάδες, πέρα από τη θάλασσα.",
+            "fr": "Bravo ! Je vais tout ranger. Ton frère s’est envolé vers les Cyclades, de l’autre côté de la mer."
+          }
+        },
+        "place": {
+          "fr": "la montagne crétoise, dans une maison en désordre"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kavouras",
+        "name": "Le Petit Crabe",
+        "lines": {
+          "defi": {
+            "text": "Βρες με! Είμαι κάτω από την πέτρα, δίπλα στη θάλασσα.",
+            "fr": "Trouve-moi ! Je suis sous la pierre, à côté de la mer."
+          },
+          "moqueur": {
+            "text": "Λάθος! Δεν είμαι πάνω στην πέτρα, είμαι κάτω από την πέτρα!",
+            "fr": "Faux ! Je ne suis pas sur la pierre, je suis sous la pierre !"
+          },
+          "touche": {
+            "text": "Ωχ! Με βρήκες δίπλα στο νερό!",
+            "fr": "Aïe ! Tu m’as trouvé près de l’eau !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Τώρα είμαι πάνω στην πέτρα και σε χαιρετάω!",
+            "fr": "Bravo ! Maintenant, je suis sur la pierre et je te salue !"
+          }
+        },
+        "topic": {
+          "fr": "Crète · prépositions de lieu (πάνω, κάτω, δίπλα)"
+        }
+      },
+      "souvenir": {
+        "id": "lyra",
+        "title": {
+          "fr": "Une petite lyra (miniature à trois cordes)"
+        }
+      }
+    },
+    {
+      "stage": "kyklades",
+      "superBoss": {
+        "id": "gorgona",
+        "name": "La Gorgona",
+        "lines": {
+          "defi": {
+            "text": "Ζει ο βασιλιάς Αλέξανδρος; Πρέπει να απαντήσεις σωστά!",
+            "fr": "Le roi Alexandre vit-il ? Tu dois répondre juste !"
+          },
+          "moqueur": {
+            "text": "Λάθος! Θέλω να πεις: «Ζει και βασιλεύει!» Πες το σιγά, με τη φωνή της θάλασσας!",
+            "fr": "Faux ! Je veux que tu dises : « Il vit et il règne ! » Dis-le doucement, avec la voix de la mer !"
+          },
+          "touche": {
+            "text": "Αχ! Ένα κύμα με πέταξε πίσω!",
+            "fr": "Oh ! Une vague m’a rejetée en arrière !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Η θάλασσα ηρέμησε. Να πας στη Μάνη, εκεί πέταξε ο αδερφός σου!",
+            "fr": "Bravo ! La mer s’est calmée. Va en Mani, c’est là que ton frère s’est envolé !"
+          }
+        },
+        "place": {
+          "fr": "la haute mer des Cyclades"
+        }
+      },
+      "apprendreBoss": {
+        "id": "meltemi",
+        "name": "Le Meltémi",
+        "lines": {
+          "defi": {
+            "text": "Εσύ χτενίζεσαι; Εγώ σηκώνομαι!",
+            "fr": "Tu te coiffes ? Moi, je me lève !"
+          },
+          "moqueur": {
+            "text": "Λάθος! Εγώ σηκώνομαι, εσύ σηκώνεσαι, το καπέλο σηκώνεται!",
+            "fr": "Faux ! Moi, je me lève, toi, tu te lèves, le chapeau se lève !"
+          },
+          "touche": {
+            "text": "Ωχ! Ένα καπέλο με χτύπησε στο πρόσωπο!",
+            "fr": "Aïe ! Un chapeau m’a frappé au visage !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Σταματάω να φυσάω, κάθομαι και ξεκουράζομαι.",
+            "fr": "Bravo ! J’arrête de souffler, je m’assieds et je me repose."
+          }
+        },
+        "topic": {
+          "fr": "Cyclades · verbes en -ομαι, -άμαι"
+        }
+      },
+      "souvenir": {
+        "id": "kaiki",
+        "title": {
+          "fr": "Un petit caïque en bois (barque de pêcheur)"
+        }
+      }
+    },
+    {
+      "stage": "mani",
+      "superBoss": {
+        "id": "charos",
+        "name": "Le Charos",
+        "lines": {
+          "defi": {
+            "text": "Εγώ είμαι ο Χάρος, ο καβαλάρης στην άκρη της γης. Αν απαντήσεις σωστά, θα σε αφήσω να περάσεις.",
+            "fr": "Je suis Charos, le cavalier du bout de la terre. Si tu réponds juste, je te laisserai passer."
+          },
+          "moqueur": {
+            "text": "Λάθος! Το φτερό μου βρέθηκε στην ακτή. Αν ήμουν πελαργός, θα πετούσα μαζί σου!",
+            "fr": "Faux ! Ma plume a été trouvée sur le rivage. Si j’étais une cigogne, je volerais avec toi !"
+          },
+          "touche": {
+            "text": "Αχ! Το άλογό μου τρόμαξε!",
+            "fr": "Oh ! Mon cheval a pris peur !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Το πέρασμα ανοίγει. Κοίτα εκεί, στην άκρη της γης: ο αδερφός σου σε περιμένει!",
+            "fr": "Bravo ! Le passage s’ouvre. Regarde là-bas, au bout de la terre : ton frère t’attend !"
+          }
+        },
+        "place": {
+          "fr": "le cap Ténare, au bout de la terre"
+        }
+      },
+      "apprendreBoss": {
+        "id": "moira",
+        "name": "La Moira",
+        "lines": {
+          "defi": {
+            "text": "Ξέρω ότι ψάχνεις τον αδερφό σου. Αν μάθεις ελληνικά, θα τον βρεις!",
+            "fr": "Je sais que tu cherches ton frère. Si tu apprends le grec, tu le trouveras !"
+          },
+          "moqueur": {
+            "text": "Λάθος! Ξέρω ότι θέλεις να τον βρεις. Μαθαίνεις για να τον βρεις!",
+            "fr": "Faux ! Je sais que tu veux le retrouver. Tu apprends pour le retrouver !"
+          },
+          "touche": {
+            "text": "Ωχ! Έσπασε το μολύβι μου!",
+            "fr": "Aïe ! Mon crayon s’est cassé !"
+          },
+          "vaincu": {
+            "text": "Μπράβο! Ξέρω ότι θα τον βρεις. Πήγαινε, για να μην περιμένει άλλο!",
+            "fr": "Bravo ! Je sais que tu le retrouveras. Vas-y, pour qu’il n’attende pas plus longtemps !"
+          }
+        },
+        "topic": {
+          "fr": "Mani · ότι, αν, για να"
+        }
+      },
+      "souvenir": {
+        "id": "ftero",
+        "title": {
+          "fr": "Une plume de cigogne"
+        }
+      }
+    }
+  ]
+}

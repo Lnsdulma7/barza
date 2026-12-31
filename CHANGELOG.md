@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.319.0 — 2026-12-31 — Monde grec : voyage, quête, scènes, histoires, dessins (langue masquée)
+
+- Voyage en 8 étapes (Athènes, Météores, Zagori, Pélion, Corfou, Crète, Cyclades, Mani), 6 alliés, 8 boss de folklore et 8 boss d'Apprendre, 47 scènes du Jeu du jour et 14 histoires, en grec avec traduction française.
+- 96 dessins origami validés par Léo.
+- Textes relus par un relecteur indépendant (non natif) : 9 corrections. Faits de folklore non vérifiés sur source savante, validation humaine grecque souhaitable.
+- Le grec reste masqué.
+
 ## 0.318.0 — 2026-12-30 — Monde swahili, cours masqué
 
 - Le monde swahili est intégré, sans rien rendre visible : le voyage en 8 étapes (Dar es Salaam, Bagamoyo, Tanga, Zanzibar, Dodoma, Mwanza, Moshi, Serengeti), 6 alliés (Mama Neema, Juma, Baba Saidi, Bi Zawadi, Mzee Ally, Amina), la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en swahili avec traduction française seulement.
