@@ -117,11 +117,11 @@ export function themeTitle(id: string): string {
 const ORDRE_LECONS: Record<string, string[]> = {
   el: [
     // A1
-    'alfavito', 'eimai', 'arthro-genos', 'arthro-aoristo', 'echo', 'rimata-o', 'rimata-ao', 'aitiatiki', 'plithyntikos', 'epitheto', 'ktitika', 'arithmoi', 'ora-meres', 'erotimatika', 'arnisi', 'prothesis-se-apo',,
+    'alfavito', 'eimai', 'arthro-genos', 'arthro-aoristo', 'echo', 'rimata-o', 'rimata-ao', 'aitiatiki', 'plithyntikos', 'epitheto', 'ktitika', 'arithmoi', 'ora-meres', 'erotimatika', 'arnisi', 'prothesis-se-apo',
     // A2
-    'mou-aresei', 'theloboro-na', 'geniki', 'antonymies', 'aoristos', 'anomala-aoristou', 'mellontas', 'paratatikos', 'sygkritika', 'prothesis-topou', 'rimata-omai', 'imerominia-kairos', 'deiktikes', 'epirrimata',,
+    'mou-aresei', 'theloboro-na', 'geniki', 'antonymies', 'aoristos', 'anomala-aoristou', 'mellontas', 'paratatikos', 'sygkritika', 'prothesis-topou', 'rimata-omai', 'imerominia-kairos', 'deiktikes', 'epirrimata',
     // B1
-    'ypotaktiki-na', 'prostaktiki', 'oti-pos', 'schetiki-pou', 'paratatikos-aoristos', 'parakeimenos', 'syndyasmos-klitikon', 'synthiki-an', 'plithyntikos-anomala', 'geniki-plithyntiki', 'syndesmoi', 'arnisi-kanenas', 'stigmiaios-synechis',,
+    'ypotaktiki-na', 'prostaktiki', 'oti-pos', 'schetiki-pou', 'paratatikos-aoristos', 'parakeimenos', 'syndyasmos-klitikon', 'synthiki-an', 'plithyntikos-anomala', 'geniki-plithyntiki', 'syndesmoi', 'arnisi-kanenas', 'stigmiaios-synechis',
     // B2
     'pathitiki-foni', 'ypo-protasi-eicha', 'metochi-menos', 'ontas', 'aplo-apodosi', 'taxi-lexeon', 'ypertatiko', 'schetiki-opoios', 'apoteleso', 'aitia-epeidi', 'paragogi', 'aoristos-ypotaktiki',
   ],
