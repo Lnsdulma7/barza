@@ -2,7 +2,8 @@
 // puis fige l'XP des journées terminées (v0.11 ; la première fois, tout l'historique).
 import { loadEmbeddedPacks } from '../content/embedded'
 import { loadTargetLang } from '../i18n/ui-lang'
-import { getTargetLang } from '../engine/langs'
+import { getTargetLang, getUiLang } from '../engine/langs'
+import { allegerPack } from '../content/gloss-slim'
 import { db } from './db'
 import { PACKS_SYNC_KEY } from './packs-sync'
 import { marquerLancement } from '../lancement'
@@ -16,9 +17,11 @@ import { markFetesStart, syncFetePacks } from './fetes-data'
  * ≈ 200 Mo de mémoire) que la première fois après une mise à jour, un changement de langue apprise ou une importation.
  */
 async function syncEmbedded(): Promise<void> {
-  const marque = `${APP_VERSION}|${getTargetLang()}`
+  // La langue d'interface fait partie de la marque : les traductions gardées dans les mots installés en dépendent.
+  const ui = getUiLang()
+  const marque = `${APP_VERSION}|${getTargetLang()}|${ui}`
   if (!import.meta.env.DEV && localStorage.getItem(PACKS_SYNC_KEY) === marque && (await db.packs.count()) > 0) return
-  await syncEmbeddedPacks(await loadEmbeddedPacks())
+  await syncEmbeddedPacks((await loadEmbeddedPacks()).map((p) => allegerPack(p, ui)), db, new Date(), ui)
   localStorage.setItem(PACKS_SYNC_KEY, marque)
 }
 

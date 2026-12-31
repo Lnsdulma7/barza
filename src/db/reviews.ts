@@ -12,16 +12,16 @@ import { readPacks } from './packs-cache'
  * Installe ou met à jour les packs embarqués, puis crée les cartes manquantes.
  * Idempotent : peut tourner à chaque démarrage. Ne modifie jamais une carte existante.
  */
-export async function syncEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date()) {
+export async function syncEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date(), glossUi?: string) {
   let created = 0
   await base.transaction('rw', [base.packs, base.cards], async () => {
     // Une seule lecture des packs installés (toutes langues : on compare chacun à sa version embarquée), au lieu d'une lecture par pack puis d'une de plus.
     const byId = new Map<string, InstalledPack>((await readPacks(base, 'toutes')).map((p) => [p.id, p]))
     for (const pack of packs) {
       const installed = byId.get(pack.pack.id)
-      if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion) {
+      if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion || (glossUi !== undefined && installed.glossUi !== glossUi)) {
         if (installed?.source === 'importé' && compareSemver(installed.version, pack.pack.version) > 0) continue
-        const row: InstalledPack = { id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack }
+        const row: InstalledPack = { id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack, ...(glossUi !== undefined ? { glossUi } : {}) }
         await base.packs.put(row)
         byId.set(row.id, row)
       }
