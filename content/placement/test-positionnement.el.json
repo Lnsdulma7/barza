@@ -1,0 +1,1203 @@
+{
+  "id": "placement.el.v1",
+  "version": "1.0.0",
+  "reviewedAt": "2026-12-31",
+  "skills": {
+    "vocab-quotidien": {
+      "fr": "Vocabulaire du quotidien",
+      "pl": "Słownictwo codzienne",
+      "ru": "Повседневная лексика",
+      "it": "Vocabolario della vita quotidiana",
+      "de": "Alltagswortschatz",
+      "es": "Vocabulario cotidiano",
+      "en": "Everyday vocabulary"
+    },
+    "expressions": {
+      "fr": "Expressions toutes faites",
+      "pl": "Utarte wyrażenia",
+      "ru": "Устойчивые выражения",
+      "it": "Espressioni fatte",
+      "de": "Feste Wendungen",
+      "es": "Expresiones hechas",
+      "en": "Set expressions"
+    },
+    "grammaire-base": {
+      "fr": "Grammaire de base (cas, présent, passé)",
+      "pl": "Gramatyka podstawowa (przypadki, czas teraźniejszy, przeszły)",
+      "ru": "Базовая грамматика (падежи, настоящее и прошедшее время)",
+      "it": "Grammatica di base (casi, presente, passato)",
+      "de": "Grundgrammatik (Kasus, Präsens, Vergangenheit)",
+      "es": "Gramática básica (casos, presente, pasado)",
+      "en": "Basic grammar (cases, present, past)"
+    },
+    "temps-modes": {
+      "fr": "Subordonnées, conditionnel et formes avancées",
+      "pl": "Zdania podrzędne, tryb warunkowy i formy zaawansowane",
+      "ru": "Придаточные предложения, условное наклонение и продвинутые формы",
+      "it": "Subordinate, condizionale e forme avanzate",
+      "de": "Nebensätze, Konditional und fortgeschrittene Formen",
+      "es": "Subordinadas, condicional y formas avanzadas",
+      "en": "Subordinate clauses, conditional and advanced forms"
+    },
+    "ecoute": {
+      "fr": "Compréhension orale",
+      "pl": "Rozumienie ze słuchu",
+      "ru": "Аудирование",
+      "it": "Comprensione orale",
+      "de": "Hörverstehen",
+      "es": "Comprensión oral",
+      "en": "Listening comprehension"
+    }
+  },
+  "blocks": [
+    {
+      "id": "vocab",
+      "title": {
+        "fr": "Vocabulaire",
+        "pl": "Słownictwo",
+        "ru": "Лексика",
+        "it": "Vocabolario",
+        "de": "Wortschatz",
+        "es": "Vocabulario",
+        "en": "Vocabulary"
+      },
+      "questions": [
+        {
+          "id": "placement.el.vocab.krevati",
+          "level": "A1",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Το **κρεβάτι** μου είναι πολύ άνετο.",
+          "answer": "le lit",
+          "distractors": [
+            "la table",
+            "la fenêtre",
+            "le tapis"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.oikogeneia",
+          "level": "A1",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Αυτή είναι η **οικογένειά** μου: ο μπαμπάς, η μαμά και ο αδερφός μου.",
+          "answer": "la famille",
+          "distractors": [
+            "l'école",
+            "l'argent",
+            "la ville"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.tyri",
+          "level": "A1",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Θέλω ψωμί και **τυρί**.",
+          "answer": "le fromage",
+          "distractors": [
+            "le jambon",
+            "le sel",
+            "le sucre"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.ponokefalos",
+          "level": "A2",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Έχω **πονοκέφαλο** από το πρωί.",
+          "answer": "le mal de tête",
+          "distractors": [
+            "le mal de dos",
+            "le mal de gorge",
+            "le mal de ventre"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.aposkeves",
+          "level": "A2",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Οι **αποσκευές** μου είναι πολύ βαριές.",
+          "answer": "les bagages",
+          "distractors": [
+            "les billets",
+            "les vêtements",
+            "les courses"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.apodeixi",
+          "level": "A2",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Παρακαλώ, κρατήστε την **απόδειξη**.",
+          "answer": "le reçu",
+          "distractors": [
+            "la monnaie",
+            "le prix",
+            "la réduction"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.oura",
+          "level": "B1",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Στην τράπεζα υπάρχει μεγάλη **ουρά**.",
+          "answer": "la file d'attente",
+          "distractors": [
+            "la chaleur",
+            "la fermeture",
+            "la réduction"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.dikaiologia",
+          "level": "B1",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Δεν δέχομαι άλλη **δικαιολογία**.",
+          "answer": "l'excuse",
+          "distractors": [
+            "l'erreur",
+            "la punition",
+            "l'exception"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.zilia",
+          "level": "B1",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Η **ζήλια** δημιουργεί προβλήματα στη σχέση τους.",
+          "answer": "la jalousie",
+          "distractors": [
+            "la fatigue",
+            "la timidité",
+            "l'ennui"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.sygkentronomai",
+          "level": "B2",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Δεν μπορώ να **συγκεντρωθώ** με τον θόρυβο.",
+          "answer": "se concentrer",
+          "distractors": [
+            "se reposer",
+            "se souvenir",
+            "s'habituer"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.diapistono",
+          "level": "B2",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Ο γιατρός **διαπίστωσε** ότι υπάρχει πρόβλημα.",
+          "answer": "constater",
+          "distractors": [
+            "oublier",
+            "nier",
+            "prévoir"
+          ]
+        },
+        {
+          "id": "placement.el.vocab.enthar",
+          "level": "B2",
+          "skill": "vocab-quotidien",
+          "instruction": {
+            "fr": "Que veut dire le mot en gras ?",
+            "pl": "Co oznacza wyróżnione słowo?",
+            "ru": "Что означает выделенное слово?",
+            "it": "Che cosa significa la parola in grassetto?",
+            "de": "Was bedeutet das fett gedruckte Wort?",
+            "es": "¿Qué significa la palabra en negrita?",
+            "en": "What does the word in bold mean?"
+          },
+          "text": "Η δασκάλα **ενθαρρύνει** τους μαθητές.",
+          "answer": "encourager",
+          "distractors": [
+            "punir",
+            "interrompre",
+            "décourager"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "grammaire",
+      "title": {
+        "fr": "Grammaire",
+        "pl": "Gramatyka",
+        "ru": "Грамматика",
+        "it": "Grammatica",
+        "de": "Grammatik",
+        "es": "Gramática",
+        "en": "Grammar"
+      },
+      "questions": [
+        {
+          "id": "placement.el.gram.sto-trapezi",
+          "level": "A1",
+          "skill": "grammaire-base",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Το βιβλίο είναι πάνω ____ τραπέζι.",
+          "answer": "στο",
+          "distractors": [
+            "στη",
+            "στον",
+            "στην"
+          ],
+          "fr": "Le livre est sur la table.",
+          "pl": "Książka jest na stole.",
+          "ru": "Книга лежит на столе.",
+          "it": "Il libro è sul tavolo.",
+          "de": "Das Buch liegt auf dem Tisch.",
+          "es": "El libro está sobre la mesa.",
+          "en": "The book is on the table."
+        },
+        {
+          "id": "placement.el.gram.einai",
+          "level": "A1",
+          "skill": "grammaire-base",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Η Μαρία ____ φοιτήτρια.",
+          "answer": "είναι",
+          "distractors": [
+            "είμαι",
+            "είσαι",
+            "είμαστε"
+          ],
+          "fr": "Maria est étudiante.",
+          "pl": "Maria jest studentką.",
+          "ru": "Мария — студентка.",
+          "it": "Maria è una studentessa.",
+          "de": "Maria ist Studentin.",
+          "es": "María es estudiante.",
+          "en": "Maria is a student."
+        },
+        {
+          "id": "placement.el.gram.milao",
+          "level": "A1",
+          "skill": "grammaire-base",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Εγώ ____ ελληνικά.",
+          "answer": "μιλάω",
+          "distractors": [
+            "μιλάς",
+            "μιλάει",
+            "μιλάτε"
+          ],
+          "fr": "Je parle grec.",
+          "pl": "Mówię po grecku.",
+          "ru": "Я говорю по-гречески.",
+          "it": "Io parlo greco.",
+          "de": "Ich spreche Griechisch.",
+          "es": "Yo hablo griego.",
+          "en": "I speak Greek."
+        },
+        {
+          "id": "placement.el.gram.emeine",
+          "level": "A2",
+          "skill": "grammaire-base",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Χθες η μαμά ____ στο σπίτι.",
+          "answer": "έμεινε",
+          "distractors": [
+            "μένει",
+            "μένουμε",
+            "θα μείνει"
+          ],
+          "fr": "Hier, maman est restée à la maison.",
+          "pl": "Wczoraj mama została w domu.",
+          "ru": "Вчера мама осталась дома.",
+          "it": "Ieri la mamma è rimasta a casa.",
+          "de": "Gestern ist Mama zu Hause geblieben.",
+          "es": "Ayer mamá se quedó en casa.",
+          "en": "Yesterday, Mum stayed at home."
+        },
+        {
+          "id": "placement.el.gram.ton-filo",
+          "level": "A2",
+          "skill": "grammaire-base",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Βλέπω ____ φίλο μου.",
+          "answer": "τον",
+          "distractors": [
+            "ο",
+            "του",
+            "το"
+          ],
+          "fr": "Je vois mon ami.",
+          "pl": "Widzę mojego przyjaciela.",
+          "ru": "Я вижу своего друга.",
+          "it": "Vedo il mio amico.",
+          "de": "Ich sehe meinen Freund.",
+          "es": "Veo a mi amigo.",
+          "en": "I see my friend."
+        },
+        {
+          "id": "placement.el.gram.karekles",
+          "level": "A2",
+          "skill": "grammaire-base",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Στο δωμάτιο υπάρχουν δύο ____.",
+          "answer": "καρέκλες",
+          "distractors": [
+            "καρέκλα",
+            "καρέκλας",
+            "καρεκλών"
+          ],
+          "fr": "Dans la pièce, il y a deux chaises.",
+          "pl": "W pokoju są dwa krzesła.",
+          "ru": "В комнате два стула.",
+          "it": "Nella stanza ci sono due sedie.",
+          "de": "Im Zimmer stehen zwei Stühle.",
+          "es": "En la habitación hay dos sillas.",
+          "en": "In the room, there are two chairs."
+        },
+        {
+          "id": "placement.el.gram.tha-pigainame",
+          "level": "B1",
+          "skill": "temps-modes",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Αν έκανε ζέστη, ____ στη θάλασσα.",
+          "answer": "θα πηγαίναμε",
+          "distractors": [
+            "πηγαίνουμε",
+            "θα πάμε",
+            "πήγαμε"
+          ],
+          "fr": "S'il faisait chaud, nous irions à la mer.",
+          "pl": "Gdyby było ciepło, pojechalibyśmy nad morze.",
+          "ru": "Если бы было жарко, мы бы поехали на море.",
+          "it": "Se facesse caldo, andremmo al mare.",
+          "de": "Wenn es heiß wäre, würden wir ans Meer gehen.",
+          "es": "Si hiciera calor, iríamos al mar.",
+          "en": "If it were hot, we would go to the sea."
+        },
+        {
+          "id": "placement.el.gram.na-erthis",
+          "level": "B1",
+          "skill": "temps-modes",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Θέλω να ____ στην ώρα σου.",
+          "answer": "έρθεις",
+          "distractors": [
+            "ήρθες",
+            "έρθετε",
+            "θα έρθεις"
+          ],
+          "fr": "Je veux que tu viennes à l'heure.",
+          "pl": "Chcę, żeby twoje przyjście nastąpiło na czas.",
+          "ru": "Я хочу, чтобы ты пришёл вовремя.",
+          "it": "Voglio che tu venga in orario.",
+          "de": "Ich möchte, dass du pünktlich kommst.",
+          "es": "Quiero que vengas a tu hora.",
+          "en": "I want you to come on time."
+        },
+        {
+          "id": "placement.el.gram.pou",
+          "level": "B1",
+          "skill": "temps-modes",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Βλέπω τον άνθρωπο ____ μένει δίπλα μας.",
+          "answer": "που",
+          "distractors": [
+            "ότι",
+            "αν",
+            "ώστε"
+          ],
+          "fr": "Je vois l'homme qui habite à côté de chez nous.",
+          "pl": "Widzę człowieka, który mieszka obok nas.",
+          "ru": "Я вижу человека, который живёт рядом с нами.",
+          "it": "Vedo l'uomo che abita accanto a noi.",
+          "de": "Ich sehe den Mann, der neben uns wohnt.",
+          "es": "Veo al hombre que vive junto a nosotros.",
+          "en": "I see the man who lives next door to us."
+        },
+        {
+          "id": "placement.el.gram.an-kai",
+          "level": "B2",
+          "skill": "temps-modes",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "____ έκανε κρύο, περπατήσαμε πολλή ώρα.",
+          "answer": "Αν και",
+          "distractors": [
+            "Παρά",
+            "Μόλις",
+            "Ώστε"
+          ],
+          "fr": "Bien qu'il ait fait froid, nous avons marché longtemps.",
+          "pl": "Chociaż było zimno, długo szliśmy.",
+          "ru": "Хотя было холодно, мы долго гуляли.",
+          "it": "Anche se faceva freddo, abbiamo camminato a lungo.",
+          "de": "Obwohl es kalt war, sind wir lange gelaufen.",
+          "es": "Aunque hacía frío, caminamos mucho rato.",
+          "en": "Although it was cold, we walked for a long time."
+        },
+        {
+          "id": "placement.el.gram.toso",
+          "level": "B2",
+          "skill": "temps-modes",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "Όσο περισσότερο διαβάζεις, ____ περισσότερα ξέρεις.",
+          "answer": "τόσο",
+          "distractors": [
+            "πιο",
+            "πολύ",
+            "ούτε"
+          ],
+          "fr": "Plus tu lis, plus tu en sais.",
+          "pl": "Im więcej czytasz, tym więcej wiesz.",
+          "ru": "Чем больше читаешь, тем больше знаешь.",
+          "it": "Più leggi, più cose sai.",
+          "de": "Je mehr du liest, desto mehr weißt du.",
+          "es": "Cuanto más lees, más sabes.",
+          "en": "The more you read, the more you know."
+        },
+        {
+          "id": "placement.el.gram.diavazontas",
+          "level": "B2",
+          "skill": "temps-modes",
+          "instruction": {
+            "fr": "Complète la phrase",
+            "pl": "Uzupełnij zdanie",
+            "ru": "Допиши предложение",
+            "it": "Completa la frase",
+            "de": "Ergänze den Satz",
+            "es": "Completa la frase",
+            "en": "Complete the sentence"
+          },
+          "text": "____ το γράμμα, χαμογέλασε.",
+          "answer": "Διαβάζοντας",
+          "distractors": [
+            "Διαβασμένο",
+            "Διαβάζεται",
+            "Διαβάσει"
+          ],
+          "fr": "En lisant la lettre, elle a souri.",
+          "pl": "Czytając list, uśmiechnęła się.",
+          "ru": "Читая письмо, она улыбнулась.",
+          "it": "Leggendo la lettera, ha sorriso.",
+          "de": "Beim Lesen des Briefes lächelte sie.",
+          "es": "Al leer la carta, sonrió.",
+          "en": "While reading the letter, she smiled."
+        }
+      ]
+    },
+    {
+      "id": "expressions",
+      "title": {
+        "fr": "Expressions",
+        "pl": "Wyrażenia",
+        "ru": "Выражения",
+        "it": "Espressioni",
+        "de": "Redewendungen",
+        "es": "Expresiones",
+        "en": "Expressions"
+      },
+      "questions": [
+        {
+          "id": "placement.el.expr.kalimera",
+          "level": "A1",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Καλημέρα!**",
+          "answer": "Bonjour (le matin) !",
+          "distractors": [
+            "Bonne nuit !",
+            "Bon appétit !",
+            "Bon voyage !"
+          ]
+        },
+        {
+          "id": "placement.el.expr.kali-orexi",
+          "level": "A1",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Καλή όρεξη!**",
+          "answer": "Bon appétit !",
+          "distractors": [
+            "Bonne nuit !",
+            "Bon anniversaire !",
+            "Bonne chance !"
+          ]
+        },
+        {
+          "id": "placement.el.expr.ti-kaneis",
+          "level": "A1",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Τι κάνεις;**",
+          "answer": "Comment vas-tu ?",
+          "distractors": [
+            "Qui es-tu ?",
+            "Où vas-tu ?",
+            "Que veux-tu ?"
+          ]
+        },
+        {
+          "id": "placement.el.expr.den-echo-idea",
+          "level": "A2",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Δεν έχω ιδέα.**",
+          "answer": "Je n'en ai aucune idée.",
+          "distractors": [
+            "Je n'ai pas d'argent.",
+            "Je n'ai pas le temps.",
+            "Je n'ai pas faim."
+          ]
+        },
+        {
+          "id": "placement.el.expr.echo-pyreto",
+          "level": "A2",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Έχω πυρετό.**",
+          "answer": "J'ai de la fièvre.",
+          "distractors": [
+            "J'ai très faim.",
+            "J'ai peur.",
+            "J'ai froid aux mains."
+          ]
+        },
+        {
+          "id": "placement.el.expr.moy-leipeis",
+          "level": "A2",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Μου λείπεις.**",
+          "answer": "Tu me manques.",
+          "distractors": [
+            "Tu me déranges.",
+            "Tu me ressembles.",
+            "Tu me dois de l'argent."
+          ]
+        },
+        {
+          "id": "placement.el.expr.ti-krima",
+          "level": "B1",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Τι κρίμα!**",
+          "answer": "Quel dommage !",
+          "distractors": [
+            "Quelle chance !",
+            "Quelle surprise !",
+            "Quelle horreur !"
+          ]
+        },
+        {
+          "id": "placement.el.expr.pare-ton-chrono",
+          "level": "B1",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Πάρε τον χρόνο σου.**",
+          "answer": "Prends ton temps.",
+          "distractors": [
+            "Dépêche-toi.",
+            "Regarde l'heure.",
+            "Reviens plus tard."
+          ]
+        },
+        {
+          "id": "placement.el.expr.kata-ti-gnomi",
+          "level": "B1",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Κατά τη γνώμη μου**, έχεις δίκιο.",
+          "answer": "À mon avis",
+          "distractors": [
+            "Contre mon avis",
+            "Sans mon avis",
+            "Après mon départ"
+          ]
+        },
+        {
+          "id": "placement.el.expr.epesa-apo-ta-synnefa",
+          "level": "B2",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Έπεσα από τα σύννεφα.**",
+          "answer": "J'ai été complètement surpris.",
+          "distractors": [
+            "J'ai eu très peur.",
+            "Je suis tombé malade.",
+            "Je me suis mis en colère."
+          ]
+        },
+        {
+          "id": "placement.el.expr.den-vgazo-akri",
+          "level": "B2",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Δεν βγάζω άκρη.**",
+          "answer": "Je n'y comprends rien.",
+          "distractors": [
+            "Je n'ai envie de rien.",
+            "Je n'ai plus d'argent.",
+            "Je n'ai rien à dire."
+          ]
+        },
+        {
+          "id": "placement.el.expr.chtypao-xylo",
+          "level": "B2",
+          "skill": "expressions",
+          "instruction": {
+            "fr": "Que veut dire cette expression ?",
+            "pl": "Co oznacza to wyrażenie?",
+            "ru": "Что означает это выражение?",
+            "it": "Che cosa significa questa espressione?",
+            "de": "Was bedeutet diese Redewendung?",
+            "es": "¿Qué significa esta expresión?",
+            "en": "What does this expression mean?"
+          },
+          "text": "**Χτυπάω ξύλο.**",
+          "answer": "Je touche du bois (pour conjurer le sort).",
+          "distractors": [
+            "Je frappe à la porte.",
+            "Je coupe du bois pour l'hiver.",
+            "Je construis une maison."
+          ]
+        }
+      ]
+    },
+    {
+      "id": "ecoute",
+      "title": {
+        "fr": "Écoute",
+        "pl": "Słuchanie",
+        "ru": "Слушай",
+        "it": "Ascolta",
+        "de": "Hören",
+        "es": "Escucha",
+        "en": "Listen"
+      },
+      "audio": true,
+      "questions": [
+        {
+          "id": "placement.el.ecoute.pou-stasi",
+          "level": "A1",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Πού είναι η στάση;",
+          "answer": "Où est l'arrêt de bus ?",
+          "distractors": [
+            "Où est la gare ?",
+            "Quand part le bus ?",
+            "Combien coûte le billet ?"
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.dipsao",
+          "level": "A1",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Διψάω πολύ.",
+          "answer": "J'ai très soif.",
+          "distractors": [
+            "J'ai très faim.",
+            "J'ai très sommeil.",
+            "J'ai très froid."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.adelfia",
+          "level": "A1",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Έχω έναν αδερφό και δύο αδερφές.",
+          "answer": "J'ai un frère et deux sœurs.",
+          "distractors": [
+            "J'ai deux frères et une sœur.",
+            "J'ai un frère et une sœur.",
+            "Je n'ai ni frère ni sœur."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.evreche",
+          "level": "A2",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Χθες θέλαμε να βγούμε, αλλά έβρεχε.",
+          "answer": "Hier, nous voulions sortir, mais il pleuvait.",
+          "distractors": [
+            "Hier, nous sommes sortis malgré la pluie.",
+            "Demain, nous voudrions sortir, mais il pleuvra.",
+            "Nous voulons sortir demain, s'il ne pleut pas."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.avrio-ergazomai",
+          "level": "A2",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Αύριο θα δουλεύω μέχρι τις έξι.",
+          "answer": "Demain, je travaillerai jusqu'à six heures.",
+          "distractors": [
+            "Hier, j'ai travaillé jusqu'à six heures.",
+            "Demain, je commencerai à travailler à six heures.",
+            "Demain, je ne travaille pas."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.tragoudi",
+          "level": "A2",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Μου αρέσει αυτό το τραγούδι, αλλά είναι λίγο λυπητερό.",
+          "answer": "J'aime cette chanson, mais elle est un peu triste.",
+          "distractors": [
+            "Je n'aime pas cette chanson, elle est trop triste.",
+            "J'aime cette chanson, elle est très joyeuse.",
+            "Je connais cette chanson, mais elle est un peu longue."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.an-eichame",
+          "level": "B1",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Αν είχαμε περισσότερο χρόνο, θα επισκεπτόμασταν πιο συχνά τους γονείς μας.",
+          "answer": "Si nous avions plus de temps, nous rendrions visite plus souvent à nos parents.",
+          "distractors": [
+            "Nous avons plus de temps, nous rendons souvent visite à nos parents.",
+            "Nous avons rendu visite à nos parents, donc nous avons moins de temps.",
+            "Si nous avions eu plus de temps, nous aurions voyagé."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.giatros",
+          "level": "B1",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Ο γιατρός είπε ότι πρέπει να ξεκουράζομαι περισσότερο.",
+          "answer": "Le médecin a dit que je dois me reposer davantage.",
+          "distractors": [
+            "Le médecin a dit que je dois travailler davantage.",
+            "Le médecin dit que je me suis assez reposé.",
+            "Je dois dire au médecin que je me repose plus."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.eno-perimename",
+          "level": "B1",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Ενώ περιμέναμε το τρένο, άρχισε να βρέχει δυνατά.",
+          "answer": "Pendant que nous attendions le train, il s'est mis à pleuvoir fort.",
+          "distractors": [
+            "Nous avons attendu le train jusqu'à ce que la pluie s'arrête.",
+            "Le train est arrivé alors qu'il pleuvait fort.",
+            "Nous attendons le train parce qu'il pleut fort."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.para-tin-koyrasi",
+          "level": "B2",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Παρά την κούραση, ετοιμαζόταν για τις εξετάσεις πολλή ώρα.",
+          "answer": "Malgré la fatigue, elle se préparait longuement aux examens.",
+          "distractors": [
+            "À cause de la fatigue, elle a raté les examens.",
+            "Comme elle est fatiguée, elle ne passera pas les examens.",
+            "Elle s'est reposée longuement avant les examens."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.oso-perissotero",
+          "level": "B2",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Όσο περισσότερο το σκέφτομαι, τόσο λιγότερο καταλαβαίνω.",
+          "answer": "Plus j'y pense, moins je comprends.",
+          "distractors": [
+            "Plus j'y pense, plus je comprends.",
+            "Moins j'y pense, moins je comprends.",
+            "J'y pense depuis longtemps, mais je comprends."
+          ]
+        },
+        {
+          "id": "placement.el.ecoute.as-apofasisei",
+          "level": "B2",
+          "skill": "ecoute",
+          "instruction": {
+            "fr": "Écoute et choisis le sens",
+            "pl": "Posłuchaj i wybierz znaczenie",
+            "ru": "Послушай и выбери значение",
+            "it": "Ascolta e scegli il significato",
+            "de": "Höre zu und wähle die Bedeutung",
+            "es": "Escucha y elige el significado",
+            "en": "Listen and choose the meaning"
+          },
+          "text": "Ας αποφασίσει μόνος του τι θα κάνει.",
+          "answer": "Qu'il décide lui-même de ce qu'il va faire.",
+          "distractors": [
+            "Il ne sait pas ce qu'il va faire.",
+            "Il a décidé de ne rien faire.",
+            "Décide toi-même de ce que tu feras."
+          ]
+        }
+      ]
+    }
+  ]
+}

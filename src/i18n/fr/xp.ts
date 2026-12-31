@@ -101,6 +101,7 @@ export const xpFin = {
   cwikla: 'Bonus ćwikła',
   ail: 'Bonus ail mariné',
   achari: 'Bonus achari ya embe',
+  tyrokafteri: 'Bonus tyrokafteri',
   huile: 'Bonus huile pimentée',
   pimenton: 'Bonus pimentón',
   reduite: 'XP réduite : déjà vus aujourd’hui ou maîtrisés ({n})',

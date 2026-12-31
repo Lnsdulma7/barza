@@ -24,6 +24,7 @@ import skinsItFile from '../../content/fetes/skins.it.json'
 import skinsRuFile from '../../content/fetes/skins.ru.json'
 import skinsPlFile from '../../content/fetes/skins.pl.json'
 import skinsUkFile from '../../content/fetes/skins.uk.json'
+import skinsElFile from '../../content/fetes/skins.el.json'
 import { BOOT_TARGET_LANG } from '../engine/langs'
 import { glossData } from '../engine/gloss'
 import { applySkin, chestKeyFete, feteReussie, grantSkins, parseFeteChest, rollFeteChest, skinsOf, skinsOfFete, storeSkin, type SkinDef } from '../engine/skins'
@@ -40,16 +41,17 @@ const skinsIt = glossData(skinsItFile)
 const skinsRu = glossData(skinsRuFile)
 const skinsPl = glossData(skinsPlFile)
 const skinsUk = glossData(skinsUkFile)
+const skinsEl = glossData(skinsElFile)
 /** Monde swahili : skins chargés à la demande (garde-fou de performance : aucun import statique de contenu d'une nouvelle langue). */
 const skinsSw = glossData(BOOT_TARGET_LANG === 'sw' ? (await import('../../content/fetes/skins.sw.json')).default : { skins: [] })
 
 /** Les 45 skins de fête du monde choisi (content/fetes/skins.json, ou skins.en.json pour l'anglais). */
-export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : BOOT_TARGET_LANG === 'es' ? skinsEs.skins : BOOT_TARGET_LANG === 'de' ? skinsDe.skins : BOOT_TARGET_LANG === 'it' ? skinsIt.skins : BOOT_TARGET_LANG === 'ru' ? skinsRu.skins : BOOT_TARGET_LANG === 'pl' ? skinsPl.skins : BOOT_TARGET_LANG === 'uk' ? skinsUk.skins : BOOT_TARGET_LANG === 'sw' ? skinsSw.skins : skinsRo.skins) as SkinDef[]
+export const SKIN_DEFS = (BOOT_TARGET_LANG === 'en' ? skinsEn.skins : BOOT_TARGET_LANG === 'es' ? skinsEs.skins : BOOT_TARGET_LANG === 'de' ? skinsDe.skins : BOOT_TARGET_LANG === 'it' ? skinsIt.skins : BOOT_TARGET_LANG === 'ru' ? skinsRu.skins : BOOT_TARGET_LANG === 'pl' ? skinsPl.skins : BOOT_TARGET_LANG === 'uk' ? skinsUk.skins : BOOT_TARGET_LANG === 'el' ? skinsEl.skins : BOOT_TARGET_LANG === 'sw' ? skinsSw.skins : skinsRo.skins) as SkinDef[]
 /**
  * Tous les skins des deux mondes : un skin gagné dans l'autre monde garde son icône et son nom. Le monde courant passe en
  * dernier : pour les six identifiants partagés (anniversaire, Ziua Barzei), c'est son nom qui s'affiche.
  */
-const MONDES: Record<string, SkinDef[]> = { ro: skinsRo.skins, en: skinsEn.skins, es: skinsEs.skins, de: skinsDe.skins, it: skinsIt.skins, ru: skinsRu.skins, pl: skinsPl.skins, uk: skinsUk.skins, sw: skinsSw.skins } as Record<string, SkinDef[]>
+const MONDES: Record<string, SkinDef[]> = { ro: skinsRo.skins, en: skinsEn.skins, es: skinsEs.skins, de: skinsDe.skins, it: skinsIt.skins, ru: skinsRu.skins, pl: skinsPl.skins, uk: skinsUk.skins, el: skinsEl.skins, sw: skinsSw.skins } as Record<string, SkinDef[]>
 const AUTRE_MONDE: SkinDef[] = Object.entries(MONDES).filter(([lang]) => lang !== (BOOT_TARGET_LANG in MONDES ? BOOT_TARGET_LANG : 'ro')).flatMap(([, skins]) => skins)
 export const SKIN_BY_ID = new Map([...AUTRE_MONDE, ...SKIN_DEFS].map((d) => [d.id, d]))
 

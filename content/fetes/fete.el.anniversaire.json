@@ -1,0 +1,391 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "el",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "el.fete.anniversaire",
+  "version": "1.0.1",
+  "title": {
+   "fr": "Fête : Ton anniversaire",
+   "pl": "Święto: Twoje urodziny",
+   "ru": "Праздник: Твой день рождения",
+   "it": "Festa: il tuo compleanno",
+   "de": "Fest: Dein Geburtstag",
+   "es": "Fiesta: Tu cumpleaños",
+   "en": "Holiday: Your birthday"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-anniversaire"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "note": "Création du pack de la fête du monde grec. Relecture indépendante (non native) faite : 1 corrections appliquées."
+   },
+   {
+    "version": "1.0.1",
+    "date": "2026-12-31",
+    "note": "Traductions en, es, de, it, ru, pl (relecture indépendante, non native)"
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.el.fete-anniversaire",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "fr": "Ton anniversaire",
+   "pl": "Twoje urodziny",
+   "ru": "Твой день рождения",
+   "it": "Il tuo compleanno",
+   "de": "Dein Geburtstag",
+   "es": "Tu cumpleaños",
+   "en": "Your birthday",
+   "title": {
+    "fr": "Ton anniversaire",
+    "pl": "Twoje urodziny",
+    "ru": "Твой день рождения",
+    "it": "Il tuo compleanno",
+    "de": "Dein Geburtstag",
+    "es": "Tu cumpleaños",
+    "en": "Your birthday"
+   },
+   "body": {
+    "fr": "Aujourd’hui, ce sont tes **γενέθλια** ! En Grèce, on apporte une **τούρτα** avec des **κεριά**, on fait un vœu et on souffle les bougies. On dit « Χρόνια πολλά ! » et parfois « Να τα εκατοστίσεις ! », c’est-à-dire « puisses-tu arriver à cent ans ». Beaucoup de gens fêtent aussi leur **γιορτή**, le jour de leur prénom.",
+    "pl": "Dzisiaj są twoje **γενέθλια**! W Grecji przynosi się **τούρτα** z **κεριά**, pomyśli się życzenie i zdmuchuje świeczki. Mówi się „Χρόνια πολλά!”, a czasem „Να τα εκατοστίσεις!”, czyli „obyś dożył(a) stu lat”. Wiele osób obchodzi też swoją **γιορτή**, czyli dzień swojego imienia.",
+    "ru": "Сегодня твой день рождения — **γενέθλια**! В Греции приносят **τούρτα** со **κεριά**, загадывают желание и задувают свечи. Говорят «Χρόνια πολλά!», а иногда «Να τα εκατοστίσεις!», то есть «дожить тебе до ста лет». Многие отмечают и свою **γιορτή** — день своего имени.",
+    "it": "Oggi sono i tuoi **γενέθλια**! In Grecia si porta una **τούρτα** con delle candeline (**κεριά**), si esprime un desiderio e si soffia sulle candeline. Si dice « Χρόνια πολλά! » e a volte « Να τα εκατοστίσεις! », cioè « che tu possa arrivare a cent'anni ». Molte persone festeggiano anche la loro **γιορτή**, l'onomastico.",
+    "de": "Heute hast du **γενέθλια**! In Griechenland bringt man eine **τούρτα** mit **κεριά**, wünscht sich etwas und bläst die Kerzen aus. Man sagt „Χρόνια πολλά!“ und manchmal „Να τα εκατοστίσεις!“, also „mögest du hundert Jahre alt werden“. Viele feiern auch ihre **γιορτή**, den Namenstag.",
+    "es": "Hoy son tus **γενέθλια**. En Grecia se lleva una **τούρτα** con **κεριά**, se pide un deseo y se soplan las velas. Se dice «Χρόνια πολλά!» y a veces «Να τα εκατοστίσεις!», es decir, «que llegues a los cien años». Mucha gente también celebra su **γιορτή**, el día de su santo.",
+    "en": "Today is your **γενέθλια**! In Greece, people bring a **τούρτα** with **κεριά**, make a wish, and blow out the candles. People say “Χρόνια πολλά!” and sometimes “Να τα εκατοστίσεις!”, meaning “may you reach a hundred”. Many people also celebrate their **γιορτή**, their name day."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.el.fete-anniversaire.giorti",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "γιορτή",
+   "fr": "fête (en particulier la fête du prénom)",
+   "pl": "święto (zwłaszcza imieniny)",
+   "ru": "праздник (особенно именины)",
+   "it": "festa (in particolare l'onomastico)",
+   "de": "Fest (besonders der Namenstag)",
+   "es": "fiesta (en especial el santo)",
+   "en": "celebration (especially a name day)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "γιορτές",
+    "gen": "γιορτής"
+   },
+   "examples": [
+    {
+     "text": "Σήμερα έχει γιορτή η γειτόνισσά μου.",
+     "fr": "Aujourd'hui, c'est la fête de ma voisine.",
+     "pl": "Dzisiaj są imieniny mojej sąsiadki.",
+     "ru": "Сегодня у моей соседки именины.",
+     "it": "Oggi è l'onomastico della mia vicina.",
+     "de": "Heute hat meine Nachbarin Namenstag.",
+     "es": "Hoy es el santo de mi vecina.",
+     "en": "Today is my neighbor's name day."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.el.fete-anniversaire.keri",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "κερί",
+   "fr": "bougie",
+   "pl": "świeczka",
+   "ru": "свеча",
+   "it": "candela",
+   "de": "Kerze",
+   "es": "vela",
+   "en": "candle",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "pl": "κεριά",
+    "gen": "κεριού"
+   },
+   "examples": [
+    {
+     "text": "Η τούρτα έχει πέντε κεριά.",
+     "fr": "Il y a cinq bougies sur le gâteau.",
+     "pl": "Na torcie jest pięć świeczek.",
+     "ru": "На торте пять свечей.",
+     "it": "Ci sono cinque candeline sulla torta.",
+     "de": "Auf der Torte sind fünf Kerzen.",
+     "es": "Hay cinco velas en el pastel.",
+     "en": "There are five candles on the cake."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.el.fete-anniversaire.tourta",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "τούρτα",
+   "fr": "gâteau (de fête)",
+   "pl": "tort (urodzinowy)",
+   "ru": "торт (праздничный)",
+   "it": "torta (di festa)",
+   "de": "Torte (zum Feiern)",
+   "es": "pastel (de fiesta)",
+   "en": "cake (celebration cake)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "τούρτες",
+    "gen": "τούρτας"
+   },
+   "examples": [
+    {
+     "text": "Η μαμά φτιάχνει τούρτα.",
+     "fr": "Maman fait un gâteau.",
+     "pl": "Mama robi tort.",
+     "ru": "Мама готовит торт.",
+     "it": "La mamma fa una torta.",
+     "de": "Mama macht eine Torte.",
+     "es": "Mamá hace un pastel.",
+     "en": "Mom is making a cake."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.el.fete-anniversaire.baloni",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "μπαλόνι",
+   "fr": "ballon (gonflable)",
+   "pl": "balonik (nadmuchiwany)",
+   "ru": "воздушный шарик",
+   "it": "palloncino (gonfiabile)",
+   "de": "Luftballon",
+   "es": "globo (inflable)",
+   "en": "balloon (inflatable)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "n",
+   "forms": {
+    "pl": "μπαλόνια",
+    "gen": "μπαλονιού"
+   },
+   "examples": [
+    {
+     "text": "Το παιδί έχει ένα κόκκινο μπαλόνι.",
+     "fr": "L'enfant a un ballon rouge.",
+     "pl": "Dziecko ma czerwony balonik.",
+     "ru": "У ребёнка красный шарик.",
+     "it": "Il bambino ha un palloncino rosso.",
+     "de": "Das Kind hat einen roten Luftballon.",
+     "es": "El niño tiene un globo rojo.",
+     "en": "The child has a red balloon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.el.fete-anniversaire.ekplixi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "έκπληξη",
+   "fr": "surprise",
+   "pl": "niespodzianka",
+   "ru": "сюрприз",
+   "it": "sorpresa",
+   "de": "Überraschung",
+   "es": "sorpresa",
+   "en": "surprise",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "gender": "f",
+   "forms": {
+    "pl": "εκπλήξεις",
+    "gen": "έκπληξης"
+   },
+   "examples": [
+    {
+     "text": "Έχω μια έκπληξη για σένα.",
+     "fr": "J'ai une surprise pour toi.",
+     "pl": "Mam dla ciebie niespodziankę.",
+     "ru": "У меня для тебя сюрприз.",
+     "it": "Ho una sorpresa per te.",
+     "de": "Ich habe eine Überraschung für dich.",
+     "es": "Tengo una sorpresa para ti.",
+     "en": "I have a surprise for you."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.el.fete-anniversaire.svino",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "σβήνω",
+   "fr": "souffler (une bougie), éteindre",
+   "pl": "zdmuchiwać (świeczkę), gasić",
+   "ru": "задувать (свечу), гасить",
+   "it": "spegnere (una candela)",
+   "de": "ausblasen, löschen (eine Kerze)",
+   "es": "apagar (una vela)",
+   "en": "to blow out (a candle)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "present": "σβήνω",
+    "s3": "σβήνει",
+    "perf": "σβήσω"
+   },
+   "examples": [
+    {
+     "text": "Το παιδί σβήνει τα κεριά.",
+     "fr": "L'enfant souffle les bougies.",
+     "pl": "Dziecko zdmuchuje świeczki.",
+     "ru": "Ребёнок задувает свечи.",
+     "it": "Il bambino spegne le candeline.",
+     "de": "Das Kind bläst die Kerzen aus.",
+     "es": "El niño apaga las velas.",
+     "en": "The child blows out the candles."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.el.fete-anniversaire.hronia-polla",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Χρόνια πολλά!",
+   "fr": "Joyeux anniversaire ! (littéralement : de nombreuses années)",
+   "pl": "Wszystkiego najlepszego! (dosłownie: wiele lat)",
+   "ru": "С днём рождения! (буквально: многие годы)",
+   "it": "Buon compleanno! (letteralmente: molti anni)",
+   "de": "Alles Gute zum Geburtstag! (wörtlich: viele Jahre)",
+   "es": "¡Feliz cumpleaños! (literalmente: muchos años)",
+   "en": "Happy birthday! (literally: many years)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Χρόνια πολλά, αγαπητή Μαρία!",
+     "fr": "Joyeux anniversaire, chère Marie !",
+     "pl": "Wszystkiego najlepszego, droga Mario!",
+     "ru": "С днём рождения, дорогая Мария!",
+     "it": "Buon compleanno, cara Maria!",
+     "de": "Alles Gute zum Geburtstag, liebe Maria!",
+     "es": "¡Feliz cumpleaños, querida María!",
+     "en": "Happy birthday, dear Maria!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.el.fete-anniversaire.kane-mia-efhi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Κάνε μια ευχή!",
+   "fr": "Fais un vœu !",
+   "pl": "Pomyśl życzenie!",
+   "ru": "Загадай желание!",
+   "it": "Esprimi un desiderio!",
+   "de": "Wünsch dir was!",
+   "es": "¡Pide un deseo!",
+   "en": "Make a wish!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Κλείσε τα μάτια και κάνε μια ευχή!",
+     "fr": "Ferme les yeux et fais un vœu !",
+     "pl": "Zamknij oczy i pomyśl życzenie!",
+     "ru": "Закрой глаза и загадай желание!",
+     "it": "Chiudi gli occhi ed esprimi un desiderio!",
+     "de": "Schließe die Augen und wünsch dir was!",
+     "es": "¡Cierra los ojos y pide un deseo!",
+     "en": "Close your eyes and make a wish!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.el.fete-anniversaire.na-ta-ekatostisis",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Να τα εκατοστίσεις!",
+   "fr": "Puisses-tu arriver à cent ans ! (vœu d’anniversaire)",
+   "pl": "Obyś dożył(a) stu lat! (życzenie urodzinowe)",
+   "ru": "Дожить тебе до ста лет! (пожелание на день рождения)",
+   "it": "Che tu possa arrivare a cent'anni! (augurio di compleanno)",
+   "de": "Mögest du hundert werden! (Geburtstagswunsch)",
+   "es": "¡Que llegues a los cien años! (deseo de cumpleaños)",
+   "en": "May you reach a hundred! (birthday wish)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Χρόνια πολλά και να τα εκατοστίσεις!",
+     "fr": "Joyeux anniversaire, et puisses-tu arriver à cent ans !",
+     "pl": "Wszystkiego najlepszego i obyś dożył(a) stu lat!",
+     "ru": "С днём рождения, и дожить тебе до ста лет!",
+     "it": "Buon compleanno e che tu possa arrivare a cent'anni!",
+     "de": "Alles Gute zum Geburtstag und mögest du hundert werden!",
+     "es": "¡Feliz cumpleaños y que llegues a los cien años!",
+     "en": "Happy birthday, and may you reach a hundred!"
+    }
+   ]
+  }
+ ]
+}

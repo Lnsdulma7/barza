@@ -12,6 +12,7 @@ import textesItBruts from '../../content/fetes/textes.it.json'
 import textesRuBruts from '../../content/fetes/textes.ru.json'
 import textesPlBruts from '../../content/fetes/textes.pl.json'
 import textesUkBruts from '../../content/fetes/textes.uk.json'
+import textesElBruts from '../../content/fetes/textes.el.json'
 
 /** Le monde anglais a ses propres fêtes (content/fetes/calendrier.en.json) : mêmes mécanismes, autres identifiants. */
 const EN = BOOT_TARGET_LANG === 'en'
@@ -32,6 +33,9 @@ const textesRu = glossData(textesRuBruts)
 const UK = BOOT_TARGET_LANG === 'uk'
 const textesPl = glossData(textesPlBruts)
 const textesUk = glossData(textesUkBruts)
+const textesEl = glossData(textesElBruts)
+/** Le monde grec : même principe (content/fetes/textes.el.json). */
+const EL = BOOT_TARGET_LANG === 'el'
 /**
  * Le monde swahili : même principe (content/fetes/textes.sw.json), glose française seule. Chargé à la demande seulement quand le
  * swahili est la langue apprise (garde-fou de performance : aucun nouvel import statique de contenu d'une langue).
@@ -43,12 +47,12 @@ export type Carte = 'brodee' | 'postale' | 'troupe'
 export type FeteMusique = 'fanfare' | 'colinda'
 
 export function carteOf(feteId: string): Carte {
-  if (feteId === 'craciun' || feteId === 'christmas' || feteId === 'navidad' || feteId === 'weihnachten' || feteId === 'natale' || feteId === 'novyy-god' || feteId === 'wigilia' || feteId === 'rizdvo' || feteId === 'krismasi') return 'troupe'
+  if (feteId === 'craciun' || feteId === 'christmas' || feteId === 'navidad' || feteId === 'weihnachten' || feteId === 'natale' || feteId === 'novyy-god' || feteId === 'wigilia' || feteId === 'rizdvo' || feteId === 'christougenna' || feteId === 'krismasi') return 'troupe'
   if (feteId === 'anniversaire' || feteId === 'ziua-barza') return 'postale'
   return 'brodee'
 }
 
-const HIVER = new Set(['ziua-barza', 'craciun', 'anul-nou', 'craciun-vechi', 'boboteaza', 'new-year', 'christmas', 'boxing', 'nochevieja', 'reyes', 'navidad', 'constitucion', 'silvester', 'nikolaus', 'weihnachten', 'befana', 'natale', 'capodanno', 'novyy-god', 'rozhdestvo', 'staryy-novyy-god', 'kreshchenie', 'sylwester', 'trzech-kroli', 'wigilia', 'mykolai', 'sviatyi-vechir', 'rizdvo', 'shchedryi-vechir', 'vechornytsi', 'mwaka-mpya', 'krismasi'])
+const HIVER = new Set(['ziua-barza', 'craciun', 'anul-nou', 'craciun-vechi', 'boboteaza', 'new-year', 'christmas', 'boxing', 'nochevieja', 'reyes', 'navidad', 'constitucion', 'silvester', 'nikolaus', 'weihnachten', 'befana', 'natale', 'capodanno', 'novyy-god', 'rozhdestvo', 'staryy-novyy-god', 'kreshchenie', 'sylwester', 'trzech-kroli', 'wigilia', 'mykolai', 'sviatyi-vechir', 'rizdvo', 'shchedryi-vechir', 'vechornytsi', 'protochronia', 'christougenna', 'mwaka-mpya', 'krismasi'])
 /** Fêtes sobres du monde anglais : pas de musique, pas de confettis (Remembrance Day). */
 const SANS_MUSIQUE = new Set(['remembrance', 'todos-santos', 'ognissanti', 'liberazione', 'wszystkich-swietych'])
 /** Fête sobre : ni musique ni confettis. */
@@ -158,6 +162,19 @@ export const FETE_COULEURS: Record<string, [string, string, string, string]> = {
   pokrova: ['#4a5a6a', '#f6eee2', '#e9b872', '#ffffff'],
   pysmennist: ['#2a3a6a', '#e9b872', '#f6eee2', '#ffffff'],
   vechornytsi: ['#3a2a4a', '#e9b872', '#ffd23f', '#ffffff'],
+  // Monde grec (jamais bleu et blanc en deux aplats).
+  protochronia: ['#7a2a3a', '#e9b872', '#ffd23f', '#ffffff'],
+  glossa: ['#2a4a7a', '#f6eee2', '#e9b872', '#ffffff'],
+  tsiknopempti: ['#8a3a1c', '#f6c94e', '#ffd23f', '#ffffff'],
+  'proti-martiou': ['#a8282e', '#f6eee2', '#f3b9cc', '#ffffff'],
+  'kathara-deftera': ['#2a6a8a', '#bfe0f5', '#ffd23f', '#ffffff'],
+  pascha: ['#a8282e', '#ffe08a', '#f6d26a', '#ffffff'],
+  protomagia: ['#2a6a3a', '#ffe08a', '#ef8a1f', '#ffffff'],
+  klidonas: ['#1f4a5a', '#8fc489', '#f6c94e', '#ffffff'],
+  dekapentavgoustos: ['#1f5f8a', '#ffe08a', '#ffd23f', '#ffffff'],
+  'agios-dimitrios': ['#8a4a1c', '#e9b872', '#f6c94e', '#ffffff'],
+  'imera-elias': ['#5a7a3a', '#c8d8a0', '#e9b872', '#ffffff'],
+  christougenna: ['#1f5a36', '#e9b872', '#ffd23f', '#ffffff'],
   // Monde swahili (jamais vert, jaune, noir et bleu en bandes).
   'mwaka-mpya': ['#7a2f52', '#e9b872', '#f4bd4e', '#ffffff'],
   wanyamapori: ['#2f5750', '#a8d5c2', '#f6c94e', '#ffffff'],
@@ -183,13 +200,14 @@ const FETE_IDS_IT = ["befana", "sanvalentino", "carnevale", "pasqua", "liberazio
 const FETE_IDS_RU = ["novyy-god", "rozhdestvo", "staryy-novyy-god", "kreshchenie", "maslenitsa", "vosmoe-marta", "kosmonavtiki", "pasha", "ivan-kupala", "den-znaniy", "anniversaire", "ziua-barza"]
 const FETE_IDS_PL = ["sylwester", "trzech-kroli", "tlusty-czwartek", "marzanna", "wielkanoc", "smigus-dyngus", "majowka", "noc-swietojanska", "wszystkich-swietych", "swiety-marcin", "andrzejki", "wigilia", "anniversaire", "ziua-barza"]
 const FETE_IDS_UK = ["mykolai", "sviatyi-vechir", "rizdvo", "shchedryi-vechir", "masnytsia", "velykden", "vyshyvanka", "kupala", "medovyi-spas", "pokrova", "pysmennist", "vechornytsi", "anniversaire", "ziua-barza"]
+const FETE_IDS_EL = ["protochronia", "glossa", "tsiknopempti", "proti-martiou", "kathara-deftera", "pascha", "protomagia", "klidonas", "dekapentavgoustos", "agios-dimitrios", "imera-elias", "christougenna", "anniversaire", "ziua-barza"]
 const FETE_IDS_SW = ["mwaka-mpya", "wanyamapori", "idd-fitr", "pasaka", "wafanyakazi", "mama", "idd-hajj", "kiswahili", "mwaka-kogwa", "nane-nane", "ndege-wanaohama", "krismasi", "anniversaire", "ziua-barza"]
-const FETE_IDS = EN ? FETE_IDS_EN : ES ? FETE_IDS_ES : DE ? FETE_IDS_DE : IT ? FETE_IDS_IT : RU ? FETE_IDS_RU : PL ? FETE_IDS_PL : UK ? FETE_IDS_UK : SW ? FETE_IDS_SW : FETE_IDS_RO
+const FETE_IDS = EN ? FETE_IDS_EN : ES ? FETE_IDS_ES : DE ? FETE_IDS_DE : IT ? FETE_IDS_IT : RU ? FETE_IDS_RU : PL ? FETE_IDS_PL : UK ? FETE_IDS_UK : EL ? FETE_IDS_EL : SW ? FETE_IDS_SW : FETE_IDS_RO
 /** Clés des catalogues : le monde anglais a ses sections `courtEn` et `gramEn` (feteMoteur). */
 const SEC = EN ? 'En' : ES ? 'Es' : ''
 
 /** Noms courts des mondes dont les textes sont dans content/fetes. */
-const COURT_CONTENU = (DE ? textesDe.court : IT ? textesIt.court : RU ? textesRu.court : PL ? textesPl.court : UK ? textesUk.court : SW ? textesSw.court : undefined) as Record<string, Localized | string> | undefined
+const COURT_CONTENU = (DE ? textesDe.court : IT ? textesIt.court : RU ? textesRu.court : PL ? textesPl.court : UK ? textesUk.court : SW ? textesSw.court : EL ? textesEl.court : undefined) as Record<string, Localized | string> | undefined
 
 /** Nom court pour les boutons (2 lignes au plus). */
 export const FETE_COURT: Record<string, string> = COURT_CONTENU
@@ -208,7 +226,7 @@ export interface FeteGram {
 
 /** Point de grammaire d'un monde dont les textes sont dans content/fetes (allemand, italien, russe, polonais, ukrainien). */
 interface GramContenu { titre: Localized; ro: string; fr: string; explication: Localized; question: { ro: string } & Localized; c1: string; c2: string; c3: string }
-const GRAM_CONTENU = (DE ? textesDe.gram : IT ? textesIt.gram : RU ? textesRu.gram : PL ? textesPl.gram : UK ? textesUk.gram : SW ? textesSw.gram : undefined) as unknown as Record<string, GramContenu> | undefined
+const GRAM_CONTENU = (DE ? textesDe.gram : IT ? textesIt.gram : RU ? textesRu.gram : PL ? textesPl.gram : UK ? textesUk.gram : SW ? textesSw.gram : EL ? textesEl.gram : undefined) as unknown as Record<string, GramContenu> | undefined
 
 const feteGram = (id: string): FeteGram => {
   if (GRAM_CONTENU) {
@@ -238,6 +256,8 @@ export const TROUPE: [string, string][] = DE
   ? (textesPl.troupe as [string, string][])
   : UK
   ? (textesUk.troupe as [string, string][])
+  : EL
+  ? (textesEl.troupe as [string, string][])
   : SW
   ? (textesSw.troupe as [string, string][])
   : ES
@@ -273,6 +293,10 @@ export function postale(feteId: string, nom?: string): { ro: string; fr: string;
   }
   if (UK) {
     const p = feteId === 'ziua-barza' ? textesUk.postaleBarza : textesUk.postaleAnniv
+    return { ro: adresser(p.ro, nom), fr: adresser(p.fr, nom), signe: p.signe }
+  }
+  if (EL) {
+    const p = feteId === 'ziua-barza' ? textesEl.postaleBarza : textesEl.postaleAnniv
     return { ro: adresser(p.ro, nom), fr: adresser(p.fr, nom), signe: p.signe }
   }
   if (SW) {

@@ -16,14 +16,14 @@ async function chargerVoyage(lang: LangCode): Promise<VoyageFile> {
   const brut = await voyages[`../../content/voyage/voyage${suffixe(lang)}.json`]()
   if (lang === 'ro') return brut as unknown as VoyageFile
   const v = normalizeLearned(brut as Parameters<typeof normalizeLearned>[0]) as VoyageFile
-  return lang === 'it' || lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'sw' ? voyageAvecNoms(v) : v
+  return lang === 'it' || lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'el' || lang === 'sw' ? voyageAvecNoms(v) : v
 }
 
 async function chargerQuete(lang: LangCode): Promise<QueteFile> {
   const brut = await quetes[`../../content/quete/quete${suffixe(lang)}.json`]()
   if (lang === 'ro') return glossData(brut) as unknown as QueteFile
   const q = normalizeQuete(brut as Parameters<typeof normalizeQuete>[0])
-  return lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'sw' ? queteAvecNoms(q) : q
+  return lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'el' || lang === 'sw' ? queteAvecNoms(q) : q
 }
 
 /** Voyage et quête du monde actif. */

@@ -64,4 +64,10 @@ export const ZONES: Record<Accessoire, 'coiffe' | 'tete' | 'corps'> = {
   dau: "corps",
   ardoise: "corps",
   jumellesamina: "corps",
+  olivier: "coiffe",
+  casquegrimpe: "coiffe",
+  kasketo: "coiffe",
+  lyra: "corps",
+  tagari: "corps",
+  glitsa: "corps",
 }

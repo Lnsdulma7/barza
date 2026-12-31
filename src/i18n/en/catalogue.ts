@@ -66,6 +66,12 @@ export const catalogue = {
   accDau: { nom: 'Little dhow', desc: 'A little dhow with a lateen sail, the dau, like Juma’s in Bagamoyo.' },
   accArdoise: { nom: 'School slate', desc: 'A slate and its chalk, like Bi Zawadi’s in Zanzibar.' },
   accJumellesamina: { nom: 'Amina’s binoculars', desc: 'Leather binoculars with a kanga strap, like Amina’s in the Serengeti.' },
+  accOlivier: { nom: 'Olive wreath', desc: 'A wreath of olive branches, like Eleni’s in Athens.' },
+  accCasquegrimpe: { nom: 'Climbing helmet', desc: 'A climbing helmet, like Stavros’s at Meteora.' },
+  accKasketo: { nom: 'Fisherman’s cap', desc: 'A wool fisherman’s cap, like Katerina’s in the Cyclades.' },
+  accLyra: { nom: 'Cretan lyra', desc: 'A Cretan lyra, a small three-string fiddle, like Manolis’s in Crete.' },
+  accTagari: { nom: 'Woven bag', desc: 'A woven shoulder bag, the tagari, like Despina’s on Pelion.' },
+  accGlitsa: { nom: 'Shepherd’s staff', desc: 'A shepherd’s staff, the glitsa, like Yannis’s in Zagori.' },
   accSpice: { nom: 'Wheat crown', desc: 'A crown of wheat ears, as at harvest.' },
   gel: { nom: 'Streak freeze', desc: 'Protects your streak on a day you can’t play, after the freezes you earned. Only one bought in reserve.' },
   suffixeTenue: 'Visible in every scene.',
@@ -167,6 +173,12 @@ export const accessoires = {
   dau: { nom: 'Little dhow', avec: 'a little dhow' },
   ardoise: { nom: 'School slate', avec: 'a school slate' },
   jumellesamina: { nom: 'Amina’s binoculars', avec: 'binoculars' },
+  olivier: { nom: 'Olive wreath', avec: 'an olive wreath' },
+  casquegrimpe: { nom: 'Climbing helmet', avec: 'a climbing helmet' },
+  kasketo: { nom: 'Fisherman’s cap', avec: 'a fisherman’s cap' },
+  lyra: { nom: 'Cretan lyra', avec: 'a lyra' },
+  tagari: { nom: 'Woven bag', avec: 'a woven bag' },
+  glitsa: { nom: 'Shepherd’s staff', avec: 'a shepherd’s staff' },
 }
 
 export const objets = {
@@ -186,6 +198,7 @@ export const objets = {
   cwikla: { nom: 'Jar of ćwikła', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   ail: { nom: 'Jar of pickled garlic', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   achari: { nom: 'Achari ya embe', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
+  tyrokafteri: { nom: 'Jar of tyrokafteri', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   moutarde: { nom: 'Mustard pot', court: 'Everything typed, no choices offered.', effet: 'Everything typed, no choices offered. +50% XP.' },
   clochette: { nom: 'Little bell', court: 'Voice only: the {cible} word isn’t written.', effet: 'Voice only: the {cible} word isn’t written. +30% XP.' },
   aiguille: { nom: 'Needle', court: 'Diacritics required: “almost right” counts wrong.', effet: 'Diacritics required: “almost right” counts wrong. +30% XP.' },
