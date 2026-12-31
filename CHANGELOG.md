@@ -6,7 +6,7 @@
 - Test de niveau de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2 comme pour l'ukrainien.
 - Les 8 boss d'Apprendre de la quête swahilie sont reliés à leurs leçons (classes nominales, préfixes sujet et objet, locatifs, temps, négation, adjectifs et possessifs, applicatif et passif, relatifs), chacun avec plus de 10 exercices.
 - Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
-- Textes rédigés et relus par leur auteur seul (quelques vérifications sur le Wiktionnaire anglais) : aucune relecture indépendante ni native, elle reste nécessaire avant l'ouverture. Le contrôle de grammaire automatique (LanguageTool) n'existe pas pour le swahili.
+- Textes relus par trois relecteurs indépendants (non natifs, vérifications sur le Wiktionnaire anglais) : une trentaine de corrections (règles, exemples, distracteurs, réponses ambiguës). Aucune relecture native, elle reste souhaitable avant l'ouverture. Le contrôle de grammaire automatique (LanguageTool) n'existe pas pour le swahili.
 
 ## 0.318.0 — 2026-12-30 — Monde swahili, cours masqué
 
