@@ -1,5 +1,5 @@
 import { NOUVEAUX_ACCESSOIRES } from './cosmetiques'
-import { CALQUES, ZONES } from './accessoires-origami'
+import { ZONES } from './accessoires-origami/zones'
 import { lazyFields, msg } from '../i18n/lazy'
 
 // Accessoires de la cigogne. Un seul porté à la fois.
@@ -29,14 +29,32 @@ const BASE: Record<Exclude<Accessoire, 'fluier' | 'batista' | 'spice' | 'casquet
 /** Accessoires de la boutique du lot 20 (fluier, batistă, coroniță d'épis) en plus de ceux du départ. */
 const NOMS: Record<Accessoire, { nom: string; avec?: string }> = { ...BASE, ...NOUVEAUX_ACCESSOIRES }
 export const ACCESSOIRES = Object.fromEntries(
-  (Object.keys(NOMS) as Accessoire[]).map((k) => [k, lazyFields({ calque: CALQUES[k] }, { nom: () => NOMS[k].nom, avec: () => NOMS[k].avec })]),
-) as Record<Accessoire, { nom: string; avec?: string; calque: string }>
+  (Object.keys(NOMS) as Accessoire[]).map((k) => [k, lazyFields({}, { nom: () => NOMS[k].nom, avec: () => NOMS[k].avec })]),
+) as Record<Accessoire, { nom: string; avec?: string }>
+
+const calques = import.meta.glob<string>('./accessoires-origami/calques/*.ts', { import: 'default' })
+const enCache = new Map<string, string>()
+
+/** Dessin d'un accessoire. Chaque dessin est un petit fichier chargé à la demande : seul l'accessoire porté pèse au démarrage. */
+export async function chargerCalque(acc: string): Promise<string | undefined> {
+  const cle = `./accessoires-origami/calques/${acc}.ts`
+  if (!(cle in calques)) return undefined
+  const connu = enCache.get(acc)
+  if (connu !== undefined) return connu
+  const dessin = await calques[cle]()
+  enCache.set(acc, dessin)
+  return dessin
+}
+
+/** Dessin déjà chargé (sinon undefined) : permet d'afficher tout de suite un accessoire déjà vu. */
+export function calqueEnCache(acc: string | undefined): string | undefined {
+  return acc ? enCache.get(acc) : undefined
+}
 
 /** Pose l'accessoire sur un dessin de Barza, là où il suit sa tête ou son corps (repères laissés par scripts/origami/src/barza/). */
-export function withAccessory(svg: string, acc?: string): string {
-  if (!acc || !(acc in CALQUES)) return svg
-  const a = acc as Accessoire
-  const zone = ZONES[a]
+export function withAccessory(svg: string, acc?: string, calque?: string): string {
+  if (!acc || !calque || !(acc in ZONES)) return svg
+  const zone = ZONES[acc as Accessoire]
   const base = zone === 'coiffe' ? svg.replace('<g class="tuft"', '<g class="tuft" display="none"') : svg
-  return base.replace(zone === 'corps' ? '<!--ACC-CORPS-->' : '<!--ACC-TETE-->', CALQUES[a])
+  return base.replace(zone === 'corps' ? '<!--ACC-CORPS-->' : '<!--ACC-TETE-->', calque)
 }

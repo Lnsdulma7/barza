@@ -1,7 +1,9 @@
-// Boss de grammaire du monde swahili : les 8 boss d'Apprendre de la quête (content/quete/quete.sw.json, déjà chargé par db/world : pas de nouvel import de contenu par langue),
+// Boss de grammaire du monde swahili : les 8 boss d'Apprendre de la quête (content/quete/quete.sw.json, chargé à la demande par db/world
+// seulement quand le swahili est la langue apprise : pas d'import de contenu par langue, voir tests/performance-gardefous.test.ts),
 // un par ville, rattachés aux leçons de swahili les plus proches de leur notion. Répliques et villes lues dans le contenu.
-import { QUETE_SW, VOYAGE_SW } from '../db/world'
+import { WORLD_QUETE, WORLD_VOYAGE } from '../db/world'
 import { bossDuMonde, type LeconsBoss } from './boss-monde'
+import { BOOT_TARGET_LANG } from './langs'
 
 const LESSONS: LeconsBoss = {
   kenge: { slugs: ['m-wa', 'ki-vi', 'm-mi', 'ji-ma', 'n-n'], label: 'mtu → watu · kitabu → vitabu' },
@@ -14,4 +16,7 @@ const LESSONS: LeconsBoss = {
   kakakuona: { slugs: ['amba', 'ye-o'], label: 'ambaye · -ye- · -o-' },
 }
 
-export const SW_GRAM_BOSSES = bossDuMonde('sw', QUETE_SW, VOYAGE_SW, LESSONS)
+export const gramBossesSw = (quete: Parameters<typeof bossDuMonde>[1], voyage: Parameters<typeof bossDuMonde>[2]) => bossDuMonde('sw', quete, voyage, LESSONS)
+
+/** Vide tant que le swahili n'est pas la langue apprise : le monde de cette langue n'est alors pas chargé. */
+export const SW_GRAM_BOSSES = BOOT_TARGET_LANG === 'sw' ? gramBossesSw(WORLD_QUETE, WORLD_VOYAGE) : []

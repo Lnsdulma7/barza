@@ -340,9 +340,7 @@
       </a>
     {/if}
 
-    <!-- Offre avec IA (roumain seulement : Lilia et le niveau affiché sont ceux du roumain). -->
-    {#if cible === 'ro'}<TuileParler />{/if}
-
+    <h2 class="lab pourToi" use:reveal>{t('accueil.pourToi')}</h2>
     <div class="tiles" use:reveal>
       <button class="tile rev" onclick={() => go('reviser', counts.due > 0 ? 'revoir' : counts.fresh > 0 ? 'nouveaux' : '')}>
         <span class="t-lab">{t('accueil.tuile.aRevoir')}</span>
@@ -351,6 +349,9 @@
       </button>
       <StageStrip tile />
     </div>
+
+    <!-- Offre avec IA (roumain seulement : Lilia et le niveau affiché sont ceux du roumain). -->
+    {#if cible === 'ro'}<TuileParler />{/if}
     <span class="lab" use:reveal>{t('accueil.pourLePlaisir')}</span>
     <div class="sec jeuSec" use:reveal><CarteJeu /></div>
     {#if cible === 'ro'}
@@ -378,6 +379,7 @@
   /* Accueil A « Respiration » (lot 20, VALIDÉ le 2026-12-12) : plus d'espace, un petit titre par bloc, ~2 écrans. */
   .home { display: flex; flex-direction: column; gap: 14px; padding-bottom: 24px; min-height: calc(100dvh - var(--tabbar-h) - 48px - env(safe-area-inset-top)); }
   .hello { display: flex; flex-direction: column; gap: 2px; min-width: 0; margin: 14px 0 6px; }
+  .pourToi { margin: 34px 0 -4px; font-size: 17px; line-height: 1.45; }
   .lab { margin-top: 34px; margin-bottom: -4px; font-size: 17px; font-weight: 700; color: var(--text); }
   .sec { display: flex; flex-direction: column; }
   .jeuSec { overflow-x: clip; }

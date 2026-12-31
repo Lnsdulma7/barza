@@ -2,6 +2,7 @@
   import { autoTheme } from './engine/theme-auto'
   import { DEFAULT_LOOK } from './engine/boutique'
   import { liveQuery } from 'dexie'
+  import { fixerPrenomProfil } from './ui/compte/etat.svelte'
   import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
   import { go, replace, route } from './ui/router.svelte'
@@ -23,6 +24,7 @@
   import CelebrationHost from './ui/celebration/CelebrationHost.svelte'
   import SuggestionPages from './ui/suggestions/SuggestionPages.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
+  import Preparation from './ui/Preparation.svelte'
   import FeteJour from './ui/fetes/FeteJour.svelte'
   import { PLUS_PARCOURS_ACCESSIBLE, CONVERSATION_GUIDEE_OUVERTE, plusActif } from './engine/offre'
   import Arrivee from './ui/arrivee/Arrivee.svelte'
@@ -85,6 +87,8 @@
     document.addEventListener('visibilitychange', vis)
     return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
   })
+  const prenomLive = liveQuery(async () => (await db.profile.get('me'))?.prenom ?? '')
+  $effect(() => { fixerPrenomProfil($prenomLive) })
   const look = liveQuery(async () => (await db.profile.get('me'))?.look ?? {})
   $effect(() => {
     const l = $look
@@ -126,6 +130,7 @@
 </script>
 
 <Ouverture />
+<Preparation />
 <SkinFini />
 {#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages /><SuggestionPages /><CelebrationHost inSession={inSession || filmEnCours} />{/if}
 

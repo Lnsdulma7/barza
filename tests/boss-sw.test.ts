@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readdirSync, readFileSync } from 'node:fs'
-import { SW_GRAM_BOSSES } from '../src/engine/boss-sw'
-import { GRAM_BOSS_BY_ID } from '../src/engine/boss'
+import { gramBossesSw } from '../src/engine/boss-sw'
+import { QUETE_SW, VOYAGE_SW } from '../src/db/world-all'
 import { themeOfLesson } from '../src/engine/grammar'
 
 const lessons = new Map<string, number>()
@@ -11,11 +11,12 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('sw.core
   }
 }
 
+const SW_GRAM_BOSSES = gramBossesSw(QUETE_SW, VOYAGE_SW)
+
 describe('boss de grammaire swahili', () => {
-  it('8 boss, un par ville, enregistrés pour la route', () => {
+  it('8 boss, un par ville', () => {
     expect(SW_GRAM_BOSSES).toHaveLength(8)
     expect(new Set(SW_GRAM_BOSSES.map((b) => b.stage)).size).toBe(8)
-    for (const b of SW_GRAM_BOSSES) expect(GRAM_BOSS_BY_ID.get(b.id)).toBe(b)
   })
   it('leçons existantes et assez d’exercices pour un combat', () => {
     for (const b of SW_GRAM_BOSSES) {
