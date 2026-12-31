@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.320.0 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
+## 0.327.0 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
 
 - Le japonais (`ja`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix ja-JP, schéma des packs.
 - Moteur d'écritures (`src/engine/ecritures-ja.ts`) : tableaux hiragana/katakana, conversion romaji ↔ kana (Hepburn et Kunrei, petit っ, ん, voyelles longues), furigana écrits `食[た]べる` dans un champ `ruby` du mot et des exemples, correction d'une réponse tapée en kana, romaji ou kanji (« presque » si seule la longueur d'une voyelle ou le syllabaire diffère).
@@ -16,6 +16,72 @@
 - Vérifications ajoutées après coup : lectures de 1 700 mots C1, C2 et B2 comparées à Wiktionnaire anglais (aucune lecture fausse, les écarts viennent de l'outil de lecture) ; rétro-traduction à l'aveugle des 5 014 entrées (6 écarts, des synonymes) ; LanguageTool japonais ajouté au contrôle de grammaire (23 alertes sur 5 014 phrases, aucune faute réelle).
 - Contrôle de fréquence des mots ajouté pour le japonais (analyseur janome + table de wordfreq) : 9 avertissements sur 4 000 mots A1-B2, seulement des mots de thème précis ou des artefacts (十一月, 十二月), aucun niveau à changer.
 - Pas encore : la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
+
+## 0.326.0 — 2026-12-31 — Jeu du jour en swahili (langue masquée)
+
+- Marché : les nombres de 0 à 100 en toutes lettres (sifuri, moja… kumi, kumi na moja… ishirini, thelathini… mia moja), prix en « shilingi » placée avant le nombre (« shilingi ishirini na tano »), 8 clients (Mama, Baba, Bibi, Babu, Msichana, Mvulana, Jirani, Dereva), réplique « Ni … ». Pièges à l'oreille : nne/nane (4/8), sita/saba (6/7), thelathini/themanini (30/80), sitini/sabini (60/70), sabini/tisini (70/90). Les formes de 1 à 9 sont celles qui vont avec « shilingi » (classes 9/10, invariables) ; « mbili », « tatu »… changeraient devant un nom d'une autre classe, ce que le Marché n'a pas à montrer.
+- Vendange : pas de Vendange en swahili (les noms ont des classes, pas de genre), comme en anglais ; le Jeu du jour joue le Marché.
+- Vulpița parle swahili (accueil au stand, fin de jeu, invitation, bravos et encouragements).
+- Doutes à lever avec un locuteur natif : « mia moja » pour 100 (« mia » seul se dit aussi), « anatoa » pour « tend le billet », « Basi kwa leo ! » et « Haya, unaweza ! ». Relu par un relecteur indépendant non natif (aucune correction nécessaire), sans validation native.
+- Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
+
+## 0.325.0 — 2026-12-31 — Monde swahili : objets et fêtes (langue masquée)
+
+- Objets : 3 coffres (jour en palmier tressé, boss en bois de Zanzibar, fête en kanga) et coffre ouvert, l'achari ya embe (condiment de mangue et de piment, qui pimente comme le piment), 6 accessoires de Barza (kilemba, kofialapwani, kofia, dau, ardoise, jumellesamina : `jumelles` est déjà pris par le monde ukrainien), 16 médailles de boss avec leur cadrage (8 boss de ville, 8 d'Apprendre).
+- 12 fêtes swahilies (Mwaka Mpya, Siku ya Wanyamapori, Idd el-Fitr, Pasaka, Mei Mosi, Siku ya Mama, Idd el-Hajj, Siku ya Kiswahili, Mwaka Kogwa, Nane Nane, Siku ya Ndege Wanaohama, Krismasi), plus l'anniversaire et Ziua Barzei : 14 packs de mots et d'expressions, noms courts, un point de grammaire par fête, cartes, skins, couleurs et 12 icônes (ni drapeau, ni symbole d'État, ni croix, ni animal sacrifié).
+- Calendrier : nouvelle règle de date `table` (moteur, validateur, test) pour les deux fêtes lunaires, Idd el-Fitr et Idd el-Hajj : une date par année de 2027 à 2032, hors table pas de fête cette année-là et pas d'erreur. Dates calculées (calendrier Umm al-Qura), à un jour près (l'observation de la lune peut les décaler) ; 2027 à 2029 recoupées avec la table de R. H. van Gent, 2030 à 2032 non recoupées. Mwaka Kogwa : date fixe du 23 juillet, approximation.
+- Les contenus propres au swahili (textes de fêtes, skins) se chargent à la demande, sans import statique ; garde-fous de performance respectés.
+- Doutes à lever avec un locuteur natif : tous les textes sont sans relecture native ; ils ont été relus par un relecteur indépendant non natif (une correction) ; salutations « Heri ya… » composées par analogie pour Mwaka Kogwa, Siku ya Wanyamapori, Siku ya Mama, Mei Mosi, Nane Nane, Siku ya Kiswahili et Siku ya Ndege Wanaohama (marquées « doute » sur les cartes), « Idd Mubarak ! » et « Krismasi njema ! » étant courants ; `korongo` au sens de cigogne ou grue (le même mot désigne un ravin) ; `kofialapwani` est un identifiant technique, pas un mot swahili ; nom « achari ya embe » à confirmer ; Siku ya Kiswahili est férié au titre de Saba Saba (affiché « férié » seulement) ; le 9 décembre, Ziua Barzei tombe sur une fête d'État que l'application ne montre pas ; kofia et kilemba sont des coiffes d'homme à l'origine, à confirmer pour Barza ; croissant et lanterne de l'Idd el-Fitr et pilau de l'Idd el-Hajj à faire valider par une personne musulmane de la côte.
+- Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
+
+## 0.324.0 — 2026-12-31 — Grec : C1 et C2 ouverts, vérifications complétées
+
+- Le grec est ouvert de A1 à C2 (accord de Léo).
+- Vérifications ajoutées : rétro-traduction aveugle de 1 440 traductions (6 langues, 1 erreur déjà corrigée), 1 025 des 1 351 mots C1/C2 confirmés sur le Wiktionnaire anglais, les 326 autres relus par un relecteur indépendant (2 corrections : « εκτόνωσε », exemple de « μυζήθρα »).
+- Pas fait : relecture par un locuteur natif, vérification web des idiomes un par un.
+
+## 0.323.0 — 2026-12-31 — Grec : cours ouvert de A1 à B2 (C1 et C2 retenus)
+
+- Le grec rejoint les langues à apprendre (Ελληνικά), de A1 à B2. C1 et C2 restent masqués en attendant l'accord de Léo.
+- Jeu du jour en grec : le Marché compte en euros (formes neutres : ένα, δύο, τρία, τέσσερα), la Vendange lit le genre sur l'article (ο, η, το) et ne montre que le nom, phrases de Vulpița en grec.
+- Noms des 16 boss et des 8 étapes traduits dans les 8 langues d'interface.
+- Relecture indépendante non native ; pas de validation humaine grecque, pas de rétro-traduction aveugle des traductions.
+
+## 0.322.0 — 2026-12-31 — Grec : traductions du cours en six langues (langue masquée)
+
+- Les 11 664 textes français du cours de grec (mots, exemples, 55 leçons, test de niveau, voyage, quête, scènes, histoires) sont traduits en anglais, espagnol, allemand, italien, russe et polonais, par six traducteurs puis un relecteur indépendant (non natif) par langue : 750 textes relus chacun, 157 corrections. Contrôles automatiques : marques, guillemets, dictionnaires.
+- Relecture sur échantillon seulement : l'erreur la plus fréquente trouvée est une formulation genrée pour l'utilisateur ou un calque du français ; il peut en rester dans le reste. Pas de relecture par un locuteur natif.
+- Le grec reste masqué.
+
+## 0.321.0 — 2026-12-31 — Monde grec : objets et 12 fêtes (langue masquée)
+
+- Objets : trois coffres (bois peint à l'olivier, noyer sculpté, étoffe tissée), le pot de tyrokafteri qui remplace le piment, six accessoires (couronne d'olivier, casque d'escalade, casquette de pêcheur, lyra, besace tissée, bâton de berger) et 16 médailles de boss. Tous validés par Léo.
+- 12 fêtes grecques (Nouvel An, Journée de la langue grecque, Tsiknopempti, 1er mars, Kathara Deftera, Pâques orthodoxe, 1er mai, Klidonas, 15 août, Saint-Dimitri, Journée de l'olivier, Noël) avec icônes, mini-leçons, cartes de vœux et skins des fêtes partagées ; 14 packs de vocabulaire en 7 langues de glose.
+- Textes écrits puis contrôlés (check:content, tests). Relecture indépendante non native ; plusieurs coutumes (Klidonas, vassilopita, 9 février, 26 novembre) vérifiées seulement par titres de recherche. Validation humaine grecque souhaitable.
+- Le grec reste masqué.
+
+## 0.320.0 — 2026-12-31 — Grec : 55 leçons de grammaire et test de niveau (langue masquée)
+
+- 55 leçons de grammaire grecque de A1 à B2 (16 + 14 + 13 + 12), chacune avec au moins 7 exercices, rangées par thème et dans un ordre d'apprentissage.
+- Test de niveau grec de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2.
+- Les 8 boss d'Apprendre grecs sont reliés à leurs leçons.
+- Relecture indépendante (non native) : une trentaine de corrections de règles, de réponses acceptées et d'explications. Validation par un locuteur natif souhaitable.
+- Le grec reste masqué.
+
+## 0.319.1 — 2026-12-31 — Monde grec : voyage, quête, scènes, histoires, dessins (langue masquée)
+
+- Voyage en 8 étapes (Athènes, Météores, Zagori, Pélion, Corfou, Crète, Cyclades, Mani), 6 alliés, 8 boss de folklore et 8 boss d'Apprendre, 47 scènes du Jeu du jour et 14 histoires, en grec avec traduction française.
+- 96 dessins origami validés par Léo.
+- Textes relus par un relecteur indépendant (non natif) : 9 corrections. Faits de folklore non vérifiés sur source savante, validation humaine grecque souhaitable.
+- Le grec reste masqué.
+
+## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
+
+- Code chargé au lancement : 3,5 Mo → 2,8 Mo. Le voyage, la quête et les boss ne sont plus chargés que pour la langue apprise (≈ 600 Ko évités) ; le dessin d'un accessoire de Barza n'est chargé que s'il est porté (≈ 640 Ko évités, un fichier par accessoire).
+- Budgets de poids resserrés (démarrage 3 000 Ko, une pièce 400 Ko).
+- Mots installés allégés pour toutes les langues : on ne garde que le français, l'anglais, la langue d'interface et la langue du pack (les fichiers de contenu ne changent pas). Accueil en ukrainien : blocage simulé 127 ms → 38-54 ms.
+- Les mots sont recopiés par lots de 40 fichiers (mémoire basse) derrière une page « Je prépare tes mots… » affichée à chaque mise à jour et à chaque changement de langue d'interface, au lieu d'un écran blanc ; cartes et progression intactes. Première mise à jour vers cette version : ≈ 17 s simulées (processeur ralenti 4 fois), car tous les mots sont réécrits allégés une fois.
+
 ## 0.319.0 — 2026-12-31 — Grammaire et test de niveau de swahili A1-B2, cours masqué
 
 - 53 leçons de grammaire swahilie (A1 à B2) en 5 thèmes (bases, classes et accords, temps et négation, demander et supposer, relier et dériver) et 430 exercices (phrases à trous avec ou sans choix, questions à choix, mots à remettre en ordre). Elles couvrent les classes nominales, l'accord des adjectifs, les possessifs et démonstratifs, les préfixes de sujet et d'objet, les temps, la négation, l'impératif, le subjonctif, les verbes dérivés, les relatifs, les locatifs, les conditionnels (-ki-, -nge-, -ngali-), la comparaison, les nombres, l'heure, les salutations, les questions et les connecteurs. Français seul.

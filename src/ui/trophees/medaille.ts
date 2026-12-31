@@ -55,6 +55,14 @@ export const CADRAGE_PL: Record<string, Cadrage> = {
 export const CADRAGE_UK: Record<string, Cadrage> = {
   lysagora: { s: 0.82, cx: 40, cy: 44 }, mavka: { s: 0.82, cx: 40, cy: 44 }, vovkulak: { s: 0.82, cx: 40, cy: 44 }, chuhaister: { s: 0.82, cx: 40, cy: 44 }, molfar: { s: 0.82, cx: 40, cy: 44 }, vodianyk: { s: 0.82, cx: 40, cy: 44 }, rusalka: { s: 0.82, cx: 40, cy: 44 }, zmiy: { s: 0.82, cx: 40, cy: 44 }, rukavychka: { s: 0.82, cx: 40, cy: 44 }, lisovyk: { s: 0.82, cx: 40, cy: 44 }, kotyhoroshko: { s: 0.82, cx: 40, cy: 44 }, mykyta: { s: 0.82, cx: 40, cy: 44 }, kotsky: { s: 0.82, cx: 40, cy: 44 }, ivasyk: { s: 0.82, cx: 40, cy: 44 }, shchedryk: { s: 0.82, cx: 40, cy: 44 }, sova: { s: 0.82, cx: 40, cy: 44 }
 }
+/** Cadrage d'effigie des boss grecs (planche des objets grecs, 2026-12-31). */
+export const CADRAGE_EL: Record<string, Cadrage> = {
+  kallikantzaros: { s: 0.8, cx: 45, cy: 46 }, drakos: { s: 0.8, cx: 42, cy: 46 }, neraida: { s: 0.8, cx: 40, cy: 47 }, vrykolakas: { s: 0.8, cx: 47, cy: 45 }, stoicheio: { s: 0.76, cx: 42, cy: 49 }, lamia: { s: 0.8, cx: 41, cy: 44 }, gorgona: { s: 0.8, cx: 40, cy: 47 }, charos: { s: 0.84, cx: 40, cy: 45 }, karagiozis: { s: 0.82, cx: 42, cy: 48 }, chelona: { s: 0.92, cx: 38, cy: 58 }, martis: { s: 0.8, cx: 41, cy: 45 }, koukouvagia: { s: 0.74, cx: 38, cy: 49 }, tzitzikas: { s: 0.8, cx: 40, cy: 47 }, kavouras: { s: 0.86, cx: 39, cy: 58 }, meltemi: { s: 0.8, cx: 40, cy: 45 }, moira: { s: 0.8, cx: 40, cy: 48 }
+}
+/** Cadrage d'effigie des boss swahilis (planche des objets swahilis, 2026-12-31 : cadrage uniforme sauf sept boss ajustés). */
+export const CADRAGE_SW: Record<string, Cadrage> = {
+  zimwi: { s: 0.78, cx: 40, cy: 48.5 }, sungura: { s: 0.78, cx: 40, cy: 48.5 }, jini: { s: 0.78, cx: 40, cy: 48.5 }, nguva: { s: 0.82, cx: 44, cy: 48 }, mbuyu: { s: 0.72, cx: 40, cy: 49 }, nunda: { s: 0.76, cx: 40, cy: 52 }, joka: { s: 0.82, cx: 41, cy: 49 }, mngwa: { s: 0.78, cx: 40, cy: 48.5 }, kenge: { s: 0.78, cx: 40, cy: 48.5 }, kibwengo: { s: 0.78, cx: 40, cy: 48.5 }, kima: { s: 0.92, cx: 42, cy: 55 }, kobe: { s: 0.78, cx: 40, cy: 48.5 }, fisi: { s: 0.78, cx: 40, cy: 48.5 }, kinyonga: { s: 0.82, cx: 45, cy: 53 }, kanga: { s: 0.78, cx: 40, cy: 48.5 }, kakakuona: { s: 0.84, cx: 43, cy: 51 },
+}
 /** Position et taille du dessin d'une effigie dans la médaille (disque centré en 50, 66). */
 export function placement(c: Cadrage | undefined, ew = 66): { x: number; y: number; w: number; h: number } {
   if (!c) return { x: 17, y: 34, w: ew, h: (ew * 90) / 80 }
@@ -141,7 +149,7 @@ export function medaille(def: TropheeDef, p: Palier, w = 86): string {
   s += ring(k)
   s += `<polygon points="${P(INN)}" fill="url(#trg-${k})"/>`
   s += circ(50, 66, 39.6, 20, -Math.PI / 2 + Math.PI / 20).map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r=".9" fill="${MET[k][0]}" opacity=".55"/>`).join('')
-  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id] ?? CADRAGE_IT[def.id] ?? CADRAGE_RU[def.id] ?? CADRAGE_PL[def.id] ?? CADRAGE_UK[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
+  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id] ?? CADRAGE_IT[def.id] ?? CADRAGE_RU[def.id] ?? CADRAGE_PL[def.id] ?? CADRAGE_UK[def.id] ?? CADRAGE_SW[def.id] ?? CADRAGE_EL[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
   s += `<g clip-path="url(#trci)"><image href="${img}" x="${pl.x.toFixed(2)}" y="${pl.y.toFixed(2)}" width="${pl.w.toFixed(2)}" height="${pl.h.toFixed(2)}" filter="${f}"/>${ic ? `<image href="${ic}" x="${17 + ew * 0.58}" y="${34 + eh * 0.5}" width="${ew * 0.38}" height="${ew * 0.38}" filter="${f}"/>` : ''}</g>`
   for (let i = 0; i < p; i++) { const x = 50 + (i - (p - 1) / 2) * 9; s += loz(x, 96, 3.6, MET[k][0]) + loz(x, 96, 2.6, MET[k][2]) }
   if (p === 3) s += `<g clip-path="url(#trco)" style="mix-blend-mode:screen"><rect class="tr-sheen" x="-40" y="-20" width="34" height="160" fill="url(#trsheen)" transform="rotate(18 50 60)"/></g>`

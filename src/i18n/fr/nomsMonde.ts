@@ -48,6 +48,22 @@ export const nomsBoss = {
   ivasyk: 'Ivasyk-Telesyk',
   shchedryk: 'L’Hirondelle Shchedryk',
   sova: 'La Chouette sage',
+  kallikantzaros: 'Le Kallikantzaros',
+  drakos: 'Le Drakos',
+  neraida: 'La Néréide',
+  vrykolakas: 'Le Vrykolakas',
+  stoicheio: 'Le Stoicheio',
+  lamia: 'La Lamia',
+  gorgona: 'La Gorgona',
+  charos: 'Le Charos',
+  karagiozis: 'Karagiozis',
+  chelona: 'La Tortue d’Ésope',
+  martis: 'Martis',
+  koukouvagia: 'La Chouette',
+  tzitzikas: 'La Cigale',
+  kavouras: 'Le Petit Crabe',
+  meltemi: 'Le Meltémi',
+  moira: 'La Moira',
 } as const
 
 export const nomsEtapes = {
@@ -78,6 +94,14 @@ export const nomsEtapes = {
   podillia: 'Podolie',
   hutsulshchyna: 'Houtsoulie',
   odesa: 'Odessa',
+  athenes: 'Athènes',
+  meteores: 'Météores',
+  zagori: 'Zagori',
+  pilio: 'Pélion',
+  kerkyra: 'Corfou',
+  kriti: 'Crète',
+  kyklades: 'Cyclades',
+  mani: 'Mani',
 } as const
 
 export const nomsAllies = {

@@ -1,0 +1,230 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "sw",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "sw.fete.ziua-barza",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Anniversaire de Barza"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-ziua-barza"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "note": "Création du pack de la fête du monde swahili, français seul. Relecture indépendante faite le 2026-12-31 par un relecteur distinct de l’auteur (non natif, Wiktionnaire anglais) ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.sw.fete-ziua-barza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "fr": "Anniversaire de Barza",
+   "title": {
+    "fr": "Anniversaire de Barza"
+   },
+   "body": {
+    "fr": "Le 9 décembre, c’est l’anniversaire de Barza, la cigogne. Chaque année, elle revient au **kiota**, ce nid où elle a posé un **yai**. Une **unyoya** blanche est tombée : Barza va **kutaga** et **kurudi** chez elle. Merci d’apprendre avec nous, jour après jour !"
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-ziua-barza.kiota",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "kiota",
+   "fr": "nid",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "ki-vi",
+    "pl": "viota"
+   },
+   "examples": [
+    {
+     "text": "Korongo anajenga kiota.",
+     "fr": "La cigogne construit un nid."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-ziua-barza.unyoya",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "unyoya",
+   "fr": "plume",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "u-n",
+    "pl": "nyoya"
+   },
+   "examples": [
+    {
+     "text": "Unyoya mweupe uko chini.",
+     "fr": "Une plume blanche est par terre."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-ziua-barza.yai",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "yai",
+   "fr": "œuf",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "ji-ma",
+    "pl": "mayai"
+   },
+   "examples": [
+    {
+     "text": "Yai moja liko kwenye kiota.",
+     "fr": "Un œuf est dans le nid."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-ziua-barza.kutaga",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "kutaga",
+   "fr": "pondre",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "tema": "taga",
+    "prez": "anataga",
+    "passe": "alitaga",
+    "futur": "atataga",
+    "neg": "hatagi"
+   },
+   "examples": [
+    {
+     "text": "Ndege anataga mayai.",
+     "fr": "L’oiseau pond des œufs."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-ziua-barza.kurudi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "kurudi",
+   "fr": "revenir, rentrer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "tema": "rudi",
+    "prez": "anarudi",
+    "passe": "alirudi",
+    "futur": "atarudi",
+    "neg": "harudi"
+   },
+   "examples": [
+    {
+     "text": "Korongo anarudi nyumbani.",
+     "fr": "La cigogne rentre chez elle."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-ziua-barza.heri-ya-siku-ya-kuzaliwa-barza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "Heri ya siku ya kuzaliwa, Barza!",
+   "fr": "Joyeux anniversaire, Barza !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Heri ya siku ya kuzaliwa, Barza mpendwa!",
+     "fr": "Joyeux anniversaire, cher Barza !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-ziua-barza.karibu-nyumbani-barza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "Karibu nyumbani, Barza!",
+   "fr": "Bienvenue à la maison, Barza !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Karibu nyumbani, korongo wetu!",
+     "fr": "Bienvenue à la maison, notre cigogne !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-ziua-barza.ruka-juu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "Ruka juu!",
+   "fr": "Vole haut !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Ruka juu, Barza!",
+     "fr": "Vole haut, Barza !"
+    }
+   ]
+  }
+ ]
+}

@@ -16,6 +16,12 @@ export type DateRule =
   | { type: 'paques-occ'; decalage: number }
   /** Ne-ième jour de la semaine d'un mois (`jour` : 0 dimanche … 6 samedi). Thanksgiving = 4e jeudi de novembre. Monde anglais. */
   | { type: 'jour-du-mois'; mois: number; jour: number; rang: number }
+  /**
+   * Date écrite à l'avance, année par année (« MM-JJ »), pour une fête que le moteur ne sait pas calculer : date lunaire
+   * (Idd el-Fitr, Idd el-Hajj du monde swahili). Une année absente de la table n'a pas la fête, sans erreur.
+   * Les dates sont données à un jour près : l'observation de la lune peut les décaler.
+   */
+  | { type: 'table'; dates: Record<string, string> }
   /** Anniversaire de l'utilisateur, date du profil (« MM-JJ »). */
   | { type: 'anniversaire' }
 
@@ -113,6 +119,10 @@ export function dateOf(fete: Fete, year: number, birthday?: string): Date | unde
     }
     case 'jour-du-mois':
       return nthWeekday(year, r.mois, r.jour, r.rang)
+    case 'table': {
+      const m = r.dates[String(year)]?.match(/^(\d{2})-(\d{2})$/)
+      return m ? new Date(year, Number(m[1]) - 1, Number(m[2])) : undefined
+    }
     case 'anniversaire': {
       const m = birthday?.match(/^(\d{2})-(\d{2})$/)
       return m ? new Date(year, Number(m[1]) - 1, Number(m[2])) : undefined
@@ -181,6 +191,21 @@ export function feteAchievement(o: Pick<Occurrence, 'key'>): string {
   return `fete:${o.key}`
 }
 
+/** Règle `table` : au moins une année, années à quatre chiffres, dates « MM-JJ » qui existent, et un libellé `quand` (« à un jour près »). */
+function validateTable(id: string, dates: Record<string, string>, quand?: Localized): string[] {
+  const errs: string[] = []
+  const annees = Object.keys(dates)
+  if (!annees.length) errs.push(`${id} : table de dates vide`)
+  if (!quand?.fr) errs.push(`${id} : la règle table demande un libellé « quand » (date lunaire, à un jour près)`)
+  for (const a of annees) {
+    if (!/^\d{4}$/.test(a)) errs.push(`${id} : année invalide « ${a} » dans la table`)
+    const m = dates[a].match(/^(\d{2})-(\d{2})$/)
+    const d = m ? new Date(2000, Number(m[1]) - 1, Number(m[2])) : undefined
+    if (!m || d!.getMonth() !== Number(m[1]) - 1 || d!.getDate() !== Number(m[2])) errs.push(`${id} : date invalide « ${dates[a]} » pour ${a} (attendu MM-JJ)`)
+  }
+  return errs
+}
+
 /** Contrôles du fichier calendrier (check:content) : IDs uniques, règles valides, virgules roumaines. */
 export function validateCalendrier(file: CalendrierFile, packIds: Set<string>): string[] {
   const errs: string[] = []
@@ -194,6 +219,7 @@ export function validateCalendrier(file: CalendrierFile, packIds: Set<string>): 
     if (r.type === 'fixe' && (r.mois < 1 || r.mois > 12 || r.jour < 1 || r.jour > 31)) errs.push(`${f.id} : date invalide`)
     if (r.type === 'premier-samedi' && (r.mois < 1 || r.mois > 12)) errs.push(`${f.id} : mois invalide`)
     if (r.type === 'jour-du-mois' && (r.mois < 1 || r.mois > 12 || r.jour < 0 || r.jour > 6 || r.rang < 1 || r.rang > 5)) errs.push(`${f.id} : règle jour-du-mois invalide`)
+    if (r.type === 'table') errs.push(...validateTable(f.id, r.dates, f.quand))
     for (const s of [f.ro, f.salut.ro]) if (/[şţŞŢ]/.test(s)) errs.push(`${f.id} : cédille au lieu de la virgule dans « ${s} »`)
   }
   return errs

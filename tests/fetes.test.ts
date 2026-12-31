@@ -170,3 +170,25 @@ describe('fêtes du monde anglais', () => {
     expect(validateCalendrier({ fetes: [bad] }, new Set(['p']))).toEqual(['x : règle jour-du-mois invalide'])
   })
 })
+
+describe('règle table : date lunaire écrite à l’avance (monde swahili)', () => {
+  const idd = f('idd', { type: 'table', dates: { '2027': '03-09', '2028': '02-26' } }, { pack: 'p', quand: { fr: 'date lunaire, à un jour près' } })
+  it('donne la date de l’année, et rien hors de la table (sans erreur)', () => {
+    expect(ymd(dateOf(idd, 2027))).toBe('2027-03-09')
+    expect(ymd(dateOf(idd, 2028))).toBe('2028-02-26')
+    expect(dateOf(idd, 2026)).toBeUndefined()
+    expect(dateOf(idd, 2033)).toBeUndefined()
+  })
+  it('les occurrences ne comptent que les années de la table', () => {
+    const occ = occurrencesBetween([idd], new Date(2026, 0, 1), new Date(2029, 11, 31))
+    expect(occ.map((o) => o.key)).toEqual(['idd:2027', 'idd:2028'])
+  })
+  it('le validateur accepte une table correcte et refuse les erreurs', () => {
+    expect(validateCalendrier({ fetes: [idd] }, new Set(['p']))).toEqual([])
+    const mal = (dates: Record<string, string>, quand?: Fete['quand']) => validateCalendrier({ fetes: [f('x', { type: 'table', dates }, { pack: 'p', quand })] }, new Set(['p'])).join('\n')
+    expect(mal({}, { fr: 'x' })).toMatch(/vide/)
+    expect(mal({ '2027': '02-30' }, { fr: 'x' })).toMatch(/date invalide/)
+    expect(mal({ '27': '03-09' }, { fr: 'x' })).toMatch(/année invalide/)
+    expect(mal({ '2027': '03-09' })).toMatch(/quand/)
+  })
+})

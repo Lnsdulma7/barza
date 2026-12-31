@@ -236,5 +236,22 @@ export const DEFI_SW = Object.fromEntries(
   ]),
 ) as typeof DEFI_RO
 
+/** Défis du monde grec : les alliés du voyage grec. */
+const EL_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
+  gram: { ally: 'despina', name: 'Despina', ro: 'Αίνιγμα: ο, η ή το;', fr: 'Devinette : ο, η ou το ?' },
+  conj: { ally: 'eleni', name: 'Eleni', ro: 'Τι κάνεις σήμερα το απόγευμα;', fr: 'Que fais-tu cet après-midi ?' },
+  quiz: { ally: 'katerina', name: 'Katerina', ro: 'Δέκα ερωτήσεις, γρήγορα!', fr: 'Dix questions, vite !' },
+  oral: { ally: 'manolis', name: 'Manolis', ro: 'Άκου προσεκτικά και επανάλαβε δυνατά!', fr: 'Écoute bien et répète à voix haute !' },
+}
+export const DEFI_EL = Object.fromEntries(
+  (Object.keys(EL_LINES) as SugCat[]).map((k) => [
+    k,
+    lazyFields(
+      { ally: EL_LINES[k].ally, name: EL_LINES[k].name, ro: EL_LINES[k].ro, fr: EL_LINES[k].fr, couleur: COULEURS[k] },
+      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+    ),
+  ]),
+) as typeof DEFI_RO
+
 /** Défis du monde actif (roumain, anglais, espagnol, allemand, italien, russe, polonais, ukrainien ou swahili). */
-export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : DEFI_RO
+export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : BOOT_TARGET_LANG === 'el' ? DEFI_EL : DEFI_RO
