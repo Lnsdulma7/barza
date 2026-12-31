@@ -16,6 +16,8 @@ export interface InstalledPack {
   source: 'embarqué' | 'importé'
   installedAt: Date
   data: Pack
+  /** Langue d'interface dont les traductions sont gardées dans `data` (packs embarqués allégés, voir content/gloss-slim.ts). */
+  glossUi?: string
 }
 export interface Attempt {
   id?: number

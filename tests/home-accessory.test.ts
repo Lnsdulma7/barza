@@ -1,5 +1,6 @@
 import { describe, expect, it } from 'vitest'
-import { ACCESSOIRES, withAccessory } from '../src/ui/accessoires'
+import { withAccessory } from '../src/ui/accessoires'
+import { CALQUES } from '../src/ui/accessoires-origami'
 import jour from '../src/ui/home/scenes/printemps-jour.svg?raw'
 import nuit from '../src/ui/home/scenes/hiver-colinde-nuit.svg?raw'
 
@@ -19,7 +20,7 @@ describe('accessoire dans la scène de l’accueil (origami)', () => {
   })
   it('le calque est posé dans la Barza de la scène, jour comme nuit', () => {
     for (const svg of [jour, nuit]) for (const acc of ['chapeau', 'sac'] as const) {
-      expect(withAccessory(svg, acc)).toContain(ACCESSOIRES[acc].calque)
+      expect(withAccessory(svg, acc, CALQUES[acc])).toContain(CALQUES[acc])
     }
   })
 })
@@ -39,7 +40,7 @@ describe('scène épurée de l’accueil (v0.56)', () => {
     for (const svg of Object.values(epurees)) {
       for (const zone of ['<!--ACC-TETE-->', '<!--ACC-CORPS-->']) expect(svg.split(zone)).toHaveLength(2)
       expect(svg).toContain('<g class="stork"><svg x="-9" y="40" width="136" height="136" viewBox="-2 8 80 80"')
-      expect(withAccessory(svg, 'chapeau')).toContain(ACCESSOIRES.chapeau.calque)
+      expect(withAccessory(svg, 'chapeau', CALQUES.chapeau)).toContain(CALQUES.chapeau)
     }
   })
   it('aucun décor plein cadre ni filtre « papier » sur toute la scène', () => {
