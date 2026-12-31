@@ -64,11 +64,42 @@ function calque(): HTMLDivElement {
   document.body.appendChild(layer)
   return layer
 }
+// Effets en cours du bouton du jour : coupés net au défilement, à un appui ou à un changement de page, pour qu'aucune lueur
+// (posée à une place fixe de l'écran) ne reste derrière quand le bouton, lui, a bougé.
+const enCours = new Set<Animation>()
+let boites: HTMLElement[] = []
+let ecoute: AbortController | undefined
+
+/** Coupe sur-le-champ tous les effets du bouton du jour (lueurs, balayage, anneau, éclats). */
+export function couperEffets(): void {
+  ecoute?.abort()
+  ecoute = undefined
+  for (const a of enCours) a.cancel()
+  enCours.clear()
+  for (const b of boites) b.remove()
+  boites = []
+  if (layer && !layer.childElementCount) { layer.remove(); layer = undefined }
+}
+
+function surveiller(): void {
+  ecoute?.abort()
+  ecoute = new AbortController()
+  const o = { capture: true, passive: true, signal: ecoute.signal } as const
+  for (const ev of ['scroll', 'wheel', 'touchmove', 'pointerdown', 'hashchange', 'popstate'] as const) window.addEventListener(ev, couperEffets, o)
+}
+
+function suivre(a: Animation): Animation {
+  enCours.add(a)
+  const off = () => { enCours.delete(a) }
+  a.finished.then(off, off)
+  return a
+}
+
 function puce(css: Partial<CSSStyleDeclaration>, k: Keyframe[], o: KeyframeAnimationOptions, parent: HTMLElement = calque()) {
   const e = document.createElement('span')
   Object.assign(e.style, { position: 'absolute', pointerEvents: 'none', ...css })
   parent.appendChild(e)
-  const a = e.animate(k, o)
+  const a = suivre(e.animate(k, o))
   const off = () => { e.remove(); if (layer && !layer.childElementCount) { layer.remove(); layer = undefined } }
   a.finished.then(off, off)
 }
@@ -120,40 +151,42 @@ export function eclats(r: DOMRect, n: number, colors: string[], spread: number) 
 export async function grosCta(cta: HTMLElement): Promise<void> {
   void jouer('ctaIn', [12, 40, 12])
   if (reduced()) return
+  surveiller()
   const arr = cta.querySelector('svg:last-child')
   const r = cta.getBoundingClientRect(), rad = getComputedStyle(cta).borderRadius
-  cta.animate([
+  suivre(cta.animate([
     { transform: 'scale(.86) translateY(10px)', opacity: 0.4 },
     { transform: 'scale(1.08) translateY(-3px)', opacity: 1, offset: 0.32 },
     { transform: 'scale(.97)', offset: 0.55 },
     { transform: 'scale(1.02)', offset: 0.78 },
     { transform: 'scale(1)' },
-  ], { duration: 950, easing: 'cubic-bezier(.3,.8,.3,1)' })
-  cta.animate([
+  ], { duration: 950, easing: 'cubic-bezier(.3,.8,.3,1)' }))
+  suivre(cta.animate([
     { boxShadow: '0 0 0 0 rgba(255,100,40,0)' },
     { boxShadow: '0 0 26px 8px rgba(255,110,50,.75), 0 0 60px 16px rgba(255,60,20,.3)', offset: 0.3 },
     { boxShadow: '0 0 6px 2px rgba(255,110,50,.2)', offset: 0.6 },
     { boxShadow: '0 0 22px 6px rgba(255,110,50,.6)', offset: 0.8 },
     { boxShadow: '0 0 0 0 rgba(255,100,40,0)' },
-  ], { duration: 1600, delay: 150 })
+  ], { duration: 1600, delay: 150 }))
   // balayage de lumière, découpé aux coins du bouton
   const box = document.createElement('div')
   Object.assign(box.style, { position: 'absolute', left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: rad, overflow: 'hidden' })
   calque().appendChild(box)
+  boites.push(box)
   puce({ top: '-20%', bottom: '-20%', width: '38%', left: '0', background: 'linear-gradient(100deg,transparent,rgba(255,240,200,.55),transparent)' }, [
     { transform: 'translateX(-140%) skewX(-18deg)' }, { transform: 'translateX(340%) skewX(-18deg)' },
   ], { duration: 900, delay: 380, easing: 'cubic-bezier(.5,0,.3,1)' }, box)
-  setTimeout(() => box.remove(), 1500)
+  setTimeout(() => { box.remove(); boites = boites.filter((b) => b !== box) }, 1500)
   puce({ left: r.left + 'px', top: r.top + 'px', width: r.width + 'px', height: r.height + 'px', borderRadius: rad, boxShadow: '0 0 0 3px #ff7a3c, 0 0 22px 6px rgba(255,90,40,.7)' }, [
     { transform: 'scale(1)', opacity: 1 }, { transform: 'scale(1.1,1.5)', opacity: 0 },
   ], { duration: 700, delay: 300, fill: 'backwards' })
-  setTimeout(() => eclats(cta.getBoundingClientRect(), 16, ['#ffd27a', '#ff8a3c', '#ff4d2a', '#fff1c4'], 160), 320)
-  arr?.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(0)' }], { duration: 420, delay: 900, iterations: 3, easing: 'ease-in-out' })
-  for (const t of [2600, 4600]) cta.animate([
+  setTimeout(() => { if (ecoute) eclats(cta.getBoundingClientRect(), 16, ['#ffd27a', '#ff8a3c', '#ff4d2a', '#fff1c4'], 160) }, 320)
+  if (arr) suivre(arr.animate([{ transform: 'translateX(0)' }, { transform: 'translateX(8px)' }, { transform: 'translateX(0)' }], { duration: 420, delay: 900, iterations: 3, easing: 'ease-in-out' }))
+  for (const t of [2600, 4600]) suivre(cta.animate([
     { boxShadow: '0 0 0 0 rgba(255,100,40,0)', transform: 'scale(1)' },
     { boxShadow: '0 0 18px 5px rgba(255,110,50,.5)', transform: 'scale(1.025)', offset: 0.45 },
     { boxShadow: '0 0 0 0 rgba(255,100,40,0)', transform: 'scale(1)' },
-  ], { duration: 1300, delay: t, easing: 'ease-in-out' })
+  ], { duration: 1300, delay: t, easing: 'ease-in-out' }))
 }
 
 /** Session finie : cloches et cri de Barza, lettres soulevées, « terminée » en or qui jaillit lettre par lettre. */

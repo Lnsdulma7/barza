@@ -52,7 +52,12 @@
   const loadPalier = () => getPalier(game).then((r) => { palier = r.palier; palierReady = true })
   void loadPalier()
 
-  loadReviewContext().then((c) => (items = c.items))
+  // Les mots ne servent qu'à la vendange, et le chargement (cartes, packs) attend la fin de l'entrée dans la page : pas de saccade à l'ouverture.
+  onMount(() => {
+    if (game !== 'vendange') return
+    const t = setTimeout(() => void loadReviewContext().then((c) => (items = c.items)), 350)
+    return () => clearTimeout(t)
+  })
 
   function start() {
     round += 1
