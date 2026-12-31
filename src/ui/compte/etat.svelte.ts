@@ -16,8 +16,11 @@ export const compte = {
   get connus() { return etat.connus },
 }
 
-/** Prénom donné à la création du compte ; absent sans compte. */
-export const prenomJoueur = (): string | undefined => compteActif(etat)?.prenom || undefined
+let prenomProfil = $state('')
+/** Prénom saisi dans Profil, lu de la base (il revient avec une sauvegarde importée). */
+export const fixerPrenomProfil = (p: string | undefined): void => { prenomProfil = p?.trim() ?? '' }
+/** Prénom du compte s'il y en a un, sinon celui de Profil ; absent si aucun des deux. */
+export const prenomJoueur = (): string | undefined => compteActif(etat)?.prenom || prenomProfil || undefined
 
 /** Un message qui contient {nom}, avec ou sans prénom : « Bravo, Ana ! » ou « Bravo ! ». */
 export const avecPrenom = (cle: MessageKey): string => avecNom(t(cle), prenomJoueur())

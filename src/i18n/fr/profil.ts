@@ -22,6 +22,7 @@ export const profil = {
   motsVus: 'mots vus',
   maitrises: { one: '{n} maîtrisé', other: '{n} maîtrisés' },
   motsVusAria: '{vus} mots vus, dont {maitrises} maîtrisés : voir la liste',
+  prenom: { titre: "Ton prénom", sous: "Il s’affiche sur l’accueil et reste dans la sauvegarde." },
   carnet: 'Mon carnet',
   stats: { titre: 'Ma progression', sous: 'Mots maîtrisés, points à renforcer, temps de pratique' },
   cecr: { titre: 'Objectifs CECR', sous: '{done} sur {total} « je peux » en {niveau}', sousVide: 'Ce que je sais faire' },

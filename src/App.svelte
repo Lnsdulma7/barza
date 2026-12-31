@@ -2,6 +2,7 @@
   import { autoTheme } from './engine/theme-auto'
   import { DEFAULT_LOOK } from './engine/boutique'
   import { liveQuery } from 'dexie'
+  import { fixerPrenomProfil } from './ui/compte/etat.svelte'
   import { setTimbre } from './ui/sfx'
   import { db } from './db/db'
   import { go, replace, route } from './ui/router.svelte'
@@ -86,6 +87,8 @@
     document.addEventListener('visibilitychange', vis)
     return () => { clearInterval(t); document.removeEventListener('visibilitychange', vis) }
   })
+  const prenomLive = liveQuery(async () => (await db.profile.get('me'))?.prenom ?? '')
+  $effect(() => { fixerPrenomProfil($prenomLive) })
   const look = liveQuery(async () => (await db.profile.get('me'))?.look ?? {})
   $effect(() => {
     const l = $look
