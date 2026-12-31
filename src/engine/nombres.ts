@@ -92,6 +92,12 @@ const UK_DIZAINES = ['', '', 'двадцять', 'тридцять', 'сорок
 const ukrainien = slave(UK_PETITS, UK_DIZAINES, 'сто')
 /** « гривня » est féminin : « одна », « дві », « двадцять одна » (le dernier mot seulement ; « дванадцять » ne change pas). */
 const ukrainienDevantNom = (n: number) => ukrainien(n).replace(/(^| )один$/, '$1одна').replace(/(^| )два$/, '$1дві')
+const EL_PETITS = [
+  'μηδέν', 'ένα', 'δύο', 'τρία', 'τέσσερα', 'πέντε', 'έξι', 'εφτά', 'οχτώ', 'εννιά', 'δέκα', 'έντεκα', 'δώδεκα', 'δεκατρία', 'δεκατέσσερα', 'δεκαπέντε', 'δεκαέξι', 'δεκαεφτά', 'δεκαοχτώ', 'δεκαεννιά',
+]
+const EL_DIZAINES = ['', '', 'είκοσι', 'τριάντα', 'σαράντα', 'πενήντα', 'εξήντα', 'εβδομήντα', 'ογδόντα', 'ενενήντα']
+/** « ευρώ » est neutre : « ένα », « δύο », « τρία », « τέσσερα » (formes neutres, aussi dans « είκοσι ένα »). */
+const grec = slave(EL_PETITS, EL_DIZAINES, 'εκατό')
 const russe = slave(RU_PETITS, RU_DIZAINES, 'сто')
 const polonais = slave(PL_PETITS, PL_DIZAINES, 'sto')
 
@@ -169,6 +175,14 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     replique: (prix, client, billet) => `З вас ${prix}. ${client} дає ${billet}.`,
     feminin: { 1: 'одна', 2: 'дві' },
     pieges: FIN_DU_MOT_SLAVE_EST,
+  }),
+  el: langue({
+    nombre: grec,
+    monnaie: () => 'ευρώ',
+    clients: ['Η κυρία', 'Ο κύριος', 'Η γιαγιά', 'Ο παππούς', 'Το κορίτσι', 'Το αγόρι', 'Η γειτόνισσα', 'Ο οδηγός'],
+    replique: (prix, client, billet) => `Κάνει ${prix}. ${client} δίνει ${billet}.`,
+    feminin: {},
+    pieges: FIN_DU_MOT,
   }),
 }
 

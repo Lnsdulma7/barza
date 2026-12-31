@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.323.0 — 2026-12-31 — Grec : cours ouvert de A1 à B2 (C1 et C2 retenus)
+
+- Le grec rejoint les langues à apprendre (Ελληνικά), de A1 à B2. C1 et C2 restent masqués en attendant l'accord de Léo.
+- Jeu du jour en grec : le Marché compte en euros (formes neutres : ένα, δύο, τρία, τέσσερα), la Vendange lit le genre sur l'article (ο, η, το) et ne montre que le nom, phrases de Vulpița en grec.
+- Noms des 16 boss et des 8 étapes traduits dans les 8 langues d'interface.
+- Relecture indépendante non native ; pas de validation humaine grecque, pas de rétro-traduction aveugle des traductions.
+
 ## 0.322.0 — 2026-12-31 — Grec : traductions du cours en six langues (langue masquée)
 
 - Les 11 664 textes français du cours de grec (mots, exemples, 55 leçons, test de niveau, voyage, quête, scènes, histoires) sont traduits en anglais, espagnol, allemand, italien, russe et polonais, par six traducteurs puis un relecteur indépendant (non natif) par langue : 750 textes relus chacun, 157 corrections. Contrôles automatiques : marques, guillemets, dictionnaires.
