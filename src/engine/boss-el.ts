@@ -1,8 +1,9 @@
-// Boss de grammaire du monde grec : les 8 boss d'Apprendre de la quête (content/quete/quete.el.json),
+// Boss de grammaire du monde grec : les 8 boss d'Apprendre de la quête (content/quete/quete.el.json, chargé à la demande par db/world
+// seulement quand le grec est la langue apprise : pas d'import de contenu par langue, voir tests/performance-gardefous.test.ts),
 // un par ville, rattachés aux leçons de grec les plus proches de leur notion. Répliques et villes lues dans le contenu.
-import queteEl from '../../content/quete/quete.el.json'
-import voyageEl from '../../content/voyage/voyage.el.json'
+import { WORLD_QUETE, WORLD_VOYAGE } from '../db/world'
 import { bossDuMonde, type LeconsBoss } from './boss-monde'
+import { BOOT_TARGET_LANG } from './langs'
 
 const LESSONS: LeconsBoss = {
   karagiozis: { slugs: ['mou-aresei', 'antonymies'], label: 'μου αρέσει · σου αρέσουν' },
@@ -15,4 +16,7 @@ const LESSONS: LeconsBoss = {
   moira: { slugs: ['oti-pos', 'synthiki-an'], label: 'ότι · αν · για να' },
 }
 
-export const EL_GRAM_BOSSES = bossDuMonde('el', queteEl, voyageEl, LESSONS)
+export const gramBossesEl = (quete: Parameters<typeof bossDuMonde>[1], voyage: Parameters<typeof bossDuMonde>[2]) => bossDuMonde('el', quete, voyage, LESSONS)
+
+/** Vide tant que le grec n'est pas la langue apprise : le monde de cette langue n'est alors pas chargé. */
+export const EL_GRAM_BOSSES = BOOT_TARGET_LANG === 'el' ? gramBossesEl(WORLD_QUETE, WORLD_VOYAGE) : []

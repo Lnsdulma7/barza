@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readdirSync, readFileSync } from 'node:fs'
-import { EL_GRAM_BOSSES } from '../src/engine/boss-el'
-import { GRAM_BOSS_BY_ID } from '../src/engine/boss'
+import { gramBossesEl } from '../src/engine/boss-el'
+import { QUETE_EL, VOYAGE_EL } from '../src/db/world-all'
 import { themeOfLesson } from '../src/engine/grammar'
 
 const lessons = new Map<string, number>()
@@ -11,11 +11,12 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('el.core
   }
 }
 
+const EL_GRAM_BOSSES = gramBossesEl(QUETE_EL, VOYAGE_EL)
+
 describe('boss de grammaire grec', () => {
-  it('8 boss, un par ville, enregistrés pour la route', () => {
+  it('8 boss, un par ville', () => {
     expect(EL_GRAM_BOSSES).toHaveLength(8)
     expect(new Set(EL_GRAM_BOSSES.map((b) => b.stage)).size).toBe(8)
-    for (const b of EL_GRAM_BOSSES) expect(GRAM_BOSS_BY_ID.get(b.id)).toBe(b)
   })
   it('leçons existantes et assez d’exercices pour un combat', () => {
     for (const b of EL_GRAM_BOSSES) {
