@@ -1,0 +1,751 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.c2.keigo-lettres",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Keigo et lettres formelles",
+      "en": "Keigo and formal letters"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:keigo-lettres"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 33 entrées C2 (japonais standard). C2 : relecture indépendante"
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.haifuku",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "拝復",
+      "ruby": "拝復[はいふく]",
+      "fr": "en réponse à votre lettre (formule d'ouverture)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "返事の手紙は「拝復」で始めるのが礼儀です。",
+          "ruby": "返事[へんじ]の手紙[てがみ]は「拝復[はいふく]」で始[はじ]めるのが礼儀[れいぎ]です。",
+          "fr": "Quand on répond à une lettre, il est d'usage de commencer par la formule « en réponse à votre lettre »."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.zenryaku",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "前略",
+      "ruby": "前略[ぜんりゃく]",
+      "fr": "j'abrège les formules d'usage (début de lettre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "急ぎの便りなので、「前略」と書いて用件に入りました。",
+          "ruby": "急[いそ]ぎの便[たよ]りなので、「前略[ぜんりゃく]」と書[か]いて用件[ようけん]に入[はい]りました。",
+          "fr": "Le courrier étant pressé, j'ai omis les politesses d'usage et suis allé droit au fait."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.sousou",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "草々",
+      "ruby": "草々[そうそう]",
+      "fr": "en hâte (formule finale d'une lettre abrégée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "「前略」で始めた手紙は「草々」で結びます。",
+          "ruby": "「前略[ぜんりゃく]」で始[はじ]めた手紙[てがみ]は「草々[そうそう]」で結[むす]びます。",
+          "fr": "Une lettre ouverte sans préambule se clôt par la formule finale correspondante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.kinkei",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "謹啓",
+      "ruby": "謹啓[きんけい]",
+      "fr": "formule d'ouverture très respectueuse (lettre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "式典の招待状は「謹啓」という改まった言葉で始まっていました。",
+          "ruby": "式典[しきてん]の招待状[しょうたいじょう]は「謹啓[きんけい]」という改[あらた]まった言葉[ことば]で始[はじ]まっていました。",
+          "fr": "Le carton d'invitation à la cérémonie s'ouvrait sur une formule très solennelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.tsuishin",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "追伸",
+      "ruby": "追伸[ついしん]",
+      "fr": "post-scriptum",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "追伸に、来月の同窓会のことが書き添えてありました。",
+          "ruby": "追伸[ついしん]に、来月[らいげつ]の同窓会[どうそうかい]のことが書[か]き添[そ]えてありました。",
+          "fr": "En post-scriptum, elle avait ajouté un mot sur la réunion d'anciens élèves du mois prochain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.jika",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "時下",
+      "ruby": "時下[じか]",
+      "fr": "en cette saison, actuellement (ouverture de lettre d'affaires)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "時下ますますご清栄のこととお慶び申し上げます。",
+          "ruby": "時下[じか]ますますご清栄[せいえい]のこととお慶[よろこ]び申[もう]し上[あ]げます。",
+          "fr": "Nous nous réjouissons de vous savoir en pleine prospérité."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gokenshou",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご健勝",
+      "ruby": "ご健勝[けんしょう]",
+      "fr": "bonne santé (de votre correspondant, formel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "皆様のご健勝を心よりお祈り申し上げます。",
+          "ruby": "皆様[みなさま]のご健勝[けんしょう]を心[こころ]よりお祈[いの]り申[もう]し上[あ]げます。",
+          "fr": "Je forme des vœux sincères pour votre bonne santé à tous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.goseishou",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご清祥",
+      "ruby": "ご清祥[せいしょう]",
+      "fr": "santé et bonheur (de votre correspondant, lettre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "貴殿におかれましては、ご清祥のこととお喜び申し上げます。",
+          "ruby": "貴殿[きでん]におかれましては、ご清祥[せいしょう]のこととお喜[よろこ]び申[もう]し上[あ]げます。",
+          "fr": "Je me réjouis de vous savoir heureux et en bonne santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gotakou",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご多幸",
+      "ruby": "ご多幸[たこう]",
+      "fr": "beaucoup de bonheur (vœux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "新しい年のご多幸をお祈りいたします。",
+          "ruby": "新[あたら]しい年[とし]のご多幸[たこう]をお祈[いの]りいたします。",
+          "fr": "Je vous souhaite beaucoup de bonheur pour la nouvelle année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gokouhai",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご高配",
+      "ruby": "ご高配[こうはい]",
+      "fr": "votre bienveillante attention (formel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "平素は格別のご高配を賜り、厚く御礼申し上げます。",
+          "ruby": "平素[へいそ]は格別[かくべつ]のご高配[こうはい]を賜[たまわ]り、厚[あつ]く御礼申[おんれいもう]し上[あ]げます。",
+          "fr": "Nous vous remercions vivement de votre constante bienveillance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gokoujou",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご厚情",
+      "ruby": "ご厚情[こうじょう]",
+      "fr": "votre grande bonté (formel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "在任中に賜りましたご厚情に、深く感謝いたします。",
+          "ruby": "在任中[ざいにんちゅう]に賜[たまわ]りましたご厚情[こうじょう]に、深[ふか]く感謝[かんしゃ]いたします。",
+          "fr": "Je vous suis profondément reconnaissant de la bonté que vous m'avez témoignée durant mon mandat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gobentatsu",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご鞭撻",
+      "ruby": "ご鞭撻[べんたつ]",
+      "fr": "vos encouragements exigeants (discours)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今後ともご指導ご鞭撻のほど、よろしくお願いいたします。",
+          "ruby": "今後[こんご]ともご指導[しどう]ご鞭撻[べんたつ]のほど、よろしくお願[ねが]いいたします。",
+          "fr": "Je vous prie de bien vouloir continuer à me guider et à m'encourager."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.keigo-lettres.goshounoukudasai",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご笑納ください",
+      "ruby": "ご笑納[しょうのう]ください",
+      "fr": "veuillez accepter ce modeste présent",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "心ばかりの品ですが、どうぞご笑納ください。",
+          "ruby": "心[こころ]ばかりの品[しな]ですが、どうぞご笑納[しょうのう]ください。",
+          "fr": "C'est peu de chose, mais je vous prie de l'accepter."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.keigo-lettres.goshourankudasai",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご笑覧ください",
+      "ruby": "ご笑覧[しょうらん]ください",
+      "fr": "veuillez y jeter un œil indulgent (à mon travail)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "拙い写真集ですが、ご笑覧ください。",
+          "ruby": "拙[つたな]い写真集[しゃしんしゅう]ですが、ご笑覧[しょうらん]ください。",
+          "fr": "Ce n'est qu'un modeste recueil de photos, mais je vous invite à le feuilleter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gokeizou",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご恵贈",
+      "ruby": "ご恵贈[けいぞう]",
+      "fr": "le don que vous m'avez fait (d'un livre, formel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "このたびは貴重なご著書をご恵贈いただき、ありがとうございます。",
+          "ruby": "このたびは貴重[きちょう]なご著書[ちょしょ]をご恵贈[けいぞう]いただき、ありがとうございます。",
+          "fr": "Je vous remercie de m'avoir fait don de votre précieux ouvrage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.goseikyo",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご逝去",
+      "ruby": "ご逝去[せいきょ]",
+      "fr": "décès (respectueux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ご尊父様のご逝去の報に接し、謹んでお悔やみ申し上げます。",
+          "ruby": "ご尊父様[そんぷさま]のご逝去[せいきょ]の報[ほう]に接[せっ]し、謹[つつし]んでお悔[く]やみ申[もう]し上[あ]げます。",
+          "fr": "Ayant appris le décès de monsieur votre père, je vous présente mes condoléances respectueuses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gobodousama",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご母堂様",
+      "ruby": "ご母堂様[ぼどうさま]",
+      "fr": "madame votre mère (très respectueux, écrit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ご母堂様のご回復を、一同お祈りしております。",
+          "ruby": "ご母堂様[ぼどうさま]のご回復[かいふく]を、一同[いちどう]お祈[いの]りしております。",
+          "fr": "Nous prions tous pour le rétablissement de madame votre mère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.goreishitsu",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご令室",
+      "ruby": "ご令室[れいしつ]",
+      "fr": "madame votre épouse (très respectueux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "祝賀会には、ぜひご令室とご一緒にお越しください。",
+          "ruby": "祝賀会[しゅくがかい]には、ぜひご令室[れいしつ]とご一緒[いっしょ]にお越[こ]しください。",
+          "fr": "Venez donc à la réception en compagnie de madame votre épouse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.settaku",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "拙宅",
+      "ruby": "拙宅[せったく]",
+      "fr": "ma modeste demeure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お近くにいらした折には、ぜひ拙宅にお立ち寄りください。",
+          "ruby": "お近[ちか]くにいらした折[おり]には、ぜひ拙宅[せったく]にお立[た]ち寄[よ]りください。",
+          "fr": "Si vous passez dans les environs, venez donc me voir dans ma modeste demeure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gusoku",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "愚息",
+      "ruby": "愚息[ぐそく]",
+      "fr": "mon fils (humble)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "愚息がいつもお世話になり、恐縮しております。",
+          "ruby": "愚息[ぐそく]がいつもお世話[せわ]になり、恐縮[きょうしゅく]しております。",
+          "fr": "Je suis confus de toutes les bontés que vous avez pour mon fils."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.sunshi",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "寸志",
+      "ruby": "寸志[すんし]",
+      "fr": "petit témoignage de gratitude (somme, cadeau)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "部長は忘年会の幹事に寸志を渡しました。",
+          "ruby": "部長[ぶちょう]は忘年会[ぼうねんかい]の幹事[かんじ]に寸志[すんし]を渡[わた]しました。",
+          "fr": "Le chef de service a remis une petite contribution à l'organisateur de la fête de fin d'année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.socha",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "粗茶",
+      "ruby": "粗茶[そちゃ]",
+      "fr": "un simple thé (humble, en l'offrant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "粗茶ですが、どうぞ召し上がってください。",
+          "ruby": "粗茶[そちゃ]ですが、どうぞ召[め]し上[あ]がってください。",
+          "fr": "Ce n'est qu'un simple thé, mais je vous en prie, servez-vous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.onchuu",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "御中",
+      "ruby": "御中[おんちゅう]",
+      "fr": "à l'attention de (destinataire collectif, adresse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "会社宛ての封筒には、社名の後に「御中」と書きます。",
+          "ruby": "会社宛[かいしゃあ]ての封筒[ふうとう]には、社名[しゃめい]の後[あと]に「御中[おんちゅう]」と書[か]きます。",
+          "fr": "Sur une enveloppe adressée à une entreprise, on ajoute une mention de respect après son nom."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.koujin",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "幸甚",
+      "ruby": "幸甚[こうじん]",
+      "fr": "très heureux, infiniment reconnaissant (écrit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "早めにご返信いただければ幸甚です。",
+          "ruby": "早[はや]めにご返信[へんしん]いただければ幸甚[こうじん]です。",
+          "fr": "Je vous serais infiniment reconnaissant de me répondre rapidement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.chuushinyori",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "衷心より",
+      "ruby": "衷心[ちゅうしん]より",
+      "fr": "du fond du cœur (très formel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "犠牲となられた方々に、衷心より哀悼の意を表します。",
+          "ruby": "犠牲[ぎせい]となられた方々[かたがた]に、衷心[ちゅうしん]より哀悼[あいとう]の意[い]を表[ひょう]します。",
+          "fr": "Du fond du cœur, je rends hommage aux victimes."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.keigo-lettres.ryakuginagara",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "略儀ながら",
+      "ruby": "略儀[りゃくぎ]ながら",
+      "fr": "bien que ce soit peu protocolaire (remerciement écrit)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "略儀ながら、書中をもって御礼申し上げます。",
+          "ruby": "略儀[りゃくぎ]ながら、書中[しょちゅう]をもって御礼申[おんれいもう]し上[あ]げます。",
+          "fr": "Permettez-moi de vous remercier simplement par écrit."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.keigo-lettres.mappitsunagara",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "末筆ながら",
+      "ruby": "末筆[まっぴつ]ながら",
+      "fr": "pour conclure cette lettre",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "末筆ながら、ご家族の皆様にもよろしくお伝えください。",
+          "ruby": "末筆[まっぴつ]ながら、ご家族[かぞく]の皆様[みなさま]にもよろしくお伝[つた]えください。",
+          "fr": "Pour conclure, je vous prie de transmettre mes amitiés à toute votre famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.gokanjo",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "ご寛恕",
+      "ruby": "ご寛恕[かんじょ]",
+      "fr": "votre indulgence (très formel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "返信が遅れましたこと、何卒ご寛恕ください。",
+          "ruby": "返信[へんしん]が遅[おく]れましたこと、何卒[なにとぞ]ご寛恕[かんじょ]ください。",
+          "fr": "Je vous prie de bien vouloir pardonner ma réponse tardive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.haisatsusuru",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "拝察する",
+      "ruby": "拝察[はいさつ]する",
+      "fr": "supposer respectueusement (humble)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "ご多忙のことと拝察しますが、ご出席いただければ幸いです。",
+          "ruby": "ご多忙[たぼう]のことと拝察[はいさつ]しますが、ご出席[しゅっせき]いただければ幸[さいわ]いです。",
+          "fr": "J'imagine que vous êtes très occupé, mais nous serions heureux de vous compter parmi nous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.chinshasuru",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "陳謝する",
+      "ruby": "陳謝[ちんしゃ]する",
+      "fr": "présenter des excuses (publiques, formelles)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "会見で、社長は製品の欠陥について陳謝しました。",
+          "ruby": "会見[かいけん]で、社長[しゃちょう]は製品[せいひん]の欠陥[けっかん]について陳謝[ちんしゃ]しました。",
+          "fr": "En conférence de presse, le président a présenté ses excuses pour le défaut du produit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.shinten",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "親展",
+      "ruby": "親展[しんてん]",
+      "fr": "personnel et confidentiel (sur une enveloppe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "「親展」と記された手紙は、本人以外が開けてはいけません。",
+          "ruby": "「親展[しんてん]」と記[しる]された手紙[てがみ]は、本人[ほんにん]以外[いがい]が開[あ]けてはいけません。",
+          "fr": "Une lettre portant la mention « personnel » ne doit être ouverte que par son destinataire."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.keigo-lettres.ofukumiokikudasai",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "お含みおきください",
+      "ruby": "お含[ふく]みおきください",
+      "fr": "veuillez en prendre bonne note (formel)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "当日は予定が変わる場合もございますので、お含みおきください。",
+          "ruby": "当日[とうじつ]は予定[よてい]が変[か]わる場合[ばあい]もございますので、お含[ふく]みおきください。",
+          "fr": "Le programme pouvant changer le jour même, veuillez en prendre bonne note."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.keigo-lettres.shousei",
+      "level": "C2",
+      "tags": [
+        "theme:keigo-lettres"
+      ],
+      "text": "小生",
+      "ruby": "小生[しょうせい]",
+      "fr": "je, votre serviteur (homme, lettre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "小生もおかげさまで元気に過ごしております。",
+          "ruby": "小生[しょうせい]もおかげさまで元気[げんき]に過[す]ごしております。",
+          "fr": "Quant à moi, je continue à bien me porter."
+        }
+      ]
+    }
+  ]
+}

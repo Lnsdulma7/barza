@@ -1,0 +1,756 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.c2.saisons-calendrier",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Saisons et calendrier traditionnel",
+      "en": "Seasons and traditional calendar"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:saisons-calendrier"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 33 entrées C2 (japonais standard). C2 : relecture indépendante"
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.risshun",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "立春",
+      "ruby": "立春[りっしゅん]",
+      "fr": "début du printemps (calendrier solaire, vers le 4 février)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "立春を過ぎても、まだ寒い日が続きます。",
+          "ruby": "立春[りっしゅん]を過[す]ぎても、まだ寒[さむ]い日[ひ]が続[つづ]きます。",
+          "fr": "Même passé le début officiel du printemps, les journées froides se poursuivent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.keichitsu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "啓蟄",
+      "ruby": "啓蟄[けいちつ]",
+      "fr": "réveil des insectes (vers le 6 mars)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "啓蟄は、冬ごもりの虫が土から出てくるころとされます。",
+          "ruby": "啓蟄[けいちつ]は、冬[ふゆ]ごもりの虫[むし]が土[つち]から出[で]てくるころとされます。",
+          "fr": "Cette période est celle où les insectes en hibernation sont censés sortir de terre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.shunbun",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "春分",
+      "ruby": "春分[しゅんぶん]",
+      "fr": "équinoxe de printemps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "春分の日には、昼と夜の長さがほぼ同じになります。",
+          "ruby": "春分[しゅんぶん]の日[ひ]には、昼[ひる]と夜[よる]の長[なが]さがほぼ同[おな]じになります。",
+          "fr": "À l'équinoxe de printemps, le jour et la nuit ont presque la même durée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.kokuu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "穀雨",
+      "ruby": "穀雨[こくう]",
+      "fr": "pluies nourricières des céréales (vers le 20 avril)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "穀雨のころの雨は、田畑を潤し作物を育てます。",
+          "ruby": "穀雨[こくう]のころの雨[あめ]は、田畑[たはた]を潤[うるお]し作物[さくもつ]を育[そだ]てます。",
+          "fr": "Les pluies de la fin avril abreuvent les champs et font pousser les cultures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.hachijuuhachiya",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "八十八夜",
+      "ruby": "八十八夜[はちじゅうはちや]",
+      "fr": "88e jour après le début du printemps (début mai, récolte du thé)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "八十八夜に摘んだお茶を飲むと長生きすると言われます。",
+          "ruby": "八十八夜[はちじゅうはちや]に摘[つ]んだお茶[ちゃ]を飲[の]むと長生[ながい]きすると言[い]われます。",
+          "fr": "On dit que boire le thé cueilli le quatre-vingt-huitième jour du printemps fait vivre longtemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.rikka",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "立夏",
+      "ruby": "立夏[りっか]",
+      "fr": "début de l'été (calendrier solaire, vers le 6 mai)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "暦の上では、立夏から夏が始まります。",
+          "ruby": "暦[こよみ]の上[うえ]では、立夏[りっか]から夏[なつ]が始[はじ]まります。",
+          "fr": "Selon le calendrier traditionnel, l'été commence début mai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.boushu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "芒種",
+      "ruby": "芒種[ぼうしゅ]",
+      "fr": "temps des semailles des céréales à barbes (vers le 6 juin)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "芒種は田植えの目安とされてきました。",
+          "ruby": "芒種[ぼうしゅ]は田植[たう]えの目安[めやす]とされてきました。",
+          "fr": "Cette période du début juin servait de repère pour le repiquage du riz."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.nyuubai",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "入梅",
+      "ruby": "入梅[にゅうばい]",
+      "fr": "entrée dans la saison des pluies",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "入梅のころになると、庭の苔が一段と青くなります。",
+          "ruby": "入梅[にゅうばい]のころになると、庭[にわ]の苔[こけ]が一段[いちだん]と青[あお]くなります。",
+          "fr": "À l'entrée de la saison des pluies, la mousse du jardin verdit encore davantage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.hangeshou",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "半夏生",
+      "ruby": "半夏生[はんげしょう]",
+      "fr": "11e jour après le solstice d'été (vers le 2 juillet)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "関西には、半夏生に蛸を食べる習慣があります。",
+          "ruby": "関西[かんさい]には、半夏生[はんげしょう]に蛸[たこ]を食[た]べる習慣[しゅうかん]があります。",
+          "fr": "Dans le Kansai, on a coutume de manger du poulpe début juillet, onze jours après le solstice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.doyou",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "土用",
+      "ruby": "土用[どよう]",
+      "fr": "dix-huit jours précédant chaque nouvelle saison (surtout l'été)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夏の土用の丑の日には、鰻屋に行列ができます。",
+          "ruby": "夏[なつ]の土用[どよう]の丑[うし]の日[ひ]には、鰻屋[うなぎや]に行列[ぎょうれつ]ができます。",
+          "fr": "Au jour du Bœuf de la canicule, on fait la queue devant les restaurants d'anguilles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.taisho",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "大暑",
+      "ruby": "大暑[たいしょ]",
+      "fr": "grandes chaleurs (vers le 23 juillet)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大暑を迎え、各地で厳しい暑さとなりました。",
+          "ruby": "大暑[たいしょ]を迎[むか]え、各地[かくち]で厳[きび]しい暑[あつ]さとなりました。",
+          "fr": "Avec l'arrivée des grandes chaleurs, la canicule a gagné tout le pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.risshuu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "立秋",
+      "ruby": "立秋[りっしゅう]",
+      "fr": "début de l'automne (calendrier solaire, vers le 7 août)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "立秋の後は、暑中見舞いではなく残暑見舞いを出します。",
+          "ruby": "立秋[りっしゅう]の後[あと]は、暑中見舞[しょちゅうみま]いではなく残暑見舞[ざんしょみま]いを出[だ]します。",
+          "fr": "Après le début officiel de l'automne, on n'envoie plus de cartes « de plein été », mais « de chaleurs tardives »."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.shosho",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "処暑",
+      "ruby": "処暑[しょしょ]",
+      "fr": "fin des grandes chaleurs (vers le 23 août)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "処暑が過ぎると、朝晩は涼しい風が吹き始めます。",
+          "ruby": "処暑[しょしょ]が過[す]ぎると、朝晩[あさばん]は涼[すず]しい風[かぜ]が吹[ふ]き始[はじ]めます。",
+          "fr": "Une fois les grandes chaleurs finies, un vent frais se lève matin et soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.hakuro",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "白露",
+      "ruby": "白露[はくろ]",
+      "fr": "rosée blanche (vers le 8 septembre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "白露のころ、野原の草に朝露が光ります。",
+          "ruby": "白露[はくろ]のころ、野原[のはら]の草[くさ]に朝露[あさつゆ]が光[ひか]ります。",
+          "fr": "Début septembre, la rosée du matin scintille sur l'herbe des prés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.nihyakutooka",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "二百十日",
+      "ruby": "二百十日[にひゃくとおか]",
+      "fr": "210e jour après le début du printemps (vers le 1er septembre, typhons)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "農家は昔から二百十日の嵐を恐れてきました。",
+          "ruby": "農家[のうか]は昔[むかし]から二百十日[にひゃくとおか]の嵐[あらし]を恐[おそ]れてきました。",
+          "fr": "Les paysans redoutent depuis toujours les tempêtes du début septembre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.chuushuu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "中秋",
+      "ruby": "中秋[ちゅうしゅう]",
+      "fr": "mi-automne (15e jour du 8e mois lunaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "中秋の名月の夜には、団子と薄を供えます。",
+          "ruby": "中秋[ちゅうしゅう]の名月[めいげつ]の夜[よる]には、団子[だんご]と薄[すすき]を供[そな]えます。",
+          "fr": "La nuit de la pleine lune de la mi-automne, on offre des boulettes de riz et des herbes des pampas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.izayoi",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "十六夜",
+      "ruby": "十六夜[いざよい]",
+      "fr": "lune de la seizième nuit (qui se lève avec hésitation)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "十六夜の月は、満月より少し遅れて昇ります。",
+          "ruby": "十六夜[いざよい]の月[つき]は、満月[まんげつ]より少[すこ]し遅[おく]れて昇[のぼ]ります。",
+          "fr": "La lune du seizième jour se lève un peu plus tard que la pleine lune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.kanro",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "寒露",
+      "ruby": "寒露[かんろ]",
+      "fr": "rosée froide (vers le 8 octobre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "寒露を過ぎ、北国では紅葉が見頃です。",
+          "ruby": "寒露[かんろ]を過[す]ぎ、北国[きたぐに]では紅葉[こうよう]が見頃[みごろ]です。",
+          "fr": "Passé la période de la rosée froide, les feuillages d'automne sont à leur apogée dans le Nord."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.soukou",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "霜降",
+      "ruby": "霜降[そうこう]",
+      "fr": "premières gelées blanches (vers le 23 octobre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "霜降と聞くと、そろそろ冬支度を始めたくなります。",
+          "ruby": "霜降[そうこう]と聞[き]くと、そろそろ冬支度[ふゆじたく]を始[はじ]めたくなります。",
+          "fr": "Quand arrive la période des premières gelées, on a envie de commencer à se préparer pour l'hiver."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.rittou",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "立冬",
+      "ruby": "立冬[りっとう]",
+      "fr": "début de l'hiver (calendrier solaire, vers le 7 novembre)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "立冬の朝、祖母は火鉢を出しました。",
+          "ruby": "立冬[りっとう]の朝[あさ]、祖母[そぼ]は火鉢[ひばち]を出[だ]しました。",
+          "fr": "Au matin du début officiel de l'hiver, ma grand-mère a sorti le brasero."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.shigure",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "時雨",
+      "ruby": "時雨[しぐれ]",
+      "fr": "averse passagère de fin d'automne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "京都の北山で、突然の時雨に遭いました。",
+          "ruby": "京都[きょうと]の北山[きたやま]で、突然[とつぜん]の時雨[しぐれ]に遭[あ]いました。",
+          "fr": "Dans les collines au nord de Kyoto, j'ai été surpris par une averse de fin d'automne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.daikan",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "大寒",
+      "ruby": "大寒[だいかん]",
+      "fr": "grand froid (vers le 20 janvier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大寒は一年で最も寒い時期に当たります。",
+          "ruby": "大寒[だいかん]は一年[いちねん]で最[もっと]も寒[さむ]い時期[じき]に当[あ]たります。",
+          "fr": "Le « grand froid » correspond à la période la plus froide de l'année."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.mutsuki",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "睦月",
+      "ruby": "睦月[むつき]",
+      "fr": "premier mois de l'ancien calendrier, janvier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "睦月は、家族や親類が集まり睦み合う月だという説があります。",
+          "ruby": "睦月[むつき]は、家族[かぞく]や親類[しんるい]が集[あつ]まり睦[むつ]み合[あ]う月[つき]だという説[せつ]があります。",
+          "fr": "Selon une théorie, l'ancien nom de janvier évoquerait les retrouvailles familiales."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.kisaragi",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "如月",
+      "ruby": "如月[きさらぎ]",
+      "fr": "deuxième mois de l'ancien calendrier, février",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "如月の風は冷たくても、梅は花を開きます。",
+          "ruby": "如月[きさらぎ]の風[かぜ]は冷[つめ]たくても、梅[うめ]は花[はな]を開[ひら]きます。",
+          "fr": "Si froid que soit le vent de février, le prunier ouvre ses fleurs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.satsuki",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "皐月",
+      "ruby": "皐月[さつき]",
+      "fr": "cinquième mois de l'ancien calendrier, mai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "皐月の空に、鯉のぼりが元気に泳いでいます。",
+          "ruby": "皐月[さつき]の空[そら]に、鯉[こい]のぼりが元気[げんき]に泳[およ]いでいます。",
+          "fr": "Dans le ciel de mai, les carpes de tissu flottent joyeusement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.minazuki",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "水無月",
+      "ruby": "水無月[みなづき]",
+      "fr": "sixième mois de l'ancien calendrier, juin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "水無月は旧暦の六月の呼び名です。",
+          "ruby": "水無月[みなづき]は旧暦[きゅうれき]の六月[ろくがつ]の呼[よ]び名[な]です。",
+          "fr": "C'est le nom que portait le sixième mois dans l'ancien calendrier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.kannazuki",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "神無月",
+      "ruby": "神無月[かんなづき]",
+      "fr": "dixième mois de l'ancien calendrier, octobre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "神無月には、全国の神々が出雲に集まると伝えられます。",
+          "ruby": "神無月[かんなづき]には、全国[ぜんこく]の神々[かみがみ]が出雲[いずも]に集[あつ]まると伝[つた]えられます。",
+          "fr": "La tradition veut qu'au dixième mois, les dieux de tout le pays se réunissent à Izumo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.shiwasu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "師走",
+      "ruby": "師走[しわす]",
+      "fr": "dernier mois de l'année, décembre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "師走の商店街は買い物客でごった返しています。",
+          "ruby": "師走[しわす]の商店街[しょうてんがい]は買[か]い物客[ものきゃく]でごった返[がえ]しています。",
+          "fr": "En décembre, la rue commerçante grouille de clients."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.samidare",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "五月雨",
+      "ruby": "五月雨[さみだれ]",
+      "fr": "pluies de juin (poétique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "五月雨で水かさを増した川が、激しく流れています。",
+          "ruby": "五月雨[さみだれ]で水[みず]かさを増[ま]した川[かわ]が、激[はげ]しく流[なが]れています。",
+          "fr": "Grossie par les longues pluies de juin, la rivière coule avec violence."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.hanabie",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "花冷え",
+      "ruby": "花冷[はなび]え",
+      "fr": "retour du froid à la floraison des cerisiers",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今夜は花冷えですから、お花見には上着をお持ちください。",
+          "ruby": "今夜[こんや]は花冷[はなび]えですから、お花見[はなみ]には上着[うわぎ]をお持[も]ちください。",
+          "fr": "Le froid revient ce soir : prenez une veste pour aller voir les cerisiers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.bakushuu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "麦秋",
+      "ruby": "麦秋[ばくしゅう]",
+      "fr": "saison où mûrit le blé, début de l'été",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "麦秋の畑は一面、金色に輝いています。",
+          "ruby": "麦秋[ばくしゅう]の畑[はたけ]は一面[いちめん]、金色[きんいろ]に輝[かがや]いています。",
+          "fr": "À la saison des moissons, les champs de blé brillent d'or à perte de vue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.yokan",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "余寒",
+      "ruby": "余寒[よかん]",
+      "fr": "froid tardif (après le début du printemps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "余寒厳しき折、お体を大切になさってください。",
+          "ruby": "余寒[よかん]厳[きび]しき折[おり]、お体[からだ]を大切[たいせつ]になさってください。",
+          "fr": "En cette période où le froid s'attarde, prenez bien soin de vous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.saisons-calendrier.koshougatsu",
+      "level": "C2",
+      "tags": [
+        "theme:saisons-calendrier"
+      ],
+      "text": "小正月",
+      "ruby": "小正月[こしょうがつ]",
+      "fr": "petit Nouvel An (15 janvier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "小正月の朝には、小豆粥を食べる風習があります。",
+          "ruby": "小正月[こしょうがつ]の朝[あさ]には、小豆粥[あずきがゆ]を食[た]べる風習[ふうしゅう]があります。",
+          "fr": "Le matin du 15 janvier, la coutume veut que l'on mange une bouillie de riz aux haricots rouges."
+        }
+      ]
+    }
+  ]
+}

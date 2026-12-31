@@ -1,0 +1,756 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.c2.yojijukugo",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Yojijukugo (expressions à quatre kanji)",
+      "en": "Yojijukugo (four-kanji idioms)"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:yojijukugo"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 33 entrées C2 (japonais standard). C2 : relecture indépendante"
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.taizenjijaku",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "泰然自若",
+      "ruby": "泰然自若[たいぜんじじゃく]",
+      "fr": "calme imperturbable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大きな揺れの中でも、船長は泰然自若としていました。",
+          "ruby": "大[おお]きな揺[ゆ]れの中[なか]でも、船長[せんちょう]は泰然自若[たいぜんじじゃく]としていました。",
+          "fr": "Même au milieu des fortes secousses, le capitaine gardait un calme imperturbable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.fuwaraidou",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "付和雷同",
+      "ruby": "付和雷同[ふわらいどう]",
+      "fr": "suivisme, fait de suivre aveuglément l'opinion d'autrui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "付和雷同せず、自分の頭で考えることが大切です。",
+          "ruby": "付和雷同[ふわらいどう]せず、自分[じぶん]の頭[あたま]で考[かんが]えることが大切[たいせつ]です。",
+          "fr": "L'important est de penser par soi-même, sans suivre aveuglément les autres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.gishinanki",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "疑心暗鬼",
+      "ruby": "疑心暗鬼[ぎしんあんき]",
+      "fr": "suspicion qui fait voir le mal partout",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "一度だまされてから、彼女は疑心暗鬼に陥っています。",
+          "ruby": "一度[いちど]だまされてから、彼女[かのじょ]は疑心暗鬼[ぎしんあんき]に陥[おちい]っています。",
+          "fr": "Depuis qu'elle a été trompée, elle voit le mal partout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.gashinshoutan",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "臥薪嘗胆",
+      "ruby": "臥薪嘗胆[がしんしょうたん]",
+      "fr": "endurer longuement les épreuves en vue d'une revanche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "臥薪嘗胆の末、チームは宿敵を破りました。",
+          "ruby": "臥薪嘗胆[がしんしょうたん]の末[すえ]、チームは宿敵[しゅくてき]を破[やぶ]りました。",
+          "fr": "Après de longues épreuves endurées pour la revanche, l'équipe a battu son rival de toujours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.sessatakuma",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "切磋琢磨",
+      "ruby": "切磋琢磨[せっさたくま]",
+      "fr": "émulation mutuelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "二人の棋士は切磋琢磨しながら強くなりました。",
+          "ruby": "二人[ふたり]の棋士[きし]は切磋琢磨[せっさたくま]しながら強[つよ]くなりました。",
+          "fr": "Les deux joueurs ont progressé en se stimulant l'un l'autre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.ryuutoudabi",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "竜頭蛇尾",
+      "ruby": "竜頭蛇尾[りゅうとうだび]",
+      "fr": "début brillant et fin décevante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "壮大に始まった改革は竜頭蛇尾に終わりました。",
+          "ruby": "壮大[そうだい]に始[はじ]まった改革[かいかく]は竜頭蛇尾[りゅうとうだび]に終[お]わりました。",
+          "fr": "La réforme, lancée en grande pompe, a fini en queue de poisson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.choureibokai",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "朝令暮改",
+      "ruby": "朝令暮改[ちょうれいぼかい]",
+      "fr": "ordres changeant sans cesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "会社の方針が朝令暮改では、現場は混乱するばかりです。",
+          "ruby": "会社[かいしゃ]の方針[ほうしん]が朝令暮改[ちょうれいぼかい]では、現場[げんば]は混乱[こんらん]するばかりです。",
+          "fr": "Si la politique de l'entreprise change du matin au soir, le terrain ne peut que sombrer dans la confusion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.boujakubujin",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "傍若無人",
+      "ruby": "傍若無人[ぼうじゃくぶじん]",
+      "fr": "sans-gêne, insolent, qui agit comme s'il était seul au monde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "酔った客の傍若無人な振る舞いに、店員も困っていました。",
+          "ruby": "酔[よ]った客[きゃく]の傍若無人[ぼうじゃくぶじん]な振[ふ]る舞[ま]いに、店員[てんいん]も困[こま]っていました。",
+          "fr": "Le serveur lui-même ne savait que faire du sans-gêne de ce client ivre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.yuigadokuson",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "唯我独尊",
+      "ruby": "唯我独尊[ゆいがどくそん]",
+      "fr": "se croire supérieur à tous, suffisance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "唯我独尊の態度を改めない限り、人はついて来ません。",
+          "ruby": "唯我独尊[ゆいがどくそん]の態度[たいど]を改[あらた]めない限[かぎ]り、人[ひと]はついて来[き]ません。",
+          "fr": "Tant qu'il ne renoncera pas à sa suffisance, personne ne le suivra."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.koshitantan",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "虎視眈々",
+      "ruby": "虎視眈々[こしたんたん]",
+      "fr": "à l'affût, guettant l'occasion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "後輩が虎視眈々とレギュラーの座を狙っています。",
+          "ruby": "後輩[こうはい]が虎視眈々[こしたんたん]とレギュラーの座[ざ]を狙[ねら]っています。",
+          "fr": "Un plus jeune guette avidement la place de titulaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.sensenkyoukyou",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "戦々恐々",
+      "ruby": "戦々恐々[せんせんきょうきょう]",
+      "fr": "tremblant de crainte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "社員は人員削減の噂に戦々恐々としています。",
+          "ruby": "社員[しゃいん]は人員削減[じんいんさくげん]の噂[うわさ]に戦々恐々[せんせんきょうきょう]としています。",
+          "fr": "Les employés tremblent à cause des rumeurs de réduction d'effectifs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.shinshouboudai",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "針小棒大",
+      "ruby": "針小棒大[しんしょうぼうだい]",
+      "fr": "exagération, faire d'une mouche un éléphant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "週刊誌は些細な出来事を針小棒大に書き立てました。",
+          "ruby": "週刊誌[しゅうかんし]は些細[ささい]な出来事[できごと]を針小棒大[しんしょうぼうだい]に書[か]き立[た]てました。",
+          "fr": "L'hebdomadaire a monté en épingle un incident insignifiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.gadeninsui",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "我田引水",
+      "ruby": "我田引水[がでんいんすい]",
+      "fr": "tirer la couverture à soi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "市長の説明は我田引水に過ぎると批判されました。",
+          "ruby": "市長[しちょう]の説明[せつめい]は我田引水[がでんいんすい]に過[す]ぎると批判[ひはん]されました。",
+          "fr": "On a reproché au maire de trop tirer la couverture à soi dans ses explications."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.gorimuchuu",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "五里霧中",
+      "ruby": "五里霧中[ごりむちゅう]",
+      "fr": "être dans le brouillard le plus complet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "新しい職場に移ったばかりで、まだ五里霧中です。",
+          "ruby": "新[あたら]しい職場[しょくば]に移[うつ]ったばかりで、まだ五里霧中[ごりむちゅう]です。",
+          "fr": "Je viens de changer de poste et je suis encore dans le brouillard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.anchuumosaku",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "暗中模索",
+      "ruby": "暗中模索[あんちゅうもさく]",
+      "fr": "tâtonnements dans l'inconnu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "治療法が見つかるまで、医師たちの暗中模索が続きました。",
+          "ruby": "治療法[ちりょうほう]が見[み]つかるまで、医師[いし]たちの暗中模索[あんちゅうもさく]が続[つづ]きました。",
+          "fr": "Les médecins ont tâtonné jusqu'à la découverte d'un traitement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.goetsudoushuu",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "呉越同舟",
+      "ruby": "呉越同舟[ごえつどうしゅう]",
+      "fr": "ennemis réunis dans le même bateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "対立する二社が呉越同舟で開発に取り組んでいます。",
+          "ruby": "対立[たいりつ]する二社[にしゃ]が呉越同舟[ごえつどうしゅう]で開発[かいはつ]に取[と]り組[く]んでいます。",
+          "fr": "Deux sociétés rivales, embarquées sur le même bateau, travaillent au développement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.bajitoufuu",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "馬耳東風",
+      "ruby": "馬耳東風[ばじとうふう]",
+      "fr": "indifférence totale aux conseils",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "何度注意しても、彼には馬耳東風でした。",
+          "ruby": "何度[なんど]注意[ちゅうい]しても、彼[かれ]には馬耳東風[ばじとうふう]でした。",
+          "fr": "On avait beau le mettre en garde, cela glissait sur lui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.youtoukuniku",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "羊頭狗肉",
+      "ruby": "羊頭狗肉[ようとうくにく]",
+      "fr": "tromperie sur la marchandise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "立派な広告に比べて中身が貧弱では、羊頭狗肉と言われます。",
+          "ruby": "立派[りっぱ]な広告[こうこく]に比[くら]べて中身[なかみ]が貧弱[ひんじゃく]では、羊頭狗肉[ようとうくにく]と言[い]われます。",
+          "fr": "Si le contenu est piètre à côté de la belle publicité, on parlera de tromperie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.shitsujitsugouken",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "質実剛健",
+      "ruby": "質実剛健[しつじつごうけん]",
+      "fr": "sobriété et vigueur (vertu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "わが校は創立以来、質実剛健を校訓としています。",
+          "ruby": "わが校[こう]は創立以来[そうりついらい]、質実剛健[しつじつごうけん]を校訓[こうくん]としています。",
+          "fr": "Depuis sa fondation, notre école a pour devise la sobriété et la vigueur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.seikouudoku",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "晴耕雨読",
+      "ruby": "晴耕雨読[せいこううどく]",
+      "fr": "vie paisible entre les champs et les livres",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "定年後は田舎で晴耕雨読の生活を送りたいです。",
+          "ruby": "定年後[ていねんご]は田舎[いなか]で晴耕雨読[せいこううどく]の生活[せいかつ]を送[おく]りたいです。",
+          "fr": "À la retraite, j'aimerais mener à la campagne une vie paisible, entre jardin et lecture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.kachoufuugetsu",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "花鳥風月",
+      "ruby": "花鳥風月[かちょうふうげつ]",
+      "fr": "les beautés de la nature (thème poétique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本の和歌には花鳥風月を詠んだものが多くあります。",
+          "ruby": "日本[にほん]の和歌[わか]には花鳥風月[かちょうふうげつ]を詠[よ]んだものが多[おお]くあります。",
+          "fr": "Nombre de poèmes japonais classiques chantent les beautés de la nature."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.tenshinranman",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "天真爛漫",
+      "ruby": "天真爛漫[てんしんらんまん]",
+      "fr": "ingénu, d'un naturel candide et rayonnant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "末の妹は天真爛漫で、誰からも愛されています。",
+          "ruby": "末[すえ]の妹[いもうと]は天真爛漫[てんしんらんまん]で、誰[だれ]からも愛[あい]されています。",
+          "fr": "La benjamine est d'un naturel candide et tout le monde l'aime."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.meikyoushisui",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "明鏡止水",
+      "ruby": "明鏡止水[めいきょうしすい]",
+      "fr": "sérénité parfaite, esprit limpide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "座禅を終えると、明鏡止水の心境になりました。",
+          "ruby": "座禅[ざぜん]を終[お]えると、明鏡止水[めいきょうしすい]の心境[しんきょう]になりました。",
+          "fr": "Après la méditation assise, j'avais l'esprit parfaitement serein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.futoufukutsu",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "不撓不屈",
+      "ruby": "不撓不屈[ふとうふくつ]",
+      "fr": "ténacité indomptable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "不撓不屈の精神で、彼は三度目の挑戦に臨みました。",
+          "ruby": "不撓不屈[ふとうふくつ]の精神[せいしん]で、彼[かれ]は三度目[さんどめ]の挑戦[ちょうせん]に臨[のぞ]みました。",
+          "fr": "Avec une ténacité indomptable, il a abordé sa troisième tentative."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.funkotsusaishin",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "粉骨砕身",
+      "ruby": "粉骨砕身[ふんこつさいしん]",
+      "fr": "se dépenser corps et âme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "会社の再建のため、粉骨砕身する覚悟です。",
+          "ruby": "会社[かいしゃ]の再建[さいけん]のため、粉骨砕身[ふんこつさいしん]する覚悟[かくご]です。",
+          "fr": "Je suis prêt à me dépenser corps et âme pour redresser l'entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.shimensoka",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "四面楚歌",
+      "ruby": "四面楚歌[しめんそか]",
+      "fr": "être cerné d'ennemis, sans aucun soutien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "味方だった議員も離れ、首相は四面楚歌の状態です。",
+          "ruby": "味方[みかた]だった議員[ぎいん]も離[はな]れ、首相[しゅしょう]は四面楚歌[しめんそか]の状態[じょうたい]です。",
+          "fr": "Même ses alliés l'ont quitté : le Premier ministre est cerné de toutes parts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.junpuumanpan",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "順風満帆",
+      "ruby": "順風満帆[じゅんぷうまんぱん]",
+      "fr": "avoir le vent en poupe, tout va à merveille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "開業以来、店の経営は順風満帆です。",
+          "ruby": "開業以来[かいぎょういらい]、店[みせ]の経営[けいえい]は順風満帆[じゅんぷうまんぱん]です。",
+          "fr": "Depuis l'ouverture, le commerce a le vent en poupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.haranbanjou",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "波瀾万丈",
+      "ruby": "波瀾万丈[はらんばんじょう]",
+      "fr": "vie mouvementée, pleine de péripéties",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "女優の波瀾万丈の生涯が映画になりました。",
+          "ruby": "女優[じょゆう]の波瀾万丈[はらんばんじょう]の生涯[しょうがい]が映画[えいが]になりました。",
+          "fr": "La vie mouvementée de l'actrice a été portée à l'écran."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.eikoseisui",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "栄枯盛衰",
+      "ruby": "栄枯盛衰[えいこせいすい]",
+      "fr": "grandeur et décadence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "城跡に立つと、武家の栄枯盛衰が偲ばれます。",
+          "ruby": "城跡[しろあと]に立[た]つと、武家[ぶけ]の栄枯盛衰[えいこせいすい]が偲[しの]ばれます。",
+          "fr": "Devant les ruines du château, on songe à la grandeur et à la décadence des clans guerriers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.denkousekka",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "電光石火",
+      "ruby": "電光石火[でんこうせっか]",
+      "fr": "rapidité fulgurante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "力士は電光石火の早業で相手を倒しました。",
+          "ruby": "力士[りきし]は電光石火[でんこうせっか]の早業[はやわざ]で相手[あいて]を倒[たお]しました。",
+          "fr": "D'une prise fulgurante, le lutteur a terrassé son adversaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.ichirentakushou",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "一蓮托生",
+      "ruby": "一蓮托生[いちれんたくしょう]",
+      "fr": "partager le même sort jusqu'au bout",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ここまで来たら、私たちは一蓮托生です。",
+          "ruby": "ここまで来[き]たら、私[わたし]たちは一蓮托生[いちれんたくしょう]です。",
+          "fr": "Au point où nous en sommes, notre sort est lié."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.koutoumukei",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "荒唐無稽",
+      "ruby": "荒唐無稽[こうとうむけい]",
+      "fr": "absurde, extravagant, sans aucun fondement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "荒唐無稽な話に聞こえますが、すべて事実です。",
+          "ruby": "荒唐無稽[こうとうむけい]な話[はなし]に聞[き]こえますが、すべて事実[じじつ]です。",
+          "fr": "L'histoire paraît extravagante, mais tout est vrai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.yojijukugo.garyoutensei",
+      "level": "C2",
+      "tags": [
+        "theme:yojijukugo"
+      ],
+      "text": "画竜点睛",
+      "ruby": "画竜点睛[がりょうてんせい]",
+      "fr": "la touche finale qui donne vie à l'œuvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "最後の一文がないと、画竜点睛を欠くことになります。",
+          "ruby": "最後[さいご]の一文[いちぶん]がないと、画竜点睛[がりょうてんせい]を欠[か]くことになります。",
+          "fr": "Sans la dernière phrase, il manquerait la touche finale."
+        }
+      ]
+    }
+  ]
+}
