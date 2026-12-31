@@ -13,6 +13,7 @@
 - Vocabulaire japonais B2 : 898 entrées en 22 thèmes (droit, sciences, médecine, économie, médias, histoire, psychologie, keigo, idiomes, catastrophes…), relu par 4 relecteurs indépendants non natifs (environ 60 corrections). Les lectures ont aussi été comparées à l'analyseur janome pour A1-B2 : 406 écarts sur 5 913 textes, tous des choix de l'analyseur (にほん/にっぽん, nombres, 何) et aucune lecture fausse trouvée.
 - Vocabulaire japonais C1 : 899 entrées en 22 thèmes (politique, droit, économie, sciences, philosophie, littérature, verbes et adjectifs N1, proverbes, keigo…), relu par 4 relecteurs indépendants non natifs (environ 70 corrections, un doublon supprimé).
 - Vocabulaire japonais C2 : 898 entrées en 24 thèmes (droit, finance, médecine, philosophie, littérature, histoire, arts, yojijukugo, proverbes, saisons, keigo épistolaire…), relu par 4 relecteurs indépendants non natifs (environ 60 corrections, 2 doublons ou mots rares supprimés). Le japonais compte maintenant 5 014 entrées de A1 à C2, toujours cachées.
+- Vérifications ajoutées après coup : lectures de 1 700 mots C1, C2 et B2 comparées à Wiktionnaire anglais (aucune lecture fausse, les écarts viennent de l'outil de lecture) ; rétro-traduction à l'aveugle des 5 014 entrées (6 écarts, des synonymes) ; LanguageTool japonais ajouté au contrôle de grammaire (23 alertes sur 5 014 phrases, aucune faute réelle).
 - Pas encore : la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
 ## 0.319.0 — 2026-12-31 — Grammaire et test de niveau de swahili A1-B2, cours masqué
 
