@@ -9,7 +9,8 @@
 - Furigana (lecture au-dessus des kanji) et romaji sous le texte sur les cartes de révision et dans le quiz, réglables depuis la page Écritures ; une réponse tapée en kana, romaji ou kanji est acceptée.
 - Vocabulaire japonais A1 : 695 entrées en 20 thèmes (salutations, famille, nombres, jours et mois, nourriture, ville, transports, verbes, adjectifs…), chacune avec ses lectures furigana, une phrase d'exemple et sa traduction. Relu par 5 relecteurs indépendants non natifs, sans source externe : aucune lecture de kanji fausse repérée, environ 60 corrections de sens et d'exemples intégrées, doublons retirés. Le contrôle de qualité sait chercher un mot japonais dans une phrase sans espaces.
 - Vocabulaire japonais A2 : 817 entrées en 22 thèmes (voyage, santé, travail, sentiments, fêtes et culture, verbes, adverbes…), relu par 4 relecteurs indépendants non natifs : une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés.
-- Pas encore : B1 à C2, la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
+- Vocabulaire japonais B1 : 807 entrées en 20 thèmes (actualités, politique, environnement, technologie, santé, travail, verbes composés, adverbes et onomatopées, expressions figées, géographie du Japon…), relu par 4 relecteurs indépendants non natifs : environ 150 corrections (lectures, exemples, traductions) et 40 doublons supprimés.
+- Pas encore : B2 à C2, la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
 
 ## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
 
