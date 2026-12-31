@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.326.0 — 2026-12-31 — Jeu du jour en swahili (langue masquée)
+
+- Marché : les nombres de 0 à 100 en toutes lettres (sifuri, moja… kumi, kumi na moja… ishirini, thelathini… mia moja), prix en « shilingi » placée avant le nombre (« shilingi ishirini na tano »), 8 clients (Mama, Baba, Bibi, Babu, Msichana, Mvulana, Jirani, Dereva), réplique « Ni … ». Pièges à l'oreille : nne/nane (4/8), sita/saba (6/7), thelathini/themanini (30/80), sitini/sabini (60/70), sabini/tisini (70/90). Les formes de 1 à 9 sont celles qui vont avec « shilingi » (classes 9/10, invariables) ; « mbili », « tatu »… changeraient devant un nom d'une autre classe, ce que le Marché n'a pas à montrer.
+- Vendange : pas de Vendange en swahili (les noms ont des classes, pas de genre), comme en anglais ; le Jeu du jour joue le Marché.
+- Vulpița parle swahili (accueil au stand, fin de jeu, invitation, bravos et encouragements).
+- Doutes à lever avec un locuteur natif : « mia moja » pour 100 (« mia » seul se dit aussi), « anatoa » pour « tend le billet », « Basi kwa leo ! » et « Haya, unaweza ! ». Aucun relecteur indépendant disponible dans cette session : relecture non faite.
+- Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
+
 ## 0.325.0 — 2026-12-31 — Monde swahili : objets et fêtes (langue masquée)
 
 - Objets : 3 coffres (jour en palmier tressé, boss en bois de Zanzibar, fête en kanga) et coffre ouvert, l'achari ya embe (condiment de mangue et de piment, qui pimente comme le piment), 6 accessoires de Barza (kilemba, kofialapwani, kofia, dau, ardoise, jumellesamina : `jumelles` est déjà pris par le monde ukrainien), 16 médailles de boss avec leur cadrage (8 boss de ville, 8 d'Apprendre).
