@@ -371,16 +371,48 @@ export function isChecked(s: CanDoState | undefined): boolean {
 }
 
 /** Part des mots du thème maîtrisés (mots non retirés qui ont des cartes). */
-export function themeMastery(theme: string, items: Map<string, CardItem>, cards: StoredCard[], now: Date): number {
-  const ids = [...items.values()].filter((it) => !it.deprecated && it.tags.includes(`theme:${theme}`)).map((it) => it.id)
-  if (!ids.length) return 0
+/**
+ * Maîtrise des thèmes, calculée sur un index construit une seule fois (thème → mots, mot → cartes) : le calcul thème par thème
+ * relisait tous les mots et toutes les cartes à chaque thème (≈ 40 thèmes × 10 000 mots × 4 000 cartes au lancement).
+ */
+export function themeMasteryIndex(items: Map<string, CardItem>, cards: StoredCard[], now: Date) {
+  const idsByTheme = new Map<string, string[]>()
+  for (const it of items.values()) {
+    if (it.deprecated) continue
+    for (const tag of it.tags) {
+      if (!tag.startsWith('theme:')) continue
+      const theme = tag.slice(6)
+      const list = idsByTheme.get(theme)
+      if (list) list.push(it.id)
+      else idsByTheme.set(theme, [it.id])
+    }
+  }
   const byItem = new Map<string, StoredCard[]>()
-  for (const c of cards) byItem.set(c.itemId, [...(byItem.get(c.itemId) ?? []), c])
-  return ids.filter((id) => byItem.has(id) && itemStatus(byItem.get(id)!, now) === 'maitrisee').length / ids.length
+  for (const c of cards) {
+    const list = byItem.get(c.itemId)
+    if (list) list.push(c)
+    else byItem.set(c.itemId, [c])
+  }
+  return {
+    /** Thèmes présents (hors mots retirés). */
+    themes: () => [...idsByTheme.keys()],
+    /** Nombre de mots du thème. */
+    count: (theme: string) => idsByTheme.get(theme)?.length ?? 0,
+    /** Part des mots du thème maîtrisés, entre 0 et 1. */
+    mastery(theme: string): number {
+      const ids = idsByTheme.get(theme)
+      if (!ids?.length) return 0
+      return ids.filter((id) => byItem.has(id) && itemStatus(byItem.get(id)!, now) === 'maitrisee').length / ids.length
+    },
+  }
 }
 
-export function criterionMet(c: CanDoCriterion, items: Map<string, CardItem>, cards: StoredCard[], now: Date): boolean {
-  return themeMastery(c.theme, items, cards, now) >= c.ratio
+export function themeMastery(theme: string, items: Map<string, CardItem>, cards: StoredCard[], now: Date): number {
+  return themeMasteryIndex(items, cards, now).mastery(theme)
+}
+
+export function criterionMet(c: CanDoCriterion, items: Map<string, CardItem>, cards: StoredCard[], now: Date, index = themeMasteryIndex(items, cards, now)): boolean {
+  return index.mastery(c.theme) >= c.ratio
 }
 
 /**
@@ -388,7 +420,8 @@ export function criterionMet(c: CanDoCriterion, items: Map<string, CardItem>, ca
  * L'app ne décoche jamais (garde-fou : rien de culpabilisant) et ne recoche pas ce que Léo a décoché.
  */
 export function newlyMet(goals: CanDoGoal[], states: Map<string, CanDoState>, items: Map<string, CardItem>, cards: StoredCard[], now: Date): string[] {
-  return goals.filter((g) => g.auto && !states.has(g.id) && criterionMet(g.auto, items, cards, now)).map((g) => g.id)
+  const index = themeMasteryIndex(items, cards, now)
+  return goals.filter((g) => g.auto && !states.has(g.id) && criterionMet(g.auto, items, cards, now, index)).map((g) => g.id)
 }
 
 /** Nouvel état après un appui sur la case : Léo a toujours le dernier mot. */

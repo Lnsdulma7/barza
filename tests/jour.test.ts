@@ -14,7 +14,10 @@ import {
   lineSegments, pickScene, plainLine, planJour, shortFr, type ScenesFile,
 } from '../src/engine/jour'
 import { themeOf, themesDesRaisons } from '../src/engine/themes-raisons'
-import { SCENES_EN, SCENES_RO } from '../src/db/jour-data'
+import { scenesOfLang } from '../src/db/jour-data'
+
+const SCENES_RO = await scenesOfLang('ro')
+const SCENES_EN = await scenesOfLang('en')
 
 const items = (pack as { items: CardItem[] }).items
 const byId = new Map(items.map((i) => [i.id, i]))

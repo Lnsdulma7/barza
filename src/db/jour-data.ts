@@ -1,37 +1,6 @@
 // Session du jour en 5 temps (v0.26 : jeu, scène, exercices, cartes, bilan) : plan, scènes faites, réponses aux exercices, notation des mots
 // nouveaux et chemin du jour. Scène faite = ligne `achievements` « scene:<id> ».
 import { readPacks } from './packs-cache'
-import scenes1 from '../../content/scenes/scenes-1.json'
-import scenes2 from '../../content/scenes/scenes-2.json'
-import scenes3 from '../../content/scenes/scenes-3.json'
-import scenes4 from '../../content/scenes/scenes-4.json'
-import scenesEn1 from '../../content/scenes/scenes-en-1.json'
-import scenesEn2 from '../../content/scenes/scenes-en-2.json'
-import scenesEn3 from '../../content/scenes/scenes-en-3.json'
-import scenesEs1 from '../../content/scenes/scenes-es-1.json'
-import scenesEs2 from '../../content/scenes/scenes-es-2.json'
-import scenesEs3 from '../../content/scenes/scenes-es-3.json'
-import scenesEs4 from '../../content/scenes/scenes-es-4.json'
-import scenesDe1 from '../../content/scenes/scenes-de-1.json'
-import scenesDe2 from '../../content/scenes/scenes-de-2.json'
-import scenesDe3 from '../../content/scenes/scenes-de-3.json'
-import scenesDe4 from '../../content/scenes/scenes-de-4.json'
-import scenesIt1 from '../../content/scenes/scenes-it-1.json'
-import scenesIt2 from '../../content/scenes/scenes-it-2.json'
-import scenesIt3 from '../../content/scenes/scenes-it-3.json'
-import scenesIt4 from '../../content/scenes/scenes-it-4.json'
-import scenesRu1 from '../../content/scenes/scenes-ru-1.json'
-import scenesRu2 from '../../content/scenes/scenes-ru-2.json'
-import scenesRu3 from '../../content/scenes/scenes-ru-3.json'
-import scenesRu4 from '../../content/scenes/scenes-ru-4.json'
-import scenesPl1 from '../../content/scenes/scenes-pl-1.json'
-import scenesPl2 from '../../content/scenes/scenes-pl-2.json'
-import scenesPl3 from '../../content/scenes/scenes-pl-3.json'
-import scenesPl4 from '../../content/scenes/scenes-pl-4.json'
-import scenesUk1 from '../../content/scenes/scenes-uk-1.json'
-import scenesUk2 from '../../content/scenes/scenes-uk-2.json'
-import scenesUk3 from '../../content/scenes/scenes-uk-3.json'
-import scenesUk4 from '../../content/scenes/scenes-uk-4.json'
 import { themesDesRaisons } from '../engine/themes-raisons'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
@@ -59,18 +28,24 @@ function scenesOf(files: unknown[]): ScenesFile['scenes'] {
   ) as unknown as ScenesFile['scenes']
 }
 
-export const SCENES_RO = scenesOf([scenes1, scenes2, scenes3, scenes4]).map((s) => ({ ...s, bande: 0 })) // tout est B1 : un seul palier
-export const SCENES_EN = scenesOf([scenesEn1, scenesEn2, scenesEn3])
-export const SCENES_ES = scenesOf([scenesEs1, scenesEs2, scenesEs3, scenesEs4])
-export const SCENES_DE = scenesOf([scenesDe1, scenesDe2, scenesDe3, scenesDe4])
-export const SCENES_IT = scenesOf([scenesIt1, scenesIt2, scenesIt3, scenesIt4])
-export const SCENES_RU = scenesOf([scenesRu1, scenesRu2, scenesRu3, scenesRu4])
-export const SCENES_PL = scenesOf([scenesPl1, scenesPl2, scenesPl3, scenesPl4])
-export const SCENES_UK = scenesOf([scenesUk1, scenesUk2, scenesUk3, scenesUk4])
-export const scenesOfLang = (lang: LangCode) => (lang === 'en' ? SCENES_EN : lang === 'es' ? SCENES_ES : lang === 'de' ? SCENES_DE : lang === 'it' ? SCENES_IT : lang === 'ru' ? SCENES_RU : lang === 'pl' ? SCENES_PL : lang === 'uk' ? SCENES_UK : SCENES_RO)
+// Un fichier par langue et par bande (scenes-1.json… pour le roumain, scenes-<langue>-N.json ensuite), chargés à la demande :
+// ajouter une langue = ajouter ses fichiers, sans toucher au code ni alourdir le démarrage des autres.
+const FICHIERS = import.meta.glob<unknown>('../../content/scenes/scenes-*.json', { import: 'default' })
+const fichiersDe = (lang: LangCode) =>
+  Object.entries(FICHIERS)
+    .map(([chemin, charge]) => ({ nom: chemin.split('/').pop()!.replace('.json', ''), charge }))
+    .filter(({ nom }) => (lang === 'ro' ? /^scenes-\d+$/.test(nom) : nom.startsWith(`scenes-${lang}-`)))
+    .sort((a, b) => Number(a.nom.split('-').pop()) - Number(b.nom.split('-').pop()))
 
-/** Scènes du monde actif, dans l'ordre de jeu. */
-export const SCENES = scenesOfLang(BOOT_TARGET_LANG)
+export async function scenesOfLang(lang: LangCode): Promise<ScenesFile['scenes']> {
+  const files = await Promise.all(fichiersDe(lang).map(({ charge }) => charge()))
+  const scenes = scenesOf(files)
+  return lang === 'ro' ? scenes.map((s) => ({ ...s, bande: 0 })) : scenes // roumain : tout est B1, un seul palier
+}
+
+/** Scènes du monde actif, dans l'ordre de jeu. Remplies par `scenesReady` : l'attendre avant de les lire. */
+export const SCENES: ScenesFile['scenes'] = []
+export const scenesReady: Promise<void> = scenesOfLang(BOOT_TARGET_LANG).then((list) => { SCENES.push(...list) })
 
 export async function doneScenes(base: BarzaDB = db): Promise<Set<string>> {
   const rows = await base.achievements.where('id').startsWith('scene:').toArray()
@@ -79,6 +54,7 @@ export async function doneScenes(base: BarzaDB = db): Promise<Set<string>> {
 
 /** Prépare la session : contexte des révisions, plan (échauffement, scène, mots nouveaux). */
 export async function loadJour(warmup: boolean, now = new Date()) {
+  await scenesReady
   const [ctx, done, profile] = await Promise.all([loadReviewContext(now), doneScenes(), db.profile.get('me')])
   // Budget du jour en minutes : nombre de cartes dues, de mots nouveaux, d'exercices, de compréhension et de répliques à dire.
   const priorites = profile?.priorites

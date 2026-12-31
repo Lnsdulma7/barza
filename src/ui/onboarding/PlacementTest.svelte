@@ -8,7 +8,6 @@
   // Une seule salve de 10 questions, chacune choisie selon les réponses précédentes (engine/placement.ts).
   import './onboarding.css'
   import { onMount } from 'svelte'
-  import { placementOf } from './placement-data'
   import type { LangCode } from '../../engine/langs'
   import { nextQuestion, placementProgress, scorePlacement, shuffledChoices, type Level, type Outcome, type PlacementOptions, type PlacementResult, type PlacementTest, type Raison } from '../../engine/placement'
   import vulpita from '../../assets/minijeu/vulpita-contente.webp'
@@ -19,14 +18,13 @@
 
   // `startLevel` et `raisons` viennent du niveau ressenti et des raisons d'apprendre : ils règlent l'ordre et le choix des questions,
   // jamais leur nombre.
-  let { onDone, startLevel = 'B1', raisons = [], reprise, lang = 'ro' }: { onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[]; reprise?: Record<string, Outcome>; lang?: LangCode } = $props()
+  let { test: full, onDone, startLevel = 'B1', raisons = [], reprise, lang = 'ro' }: { test: PlacementTest; onDone: (r: PlacementResult | null) => void; startLevel?: Level; raisons?: Raison[]; reprise?: Record<string, Outcome>; lang?: LangCode } = $props()
   /** Écran d'entrée du test (planche parcours4, écran 8). */
   let entre = $state(false)
   /** « C'est parti » touché avant que le test soit prêt : il commence dès que possible. */
   let attendu = $state(false)
 
   // Test de la langue apprise (la langue choisie au premier lancement n'est pas encore appliquée à l'appli).
-  const full: PlacementTest = placementOf(lang)
   /** Faux sans voix pour l'écoute ; `null` tant qu'on ne sait pas (le test ne démarre pas avant). */
   let audio = $state<boolean | null>(null)
   const options = (): PlacementOptions => ({ startLevel, raisons, audio: audio ?? true })

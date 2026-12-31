@@ -1,6 +1,6 @@
 // XP côté base locale : événements tirés de l'historique, jours figés dans `xpLog`, objectif et série.
 // Voir engine/xp.ts pour le barème. Ne modifie jamais les cartes, les compétences ni l'historique.
-import { langOfItemId, readCards, readPacks } from './packs-cache'
+import { langOfItemId, packsGeneration, readCards, readPacks } from './packs-cache'
 import { getTargetLang, type LangCode } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { startOfDay } from '../engine/queue'
@@ -26,7 +26,8 @@ export function levelIndex(packs: Pack[]): Map<string, string> {
 const levelCache = new WeakMap<BarzaDB, { sig: string; levels: Map<string, string> }>()
 async function cachedLevels(base: BarzaDB, langs: readonly LangCode[]): Promise<Map<string, string>> {
   const wanted = [...new Set([getTargetLang(), ...langs])].sort()
-  const sig = wanted.join(',') + '#' + (await base.packs.toCollection().primaryKeys()).join('|')
+  await base.packs.count() // suivi pour liveQuery
+  const sig = `${wanted.join(',')}#${packsGeneration(base)}`
   const hit = levelCache.get(base)
   if (hit && hit.sig === sig) return hit.levels
   const levels = levelIndex((await readPacks(base, wanted)).map((p) => p.data))

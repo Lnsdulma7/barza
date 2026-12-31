@@ -3,27 +3,34 @@
 // première ouverture de la v0.13) : aucune fête plus ancienne n'est proposée.
 // Les packs des fêtes ne donnent pas de cartes d'office : ils ne sont installés (table `packs`) que si
 // j'ajoute leurs mots à mes révisions, ce qui crée alors les cartes, en tête des nouveaux mots.
-import calendrierRo from '../../content/fetes/calendrier.json'
-import calendrierEn from '../../content/fetes/calendrier.en.json'
-import calendrierEs from '../../content/fetes/calendrier.es.json'
-import calendrierDe from '../../content/fetes/calendrier.de.json'
-import calendrierIt from '../../content/fetes/calendrier.it.json'
-import calendrierRu from '../../content/fetes/calendrier.ru.json'
-import calendrierPl from '../../content/fetes/calendrier.pl.json'
-import calendrierUk from '../../content/fetes/calendrier.uk.json'
-import { BOOT_TARGET_LANG } from '../engine/langs'
+import { BOOT_TARGET_LANG, isLangCode, type LangCode } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { feteAchievement, latestFeteDay, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
 import { glossData } from '../engine/gloss'
 import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engine/packs'
 import { db, type BarzaDB } from './db'
 
-/** Calendrier du monde choisi au démarrage (l'appli se recharge quand on change de langue apprise) : roumain, ou anglais. */
-export const CALENDRIER = glossData(BOOT_TARGET_LANG === 'en' ? calendrierEn : BOOT_TARGET_LANG === 'es' ? calendrierEs : BOOT_TARGET_LANG === 'de' ? calendrierDe : BOOT_TARGET_LANG === 'it' ? calendrierIt : BOOT_TARGET_LANG === 'ru' ? calendrierRu : BOOT_TARGET_LANG === 'pl' ? calendrierPl : BOOT_TARGET_LANG === 'uk' ? calendrierUk : calendrierRo) as CalendrierFile
+// Un fichier calendrier et des packs de fêtes par langue, chargés à la demande : on ne lit que ceux du monde actif.
+// Ajouter une langue = ajouter ses fichiers (calendrier.<langue>.json, fete.<langue>.<id>.json), sans toucher à ce code.
+const CALENDRIERS = import.meta.glob<unknown>('/content/fetes/calendrier*.json', { import: 'default' })
+const PACKS_FETES = import.meta.glob<Pack>('/content/fetes/fete.*.json', { import: 'default' })
+const calendrierDe = (lang: LangCode) => CALENDRIERS[`/content/fetes/calendrier${lang === 'ro' ? '' : `.${lang}`}.json`]
+/** Langue d'un fichier `fete.<id>.json` (roumain) ou `fete.<langue>.<id>.json`. */
+const langDeFichier = (chemin: string): LangCode => {
+  const seg = chemin.split('/').pop()!.replace('.json', '').split('.')
+  return seg.length >= 3 && isLangCode(seg[1]) ? seg[1] : 'ro'
+}
+/** Monde des fêtes : la langue apprise, ou le roumain quand elle n'a pas de calendrier. */
+const MONDE: LangCode = calendrierDe(BOOT_TARGET_LANG) ? BOOT_TARGET_LANG : 'ro'
+
+/** Calendrier du monde choisi au démarrage (l'appli se recharge quand on change de langue apprise). */
+export const CALENDRIER = glossData(await calendrierDe(MONDE)()) as CalendrierFile
 export const FETES: Fete[] = CALENDRIER.fetes
 
-const files = import.meta.glob<Pack>('/content/fetes/fete.*.json', { eager: true, import: 'default' })
-export const FETE_PACKS = new Map<string, Pack>(Object.values(files).map((p) => [p.pack.id, glossData(p)]))
+export const FETE_PACKS = new Map<string, Pack>(
+  (await Promise.all(Object.entries(PACKS_FETES).filter(([chemin]) => langDeFichier(chemin) === MONDE).map(([, charge]) => charge())))
+    .map((p) => [p.pack.id, glossData(p)]),
+)
 
 /** Anniversaire de Léo (VALIDÉ : 7 août) quand le profil n'en a pas d'autre. */
 export const DEFAULT_BIRTHDAY = '08-07'

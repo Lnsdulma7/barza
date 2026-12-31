@@ -19,7 +19,7 @@
   import { loadConjContext } from '../../db/conj-data'
   import { bumpChemin, recordJourAnswer } from '../../db/jour-data'
   import { loseHeart } from '../../db/hearts-data'
-  import { MARCHE_BY_ID, markMarchePassed, nextMarcheOf } from '../../db/marches-data'
+  import { markMarchePassed, nextMarcheOf } from '../../db/marches-data'
   import type { LessonItem, LessonScene, LessonStep, VerbItem } from '../../engine/content-types'
   import Cigogne from '../Cigogne.svelte'
   import Combo from '../xp/Combo.svelte'
@@ -48,9 +48,8 @@
   import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
 
-  let { marcheId }: { marcheId: string } = $props()
+  let { marcheId, marche: m }: { marcheId: string; marche: GramMarche | ConjMarche | undefined } = $props()
 
-  const m = MARCHE_BY_ID.get(marcheId)
   const isConj = !!m && 'tense' in m
   const LETTERS = ['ă', 'â', 'î', 'ș', 'ț']
 

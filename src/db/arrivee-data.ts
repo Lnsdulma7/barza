@@ -5,7 +5,7 @@ import { itemStatus } from '../engine/cards-list'
 import { semaineRecente } from '../engine/celebration'
 import { conjTenseOf, dayKey, streakMinXp } from '../engine/xp'
 import { themeLabel } from '../engine/quiz'
-import { themeMastery } from '../engine/progress'
+import { themeMasteryIndex } from '../engine/progress'
 import { slots, type TenseId } from '../engine/conj'
 import { db, type BarzaDB } from './db'
 import { loadConjContext } from './conj-data'
@@ -33,13 +33,11 @@ export async function loadArriveeInput(now = new Date(), base: BarzaDB = db): Pr
   for (const c of ctx.cards) cardsByItem.set(c.itemId, [...(cardsByItem.get(c.itemId) ?? []), c])
   let maitrises = 0
   for (const id of learned) if (live.has(id) && itemStatus(cardsByItem.get(id) ?? [], now) === 'maitrisee') maitrises++
-  const themeIds = new Set<string>()
-  for (const it of ctx.items.values()) for (const t of it.tags) if (t.startsWith('theme:')) themeIds.add(t.slice(6))
+  const maitrise = themeMasteryIndex(ctx.items, ctx.cards, now)
   const themes: ArriveeTheme[] = []
-  for (const id of themeIds) {
-    const n = [...ctx.items.values()].filter((it) => !it.deprecated && it.tags.includes(`theme:${id}`)).length
-    if (n < THEME_MIN_MOTS) continue
-    themes.push({ id, label: themeLabel(id), pct: themeMastery(id, ctx.items, ctx.cards, now) })
+  for (const id of maitrise.themes()) {
+    if (maitrise.count(id) < THEME_MIN_MOTS) continue
+    themes.push({ id, label: themeLabel(id), pct: maitrise.mastery(id) })
   }
   const tent = att
     .filter((a) => a.exercise.startsWith('conj-'))
