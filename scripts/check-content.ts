@@ -326,6 +326,19 @@ if (calUkErrs.length) {
 }
 console.log(`✓ calendrier des fêtes ukrainien valide : ${calendrierUk.fetes.length} fête(s), ${skinDefsUk.length} skin(s).`)
 
+// Monde swahili : même contrôle (skins seulement pour les deux fêtes partagées), plus la règle `table` des deux Idd.
+const calendrierSw: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.sw.json'), 'utf8'))
+const calSwErrs = validateCalendrier(calendrierSw, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierSw.fetes) if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calSwErrs.push(`icône de fête manquante : ${f.id}`)
+const skinDefsSw: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.sw.json'), 'utf8')).skins
+calSwErrs.push(...validateSkins(skinDefsSw, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsSw) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calSwErrs.push(`icône manquante : ${d.id}`)
+if (calSwErrs.length) {
+  for (const e of calSwErrs) console.error(`✗ [fêtes sw] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes swahili valide : ${calendrierSw.fetes.length} fête(s), ${skinDefsSw.length} skin(s).`)
+
 // Monde grec : même contrôle que le polonais (skins seulement pour les deux fêtes partagées).
 const calendrierEl: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.el.json'), 'utf8'))
 const calElErrs = validateCalendrier(calendrierEl, new Set(packs.map((p) => p.pack.id)))

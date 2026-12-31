@@ -1,0 +1,254 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "sw",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "sw.fete.idd-fitr",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : L’Aïd el-Fitr"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-idd-fitr"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "note": "Création du pack de la fête du monde swahili, français seul. Relecture indépendante faite le 2026-12-31 par un relecteur distinct de l’auteur (non natif, Wiktionnaire anglais) ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.sw.fete-idd-fitr",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "fr": "L’Aïd el-Fitr",
+   "title": {
+    "fr": "L’Aïd el-Fitr"
+   },
+   "body": {
+    "fr": "La nouvelle lune, **mwezi** mpya, annonce la fin du ramadan : c’est l’**Idd el-Fitr**. Le soir, on regarde le ciel ; la **taa** est allumée à la maison. Le lendemain, on met de belles **nguo**, on prépare un repas et l’on **kutembelea** les **jamaa** et les voisins. La date suit la lune : elle est donnée à un jour près."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-idd-fitr.mwezi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "mwezi",
+   "fr": "lune ; mois",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "m-mi",
+    "pl": "miezi"
+   },
+   "examples": [
+    {
+     "text": "Mwezi mpya unaonekana angani.",
+     "fr": "La nouvelle lune est visible dans le ciel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-idd-fitr.taa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "taa",
+   "fr": "lampe, lanterne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "n-n",
+    "pl": "taa"
+   },
+   "examples": [
+    {
+     "text": "Taa inawaka usiku.",
+     "fr": "La lanterne brille la nuit."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-idd-fitr.nguo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "nguo",
+   "fr": "vêtement(s)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "n-n",
+    "pl": "nguo"
+   },
+   "examples": [
+    {
+     "text": "Ninavaa nguo mpya.",
+     "fr": "Je mets des vêtements neufs."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-idd-fitr.jamaa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "jamaa",
+   "fr": "proches, parents (la famille élargie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "n-n",
+    "pl": "jamaa"
+   },
+   "examples": [
+    {
+     "text": "Jamaa wanakuja nyumbani kwetu.",
+     "fr": "Les proches viennent chez nous."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-idd-fitr.kutembelea",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "kutembelea",
+   "fr": "rendre visite à",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "tema": "tembelea",
+    "prez": "anatembelea",
+    "passe": "alitembelea",
+    "futur": "atatembelea",
+    "neg": "hatembelei"
+   },
+   "examples": [
+    {
+     "text": "Tunawatembelea jamaa zetu.",
+     "fr": "Nous rendons visite à nos proches."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-idd-fitr.kupendeza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "kupendeza",
+   "fr": "être beau, plaire",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "tema": "pendeza",
+    "prez": "anapendeza",
+    "passe": "alipendeza",
+    "futur": "atapendeza",
+    "neg": "hapendezi"
+   },
+   "examples": [
+    {
+     "text": "Watoto wanapendeza katika nguo mpya.",
+     "fr": "Les enfants sont beaux dans leurs vêtements neufs."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-idd-fitr.idd-mubarak",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "Idd Mubarak!",
+   "fr": "Joyeux Aïd !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Idd Mubarak, jamaa wote!",
+     "fr": "Joyeux Aïd, à tous les proches !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-idd-fitr.heri-ya-idd",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "Heri ya Idd!",
+   "fr": "Bonne fête de l’Aïd !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Heri ya Idd kwenu nyote!",
+     "fr": "Bonne fête de l’Aïd à vous tous !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-idd-fitr.karibu-nyumbani",
+   "level": "A2",
+   "tags": [
+    "theme:fete-idd-fitr"
+   ],
+   "text": "Karibu nyumbani!",
+   "fr": "Bienvenue à la maison !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Karibu nyumbani kwetu!",
+     "fr": "Bienvenue chez nous !"
+    }
+   ]
+  }
+ ]
+}

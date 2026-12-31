@@ -1,0 +1,256 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "sw",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "sw.fete.anniversaire",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Ton anniversaire"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-anniversaire"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2026-12-31",
+    "note": "Création du pack de la fête du monde swahili, français seul. Relecture indépendante faite le 2026-12-31 par un relecteur distinct de l’auteur (non natif, Wiktionnaire anglais) ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.sw.fete-anniversaire",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "fr": "Ton anniversaire",
+   "title": {
+    "fr": "Ton anniversaire"
+   },
+   "body": {
+    "fr": "Un anniversaire, c’est le jour de l’année où l’on est né : on dit **kuzaliwa**, naître. On prépare une **keki**, on allume un **mshumaa** et l’on **kuzima** d’un souffle en faisant un vœu. Les amis te **kutakia** une belle année. Quel **umri** as-tu ? Barza ne te le demandera pas."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-anniversaire.kuzaliwa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "kuzaliwa",
+   "fr": "naître, être né",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "tema": "zaliwa",
+    "prez": "anazaliwa",
+    "passe": "alizaliwa",
+    "futur": "atazaliwa",
+    "neg": "hazaliwi"
+   },
+   "examples": [
+    {
+     "text": "Nilizaliwa mwezi wa Agosti.",
+     "fr": "Je suis né au mois d’août."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-anniversaire.keki",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "keki",
+   "fr": "gâteau",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "n-n",
+    "pl": "keki"
+   },
+   "examples": [
+    {
+     "text": "Keki ya kuzaliwa ni tamu.",
+     "fr": "Le gâteau d’anniversaire est bon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-anniversaire.mshumaa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "mshumaa",
+   "fr": "bougie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "m-mi",
+    "pl": "mishumaa"
+   },
+   "examples": [
+    {
+     "text": "Mshumaa mmoja unawaka.",
+     "fr": "Une bougie brûle."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-anniversaire.umri",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "umri",
+   "fr": "âge",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "forms": {
+    "cl": "u"
+   },
+   "examples": [
+    {
+     "text": "Una umri gani?",
+     "fr": "Quel âge as-tu ?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-anniversaire.kuzima",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "kuzima",
+   "fr": "éteindre",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "tema": "zima",
+    "prez": "anazima",
+    "passe": "alizima",
+    "futur": "atazima",
+    "neg": "hazimi"
+   },
+   "examples": [
+    {
+     "text": "Anazima mshumaa.",
+     "fr": "Il souffle la bougie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.sw.fete-anniversaire.kutakia",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "kutakia",
+   "fr": "souhaiter (à quelqu’un)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "forms": {
+    "tema": "takia",
+    "prez": "anatakia",
+    "passe": "alitakia",
+    "futur": "atatakia",
+    "neg": "hatakii"
+   },
+   "examples": [
+    {
+     "text": "Ninakutakia heri ya siku ya kuzaliwa.",
+     "fr": "Je te souhaite un joyeux anniversaire."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-anniversaire.heri-ya-siku-ya-kuzaliwa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Heri ya siku ya kuzaliwa!",
+   "fr": "Joyeux anniversaire !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Heri ya siku ya kuzaliwa, rafiki yangu!",
+     "fr": "Joyeux anniversaire, mon ami !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-anniversaire.ninakutakia-maisha-marefu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Ninakutakia maisha marefu!",
+   "fr": "Je te souhaite une longue vie !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Ninakutakia maisha marefu na furaha!",
+     "fr": "Je te souhaite une longue vie et de la joie !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.sw.fete-anniversaire.karibu-kwenye-sherehe",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "Karibu kwenye sherehe!",
+   "fr": "Bienvenue à la fête !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "Karibu kwenye sherehe yangu!",
+     "fr": "Bienvenue à ma fête !"
+    }
+   ]
+  }
+ ]
+}

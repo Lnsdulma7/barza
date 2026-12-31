@@ -31,7 +31,7 @@
 </script>
 
 <section class="cal">
-  <SubHead title={t('calendrierFetes.titre')} subtitle={t(BOOT_TARGET_LANG === 'en' ? 'calendrierFetes.sousEn' : BOOT_TARGET_LANG === 'es' ? 'calendrierFetes.sousEs' : BOOT_TARGET_LANG === 'de' ? 'calendrierFetes.sousDe' : BOOT_TARGET_LANG === 'it' ? 'calendrierFetes.sousIt' : BOOT_TARGET_LANG === 'ru' ? 'calendrierFetes.sousRu' : BOOT_TARGET_LANG === 'pl' ? 'calendrierFetes.sousPl' : BOOT_TARGET_LANG === 'uk' ? 'calendrierFetes.sousUk' : BOOT_TARGET_LANG === 'el' ? 'calendrierFetes.sousEl' : 'calendrierFetes.sous')} />
+  <SubHead title={t('calendrierFetes.titre')} subtitle={t(BOOT_TARGET_LANG === 'en' ? 'calendrierFetes.sousEn' : BOOT_TARGET_LANG === 'es' ? 'calendrierFetes.sousEs' : BOOT_TARGET_LANG === 'de' ? 'calendrierFetes.sousDe' : BOOT_TARGET_LANG === 'it' ? 'calendrierFetes.sousIt' : BOOT_TARGET_LANG === 'ru' ? 'calendrierFetes.sousRu' : BOOT_TARGET_LANG === 'pl' ? 'calendrierFetes.sousPl' : BOOT_TARGET_LANG === 'uk' ? 'calendrierFetes.sousUk' : BOOT_TARGET_LANG === 'sw' ? 'calendrierFetes.sousSw' : BOOT_TARGET_LANG === 'el' ? 'calendrierFetes.sousEl' : 'calendrierFetes.sous')} />
   <div class="tiles">
     <div class="tile"><b class="ocre">{souvenirs}</b><span class="muted">{t('calendrierFetes.souvenirs', { n: souvenirs })}</span></div>
     <div class="tile"><b>{FETES.length}</b><span class="muted">{t('calendrierFetes.parAn')}</span></div>
@@ -58,7 +58,7 @@
       {/each}
     {/each}
   </div>
-  <p class="muted s12">{t(BOOT_TARGET_LANG === 'en' ? 'calendrierFetes.noteEn' : BOOT_TARGET_LANG === 'es' ? 'calendrierFetes.noteEs' : BOOT_TARGET_LANG === 'de' ? 'calendrierFetes.noteDe' : BOOT_TARGET_LANG === 'it' ? 'calendrierFetes.noteIt' : BOOT_TARGET_LANG === 'ru' ? 'calendrierFetes.noteRu' : BOOT_TARGET_LANG === 'pl' ? 'calendrierFetes.notePl' : BOOT_TARGET_LANG === 'uk' ? 'calendrierFetes.noteUk' : BOOT_TARGET_LANG === 'el' ? 'calendrierFetes.noteEl' : 'calendrierFetes.note')}</p>
+  <p class="muted s12">{t(BOOT_TARGET_LANG === 'en' ? 'calendrierFetes.noteEn' : BOOT_TARGET_LANG === 'es' ? 'calendrierFetes.noteEs' : BOOT_TARGET_LANG === 'de' ? 'calendrierFetes.noteDe' : BOOT_TARGET_LANG === 'it' ? 'calendrierFetes.noteIt' : BOOT_TARGET_LANG === 'ru' ? 'calendrierFetes.noteRu' : BOOT_TARGET_LANG === 'pl' ? 'calendrierFetes.notePl' : BOOT_TARGET_LANG === 'uk' ? 'calendrierFetes.noteUk' : BOOT_TARGET_LANG === 'sw' ? 'calendrierFetes.noteSw' : BOOT_TARGET_LANG === 'el' ? 'calendrierFetes.noteEl' : 'calendrierFetes.note')}</p>
 </section>
 
 <style>

@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.325.0 — 2026-12-31 — Monde swahili : objets et fêtes (langue masquée)
+
+- Objets : 3 coffres (jour en palmier tressé, boss en bois de Zanzibar, fête en kanga) et coffre ouvert, l'achari ya embe (condiment de mangue et de piment, qui pimente comme le piment), 6 accessoires de Barza (kilemba, kofialapwani, kofia, dau, ardoise, jumellesamina : `jumelles` est déjà pris par le monde ukrainien), 16 médailles de boss avec leur cadrage (8 boss de ville, 8 d'Apprendre).
+- 12 fêtes swahilies (Mwaka Mpya, Siku ya Wanyamapori, Idd el-Fitr, Pasaka, Mei Mosi, Siku ya Mama, Idd el-Hajj, Siku ya Kiswahili, Mwaka Kogwa, Nane Nane, Siku ya Ndege Wanaohama, Krismasi), plus l'anniversaire et Ziua Barzei : 14 packs de mots et d'expressions, noms courts, un point de grammaire par fête, cartes, skins, couleurs et 12 icônes (ni drapeau, ni symbole d'État, ni croix, ni animal sacrifié).
+- Calendrier : nouvelle règle de date `table` (moteur, validateur, test) pour les deux fêtes lunaires, Idd el-Fitr et Idd el-Hajj : une date par année de 2027 à 2032, hors table pas de fête cette année-là et pas d'erreur. Dates calculées (calendrier Umm al-Qura), à un jour près (l'observation de la lune peut les décaler) ; 2027 à 2029 recoupées avec la table de R. H. van Gent, 2030 à 2032 non recoupées. Mwaka Kogwa : date fixe du 23 juillet, approximation.
+- Les contenus propres au swahili (textes de fêtes, skins) se chargent à la demande, sans import statique ; garde-fous de performance respectés.
+- Doutes à lever avec un locuteur natif : tous les textes sont sans relecture native ; ils ont été relus par un relecteur indépendant non natif (une correction) ; salutations « Heri ya… » composées par analogie pour Mwaka Kogwa, Siku ya Wanyamapori, Siku ya Mama, Mei Mosi, Nane Nane, Siku ya Kiswahili et Siku ya Ndege Wanaohama (marquées « doute » sur les cartes), « Idd Mubarak ! » et « Krismasi njema ! » étant courants ; `korongo` au sens de cigogne ou grue (le même mot désigne un ravin) ; `kofialapwani` est un identifiant technique, pas un mot swahili ; nom « achari ya embe » à confirmer ; Siku ya Kiswahili est férié au titre de Saba Saba (affiché « férié » seulement) ; le 9 décembre, Ziua Barzei tombe sur une fête d'État que l'application ne montre pas ; kofia et kilemba sont des coiffes d'homme à l'origine, à confirmer pour Barza ; croissant et lanterne de l'Idd el-Fitr et pilau de l'Idd el-Hajj à faire valider par une personne musulmane de la côte.
+- Le swahili reste hors de la liste des langues à apprendre : rien ne devient visible.
+
 ## 0.324.0 — 2026-12-31 — Grec : C1 et C2 ouverts, vérifications complétées
 
 - Le grec est ouvert de A1 à C2 (accord de Léo).
