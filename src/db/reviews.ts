@@ -15,14 +15,16 @@ import { readPacks } from './packs-cache'
 export async function installEmbeddedPacks(packs: Pack[], base: BarzaDB = db, now = new Date(), glossUi?: string) {
   await base.transaction('rw', [base.packs], async () => {
     const lignes = await base.packs.bulkGet(packs.map((p) => p.pack.id))
+    const aEcrire: InstalledPack[] = []
     for (const [i, pack] of packs.entries()) {
       const installed = lignes[i]
       if (!installed || compareSemver(pack.pack.version, installed.version) !== 0 || installed.source !== 'embarqué' || installed.data?.formatVersion !== pack.formatVersion || (glossUi !== undefined && installed.glossUi !== glossUi)) {
         if (installed?.source === 'importé' && compareSemver(installed.version, pack.pack.version) > 0) continue
         const row: InstalledPack = { id: pack.pack.id, version: pack.pack.version, source: 'embarqué', installedAt: now, data: pack, ...(glossUi !== undefined ? { glossUi } : {}) }
-        await base.packs.put(row)
+        aEcrire.push(row)
       }
     }
+    if (aEcrire.length) await base.packs.bulkPut(aEcrire)
   })
 }
 

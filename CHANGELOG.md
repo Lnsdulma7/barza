@@ -4,7 +4,7 @@
 
 - Code chargé au lancement : 3,5 Mo → 2,8 Mo. Le voyage, la quête et les boss ne sont plus chargés que pour la langue apprise (≈ 600 Ko évités) ; le dessin d'un accessoire de Barza n'est chargé que s'il est porté (≈ 640 Ko évités, un fichier par accessoire).
 - Budgets de poids resserrés (démarrage 3 000 Ko, une pièce 400 Ko).
-- Mots installés allégés pour toutes les langues : on ne garde que le français, l'anglais, la langue d'interface et la langue du pack (les fichiers de contenu ne changent pas). Accueil en ukrainien : blocage simulé 127 ms → 38-54 ms. Changer de langue d'interface réinstalle les mots (quelques secondes, page « Je prépare tes mots… ») ; cartes et progression intactes.
+- Mots installés allégés pour toutes les langues : on ne garde que le français, l'anglais, la langue d'interface et la langue du pack (les fichiers de contenu ne changent pas). Accueil en ukrainien : blocage simulé 127 ms → 38-54 ms. Les mots sont recopiés par lots de 40 fichiers (mémoire basse) derrière une page « Je prépare tes mots… » affichée à chaque mise à jour et à chaque changement de langue d'interface, au lieu d'un écran blanc ; cartes et progression intactes. Première mise à jour vers cette version : ≈ 17 s simulées (processeur ralenti 4 fois), car tous les mots sont réécrits allégés une fois.
 
 ## 0.317.2 — 2026-12-30 — Audit de performance et garde-fous
 
