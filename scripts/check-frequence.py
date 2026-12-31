@@ -23,7 +23,8 @@ warnings = []
 for f in sorted(Path('content/packs').glob('*.json')):
     pack = json.loads(f.read_text(encoding='utf8'))
     lang = pack['lang']
-    if lang == 'ro' or 'items' not in pack:
+    # Japonais : wordfreq a besoin de MeCab (ipadic), qu'on n'installe pas ; la fréquence du japonais n'est donc pas contrôlée.
+    if lang in ('ro', 'ja') or 'items' not in pack:
         continue
     names = known_names(Path(f'content/lexique/{lang}.txt'))
     for item in pack['items']:
