@@ -23,6 +23,7 @@
   import CelebrationHost from './ui/celebration/CelebrationHost.svelte'
   import SuggestionPages from './ui/suggestions/SuggestionPages.svelte'
   import Ouverture from './ui/splash/Ouverture.svelte'
+  import Preparation from './ui/Preparation.svelte'
   import FeteJour from './ui/fetes/FeteJour.svelte'
   import { PLUS_PARCOURS_ACCESSIBLE, CONVERSATION_GUIDEE_OUVERTE, plusActif } from './engine/offre'
   import Arrivee from './ui/arrivee/Arrivee.svelte'
@@ -126,6 +127,7 @@
 </script>
 
 <Ouverture />
+<Preparation />
 <SkinFini />
 {#if !onboarding.open}<FeteJour /><Arrivee /><CoeurPages /><SuggestionPages /><CelebrationHost inSession={inSession || filmEnCours} />{/if}
 

@@ -6,8 +6,8 @@
 import { readFileSync, readdirSync, statSync } from 'node:fs'
 
 const DIST = process.env.DIST ?? 'dist'
-// Plafonds en Ko (mesurés le 2026-12-30 : paquet principal 373, démarrage total 3 524 ; ≈ 6 % de marge ; avant : 6 400 et 6 400).
-const BUDGETS = { principal: 400, demarrage: 3750, unePiece: 1000 }
+// Plafonds en Ko (mesurés le 2026-12-31 : paquet principal 375, démarrage total 2 821 ; ≈ 6 % de marge ; avant : 3 524 puis 6 400).
+const BUDGETS = { principal: 400, demarrage: 3000, unePiece: 400 }
 
 const html = readFileSync(`${DIST}/index.html`, 'utf8')
 const fichiers = [...new Set([...html.matchAll(/assets\/[A-Za-z0-9._-]+\.js/g)].map((m) => m[0]))]

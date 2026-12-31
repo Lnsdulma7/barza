@@ -10,7 +10,7 @@
   import hourra from '../assets/cigogne/hourra.svg?raw'
   import { liveQuery } from 'dexie'
   import { db } from '../db/db'
-  import { ACCESSOIRES, withAccessory } from './accessoires'
+  import { ACCESSOIRES, withAccessory, chargerCalque, calqueEnCache } from './accessoires'
   import { cri } from './sfx'
   import { isMartie } from '../engine/succes'
   import type { MessageKey } from '../i18n'
@@ -40,6 +40,14 @@
   let worn = $derived(accessoire === undefined ? $profile?.accessory : accessoire ?? undefined)
   // Le mărțișor se porte en mars seulement (VALIDÉ : « porté tout le mois »).
   let acc = $derived(worn === 'martisor' && accessoire === undefined && !isMartie(new Date()) ? undefined : worn)
+  // Le dessin de l'accessoire est chargé à la demande ; la cigogne s'affiche d'abord sans, puis le reçoit.
+  let calqueCharge = $state<{ acc: string; dessin: string } | undefined>()
+  $effect(() => {
+    const a = acc
+    if (!a) return
+    chargerCalque(a).then((dessin) => { if (dessin) calqueCharge = { acc: a, dessin } })
+  })
+  let calque = $derived(acc ? (calqueCharge?.acc === acc ? calqueCharge.dessin : calqueEnCache(acc)) : undefined)
   // Toutes les humeurs ont la même toile carrée (viewBox -2 8 80 80).
   const ratio = '1 / 1'
   let label = $derived(t(LABELS[humeur]) + (acc && acc in ACCESSOIRES ? t('cigogne.avec', { x: ACCESSOIRES[acc as keyof typeof ACCESSOIRES].avec ?? t('cigogne.son', { nom: ACCESSOIRES[acc as keyof typeof ACCESSOIRES].nom.toLowerCase() }) }) : ''))
@@ -47,11 +55,11 @@
 
 {#if touchable}
   <button class="cigogne touch" class:poke aria-label={t('cigogne.touche', { label })} style:width="{taille}px" style:aspect-ratio={ratio} onclick={touch} onanimationend={() => (poke = false)}>
-    {@html withAccessory(SPRITES[humeur], acc)}
+    {@html withAccessory(SPRITES[humeur], acc, calque)}
   </button>
 {:else}
   <div class="cigogne" role="img" aria-label={label} style:width="{taille}px" style:aspect-ratio={ratio}>
-    {@html withAccessory(SPRITES[humeur], acc)}
+    {@html withAccessory(SPRITES[humeur], acc, calque)}
   </div>
 {/if}
 

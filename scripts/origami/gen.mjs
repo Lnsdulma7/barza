@@ -73,18 +73,23 @@ const LOTS = {
       calques[a] = scopeIds(g, 'acc:' + a).replace(/>\s+</g, '><')
       zones[a] = O(`ACC_ZONE[${JSON.stringify(a)}] || 'corps'`)
     }
+    const dossier = join(ROOT, 'src/ui/accessoires-origami')
+    mkdirSync(join(dossier, 'calques'), { recursive: true })
     const lignes = (o) => Object.entries(o).map(([k, v]) => `  ${k}: ${JSON.stringify(v)},\n`).join('')
-    const ts = `// Généré par scripts/origami/gen.mjs (ne pas modifier à la main) : accessoires de Barza en origami.
-import type { Accessoire } from './accessoires'
+    writeFileSync(join(dossier, 'zones.ts'), `// Généré par scripts/origami/gen.mjs (ne pas modifier à la main) : zone suivie par chaque accessoire de Barza.
+import type { Accessoire } from '../accessoires'
 
 /** Partie de Barza que l'accessoire suit : sa tête ou son corps. Une coiffe suit la tête et cache la huppe. */
 export const ZONES: Record<Accessoire, 'coiffe' | 'tete' | 'corps'> = {
 ${lignes(zones)}}
-
-export const CALQUES: Record<Accessoire, string> = {
-${lignes(calques)}}
-`
-    writeFileSync(join(ROOT, 'src/ui/accessoires-origami.ts'), ts)
+`)
+    // Un fichier par accessoire : chargé à la demande, seul l'accessoire porté pèse au démarrage.
+    let poids = 0
+    for (const [k, v] of Object.entries(calques)) {
+      writeFileSync(join(dossier, 'calques', `${k}.ts`), `// Généré par scripts/origami/gen.mjs (ne pas modifier à la main).\nexport default ${JSON.stringify(v)}\n`)
+      poids += v.length
+    }
+    const ts = { length: poids }
     console.log(`accessoires : ${ids.length}, ${(ts.length / 1024).toFixed(0)} Ko`)
   },
   allies() {

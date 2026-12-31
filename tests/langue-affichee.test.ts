@@ -24,7 +24,7 @@ import { REMPLACEMENTS } from '../src/i18n/noms-moldaves'
 import { CATALOGUE, titreAffiche } from '../src/engine/boutique'
 import { ACCESSOIRES } from '../src/ui/accessoires'
 import { ACCESSOIRES_EXPLOIT } from '../src/db/succes-data'
-import { QUETE_PL, QUETE_RU, QUETE_UK } from '../src/db/world'
+import { QUETE_PL, QUETE_RU, QUETE_UK } from '../src/db/world-all'
 import type { CardItem } from '../src/engine/packs'
 
 registerAllCatalogs()
