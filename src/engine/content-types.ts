@@ -10,6 +10,8 @@ export interface Example {
   /** Texte dans la langue apprise du pack. */
   text: string
   fr: string
+  /** Japonais : même phrase avec les lectures des kanji, `食[た]べる` (voir ecritures-ja.ts). */
+  ruby?: string
   /** Traduction anglaise, affichée à la place du français quand l'interface est en anglais. */
   en?: string
 }
@@ -19,6 +21,8 @@ interface ItemBase {
   level: CefrLevel
   tags: string[]
   fr: string
+  /** Japonais : texte avec les lectures des kanji, `食[た]べる` (voir ecritures-ja.ts). */
+  ruby?: string
   /** Variante régionale (ex. moldave) : code et note d'usage. */
   region?: { code: string; note: Localized }
   review?: { status: ReviewStatus; note?: string }

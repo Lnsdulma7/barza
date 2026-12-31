@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.319.0 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
+
+- Le japonais (`ja`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix ja-JP, schéma des packs.
+- Moteur d'écritures (`src/engine/ecritures-ja.ts`) : tableaux hiragana/katakana, conversion romaji ↔ kana (Hepburn et Kunrei, petit っ, ん, voyelles longues), furigana écrits `食[た]べる` dans un champ `ruby` du mot et des exemples, correction d'une réponse tapée en kana, romaji ou kanji (« presque » si seule la longueur d'une voyelle ou le syllabaire diffère).
+- Contrôle du contenu japonais : tout kanji doit avoir sa lecture, `ruby` doit redonner le texte, pas de lettre latine ni de ponctuation latine.
+- Pas encore d'écran : le module d'apprentissage des kana, l'affichage des furigana et le contenu viennent ensuite.
+
 ## 0.318.0 — 2026-12-30 — Monde swahili, cours masqué
 
 - Le monde swahili est intégré, sans rien rendre visible : le voyage en 8 étapes (Dar es Salaam, Bagamoyo, Tanga, Zanzibar, Dodoma, Mwanza, Moshi, Serengeti), 6 alliés (Mama Neema, Juma, Baba Saidi, Bi Zawadi, Mzee Ally, Amina), la quête avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour et 14 histoires, de A1 à B2. Textes en swahili avec traduction française seulement.

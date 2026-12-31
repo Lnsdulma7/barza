@@ -80,6 +80,8 @@ export function shuffle<T>(list: readonly T[], rng: Rng): T[] {
   return a
 }
 
+import { gradeJa, isJapanese } from './ecritures-ja'
+
 // ————— Normalisation et correction —————
 
 /** Cédilles (ş ţ) → virgules (ș ț) : un clavier à cédille n'est pas une faute de l'apprenant. */
@@ -113,6 +115,7 @@ export function acceptedForms(ro: string): string[] {
 
 /** Correction d'une réponse tapée. */
 export function gradeText(input: string, accepted: string[]): Verdict {
+  if (accepted.some(isJapanese)) return gradeJa(input, accepted)
   const n = normalize(input)
   if (!n) return 'faux'
   const acc = accepted.map(normalize)

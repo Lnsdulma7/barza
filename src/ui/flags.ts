@@ -20,6 +20,9 @@ const UNION =
 const TANZANIE =
   '<svg viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="40" fill="#00A3DD"/><path d="M0 0H60L0 40Z" fill="#1EB53A"/><path d="M0 40L60 0" stroke="#FCD116" stroke-width="12"/><path d="M0 40L60 0" stroke="#000" stroke-width="8"/></svg>'
 
+const JAPON =
+  '<svg viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="40" fill="#FFFFFF"/><circle cx="30" cy="20" r="11" fill="#BC002D"/></svg>'
+
 export const FLAGS: Record<LangCode, string> = {
   ro: bars(['#002B7F', '#FCD116', '#CE1126'], true),
   en: UNION,
@@ -32,4 +35,5 @@ export const FLAGS: Record<LangCode, string> = {
   el: bars(['#0D5EAF', '#FFFFFF', '#0D5EAF', '#FFFFFF', '#0D5EAF', '#FFFFFF', '#0D5EAF', '#FFFFFF', '#0D5EAF'], false),
   uk: bars(['#0057B7', '#FFD700'], false),
   sw: TANZANIE,
+  ja: JAPON,
 }
