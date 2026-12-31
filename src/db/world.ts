@@ -1,48 +1,31 @@
 // Monde de la langue apprise : voyage (étapes, alliés) et quête (villes, boss).
 // Choisi UNE fois au démarrage, d'après la copie locale de la langue (BOOT_TARGET_LANG) : beaucoup de modules
 // gardent les étapes et les boss dans des constantes, et changer de langue recharge l'appli.
-import voyageRo from '../../content/voyage/voyage.json'
-import voyageEn from '../../content/voyage/voyage.en.json'
-import voyageEs from '../../content/voyage/voyage.es.json'
-import voyageDe from '../../content/voyage/voyage.de.json'
-import voyageIt from '../../content/voyage/voyage.it.json'
-import voyageRu from '../../content/voyage/voyage.ru.json'
-import voyagePl from '../../content/voyage/voyage.pl.json'
-import voyageUk from '../../content/voyage/voyage.uk.json'
 import { glossData } from '../engine/gloss'
-import queteRo from '../../content/quete/quete.json'
-import queteEn from '../../content/quete/quete.en.json'
-import queteEs from '../../content/quete/quete.es.json'
-import queteDe from '../../content/quete/quete.de.json'
-import queteIt from '../../content/quete/quete.it.json'
-import queteRu from '../../content/quete/quete.ru.json'
-import quetePl from '../../content/quete/quete.pl.json'
-import queteUk from '../../content/quete/quete.uk.json'
 import { normalizeLearned, normalizeQuete, type QueteFile } from '../engine/quete'
 import { queteAvecNoms, voyageAvecNoms } from '../engine/noms-monde'
 import type { VoyageFile } from '../engine/journey'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 
-export const VOYAGE_RO = voyageRo as unknown as VoyageFile
-export const VOYAGE_EN = normalizeLearned(voyageEn) as VoyageFile
-export const VOYAGE_ES = normalizeLearned(voyageEs) as VoyageFile
-export const VOYAGE_DE = normalizeLearned(voyageDe) as VoyageFile
-export const VOYAGE_IT = voyageAvecNoms(normalizeLearned(voyageIt) as VoyageFile)
-export const VOYAGE_RU = voyageAvecNoms(normalizeLearned(voyageRu) as VoyageFile)
-export const VOYAGE_PL = voyageAvecNoms(normalizeLearned(voyagePl) as VoyageFile)
-export const VOYAGE_UK = voyageAvecNoms(normalizeLearned(voyageUk) as VoyageFile)
-export const QUETE_RO = glossData(queteRo) as unknown as QueteFile
-export const QUETE_EN = normalizeQuete(queteEn)
-export const QUETE_ES = normalizeQuete(queteEs)
-export const QUETE_DE = normalizeQuete(queteDe)
-export const QUETE_IT = normalizeQuete(queteIt)
-export const QUETE_RU = queteAvecNoms(normalizeQuete(queteRu))
-export const QUETE_PL = queteAvecNoms(normalizeQuete(quetePl))
-export const QUETE_UK = queteAvecNoms(normalizeQuete(queteUk))
+// Seul le monde de la langue apprise est chargé au démarrage (≈ 70 Ko au lieu de ≈ 800 Ko pour les huit mondes).
+const voyages = import.meta.glob('../../content/voyage/voyage*.json', { import: 'default' })
+const quetes = import.meta.glob('../../content/quete/quete*.json', { import: 'default' })
+const suffixe = (lang: LangCode) => (lang === 'ro' ? '' : `.${lang}`)
 
-export const voyageOf = (lang: LangCode): VoyageFile => (lang === 'en' ? VOYAGE_EN : lang === 'es' ? VOYAGE_ES : lang === 'de' ? VOYAGE_DE : lang === 'it' ? VOYAGE_IT : lang === 'ru' ? VOYAGE_RU : lang === 'pl' ? VOYAGE_PL : lang === 'uk' ? VOYAGE_UK : VOYAGE_RO)
-export const queteOfLang = (lang: LangCode): QueteFile => (lang === 'en' ? QUETE_EN : lang === 'es' ? QUETE_ES : lang === 'de' ? QUETE_DE : lang === 'it' ? QUETE_IT : lang === 'ru' ? QUETE_RU : lang === 'pl' ? QUETE_PL : lang === 'uk' ? QUETE_UK : QUETE_RO)
+async function chargerVoyage(lang: LangCode): Promise<VoyageFile> {
+  const brut = await voyages[`../../content/voyage/voyage${suffixe(lang)}.json`]()
+  if (lang === 'ro') return brut as unknown as VoyageFile
+  const v = normalizeLearned(brut as Parameters<typeof normalizeLearned>[0]) as VoyageFile
+  return lang === 'it' || lang === 'ru' || lang === 'pl' || lang === 'uk' ? voyageAvecNoms(v) : v
+}
+
+async function chargerQuete(lang: LangCode): Promise<QueteFile> {
+  const brut = await quetes[`../../content/quete/quete${suffixe(lang)}.json`]()
+  if (lang === 'ro') return glossData(brut) as unknown as QueteFile
+  const q = normalizeQuete(brut as Parameters<typeof normalizeQuete>[0])
+  return lang === 'ru' || lang === 'pl' || lang === 'uk' ? queteAvecNoms(q) : q
+}
 
 /** Voyage et quête du monde actif. */
-export const WORLD_VOYAGE = voyageOf(BOOT_TARGET_LANG)
-export const WORLD_QUETE = queteOfLang(BOOT_TARGET_LANG)
+export const WORLD_VOYAGE: VoyageFile = await chargerVoyage(BOOT_TARGET_LANG)
+export const WORLD_QUETE: QueteFile = await chargerQuete(BOOT_TARGET_LANG)

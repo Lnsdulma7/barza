@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.317.3 — 2026-12-31 — Démarrage allégé : monde actif et accessoire porté seulement
+
+- Code chargé au lancement : 3,5 Mo → 2,8 Mo. Le voyage, la quête et les boss ne sont plus chargés que pour la langue apprise (≈ 600 Ko évités) ; le dessin d'un accessoire de Barza n'est chargé que s'il est porté (≈ 640 Ko évités, un fichier par accessoire).
+- Budgets de poids resserrés (démarrage 3 000 Ko, une pièce 400 Ko).
+
 ## 0.317.2 — 2026-12-30 — Audit de performance et garde-fous
 
 - Lancement : la conversion des 1 125 contenus installés ne se refait plus à chaque ouverture (elle recopiait 28 Mo) ; dans mon test, le travail de démarrage passe de 5,5 s à 3,9 s simulées, et l'accueil affiche ses tuiles en 0,5 s au lieu de 2 s.
