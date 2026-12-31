@@ -152,7 +152,9 @@ const significant = (entry: string): string[] => {
 function exampleContainsWord(item: { text: string; forms?: Record<string, string>; alt?: { text: string }[] }, example: string): boolean {
   // Japonais : pas d'espaces entre les mots, on cherche le mot (ou son radical : 食べる → 食べ) dans la phrase.
   if (isJapanese(item.text)) {
-    const cands = [item.text, ...(item.alt ?? []).map((a) => a.text)].flatMap((w) => (w.length >= 3 ? [w, w.slice(0, -1)] : [w]))
+    const cands = [item.text, ...(item.alt ?? []).map((a) => a.text)].flatMap((w) => (w.length >= 2 && /[\u3041-\u3096]$/.test(w) ? [w, w.slice(0, -1)] : [w]))
+    // Verbes en する (勉強する → 勉強します) : le nom suffit.
+    for (const w of [item.text]) if (w.length > 2 && w.endsWith('する')) cands.push(w.slice(0, -2))
     return cands.some((w) => example.includes(w))
   }
   // Une élision (« l’eau », « j’aime ») colle le mot à son voisin : on compare aussi les morceaux de part et d'autre de l'apostrophe.

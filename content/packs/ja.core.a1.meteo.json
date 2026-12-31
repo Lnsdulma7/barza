@@ -1,0 +1,622 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.meteo",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Météo et nature",
+      "en": "Weather and nature"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 27 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.tenki",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "天気",
+      "ruby": "天気[てんき]",
+      "fr": "temps (météo), beau temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今日は天気がいいです。",
+          "ruby": "今日[きょう]は天気[てんき]がいいです。",
+          "fr": "Aujourd'hui, il fait beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.ame",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "雨",
+      "ruby": "雨[あめ]",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今日は雨です。",
+          "ruby": "今日[きょう]は雨[あめ]です。",
+          "fr": "Aujourd'hui, il pleut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.kaze",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "風",
+      "ruby": "風[かぜ]",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今日は風が強いです。",
+          "ruby": "今日[きょう]は風[かぜ]が強[つよ]いです。",
+          "fr": "Aujourd'hui, il y a beaucoup de vent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.kumo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "雲",
+      "ruby": "雲[くも]",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "空に雲があります。",
+          "ruby": "空[そら]に雲[くも]があります。",
+          "fr": "Il y a des nuages dans le ciel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.taiyou",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "太陽",
+      "ruby": "太陽[たいよう]",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "太陽が出ています。",
+          "ruby": "太陽[たいよう]が出[で]ています。",
+          "fr": "Le soleil est sorti."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.tsuki",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "月",
+      "ruby": "月[つき]",
+      "fr": "lune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "月がきれいです。",
+          "ruby": "月[つき]がきれいです。",
+          "fr": "La lune est belle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.hoshi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "星",
+      "ruby": "星[ほし]",
+      "fr": "étoile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夜は星が見えます。",
+          "ruby": "夜[よる]は星[ほし]が見[み]えます。",
+          "fr": "La nuit, on voit les étoiles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.atsui",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "暑い",
+      "ruby": "暑[あつ]い",
+      "fr": "chaud (temps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "夏は暑いです。",
+          "ruby": "夏[なつ]は暑[あつ]いです。",
+          "fr": "En été, il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.samui",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "寒い",
+      "ruby": "寒[さむ]い",
+      "fr": "froid (temps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "冬は寒いです。",
+          "ruby": "冬[ふゆ]は寒[さむ]いです。",
+          "fr": "En hiver, il fait froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.suzushii",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "涼しい",
+      "ruby": "涼[すず]しい",
+      "fr": "frais (agréable)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "秋は涼しいです。",
+          "ruby": "秋[あき]は涼[すず]しいです。",
+          "fr": "En automne, il fait frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.atatakai",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "暖かい",
+      "ruby": "暖[あたた]かい",
+      "fr": "doux, agréablement chaud (temps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "春は暖かいです。",
+          "ruby": "春[はる]は暖[あたた]かいです。",
+          "fr": "Au printemps, il fait doux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.kisetsu",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "季節",
+      "ruby": "季節[きせつ]",
+      "fr": "saison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "好きな季節は春です。",
+          "ruby": "好[す]きな季節[きせつ]は春[はる]です。",
+          "fr": "Ma saison préférée est le printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.hare",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "晴れ",
+      "ruby": "晴[は]れ",
+      "fr": "beau temps, ciel dégagé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "明日は晴れです。",
+          "ruby": "明日[あした]は晴[は]れです。",
+          "fr": "Demain, il fera beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.kumori",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "曇り",
+      "ruby": "曇[くも]り",
+      "fr": "temps nuageux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今日は曇りです。",
+          "ruby": "今日[きょう]は曇[くも]りです。",
+          "fr": "Aujourd'hui, le temps est nuageux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.taifuu",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "台風",
+      "ruby": "台風[たいふう]",
+      "fr": "typhon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "台風が来ます。",
+          "ruby": "台風[たいふう]が来[き]ます。",
+          "fr": "Un typhon arrive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.yama",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "山",
+      "ruby": "山[やま]",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "富士山は高い山です。",
+          "ruby": "富士山[ふじさん]は高[たか]い山[やま]です。",
+          "fr": "Le mont Fuji est une haute montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.kawa",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "川",
+      "ruby": "川[かわ]",
+      "fr": "rivière, fleuve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "川で魚を見ます。",
+          "ruby": "川[かわ]で魚[さかな]を見[み]ます。",
+          "fr": "Je regarde les poissons dans la rivière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.shima",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "島",
+      "ruby": "島[しま]",
+      "fr": "île",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "小さい島に住んでいます。",
+          "ruby": "小[ちい]さい島[しま]に住[す]んでいます。",
+          "fr": "J'habite sur une petite île."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.ki",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "木",
+      "ruby": "木[き]",
+      "fr": "arbre, bois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大きい木があります。",
+          "ruby": "大[おお]きい木[き]があります。",
+          "fr": "Il y a un grand arbre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.mori",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "森",
+      "ruby": "森[もり]",
+      "fr": "forêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "森の中を歩きます。",
+          "ruby": "森[もり]の中[なか]を歩[ある]きます。",
+          "fr": "Je marche dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.hi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "火",
+      "ruby": "火[ひ]",
+      "fr": "feu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "火は危ないです。",
+          "ruby": "火[ひ]は危[あぶ]ないです。",
+          "fr": "Le feu est dangereux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.jishin",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "地震",
+      "ruby": "地震[じしん]",
+      "fr": "tremblement de terre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本は地震が多いです。",
+          "ruby": "日本[にほん]は地震[じしん]が多[おお]いです。",
+          "fr": "Il y a beaucoup de tremblements de terre au Japon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.tenkiyohou",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "天気予報",
+      "ruby": "天気予報[てんきよほう]",
+      "fr": "prévisions météo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "天気予報を見ます。",
+          "ruby": "天気予報[てんきよほう]を見[み]ます。",
+          "fr": "Je regarde la météo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.furu",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "降る",
+      "ruby": "降[ふ]る",
+      "fr": "tomber (pluie, neige)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "雨が降っています。",
+          "ruby": "雨[あめ]が降[ふ]っています。",
+          "fr": "Il pleut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.meteo.shizen",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "自然",
+      "ruby": "自然[しぜん]",
+      "fr": "nature",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本は自然がきれいです。",
+          "ruby": "日本[にほん]は自然[しぜん]がきれいです。",
+          "fr": "La nature est belle au Japon."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.meteo.iitenkidesune",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "いい天気ですね",
+      "ruby": "いい天気[てんき]ですね",
+      "fr": "beau temps, n'est-ce pas ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "いい天気ですね。",
+          "ruby": "いい天気[てんき]ですね。",
+          "fr": "Il fait beau, n'est-ce pas ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.meteo.kyouhaatsuidesune",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "今日は暑いですね",
+      "ruby": "今日[きょう]は暑[あつ]いですね",
+      "fr": "il fait chaud aujourd'hui, n'est-ce pas ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "今日は暑いですね。水を飲みましょう。",
+          "ruby": "今日[きょう]は暑[あつ]いですね。水[みず]を飲[の]みましょう。",
+          "fr": "Il fait chaud aujourd'hui. Buvons de l'eau."
+        }
+      ]
+    }
+  ]
+}

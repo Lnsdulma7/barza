@@ -1,0 +1,840 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.personnes-et-professions",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Personnes et professions",
+      "en": "People and jobs"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:personnes-et-professions"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 37 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.hito",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "人",
+      "ruby": "人[ひと]",
+      "fr": "personne, gens",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "あの人は誰ですか。",
+          "ruby": "あの人[ひと]は誰[だれ]ですか。",
+          "fr": "Qui est cette personne ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.otokonohito",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "男の人",
+      "ruby": "男[おとこ]の人[ひと]",
+      "fr": "homme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "男の人が駅にいます。",
+          "ruby": "男[おとこ]の人[ひと]が駅[えき]にいます。",
+          "fr": "Il y a un homme à la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.onnanohito",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "女の人",
+      "ruby": "女[おんな]の人[ひと]",
+      "fr": "femme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "女の人が電話しています。",
+          "ruby": "女[おんな]の人[ひと]が電話[でんわ]しています。",
+          "fr": "Une femme est au téléphone."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.otokonoko",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "男の子",
+      "ruby": "男[おとこ]の子[こ]",
+      "fr": "garçon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "男の子が走っています。",
+          "ruby": "男[おとこ]の子[こ]が走[はし]っています。",
+          "fr": "Un garçon court."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.onnanoko",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "女の子",
+      "ruby": "女[おんな]の子[こ]",
+      "fr": "fille (enfant)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "女の子は五歳です。",
+          "ruby": "女[おんな]の子[こ]は五歳[ごさい]です。",
+          "fr": "La petite fille a cinq ans."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.otona",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "大人",
+      "ruby": "大人[おとな]",
+      "fr": "adulte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大人は千円です。",
+          "ruby": "大人[おとな]は千円[せんえん]です。",
+          "fr": "Le tarif adulte est de mille yens."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.nihonjin",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "日本人",
+      "ruby": "日本人[にほんじん]",
+      "fr": "Japonais, Japonaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "田中さんは日本人です。",
+          "ruby": "田中[たなか]さんは日本人[にほんじん]です。",
+          "fr": "M. Tanaka est japonais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.gaikokujin",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "外国人",
+      "ruby": "外国人[がいこくじん]",
+      "fr": "étranger, étrangère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私は外国人です。",
+          "ruby": "私[わたし]は外国人[がいこくじん]です。",
+          "fr": "Je suis étranger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.furansujin",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "フランス人",
+      "ruby": "フランス人[じん]",
+      "fr": "Français, Française",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私の友達はフランス人です。",
+          "ruby": "私[わたし]の友達[ともだち]はフランス人[じん]です。",
+          "fr": "Mon ami est français."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.kare",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "彼",
+      "ruby": "彼[かれ]",
+      "fr": "il, lui ; petit ami",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "彼は学生ではありません。",
+          "ruby": "彼[かれ]は学生[がくせい]ではありません。",
+          "fr": "Il n'est pas étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.kanojo",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "彼女",
+      "ruby": "彼女[かのじょ]",
+      "fr": "elle ; petite amie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "彼女は先生です。",
+          "ruby": "彼女[かのじょ]は先生[せんせい]です。",
+          "fr": "Elle est professeure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.watashitachi",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "私たち",
+      "ruby": "私[わたし]たち",
+      "fr": "nous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "私たちは毎日ここで勉強します。",
+          "ruby": "私[わたし]たちは毎日[まいにち]ここで勉強[べんきょう]します。",
+          "fr": "Nous étudions ici tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.dare",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "誰",
+      "ruby": "誰[だれ]",
+      "fr": "qui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "誰が来ますか。",
+          "ruby": "誰[だれ]が来[き]ますか。",
+          "fr": "Qui vient ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.donata",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "どなた",
+      "fr": "qui (poli)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "どなたですか。",
+          "fr": "Qui est-ce, s'il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.minasan",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "皆さん",
+      "ruby": "皆[みな]さん",
+      "fr": "tout le monde, chers tous",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "皆さん、こちらは田中さんです。",
+          "ruby": "皆[みな]さん、こちらは田中[たなか]さんです。",
+          "fr": "Tout le monde, voici M. Tanaka."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.okyakusan",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "お客さん",
+      "ruby": "お客[きゃく]さん",
+      "fr": "client, invité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お客さんが三人来ました。",
+          "ruby": "お客[きゃく]さんが三人[さんにん]来[き]ました。",
+          "fr": "Trois clients sont venus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.kaishain",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "会社員",
+      "ruby": "会社員[かいしゃいん]",
+      "fr": "employé de bureau, salarié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私は会社員です。",
+          "ruby": "私[わたし]は会社員[かいしゃいん]です。",
+          "fr": "Je suis employé de bureau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.isha",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "医者",
+      "ruby": "医者[いしゃ]",
+      "fr": "médecin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "姉は医者です。",
+          "ruby": "姉[あね]は医者[いしゃ]です。",
+          "fr": "Ma grande sœur est médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.haisha",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "歯医者",
+      "ruby": "歯医者[はいしゃ]",
+      "fr": "dentiste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "明日、歯医者に行きます。",
+          "ruby": "明日[あした]、歯医者[はいしゃ]に行[い]きます。",
+          "fr": "Demain, je vais chez le dentiste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.kangoshi",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "看護師",
+      "ruby": "看護師[かんごし]",
+      "fr": "infirmier, infirmière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "姉は看護師です。",
+          "ruby": "姉[あね]は看護師[かんごし]です。",
+          "fr": "Ma grande sœur est infirmière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.seito",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "生徒",
+      "ruby": "生徒[せいと]",
+      "fr": "élève (collège, lycée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "生徒が教室にいます。",
+          "ruby": "生徒[せいと]が教室[きょうしつ]にいます。",
+          "fr": "Les élèves sont dans la salle de classe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.daigakusei",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "大学生",
+      "ruby": "大学生[だいがくせい]",
+      "fr": "étudiant (université)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "弟は大学生です。",
+          "ruby": "弟[おとうと]は大学生[だいがくせい]です。",
+          "fr": "Mon petit frère est étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.ryuugakusei",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "留学生",
+      "ruby": "留学生[りゅうがくせい]",
+      "fr": "étudiant étranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "クラスに留学生が二人います。",
+          "ruby": "クラスに留学生[りゅうがくせい]が二人[ふたり]います。",
+          "fr": "Il y a deux étudiants étrangers dans la classe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.shougakusei",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "小学生",
+      "ruby": "小学生[しょうがくせい]",
+      "fr": "écolier (primaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "小学生が歩いています。",
+          "ruby": "小学生[しょうがくせい]が歩[ある]いています。",
+          "fr": "Des écoliers marchent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.tenin",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "店員",
+      "ruby": "店員[てんいん]",
+      "fr": "vendeur, employé de magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "店員に聞きます。",
+          "ruby": "店員[てんいん]に聞[き]きます。",
+          "fr": "Je demande à un employé du magasin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.ginkouin",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "銀行員",
+      "ruby": "銀行員[ぎんこういん]",
+      "fr": "employé de banque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "兄は銀行員です。",
+          "ruby": "兄[あに]は銀行員[ぎんこういん]です。",
+          "fr": "Mon grand frère est employé de banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.keisatsukan",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "警察官",
+      "ruby": "警察官[けいさつかん]",
+      "fr": "policier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "警察官が道を教えてくれました。",
+          "ruby": "警察官[けいさつかん]が道[みち]を教[おし]えてくれました。",
+          "fr": "Le policier m'a indiqué le chemin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.untenshu",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "運転手",
+      "ruby": "運転手[うんてんしゅ]",
+      "fr": "chauffeur, conducteur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "タクシーの運転手は親切です。",
+          "ruby": "タクシーの運転手[うんてんしゅ]は親切[しんせつ]です。",
+          "fr": "Le chauffeur de taxi est aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.ryourinin",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "料理人",
+      "ruby": "料理人[りょうりにん]",
+      "fr": "cuisinier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "あの料理人の店はおいしいです。",
+          "ruby": "あの料理人[りょうりにん]の店[みせ]はおいしいです。",
+          "fr": "Le restaurant de ce cuisinier est délicieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.kashu",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "歌手",
+      "ruby": "歌手[かしゅ]",
+      "fr": "chanteur, chanteuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私は歌手になりたいです。",
+          "ruby": "私[わたし]は歌手[かしゅ]になりたいです。",
+          "fr": "Je veux devenir chanteur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.shufu",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "主婦",
+      "ruby": "主婦[しゅふ]",
+      "fr": "femme au foyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "祖母は主婦でした。",
+          "ruby": "祖母[そぼ]は主婦[しゅふ]でした。",
+          "fr": "Ma grand-mère était femme au foyer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.shachou",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "社長",
+      "ruby": "社長[しゃちょう]",
+      "fr": "directeur, président d'une entreprise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "社長は今、会社にいません。",
+          "ruby": "社長[しゃちょう]は今[いま]、会社[かいしゃ]にいません。",
+          "fr": "Le directeur n'est pas dans l'entreprise en ce moment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.enjinia",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "エンジニア",
+      "fr": "ingénieur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "兄はエンジニアです。",
+          "ruby": "兄[あに]はエンジニアです。",
+          "fr": "Mon grand frère est ingénieur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.shigoto",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "仕事",
+      "ruby": "仕事[しごと]",
+      "fr": "travail, métier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "仕事は何ですか。",
+          "ruby": "仕事[しごと]は何[なん]ですか。",
+          "fr": "Quel est votre métier ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.kaisha",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "会社",
+      "ruby": "会社[かいしゃ]",
+      "fr": "entreprise, société",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "会社は駅の近くです。",
+          "ruby": "会社[かいしゃ]は駅[えき]の近[ちか]くです。",
+          "fr": "Mon entreprise est près de la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.personnes-et-professions.hataraku",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "働く",
+      "ruby": "働[はたら]く",
+      "fr": "travailler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "銀行で働きます。",
+          "ruby": "銀行[ぎんこう]で働[はたら]きます。",
+          "fr": "Je travaille dans une banque."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.personnes-et-professions.oshigotohanandesuka",
+      "level": "A1",
+      "tags": [
+        "theme:personnes-et-professions"
+      ],
+      "text": "お仕事は何ですか",
+      "ruby": "お仕事[しごと]は何[なん]ですか",
+      "fr": "quel est votre métier ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "お仕事は何ですか。会社員です。",
+          "ruby": "お仕事[しごと]は何[なん]ですか。会社員[かいしゃいん]です。",
+          "fr": "Quel est votre métier ? Je suis employé de bureau."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,772 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.corps",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Corps et santé",
+      "en": "Body and health"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:corps"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 34 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.karada",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "体",
+      "ruby": "体[からだ]",
+      "fr": "corps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "体が痛いです。",
+          "ruby": "体[からだ]が痛[いた]いです。",
+          "fr": "J'ai mal partout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.atama",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "頭",
+      "ruby": "頭[あたま]",
+      "fr": "tête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "頭が痛いです。",
+          "ruby": "頭[あたま]が痛[いた]いです。",
+          "fr": "J'ai mal à la tête."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kao",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "顔",
+      "ruby": "顔[かお]",
+      "fr": "visage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "顔を洗います。",
+          "ruby": "顔[かお]を洗[あら]います。",
+          "fr": "Je me lave le visage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.me",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "目",
+      "ruby": "目[め]",
+      "fr": "œil, yeux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "目が大きいです。",
+          "ruby": "目[め]が大[おお]きいです。",
+          "fr": "Elle a de grands yeux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.mimi",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "耳",
+      "ruby": "耳[みみ]",
+      "fr": "oreille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "耳が痛いです。",
+          "ruby": "耳[みみ]が痛[いた]いです。",
+          "fr": "J'ai mal à l'oreille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.hana",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "鼻",
+      "ruby": "鼻[はな]",
+      "fr": "nez",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "犬は鼻がいいです。",
+          "ruby": "犬[いぬ]は鼻[はな]がいいです。",
+          "fr": "Les chiens ont un bon odorat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kuchi",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "口",
+      "ruby": "口[くち]",
+      "fr": "bouche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "口を開けてください。",
+          "ruby": "口[くち]を開[あ]けてください。",
+          "fr": "Ouvrez la bouche, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.ha",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "歯",
+      "ruby": "歯[は]",
+      "fr": "dent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎日歯をみがきます。",
+          "ruby": "毎日[まいにち]歯[は]をみがきます。",
+          "fr": "Je me brosse les dents tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.te",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "手",
+      "ruby": "手[て]",
+      "fr": "main",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "手を洗います。",
+          "ruby": "手[て]を洗[あら]います。",
+          "fr": "Je me lave les mains."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.ashi",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "足",
+      "ruby": "足[あし]",
+      "fr": "pied, jambe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "足が痛いです。",
+          "ruby": "足[あし]が痛[いた]いです。",
+          "fr": "J'ai mal aux pieds."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.onaka",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "お腹",
+      "ruby": "お腹[なか]",
+      "fr": "ventre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お腹がすきました。",
+          "ruby": "お腹[なか]がすきました。",
+          "fr": "J'ai faim."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kami",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "髪",
+      "ruby": "髪[かみ]",
+      "fr": "cheveux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "髪が長いです。",
+          "ruby": "髪[かみ]が長[なが]いです。",
+          "fr": "Elle a les cheveux longs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.koe",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "声",
+      "ruby": "声[こえ]",
+      "fr": "voix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大きい声で話します。",
+          "ruby": "大[おお]きい声[こえ]で話[はな]します。",
+          "fr": "Je parle fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.byouki",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "病気",
+      "ruby": "病気[びょうき]",
+      "fr": "maladie, malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "姉は病気です。",
+          "ruby": "姉[あね]は病気[びょうき]です。",
+          "fr": "Ma grande sœur est malade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kusuri",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "薬",
+      "ruby": "薬[くすり]",
+      "fr": "médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "薬を飲みます。",
+          "ruby": "薬[くすり]を飲[の]みます。",
+          "fr": "Je prends un médicament."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.byouin",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "病院",
+      "ruby": "病院[びょういん]",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "病院に行きます。",
+          "ruby": "病院[びょういん]に行[い]きます。",
+          "fr": "Je vais à l'hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kaze",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "風邪",
+      "ruby": "風邪[かぜ]",
+      "fr": "rhume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "風邪をひきました。",
+          "ruby": "風邪[かぜ]をひきました。",
+          "fr": "J'ai attrapé un rhume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.netsu",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "熱",
+      "ruby": "熱[ねつ]",
+      "fr": "fièvre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "熱があります。",
+          "ruby": "熱[ねつ]があります。",
+          "fr": "J'ai de la fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.itai",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "痛い",
+      "ruby": "痛[いた]い",
+      "fr": "douloureux, avoir mal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "お腹が痛いです。",
+          "ruby": "お腹[なか]が痛[いた]いです。",
+          "fr": "J'ai mal au ventre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.tsukareru",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "疲れる",
+      "ruby": "疲[つか]れる",
+      "fr": "se fatiguer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "今日はとても疲れました。",
+          "ruby": "今日[きょう]はとても疲[つか]れました。",
+          "fr": "Aujourd'hui, je suis très fatigué."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.nemui",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "眠い",
+      "ruby": "眠[ねむ]い",
+      "fr": "avoir sommeil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "とても眠いです。",
+          "ruby": "とても眠[ねむ]いです。",
+          "fr": "J'ai très sommeil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.neru",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "寝る",
+      "ruby": "寝[ね]る",
+      "fr": "dormir, se coucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "十一時に寝ます。",
+          "ruby": "十一時[じゅういちじ]に寝[ね]ます。",
+          "fr": "Je me couche à onze heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.okiru",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "起きる",
+      "ruby": "起[お]きる",
+      "fr": "se lever, se réveiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "六時に起きます。",
+          "ruby": "六時[ろくじ]に起[お]きます。",
+          "fr": "Je me lève à six heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.nodo",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "のど",
+      "fr": "gorge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "のどが痛いです。",
+          "ruby": "のどが痛[いた]いです。",
+          "fr": "J'ai mal à la gorge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.seki",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "せき",
+      "fr": "toux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "せきが出ます。",
+          "ruby": "せきが出[で]ます。",
+          "fr": "Je tousse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kega",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "けが",
+      "fr": "blessure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "けがをしました。",
+          "fr": "Je me suis blessé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kenkou",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "健康",
+      "ruby": "健康[けんこう]",
+      "fr": "santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "健康は大切です。",
+          "ruby": "健康[けんこう]は大切[たいせつ]です。",
+          "fr": "La santé est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.yakkyoku",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "薬局",
+      "ruby": "薬局[やっきょく]",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "薬局はどこですか。",
+          "ruby": "薬局[やっきょく]はどこですか。",
+          "fr": "Où est la pharmacie ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.corps.kibungawarui",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "気分が悪い",
+      "ruby": "気分[きぶん]が悪[わる]い",
+      "fr": "je ne me sens pas bien",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "気分が悪いです。",
+          "ruby": "気分[きぶん]が悪[わる]いです。",
+          "fr": "Je ne me sens pas bien."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.corps.odaijini",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "お大事に",
+      "ruby": "お大事[だいじ]に",
+      "fr": "prompt rétablissement",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "お大事にしてください。",
+          "ruby": "お大事[だいじ]にしてください。",
+          "fr": "Prenez soin de vous, rétablissez-vous vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kubi",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "首",
+      "ruby": "首[くび]",
+      "fr": "cou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "首が痛いです。",
+          "ruby": "首[くび]が痛[いた]いです。",
+          "fr": "J'ai mal au cou."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.kata",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "肩",
+      "ruby": "肩[かた]",
+      "fr": "épaule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "肩が痛いです。",
+          "ruby": "肩[かた]が痛[いた]いです。",
+          "fr": "J'ai mal à l'épaule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.senaka",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "背中",
+      "ruby": "背中[せなか]",
+      "fr": "dos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "背中が痛いです。",
+          "ruby": "背中[せなか]が痛[いた]いです。",
+          "fr": "J'ai mal au dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.corps.mune",
+      "level": "A1",
+      "tags": [
+        "theme:corps"
+      ],
+      "text": "胸",
+      "ruby": "胸[むね]",
+      "fr": "poitrine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "胸が痛いです。",
+          "ruby": "胸[むね]が痛[いた]いです。",
+          "fr": "J'ai mal à la poitrine."
+        }
+      ]
+    }
+  ]
+}

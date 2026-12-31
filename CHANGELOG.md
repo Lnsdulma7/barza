@@ -7,8 +7,8 @@
 - Contrôle du contenu japonais : tout kanji doit avoir sa lecture, `ruby` doit redonner le texte, pas de lettre latine ni de ponctuation latine.
 - Page « Écritures » (Apprendre, visible seulement quand le japonais est la langue apprise, donc pas encore pour les utilisateurs) : tableaux hiragana et katakana (signes de base, voisés, contractés), toucher un signe le lit, romaji masquable, entraînement de 10 questions « quel romaji ? ». Textes dans les 7 langues d'interface.
 - Furigana (lecture au-dessus des kanji) et romaji sous le texte sur les cartes de révision et dans le quiz, réglables depuis la page Écritures ; une réponse tapée en kana, romaji ou kanji est acceptée.
-- Premier pack japonais A1 « Salutations et premiers mots » (32 entrées), relu par un relecteur indépendant non natif (3 corrections, 4 nuances). Le contrôle de qualité sait chercher un mot japonais dans une phrase sans espaces.
-- Pas encore : les 600 mots par niveau, la grammaire, le monde japonais.
+- Vocabulaire japonais A1 : 695 entrées en 20 thèmes (salutations, famille, nombres, jours et mois, nourriture, ville, transports, verbes, adjectifs…), chacune avec ses lectures furigana, une phrase d'exemple et sa traduction. Relu par 5 relecteurs indépendants non natifs, sans source externe : aucune lecture de kanji fausse repérée, environ 60 corrections de sens et d'exemples intégrées, doublons retirés. Le contrôle de qualité sait chercher un mot japonais dans une phrase sans espaces.
+- Pas encore : A2 à C2, la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
 
 ## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
 

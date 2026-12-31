@@ -1,0 +1,871 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.restaurant-et-cafe",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Au restaurant et au café",
+      "en": "At the restaurant and café"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:restaurant-et-cafe"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.resutoran",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "レストラン",
+      "fr": "restaurant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "このレストランはおいしいです。",
+          "fr": "Ce restaurant est bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.kissaten",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "喫茶店",
+      "ruby": "喫茶店[きっさてん]",
+      "fr": "café traditionnel, salon de thé (japonais)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "喫茶店でコーヒーを飲みます。",
+          "ruby": "喫茶店[きっさてん]でコーヒーを飲[の]みます。",
+          "fr": "Je bois un café dans un salon de thé à la japonaise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.kafe",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "カフェ",
+      "fr": "café (style moderne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "駅の近くにカフェがあります。",
+          "ruby": "駅[えき]の近[ちか]くにカフェがあります。",
+          "fr": "Il y a un café près de la gare."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.shokudou",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "食堂",
+      "ruby": "食堂[しょくどう]",
+      "fr": "cantine, restaurant simple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "学校の食堂で昼ご飯を食べます。",
+          "ruby": "学校[がっこう]の食堂[しょくどう]で昼[ひる]ご飯[はん]を食[た]べます。",
+          "fr": "Je déjeune à la cantine de l'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.mise",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "店",
+      "ruby": "店[みせ]",
+      "fr": "magasin, restaurant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この店は安いです。",
+          "ruby": "この店[みせ]は安[やす]いです。",
+          "fr": "Ce magasin est bon marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.menyuu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "メニュー",
+      "fr": "menu, carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "メニューをください。",
+          "fr": "La carte, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.chuumon",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "注文",
+      "ruby": "注文[ちゅうもん]",
+      "fr": "commande (commander, verbe composé avec « faire »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "注文をお願いします。",
+          "ruby": "注文[ちゅうもん]をお願[ねが]いします。",
+          "fr": "Je voudrais commander, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.yoyaku",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "予約",
+      "ruby": "予約[よやく]",
+      "fr": "réservation (réserver, verbe composé avec « faire »)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "七時に予約しました。",
+          "ruby": "七時[しちじ]に予約[よやく]しました。",
+          "fr": "J'ai réservé pour sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.seki",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "席",
+      "ruby": "席[せき]",
+      "fr": "place, siège",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この席がいいです。",
+          "ruby": "この席[せき]がいいです。",
+          "fr": "Je voudrais cette place."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.okaikei",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "お会計",
+      "ruby": "お会計[かいけい]",
+      "fr": "addition, paiement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お会計をお願いします。",
+          "ruby": "お会計[かいけい]をお願[ねが]いします。",
+          "fr": "L'addition, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.reshiito",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "レシート",
+      "fr": "ticket de caisse, reçu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "レシートをください。",
+          "fr": "Le reçu, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.nedan",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "値段",
+      "ruby": "値段[ねだん]",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この料理の値段は千円です。",
+          "ruby": "この料理[りょうり]の値段[ねだん]は千円[せんえん]です。",
+          "fr": "Le prix de ce plat est de mille yens."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.takai",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "高い",
+      "ruby": "高[たか]い",
+      "fr": "cher ; haut, grand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "このお店は高いです。",
+          "ruby": "このお店[みせ]は高[たか]いです。",
+          "fr": "Ce magasin est cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.yasui",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "安い",
+      "ruby": "安[やす]い",
+      "fr": "bon marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "この店は安くておいしいです。",
+          "ruby": "この店[みせ]は安[やす]くておいしいです。",
+          "fr": "Ce restaurant est bon marché et délicieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.ikura",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "いくら",
+      "fr": "combien (prix)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "これはいくらですか。",
+          "fr": "Combien ça coûte ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.hashi",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "箸",
+      "ruby": "箸[はし]",
+      "fr": "baguettes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "箸を使えますか。",
+          "ruby": "箸[はし]を使[つか]えますか。",
+          "fr": "Savez-vous utiliser des baguettes ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.fooku",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "フォーク",
+      "fr": "fourchette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "フォークをください。",
+          "fr": "Une fourchette, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.supuun",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "スプーン",
+      "fr": "cuillère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "スプーンを二つください。",
+          "ruby": "スプーンを二[ふた]つください。",
+          "fr": "Deux cuillères, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.naifu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "ナイフ",
+      "fr": "couteau (de table)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ナイフとフォークをお願いします。",
+          "ruby": "ナイフとフォークをお願[ねが]いします。",
+          "fr": "Un couteau et une fourchette, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.sara",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "皿",
+      "ruby": "皿[さら]",
+      "fr": "assiette, plat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "皿を二枚ください。",
+          "ruby": "皿[さら]を二枚[にまい]ください。",
+          "fr": "Deux assiettes, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.teishoku",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "定食",
+      "ruby": "定食[ていしょく]",
+      "fr": "menu complet (plat servi avec riz et soupe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昼は定食を食べます。",
+          "ruby": "昼[ひる]は定食[ていしょく]を食[た]べます。",
+          "fr": "À midi, je prends un menu fixe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.setto",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "セット",
+      "fr": "menu, formule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "セットでお願いします。",
+          "ruby": "セットでお願[ねが]いします。",
+          "fr": "La formule, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.osusume",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "おすすめ",
+      "fr": "recommandation, suggestion du chef",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今日のおすすめは何ですか。",
+          "ruby": "今日[きょう]のおすすめは何[なん]ですか。",
+          "fr": "Quelle est la suggestion du jour ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.mochikaeri",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "持ち帰り",
+      "ruby": "持[も]ち帰[かえ]り",
+      "fr": "à emporter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "持ち帰りでお願いします。",
+          "ruby": "持[も]ち帰[かえ]りでお願[ねが]いします。",
+          "fr": "C'est pour emporter, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.genkin",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "現金",
+      "ruby": "現金[げんきん]",
+      "fr": "argent liquide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "現金で払います。",
+          "ruby": "現金[げんきん]で払[はら]います。",
+          "fr": "Je paie en espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.kaado",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "カード",
+      "fr": "carte (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "カードは使えますか。",
+          "ruby": "カードは使[つか]えますか。",
+          "fr": "Peut-on payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.restaurant-et-cafe.harau",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "払う",
+      "ruby": "払[はら]う",
+      "fr": "payer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "私が払います。",
+          "ruby": "私[わたし]が払[はら]います。",
+          "fr": "C'est moi qui paie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.irasshaimase",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "いらっしゃいませ",
+      "fr": "bienvenue (formule du personnel)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "いらっしゃいませ。こちらへどうぞ。",
+          "fr": "Bienvenue. Par ici, je vous prie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.nanmeisamadesuka",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "何名様ですか",
+      "ruby": "何名様[なんめいさま]ですか",
+      "fr": "combien êtes-vous ? (formel)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "いらっしゃいませ。何名様ですか。",
+          "ruby": "いらっしゃいませ。何名様[なんめいさま]ですか。",
+          "fr": "Bienvenue. Vous êtes combien ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.futaridesu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "二人です",
+      "ruby": "二人[ふたり]です",
+      "fr": "nous sommes deux",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "二人です。席はありますか。",
+          "ruby": "二人[ふたり]です。席[せき]はありますか。",
+          "fr": "Nous sommes deux. Avez-vous une table ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.menyuuokudasai",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "メニューをください",
+      "fr": "la carte, s'il vous plaît",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、メニューをください。",
+          "fr": "Excusez-moi, la carte, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.koreokudasai",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "これをください",
+      "fr": "je prends ceci",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "これをください。",
+          "fr": "Je prends ceci, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.osusumehanandesuka",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "おすすめは何ですか",
+      "ruby": "おすすめは何[なん]ですか",
+      "fr": "que recommandez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "おすすめは何ですか。",
+          "ruby": "おすすめは何[なん]ですか。",
+          "fr": "Que recommandez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.okaikeioonegaishimasu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "お会計をお願いします",
+      "ruby": "お会計[かいけい]をお願[ねが]いします",
+      "fr": "l'addition, s'il vous plaît",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、お会計をお願いします。",
+          "ruby": "すみません、お会計[かいけい]をお願[ねが]いします。",
+          "fr": "Excusez-moi, l'addition, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.shoushouomachikudasai",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "少々お待ちください",
+      "ruby": "少々[しょうしょう]お待[ま]ちください",
+      "fr": "veuillez patienter un instant (formel)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "少々お待ちください。",
+          "ruby": "少々[しょうしょう]お待[ま]ちください。",
+          "fr": "Veuillez patienter un instant."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.kaadodeharaemasuka",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "カードで払えますか",
+      "ruby": "カードで払[はら]えますか",
+      "fr": "puis-je payer par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、カードで払えますか。",
+          "ruby": "すみません、カードで払[はら]えますか。",
+          "fr": "Excusez-moi, puis-je payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.kokodetabemasu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "ここで食べます",
+      "ruby": "ここで食[た]べます",
+      "fr": "c'est pour manger sur place",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "ここで食べます。",
+          "ruby": "ここで食[た]べます。",
+          "fr": "C'est pour manger sur place."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.oishikattadesu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "おいしかったです",
+      "fr": "c'était bon",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "ごちそうさまでした。おいしかったです。",
+          "fr": "Merci pour le repas. C'était bon."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.toirehadokodesuka",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "トイレはどこですか",
+      "fr": "où sont les toilettes ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、トイレはどこですか。",
+          "fr": "Excusez-moi, où sont les toilettes ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.restaurant-et-cafe.hitoridesu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "一人です",
+      "ruby": "一人[ひとり]です",
+      "fr": "je suis seul",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "一人です。席はありますか。",
+          "ruby": "一人[ひとり]です。席[せき]はありますか。",
+          "fr": "Je suis seul. Avez-vous une place ?"
+        }
+      ]
+    }
+  ]
+}

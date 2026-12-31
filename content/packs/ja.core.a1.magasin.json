@@ -1,0 +1,568 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.magasin",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Magasin et prix",
+      "en": "Shopping and prices"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:magasin"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 25 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.suupaa",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "スーパー",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "スーパーで野菜を買います。",
+          "ruby": "スーパーで野菜[やさい]を買[か]います。",
+          "fr": "J'achète des légumes au supermarché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.depaato",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "デパート",
+      "fr": "grand magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "デパートで服を買います。",
+          "ruby": "デパートで服[ふく]を買[か]います。",
+          "fr": "J'achète des vêtements au grand magasin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.konbini",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "コンビニ",
+      "fr": "supérette ouverte tard (konbini)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "コンビニは近いです。",
+          "ruby": "コンビニは近[ちか]いです。",
+          "fr": "La supérette est proche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.honya",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "本屋",
+      "ruby": "本屋[ほんや]",
+      "fr": "librairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "本屋で本を買います。",
+          "ruby": "本屋[ほんや]で本[ほん]を買[か]います。",
+          "fr": "J'achète un livre à la librairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.panya",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "パン屋",
+      "ruby": "パン屋[や]",
+      "fr": "boulangerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "パン屋でパンを買います。",
+          "ruby": "パン屋[や]でパンを買[か]います。",
+          "fr": "J'achète du pain à la boulangerie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.hanaya",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "花屋",
+      "ruby": "花屋[はなや]",
+      "fr": "fleuriste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "花屋で花を買います。",
+          "ruby": "花屋[はなや]で花[はな]を買[か]います。",
+          "fr": "J'achète des fleurs chez le fleuriste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.en",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "円",
+      "ruby": "円[えん]",
+      "fr": "yen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "これは千円です。",
+          "ruby": "これは千円[せんえん]です。",
+          "fr": "Ceci coûte mille yens."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.kau",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "買う",
+      "ruby": "買[か]う",
+      "fr": "acheter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "パンを買います。",
+          "ruby": "パンを買[か]います。",
+          "fr": "J'achète du pain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.uru",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "売る",
+      "ruby": "売[う]る",
+      "fr": "vendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "この店は魚を売っています。",
+          "ruby": "この店[みせ]は魚[さかな]を売[う]っています。",
+          "fr": "Ce magasin vend du poisson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.otsuri",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "おつり",
+      "fr": "monnaie (rendue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "おつりをどうぞ。",
+          "fr": "Voici votre monnaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.fukuro",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "袋",
+      "ruby": "袋[ふくろ]",
+      "fr": "sac (en plastique, en papier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "袋をください。",
+          "ruby": "袋[ふくろ]をください。",
+          "fr": "Donnez-moi un sac, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.magasin.zenbudeikuradesuka",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "全部でいくらですか",
+      "ruby": "全部[ぜんぶ]でいくらですか",
+      "fr": "ça fait combien en tout ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "全部でいくらですか。",
+          "ruby": "全部[ぜんぶ]でいくらですか。",
+          "fr": "Ça fait combien en tout ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.magasin.miteirudakedesu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "見ているだけです",
+      "ruby": "見[み]ているだけです",
+      "fr": "je regarde seulement",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "店員に「見ているだけです」と言います。",
+          "ruby": "店員[てんいん]に「見[み]ているだけです」と言[い]います。",
+          "fr": "Je dis au vendeur « je regarde seulement »."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.magasin.yasukunarimasenka",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "安くなりませんか",
+      "ruby": "安[やす]くなりませんか",
+      "fr": "vous ne pouvez pas faire un prix ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "安くなりませんか。少し高いです。",
+          "ruby": "安[やす]くなりませんか。少[すこ]し高[たか]いです。",
+          "fr": "Vous ne pouvez pas faire un prix ? C'est un peu cher."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.magasin.fukurohairimasen",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "袋はいりません",
+      "ruby": "袋[ふくろ]はいりません",
+      "fr": "je n'ai pas besoin de sac",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "袋はいりません。ありがとうございます。",
+          "ruby": "袋[ふくろ]はいりません。ありがとうございます。",
+          "fr": "Je n'ai pas besoin de sac, merci."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.magasin.kaadohatsukaemasuka",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "カードは使えますか",
+      "ruby": "カードは使[つか]えますか",
+      "fr": "on peut payer par carte ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "カードは使えますか。",
+          "ruby": "カードは使[つか]えますか。",
+          "fr": "Peut-on payer par carte ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.kyaku",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "客",
+      "ruby": "客[きゃく]",
+      "fr": "client, invité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "客が多いです。",
+          "ruby": "客[きゃく]が多[おお]いです。",
+          "fr": "Il y a beaucoup de clients."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.omiyage",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "お土産",
+      "ruby": "お土産[みやげ]",
+      "fr": "souvenir, cadeau rapporté de voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お土産を買います。",
+          "ruby": "お土産[みやげ]を買[か]います。",
+          "fr": "J'achète des souvenirs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.purezento",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "プレゼント",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "友達にプレゼントを買います。",
+          "ruby": "友達[ともだち]にプレゼントを買[か]います。",
+          "fr": "J'achète un cadeau pour mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.kaimono",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "買い物",
+      "ruby": "買[か]い物[もの]",
+      "fr": "courses, achats",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "買い物に行きます。",
+          "ruby": "買[か]い物[もの]に行[い]きます。",
+          "fr": "Je vais faire des courses."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.muryou",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "無料",
+      "ruby": "無料[むりょう]",
+      "fr": "gratuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この地図は無料です。",
+          "ruby": "この地図[ちず]は無料[むりょう]です。",
+          "fr": "Cette carte est gratuite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.zenbu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "全部",
+      "ruby": "全部[ぜんぶ]",
+      "fr": "tout, en tout",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "全部で千円です。",
+          "ruby": "全部[ぜんぶ]で千円[せんえん]です。",
+          "fr": "Cela fait mille yens en tout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.hoshii",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "ほしい",
+      "fr": "vouloir (une chose), désirer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "新しいかばんがほしいです。",
+          "ruby": "新[あたら]しいかばんがほしいです。",
+          "fr": "Je voudrais un nouveau sac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.okane",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "お金",
+      "ruby": "お金[かね]",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お金がありません。",
+          "ruby": "お金[かね]がありません。",
+          "fr": "Je n'ai pas d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.magasin.ryougae",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "両替",
+      "ruby": "両替[りょうがえ]",
+      "fr": "change (de devises)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "両替をしたいです。",
+          "ruby": "両替[りょうがえ]をしたいです。",
+          "fr": "Je voudrais changer de l'argent."
+        }
+      ]
+    }
+  ]
+}

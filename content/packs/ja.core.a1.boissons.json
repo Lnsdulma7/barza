@@ -1,0 +1,862 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.boissons",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Boissons",
+      "en": "Drinks"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:boissons"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 39 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.nomimono",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "飲み物",
+      "ruby": "飲[の]み物[もの]",
+      "fr": "boisson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "飲み物は何がいいですか。",
+          "ruby": "飲[の]み物[もの]は何[なに]がいいですか。",
+          "fr": "Que voulez-vous comme boisson ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.mizu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "水",
+      "ruby": "水[みず]",
+      "fr": "eau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "水を一杯ください。",
+          "ruby": "水[みず]を一杯[いっぱい]ください。",
+          "fr": "Un verre d'eau, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.ocha",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "お茶",
+      "ruby": "お茶[ちゃ]",
+      "fr": "thé (surtout vert), thé japonais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お茶を飲みませんか。",
+          "ruby": "お茶[ちゃ]を飲[の]みませんか。",
+          "fr": "Voulez-vous du thé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.koucha",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "紅茶",
+      "ruby": "紅茶[こうちゃ]",
+      "fr": "thé noir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "朝は紅茶を飲みます。",
+          "ruby": "朝[あさ]は紅茶[こうちゃ]を飲[の]みます。",
+          "fr": "Le matin, je bois du thé noir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.ryokucha",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "緑茶",
+      "ruby": "緑茶[りょくちゃ]",
+      "fr": "thé vert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本の緑茶が好きです。",
+          "ruby": "日本[にほん]の緑茶[りょくちゃ]が好[す]きです。",
+          "fr": "J'aime le thé vert japonais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.mugicha",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "麦茶",
+      "ruby": "麦茶[むぎちゃ]",
+      "fr": "thé d'orge (servi froid en été)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夏は麦茶を飲みます。",
+          "ruby": "夏[なつ]は麦茶[むぎちゃ]を飲[の]みます。",
+          "fr": "En été, je bois du thé d'orge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.koohii",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "コーヒー",
+      "fr": "café",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "コーヒーを一杯お願いします。",
+          "ruby": "コーヒーを一杯[いっぱい]お願[ねが]いします。",
+          "fr": "Un café, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.gyuunyuu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "牛乳",
+      "ruby": "牛乳[ぎゅうにゅう]",
+      "fr": "lait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎朝、牛乳を飲みます。",
+          "ruby": "毎朝[まいあさ]、牛乳[ぎゅうにゅう]を飲[の]みます。",
+          "fr": "Je bois du lait tous les matins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.miruku",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ミルク",
+      "fr": "lait (dans le café ou le thé)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "コーヒーにミルクを入れますか。",
+          "ruby": "コーヒーにミルクを入[い]れますか。",
+          "fr": "Mettez-vous du lait dans votre café ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.juusu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ジュース",
+      "fr": "jus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "オレンジジュースをください。",
+          "fr": "Un jus d'orange, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.biiru",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ビール",
+      "fr": "bière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ビールを二杯お願いします。",
+          "ruby": "ビールを二杯[にはい]お願[ねが]いします。",
+          "fr": "Deux bières, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.wain",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ワイン",
+      "fr": "vin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "フランスのワインが好きです。",
+          "ruby": "フランスのワインが好[す]きです。",
+          "fr": "J'aime le vin français."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.osake",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "お酒",
+      "ruby": "お酒[さけ]",
+      "fr": "alcool, saké",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お酒は飲みません。",
+          "ruby": "お酒[さけ]は飲[の]みません。",
+          "fr": "Je ne bois pas d'alcool."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.nihonshu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "日本酒",
+      "ruby": "日本酒[にほんしゅ]",
+      "fr": "saké (alcool de riz)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本酒は好きですか。",
+          "ruby": "日本酒[にほんしゅ]は好[す]きですか。",
+          "fr": "Aimez-vous le saké ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.koora",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "コーラ",
+      "fr": "cola",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "コーラは冷たいほうがいいです。",
+          "ruby": "コーラは冷[つめ]たいほうがいいです。",
+          "fr": "Le cola, je le préfère frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.koori",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "氷",
+      "ruby": "氷[こおり]",
+      "fr": "glaçon, glace (eau gelée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "氷なしでお願いします。",
+          "ruby": "氷[こおり]なしでお願[ねが]いします。",
+          "fr": "Sans glaçons, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.oyu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "お湯",
+      "ruby": "お湯[ゆ]",
+      "fr": "eau chaude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お湯をください。",
+          "ruby": "お湯[ゆ]をください。",
+          "fr": "De l'eau chaude, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.koppu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "コップ",
+      "fr": "verre (gobelet)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "コップを二つください。",
+          "ruby": "コップを二[ふた]つください。",
+          "fr": "Deux verres, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.uisukii",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ウイスキー",
+      "fr": "whisky",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ウイスキーは強いです。",
+          "ruby": "ウイスキーは強[つよ]いです。",
+          "fr": "Le whisky est fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.mineraruwootaa",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ミネラルウォーター",
+      "fr": "eau minérale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ミネラルウォーターを買いました。",
+          "ruby": "ミネラルウォーターを買[か]いました。",
+          "fr": "J'ai acheté de l'eau minérale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.nomu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "飲む",
+      "ruby": "飲[の]む",
+      "fr": "boire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "毎朝、水を飲みます。",
+          "ruby": "毎朝[まいあさ]、水[みず]を飲[の]みます。",
+          "fr": "Je bois de l'eau tous les matins."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.tsumetai",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "冷たい",
+      "ruby": "冷[つめ]たい",
+      "fr": "froid (au toucher), frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "冷たいお茶をください。",
+          "ruby": "冷[つめ]たいお茶[ちゃ]をください。",
+          "fr": "Un thé froid, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.atsui",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "熱い",
+      "ruby": "熱[あつ]い",
+      "fr": "chaud (brûlant, au toucher)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "このコーヒーは熱いです。",
+          "ruby": "このコーヒーは熱[あつ]いです。",
+          "fr": "Ce café est brûlant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.atatakai",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "温かい",
+      "ruby": "温[あたた]かい",
+      "fr": "chaud (agréablement), bien chaud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "温かいお茶が飲みたいです。",
+          "ruby": "温[あたた]かいお茶[ちゃ]が飲[の]みたいです。",
+          "fr": "Je voudrais boire un thé chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.nigai",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "苦い",
+      "ruby": "苦[にが]い",
+      "fr": "amer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "このコーヒーは苦いです。",
+          "ruby": "このコーヒーは苦[にが]いです。",
+          "fr": "Ce café est amer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.kanpai",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "乾杯",
+      "ruby": "乾杯[かんぱい]",
+      "fr": "santé ! (toast), trinquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "みんなで乾杯しましょう。",
+          "ruby": "みんなで乾杯[かんぱい]しましょう。",
+          "fr": "Trinquons tous ensemble."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.okawari",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "おかわり",
+      "fr": "une autre portion, (se) resservir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お茶のおかわりをください。",
+          "ruby": "お茶[ちゃ]のおかわりをください。",
+          "fr": "Resservez-moi du thé, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.hottokoohii",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ホットコーヒー",
+      "fr": "café chaud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ホットコーヒーを一つお願いします。",
+          "ruby": "ホットコーヒーを一[ひと]つお願[ねが]いします。",
+          "fr": "Un café chaud, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.aisukoohii",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "アイスコーヒー",
+      "fr": "café glacé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夏はアイスコーヒーを飲みます。",
+          "ruby": "夏[なつ]はアイスコーヒーを飲[の]みます。",
+          "fr": "En été, je bois du café glacé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.pettobotoru",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ペットボトル",
+      "fr": "bouteille en plastique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ペットボトルの水を買いました。",
+          "ruby": "ペットボトルの水[みず]を買[か]いました。",
+          "fr": "J'ai acheté de l'eau en bouteille plastique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.sutoroo",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ストロー",
+      "fr": "paille",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ストローをください。",
+          "fr": "Une paille, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.mirukutii",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ミルクティー",
+      "fr": "thé au lait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ミルクティーが好きです。",
+          "ruby": "ミルクティーが好[す]きです。",
+          "fr": "J'aime le thé au lait."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.orenjijuusu",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "オレンジジュース",
+      "fr": "jus d'orange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "朝はオレンジジュースを飲みます。",
+          "ruby": "朝[あさ]はオレンジジュースを飲[の]みます。",
+          "fr": "Le matin, je bois du jus d'orange."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.boissons.omizuokudasai",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "お水をください",
+      "ruby": "お水[みず]をください",
+      "fr": "de l'eau, s'il vous plaît",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、お水をください。",
+          "ruby": "すみません、お水[みず]をください。",
+          "fr": "Excusez-moi, de l'eau, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.boissons.nodogakawakimashita",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "のどがかわきました",
+      "fr": "j'ai soif",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "のどがかわきました。冷たい水が飲みたいです。",
+          "ruby": "のどがかわきました。冷[つめ]たい水[みず]が飲[の]みたいです。",
+          "fr": "J'ai soif. Je voudrais de l'eau fraîche."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.boissons.nomimonohananinishimasuka",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "飲み物は何にしますか",
+      "ruby": "飲[の]み物[もの]は何[なに]にしますか",
+      "fr": "que voulez-vous boire ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "飲み物は何にしますか。コーヒーをお願いします。",
+          "ruby": "飲[の]み物[もの]は何[なに]にしますか。コーヒーをお願[ねが]いします。",
+          "fr": "Que voulez-vous boire ? Un café, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.boissons.ochaodouzo",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "お茶をどうぞ",
+      "ruby": "お茶[ちゃ]をどうぞ",
+      "fr": "voici du thé, servez-vous",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "お茶をどうぞ。ありがとうございます。",
+          "ruby": "お茶[ちゃ]をどうぞ。ありがとうございます。",
+          "fr": "Voici du thé. Merci."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.kafeore",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "カフェオレ",
+      "fr": "café au lait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "カフェオレをください。",
+          "fr": "Un café au lait, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.boissons.kokoa",
+      "level": "A1",
+      "tags": [
+        "theme:boissons"
+      ],
+      "text": "ココア",
+      "fr": "chocolat chaud, cacao",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "寒い日はココアを飲みます。",
+          "ruby": "寒[さむ]い日[ひ]はココアを飲[の]みます。",
+          "fr": "Quand il fait froid, je bois un chocolat chaud."
+        }
+      ]
+    }
+  ]
+}

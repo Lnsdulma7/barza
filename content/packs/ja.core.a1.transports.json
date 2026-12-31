@@ -1,0 +1,749 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.transports",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Transports",
+      "en": "Transport"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:transports"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 33 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.densha",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "電車",
+      "ruby": "電車[でんしゃ]",
+      "fr": "train (électrique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "電車で会社に行きます。",
+          "ruby": "電車[でんしゃ]で会社[かいしゃ]に行[い]きます。",
+          "fr": "Je vais au travail en train."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.chikatetsu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "地下鉄",
+      "ruby": "地下鉄[ちかてつ]",
+      "fr": "métro",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "地下鉄に乗ります。",
+          "ruby": "地下鉄[ちかてつ]に乗[の]ります。",
+          "fr": "Je prends le métro."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.basu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "バス",
+      "fr": "bus, autocar",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "バスで学校に行きます。",
+          "ruby": "バスで学校[がっこう]に行[い]きます。",
+          "fr": "Je vais à l'école en bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.basutei",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "バス停",
+      "ruby": "バス停[てい]",
+      "fr": "arrêt de bus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "バス停はあそこです。",
+          "ruby": "バス停[てい]はあそこです。",
+          "fr": "L'arrêt de bus est là-bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.takushii",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "タクシー",
+      "fr": "taxi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "タクシーを呼びます。",
+          "ruby": "タクシーを呼[よ]びます。",
+          "fr": "J'appelle un taxi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.kuruma",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "車",
+      "ruby": "車[くるま]",
+      "fr": "voiture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "父は車を持っています。",
+          "ruby": "父[ちち]は車[くるま]を持[も]っています。",
+          "fr": "Mon père a une voiture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.jitensha",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "自転車",
+      "ruby": "自転車[じてんしゃ]",
+      "fr": "vélo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "自転車で来ました。",
+          "ruby": "自転車[じてんしゃ]で来[き]ました。",
+          "fr": "Je suis venu à vélo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.hikouki",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "飛行機",
+      "ruby": "飛行機[ひこうき]",
+      "fr": "avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "飛行機で日本へ行きます。",
+          "ruby": "飛行機[ひこうき]で日本[にほん]へ行[い]きます。",
+          "fr": "Je vais au Japon en avion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.fune",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "船",
+      "ruby": "船[ふね]",
+      "fr": "bateau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "船に乗りたいです。",
+          "ruby": "船[ふね]に乗[の]りたいです。",
+          "fr": "Je voudrais prendre le bateau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.shinkansen",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "新幹線",
+      "ruby": "新幹線[しんかんせん]",
+      "fr": "Shinkansen, train à grande vitesse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "新幹線で京都へ行きます。",
+          "ruby": "新幹線[しんかんせん]で京都[きょうと]へ行[い]きます。",
+          "fr": "Je vais à Kyoto en Shinkansen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.kippu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "切符",
+      "ruby": "切符[きっぷ]",
+      "fr": "billet, ticket",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "切符を買います。",
+          "ruby": "切符[きっぷ]を買[か]います。",
+          "fr": "J'achète un billet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.hoomu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "ホーム",
+      "fr": "quai",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ホームで電車を待ちます。",
+          "ruby": "ホームで電車[でんしゃ]を待[ま]ちます。",
+          "fr": "J'attends le train sur le quai."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.deguchi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "出口",
+      "ruby": "出口[でぐち]",
+      "fr": "sortie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "出口はどこですか。",
+          "ruby": "出口[でぐち]はどこですか。",
+          "fr": "Où est la sortie ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.iriguchi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "入口",
+      "ruby": "入口[いりぐち]",
+      "fr": "entrée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "入口はあちらです。",
+          "ruby": "入口[いりぐち]はあちらです。",
+          "fr": "L'entrée est par là."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.noru",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "乗る",
+      "ruby": "乗[の]る",
+      "fr": "monter dans, prendre (un transport)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "バスに乗ります。",
+          "ruby": "バスに乗[の]ります。",
+          "fr": "Je prends le bus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.oriru",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "降りる",
+      "ruby": "降[お]りる",
+      "fr": "descendre (d'un véhicule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "次の駅で降ります。",
+          "ruby": "次[つぎ]の駅[えき]で降[お]ります。",
+          "fr": "Je descends à la prochaine station."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.norikaeru",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "乗り換える",
+      "ruby": "乗[の]り換[か]える",
+      "fr": "changer (de train, de ligne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "新宿で乗り換えます。",
+          "ruby": "新宿[しんじゅく]で乗[の]り換[か]えます。",
+          "fr": "Je change à Shinjuku."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.tsuku",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "着く",
+      "ruby": "着[つ]く",
+      "fr": "arriver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "九時に着きます。",
+          "ruby": "九時[くじ]に着[つ]きます。",
+          "fr": "J'arrive à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.shuppatsu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "出発",
+      "ruby": "出発[しゅっぱつ]",
+      "fr": "départ",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "出発は十時です。",
+          "ruby": "出発[しゅっぱつ]は十時[じゅうじ]です。",
+          "fr": "Le départ est à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.chuushajou",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "駐車場",
+      "ruby": "駐車場[ちゅうしゃじょう]",
+      "fr": "parking",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "駐車場はありますか。",
+          "ruby": "駐車場[ちゅうしゃじょう]はありますか。",
+          "fr": "Y a-t-il un parking ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.unten",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "運転",
+      "ruby": "運転[うんてん]",
+      "fr": "conduite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "父は運転が上手です。",
+          "ruby": "父[ちち]は運転[うんてん]が上手[じょうず]です。",
+          "fr": "Mon père conduit bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.ryokou",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "旅行",
+      "ruby": "旅行[りょこう]",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "来月旅行します。",
+          "ruby": "来月[らいげつ]旅行[りょこう]します。",
+          "fr": "Je voyage le mois prochain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.pasupooto",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "パスポート",
+      "fr": "passeport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "パスポートを見せてください。",
+          "ruby": "パスポートを見[み]せてください。",
+          "fr": "Montrez votre passeport, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.katamichi",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "片道",
+      "ruby": "片道[かたみち]",
+      "fr": "aller simple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "片道の切符をください。",
+          "ruby": "片道[かたみち]の切符[きっぷ]をください。",
+          "fr": "Un billet aller simple, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.oufuku",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "往復",
+      "ruby": "往復[おうふく]",
+      "fr": "aller-retour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "往復の切符をください。",
+          "ruby": "往復[おうふく]の切符[きっぷ]をください。",
+          "fr": "Un billet aller-retour, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.kyuukou",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "急行",
+      "ruby": "急行[きゅうこう]",
+      "fr": "train express",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "急行に乗ります。",
+          "ruby": "急行[きゅうこう]に乗[の]ります。",
+          "fr": "Je prends l'express."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.futsuu",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "普通",
+      "ruby": "普通[ふつう]",
+      "fr": "ordinaire, normal, omnibus (train)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "普通電車は遅いです。",
+          "ruby": "普通[ふつう]電車[でんしゃ]は遅[おそ]いです。",
+          "fr": "Le train omnibus est lent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.okureru",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "遅れる",
+      "ruby": "遅[おく]れる",
+      "fr": "être en retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "電車が遅れました。",
+          "ruby": "電車[でんしゃ]が遅[おく]れました。",
+          "fr": "Le train a eu du retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.maniau",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "間に合う",
+      "ruby": "間[ま]に合[あ]う",
+      "fr": "arriver à temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "電車に間に合いました。",
+          "ruby": "電車[でんしゃ]に間[ま]に合[あ]いました。",
+          "fr": "J'ai eu mon train à temps."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.transports.dokodeorimasuka",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "どこで降りますか",
+      "ruby": "どこで降[お]りますか",
+      "fr": "où dois-je descendre ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、どこで降りますか。",
+          "ruby": "すみません、どこで降[お]りますか。",
+          "fr": "Excusez-moi, où dois-je descendre ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.transports.nanbansendesuka",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "何番線ですか",
+      "ruby": "何番線[なんばんせん]ですか",
+      "fr": "c'est quel quai ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "京都行きは何番線ですか。",
+          "ruby": "京都[きょうと]行[ゆ]きは何番線[なんばんせん]ですか。",
+          "fr": "Le train pour Kyoto, c'est quel quai ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.transports.tsuginoekihadokodesuka",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "次の駅はどこですか",
+      "ruby": "次[つぎ]の駅[えき]はどこですか",
+      "fr": "quelle est la prochaine station ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、次の駅はどこですか。",
+          "ruby": "すみません、次[つぎ]の駅[えき]はどこですか。",
+          "fr": "Excusez-moi, quelle est la prochaine station ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.transports.tomaru",
+      "level": "A1",
+      "tags": [
+        "theme:transports"
+      ],
+      "text": "止まる",
+      "ruby": "止[と]まる",
+      "fr": "s'arrêter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "電車が止まりました。",
+          "ruby": "電車[でんしゃ]が止[と]まりました。",
+          "fr": "Le train s'est arrêté."
+        }
+      ]
+    }
+  ]
+}
