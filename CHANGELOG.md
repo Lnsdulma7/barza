@@ -6,7 +6,9 @@
 - Moteur d'écritures (`src/engine/ecritures-ja.ts`) : tableaux hiragana/katakana, conversion romaji ↔ kana (Hepburn et Kunrei, petit っ, ん, voyelles longues), furigana écrits `食[た]べる` dans un champ `ruby` du mot et des exemples, correction d'une réponse tapée en kana, romaji ou kanji (« presque » si seule la longueur d'une voyelle ou le syllabaire diffère).
 - Contrôle du contenu japonais : tout kanji doit avoir sa lecture, `ruby` doit redonner le texte, pas de lettre latine ni de ponctuation latine.
 - Page « Écritures » (Apprendre, visible seulement quand le japonais est la langue apprise, donc pas encore pour les utilisateurs) : tableaux hiragana et katakana (signes de base, voisés, contractés), toucher un signe le lit, romaji masquable, entraînement de 10 questions « quel romaji ? ». Textes dans les 7 langues d'interface.
-- Pas encore : l'affichage des furigana sur les cartes et le contenu japonais.
+- Furigana (lecture au-dessus des kanji) et romaji sous le texte sur les cartes de révision et dans le quiz, réglables depuis la page Écritures ; une réponse tapée en kana, romaji ou kanji est acceptée.
+- Premier pack japonais A1 « Salutations et premiers mots » (32 entrées), relu par un relecteur indépendant non natif (3 corrections, 4 nuances). Le contrôle de qualité sait chercher un mot japonais dans une phrase sans espaces.
+- Pas encore : les 600 mots par niveau, la grammaire, le monde japonais.
 
 ## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
 

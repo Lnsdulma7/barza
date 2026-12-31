@@ -3,6 +3,7 @@
 // des cartes était relue une dizaine de fois, et recopiée par Dexie à chaque fois. On garde le résultat en mémoire, partagé
 // entre les lectures simultanées, et on l'oublie dès qu'une ligne est écrite ou supprimée.
 // Les objets rendus sont partagés : ne jamais les modifier (le tableau, lui, est une copie).
+import { registerRuby } from '../engine/ruby-lookup'
 import type { Table } from 'dexie'
 import type { BarzaDB, InstalledPack } from './db'
 import { getTargetLang, LANGS, type LangCode } from '../engine/langs'
@@ -124,7 +125,9 @@ export async function readPacks(base: BarzaDB, langs: PacksLangs = [getTargetLan
     entry.byLangs.set(key, fresh)
     fresh.catch(() => { if (entry.generation === generation && entry.byLangs.get(key) === fresh) entry.byLangs.delete(key) })
   }
-  return [...(await pending)]
+  const packs = await pending
+  if (langs.includes('ja')) registerRuby(packs)
+  return [...packs]
 }
 
 /** Toutes les cartes. */

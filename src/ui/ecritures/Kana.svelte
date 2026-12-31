@@ -3,9 +3,9 @@
   import { t } from '../../i18n'
   import { BASE_KANA, YOON_KANA, kanaQuiz, toKatakana, type KanaQuestion, type Syllabaire } from '../../engine/ecritures-ja'
   import { speakTarget } from '../speech'
+  import { affichageJa, reglerAffichageJa } from '../affichage-ja.svelte'
 
   let syl = $state<Syllabaire>('hiragana')
-  let romaji = $state(true)
   let quiz = $state<KanaQuestion[] | null>(null)
   let i = $state(0)
   let score = $state(0)
@@ -55,14 +55,15 @@
   <p class="muted small">{t(syl === 'hiragana' ? 'ecritures.hiraganaSous' : 'ecritures.katakanaSous')}</p>
 
   {#if !quiz}
-    <label class="opt"><input type="checkbox" bind:checked={romaji} /> {t('ecritures.romajiAide')}</label>
+    <label class="opt"><input type="checkbox" checked={affichageJa.romaji} onchange={(e) => reglerAffichageJa('romaji', e.currentTarget.checked)} /> {t('ecritures.romajiAide')}</label>
+    <label class="opt"><input type="checkbox" checked={affichageJa.furigana} onchange={(e) => reglerAffichageJa('furigana', e.currentTarget.checked)} /> {t('ecritures.furiganaAide')}</label>
     {#each rows as r}
       <h2>{r.titre()}</h2>
       <div class="grid" class:yoon={r.cells.length > 0 && r.cells[0][0].length === 2}>
         {#each r.cells as [k, ro]}
           <button class="cell" onclick={() => speakTarget(show(k))} aria-label={ro}>
             <span class="jp" lang="ja">{show(k)}</span>
-            {#if romaji}<span class="ro">{ro}</span>{/if}
+            {#if affichageJa.romaji}<span class="ro">{ro}</span>{/if}
           </button>
         {/each}
       </div>

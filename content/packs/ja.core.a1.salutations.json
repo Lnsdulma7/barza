@@ -1,0 +1,696 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a1.salutations",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Salutations et premiers mots",
+      "en": "Greetings and first words"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:salutations"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Pack pilote : 32 entrées A1 (japonais standard), écrit par Claude."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-31",
+        "note": "Relecture indépendante (relecteur sans contexte de production, non natif, sans source externe) : 3 corrections (exemple de どういたしまして, sens de いただきます, traduction de お元気ですか) et 4 nuances (あなた, さようなら, お水, またね) intégrées."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.konnichiwa",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "こんにちは",
+      "fr": "bonjour (en journée)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "こんにちは、田中さん。",
+          "ruby": "こんにちは、田中[たなか]さん。",
+          "fr": "Bonjour, monsieur Tanaka."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.ohayou",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "おはようございます",
+      "fr": "bonjour (le matin)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "おはようございます、先生。",
+          "ruby": "おはようございます、先生[せんせい]。",
+          "fr": "Bonjour, professeur."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.konbanwa",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "こんばんは",
+      "fr": "bonsoir",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "こんばんは、お元気ですか。",
+          "ruby": "こんばんは、お元気[げんき]ですか。",
+          "fr": "Bonsoir, comment allez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.sayounara",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "さようなら",
+      "fr": "au revoir (assez formel)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "さようなら、また明日。",
+          "ruby": "さようなら、また明日[あした]。",
+          "fr": "Au revoir, à demain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.oyasumi",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "おやすみなさい",
+      "fr": "bonne nuit",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "おやすみなさい、また明日。",
+          "ruby": "おやすみなさい、また明日[あした]。",
+          "fr": "Bonne nuit, à demain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.arigatou",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "ありがとうございます",
+      "fr": "merci",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "手伝ってくれてありがとうございます。",
+          "ruby": "手伝[てつだ]ってくれてありがとうございます。",
+          "fr": "Merci de m'avoir aidé."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.doitashimashite",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "どういたしまして",
+      "fr": "de rien",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "「ありがとうございます。」「どういたしまして。」",
+          "fr": "« Merci. » « De rien. »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.sumimasen",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "すみません",
+      "fr": "excusez-moi, pardon",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、駅はどこですか。",
+          "ruby": "すみません、駅[えき]はどこですか。",
+          "fr": "Excusez-moi, où est la gare ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.gomennasai",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "ごめんなさい",
+      "fr": "désolé",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "遅くなってごめんなさい。",
+          "ruby": "遅[おそ]くなってごめんなさい。",
+          "fr": "Désolé d'être en retard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.onegai",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "お願いします",
+      "ruby": "お願[ねが]いします",
+      "fr": "s'il vous plaît (pour demander)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "お水をお願いします。",
+          "ruby": "お水[みず]をお願[ねが]いします。",
+          "fr": "De l'eau, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.shitsurei",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "失礼します",
+      "ruby": "失礼[しつれい]します",
+      "fr": "excusez-moi (en entrant ou en partant)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "失礼します、入ってもいいですか。",
+          "ruby": "失礼[しつれい]します、入[はい]ってもいいですか。",
+          "fr": "Excusez-moi, puis-je entrer ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.itadakimasu",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "いただきます",
+      "fr": "formule dite avant de manger (litt. « je reçois humblement »)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "「いただきます」と言ってから食べます。",
+          "ruby": "「いただきます」と言[い]ってから食[た]べます。",
+          "fr": "Je dis « itadakimasu », puis je mange."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.gochisousama",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "ごちそうさまでした",
+      "fr": "merci pour le repas (formule après avoir mangé)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "ごちそうさまでした。とてもおいしかったです。",
+          "fr": "Merci pour le repas. C'était très bon."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.hajimemashite",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "はじめまして",
+      "fr": "enchanté (première rencontre)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "はじめまして、レオです。",
+          "fr": "Enchanté, je m'appelle Léo."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.yoroshiku",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "よろしくお願いします",
+      "ruby": "よろしくお願[ねが]いします",
+      "fr": "je compte sur vous, ravi de faire votre connaissance",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "どうぞよろしくお願いします。",
+          "ruby": "どうぞよろしくお願[ねが]いします。",
+          "fr": "Ravi de faire votre connaissance."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.ogenki",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "お元気ですか",
+      "ruby": "お元気[げんき]ですか",
+      "fr": "comment allez-vous ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "お元気ですか。はい、元気です。",
+          "ruby": "お元気[げんき]ですか。はい、元気[げんき]です。",
+          "fr": "Vous allez bien ? Oui, je vais bien."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.wakarimashita",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "わかりました",
+      "fr": "j'ai compris, d'accord",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "先生、わかりました。",
+          "ruby": "先生[せんせい]、わかりました。",
+          "fr": "Professeur, j'ai compris."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.wakarimasen",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "わかりません",
+      "fr": "je ne comprends pas, je ne sais pas",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "すみません、わかりません。",
+          "fr": "Excusez-moi, je ne comprends pas."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.salutations.mata",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "じゃあ、またね",
+      "fr": "à la prochaine, salut (entre amis)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "じゃあ、またね。",
+          "fr": "Allez, à la prochaine !"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.hai",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "はい",
+      "fr": "oui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "はい、学生です。",
+          "ruby": "はい、学生[がくせい]です。",
+          "fr": "Oui, je suis étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.iie",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "いいえ",
+      "fr": "non",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "いいえ、先生ではありません。",
+          "ruby": "いいえ、先生[せんせい]ではありません。",
+          "fr": "Non, je ne suis pas professeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.genki",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "元気",
+      "ruby": "元気[げんき]",
+      "fr": "en forme, en bonne santé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "今日は元気です。",
+          "ruby": "今日[きょう]は元気[げんき]です。",
+          "fr": "Aujourd'hui, je suis en forme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.daijoubu",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "大丈夫",
+      "ruby": "大丈夫[だいじょうぶ]",
+      "fr": "ça va, pas de problème",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "大丈夫ですか。はい、大丈夫です。",
+          "ruby": "大丈夫[だいじょうぶ]ですか。はい、大丈夫[だいじょうぶ]です。",
+          "fr": "Ça va ? Oui, ça va."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.watashi",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "私",
+      "ruby": "私[わたし]",
+      "fr": "je, moi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "私はフランス人です。",
+          "ruby": "私[わたし]はフランス人[じん]です。",
+          "fr": "Je suis français."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.anata",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "あなた",
+      "fr": "tu, vous (souvent évité : on préfère le nom + san)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "あなたは学生ですか。",
+          "ruby": "あなたは学生[がくせい]ですか。",
+          "fr": "Êtes-vous étudiant ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.namae",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "名前",
+      "ruby": "名前[なまえ]",
+      "fr": "nom, prénom",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "お名前は何ですか。",
+          "ruby": "お名前[なまえ]は何[なん]ですか。",
+          "fr": "Quel est votre nom ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.sensei",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "先生",
+      "ruby": "先生[せんせい]",
+      "fr": "professeur, maître",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "田中さんは先生です。",
+          "ruby": "田中[たなか]さんは先生[せんせい]です。",
+          "fr": "Monsieur Tanaka est professeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.gakusei",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "学生",
+      "ruby": "学生[がくせい]",
+      "fr": "étudiant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私は学生です。",
+          "ruby": "私[わたし]は学生[がくせい]です。",
+          "fr": "Je suis étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.tomodachi",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "友達",
+      "ruby": "友達[ともだち]",
+      "fr": "ami, camarade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "友達と話します。",
+          "ruby": "友達[ともだち]と話[はな]します。",
+          "fr": "Je parle avec un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.nihon",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "日本",
+      "ruby": "日本[にほん]",
+      "fr": "Japon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本に住んでいます。",
+          "ruby": "日本[にほん]に住[す]んでいます。",
+          "fr": "J'habite au Japon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.nihongo",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "日本語",
+      "ruby": "日本語[にほんご]",
+      "fr": "japonais (la langue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本語を勉強しています。",
+          "ruby": "日本語[にほんご]を勉強[べんきょう]しています。",
+          "fr": "J'étudie le japonais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.salutations.furansu",
+      "level": "A1",
+      "tags": [
+        "theme:salutations"
+      ],
+      "text": "フランス",
+      "fr": "France",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "フランスから来ました。",
+          "ruby": "フランスから来[き]ました。",
+          "fr": "Je viens de France."
+        }
+      ]
+    }
+  ]
+}

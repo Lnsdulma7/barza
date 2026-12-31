@@ -80,7 +80,8 @@ export function shuffle<T>(list: readonly T[], rng: Rng): T[] {
   return a
 }
 
-import { gradeJa, isJapanese } from './ecritures-ja'
+import { acceptedJa, gradeJa, isJapanese } from './ecritures-ja'
+import { rubyFor } from './ruby-lookup'
 
 // ————— Normalisation et correction —————
 
@@ -107,6 +108,8 @@ export function stripDiacritics(s: string): string {
 
 /** Réponses acceptées pour un élément roumain : « a merge » accepte aussi « merge ». */
 export function acceptedForms(ro: string): string[] {
+  // Japonais : l'écriture normale et la lecture en kana (les furigana du pack) sont toutes deux justes.
+  if (isJapanese(ro)) return acceptedJa(ro, rubyFor(ro))
   const n = normalize(ro)
   const out = [n]
   if (n.startsWith('a ')) out.push(n.slice(2))

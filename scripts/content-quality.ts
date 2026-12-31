@@ -3,6 +3,7 @@
 // de chaque langue, exemples qui contiennent bien leur mot, étapes de relecture notées dans le journal du pack.
 // Les packs d'une autre langue que le roumain sont contrôlés strictement (erreurs bloquantes) ; la traduction
 // française des packs roumains, déjà relue à la main, ne produit que des avertissements.
+import { isJapanese } from '../src/engine/ecritures-ja.ts'
 import { readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
@@ -149,6 +150,11 @@ const significant = (entry: string): string[] => {
 
 /** Le mot (ou une de ses formes) doit apparaître, entier ou avec une terminaison, dans chacun de ses exemples. */
 function exampleContainsWord(item: { text: string; forms?: Record<string, string>; alt?: { text: string }[] }, example: string): boolean {
+  // Japonais : pas d'espaces entre les mots, on cherche le mot (ou son radical : 食べる → 食べ) dans la phrase.
+  if (isJapanese(item.text)) {
+    const cands = [item.text, ...(item.alt ?? []).map((a) => a.text)].flatMap((w) => (w.length >= 3 ? [w, w.slice(0, -1)] : [w]))
+    return cands.some((w) => example.includes(w))
+  }
   // Une élision (« l’eau », « j’aime ») colle le mot à son voisin : on compare aussi les morceaux de part et d'autre de l'apostrophe.
   const tokens = new Set((norm(example).match(WORD) ?? []).flatMap((t) => [t, ...t.split(/['’]/)]))
   const entries = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)]

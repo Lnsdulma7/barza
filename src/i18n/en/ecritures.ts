@@ -7,6 +7,7 @@ export const ecritures = {
   hiraganaSous: 'For Japanese words and endings.',
   katakanaSous: 'For words from abroad (コーヒー, coffee).',
   romaji: 'Romaji',
+  furiganaAide: 'Show furigana (the reading above kanji)',
   romajiAide: 'Show the reading in Latin letters',
   base: 'Basic signs',
   voisés: 'Voiced sounds (゛ ゜)',

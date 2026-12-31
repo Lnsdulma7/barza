@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { prenomJoueur } from '../compte/etat.svelte'
   import { avecNom } from '../../engine/compte'
   import { getTargetLang } from '../../engine/langs'
@@ -278,7 +279,7 @@
       {#if !flipped}
         <div class="spacer"></div>
         {#if card.direction === 'rec'}
-          <span lang={langue} class="word">{item.text}</span>
+          <span lang={langue} class="word"><Cible text={item.text} /></span>
           {#if canSpeak()}
             <button class="listen" aria-label={t('commun.ecouter')} onclick={(e) => { e.stopPropagation(); speakTarget(item.text) }}>
               <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
@@ -303,7 +304,7 @@
         <!-- Verso (audit UX/UI 2026-12-16) : tout centré, de haut en bas ; haut-parleur à côté du mot. -->
         <div class="spacer"></div>
         <div class="answer">
-          <span lang={langue} class="word back">{item.text}</span>
+          <span lang={langue} class="word back"><Cible text={item.text} /></span>
           {#if canSpeak()}
             <button class="listen sm" aria-label={t('commun.ecouter')} onclick={() => speakTarget(item.text)}>
               <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
@@ -323,7 +324,7 @@
         <div class="line"></div>
         {#each item.examples.slice(0, 2) as ex}
           <div class="example">
-            <span lang={langue} class="ex-ro">{ex.text}</span>
+            <span lang={langue} class="ex-ro"><Cible text={ex.text} /></span>
             <span class="muted ex-fr">{ex.fr}</span>
           </div>
         {/each}
