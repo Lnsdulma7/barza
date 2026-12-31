@@ -104,6 +104,12 @@
     <a class="card reg compte" href={compte.connus.length ? '#/profil/compte/retour' : '#/profil/compte/entree'}><Portrait taille={44} /><span class="grow"><b>{t('compte.profil.garder')}</b><span>{t('compte.profil.garderSous')}</span></span>{@render chevron()}</a>
   {/if}
 
+  <label class="card reg prenom">
+    <span class="grow"><b>{t('profil.prenom.titre')}</b><span>{t('profil.prenom.sous')}</span></span>
+    <input type="text" maxlength="30" autocomplete="given-name" value={prenomJoueur() ?? ''} aria-label={t('profil.prenom.titre')}
+      onchange={(e) => void db.profile.update('me', { prenom: e.currentTarget.value.trim() })} />
+  </label>
+
   <BoutiqueVestiaire />
 
   {#if !PLUS_OUVERT && abonnement.actif}
@@ -168,4 +174,6 @@
   .grow > span { font-size: 13px; color: var(--text-2); line-height: 1.35; }
   .chev { flex: none; color: var(--text-2); }
   .px { image-rendering: pixelated; }
+  .prenom { display: flex; align-items: center; gap: 12px; }
+  .prenom input { width: 38%; min-width: 0; min-height: 44px; padding: 0 12px; border-radius: 12px; border: 1.5px solid var(--line); background: var(--bg); color: var(--text); font: inherit; }
 </style>

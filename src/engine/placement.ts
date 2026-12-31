@@ -44,7 +44,7 @@ export const RAISONS: Raison[] = ['famille', 'voyage', 'travail', 'etudes', 'ins
 
 /** Langues dont le test va de A1 à B2 ; celui du roumain, écrit le premier, va de B1 à C1. */
 export function startsAtA1(lang: string): boolean {
-  return ['en', 'es', 'de', 'it', 'ru', 'pl', 'uk', 'el'].includes(lang)
+  return ['en', 'es', 'de', 'it', 'ru', 'pl', 'uk', 'sw', 'el'].includes(lang)
 }
 
 /** Mapping décidé avec ce fil : 1-3 → B1, 4 → B2, 5 → C1 (roumain) ; en anglais 1 → A1, 2 → A2, 3 → B1, 4-5 → B2. Le ressenti ne fait que choisir par où commencer. */

@@ -5,7 +5,7 @@ import type { GramBoss } from './boss'
 import { gloss, tx, type LangCode } from './langs'
 import { nomBoss, nomEtape } from './noms-monde'
 
-interface Line { text: string; fr: string }
+interface Line { text?: string; ro?: string; fr: string }
 interface City { stage: string; apprendreBoss: { id: string; name: string; lines: Record<'defi' | 'vaincu', Line>; topic: { fr: string } & Partial<Record<LangCode, string>> } }
 /** Leçons (`gram.<langue>.<slug>`) qui nourrissent un boss, et leur résumé affiché à l'intro, dans la langue apprise. */
 export type LeconsBoss = Record<string, { slugs: string[]; label: string }>
@@ -25,8 +25,8 @@ export function bossDuMonde(lang: LangCode, quete: { cities: unknown }, voyage: 
       name: nom,
       stageName: () => nomEtape(stage, etape),
       title: () => `${nom()} · ${tx(b.topic).replace(/^[^·]*·\s*/, '')}`,
-      intro: () => ({ ro: b.lines.defi.text, fr: gloss(b.lines.defi) }),
-      win: () => ({ ro: b.lines.vaincu.text, fr: gloss(b.lines.vaincu) }),
+      intro: () => ({ ro: b.lines.defi.text ?? b.lines.defi.ro ?? '', fr: gloss(b.lines.defi) }),
+      win: () => ({ ro: b.lines.vaincu.text ?? b.lines.vaincu.ro ?? '', fr: gloss(b.lines.vaincu) }),
     })
   })
 }

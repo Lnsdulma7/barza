@@ -119,9 +119,11 @@ function pastilles(cx: number, cy: number, n = 18) {
 /** « Bună ziua, Léo » : lettres soulevées, puis « Léo » saute et passe au rouge clair avec des pastilles de lumière. */
 export async function salut(h1: HTMLElement): Promise<void> {
   const w1 = h1.querySelector('.w1'), nm = h1.querySelector<HTMLElement>('.name')
-  if (!w1 || !nm) return
+  if (!w1) return
   void jouer('titre')
   await souleve(w1)
+  // Sans prénom (aucun compte sur l'appareil) : la vague du titre se joue quand même, sans le saut de « Léo ».
+  if (!nm) return
   nm.classList.add('red')
   void jouer('nom', [10])
   if (reduced()) return
