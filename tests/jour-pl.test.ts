@@ -8,8 +8,8 @@ for (const f of readdirSync('content/packs').filter((n) => n.startsWith('pl.core
   for (const it of JSON.parse(readFileSync(`content/packs/${f}`, 'utf8')).items as { id: string }[]) items.set(it.id, it)
 }
 
-describe('scènes polonaises de la session du jour', () => {
-  const scenes = scenesOfLang('pl')
+describe('scènes polonaises de la session du jour', async () => {
+  const scenes = await scenesOfLang('pl')
   it('passent les contrôles des scènes (éléments existants, crochets, couverture)', () => {
     expect(scenes.length).toBeGreaterThanOrEqual(47)
     expect(checkScenes({ version: '1.0.0', pack: 'core.pl.a1', scenes } as never, items)).toEqual([])

@@ -7,7 +7,7 @@
   import { onMount } from 'svelte'
   import { CANDO_GOALS, loadProgressContext, syncCanDo, toggleCanDo } from '../../db/progress-data'
   import {
-    isChecked, levelProgress, SKILL_ORDER, themeMastery, type CanDoGoal,
+    isChecked, levelProgress, SKILL_ORDER, themeMasteryIndex, type CanDoGoal,
   } from '../../engine/progress'
   import { themeLabel } from '../../engine/quiz'
   import { tx } from '../../engine/langs'
@@ -41,6 +41,8 @@
     SKILL_ORDER.map((skill) => ({ skill, goals: CANDO_GOALS.filter((g) => g.level === level && g.skill === skill) })).filter((g) => g.goals.length),
   )
 
+  /** Un seul index pour tous les objectifs affichés (sinon chaque ligne relit tous les mots et toutes les cartes). */
+  let maitrise = $derived($ctx ? themeMasteryIndex($ctx.items, $ctx.cards, new Date()) : undefined)
   function note(g: CanDoGoal): string {
     const s = $ctx?.canDo.get(g.id)
     if (isChecked(s)) {
@@ -48,7 +50,7 @@
       return `${t('cecr.validePar')}${g.auto ? ` · ${t('cecr.critere', { pct: Math.round(g.auto.ratio * 100), theme: themeLabel(g.auto.theme) })}` : ''}`
     }
     if (g.auto && $ctx && !s) {
-      const now = Math.round(themeMastery(g.auto.theme, $ctx.items, $ctx.cards, new Date()) * 100)
+      const now = Math.round(maitrise!.mastery(g.auto.theme) * 100)
       return t('cecr.autoCoche', { ratio: Math.round(g.auto.ratio * 100), theme: themeLabel(g.auto.theme), now })
     }
     return ''

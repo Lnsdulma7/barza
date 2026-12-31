@@ -29,6 +29,7 @@
   import { checkOnboarding, onboarding } from './ui/onboarding/state.svelte'
   import { refundRetired } from './db/lei-data'
   import { installPress } from './ui/fx/press'
+  import { marcheById } from './db/marches-data'
   /** Écrans de Lire : les histoires de la langue apprise se chargent à la demande, on les attend avant d'afficher. */
   async function loadLire<T>(load: () => Promise<T>): Promise<T> {
     const [m] = await Promise.all([load(), import('./db/histoires-data').then((d) => d.storiesReady)])
@@ -149,7 +150,7 @@
     {:else if route.sub === 'plus' || route.sub.startsWith('plus/')}
       {#await import('./ui/plus/Parcours.svelte') then m}<m.default etape={route.sub.slice(5)} />{/await}
     {:else if route.sub.startsWith('marche/')}
-      {#key route.sub}{#await import('./ui/jour/Marche.svelte') then m}<m.default marcheId={route.sub.slice(7)} />{/await}{/key}
+      {#key route.sub}{#await Promise.all([import('./ui/jour/Marche.svelte'), marcheById(route.sub.slice(7))]) then [m, marche]}<m.default marcheId={route.sub.slice(7)} {marche} />{/await}{/key}
     {:else if route.sub.startsWith('film/')}
       {#key route.sub}{#await import('./ui/villes/FilmRevu.svelte') then m}<m.default chemin={route.sub.slice(5)} />{/await}{/key}
     {:else if route.sub === 'calendrier'}

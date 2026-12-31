@@ -8,6 +8,15 @@
 - Le swahili n'est toujours pas dans la liste des langues à apprendre.
 - Pas encore de leçons de grammaire swahilies : les boss d'Apprendre ne sont pas encore reliés à des leçons.
 
+## 0.317.2 — 2026-12-30 — Audit de performance et garde-fous
+
+- Lancement : la conversion des 1 125 contenus installés ne se refait plus à chaque ouverture (elle recopiait 28 Mo) ; dans mon test, le travail de démarrage passe de 5,5 s à 3,9 s simulées, et l'accueil affiche ses tuiles en 0,5 s au lieu de 2 s.
+- Code chargé au lancement : 6,4 Mo → 3,5 Mo. Les tests de niveau, les scènes du jour, les fêtes et les marches ne chargent plus que la langue apprise ou la marche demandée.
+- Accueil et Objectifs : le calcul de maîtrise des thèmes ne relit plus tous les mots et toutes les cartes pour chaque thème.
+- Lire & parler : plus de chargement des contenus de toutes les langues (107 requêtes → 24).
+- Les écrans lisent la table des contenus via un cache (comptage au lieu de 1 125 clés) : jusqu'à 150 lectures sur un écran → 6.
+- Garde-fous : test de code (aucun nouveau contenu de langue importé en dur, aucune lecture directe de la table des contenus), budget de poids du code de démarrage (`npm run check:bundle`), mesure de 25 écrans par langue (`npm run audit:perf`) et workflow « Performance » sur chaque PR.
+
 ## 0.317.1 — 2026-12-30 — Lire & parler sans attente
 
 - La page Lire chargeait à chaque ouverture les 1 125 contenus de toutes les langues et 1 Mo d'histoires de toutes les langues : elle ne charge plus que ceux de la langue apprise (dans mon test, 0,8 s de blocage devient 0,08 s).

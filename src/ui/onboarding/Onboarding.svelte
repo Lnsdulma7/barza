@@ -5,7 +5,7 @@
   import './onboarding.css'
   import { onMount } from 'svelte'
   import PlacementTest from './PlacementTest.svelte'
-  import { pauseOf } from './placement-data'
+  import { pauseOf, placementOf } from './placement-data'
   import Bravo from '../bravo/Bravo.svelte'
   import PlacementResult from './PlacementResult.svelte'
   import Priorites from './etapes/Priorites.svelte'
@@ -78,7 +78,7 @@
     if (profile?.ressenti) ressenti = profile.ressenti
     if (profile?.raisons) raisons = profile.raisons
     if (profile?.priorites) priorites = profile.priorites
-    if (profile?.testEnPause) reprise = pauseOf(chosenTarget, profile.testEnPause)
+    if (profile?.testEnPause) reprise = await pauseOf(chosenTarget, profile.testEnPause)
     pret = true
   })
 
@@ -178,7 +178,7 @@
 {:else if !pret || intro}
   <div class="ob"></div>
 {:else if etape === 'test'}
-  <PlacementTest onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />
+  {#await placementOf(chosenTarget) then test}<PlacementTest {test} onDone={testFini} {reprise} lang={chosenTarget} startLevel={ressenti ? startLevelFromRessenti(ressenti, chosenTarget) : startsAtA1(chosenTarget) ? 'A1' : 'B1'} raisons={raisonsDuTest(raisons)} />{/await}
 {:else if etape === 'bravo'}
   <Bravo onfin={montrerResultat} />
 {:else if etape === 'resultat' && result}
