@@ -22,7 +22,7 @@ describe('contenu par langue : chargé à la demande, jamais au démarrage', () 
   // `import.meta.glob` chargé à la demande, comme jour-data.ts, fetes-data.ts, histoires-data.ts et placement-data.ts.
   const DETTE = new Set([
     'src/db/world.ts', 'src/db/objets-data.ts', 'src/db/conversation-data.ts', 'src/engine/fete-jour.ts', 'src/engine/placement-lang.ts',
-    'src/engine/boss-en.ts', 'src/engine/boss-es.ts', 'src/engine/boss-de.ts', 'src/engine/boss-it.ts', 'src/engine/boss-ru.ts', 'src/engine/boss-pl.ts', 'src/engine/boss-uk.ts',
+    'src/engine/boss-en.ts', 'src/engine/boss-es.ts', 'src/engine/boss-de.ts', 'src/engine/boss-it.ts', 'src/engine/boss-ru.ts', 'src/engine/boss-pl.ts', 'src/engine/boss-uk.ts', 'src/engine/boss-el.ts',
   ])
   it("aucun nouveau fichier n'importe en dur du contenu d'une langue", () => {
     const fautifs = lignesDe(/^\s*import [^(]* from '/)

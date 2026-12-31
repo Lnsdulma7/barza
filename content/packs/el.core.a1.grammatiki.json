@@ -1,0 +1,3322 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "el",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "el.core.a1.grammatiki",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Grammaire grecque A1"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:grammaire"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 16 leçons de grammaire et leurs exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-31",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans contexte de production) : corrections de règles, de réponses acceptées et d’explications ; formes vérifiées sur le Wiktionnaire anglais quand possible ; validation native souhaitable."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.el.alfavito",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "fr": "Alphabet, accent et lecture",
+      "title": {
+        "fr": "Alphabet, accent et lecture"
+      },
+      "teaser": "Καλημέρα · ψωμί · μπύρα",
+      "body": {
+        "fr": "- L'alphabet grec a 24 lettres. Certaines ressemblent au français (*α, ε, ο, τ, κ, μ, ν*), d'autres sont nouvelles (*θ, ξ, ψ, γ, δ, χ, ω*).\n- Chaque lettre ou groupe de lettres a un son régulier. Quelques groupes sont à connaître : *ου* = « ou », *ει*, *οι*, *η*, *ι*, *υ* = « i », *αι* = « é », *μπ* = « b », *ντ* = « d », *γκ* = « g ».\n- *θ* se lit comme le « th » anglais de *think*, *δ* comme le « th » anglais de *this*, *γ* devant *ε*, *ι*, *η*, *υ* (et *αι, ει, οι*) se lit « y » (*γεια*, « ya ») ; ailleurs, c'est un « r » grasseyé doux (*γάτα*), *ξ* = « ks », *ψ* = « ps », *χ* = un « h » rauque.\n- Tous les mots de plus d'une syllabe portent un accent (´) : c'est la syllabe qu'on dit plus fort. Il faut l'apprendre avec le mot : *καλημέρα* (bonjour), *ψωμί* (pain). Un mot d'une seule syllabe n'a pas d'accent, sauf quelques cas comme *πού*, *πώς*.\n- Le point d'interrogation grec est le point-virgule : *Τι κάνεις;* (comment vas-tu ?).\n\n| écrit | se lit | exemple |\n|---|---|---|\n| *ου* | « ou » | *βουνό* (montagne) |\n| *θ* | « th » de *think* | *θάλασσα* (mer) |\n| *ξ* | « ks » | *ξενοδοχείο* (hôtel) |\n| *ψ* | « ps » | *ψωμί* (pain) |\n| *μπ* | « b » | *μπύρα* (bière) |\n| *ντ* | « d » | *ντομάτα* (tomate) |\n\n**Piège pour un francophone :** *η*, *ι*, *υ*, *ει* et *οι* se lisent tous « i ». Le *β* se lit « v » (*βιβλίο*, « vivlio »), le *π* « p » et le *ρ* est roulé."
+      },
+      "exercises": [
+        "ex.el.alfavito-01",
+        "ex.el.alfavito-02",
+        "ex.el.alfavito-03",
+        "ex.el.alfavito-04",
+        "ex.el.alfavito-05",
+        "ex.el.alfavito-06",
+        "ex.el.alfavito-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.alfavito-01",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou le groupe de lettres qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Το β{{ου}}νό είναι ψηλό.",
+      "fr": "La montagne est haute.",
+      "accept": {
+        "1": [
+          "ου"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « ou » s'écrit avec deux lettres : *ου*."
+      },
+      "see": [
+        "gram.el.alfavito"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.alfavito-02",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou le groupe de lettres qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Αγοράζω {{ψ}}ωμί.",
+      "fr": "J'achète du pain.",
+      "accept": {
+        "1": [
+          "ψ"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « ps » s'écrit avec une seule lettre : *ψ*."
+      },
+      "see": [
+        "gram.el.alfavito"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.alfavito-03",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou le groupe de lettres qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Το {{ξ}}ενοδοχείο είναι κοντά.",
+      "fr": "L'hôtel est près d'ici.",
+      "accept": {
+        "1": [
+          "ξ"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « ks » s'écrit *ξ*."
+      },
+      "see": [
+        "gram.el.alfavito"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.alfavito-04",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou le groupe de lettres qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Η {{θ}}άλασσα είναι γαλάζια.",
+      "fr": "La mer est bleue.",
+      "accept": {
+        "1": [
+          "θ"
+        ]
+      },
+      "explain": {
+        "fr": "Le son « th » de *think* s'écrit *θ* : *θάλασσα*."
+      },
+      "see": [
+        "gram.el.alfavito"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.alfavito-05",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou le groupe de lettres qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Θέλω μια {{μπύρα}}.",
+      "fr": "Je voudrais une bière.",
+      "accept": {
+        "1": [
+          "μπύρα"
+        ]
+      },
+      "explain": {
+        "fr": "Pour le son « b », le grec écrit *μπ* : *μπύρα*. La lettre *β* se lit « v »."
+      },
+      "see": [
+        "gram.el.alfavito"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.alfavito-06",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou le groupe de lettres qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Τι κάνεις; Καλ{{ά}}.",
+      "fr": "Comment vas-tu ? Bien.",
+      "accept": {
+        "1": [
+          "ά"
+        ]
+      },
+      "explain": {
+        "fr": "Dans *καλά*, l'accent est sur la dernière syllabe : *καλά*."
+      },
+      "see": [
+        "gram.el.alfavito"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.alfavito-07",
+      "level": "A1",
+      "tags": [
+        "gram:alfavito"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la lettre ou le groupe de lettres qui manque. Le son est donné entre parenthèses."
+      },
+      "prompt": "Η {{ντομάτα}} είναι κόκκινη.",
+      "fr": "La tomate est rouge.",
+      "accept": {
+        "1": [
+          "ντομάτα"
+        ]
+      },
+      "explain": {
+        "fr": "Pour le son « d », le grec écrit *ντ* : *ντομάτα*. La lettre *δ* se lit comme le « th » de *this*."
+      },
+      "see": [
+        "gram.el.alfavito"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.eimai",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "fr": "Être : είμαι",
+      "title": {
+        "fr": "Être : είμαι"
+      },
+      "teaser": "Εγώ είμαι ο Νίκος · Είσαι εδώ; · Είμαστε φίλοι",
+      "body": {
+        "fr": "- Le verbe *είμαι* (être) est le plus utilisé. Il est irrégulier : il faut apprendre ses formes.\n- Le pronom sujet (*εγώ, εσύ*…) est facultatif : *είμαι* seul suffit pour dire « je suis ».\n- *Είναι* sert pour « il est », « elle est » et « ils/elles sont » : seul le contexte change le sens.\n\n| personne | forme | exemple |\n|---|---|---|\n| *εγώ* | *είμαι* | *Είμαι ο Νίκος.* (Je suis Nikos.) |\n| *εσύ* | *είσαι* | *Είσαι εδώ;* (Tu es ici ?) |\n| *αυτός* / *αυτή* / *αυτό* | *είναι* | *Η Μαρία είναι στο σπίτι.* (Maria est à la maison.) |\n| *εμείς* | *είμαστε* | *Είμαστε φίλοι.* (Nous sommes amis.) |\n| *εσείς* | *είστε* | *Είστε από τη Γαλλία;* (Vous êtes de France ?) |\n| *αυτοί* / *αυτές* / *αυτά* | *είναι* | *Τα παιδιά είναι εδώ.* (Les enfants sont ici.) |\n\n**Piège pour un francophone :** *εσύ* = « tu » et *εσείς* = « vous » (pluriel ou politesse). Ne mélange pas *είσαι* (tu es) et *είστε* (vous êtes)."
+      },
+      "exercises": [
+        "ex.el.eimai-01",
+        "ex.el.eimai-02",
+        "ex.el.eimai-03",
+        "ex.el.eimai-04",
+        "ex.el.eimai-05",
+        "ex.el.eimai-06",
+        "ex.el.eimai-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.eimai-01",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *είμαι* (être)."
+      },
+      "prompt": "Εγώ {{είμαι}} ο Νίκος. (είμαι)",
+      "fr": "Je suis Nikos.",
+      "accept": {
+        "1": [
+          "είμαι"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εγώ*, on dit *είμαι*."
+      },
+      "see": [
+        "gram.el.eimai"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.eimai-02",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *είμαι* (être)."
+      },
+      "prompt": "Εσύ {{είσαι}} από τη Γαλλία; (είμαι)",
+      "fr": "Tu es de France ?",
+      "accept": {
+        "1": [
+          "είσαι"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσύ* (tu), on dit *είσαι*."
+      },
+      "see": [
+        "gram.el.eimai"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.eimai-03",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *είμαι* (être)."
+      },
+      "prompt": "Η Μαρία {{είναι}} στο σπίτι. (είμαι)",
+      "fr": "Maria est à la maison.",
+      "accept": {
+        "1": [
+          "είναι"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du singulier, on dit *είναι*."
+      },
+      "see": [
+        "gram.el.eimai"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.eimai-04",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *είμαι* (être)."
+      },
+      "prompt": "Εμείς {{είμαστε}} στην πλατεία. (είμαι)",
+      "fr": "Nous sommes sur la place.",
+      "accept": {
+        "1": [
+          "είμαστε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εμείς* (nous), on dit *είμαστε*."
+      },
+      "see": [
+        "gram.el.eimai"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.eimai-05",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *είμαι* (être)."
+      },
+      "prompt": "Εσείς {{είστε}} φίλοι; (είμαι)",
+      "fr": "Vous êtes amis ?",
+      "accept": {
+        "1": [
+          "είστε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσείς* (vous), on dit *είστε*."
+      },
+      "see": [
+        "gram.el.eimai"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.eimai-06",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *είμαι* (être)."
+      },
+      "prompt": "Τα παιδιά {{είναι}} στο σχολείο. (είμαι)",
+      "fr": "Les enfants sont à l'école.",
+      "accept": {
+        "1": [
+          "είναι"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du pluriel, la forme est aussi *είναι*."
+      },
+      "see": [
+        "gram.el.eimai"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.eimai-07",
+      "level": "A1",
+      "tags": [
+        "gram:eimai"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *είμαι* (être)."
+      },
+      "prompt": "Δεν {{είμαι}} κουρασμένος. (είμαι)",
+      "fr": "Je ne suis pas fatigué.",
+      "accept": {
+        "1": [
+          "είμαι"
+        ]
+      },
+      "explain": {
+        "fr": "La négation *δεν* se place devant le verbe : *δεν είμαι*."
+      },
+      "see": [
+        "gram.el.eimai"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.arthro-genos",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "fr": "Les trois genres et l’article défini : ο, η, το",
+      "title": {
+        "fr": "Les trois genres et l’article défini : ο, η, το"
+      },
+      "teaser": "ο πατέρας · η μητέρα · το παιδί",
+      "body": {
+        "fr": "- Le grec a trois genres : masculin, féminin et neutre. Le neutre existe en plus du français.\n- L'article défini (« le, la ») change selon le genre : *ο* (masculin), *η* (féminin), *το* (neutre).\n- Le genre se devine souvent à la fin du nom : *-ος* est en général masculin, *-α* et *-η* féminin, *-ο*, *-ι* neutre. Il faut surtout apprendre le nom avec son article.\n\n| genre | article | exemple |\n|---|---|---|\n| masculin | *ο* | *ο πατέρας* (le père), *ο δρόμος* (la rue) |\n| féminin | *η* | *η μητέρα* (la mère), *η θάλασσα* (la mer) |\n| neutre | *το* | *το παιδί* (l'enfant), *το μήλο* (la pomme) |\n\n**Piège pour un francophone :** le genre grec n'est pas celui du français. *Ο δρόμος* est masculin alors que « la rue » est féminin en français ; *το παιδί* (l'enfant) est neutre, qu'il s'agisse d'un garçon ou d'une fille."
+      },
+      "exercises": [
+        "ex.el.arthro-genos-01",
+        "ex.el.arthro-genos-02",
+        "ex.el.arthro-genos-03",
+        "ex.el.arthro-genos-04",
+        "ex.el.arthro-genos-05",
+        "ex.el.arthro-genos-06",
+        "ex.el.arthro-genos-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-genos-01",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article défini qui convient : *ο*, *η* ou *το*."
+      },
+      "prompt": "{{Ο}} πατέρας είναι στο σπίτι.",
+      "fr": "Le père est à la maison.",
+      "accept": {
+        "1": [
+          "Ο",
+          "ο"
+        ]
+      },
+      "explain": {
+        "fr": "*Πατέρας* est masculin : *ο πατέρας*."
+      },
+      "see": [
+        "gram.el.arthro-genos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-genos-02",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article défini qui convient : *ο*, *η* ou *το*."
+      },
+      "prompt": "{{Η}} μητέρα είναι στην κουζίνα.",
+      "fr": "La mère est dans la cuisine.",
+      "accept": {
+        "1": [
+          "Η",
+          "η"
+        ]
+      },
+      "explain": {
+        "fr": "*Μητέρα* est féminin : *η μητέρα*."
+      },
+      "see": [
+        "gram.el.arthro-genos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-genos-03",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article défini qui convient : *ο*, *η* ou *το*."
+      },
+      "prompt": "{{Το}} παιδί παίζει.",
+      "fr": "L'enfant joue.",
+      "accept": {
+        "1": [
+          "Το",
+          "το"
+        ]
+      },
+      "explain": {
+        "fr": "*Παιδί* est neutre : *το παιδί*."
+      },
+      "see": [
+        "gram.el.arthro-genos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-genos-04",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article défini qui convient : *ο*, *η* ou *το*."
+      },
+      "prompt": "{{Η}} θάλασσα είναι μπλε.",
+      "fr": "La mer est bleue.",
+      "accept": {
+        "1": [
+          "Η",
+          "η"
+        ]
+      },
+      "explain": {
+        "fr": "*Θάλασσα* est féminin : *η θάλασσα*."
+      },
+      "see": [
+        "gram.el.arthro-genos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-genos-05",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article défini qui convient : *ο*, *η* ou *το*."
+      },
+      "prompt": "{{Ο}} δρόμος είναι μακρύς.",
+      "fr": "La rue est longue.",
+      "accept": {
+        "1": [
+          "Ο",
+          "ο"
+        ]
+      },
+      "explain": {
+        "fr": "*Δρόμος* est masculin : *ο δρόμος*."
+      },
+      "see": [
+        "gram.el.arthro-genos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-genos-06",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article défini qui convient : *ο*, *η* ou *το*."
+      },
+      "prompt": "{{Το}} μήλο είναι κόκκινο.",
+      "fr": "La pomme est rouge.",
+      "accept": {
+        "1": [
+          "Το",
+          "το"
+        ]
+      },
+      "explain": {
+        "fr": "*Μήλο* est neutre : *το μήλο*."
+      },
+      "see": [
+        "gram.el.arthro-genos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-genos-07",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-genos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article défini qui convient : *ο*, *η* ou *το*."
+      },
+      "prompt": "{{Η}} πόρτα είναι ανοιχτή.",
+      "fr": "La porte est ouverte.",
+      "accept": {
+        "1": [
+          "Η",
+          "η"
+        ]
+      },
+      "explain": {
+        "fr": "*Πόρτα* est féminin : *η πόρτα*."
+      },
+      "see": [
+        "gram.el.arthro-genos"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.arthro-aoristo",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "fr": "L’article indéfini : ένας, μία, ένα",
+      "title": {
+        "fr": "L’article indéfini : ένας, μία, ένα"
+      },
+      "teaser": "ένας φίλος · μία φίλη · ένα παιδί",
+      "body": {
+        "fr": "- L'article indéfini (« un, une ») est le même mot que le nombre « un » : *ένας* (masculin), *μία* ou *μια* (féminin), *ένα* (neutre).\n- Il n'a pas de pluriel : pour « des amis », on dit simplement *φίλοι*, sans article.\n- Au féminin, on écrit *μία* ou *μια* : les deux sont corrects.\n- Le masculin devient *έναν* quand le nom est complément (cf. leçon sur l'accusatif).\n\n| genre | article | exemple |\n|---|---|---|\n| masculin | *ένας* | *ένας φίλος* (un ami) |\n| féminin | *μία* / *μια* | *μία φίλη* (une amie) |\n| neutre | *ένα* | *ένα παιδί* (un enfant) |\n\n**Piège pour un francophone :** le grec ne dit pas « une enfant » : *παιδί* est neutre, donc toujours *ένα παιδί*, même pour une fille."
+      },
+      "exercises": [
+        "ex.el.arthro-aoristo-01",
+        "ex.el.arthro-aoristo-02",
+        "ex.el.arthro-aoristo-03",
+        "ex.el.arthro-aoristo-04",
+        "ex.el.arthro-aoristo-05",
+        "ex.el.arthro-aoristo-06",
+        "ex.el.arthro-aoristo-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-aoristo-01",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article indéfini qui convient : *ένας*, *μία* (ou *μια*) ou *ένα*."
+      },
+      "prompt": "Ο Νίκος είναι {{ένας}} καλός φίλος.",
+      "fr": "Nikos est un bon ami.",
+      "accept": {
+        "1": [
+          "ένας"
+        ]
+      },
+      "explain": {
+        "fr": "*Φίλος* est masculin : *ένας φίλος*."
+      },
+      "see": [
+        "gram.el.arthro-aoristo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-aoristo-02",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article indéfini qui convient : *ένας*, *μία* (ou *μια*) ou *ένα*."
+      },
+      "prompt": "Η Άννα είναι {{μία}} καλή φίλη.",
+      "fr": "Anna est une bonne amie.",
+      "accept": {
+        "1": [
+          "μία",
+          "μια"
+        ]
+      },
+      "explain": {
+        "fr": "*Φίλη* est féminin : *μία* ou *μια*."
+      },
+      "see": [
+        "gram.el.arthro-aoristo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-aoristo-03",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article indéfini qui convient : *ένας*, *μία* (ou *μια*) ou *ένα*."
+      },
+      "prompt": "Αυτό είναι {{ένα}} παιδί.",
+      "fr": "C'est un enfant.",
+      "accept": {
+        "1": [
+          "ένα"
+        ]
+      },
+      "explain": {
+        "fr": "*Παιδί* est neutre : *ένα παιδί*."
+      },
+      "see": [
+        "gram.el.arthro-aoristo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-aoristo-04",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article indéfini qui convient : *ένας*, *μία* (ou *μια*) ou *ένα*."
+      },
+      "prompt": "Εδώ είναι {{μια}} πόρτα.",
+      "fr": "Ici, il y a une porte.",
+      "accept": {
+        "1": [
+          "μια",
+          "μία"
+        ]
+      },
+      "explain": {
+        "fr": "*Πόρτα* est féminin : *μια πόρτα*."
+      },
+      "see": [
+        "gram.el.arthro-aoristo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-aoristo-05",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article indéfini qui convient : *ένας*, *μία* (ou *μια*) ou *ένα*."
+      },
+      "prompt": "Θέλω {{ένα}} μήλο.",
+      "fr": "Je voudrais une pomme.",
+      "accept": {
+        "1": [
+          "ένα"
+        ]
+      },
+      "explain": {
+        "fr": "*Μήλο* est neutre : *ένα μήλο*."
+      },
+      "see": [
+        "gram.el.arthro-aoristo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-aoristo-06",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article indéfini qui convient : *ένας*, *μία* (ou *μια*) ou *ένα*."
+      },
+      "prompt": "Έχω {{μια}} αδελφή.",
+      "fr": "J'ai une sœur.",
+      "accept": {
+        "1": [
+          "μια",
+          "μία"
+        ]
+      },
+      "explain": {
+        "fr": "*Αδελφή* est féminin : *μια αδελφή*."
+      },
+      "see": [
+        "gram.el.arthro-aoristo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arthro-aoristo-07",
+      "level": "A1",
+      "tags": [
+        "gram:arthro-aoristo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article indéfini qui convient : *ένας*, *μία* (ou *μια*) ou *ένα*."
+      },
+      "prompt": "Ο Γιάννης είναι {{ένας}} δάσκαλος.",
+      "fr": "Giannis est un maître d'école.",
+      "accept": {
+        "1": [
+          "ένας"
+        ]
+      },
+      "explain": {
+        "fr": "*Δάσκαλος* est masculin : *ένας δάσκαλος*."
+      },
+      "see": [
+        "gram.el.arthro-aoristo"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.echo",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "fr": "Avoir : έχω",
+      "title": {
+        "fr": "Avoir : έχω"
+      },
+      "teaser": "Έχω ένα αδελφό · Έχεις χρόνο; · Έχουμε σπίτι",
+      "body": {
+        "fr": "- *Έχω* (avoir) est un verbe régulier du type *-ω*. Ses formes sont à apprendre : elles servent pour tous les verbes en *-ω*.\n- Sens courants : posséder (*έχω αυτοκίνητο*, j'ai une voiture), mais aussi la famille (*έχω αδελφή*) ou le temps (*έχω χρόνο*).\n- La négation se met devant : *δεν έχω* (je n'ai pas).\n\n| personne | forme |\n|---|---|\n| *εγώ* | *έχω* |\n| *εσύ* | *έχεις* |\n| *αυτός* / *αυτή* / *αυτό* | *έχει* |\n| *εμείς* | *έχουμε* |\n| *εσείς* | *έχετε* |\n| *αυτοί* / *αυτές* / *αυτά* | *έχουν* |\n\n**Piège pour un francophone :** « il y a » se dit autrement (*υπάρχει*). Et pour « j'ai faim », le grec dit *πεινάω* (j'ai faim) : on n'emploie pas *έχω*."
+      },
+      "exercises": [
+        "ex.el.echo-01",
+        "ex.el.echo-02",
+        "ex.el.echo-03",
+        "ex.el.echo-04",
+        "ex.el.echo-05",
+        "ex.el.echo-06",
+        "ex.el.echo-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.echo-01",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *έχω* (avoir)."
+      },
+      "prompt": "Εγώ {{έχω}} ένα αυτοκίνητο. (έχω)",
+      "fr": "J'ai une voiture.",
+      "accept": {
+        "1": [
+          "έχω"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εγώ*, on dit *έχω*."
+      },
+      "see": [
+        "gram.el.echo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.echo-02",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *έχω* (avoir)."
+      },
+      "prompt": "Εσύ {{έχεις}} αδελφή; (έχω)",
+      "fr": "Tu as une sœur ?",
+      "accept": {
+        "1": [
+          "έχεις"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσύ*, la forme est *έχεις*."
+      },
+      "see": [
+        "gram.el.echo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.echo-03",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *έχω* (avoir)."
+      },
+      "prompt": "Ο Πέτρος {{έχει}} μια γάτα. (έχω)",
+      "fr": "Petros a une chatte.",
+      "accept": {
+        "1": [
+          "έχει"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du singulier, on dit *έχει*."
+      },
+      "see": [
+        "gram.el.echo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.echo-04",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *έχω* (avoir)."
+      },
+      "prompt": "Εμείς {{έχουμε}} ένα μεγάλο σπίτι. (έχω)",
+      "fr": "Nous avons une grande maison.",
+      "accept": {
+        "1": [
+          "έχουμε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εμείς*, la forme est *έχουμε*."
+      },
+      "see": [
+        "gram.el.echo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.echo-05",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *έχω* (avoir)."
+      },
+      "prompt": "Εσείς {{έχετε}} παιδιά; (έχω)",
+      "fr": "Vous avez des enfants ?",
+      "accept": {
+        "1": [
+          "έχετε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσείς*, la forme est *έχετε*."
+      },
+      "see": [
+        "gram.el.echo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.echo-06",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *έχω* (avoir)."
+      },
+      "prompt": "Τα παιδιά {{έχουν}} μπάλα. (έχω)",
+      "fr": "Les enfants ont un ballon.",
+      "accept": {
+        "1": [
+          "έχουν"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du pluriel, on dit *έχουν*."
+      },
+      "see": [
+        "gram.el.echo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.echo-07",
+      "level": "A1",
+      "tags": [
+        "gram:echo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de *έχω* (avoir)."
+      },
+      "prompt": "Δεν {{έχω}} χρόνο. (έχω)",
+      "fr": "Je n'ai pas le temps.",
+      "accept": {
+        "1": [
+          "έχω"
+        ]
+      },
+      "explain": {
+        "fr": "Après *δεν*, le verbe garde sa forme : *δεν έχω*."
+      },
+      "see": [
+        "gram.el.echo"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.rimata-o",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "fr": "Les verbes en -ω au présent : γράφω",
+      "title": {
+        "fr": "Les verbes en -ω au présent : γράφω"
+      },
+      "teaser": "γράφω · γράφεις · γράφουν",
+      "body": {
+        "fr": "- La plupart des verbes grecs se terminent par *-ω* au présent : *γράφω* (j'écris), *διαβάζω* (je lis), *παίζω* (je joue), *πίνω* (je bois).\n- Le radical ne change pas (*γράφ-*) ; seules les terminaisons changent : *-ω, -εις, -ει, -ουμε, -ετε, -ουν*.\n- L'accent reste en général au même endroit : *γράφω, γράφεις, γράφει, γράφουμε, γράφετε, γράφουν*.\n- Le présent traduit « j'écris » et « je suis en train d'écrire ».\n\n| personne | terminaison | exemple |\n|---|---|---|\n| *εγώ* | *-ω* | *γράφω* |\n| *εσύ* | *-εις* | *γράφεις* |\n| *αυτός* / *αυτή* / *αυτό* | *-ει* | *γράφει* |\n| *εμείς* | *-ουμε* | *γράφουμε* |\n| *εσείς* | *-ετε* | *γράφετε* |\n| *αυτοί* / *αυτές* / *αυτά* | *-ουν* | *γράφουν* |\n\n**Piège pour un francophone :** à la 3e personne du pluriel, la terminaison *-ουν* se prononce « oun », pas « on ». Le sujet est souvent omis : *γράφουμε* suffit pour « nous écrivons »."
+      },
+      "exercises": [
+        "ex.el.rimata-o-01",
+        "ex.el.rimata-o-02",
+        "ex.el.rimata-o-03",
+        "ex.el.rimata-o-04",
+        "ex.el.rimata-o-05",
+        "ex.el.rimata-o-06",
+        "ex.el.rimata-o-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-o-01",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εγώ {{διαβάζω}} ένα βιβλίο.",
+      "fr": "Je lis un livre.",
+      "accept": {
+        "1": [
+          "διαβάζω"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εγώ*, la terminaison est *-ω* : *διαβάζω*."
+      },
+      "see": [
+        "gram.el.rimata-o"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-o-02",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εσύ {{γράφεις}} ένα γράμμα; (γράφω)",
+      "fr": "Tu écris une lettre ?",
+      "accept": {
+        "1": [
+          "γράφεις"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσύ*, on ajoute *-εις* : *γράφεις*."
+      },
+      "see": [
+        "gram.el.rimata-o"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-o-03",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Ο Νίκος {{παίζει}} μπάλα. (παίζω)",
+      "fr": "Nikos joue au ballon.",
+      "accept": {
+        "1": [
+          "παίζει"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du singulier, la terminaison est *-ει*."
+      },
+      "see": [
+        "gram.el.rimata-o"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-o-04",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εμείς {{πίνουμε}} νερό. (πίνω)",
+      "fr": "Nous buvons de l'eau.",
+      "accept": {
+        "1": [
+          "πίνουμε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εμείς*, la terminaison est *-ουμε*."
+      },
+      "see": [
+        "gram.el.rimata-o"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-o-05",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εσείς {{ανοίγετε}} την πόρτα; (ανοίγω)",
+      "fr": "Vous ouvrez la porte ?",
+      "accept": {
+        "1": [
+          "ανοίγετε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσείς*, la terminaison est *-ετε*."
+      },
+      "see": [
+        "gram.el.rimata-o"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-o-06",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Τα παιδιά {{παίζουν}} στην αυλή. (παίζω)",
+      "fr": "Les enfants jouent dans la cour.",
+      "accept": {
+        "1": [
+          "παίζουν"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du pluriel, la terminaison est *-ουν*."
+      },
+      "see": [
+        "gram.el.rimata-o"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-o-07",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-o"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Η Μαρία {{πίνει}} καφέ. (πίνω)",
+      "fr": "Maria boit du café.",
+      "accept": {
+        "1": [
+          "πίνει"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du singulier, la terminaison est *-ει*."
+      },
+      "see": [
+        "gram.el.rimata-o"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.rimata-ao",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "fr": "Les verbes en -ώ / -άω au présent : αγαπάω, μιλάω",
+      "title": {
+        "fr": "Les verbes en -ώ / -άω au présent : αγαπάω, μιλάω"
+      },
+      "teaser": "αγαπάω · μιλάω · ρωτάς",
+      "body": {
+        "fr": "- Un deuxième groupe de verbes très courants se termine par *-άω* ou *-ώ* : *αγαπάω* (j'aime), *μιλάω* (je parle), *ρωτάω* (je demande), *περπατάω* (je marche).\n- Ces verbes ont deux formes à la 1re personne : *μιλάω* (conversationnel) et *μιλώ* (plus soutenu). Les deux sont corrects.\n- Les terminaisons sont *-άω/-ώ, -άς, -άει/-ά, -άμε/-ούμε, -άτε, -άνε/-ούν*. L'accent est toujours sur la terminaison.\n\n| personne | forme courante | variante |\n|---|---|---|\n| *εγώ* | *μιλάω* | *μιλώ* |\n| *εσύ* | *μιλάς* | |\n| *αυτός* / *αυτή* / *αυτό* | *μιλάει* | *μιλά* |\n| *εμείς* | *μιλάμε* | *μιλούμε* |\n| *εσείς* | *μιλάτε* | |\n| *αυτοί* / *αυτές* / *αυτά* | *μιλάνε* | *μιλούν* |\n\n**Piège pour un francophone :** n'utilise pas les terminaisons de *γράφω* (*-εις*, *-ει*) avec ces verbes : on dit *μιλάς*, pas *μιλεις*."
+      },
+      "exercises": [
+        "ex.el.rimata-ao-01",
+        "ex.el.rimata-ao-02",
+        "ex.el.rimata-ao-03",
+        "ex.el.rimata-ao-04",
+        "ex.el.rimata-ao-05",
+        "ex.el.rimata-ao-06",
+        "ex.el.rimata-ao-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-ao-01",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εγώ {{μιλάω}} ελληνικά.",
+      "fr": "Je parle grec.",
+      "accept": {
+        "1": [
+          "μιλάω",
+          "μιλώ"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εγώ*, on dit *μιλάω* (ou *μιλώ*)."
+      },
+      "see": [
+        "gram.el.rimata-ao"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-ao-02",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εσύ {{αγαπάς}} τη θάλασσα; (αγαπάω)",
+      "fr": "Tu aimes la mer ?",
+      "accept": {
+        "1": [
+          "αγαπάς"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσύ*, la terminaison est *-άς*."
+      },
+      "see": [
+        "gram.el.rimata-ao"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-ao-03",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Ο παππούς {{περπατάει}} στο πάρκο. (περπατάω)",
+      "fr": "Grand-père marche dans le parc.",
+      "accept": {
+        "1": [
+          "περπατάει",
+          "περπατά"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du singulier : *περπατάει* ou *περπατά*."
+      },
+      "see": [
+        "gram.el.rimata-ao"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-ao-04",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εμείς {{μιλάμε}} στο τηλέφωνο. (μιλάω)",
+      "fr": "Nous parlons au téléphone.",
+      "accept": {
+        "1": [
+          "μιλάμε",
+          "μιλούμε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εμείς* : *μιλάμε* ou *μιλούμε*."
+      },
+      "see": [
+        "gram.el.rimata-ao"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-ao-05",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Εσείς {{ρωτάτε}} τον δάσκαλο; (ρωτάω)",
+      "fr": "Vous demandez au maître ?",
+      "accept": {
+        "1": [
+          "ρωτάτε"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *εσείς*, la terminaison est *-άτε*."
+      },
+      "see": [
+        "gram.el.rimata-ao"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-ao-06",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Τα παιδιά {{τραγουδάνε}} στη γιορτή. (τραγουδάω)",
+      "fr": "Les enfants chantent à la fête.",
+      "accept": {
+        "1": [
+          "τραγουδάνε",
+          "τραγουδούν",
+          "τραγουδούνε"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du pluriel : *-άνε* ou *-ούν*."
+      },
+      "see": [
+        "gram.el.rimata-ao"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.rimata-ao-07",
+      "level": "A1",
+      "tags": [
+        "gram:rimata-ao"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme du verbe. L'infinitif ou la traduction est donné entre parenthèses."
+      },
+      "prompt": "Η μαμά {{αγαπάει}} τα παιδιά της. (αγαπάω)",
+      "fr": "Maman aime ses enfants.",
+      "accept": {
+        "1": [
+          "αγαπάει",
+          "αγαπά"
+        ]
+      },
+      "explain": {
+        "fr": "À la 3e personne du singulier : *αγαπάει* ou *αγαπά*."
+      },
+      "see": [
+        "gram.el.rimata-ao"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.aitiatiki",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "fr": "Le complément : l’accusatif singulier",
+      "title": {
+        "fr": "Le complément : l’accusatif singulier"
+      },
+      "teaser": "Βλέπω τον Νίκο · Βλέπω τη Μαρία · Βλέπω το παιδί",
+      "body": {
+        "fr": "- Le sujet est au nominatif (*ο Νίκος*) ; le complément d'objet direct est à l'accusatif (*τον Νίκο*) : l'article et la fin du nom changent.\n- Au masculin : *ο* → *τον* et la fin *-ος* devient *-ο* ; *-ης* devient *-η* ; *-ας* devient *-α* (on perd le *-ς*). Le *-ν* de *τον* reste toujours.\n- Au féminin : *η* → *τη(ν)* et le nom ne change pas. On garde le *-ν* de *την* devant une voyelle et devant *κ, π, τ, ξ, ψ, μπ, ντ, γκ, τσ, τζ* ; devant les autres consonnes, on peut l'omettre : *τη θάλασσα*.\n- Au neutre : rien ne change (*το παιδί*).\n\n| genre | nominatif | accusatif |\n|---|---|---|\n| masculin | *ο δάσκαλος* | *τον δάσκαλο* |\n| masculin | *ο πατέρας* | *τον πατέρα* |\n| féminin | *η Μαρία* | *τη(ν) Μαρία* |\n| neutre | *το παιδί* | *το παιδί* |\n\n**Piège pour un francophone :** en français l'ordre des mots fixe le sujet ; en grec, c'est la terminaison. *Βλέπω τον Νίκο* (je vois Nikos) : si on garde *ο Νίκος*, la phrase devient fausse."
+      },
+      "exercises": [
+        "ex.el.aitiatiki-01",
+        "ex.el.aitiatiki-02",
+        "ex.el.aitiatiki-03",
+        "ex.el.aitiatiki-04",
+        "ex.el.aitiatiki-05",
+        "ex.el.aitiatiki-06",
+        "ex.el.aitiatiki-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitiatiki-01",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom à l'accusatif."
+      },
+      "prompt": "Βλέπω {{τον}} Νίκο.",
+      "fr": "Je vois Nikos.",
+      "accept": {
+        "1": [
+          "τον"
+        ]
+      },
+      "explain": {
+        "fr": "*Νίκος* est masculin ; à l'accusatif, l'article est *τον*."
+      },
+      "see": [
+        "gram.el.aitiatiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitiatiki-02",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom à l'accusatif."
+      },
+      "prompt": "Βλέπω {{τη}} Μαρία.",
+      "fr": "Je vois Maria.",
+      "accept": {
+        "1": [
+          "τη",
+          "την"
+        ]
+      },
+      "explain": {
+        "fr": "*Μαρία* est féminin : l'article est *τη(ν)*."
+      },
+      "see": [
+        "gram.el.aitiatiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitiatiki-03",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom à l'accusatif."
+      },
+      "prompt": "Βλέπω {{το}} παιδί.",
+      "fr": "Je vois l'enfant.",
+      "accept": {
+        "1": [
+          "το"
+        ]
+      },
+      "explain": {
+        "fr": "Au neutre, l'article ne change pas : *το παιδί*."
+      },
+      "see": [
+        "gram.el.aitiatiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitiatiki-04",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom à l'accusatif."
+      },
+      "prompt": "Βλέπω τον {{δάσκαλο}}. (ο δάσκαλος)",
+      "fr": "Je vois le maître d'école.",
+      "accept": {
+        "1": [
+          "δάσκαλο"
+        ]
+      },
+      "explain": {
+        "fr": "Après *τον*, le masculin en *-ος* devient *-ο*."
+      },
+      "see": [
+        "gram.el.aitiatiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitiatiki-05",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom à l'accusatif."
+      },
+      "prompt": "Ψάχνω τον {{φίλο}} μου. (ο φίλος)",
+      "fr": "Je cherche mon ami.",
+      "accept": {
+        "1": [
+          "φίλο"
+        ]
+      },
+      "explain": {
+        "fr": "Après *τον*, *-ος* devient *-ο* : *τον φίλο*."
+      },
+      "see": [
+        "gram.el.aitiatiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitiatiki-06",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom à l'accusatif."
+      },
+      "prompt": "Διαβάζω {{την}} εφημερίδα. (η εφημερίδα)",
+      "fr": "Je lis le journal.",
+      "accept": {
+        "1": [
+          "την"
+        ]
+      },
+      "explain": {
+        "fr": "Devant une voyelle, on garde le *-ν* : *την εφημερίδα*."
+      },
+      "see": [
+        "gram.el.aitiatiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitiatiki-07",
+      "level": "A1",
+      "tags": [
+        "gram:aitiatiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom à l'accusatif."
+      },
+      "prompt": "Βλέπω τον {{πατέρα}} μου. (ο πατέρας)",
+      "fr": "Je vois mon père.",
+      "accept": {
+        "1": [
+          "πατέρα"
+        ]
+      },
+      "explain": {
+        "fr": "Après *τον*, *-ας* perd le *-ς* : *τον πατέρα*."
+      },
+      "see": [
+        "gram.el.aitiatiki"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.plithyntikos",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "fr": "Le pluriel des noms et des articles",
+      "title": {
+        "fr": "Le pluriel des noms et des articles"
+      },
+      "teaser": "οι φίλοι · οι γάτες · τα παιδιά",
+      "body": {
+        "fr": "- Au pluriel, l'article change : *ο* et *η* deviennent *οι*, *το* devient *τα*.\n- Les noms changent de terminaison selon leur forme :\n- Masculin en *-ος* : *-οι* (*φίλος* → *φίλοι*).\n- Féminin en *-α* ou *-η* : *-ες* (*γάτα* → *γάτες*).\n- Neutre en *-ο* : *-α* (*μήλο* → *μήλα*).\n- Neutre en *-ι* : *-ια* (*παιδί* → *παιδιά*, *βιβλίο* → *βιβλία*).\n\n| singulier | pluriel |\n|---|---|\n| *ο φίλος* | *οι φίλοι* |\n| *η γάτα* | *οι γάτες* |\n| *το μήλο* | *τα μήλα* |\n| *το παιδί* | *τα παιδιά* |\n\n**Piège pour un francophone :** *οι* sert pour le masculin et le féminin pluriels : on ne distingue pas le genre par l'article (*οι φίλοι*, *οι γάτες*). Et attention au déplacement de l'accent dans certains mots : *παιδί* → *παιδιά*."
+      },
+      "exercises": [
+        "ex.el.plithyntikos-01",
+        "ex.el.plithyntikos-02",
+        "ex.el.plithyntikos-03",
+        "ex.el.plithyntikos-04",
+        "ex.el.plithyntikos-05",
+        "ex.el.plithyntikos-06",
+        "ex.el.plithyntikos-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.plithyntikos-01",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom au pluriel."
+      },
+      "prompt": "{{Οι}} φίλοι μου είναι εδώ.",
+      "fr": "Mes amis sont ici.",
+      "accept": {
+        "1": [
+          "Οι",
+          "οι"
+        ]
+      },
+      "explain": {
+        "fr": "Au pluriel, l'article masculin est *οι*."
+      },
+      "see": [
+        "gram.el.plithyntikos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.plithyntikos-02",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom au pluriel."
+      },
+      "prompt": "Τα {{παιδιά}} παίζουν. (το παιδί)",
+      "fr": "Les enfants jouent.",
+      "accept": {
+        "1": [
+          "παιδιά"
+        ]
+      },
+      "explain": {
+        "fr": "Le neutre en *-ί* donne *-ιά* : *παιδιά*."
+      },
+      "see": [
+        "gram.el.plithyntikos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.plithyntikos-03",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom au pluriel."
+      },
+      "prompt": "Οι {{γάτες}} πίνουν γάλα. (η γάτα)",
+      "fr": "Les chats boivent du lait.",
+      "accept": {
+        "1": [
+          "γάτες"
+        ]
+      },
+      "explain": {
+        "fr": "Le féminin en *-α* donne *-ες* : *γάτες*."
+      },
+      "see": [
+        "gram.el.plithyntikos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.plithyntikos-04",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom au pluriel."
+      },
+      "prompt": "Τα {{βιβλία}} είναι στο τραπέζι. (το βιβλίο)",
+      "fr": "Les livres sont sur la table.",
+      "accept": {
+        "1": [
+          "βιβλία"
+        ]
+      },
+      "explain": {
+        "fr": "Le neutre en *-ο* donne *-α* : *βιβλία*."
+      },
+      "see": [
+        "gram.el.plithyntikos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.plithyntikos-05",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom au pluriel."
+      },
+      "prompt": "Οι {{δάσκαλοι}} μιλάνε. (ο δάσκαλος)",
+      "fr": "Les maîtres parlent.",
+      "accept": {
+        "1": [
+          "δάσκαλοι"
+        ]
+      },
+      "explain": {
+        "fr": "Le masculin en *-ος* donne *-οι* : *δάσκαλοι*."
+      },
+      "see": [
+        "gram.el.plithyntikos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.plithyntikos-06",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom au pluriel."
+      },
+      "prompt": "{{Οι}} γυναίκες περπατούν.",
+      "fr": "Les femmes marchent.",
+      "accept": {
+        "1": [
+          "Οι",
+          "οι"
+        ]
+      },
+      "explain": {
+        "fr": "L'article féminin pluriel est aussi *οι*."
+      },
+      "see": [
+        "gram.el.plithyntikos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.plithyntikos-07",
+      "level": "A1",
+      "tags": [
+        "gram:plithyntikos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec l'article ou le nom au pluriel."
+      },
+      "prompt": "Τα {{μήλα}} είναι κόκκινα. (το μήλο)",
+      "fr": "Les pommes sont rouges.",
+      "accept": {
+        "1": [
+          "μήλα"
+        ]
+      },
+      "explain": {
+        "fr": "Le neutre en *-ο* donne *-α* : *μήλα*."
+      },
+      "see": [
+        "gram.el.plithyntikos"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.epitheto",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "fr": "L’adjectif : accord en genre, nombre et cas",
+      "title": {
+        "fr": "L’adjectif : accord en genre, nombre et cas"
+      },
+      "teaser": "καλός φίλος · καλή φίλη · καλό παιδί",
+      "body": {
+        "fr": "- L'adjectif s'accorde avec le nom en genre, en nombre et en cas, comme en français.\n- Beaucoup d'adjectifs suivent le modèle en *-ος, -η, -ο* : *καλός, καλή, καλό* (bon), *μεγάλος, μεγάλη, μεγάλο* (grand), *μικρός, μικρή, μικρό* (petit).\n- Au pluriel : *-οι, -ες, -α* (*καλοί, καλές, καλά*).\n- L'adjectif se place généralement devant le nom, mais aussi après *είναι*.\n\n| | masculin | féminin | neutre |\n|---|---|---|---|\n| singulier | *μεγάλος* | *μεγάλη* | *μεγάλο* |\n| pluriel | *μεγάλοι* | *μεγάλες* | *μεγάλα* |\n\n*Ο φίλος είναι καλός. Η φίλη είναι καλή. Το παιδί είναι καλό.* (L'ami est bon. L'amie est bonne. L'enfant est bon.)\n\n**Piège pour un francophone :** n'oublie pas de changer la terminaison de l'adjectif quand le genre change : on dit *μια μικρή γάτα*, pas *μια μικρός γάτα*."
+      },
+      "exercises": [
+        "ex.el.epitheto-01",
+        "ex.el.epitheto-02",
+        "ex.el.epitheto-03",
+        "ex.el.epitheto-04",
+        "ex.el.epitheto-05",
+        "ex.el.epitheto-06",
+        "ex.el.epitheto-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.epitheto-01",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif."
+      },
+      "prompt": "Ο φίλος μου είναι {{καλός}}. (καλός, καλή, καλό)",
+      "fr": "Mon ami est bon (gentil).",
+      "accept": {
+        "1": [
+          "καλός"
+        ]
+      },
+      "explain": {
+        "fr": "*Φίλος* est masculin singulier : *καλός*."
+      },
+      "see": [
+        "gram.el.epitheto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.epitheto-02",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif."
+      },
+      "prompt": "Η θάλασσα είναι {{μεγάλη}}. (μεγάλος, μεγάλη, μεγάλο)",
+      "fr": "La mer est grande.",
+      "accept": {
+        "1": [
+          "μεγάλη"
+        ]
+      },
+      "explain": {
+        "fr": "*Θάλασσα* est féminin singulier : *μεγάλη*."
+      },
+      "see": [
+        "gram.el.epitheto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.epitheto-03",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif."
+      },
+      "prompt": "Το σπίτι είναι {{μικρό}}. (μικρός, μικρή, μικρό)",
+      "fr": "La maison est petite.",
+      "accept": {
+        "1": [
+          "μικρό"
+        ]
+      },
+      "explain": {
+        "fr": "*Σπίτι* est neutre singulier : *μικρό*."
+      },
+      "see": [
+        "gram.el.epitheto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.epitheto-04",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif."
+      },
+      "prompt": "Οι δρόμοι είναι {{μεγάλοι}}. (μεγάλος, μεγάλη, μεγάλο)",
+      "fr": "Les rues sont grandes.",
+      "accept": {
+        "1": [
+          "μεγάλοι"
+        ]
+      },
+      "explain": {
+        "fr": "*Δρόμοι* est masculin pluriel : *μεγάλοι*."
+      },
+      "see": [
+        "gram.el.epitheto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.epitheto-05",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif."
+      },
+      "prompt": "Οι γάτες είναι {{μικρές}}. (μικρός, μικρή, μικρό)",
+      "fr": "Les chats sont petits.",
+      "accept": {
+        "1": [
+          "μικρές"
+        ]
+      },
+      "explain": {
+        "fr": "*Γάτες* est féminin pluriel : *μικρές*."
+      },
+      "see": [
+        "gram.el.epitheto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.epitheto-06",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif."
+      },
+      "prompt": "Τα μήλα είναι {{μεγάλα}}. (μεγάλος, μεγάλη, μεγάλο)",
+      "fr": "Les pommes sont grosses.",
+      "accept": {
+        "1": [
+          "μεγάλα"
+        ]
+      },
+      "explain": {
+        "fr": "*Μήλα* est neutre pluriel : *μεγάλα*."
+      },
+      "see": [
+        "gram.el.epitheto"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.epitheto-07",
+      "level": "A1",
+      "tags": [
+        "gram:epitheto"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la bonne forme de l'adjectif."
+      },
+      "prompt": "Έχω μια {{καλή}} φίλη. (καλός, καλή, καλό)",
+      "fr": "J'ai une bonne amie.",
+      "accept": {
+        "1": [
+          "καλή"
+        ]
+      },
+      "explain": {
+        "fr": "*Φίλη* est féminin singulier : *καλή*."
+      },
+      "see": [
+        "gram.el.epitheto"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.ktitika",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "fr": "Mon, ton, son : μου, σου, του, της",
+      "title": {
+        "fr": "Mon, ton, son : μου, σου, του, της"
+      },
+      "teaser": "το σπίτι μου · ο φίλος σου · η αδελφή του",
+      "body": {
+        "fr": "- Le possessif grec est un petit mot placé après le nom : *το σπίτι μου* (ma maison).\n- Le nom garde son article : *ο φίλος μου*, *η μητέρα σου*.\n- Les formes : *μου* (mon, ma, mes), *σου* (ton, ta, tes), *του* (son à lui), *της* (son à elle), *μας* (notre), *σας* (votre), *τους* (leur).\n- Ces mots ne changent ni de genre ni de nombre : ils dépendent de celui qui possède, pas de la chose possédée.\n\n| possesseur | forme | exemple |\n|---|---|---|\n| *εγώ* | *μου* | *το σπίτι μου* |\n| *εσύ* | *σου* | *ο φίλος σου* |\n| *αυτός* | *του* | *η αδελφή του* |\n| *αυτή* | *της* | *το σπίτι της* |\n| *εμείς* | *μας* | *η μητέρα μας* |\n| *εσείς* | *σας* | *τα παιδιά σας* |\n| *αυτοί* / *αυτές* | *τους* | *οι φίλοι τους* |\n\n**Piège pour un francophone :** *του* et *της* se distinguent selon le possesseur (lui ou elle), comme l'anglais *his* et *her*, et non selon le genre du nom. À l'écrit, un nom accentué sur l'antépénultième reçoit un second accent : *η οικογένειά μου*."
+      },
+      "exercises": [
+        "ex.el.ktitika-01",
+        "ex.el.ktitika-02",
+        "ex.el.ktitika-03",
+        "ex.el.ktitika-04",
+        "ex.el.ktitika-05",
+        "ex.el.ktitika-06",
+        "ex.el.ktitika-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ktitika-01",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon petit mot possessif : *μου*, *σου*, *του*, *της*, *μας*, *σας* ou *τους*."
+      },
+      "prompt": "Το σπίτι {{μου}} είναι μικρό.",
+      "fr": "Ma maison est petite.",
+      "accept": {
+        "1": [
+          "μου"
+        ]
+      },
+      "explain": {
+        "fr": "Le possesseur est « je » : *μου*."
+      },
+      "see": [
+        "gram.el.ktitika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ktitika-02",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon petit mot possessif : *μου*, *σου*, *του*, *της*, *μας*, *σας* ou *τους*."
+      },
+      "prompt": "Ο φίλος {{σου}} είναι εδώ;",
+      "fr": "Ton ami est ici ?",
+      "accept": {
+        "1": [
+          "σου"
+        ]
+      },
+      "explain": {
+        "fr": "Le possesseur est « tu » : *σου*."
+      },
+      "see": [
+        "gram.el.ktitika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ktitika-03",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon petit mot possessif : *μου*, *σου*, *του*, *της*, *μας*, *σας* ou *τους*."
+      },
+      "prompt": "Ο Νίκος αγαπάει την αδελφή {{του}}.",
+      "fr": "Nikos aime sa sœur.",
+      "accept": {
+        "1": [
+          "του"
+        ]
+      },
+      "explain": {
+        "fr": "Le possesseur est un homme (*ο Νίκος*) : *του*."
+      },
+      "see": [
+        "gram.el.ktitika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ktitika-04",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon petit mot possessif : *μου*, *σου*, *του*, *της*, *μας*, *σας* ou *τους*."
+      },
+      "prompt": "Η Μαρία δείχνει το σπίτι {{της}}.",
+      "fr": "Maria montre sa maison.",
+      "accept": {
+        "1": [
+          "της"
+        ]
+      },
+      "explain": {
+        "fr": "Le possesseur est une femme (*η Μαρία*) : *της*."
+      },
+      "see": [
+        "gram.el.ktitika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ktitika-05",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon petit mot possessif : *μου*, *σου*, *του*, *της*, *μας*, *σας* ou *τους*."
+      },
+      "prompt": "Το σπίτι {{μας}} είναι κοντά στη θάλασσα.",
+      "fr": "Notre maison est près de la mer.",
+      "accept": {
+        "1": [
+          "μας"
+        ]
+      },
+      "explain": {
+        "fr": "Le possesseur est « nous » : *μας*."
+      },
+      "see": [
+        "gram.el.ktitika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ktitika-06",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon petit mot possessif : *μου*, *σου*, *του*, *της*, *μας*, *σας* ou *τους*."
+      },
+      "prompt": "Πού είναι τα παιδιά {{σας}};",
+      "fr": "Où sont vos enfants ?",
+      "accept": {
+        "1": [
+          "σας"
+        ]
+      },
+      "explain": {
+        "fr": "Le possesseur est « vous » : *σας*."
+      },
+      "see": [
+        "gram.el.ktitika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ktitika-07",
+      "level": "A1",
+      "tags": [
+        "gram:ktitika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon petit mot possessif : *μου*, *σου*, *του*, *της*, *μας*, *σας* ou *τους*."
+      },
+      "prompt": "Οι φίλοι {{τους}} είναι στο σχολείο.",
+      "fr": "Leurs amis sont à l'école.",
+      "accept": {
+        "1": [
+          "τους"
+        ]
+      },
+      "explain": {
+        "fr": "Le possesseur est « eux » : *τους*."
+      },
+      "see": [
+        "gram.el.ktitika"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.arithmoi",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "fr": "Les nombres",
+      "title": {
+        "fr": "Les nombres"
+      },
+      "teaser": "ένα, δύο, τρία · δέκα · είκοσι",
+      "body": {
+        "fr": "- *Ένα, δύο, τρία…* : les nombres de 1 à 10 sont à apprendre par cœur. Seuls 1, 3 et 4 varient selon le genre : *ένας, μία, ένα* ; *τρεις, τρεις, τρία* ; *τέσσερις, τέσσερις, τέσσερα*.\n- Pour les nombres courants, les formes neutres (*ένα, τρία, τέσσερα*) suffisent à compter.\n- Les dizaines : *δέκα* (10), *είκοσι* (20), *τριάντα* (30), *σαράντα* (40), *πενήντα* (50), *εκατό* (100).\n- Dans la langue courante, on trouve aussi *εφτά*, *οχτώ*, *εννιά* à la place de *επτά*, *οκτώ*, *εννέα*.\n\n| nombre | grec | nombre | grec |\n|---|---|---|---|\n| 1 | *ένα* | 6 | *έξι* |\n| 2 | *δύο* | 7 | *επτά* / *εφτά* |\n| 3 | *τρία* | 8 | *οκτώ* / *οχτώ* |\n| 4 | *τέσσερα* | 9 | *εννέα* / *εννιά* |\n| 5 | *πέντε* | 10 | *δέκα* |\n\n**Piège pour un francophone :** *δύο* (2) ne change jamais ; en revanche, *τρία* devient *τρεις* devant un nom masculin ou féminin (*τρεις φίλοι*, trois amis)."
+      },
+      "exercises": [
+        "ex.el.arithmoi-01",
+        "ex.el.arithmoi-02",
+        "ex.el.arithmoi-03",
+        "ex.el.arithmoi-04",
+        "ex.el.arithmoi-05",
+        "ex.el.arithmoi-06",
+        "ex.el.arithmoi-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arithmoi-01",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre grec correspondant au chiffre donné entre parenthèses."
+      },
+      "prompt": "Έχω {{δύο}} αδέλφια. (2)",
+      "fr": "J'ai deux frères et sœurs.",
+      "accept": {
+        "1": [
+          "δύο",
+          "δυο"
+        ]
+      },
+      "explain": {
+        "fr": "2 se dit *δύο*."
+      },
+      "see": [
+        "gram.el.arithmoi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arithmoi-02",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre grec correspondant au chiffre donné entre parenthèses."
+      },
+      "prompt": "Η εβδομάδα έχει {{επτά}} μέρες. (7)",
+      "fr": "La semaine a sept jours.",
+      "accept": {
+        "1": [
+          "επτά",
+          "εφτά"
+        ]
+      },
+      "explain": {
+        "fr": "7 se dit *επτά* (ou *εφτά*)."
+      },
+      "see": [
+        "gram.el.arithmoi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arithmoi-03",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre grec correspondant au chiffre donné entre parenthèses."
+      },
+      "prompt": "Το χέρι έχει {{πέντε}} δάχτυλα. (5)",
+      "fr": "La main a cinq doigts.",
+      "accept": {
+        "1": [
+          "πέντε"
+        ]
+      },
+      "explain": {
+        "fr": "5 se dit *πέντε*."
+      },
+      "see": [
+        "gram.el.arithmoi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arithmoi-04",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre grec correspondant au chiffre donné entre parenthèses."
+      },
+      "prompt": "Θέλω {{τρία}} μήλα. (3)",
+      "fr": "Je voudrais trois pommes.",
+      "accept": {
+        "1": [
+          "τρία"
+        ]
+      },
+      "explain": {
+        "fr": "Devant un nom neutre, 3 se dit *τρία*."
+      },
+      "see": [
+        "gram.el.arithmoi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arithmoi-05",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre grec correspondant au chiffre donné entre parenthèses."
+      },
+      "prompt": "Ο Νίκος είναι {{οκτώ}} χρονών. (8)",
+      "fr": "Nikos a huit ans.",
+      "accept": {
+        "1": [
+          "οκτώ",
+          "οχτώ"
+        ]
+      },
+      "explain": {
+        "fr": "8 se dit *οκτώ* (ou *οχτώ*)."
+      },
+      "see": [
+        "gram.el.arithmoi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arithmoi-06",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre grec correspondant au chiffre donné entre parenthèses."
+      },
+      "prompt": "Στην τάξη είναι {{είκοσι}} παιδιά. (20)",
+      "fr": "Dans la classe, il y a vingt enfants.",
+      "accept": {
+        "1": [
+          "είκοσι"
+        ]
+      },
+      "explain": {
+        "fr": "20 se dit *είκοσι*."
+      },
+      "see": [
+        "gram.el.arithmoi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arithmoi-07",
+      "level": "A1",
+      "tags": [
+        "gram:arithmoi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le nombre grec correspondant au chiffre donné entre parenthèses."
+      },
+      "prompt": "Το κιλό κάνει {{δέκα}} ευρώ. (10)",
+      "fr": "Le kilo coûte dix euros.",
+      "accept": {
+        "1": [
+          "δέκα"
+        ]
+      },
+      "explain": {
+        "fr": "10 se dit *δέκα*."
+      },
+      "see": [
+        "gram.el.arithmoi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.ora-meres",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "fr": "L’heure et les jours de la semaine",
+      "title": {
+        "fr": "L’heure et les jours de la semaine"
+      },
+      "teaser": "Τι ώρα είναι; · Είναι τρεις και μισή · η Δευτέρα",
+      "body": {
+        "fr": "- Pour demander l'heure : *Τι ώρα είναι;* (Quelle heure est-il ?). Réponse : *Είναι* + nombre + *η ώρα* : *Είναι τρεις η ώρα* (il est trois heures).\n- Pour « et demie » : *και μισή* ; « et quart » : *και τέταρτο* ; « moins le quart » : *παρά τέταρτο* ; « moins cinq » : *παρά πέντε*.\n- À une heure, on dit : *Είναι μία η ώρα* (il est une heure).\n- Les jours de la semaine sont féminins, sauf *Σάββατο* (neutre) : ils se disent avec l'article : *η Δευτέρα*.\n\n| heure | grec |\n|---|---|\n| 3 h 00 | *Είναι τρεις η ώρα.* |\n| 3 h 30 | *Είναι τρεις και μισή.* |\n| 3 h 15 | *Είναι τρεις και τέταρτο.* |\n| 2 h 45 | *Είναι τρεις παρά τέταρτο.* |\n\nLes jours : *Δευτέρα* (lundi), *Τρίτη* (mardi), *Τετάρτη* (mercredi), *Πέμπτη* (jeudi), *Παρασκευή* (vendredi), *Σάββατο* (samedi), *Κυριακή* (dimanche).\n\n**Piège pour un francophone :** *Τρίτη* signifie à la fois « troisième » et « mardi » ; pour dire « le lundi » (ce lundi, chaque lundi), on dit *τη Δευτέρα* (accusatif), pas *η Δευτέρα*."
+      },
+      "exercises": [
+        "ex.el.ora-meres-01",
+        "ex.el.ora-meres-02",
+        "ex.el.ora-meres-03",
+        "ex.el.ora-meres-04",
+        "ex.el.ora-meres-05",
+        "ex.el.ora-meres-06",
+        "ex.el.ora-meres-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ora-meres-01",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque pour dire l'heure ou le jour."
+      },
+      "prompt": "Τι {{ώρα}} είναι;",
+      "fr": "Quelle heure est-il ?",
+      "accept": {
+        "1": [
+          "ώρα"
+        ]
+      },
+      "explain": {
+        "fr": "On demande l'heure avec *Τι ώρα είναι;*."
+      },
+      "see": [
+        "gram.el.ora-meres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ora-meres-02",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque pour dire l'heure ou le jour."
+      },
+      "prompt": "{{Είναι}} τρεις η ώρα.",
+      "fr": "Il est trois heures.",
+      "accept": {
+        "1": [
+          "Είναι",
+          "είναι"
+        ]
+      },
+      "explain": {
+        "fr": "On dit *Είναι* + nombre + *η ώρα*."
+      },
+      "see": [
+        "gram.el.ora-meres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ora-meres-03",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque pour dire l'heure ou le jour."
+      },
+      "prompt": "Είναι μία {{και}} μισή.",
+      "fr": "Il est une heure et demie.",
+      "accept": {
+        "1": [
+          "και"
+        ]
+      },
+      "explain": {
+        "fr": "« Et demie » se dit *και μισή*."
+      },
+      "see": [
+        "gram.el.ora-meres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ora-meres-04",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque pour dire l'heure ou le jour."
+      },
+      "prompt": "Είναι οκτώ και {{τέταρτο}}.",
+      "fr": "Il est huit heures et quart.",
+      "accept": {
+        "1": [
+          "τέταρτο"
+        ]
+      },
+      "explain": {
+        "fr": "« Et quart » se dit *και τέταρτο*."
+      },
+      "see": [
+        "gram.el.ora-meres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ora-meres-05",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque pour dire l'heure ou le jour."
+      },
+      "prompt": "Είναι έξι {{παρά}} τέταρτο.",
+      "fr": "Il est six heures moins le quart.",
+      "accept": {
+        "1": [
+          "παρά"
+        ]
+      },
+      "explain": {
+        "fr": "« Moins le quart » se dit *παρά τέταρτο*."
+      },
+      "see": [
+        "gram.el.ora-meres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ora-meres-06",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque pour dire l'heure ou le jour."
+      },
+      "prompt": "Η πρώτη μέρα της εβδομάδας είναι η {{Δευτέρα}}.",
+      "fr": "Le premier jour de la semaine est le lundi.",
+      "accept": {
+        "1": [
+          "Δευτέρα",
+          "δευτέρα"
+        ]
+      },
+      "explain": {
+        "fr": "Lundi se dit *Δευτέρα*."
+      },
+      "see": [
+        "gram.el.ora-meres"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ora-meres-07",
+      "level": "A1",
+      "tags": [
+        "gram:ora-meres"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot qui manque pour dire l'heure ou le jour."
+      },
+      "prompt": "Μετά την Τρίτη έρχεται η {{Τετάρτη}}.",
+      "fr": "Après le mardi vient le mercredi.",
+      "accept": {
+        "1": [
+          "Τετάρτη",
+          "τετάρτη"
+        ]
+      },
+      "explain": {
+        "fr": "Mercredi se dit *Τετάρτη*."
+      },
+      "see": [
+        "gram.el.ora-meres"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.erotimatika",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "fr": "Poser une question : τι, ποιος, πού, πότε, πόσο",
+      "title": {
+        "fr": "Poser une question : τι, ποιος, πού, πότε, πόσο"
+      },
+      "teaser": "Τι κάνεις; · Πού είναι; · Πόσο κάνει;",
+      "body": {
+        "fr": "- En grec, on pose une question en gardant l'ordre de la phrase et en changeant l'intonation, avec un point-virgule à l'écrit : *Είσαι κουρασμένος;* (Tu es fatigué ?).\n- Les mots interrogatifs courants :\n\n| mot | sens | exemple |\n|---|---|---|\n| *τι* | quoi, que | *Τι κάνεις;* (Comment vas-tu ?) |\n| *ποιος, ποια, ποιο* | qui, quel | *Ποιος είναι αυτός;* (Qui est-ce ?) |\n| *πού* | où | *Πού είναι το σχολείο;* (Où est l'école ?) |\n| *πότε* | quand | *Πότε έρχεται ο Νίκος;* (Quand vient Nikos ?) |\n| *πόσο, πόσα* | combien | *Πόσο κάνει αυτό;* (Combien ça coûte ?) |\n| *πώς* | comment | *Πώς σε λένε;* (Comment tu t'appelles ?) |\n| *γιατί* | pourquoi | *Γιατί κλαίει το παιδί;* (Pourquoi l'enfant pleure-t-il ?) |\n\n**Piège pour un francophone :** ne confonds pas *πού* (où ?, avec accent) et *που* (que, qui : mot-lien, sans accent). Même chose pour *πώς* (comment ?) et *πως* (que)."
+      },
+      "exercises": [
+        "ex.el.erotimatika-01",
+        "ex.el.erotimatika-02",
+        "ex.el.erotimatika-03",
+        "ex.el.erotimatika-04",
+        "ex.el.erotimatika-05",
+        "ex.el.erotimatika-06",
+        "ex.el.erotimatika-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.erotimatika-01",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot interrogatif qui convient."
+      },
+      "prompt": "{{Τι}} κάνεις;",
+      "fr": "Comment vas-tu ?",
+      "accept": {
+        "1": [
+          "Τι",
+          "τι"
+        ]
+      },
+      "explain": {
+        "fr": "*Τι κάνεις;* est la façon habituelle de demander « comment vas-tu ? »."
+      },
+      "see": [
+        "gram.el.erotimatika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.erotimatika-02",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot interrogatif qui convient."
+      },
+      "prompt": "{{Πού}} είναι το σχολείο;",
+      "fr": "Où est l'école ?",
+      "accept": {
+        "1": [
+          "Πού",
+          "πού"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « où ? », on dit *πού*."
+      },
+      "see": [
+        "gram.el.erotimatika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.erotimatika-03",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot interrogatif qui convient."
+      },
+      "prompt": "{{Πότε}} έρχεται ο Νίκος;",
+      "fr": "Quand vient Nikos ?",
+      "accept": {
+        "1": [
+          "Πότε",
+          "πότε"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « quand ? », on dit *πότε*."
+      },
+      "see": [
+        "gram.el.erotimatika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.erotimatika-04",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot interrogatif qui convient."
+      },
+      "prompt": "{{Ποιος}} είναι αυτός;",
+      "fr": "Qui est-ce ?",
+      "accept": {
+        "1": [
+          "Ποιος",
+          "ποιος"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « qui ? » à propos d'un homme, on dit *ποιος*."
+      },
+      "see": [
+        "gram.el.erotimatika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.erotimatika-05",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot interrogatif qui convient."
+      },
+      "prompt": "{{Πόσο}} κάνει αυτό;",
+      "fr": "Combien ça coûte ?",
+      "accept": {
+        "1": [
+          "Πόσο",
+          "πόσο"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « combien ? » avec un prix, on dit *πόσο*."
+      },
+      "see": [
+        "gram.el.erotimatika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.erotimatika-06",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot interrogatif qui convient."
+      },
+      "prompt": "{{Πώς}} σε λένε;",
+      "fr": "Comment tu t'appelles ?",
+      "accept": {
+        "1": [
+          "Πώς",
+          "πώς"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « comment ? », on dit *πώς*."
+      },
+      "see": [
+        "gram.el.erotimatika"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.erotimatika-07",
+      "level": "A1",
+      "tags": [
+        "gram:erotimatika"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le mot interrogatif qui convient."
+      },
+      "prompt": "{{Γιατί}} κλαίει το παιδί;",
+      "fr": "Pourquoi l'enfant pleure-t-il ?",
+      "accept": {
+        "1": [
+          "Γιατί",
+          "γιατί"
+        ]
+      },
+      "explain": {
+        "fr": "Pour « pourquoi ? », on dit *γιατί*."
+      },
+      "see": [
+        "gram.el.erotimatika"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.arnisi",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "fr": "La négation : δεν, όχι, μην",
+      "title": {
+        "fr": "La négation : δεν, όχι, μην"
+      },
+      "teaser": "Δεν μιλάω · Όχι, ευχαριστώ · Μην τρέχεις!",
+      "body": {
+        "fr": "- *Δεν* (ne… pas) se place juste devant le verbe : *Δεν μιλάω ελληνικά.* (Je ne parle pas grec.) Le *-ν* de *δεν* peut tomber devant certaines consonnes (*Δε μιλάω*), mais pas devant une voyelle ni devant *κ*, *π*, *τ*, *ξ*, *ψ*, *μπ*, *ντ*, *γκ* (*Δεν παίζω*).\n- *Όχι* (non) sert pour répondre ou refuser : *Θέλεις καφέ;* — *Όχι, ευχαριστώ.* (Tu veux du café ? — Non, merci.)\n- *Μην* (ou *μη*, avec la même règle du *-ν* que *δεν*) sert pour interdire, devant un verbe : *Μην τρέχεις!* (Ne cours pas !).\n- Il n'y a pas de deuxième mot comme le « pas » français : *δεν* suffit.\n\n| mot | emploi | exemple |\n|---|---|---|\n| *δεν* | nier une phrase | *Δεν έχω χρόνο.* (Je n'ai pas le temps.) |\n| *όχι* | répondre « non » | *Όχι, ευχαριστώ.* (Non, merci.) |\n| *μην* | ordre négatif | *Μην ανοίγεις την πόρτα!* (N'ouvre pas la porte !) |\n\n**Piège pour un francophone :** n'emploie pas *δεν* pour interdire (*Δεν τρέχεις !* signifie « tu ne cours pas ») : pour un ordre négatif, utilise *μην*."
+      },
+      "exercises": [
+        "ex.el.arnisi-01",
+        "ex.el.arnisi-02",
+        "ex.el.arnisi-03",
+        "ex.el.arnisi-04",
+        "ex.el.arnisi-05",
+        "ex.el.arnisi-06",
+        "ex.el.arnisi-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arnisi-01",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot de négation : *δεν*, *όχι* ou *μην*."
+      },
+      "prompt": "{{Δεν}} μιλάω καλά ελληνικά.",
+      "fr": "Je ne parle pas bien grec.",
+      "accept": {
+        "1": [
+          "Δεν",
+          "Δε",
+          "δεν",
+          "δε"
+        ]
+      },
+      "explain": {
+        "fr": "*Δεν* se place devant le verbe pour nier."
+      },
+      "see": [
+        "gram.el.arnisi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arnisi-02",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot de négation : *δεν*, *όχι* ou *μην*."
+      },
+      "prompt": "Θέλεις καφέ; — {{Όχι}}, ευχαριστώ.",
+      "fr": "Tu veux du café ? — Non, merci.",
+      "accept": {
+        "1": [
+          "Όχι",
+          "όχι"
+        ]
+      },
+      "explain": {
+        "fr": "Pour répondre « non », on dit *όχι*."
+      },
+      "see": [
+        "gram.el.arnisi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arnisi-03",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot de négation : *δεν*, *όχι* ou *μην*."
+      },
+      "prompt": "Ο Νίκος {{δεν}} είναι εδώ.",
+      "fr": "Nikos n'est pas ici.",
+      "accept": {
+        "1": [
+          "δεν"
+        ]
+      },
+      "explain": {
+        "fr": "Devant une voyelle, on écrit *δεν*."
+      },
+      "see": [
+        "gram.el.arnisi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arnisi-04",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot de négation : *δεν*, *όχι* ou *μην*."
+      },
+      "prompt": "Τα παιδιά {{δεν}} παίζουν σήμερα.",
+      "fr": "Les enfants ne jouent pas aujourd'hui.",
+      "accept": {
+        "1": [
+          "δεν"
+        ]
+      },
+      "explain": {
+        "fr": "*Δεν* précède le verbe ; le *-ν* reste devant *π* : *δεν παίζουν*."
+      },
+      "see": [
+        "gram.el.arnisi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arnisi-05",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot de négation : *δεν*, *όχι* ou *μην*."
+      },
+      "prompt": "{{Μην}} τρέχεις!",
+      "fr": "Ne cours pas !",
+      "accept": {
+        "1": [
+          "Μην",
+          "μην"
+        ]
+      },
+      "explain": {
+        "fr": "Pour interdire, on utilise *μην* devant le verbe ; le *-ν* reste devant *τ*."
+      },
+      "see": [
+        "gram.el.arnisi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arnisi-06",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot de négation : *δεν*, *όχι* ou *μην*."
+      },
+      "prompt": "Είσαι κουρασμένος; — {{Όχι}}, δεν είμαι.",
+      "fr": "Tu es fatigué ? — Non, je ne le suis pas.",
+      "accept": {
+        "1": [
+          "Όχι",
+          "όχι"
+        ]
+      },
+      "explain": {
+        "fr": "La réponse « non » se dit *όχι*."
+      },
+      "see": [
+        "gram.el.arnisi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.arnisi-07",
+      "level": "A1",
+      "tags": [
+        "gram:arnisi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec le bon mot de négation : *δεν*, *όχι* ou *μην*."
+      },
+      "prompt": "{{Μην}} ανοίγεις την πόρτα!",
+      "fr": "N'ouvre pas la porte !",
+      "accept": {
+        "1": [
+          "Μην",
+          "μην"
+        ]
+      },
+      "explain": {
+        "fr": "Pour un ordre négatif, on utilise *μην* ; le *-ν* reste devant une voyelle."
+      },
+      "see": [
+        "gram.el.arnisi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.prothesis-se-apo",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "fr": "Les prépositions σε, από, με, για",
+      "title": {
+        "fr": "Les prépositions σε, από, με, για"
+      },
+      "teaser": "στο σχολείο · από τη Γαλλία · με γάλα · για σένα",
+      "body": {
+        "fr": "- *Σε* (à, dans, en) : lieu ou direction. Il fusionne avec l'article : *σε + το* = *στο*, *σε + τη(ν)* = *στη(ν)*, *σε + τον* = *στον*, *σε + τα* = *στα*.\n- *Από* (de, depuis) : origine ou point de départ : *Είμαι από τη Γαλλία.* (Je suis de France.)\n- *Με* (avec) : *καφές με γάλα* (café au lait).\n- *Για* (pour) : *Αυτό είναι για σένα.* (C'est pour toi.)\n- Après *σε*, *από*, *με*, *για*, le nom est à l'accusatif.\n\n| préposition + article | forme |\n|---|---|\n| σε + το | *στο* (*στο σχολείο*) |\n| σε + τη(ν) | *στη(ν)* (*στη θάλασσα*, *στην αυλή*) |\n| σε + τον | *στον* (*στον κήπο*) |\n| σε + τα | *στα* (*στα ράφια*) |\n\n**Piège pour un francophone :** *σε* ne s'emploie presque jamais seul avec l'article défini : on écrit *στο*, pas *σε το*. Et le grec n'utilise pas *de* + article contracté comme en français : *από την* reste séparé."
+      },
+      "exercises": [
+        "ex.el.prothesis-se-apo-01",
+        "ex.el.prothesis-se-apo-02",
+        "ex.el.prothesis-se-apo-03",
+        "ex.el.prothesis-se-apo-04",
+        "ex.el.prothesis-se-apo-05",
+        "ex.el.prothesis-se-apo-06",
+        "ex.el.prothesis-se-apo-07"
+      ],
+      "review": {
+        "status": "ok"
+      }
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.prothesis-se-apo-01",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition (ou préposition + article) qui convient."
+      },
+      "prompt": "Πηγαίνω {{στο}} σχολείο. (σε + το)",
+      "fr": "Je vais à l'école.",
+      "accept": {
+        "1": [
+          "στο"
+        ]
+      },
+      "explain": {
+        "fr": "*Σε* + *το* donne *στο*."
+      },
+      "see": [
+        "gram.el.prothesis-se-apo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.prothesis-se-apo-02",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition (ou préposition + article) qui convient."
+      },
+      "prompt": "Είμαι {{στη}} θάλασσα. (σε + η)",
+      "fr": "Je suis à la mer.",
+      "accept": {
+        "1": [
+          "στη",
+          "στην"
+        ]
+      },
+      "explain": {
+        "fr": "*Σε* + *τη(ν)* donne *στη(ν)*."
+      },
+      "see": [
+        "gram.el.prothesis-se-apo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.prothesis-se-apo-03",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition (ou préposition + article) qui convient."
+      },
+      "prompt": "Ο Νίκος είναι {{στον}} κήπο. (σε + ο)",
+      "fr": "Nikos est dans le jardin.",
+      "accept": {
+        "1": [
+          "στον"
+        ]
+      },
+      "explain": {
+        "fr": "*Σε* + *τον* donne *στον*."
+      },
+      "see": [
+        "gram.el.prothesis-se-apo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.prothesis-se-apo-04",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition (ou préposition + article) qui convient."
+      },
+      "prompt": "Είμαι {{από}} τη Γαλλία.",
+      "fr": "Je suis de France.",
+      "accept": {
+        "1": [
+          "από"
+        ]
+      },
+      "explain": {
+        "fr": "L'origine se dit avec *από*."
+      },
+      "see": [
+        "gram.el.prothesis-se-apo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.prothesis-se-apo-05",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition (ou préposition + article) qui convient."
+      },
+      "prompt": "Πίνω καφέ {{με}} γάλα.",
+      "fr": "Je bois du café au lait.",
+      "accept": {
+        "1": [
+          "με"
+        ]
+      },
+      "explain": {
+        "fr": "« Avec » se dit *με*."
+      },
+      "see": [
+        "gram.el.prothesis-se-apo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.prothesis-se-apo-06",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition (ou préposition + article) qui convient."
+      },
+      "prompt": "Αυτό το δώρο είναι {{για}} σένα.",
+      "fr": "Ce cadeau est pour toi.",
+      "accept": {
+        "1": [
+          "για"
+        ]
+      },
+      "explain": {
+        "fr": "« Pour » se dit *για*."
+      },
+      "see": [
+        "gram.el.prothesis-se-apo"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.prothesis-se-apo-07",
+      "level": "A1",
+      "tags": [
+        "gram:prothesis-se-apo"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète avec la préposition (ou préposition + article) qui convient."
+      },
+      "prompt": "Τα βιβλία είναι {{στα}} ράφια.",
+      "fr": "Les livres sont sur les étagères.",
+      "accept": {
+        "1": [
+          "στα"
+        ]
+      },
+      "explain": {
+        "fr": "*Σε* + *τα* donne *στα*."
+      },
+      "see": [
+        "gram.el.prothesis-se-apo"
+      ]
+    }
+  ]
+}

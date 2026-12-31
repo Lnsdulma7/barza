@@ -79,7 +79,7 @@ describe('objets pendant un exercice', () => {
 
 describe('boss de grammaire', () => {
   const pack = JSON.parse(readFileSync('content/packs/core.b1.grammaire-1.json', 'utf8'))
-  const enPacks = readdirSync('content/packs').filter((n) => n.startsWith('en.core.') || n.startsWith('es.core.') || n.startsWith('de.core.') || n.startsWith('it.core.') || n.startsWith('ru.core.') || n.startsWith('pl.core.') || n.startsWith('uk.core.')).map((n) => JSON.parse(readFileSync(`content/packs/${n}`, 'utf8')))
+  const enPacks = readdirSync('content/packs').filter((n) => n.startsWith('en.core.') || n.startsWith('es.core.') || n.startsWith('de.core.') || n.startsWith('it.core.') || n.startsWith('ru.core.') || n.startsWith('pl.core.') || n.startsWith('uk.core.') || n.startsWith('el.core.')).map((n) => JSON.parse(readFileSync(`content/packs/${n}`, 'utf8')))
   const idx = indexGrammar([pack, ...enPacks])
   for (const b of GRAM_BOSSES) {
     it(`${b.name} : jusqu'à 20 questions de ses leçons, sans doublon`, () => {

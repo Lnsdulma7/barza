@@ -1,0 +1,2460 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "el",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "el.core.b2.grammatiki",
+    "version": "0.1.1",
+    "title": {
+      "fr": "Grammaire grecque B2"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:grammaire"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 12 leçons de grammaire et leurs exercices."
+      },
+      {
+        "version": "0.1.1",
+        "date": "2026-12-31",
+        "note": "Relecture indépendante (agent relecteur, non natif, sans contexte de production) : corrections de règles, de réponses acceptées et d’explications ; formes vérifiées sur le Wiktionnaire anglais quand possible ; validation native souhaitable."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "lesson",
+      "id": "gram.el.pathitiki-foni",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "fr": "La voix passive : γράφομαι, γράφτηκε",
+      "title": {
+        "fr": "La voix passive : γράφομαι, γράφτηκε"
+      },
+      "teaser": "γράφεται · γράφτηκε · από τον Πέτρο",
+      "body": {
+        "fr": "- La voix passive dit que le sujet **subit** l'action : *Το γράμμα γράφεται* (La lettre est écrite).\n- **Présent** : terminaisons en *-ομαι* (verbes en *-ω*) : *γράφομαι, γράφεσαι, γράφεται…*\n- **Aoriste** (passé simple) : *-θηκα* ou *-στηκα / -φτηκα* : *γράφτηκε* (il a été écrit), *στάλθηκε* (il a été envoyé).\n- L'auteur de l'action se dit avec **από** + accusatif : *γράφτηκε από τον Πέτρο*.\n\n| personne | présent | aoriste |\n|---|---|---|\n| *εγώ* | *γράφομαι* | *γράφτηκα* |\n| *εσύ* | *γράφεσαι* | *γράφτηκες* |\n| *αυτός / αυτή / αυτό* | *γράφεται* | *γράφτηκε* |\n| *εμείς* | *γραφόμαστε* | *γραφτήκαμε* |\n| *εσείς* | *γράφεστε* | *γραφτήκατε* |\n| *αυτοί* | *γράφονται* | *γράφτηκαν* |\n\n**Piège :** le français dit « on » ou « je me » là où le grec emploie souvent la voix passive de forme : *γεννήθηκα* (je suis né), *Πώς γράφεται;* (Comment ça s'écrit ?). Inversement, certains verbes en *-ομαι* sont actifs de sens : *έρχομαι* (je viens), *κοιμάμαι* (je dors)."
+      },
+      "exercises": [
+        "ex.el.pathitiki-foni-01",
+        "ex.el.pathitiki-foni-02",
+        "ex.el.pathitiki-foni-03",
+        "ex.el.pathitiki-foni-04",
+        "ex.el.pathitiki-foni-05",
+        "ex.el.pathitiki-foni-06",
+        "ex.el.pathitiki-foni-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.pathitiki-foni-01",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αυτή η λέξη {{γράφεται}} με ω. (γράφομαι)",
+      "fr": "Ce mot s'écrit avec ω.",
+      "accept": {
+        "1": [
+          "γράφεται"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet singulier (*η λέξη*) : 3e personne du singulier du passif présent, *-εται*."
+      },
+      "see": [
+        "gram.el.pathitiki-foni"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.pathitiki-foni-02",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Τα εισιτήρια {{πωλούνται}} στο πρακτορείο. (πωλούμαι)",
+      "fr": "Les billets se vendent à l'agence.",
+      "accept": {
+        "1": [
+          "πωλούνται",
+          "πουλιούνται",
+          "πουλιόνται"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet pluriel : 3e personne du pluriel en *-ονται*. *Πουλιούνται* est la forme familière."
+      },
+      "see": [
+        "gram.el.pathitiki-foni"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.pathitiki-foni-03",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το γράμμα {{στάλθηκε}} χθες. (στέλνομαι)",
+      "fr": "La lettre a été envoyée hier.",
+      "accept": {
+        "1": [
+          "στάλθηκε"
+        ]
+      },
+      "explain": {
+        "fr": "Aoriste passif de *στέλνω* : *στάλθηκα, στάλθηκες, στάλθηκε…*"
+      },
+      "see": [
+        "gram.el.pathitiki-foni"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.pathitiki-foni-04",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το φαγητό {{ετοιμάστηκε}} από τη γιαγιά. (ετοιμάζω)",
+      "fr": "Le repas a été préparé par grand-mère.",
+      "accept": {
+        "1": [
+          "ετοιμάστηκε"
+        ]
+      },
+      "explain": {
+        "fr": "Aoriste passif en *-στηκε* : *ετοιμάζω* → *ετοιμάστηκε*."
+      },
+      "see": [
+        "gram.el.pathitiki-foni"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.pathitiki-foni-05",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Τα παράθυρα {{καθαρίστηκαν}} χθες. (καθαρίζω)",
+      "fr": "Les fenêtres ont été nettoyées hier.",
+      "accept": {
+        "1": [
+          "καθαρίστηκαν"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet pluriel : la terminaison de l'aoriste passif est *-καν* (*καθαρίστηκαν*)."
+      },
+      "see": [
+        "gram.el.pathitiki-foni"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.pathitiki-foni-06",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το γράμμα γράφτηκε {{από}} τον Πέτρο.",
+      "fr": "La lettre a été écrite par Pierre.",
+      "accept": {
+        "1": [
+          "από"
+        ]
+      },
+      "explain": {
+        "fr": "L'auteur d'un verbe passif se dit avec **από** + accusatif."
+      },
+      "see": [
+        "gram.el.pathitiki-foni"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.pathitiki-foni-07",
+      "level": "B2",
+      "tags": [
+        "gram:pathitiki-foni"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Εγώ {{γεννήθηκα}} στην Αθήνα. (γεννιέμαι)",
+      "fr": "Je suis né(e) à Athènes.",
+      "accept": {
+        "1": [
+          "γεννήθηκα"
+        ]
+      },
+      "explain": {
+        "fr": "« Naître » se dit au passif en grec : *γεννήθηκα* (aoriste, 1re personne)."
+      },
+      "see": [
+        "gram.el.pathitiki-foni"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.ypo-protasi-eicha",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "fr": "Le conditionnel irréel : αν είχα, θα είχα",
+      "title": {
+        "fr": "Le conditionnel irréel : αν είχα, θα είχα"
+      },
+      "teaser": "αν είχα χρόνο, θα ερχόμουν · αν είχα πάει, θα είχα δει",
+      "body": {
+        "fr": "- Pour une condition **irréelle** (qui n'est pas vraie, ou ne l'a pas été), on met le verbe à l'**imparfait** après *αν* et après *θα*.\n- Présent irréel : *Αν είχα χρόνο, θα ερχόμουν.* (Si j'avais le temps, je viendrais.)\n- Passé irréel : *είχα* + participe invariable dans les deux parties : *Αν είχα πάει, θα είχα δει.* (Si j'étais allé, j'aurais vu.)\n- *Αν* garde le même sens ; on peut y mettre *δεν* : *Αν δεν έβρεχε, θα πηγαίναμε.*\n\n| situation | après *αν* | après *θα* |\n|---|---|---|\n| présent irréel | *είχα, ήμουν, έβρεχε* | *ερχόμουν, πήγαινα* |\n| passé irréel | *είχα πάει* | *θα είχα δει* |\n| exemple | *Αν ήμουν πλούσιος* | *θα ταξίδευα* |\n| exemple | *Αν είχαμε πάρει ομπρέλα* | *δεν θα είχαμε βραχεί* |\n\n**Piège :** en français, après *si* + imparfait on met le conditionnel (*je viendrais*) ; en grec, il n'y a **pas** de forme spéciale : c'est l'imparfait des deux côtés. Ne mettez jamais *θα* après *αν*."
+      },
+      "exercises": [
+        "ex.el.ypo-protasi-eicha-01",
+        "ex.el.ypo-protasi-eicha-02",
+        "ex.el.ypo-protasi-eicha-03",
+        "ex.el.ypo-protasi-eicha-04",
+        "ex.el.ypo-protasi-eicha-05",
+        "ex.el.ypo-protasi-eicha-06",
+        "ex.el.ypo-protasi-eicha-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypo-protasi-eicha-01",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αν {{είχα}} χρόνο, θα ερχόμουν. (έχω)",
+      "fr": "Si j'avais le temps, je viendrais.",
+      "accept": {
+        "1": [
+          "είχα"
+        ]
+      },
+      "explain": {
+        "fr": "Condition irréelle au présent : imparfait après *αν*."
+      },
+      "see": [
+        "gram.el.ypo-protasi-eicha"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypo-protasi-eicha-02",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αν είχα χρόνο, θα {{ερχόμουν}} μαζί σας. (έρχομαι)",
+      "fr": "Si j'avais le temps, je viendrais avec vous.",
+      "accept": {
+        "1": [
+          "ερχόμουν",
+          "ερχόμουνα"
+        ]
+      },
+      "explain": {
+        "fr": "Après *θα*, l'imparfait de *έρχομαι* : *ερχόμουν* (ou *ερχόμουνα*)."
+      },
+      "see": [
+        "gram.el.ypo-protasi-eicha"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypo-protasi-eicha-03",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αν {{ήμουν}} πλούσιος, θα ταξίδευα παντού. (είμαι)",
+      "fr": "Si j'étais riche, je voyagerais partout.",
+      "accept": {
+        "1": [
+          "ήμουν",
+          "ήμουνα"
+        ]
+      },
+      "explain": {
+        "fr": "Imparfait de *είμαι* : *ήμουν*, après *αν*."
+      },
+      "see": [
+        "gram.el.ypo-protasi-eicha"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypo-protasi-eicha-04",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αν δεν {{έβρεχε}}, θα πηγαίναμε στη θάλασσα. (βρέχω)",
+      "fr": "S'il ne pleuvait pas, nous irions à la mer.",
+      "accept": {
+        "1": [
+          "έβρεχε"
+        ]
+      },
+      "explain": {
+        "fr": "Imparfait de *βρέχω* : *έβρεχε* (3e personne)."
+      },
+      "see": [
+        "gram.el.ypo-protasi-eicha"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypo-protasi-eicha-05",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αν {{είχα}} πάει νωρίς, θα είχα δει τη συναυλία.",
+      "fr": "Si j'étais allé tôt, j'aurais vu le concert.",
+      "accept": {
+        "1": [
+          "είχα"
+        ]
+      },
+      "explain": {
+        "fr": "Passé irréel : *είχα* + participe (*πάει*) après *αν*."
+      },
+      "see": [
+        "gram.el.ypo-protasi-eicha"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypo-protasi-eicha-06",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αν είχαμε πάρει ομπρέλα, δεν θα {{είχαμε}} βραχεί.",
+      "fr": "Si nous avions pris un parapluie, nous n'aurions pas été mouillés.",
+      "accept": {
+        "1": [
+          "είχαμε"
+        ]
+      },
+      "explain": {
+        "fr": "Dans la partie en *θα* aussi, on emploie *είχαμε* + participe (*βραχεί*)."
+      },
+      "see": [
+        "gram.el.ypo-protasi-eicha"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypo-protasi-eicha-07",
+      "level": "B2",
+      "tags": [
+        "gram:ypo-protasi-eicha"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αν είχες ρωτήσει, θα σου {{είχα}} πει.",
+      "fr": "Si tu avais demandé, je te l'aurais dit.",
+      "accept": {
+        "1": [
+          "είχα"
+        ]
+      },
+      "explain": {
+        "fr": "Passé irréel : *θα* + *είχα* + participe invariable (*πει*)."
+      },
+      "see": [
+        "gram.el.ypo-protasi-eicha"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.metochi-menos",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "fr": "Le participe en -μένος",
+      "title": {
+        "fr": "Le participe en -μένος"
+      },
+      "teaser": "γραμμένο · κουρασμένη · το αγαπημένο μου τραγούδι",
+      "body": {
+        "fr": "- Le participe passé passif se termine en **-μένος, -μένη, -μένο**. Il s'emploie comme un adjectif et indique un **résultat** : *Το γράμμα είναι γραμμένο.* (La lettre est écrite.)\n- Il s'accorde en genre, nombre et cas avec le nom : *κουρασμένος, κουρασμένη, κουρασμένο ; κουρασμένοι, κουρασμένες, κουρασμένα*.\n- On le forme depuis le thème de l'aoriste : *κουράζω* → *κουρασμένος*, *ντύνω* → *ντυμένος*, *ξεχνώ* → *ξεχασμένος*.\n- Avec *έχω*, le participe s'accorde avec le complément d'objet : *Έχω γραμμένο το γράμμα.* (J'ai la lettre écrite.), *Έχω γραμμένες δύο επιστολές.*\n\n| verbe | participe |\n|---|---|\n| *γράφω* | *γραμμένος* |\n| *κουράζω* | *κουρασμένος* |\n| *ντύνω* | *ντυμένος* |\n| *στρώνω* | *στρωμένος* |\n| *αγαπώ* | *αγαπημένος* |\n\n**Piège :** quelques verbes ont un participe irrégulier (*ανοίγω* → *ανοιχτός*, *κλείνω* → *κλειστός*). Et le participe n'est **pas** le passé composé : *Έχω γράψει* (j'ai écrit) est autre chose que *Το γράμμα είναι γραμμένο* (la lettre est écrite : c'est un résultat, pas une action de « moi »)."
+      },
+      "exercises": [
+        "ex.el.metochi-menos-01",
+        "ex.el.metochi-menos-02",
+        "ex.el.metochi-menos-03",
+        "ex.el.metochi-menos-04",
+        "ex.el.metochi-menos-05",
+        "ex.el.metochi-menos-06",
+        "ex.el.metochi-menos-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.metochi-menos-01",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το γράμμα είναι {{γραμμένο}}. (γράφω)",
+      "fr": "La lettre est écrite.",
+      "accept": {
+        "1": [
+          "γραμμένο"
+        ]
+      },
+      "explain": {
+        "fr": "*Γράμμα* est neutre : le participe prend la forme neutre *-μένο*."
+      },
+      "see": [
+        "gram.el.metochi-menos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.metochi-menos-02",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η Μαρία είναι πολύ {{κουρασμένη}}. (κουράζω)",
+      "fr": "Marie est très fatiguée.",
+      "accept": {
+        "1": [
+          "κουρασμένη"
+        ]
+      },
+      "explain": {
+        "fr": "Sujet féminin : *-μένη*."
+      },
+      "see": [
+        "gram.el.metochi-menos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.metochi-menos-03",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Τα παιδιά είναι ήδη {{ντυμένα}}. (ντύνω)",
+      "fr": "Les enfants sont déjà habillés.",
+      "accept": {
+        "1": [
+          "ντυμένα"
+        ]
+      },
+      "explain": {
+        "fr": "Pluriel neutre : *-μένα*."
+      },
+      "see": [
+        "gram.el.metochi-menos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.metochi-menos-04",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το τραπέζι είναι {{στρωμένο}}. (στρώνω)",
+      "fr": "La table est mise.",
+      "accept": {
+        "1": [
+          "στρωμένο"
+        ]
+      },
+      "explain": {
+        "fr": "*Τραπέζι* est neutre : *στρωμένο*."
+      },
+      "see": [
+        "gram.el.metochi-menos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.metochi-menos-05",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Οι τσάντες είναι {{φορτωμένες}} στο αυτοκίνητο. (φορτώνω)",
+      "fr": "Les sacs sont chargés dans la voiture.",
+      "accept": {
+        "1": [
+          "φορτωμένες"
+        ]
+      },
+      "explain": {
+        "fr": "*Τσάντες* est féminin pluriel : *-μένες*."
+      },
+      "see": [
+        "gram.el.metochi-menos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.metochi-menos-06",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αυτό είναι το {{αγαπημένο}} μου τραγούδι. (αγαπώ)",
+      "fr": "C'est ma chanson préférée.",
+      "accept": {
+        "1": [
+          "αγαπημένο"
+        ]
+      },
+      "explain": {
+        "fr": "*Αγαπημένος* veut dire « préféré » ; ici le nom est neutre."
+      },
+      "see": [
+        "gram.el.metochi-menos"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.metochi-menos-07",
+      "level": "B2",
+      "tags": [
+        "gram:metochi-menos"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Τα κλειδιά είναι {{ξεχασμένα}} στο σπίτι. (ξεχνώ)",
+      "fr": "Les clés sont oubliées à la maison.",
+      "accept": {
+        "1": [
+          "ξεχασμένα"
+        ]
+      },
+      "explain": {
+        "fr": "*Ξεχνώ* a pour participe *ξεχασμένος* ; ici au neutre pluriel."
+      },
+      "see": [
+        "gram.el.metochi-menos"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.ontas",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "fr": "Le gérondif : γράφοντας",
+      "title": {
+        "fr": "Le gérondif : γράφοντας"
+      },
+      "teaser": "διαβάζοντας · τραγουδώντας · έχοντας",
+      "body": {
+        "fr": "- Le gérondif (forme en **-οντας / -ώντας**) dit **comment** ou **pendant que** : *Περπατάω ακούγοντας μουσική.* (Je marche en écoutant de la musique.)\n- Il est **invariable** et le sujet est le même que celui du verbe principal.\n- Verbes en *-ω* : thème du présent + **-οντας** : *γράφω* → *γράφοντας*, *διαβάζω* → *διαβάζοντας*.\n- Verbes en *-ώ / -άω* : **-ώντας** : *μιλάω* → *μιλώντας*, *τραγουδάω* → *τραγουδώντας*.\n- Quelques formes à retenir : *έχω* → *έχοντας*, *λέω* → *λέγοντας*, *τρώω* → *τρώγοντας*, *είμαι* → *όντας*.\n\n| verbe | gérondif |\n|---|---|\n| *πίνω* | *πίνοντας* |\n| *βλέπω* | *βλέποντας* |\n| *κάνω* | *κάνοντας* |\n| *οδηγώ* | *οδηγώντας* |\n| *λέω* | *λέγοντας* |\n\n**Piège :** en français le gérondif s'emploie avec *en* ; en grec il n'y a **pas** de préposition : *Μιλάει τρώγοντας* (Il parle en mangeant), jamais *σε* ou *με*."
+      },
+      "exercises": [
+        "ex.el.ontas-01",
+        "ex.el.ontas-02",
+        "ex.el.ontas-03",
+        "ex.el.ontas-04",
+        "ex.el.ontas-05",
+        "ex.el.ontas-06",
+        "ex.el.ontas-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ontas-01",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Διαβάζει εφημερίδα {{πίνοντας}} καφέ. (πίνω)",
+      "fr": "Il lit le journal en buvant un café.",
+      "accept": {
+        "1": [
+          "πίνοντας"
+        ]
+      },
+      "explain": {
+        "fr": "Thème *πιν-* + *-οντας*."
+      },
+      "see": [
+        "gram.el.ontas"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ontas-02",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Περπατάω {{ακούγοντας}} μουσική. (ακούω)",
+      "fr": "Je marche en écoutant de la musique.",
+      "accept": {
+        "1": [
+          "ακούγοντας"
+        ]
+      },
+      "explain": {
+        "fr": "*Ακούω* donne *ακούγοντας* (avec γ)."
+      },
+      "see": [
+        "gram.el.ontas"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ontas-03",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η γιαγιά μαγειρεύει {{τραγουδώντας}}. (τραγουδάω)",
+      "fr": "Grand-mère cuisine en chantant.",
+      "accept": {
+        "1": [
+          "τραγουδώντας"
+        ]
+      },
+      "explain": {
+        "fr": "Verbes en *-άω* : gérondif en **-ώντας**."
+      },
+      "see": [
+        "gram.el.ontas"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ontas-04",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Βλέποντας}} τη βροχή, έμεινα σπίτι. (βλέπω)",
+      "fr": "En voyant la pluie, je suis resté à la maison.",
+      "accept": {
+        "1": [
+          "Βλέποντας"
+        ]
+      },
+      "explain": {
+        "fr": "Thème *βλεπ-* + *-οντας*."
+      },
+      "see": [
+        "gram.el.ontas"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ontas-05",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Έχοντας}} λίγο χρόνο, πήραμε ταξί. (έχω)",
+      "fr": "Ayant peu de temps, nous avons pris un taxi.",
+      "accept": {
+        "1": [
+          "Έχοντας"
+        ]
+      },
+      "explain": {
+        "fr": "Gérondif de *έχω* : *έχοντας*."
+      },
+      "see": [
+        "gram.el.ontas"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ontas-06",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Μαθαίνεις πολλά {{κάνοντας}} λάθη. (κάνω)",
+      "fr": "On apprend beaucoup en faisant des erreurs.",
+      "accept": {
+        "1": [
+          "κάνοντας"
+        ]
+      },
+      "explain": {
+        "fr": "Thème *καν-* + *-οντας*, sans préposition."
+      },
+      "see": [
+        "gram.el.ontas"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ontas-07",
+      "level": "B2",
+      "tags": [
+        "gram:ontas"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Έφυγε {{λέγοντας}} ότι βιάζεται. (λέω)",
+      "fr": "Il est parti en disant qu'il était pressé.",
+      "accept": {
+        "1": [
+          "λέγοντας"
+        ]
+      },
+      "explain": {
+        "fr": "Le gérondif de *λέω* est irrégulier : *λέγοντας*."
+      },
+      "see": [
+        "gram.el.ontas"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.aplo-apodosi",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "fr": "Le discours rapporté",
+      "title": {
+        "fr": "Le discours rapporté"
+      },
+      "teaser": "Είπε ότι θα έρθει · Ρώτησε αν έφαγα · Μου είπε να περιμένω",
+      "body": {
+        "fr": "- Pour rapporter une affirmation : verbe de parole + **ότι** (ou **πως**) : *Είπε ότι είναι κουρασμένος.*\n- Pour rapporter une question fermée : **αν** : *Ρώτησε αν έφαγα.* Avec un mot interrogatif, on le garde : *Ρώτησε πού είναι η στάση.*\n- Pour rapporter un ordre ou une demande : **να** + subjonctif : *Μου είπε να περιμένω.*\n- Les personnes changent comme en français (*εγώ* → *αυτός*), mais, en général, le **temps ne recule pas** : le présent reste au présent (*Είπε ότι είναι κουρασμένος*) ; l'imparfait est possible si l'on veut situer l'état dans le passé (*Είπε ότι ήταν κουρασμένος*).\n\n| discours direct | discours rapporté |\n|---|---|\n| *Μένω στην Πάτρα.* | *Λέει ότι μένει στην Πάτρα.* |\n| *Θα έρθω αύριο.* | *Είπε ότι θα έρθει αύριο.* |\n| *Έφαγες;* | *Ρώτησε αν έφαγα.* |\n| *Περίμενε!* | *Μου είπε να περιμένω.* |\n\n**Piège :** ne confondez pas **ότι** (conjonction : *que*) et **ό,τι** (*tout ce que*). Et après *είπα*, ne mettez pas *να* pour une simple information : *Είπε ότι…* mais *Είπε να…* (il a dit de…)."
+      },
+      "exercises": [
+        "ex.el.aplo-apodosi-01",
+        "ex.el.aplo-apodosi-02",
+        "ex.el.aplo-apodosi-03",
+        "ex.el.aplo-apodosi-04",
+        "ex.el.aplo-apodosi-05",
+        "ex.el.aplo-apodosi-06",
+        "ex.el.aplo-apodosi-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aplo-apodosi-01",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ο Γιάννης είπε {{ότι}} είναι κουρασμένος.",
+      "fr": "Jean a dit qu'il est fatigué.",
+      "accept": {
+        "1": [
+          "ότι",
+          "πως"
+        ]
+      },
+      "explain": {
+        "fr": "Pour rapporter une information : **ότι** (ou **πως**)."
+      },
+      "see": [
+        "gram.el.aplo-apodosi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aplo-apodosi-02",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η μητέρα ρώτησε {{αν}} έφαγα.",
+      "fr": "Maman a demandé si j'ai mangé.",
+      "accept": {
+        "1": [
+          "αν",
+          "εάν"
+        ]
+      },
+      "explain": {
+        "fr": "Une question fermée rapportée commence par **αν**."
+      },
+      "see": [
+        "gram.el.aplo-apodosi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aplo-apodosi-03",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Μου είπε {{να}} περιμένω.",
+      "fr": "Il m'a dit d'attendre.",
+      "accept": {
+        "1": [
+          "να"
+        ]
+      },
+      "explain": {
+        "fr": "Un ordre rapporté : **να** + subjonctif."
+      },
+      "see": [
+        "gram.el.aplo-apodosi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aplo-apodosi-04",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ο δάσκαλος είπε ότι αύριο {{θα}} έχουμε εξετάσεις.",
+      "fr": "Le professeur a dit que demain nous aurons des examens.",
+      "accept": {
+        "1": [
+          "θα"
+        ]
+      },
+      "explain": {
+        "fr": "Le futur reste futur : *θα* + verbe."
+      },
+      "see": [
+        "gram.el.aplo-apodosi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aplo-apodosi-05",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η Ελένη ρώτησε {{πού}} είναι η στάση.",
+      "fr": "Hélène a demandé où est l'arrêt.",
+      "accept": {
+        "1": [
+          "πού"
+        ]
+      },
+      "explain": {
+        "fr": "On garde le mot interrogatif dans la question rapportée."
+      },
+      "see": [
+        "gram.el.aplo-apodosi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aplo-apodosi-06",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Είπαμε στη Μαρία να {{έρθει}} νωρίς. (έρχομαι)",
+      "fr": "Nous avons dit à Marie de venir tôt.",
+      "accept": {
+        "1": [
+          "έρθει"
+        ]
+      },
+      "explain": {
+        "fr": "Après *να*, le subjonctif aoriste de *έρχομαι* à la 3e personne : *έρθει*."
+      },
+      "see": [
+        "gram.el.aplo-apodosi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aplo-apodosi-07",
+      "level": "B2",
+      "tags": [
+        "gram:aplo-apodosi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ο Νίκος λέει: Μένω στην Πάτρα. → Ο Νίκος λέει ότι {{μένει}} στην Πάτρα. (μένω)",
+      "fr": "Nicolas dit qu'il habite à Patras.",
+      "accept": {
+        "1": [
+          "μένει"
+        ]
+      },
+      "explain": {
+        "fr": "*Εγώ* devient *αυτός* : *μένω* → *μένει*."
+      },
+      "see": [
+        "gram.el.aplo-apodosi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.taxi-lexeon",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "fr": "L’ordre des mots et l’emphase",
+      "title": {
+        "fr": "L’ordre des mots et l’emphase"
+      },
+      "teaser": "Το βιβλίο το διάβασα · Μόνο εσύ · Ούτε εγώ",
+      "body": {
+        "fr": "- L'ordre des mots est **libre** en grec : l'ordre normal est sujet-verbe-complément, mais on place devant le mot sur lequel on insiste.\n- Quand on met en tête un complément connu (le thème de la phrase), on le **reprend** par un pronom : *Το βιβλίο το διάβασα.* *Τον Πέτρο τον είδα.* *Στη Μαρία της έδωσα το βιβλίο.*\n- Mots d'insistance : **μόνο** (seulement), **ακόμα και** (même), **ούτε** (ni, pas même).\n- Pour mettre en relief, on emploie aussi **είναι… που** : *Είναι ο Γιάννης που μου τηλεφώνησε.* (C'est Jean qui m'a téléphoné.)\n\n| ordre neutre | avec emphase |\n|---|---|\n| *Διάβασα το βιβλίο.* | *Το βιβλίο το διάβασα.* |\n| *Είδα τον Πέτρο.* | *Τον Πέτρο τον είδα.* |\n| *Η Μαρία ξέρει.* | *Μόνο η Μαρία ξέρει.* |\n| *Ο παππούς χόρεψε.* | *Ακόμα και ο παππούς χόρεψε.* |\n\n**Piège :** quand le complément placé devant le verbe est un thème connu, le pronom de reprise (*το, τον, της…*) est **obligatoire** : *Το βιβλίο το διάβασα* (comme en français : *Ce livre, je l'ai lu*). Si l'on oppose fortement (*ΤΟ ΒΙΒΛΙΟ διάβασα, όχι το περιοδικό*), on le met sans pronom."
+      },
+      "exercises": [
+        "ex.el.taxi-lexeon-01",
+        "ex.el.taxi-lexeon-02",
+        "ex.el.taxi-lexeon-03",
+        "ex.el.taxi-lexeon-04",
+        "ex.el.taxi-lexeon-05",
+        "ex.el.taxi-lexeon-06",
+        "ex.el.taxi-lexeon-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.taxi-lexeon-01",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το βιβλίο {{το}} διάβασα χθες.",
+      "fr": "Ce livre, je l'ai lu hier.",
+      "accept": {
+        "1": [
+          "το"
+        ]
+      },
+      "explain": {
+        "fr": "Complément placé en tête : on le reprend par le pronom *το*."
+      },
+      "see": [
+        "gram.el.taxi-lexeon"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.taxi-lexeon-02",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Τον Πέτρο {{τον}} είδα στο μαγαζί.",
+      "fr": "Pierre, je l'ai vu au magasin.",
+      "accept": {
+        "1": [
+          "τον"
+        ]
+      },
+      "explain": {
+        "fr": "*Πέτρο* est masculin à l'accusatif : pronom de reprise *τον*."
+      },
+      "see": [
+        "gram.el.taxi-lexeon"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.taxi-lexeon-03",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Στη Μαρία {{της}} έδωσα το βιβλίο.",
+      "fr": "À Marie, j'ai donné le livre.",
+      "accept": {
+        "1": [
+          "της"
+        ]
+      },
+      "explain": {
+        "fr": "Complément indirect féminin en tête : reprise par *της*."
+      },
+      "see": [
+        "gram.el.taxi-lexeon"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.taxi-lexeon-04",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ακόμα {{και}} ο παππούς χόρεψε.",
+      "fr": "Même grand-père a dansé.",
+      "accept": {
+        "1": [
+          "και"
+        ]
+      },
+      "explain": {
+        "fr": "L'expression d'insistance est **ακόμα και**."
+      },
+      "see": [
+        "gram.el.taxi-lexeon"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.taxi-lexeon-05",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Μόνο}} εσύ μπορείς να με βοηθήσεις.",
+      "fr": "Toi seul peux m'aider.",
+      "accept": {
+        "1": [
+          "Μόνο"
+        ]
+      },
+      "explain": {
+        "fr": "**Μόνο** place l'insistance sur le mot qui suit."
+      },
+      "see": [
+        "gram.el.taxi-lexeon"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.taxi-lexeon-06",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Ούτε}} εγώ ξέρω.",
+      "fr": "Moi non plus, je ne sais pas.",
+      "accept": {
+        "1": [
+          "Ούτε"
+        ]
+      },
+      "explain": {
+        "fr": "**Ούτε** + sujet : « pas même / moi non plus »."
+      },
+      "see": [
+        "gram.el.taxi-lexeon"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.taxi-lexeon-07",
+      "level": "B2",
+      "tags": [
+        "gram:taxi-lexeon"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Είναι ο Γιάννης {{που}} μου τηλεφώνησε.",
+      "fr": "C'est Jean qui m'a téléphoné.",
+      "accept": {
+        "1": [
+          "που"
+        ]
+      },
+      "explain": {
+        "fr": "Mise en relief : **είναι… που**."
+      },
+      "see": [
+        "gram.el.taxi-lexeon"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.ypertatiko",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "fr": "Les superlatifs",
+      "title": {
+        "fr": "Les superlatifs"
+      },
+      "teaser": "ο πιο όμορφος · ο καλύτερος · πάρα πολύ",
+      "body": {
+        "fr": "- **Superlatif relatif** : article + **πιο** + adjectif : *η πιο όμορφη παραλία* (la plus belle plage).\n- Avec les comparatifs en *-τερος* : article + comparatif : *ο μεγαλύτερος, η ψηλότερη, το καλύτερο*. Le nom prend aussi son article : *ο καλύτερος φίλος μου*.\n- À retenir : *καλός* → *καλύτερος* et *κακός* → *χειρότερος* (irréguliers) ; *μεγάλος* → *μεγαλύτερος* et *μικρός* → *μικρότερος* (réguliers, mais qui veulent aussi dire « plus âgé » et « plus jeune »).\n- « Parmi / de » se dit **από** ou **του, της, των** : *η μικρότερη από τα αδέλφια*.\n- **Superlatif absolu** : *πάρα πολύ*, *εξαιρετικά*, ou *-ότατος* en langue soignée.\n\n| adjectif | superlatif |\n|---|---|\n| *όμορφη* | *η πιο όμορφη* |\n| *καλός* | *ο καλύτερος* |\n| *κακό* | *το χειρότερο* |\n| *ψηλό* | *το ψηλότερο* |\n| *μεγάλη* | *η μεγαλύτερη* |\n\n**Piège :** l'article est **obligatoire** devant *πιο* pour dire « le plus », comme en français ; sans article, *πιο* est un simple comparatif (*Είναι πιο ψηλός από μένα.*)."
+      },
+      "exercises": [
+        "ex.el.ypertatiko-01",
+        "ex.el.ypertatiko-02",
+        "ex.el.ypertatiko-03",
+        "ex.el.ypertatiko-04",
+        "ex.el.ypertatiko-05",
+        "ex.el.ypertatiko-06",
+        "ex.el.ypertatiko-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypertatiko-01",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αυτή είναι η {{πιο}} όμορφη παραλία του νησιού.",
+      "fr": "C'est la plus belle plage de l'île.",
+      "accept": {
+        "1": [
+          "πιο"
+        ]
+      },
+      "explain": {
+        "fr": "Superlatif : article + **πιο** + adjectif."
+      },
+      "see": [
+        "gram.el.ypertatiko"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypertatiko-02",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ο Πέτρος είναι ο {{καλύτερος}} φίλος μου. (καλός)",
+      "fr": "Pierre est mon meilleur ami.",
+      "accept": {
+        "1": [
+          "καλύτερος"
+        ]
+      },
+      "explain": {
+        "fr": "*Καλός* a un comparatif irrégulier : *καλύτερος*."
+      },
+      "see": [
+        "gram.el.ypertatiko"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypertatiko-03",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αυτό ήταν το {{χειρότερο}} φαγητό της ζωής μου. (κακός)",
+      "fr": "C'était le pire repas de ma vie.",
+      "accept": {
+        "1": [
+          "χειρότερο"
+        ]
+      },
+      "explain": {
+        "fr": "*Κακός* → *χειρότερος* ; ici au neutre."
+      },
+      "see": [
+        "gram.el.ypertatiko"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypertatiko-04",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η Μαρία είναι η {{μεγαλύτερη}} αδελφή. (μεγάλη)",
+      "fr": "Marie est la sœur aînée.",
+      "accept": {
+        "1": [
+          "μεγαλύτερη"
+        ]
+      },
+      "explain": {
+        "fr": "Comparatif en *-τερη* au féminin ; sens « aînée »."
+      },
+      "see": [
+        "gram.el.ypertatiko"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypertatiko-05",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αυτό είναι το {{ψηλότερο}} βουνό της περιοχής. (ψηλός)",
+      "fr": "C'est la plus haute montagne de la région.",
+      "accept": {
+        "1": [
+          "ψηλότερο"
+        ]
+      },
+      "explain": {
+        "fr": "*Ψηλός* + *-ότερος* : *ψηλότερο* au neutre."
+      },
+      "see": [
+        "gram.el.ypertatiko"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypertatiko-06",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το φαγητό ήταν {{πάρα}} πολύ νόστιμο.",
+      "fr": "Le repas était extrêmement bon.",
+      "accept": {
+        "1": [
+          "πάρα"
+        ]
+      },
+      "explain": {
+        "fr": "**Πάρα πολύ** donne un superlatif absolu."
+      },
+      "see": [
+        "gram.el.ypertatiko"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.ypertatiko-07",
+      "level": "B2",
+      "tags": [
+        "gram:ypertatiko"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η Άννα είναι η μικρότερη {{από}} τα τρία αδέλφια.",
+      "fr": "Anna est la plus jeune des trois frères et sœurs.",
+      "accept": {
+        "1": [
+          "από"
+        ]
+      },
+      "explain": {
+        "fr": "« Parmi, de » après un superlatif : **από**."
+      },
+      "see": [
+        "gram.el.ypertatiko"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.schetiki-opoios",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "fr": "Le relatif soutenu : ο οποίος, όποιος, όσος",
+      "title": {
+        "fr": "Le relatif soutenu : ο οποίος, όποιος, όσος"
+      },
+      "teaser": "η κοπέλα η οποία · όποιος θέλει · όσα θέλεις",
+      "body": {
+        "fr": "- **Ο οποίος, η οποία, το οποίο** s'accorde en genre et nombre avec le nom qu'il remplace, et prend le cas exigé dans sa propre proposition.\n- Il remplace **που**, surtout à l'écrit, et c'est la forme normale après une préposition : *η γυναίκα με την οποία μιλούσα*. (À l'oral, on dit aussi *η γυναίκα που μιλούσα μαζί της*, avec un pronom.)\n- **Όποιος** : *quiconque, celui qui* ; **όσος** : *tout ce qui, autant que* ; **όποιο** : *n'importe quel*.\n\n| nom | relatif |\n|---|---|\n| masculin singulier | *ο οποίος* |\n| féminin singulier | *η οποία* |\n| neutre singulier | *το οποίο* |\n| masculin pluriel | *οι οποίοι* |\n| accusatif féminin | *την οποία* |\n\nExemples : *Η κοπέλα, η οποία μένει δίπλα μας, είναι γιατρός.* — *Όποιος θέλει, μπορεί να έρθει.* — *Πάρε όσα θέλεις.*\n\n**Piège :** ne dites pas *με που*. Après une préposition, on emploie *ο οποίος* (*με την οποία*) ; *που* seul ne suffit pas."
+      },
+      "exercises": [
+        "ex.el.schetiki-opoios-01",
+        "ex.el.schetiki-opoios-02",
+        "ex.el.schetiki-opoios-03",
+        "ex.el.schetiki-opoios-04",
+        "ex.el.schetiki-opoios-05",
+        "ex.el.schetiki-opoios-06",
+        "ex.el.schetiki-opoios-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.schetiki-opoios-01",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η κοπέλα, {{η οποία}} μένει δίπλα μας, είναι γιατρός.",
+      "fr": "La jeune femme qui habite à côté de chez nous est médecin.",
+      "accept": {
+        "1": [
+          "η οποία",
+          "που"
+        ]
+      },
+      "explain": {
+        "fr": "*Κοπέλα* est féminin singulier, sujet du verbe : *η οποία*."
+      },
+      "see": [
+        "gram.el.schetiki-opoios"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.schetiki-opoios-02",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το βιβλίο, {{το οποίο}} διάβασα, είναι ωραίο.",
+      "fr": "Le livre que j'ai lu est beau.",
+      "accept": {
+        "1": [
+          "το οποίο",
+          "που"
+        ]
+      },
+      "explain": {
+        "fr": "*Βιβλίο* est neutre singulier ; ici complément d'objet : *το οποίο*."
+      },
+      "see": [
+        "gram.el.schetiki-opoios"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.schetiki-opoios-03",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Οι φίλοι, {{οι οποίοι}} ήρθαν χθες, μένουν στο ξενοδοχείο.",
+      "fr": "Les amis qui sont venus hier logent à l'hôtel.",
+      "accept": {
+        "1": [
+          "οι οποίοι",
+          "που"
+        ]
+      },
+      "explain": {
+        "fr": "*Φίλοι* est masculin pluriel : *οι οποίοι*."
+      },
+      "see": [
+        "gram.el.schetiki-opoios"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.schetiki-opoios-04",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η γυναίκα, με {{την οποία}} μιλούσα, είναι δασκάλα.",
+      "fr": "La femme avec qui je parlais est institutrice.",
+      "accept": {
+        "1": [
+          "την οποία"
+        ]
+      },
+      "explain": {
+        "fr": "Après la préposition *με*, accusatif féminin : *την οποία*."
+      },
+      "see": [
+        "gram.el.schetiki-opoios"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.schetiki-opoios-05",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Όποιος}} θέλει, μπορεί να έρθει.",
+      "fr": "Qui veut peut venir.",
+      "accept": {
+        "1": [
+          "Όποιος"
+        ]
+      },
+      "explain": {
+        "fr": "**Όποιος** signifie « quiconque »."
+      },
+      "see": [
+        "gram.el.schetiki-opoios"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.schetiki-opoios-06",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Πάρε {{όσα}} θέλεις.",
+      "fr": "Prends autant (de choses) que tu veux.",
+      "accept": {
+        "1": [
+          "όσα"
+        ]
+      },
+      "explain": {
+        "fr": "**Όσος** : « autant que » ; ici neutre pluriel *όσα*."
+      },
+      "see": [
+        "gram.el.schetiki-opoios"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.schetiki-opoios-07",
+      "level": "B2",
+      "tags": [
+        "gram:schetiki-opoios"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Διάλεξε {{όποιο}} βιβλίο θέλεις.",
+      "fr": "Choisis le livre que tu veux.",
+      "accept": {
+        "1": [
+          "όποιο"
+        ]
+      },
+      "explain": {
+        "fr": "*Όποιο* + nom neutre : « n'importe quel »"
+      },
+      "see": [
+        "gram.el.schetiki-opoios"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.apoteleso",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "fr": "Conséquence et but : ώστε, για να, έτσι ώστε",
+      "title": {
+        "fr": "Conséquence et but : ώστε, για να, έτσι ώστε"
+      },
+      "teaser": "τόσο γρήγορα που · για να προλάβουμε · ώστε να",
+      "body": {
+        "fr": "- **Conséquence** : *τόσο / τόση / τόσο… που* (ou *ώστε*) + verbe à l'indicatif : *Έτρεξε τόσο γρήγορα που κουράστηκε.*\n- **But** : **για να** + subjonctif (même sujet ou non) : *Φεύγουμε νωρίς για να προλάβουμε το λεωφορείο.*\n- **Ώστε να** et **έτσι ώστε να** expriment le but de façon plus soignée : *Μίλησε έτσι ώστε όλοι να τον ακούσουν.*\n- *Ώστε* sans *να* (+ indicatif) exprime la conséquence : *Ήταν τόσο κουρασμένος ώστε κοιμήθηκε αμέσως.*\n\n| idée | tournure |\n|---|---|\n| conséquence | *τόσο… που / ώστε* |\n| but | *για να* |\n| but soutenu | *ώστε να, έτσι ώστε να* |\n\n**Piège :** pour le but, le français dit *pour* + infinitif (*pour attraper*) ; en grec, on a toujours un verbe conjugué après *να* : *για να προλάβω*, *για να φάμε*. Et ne mettez pas *να* dans la conséquence en *που*."
+      },
+      "exercises": [
+        "ex.el.apoteleso-01",
+        "ex.el.apoteleso-02",
+        "ex.el.apoteleso-03",
+        "ex.el.apoteleso-04",
+        "ex.el.apoteleso-05",
+        "ex.el.apoteleso-06",
+        "ex.el.apoteleso-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.apoteleso-01",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Έτρεξε τόσο γρήγορα {{που}} κουράστηκε.",
+      "fr": "Il a couru si vite qu'il s'est fatigué.",
+      "accept": {
+        "1": [
+          "που",
+          "ώστε"
+        ]
+      },
+      "explain": {
+        "fr": "Conséquence : *τόσο… που* (ou *ώστε*)."
+      },
+      "see": [
+        "gram.el.apoteleso"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.apoteleso-02",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Μιλάω αργά {{για}} να με καταλαβαίνουν.",
+      "fr": "Je parle lentement pour qu'on me comprenne.",
+      "accept": {
+        "1": [
+          "για",
+          "ώστε"
+        ]
+      },
+      "explain": {
+        "fr": "But : **για να** + subjonctif."
+      },
+      "see": [
+        "gram.el.apoteleso"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.apoteleso-03",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ήταν τόσο κουρασμένος {{ώστε}} κοιμήθηκε αμέσως.",
+      "fr": "Il était si fatigué qu'il s'est endormi tout de suite.",
+      "accept": {
+        "1": [
+          "ώστε",
+          "που"
+        ]
+      },
+      "explain": {
+        "fr": "Conséquence : *ώστε* + indicatif (ou *που*)."
+      },
+      "see": [
+        "gram.el.apoteleso"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.apoteleso-04",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Φεύγουμε νωρίς {{για}} να προλάβουμε το λεωφορείο.",
+      "fr": "Nous partons tôt pour attraper le bus.",
+      "accept": {
+        "1": [
+          "για",
+          "ώστε"
+        ]
+      },
+      "explain": {
+        "fr": "But : **για να**."
+      },
+      "see": [
+        "gram.el.apoteleso"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.apoteleso-05",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Μίλησε {{έτσι}} ώστε όλοι να τον ακούσουν.",
+      "fr": "Il a parlé de façon que tout le monde l'entende.",
+      "accept": {
+        "1": [
+          "έτσι"
+        ]
+      },
+      "explain": {
+        "fr": "But soutenu : **έτσι ώστε να**."
+      },
+      "see": [
+        "gram.el.apoteleso"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.apoteleso-06",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Πήγε στο φούρνο {{για}} να αγοράσει ψωμί.",
+      "fr": "Il est allé à la boulangerie pour acheter du pain.",
+      "accept": {
+        "1": [
+          "για",
+          "ώστε"
+        ]
+      },
+      "explain": {
+        "fr": "But : **για να** + subjonctif."
+      },
+      "see": [
+        "gram.el.apoteleso"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.apoteleso-07",
+      "level": "B2",
+      "tags": [
+        "gram:apoteleso"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Βιάσου {{ώστε}} να μην αργήσουμε.",
+      "fr": "Dépêche-toi pour que nous ne soyons pas en retard.",
+      "accept": {
+        "1": [
+          "ώστε",
+          "για"
+        ]
+      },
+      "explain": {
+        "fr": "But : **ώστε να** + subjonctif."
+      },
+      "see": [
+        "gram.el.apoteleso"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.aitia-epeidi",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "fr": "Cause et concession : επειδή, αφού, παρότι",
+      "title": {
+        "fr": "Cause et concession : επειδή, αφού, παρότι"
+      },
+      "teaser": "επειδή έβρεχε · αφού είσαι εδώ · παρότι έβρεχε",
+      "body": {
+        "fr": "- **Cause** : **επειδή** ou **γιατί** (parce que) : *Έμεινα σπίτι γιατί είχα πυρετό.*\n- **Αφού** : *puisque*, la cause est connue de tous : *Αφού είσαι εδώ, βοήθησέ με.*\n- **Concession** : **παρότι**, **παρόλο που**, **μολονότι** (bien que) + **indicatif** : *Βγήκαμε παρότι έβρεχε.*\n- **Ενώ** : *tandis que* (opposition) : *Εγώ διαβάζω, ενώ εσύ παίζεις.*\n\n| sens | mot | exemple |\n|---|---|---|\n| parce que | *επειδή, γιατί* | *Δεν ήρθα επειδή ήμουν άρρωστος.* |\n| puisque | *αφού* | *Αφού τελείωσες, πάμε.* |\n| bien que | *παρότι, παρόλο που* | *Παρότι κουράστηκε, συνέχισε.* |\n| tandis que | *ενώ* | *Εγώ μένω, ενώ εσύ φεύγεις.* |\n\n**Piège :** en français, *bien que* demande le subjonctif ; en grec, **παρότι / παρόλο που** est suivi de l'**indicatif**, comme *επειδή*. Et ne confondez pas *γιατί* (parce que) avec *γιατί;* (pourquoi ?)."
+      },
+      "exercises": [
+        "ex.el.aitia-epeidi-01",
+        "ex.el.aitia-epeidi-02",
+        "ex.el.aitia-epeidi-03",
+        "ex.el.aitia-epeidi-04",
+        "ex.el.aitia-epeidi-05",
+        "ex.el.aitia-epeidi-06",
+        "ex.el.aitia-epeidi-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitia-epeidi-01",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Δεν ήρθα {{επειδή}} ήμουν άρρωστος.",
+      "fr": "Je ne suis pas venu parce que j'étais malade.",
+      "accept": {
+        "1": [
+          "επειδή",
+          "γιατί",
+          "διότι"
+        ]
+      },
+      "explain": {
+        "fr": "Cause : **επειδή** (ou **γιατί**)."
+      },
+      "see": [
+        "gram.el.aitia-epeidi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitia-epeidi-02",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Αφού}} είσαι εδώ, έλα να φάμε.",
+      "fr": "Puisque tu es là, viens manger.",
+      "accept": {
+        "1": [
+          "Αφού"
+        ]
+      },
+      "explain": {
+        "fr": "**Αφού** présente une cause évidente."
+      },
+      "see": [
+        "gram.el.aitia-epeidi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitia-epeidi-03",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Βγήκαμε {{παρότι}} έβρεχε.",
+      "fr": "Nous sommes sortis bien qu'il pleuve.",
+      "accept": {
+        "1": [
+          "παρότι",
+          "παρόλο που",
+          "μολονότι",
+          "αν και"
+        ]
+      },
+      "explain": {
+        "fr": "Concession : **παρότι** / **παρόλο που** + indicatif."
+      },
+      "see": [
+        "gram.el.aitia-epeidi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitia-epeidi-04",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Έμεινα σπίτι {{γιατί}} είχα πυρετό.",
+      "fr": "Je suis resté à la maison parce que j'avais de la fièvre.",
+      "accept": {
+        "1": [
+          "γιατί",
+          "επειδή",
+          "διότι"
+        ]
+      },
+      "explain": {
+        "fr": "Cause simple : **γιατί** (ou **επειδή**)."
+      },
+      "see": [
+        "gram.el.aitia-epeidi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitia-epeidi-05",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "{{Επειδή}} έχασε το λεωφορείο, έφτασε αργά.",
+      "fr": "Parce qu'il a raté le bus, il est arrivé en retard.",
+      "accept": {
+        "1": [
+          "Επειδή",
+          "Αφού"
+        ]
+      },
+      "explain": {
+        "fr": "La cause en début de phrase : **επειδή** (ou *αφού*)."
+      },
+      "see": [
+        "gram.el.aitia-epeidi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitia-epeidi-06",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Είναι ευτυχισμένος, {{παρόλο}} που δουλεύει πολύ.",
+      "fr": "Il est heureux, bien qu'il travaille beaucoup.",
+      "accept": {
+        "1": [
+          "παρόλο",
+          "παρ’ όλο"
+        ]
+      },
+      "explain": {
+        "fr": "Concession : **παρόλο που** + indicatif."
+      },
+      "see": [
+        "gram.el.aitia-epeidi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aitia-epeidi-07",
+      "level": "B2",
+      "tags": [
+        "gram:aitia-epeidi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Εγώ διαβάζω, {{ενώ}} εσύ παίζεις.",
+      "fr": "Moi je lis, tandis que toi tu joues.",
+      "accept": {
+        "1": [
+          "ενώ"
+        ]
+      },
+      "explain": {
+        "fr": "**Ενώ** exprime l'opposition ou la simultanéité."
+      },
+      "see": [
+        "gram.el.aitia-epeidi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.paragogi",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "fr": "Former des mots : préfixes et suffixes",
+      "title": {
+        "fr": "Former des mots : préfixes et suffixes"
+      },
+      "teaser": "ξαναδιαβάζω · ψαράς · καλοσύνη",
+      "body": {
+        "fr": "- On forme des mots nouveaux en ajoutant un **préfixe** (devant) ou un **suffixe** (derrière).\n- Préfixes utiles : **ξανα-** (de nouveau) : *ξαναδιαβάζω* ; **δυσ-** (mal, difficile) : *δυστυχισμένος* ; **συν- / συμ-** (avec) : *συμμαθητής* ; **α-** (sans) : *άχρωμος*.\n- Suffixes de personnes : **-ας** (*ψαράς*), **-ος** (*ζωγράφος*), **-τής / -τρια** (*μαθητής, μαθήτρια*).\n- Suffixes d'adjectifs : **-ικός / -ικό** : *Ελλάδα* → *ελληνικός*.\n- Suffixes de noms abstraits : **-ύνη** (*καλός* → *καλοσύνη*), **-ότητα** (*ποιότητα*), **-ια / -εια** (*υγεία*).\n\n| mot de base | mot formé |\n|---|---|\n| *διαβάζω* | *ξαναδιαβάζω* |\n| *ψάρι* | *ψαράς* |\n| *καλός* | *καλοσύνη* |\n| *μαθητής* | *συμμαθητής* |\n| *χρώμα* | *άχρωμο* |\n\n**Piège :** *α-* devant une voyelle devient *αν-* : *αν-ίκανος*. Et l'orthographe change parfois : *συν- + μαθητής* donne *συμμαθητής* (n → m devant μ)."
+      },
+      "exercises": [
+        "ex.el.paragogi-01",
+        "ex.el.paragogi-02",
+        "ex.el.paragogi-03",
+        "ex.el.paragogi-04",
+        "ex.el.paragogi-05",
+        "ex.el.paragogi-06",
+        "ex.el.paragogi-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.paragogi-01",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το αντίθετο του «ευτυχισμένος» είναι {{δυστυχισμένος}}. (τύχη)",
+      "fr": "Le contraire de heureux est malheureux.",
+      "accept": {
+        "1": [
+          "δυστυχισμένος",
+          "δυστυχής"
+        ]
+      },
+      "explain": {
+        "fr": "Le préfixe **δυσ-** donne un sens négatif."
+      },
+      "see": [
+        "gram.el.paragogi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.paragogi-02",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Θα το {{ξαναδιαβάσω}} αύριο. (διαβάζω)",
+      "fr": "Je le relirai demain.",
+      "accept": {
+        "1": [
+          "ξαναδιαβάσω"
+        ]
+      },
+      "explain": {
+        "fr": "**Ξανα-** + verbe : « faire de nouveau »."
+      },
+      "see": [
+        "gram.el.paragogi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.paragogi-03",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αυτός που ψαρεύει είναι ο {{ψαράς}}. (ψάρι)",
+      "fr": "Celui qui pêche est le pêcheur.",
+      "accept": {
+        "1": [
+          "ψαράς"
+        ]
+      },
+      "explain": {
+        "fr": "*Ψάρι* + **-ας** : le métier."
+      },
+      "see": [
+        "gram.el.paragogi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.paragogi-04",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αυτό το φαγητό είναι από την Ελλάδα, είναι {{ελληνικό}}. (Ελλάδα)",
+      "fr": "Ce plat vient de Grèce : il est grec.",
+      "accept": {
+        "1": [
+          "ελληνικό"
+        ]
+      },
+      "explain": {
+        "fr": "Le suffixe **-ικός** forme un adjectif ; ici au neutre."
+      },
+      "see": [
+        "gram.el.paragogi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.paragogi-05",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Η μητέρα μου είναι πολύ καλή, έχει μεγάλη {{καλοσύνη}}. (καλός)",
+      "fr": "Ma mère est très gentille : elle a une grande bonté.",
+      "accept": {
+        "1": [
+          "καλοσύνη"
+        ]
+      },
+      "explain": {
+        "fr": "Le suffixe **-ύνη** forme un nom abstrait."
+      },
+      "see": [
+        "gram.el.paragogi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.paragogi-06",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ο {{συμμαθητής}} μου μένει κοντά. (μαθητής)",
+      "fr": "Mon camarade de classe habite près d'ici.",
+      "accept": {
+        "1": [
+          "συμμαθητής"
+        ]
+      },
+      "explain": {
+        "fr": "Le préfixe **συν-** devient *συμ-* devant μ."
+      },
+      "see": [
+        "gram.el.paragogi"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.paragogi-07",
+      "level": "B2",
+      "tags": [
+        "gram:paragogi"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Το νερό χωρίς χρώμα είναι {{άχρωμο}}. (χρώμα)",
+      "fr": "L'eau sans couleur est incolore.",
+      "accept": {
+        "1": [
+          "άχρωμο"
+        ]
+      },
+      "explain": {
+        "fr": "Le préfixe **α-** (sans) : *άχρωμο*."
+      },
+      "see": [
+        "gram.el.paragogi"
+      ]
+    },
+    {
+      "type": "lesson",
+      "id": "gram.el.aoristos-ypotaktiki",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "fr": "Les temps après να et θα : le décor complet",
+      "title": {
+        "fr": "Les temps après να et θα : le décor complet"
+      },
+      "teaser": "να γράψω · να γράφω · θα πάω",
+      "body": {
+        "fr": "- Après **να** (subjonctif) et **θα** (futur), le verbe a deux formes : le **thème du présent** (action qui dure ou se répète) et le **thème de l'aoriste** (action vue comme un tout, une seule fois).\n- *Θέλω να γράψω ένα γράμμα.* (une fois) / *Μου αρέσει να γράφω κάθε μέρα.* (habitude)\n- *Αύριο θα πάω στη θάλασσα.* (une fois) / *Από αύριο θα ξυπνάω νωρίς.* (chaque jour)\n- On emploie l'aoriste pour tenter, vouloir, devoir faire une action précise : *Προσπάθησα να ανοίξω την πόρτα.*\n\n| sens | présent | aoriste |\n|---|---|---|\n| écrire | *να γράφω* | *να γράψω* |\n| aller | *να πηγαίνω* | *να πάω* |\n| partir | *να φεύγω* | *να φύγω* |\n| ouvrir | *να ανοίγω* | *να ανοίξω* |\n| apprendre | *να μαθαίνω* | *να μάθω* |\n\n**Piège :** le français n'a qu'un seul infinitif (*écrire*) ; le grec en a deux. Règle pratique : une action **précise, une fois** → aoriste ; une **habitude** ou une action **qui dure** → présent. *Θα πάω* et *θα πηγαίνω* ne veulent pas dire la même chose."
+      },
+      "exercises": [
+        "ex.el.aoristos-ypotaktiki-01",
+        "ex.el.aoristos-ypotaktiki-02",
+        "ex.el.aoristos-ypotaktiki-03",
+        "ex.el.aoristos-ypotaktiki-04",
+        "ex.el.aoristos-ypotaktiki-05",
+        "ex.el.aoristos-ypotaktiki-06",
+        "ex.el.aoristos-ypotaktiki-07"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aoristos-ypotaktiki-01",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Θέλω να {{γράψω}} ένα γράμμα. (γράφω)",
+      "fr": "Je veux écrire une lettre.",
+      "accept": {
+        "1": [
+          "γράψω"
+        ]
+      },
+      "explain": {
+        "fr": "Action unique : thème de l'aoriste *γραψ-*."
+      },
+      "see": [
+        "gram.el.aoristos-ypotaktiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aoristos-ypotaktiki-02",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Μου αρέσει να {{γράφω}} κάθε μέρα. (γράφω)",
+      "fr": "J'aime écrire tous les jours.",
+      "accept": {
+        "1": [
+          "γράφω"
+        ]
+      },
+      "explain": {
+        "fr": "Habitude (*κάθε μέρα*) : thème du présent."
+      },
+      "see": [
+        "gram.el.aoristos-ypotaktiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aoristos-ypotaktiki-03",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Αύριο θα {{πάω}} στη θάλασσα. (πηγαίνω)",
+      "fr": "Demain j'irai à la mer.",
+      "accept": {
+        "1": [
+          "πάω"
+        ]
+      },
+      "explain": {
+        "fr": "Action unique : aoriste *πάω*."
+      },
+      "see": [
+        "gram.el.aoristos-ypotaktiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aoristos-ypotaktiki-04",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Από αύριο θα {{ξυπνάω}} νωρίς κάθε μέρα. (ξυπνάω)",
+      "fr": "À partir de demain, je me lèverai tôt chaque jour.",
+      "accept": {
+        "1": [
+          "ξυπνάω",
+          "ξυπνώ"
+        ]
+      },
+      "explain": {
+        "fr": "Habitude répétée : thème du présent."
+      },
+      "see": [
+        "gram.el.aoristos-ypotaktiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aoristos-ypotaktiki-05",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Πρέπει να {{φύγουμε}} τώρα. (φεύγω)",
+      "fr": "Nous devons partir maintenant.",
+      "accept": {
+        "1": [
+          "φύγουμε"
+        ]
+      },
+      "explain": {
+        "fr": "Départ précis, une fois : aoriste *φύγουμε*."
+      },
+      "see": [
+        "gram.el.aoristos-ypotaktiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aoristos-ypotaktiki-06",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Ήθελε να {{μάθει}} ελληνικά. (μαθαίνω)",
+      "fr": "Il voulait apprendre le grec.",
+      "accept": {
+        "1": [
+          "μάθει"
+        ]
+      },
+      "explain": {
+        "fr": "Objectif à atteindre : aoriste *μάθει*."
+      },
+      "see": [
+        "gram.el.aoristos-ypotaktiki"
+      ]
+    },
+    {
+      "type": "exercise",
+      "id": "ex.el.aoristos-ypotaktiki-07",
+      "level": "B2",
+      "tags": [
+        "gram:aoristos-ypotaktiki"
+      ],
+      "kind": "cloze",
+      "instruction": {
+        "fr": "Complète la phrase."
+      },
+      "prompt": "Προσπάθησα να {{ανοίξω}} την πόρτα, αλλά δεν μπορούσα. (ανοίγω)",
+      "fr": "J'ai essayé d'ouvrir la porte, mais je n'y arrivais pas.",
+      "accept": {
+        "1": [
+          "ανοίξω"
+        ]
+      },
+      "explain": {
+        "fr": "Tentative précise : aoriste *ανοίξω*."
+      },
+      "see": [
+        "gram.el.aoristos-ypotaktiki"
+      ]
+    }
+  ]
+}

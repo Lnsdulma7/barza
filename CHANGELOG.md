@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.320.0 — 2026-12-31 — Grec : 55 leçons de grammaire et test de niveau (langue masquée)
+
+- 55 leçons de grammaire grecque de A1 à B2 (16 + 14 + 13 + 12), chacune avec au moins 7 exercices, rangées par thème et dans un ordre d'apprentissage.
+- Test de niveau grec de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2.
+- Les 8 boss d'Apprendre grecs sont reliés à leurs leçons.
+- Relecture indépendante (non native) : une trentaine de corrections de règles, de réponses acceptées et d'explications. Validation par un locuteur natif souhaitable.
+- Le grec reste masqué.
+
 ## 0.319.0 — 2026-12-31 — Monde grec : voyage, quête, scènes, histoires, dessins (langue masquée)
 
 - Voyage en 8 étapes (Athènes, Météores, Zagori, Pélion, Corfou, Crète, Cyclades, Mani), 6 alliés, 8 boss de folklore et 8 boss d'Apprendre, 47 scènes du Jeu du jour et 14 histoires, en grec avec traduction française.
