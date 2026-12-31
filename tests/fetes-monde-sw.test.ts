@@ -59,7 +59,7 @@ describe('monde swahili : fêtes', () => {
     expect(jour('krismasi:2027')).toEqual([12, 25])
     expect(jour('ziua-barza:2027')).toEqual([12, 9])
     const { CALENDRIER } = await import('../src/db/fetes-data')
-    expect(CALENDRIER.fetes.filter((f) => f.ferie).map((f) => f.id)).toEqual(['mwaka-mpya', 'idd-el-fitr', 'pasaka', 'wafanyakazi', 'idd-el-hajj', 'kiswahili', 'nane-nane', 'krismasi'])
+    expect(CALENDRIER.fetes.filter((f) => f.ferie).map((f) => f.id)).toEqual(['mwaka-mpya', 'idd-fitr', 'pasaka', 'wafanyakazi', 'idd-hajj', 'kiswahili', 'nane-nane', 'krismasi'])
   })
   it('les deux Idd suivent la table lunaire de 2027 à 2032 ; hors table, pas de fête et pas d’erreur', async () => {
     const { parseOccurrence, FETES } = await import('../src/db/fetes-data')
@@ -68,11 +68,11 @@ describe('monde swahili : fêtes', () => {
     const fitr = [[3, 9], [2, 26], [2, 14], [2, 4], [1, 24], [1, 14]]
     const hajj = [[5, 16], [5, 5], [4, 24], [4, 13], [4, 2], [3, 22]]
     for (const [i, an] of [2027, 2028, 2029, 2030, 2031, 2032].entries()) {
-      expect(jour(`idd-el-fitr:${an}`), `fitr ${an}`).toEqual(fitr[i])
-      expect(jour(`idd-el-hajj:${an}`), `hajj ${an}`).toEqual(hajj[i])
+      expect(jour(`idd-fitr:${an}`), `fitr ${an}`).toEqual(fitr[i])
+      expect(jour(`idd-hajj:${an}`), `hajj ${an}`).toEqual(hajj[i])
     }
     const idd = FETES.filter((f) => f.date.type === 'table')
-    expect(idd.map((f) => f.id)).toEqual(['idd-el-fitr', 'idd-el-hajj'])
+    expect(idd.map((f) => f.id)).toEqual(['idd-fitr', 'idd-hajj'])
     for (const f of idd) {
       expect(f.quand?.fr, f.id).toMatch(/un jour près/)
       expect(dateOf(f, 2026), `${f.id} 2026`).toBeUndefined()

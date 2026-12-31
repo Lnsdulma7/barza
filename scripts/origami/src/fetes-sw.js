@@ -21,7 +21,7 @@ const FETE_ICON_SW = {
     + '<path d="M3,34.4 h7 M29,35 h8 M16,35.8 h8" stroke="#e8f7f4" stroke-width=".8" stroke-linecap="round"/>'
     + esLay(oLeaf('#7a5238', [19, 7], [27.6, 8.8], 1.7) + esBlob('#8f6242', ell(19.4, 6.6, 3.6, 2.5, -14, 10, 0), [18.6, 5.8], 1.3) + ruCercle(16.4, 4, 1.8, '#8f6242', .9) + tri('#d8473f', [15.2, 3.2, 0], [15.2, 5, 0], [12.2, 4.6, .4])) + '<circle cx="16" cy="3.6" r=".5" fill="#f6cf4a"/><path d="M19,9 V10.6 M21,9 V10.6" stroke="#5a3a28" stroke-width=".6"/>',
   /* Idd el-Fitr : la lanterne allumée et le croissant de la nouvelle lune. */
-  'idd-el-fitr': () => esSol(9)
+  'idd-fitr': () => esSol(9)
     + esLay([...Array(9)].map((_, i) => { const p = (k, r, dx) => { const a = (62 + k * 26) * Math.PI / 180; return [13.4 + dx + Math.cos(a) * r, 12.6 + Math.sin(a) * r]; }, w = k => 5.4 * Math.sin(Math.PI * k / 9); return esPli('#f0bf4a', p(i, 10.6, 0), p(i + 1, 10.6, 0), p(i + 1, 10.6 - w(i + 1), 0), p(i, 10.6 - w(i), 0), i % 2 ? .94 : 1.06); }).join(''))
     + star5(32.6, 7, 2.6, '#f6dc8a', 4, .34) + star5(5, 31, 2, '#f6dc8a', 4, .34)
     + swTrait('M20.6,11.4 a3,3 0 1 1 5.8,0', '#b87a2a', 1)
@@ -48,7 +48,7 @@ const FETE_ICON_SW = {
     + esLay(esBlob('#e0708a', [[8.6, 21.6], [20, 24.6], [31.4, 21.6], [24.6, 32], [15.4, 32]], [18, 26], 2.2)) + [[14.4, 25.6], [20, 28], [25.6, 25.6]].map(([x, y]) => dia(x, y, 1.4, '#fdeedd')).join('')
     + esLay(tri('#e0708a', [20, 32.4, 0], [12, 36.8, 0], [17.4, 37, 1]) + tri('#6a2f56', [20, 32.4, 0], [28, 36.8, 0], [22.6, 37, 1])) + kangaB([[14.6, 32], [25.4, 32]], 1.6, ['#6a2f56', '#6a2f56', '#fdeedd'], 3),
   /* Idd el-Hajj : le grand plateau de pilau que l'on partage. */
-  'idd-el-hajj': () => esSol(16)
+  'idd-hajj': () => esSol(16)
     + [[13, 11.4], [19, 9], [27, 11.4]].map(([x, y]) => swTrait(`M${x},${y} q-2.4,-2.6 0,-5 q1.6,-1.8 .4,-3.4`, '#cdbba0', 1.1)).join('')
     + esLay(esBlob('#b9822f', ell(20, 28.6, 18.6, 8, 0, 22, 0), [15, 25.4], 1.4, .8) + esBlob('#e2ad48', ell(20, 27.2, 18.6, 7.8, 0, 22, 0), [15, 24], 1.4, .82))
     + esLay(esBlob('#c98a45', [[5.4, 27], [8, 20], [13, 14.4], [20, 11.4], [27, 14.4], [32, 20], [34.6, 27], [28, 31.4], [12, 31.4]], [17, 18], 5, .58))

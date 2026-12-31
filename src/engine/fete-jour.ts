@@ -161,11 +161,11 @@ export const FETE_COULEURS: Record<string, [string, string, string, string]> = {
   // Monde swahili (jamais vert, jaune, noir et bleu en bandes).
   'mwaka-mpya': ['#7a2f52', '#e9b872', '#f4bd4e', '#ffffff'],
   wanyamapori: ['#2f5750', '#a8d5c2', '#f6c94e', '#ffffff'],
-  'idd-el-fitr': ['#4a2f6a', '#e9d6a0', '#ffe08a', '#ffffff'],
+  'idd-fitr': ['#4a2f6a', '#e9d6a0', '#ffe08a', '#ffffff'],
   pasaka: ['#6a4aa0', '#ffe08a', '#f6d26a', '#ffffff'],
   wafanyakazi: ['#8a4a1c', '#f3d9a0', '#ffd23f', '#ffffff'],
   mama: ['#a1306a', '#f3b9cc', '#ffd23f', '#ffffff'],
-  'idd-el-hajj': ['#7a4630', '#f0c050', '#ffe08a', '#ffffff'],
+  'idd-hajj': ['#7a4630', '#f0c050', '#ffe08a', '#ffffff'],
   kiswahili: ['#a8282e', '#f6eee2', '#e9b872', '#ffffff'],
   'mwaka-kogwa': ['#a3322b', '#ffd23f', '#f6a04a', '#ffffff'],
   'nane-nane': ['#3f6a2a', '#cfe3a0', '#f6c94e', '#ffffff'],
@@ -183,7 +183,7 @@ const FETE_IDS_IT = ["befana", "sanvalentino", "carnevale", "pasqua", "liberazio
 const FETE_IDS_RU = ["novyy-god", "rozhdestvo", "staryy-novyy-god", "kreshchenie", "maslenitsa", "vosmoe-marta", "kosmonavtiki", "pasha", "ivan-kupala", "den-znaniy", "anniversaire", "ziua-barza"]
 const FETE_IDS_PL = ["sylwester", "trzech-kroli", "tlusty-czwartek", "marzanna", "wielkanoc", "smigus-dyngus", "majowka", "noc-swietojanska", "wszystkich-swietych", "swiety-marcin", "andrzejki", "wigilia", "anniversaire", "ziua-barza"]
 const FETE_IDS_UK = ["mykolai", "sviatyi-vechir", "rizdvo", "shchedryi-vechir", "masnytsia", "velykden", "vyshyvanka", "kupala", "medovyi-spas", "pokrova", "pysmennist", "vechornytsi", "anniversaire", "ziua-barza"]
-const FETE_IDS_SW = ["mwaka-mpya", "wanyamapori", "idd-el-fitr", "pasaka", "wafanyakazi", "mama", "idd-el-hajj", "kiswahili", "mwaka-kogwa", "nane-nane", "ndege-wanaohama", "krismasi", "anniversaire", "ziua-barza"]
+const FETE_IDS_SW = ["mwaka-mpya", "wanyamapori", "idd-fitr", "pasaka", "wafanyakazi", "mama", "idd-hajj", "kiswahili", "mwaka-kogwa", "nane-nane", "ndege-wanaohama", "krismasi", "anniversaire", "ziua-barza"]
 const FETE_IDS = EN ? FETE_IDS_EN : ES ? FETE_IDS_ES : DE ? FETE_IDS_DE : IT ? FETE_IDS_IT : RU ? FETE_IDS_RU : PL ? FETE_IDS_PL : UK ? FETE_IDS_UK : SW ? FETE_IDS_SW : FETE_IDS_RO
 /** Clés des catalogues : le monde anglais a ses sections `courtEn` et `gramEn` (feteMoteur). */
 const SEC = EN ? 'En' : ES ? 'Es' : ''
