@@ -1,0 +1,750 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.sante-et-hopital",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Santé et hôpital",
+      "en": "Health and hospital"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sante-et-hopital"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 33 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.shinsatsu",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "診察",
+      "ruby": "診察[しんさつ]",
+      "fr": "consultation médicale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "診察は十時からです。",
+          "ruby": "診察[しんさつ]は十時[じゅうじ]からです。",
+          "fr": "La consultation commence à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.shoujou",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "症状",
+      "ruby": "症状[しょうじょう]",
+      "fr": "symptôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "症状はいつからですか。",
+          "ruby": "症状[しょうじょう]はいつからですか。",
+          "fr": "Depuis quand avez-vous ces symptômes ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.zutsuu",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "頭痛",
+      "ruby": "頭痛[ずつう]",
+      "fr": "mal de tête",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "朝から頭痛がします。",
+          "ruby": "朝[あさ]から頭痛[ずつう]がします。",
+          "fr": "J'ai mal à la tête depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.hakike",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "吐き気",
+      "ruby": "吐[は]き気[け]",
+      "fr": "nausée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "吐き気がします。",
+          "ruby": "吐[は]き気[け]がします。",
+          "fr": "J'ai la nausée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.samuke",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "寒気",
+      "ruby": "寒気[さむけ]",
+      "fr": "frissons",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "寒気がして、熱があります。",
+          "ruby": "寒気[さむけ]がして、熱[ねつ]があります。",
+          "fr": "J'ai des frissons et de la fièvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.memai",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "めまい",
+      "fr": "vertige, étourdissement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "朝からめまいがします。",
+          "ruby": "朝[あさ]からめまいがします。",
+          "fr": "J'ai des vertiges depuis ce matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.kossetsu",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "骨折",
+      "ruby": "骨折[こっせつ]",
+      "fr": "fracture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "足を骨折しました。",
+          "ruby": "足[あし]を骨折[こっせつ]しました。",
+          "fr": "Je me suis cassé la jambe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.chuusha",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "注射",
+      "ruby": "注射[ちゅうしゃ]",
+      "fr": "piqûre, injection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "子供は注射が嫌いです。",
+          "ruby": "子供[こども]は注射[ちゅうしゃ]が嫌[きら]いです。",
+          "fr": "Les enfants n'aiment pas les piqûres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.shujutsu",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "手術",
+      "ruby": "手術[しゅじゅつ]",
+      "fr": "opération chirurgicale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "祖父は来週、手術を受けます。",
+          "ruby": "祖父[そふ]は来週[らいしゅう]、手術[しゅじゅつ]を受[う]けます。",
+          "fr": "Mon grand-père sera opéré la semaine prochaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.nyuuin",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "入院",
+      "ruby": "入院[にゅういん]",
+      "fr": "hospitalisation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "母は入院しています。",
+          "ruby": "母[はは]は入院[にゅういん]しています。",
+          "fr": "Ma mère est hospitalisée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.taiin",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "退院",
+      "ruby": "退院[たいいん]",
+      "fr": "sortie de l'hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "来週、退院します。",
+          "ruby": "来週[らいしゅう]、退院[たいいん]します。",
+          "fr": "Je sors de l'hôpital la semaine prochaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.kensa",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "検査",
+      "ruby": "検査[けんさ]",
+      "fr": "examen, contrôle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "病院で検査を受けました。",
+          "ruby": "病院[びょういん]で検査[けんさ]を受[う]けました。",
+          "fr": "J'ai passé un examen à l'hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.taion",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "体温",
+      "ruby": "体温[たいおん]",
+      "fr": "température corporelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "体温は三十七度です。",
+          "ruby": "体温[たいおん]は三十七度[さんじゅうななど]です。",
+          "fr": "Ma température est de trente-sept degrés."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.ketsuatsu",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "血圧",
+      "ruby": "血圧[けつあつ]",
+      "fr": "tension artérielle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "血圧が高いです。",
+          "ruby": "血圧[けつあつ]が高[たか]いです。",
+          "fr": "J'ai une tension élevée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.chi",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "血",
+      "ruby": "血[ち]",
+      "fr": "sang",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "血が出ています。",
+          "ruby": "血[ち]が出[で]ています。",
+          "fr": "Ça saigne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.naosu",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "治す",
+      "ruby": "治[なお]す",
+      "fr": "soigner, guérir (transitif)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "早く病気を治したいです。",
+          "ruby": "早[はや]く病気[びょうき]を治[なお]したいです。",
+          "fr": "Je voudrais guérir vite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.yobou",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "予防",
+      "ruby": "予防[よぼう]",
+      "fr": "prévention",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "風邪の予防に手を洗います。",
+          "ruby": "風邪[かぜ]の予防[よぼう]に手[て]を洗[あら]います。",
+          "fr": "Je me lave les mains pour prévenir les rhumes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.hoken",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "保険",
+      "ruby": "保険[ほけん]",
+      "fr": "assurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "旅行の保険に入りました。",
+          "ruby": "旅行[りょこう]の保険[ほけん]に入[はい]りました。",
+          "fr": "J'ai souscrit une assurance voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.hokenshou",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "保険証",
+      "ruby": "保険証[ほけんしょう]",
+      "fr": "carte d'assuré (assurance maladie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "保険証を持っていますか。",
+          "ruby": "保険証[ほけんしょう]を持[も]っていますか。",
+          "fr": "Avez-vous votre carte d'assuré ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.guai",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "具合",
+      "ruby": "具合[ぐあい]",
+      "fr": "état (de santé), condition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今日は具合がいいです。",
+          "ruby": "今日[きょう]は具合[ぐあい]がいいです。",
+          "fr": "Aujourd'hui, je me sens bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.arerugii",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "アレルギー",
+      "fr": "allergie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私は卵のアレルギーがあります。",
+          "ruby": "私[わたし]は卵[たまご]のアレルギーがあります。",
+          "fr": "Je suis allergique aux œufs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.infuruenza",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "インフルエンザ",
+      "fr": "grippe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "インフルエンザで学校を休みました。",
+          "ruby": "インフルエンザで学校[がっこう]を休[やす]みました。",
+          "fr": "J'ai manqué l'école à cause de la grippe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.megusuri",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "目薬",
+      "ruby": "目薬[めぐすり]",
+      "fr": "gouttes pour les yeux, collyre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "目薬をさします。",
+          "ruby": "目薬[めぐすり]をさします。",
+          "fr": "Je mets des gouttes dans les yeux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.suimin",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "睡眠",
+      "ruby": "睡眠[すいみん]",
+      "fr": "sommeil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "睡眠は大切です。",
+          "ruby": "睡眠[すいみん]は大切[たいせつ]です。",
+          "fr": "Le sommeil est important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.eiyou",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "栄養",
+      "ruby": "栄養[えいよう]",
+      "fr": "nutrition, valeur nutritive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "野菜は栄養があります。",
+          "ruby": "野菜[やさい]は栄養[えいよう]があります。",
+          "fr": "Les légumes sont nourrissants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.taijuu",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "体重",
+      "ruby": "体重[たいじゅう]",
+      "fr": "poids (du corps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "体重が少し増えました。",
+          "ruby": "体重[たいじゅう]が少[すこ]し増[ふ]えました。",
+          "fr": "J'ai un peu pris de poids."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.shinchou",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "身長",
+      "ruby": "身長[しんちょう]",
+      "fr": "taille (hauteur du corps)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "身長は百七十センチです。",
+          "ruby": "身長[しんちょう]は百七十[ひゃくななじゅう]センチです。",
+          "fr": "Je mesure un mètre soixante-dix."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.kyuukyuusha",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "救急車",
+      "ruby": "救急車[きゅうきゅうしゃ]",
+      "fr": "ambulance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "救急車を呼びます。",
+          "ruby": "救急車[きゅうきゅうしゃ]を呼[よ]びます。",
+          "fr": "J'appelle une ambulance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.naika",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "内科",
+      "ruby": "内科[ないか]",
+      "fr": "médecine générale (interne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "内科は二階です。",
+          "ruby": "内科[ないか]は二階[にかい]です。",
+          "fr": "La médecine générale est au premier étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.geka",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "外科",
+      "ruby": "外科[げか]",
+      "fr": "chirurgie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "外科は三階です。",
+          "ruby": "外科[げか]は三階[さんがい]です。",
+          "fr": "La chirurgie est au deuxième étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sante-et-hopital.i",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "胃",
+      "ruby": "胃[い]",
+      "fr": "estomac",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "胃が痛いです。",
+          "ruby": "胃[い]が痛[いた]いです。",
+          "fr": "J'ai mal à l'estomac."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.sante-et-hopital.doushimashitaka",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "どうしましたか",
+      "fr": "Qu'est-ce qui ne va pas ? Que se passe-t-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "「どうしましたか。」「頭が痛いです。」",
+          "ruby": "「どうしましたか。」「頭[あたま]が痛[いた]いです。」",
+          "fr": "« Qu'est-ce qui ne va pas ? » « J'ai mal à la tête. »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.sante-et-hopital.kusurioichinichisankainondekudasai",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "薬を一日三回飲んでください",
+      "ruby": "薬[くすり]を一日三回飲[いちにちさんかいの]んでください",
+      "fr": "Prenez le médicament trois fois par jour",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "先生は「薬を一日三回飲んでください」と言いました。",
+          "ruby": "先生[せんせい]は「薬[くすり]を一日三回飲[いちにちさんかいの]んでください」と言[い]いました。",
+          "fr": "Le médecin a dit : « Prenez le médicament trois fois par jour. »"
+        }
+      ]
+    }
+  ]
+}

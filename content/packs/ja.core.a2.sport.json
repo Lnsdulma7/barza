@@ -1,0 +1,701 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.sport",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Sport",
+      "en": "Sports"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sport"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 31 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.supootsu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "スポーツ",
+      "fr": "sport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "どんなスポーツが好きですか。",
+          "ruby": "どんなスポーツが好[す]きですか。",
+          "fr": "Quel sport aimez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.shiai",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "試合",
+      "ruby": "試合[しあい]",
+      "fr": "match, compétition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "明日は大切な試合があります。",
+          "ruby": "明日[あした]は大切[たいせつ]な試合[しあい]があります。",
+          "fr": "Demain, il y a un match important."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.senshu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "選手",
+      "ruby": "選手[せんしゅ]",
+      "fr": "joueur, athlète",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "兄はサッカーの選手です。",
+          "ruby": "兄[あに]はサッカーの選手[せんしゅ]です。",
+          "fr": "Mon grand frère est joueur de football."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.yakyuu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "野球",
+      "ruby": "野球[やきゅう]",
+      "fr": "baseball",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "父は野球が好きです。",
+          "ruby": "父[ちち]は野球[やきゅう]が好[す]きです。",
+          "fr": "Mon père aime le baseball."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.sakkaa",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "サッカー",
+      "fr": "football",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日曜日は友達とサッカーをします。",
+          "ruby": "日曜日[にちようび]は友達[ともだち]とサッカーをします。",
+          "fr": "Le dimanche, je joue au football avec mes amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.tenisu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "テニス",
+      "fr": "tennis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "姉はテニスが上手です。",
+          "ruby": "姉[あね]はテニスが上手[じょうず]です。",
+          "fr": "Ma grande sœur joue bien au tennis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.suiei",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "水泳",
+      "ruby": "水泳[すいえい]",
+      "fr": "natation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "水泳を習っています。",
+          "ruby": "水泳[すいえい]を習[なら]っています。",
+          "fr": "Je prends des cours de natation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.undou",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "運動",
+      "ruby": "運動[うんどう]",
+      "fr": "exercice physique, sport",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎日、少し運動します。",
+          "ruby": "毎日[まいにち]、少[すこ]し運動[うんどう]します。",
+          "fr": "Je fais un peu d'exercice tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.jogingu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "ジョギング",
+      "fr": "jogging",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "朝、ジョギングをします。",
+          "ruby": "朝[あさ]、ジョギングをします。",
+          "fr": "Le matin, je fais du jogging."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.sukii",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "スキー",
+      "fr": "ski",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "冬は北海道へスキーに行きます。",
+          "ruby": "冬[ふゆ]は北海道[ほっかいどう]へスキーに行[い]きます。",
+          "fr": "En hiver, je vais skier à Hokkaido."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.renshuu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "練習",
+      "ruby": "練習[れんしゅう]",
+      "fr": "entraînement, pratique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎日、サッカーの練習をします。",
+          "ruby": "毎日[まいにち]、サッカーの練習[れんしゅう]をします。",
+          "fr": "Je m'entraîne au football tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.katsu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "勝つ",
+      "ruby": "勝[か]つ",
+      "fr": "gagner, vaincre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "私たちのチームが勝ちました。",
+          "ruby": "私[わたし]たちのチームが勝[か]ちました。",
+          "fr": "Notre équipe a gagné."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.makeru",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "負ける",
+      "ruby": "負[ま]ける",
+      "fr": "perdre (un match), être battu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "昨日の試合は負けました。",
+          "ruby": "昨日[きのう]の試合[しあい]は負[ま]けました。",
+          "fr": "Hier, nous avons perdu le match."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.ouen",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "応援",
+      "ruby": "応援[おうえん]",
+      "fr": "soutien, encouragement (supporter)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "友達の試合を応援します。",
+          "ruby": "友達[ともだち]の試合[しあい]を応援[おうえん]します。",
+          "fr": "Je vais encourager mon ami à son match."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.chiimu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "チーム",
+      "fr": "équipe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私のチームは強いです。",
+          "ruby": "私[わたし]のチームは強[つよ]いです。",
+          "fr": "Mon équipe est forte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.booru",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "ボール",
+      "fr": "balle, ballon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ボールを投げてください。",
+          "ruby": "ボールを投[な]げてください。",
+          "fr": "Lancez le ballon, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.taisou",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "体操",
+      "ruby": "体操[たいそう]",
+      "fr": "gymnastique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "朝、体操をします。",
+          "ruby": "朝[あさ]、体操[たいそう]をします。",
+          "fr": "Le matin, je fais de la gymnastique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.noboru",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "登る",
+      "ruby": "登[のぼ]る",
+      "fr": "grimper, gravir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "富士山に登りたいです。",
+          "ruby": "富士山[ふじさん]に登[のぼ]りたいです。",
+          "fr": "Je voudrais gravir le mont Fuji."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.gorufu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "ゴルフ",
+      "fr": "golf",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "父は毎週ゴルフに行きます。",
+          "ruby": "父[ちち]は毎週[まいしゅう]ゴルフに行[い]きます。",
+          "fr": "Mon père va jouer au golf chaque semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.basukettobooru",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "バスケットボール",
+      "fr": "basket-ball",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "バスケットボールは楽しいです。",
+          "ruby": "バスケットボールは楽[たの]しいです。",
+          "fr": "Le basket-ball, c'est amusant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.bareebooru",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "バレーボール",
+      "fr": "volley-ball",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "学校でバレーボールをしました。",
+          "ruby": "学校[がっこう]でバレーボールをしました。",
+          "fr": "J'ai joué au volley-ball à l'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.takkyuu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "卓球",
+      "ruby": "卓球[たっきゅう]",
+      "fr": "tennis de table, ping-pong",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "友達と卓球をしました。",
+          "ruby": "友達[ともだち]と卓球[たっきゅう]をしました。",
+          "fr": "J'ai joué au ping-pong avec des amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.tairyoku",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "体力",
+      "ruby": "体力[たいりょく]",
+      "fr": "force physique, endurance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私は体力があります。",
+          "ruby": "私[わたし]は体力[たいりょく]があります。",
+          "fr": "J'ai de l'endurance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.utsu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "打つ",
+      "ruby": "打[う]つ",
+      "fr": "frapper, taper (une balle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "野球でボールを打ちました。",
+          "ruby": "野球[やきゅう]でボールを打[う]ちました。",
+          "fr": "J'ai frappé la balle au baseball."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.keru",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "蹴る",
+      "ruby": "蹴[け]る",
+      "fr": "donner un coup de pied, botter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "ボールを蹴ります。",
+          "ruby": "ボールを蹴[け]ります。",
+          "fr": "Je tape dans le ballon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.tobu",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "跳ぶ",
+      "ruby": "跳[と]ぶ",
+      "fr": "sauter, bondir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "高く跳びます。",
+          "ruby": "高[たか]く跳[と]びます。",
+          "fr": "Je saute haut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.taikai",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "大会",
+      "ruby": "大会[たいかい]",
+      "fr": "tournoi, grande compétition",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "来月、大会があります。",
+          "ruby": "来月[らいげつ]、大会[たいかい]があります。",
+          "fr": "Le mois prochain, il y a un tournoi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.yuushou",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "優勝",
+      "ruby": "優勝[ゆうしょう]",
+      "fr": "victoire au championnat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "チームが優勝しました。",
+          "ruby": "チームが優勝[ゆうしょう]しました。",
+          "fr": "L'équipe a remporté le championnat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.taiikukan",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "体育館",
+      "ruby": "体育館[たいいくかん]",
+      "fr": "gymnase",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "体育館でバスケットボールをします。",
+          "ruby": "体育館[たいいくかん]でバスケットボールをします。",
+          "fr": "On joue au basket dans le gymnase."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.undoukai",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "運動会",
+      "ruby": "運動会[うんどうかい]",
+      "fr": "fête sportive (de l'école)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "運動会は十月にあります。",
+          "ruby": "運動会[うんどうかい]は十月[じゅうがつ]にあります。",
+          "fr": "La fête sportive a lieu en octobre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sport.puuru",
+      "level": "A2",
+      "tags": [
+        "theme:sport"
+      ],
+      "text": "プール",
+      "fr": "piscine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夏はプールへ行きます。",
+          "ruby": "夏[なつ]はプールへ行[い]きます。",
+          "fr": "En été, je vais à la piscine."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,794 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.aeroport-et-douane",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Aéroport et douane",
+      "en": "Airport and customs"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:aeroport-et-douane"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 35 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.zeikan",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "税関",
+      "ruby": "税関[ぜいかん]",
+      "fr": "douane",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "税関で荷物を見せます。",
+          "ruby": "税関[ぜいかん]で荷物[にもつ]を見[み]せます。",
+          "fr": "Je montre mes bagages à la douane."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.nyuukoku",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "入国",
+      "ruby": "入国[にゅうこく]",
+      "fr": "entrée dans un pays",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "入国の目的は観光です。",
+          "ruby": "入国[にゅうこく]の目的[もくてき]は観光[かんこう]です。",
+          "fr": "Le but de mon entrée dans le pays est le tourisme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.shukkoku",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "出国",
+      "ruby": "出国[しゅっこく]",
+      "fr": "sortie du pays",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "出国の手続きは二階です。",
+          "ruby": "出国[しゅっこく]の手続[てつづ]きは二階[にかい]です。",
+          "fr": "Les formalités de sortie du pays sont au premier étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.biza",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "ビザ",
+      "fr": "visa",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本に行くのにビザが要りますか。",
+          "ruby": "日本[にほん]に行[い]くのにビザが要[い]りますか。",
+          "fr": "Faut-il un visa pour aller au Japon ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.tenimotsu",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "手荷物",
+      "ruby": "手荷物[てにもつ]",
+      "fr": "bagages à main",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "手荷物は小さいかばんだけです。",
+          "ruby": "手荷物[てにもつ]は小[ちい]さいかばんだけです。",
+          "fr": "Mon bagage à main, c'est seulement un petit sac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.touchaku",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "到着",
+      "ruby": "到着[とうちゃく]",
+      "fr": "arrivée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "飛行機は十時に到着します。",
+          "ruby": "飛行機[ひこうき]は十時[じゅうじ]に到着[とうちゃく]します。",
+          "fr": "L'avion arrive à dix heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.bin",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "便",
+      "ruby": "便[びん]",
+      "fr": "vol (avion)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "東京行きの便は何時ですか。",
+          "ruby": "東京行[とうきょうゆ]きの便[びん]は何時[なんじ]ですか。",
+          "fr": "À quelle heure est le vol pour Tokyo ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kokusaisen",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "国際線",
+      "ruby": "国際線[こくさいせん]",
+      "fr": "vols internationaux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "国際線は三階です。",
+          "ruby": "国際線[こくさいせん]は三階[さんがい]です。",
+          "fr": "Les vols internationaux sont au deuxième étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kokunaisen",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "国内線",
+      "ruby": "国内線[こくないせん]",
+      "fr": "vols intérieurs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "国内線のカウンターはこちらです。",
+          "ruby": "国内線[こくないせん]のカウンターはこちらです。",
+          "fr": "Le comptoir des vols intérieurs est par ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.toujouguchi",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "搭乗口",
+      "ruby": "搭乗口[とうじょうぐち]",
+      "fr": "porte d'embarquement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "搭乗口は十二番です。",
+          "ruby": "搭乗口[とうじょうぐち]は十二番[じゅうにばん]です。",
+          "fr": "La porte d'embarquement est la numéro douze."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.toujouken",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "搭乗券",
+      "ruby": "搭乗券[とうじょうけん]",
+      "fr": "carte d'embarquement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "搭乗券を見せてください。",
+          "ruby": "搭乗券[とうじょうけん]を見[み]せてください。",
+          "fr": "Montrez votre carte d'embarquement, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.zaseki",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "座席",
+      "ruby": "座席[ざせき]",
+      "fr": "siège, place assise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "座席は窓側です。",
+          "ruby": "座席[ざせき]は窓側[まどがわ]です。",
+          "fr": "Ma place est côté fenêtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.madogawa",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "窓側",
+      "ruby": "窓側[まどがわ]",
+      "fr": "côté fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "窓側の席をお願いします。",
+          "ruby": "窓側[まどがわ]の席[せき]をお願[ねが]いします。",
+          "fr": "Une place côté fenêtre, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.tsuurogawa",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "通路側",
+      "ruby": "通路側[つうろがわ]",
+      "fr": "côté couloir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "通路側の席がいいです。",
+          "ruby": "通路側[つうろがわ]の席[せき]がいいです。",
+          "fr": "Je préfère une place côté couloir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.shinkoku",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "申告",
+      "ruby": "申告[しんこく]",
+      "fr": "déclaration (à la douane)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "申告するものはありますか。",
+          "ruby": "申告[しんこく]するものはありますか。",
+          "fr": "Avez-vous quelque chose à déclarer ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.mochikomu",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "持ち込む",
+      "ruby": "持[も]ち込[こ]む",
+      "fr": "apporter, emporter avec soi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "水は機内に持ち込めません。",
+          "ruby": "水[みず]は機内[きない]に持[も]ち込[こ]めません。",
+          "fr": "On ne peut pas emporter d'eau dans l'avion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.joukyaku",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "乗客",
+      "ruby": "乗客[じょうきゃく]",
+      "fr": "passager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "乗客は三百人です。",
+          "ruby": "乗客[じょうきゃく]は三百人[さんびゃくにん]です。",
+          "fr": "Il y a trois cents passagers."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kakariin",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "係員",
+      "ruby": "係員[かかりいん]",
+      "fr": "employé, agent (de service)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "係員に聞いてください。",
+          "ruby": "係員[かかりいん]に聞[き]いてください。",
+          "fr": "Demandez à l'agent, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.jisa",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "時差",
+      "ruby": "時差[じさ]",
+      "fr": "décalage horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本とフランスには時差があります。",
+          "ruby": "日本[にほん]とフランスには時差[じさ]があります。",
+          "fr": "Il y a un décalage horaire entre le Japon et la France."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.jisaboke",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "時差ぼけ",
+      "ruby": "時差[じさ]ぼけ",
+      "fr": "fatigue due au décalage horaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "時差ぼけで眠いです。",
+          "ruby": "時差[じさ]ぼけで眠[ねむ]いです。",
+          "fr": "J'ai sommeil à cause du décalage horaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.menzeiten",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "免税店",
+      "ruby": "免税店[めんぜいてん]",
+      "fr": "boutique hors taxes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "免税店でお土産を買いました。",
+          "ruby": "免税店[めんぜいてん]でお土産[みやげ]を買[か]いました。",
+          "fr": "J'ai acheté des souvenirs à la boutique hors taxes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.maigo",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "迷子",
+      "ruby": "迷子[まいご]",
+      "fr": "enfant perdu, personne égarée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "空港で迷子になりました。",
+          "ruby": "空港[くうこう]で迷子[まいご]になりました。",
+          "fr": "Je me suis perdu à l'aéroport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.demukae",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "出迎え",
+      "ruby": "出迎[でむか]え",
+      "fr": "accueil (venir chercher quelqu'un)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "友達が空港に出迎えに来ます。",
+          "ruby": "友達[ともだち]が空港[くうこう]に出迎[でむか]えに来[き]ます。",
+          "fr": "Un ami vient me chercher à l'aéroport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.miokuru",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "見送る",
+      "ruby": "見送[みおく]る",
+      "fr": "accompagner (au départ), raccompagner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "空港で友達を見送りました。",
+          "ruby": "空港[くうこう]で友達[ともだち]を見送[みおく]りました。",
+          "fr": "J'ai accompagné mon ami à l'aéroport pour son départ."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kinai",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "機内",
+      "ruby": "機内[きない]",
+      "fr": "intérieur de l'avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "機内で映画を見ました。",
+          "ruby": "機内[きない]で映画[えいが]を見[み]ました。",
+          "fr": "J'ai regardé un film dans l'avion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kinaishoku",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "機内食",
+      "ruby": "機内食[きないしょく]",
+      "fr": "repas servi en vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "機内食はおいしかったです。",
+          "ruby": "機内食[きないしょく]はおいしかったです。",
+          "fr": "Le repas dans l'avion était bon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.shiitoberuto",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "シートベルト",
+      "fr": "ceinture de sécurité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "シートベルトをしてください。",
+          "fr": "Attachez votre ceinture, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.mokuteki",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "目的",
+      "ruby": "目的[もくてき]",
+      "fr": "but, objectif",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "旅行の目的は何ですか。",
+          "ruby": "旅行[りょこう]の目的[もくてき]は何[なん]ですか。",
+          "fr": "Quel est le but de votre voyage ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.taizai",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "滞在",
+      "ruby": "滞在[たいざい]",
+      "fr": "séjour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "滞在は一週間です。",
+          "ruby": "滞在[たいざい]は一週間[いっしゅうかん]です。",
+          "fr": "Mon séjour dure une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kokuseki",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "国籍",
+      "ruby": "国籍[こくせき]",
+      "fr": "nationalité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "国籍はフランスです。",
+          "ruby": "国籍[こくせき]はフランスです。",
+          "fr": "Ma nationalité est française."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kauntaa",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "カウンター",
+      "fr": "comptoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "カウンターで荷物を預けます。",
+          "ruby": "カウンターで荷物[にもつ]を預[あず]けます。",
+          "fr": "Je dépose mes bagages au comptoir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.noritsugi",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "乗り継ぎ",
+      "ruby": "乗[の]り継[つ]ぎ",
+      "fr": "correspondance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "乗り継ぎの時間は二時間です。",
+          "ruby": "乗[の]り継[つ]ぎの時間[じかん]は二時間[にじかん]です。",
+          "fr": "Le temps de correspondance est de deux heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.aeroport-et-douane.kekkou",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "欠航",
+      "ruby": "欠航[けっこう]",
+      "fr": "annulation d'un vol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "台風で欠航になりました。",
+          "ruby": "台風[たいふう]で欠航[けっこう]になりました。",
+          "fr": "Le vol a été annulé à cause du typhon."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.aeroport-et-douane.shinkokusurumonohaarimasen",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "申告するものはありません",
+      "ruby": "申告[しんこく]するものはありません",
+      "fr": "Je n'ai rien à déclarer",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "税関で「申告するものはありません」と言いました。",
+          "ruby": "税関[ぜいかん]で「申告[しんこく]するものはありません」と言[い]いました。",
+          "fr": "J'ai dit à la douane : « Je n'ai rien à déclarer. »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.aeroport-et-douane.nimotsugadetekimasen",
+      "level": "A2",
+      "tags": [
+        "theme:aeroport-et-douane"
+      ],
+      "text": "荷物が出てきません",
+      "ruby": "荷物[にもつ]が出[で]てきません",
+      "fr": "Mes bagages ne sortent pas (tapis à bagages)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "荷物が出てきません。どうすればいいですか。",
+          "ruby": "荷物[にもつ]が出[で]てきません。どうすればいいですか。",
+          "fr": "Mes bagages ne sortent pas. Que dois-je faire ?"
+        }
+      ]
+    }
+  ]
+}

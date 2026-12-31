@@ -1,0 +1,901 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.cuisine-et-recettes",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Cuisine et recettes",
+      "en": "Cooking and recipes"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:cuisine-et-recettes"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 40 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.yaku",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "焼く",
+      "ruby": "焼[や]く",
+      "fr": "griller, cuire (au four, à la poêle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "魚を焼きます。",
+          "ruby": "魚[さかな]を焼[や]きます。",
+          "fr": "Je fais griller du poisson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.niru",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "煮る",
+      "ruby": "煮[に]る",
+      "fr": "faire mijoter, cuire à l'eau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "野菜をやわらかく煮ます。",
+          "ruby": "野菜[やさい]をやわらかく煮[に]ます。",
+          "fr": "Je fais mijoter les légumes jusqu'à ce qu'ils soient tendres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.kiru",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "切る",
+      "ruby": "切[き]る",
+      "fr": "couper",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "ナイフでパンを切ります。",
+          "ruby": "ナイフでパンを切[き]ります。",
+          "fr": "Je coupe le pain avec un couteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.mazeru",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "混ぜる",
+      "ruby": "混[ま]ぜる",
+      "fr": "mélanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "卵と砂糖を混ぜます。",
+          "ruby": "卵[たまご]と砂糖[さとう]を混[ま]ぜます。",
+          "fr": "Je mélange les œufs et le sucre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.itameru",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "炒める",
+      "ruby": "炒[いた]める",
+      "fr": "faire sauter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "フライパンで肉を炒めます。",
+          "ruby": "フライパンで肉[にく]を炒[いた]めます。",
+          "fr": "Je fais sauter la viande à la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.ageru",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "揚げる",
+      "ruby": "揚[あ]げる",
+      "fr": "frire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "魚を油で揚げます。",
+          "ruby": "魚[さかな]を油[あぶら]で揚[あ]げます。",
+          "fr": "Je fais frire du poisson dans l'huile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.atatameru",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "温める",
+      "ruby": "温[あたた]める",
+      "fr": "réchauffer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "スープを温めましょう。",
+          "ruby": "スープを温[あたた]めましょう。",
+          "fr": "Réchauffons la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.hiyasu",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "冷やす",
+      "ruby": "冷[ひ]やす",
+      "fr": "rafraîchir, mettre au frais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "ビールを冷蔵庫で冷やします。",
+          "ruby": "ビールを冷蔵庫[れいぞうこ]で冷[ひ]やします。",
+          "fr": "Je mets la bière au frais dans le réfrigérateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.wakasu",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "沸かす",
+      "ruby": "沸[わ]かす",
+      "fr": "faire bouillir (de l'eau)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "お湯を沸かします。",
+          "ruby": "お湯[ゆ]を沸[わ]かします。",
+          "fr": "Je fais bouillir de l'eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.zairyou",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "材料",
+      "ruby": "材料[ざいりょう]",
+      "fr": "ingrédients, matériaux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "材料は全部で五つです。",
+          "ruby": "材料[ざいりょう]は全部[ぜんぶ]で五[いつ]つです。",
+          "fr": "Il y a cinq ingrédients en tout."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.shouyu",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "醤油",
+      "ruby": "醤油[しょうゆ]",
+      "fr": "sauce soja",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "刺身に醤油をつけます。",
+          "ruby": "刺身[さしみ]に醤油[しょうゆ]をつけます。",
+          "fr": "Je trempe le sashimi dans la sauce soja."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.su",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "酢",
+      "ruby": "酢[す]",
+      "fr": "vinaigre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "サラダに酢を少し入れます。",
+          "ruby": "サラダに酢[す]を少[すこ]し入[い]れます。",
+          "fr": "J'ajoute un peu de vinaigre à la salade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.abura",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "油",
+      "ruby": "油[あぶら]",
+      "fr": "huile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "フライパンに油を入れます。",
+          "ruby": "フライパンに油[あぶら]を入[い]れます。",
+          "fr": "Je mets de l'huile dans la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.koshou",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "こしょう",
+      "fr": "poivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "スープにこしょうを少しかけます。",
+          "ruby": "スープにこしょうを少[すこ]しかけます。",
+          "fr": "Je saupoudre un peu de poivre sur la soupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.komugiko",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "小麦粉",
+      "ruby": "小麦粉[こむぎこ]",
+      "fr": "farine de blé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ケーキに小麦粉を使います。",
+          "ruby": "ケーキに小麦粉[こむぎこ]を使[つか]います。",
+          "fr": "J'utilise de la farine pour le gâteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.aji",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "味",
+      "ruby": "味[あじ]",
+      "fr": "goût, saveur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この料理は味がいいです。",
+          "ruby": "この料理[りょうり]は味[あじ]がいいです。",
+          "fr": "Ce plat a bon goût."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.nabe",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "鍋",
+      "ruby": "鍋[なべ]",
+      "fr": "casserole, marmite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大きい鍋でスープを作ります。",
+          "ruby": "大[おお]きい鍋[なべ]でスープを作[つく]ります。",
+          "fr": "Je fais la soupe dans une grande marmite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.furaipan",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "フライパン",
+      "fr": "poêle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "フライパンで卵を焼きます。",
+          "ruby": "フライパンで卵[たまご]を焼[や]きます。",
+          "fr": "Je fais cuire des œufs à la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.houchou",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "包丁",
+      "ruby": "包丁[ほうちょう]",
+      "fr": "couteau de cuisine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この包丁はよく切れます。",
+          "ruby": "この包丁[ほうちょう]はよく切[き]れます。",
+          "fr": "Ce couteau de cuisine coupe bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.reshipi",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "レシピ",
+      "fr": "recette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "このレシピは簡単です。",
+          "ruby": "このレシピは簡単[かんたん]です。",
+          "fr": "Cette recette est facile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.tamanegi",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "玉ねぎ",
+      "ruby": "玉[たま]ねぎ",
+      "fr": "oignon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "玉ねぎを細かく切ります。",
+          "ruby": "玉[たま]ねぎを細[こま]かく切[き]ります。",
+          "fr": "Je coupe l'oignon en petits morceaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.ninjin",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "にんじん",
+      "fr": "carotte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "にんじんは甘いです。",
+          "ruby": "にんじんは甘[あま]いです。",
+          "fr": "Les carottes sont sucrées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.kyabetsu",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "キャベツ",
+      "fr": "chou",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎日キャベツを食べます。",
+          "ruby": "毎日[まいにち]キャベツを食[た]べます。",
+          "fr": "Je mange du chou tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.kyuuri",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "きゅうり",
+      "fr": "concombre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "きゅうりをサラダに入れます。",
+          "ruby": "きゅうりをサラダに入[い]れます。",
+          "fr": "Je mets du concombre dans la salade."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.daikon",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "大根",
+      "ruby": "大根[だいこん]",
+      "fr": "radis blanc (daikon)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大根のみそ汁が好きです。",
+          "ruby": "大根[だいこん]のみそ汁[しる]が好[す]きです。",
+          "fr": "J'aime la soupe miso au radis blanc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.toufu",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "豆腐",
+      "ruby": "豆腐[とうふ]",
+      "fr": "tofu",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "豆腐は体にいいです。",
+          "ruby": "豆腐[とうふ]は体[からだ]にいいです。",
+          "fr": "Le tofu est bon pour la santé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.nattou",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "納豆",
+      "ruby": "納豆[なっとう]",
+      "fr": "natto (soja fermenté)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "朝ご飯に納豆を食べます。",
+          "ruby": "朝[あさ]ご飯[はん]に納豆[なっとう]を食[た]べます。",
+          "fr": "Je mange du natto au petit-déjeuner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.miso",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "味噌",
+      "ruby": "味噌[みそ]",
+      "fr": "miso (pâte de soja)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "味噌は大豆から作ります。",
+          "ruby": "味噌[みそ]は大豆[だいず]から作[つく]ります。",
+          "fr": "Le miso se fait à partir de soja."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.tenpura",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "天ぷら",
+      "ruby": "天[てん]ぷら",
+      "fr": "tempura",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "天ぷらは日本の料理です。",
+          "ruby": "天[てん]ぷらは日本[にほん]の料理[りょうり]です。",
+          "fr": "Le tempura est un plat japonais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.yakitori",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "焼き鳥",
+      "ruby": "焼[や]き鳥[とり]",
+      "fr": "brochettes de poulet grillées (yakitori)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "仕事の後、焼き鳥を食べます。",
+          "ruby": "仕事[しごと]の後[あと]、焼[や]き鳥[とり]を食[た]べます。",
+          "fr": "Après le travail, je mange des yakitori."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.gyouza",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "餃子",
+      "ruby": "餃子[ぎょうざ]",
+      "fr": "gyoza (raviolis grillés)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "フライパンで餃子を焼きます。",
+          "ruby": "フライパンで餃子[ぎょうざ]を焼[や]きます。",
+          "fr": "Je fais griller des gyoza à la poêle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.onigiri",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "おにぎり",
+      "fr": "boule de riz",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昼ご飯におにぎりを食べます。",
+          "ruby": "昼[ひる]ご飯[はん]におにぎりを食[た]べます。",
+          "fr": "Je mange des boules de riz au déjeuner."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.chawan",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "茶碗",
+      "ruby": "茶碗[ちゃわん]",
+      "fr": "bol à riz",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "茶碗にご飯を入れます。",
+          "ruby": "茶碗[ちゃわん]にご飯[はん]を入[い]れます。",
+          "fr": "Je mets du riz dans le bol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.tsukurikata",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "作り方",
+      "ruby": "作[つく]り方[かた]",
+      "fr": "façon de préparer, méthode",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この料理の作り方を教えてください。",
+          "ruby": "この料理[りょうり]の作[つく]り方[かた]を教[おし]えてください。",
+          "fr": "Apprenez-moi comment préparer ce plat, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.oosaji",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "大さじ",
+      "ruby": "大[おお]さじ",
+      "fr": "cuillère à soupe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "砂糖を大さじ一杯入れます。",
+          "ruby": "砂糖[さとう]を大[おお]さじ一杯[いっぱい]入[い]れます。",
+          "fr": "J'ajoute une cuillère à soupe de sucre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.kosaji",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "小さじ",
+      "ruby": "小[こ]さじ",
+      "fr": "cuillère à café",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "塩を小さじ一杯入れます。",
+          "ruby": "塩[しお]を小[こ]さじ一杯[いっぱい]入[い]れます。",
+          "fr": "J'ajoute une cuillère à café de sel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.nama",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "生",
+      "ruby": "生[なま]",
+      "fr": "cru, frais, non cuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "生の魚は食べません。",
+          "ruby": "生[なま]の魚[さかな]は食[た]べません。",
+          "fr": "Je ne mange pas de poisson cru."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.okonomiyaki",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "お好み焼き",
+      "ruby": "お好[この]み焼[や]き",
+      "fr": "okonomiyaki (galette japonaise)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大阪でお好み焼きを食べました。",
+          "ruby": "大阪[おおさか]でお好[この]み焼[や]きを食[た]べました。",
+          "fr": "J'ai mangé des okonomiyaki à Osaka."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.shoppai",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "しょっぱい",
+      "fr": "salé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "このスープはしょっぱいです。",
+          "fr": "Cette soupe est salée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.cuisine-et-recettes.suppai",
+      "level": "A2",
+      "tags": [
+        "theme:cuisine-et-recettes"
+      ],
+      "text": "酸っぱい",
+      "ruby": "酸[す]っぱい",
+      "fr": "acide, aigre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "このレモンはとても酸っぱいです。",
+          "ruby": "このレモンはとても酸[す]っぱいです。",
+          "fr": "Ce citron est très acide."
+        }
+      ]
+    }
+  ]
+}

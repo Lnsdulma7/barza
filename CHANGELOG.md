@@ -8,7 +8,8 @@
 - Page « Écritures » (Apprendre, visible seulement quand le japonais est la langue apprise, donc pas encore pour les utilisateurs) : tableaux hiragana et katakana (signes de base, voisés, contractés), toucher un signe le lit, romaji masquable, entraînement de 10 questions « quel romaji ? ». Textes dans les 7 langues d'interface.
 - Furigana (lecture au-dessus des kanji) et romaji sous le texte sur les cartes de révision et dans le quiz, réglables depuis la page Écritures ; une réponse tapée en kana, romaji ou kanji est acceptée.
 - Vocabulaire japonais A1 : 695 entrées en 20 thèmes (salutations, famille, nombres, jours et mois, nourriture, ville, transports, verbes, adjectifs…), chacune avec ses lectures furigana, une phrase d'exemple et sa traduction. Relu par 5 relecteurs indépendants non natifs, sans source externe : aucune lecture de kanji fausse repérée, environ 60 corrections de sens et d'exemples intégrées, doublons retirés. Le contrôle de qualité sait chercher un mot japonais dans une phrase sans espaces.
-- Pas encore : A2 à C2, la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
+- Vocabulaire japonais A2 : 817 entrées en 22 thèmes (voyage, santé, travail, sentiments, fêtes et culture, verbes, adverbes…), relu par 4 relecteurs indépendants non natifs : une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés.
+- Pas encore : B1 à C2, la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
 
 ## 0.318.1 — 2026-12-31 — Démarrage allégé, mots allégés, copie par lots
 

@@ -1,0 +1,902 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.sentiments-et-emotions",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Sentiments et émotions",
+      "en": "Feelings and emotions"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sentiments-et-emotions"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 40 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.shinpai",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "心配",
+      "ruby": "心配[しんぱい]",
+      "fr": "inquiétude, souci",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "母が心配しています。",
+          "ruby": "母[はは]が心配[しんぱい]しています。",
+          "fr": "Ma mère s'inquiète."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.anshin",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "安心",
+      "ruby": "安心[あんしん]",
+      "fr": "soulagement, tranquillité d'esprit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "聞いて安心しました。",
+          "ruby": "聞[き]いて安心[あんしん]しました。",
+          "fr": "En l'apprenant, j'ai été soulagé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kinchou",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "緊張",
+      "ruby": "緊張[きんちょう]",
+      "fr": "tension, nervosité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "面接で緊張しました。",
+          "ruby": "面接[めんせつ]で緊張[きんちょう]しました。",
+          "fr": "J'étais nerveux à l'entretien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.fuan",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "不安",
+      "ruby": "不安[ふあん]",
+      "fr": "inquiet, incertain ; inquiétude",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "将来が不安です。",
+          "ruby": "将来[しょうらい]が不安[ふあん]です。",
+          "fr": "L'avenir m'inquiète."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kandou",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "感動",
+      "ruby": "感動[かんどう]",
+      "fr": "émotion, être touché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "映画に感動しました。",
+          "ruby": "映画[えいが]に感動[かんどう]しました。",
+          "fr": "Le film m'a ému."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.shiawase",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "幸せ",
+      "ruby": "幸[しあわ]せ",
+      "fr": "heureux ; bonheur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "家族と一緒で幸せです。",
+          "ruby": "家族[かぞく]と一緒[いっしょ]で幸[しあわ]せです。",
+          "fr": "Je suis heureux d'être avec ma famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.gakkari",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "がっかり",
+      "fr": "déçu, découragé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "試験に落ちてがっかりしました。",
+          "ruby": "試験[しけん]に落[お]ちてがっかりしました。",
+          "fr": "J'ai été déçu d'avoir raté l'examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.bikkuri",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "びっくり",
+      "fr": "surpris, sursaut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "大きな音にびっくりしました。",
+          "ruby": "大[おお]きな音[おと]にびっくりしました。",
+          "fr": "Un grand bruit m'a fait sursauter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kimochi",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "気持ち",
+      "ruby": "気持[きも]ち",
+      "fr": "sentiment, sensation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "気持ちがいいです。",
+          "ruby": "気持[きも]ちがいいです。",
+          "fr": "C'est agréable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.taikutsu",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "退屈",
+      "ruby": "退屈[たいくつ]",
+      "fr": "ennuyeux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "この映画は退屈です。",
+          "ruby": "この映画[えいが]は退屈[たいくつ]です。",
+          "fr": "Ce film est ennuyeux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.urayamashii",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "羨ましい",
+      "ruby": "羨[うらや]ましい",
+      "fr": "envieux, enviable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "友達が羨ましいです。",
+          "ruby": "友達[ともだち]が羨[うらや]ましいです。",
+          "fr": "J'envie mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kuyashii",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "悔しい",
+      "ruby": "悔[くや]しい",
+      "fr": "dépité, rageant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "負けて悔しいです。",
+          "ruby": "負[ま]けて悔[くや]しいです。",
+          "fr": "Je suis dépité d'avoir perdu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.tanoshimi",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "楽しみ",
+      "ruby": "楽[たの]しみ",
+      "fr": "plaisir attendu, impatience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "旅行が楽しみです。",
+          "ruby": "旅行[りょこう]が楽[たの]しみです。",
+          "fr": "J'ai hâte de partir en voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kokoro",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "心",
+      "ruby": "心[こころ]",
+      "fr": "cœur, esprit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "心が温かい人です。",
+          "ruby": "心[こころ]が温[あたた]かい人[ひと]です。",
+          "fr": "C'est une personne au grand cœur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kanjiru",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "感じる",
+      "ruby": "感[かん]じる",
+      "fr": "ressentir, sentir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "春を感じます。",
+          "ruby": "春[はる]を感[かん]じます。",
+          "fr": "Je sens le printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kiniiru",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "気に入る",
+      "ruby": "気[き]に入[い]る",
+      "fr": "plaire, apprécier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "この靴が気に入りました。",
+          "ruby": "この靴[くつ]が気[き]に入[い]りました。",
+          "fr": "Ces chaussures me plaisent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.gaman",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "我慢",
+      "ruby": "我慢[がまん]",
+      "fr": "patience, endurer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "痛いですが、我慢します。",
+          "ruby": "痛[いた]いですが、我慢[がまん]します。",
+          "fr": "Ça fait mal, mais je tiens bon."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.sentiments-et-emotions.yokatta",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "よかった",
+      "fr": "Ouf, tant mieux",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "「合格しました。」「よかったですね。」",
+          "ruby": "「合格[ごうかく]しました。」「よかったですね。」",
+          "fr": "« J'ai réussi. » « Tant mieux ! »"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ja.sentiments-et-emotions.tanoshiminishiteimasu",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "楽しみにしています",
+      "ruby": "楽[たの]しみにしています",
+      "fr": "J'ai hâte",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "来週の旅行を楽しみにしています。",
+          "ruby": "来週[らいしゅう]の旅行[りょこう]を楽[たの]しみにしています。",
+          "fr": "J'attends avec impatience le voyage de la semaine prochaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.yume",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "夢",
+      "ruby": "夢[ゆめ]",
+      "fr": "rêve",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昨日、変な夢を見ました。",
+          "ruby": "昨日[きのう]、変[へん]な夢[ゆめ]を見[み]ました。",
+          "fr": "Hier, j'ai fait un drôle de rêve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kibou",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "希望",
+      "ruby": "希望[きぼう]",
+      "fr": "espoir, souhait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "将来に希望があります。",
+          "ruby": "将来[しょうらい]に希望[きぼう]があります。",
+          "fr": "J'ai de l'espoir pour l'avenir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.ai",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "愛",
+      "ruby": "愛[あい]",
+      "fr": "amour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "母の愛は大きいです。",
+          "ruby": "母[はは]の愛[あい]は大[おお]きいです。",
+          "fr": "L'amour d'une mère est immense."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.koi",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "恋",
+      "ruby": "恋[こい]",
+      "fr": "amour (romantique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "彼女は恋をしています。",
+          "ruby": "彼女[かのじょ]は恋[こい]をしています。",
+          "fr": "Elle est amoureuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.manzoku",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "満足",
+      "ruby": "満足[まんぞく]",
+      "fr": "satisfaction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今の生活に満足しています。",
+          "ruby": "今[いま]の生活[せいかつ]に満足[まんぞく]しています。",
+          "fr": "Je suis satisfait de ma vie actuelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.koukai",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "後悔",
+      "ruby": "後悔[こうかい]",
+      "fr": "regret",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "あとで後悔しました。",
+          "ruby": "あとで後悔[こうかい]しました。",
+          "fr": "Je l'ai regretté après coup."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.fuman",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "不満",
+      "ruby": "不満[ふまん]",
+      "fr": "mécontentement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "仕事に不満はありません。",
+          "ruby": "仕事[しごと]に不満[ふまん]はありません。",
+          "fr": "Je n'ai pas de reproche à faire à mon travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.kansha",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "感謝",
+      "ruby": "感謝[かんしゃ]",
+      "fr": "gratitude, remerciement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "先生に感謝しています。",
+          "ruby": "先生[せんせい]に感謝[かんしゃ]しています。",
+          "fr": "Je suis reconnaissant envers mon professeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.sonkei",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "尊敬",
+      "ruby": "尊敬[そんけい]",
+      "fr": "respect, admiration",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "父を尊敬しています。",
+          "ruby": "父[ちち]を尊敬[そんけい]しています。",
+          "fr": "J'admire mon père."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.shinjiru",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "信じる",
+      "ruby": "信[しん]じる",
+      "fr": "croire, faire confiance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "友達の話を信じます。",
+          "ruby": "友達[ともだち]の話[はなし]を信[しん]じます。",
+          "fr": "Je crois ce que dit mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.utagau",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "疑う",
+      "ruby": "疑[うたが]う",
+      "fr": "douter, soupçonner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "その話を疑います。",
+          "ruby": "その話[はなし]を疑[うたが]います。",
+          "fr": "Je doute de cette histoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.namida",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "涙",
+      "ruby": "涙[なみだ]",
+      "fr": "larmes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "涙が出ました。",
+          "ruby": "涙[なみだ]が出[で]ました。",
+          "fr": "Les larmes me sont venues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.ochikomu",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "落ち込む",
+      "ruby": "落[お]ち込[こ]む",
+      "fr": "être abattu, déprimé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "試験に落ちて落ち込みました。",
+          "ruby": "試験[しけん]に落[お]ちて落[お]ち込[こ]みました。",
+          "fr": "J'ai raté l'examen et j'ai été abattu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.awateru",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "慌てる",
+      "ruby": "慌[あわ]てる",
+      "fr": "paniquer, s'affoler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "慌てないでください。",
+          "ruby": "慌[あわ]てないでください。",
+          "fr": "Ne paniquez pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.aseru",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "焦る",
+      "ruby": "焦[あせ]る",
+      "fr": "s'affoler, se précipiter (sous la pression)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "焦らないでください。",
+          "ruby": "焦[あせ]らないでください。",
+          "fr": "Ne vous précipitez pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.mayou",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "迷う",
+      "ruby": "迷[まよ]う",
+      "fr": "hésiter, se perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "どれにするか迷います。",
+          "ruby": "どれにするか迷[まよ]います。",
+          "fr": "Je ne sais pas lequel choisir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.nayamu",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "悩む",
+      "ruby": "悩[なや]む",
+      "fr": "se tracasser, avoir des soucis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "将来のことで悩んでいます。",
+          "ruby": "将来[しょうらい]のことで悩[なや]んでいます。",
+          "fr": "Je me tracasse pour l'avenir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.dokidoki",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "どきどき",
+      "fr": "(cœur qui bat) être nerveux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "発表の前はどきどきします。",
+          "ruby": "発表[はっぴょう]の前[まえ]はどきどきします。",
+          "fr": "Avant l'exposé, mon cœur bat fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.wakuwaku",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "わくわく",
+      "fr": "excité, plein d'impatience",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "旅行の前はわくわくします。",
+          "ruby": "旅行[りょこう]の前[まえ]はわくわくします。",
+          "fr": "Avant un voyage, je suis plein d'impatience."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.hotto",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "ほっと",
+      "fr": "soulagé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "結果を聞いてほっとしました。",
+          "ruby": "結果[けっか]を聞[き]いてほっとしました。",
+          "fr": "J'ai été soulagé d'apprendre le résultat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.sentiments-et-emotions.koufun",
+      "level": "A2",
+      "tags": [
+        "theme:sentiments-et-emotions"
+      ],
+      "text": "興奮",
+      "ruby": "興奮[こうふん]",
+      "fr": "excitation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "試合を見て興奮しました。",
+          "ruby": "試合[しあい]を見[み]て興奮[こうふん]しました。",
+          "fr": "J'étais tout excité en regardant le match."
+        }
+      ]
+    }
+  ]
+}

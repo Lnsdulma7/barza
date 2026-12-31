@@ -1,0 +1,908 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.ecole-et-etudes",
+    "version": "0.1.0",
+    "title": {
+      "fr": "École et études",
+      "en": "School and studies"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:ecole-et-etudes"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 40 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.jugyou",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "授業",
+      "ruby": "授業[じゅぎょう]",
+      "fr": "cours, leçon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "授業は九時に始まります。",
+          "ruby": "授業[じゅぎょう]は九時[くじ]に始[はじ]まります。",
+          "fr": "Le cours commence à neuf heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.shukudai",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "宿題",
+      "ruby": "宿題[しゅくだい]",
+      "fr": "devoirs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "宿題をしましたか。",
+          "ruby": "宿題[しゅくだい]をしましたか。",
+          "fr": "Avez-vous fait vos devoirs ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.shiken",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "試験",
+      "ruby": "試験[しけん]",
+      "fr": "examen",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "来週、試験があります。",
+          "ruby": "来週[らいしゅう]、試験[しけん]があります。",
+          "fr": "Il y a un examen la semaine prochaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.tesuto",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "テスト",
+      "fr": "contrôle, test",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昨日のテストは難しかったです。",
+          "ruby": "昨日[きのう]のテストは難[むずか]しかったです。",
+          "fr": "Le contrôle d'hier était difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kyoushitsu",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "教室",
+      "ruby": "教室[きょうしつ]",
+      "fr": "salle de classe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "教室に生徒が十人います。",
+          "ruby": "教室[きょうしつ]に生徒[せいと]が十人[じゅうにん]います。",
+          "fr": "Il y a dix élèves dans la salle de classe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.senpai",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "先輩",
+      "ruby": "先輩[せんぱい]",
+      "fr": "aîné, senior (à l'école ou au travail)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "先輩はやさしいです。",
+          "ruby": "先輩[せんぱい]はやさしいです。",
+          "fr": "Mon aîné est gentil."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.doukyuusei",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "同級生",
+      "ruby": "同級生[どうきゅうせい]",
+      "fr": "camarade de classe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "同級生と一緒に勉強します。",
+          "ruby": "同級生[どうきゅうせい]と一緒[いっしょ]に勉強[べんきょう]します。",
+          "fr": "J'étudie avec mes camarades de classe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kamoku",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "科目",
+      "ruby": "科目[かもく]",
+      "fr": "matière (scolaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "好きな科目は何ですか。",
+          "ruby": "好[す]きな科目[かもく]は何[なん]ですか。",
+          "fr": "Quelle est votre matière préférée ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.suugaku",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "数学",
+      "ruby": "数学[すうがく]",
+      "fr": "mathématiques",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "数学は難しいです。",
+          "ruby": "数学[すうがく]は難[むずか]しいです。",
+          "fr": "Les mathématiques sont difficiles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.eigo",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "英語",
+      "ruby": "英語[えいご]",
+      "fr": "anglais (langue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "私は英語を勉強しています。",
+          "ruby": "私[わたし]は英語[えいご]を勉強[べんきょう]しています。",
+          "fr": "J'étudie l'anglais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kokugo",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "国語",
+      "ruby": "国語[こくご]",
+      "fr": "langue nationale (matière : japonais)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "国語の先生は厳しいです。",
+          "ruby": "国語[こくご]の先生[せんせい]は厳[きび]しいです。",
+          "fr": "Le professeur de japonais est strict."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.rika",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "理科",
+      "ruby": "理科[りか]",
+      "fr": "sciences (matière scolaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "理科は面白いです。",
+          "ruby": "理科[りか]は面白[おもしろ]いです。",
+          "fr": "Les sciences sont intéressantes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.shitsumon",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "質問",
+      "ruby": "質問[しつもん]",
+      "fr": "question",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "質問がありますか。",
+          "ruby": "質問[しつもん]がありますか。",
+          "fr": "Avez-vous des questions ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kotae",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "答え",
+      "ruby": "答[こた]え",
+      "fr": "réponse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "答えは三です。",
+          "ruby": "答[こた]えは三[さん]です。",
+          "fr": "La réponse est trois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.mondai",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "問題",
+      "ruby": "問題[もんだい]",
+      "fr": "problème, exercice, question",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この問題は難しいです。",
+          "ruby": "この問題[もんだい]は難[むずか]しいです。",
+          "fr": "Cet exercice est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kyoukasho",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "教科書",
+      "ruby": "教科書[きょうかしょ]",
+      "fr": "manuel scolaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "教科書を開いてください。",
+          "ruby": "教科書[きょうかしょ]を開[ひら]いてください。",
+          "fr": "Ouvrez votre manuel, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kokuban",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "黒板",
+      "ruby": "黒板[こくばん]",
+      "fr": "tableau noir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "黒板に名前を書きます。",
+          "ruby": "黒板[こくばん]に名前[なまえ]を書[か]きます。",
+          "fr": "J'écris mon nom au tableau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.sotsugyou",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "卒業",
+      "ruby": "卒業[そつぎょう]",
+      "fr": "fin d'études, obtention du diplôme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "来年、大学を卒業します。",
+          "ruby": "来年[らいねん]、大学[だいがく]を卒業[そつぎょう]します。",
+          "fr": "L'année prochaine, je terminerai l'université."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.nyuugaku",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "入学",
+      "ruby": "入学[にゅうがく]",
+      "fr": "entrée dans une école, admission",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "四月に入学します。",
+          "ruby": "四月[しがつ]に入学[にゅうがく]します。",
+          "fr": "J'entre à l'école en avril."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.senmon",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "専門",
+      "ruby": "専門[せんもん]",
+      "fr": "spécialité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "専門は経済です。",
+          "ruby": "専門[せんもん]は経済[けいざい]です。",
+          "fr": "Ma spécialité est l'économie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kenkyuu",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "研究",
+      "ruby": "研究[けんきゅう]",
+      "fr": "recherche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "大学で歴史の研究をしています。",
+          "ruby": "大学[だいがく]で歴史[れきし]の研究[けんきゅう]をしています。",
+          "fr": "Je fais de la recherche en histoire à l'université."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.seiseki",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "成績",
+      "ruby": "成績[せいせき]",
+      "fr": "notes, résultats scolaires",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "成績がよくなりました。",
+          "ruby": "成績[せいせき]がよくなりました。",
+          "fr": "Mes notes se sont améliorées."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.manabu",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "学ぶ",
+      "ruby": "学[まな]ぶ",
+      "fr": "étudier, apprendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "大学で経済を学びます。",
+          "ruby": "大学[だいがく]で経済[けいざい]を学[まな]びます。",
+          "fr": "J'étudie l'économie à l'université."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.fukushuu",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "復習",
+      "ruby": "復習[ふくしゅう]",
+      "fr": "révision",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎日、復習します。",
+          "ruby": "毎日[まいにち]、復習[ふくしゅう]します。",
+          "fr": "Je révise tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.yoshuu",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "予習",
+      "ruby": "予習[よしゅう]",
+      "fr": "préparation du cours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "授業の前に予習します。",
+          "ruby": "授業[じゅぎょう]の前[まえ]に予習[よしゅう]します。",
+          "fr": "Je prépare le cours à l'avance."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.bunpou",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "文法",
+      "ruby": "文法[ぶんぽう]",
+      "fr": "grammaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本語の文法は難しいです。",
+          "ruby": "日本語[にほんご]の文法[ぶんぽう]は難[むずか]しいです。",
+          "fr": "La grammaire japonaise est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.tango",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "単語",
+      "ruby": "単語[たんご]",
+      "fr": "mot (de vocabulaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎日、単語を十個覚えます。",
+          "ruby": "毎日[まいにち]、単語[たんご]を十個覚[じゅっこおぼ]えます。",
+          "fr": "J'apprends dix mots de vocabulaire par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.imi",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "意味",
+      "ruby": "意味[いみ]",
+      "fr": "sens, signification",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この言葉の意味は何ですか。",
+          "ruby": "この言葉[ことば]の意味[いみ]は何[なん]ですか。",
+          "fr": "Quel est le sens de ce mot ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.sakubun",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "作文",
+      "ruby": "作文[さくぶん]",
+      "fr": "rédaction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本語で作文を書きました。",
+          "ruby": "日本語[にほんご]で作文[さくぶん]を書[か]きました。",
+          "fr": "J'ai écrit une rédaction en japonais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.hatsuon",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "発音",
+      "ruby": "発音[はつおん]",
+      "fr": "prononciation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本語の発音は難しいですか。",
+          "ruby": "日本語[にほんご]の発音[はつおん]は難[むずか]しいですか。",
+          "fr": "La prononciation du japonais est-elle difficile ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.jikanwari",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "時間割",
+      "ruby": "時間割[じかんわり]",
+      "fr": "emploi du temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "時間割を見てください。",
+          "ruby": "時間割[じかんわり]を見[み]てください。",
+          "fr": "Regardez l'emploi du temps, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.chuugakkou",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "中学校",
+      "ruby": "中学校[ちゅうがっこう]",
+      "fr": "collège",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "弟は中学校に行っています。",
+          "ruby": "弟[おとうと]は中学校[ちゅうがっこう]に行[い]っています。",
+          "fr": "Mon petit frère va au collège."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.koukou",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "高校",
+      "ruby": "高校[こうこう]",
+      "fr": "lycée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "姉は高校の先生です。",
+          "ruby": "姉[あね]は高校[こうこう]の先生[せんせい]です。",
+          "fr": "Ma grande sœur est professeure au lycée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.ukeru",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "受ける",
+      "ruby": "受[う]ける",
+      "fr": "passer (un examen), recevoir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "来月、試験を受けます。",
+          "ruby": "来月[らいげつ]、試験[しけん]を受[う]けます。",
+          "fr": "Le mois prochain, je passe un examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.goukaku",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "合格",
+      "ruby": "合格[ごうかく]",
+      "fr": "réussite (à un examen)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "試験に合格しました。",
+          "ruby": "試験[しけん]に合格[ごうかく]しました。",
+          "fr": "J'ai réussi l'examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kayou",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "通う",
+      "ruby": "通[かよ]う",
+      "fr": "fréquenter régulièrement, faire la navette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "毎日、学校に通います。",
+          "ruby": "毎日[まいにち]、学校[がっこう]に通[かよ]います。",
+          "fr": "Je vais à l'école tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.ryuugaku",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "留学",
+      "ruby": "留学[りゅうがく]",
+      "fr": "études à l'étranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "来年、日本に留学します。",
+          "ruby": "来年[らいねん]、日本[にほん]に留学[りゅうがく]します。",
+          "fr": "L'année prochaine, j'irai étudier au Japon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.kanji",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "漢字",
+      "ruby": "漢字[かんじ]",
+      "fr": "kanji, caractère chinois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "漢字を覚えるのは大変です。",
+          "ruby": "漢字[かんじ]を覚[おぼ]えるのは大変[たいへん]です。",
+          "fr": "Apprendre les kanji est difficile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.nooto",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "ノート",
+      "fr": "cahier, carnet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ノートに単語を書きます。",
+          "ruby": "ノートに単語[たんご]を書[か]きます。",
+          "fr": "J'écris les mots dans mon cahier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.ecole-et-etudes.keshigomu",
+      "level": "A2",
+      "tags": [
+        "theme:ecole-et-etudes"
+      ],
+      "text": "消しゴム",
+      "ruby": "消[け]しゴム",
+      "fr": "gomme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "消しゴムを貸してください。",
+          "ruby": "消[け]しゴムを貸[か]してください。",
+          "fr": "Prêtez-moi une gomme, s'il vous plaît."
+        }
+      ]
+    }
+  ]
+}

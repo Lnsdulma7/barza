@@ -1,0 +1,883 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.maison-et-menage",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Maison et ménage",
+      "en": "Home and housework"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:maison-et-menage"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 39 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.souji",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "掃除",
+      "ruby": "掃除[そうじ]",
+      "fr": "ménage, nettoyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎週土曜日に掃除をします。",
+          "ruby": "毎週[まいしゅう]土曜日[どようび]に掃除[そうじ]をします。",
+          "fr": "Je fais le ménage tous les samedis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.sentaku",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "洗濯",
+      "ruby": "洗濯[せんたく]",
+      "fr": "lessive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昨日は洗濯をしました。",
+          "ruby": "昨日[きのう]は洗濯[せんたく]をしました。",
+          "fr": "Hier, j'ai fait la lessive."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.arau",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "洗う",
+      "ruby": "洗[あら]う",
+      "fr": "laver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "手を洗ってください。",
+          "ruby": "手[て]を洗[あら]ってください。",
+          "fr": "Lavez-vous les mains, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.katazukeru",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "片付ける",
+      "ruby": "片付[かたづ]ける",
+      "fr": "ranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "部屋を片付けます。",
+          "ruby": "部屋[へや]を片付[かたづ]けます。",
+          "fr": "Je range ma chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.fuku",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "拭く",
+      "ruby": "拭[ふ]く",
+      "fr": "essuyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "テーブルを拭きます。",
+          "ruby": "テーブルを拭[ふ]きます。",
+          "fr": "J'essuie la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.suteru",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "捨てる",
+      "ruby": "捨[す]てる",
+      "fr": "jeter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "古い新聞を捨てます。",
+          "ruby": "古[ふる]い新聞[しんぶん]を捨[す]てます。",
+          "fr": "Je jette les vieux journaux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.gomi",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "ごみ",
+      "fr": "ordures, déchets",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ごみは朝出します。",
+          "ruby": "ごみは朝[あさ]出[だ]します。",
+          "fr": "Je sors les poubelles le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.soujiki",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "掃除機",
+      "ruby": "掃除機[そうじき]",
+      "fr": "aspirateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "掃除機で部屋をきれいにします。",
+          "ruby": "掃除機[そうじき]で部屋[へや]をきれいにします。",
+          "fr": "Je nettoie la pièce avec l'aspirateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.sentakuki",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "洗濯機",
+      "ruby": "洗濯機[せんたくき]",
+      "fr": "machine à laver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "洗濯機が壊れました。",
+          "ruby": "洗濯機[せんたくき]が壊[こわ]れました。",
+          "fr": "La machine à laver est tombée en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.denshirenji",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "電子レンジ",
+      "ruby": "電子[でんし]レンジ",
+      "fr": "four à micro-ondes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "電子レンジでご飯を温めます。",
+          "ruby": "電子[でんし]レンジでご飯[はん]を温[あたた]めます。",
+          "fr": "Je réchauffe le riz au micro-ondes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.eakon",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "エアコン",
+      "fr": "climatisation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "暑いので、エアコンをつけます。",
+          "ruby": "暑[あつ]いので、エアコンをつけます。",
+          "fr": "Il fait chaud, alors j'allume la climatisation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.danbou",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "暖房",
+      "ruby": "暖房[だんぼう]",
+      "fr": "chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "寒いので暖房をつけます。",
+          "ruby": "寒[さむ]いので暖房[だんぼう]をつけます。",
+          "fr": "Il fait froid, alors j'allume le chauffage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.hikkoshi",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "引っ越し",
+      "ruby": "引[ひ]っ越[こ]し",
+      "fr": "déménagement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "来月、引っ越しをします。",
+          "ruby": "来月[らいげつ]、引[ひ]っ越[こ]しをします。",
+          "fr": "Je déménage le mois prochain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.yachin",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "家賃",
+      "ruby": "家賃[やちん]",
+      "fr": "loyer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この部屋の家賃は高いです。",
+          "ruby": "この部屋[へや]の家賃[やちん]は高[たか]いです。",
+          "fr": "Le loyer de cet appartement est cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.kinjo",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "近所",
+      "ruby": "近所[きんじょ]",
+      "fr": "voisinage, voisins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "近所に小さいスーパーがあります。",
+          "ruby": "近所[きんじょ]に小[ちい]さいスーパーがあります。",
+          "fr": "Il y a un petit supermarché dans le quartier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.shinshitsu",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "寝室",
+      "ruby": "寝室[しんしつ]",
+      "fr": "chambre à coucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "寝室は二階にあります。",
+          "ruby": "寝室[しんしつ]は二階[にかい]にあります。",
+          "fr": "La chambre est à l'étage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.ima",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "居間",
+      "ruby": "居間[いま]",
+      "fr": "salon, pièce de vie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "家族は居間でテレビを見ています。",
+          "ruby": "家族[かぞく]は居間[いま]でテレビを見[み]ています。",
+          "fr": "La famille regarde la télévision au salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.yane",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "屋根",
+      "ruby": "屋根[やね]",
+      "fr": "toit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "あの家の屋根は赤いです。",
+          "ruby": "あの家[いえ]の屋根[やね]は赤[あか]いです。",
+          "fr": "Le toit de cette maison est rouge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.kabe",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "壁",
+      "ruby": "壁[かべ]",
+      "fr": "mur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "壁に写真があります。",
+          "ruby": "壁[かべ]に写真[しゃしん]があります。",
+          "fr": "Il y a une photo sur le mur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.yuka",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "床",
+      "ruby": "床[ゆか]",
+      "fr": "sol, plancher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "床にごみがあります。",
+          "ruby": "床[ゆか]にごみがあります。",
+          "fr": "Il y a des déchets par terre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.tenjou",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "天井",
+      "ruby": "天井[てんじょう]",
+      "fr": "plafond",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この部屋は天井が高いです。",
+          "ruby": "この部屋[へや]は天井[てんじょう]が高[たか]いです。",
+          "fr": "Cette pièce a un haut plafond."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.oshiire",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "押し入れ",
+      "ruby": "押[お]し入[い]れ",
+      "fr": "placard encastré (à la japonaise)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "布団は押し入れに入れます。",
+          "ruby": "布団[ふとん]は押[お]し入[い]れに入[い]れます。",
+          "fr": "Je range le futon dans le placard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.futon",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "布団",
+      "ruby": "布団[ふとん]",
+      "fr": "futon, literie japonaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夜、布団で寝ます。",
+          "ruby": "夜[よる]、布団[ふとん]で寝[ね]ます。",
+          "fr": "La nuit, je dors sur un futon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.makura",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "枕",
+      "ruby": "枕[まくら]",
+      "fr": "oreiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この枕は柔らかいです。",
+          "ruby": "この枕[まくら]は柔[やわ]らかいです。",
+          "fr": "Cet oreiller est moelleux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.kagami",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "鏡",
+      "ruby": "鏡[かがみ]",
+      "fr": "miroir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "鏡で顔を見ます。",
+          "ruby": "鏡[かがみ]で顔[かお]を見[み]ます。",
+          "fr": "Je regarde mon visage dans le miroir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.sekken",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "石けん",
+      "ruby": "石[せっ]けん",
+      "fr": "savon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "食事の前に石けんで手を洗います。",
+          "ruby": "食事[しょくじ]の前[まえ]に石[せっ]けんで手[て]を洗[あら]います。",
+          "fr": "Avant le repas, je me lave les mains avec du savon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.shanpuu",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "シャンプー",
+      "fr": "shampoing",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "シャンプーを買いました。",
+          "ruby": "シャンプーを買[か]いました。",
+          "fr": "J'ai acheté du shampoing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.haburashi",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "歯ブラシ",
+      "ruby": "歯[は]ブラシ",
+      "fr": "brosse à dents",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "新しい歯ブラシが必要です。",
+          "ruby": "新[あたら]しい歯[は]ブラシが必要[ひつよう]です。",
+          "fr": "J'ai besoin d'une nouvelle brosse à dents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.senmenjo",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "洗面所",
+      "ruby": "洗面所[せんめんじょ]",
+      "fr": "lavabo, salle d'eau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "洗面所で顔を洗います。",
+          "ruby": "洗面所[せんめんじょ]で顔[かお]を洗[あら]います。",
+          "fr": "Je me lave le visage au lavabo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.kesu",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "消す",
+      "ruby": "消[け]す",
+      "fr": "éteindre, effacer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "寝る前に電気を消します。",
+          "ruby": "寝[ね]る前[まえ]に電気[でんき]を消[け]します。",
+          "fr": "J'éteins la lumière avant de dormir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.beranda",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "ベランダ",
+      "fr": "balcon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "ベランダで洗濯物を干します。",
+          "ruby": "ベランダで洗濯物[せんたくもの]を干[ほ]します。",
+          "fr": "J'étends le linge sur le balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.hikidashi",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "引き出し",
+      "ruby": "引[ひ]き出[だ]し",
+      "fr": "tiroir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "引き出しに鉛筆が入っています。",
+          "ruby": "引[ひ]き出[だ]しに鉛筆[えんぴつ]が入[はい]っています。",
+          "fr": "Il y a un crayon dans le tiroir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.tana",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "棚",
+      "ruby": "棚[たな]",
+      "fr": "étagère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "本を棚に置きます。",
+          "ruby": "本[ほん]を棚[たな]に置[お]きます。",
+          "fr": "Je pose les livres sur l'étagère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.rusu",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "留守",
+      "ruby": "留守[るす]",
+      "fr": "absence (de chez soi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昼は留守です。",
+          "ruby": "昼[ひる]は留守[るす]です。",
+          "fr": "Je ne suis pas à la maison dans la journée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.kaji",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "家事",
+      "ruby": "家事[かじ]",
+      "fr": "tâches ménagères",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "母は毎日家事で忙しいです。",
+          "ruby": "母[はは]は毎日[まいにち]家事[かじ]で忙[いそが]しいです。",
+          "fr": "Ma mère est occupée par les tâches ménagères tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.hosu",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "干す",
+      "ruby": "干[ほ]す",
+      "fr": "faire sécher, étendre (le linge)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "天気がいいので、洗濯物を干します。",
+          "ruby": "天気[てんき]がいいので、洗濯物[せんたくもの]を干[ほ]します。",
+          "fr": "Il fait beau, alors j'étends le linge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.tatami",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "畳",
+      "ruby": "畳[たたみ]",
+      "fr": "tatami",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "この部屋は畳です。",
+          "ruby": "この部屋[へや]は畳[たたみ]です。",
+          "fr": "Cette pièce a un sol en tatami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.denchi",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "電池",
+      "ruby": "電池[でんち]",
+      "fr": "pile, batterie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "リモコンの電池がなくなりました。",
+          "ruby": "リモコンの電池[でんち]がなくなりました。",
+          "fr": "La pile de la télécommande est épuisée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.maison-et-menage.tatamu",
+      "level": "A2",
+      "tags": [
+        "theme:maison-et-menage"
+      ],
+      "text": "たたむ",
+      "fr": "plier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "洗濯物をたたみます。",
+          "ruby": "洗濯物[せんたくもの]をたたみます。",
+          "fr": "Je plie le linge."
+        }
+      ]
+    }
+  ]
+}

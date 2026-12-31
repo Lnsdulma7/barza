@@ -1,0 +1,816 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ja",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ja.core.a2.frequence-et-expressions-de-temps",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Fréquence et expressions de temps",
+      "en": "Frequency and time expressions"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:frequence-et-expressions-de-temps"
+    ],
+    "reviewedAt": "2026-12-31",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2026-12-31",
+        "note": "Création : 36 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.maitoshi",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "毎年",
+      "ruby": "毎年[まいとし]",
+      "fr": "chaque année",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎年、夏に北海道へ行きます。",
+          "ruby": "毎年[まいとし]、夏[なつ]に北海道[ほっかいどう]へ行[い]きます。",
+          "fr": "Chaque année, je vais à Hokkaido en été."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.maishuu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "毎週",
+      "ruby": "毎週[まいしゅう]",
+      "fr": "chaque semaine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎週日曜日に友達に会います。",
+          "ruby": "毎週[まいしゅう]日曜日[にちようび]に友達[ともだち]に会[あ]います。",
+          "fr": "Chaque semaine, je vois des amis le dimanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.maitsuki",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "毎月",
+      "ruby": "毎月[まいつき]",
+      "fr": "chaque mois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎月、家族に手紙を書きます。",
+          "ruby": "毎月[まいつき]、家族[かぞく]に手紙[てがみ]を書[か]きます。",
+          "fr": "Chaque mois, j'écris une lettre à ma famille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.fudan",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "普段",
+      "ruby": "普段[ふだん]",
+      "fr": "d'habitude, ordinairement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "普段は七時に起きます。",
+          "ruby": "普段[ふだん]は七時[しちじ]に起[お]きます。",
+          "fr": "D'habitude, je me lève à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.tamani",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "たまに",
+      "fr": "de temps en temps, rarement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "たまに映画を見ます。",
+          "ruby": "たまに映画[えいが]を見[み]ます。",
+          "fr": "De temps en temps, je regarde un film."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.kyonen",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "去年",
+      "ruby": "去年[きょねん]",
+      "fr": "l'an dernier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "去年、日本へ行きました。",
+          "ruby": "去年[きょねん]、日本[にほん]へ行[い]きました。",
+          "fr": "L'an dernier, je suis allé au Japon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.kotoshi",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "今年",
+      "ruby": "今年[ことし]",
+      "fr": "cette année",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今年の夏は暑いです。",
+          "ruby": "今年[ことし]の夏[なつ]は暑[あつ]いです。",
+          "fr": "Cet été est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.senshuu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "先週",
+      "ruby": "先週[せんしゅう]",
+      "fr": "la semaine dernière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "先週、京都に行きました。",
+          "ruby": "先週[せんしゅう]、京都[きょうと]に行[い]きました。",
+          "fr": "La semaine dernière, je suis allé à Kyoto."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.sengetsu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "先月",
+      "ruby": "先月[せんげつ]",
+      "fr": "le mois dernier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "先月、引っ越しました。",
+          "ruby": "先月[せんげつ]、引[ひ]っ越[こ]しました。",
+          "fr": "Le mois dernier, j'ai déménagé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.kongetsu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "今月",
+      "ruby": "今月[こんげつ]",
+      "fr": "ce mois-ci",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今月は忙しいです。",
+          "ruby": "今月[こんげつ]は忙[いそが]しいです。",
+          "fr": "Ce mois-ci, je suis occupé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.saraishuu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "再来週",
+      "ruby": "再来週[さらいしゅう]",
+      "fr": "dans deux semaines",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "再来週、試験があります。",
+          "ruby": "再来週[さらいしゅう]、試験[しけん]があります。",
+          "fr": "Dans deux semaines, il y a un examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.saraigetsu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "再来月",
+      "ruby": "再来月[さらいげつ]",
+      "fr": "dans deux mois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "再来月、日本に行きます。",
+          "ruby": "再来月[さらいげつ]、日本[にほん]に行[い]きます。",
+          "fr": "Dans deux mois, j'irai au Japon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.sarainen",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "再来年",
+      "ruby": "再来年[さらいねん]",
+      "fr": "dans deux ans",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "再来年、大学を卒業します。",
+          "ruby": "再来年[さらいねん]、大学[だいがく]を卒業[そつぎょう]します。",
+          "fr": "Dans deux ans, je terminerai l'université."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.ototoi",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "一昨日",
+      "ruby": "一昨日[おととい]",
+      "fr": "avant-hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "一昨日、雨が降りました。",
+          "ruby": "一昨日[おととい]、雨[あめ]が降[ふ]りました。",
+          "fr": "Avant-hier, il a plu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.asatte",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "明後日",
+      "ruby": "明後日[あさって]",
+      "fr": "après-demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "明後日は休みです。",
+          "ruby": "明後日[あさって]は休[やす]みです。",
+          "fr": "Après-demain, c'est un jour de congé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.ototoshi",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "一昨年",
+      "ruby": "一昨年[おととし]",
+      "fr": "il y a deux ans",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "一昨年、結婚しました。",
+          "ruby": "一昨年[おととし]、結婚[けっこん]しました。",
+          "fr": "Il y a deux ans, je me suis marié."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.mukashi",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "昔",
+      "ruby": "昔[むかし]",
+      "fr": "autrefois, jadis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昔、ここに学校がありました。",
+          "ruby": "昔[むかし]、ここに学校[がっこう]がありました。",
+          "fr": "Autrefois, il y avait une école ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.shourai",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "将来",
+      "ruby": "将来[しょうらい]",
+      "fr": "avenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "将来は医者になりたいです。",
+          "ruby": "将来[しょうらい]は医者[いしゃ]になりたいです。",
+          "fr": "Plus tard, je voudrais devenir médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.saikin",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "最近",
+      "ruby": "最近[さいきん]",
+      "fr": "récemment, ces temps-ci",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "最近、忙しいです。",
+          "ruby": "最近[さいきん]、忙[いそが]しいです。",
+          "fr": "Ces temps-ci, je suis occupé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.kondo",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "今度",
+      "ruby": "今度[こんど]",
+      "fr": "la prochaine fois, cette fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "今度、一緒に行きましょう。",
+          "ruby": "今度[こんど]、一緒[いっしょ]に行[い]きましょう。",
+          "fr": "La prochaine fois, allons-y ensemble."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.atode",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "後で",
+      "ruby": "後[あと]で",
+      "fr": "plus tard, après",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "後で電話します。",
+          "ruby": "後[あと]で電話[でんわ]します。",
+          "fr": "Je téléphonerai plus tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.yonaka",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "夜中",
+      "ruby": "夜中[よなか]",
+      "fr": "milieu de la nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夜中に地震がありました。",
+          "ruby": "夜中[よなか]に地震[じしん]がありました。",
+          "fr": "Il y a eu un tremblement de terre au milieu de la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.ichido",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "一度",
+      "ruby": "一度[いちど]",
+      "fr": "une fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "京都に一度行ったことがあります。",
+          "ruby": "京都[きょうと]に一度[いちど]行[い]ったことがあります。",
+          "fr": "Je suis déjà allé une fois à Kyoto."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.nandomo",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "何度も",
+      "ruby": "何度[なんど]も",
+      "fr": "plusieurs fois, maintes fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "その映画は何度も見ました。",
+          "ruby": "その映画[えいが]は何度[なんど]も見[み]ました。",
+          "fr": "J'ai vu ce film plusieurs fois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.isshuukan",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "一週間",
+      "ruby": "一週間[いっしゅうかん]",
+      "fr": "une semaine (durée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本に一週間います。",
+          "ruby": "日本[にほん]に一週間[いっしゅうかん]います。",
+          "fr": "Je reste une semaine au Japon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.ichinen",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "一年",
+      "ruby": "一年[いちねん]",
+      "fr": "un an (durée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "日本語を一年勉強しました。",
+          "ruby": "日本語[にほんご]を一年[いちねん]勉強[べんきょう]しました。",
+          "fr": "J'ai étudié le japonais pendant un an."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.heijitsu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "平日",
+      "ruby": "平日[へいじつ]",
+      "fr": "jour de semaine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "平日は仕事があります。",
+          "ruby": "平日[へいじつ]は仕事[しごと]があります。",
+          "fr": "En semaine, je travaille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.kyuujitsu",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "休日",
+      "ruby": "休日[きゅうじつ]",
+      "fr": "jour de congé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "休日は公園へ行きます。",
+          "ruby": "休日[きゅうじつ]は公園[こうえん]へ行[い]きます。",
+          "fr": "Les jours de congé, je vais au parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.imamade",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "今まで",
+      "ruby": "今[いま]まで",
+      "fr": "jusqu'à maintenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "今までありがとうございました。",
+          "ruby": "今[いま]までありがとうございました。",
+          "fr": "Merci pour tout jusqu'à présent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.korekara",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "これから",
+      "fr": "à partir de maintenant, dorénavant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "これから買い物に行きます。",
+          "ruby": "これから買[か]い物[もの]に行[い]きます。",
+          "fr": "Je vais faire les courses maintenant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.hiruma",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "昼間",
+      "ruby": "昼間[ひるま]",
+      "fr": "journée, en plein jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "昼間は暑いです。",
+          "ruby": "昼間[ひるま]は暑[あつ]いです。",
+          "fr": "En journée, il fait chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.itsuka",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "いつか",
+      "fr": "un jour (indéterminé)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "いつかフランスへ行きたいです。",
+          "ruby": "いつかフランスへ行[い]きたいです。",
+          "fr": "Un jour, je voudrais aller en France."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.sonouchi",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "そのうち",
+      "fr": "un de ces jours, bientôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "そのうちまた会いましょう。",
+          "ruby": "そのうちまた会[あ]いましょう。",
+          "fr": "Revoyons-nous un de ces jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.shibaraku",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "しばらく",
+      "fr": "pendant un moment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "しばらく待ってください。",
+          "ruby": "しばらく待[ま]ってください。",
+          "fr": "Attendez un moment, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.sakki",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "さっき",
+      "fr": "tout à l'heure (passé)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "さっきご飯を食べました。",
+          "ruby": "さっきご飯[はん]を食[た]べました。",
+          "fr": "J'ai mangé tout à l'heure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ja.frequence-et-expressions-de-temps.maikai",
+      "level": "A2",
+      "tags": [
+        "theme:frequence-et-expressions-de-temps"
+      ],
+      "text": "毎回",
+      "ruby": "毎回[まいかい]",
+      "fr": "chaque fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "毎回同じ店に行きます。",
+          "ruby": "毎回[まいかい]同[おな]じ店[みせ]に行[い]きます。",
+          "fr": "Je vais chaque fois dans le même magasin."
+        }
+      ]
+    }
+  ]
+}
