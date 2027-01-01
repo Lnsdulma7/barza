@@ -4,6 +4,10 @@
 
 - Le chinois (`zh`, caractères simplifiés, pinyin à tons colorés) est ajouté sur la base du japonais fusionné, sans rien ouvrir : 4 030 mots A1-C2, 57 leçons de grammaire, test de niveau, page des tons, monde complet (8 étapes, 6 alliés, 16 boss, 47 scènes, 14 histoires avec pinyin, objets, 12 fêtes). Détail de la construction : entrées 0.330.0 à 0.334.0 ci-dessous.
 - Le mécanisme d'annotation (furigana, pinyin) est commun au japonais et au chinois.
+- Traductions en anglais, espagnol, allemand, italien, russe et polonais de tout le contenu chinois (≈ 10 800 textes par langue). Rétro-traduction à l'aveugle de 800 textes par langue : 28 vrais écarts corrigés (0,6 %). Aucune relecture par un locuteur natif.
+- Jeu du jour (Marché : nombres en hanzi et pinyin, 块), phrases de Barza et de Vulpița, défis des alliés.
+- Le chinois apparaît dans les langues à apprendre ; C1 et C2 restent retenus jusqu'à l'accord de Léo.
+- Démarrage ramené à 2 958 Ko : les packs japonais et chinois se chargent à la demande, les petites images des skins et du mini-jeu ne sont plus incluses dans le code.
 
 ## 0.334.0 — 2027-01-02 — Japonais : C1 et C2 ouverts, traductions vérifiées par rétro-traduction
 

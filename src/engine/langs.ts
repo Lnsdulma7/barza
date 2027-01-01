@@ -29,6 +29,7 @@ export const LEARN_LANGS: { code: LangCode; name: string }[] = [
   { code: 'el', name: 'Ελληνικά' },
   { code: 'sw', name: 'Kiswahili' },
   { code: 'ja', name: '日本語' },
+  { code: 'zh', name: '中文' },
 ]
 
 /** Nom de chaque langue dans sa propre langue (jamais traduit). */

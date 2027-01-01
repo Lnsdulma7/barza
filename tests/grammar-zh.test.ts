@@ -41,8 +41,8 @@ describe('leçons de chinois', () => {
     expect(niveaux).toEqual([...niveaux].sort())
   })
 
-  it('restent masquées : le chinois n’est pas dans les langues à apprendre', async () => {
+  it('le chinois est dans les langues à apprendre', async () => {
     const { LEARN_LANGS } = await import('../src/engine/langs')
-    expect(LEARN_LANGS.map((l) => l.code)).not.toContain('zh')
+    expect(LEARN_LANGS.map((l) => l.code)).toContain('zh')
   })
 })
