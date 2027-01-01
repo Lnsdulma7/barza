@@ -17,6 +17,7 @@ import dictRu from 'dictionary-ru'
 import dictPl from 'dictionary-pl'
 import dictEl from 'dictionary-el'
 import dictUk from 'dictionary-uk'
+import dictKo from 'dictionary-ko'
 import type { Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
 
@@ -27,7 +28,7 @@ export interface QualityReport { errors: QualityProblem[]; warnings: QualityProb
 // le dictionnaire italien, que la version en JavaScript pur (nspell) ne savait pas traiter.
 const { Nodehun } = createRequire(import.meta.url)('nodehun') as typeof import('nodehun')
 type Dict = { aff: Uint8Array; dic: Uint8Array }
-const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt, ru: dictRu, pl: dictPl, el: dictEl, uk: dictUk }
+const DICTIONARIES: Partial<Record<LangCode, Dict>> = { en: dictEn, fr: dictFr, es: dictEs, de: dictDe, it: dictIt, ru: dictRu, pl: dictPl, el: dictEl, uk: dictUk, ko: dictKo }
 
 type Speller = InstanceType<typeof Nodehun>
 const spellers = new Map<LangCode, Speller | null>()
@@ -48,7 +49,13 @@ function speller(lang: LangCode): Speller | null {
   if (spellers.has(lang)) return spellers.get(lang)!
   const dict = DICTIONARIES[lang]
   const s = dict ? new Nodehun(termine(dict.aff), termine(dict.dic)) : null
-  if (s) for (const w of lexicon(lang)) s.addSync(w)
+  if (s && lang === 'ko') {
+    // Le dictionnaire coréen (règles de composés) ignore les mots ajoutés par addSync : le lexique est consulté à part.
+    const extra = new Set(lexicon(lang))
+    const wrapped = { spellSync: (w: string) => extra.has(w) || s.spellSync(w) } as unknown as Speller
+    spellers.set(lang, wrapped)
+    return wrapped
+  } else if (s) for (const w of lexicon(lang)) s.addSync(w)
   spellers.set(lang, s)
   return s
 }
