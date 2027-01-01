@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.334.0 — 2027-01-02 — Japonais : C1 et C2 ouverts, traductions vérifiées par rétro-traduction
+
+- Le japonais est ouvert de A1 à C2 (C1 et C2 ouverts à la demande de Léo).
+- Rétro-traduction à l'aveugle de 800 textes par langue (4 800 au total) : 11 vrais écarts corrigés (par exemple « premier étage » en anglais, un proverbe polonais, un idiome allemand).
+- Aucune relecture par un locuteur natif.
+
 ## 0.333.0 — 2027-01-02 — Japonais : traduit en 6 langues, cours ouvert de A1 à B2
 
 - Tout le contenu japonais (5 014 mots, 57 leçons, test de niveau, monde, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais (12 573 textes par langue).
