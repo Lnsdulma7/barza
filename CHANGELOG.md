@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.331.0 — 2027-01-01 — Coréen : vocabulaire A1-C2 (langue masquée)
+
+- 5 004 entrées de vocabulaire coréen (A1 826, A2 781, B1 748, B2 893, C1 839, C2 917) en 130 packs, hangeul avec romanisation calculée, exemples en registre poli.
+- Relecture indépendante par 18 relecteurs (non natifs), environ 160 corrections et 24 retraits intégrés ; rétro-traduction à l'aveugle de toutes les entrées (13 écarts de formulation, tous des synonymes). Aucune validation par un locuteur natif.
+- Contrôle de qualité : un exemple coréen contient le mot, son radical, le nom d'un verbe en 하다 ou la forme donnée.
+- Le coréen reste masqué : il n'est pas encore dans les langues proposées.
+
 ## 0.330.0 — 2027-01-01 — Coréen : moteur d'écritures et langue masquée (rien de visible)
 
 - Langue `ko` ajoutée au schéma, aux drapeaux, à la voix (ko-KR) et au contrôle du contenu (hangeul seul, pas de jamo isolé).
