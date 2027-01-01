@@ -1,0 +1,969 @@
+{
+  "version": "1.0.0",
+  "note": "Histoires graduées A1 en japonais (Léo au Japon). Texte appris sous `text`, lectures des kanji sous `ruby` (sans les crochets des mots touchables), traduction française sous `fr`. Relecture par l’auteur seulement (non native).",
+  "stories": [
+    {
+      "id": "hist.a1.ja-tokyo",
+      "level": "A1",
+      "title": "田中さんの店",
+      "titleRuby": "田中[たなか]さんの店[みせ]",
+      "titleFr": "Chez Tanaka-san",
+      "where": {
+        "fr": "Tokyo"
+      },
+      "ally": "tanaka",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Le soir à Asakusa"
+          },
+          "text": "[今]は[夜]です。あなたは浅草にいます。田中さんの小さい[店]に[入ります]。",
+          "ruby": "今[いま]は夜[よる]です。あなたは浅草[あさくさ]にいます。田中[たなか]さんの小[ちい]さい店[みせ]に入[はい]ります。",
+          "fr": "Il fait nuit maintenant. Tu es à Asakusa. Tu entres dans le petit restaurant de Tanaka-san."
+        },
+        {
+          "who": "leo",
+          "text": "[こんばんは]！",
+          "fr": "Bonsoir !"
+        },
+        {
+          "who": "tanaka",
+          "text": "[いらっしゃいませ]！お一人ですか。",
+          "ruby": "いらっしゃいませ！お一人[ひとり]ですか。",
+          "fr": "Bienvenue ! Vous êtes seul ?"
+        },
+        {
+          "who": "leo",
+          "text": "はい、[一人です]。[メニュー]をください。",
+          "ruby": "はい、一人[ひとり]です。メニューをください。",
+          "fr": "Oui, je suis seul. La carte, s’il vous plaît."
+        },
+        {
+          "who": "tanaka",
+          "text": "はい、どうぞ。[飲み物]は？",
+          "ruby": "はい、どうぞ。飲[の]み物[もの]は？",
+          "fr": "Voilà. Et comme boisson ?"
+        },
+        {
+          "who": "leo",
+          "text": "[お茶]をお願いします。[おすすめは何ですか]。",
+          "ruby": "お茶[ちゃ]をお願[ねが]いします。おすすめは何[なん]ですか。",
+          "fr": "Un thé, s’il vous plaît. Qu’est-ce que vous me conseillez ?"
+        },
+        {
+          "who": "tanaka",
+          "text": "今日は[魚]が[おいしい]ですよ。",
+          "ruby": "今日[きょう]は魚[さかな]がおいしいですよ。",
+          "fr": "Aujourd’hui, le poisson est bon.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "じゃあ、魚と[ご飯]をください。……[いただきます]！",
+          "ruby": "じゃあ、魚[さかな]とご飯[はん]をください。……いただきます！",
+          "fr": "Alors, du poisson et du riz, s’il vous plaît. … Bon appétit !"
+        },
+        {
+          "title": {
+            "fr": "Après le repas"
+          },
+          "text": "外は[寒い]ですが、お茶は[温かい]です。魚もとてもおいしかったです。",
+          "ruby": "外[そと]は寒[さむ]いですが、お茶[ちゃ]は温[あたた]かいです。魚[さかな]もとてもおいしかったです。",
+          "fr": "Dehors, il fait froid, mais le thé est chaud. Le poisson aussi était très bon."
+        },
+        {
+          "who": "leo",
+          "text": "[ごちそうさまでした]。[いくら]ですか。",
+          "fr": "Merci pour ce repas. Combien je vous dois ?"
+        },
+        {
+          "who": "tanaka",
+          "text": "九百[円]です。ありがとうございます。また来てくださいね！",
+          "ruby": "九百円[きゅうひゃくえん]です。ありがとうございます。また来[き]てくださいね！",
+          "fr": "Neuf cents yens. Merci. Revenez nous voir !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "今": {
+          "ruby": "今[いま]",
+          "fr": "maintenant",
+          "ref": "voc.ja.heures-et-moments.ima"
+        },
+        "夜": {
+          "ruby": "夜[よる]",
+          "fr": "soir, nuit",
+          "ref": "voc.ja.heures-et-moments.yoru"
+        },
+        "店": {
+          "ruby": "店[みせ]",
+          "fr": "magasin, restaurant",
+          "ref": "voc.ja.restaurant-et-cafe.mise"
+        },
+        "入ります": {
+          "ruby": "入[はい]ります",
+          "fr": "entrer",
+          "ref": "voc.ja.verbes.hairu"
+        },
+        "こんばんは": {
+          "fr": "bonsoir",
+          "ref": "exp.ja.salutations.konbanwa"
+        },
+        "いらっしゃいませ": {
+          "fr": "bienvenue",
+          "ref": "exp.ja.restaurant-et-cafe.irasshaimase"
+        },
+        "一人です": {
+          "ruby": "一人[ひとり]です",
+          "fr": "je suis seul",
+          "ref": "exp.ja.restaurant-et-cafe.hitoridesu"
+        },
+        "メニュー": {
+          "fr": "menu, carte",
+          "ref": "voc.ja.restaurant-et-cafe.menyuu"
+        },
+        "飲み物": {
+          "ruby": "飲[の]み物[もの]",
+          "fr": "boisson",
+          "ref": "voc.ja.boissons.nomimono"
+        },
+        "お茶": {
+          "ruby": "お茶[ちゃ]",
+          "fr": "thé",
+          "ref": "voc.ja.boissons.ocha"
+        },
+        "おすすめは何ですか": {
+          "ruby": "おすすめは何[なん]ですか",
+          "fr": "que recommandez-vous ?",
+          "ref": "exp.ja.restaurant-et-cafe.osusumehanandesuka"
+        },
+        "魚": {
+          "ruby": "魚[さかな]",
+          "fr": "poisson",
+          "ref": "voc.ja.nourriture.sakana"
+        },
+        "おいしい": {
+          "fr": "délicieux, bon",
+          "ref": "voc.ja.nourriture.oishii"
+        },
+        "ご飯": {
+          "ruby": "ご飯[はん]",
+          "fr": "riz cuit",
+          "ref": "voc.ja.nourriture.gohan"
+        },
+        "いただきます": {
+          "fr": "formule dite avant de manger",
+          "ref": "exp.ja.salutations.itadakimasu"
+        },
+        "寒い": {
+          "ruby": "寒[さむ]い",
+          "fr": "froid",
+          "ref": "voc.ja.meteo.samui"
+        },
+        "温かい": {
+          "ruby": "温[あたた]かい",
+          "fr": "chaud",
+          "ref": "voc.ja.boissons.atatakai"
+        },
+        "ごちそうさまでした": {
+          "fr": "merci pour le repas",
+          "ref": "exp.ja.salutations.gochisousama"
+        },
+        "いくら": {
+          "fr": "combien",
+          "ref": "voc.ja.restaurant-et-cafe.ikura"
+        },
+        "円": {
+          "ruby": "円[えん]",
+          "fr": "yen",
+          "ref": "voc.ja.magasin.en"
+        }
+      },
+      "questions": [
+        {
+          "q": "あなたはどこにいますか。",
+          "fr": "Où es-tu ?",
+          "options": [
+            "浅草です。",
+            "大阪です。",
+            "奈良です。",
+            "京都です。"
+          ],
+          "optionsRuby": [
+            "浅草[あさくさ]です。",
+            "大阪[おおさか]です。",
+            "奈良[なら]です。",
+            "京都[きょうと]です。"
+          ],
+          "proof": "浅草にいます"
+        },
+        {
+          "q": "何を飲みますか。",
+          "ruby": "何[なに]を飲[の]みますか。",
+          "fr": "Que bois-tu ?",
+          "options": [
+            "お茶です。",
+            "ビールです。",
+            "牛乳です。",
+            "コーヒーです。"
+          ],
+          "optionsRuby": [
+            "お茶[ちゃ]です。",
+            "ビールです。",
+            "牛乳[ぎゅうにゅう]です。",
+            "コーヒーです。"
+          ],
+          "proof": "お茶をお願いします"
+        },
+        {
+          "q": "何を食べますか。",
+          "ruby": "何[なに]を食[た]べますか。",
+          "fr": "Que manges-tu ?",
+          "options": [
+            "魚とご飯です。",
+            "肉とパンです。",
+            "ラーメンです。",
+            "カレーです。"
+          ],
+          "optionsRuby": [
+            "魚[さかな]とご飯[はん]です。",
+            "肉[にく]とパンです。",
+            "ラーメンです。",
+            "カレーです。"
+          ],
+          "proof": "魚とご飯をください"
+        },
+        {
+          "q": "いくらですか。",
+          "fr": "C’est combien ?",
+          "options": [
+            "九百円です。",
+            "百円です。",
+            "五百円です。",
+            "千円です。"
+          ],
+          "optionsRuby": [
+            "九百円[きゅうひゃくえん]です。",
+            "百円[ひゃくえん]です。",
+            "五百円[ごひゃくえん]です。",
+            "千[せん]円[えん]です。"
+          ],
+          "proof": "九百円です"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture par l’auteur seulement (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.ja-nikko",
+      "level": "A1",
+      "title": "山の朝",
+      "titleRuby": "山[やま]の朝[あさ]",
+      "titleFr": "Un matin en montagne",
+      "where": {
+        "fr": "Nikkō"
+      },
+      "ally": "kenji",
+      "tags": [
+        "theme:nature"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Devant le sentier"
+          },
+          "text": "[朝]です。[天気]がいいです。ケンジさんと[山]へ行きます。",
+          "ruby": "朝[あさ]です。天気[てんき]がいいです。ケンジさんと山[やま]へ行[い]きます。",
+          "fr": "C’est le matin. Il fait beau. Tu vas à la montagne avec Kenji."
+        },
+        {
+          "who": "kenji",
+          "text": "[おはようございます]。[元気]ですか。",
+          "ruby": "おはようございます。元気[げんき]ですか。",
+          "fr": "Bonjour. Ça va ?"
+        },
+        {
+          "who": "leo",
+          "text": "はい、元気です。今、[何時]ですか。",
+          "ruby": "はい、元気[げんき]です。今[いま]、何時[なんじ]ですか。",
+          "fr": "Oui, ça va. Quelle heure est-il ?"
+        },
+        {
+          "who": "kenji",
+          "text": "七時です。さあ、[歩きましょう]！",
+          "ruby": "七時[しちじ]です。さあ、歩[ある]きましょう！",
+          "fr": "Il est sept heures. Allez, marchons !",
+          "mood": "content"
+        },
+        {
+          "title": {
+            "fr": "Sur le chemin"
+          },
+          "text": "[大きい][木]がたくさんあります。山は[静か]です。",
+          "ruby": "大[おお]きい木[き]がたくさんあります。山[やま]は静[しず]かです。",
+          "fr": "Il y a beaucoup de grands arbres. La montagne est calme."
+        },
+        {
+          "who": "leo",
+          "text": "ケンジさん、ちょっと待ってください。[疲れました]。",
+          "ruby": "ケンジさん、ちょっと待[ま]ってください。疲[つか]れました。",
+          "fr": "Kenji, attends un peu, s’il te plaît. Je suis fatigué."
+        },
+        {
+          "who": "kenji",
+          "text": "じゃあ、ここで[休みましょう]。[水]をどうぞ。",
+          "ruby": "じゃあ、ここで休[やす]みましょう。水[みず]をどうぞ。",
+          "fr": "Alors, reposons-nous ici. Voilà de l’eau."
+        },
+        {
+          "who": "leo",
+          "text": "ありがとうございます。あ、あの[白い][鳥]は何ですか。",
+          "ruby": "ありがとうございます。あ、あの白[しろ]い鳥[とり]は何[なん]ですか。",
+          "fr": "Merci. Oh, quel est cet oiseau blanc ?",
+          "mood": "surpris"
+        },
+        {
+          "who": "kenji",
+          "text": "どこですか。…ああ、もういません。",
+          "fr": "Où ça ? … Ah, il n’est plus là.",
+          "mood": "pensif"
+        }
+      ],
+      "words": {
+        "朝": {
+          "ruby": "朝[あさ]",
+          "fr": "matin",
+          "ref": "voc.ja.heures-et-moments.asa"
+        },
+        "天気": {
+          "ruby": "天気[てんき]",
+          "fr": "temps",
+          "ref": "voc.ja.meteo.tenki"
+        },
+        "山": {
+          "ruby": "山[やま]",
+          "fr": "montagne",
+          "ref": "voc.ja.meteo.yama"
+        },
+        "おはようございます": {
+          "fr": "bonjour",
+          "ref": "exp.ja.salutations.ohayou"
+        },
+        "元気": {
+          "ruby": "元気[げんき]",
+          "fr": "en forme, en bonne santé",
+          "ref": "voc.ja.salutations.genki"
+        },
+        "何時": {
+          "ruby": "何時[なんじ]",
+          "fr": "quelle heure",
+          "ref": "voc.ja.heures-et-moments.nanji"
+        },
+        "歩きましょう": {
+          "ruby": "歩[ある]きましょう",
+          "fr": "marcher",
+          "ref": "voc.ja.verbes.aruku"
+        },
+        "大きい": {
+          "ruby": "大[おお]きい",
+          "fr": "grand",
+          "ref": "voc.ja.adjectifs.ookii"
+        },
+        "木": {
+          "ruby": "木[き]",
+          "fr": "arbre, bois",
+          "ref": "voc.ja.meteo.ki"
+        },
+        "静か": {
+          "ruby": "静[しず]か",
+          "fr": "calme, silencieux",
+          "ref": "voc.ja.adjectifs.shizuka"
+        },
+        "疲れました": {
+          "ruby": "疲[つか]れました",
+          "fr": "être fatigué",
+          "ref": "voc.ja.corps.tsukareru"
+        },
+        "休みましょう": {
+          "ruby": "休[やす]みましょう",
+          "fr": "se reposer, s'absenter",
+          "ref": "voc.ja.verbes.yasumu"
+        },
+        "水": {
+          "ruby": "水[みず]",
+          "fr": "eau",
+          "ref": "voc.ja.boissons.mizu"
+        },
+        "白い": {
+          "ruby": "白[しろ]い",
+          "fr": "blanc",
+          "ref": "voc.ja.couleurs.shiroi"
+        },
+        "鳥": {
+          "ruby": "鳥[とり]",
+          "fr": "oiseau",
+          "ref": "voc.ja.animaux.tori"
+        }
+      },
+      "questions": [
+        {
+          "q": "ケンジさんとどこへ行きますか。",
+          "ruby": "ケンジさんとどこへ行[い]きますか。",
+          "fr": "Où vas-tu avec Kenji ?",
+          "options": [
+            "山です。",
+            "海です。",
+            "学校です。",
+            "デパートです。"
+          ],
+          "optionsRuby": [
+            "山[やま]です。",
+            "海[うみ]です。",
+            "学校[がっこう]です。",
+            "デパートです。"
+          ],
+          "proof": "山へ行きます"
+        },
+        {
+          "q": "今、何時ですか。",
+          "ruby": "今[いま]、何時[なんじ]ですか。",
+          "fr": "Quelle heure est-il ?",
+          "options": [
+            "七時です。",
+            "九時です。",
+            "四時です。",
+            "十時です。"
+          ],
+          "optionsRuby": [
+            "七時[しちじ]です。",
+            "九時[くじ]です。",
+            "四時[よじ]です。",
+            "十[じゅう]時[じ]です。"
+          ],
+          "proof": "七時です"
+        },
+        {
+          "q": "ケンジさんは何をくれますか。",
+          "ruby": "ケンジさんは何[なに]をくれますか。",
+          "fr": "Que te donne Kenji ?",
+          "options": [
+            "水です。",
+            "パンです。",
+            "傘です。",
+            "地図です。"
+          ],
+          "optionsRuby": [
+            "水[みず]です。",
+            "パンです。",
+            "傘[かさ]です。",
+            "地図[ちず]です。"
+          ],
+          "proof": "水をどうぞ"
+        },
+        {
+          "q": "鳥は何色ですか。",
+          "ruby": "鳥[とり]は何色[なにいろ]ですか。",
+          "fr": "De quelle couleur est l’oiseau ?",
+          "options": [
+            "白です。",
+            "赤です。",
+            "黒です。",
+            "青です。"
+          ],
+          "optionsRuby": [
+            "白[しろ]です。",
+            "赤[あか]です。",
+            "黒[くろ]です。",
+            "青[あお]です。"
+          ],
+          "proof": "白い鳥"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture par l’auteur seulement (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.ja-kyoto",
+      "level": "A1",
+      "title": "ユキさんのお茶",
+      "titleRuby": "ユキさんのお茶[ちゃ]",
+      "titleFr": "Le thé de Yuki",
+      "where": {
+        "fr": "Kyoto"
+      },
+      "ally": "yuki",
+      "tags": [
+        "theme:boissons"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Une petite boutique"
+          },
+          "text": "ここは京都です。[駅]の[近く]にユキさんの店があります。[お客さん]が三人います。",
+          "ruby": "ここは京都[きょうと]です。駅[えき]の近[ちか]くにユキさんの店[みせ]があります。お客[きゃく]さんが三人[さんにん]います。",
+          "fr": "Ici, c’est Kyoto. Près de la gare se trouve la boutique de Yuki. Il y a trois clients."
+        },
+        {
+          "who": "yuki",
+          "text": "[こんにちは]。お茶は[好き]ですか。",
+          "ruby": "こんにちは。お茶[ちゃ]は好[す]きですか。",
+          "fr": "Bonjour. Tu aimes le thé ?"
+        },
+        {
+          "who": "leo",
+          "text": "はい、大好きです。これは何ですか。",
+          "ruby": "はい、大好[だいす]きです。これは何[なん]ですか。",
+          "fr": "Oui, beaucoup. Qu’est-ce que c’est, ça ?"
+        },
+        {
+          "who": "yuki",
+          "text": "[緑茶]です。[熱い]ですから、ゆっくり[飲んで]ください。",
+          "ruby": "緑茶[りょくちゃ]です。熱[あつ]いですから、ゆっくり飲[の]んでください。",
+          "fr": "C’est du thé vert. Il est très chaud, alors bois doucement."
+        },
+        {
+          "who": "leo",
+          "text": "ちょっと[苦い]ですね。でも、おいしいです。",
+          "ruby": "ちょっと苦[にが]いですね。でも、おいしいです。",
+          "fr": "C’est un peu amer. Mais c’est bon.",
+          "mood": "pensif"
+        },
+        {
+          "who": "yuki",
+          "text": "[甘い]お菓子もどうぞ。",
+          "ruby": "甘[あま]いお菓子[かし]もどうぞ。",
+          "fr": "Prends aussi une petite douceur.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "わあ、[きれい]ですね！これは[花]ですか。",
+          "ruby": "わあ、きれいですね！これは花[はな]ですか。",
+          "fr": "Oh, que c’est joli ! C’est une fleur ?",
+          "mood": "surpris"
+        },
+        {
+          "who": "yuki",
+          "text": "はい、桜です。桜は[春]の花です。",
+          "ruby": "はい、桜[さくら]です。桜[さくら]は春[はる]の花[はな]です。",
+          "fr": "Oui, une fleur de cerisier. Le cerisier fleurit au printemps."
+        },
+        {
+          "who": "leo",
+          "text": "[写真]を撮ってもいいですか。",
+          "ruby": "写真[しゃしん]を撮[と]ってもいいですか。",
+          "fr": "Je peux prendre une photo ?"
+        },
+        {
+          "who": "yuki",
+          "text": "もちろん。どうぞ！",
+          "fr": "Bien sûr. Vas-y !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "駅": {
+          "ruby": "駅[えき]",
+          "fr": "gare, station",
+          "ref": "voc.ja.ville.eki"
+        },
+        "近く": {
+          "ruby": "近[ちか]く",
+          "fr": "près, environs",
+          "ref": "voc.ja.ville.chikaku"
+        },
+        "お客さん": {
+          "ruby": "お客[きゃく]さん",
+          "fr": "client, invité",
+          "ref": "voc.ja.personnes-et-professions.okyakusan"
+        },
+        "こんにちは": {
+          "fr": "bonjour",
+          "ref": "exp.ja.salutations.konnichiwa"
+        },
+        "好き": {
+          "ruby": "好[す]き",
+          "fr": "aimé, qui plaît",
+          "ref": "voc.ja.adjectifs.suki"
+        },
+        "緑茶": {
+          "ruby": "緑茶[りょくちゃ]",
+          "fr": "thé vert",
+          "ref": "voc.ja.boissons.ryokucha"
+        },
+        "熱い": {
+          "ruby": "熱[あつ]い",
+          "fr": "chaud",
+          "ref": "voc.ja.boissons.atsui"
+        },
+        "飲んで": {
+          "ruby": "飲[の]んで",
+          "fr": "boire",
+          "ref": "voc.ja.boissons.nomu"
+        },
+        "苦い": {
+          "ruby": "苦[にが]い",
+          "fr": "amer",
+          "ref": "voc.ja.boissons.nigai"
+        },
+        "甘い": {
+          "ruby": "甘[あま]い",
+          "fr": "sucré",
+          "ref": "voc.ja.nourriture.amai"
+        },
+        "きれい": {
+          "fr": "joli, propre, beau",
+          "ref": "voc.ja.adjectifs.kirei"
+        },
+        "花": {
+          "ruby": "花[はな]",
+          "fr": "fleur",
+          "ref": "voc.ja.couleurs.hana"
+        },
+        "春": {
+          "ruby": "春[はる]",
+          "fr": "printemps",
+          "ref": "voc.ja.heures-et-moments.haru"
+        },
+        "写真": {
+          "ruby": "写真[しゃしん]",
+          "fr": "photo",
+          "ref": "voc.ja.maison.shashin"
+        }
+      },
+      "questions": [
+        {
+          "q": "ユキさんの店はどこにありますか。",
+          "ruby": "ユキさんの店[みせ]はどこにありますか。",
+          "fr": "Où est la boutique de Yuki ?",
+          "options": [
+            "駅の近くです。",
+            "山の上です。",
+            "海のそばです。",
+            "大阪です。"
+          ],
+          "optionsRuby": [
+            "駅[えき]の近[ちか]くです。",
+            "山[やま]の上[うえ]です。",
+            "海[うみ]のそばです。",
+            "大阪[おおさか]です。"
+          ],
+          "proof": "駅の近くにユキさんの店があります"
+        },
+        {
+          "q": "お客さんは何人いますか。",
+          "ruby": "お客[きゃく]さんは何人[なんにん]いますか。",
+          "fr": "Combien y a-t-il de clients ?",
+          "options": [
+            "三人です。",
+            "一人です。",
+            "二人です。",
+            "八人です。"
+          ],
+          "optionsRuby": [
+            "三人[さんにん]です。",
+            "一人[ひとり]です。",
+            "二人[ふたり]です。",
+            "八[はち]人[にん]です。"
+          ],
+          "proof": "お客さんが三人います"
+        },
+        {
+          "q": "緑茶はどんな味ですか。",
+          "ruby": "緑茶[りょくちゃ]はどんな味[あじ]ですか。",
+          "fr": "Quel goût a le thé vert ?",
+          "options": [
+            "ちょっと苦いです。",
+            "とても甘いです。",
+            "とても辛いです。",
+            "まずいです。"
+          ],
+          "optionsRuby": [
+            "ちょっと苦[にが]いです。",
+            "とても甘[あま]いです。",
+            "とても辛[から]いです。",
+            "まずいです。"
+          ],
+          "proof": "ちょっと苦いですね"
+        },
+        {
+          "q": "お菓子は何の花ですか。",
+          "ruby": "お菓子[かし]は何[なん]の花[はな]ですか。",
+          "fr": "Quelle fleur la douceur représente-t-elle ?",
+          "options": [
+            "桜です。",
+            "梅です。",
+            "菊です。",
+            "ばらです。"
+          ],
+          "optionsRuby": [
+            "桜[さくら]です。",
+            "梅[うめ]です。",
+            "菊[きく]です。",
+            "ばらです。"
+          ],
+          "proof": "はい、桜です"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture par l’auteur seulement (non native)."
+      }
+    },
+    {
+      "id": "hist.a1.ja-osaka",
+      "level": "A1",
+      "title": "大阪のたこ焼き",
+      "titleRuby": "大阪[おおさか]のたこ焼[や]き",
+      "titleFr": "Les takoyaki d’Osaka",
+      "where": {
+        "fr": "Osaka"
+      },
+      "ally": "taka",
+      "tags": [
+        "theme:nourriture"
+      ],
+      "blocks": [
+        {
+          "title": {
+            "fr": "Au bord du canal"
+          },
+          "text": "[今日]は[日曜日]です。大阪の[町]は[人]が[多い]です。川のそばに、タカさんの店があります。",
+          "ruby": "今日[きょう]は日曜日[にちようび]です。大阪[おおさか]の町[まち]は人[ひと]が多[おお]いです。川[かわ]のそばに、タカさんの店[みせ]があります。",
+          "fr": "Aujourd’hui, c’est dimanche. Il y a beaucoup de monde dans les rues d’Osaka. Au bord de la rivière se trouve l’échoppe de Taka."
+        },
+        {
+          "who": "taka",
+          "text": "いらっしゃい！たこ焼きはいかがですか。",
+          "ruby": "いらっしゃい！たこ焼[や]きはいかがですか。",
+          "fr": "Bienvenue ! Des takoyaki, ça te dit ?"
+        },
+        {
+          "who": "leo",
+          "text": "[お腹がすきました]。[一つ]いくらですか。",
+          "ruby": "お腹[なか]がすきました。一[ひと]ついくらですか。",
+          "fr": "J’ai faim. C’est combien l’un ?"
+        },
+        {
+          "who": "taka",
+          "text": "八個で六百[円]です。",
+          "ruby": "八個[はっこ]で六百円[ろっぴゃくえん]です。",
+          "fr": "C’est six cents yens les huit."
+        },
+        {
+          "who": "leo",
+          "text": "じゃあ、八個お願いします。",
+          "ruby": "じゃあ、八個[はっこ]お願[ねが]いします。",
+          "fr": "Alors, huit, s’il te plaît."
+        },
+        {
+          "who": "taka",
+          "text": "はい、どうぞ。とても[熱い]ですよ！",
+          "ruby": "はい、どうぞ。とても熱[あつ]いですよ！",
+          "fr": "Voilà. Attention, c’est très chaud !"
+        },
+        {
+          "who": "leo",
+          "text": "あつっ！でも、おいしいです。[中]は何ですか。",
+          "ruby": "あつっ！でも、おいしいです。中[なか]は何[なん]ですか。",
+          "fr": "Ouille, c’est brûlant ! Mais c’est bon. Qu’est-ce qu’il y a dedans ?",
+          "mood": "surpris"
+        },
+        {
+          "who": "taka",
+          "text": "タコです。タコは[海]の生き物ですよ。",
+          "ruby": "タコです。タコは海[うみ]の生[い]き物[もの]ですよ。",
+          "fr": "Du poulpe. Le poulpe est un animal de la mer.",
+          "mood": "content"
+        },
+        {
+          "who": "leo",
+          "text": "タカさんは、[毎日][働きます]か。",
+          "ruby": "タカさんは、毎日[まいにち]働[はたら]きますか。",
+          "fr": "Tu travailles tous les jours, Taka ?"
+        },
+        {
+          "who": "taka",
+          "text": "いいえ、[月曜日]は[休みます]。[友達]と野球をします。",
+          "ruby": "いいえ、月曜日[げつようび]は休[やす]みます。友達[ともだち]と野球[やきゅう]をします。",
+          "fr": "Non, le lundi, je me repose. Je joue au base-ball avec des amis."
+        },
+        {
+          "who": "leo",
+          "text": "いいですね。また来ます！",
+          "ruby": "いいですね。また来[き]ます！",
+          "fr": "C’est bien. Je reviendrai !",
+          "mood": "content"
+        }
+      ],
+      "words": {
+        "今日": {
+          "ruby": "今日[きょう]",
+          "fr": "aujourd'hui",
+          "ref": "voc.ja.jours-mois-dates.kyou"
+        },
+        "日曜日": {
+          "ruby": "日曜日[にちようび]",
+          "fr": "dimanche",
+          "ref": "voc.ja.jours-mois-dates.nichiyoubi"
+        },
+        "町": {
+          "ruby": "町[まち]",
+          "fr": "ville, quartier",
+          "ref": "voc.ja.ville.machi"
+        },
+        "人": {
+          "ruby": "人[ひと]",
+          "fr": "personne, gens",
+          "ref": "voc.ja.personnes-et-professions.hito"
+        },
+        "多い": {
+          "ruby": "多[おお]い",
+          "fr": "nombreux, beaucoup",
+          "ref": "voc.ja.adjectifs.ooi"
+        },
+        "お腹がすきました": {
+          "ruby": "お腹[なか]がすきました",
+          "fr": "j'ai faim",
+          "ref": "exp.ja.nourriture.onakagasukimashita"
+        },
+        "一つ": {
+          "ruby": "一[ひと]つ",
+          "fr": "un",
+          "ref": "voc.ja.nombres-et-compteurs.hitotsu"
+        },
+        "円": {
+          "ruby": "円[えん]",
+          "fr": "yen",
+          "ref": "voc.ja.magasin.en"
+        },
+        "熱い": {
+          "ruby": "熱[あつ]い",
+          "fr": "chaud",
+          "ref": "voc.ja.boissons.atsui"
+        },
+        "中": {
+          "ruby": "中[なか]",
+          "fr": "dedans, intérieur",
+          "ref": "voc.ja.ville.naka"
+        },
+        "海": {
+          "ruby": "海[うみ]",
+          "fr": "mer",
+          "ref": "voc.ja.couleurs.umi"
+        },
+        "毎日": {
+          "ruby": "毎日[まいにち]",
+          "fr": "tous les jours",
+          "ref": "voc.ja.jours-mois-dates.mainichi"
+        },
+        "働きます": {
+          "ruby": "働[はたら]きます",
+          "fr": "travailler",
+          "ref": "voc.ja.personnes-et-professions.hataraku"
+        },
+        "月曜日": {
+          "ruby": "月曜日[げつようび]",
+          "fr": "lundi",
+          "ref": "voc.ja.jours-mois-dates.getsuyoubi"
+        },
+        "休みます": {
+          "ruby": "休[やす]みます",
+          "fr": "se reposer, s'absenter",
+          "ref": "voc.ja.verbes.yasumu"
+        },
+        "友達": {
+          "ruby": "友達[ともだち]",
+          "fr": "ami, camarade",
+          "ref": "voc.ja.salutations.tomodachi"
+        }
+      },
+      "questions": [
+        {
+          "q": "今日は何曜日ですか。",
+          "ruby": "今日[きょう]は何曜日[なんようび]ですか。",
+          "fr": "Quel jour sommes-nous ?",
+          "options": [
+            "日曜日です。",
+            "月曜日です。",
+            "金曜日です。",
+            "水曜日です。"
+          ],
+          "optionsRuby": [
+            "日曜日[にちようび]です。",
+            "月曜日[げつようび]です。",
+            "金曜日[きんようび]です。",
+            "水曜日[すいようび]です。"
+          ],
+          "proof": "今日は日曜日です"
+        },
+        {
+          "q": "八個でいくらですか。",
+          "ruby": "八個[はっこ]でいくらですか。",
+          "fr": "Combien coûtent huit pièces ?",
+          "options": [
+            "六百円です。",
+            "八百円です。",
+            "百円です。",
+            "千円です。"
+          ],
+          "optionsRuby": [
+            "六百円[ろっぴゃくえん]です。",
+            "八百円[はっぴゃくえん]です。",
+            "百円[ひゃくえん]です。",
+            "千[せん]円[えん]です。"
+          ],
+          "proof": "八個で六百円です"
+        },
+        {
+          "q": "たこ焼きの中は何ですか。",
+          "ruby": "たこ焼[や]きの中[なか]は何[なん]ですか。",
+          "fr": "Qu’y a-t-il dans les takoyaki ?",
+          "options": [
+            "タコです。",
+            "鶏肉です。",
+            "りんごです。",
+            "チーズです。"
+          ],
+          "optionsRuby": [
+            "タコです。",
+            "鶏肉[とりにく]です。",
+            "りんごです。",
+            "チーズです。"
+          ],
+          "proof": "タコです"
+        },
+        {
+          "q": "タカさんは、月曜日に何をしますか。",
+          "ruby": "タカさんは、月曜日[げつようび]に何[なに]をしますか。",
+          "fr": "Que fait Taka le lundi ?",
+          "options": [
+            "野球をします。",
+            "泳ぎます。",
+            "料理をします。",
+            "勉強をします。"
+          ],
+          "optionsRuby": [
+            "野球[やきゅう]をします。",
+            "泳[およ]ぎます。",
+            "料理[りょうり]をします。",
+            "勉強[べんきょう]をします。"
+          ],
+          "proof": "友達と野球をします"
+        }
+      ],
+      "review": {
+        "status": "doute",
+        "note": "Relecture par l’auteur seulement (non native)."
+      }
+    }
+  ]
+}

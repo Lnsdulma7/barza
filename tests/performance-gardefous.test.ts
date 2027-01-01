@@ -17,7 +17,7 @@ const lignesDe = (re: RegExp) => SOURCES.flatMap(({ chemin, texte }) => texte.sp
 
 describe('contenu par langue : chargé à la demande, jamais au démarrage', () => {
   // Fichiers de contenu propres à une langue : `xxx.en.json`, `xxx-en-1.json`.
-  const PAR_LANGUE = /content\/[^']*[.-](en|es|de|it|ru|pl|uk|el|sw|fr)[.-][^']*\.json'|content\/[^']*\.(en|es|de|it|ru|pl|uk|el|sw|fr)\.json'/
+  const PAR_LANGUE = /content\/[^']*[.-](en|es|de|it|ru|pl|uk|el|sw|ja|fr)[.-][^']*\.json'|content\/[^']*\.(en|es|de|it|ru|pl|uk|el|sw|ja|fr)\.json'/
   // Dette connue (code qui garde encore toutes les langues en mémoire) : ne pas l'allonger. Une nouvelle langue passe par un
   // `import.meta.glob` chargé à la demande, comme jour-data.ts, fetes-data.ts, histoires-data.ts et placement-data.ts.
   const DETTE = new Set([

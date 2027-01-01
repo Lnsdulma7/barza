@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.330.0 — 2027-01-01 — Monde japonais : voyage, quête, scènes, histoires, dessins (langue masquée)
+
+- Voyage en 8 étapes (Tokyo, Nikkō, Kyoto, Nara, Osaka, vallée d'Iya, Okinawa, Toyooka), 6 alliés, 8 boss de ville (Tanuki, Tengu, Kitsune, Kodama, Kappa, Nue, Kijimunā, Ryūjin) et 8 boss d'Apprendre (Nurikabe, Chōchin-obake, Kasa-obake, Bakeneko, Rokurokubi, Nopperabō, Yamabiko, Zashiki-warashi) reliés aux leçons de grammaire japonaise.
+- 47 scènes et 14 histoires en japonais (kanji avec lectures) et traduction française, 96 dessins origami validés par Léo (boss, alliés, icônes de culture).
+- Relecture indépendante par 3 relecteurs (agents non natifs) : grammaire, traductions, faits culturels (cigognes de Toyooka, pont d'Iya) corrigés. Aucune validation par un locuteur natif.
+- Pas encore : furigana dans les scènes et histoires, objets, fêtes, Jeu du jour. Le japonais reste masqué.
+
 ## 0.329.0 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
 
 - 57 leçons de grammaire japonaise (A1 15, A2 15, B1 15, B2 12) et 470 exercices, en français seul, japonais en kana avec espaces entre les mots : particules, ます, adjectifs, forme en て, ない, た, conditionnels, passif, causatif, keigo, style écrit. Quatre thèmes : bases, formes du verbe, relier et nuancer, politesse et écrit.

@@ -1,7 +1,7 @@
 // npm run check:content — valide tous les packs de content/packs/ et content/fetes/ (bloquant en CI).
 import { readdirSync, readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { checkPacks } from './content-check.ts'
+import { checkMondeJa, checkPacks } from './content-check.ts'
 
 const dir = 'content/packs'
 // Packs des fêtes (v0.13) : même format, validés avec les autres (IDs uniques sur l'ensemble).
@@ -207,6 +207,34 @@ if (queteSwErrs.length) {
   process.exit(1)
 }
 console.log(`✓ quête swahilie valide : ${queteSw.cities.length} villes, ${queteSw.cities.length * 2} boss.`)
+
+// Voyage et quête japonais : mêmes contrôles (6 alliés propres au monde japonais), puis lecture des kanji dans tout le monde japonais.
+const voyageJaBrut = JSON.parse(readFileSync('content/voyage/voyage.ja.json', 'utf8'))
+const voyageJa = normalizeLearned(voyageJaBrut) as VoyageFile
+const voyageJaErrs = validateVoyage(voyageJa)
+if (voyageJaErrs.length) {
+  for (const e of voyageJaErrs) console.error(`✗ [voyage ja] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage japonais valide : ${voyageJa.stages.length} étapes, ${voyageJa.allies.length} alliés.`)
+
+const queteJaBrut = JSON.parse(readFileSync('content/quete/quete.ja.json', 'utf8'))
+const queteJa = normalizeQuete(queteJaBrut)
+const queteJaErrs = validateQuete(queteJa, voyageJa.stages.map((s) => s.id))
+if (queteJaErrs.length) {
+  for (const e of queteJaErrs) console.error(`✗ [quête ja] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête japonaise valide : ${queteJa.cities.length} villes, ${queteJa.cities.length * 2} boss.`)
+
+const mondeJa: [string, unknown][] = [['voyage', voyageJaBrut], ['quête', queteJaBrut]]
+for (const genre of ['scenes', 'histoires']) for (const n of [1, 2, 3, 4]) mondeJa.push([`${genre}-${n}`, JSON.parse(readFileSync(`content/${genre}/${genre}-ja-${n}.json`, 'utf8'))])
+const mondeJaErrs = mondeJa.flatMap(([nom, contenu]) => checkMondeJa(contenu, nom))
+if (mondeJaErrs.length) {
+  for (const e of mondeJaErrs) console.error(`✗ [monde ja] ${e}`)
+  process.exit(1)
+}
+console.log('✓ monde japonais : chaque kanji a sa lecture (voyage, quête, scènes, histoires).')
 
 // Fêtes (v0.13) : calendrier cohérent avec les packs des fêtes.
 import { validateCalendrier, type CalendrierFile } from '../src/engine/fetes.ts'

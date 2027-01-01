@@ -1,0 +1,951 @@
+{
+  "version": "1.0.0",
+  "pack": "core.ja.a1",
+  "note": "Scènes de la session du jour en japonais (A1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text`, lectures des kanji sous `ruby` (sans les crochets des mots du jour). Traductions : français uniquement. Relecture par l’auteur seulement (non native) ; validation native indispensable.",
+  "scenes": [
+    {
+      "id": "scene.ja.aisatsu",
+      "title": "あいさつ",
+      "where": {
+        "fr": "À Asakusa, devant l’izakaya de Tanaka-san"
+      },
+      "words": [
+        "exp.ja.salutations.konbanwa",
+        "exp.ja.salutations.ogenki",
+        "voc.ja.salutations.genki",
+        "exp.ja.salutations.arigatou",
+        "exp.ja.salutations.doitashimashite"
+      ],
+      "lines": [
+        {
+          "who": "kenji",
+          "text": "[こんばんは]、田中さん。[お元気ですか]。",
+          "ruby": "こんばんは、田中[たなか]さん。お元気[げんき]ですか。",
+          "fr": "Bonsoir, Tanaka-san. Comment allez-vous ?",
+          "refs": [
+            "exp.ja.salutations.konbanwa",
+            "exp.ja.salutations.ogenki"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "こんばんは。はい、[元気]ですよ。",
+          "ruby": "こんばんは。はい、元気[げんき]ですよ。",
+          "fr": "Bonsoir. Oui, je vais bien.",
+          "refs": [
+            "voc.ja.salutations.genki"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "kenji",
+          "text": "これ、日光のお土産です。どうぞ。",
+          "ruby": "これ、日光[にっこう]のお土産[みやげ]です。どうぞ。",
+          "fr": "Voici un souvenir de Nikkō. Tenez.",
+          "refs": []
+        },
+        {
+          "who": "tanaka",
+          "text": "まあ、[ありがとうございます]！",
+          "fr": "Oh, merci beaucoup !",
+          "refs": [
+            "exp.ja.salutations.arigatou"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "kenji",
+          "text": "[どういたしまして]。",
+          "fr": "Je vous en prie.",
+          "refs": [
+            "exp.ja.salutations.doitashimashite"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.namae",
+      "title": "はじめまして",
+      "where": {
+        "fr": "Dans la boutique de thé de Yuki, à Kyoto"
+      },
+      "words": [
+        "exp.ja.salutations.hajimemashite",
+        "voc.ja.salutations.namae",
+        "voc.ja.salutations.sensei",
+        "voc.ja.salutations.iie",
+        "exp.ja.salutations.yoroshiku"
+      ],
+      "lines": [
+        {
+          "who": "yuki",
+          "text": "[はじめまして]。ユキです。",
+          "fr": "Enchantée. Je m’appelle Yuki.",
+          "refs": [
+            "exp.ja.salutations.hajimemashite"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "はじめまして。私の[名前]はミオです。",
+          "ruby": "はじめまして。私[わたし]の名前[なまえ]はミオです。",
+          "fr": "Enchantée. Mon nom est Mio.",
+          "refs": [
+            "voc.ja.salutations.namae"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "ミオさんは[先生]ですか。",
+          "ruby": "ミオさんは先生[せんせい]ですか。",
+          "fr": "Vous êtes professeure, Mio ?",
+          "refs": [
+            "voc.ja.salutations.sensei"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "[いいえ]、先生じゃありません。コウノトリの世話をしています。",
+          "ruby": "いいえ、先生[せんせい]じゃありません。コウノトリの世話[せわ]をしています。",
+          "fr": "Non, je ne suis pas professeure. Je m’occupe de cigognes.",
+          "refs": [
+            "voc.ja.salutations.iie"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "そうですか。[よろしくお願いします]。",
+          "ruby": "そうですか。よろしくお願[ねが]いします。",
+          "fr": "Ah bon ! Ravie de faire votre connaissance.",
+          "refs": [
+            "exp.ja.salutations.yoroshiku"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.gohan",
+      "title": "ご飯",
+      "titleRuby": "ご飯[はん]",
+      "where": {
+        "fr": "Chez Tanaka-san, à Asakusa"
+      },
+      "words": [
+        "exp.ja.nourriture.onakagasukimashita",
+        "voc.ja.nourriture.gohan",
+        "voc.ja.nourriture.sakana",
+        "exp.ja.salutations.itadakimasu",
+        "voc.ja.nourriture.oishii"
+      ],
+      "lines": [
+        {
+          "who": "taka",
+          "text": "田中さん、[お腹がすきました]！",
+          "ruby": "田中[たなか]さん、お腹[なか]がすきました！",
+          "fr": "Tanaka-san, j’ai faim !",
+          "refs": [
+            "exp.ja.nourriture.onakagasukimashita"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "今日は[ご飯]と[魚]がありますよ。",
+          "ruby": "今日[きょう]はご飯[はん]と魚[さかな]がありますよ。",
+          "fr": "Aujourd’hui, il y a du riz et du poisson.",
+          "refs": [
+            "voc.ja.nourriture.gohan",
+            "voc.ja.nourriture.sakana"
+          ]
+        },
+        {
+          "who": "taka",
+          "text": "いいですね。[いただきます]！",
+          "fr": "Super. Bon appétit !",
+          "refs": [
+            "exp.ja.salutations.itadakimasu"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "tanaka",
+          "text": "どうですか。",
+          "fr": "Alors, c’est comment ?",
+          "refs": []
+        },
+        {
+          "who": "taka",
+          "text": "とても[おいしい]です！",
+          "fr": "C’est très bon !",
+          "refs": [
+            "voc.ja.nourriture.oishii"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.ocha",
+      "title": "お茶",
+      "titleRuby": "お茶[ちゃ]",
+      "where": {
+        "fr": "Dans la boutique de thé de Yuki, à Kyoto"
+      },
+      "words": [
+        "exp.ja.boissons.nomimonohananinishimasuka",
+        "voc.ja.boissons.ryokucha",
+        "voc.ja.boissons.tsumetai",
+        "voc.ja.boissons.atatakai",
+        "exp.ja.boissons.ochaodouzo"
+      ],
+      "lines": [
+        {
+          "who": "yuki",
+          "text": "こんにちは。[飲み物は何にしますか]。",
+          "ruby": "こんにちは。飲[の]み物[もの]は何[なに]にしますか。",
+          "fr": "Bonjour. Que désirez-vous boire ?",
+          "refs": [
+            "exp.ja.boissons.nomimonohananinishimasuka"
+          ]
+        },
+        {
+          "who": "ota",
+          "text": "[緑茶]をお願いします。",
+          "ruby": "緑茶[りょくちゃ]をお願[ねが]いします。",
+          "fr": "Un thé vert, s’il te plaît.",
+          "refs": [
+            "voc.ja.boissons.ryokucha"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "[冷たい]お茶ですか、[温かい]お茶ですか。",
+          "ruby": "冷[つめ]たいお茶[ちゃ]ですか、温[あたた]かいお茶[ちゃ]ですか。",
+          "fr": "Un thé froid ou un thé chaud ?",
+          "refs": [
+            "voc.ja.boissons.tsumetai",
+            "voc.ja.boissons.atatakai"
+          ]
+        },
+        {
+          "who": "ota",
+          "text": "温かいお茶がいいです。今日は寒いですから。",
+          "ruby": "温[あたた]かいお茶[ちゃ]がいいです。今日[きょう]は寒[さむ]いですから。",
+          "fr": "Un thé chaud, plutôt. Il fait froid aujourd’hui.",
+          "refs": []
+        },
+        {
+          "who": "yuki",
+          "text": "はい、[お茶をどうぞ]。",
+          "ruby": "はい、お茶[ちゃ]をどうぞ。",
+          "fr": "Voilà, votre thé.",
+          "refs": [
+            "exp.ja.boissons.ochaodouzo"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.kazoku",
+      "title": "家族",
+      "titleRuby": "家族[かぞく]",
+      "where": {
+        "fr": "Sur un sentier de Nikkō"
+      },
+      "words": [
+        "exp.ja.famille.nanninkazokudesuka",
+        "voc.ja.famille.kazoku",
+        "voc.ja.famille.ryoushin",
+        "voc.ja.famille.imouto",
+        "voc.ja.famille.musume"
+      ],
+      "lines": [
+        {
+          "who": "mio",
+          "text": "ケンジさんは[何人家族ですか]。",
+          "ruby": "ケンジさんは何人家族[なんにんかぞく]ですか。",
+          "fr": "Combien de personnes y a-t-il dans ta famille, Kenji ?",
+          "refs": [
+            "exp.ja.famille.nanninkazokudesuka"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "四人[家族]です。[両親]と[妹]がいます。",
+          "ruby": "四人[よにん]家族[かぞく]です。両親[りょうしん]と妹[いもうと]がいます。",
+          "fr": "Nous sommes quatre. J’ai mes parents et une petite sœur.",
+          "refs": [
+            "voc.ja.famille.kazoku",
+            "voc.ja.famille.ryoushin",
+            "voc.ja.famille.imouto"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "ミオさんは？",
+          "fr": "Et toi, Mio ?",
+          "refs": []
+        },
+        {
+          "who": "mio",
+          "text": "うちは三人家族です。夫と[娘]がいます。",
+          "ruby": "うちは三人[さんにん]家族[かぞく]です。夫[おっと]と娘[むすめ]がいます。",
+          "fr": "Chez moi, nous sommes trois. J’ai un mari et une fille.",
+          "refs": [
+            "voc.ja.famille.musume"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.kudamono",
+      "title": "りんごとみかん",
+      "where": {
+        "fr": "Sur un marché d’Osaka, où Taka aide un ami"
+      },
+      "words": [
+        "voc.ja.nourriture.ringo",
+        "voc.ja.restaurant-et-cafe.ikura",
+        "voc.ja.magasin.en",
+        "voc.ja.nombres-et-compteurs.futatsu",
+        "exp.ja.magasin.zenbudeikuradesuka"
+      ],
+      "lines": [
+        {
+          "who": "yuki",
+          "text": "すみません、この[りんご]は[いくら]ですか。",
+          "fr": "Excuse-moi, combien coûtent ces pommes ?",
+          "refs": [
+            "voc.ja.nourriture.ringo",
+            "voc.ja.restaurant-et-cafe.ikura"
+          ]
+        },
+        {
+          "who": "taka",
+          "text": "一つ百[円]です。",
+          "ruby": "一[ひと]つ百円[ひゃくえん]です。",
+          "fr": "Cent yens pièce.",
+          "refs": [
+            "voc.ja.magasin.en"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "じゃあ、りんごを[二つ]と、みかんを三つください。",
+          "ruby": "じゃあ、りんごを二[ふた]つと、みかんを三[みっ]つください。",
+          "fr": "Alors deux pommes et trois mandarines, s’il te plaît.",
+          "refs": [
+            "voc.ja.nombres-et-compteurs.futatsu"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "[全部でいくらですか]。",
+          "ruby": "全部[ぜんぶ]でいくらですか。",
+          "fr": "Combien ça fait en tout ?",
+          "refs": [
+            "exp.ja.magasin.zenbudeikuradesuka"
+          ]
+        },
+        {
+          "who": "taka",
+          "text": "三百五十円です。ありがとうございます！",
+          "ruby": "三百五十円[さんびゃくごじゅうえん]です。ありがとうございます！",
+          "fr": "Trois cent cinquante yens. Merci !",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.tenki",
+      "title": "山の天気",
+      "titleRuby": "山[やま]の天気[てんき]",
+      "where": {
+        "fr": "Au départ d’un sentier de Nikkō"
+      },
+      "words": [
+        "exp.ja.meteo.iitenkidesune",
+        "voc.ja.meteo.yama",
+        "voc.ja.meteo.kumo",
+        "voc.ja.meteo.ame",
+        "voc.ja.maison.kasa"
+      ],
+      "lines": [
+        {
+          "who": "ota",
+          "text": "おはようございます。[いい天気ですね]。",
+          "ruby": "おはようございます。いい天気[てんき]ですね。",
+          "fr": "Bonjour. Il fait beau, n’est-ce pas ?",
+          "refs": [
+            "exp.ja.meteo.iitenkidesune"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "そうですね。でも、[山]の上に[雲]があります。",
+          "ruby": "そうですね。でも、山[やま]の上[うえ]に雲[くも]があります。",
+          "fr": "Oui. Mais il y a des nuages au-dessus de la montagne.",
+          "refs": [
+            "voc.ja.meteo.yama",
+            "voc.ja.meteo.kumo"
+          ]
+        },
+        {
+          "who": "ota",
+          "text": "午後は[雨]ですか。",
+          "ruby": "午後[ごご]は雨[あめ]ですか。",
+          "fr": "Il va pleuvoir cet après-midi ?",
+          "refs": [
+            "voc.ja.meteo.ame"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "はい、たぶん。[傘]を持っていきましょう。",
+          "ruby": "はい、たぶん。傘[かさ]を持[も]っていきましょう。",
+          "fr": "Oui, sans doute. Emportons un parapluie.",
+          "refs": [
+            "voc.ja.maison.kasa"
+          ],
+          "mood": "pensif"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.eki-made",
+      "title": "今、何時？",
+      "titleRuby": "今[いま]、何時[なんじ]？",
+      "where": {
+        "fr": "Dans une rue près de la gare"
+      },
+      "words": [
+        "exp.ja.heures-et-moments.ima-nanjidesuka",
+        "voc.ja.heures-et-moments.han",
+        "voc.ja.transports.densha",
+        "voc.ja.ville.eki",
+        "voc.ja.transports.maniau"
+      ],
+      "lines": [
+        {
+          "who": "mio",
+          "text": "すみません、[今、何時ですか]。",
+          "ruby": "すみません、今[いま]、何時[なんじ]ですか。",
+          "fr": "Excuse-moi, quelle heure est-il ?",
+          "refs": [
+            "exp.ja.heures-et-moments.ima-nanjidesuka"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "八時[半]です。",
+          "ruby": "八[はち]時[じ]半[はん]です。",
+          "fr": "Il est huit heures et demie.",
+          "refs": [
+            "voc.ja.heures-et-moments.han"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "[電車]は何時ですか。",
+          "ruby": "電車[でんしゃ]は何時[なんじ]ですか。",
+          "fr": "Le train est à quelle heure ?",
+          "refs": [
+            "voc.ja.transports.densha"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "九時です。[駅]はすぐそこですよ。",
+          "ruby": "九時[くじ]です。駅[えき]はすぐそこですよ。",
+          "fr": "À neuf heures. La gare est juste là.",
+          "refs": [
+            "voc.ja.ville.eki"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "よかった、[間に合います]ね。",
+          "ruby": "よかった、間[ま]に合[あ]いますね。",
+          "fr": "Ouf, nous serons à l’heure.",
+          "refs": [
+            "voc.ja.transports.maniau"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.michi",
+      "title": "郵便局はどこですか",
+      "titleRuby": "郵便局[ゆうびんきょく]はどこですか",
+      "where": {
+        "fr": "Dans une rue de Kyoto"
+      },
+      "words": [
+        "exp.ja.salutations.sumimasen",
+        "voc.ja.ville.yuubinkyoku",
+        "voc.ja.ville.massugu",
+        "voc.ja.ville.migi",
+        "voc.ja.ville.ginkou"
+      ],
+      "lines": [
+        {
+          "who": "ota",
+          "text": "[すみません]。[郵便局]はどこですか。",
+          "ruby": "すみません。郵便局[ゆうびんきょく]はどこですか。",
+          "fr": "Excuse-moi. Où est la poste ?",
+          "refs": [
+            "exp.ja.salutations.sumimasen",
+            "voc.ja.ville.yuubinkyoku"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "この道を[まっすぐ]行ってください。",
+          "ruby": "この道[みち]をまっすぐ行[い]ってください。",
+          "fr": "Allez tout droit dans cette rue.",
+          "refs": [
+            "voc.ja.ville.massugu"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "それから、[右]に曲がってください。[銀行]の隣です。",
+          "ruby": "それから、右[みぎ]に曲[ま]がってください。銀行[ぎんこう]の隣[となり]です。",
+          "fr": "Ensuite, tournez à droite. C’est à côté de la banque.",
+          "refs": [
+            "voc.ja.ville.migi",
+            "voc.ja.ville.ginkou"
+          ]
+        },
+        {
+          "who": "ota",
+          "text": "わかりました。ありがとう。",
+          "fr": "J’ai compris. Merci.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.heya",
+      "title": "いい部屋",
+      "titleRuby": "いい部屋[へや]",
+      "where": {
+        "fr": "Dans une maison d’Asakusa"
+      },
+      "words": [
+        "voc.ja.maison.heya",
+        "voc.ja.maison.mado",
+        "voc.ja.maison.niwa",
+        "voc.ja.adjectifs.shizuka",
+        "voc.ja.maison.tsukue"
+      ],
+      "lines": [
+        {
+          "who": "tanaka",
+          "text": "この[部屋]はどうですか。",
+          "ruby": "この部屋[へや]はどうですか。",
+          "fr": "Que penses-tu de cette chambre ?",
+          "refs": [
+            "voc.ja.maison.heya"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "広いですね。[窓]から[庭]が見えます。",
+          "ruby": "広[ひろ]いですね。窓[まど]から庭[にわ]が見[み]えます。",
+          "fr": "Elle est grande. De la fenêtre, on voit le jardin.",
+          "refs": [
+            "voc.ja.maison.mado",
+            "voc.ja.maison.niwa"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "夜は[静か]ですよ。",
+          "ruby": "夜[よる]は静[しず]かですよ。",
+          "fr": "La nuit, c’est calme.",
+          "refs": [
+            "voc.ja.adjectifs.shizuka"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "[机]もありますか。",
+          "ruby": "机[つくえ]もありますか。",
+          "fr": "Il y a aussi un bureau ?",
+          "refs": [
+            "voc.ja.maison.tsukue"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "はい、ありますよ。",
+          "fr": "Oui, il y en a un.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.kaze",
+      "title": "風邪",
+      "titleRuby": "風邪[かぜ]",
+      "where": {
+        "fr": "Devant l’échoppe de Taka, à Osaka"
+      },
+      "words": [
+        "voc.ja.corps.atama",
+        "voc.ja.corps.itai",
+        "voc.ja.corps.kaze",
+        "voc.ja.corps.kusuri",
+        "exp.ja.corps.odaijini"
+      ],
+      "lines": [
+        {
+          "who": "yuki",
+          "text": "タカさん、大丈夫ですか。",
+          "ruby": "タカさん、大丈夫[だいじょうぶ]ですか。",
+          "fr": "Taka, ça va ?",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "taka",
+          "text": "[頭]が[痛い]です。",
+          "ruby": "頭[あたま]が痛[いた]いです。",
+          "fr": "J’ai mal à la tête.",
+          "refs": [
+            "voc.ja.corps.atama",
+            "voc.ja.corps.itai"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "[風邪]ですか。",
+          "ruby": "風邪[かぜ]ですか。",
+          "fr": "C’est un rhume ?",
+          "refs": [
+            "voc.ja.corps.kaze"
+          ]
+        },
+        {
+          "who": "taka",
+          "text": "たぶん。さっき、[薬]を飲みました。",
+          "ruby": "たぶん。さっき、薬[くすり]を飲[の]みました。",
+          "fr": "Peut-être. J’ai pris un médicament tout à l’heure.",
+          "refs": [
+            "voc.ja.corps.kusuri"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "今日は早く寝てくださいね。[お大事に]。",
+          "ruby": "今日[きょう]は早[はや]く寝[ね]てくださいね。お大事[だいじ]に。",
+          "fr": "Couche-toi tôt ce soir. Soigne-toi bien.",
+          "refs": [
+            "exp.ja.corps.odaijini"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.tanjoubi",
+      "title": "誕生日",
+      "titleRuby": "誕生日[たんじょうび]",
+      "where": {
+        "fr": "Chez Tanaka-san, à Asakusa"
+      },
+      "words": [
+        "voc.ja.jours-mois-dates.tanjoubi",
+        "voc.ja.heures-et-moments.itsu",
+        "voc.ja.jours-mois-dates.gogatsu",
+        "voc.ja.jours-mois-dates.mikka",
+        "voc.ja.jours-mois-dates.nichiyoubi"
+      ],
+      "lines": [
+        {
+          "who": "tanaka",
+          "text": "ケンジさんの[誕生日]は[いつ]ですか。",
+          "ruby": "ケンジさんの誕生日[たんじょうび]はいつですか。",
+          "fr": "C’est quand, ton anniversaire, Kenji ?",
+          "refs": [
+            "voc.ja.jours-mois-dates.tanjoubi",
+            "voc.ja.heures-et-moments.itsu"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "[五月][三日]です。",
+          "ruby": "五月[ごがつ]三日[みっか]です。",
+          "fr": "Le 3 mai.",
+          "refs": [
+            "voc.ja.jours-mois-dates.gogatsu",
+            "voc.ja.jours-mois-dates.mikka"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "え、来週ですね！",
+          "ruby": "え、来週[らいしゅう]ですね！",
+          "fr": "Mais c’est la semaine prochaine !",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "kenji",
+          "text": "はい、[日曜日]です。",
+          "ruby": "はい、日曜日[にちようび]です。",
+          "fr": "Oui, c’est un dimanche.",
+          "refs": [
+            "voc.ja.jours-mois-dates.nichiyoubi"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "じゃあ、うちの店でお祝いしましょう。",
+          "ruby": "じゃあ、うちの店[みせ]でお祝[いわ]いしましょう。",
+          "fr": "Alors, fêtons ça dans mon restaurant.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.kounotori",
+      "title": "大きい鳥",
+      "titleRuby": "大[おお]きい鳥[とり]",
+      "where": {
+        "fr": "Au bord d’une rizière de Toyooka"
+      },
+      "words": [
+        "voc.ja.adjectifs.ookii",
+        "voc.ja.animaux.tori",
+        "voc.ja.couleurs.shiroi",
+        "voc.ja.adjectifs.kirei",
+        "voc.ja.animaux.wa"
+      ],
+      "lines": [
+        {
+          "who": "ota",
+          "text": "あの[大きい][鳥]は何ですか。",
+          "ruby": "あの大[おお]きい鳥[とり]は何[なん]ですか。",
+          "fr": "Quel est ce grand oiseau, là-bas ?",
+          "refs": [
+            "voc.ja.adjectifs.ookii",
+            "voc.ja.animaux.tori"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "コウノトリです。[白くて]、[きれい]でしょう？",
+          "ruby": "コウノトリです。白[しろ]くて、きれいでしょう？",
+          "fr": "C’est une cigogne orientale. Elle est blanche et belle, non ?",
+          "refs": [
+            "voc.ja.couleurs.shiroi",
+            "voc.ja.adjectifs.kirei"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "ota",
+          "text": "ここに何[羽]いますか。",
+          "ruby": "ここに何羽[なんわ]いますか。",
+          "fr": "Combien y en a-t-il ici ?",
+          "refs": [
+            "voc.ja.animaux.wa"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "今日は三羽います。",
+          "ruby": "今日[きょう]は三羽[さんわ]います。",
+          "fr": "Aujourd’hui, il y en a trois.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.boushi",
+      "title": "赤い帽子",
+      "titleRuby": "赤[あか]い帽子[ぼうし]",
+      "where": {
+        "fr": "Dans un magasin d’Osaka"
+      },
+      "words": [
+        "voc.ja.couleurs.akai",
+        "voc.ja.vetements.boushi",
+        "voc.ja.couleurs.aoi",
+        "voc.ja.adjectifs.suki",
+        "voc.ja.vetements.saizu"
+      ],
+      "lines": [
+        {
+          "who": "yuki",
+          "text": "ケンジさん、この[赤い][帽子]はどうですか。",
+          "ruby": "ケンジさん、この赤[あか]い帽子[ぼうし]はどうですか。",
+          "fr": "Kenji, que penses-tu de ce chapeau rouge ?",
+          "refs": [
+            "voc.ja.couleurs.akai",
+            "voc.ja.vetements.boushi"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "うーん、[青い]帽子が[好き]です。",
+          "ruby": "うーん、青[あお]い帽子[ぼうし]が好[す]きです。",
+          "fr": "Hum… j’aime plutôt les chapeaux bleus.",
+          "refs": [
+            "voc.ja.couleurs.aoi",
+            "voc.ja.adjectifs.suki"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "yuki",
+          "text": "じゃあ、これは？[サイズ]もちょうどいいですよ。",
+          "fr": "Et celui-ci ? La taille est parfaite, en plus.",
+          "refs": [
+            "voc.ja.vetements.saizu"
+          ]
+        },
+        {
+          "who": "kenji",
+          "text": "いいですね。これを買います。",
+          "ruby": "いいですね。これを買[か]います。",
+          "fr": "Il est bien. Je le prends.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.izakaya",
+      "title": "二人です",
+      "titleRuby": "二人[ふたり]です",
+      "where": {
+        "fr": "À l’izakaya de Tanaka-san ; Mio vient avec une amie"
+      },
+      "words": [
+        "exp.ja.restaurant-et-cafe.nanmeisamadesuka",
+        "exp.ja.restaurant-et-cafe.futaridesu",
+        "voc.ja.restaurant-et-cafe.menyuu",
+        "exp.ja.restaurant-et-cafe.osusumehanandesuka",
+        "exp.ja.restaurant-et-cafe.okaikeioonegaishimasu"
+      ],
+      "lines": [
+        {
+          "who": "tanaka",
+          "text": "いらっしゃいませ。[何名様ですか]。",
+          "ruby": "いらっしゃいませ。何名様[なんめいさま]ですか。",
+          "fr": "Bienvenue. Vous êtes combien ?",
+          "refs": [
+            "exp.ja.restaurant-et-cafe.nanmeisamadesuka"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "[二人です]。",
+          "ruby": "二人[ふたり]です。",
+          "fr": "Nous sommes deux.",
+          "refs": [
+            "exp.ja.restaurant-et-cafe.futaridesu"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "こちらへどうぞ。[メニュー]です。",
+          "fr": "Par ici, je vous prie. Voici la carte.",
+          "refs": [
+            "voc.ja.restaurant-et-cafe.menyuu"
+          ]
+        },
+        {
+          "who": "mio",
+          "text": "[おすすめは何ですか]。",
+          "ruby": "おすすめは何[なん]ですか。",
+          "fr": "Qu’est-ce que vous nous conseillez ?",
+          "refs": [
+            "exp.ja.restaurant-et-cafe.osusumehanandesuka"
+          ]
+        },
+        {
+          "who": "tanaka",
+          "text": "今日は焼き鳥ですよ。",
+          "ruby": "今日[きょう]は焼[や]き鳥[とり]ですよ。",
+          "fr": "Aujourd’hui, les brochettes de poulet.",
+          "refs": []
+        },
+        {
+          "who": "mio",
+          "text": "おいしかったです！[お会計をお願いします]。",
+          "ruby": "おいしかったです！お会計[かいけい]をお願[ねが]いします。",
+          "fr": "C’était délicieux ! L’addition, s’il vous plaît.",
+          "refs": [
+            "exp.ja.restaurant-et-cafe.okaikeioonegaishimasu"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ja.suizokukan",
+      "title": "水族館へ",
+      "titleRuby": "水族館[すいぞくかん]へ",
+      "where": {
+        "fr": "Au téléphone, entre Osaka et Kyoto"
+      },
+      "words": [
+        "voc.ja.animaux.suizokukan",
+        "voc.ja.verbes.iku",
+        "voc.ja.animaux.pengin",
+        "voc.ja.verbes.miru",
+        "voc.ja.verbes.au"
+      ],
+      "lines": [
+        {
+          "who": "taka",
+          "text": "日曜日、[水族館]に[行きませんか]。",
+          "ruby": "日曜日[にちようび]、水族館[すいぞくかん]に行[い]きませんか。",
+          "fr": "Dimanche, ça te dit d’aller à l’aquarium ?",
+          "refs": [
+            "voc.ja.animaux.suizokukan",
+            "voc.ja.verbes.iku"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "いいですね。[ペンギン]が[見たい]です。",
+          "ruby": "いいですね。ペンギンが見[み]たいです。",
+          "fr": "Bonne idée. J’ai envie de voir les manchots.",
+          "refs": [
+            "voc.ja.animaux.pengin",
+            "voc.ja.verbes.miru"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "taka",
+          "text": "じゃあ、十時に駅で[会いましょう]。",
+          "ruby": "じゃあ、十[じゅう]時[じ]に駅[えき]で会[あ]いましょう。",
+          "fr": "Alors, retrouvons-nous à dix heures à la gare.",
+          "refs": [
+            "voc.ja.verbes.au"
+          ]
+        },
+        {
+          "who": "yuki",
+          "text": "はい。カメラを持っていきます。",
+          "ruby": "はい。カメラを持[も]っていきます。",
+          "fr": "D’accord. J’apporterai mon appareil photo.",
+          "refs": []
+        }
+      ]
+    }
+  ]
+}

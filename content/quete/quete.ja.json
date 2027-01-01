@@ -1,0 +1,572 @@
+{
+  "version": "0.1.0",
+  "lang": "ja",
+  "note": "Quête de Barza dans le monde japonais. Japonais standard (non natif) ; lectures des kanji sous `ruby`. Répliques de défi des boss d’Apprendre : celles de apprendre-japonais.md, écrites avec kanji ; les autres humeurs sont de nouvelles répliques.",
+  "review": {
+    "status": "doute",
+    "note": "Relecture par l’auteur seulement (non natif). Validation native indispensable."
+  },
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
+    "title": {
+      "fr": "Le nid vide"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "兄を探しています。ここを通してくれませんか。",
+      "ruby": "兄[あに]を探[さが]しています。ここを通[とお]してくれませんか。",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?"
+    },
+    "defiBoss": {
+      "text": "では、知っていることを見せてごらん！",
+      "ruby": "では、知[し]っていることを見[み]せてごらん！",
+      "fr": "Alors montre-moi ce que tu sais !"
+    },
+    "finale": {
+      "text": "見つけた！ぼくも、もう日本語が話せるよ。",
+      "ruby": "見[み]つけた！ぼくも、もう日本語[にほんご]が話[はな]せるよ。",
+      "fr": "Te voilà ! Moi aussi, je parle japonais maintenant."
+    }
+  },
+  "cities": [
+    {
+      "stage": "tokyo",
+      "superBoss": {
+        "id": "tanuki",
+        "name": "Le Tanuki",
+        "lines": {
+          "defi": {
+            "text": "ぼくはたぬき！葉っぱ一枚で、何でもできるよ。きみの名前は？",
+            "ruby": "ぼくはたぬき！葉[は]っぱ一枚[いちまい]で、何[なん]でもできるよ。きみの名前[なまえ]は？",
+            "fr": "Je suis le Tanuki ! Avec une seule feuille, je peux tout faire. Comment t’appelles-tu ?"
+          },
+          "moqueur": {
+            "text": "ちがう、ちがう！夜は「おはよう」じゃなくて、「こんばんは」だよ。ははは！",
+            "ruby": "ちがう、ちがう！夜[よる]は「おはよう」じゃなくて、「こんばんは」だよ。ははは！",
+            "fr": "Non, non ! La nuit, on ne dit pas « おはよう », mais « こんばんは ». Ha, ha !"
+          },
+          "touche": {
+            "text": "わあ！しっぽが見えちゃった！",
+            "ruby": "わあ！しっぽが見[み]えちゃった！",
+            "fr": "Oh ! On a vu ma queue !"
+          },
+          "vaincu": {
+            "text": "すごいね！きみのお兄さんは、日光の山へ行ったよ。",
+            "ruby": "すごいね！きみのお兄[にい]さんは、日光[にっこう]の山[やま]へ行[い]ったよ。",
+            "fr": "Bravo ! Ton frère est parti vers les montagnes de Nikkō."
+          }
+        },
+        "place": {
+          "fr": "le quartier d’Asakusa"
+        }
+      },
+      "apprendreBoss": {
+        "id": "nurikabe",
+        "name": "Nurikabe",
+        "lines": {
+          "defi": {
+            "text": "壁がここで道をふさぐ！きみは町に行けるかな？",
+            "ruby": "壁[かべ]がここで道[みち]をふさぐ！きみは町[まち]に行[い]けるかな？",
+            "fr": "Un mur barre la route ici ! Et toi, arriveras-tu en ville ?"
+          },
+          "moqueur": {
+            "text": "ちがう！「町で行く」じゃなくて、「町に行く」だ。まだ通さないぞ！",
+            "ruby": "ちがう！「町[まち]で行[い]く」じゃなくて、「町[まち]に行[い]く」だ。まだ通[とお]さないぞ！",
+            "fr": "Non ! On ne dit pas « 町で行く », mais « 町に行く ». Tu ne passeras pas encore !"
+          },
+          "touche": {
+            "text": "おっと！壁にひびが入った！",
+            "ruby": "おっと！壁[かべ]にひびが入[はい]った！",
+            "fr": "Oups ! Le mur s’est fissuré !"
+          },
+          "vaincu": {
+            "text": "よくできた！助詞がわかったね。さあ、この道を通って！",
+            "ruby": "よくできた！助詞[じょし]がわかったね。さあ、この道[みち]を通[とお]って！",
+            "fr": "Bien joué ! Tu as compris les particules. Allez, passe par ce chemin !"
+          }
+        },
+        "topic": {
+          "fr": "Tokyo · particules は, を, に, で"
+        }
+      },
+      "souvenir": {
+        "id": "furoshiki",
+        "title": {
+          "fr": "Un petit carré de tissu noué"
+        }
+      }
+    },
+    {
+      "stage": "nikko",
+      "superBoss": {
+        "id": "tengu",
+        "name": "Le Tengu",
+        "lines": {
+          "defi": {
+            "text": "私は天狗。この山の風は、全部私のものだ。山で何を見た？",
+            "ruby": "私[わたし]は天狗[てんぐ]。この山[やま]の風[かぜ]は、全部[ぜんぶ]私[わたし]のものだ。山[やま]で何[なに]を見[み]た？",
+            "fr": "Je suis le Tengu. Tout le vent de cette montagne est à moi. Qu’as-tu vu dans la montagne ?"
+          },
+          "moqueur": {
+            "text": "ちがう！山は「大きいの山」ではない。「大きい山」だ！",
+            "ruby": "ちがう！山[やま]は「大[おお]きいの山[やま]」ではない。「大[おお]きい山[やま]」だ！",
+            "fr": "Non ! On ne dit pas « 大きいの山 », mais « 大きい山 » !"
+          },
+          "touche": {
+            "text": "ああ！私の扇が飛んでいく！",
+            "ruby": "ああ！私[わたし]の扇[おうぎ]が飛[と]んでいく！",
+            "fr": "Ah ! Mon éventail s’envole !"
+          },
+          "vaincu": {
+            "text": "見事だ。お兄さんは京都へ飛んでいったぞ。",
+            "ruby": "見事[みごと]だ。お兄[にい]さんは京都[きょうと]へ飛[と]んでいったぞ。",
+            "fr": "Magnifique. Ton frère s’est envolé vers Kyoto."
+          }
+        },
+        "place": {
+          "fr": "la forêt de Nikkō"
+        }
+      },
+      "apprendreBoss": {
+        "id": "chochin",
+        "name": "Chōchin-obake",
+        "lines": {
+          "defi": {
+            "text": "明るくて元気なおばけだよ！怖い？",
+            "ruby": "明[あか]るくて元気[げんき]なおばけだよ！怖[こわ]い？",
+            "fr": "Je suis un fantôme lumineux et plein d’énergie ! Je te fais peur ?"
+          },
+          "moqueur": {
+            "text": "ちがうよ！「元気おばけ」じゃなくて、「元気なおばけ」！",
+            "ruby": "ちがうよ！「元気[げんき]おばけ」じゃなくて、「元気[げんき]なおばけ」！",
+            "fr": "Non ! Pas « 元気おばけ », mais « 元気なおばけ » !"
+          },
+          "touche": {
+            "text": "ひゃあ！火が消えそう！",
+            "ruby": "ひゃあ！火[ひ]が消[き]えそう！",
+            "fr": "Hiii ! Ma flamme va s’éteindre !"
+          },
+          "vaincu": {
+            "text": "すごい！「明るい」も「元気な」も、もう大丈夫だね。",
+            "ruby": "すごい！「明[あか]るい」も「元気[げんき]な」も、もう大丈夫[だいじょうぶ]だね。",
+            "fr": "Bravo ! « 明るい » comme « 元気な », plus de souci pour toi."
+          }
+        },
+        "topic": {
+          "fr": "Nikkō · adjectifs en い et en な"
+        }
+      },
+      "souvenir": {
+        "id": "sugi",
+        "title": {
+          "fr": "Un petit cône de cèdre"
+        }
+      }
+    },
+    {
+      "stage": "kyoto",
+      "superBoss": {
+        "id": "kitsune",
+        "name": "Le Kitsune",
+        "lines": {
+          "defi": {
+            "text": "私はきつね。手紙を運んでいるの。でも、だれの手紙かは秘密よ。あなたは何をしているの？",
+            "ruby": "私[わたし]はきつね。手紙[てがみ]を運[はこ]んでいるの。でも、だれの手紙[てがみ]かは秘密[ひみつ]よ。あなたは何[なに]をしているの？",
+            "fr": "Je suis le Kitsune. Je porte une lettre. Mais à qui elle est, c’est un secret. Et toi, que fais-tu ?"
+          },
+          "moqueur": {
+            "text": "ちがうわ。その答えは短すぎるの。もう少し話してみて。ふふふ。",
+            "ruby": "ちがうわ。その答[こた]えは短[みじか]すぎるの。もう少[すこ]し話[はな]してみて。ふふふ。",
+            "fr": "Non. Cette réponse est trop courte. Dis-m’en un peu plus. Hi, hi, hi."
+          },
+          "touche": {
+            "text": "あら！手紙が落ちちゃった！",
+            "ruby": "あら！手紙[てがみ]が落[お]ちちゃった！",
+            "fr": "Oh ! J’ai fait tomber ma lettre !"
+          },
+          "vaincu": {
+            "text": "上手ね。お兄さんは奈良にいるわ。古い木の下で休んでいるの。",
+            "ruby": "上手[じょうず]ね。お兄[にい]さんは奈良[なら]にいるわ。古[ふる]い木[き]の下[した]で休[やす]んでいるの。",
+            "fr": "Bien joué. Ton frère est à Nara. Il se repose sous un vieil arbre."
+          }
+        },
+        "place": {
+          "fr": "les portes de Fushimi Inari"
+        }
+      },
+      "apprendreBoss": {
+        "id": "kasa",
+        "name": "Kasa-obake",
+        "lines": {
+          "defi": {
+            "text": "跳ねて、回って、舌を出して…つかまえてみて！",
+            "ruby": "跳[は]ねて、回[まわ]って、舌[した]を出[だ]して…つかまえてみて！",
+            "fr": "Je bondis, je tourne, je tire la langue… Essaie de m’attraper !"
+          },
+          "moqueur": {
+            "text": "ちがうよ！「待つて」じゃなくて、「待って」！べーっ！",
+            "ruby": "ちがうよ！「待[ま]つて」じゃなくて、「待[ま]って」！べーっ！",
+            "fr": "Non ! Pas « 待つて », mais « 待って » ! Et je te tire la langue !"
+          },
+          "touche": {
+            "text": "うわっ、転んじゃった！足が一本しかないのに！",
+            "ruby": "うわっ、転[ころ]んじゃった！足[あし]が一本[いっぽん]しかないのに！",
+            "fr": "Ouah, je suis tombé ! Je n’ai pourtant qu’une seule jambe !"
+          },
+          "vaincu": {
+            "text": "やられた！跳んで、笑って、楽しかったよ。またね！",
+            "ruby": "やられた！跳[と]んで、笑[わら]って、楽[たの]しかったよ。またね！",
+            "fr": "Tu m’as eu ! J’ai sauté, j’ai ri, je me suis bien amusé. À bientôt !"
+          }
+        },
+        "topic": {
+          "fr": "Kyoto · forme en て"
+        }
+      },
+      "souvenir": {
+        "id": "suzu",
+        "title": {
+          "fr": "Une petite clochette"
+        }
+      }
+    },
+    {
+      "stage": "nara",
+      "superBoss": {
+        "id": "kodama",
+        "name": "Le Kodama",
+        "lines": {
+          "defi": {
+            "text": "私はこだま。この木に長い間住んでいる。昔のことを話してごらん。昨日、何をした？",
+            "ruby": "私[わたし]はこだま。この木[き]に長[なが]い間[あいだ]住[す]んでいる。昔[むかし]のことを話[はな]してごらん。昨日[きのう]、何[なに]をした？",
+            "fr": "Je suis le Kodama. J’habite cet arbre depuis longtemps. Parle-moi du passé : qu’as-tu fait hier ?"
+          },
+          "moqueur": {
+            "text": "ちがうよ。昨日のことなら、「行く」ではなくて「行った」だよ。",
+            "ruby": "ちがうよ。昨日[きのう]のことなら、「行[い]く」ではなくて「行[い]った」だよ。",
+            "fr": "Non. Si c’était hier, ce n’est pas « 行く », mais « 行った »."
+          },
+          "touche": {
+            "text": "おお、葉が落ちていく…！",
+            "ruby": "おお、葉[は]が落[お]ちていく…！",
+            "fr": "Oh, mes feuilles tombent… !"
+          },
+          "vaincu": {
+            "text": "よく話してくれたね。お兄さんは大阪の川の方へ飛んでいったよ。",
+            "ruby": "よく話[はな]してくれたね。お兄[にい]さんは大阪[おおさか]の川[かわ]の方[ほう]へ飛[と]んでいったよ。",
+            "fr": "Tu as bien raconté. Ton frère s’est envolé vers les rivières d’Osaka."
+          }
+        },
+        "place": {
+          "fr": "les vieux arbres de Nara"
+        }
+      },
+      "apprendreBoss": {
+        "id": "bakeneko",
+        "name": "Bakeneko",
+        "lines": {
+          "defi": {
+            "text": "油をなめたのは私じゃない！何も見なかったよね？",
+            "ruby": "油[あぶら]をなめたのは私[わたし]じゃない！何[なに]も見[み]なかったよね？",
+            "fr": "Ce n’est pas moi qui ai léché l’huile ! Tu n’as rien vu, hein ?"
+          },
+          "moqueur": {
+            "text": "ちがうにゃ！「食べるない」じゃなくて、「食べない」だにゃ！",
+            "ruby": "ちがうにゃ！「食[た]べるない」じゃなくて、「食[た]べない」だにゃ！",
+            "fr": "Non, miaou ! Pas « 食べるない », mais « 食べない », miaou !"
+          },
+          "touche": {
+            "text": "にゃっ！しっぽを踏まないで！",
+            "ruby": "にゃっ！しっぽを踏[ふ]まないで！",
+            "fr": "Miaou ! Ne me marche pas sur la queue !"
+          },
+          "vaincu": {
+            "text": "ごめんにゃ。本当は、私がなめた。もうしないにゃ！",
+            "ruby": "ごめんにゃ。本当[ほんとう]は、私[わたし]がなめた。もうしないにゃ！",
+            "fr": "Pardon, miaou. En vérité, c’est moi qui l’ai léchée. Je ne le ferai plus, miaou !"
+          }
+        },
+        "topic": {
+          "fr": "Nara · négation ない et passé た"
+        }
+      },
+      "souvenir": {
+        "id": "donguri",
+        "title": {
+          "fr": "Un gland"
+        }
+      }
+    },
+    {
+      "stage": "osaka",
+      "superBoss": {
+        "id": "kappa",
+        "name": "Le Kappa",
+        "lines": {
+          "defi": {
+            "text": "おれはかっぱ。この川で一番強い！きゅうりをくれたら、いいことを教えてやるよ。どうする？",
+            "ruby": "おれはかっぱ。この川[かわ]で一番[いちばん]強[つよ]い！きゅうりをくれたら、いいことを教[おし]えてやるよ。どうする？",
+            "fr": "Je suis le Kappa, le plus fort de cette rivière ! Si tu me donnes un concombre, je te dirai quelque chose d’utile. Que fais-tu ?"
+          },
+          "moqueur": {
+            "text": "だめだめ！「もし」と言ったら、そのあとも最後まで言わなくちゃ！",
+            "ruby": "だめだめ！「もし」と言[い]ったら、そのあとも最後[さいご]まで言[い]わなくちゃ！",
+            "fr": "Non, non ! Si tu commences par « もし », il faut aller au bout de la phrase !"
+          },
+          "touche": {
+            "text": "しまった！頭の水がこぼれた！",
+            "ruby": "しまった！頭[あたま]の水[みず]がこぼれた！",
+            "fr": "Zut ! L’eau de ma tête s’est renversée !"
+          },
+          "vaincu": {
+            "text": "まいった！お兄さんなら、四国の祖谷へ行ったよ。橋に気をつけてな！",
+            "ruby": "まいった！お兄[にい]さんなら、四国[しこく]の祖谷[いや]へ行[い]ったよ。橋[はし]に気[き]をつけてな！",
+            "fr": "J’abandonne ! Ton frère est parti à Iya, dans l’île de Shikoku. Fais attention au pont !"
+          }
+        },
+        "place": {
+          "fr": "les canaux d’Osaka"
+        }
+      },
+      "apprendreBoss": {
+        "id": "rokurokubi",
+        "name": "Rokurokubi",
+        "lines": {
+          "defi": {
+            "text": "寝ると首が伸びるの。間違えたら、もっと伸びるよ！",
+            "ruby": "寝[ね]ると首[くび]が伸[の]びるの。間違[まちが]えたら、もっと伸[の]びるよ！",
+            "fr": "Quand je dors, mon cou s’allonge. Et si tu te trompes, il s’allonge encore !"
+          },
+          "moqueur": {
+            "text": "残念！「雨が降るなら、地面がぬれる」じゃなくて、「雨が降ると、地面がぬれる」よ。ほら、また伸びた！",
+            "ruby": "残念[ざんねん]！「雨[あめ]が降[ふ]るなら、地面[じめん]がぬれる」じゃなくて、「雨[あめ]が降[ふ]ると、地面[じめん]がぬれる」よ。ほら、また伸[の]びた！",
+            "fr": "Dommage ! Pas « 雨が降るなら、地面がぬれる », mais « 雨が降ると、地面がぬれる ». Et voilà, il s’allonge encore !"
+          },
+          "touche": {
+            "text": "あっ！首が絡まっちゃった！",
+            "ruby": "あっ！首[くび]が絡[から]まっちゃった！",
+            "fr": "Ah ! Mon cou s’est emmêlé !"
+          },
+          "vaincu": {
+            "text": "あなたの勝ちね。勉強すれば、もっと上手になるわ。眠くなったら、ちゃんと寝てね。",
+            "ruby": "あなたの勝[か]ちね。勉強[べんきょう]すれば、もっと上手[じょうず]になるわ。眠[ねむ]くなったら、ちゃんと寝[ね]てね。",
+            "fr": "Tu as gagné. Si tu étudies, tu progresseras encore. Et si tu as sommeil, dors bien."
+          }
+        },
+        "topic": {
+          "fr": "Osaka · conditions たら, ば, と, なら"
+        }
+      },
+      "souvenir": {
+        "id": "omamori",
+        "title": {
+          "fr": "Un porte-bonheur en forme de concombre"
+        }
+      }
+    },
+    {
+      "stage": "iya",
+      "superBoss": {
+        "id": "nue",
+        "name": "Le Nue",
+        "lines": {
+          "defi": {
+            "text": "私はぬえ。猿だと言われたり、蛇だと言われたりする。おまえには、何に見える？",
+            "ruby": "私[わたし]はぬえ。猿[さる]だと言[い]われたり、蛇[へび]だと言[い]われたりする。おまえには、何[なに]に見[み]える？",
+            "fr": "Je suis le Nue. Les uns me disent singe, les autres serpent. Et pour toi, à quoi est-ce que je ressemble ?"
+          },
+          "moqueur": {
+            "text": "ふん、それだけか。見えたものを、もっと詳しく説明してみろ！",
+            "ruby": "ふん、それだけか。見[み]えたものを、もっと詳[くわ]しく説明[せつめい]してみろ！",
+            "fr": "Hum, c’est tout ? Décris donc plus précisément ce que tu as vu !"
+          },
+          "touche": {
+            "text": "うっ…！尻尾にまで笑われた！",
+            "ruby": "うっ…！尻尾[しっぽ]にまで笑[わら]われた！",
+            "fr": "Aïe… ! Même ma queue s’est moquée de moi !"
+          },
+          "vaincu": {
+            "text": "私の姿を、よく見てくれたな。おまえの兄は、南の島、沖縄へ向かったぞ。",
+            "ruby": "私[わたし]の姿[すがた]を、よく見[み]てくれたな。おまえの兄[あに]は、南[みなみ]の島[しま]、沖縄[おきなわ]へ向[む]かったぞ。",
+            "fr": "Tu as bien su me regarder. Ton frère est parti vers Okinawa, l’île du Sud."
+          }
+        },
+        "place": {
+          "fr": "la vallée d’Iya"
+        }
+      },
+      "apprendreBoss": {
+        "id": "nopperabo",
+        "name": "Nopperabō",
+        "lines": {
+          "defi": {
+            "text": "顔を盗まれた！朝まできみに探させるよ！",
+            "ruby": "顔[かお]を盗[ぬす]まれた！朝[あさ]まできみに探[さが]させるよ！",
+            "fr": "On m’a volé mon visage ! Je te ferai chercher jusqu’au matin !"
+          },
+          "moqueur": {
+            "text": "ちがうよ！「先生が私にほめられた」じゃない。「私が先生にほめられた」だよ！",
+            "ruby": "ちがうよ！「先生[せんせい]が私[わたし]にほめられた」じゃない。「私[わたし]が先生[せんせい]にほめられた」だよ！",
+            "fr": "Non ! Pas « 先生が私にほめられた », mais « 私が先生にほめられた » !"
+          },
+          "touche": {
+            "text": "ああ、扇まで取られた！どんな顔をすればいいんだ！",
+            "ruby": "ああ、扇[おうぎ]まで取[と]られた！どんな顔[かお]をすればいいんだ！",
+            "fr": "Ah, on m’a même pris mon éventail ! Quelle tête dois-je faire ?"
+          },
+          "vaincu": {
+            "text": "参った、笑わせてくれるね。お礼に、熱いそばを食べさせてあげよう。",
+            "ruby": "参[まい]った、笑[わら]わせてくれるね。お礼[れい]に、熱[あつ]いそばを食[た]べさせてあげよう。",
+            "fr": "Je m’avoue vaincu, tu me fais bien rire. Pour te remercier, je vais t’offrir des nouilles soba bien chaudes."
+          }
+        },
+        "topic": {
+          "fr": "Vallée d’Iya · passif et causatif"
+        }
+      },
+      "souvenir": {
+        "id": "kazura",
+        "title": {
+          "fr": "Un brin de liane tressé"
+        }
+      }
+    },
+    {
+      "stage": "okinawa",
+      "superBoss": {
+        "id": "kijimuna",
+        "name": "Le Kijimunā",
+        "lines": {
+          "defi": {
+            "text": "ぼくはキジムナー！この木に住んで、魚を捕るのが大好きなんだ。きみが一番好きなことは何？どうして好きなの？",
+            "ruby": "ぼくはキジムナー！この木[き]に住[す]んで、魚[さかな]を捕[と]るのが大好[だいす]きなんだ。きみが一番[いちばん]好[す]きなことは何[なに]？どうして好[す]きなの？",
+            "fr": "Je suis le Kijimunā ! J’habite cet arbre et j’adore attraper des poissons. Et toi, qu’aimes-tu le plus ? Et pourquoi ?"
+          },
+          "moqueur": {
+            "text": "えー、それだけ？理由も言わないと、魚は分けてあげないよ！",
+            "ruby": "えー、それだけ？理由[りゆう]も言[い]わないと、魚[さかな]は分[わ]けてあげないよ！",
+            "fr": "Hein, c’est tout ? Si tu ne donnes pas la raison, je ne partage pas mon poisson !"
+          },
+          "touche": {
+            "text": "わっ！木から落ちるところだった！",
+            "ruby": "わっ！木[き]から落[お]ちるところだった！",
+            "fr": "Ouah ! J’ai failli tomber de l’arbre !"
+          },
+          "vaincu": {
+            "text": "きみはもう友達だ！お兄さんは、仲間がいる北の町へ帰ったよ。豊岡という町さ。",
+            "ruby": "きみはもう友達[ともだち]だ！お兄[にい]さんは、仲間[なかま]がいる北[きた]の町[まち]へ帰[かえ]ったよ。豊岡[とよおか]という町[まち]さ。",
+            "fr": "Te voilà mon ami ! Ton frère est reparti vers le nord, dans la ville où vivent les siens. Elle s’appelle Toyooka."
+          }
+        },
+        "place": {
+          "fr": "les banians d’Okinawa"
+        }
+      },
+      "apprendreBoss": {
+        "id": "yamabiko",
+        "name": "Yamabiko",
+        "lines": {
+          "defi": {
+            "text": "きみが言ったことを全部返すよ。まねするのが得意なんだ！",
+            "ruby": "きみが言[い]ったことを全部[ぜんぶ]返[かえ]すよ。まねするのが得意[とくい]なんだ！",
+            "fr": "Je te renvoie tout ce que tu as dit. Imiter, c’est ma spécialité !"
+          },
+          "moqueur": {
+            "text": "ちがうよー！「昨日見たの夢」じゃなくて、「昨日見た夢」だよー！",
+            "ruby": "ちがうよー！「昨日[きのう]見[み]たの夢[ゆめ]」じゃなくて、「昨日[きのう]見[み]た夢[ゆめ]」だよー！",
+            "fr": "Nooon ! Pas « 昨日見たの夢 », mais « 昨日見た夢 » !"
+          },
+          "touche": {
+            "text": "あれ？私の声が、先に返ってきた！",
+            "ruby": "あれ？私[わたし]の声[こえ]が、先[さき]に返[かえ]ってきた！",
+            "fr": "Tiens ? C’est ma voix qui est revenue en premier !"
+          },
+          "vaincu": {
+            "text": "きみが話すのを聞くのは楽しかった。歩いてきた道を、忘れないでね。",
+            "ruby": "きみが話[はな]すのを聞[き]くのは楽[たの]しかった。歩[ある]いてきた道[みち]を、忘[わす]れないでね。",
+            "fr": "J’ai aimé t’entendre parler. N’oublie pas le chemin que tu as parcouru."
+          }
+        },
+        "topic": {
+          "fr": "Okinawa · propositions relatives, こと et の"
+        }
+      },
+      "souvenir": {
+        "id": "kai",
+        "title": {
+          "fr": "Un petit coquillage"
+        }
+      }
+    },
+    {
+      "stage": "toyooka",
+      "superBoss": {
+        "id": "ryujin",
+        "name": "Le Ryūjin",
+        "lines": {
+          "defi": {
+            "text": "私は海の王、竜神である。長い旅をしてきた者よ、この旅で何を学んだのか、聞かせてほしい。",
+            "ruby": "私[わたし]は海[うみ]の王[おう]、竜神[りゅうじん]である。長[なが]い旅[たび]をしてきた者[もの]よ、この旅[たび]で何[なに]を学[まな]んだのか、聞[き]かせてほしい。",
+            "fr": "Je suis Ryūjin, roi de la mer. Toi qui as fait un long voyage, raconte-moi ce que tu y as appris."
+          },
+          "moqueur": {
+            "text": "まだ足りぬ。波でさえ、もっと長く語るものだ。もう一度話してみよ。",
+            "ruby": "まだ足[た]りぬ。波[なみ]でさえ、もっと長[なが]く語[かた]るものだ。もう一度[いちど]話[はな]してみよ。",
+            "fr": "Ce n’est pas assez. Même les vagues en racontent davantage. Essaie encore."
+          },
+          "touche": {
+            "text": "なんと！私の波が止められるとは！",
+            "ruby": "なんと！私[わたし]の波[なみ]が止[と]められるとは！",
+            "fr": "Quoi ! Mes vagues, arrêtées !"
+          },
+          "vaincu": {
+            "text": "見事な言葉であった。顔を上げてみよ。田んぼの向こうで、おまえの兄が待っている。",
+            "ruby": "見事[みごと]な言葉[ことば]であった。顔[かお]を上[あ]げてみよ。田[た]んぼの向[む]こうで、おまえの兄[あに]が待[ま]っている。",
+            "fr": "Tes mots étaient splendides. Lève la tête : de l’autre côté des rizières, ton frère t’attend."
+          }
+        },
+        "place": {
+          "fr": "la côte de la mer du Japon"
+        }
+      },
+      "apprendreBoss": {
+        "id": "zashiki",
+        "name": "Zashiki-warashi",
+        "lines": {
+          "defi": {
+            "text": "ようこそおいでくださいました。お名前を伺ってもよろしいでしょうか。",
+            "ruby": "ようこそおいでくださいました。お名前[なまえ]を伺[うかが]ってもよろしいでしょうか。",
+            "fr": "Soyez le bienvenu. Puis-je vous demander votre nom ?"
+          },
+          "moqueur": {
+            "text": "あら、ご自分のことは「いらっしゃる」ではなく、「参る」とおっしゃってくださいね。",
+            "ruby": "あら、ご自分[じぶん]のことは「いらっしゃる」ではなく、「参[まい]る」とおっしゃってくださいね。",
+            "fr": "Oh, pour parler de vous-même, ne dites pas « いらっしゃる », mais « 参る », je vous prie."
+          },
+          "touche": {
+            "text": "まあ！びっくりして、まりを落としてしまいました。",
+            "ruby": "まあ！びっくりして、まりを落[お]としてしまいました。",
+            "fr": "Oh ! De surprise, j’ai laissé tomber ma balle."
+          },
+          "vaincu": {
+            "text": "お見事でございます。どうぞ、この家に幸せがありますように。またお越しくださいませ。",
+            "ruby": "お見事[みごと]でございます。どうぞ、この家[いえ]に幸[しあわ]せがありますように。またお越[こ]しくださいませ。",
+            "fr": "C’est admirable. Que le bonheur soit sur cette maison. Revenez nous voir."
+          }
+        },
+        "topic": {
+          "fr": "Toyooka · politesse et keigo"
+        }
+      },
+      "souvenir": {
+        "id": "hane",
+        "title": {
+          "fr": "Une plume de cigogne"
+        }
+      }
+    }
+  ]
+}
