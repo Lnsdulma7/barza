@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.330.0 — 2027-01-01 — Coréen : moteur d'écritures et langue masquée (rien de visible)
+
+- Langue `ko` ajoutée au schéma, aux drapeaux, à la voix (ko-KR) et au contrôle du contenu (hangeul seul, pas de jamo isolé).
+- Moteur `ecritures-ko` : romanisation révisée calculée à la prononciation (liaison, nasalisation, ㄹ, ㅎ, palatalisation), correction d'une réponse tapée en hangeul (espaces ignorés) ou en romanisation, entraînement aux lettres et aux syllabes.
+- Page Écritures du coréen (tableaux des lettres, entraînement) et romanisation masquable sous le hangeul, réglage gardé sur l'appareil.
+- Le coréen reste masqué : il n'est pas encore dans les langues proposées.
+
 ## 0.329.0 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
 
 - 57 leçons de grammaire japonaise (A1 15, A2 15, B1 15, B2 12) et 470 exercices, en français seul, japonais en kana avec espaces entre les mots : particules, ます, adjectifs, forme en て, ない, た, conditionnels, passif, causatif, keigo, style écrit. Quatre thèmes : bases, formes du verbe, relier et nuancer, politesse et écrit.

@@ -82,6 +82,7 @@ export function shuffle<T>(list: readonly T[], rng: Rng): T[] {
 
 import { acceptedJa, gradeJa, isJapanese } from './ecritures-ja'
 import { rubyFor } from './ruby-lookup'
+import { acceptedKo, gradeKo, isKorean } from './ecritures-ko'
 
 // ————— Normalisation et correction —————
 
@@ -110,6 +111,7 @@ export function stripDiacritics(s: string): string {
 export function acceptedForms(ro: string): string[] {
   // Japonais : l'écriture normale et la lecture en kana (les furigana du pack) sont toutes deux justes.
   if (isJapanese(ro)) return acceptedJa(ro, rubyFor(ro))
+  if (isKorean(ro)) return acceptedKo(ro)
   const n = normalize(ro)
   const out = [n]
   if (n.startsWith('a ')) out.push(n.slice(2))
@@ -119,6 +121,7 @@ export function acceptedForms(ro: string): string[] {
 /** Correction d'une réponse tapée. */
 export function gradeText(input: string, accepted: string[]): Verdict {
   if (accepted.some(isJapanese)) return gradeJa(input, accepted)
+  if (accepted.some(isKorean)) return gradeKo(input, accepted)
   const n = normalize(input)
   if (!n) return 'faux'
   const acc = accepted.map(normalize)

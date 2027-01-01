@@ -24,6 +24,7 @@ const LANG_RULES: Partial<Record<LangCode, LangRule[]>> = {
   sw: [{ name: 'cyrillique', bad: /\p{Script=Cyrillic}|\p{Script=Greek}/u, why: 'lettre cyrillique ou grecque dans un texte swahili (alphabet latin seul)' }, { name: 'accent', bad: /[áàâãäéèêëíìîïóòôõöúùûüñç]/iu, why: 'lettre accentuée dans un texte swahili : l’orthographe courante n’emploie aucun accent' }],
   uk: [{ name: 'lettre russe', bad: /[ыэъёЫЭЪЁ]/u, why: 'lettre russe (ы э ъ ё) dans un texte ukrainien : utiliser і ї є ґ' }, { name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte ukrainien (cyrillique seul)' }],
   ja: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte japonais (kana et kanji seuls ; le romaji se calcule)' }, { name: 'ruby', bad: /\[[^\]]*[A-Za-z\p{Script=Han}][^\]]*\]/u, why: 'annotation [lecture] qui n’est pas en kana' }, { name: 'ponctuation', bad: /[.,!?]/, why: 'ponctuation latine dans un texte japonais : utiliser 。、！？' }],
+  ko: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte coréen (hangeul seul ; la romanisation se calcule)' }, { name: 'jamo isolé', bad: /[\u3131-\u318e]/, why: 'jamo isolé (ㄱ, ㅏ…) dans un texte coréen : écrire des syllabes complètes' }, { name: 'ponctuation', bad: /[。、！？]/, why: 'ponctuation japonaise dans un texte coréen : utiliser . , ! ?' }],
   es: [], de: [], it: [], en: [], fr: [],
 }
 /** Règle commune à toutes les langues : jamais de cédille roumaine, où que ce soit (ancien contrôle conservé). */

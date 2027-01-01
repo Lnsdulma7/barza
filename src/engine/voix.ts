@@ -14,6 +14,7 @@ export const PHRASE_VOIX: Record<LangCode, string> = {
   el: 'Καλώς ήρθες! Χαίρομαι που σε γνωρίζω.',
   sw: 'Karibu! Nimefurahi kukutana nawe.',
   ja: 'ようこそ！お会いできて嬉しいです。',
+  ko: '환영합니다! 만나서 반갑습니다.',
   uk: 'Ласкаво просимо! Приємно познайомитися.',
 }
 
