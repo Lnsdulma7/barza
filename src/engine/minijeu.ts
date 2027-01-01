@@ -56,7 +56,7 @@ export interface VendangeRule {
 }
 
 /** Genres à attraper dans chaque langue, dans l'ordre de rotation (les trois si rien n'est précisé). */
-const GENRES: Partial<Record<LangCode, Gender[]>> = { en: [], sw: [], ja: [], es: ['f', 'm'], it: ['f', 'm'], fr: ['f', 'm'] }
+const GENRES: Partial<Record<LangCode, Gender[]>> = { en: [], sw: [], ja: [], ko: [], es: ['f', 'm'], it: ['f', 'm'], fr: ['f', 'm'] }
 const genresDe = (lang: LangCode): Gender[] => GENRES[lang] ?? ['f', 'm', 'n']
 
 /** La Vendange n'existe que si les noms de la langue ont un genre. */

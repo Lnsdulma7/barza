@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.335.0 — 2027-01-02 — Jeu du jour en coréen (langue masquée)
+
+- Marché en sino-coréen (0 à 100, « 삼십칠 원 », particules 은/는 selon le client), pas de Vendange (pas de genre), phrases de Barza et de Vulpița en coréen (해요체), guillemets, « {nom} 씨 ». Test `marche-ko`.
+
 ## 0.334.1 — 2027-01-02 — Démarrage allégé (budget de poids)
 
 - La table de chargement des packs japonais et coréens passe dans un fichier à la demande (`embedded-asie.ts`) : le code de démarrage repasse de 3 030 à 2 992 Ko (budget 3 000 Ko).
