@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.332.0 — 2027-01-02 — Japonais : Jeu du jour, phrases de Barza, furigana dans tout le monde (langue masquée)
+
+- Jeu du jour en japonais : nombres de 0 à 100 en kanji avec lecture, 円 après le nombre, Marché seul (pas de Vendange, le japonais n'a pas de genre), phrases de Vulpița en kana.
+- Phrases de Barza en japonais, noms des 16 boss et des 8 étapes dans les 8 langues d'interface.
+- Furigana et romaji (réglables) dans les scènes, les histoires, les défis de boss, l'étape, le carnet, l'allié et le Marché.
+- Les textes japonais ajoutés n'ont pas été relus par un locuteur natif. Le japonais reste masqué.
+
 ## 0.331.0 — 2027-01-01 — Monde japonais : objets et fêtes (langue masquée)
 
 - Objets : 3 coffres (jour en boîte de paulownia, boss en laque, fête en furoshiki) et coffre ouvert, yuzu koshō (zeste de yuzu et piment vert, qui pimente comme le piment), 6 accessoires de Barza (feuille du Tanuki, bonnet poulpe, bob de terrain, clochette à ours, bol de matcha, théâtre de papier), 16 médailles de boss avec leur cadrage.

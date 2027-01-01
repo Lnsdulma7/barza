@@ -15,7 +15,7 @@ export type StoryMood = 'content' | 'parle' | 'surpris' | 'pensif'
  */
 export interface StoryBlock { ro: string; fr: string; who?: AllyId | 'leo' | string; mood?: StoryMood; name?: string; title?: Localized }
 /** Mot touchable : traduction dans ce contexte, et l'élément de pack à ajouter aux révisions s'il y en a un. */
-export interface StoryWord { fr: string; ref?: string }
+export interface StoryWord { fr: string; ref?: string; /** Japonais : le mot avec ses lectures. */ ruby?: string }
 /** Question de compréhension : la première option est la bonne (mélangée à l'affichage). */
 export interface StoryQuestion { q: string; fr: string; options: string[]; proof: string }
 

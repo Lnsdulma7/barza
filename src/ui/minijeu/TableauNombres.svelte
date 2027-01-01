@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   // Tableau de révision des nombres (v0.16.3, demande de Léo du 2026-12-12) : feuille par-dessus le Marché,
   // ouverte depuis l'accueil du jeu et après chaque erreur. La fermer ramène exactement où on était.
   import { t } from '../../i18n'
@@ -44,7 +45,7 @@
           {#each b.rows as r (r.n)}
             <button class="row" onclick={() => say(r.ro)}>
               <b class="n">{r.n}</b>
-              <span class="ro" lang={getTargetLang()}>{r.ro}{#if r.fem}<span class="muted">{t('tableauNombres.fem', { n: r.fem })}</span>{/if}</span>
+              <span class="ro" lang={getTargetLang()}><Cible text={r.ro} />{#if r.fem}<span class="muted">{t('tableauNombres.fem', { n: r.fem })}</span>{/if}</span>
               {#if r.oral}<span class="oral" lang={getTargetLang()}>{t('tableauNombres.oral', { n: r.oral })}</span>{/if}
             </button>
           {/each}
@@ -57,8 +58,8 @@
       <div class="grid">
         {#each pieges as [a, b] (a)}
           <button class="row pair" onclick={() => say(`${nombreEnLettres(a)}, ${nombreEnLettres(b)}`)}>
-            <span><b class="n">{a}</b> <span lang={getTargetLang()}>{nombreEnLettres(a)}</span></span>
-            <span><b class="n">{b}</b> <span lang={getTargetLang()}>{nombreEnLettres(b)}</span></span>
+            <span><b class="n">{a}</b> <span lang={getTargetLang()}><Cible text={nombreEnLettres(a)} /></span></span>
+            <span><b class="n">{b}</b> <span lang={getTargetLang()}><Cible text={nombreEnLettres(b)} /></span></span>
           </button>
         {/each}
       </div>
@@ -68,7 +69,7 @@
       {#if roumain}<p class="note">{t('tableauNombres.direA')} {t('tableauNombres.direDouazeci')} <b>{t('tableauNombres.direDe')}</b> {t('tableauNombres.direLei')}</p>{/if}
       <div class="grid">
         {#each LEI_EXEMPLES as n (n)}
-          <button class="row" onclick={() => say(prixEnLettres(n))}><b class="n">{n}</b><span class="ro" lang={getTargetLang()}>{prixEnLettres(n)}</span></button>
+          <button class="row" onclick={() => say(prixEnLettres(n))}><b class="n">{n}</b><span class="ro" lang={getTargetLang()}><Cible text={prixEnLettres(n)} /></span></button>
         {/each}
       </div>
     </section>

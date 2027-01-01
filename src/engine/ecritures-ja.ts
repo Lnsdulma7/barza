@@ -169,6 +169,48 @@ export function readingOf(ruby: string): string {
   return parseRuby(ruby).map((s) => s.reading ?? s.base).join('')
 }
 
+/** Partage un texte annoté entre les morceaux consécutifs d'une phrase (mots touchables, trou) ; un groupe à cheval sur deux morceaux perd sa lecture. */
+export function couperRuby(ruby: string, morceaux: readonly string[]): string[] {
+  const segs = parseRuby(ruby)
+  let k = 0
+  let pris = 0
+  return morceaux.map((m) => {
+    let out = ''
+    for (let reste = m.length; reste > 0 && k < segs.length; ) {
+      const { base, reading } = segs[k]
+      const n = Math.min(reste, base.length - pris)
+      out += base.slice(pris, pris + n) + (reading && n === base.length ? `[${reading}]` : '')
+      reste -= n
+      pris += n
+      if (pris === base.length) { k++; pris = 0 }
+    }
+    return out
+  })
+}
+
+const PONCTUATION: Record<string, string> = { '。': '. ', '、': ', ', '！': '! ', '？': '? ', '：': ': ', '「': ' “', '」': '” ', '…': '… ', '・': ' ' }
+
+/** Romaji d'une phrase annotée, fait pour être lu : espace devant les mots en kanji, particules は et へ lues « wa » et « e », ponctuation latine. */
+export function romajiPhrase(ruby: string): string {
+  let kana = ''
+  let apresKanji = false
+  for (const { base, reading } of parseRuby(ruby)) {
+    if (!reading) kana += apresKanji ? base.replace(/^は/, 'わ').replace(/^へ/, 'え') : base
+    else {
+      if (!apresKanji) {
+        // Juste avant un kanji, は et へ sont des particules ; お et ご de politesse restent collés au mot.
+        kana = kana.replace(/([^は])は$/, '$1わ').replace(/(.)へ$/, '$1え')
+        const fin = kana.length - (/お$|(^|[わがのをにとも、。「])ご$/.test(kana) ? 1 : 0)
+        kana = `${kana.slice(0, fin)} ${kana.slice(fin)}`
+      }
+      kana += reading
+    }
+    apresKanji = !!reading
+  }
+  kana = kana.replace(/([^は])は(?=、)/g, '$1わ').replace(/(こんにち|こんばん|これ|それ|あれ|ここ|そこ|ぼく|きみ|あなた|わたし|さん|[でにと]|[ァ-ヶー])は/g, '$1わ')
+  return kanaToRomaji(kana).replace(/[。、！？：「」…・]/g, (c) => PONCTUATION[c]).replace(/ +([.,!?”])/g, '$1').replace(/“ +/g, '“').replace(/\s+/g, ' ').trim()
+}
+
 /** Vrai si le texte contient des kanji (donc a besoin d'une lecture). */
 export function hasKanji(s: string): boolean {
   return /\p{Script=Han}/u.test(s)

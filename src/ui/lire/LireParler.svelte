@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   // Lire & parler : « la visite en trois temps » (choix de Léo). Une visite = une histoire, une conversation avec le
   // même personnage (quand elle existe) et un texte à écrire sur le même sujet. Un seul bouton rouge : la suite.
   import { liveQuery } from 'dexie'
@@ -84,7 +85,7 @@
               <span class="tn" aria-hidden="true">{#if s.done}✓{:else}{i + 1}{/if}</span>
               <span class="grow">
                 <span class="k">{t(stepLabel[s.kind])}</span>
-                <span class="t" lang={s.kind === 'lire' ? lang : undefined}>{title(cur, s.kind)}</span>
+                <span class="t" lang={s.kind === 'lire' ? lang : undefined}>{#if s.kind === 'lire'}<Cible text={cur.story.title} part="texte" />{:else}{title(cur, s.kind)}{/if}</span>
                 <span class="s">{sub(cur, s.kind)}</span>
               </span>
             </a>
@@ -100,7 +101,7 @@
         {#each upcoming as v (v.story.id)}
           <button class="vis" onclick={() => (chosen = v.story.id)}>
             <img src={allySprite(v.story.ally)} alt="" width="62" height="67" />
-            <span class="t" lang={lang}>{v.story.title}</span>
+            <span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span>
             <span class="s">{nom(v)} · {tx(v.story.where)}</span>
           </button>
         {/each}
@@ -112,7 +113,7 @@
         {#each finished as v (v.story.id)}
           <button class="vis" onclick={() => (chosen = v.story.id)}>
             <img src={allySprite(v.story.ally)} alt="" width="62" height="67" />
-            <span class="t" lang={lang}>{v.story.title}</span>
+            <span class="t" lang={lang}><Cible text={v.story.title} part="texte" /></span>
             <span class="s">✓ {v.steps.map((x) => t(stepLabel[x.kind])).join(', ')}</span>
           </button>
         {/each}

@@ -182,7 +182,27 @@ const SW: Record<PhraseId, string> = {
   achete: 'Imenunuliwa!', felicitations: 'Hongera!', bonjourNom: 'Habari, {nom}!', serieDebut: 'Mfululizo wako unaanza leo!',
 }
 
-const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, el: EL, uk: UK, sw: SW, fr: FR }
+/** En kana, avec des espaces entre les mots : ces phrases passent par des écrans qui ne montrent pas les furigana. */
+const JA: Record<PhraseId, string> = {
+  salutMatin: 'おはよう ございます', salutJour: 'こんにちは', salutSoir: 'こんばんは',
+  bulleConjugaison: 'いいね！つぎは どうし？', bulleGrammaire: 'すごい！つぎは ぶんぽう？', bulleQuiz: 'ちょっと クイズは どう？', bulleFini: 'きょうは これで おしまい！',
+  bulleFlamme: 'ひが ねむって いるよ。', bulleRetour: 'おかえり！', bulleEncore: 'さあ、もう すこし！', bulleDebut: 'さあ、はじめよう！',
+  defiEssais: 'さあ、ぜんぶ あつめよう！',
+  reviseDebut: 'ふくしゅう しよう！', reviseLecon: 'レッスンも ひとつ！', reviseVerbes: 'つぎは どうし！', reviseFin: 'とても いいね！',
+  bravo: 'すごい、{nom}さん！', bine: 'いいね、{nom}さん！', nimicAzi: 'きょうは なにも ないよ',
+  saisonPrintemps: 'はるが きたよ！', saisonEte: 'なつ まっさかり！', saisonAutomne: 'あきが きたよ。', saisonHiver: 'ふゆが もう そこまで きているよ。',
+  feteDouble: 'おいわいが ふたつ！', feteAttend: 'カードが とどいたよ！', feteSalutari: 'にほんから こんにちは！', fetePoste: 'とうきょう',
+  feteCatre: '{nom}さんへ', feteAcasa: 'おうち', fetePrietenii: 'ともだちからの おいわい：',
+  journee: 'きょうは なにを した？', parfait: 'かんぺき！', presqueParfait: 'もう すこしで かんぺき！', bienTravaille: 'よく できました！', juste: 'せいかい！',
+  serieAbri: 'れんぞく きろくは ぶじだよ', flammeReprend: 'ひが また ともったよ', themeMaitrise: 'この テーマは ばっちり！',
+  achete: 'かいました！', felicitations: 'おめでとう！', bonjourNom: 'こんにちは、{nom}さん！', serieDebut: 'れんぞく きろく、きょうから スタート！',
+}
+/** Jours comptés en japonais : lectures propres à ces nombres (« なのか », « はつか »), jamais « 7にち ». */
+const JA_JOURS: Record<number, string> = {
+  2: 'ふつか', 3: 'みっか', 4: 'よっか', 5: 'いつか', 6: 'むいか', 7: 'なのか', 8: 'ようか', 9: 'ここのか', 10: 'とおか', 14: 'じゅうよっか', 20: 'はつか', 24: 'にじゅうよっか',
+}
+
+const PHRASES: Partial<Record<LangCode, Record<PhraseId, string>>> = { ro: RO, en: EN, es: ES, de: DE, it: IT, ru: RU, pl: PL, el: EL, uk: UK, sw: SW, ja: JA, fr: FR }
 
 /** La phrase dans la langue apprise (roumain si cette langue n'a pas encore ses phrases). */
 export function phrase(id: PhraseId, lang: LangCode = getTargetLang()): string {
@@ -212,11 +232,12 @@ const JOURS_DE_SUITE: Partial<Record<LangCode, Nombre>> = {
   el: (n) => `${n} ${accord('el', n, { one: 'μέρα', other: 'μέρες' })} στη σειρά!`,
   uk: (n) => `${n} ${accord('uk', n, { one: 'день', few: 'дні', other: 'днів' })} поспіль!`,
   sw: (n) => `Siku ${n} mfululizo!`,
+  ja: (n) => `${JA_JOURS[n] ?? `${n}にち`} れんぞく！`,
 }
 /** Bonnes réponses d'affilée : fêtées de 5 en 5, donc toujours au pluriel. */
 const REPONSES_DE_SUITE: Partial<Record<LangCode, Nombre>> = {
   en: (n) => `${n} in a row!`, es: (n) => `¡${n} seguidas!`, de: (n) => `${n} in Folge!`, it: (n) => `${n} di fila!`, ru: (n) => `${n} подряд!`,
-  pl: (n) => `${n} z rzędu!`, fr: (n) => `${n} d’affilée !`, el: (n) => `${n} στη σειρά!`, uk: (n) => `${n} поспіль!`, sw: (n) => `${n} mfululizo!`,
+  pl: (n) => `${n} z rzędu!`, fr: (n) => `${n} d’affilée !`, el: (n) => `${n} στη σειρά!`, uk: (n) => `${n} поспіль!`, sw: (n) => `${n} mfululizo!`, ja: (n) => `${n}もん れんぞく！`,
 }
 const NOMBRE_DE_MOTS: Partial<Record<LangCode, Nombre>> = {
   en: (n) => `${n} ${accord('en', n, { one: 'word', other: 'words' })}!`,
@@ -229,6 +250,7 @@ const NOMBRE_DE_MOTS: Partial<Record<LangCode, Nombre>> = {
   el: (n) => `${n} ${accord('el', n, { one: 'λέξη', other: 'λέξεις' })}!`,
   uk: (n) => `${n} ${accord('uk', n, { one: 'слово', few: 'слова', other: 'слів' })}!`,
   sw: (n) => `Maneno ${n}!`,
+  ja: (n) => `たんご ${n}こ！`,
 }
 
 /** « 7 jours d'affilée » dans la langue apprise ; rien en roumain, qui a sa propre formule. */

@@ -137,6 +137,18 @@ const PHRASES: Partial<Record<LangCode, Partial<Record<VulpitaPhraseId, string>>
     oups2: 'Hesabu tena!',
     oups3: 'Haya, unaweza!',
   },
+  ja: {
+    stand: 'いらっしゃい！おみせを てつだって！',
+    fini: 'きょうは これで おしまい！また あした、いちばでね。',
+    marche: 'いっしょに いちばへ いこう！',
+    bravo1: 'ぴったり！ありがとう！',
+    bravo2: 'すごい！',
+    bravo3: 'そう、そのとおり！',
+    bravo4: 'けいさん、じょうずだね！',
+    oups1: 'うーん、ちょっと ちがうよ…',
+    oups2: 'もう いちど かぞえて みて！',
+    oups3: 'だいじょうぶ、できるよ！',
+  },
   uk: {
     f: 'Ходімо збирати виноград! Тільки слова жіночого роду.',
     m: 'Ходімо збирати виноград! Тільки слова чоловічого роду.',

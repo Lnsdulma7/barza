@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { getTargetLang, getUiLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyShort } from '../../i18n/helpers'
@@ -9,6 +10,7 @@
   import { onDestroy } from 'svelte'
   import type { CardItem } from '../../engine/packs'
   import { lineSegments, plainLine, shortFr, type Scene } from '../../engine/jour'
+  import { rubyParts } from '../../engine/ruby-lookup'
   import { allySprite, speakAlly } from '../voyage/assets'
   import { canSpeak, stopSpeech } from '../speech'
   import Stepper from './Stepper.svelte'
@@ -72,7 +74,7 @@
   <Stepper phase={1} onquit={() => { stop(); onquit() }} />
 
   <div class="head">
-    <h1 lang={getTargetLang()}>{scene.title}</h1>
+    <h1 lang={getTargetLang()}><Cible text={scene.title} /></h1>
     <span class="muted s13">{tx(scene.where)}</span>
   </div>
 
@@ -80,6 +82,8 @@
   <div class="lines" onclick={(e) => { if (!(e.target as HTMLElement).closest('.w')) tip = null }}>
     {#each scene.lines as line, i}
       {@const right = line.who !== first}
+      {@const segs = lineSegments(line)}
+      {@const rubies = rubyParts(plainLine(line.ro), segs.map((x) => x.t))}
       <div class="line" class:right>
         <div class="who">
           <img src={allySprite(line.who, speaking === i ? 'parle' : line.mood ?? 'content')} alt="" width="40" height="43" />
@@ -87,19 +91,19 @@
         </div>
         <div class="bubble" class:on={speaking === i}>
           <p lang={getTargetLang()}>
-            {#each lineSegments(line) as seg}
+            {#each segs as seg, k}
               {#if seg.ref}
                 {@const it = items.get(seg.ref)}
                 <button class="w" class:new={fresh.includes(seg.ref)} aria-expanded={tip?.line === i && tip.ref === seg.ref}
-                  onclick={() => (tip = tip?.line === i && tip.ref === seg.ref ? null : { line: i, ref: seg.ref! })}>{seg.t}</button>{#if tip?.line === i && tip.ref === seg.ref && it}
+                  onclick={() => (tip = tip?.line === i && tip.ref === seg.ref ? null : { line: i, ref: seg.ref! })}><Cible text={seg.t} ruby={rubies[k]} part="texte" /></button>{#if tip?.line === i && tip.ref === seg.ref && it}
                   <span class="tip" role="status">
-                    <b lang={getTargetLang()}>{it.text}</b>
+                    <b lang={getTargetLang()}><Cible text={it.text} /></b>
                     <span>{it.fr}</span>
                     <span class="tip-n">{fresh.includes(seg.ref) ? t('scene.motDuJour') : t('scene.dejaVu')}</span>
                   </span>
                 {/if}
-              {:else}{seg.t}{/if}
-            {/each}
+              {:else}<Cible text={seg.t} ruby={rubies[k]} part="texte" />{/if}
+            {/each}<Cible text={plainLine(line.ro)} part="romaji" />
           </p>
           {#if showFr}<span class="fr">{frNb(line.fr)}</span>{/if}
           {#if canSpeak()}
@@ -119,7 +123,7 @@
     <div class="chips">
       {#each scene.words.filter((w) => fresh.includes(w)) as w}
         {@const it = items.get(w)}
-        {#if it}<span class="chip" lang={getTargetLang()} title={shortFr(it.fr)}>{it.text}</span>{/if}
+        {#if it}<span class="chip" lang={getTargetLang()} title={shortFr(it.fr)}><Cible text={it.text} part="texte" /></span>{/if}
       {/each}
     </div>
   </div>

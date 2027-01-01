@@ -5,6 +5,7 @@ import { themesDesRaisons } from '../engine/themes-raisons'
 import { cheminBump, cheminToday, planJour, type CheminState, type ScenesFile } from '../engine/jour'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 import { glossData } from '../engine/gloss'
+import { annoterTout } from '../engine/ruby-lookup'
 import { dayKey } from '../engine/xp'
 import { minutesFor, planMinutes } from '../engine/minutes'
 import { focusBudget } from '../engine/priorites'
@@ -39,6 +40,7 @@ const fichiersDe = (lang: LangCode) =>
 
 export async function scenesOfLang(lang: LangCode): Promise<ScenesFile['scenes']> {
   const files = await Promise.all(fichiersDe(lang).map(({ charge }) => charge()))
+  if (lang === 'ja') annoterTout(files)
   const scenes = scenesOf(files)
   return lang === 'ro' ? scenes.map((s) => ({ ...s, bande: 0 })) : scenes // roumain : tout est B1, un seul palier
 }

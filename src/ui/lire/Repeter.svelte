@@ -1,4 +1,6 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
+  import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { allyFull } from '../../i18n/helpers'
   import SonIcone from '../SonIcone.svelte'
@@ -184,7 +186,7 @@
       <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
     </a>
     <div class="titles">
-      <h1 lang="ro">{story?.title}</h1>
+      <h1 lang={getTargetLang()}><Cible text={story?.title ?? ''} part="texte" /></h1>
       <span class="muted s12">{t('repeter.sousTitre', { n: i + 1, total: lines.length })}</span>
     </div>
   </header>
@@ -201,7 +203,7 @@
       {/if}
       <span class="col"><b class="s14">{speaker(line)}</b><span class="muted s12">{isAlly(line) ? t('repeter.voixDe', { nom: speaker(line).split(' ').pop() ?? '' }) : t('repeter.voixSynthese')}</span></span>
     </div>
-    <p lang="ro" class="ro">{nbHyphen(line.ro)}</p>
+    <p lang={getTargetLang()} class="ro"><Cible text={line.ro} cadre={nbHyphen} /></p>
     {#if showFr}
       <span class="fr">{#if line.fr}{frNb(line.fr)}{:else}<b class="frp">{t('repeter.toutParagraphe')}</b> {frNb(story?.blocks[line.block].fr ?? '')}{/if}</span>
     {/if}
@@ -216,7 +218,7 @@
       <Cigogne humeur="contente" taille={72} />
       <div class="col">
         <span class="label">{t('repeter.terminee')}</span>
-        <span class="b-t" lang="ro">{story.title}</span>
+        <span class="b-t" lang={getTargetLang()}><Cible text={story.title} part="texte" /></span>
         <span class="muted s14">{t('repeter.repetees', { n: count.said, total: count.total })}</span>
       </div>
     </div>
@@ -226,7 +228,7 @@
       {#each lines as l, k (l.ref)}
         {@const r = recs.get(l.ref)}
         <div class="lrow">
-          <span lang="ro" class="lro">{nbHyphen(l.ro)}</span>
+          <span lang={getTargetLang()} class="lro"><Cible text={l.ro} cadre={nbHyphen} /></span>
           {#if r}
             <button class="mini" aria-label={t('repeter.reecouterVoixAria', { n: k + 1 })} onclick={() => { halt(); const t = ++run; playing = 'me'; stopPlay = playBlob(r.audio, () => { if (t === run) playing = null }) }}>
               <svg width="14" height="14" viewBox="0 0 24 24" fill="var(--juste)" aria-hidden="true"><path d="M7 4l13 8-13 8z"/></svg>
