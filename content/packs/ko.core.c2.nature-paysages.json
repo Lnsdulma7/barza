@@ -1,0 +1,830 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.c2.nature-paysages",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Flore, faune et paysages",
+      "en": "Flora, fauna and landscapes"
+    },
+    "level": "C2",
+    "tags": [
+      "theme:nature-paysages"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 40 entrées C2 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.sanmaek",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "산맥",
+      "fr": "chaîne de montagnes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "태백산맥은 한반도의 등뼈 같아요.",
+          "fr": "La chaîne des Taebaek est comme l'épine dorsale de la péninsule."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.yeomyeong",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "여명",
+      "fr": "aube, premières lueurs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여명이 밝아 오자 새들이 울기 시작했어요.",
+          "fr": "Quand l'aube a paru, les oiseaux ont commencé à chanter."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.hwanghon",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "황혼",
+      "fr": "crépuscule (aussi déclin de la vie)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "황혼의 하늘이 아름다워요.",
+          "fr": "Le ciel du crépuscule est beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.mulgyeol",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "물결",
+      "fr": "onde, ondulation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "호수에 잔잔한 물결이 일어요.",
+          "fr": "De douces ondulations se forment sur le lac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.sseolmul",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "썰물",
+      "fr": "marée descendante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "썰물 때 갯벌이 드러나요.",
+          "fr": "À marée basse, la vasière se découvre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.milmul",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "밀물",
+      "fr": "marée montante",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밀물이 들어와서 길이 잠겼어요.",
+          "fr": "La marée montante est arrivée et le chemin a été submergé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.moraesajang",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "모래사장",
+      "fr": "plage de sable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "모래사장에서 조개를 주웠어요.",
+          "fr": "J'ai ramassé des coquillages sur la plage de sable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.neup",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "늪",
+      "fr": "marais, marécage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "늪지에는 다양한 새가 살아요.",
+          "fr": "Divers oiseaux vivent dans les marécages."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.samak",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "사막",
+      "fr": "désert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사막에서는 낮과 밤의 기온 차가 커요.",
+          "fr": "Dans le désert, la différence de température entre le jour et la nuit est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.meari",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "메아리",
+      "fr": "écho",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "산에서 소리치니 메아리가 울렸어요.",
+          "fr": "En criant dans la montagne, l'écho a résonné."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.nangtteoreoji",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "낭떠러지",
+      "fr": "précipice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "낭떠러지 옆은 위험해요.",
+          "fr": "C'est dangereux près du précipice."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.byeorang",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "벼랑",
+      "fr": "escarpement, falaise abrupte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "벼랑 끝에 작은 소나무가 자라요.",
+          "fr": "Un petit pin pousse au bord de l'escarpement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.naruteo",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "나루터",
+      "fr": "embarcadère, point de traversée (bac)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "나루터에서 배를 기다렸어요.",
+          "fr": "J'ai attendu le bateau à l'embarcadère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.moraetop",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "모래톱",
+      "fr": "banc de sable",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "강가에 모래톱이 드러났어요.",
+          "fr": "Un banc de sable est apparu au bord du fleuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.haemu",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "해무",
+      "fr": "brume de mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "새벽에 해무가 짙게 끼었어요.",
+          "fr": "À l'aube, une brume de mer épaisse s'est levée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.ajirangi",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "아지랑이",
+      "fr": "brume de chaleur, mirage printanier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "봄 들판에 아지랑이가 피어올라요.",
+          "fr": "Une brume de chaleur s'élève sur les champs de printemps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.iseulbi",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "이슬비",
+      "fr": "bruine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이슬비가 소리 없이 내려요.",
+          "fr": "Une bruine tombe silencieusement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.angaebi",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "안개비",
+      "fr": "bruine fine de brume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "안개비에 옷이 촉촉이 젖었어요.",
+          "fr": "Mes vêtements sont humides à cause de la bruine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.saetbyeol",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "샛별",
+      "fr": "étoile du matin, Vénus",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "새벽하늘에 샛별이 떠 있어요.",
+          "fr": "L'étoile du matin brille dans le ciel de l'aube."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.eunhasu",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "은하수",
+      "fr": "Voie lactée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "산에서 은하수를 보았어요.",
+          "fr": "J'ai vu la Voie lactée depuis la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.ongdalsaem",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "옹달샘",
+      "fr": "petite source",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "산길 옆에 옹달샘이 있어요.",
+          "fr": "Il y a une petite source au bord du sentier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.gaeul",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "개울",
+      "fr": "ruisseau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "개울물에 발을 담갔어요.",
+          "fr": "J'ai trempé mes pieds dans l'eau du ruisseau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.jindallae",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "진달래",
+      "fr": "azalée sauvage de Corée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "봄이 되면 산에 진달래가 피어요.",
+          "fr": "Au printemps, les azalées fleurissent sur la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.nosong",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "노송",
+      "fr": "vieux pin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "절 앞에는 노송이 서 있어요.",
+          "fr": "Un vieux pin se dresse devant le temple."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.solsup",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "솔숲",
+      "fr": "pinède",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "솔숲에서 솔향기가 나요.",
+          "fr": "On sent l'odeur des pins dans la pinède."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.joyakdol",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "조약돌",
+      "fr": "galet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "바닷가에서 조약돌을 주웠어요.",
+          "fr": "J'ai ramassé des galets au bord de la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.jagal",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "자갈",
+      "fr": "gravier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "자갈길을 걸으니 발이 아파요.",
+          "fr": "Marcher sur le chemin de gravier me fait mal aux pieds."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.moraeeondeok",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "모래언덕",
+      "fr": "dune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "모래언덕 위로 바람이 불어요.",
+          "fr": "Le vent souffle sur la dune."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.haeil",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "해일",
+      "fr": "raz-de-marée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "해일 경보가 발령됐어요.",
+          "fr": "Une alerte au raz-de-marée a été lancée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.soyongdori",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "소용돌이",
+      "fr": "tourbillon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "강물이 소용돌이를 이루며 흘러요.",
+          "fr": "Le fleuve coule en formant des tourbillons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.yeoul",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "여울",
+      "fr": "rapides, eaux vives peu profondes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여울물 소리가 시원해요.",
+          "fr": "Le bruit des eaux vives est rafraîchissant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.saemmul",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "샘물",
+      "fr": "eau de source",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "차가운 샘물을 한 모금 마셨어요.",
+          "fr": "J'ai bu une gorgée d'eau de source fraîche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.sandeungseongi",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "산등성이",
+      "fr": "arête, croupe de montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "산등성이에 해가 걸려 있어요.",
+          "fr": "Le soleil est accroché à la croupe de la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.gureung",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "구릉",
+      "fr": "colline, butte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "완만한 구릉이 이어져 있어요.",
+          "fr": "De douces collines s'enchaînent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.oksusubat",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "옥수수밭",
+      "fr": "champ de maïs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "옥수수밭 사이로 길이 나 있어요.",
+          "fr": "Un chemin traverse les champs de maïs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.nondureong",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "논두렁",
+      "fr": "levée de rizière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "논두렁을 따라 걸었어요.",
+          "fr": "J'ai marché le long de la levée de la rizière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.solbaram",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "솔바람",
+      "fr": "vent dans les pins",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "솔바람 소리가 시원해요.",
+          "fr": "Le bruit du vent dans les pins est rafraîchissant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.sansae",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "산새",
+      "fr": "oiseau de montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이른 아침 산새가 지저귀어요.",
+          "fr": "Tôt le matin, les oiseaux de montagne gazouillent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.dalbit",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "달빛",
+      "fr": "clair de lune",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "달빛이 호수 위에 내려앉았어요.",
+          "fr": "Le clair de lune s'est posé sur le lac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.nature-paysages.haetsal",
+      "level": "C2",
+      "tags": [
+        "theme:nature-paysages"
+      ],
+      "text": "햇살",
+      "fr": "rayon de soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "창문으로 따스한 햇살이 들어와요.",
+          "fr": "Un chaud rayon de soleil entre par la fenêtre."
+        }
+      ]
+    }
+  ]
+}

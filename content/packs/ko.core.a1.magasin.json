@@ -1,0 +1,764 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.magasin",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Magasin et prix",
+      "en": "Shopping and prices"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:magasin"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 37 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gage",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "가게",
+      "fr": "boutique, petit magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "가게가 문을 열었어요.",
+          "fr": "La boutique a ouvert."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.sijang",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "시장",
+      "fr": "marché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시장에서 과일을 사요.",
+          "fr": "J'achète des fruits au marché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.mateu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "마트",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "마트에 가요.",
+          "fr": "Je vais au supermarché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.pyeonuijeom",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "편의점",
+      "fr": "supérette, magasin de proximité (ouvert tard)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "편의점은 24시간 해요.",
+          "fr": "La supérette est ouverte vingt-quatre heures sur vingt-quatre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.baekwajeom",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "백화점",
+      "fr": "grand magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "백화점에서 옷을 샀어요.",
+          "fr": "J'ai acheté des vêtements au grand magasin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gagyeok",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "가격",
+      "fr": "prix",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "가격이 싸요.",
+          "fr": "Le prix est bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gap",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "값",
+      "fr": "prix, valeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "값이 너무 비싸요.",
+          "fr": "Le prix est trop élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.don",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "돈",
+      "fr": "argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "돈이 없어요.",
+          "fr": "Je n'ai pas d'argent."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.hyeongeum",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "현금",
+      "fr": "espèces, argent liquide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "현금으로 낼게요.",
+          "fr": "Je paierai en espèces."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.kadeu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "카드",
+      "fr": "carte (bancaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "카드로 계산해요.",
+          "fr": "Je paie par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.yeongsujeung",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "영수증",
+      "fr": "reçu, ticket de caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "영수증 주세요.",
+          "fr": "Un reçu, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.geoseureumdon",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "거스름돈",
+      "fr": "monnaie (rendue)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거스름돈을 받았어요.",
+          "fr": "J'ai reçu la monnaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.harin",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "할인",
+      "fr": "réduction, remise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘은 할인해요.",
+          "fr": "Il y a une réduction aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.seil",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "세일",
+      "fr": "soldes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "지금 세일 중이에요.",
+          "fr": "Ce sont les soldes en ce moment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gyesandae",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "계산대",
+      "fr": "caisse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "계산대는 저기에 있어요.",
+          "fr": "La caisse est là-bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.bongji",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "봉지",
+      "fr": "sac (en plastique, en papier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "봉지에 담아 주세요.",
+          "fr": "Mettez-le dans un sac, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.syoping",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "쇼핑",
+      "fr": "shopping, courses",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주말에 쇼핑해요.",
+          "fr": "Le week-end, je fais du shopping."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.sonnim",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "손님",
+      "fr": "client, invité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "손님이 많아요.",
+          "fr": "Il y a beaucoup de clients."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.jeomwon",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "점원",
+      "fr": "vendeur, vendeuse, employé de magasin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "점원이 친절해요.",
+          "fr": "Le vendeur est aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.mulgeon",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "물건",
+      "fr": "objet, article, marchandise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 가게는 물건이 많아요.",
+          "fr": "Ce magasin a beaucoup d'articles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.seonmul",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "선물",
+      "fr": "cadeau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "친구에게 선물을 줘요.",
+          "fr": "Je fais un cadeau à un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.won",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "원",
+      "fr": "won (monnaie coréenne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 빵은 삼천 원이에요.",
+          "fr": "Ce pain coûte trois mille wons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.saijeu",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "사이즈",
+      "fr": "taille, pointure",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사이즈가 커요.",
+          "fr": "La taille est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.sada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "사다",
+      "fr": "acheter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "우유를 사요.",
+          "fr": "J'achète du lait."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.palda",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "팔다",
+      "fr": "vendre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이 가게는 옷을 팔아요.",
+          "fr": "Ce magasin vend des vêtements."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gyesanhada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "계산하다",
+      "fr": "payer, régler, calculer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "카드로 계산할게요.",
+          "fr": "Je vais payer par carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.syopinghada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "쇼핑하다",
+      "fr": "faire du shopping",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "백화점에서 쇼핑해요.",
+          "fr": "Je fais du shopping au grand magasin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.kkakda",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "깎다",
+      "fr": "marchander, réduire (un prix)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "조금 깎아 주세요.",
+          "fr": "Faites-moi un petit rabais, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.pojanghada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "포장하다",
+      "fr": "emballer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "선물이라서 포장해 주세요.",
+          "fr": "C'est un cadeau, emballez-le, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.hwanbulhada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "환불하다",
+      "fr": "rembourser, se faire rembourser",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이 옷을 환불하고 싶어요.",
+          "fr": "Je voudrais me faire rembourser ce vêtement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.magasin.gyohwanhada",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "교환하다",
+      "fr": "échanger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "다른 사이즈로 교환해요.",
+          "fr": "Je l'échange contre une autre taille."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.eolmayeyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "얼마예요",
+      "fr": "Combien ça coûte ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이거 얼마예요?",
+          "fr": "Combien coûte ceci ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.igeo-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "이거 주세요",
+      "fr": "Donnez-moi ceci, s'il vous plaît (je prends celui-ci)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이거 주세요.",
+          "fr": "Je prends celui-ci, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.kkakka-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "깎아 주세요",
+      "fr": "Faites-moi un rabais, s'il vous plaît.",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "좀 깎아 주세요.",
+          "fr": "Faites-moi un rabais, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.kadeu-dwaeyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "카드 돼요",
+      "fr": "Vous acceptez les cartes ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "여기 카드 돼요?",
+          "fr": "Vous acceptez les cartes ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.dareun-geo-isseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "다른 거 있어요",
+      "fr": "Avez-vous autre chose ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "다른 거 있어요?",
+          "fr": "Avez-vous autre chose ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.magasin.ibeo-bwado-dwaeyo",
+      "level": "A1",
+      "tags": [
+        "theme:magasin"
+      ],
+      "text": "입어 봐도 돼요",
+      "fr": "Puis-je l'essayer (vêtement) ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이 옷 입어 봐도 돼요?",
+          "fr": "Puis-je essayer ce vêtement ?"
+        }
+      ]
+    }
+  ]
+}

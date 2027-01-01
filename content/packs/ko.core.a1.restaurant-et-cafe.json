@@ -1,0 +1,809 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.restaurant-et-cafe",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Au restaurant et au café",
+      "en": "At the restaurant and café"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:restaurant-et-cafe"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 39 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.sikdang",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "식당",
+      "fr": "restaurant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 식당은 음식이 맛있어요.",
+          "fr": "La cuisine de ce restaurant est délicieuse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.kape",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "카페",
+      "fr": "café (établissement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "친구와 카페에 가요.",
+          "fr": "Je vais au café avec mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.menyu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "메뉴",
+      "fr": "menu, carte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "메뉴를 보여 주세요.",
+          "fr": "Montrez-moi le menu, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.menyupan",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "메뉴판",
+      "fr": "carte (support du menu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "메뉴판 좀 주세요.",
+          "fr": "Donnez-moi la carte, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.jumunhada",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "주문하다",
+      "fr": "commander",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 비빔밥을 주문해요.",
+          "fr": "Je commande un bibimbap."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.sikida",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "시키다",
+      "fr": "commander (un plat), faire faire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 냉면을 시켜요.",
+          "fr": "Je commande des nouilles froides."
+        }
+      ],
+      "forms": {
+        "exemple": "시켜요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.yeyak",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "예약",
+      "fr": "réservation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "예약이 있어요.",
+          "fr": "J'ai une réservation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.jari",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "자리",
+      "fr": "place, siège",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "창가 자리가 좋아요.",
+          "fr": "La place près de la fenêtre est bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.sutgarak",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "숟가락",
+      "fr": "cuillère",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "숟가락이 없어요.",
+          "fr": "Il n'y a pas de cuillère."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.jeotgarak",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "젓가락",
+      "fr": "baguettes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "젓가락으로 먹어요.",
+          "fr": "Je mange avec des baguettes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.pokeu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "포크",
+      "fr": "fourchette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "포크도 주세요.",
+          "fr": "Donnez-moi aussi une fourchette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.jeopsi",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "접시",
+      "fr": "assiette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "접시가 깨끗해요.",
+          "fr": "L'assiette est propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.geureut",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "그릇",
+      "fr": "bol, récipient",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "그릇에 밥을 담아요.",
+          "fr": "Je mets le riz dans le bol."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.gyesanseo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "계산서",
+      "fr": "addition, note",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "계산서 주세요.",
+          "fr": "L'addition, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.namgida",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "남기다",
+      "fr": "laisser (un reste)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "음식을 남기지 마세요.",
+          "fr": "Ne laissez pas de nourriture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.siksa",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "식사",
+      "fr": "repas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "식사는 하셨어요?",
+          "fr": "Avez-vous déjà mangé ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.dijeoteu",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "디저트",
+      "fr": "dessert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "디저트로 케이크를 먹어요.",
+          "fr": "En dessert, je mange du gâteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.naengmyeon",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "냉면",
+      "fr": "nouilles froides",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여름에는 냉면이 좋아요.",
+          "fr": "En été, les nouilles froides sont bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.jjigae",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "찌개",
+      "fr": "ragoût (soupe épaisse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "김치찌개를 주문했어요.",
+          "fr": "J'ai commandé un ragoût de kimchi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.samgyeopsal",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "삼겹살",
+      "fr": "poitrine de porc grillée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "삼겹살을 구워 먹어요.",
+          "fr": "On fait griller et on mange de la poitrine de porc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.tip",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "팁",
+      "fr": "pourboire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한국에서는 팁이 없어요.",
+          "fr": "En Corée, il n'y a pas de pourboire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.gachi",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "같이",
+      "fr": "ensemble",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "우리 같이 먹어요.",
+          "fr": "Mangeons ensemble."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.yeogiyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "여기요",
+      "fr": "excusez-moi ! (pour appeler le serveur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "interjection",
+      "examples": [
+        {
+          "text": "여기요, 물 좀 주세요!",
+          "fr": "Excusez-moi, de l'eau, s'il vous plaît !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.restaurant-et-cafe.masitge-deuseyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "맛있게 드세요",
+      "fr": "Bon appétit !",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "맛있게 드세요!",
+          "fr": "Bon appétit !"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.restaurant-et-cafe.mul-jom-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "물 좀 주세요",
+      "fr": "De l'eau, s'il vous plaît",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "여기요, 물 좀 주세요.",
+          "fr": "Excusez-moi, de l'eau, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.restaurant-et-cafe.hana-deo-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "하나 더 주세요",
+      "fr": "Donnez-m'en un de plus",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "김치 하나 더 주세요.",
+          "fr": "Donnez-moi encore un kimchi, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.restaurant-et-cafe.myeot-buniseyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "몇 분이세요?",
+      "fr": "Vous êtes combien ? (honorifique)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "몇 분이세요?",
+          "fr": "Vous êtes combien ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.jubang",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "주방",
+      "fr": "cuisine (pièce)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주방이 깨끗해요.",
+          "fr": "La cuisine est propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.naepkin",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "냅킨",
+      "fr": "serviette en papier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "냅킨 좀 주세요.",
+          "fr": "Donnez-moi des serviettes, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.jungsik",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "중식",
+      "fr": "cuisine chinoise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "중식도 맛있어요.",
+          "fr": "La cuisine chinoise est bonne aussi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.ilsik",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "일식",
+      "fr": "cuisine japonaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "일식 식당에 가요.",
+          "fr": "Je vais dans un restaurant japonais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.gansik",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "간식",
+      "fr": "en-cas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오후에 간식을 먹어요.",
+          "fr": "L'après-midi, je prends un en-cas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.ppangjip",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "빵집",
+      "fr": "boulangerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "빵집에서 빵을 사요.",
+          "fr": "J'achète du pain à la boulangerie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.baedalhada",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "배달하다",
+      "fr": "livrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "음식을 배달해 주세요.",
+          "fr": "Livrez le repas, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.siksahada",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "식사하다",
+      "fr": "prendre un repas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "같이 식사해요.",
+          "fr": "Prenons un repas ensemble."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.restaurant-et-cafe.baebureuda",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "배부르다",
+      "fr": "être rassasié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "많이 먹어서 배불러요.",
+          "fr": "J'ai beaucoup mangé, je suis rassasié."
+        }
+      ],
+      "forms": {
+        "exemple": "배불러요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.restaurant-et-cafe.mwoga-masisseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "뭐가 맛있어요?",
+      "fr": "Qu'est-ce qui est bon ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "여기는 뭐가 맛있어요?",
+          "fr": "Qu'est-ce qui est bon ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.restaurant-et-cafe.du-myeongieyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "두 명이에요",
+      "fr": "Nous sommes deux",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "두 명이에요. 자리 있어요?",
+          "fr": "Nous sommes deux. Vous avez une table ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.restaurant-et-cafe.kadeuro-gyesanhalgeyo",
+      "level": "A1",
+      "tags": [
+        "theme:restaurant-et-cafe"
+      ],
+      "text": "카드로 계산할게요",
+      "fr": "Je paie par carte",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "카드로 계산할게요.",
+          "fr": "Je paie par carte."
+        }
+      ]
+    }
+  ]
+}

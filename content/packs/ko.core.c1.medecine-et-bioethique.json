@@ -1,0 +1,933 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.c1.medecine-et-bioethique",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Médecine et bioéthique",
+      "en": "Medicine and bioethics"
+    },
+    "level": "C1",
+    "tags": [
+      "theme:medecine-et-bioethique"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 45 entrées C1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.bujagyong",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "부작용",
+      "fr": "effet secondaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 약은 부작용이 있어요.",
+          "fr": "Ce médicament a des effets secondaires."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jeonyeombyeong",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "전염병",
+      "fr": "maladie contagieuse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "전염병 예방이 중요해요.",
+          "fr": "La prévention des maladies contagieuses est importante."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.janggi",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "장기",
+      "fr": "organe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "장기 이식을 기다리고 있어요.",
+          "fr": "Il attend une greffe d'organe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.isik",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "이식",
+      "fr": "greffe, transplantation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "신장 이식 수술을 받았어요.",
+          "fr": "Il a subi une greffe du rein."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.eunggeup",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "응급",
+      "fr": "urgence",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "응급 환자가 실려 왔어요.",
+          "fr": "Un patient en urgence a été amené."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.allaksa",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "안락사",
+      "fr": "euthanasie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "안락사 문제는 논란이 많아요.",
+          "fr": "La question de l'euthanasie est très controversée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.joneomsa",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "존엄사",
+      "fr": "mort dans la dignité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "존엄사에 대한 논의가 이어지고 있어요.",
+          "fr": "Le débat sur la mort dans la dignité se poursuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.donguiseo",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "동의서",
+      "fr": "formulaire de consentement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "수술 전에 동의서에 서명했어요.",
+          "fr": "J'ai signé le formulaire de consentement avant l'opération."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.imsang-siheom",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "임상 시험",
+      "fr": "essai clinique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "신약은 임상 시험을 거쳐야 해요.",
+          "fr": "Un nouveau médicament doit passer par des essais cliniques."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.sinyak",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "신약",
+      "fr": "nouveau médicament",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "신약 개발에는 많은 비용이 들어요.",
+          "fr": "Le développement d'un nouveau médicament coûte cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jaehwal",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "재활",
+      "fr": "rééducation, réadaptation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사고 후 재활 치료를 받고 있어요.",
+          "fr": "Après l'accident, il suit une rééducation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.wanchi",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "완치",
+      "fr": "guérison complète",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "완치까지 반 년이 걸렸어요.",
+          "fr": "La guérison complète a pris six mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.uiryojin",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "의료진",
+      "fr": "personnel médical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "의료진이 밤새 환자를 돌봤어요.",
+          "fr": "L'équipe médicale a veillé les patients toute la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.huyujeung",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "후유증",
+      "fr": "séquelles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사고의 후유증이 남아 있어요.",
+          "fr": "Il reste des séquelles de l'accident."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.wanhwahada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "완화하다",
+      "fr": "atténuer, soulager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이 약은 통증을 완화해 줘요.",
+          "fr": "Ce médicament soulage la douleur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.akwadoeda",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "악화되다",
+      "fr": "s'aggraver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "환자의 상태가 악화되었어요.",
+          "fr": "L'état du patient s'est aggravé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.gamyeomdoeda",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "감염되다",
+      "fr": "être infecté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "바이러스에 감염되었어요.",
+          "fr": "Il a été infecté par le virus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.bogyonghada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "복용하다",
+      "fr": "prendre (un médicament)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "식후에 약을 복용하세요.",
+          "fr": "Prenez le médicament après le repas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.ibwonhada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "입원하다",
+      "fr": "être hospitalisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "일주일 동안 입원했어요.",
+          "fr": "J'ai été hospitalisé pendant une semaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.byeongbyeon",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "병변",
+      "fr": "lésion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "검사에서 작은 병변이 발견됐어요.",
+          "fr": "Une petite lésion a été découverte à l'examen."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jongyang",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "종양",
+      "fr": "tumeur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "종양이 양성으로 판정되었어요.",
+          "fr": "La tumeur a été jugée bénigne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.hangam",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "항암",
+      "fr": "traitement anticancéreux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "항암 치료가 시작됐어요.",
+          "fr": "La chimiothérapie a commencé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.naeseong",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "내성",
+      "fr": "résistance (aux médicaments)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "항생제 내성이 문제가 되고 있어요.",
+          "fr": "La résistance aux antibiotiques devient un problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.julgisepo",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "줄기세포",
+      "fr": "cellule souche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "줄기세포 연구가 활발해요.",
+          "fr": "La recherche sur les cellules souches est active."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.bokje",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "복제",
+      "fr": "clonage, reproduction",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "인간 복제는 윤리적으로 논란이 커요.",
+          "fr": "Le clonage humain est très controversé sur le plan éthique."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.saengmyeong-yulli",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "생명 윤리",
+      "fr": "bioéthique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "생명 윤리 위원회가 구성되었어요.",
+          "fr": "Un comité de bioéthique a été constitué."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jagi-gyeoljeonggwon",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "자기 결정권",
+      "fr": "droit à l'autodétermination",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "환자의 자기 결정권을 존중해야 해요.",
+          "fr": "Il faut respecter le droit du patient à décider pour lui-même."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.yeonmyeong-chiryo",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "연명 치료",
+      "fr": "traitement de maintien en vie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "연명 치료를 중단하기로 했어요.",
+          "fr": "Il a été décidé d'arrêter le maintien artificiel en vie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.hoseupiseu",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "호스피스",
+      "fr": "soins palliatifs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "호스피스 병동에서 마지막을 보냈어요.",
+          "fr": "Il a passé ses derniers moments dans une unité de soins palliatifs."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.gijeung",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "기증",
+      "fr": "don (d'organe, de sang)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "장기 기증을 서약했어요.",
+          "fr": "Je me suis engagé à faire don de mes organes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.samangnyul",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "사망률",
+      "fr": "taux de mortalité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 병은 사망률이 높아요.",
+          "fr": "Cette maladie a un taux de mortalité élevé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.saengjonyul",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "생존율",
+      "fr": "taux de survie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "조기 발견하면 생존율이 높아져요.",
+          "fr": "Avec une détection précoce, le taux de survie augmente."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.byeongwongyun",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "병원균",
+      "fr": "agent pathogène",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "병원균이 물을 통해 퍼졌어요.",
+          "fr": "L'agent pathogène s'est propagé par l'eau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.uiryobi",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "의료비",
+      "fr": "frais médicaux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "의료비 부담이 커졌어요.",
+          "fr": "Le poids des frais médicaux s'est accru."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.geongangboheom",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "건강보험",
+      "fr": "assurance maladie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "건강 보험으로 치료비를 일부 지원받아요.",
+          "fr": "L'assurance maladie rembourse une partie des frais de traitement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jeongmil-geomsa",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "정밀 검사",
+      "fr": "examen approfondi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "정밀 검사를 받기로 했어요.",
+          "fr": "J'ai décidé de passer un examen approfondi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jeoljehada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "절제하다",
+      "fr": "retirer chirurgicalement, réséquer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "종양을 절제했어요.",
+          "fr": "On a retiré la tumeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jeonidoeda",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "전이되다",
+      "fr": "métastaser, se propager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "암이 다른 장기로 전이됐어요.",
+          "fr": "Le cancer s'est propagé à d'autres organes."
+        }
+      ],
+      "forms": {
+        "exemple": "전이됐어요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jambokada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "잠복하다",
+      "fr": "couver, être en incubation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "바이러스가 몸속에 잠복해 있어요.",
+          "fr": "Le virus est latent dans le corps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.gijeunghada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "기증하다",
+      "fr": "faire don de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "그는 장기를 기증했어요.",
+          "fr": "Il a fait don de ses organes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.donguihada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "동의하다",
+      "fr": "consentir, être d'accord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "환자가 동의해야 수술할 수 있어요.",
+          "fr": "Il faut obtenir le consentement du patient."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.gaebalhada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "개발하다",
+      "fr": "développer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "연구팀이 새 치료법을 개발했어요.",
+          "fr": "L'équipe de recherche a développé une nouvelle thérapie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.geomjeunghada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "검증하다",
+      "fr": "vérifier, valider",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "효과를 임상으로 검증했어요.",
+          "fr": "L'efficacité a été validée cliniquement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.jaebalhada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "재발하다",
+      "fr": "récidiver, rechuter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "암이 재발했어요.",
+          "fr": "Le cancer a récidivé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.medecine-et-bioethique.toewonhada",
+      "level": "C1",
+      "tags": [
+        "theme:medecine-et-bioethique"
+      ],
+      "text": "퇴원하다",
+      "fr": "sortir de l'hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "다음 주에 퇴원할 예정이에요.",
+          "fr": "Il doit sortir de l'hôpital la semaine prochaine."
+        }
+      ]
+    }
+  ]
+}

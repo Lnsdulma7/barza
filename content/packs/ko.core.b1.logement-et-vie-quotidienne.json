@@ -1,0 +1,630 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.b1.logement-et-vie-quotidienne",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Logement et vie quotidienne",
+      "en": "Housing and daily life"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:logement-et-vie-quotidienne"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 30 entrées B1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.wolse",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "월세",
+      "fr": "loyer mensuel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "월세가 너무 비싸요.",
+          "fr": "Le loyer mensuel est trop cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.jeonse",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "전세",
+      "fr": "location avec grosse caution (jeonse)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "전세로 집을 구했어요.",
+          "fr": "J'ai trouvé un logement en jeonse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.bojeunggeum",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "보증금",
+      "fr": "caution, dépôt de garantie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "보증금은 이천만 원이에요.",
+          "fr": "La caution est de vingt millions de wons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.jipjuin",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "집주인",
+      "fr": "propriétaire (du logement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "집주인이 아주 친절해요.",
+          "fr": "Le propriétaire est très aimable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.wollum",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "원룸",
+      "fr": "studio",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "회사 근처 원룸을 찾고 있어요.",
+          "fr": "Je cherche un studio près du travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.gwallibi",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "관리비",
+      "fr": "charges (de copropriété)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "관리비가 한 달에 십만 원이에요.",
+          "fr": "Les charges s'élèvent à cent mille wons par mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.nanbang",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "난방",
+      "fr": "chauffage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "겨울에는 난방비가 많이 나와요.",
+          "fr": "En hiver, la facture de chauffage est élevée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.boilleo",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "보일러",
+      "fr": "chaudière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "보일러가 안 켜져요.",
+          "fr": "La chaudière ne s'allume pas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.hyeongwan",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "현관",
+      "fr": "entrée (de la maison)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "현관에서 신발을 벗어요.",
+          "fr": "On enlève ses chaussures dans l'entrée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.beranda",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "베란다",
+      "fr": "balcon, véranda",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "베란다에 빨래를 널었어요.",
+          "fr": "J'ai étendu le linge sur le balcon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.gyeongbisil",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "경비실",
+      "fr": "loge du gardien",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "택배는 경비실에 맡겨 주세요.",
+          "fr": "Laissez les colis à la loge du gardien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.soeum",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "소음",
+      "fr": "bruit, nuisance sonore",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "위층 소음 때문에 잠을 못 자요.",
+          "fr": "Je n'arrive pas à dormir à cause du bruit de l'étage du dessus."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.gonggwageum",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "공과금",
+      "fr": "factures (eau, gaz, électricité)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "공과금은 매달 내야 해요.",
+          "fr": "Il faut payer les factures chaque mois."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.jibanil",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "집안일",
+      "fr": "tâches ménagères",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주말에 집안일을 해요.",
+          "fr": "Le week-end, je fais le ménage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.isatjim",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "이삿짐",
+      "fr": "affaires de déménagement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이삿짐을 싸고 있어요.",
+          "fr": "Je fais mes cartons de déménagement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.cheongsogi",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "청소기",
+      "fr": "aspirateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "청소기로 방을 청소해요.",
+          "fr": "Je nettoie la chambre avec l'aspirateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.ppallaehada",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "빨래하다",
+      "fr": "faire la lessive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "일요일마다 빨래해요.",
+          "fr": "Je fais la lessive tous les dimanches."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.seolgeojihada",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "설거지하다",
+      "fr": "faire la vaisselle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저녁을 먹고 설거지해요.",
+          "fr": "Après le dîner, je fais la vaisselle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.jamgeuda",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "잠그다",
+      "fr": "fermer à clé, verrouiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "문을 꼭 잠그세요.",
+          "fr": "Fermez bien la porte à clé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.guhada",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "구하다",
+      "fr": "trouver, chercher (logement, emploi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "새 집을 구하고 있어요.",
+          "fr": "Je cherche une nouvelle maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.billida",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "빌리다",
+      "fr": "emprunter, louer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "친구에게 책을 빌렸어요.",
+          "fr": "J'ai emprunté un livre à un ami."
+        }
+      ],
+      "forms": {
+        "exemple": "빌렸어요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.logement-et-vie-quotidienne.sseuregireul-beorida",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "쓰레기를 버리다",
+      "fr": "jeter les ordures",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "저녁에 쓰레기를 버려요.",
+          "fr": "Je sors les poubelles le soir."
+        }
+      ],
+      "forms": {
+        "exemple": "쓰레기를 버려요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.logement-et-vie-quotidienne.jibeul-guhada",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "집을 구하다",
+      "fr": "chercher un logement",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "서울에서 집을 구하기가 어려워요.",
+          "fr": "Chercher un logement à Séoul est difficile."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.logement-et-vie-quotidienne.cheunggan-soeum",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "층간 소음",
+      "fr": "bruit entre étages (voisins)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "층간 소음 때문에 힘들어요.",
+          "fr": "Le bruit des voisins de l'étage me pose problème."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.hwangi",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "환기",
+      "fr": "aération",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "방을 자주 환기해야 해요.",
+          "fr": "Il faut souvent aérer la pièce."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.ppallaetjul",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "빨랫줄",
+      "fr": "corde à linge",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "빨랫줄에 옷을 널었어요.",
+          "fr": "J'ai étendu les vêtements sur la corde à linge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.logement-et-vie-quotidienne.hwangihada",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "환기하다",
+      "fr": "aérer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "창문을 열고 환기해요.",
+          "fr": "J'ouvre la fenêtre pour aérer."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.logement-et-vie-quotidienne.jipdeuri",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "집들이",
+      "fr": "pendaison de crémaillère",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "다음 주에 집들이를 해요.",
+          "fr": "La semaine prochaine, je fais une pendaison de crémaillère."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.logement-et-vie-quotidienne.isatjimeul-ssada",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "이삿짐을 싸다",
+      "fr": "faire ses cartons",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이사 전에 이삿짐을 싸야 해요.",
+          "fr": "Avant de déménager, il faut faire ses cartons."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.logement-et-vie-quotidienne.changmuneul-yeolda",
+      "level": "B1",
+      "tags": [
+        "theme:logement-et-vie-quotidienne"
+      ],
+      "text": "창문을 열다",
+      "fr": "ouvrir la fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "더우니까 창문을 열어요.",
+          "fr": "Il fait chaud, j'ouvre la fenêtre."
+        }
+      ]
+    }
+  ]
+}

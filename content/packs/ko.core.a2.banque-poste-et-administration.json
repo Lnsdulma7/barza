@@ -1,0 +1,753 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a2.banque-poste-et-administration",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Banque, poste et administration",
+      "en": "Bank, post office and administration"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:banque-poste-et-administration"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 36 entrées A2 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.eunhaeng",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "은행",
+      "fr": "banque",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "은행에서 돈을 찾았어요.",
+          "fr": "J'ai retiré de l'argent à la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.gyejwa",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "계좌",
+      "fr": "compte bancaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "새 계좌를 만들고 싶어요.",
+          "fr": "Je voudrais ouvrir un nouveau compte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.tongjang",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "통장",
+      "fr": "livret bancaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "통장을 만들었어요.",
+          "fr": "J'ai ouvert un livret."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.sinyongkadeu",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "신용카드",
+      "fr": "carte de crédit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "신용카드로 결제할 수 있어요?",
+          "fr": "Peut-on payer par carte de crédit ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.chekeukadeu",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "체크카드",
+      "fr": "carte de débit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저는 체크카드를 써요.",
+          "fr": "J'utilise une carte de débit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.ipgeumhada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "입금하다",
+      "fr": "verser, déposer (de l'argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "친구에게 돈을 입금했어요.",
+          "fr": "J'ai versé de l'argent à mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.chulgeumhada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "출금하다",
+      "fr": "retirer (de l'argent d'un compte)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "현금인출기에서 돈을 출금했어요.",
+          "fr": "J'ai retiré de l'argent au distributeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.songgeumhada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "송금하다",
+      "fr": "virer, envoyer de l'argent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "부모님께 돈을 송금했어요.",
+          "fr": "J'ai envoyé de l'argent à mes parents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.janaek",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "잔액",
+      "fr": "solde",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "잔액을 확인하고 싶어요.",
+          "fr": "Je voudrais vérifier mon solde."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.susuryo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "수수료",
+      "fr": "frais, commission",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "수수료가 얼마예요?",
+          "fr": "Les frais sont de combien ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.hwanyul",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "환율",
+      "fr": "taux de change",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘 환율이 어때요?",
+          "fr": "Quel est le taux de change aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.hwanjeonhada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "환전하다",
+      "fr": "changer (de l'argent)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "원화로 환전하고 싶어요.",
+          "fr": "Je voudrais changer en wons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.bimilbeonho",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "비밀번호",
+      "fr": "mot de passe, code secret",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "비밀번호를 잊어버렸어요.",
+          "fr": "J'ai oublié mon code secret."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.hyeongeuminchulgi",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "현금인출기",
+      "fr": "distributeur de billets",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "현금인출기가 어디에 있어요?",
+          "fr": "Où y a-t-il un distributeur de billets ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.ucheguk",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "우체국",
+      "fr": "bureau de poste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우체국에서 소포를 보냈어요.",
+          "fr": "J'ai envoyé un colis à la poste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.upyo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "우표",
+      "fr": "timbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우표를 두 장 주세요.",
+          "fr": "Donnez-moi deux timbres, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.sopo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "소포",
+      "fr": "colis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "소포가 도착했어요.",
+          "fr": "Le colis est arrivé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.yeopseo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "엽서",
+      "fr": "carte postale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "친구에게 엽서를 썼어요.",
+          "fr": "J'ai écrit une carte postale à mon ami."
+        }
+      ],
+      "forms": {
+        "exemple": "썼어요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.taekbae",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "택배",
+      "fr": "livraison de colis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "택배가 아직 안 왔어요.",
+          "fr": "Le colis n'est pas encore arrivé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.juso",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "주소",
+      "fr": "adresse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주소를 알려 주세요.",
+          "fr": "Donnez-moi votre adresse, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.upyeonbeonho",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "우편번호",
+      "fr": "code postal",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우편번호를 모르겠어요.",
+          "fr": "Je ne connais pas le code postal."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.seoryu",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "서류",
+      "fr": "documents, dossier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서류를 준비했어요.",
+          "fr": "J'ai préparé les documents."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.sinbunjeung",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "신분증",
+      "fr": "pièce d'identité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "신분증을 가져오셨어요?",
+          "fr": "Avez-vous apporté votre pièce d'identité ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.jeungmyeongseo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "증명서",
+      "fr": "certificat, attestation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "증명서가 필요해요.",
+          "fr": "J'ai besoin d'un certificat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.oegugindeungnokjeung",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "외국인등록증",
+      "fr": "carte de résident étranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "외국인등록증을 신청했어요.",
+          "fr": "J'ai fait la demande d'une carte de résident étranger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.beonhopyo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "번호표",
+      "fr": "ticket numéroté (file d'attente)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "번호표를 뽑고 기다리세요.",
+          "fr": "Prenez un ticket et attendez."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.changgu",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "창구",
+      "fr": "guichet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "일 번 창구로 가세요.",
+          "fr": "Allez au guichet numéro un."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.yangsik",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "양식",
+      "fr": "formulaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 양식을 작성해 주세요.",
+          "fr": "Remplissez ce formulaire, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.jakseonghada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "작성하다",
+      "fr": "remplir, rédiger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "신청서를 작성했어요.",
+          "fr": "J'ai rempli le formulaire de demande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.seomyeonghada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "서명하다",
+      "fr": "signer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "여기에 서명해 주세요.",
+          "fr": "Signez ici, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.dojang",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "도장",
+      "fr": "tampon, sceau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "도장을 찍어 주세요.",
+          "fr": "Apposez votre sceau, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.sincheonghada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "신청하다",
+      "fr": "faire une demande, s'inscrire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "비자를 신청했어요.",
+          "fr": "J'ai fait une demande de visa."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.balgeupada",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "발급하다",
+      "fr": "délivrer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "증명서를 발급해 주세요.",
+          "fr": "Délivrez-moi un certificat, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.daesagwan",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "대사관",
+      "fr": "ambassade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "프랑스 대사관에 갔어요.",
+          "fr": "Je suis allé à l'ambassade de France."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.gyeongchalseo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "경찰서",
+      "fr": "commissariat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "경찰서에 신고했어요.",
+          "fr": "J'ai fait une déclaration au commissariat."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.banque-poste-et-administration.juminsenteo",
+      "level": "A2",
+      "tags": [
+        "theme:banque-poste-et-administration"
+      ],
+      "text": "주민센터",
+      "fr": "mairie de quartier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주민센터에서 서류를 받았어요.",
+          "fr": "J'ai reçu des documents à la mairie de quartier."
+        }
+      ]
+    }
+  ]
+}

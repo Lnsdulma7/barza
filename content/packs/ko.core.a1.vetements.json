@@ -1,0 +1,830 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.vetements",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Vêtements",
+      "en": "Clothes"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:vetements"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 40 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.ot",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "옷",
+      "fr": "vêtement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 옷이 예뻐요.",
+          "fr": "Ce vêtement est joli."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.baji",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "바지",
+      "fr": "pantalon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "바지가 너무 길어요.",
+          "fr": "Le pantalon est trop long."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.chima",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "치마",
+      "fr": "jupe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "치마를 입어요.",
+          "fr": "Je mets une jupe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.syeocheu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "셔츠",
+      "fr": "chemise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "흰 셔츠를 샀어요.",
+          "fr": "J'ai acheté une chemise blanche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.tisyeocheu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "티셔츠",
+      "fr": "tee-shirt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "티셔츠가 편해요.",
+          "fr": "Le tee-shirt est confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.koteu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "코트",
+      "fr": "manteau",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "겨울에는 코트를 입어요.",
+          "fr": "En hiver, je mets un manteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.jaekit",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "재킷",
+      "fr": "veste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "재킷이 작아요.",
+          "fr": "La veste est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.sinbal",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "신발",
+      "fr": "chaussures",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "신발이 너무 커요.",
+          "fr": "Les chaussures sont trop grandes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.gudu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "구두",
+      "fr": "chaussures de ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "아버지는 구두를 신어요.",
+          "fr": "Mon père met des chaussures de ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.janggap",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "장갑",
+      "fr": "gants",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "겨울에는 장갑을 껴요.",
+          "fr": "En hiver, je mets des gants."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.mokdori",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "목도리",
+      "fr": "écharpe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "목도리가 따뜻해요.",
+          "fr": "L'écharpe est chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.nektai",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "넥타이",
+      "fr": "cravate",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "아버지가 넥타이를 매요.",
+          "fr": "Mon père met sa cravate."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.yangbok",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "양복",
+      "fr": "costume",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "양복을 입어요.",
+          "fr": "Je mets un costume."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.sogot",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "속옷",
+      "fr": "sous-vêtements",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "속옷을 샀어요.",
+          "fr": "J'ai acheté des sous-vêtements."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.suyeongbok",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "수영복",
+      "fr": "maillot de bain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "수영복을 입어요.",
+          "fr": "Je mets mon maillot de bain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.jumeoni",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "주머니",
+      "fr": "poche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주머니에 손을 넣어요.",
+          "fr": "Je mets la main dans ma poche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.danchu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "단추",
+      "fr": "bouton",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "단추가 떨어졌어요.",
+          "fr": "Un bouton est tombé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.ipda",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "입다",
+      "fr": "porter, mettre (un vêtement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 청바지를 입어요.",
+          "fr": "Je porte un jean."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.beotda",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "벗다",
+      "fr": "enlever (un vêtement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "코트를 벗어요.",
+          "fr": "J'enlève mon manteau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.sinda",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "신다",
+      "fr": "mettre, porter (aux pieds)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "운동화를 신어요.",
+          "fr": "Je mets des baskets."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.kkida",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "끼다",
+      "fr": "mettre (gants, bague), porter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "반지를 껴요.",
+          "fr": "Je mets une bague."
+        }
+      ],
+      "forms": {
+        "exemple": "껴요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.vetements.ibeo-bwado-dwaeyo",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "입어 봐도 돼요?",
+      "fr": "Puis-je l'essayer ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이 옷 입어 봐도 돼요?",
+          "fr": "Puis-je essayer ce vêtement ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.vetements.dareun-saek-isseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "다른 색 있어요?",
+      "fr": "Avez-vous une autre couleur ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "다른 색 있어요?",
+          "fr": "Avez-vous une autre couleur ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.vetements.jal-eoullyeoyo",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "잘 어울려요",
+      "fr": "Ça vous va bien",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이 모자 잘 어울려요.",
+          "fr": "Ce chapeau vous va bien."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.jamot",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "잠옷",
+      "fr": "pyjama",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "잠옷으로 갈아입어요.",
+          "fr": "Je mets mon pyjama."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.seuweteo",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "스웨터",
+      "fr": "pull",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "스웨터가 따뜻해요.",
+          "fr": "Le pull est chaud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.jeompeo",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "점퍼",
+      "fr": "blouson",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "점퍼를 입고 나가요.",
+          "fr": "Je sors avec un blouson."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.jokki",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "조끼",
+      "fr": "gilet (sans manches)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "조끼를 입어요.",
+          "fr": "Je mets un gilet."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.seukapeu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "스카프",
+      "fr": "foulard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "스카프가 예뻐요.",
+          "fr": "Le foulard est joli."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.belteu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "벨트",
+      "fr": "ceinture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "벨트를 매요.",
+          "fr": "Je mets ma ceinture."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.banbaji",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "반바지",
+      "fr": "short",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여름에는 반바지를 입어요.",
+          "fr": "En été, je mets un short."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.banpal",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "반팔",
+      "fr": "manches courtes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "반팔 셔츠가 시원해요.",
+          "fr": "La chemise à manches courtes est fraîche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.ginpal",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "긴팔",
+      "fr": "manches longues",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "긴팔 옷을 입어요.",
+          "fr": "Je porte des vêtements à manches longues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.saendeul",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "샌들",
+      "fr": "sandales",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여름에는 샌들을 신어요.",
+          "fr": "En été, je mets des sandales."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.seullipeo",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "슬리퍼",
+      "fr": "chaussons, tongs",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "집에서 슬리퍼를 신어요.",
+          "fr": "À la maison, je mets des chaussons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.bucheu",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "부츠",
+      "fr": "bottes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "겨울에는 부츠를 신어요.",
+          "fr": "En hiver, je mets des bottes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.gwigeori",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "귀걸이",
+      "fr": "boucles d'oreilles",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "귀걸이가 예뻐요.",
+          "fr": "Les boucles d'oreilles sont jolies."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.otgeori",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "옷걸이",
+      "fr": "cintre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "옷을 옷걸이에 걸어요.",
+          "fr": "J'accroche mon vêtement sur un cintre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.somae",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "소매",
+      "fr": "manche",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "소매가 너무 길어요.",
+          "fr": "Les manches sont trop longues."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.vetements.setakada",
+      "level": "A1",
+      "tags": [
+        "theme:vetements"
+      ],
+      "text": "세탁하다",
+      "fr": "laver (du linge)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "옷을 세탁해요.",
+          "fr": "Je lave mes vêtements."
+        }
+      ]
+    }
+  ]
+}

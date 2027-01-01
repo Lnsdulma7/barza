@@ -1,0 +1,936 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.mots-outils",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Mots-outils : particules, terminaisons, pronoms",
+      "en": "Function words: particles, endings, pronouns"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:mots-outils"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 45 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.na",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "나",
+      "fr": "je, moi (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "나는 학생이에요.",
+          "fr": "Je suis étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저",
+      "fr": "je, moi (poli)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저는 프랑스 사람이에요.",
+          "fr": "Je suis français."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.neo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "너",
+      "fr": "tu, toi (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "너는 어디에 가요?",
+          "fr": "Où vas-tu ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.uri",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "우리",
+      "fr": "nous, notre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "우리는 친구예요.",
+          "fr": "Nous sommes amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeohui",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저희",
+      "fr": "nous (humble), notre (poli)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저희 집에 오세요.",
+          "fr": "Venez chez nous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geu",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그",
+      "fr": "il (à l'écrit), lui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "그는 의사예요.",
+          "fr": "Il est médecin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geunyeo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그녀",
+      "fr": "elle (à l'écrit)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "그녀는 선생님이에요.",
+          "fr": "Elle est professeure."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.igeot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이것",
+      "fr": "ceci, cette chose (proche de moi)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이것은 책이에요.",
+          "fr": "Ceci est un livre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geugeot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그것",
+      "fr": "cela (près de l'interlocuteur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "그것은 뭐예요?",
+          "fr": "Qu'est-ce que c'est ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeogeot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저것",
+      "fr": "cela (là-bas, loin des deux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저것은 제 가방이에요.",
+          "fr": "Cela, là-bas, c'est mon sac."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.yeogi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "여기",
+      "fr": "ici",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "여기에 앉으세요.",
+          "fr": "Asseyez-vous ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geogi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "거기",
+      "fr": "là (près de l'interlocuteur)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "거기에 뭐가 있어요?",
+          "fr": "Qu'y a-t-il là ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeogi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저기",
+      "fr": "là-bas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "저기가 화장실이에요.",
+          "fr": "Les toilettes sont là-bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.nugu",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "누구",
+      "fr": "qui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이 사람은 누구예요?",
+          "fr": "Qui est cette personne ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.mwo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "뭐",
+      "fr": "quoi, qu'est-ce que (familier)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "지금 뭐 해요?",
+          "fr": "Que faites-vous maintenant ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.mueot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "무엇",
+      "fr": "quoi, quelle chose",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이것은 무엇이에요?",
+          "fr": "Qu'est-ce que c'est ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eodi",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "어디",
+      "fr": "où",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "화장실이 어디예요?",
+          "fr": "Où sont les toilettes ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eonje",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "언제",
+      "fr": "quand",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "언제 와요?",
+          "fr": "Quand venez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.wae",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "왜",
+      "fr": "pourquoi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "왜 안 가요?",
+          "fr": "Pourquoi n'y allez-vous pas ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eotteoke",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "어떻게",
+      "fr": "comment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "어떻게 가요?",
+          "fr": "Comment y va-t-on ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eolmana",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "얼마나",
+      "fr": "combien (de temps, de distance…)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "얼마나 걸려요?",
+          "fr": "Combien de temps cela prend-il ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.neun",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는",
+      "fr": "particule de thème (après voyelle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "저는 학생이에요.",
+          "fr": "Moi, je suis étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eun",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "은",
+      "fr": "particule de thème (après consonne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "책은 비싸요.",
+          "fr": "Le livre est cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ga",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "가",
+      "fr": "particule de sujet (après voyelle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "비가 와요.",
+          "fr": "Il pleut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.i",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이",
+      "fr": "particule de sujet (après consonne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "책이 많아요.",
+          "fr": "Il y a beaucoup de livres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.reul",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "를",
+      "fr": "particule d'objet direct (après voyelle)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "커피를 마셔요.",
+          "fr": "Je bois du café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eul",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "을",
+      "fr": "particule d'objet direct (après consonne)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "밥을 먹어요.",
+          "fr": "Je mange du riz."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.e",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "에",
+      "fr": "à, dans, en (lieu, temps, destination)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "학교에 가요.",
+          "fr": "Je vais à l'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eseo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "에서",
+      "fr": "à, dans (lieu d'une action), depuis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "집에서 공부해요.",
+          "fr": "J'étudie à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.do",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "도",
+      "fr": "aussi, également",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "저도 학생이에요.",
+          "fr": "Moi aussi, je suis étudiant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.hago",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "하고",
+      "fr": "et, avec (courant à l'oral)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "빵하고 과일을 먹어요.",
+          "fr": "Je mange du pain et des fruits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ui",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "의",
+      "fr": "de (possession)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "이것은 친구의 책이에요.",
+          "fr": "C'est le livre de mon ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ege",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "에게",
+      "fr": "à (quelqu'un)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "친구에게 선물을 줘요.",
+          "fr": "Je donne un cadeau à un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.buteo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "부터",
+      "fr": "à partir de, depuis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "아침부터 비가 와요.",
+          "fr": "Il pleut depuis le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.kkaji",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "까지",
+      "fr": "jusqu'à",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "저녁까지 일해요.",
+          "fr": "Je travaille jusqu'au soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geurigo",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그리고",
+      "fr": "et, puis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "저는 빵을 먹어요. 그리고 우유를 마셔요.",
+          "fr": "Je mange du pain. Et puis je bois du lait."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geureonde",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그런데",
+      "fr": "mais, au fait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "그런데 어디에 가요?",
+          "fr": "Au fait, où allez-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.hajiman",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "하지만",
+      "fr": "mais, cependant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "conjonction",
+      "examples": [
+        {
+          "text": "비싸요. 하지만 맛있어요.",
+          "fr": "C'est cher, mais c'est délicieux."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.an",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "안",
+      "fr": "ne… pas (négation devant un verbe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "저는 고기를 안 먹어요.",
+          "fr": "Je ne mange pas de viande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.mot",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "못",
+      "fr": "ne pas pouvoir (devant un verbe)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "저는 수영을 못 해요.",
+          "fr": "Je ne sais pas nager."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.aju",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "아주",
+      "fr": "très, tout à fait",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "날씨가 아주 좋아요.",
+          "fr": "Il fait très beau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.neomu",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "너무",
+      "fr": "trop, très",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "이 옷은 너무 비싸요.",
+          "fr": "Ce vêtement est trop cher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.anida",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "아니다",
+      "fr": "ne pas être (négation de 이다)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 학생이 아니에요.",
+          "fr": "Je ne suis pas étudiant."
+        }
+      ],
+      "forms": {
+        "exemple": "아니에요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ida",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이다",
+      "fr": "être (copule)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이것은 책이에요.",
+          "fr": "Ceci est un livre."
+        }
+      ],
+      "forms": {
+        "exemple": "이에요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.itda",
+      "level": "A1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "있다",
+      "fr": "il y a, avoir, exister",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "집에 고양이가 있어요.",
+          "fr": "Il y a un chat à la maison."
+        }
+      ]
+    }
+  ]
+}

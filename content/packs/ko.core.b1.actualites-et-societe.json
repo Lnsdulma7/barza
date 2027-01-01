@@ -1,0 +1,696 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.b1.actualites-et-societe",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Actualités et société",
+      "en": "News and society"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:actualites-et-societe"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 33 entrées B1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.sago",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "사고",
+      "fr": "accident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "고속도로에서 교통사고가 났어요.",
+          "fr": "Il y a eu un accident de la route sur l'autoroute."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.sosik",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "소식",
+      "fr": "nouvelle, informations",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "친구의 좋은 소식을 들었어요.",
+          "fr": "J'ai appris une bonne nouvelle au sujet d'un ami."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.jumin",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "주민",
+      "fr": "habitant, résident",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 아파트 주민들은 모두 친절해요.",
+          "fr": "Les habitants de cet immeuble sont tous aimables."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.balsaenghada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "발생하다",
+      "fr": "se produire, survenir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "주말에 화재가 발생했어요.",
+          "fr": "Un incendie s'est déclaré ce week-end."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.nyuseue-ttareumyeon",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "뉴스에 따르면",
+      "fr": "d'après les informations",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "뉴스에 따르면 내일 비가 온대요.",
+          "fr": "D'après les infos, il paraît qu'il pleuvra demain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.hwajega-doeda",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "화제가 되다",
+      "fr": "faire parler de soi, devenir un sujet de conversation",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "그 영화는 화제가 되고 있어요.",
+          "fr": "Ce film fait beaucoup parler de lui."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.sagoga-nada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "사고가 나다",
+      "fr": "avoir un accident",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "어제 길에서 사고가 났어요.",
+          "fr": "Hier, il y a eu un accident dans la rue."
+        }
+      ],
+      "forms": {
+        "exemple": "사고가 났어요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.pihaereul-ipda",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "피해를 입다",
+      "fr": "subir des dégâts, être touché",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "많은 사람이 홍수로 피해를 입었어요.",
+          "fr": "Beaucoup de gens ont été touchés par les inondations."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.sosigeul-jeonhada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "소식을 전하다",
+      "fr": "transmettre une nouvelle",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "친구가 고향 소식을 전해 줬어요.",
+          "fr": "Un ami m'a donné des nouvelles du pays."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.gwansimeul-kkeulda",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "관심을 끌다",
+      "fr": "attirer l'attention",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "새 정책이 관심을 끌고 있어요.",
+          "fr": "La nouvelle politique attire l'attention."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.hwajae",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "화재",
+      "fr": "incendie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어젯밤 공장에서 화재가 났어요.",
+          "fr": "Un incendie s'est déclaré hier soir dans l'usine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.mokgyeokja",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "목격자",
+      "fr": "témoin (oculaire)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "목격자가 경찰에게 말했어요.",
+          "fr": "Le témoin a parlé à la police."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.yonguija",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "용의자",
+      "fr": "suspect",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "경찰이 용의자를 잡았어요.",
+          "fr": "La police a arrêté le suspect."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.samangja",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "사망자",
+      "fr": "mort, victime décédée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사고로 사망자가 두 명 나왔어요.",
+          "fr": "L'accident a fait deux morts."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.busangja",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "부상자",
+      "fr": "blessé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "부상자들은 병원으로 옮겨졌어요.",
+          "fr": "Les blessés ont été transportés à l'hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.sasaenghwal",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "사생활",
+      "fr": "vie privée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "남의 사생활을 존중해야 해요.",
+          "fr": "Il faut respecter la vie privée des autres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.jawonbongsa",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "자원봉사",
+      "fr": "bénévolat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주말마다 자원봉사를 해요.",
+          "fr": "Je fais du bénévolat chaque week-end."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.honjap",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "혼잡",
+      "fr": "affluence, encombrement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "출근 시간에는 지하철이 혼잡해요.",
+          "fr": "À l'heure de pointe, le métro est bondé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.jeongche",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "정체",
+      "fr": "embouteillage, stagnation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "퇴근길에 정체가 심해요.",
+          "fr": "Il y a de gros embouteillages au retour du travail."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.jibang",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "지방",
+      "fr": "province, région (hors capitale)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저는 지방에서 서울로 왔어요.",
+          "fr": "Je suis venu de province à Séoul."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.josahada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "조사하다",
+      "fr": "enquêter, examiner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "원인을 조사하고 있어요.",
+          "fr": "On enquête sur la cause."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.gibuhada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "기부하다",
+      "fr": "faire un don",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "저는 가끔 기부해요.",
+          "fr": "Je fais parfois des dons."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.sasireun",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "사실은",
+      "fr": "en fait, à vrai dire",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "사실은 저도 잘 몰라요.",
+          "fr": "En fait, je ne sais pas trop moi non plus."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.somuni-nada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "소문이 나다",
+      "fr": "se répandre (rumeur), être connu",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "그 식당이 맛집으로 소문이 났어요.",
+          "fr": "Ce restaurant a la réputation d'être très bon."
+        }
+      ],
+      "forms": {
+        "exemple": "소문이 났어요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.actualites-et-societe.nyuseureul-boda",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "뉴스를 보다",
+      "fr": "regarder les informations",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "저녁마다 뉴스를 봐요.",
+          "fr": "Je regarde les infos chaque soir."
+        }
+      ],
+      "forms": {
+        "exemple": "뉴스를 봐요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.jemok",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "제목",
+      "fr": "titre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "기사의 제목이 재미있어요.",
+          "fr": "Le titre de l'article est amusant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.hyeonjang",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "현장",
+      "fr": "lieu, sur le terrain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "기자가 현장에서 보도하고 있어요.",
+          "fr": "Le journaliste fait un reportage sur place."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.haengsa",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "행사",
+      "fr": "événement, cérémonie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시청 앞에서 행사가 열려요.",
+          "fr": "Un événement a lieu devant la mairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.chwijaehada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "취재하다",
+      "fr": "enquêter (journaliste), couvrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "기자가 사건을 취재해요.",
+          "fr": "Le journaliste enquête sur l'affaire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.nonuihada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "논의하다",
+      "fr": "discuter, débattre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "회의에서 문제를 논의했어요.",
+          "fr": "Nous avons discuté du problème en réunion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.hwaksandoeda",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "확산되다",
+      "fr": "se diffuser, se propager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "소문이 인터넷에서 확산됐어요.",
+          "fr": "La rumeur s'est propagée sur Internet."
+        }
+      ],
+      "forms": {
+        "exemple": "확산됐어요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.yeonghyangeul-juda",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "영향을 주다",
+      "fr": "influencer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이 사건은 사회에 영향을 줬어요.",
+          "fr": "Cette affaire a eu une influence sur la société."
+        }
+      ],
+      "forms": {
+        "exemple": "영향을 줬어요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.actualites-et-societe.daeeunghada",
+      "level": "B1",
+      "tags": [
+        "theme:actualites-et-societe"
+      ],
+      "text": "대응하다",
+      "fr": "réagir, faire face",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "정부가 빠르게 대응했어요.",
+          "fr": "Le gouvernement a réagi rapidement."
+        }
+      ]
+    }
+  ]
+}

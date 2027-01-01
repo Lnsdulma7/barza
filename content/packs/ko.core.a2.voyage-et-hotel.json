@@ -1,0 +1,733 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a2.voyage-et-hotel",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Voyage et hôtel",
+      "en": "Travel and hotel"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:voyage-et-hotel"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 35 entrées A2 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.yeohaeng",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "여행",
+      "fr": "voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여행을 가고 싶어요.",
+          "fr": "Je veux partir en voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.yeohaenggaek",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "여행객",
+      "fr": "voyageur, touriste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여행객이 정말 많아요.",
+          "fr": "Il y a vraiment beaucoup de touristes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.geseuteuhauseu",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "게스트하우스",
+      "fr": "auberge, maison d'hôtes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "게스트하우스에서 묵어요.",
+          "fr": "Je loge dans une maison d'hôtes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.ilbak",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "일박",
+      "fr": "une nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "일박에 얼마예요?",
+          "fr": "Combien coûte la nuit ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.peureonteu",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "프런트",
+      "fr": "réception",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "프런트에 물어보세요.",
+          "fr": "Demandez à la réception."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.josik",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "조식",
+      "fr": "petit-déjeuner (hôtel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "조식이 포함돼 있어요?",
+          "fr": "Le petit-déjeuner est-il inclus ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.annaeso",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "안내소",
+      "fr": "bureau d'information",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "안내소가 어디에 있어요?",
+          "fr": "Où se trouve le bureau d'information ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.gung",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "궁",
+      "fr": "palais",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "경복궁은 서울에 있는 궁이에요.",
+          "fr": "Gyeongbokgung est un palais situé à Séoul."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.ipjangnyo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "입장료",
+      "fr": "prix d'entrée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "입장료가 얼마예요?",
+          "fr": "Combien coûte l'entrée ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.mukda",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "묵다",
+      "fr": "loger, passer la nuit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "이 호텔에 삼 일 묵어요.",
+          "fr": "Je reste trois jours dans cet hôtel."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.voyage-et-hotel.bang-isseoyo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "방 있어요?",
+      "fr": "Vous avez une chambre ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘 밤에 방 있어요?",
+          "fr": "Vous avez une chambre pour ce soir ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.bihaenggi-pyo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "비행기 표",
+      "fr": "billet d'avion",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "비행기 표를 샀어요.",
+          "fr": "J'ai acheté un billet d'avion."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.gwangwang-annaeso",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "관광 안내소",
+      "fr": "office de tourisme",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "관광 안내소에서 지도를 받았어요.",
+          "fr": "J'ai reçu une carte à l'office de tourisme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.annaewon",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "안내원",
+      "fr": "guide, hôtesse d'accueil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "안내원이 친절하게 설명했어요.",
+          "fr": "Le guide a expliqué aimablement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.paekijiyeohaeng",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "패키지여행",
+      "fr": "voyage organisé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이번에는 패키지여행을 가요.",
+          "fr": "Cette fois, je pars en voyage organisé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.baenangyeohaeng",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "배낭여행",
+      "fr": "voyage en sac à dos",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "대학교 때 배낭여행을 했어요.",
+          "fr": "À l'université, j'ai fait un voyage en sac à dos."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.sinhonyeohaeng",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "신혼여행",
+      "fr": "voyage de noces",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "제주도로 신혼여행을 갔어요.",
+          "fr": "Nous sommes partis en voyage de noces à Jeju."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.haeoeyeohaeng",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "해외여행",
+      "fr": "voyage à l'étranger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "올해는 해외여행을 가요.",
+          "fr": "Cette année, je pars à l'étranger."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.gungnae-yeohaeng",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "국내 여행",
+      "fr": "voyage dans le pays",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이번 휴가에는 국내 여행을 해요.",
+          "fr": "Pendant ces vacances, je voyage dans le pays."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.chimgu",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "침구",
+      "fr": "literie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "침구가 깨끗하지 않아요.",
+          "fr": "La literie n'est pas propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.teuwillum",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "트윈룸",
+      "fr": "chambre à deux lits",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "트윈룸으로 예약했어요.",
+          "fr": "J'ai réservé une chambre à deux lits."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.irinsil",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "일인실",
+      "fr": "chambre simple",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "일인실이 있어요?",
+          "fr": "Avez-vous une chambre simple ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.iinsil",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "이인실",
+      "fr": "chambre pour deux personnes",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이인실은 얼마예요?",
+          "fr": "Combien coûte la chambre double ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.rumseobiseu",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "룸서비스",
+      "fr": "service en chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "룸서비스를 시켰어요.",
+          "fr": "J'ai commandé le service en chambre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.bada-jeonmang",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "바다 전망",
+      "fr": "vue sur la mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "바다 전망 방으로 주세요.",
+          "fr": "Donnez-moi une chambre avec vue sur la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.yeohaeng-gyeongbi",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "여행 경비",
+      "fr": "budget de voyage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여행 경비를 계산했어요.",
+          "fr": "J'ai calculé le budget du voyage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.myeongso",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "명소",
+      "fr": "lieu célèbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서울의 명소를 다 가 봤어요.",
+          "fr": "J'ai visité tous les lieux célèbres de Séoul."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.yagyeong",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "야경",
+      "fr": "vue nocturne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한강의 야경이 멋져요.",
+          "fr": "La vue nocturne sur le fleuve Han est superbe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.jeontong-sijang",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "전통 시장",
+      "fr": "marché traditionnel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "전통 시장에서 간식을 먹었어요.",
+          "fr": "J'ai mangé des en-cas au marché traditionnel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.gireul-ilta",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "길을 잃다",
+      "fr": "se perdre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "길을 잃어서 지도를 봤어요.",
+          "fr": "Je me suis perdu, donc j'ai regardé la carte."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.jimeul-ssada",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "짐을 싸다",
+      "fr": "faire ses valises",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "내일 여행을 가니까 지금 짐을 싸요.",
+          "fr": "Je pars demain en voyage, donc je fais mes valises."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.jimeul-matgida",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "짐을 맡기다",
+      "fr": "confier ses bagages",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "프런트에 짐을 맡겼어요.",
+          "fr": "J'ai confié mes bagages à la réception."
+        }
+      ],
+      "forms": {
+        "exemple": "짐을 맡겼어요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.voyage-et-hotel.bangeul-bakkuda",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "방을 바꾸다",
+      "fr": "changer de chambre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "방을 바꿀 수 있어요?",
+          "fr": "Puis-je changer de chambre ?"
+        }
+      ],
+      "forms": {
+        "exemple": "방을 바꿀"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.voyage-et-hotel.i-geuncheoe-mwoga-isseoyo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "이 근처에 뭐가 있어요?",
+      "fr": "Qu'y a-t-il près d'ici ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "이 근처에 뭐가 있어요?",
+          "fr": "Qu'y a-t-il près d'ici ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.voyage-et-hotel.chucheonhae-juseyo",
+      "level": "A2",
+      "tags": [
+        "theme:voyage-et-hotel"
+      ],
+      "text": "추천해 주세요",
+      "fr": "Recommandez-moi quelque chose",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "맛있는 식당을 추천해 주세요.",
+          "fr": "Recommandez-moi un bon restaurant."
+        }
+      ]
+    }
+  ]
+}

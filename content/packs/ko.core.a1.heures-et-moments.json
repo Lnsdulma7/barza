@@ -1,0 +1,769 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.heures-et-moments",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Heures et moments",
+      "en": "Time and moments"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:heures-et-moments"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 37 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.sigan",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "시간",
+      "fr": "temps, heure (durée)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시간이 없어요.",
+          "fr": "Je n'ai pas le temps."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.si",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "시",
+      "fr": "heure (horloge, avec un nombre natif)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "지금 세 시예요.",
+          "fr": "Il est trois heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.bun",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "분",
+      "fr": "minute (avec un nombre sino-coréen)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "십 분 걸려요.",
+          "fr": "Cela prend dix minutes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.cho",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "초",
+      "fr": "seconde (avec un nombre sino-coréen)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "삼십 초만 기다리세요.",
+          "fr": "Attendez seulement trente secondes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.sigye",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "시계",
+      "fr": "montre, horloge, pendule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시계가 고장 났어요.",
+          "fr": "La montre est cassée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.jigeum",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "지금",
+      "fr": "maintenant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "지금 뭐 해요?",
+          "fr": "Que faites-vous maintenant ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.oneul",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "오늘",
+      "fr": "aujourd'hui",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘은 바빠요.",
+          "fr": "Aujourd'hui, je suis occupé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.eoje",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "어제",
+      "fr": "hier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어제는 집에 있었어요.",
+          "fr": "Hier, j'étais à la maison."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.naeil",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "내일",
+      "fr": "demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "내일 만나요.",
+          "fr": "Voyons-nous demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.more",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "모레",
+      "fr": "après-demain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "모레 시간 있어요?",
+          "fr": "Avez-vous du temps après-demain ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.achim",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "아침",
+      "fr": "matin, petit-déjeuner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "아침에 운동해요.",
+          "fr": "Je fais du sport le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.jeomsim",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "점심",
+      "fr": "midi, déjeuner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "점심에 뭐 먹어요?",
+          "fr": "Que mangez-vous à midi ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.jeonyeok",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "저녁",
+      "fr": "soir, dîner",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저녁에 친구를 만나요.",
+          "fr": "Je retrouve un ami le soir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.bam",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "밤",
+      "fr": "nuit, soirée tardive",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밤에는 조용해요.",
+          "fr": "La nuit, c'est calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.nat",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "낮",
+      "fr": "journée, plein jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "낮에는 일해요.",
+          "fr": "Pendant la journée, je travaille."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.ojeon",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "오전",
+      "fr": "matinée, avant midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오전에 수업이 있어요.",
+          "fr": "J'ai cours le matin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.ohu",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "오후",
+      "fr": "après-midi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오후에 쉬어요.",
+          "fr": "Je me repose l'après-midi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.saebyeok",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "새벽",
+      "fr": "aube, petit matin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "새벽에 일어나요.",
+          "fr": "Je me lève à l'aube."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.ban",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "반",
+      "fr": "demi, moitié",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "세 시 반이에요.",
+          "fr": "Il est trois heures et demie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.jeonggak",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "정각",
+      "fr": "heure pile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "정각에 시작해요.",
+          "fr": "Cela commence à l'heure pile."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.hangsang",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "항상",
+      "fr": "toujours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "항상 커피를 마셔요.",
+          "fr": "Je bois toujours du café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.jaju",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "자주",
+      "fr": "souvent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "자주 영화를 봐요.",
+          "fr": "Je regarde souvent des films."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.gakkeum",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "가끔",
+      "fr": "parfois, de temps en temps",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "가끔 운동해요.",
+          "fr": "Je fais parfois du sport."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.botong",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "보통",
+      "fr": "d'habitude, en général",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "보통 일곱 시에 일어나요.",
+          "fr": "D'habitude, je me lève à sept heures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.beolsseo",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "벌써",
+      "fr": "déjà",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "벌써 열두 시예요.",
+          "fr": "Il est déjà midi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.ajik",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "아직",
+      "fr": "encore, pas encore (avec négation)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "아직 안 먹었어요.",
+          "fr": "Je n'ai pas encore mangé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.meonjeo",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "먼저",
+      "fr": "d'abord, en premier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "먼저 가세요.",
+          "fr": "Partez en premier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.najunge",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "나중에",
+      "fr": "plus tard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "나중에 전화할게요.",
+          "fr": "Je vous appellerai plus tard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.got",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "곧",
+      "fr": "bientôt, tout de suite",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "곧 도착해요.",
+          "fr": "J'arrive bientôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.jamkkan",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "잠깐",
+      "fr": "un instant, un moment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "잠깐만 기다려 주세요.",
+          "fr": "Attendez un instant, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.iljjik",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "일찍",
+      "fr": "tôt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "오늘은 일찍 일어났어요.",
+          "fr": "Aujourd'hui, je me suis levé tôt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.neutda",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "늦다",
+      "fr": "tardif, en retard",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "죄송해요, 늦었어요.",
+          "fr": "Désolé, je suis en retard."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.yojeum",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "요즘",
+      "fr": "ces temps-ci, de nos jours",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "요즘 많이 바빠요.",
+          "fr": "Ces temps-ci, je suis très occupé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.cheoeum",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "처음",
+      "fr": "première fois, début",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한국은 처음이에요.",
+          "fr": "C'est la première fois que je viens en Corée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.majimak",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "마지막",
+      "fr": "dernier, fin",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘이 마지막 날이에요.",
+          "fr": "Aujourd'hui est le dernier jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.heures-et-moments.daeum",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "다음",
+      "fr": "prochain, suivant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "다음에 또 만나요.",
+          "fr": "À la prochaine fois."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.heures-et-moments.myeot-siyeyo",
+      "level": "A1",
+      "tags": [
+        "theme:heures-et-moments"
+      ],
+      "text": "몇 시예요",
+      "fr": "Quelle heure est-il ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "지금 몇 시예요?",
+          "fr": "Quelle heure est-il maintenant ?"
+        }
+      ]
+    }
+  ]
+}

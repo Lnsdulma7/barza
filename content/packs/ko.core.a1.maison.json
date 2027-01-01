@@ -1,0 +1,830 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.maison",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Maison et objets",
+      "en": "Home and objects"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:maison"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 40 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.jip",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "집",
+      "fr": "maison, logement, chez soi",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우리 집은 작아요.",
+          "fr": "Notre maison est petite."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.bang",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "방",
+      "fr": "chambre, pièce",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "제 방은 커요.",
+          "fr": "Ma chambre est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.geosil",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "거실",
+      "fr": "salon, séjour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거실에서 텔레비전을 봐요.",
+          "fr": "Je regarde la télévision au salon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.bueok",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "부엌",
+      "fr": "cuisine (pièce)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어머니는 부엌에 계세요.",
+          "fr": "Ma mère est dans la cuisine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.hwajangsil",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "화장실",
+      "fr": "toilettes, salle de bain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "화장실이 깨끗해요.",
+          "fr": "Les toilettes sont propres."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.chimsil",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "침실",
+      "fr": "chambre à coucher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "침실에 침대가 있어요.",
+          "fr": "Il y a un lit dans la chambre à coucher."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.mun",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "문",
+      "fr": "porte",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "문을 열어 주세요.",
+          "fr": "Ouvrez la porte, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.changmun",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "창문",
+      "fr": "fenêtre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "창문이 커요.",
+          "fr": "La fenêtre est grande."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.byeok",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "벽",
+      "fr": "mur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "벽이 하얘요.",
+          "fr": "Le mur est blanc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.badak",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "바닥",
+      "fr": "sol, plancher",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "바닥이 차가워요.",
+          "fr": "Le sol est froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.gyedan",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "계단",
+      "fr": "escalier, marches",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "계단이 높아요.",
+          "fr": "Les marches sont hautes."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.ellibeiteo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "엘리베이터",
+      "fr": "ascenseur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "엘리베이터를 타요.",
+          "fr": "Je prends l'ascenseur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.apateu",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "아파트",
+      "fr": "appartement (immeuble)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저는 아파트에 살아요.",
+          "fr": "J'habite dans un appartement."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.chimdae",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "침대",
+      "fr": "lit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "침대가 커요.",
+          "fr": "Le lit est grand."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.chaeksang",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "책상",
+      "fr": "bureau (meuble)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "책상 위에 책이 있어요.",
+          "fr": "Il y a un livre sur le bureau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.uija",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "의자",
+      "fr": "chaise",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "의자에 앉아요.",
+          "fr": "Je m'assois sur la chaise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.sopa",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "소파",
+      "fr": "canapé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "소파가 편해요.",
+          "fr": "Le canapé est confortable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.siktak",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "식탁",
+      "fr": "table à manger",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "식탁에서 밥을 먹어요.",
+          "fr": "Je mange à la table."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.otjang",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "옷장",
+      "fr": "armoire, penderie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "옷장에 옷이 많아요.",
+          "fr": "Il y a beaucoup de vêtements dans l'armoire."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.chaekjang",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "책장",
+      "fr": "bibliothèque (meuble)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "책장에 책이 많아요.",
+          "fr": "Il y a beaucoup de livres dans la bibliothèque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.naengjanggo",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "냉장고",
+      "fr": "réfrigérateur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "냉장고에 우유가 있어요.",
+          "fr": "Il y a du lait dans le réfrigérateur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.setakgi",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "세탁기",
+      "fr": "machine à laver",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "세탁기가 고장 났어요.",
+          "fr": "La machine à laver est en panne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.tellebijeon",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "텔레비전",
+      "fr": "télévision",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "텔레비전을 봐요.",
+          "fr": "Je regarde la télévision."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.eeokeon",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "에어컨",
+      "fr": "climatisation",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "에어컨을 켜요.",
+          "fr": "J'allume la climatisation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.jeondeung",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "전등",
+      "fr": "lampe, lumière électrique",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "전등을 꺼요.",
+          "fr": "J'éteins la lumière."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.yeolsoe",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "열쇠",
+      "fr": "clé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "열쇠가 없어요.",
+          "fr": "Je n'ai pas ma clé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.ibul",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "이불",
+      "fr": "couverture, couette",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이불이 따뜻해요.",
+          "fr": "La couette est chaude."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.begae",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "베개",
+      "fr": "oreiller",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "베개가 높아요.",
+          "fr": "L'oreiller est haut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.geoul",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "거울",
+      "fr": "miroir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거울을 봐요.",
+          "fr": "Je me regarde dans le miroir."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.gagu",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "가구",
+      "fr": "meuble, mobilier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "새 가구를 사요.",
+          "fr": "J'achète de nouveaux meubles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.sseuregi",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "쓰레기",
+      "fr": "ordures, déchets",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "쓰레기를 버려요.",
+          "fr": "Je jette les ordures."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.hyuji",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "휴지",
+      "fr": "papier toilette, mouchoir en papier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "휴지가 없어요.",
+          "fr": "Il n'y a plus de papier toilette."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.binu",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "비누",
+      "fr": "savon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "비누로 손을 씻어요.",
+          "fr": "Je me lave les mains avec du savon."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.sugeon",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "수건",
+      "fr": "serviette (de toilette)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "수건을 주세요.",
+          "fr": "Donnez-moi une serviette, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.chitsol",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "칫솔",
+      "fr": "brosse à dents",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "칫솔이 어디 있어요?",
+          "fr": "Où est la brosse à dents ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.cheongsohada",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "청소하다",
+      "fr": "nettoyer, faire le ménage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "주말에 청소해요.",
+          "fr": "Le week-end, je fais le ménage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.salda",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "살다",
+      "fr": "habiter, vivre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "서울에 살아요.",
+          "fr": "J'habite à Séoul."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.isahada",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "이사하다",
+      "fr": "déménager",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "다음 달에 이사해요.",
+          "fr": "Je déménage le mois prochain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.yeolda",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "열다",
+      "fr": "ouvrir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "창문을 열어요.",
+          "fr": "J'ouvre la fenêtre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.maison.datda",
+      "level": "A1",
+      "tags": [
+        "theme:maison"
+      ],
+      "text": "닫다",
+      "fr": "fermer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "문을 닫아요.",
+          "fr": "Je ferme la porte."
+        }
+      ]
+    }
+  ]
+}

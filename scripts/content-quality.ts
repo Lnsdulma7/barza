@@ -4,6 +4,7 @@
 // Les packs d'une autre langue que le roumain sont contrôlés strictement (erreurs bloquantes) ; la traduction
 // française des packs roumains, déjà relue à la main, ne produit que des avertissements.
 import { isJapanese } from '../src/engine/ecritures-ja.ts'
+import { isKorean } from '../src/engine/ecritures-ko.ts'
 import { readFileSync, existsSync } from 'node:fs'
 import { fileURLToPath } from 'node:url'
 import { createRequire } from 'node:module'
@@ -156,6 +157,16 @@ function exampleContainsWord(item: { text: string; forms?: Record<string, string
     // Verbes en する (勉強する → 勉強します) : le nom suffit.
     for (const w of [item.text]) if (w.length > 2 && w.endsWith('する')) cands.push(w.slice(0, -2))
     return cands.some((w) => example.includes(w))
+  }
+  // Coréen : les mots sont suivis de particules et de terminaisons collées ; on cherche le mot, son radical (먹다 → 먹),
+  // le nom des verbes en 하다 (공부하다 → 공부) ou une forme donnée (forms.exemple : 듣다 → 들어요) dans la phrase, espaces ignorés.
+  if (isKorean(item.text)) {
+    const phrase = example.normalize('NFC').replace(/\s/g, '')
+    const cands = [item.text, ...Object.values(item.forms ?? {}), ...(item.alt ?? []).map((a) => a.text)].flatMap((w) => {
+      const racine = w.endsWith('다') && w.length >= 2 ? [w.slice(0, -1)] : []
+      return [w, ...racine, ...(w.endsWith('하다') && w.length > 2 ? [w.slice(0, -2)] : [])]
+    })
+    return cands.some((w) => w.replace(/\s/g, '') && phrase.includes(w.replace(/\s/g, '')))
   }
   // Une élision (« l’eau », « j’aime ») colle le mot à son voisin : on compare aussi les morceaux de part et d'autre de l'apostrophe.
   const tokens = new Set((norm(example).match(WORD) ?? []).flatMap((t) => [t, ...t.split(/['’]/)]))

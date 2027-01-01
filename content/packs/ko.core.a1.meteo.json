@@ -1,0 +1,893 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.meteo",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Météo et nature",
+      "en": "Weather and nature"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:meteo"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 43 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.nalssi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "날씨",
+      "fr": "temps (météo)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘 날씨가 좋아요.",
+          "fr": "Il fait beau aujourd'hui."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.bi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "비",
+      "fr": "pluie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어제는 비가 많이 왔어요.",
+          "fr": "Hier, il a beaucoup plu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.baram",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "바람",
+      "fr": "vent",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘은 바람이 세게 불어요.",
+          "fr": "Aujourd'hui, le vent souffle fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gureum",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "구름",
+      "fr": "nuage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "하늘에 구름이 많아요.",
+          "fr": "Il y a beaucoup de nuages dans le ciel."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.haneul",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "하늘",
+      "fr": "ciel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "하늘이 정말 파래요.",
+          "fr": "Le ciel est vraiment bleu."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.hae",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "해",
+      "fr": "soleil",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "해가 떠요.",
+          "fr": "Le soleil se lève."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.byeol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "별",
+      "fr": "étoile",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밤하늘에 별이 많아요.",
+          "fr": "Il y a beaucoup d'étoiles dans le ciel nocturne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gyejeol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "계절",
+      "fr": "saison",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "한국에는 사계절이 있어요.",
+          "fr": "En Corée, il y a quatre saisons."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ondo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "온도",
+      "fr": "température",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "오늘은 온도가 높아요.",
+          "fr": "Aujourd'hui, la température est élevée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.malda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "맑다",
+      "fr": "clair, dégagé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "오늘은 하늘이 맑아요.",
+          "fr": "Aujourd'hui, le ciel est dégagé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.heurida",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "흐리다",
+      "fr": "nuageux, couvert",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "오늘은 하늘이 흐려요.",
+          "fr": "Aujourd'hui, le ciel est couvert."
+        }
+      ],
+      "forms": {
+        "exemple": "흐려요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.seupada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "습하다",
+      "fr": "humide",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "여름에는 너무 습해요.",
+          "fr": "En été, il fait trop humide."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.san",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "산",
+      "fr": "montagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "주말에 산에 가요.",
+          "fr": "Le week-end, je vais à la montagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.bada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "바다",
+      "fr": "mer",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "여름에 바다에 가요.",
+          "fr": "L'été, je vais à la mer."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gang",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "강",
+      "fr": "fleuve, rivière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서울에는 큰 강이 있어요.",
+          "fr": "À Séoul, il y a un grand fleuve."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.seom",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "섬",
+      "fr": "île",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "제주도는 아주 큰 섬이에요.",
+          "fr": "Jeju est une très grande île."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.namu",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "나무",
+      "fr": "arbre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "공원에 나무가 많아요.",
+          "fr": "Il y a beaucoup d'arbres dans le parc."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.kkot",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "꽃",
+      "fr": "fleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "꽃이 정말 예뻐요.",
+          "fr": "Les fleurs sont vraiment belles."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.gonggi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "공기",
+      "fr": "air",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "이 동네는 공기가 좋아요.",
+          "fr": "L'air est bon dans ce quartier."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.oneul-nalssiga-eottaeyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "오늘 날씨가 어때요?",
+      "fr": "Quel temps fait-il aujourd'hui ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘 날씨가 어때요?",
+          "fr": "Quel temps fait-il aujourd'hui ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.biga-wayo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "비가 와요",
+      "fr": "Il pleut",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "지금 밖에 비가 와요.",
+          "fr": "Il pleut dehors en ce moment."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.biga-geuchyeosseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "비가 그쳤어요",
+      "fr": "La pluie s'est arrêtée",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "비가 그쳤어요. 이제 나가요.",
+          "fr": "La pluie s'est arrêtée. Sortons maintenant."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.sonagi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "소나기",
+      "fr": "averse",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "갑자기 소나기가 왔어요.",
+          "fr": "Il y a eu soudain une averse."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.beongae",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "번개",
+      "fr": "éclair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밤에 번개가 쳐요.",
+          "fr": "Il y a des éclairs la nuit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.cheondung",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "천둥",
+      "fr": "tonnerre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "천둥 소리가 커요.",
+          "fr": "Le bruit du tonnerre est fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.deowi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "더위",
+      "fr": "chaleur",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "올여름 더위가 대단해요.",
+          "fr": "La chaleur de cet été est incroyable."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.chuwi",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "추위",
+      "fr": "froid (le froid)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저는 추위를 많이 타요.",
+          "fr": "Je suis très sensible au froid."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ilgiyebo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "일기예보",
+      "fr": "prévisions météo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "일기예보를 봤어요?",
+          "fr": "Avez-vous vu la météo ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.sup",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "숲",
+      "fr": "forêt",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "숲에서 산책해요.",
+          "fr": "Je me promène dans la forêt."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ttang",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "땅",
+      "fr": "terre, sol",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "비가 와서 땅이 젖었어요.",
+          "fr": "Comme il a plu, le sol est mouillé."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.pul",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "풀",
+      "fr": "herbe",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "풀 위에 앉아요.",
+          "fr": "Je m'assois sur l'herbe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.dol",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "돌",
+      "fr": "pierre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "길에 돌이 많아요.",
+          "fr": "Il y a beaucoup de pierres sur le chemin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.haebyeon",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "해변",
+      "fr": "plage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "해변에서 수영해요.",
+          "fr": "Je nage à la plage."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.ssalssalhada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "쌀쌀하다",
+      "fr": "frisquet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "가을 아침은 쌀쌀해요.",
+          "fr": "Les matins d'automne sont frisquets."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.seonseonhada",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "선선하다",
+      "fr": "frais (agréablement)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "저녁에는 선선해요.",
+          "fr": "Le soir, il fait frais."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.mudeopda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "무덥다",
+      "fr": "lourd, étouffant (chaleur humide)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "여름 날씨는 무더워요.",
+          "fr": "Le temps d'été est étouffant."
+        }
+      ],
+      "forms": {
+        "exemple": "무더워요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.bulda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "불다",
+      "fr": "souffler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "바람이 세게 불어요.",
+          "fr": "Le vent souffle fort."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.geuchida",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "그치다",
+      "fr": "cesser (pluie, neige)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "비가 곧 그쳐요.",
+          "fr": "La pluie s'arrête bientôt."
+        }
+      ],
+      "forms": {
+        "exemple": "그쳐요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.nokda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "녹다",
+      "fr": "fondre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "봄에는 눈이 녹아요.",
+          "fr": "Au printemps, la neige fond."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.meteo.jeotda",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "젖다",
+      "fr": "se mouiller, être trempé",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "비에 옷이 젖었어요.",
+          "fr": "Mes vêtements sont trempés par la pluie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.barami-bureoyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "바람이 불어요",
+      "fr": "Il y a du vent",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘은 바람이 불어요.",
+          "fr": "Aujourd'hui, il y a du vent."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.nuni-wayo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "눈이 와요",
+      "fr": "Il neige",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "서울에 눈이 와요.",
+          "fr": "Il neige à Séoul."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.meteo.nalssiga-jonneyo",
+      "level": "A1",
+      "tags": [
+        "theme:meteo"
+      ],
+      "text": "날씨가 좋네요",
+      "fr": "Il fait beau (constat)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘 날씨가 좋네요.",
+          "fr": "Il fait beau aujourd'hui."
+        }
+      ]
+    }
+  ]
+}

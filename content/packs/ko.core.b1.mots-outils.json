@@ -1,0 +1,863 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.b1.mots-outils",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Mots-outils : particules, terminaisons, pronoms",
+      "en": "Function words: particles, endings, pronouns"
+    },
+    "level": "B1",
+    "tags": [
+      "theme:mots-outils"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 42 entrées B1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.rado",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "라도",
+      "fr": "même, ne serait-ce que",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "커피라도 한 잔 하세요.",
+          "fr": "Prenez au moins un café."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eseobuteo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "에서부터",
+      "fr": "depuis (point de départ)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "여기에서부터 걸어가요.",
+          "fr": "On marche à partir d'ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.seoro",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "서로",
+      "fr": "l'un l'autre, mutuellement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "우리는 서로 도와요.",
+          "fr": "Nous nous aidons mutuellement."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.geodeunyo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "거든요",
+      "fr": "(fin de phrase) parce que, explication",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘은 바빠요. 약속이 있거든요.",
+          "fr": "Je suis occupé aujourd'hui. C'est que j'ai un rendez-vous."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.janayo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "잖아요",
+      "fr": "(fin de phrase) tu sais bien, puisque",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "어제 말했잖아요.",
+          "fr": "Je te l'ai dit hier, tu sais bien."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.neyo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "네요",
+      "fr": "(fin de phrase) constat, surprise",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "날씨가 좋네요.",
+          "fr": "Tiens, il fait beau."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.gunyo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "군요",
+      "fr": "(fin de phrase) exclamation, découverte",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "한국어를 잘하시는군요.",
+          "fr": "Ah, vous parlez bien coréen."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.neundeyo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는데요",
+      "fr": "(fin de phrase) nuance, explication adoucie",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "지금 자리에 안 계시는데요.",
+          "fr": "Il n'est pas à sa place en ce moment, voyez-vous."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.gi-ttaemune",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "기 때문에",
+      "fr": "parce que (raison, nominale)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "바쁘기 때문에 갈 수 없어요.",
+          "fr": "Comme je suis occupé, je ne peux pas y aller."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.neun-dongan",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는 동안",
+      "fr": "pendant que",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "제가 자는 동안 비가 왔어요.",
+          "fr": "Il a plu pendant que je dormais."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.ryeogo-haeyo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "려고 해요",
+      "fr": "avoir l'intention de",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "내년에 한국에 가려고 해요.",
+          "fr": "J'ai l'intention d'aller en Corée l'année prochaine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eurobuteo",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "으로부터",
+      "fr": "de (origine, soutenu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "선생님으로부터 칭찬을 받았어요.",
+          "fr": "J'ai reçu des compliments de la part du professeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.kkiri",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "끼리",
+      "fr": "entre (soi, eux)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "친구끼리 여행을 갔어요.",
+          "fr": "Nous sommes partis en voyage entre amis."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ssik",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "씩",
+      "fr": "chacun, à chaque fois",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "하루에 세 번씩 드세요.",
+          "fr": "Prenez-le trois fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.neohui",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "너희",
+      "fr": "vous (familier, pluriel)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "너희도 같이 갈래?",
+          "fr": "Vous venez aussi avec nous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jasin",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "자신",
+      "fr": "soi-même",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "자신을 믿어 보세요.",
+          "fr": "Essayez de croire en vous."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.bonin",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "본인",
+      "fr": "la personne elle-même",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "본인이 직접 오셔야 해요.",
+          "fr": "La personne doit venir en personne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.eonjenga",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "언젠가",
+      "fr": "un jour, quelque jour",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "언젠가 한국에 꼭 갈 거예요.",
+          "fr": "Un jour, j'irai sûrement en Corée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ijjok",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이쪽",
+      "fr": "par ici, ce côté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이쪽으로 오세요.",
+          "fr": "Venez par ici."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.jeojjok",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "저쪽",
+      "fr": "par là-bas, ce côté-là",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "화장실은 저쪽에 있어요.",
+          "fr": "Les toilettes sont par là-bas."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.museun",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "무슨",
+      "fr": "quel, quelle sorte de",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "autre",
+      "examples": [
+        {
+          "text": "무슨 일이 있어요?",
+          "fr": "Que se passe-t-il ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.jamaja",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "자마자",
+      "fr": "dès que",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "집에 도착하자마자 샤워했어요.",
+          "fr": "Dès que je suis arrivé à la maison, j'ai pris une douche."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.neun-barame",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는 바람에",
+      "fr": "à cause de (résultat négatif)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "늦잠을 자는 바람에 지각했어요.",
+          "fr": "Comme j'ai fait la grasse matinée, je suis arrivé en retard."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.eul-ppeonhada",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "을 뻔하다",
+      "fr": "faillir",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "지갑을 잃을 뻔했어요.",
+          "fr": "J'ai failli perdre mon portefeuille."
+        }
+      ],
+      "forms": {
+        "exemple": "을 뻔했어요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.ge-doeda",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "게 되다",
+      "fr": "en arriver à, finir par",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "한국에서 일하게 됐어요.",
+          "fr": "Il se trouve que je vais travailler en Corée."
+        }
+      ],
+      "forms": {
+        "exemple": "게 됐어요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.neun-pyeonida",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는 편이다",
+      "fr": "avoir plutôt tendance à être",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "저는 잘 먹는 편이에요.",
+          "fr": "J'ai plutôt bon appétit."
+        }
+      ],
+      "forms": {
+        "exemple": "는 편이에요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.eul-geot-gatda",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "을 것 같다",
+      "fr": "il semble que (futur)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "시간이 없을 것 같아요.",
+          "fr": "Il semble que je n'aurai pas le temps."
+        }
+      ],
+      "forms": {
+        "exemple": "을 것 같아요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.neun-jungida",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는 중이다",
+      "fr": "être en train de",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "지금 회의하는 중이에요.",
+          "fr": "Je suis en réunion en ce moment."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.giro-hada",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "기로 하다",
+      "fr": "décider de",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "내년에 결혼하기로 했어요.",
+          "fr": "Nous avons décidé de nous marier l'année prochaine."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.eumyeon-joketda",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "으면 좋겠다",
+      "fr": "j'aimerais que, ce serait bien si",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "빨리 방학이 왔으면 좋겠어요.",
+          "fr": "J'aimerais que les vacances arrivent vite."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.na-boda",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "나 보다",
+      "fr": "il paraît que, apparemment",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "비가 오나 봐요.",
+          "fr": "Il semble qu'il pleuve."
+        }
+      ],
+      "forms": {
+        "exemple": "나 봐요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.neunji-moreuda",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "는지 모르다",
+      "fr": "ne pas savoir si",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "그가 왔는지 몰라요.",
+          "fr": "Je ne sais pas s'il est venu."
+        }
+      ],
+      "forms": {
+        "exemple": "는지 몰라요"
+      }
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.daga",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "다가",
+      "fr": "en train de… (interruption)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "걷다가 넘어졌어요.",
+          "fr": "Je suis tombé en marchant."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.euryeomyeon",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "으려면",
+      "fr": "si l'on veut",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "책을 읽으려면 조용해야 해요.",
+          "fr": "Pour lire, il faut du calme."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.dago-hada",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "다고 하다",
+      "fr": "on dit que, il dit que",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "내일 눈이 온다고 해요.",
+          "fr": "On dit qu'il neigera demain."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ibun",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이분",
+      "fr": "cette personne (honorifique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "이분은 저희 선생님이세요.",
+          "fr": "Cette personne est notre professeur."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geubun",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그분",
+      "fr": "cette personne-là (honorifique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "pronom",
+      "examples": [
+        {
+          "text": "그분을 알고 계세요?",
+          "fr": "Connaissez-vous cette personne ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.ireoke",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "이렇게",
+      "fr": "ainsi, comme ça",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "이렇게 하면 돼요.",
+          "fr": "Il suffit de faire comme ça."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.mots-outils.geureoke",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "그렇게",
+      "fr": "ainsi, à ce point",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adverbe",
+      "examples": [
+        {
+          "text": "그렇게 많이 먹어요?",
+          "fr": "Vous mangez autant que ça ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.gido-hada",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "기도 하다",
+      "fr": "aussi, il arrive que",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "가끔 혼자 여행하기도 해요.",
+          "fr": "Il m'arrive aussi de voyager seul."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.eul-su-itda",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "을 수 있다",
+      "fr": "pouvoir",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "저는 한국어를 읽을 수 있어요.",
+          "fr": "Je sais lire le coréen."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.mots-outils.aya-hada",
+      "level": "B1",
+      "tags": [
+        "theme:mots-outils"
+      ],
+      "text": "아야 하다",
+      "fr": "devoir (après voyelle a, o)",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "방이 밝아야 해요.",
+          "fr": "Il faut que la pièce soit lumineuse."
+        }
+      ]
+    }
+  ]
+}

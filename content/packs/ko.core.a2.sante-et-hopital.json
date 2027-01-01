@@ -1,0 +1,763 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a2.sante-et-hopital",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Santé et hôpital",
+      "en": "Health and hospital"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:sante-et-hopital"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 36 entrées A2 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.hwanja",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "환자",
+      "fr": "patient, malade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "병원에 환자가 많아요.",
+          "fr": "Il y a beaucoup de patients à l'hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.jinchal",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "진찰",
+      "fr": "consultation, examen médical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "내일 오전에 진찰을 받아요.",
+          "fr": "Demain matin, j'ai une consultation."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.konmul",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "콧물",
+      "fr": "nez qui coule",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "콧물이 나고 목이 아파요.",
+          "fr": "J'ai le nez qui coule et mal à la gorge."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.boktong",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "복통",
+      "fr": "mal au ventre",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어제부터 복통이 있어요.",
+          "fr": "J'ai mal au ventre depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.sangcheo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "상처",
+      "fr": "blessure, plaie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "손에 상처가 났어요.",
+          "fr": "Je me suis blessé à la main."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.goljeol",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "골절",
+      "fr": "fracture",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "다리가 골절됐어요.",
+          "fr": "Je me suis fracturé la jambe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.cheon",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "체온",
+      "fr": "température corporelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "체온을 재 보세요.",
+          "fr": "Prenez votre température."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.gugeupcha",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "구급차",
+      "fr": "ambulance",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "구급차를 불러 주세요.",
+          "fr": "Appelez une ambulance, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.chigwa",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "치과",
+      "fr": "cabinet dentaire",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "치과 예약을 했어요.",
+          "fr": "J'ai pris rendez-vous chez le dentiste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.aryak",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "알약",
+      "fr": "comprimé, cachet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "알약을 하루에 두 번 드세요.",
+          "fr": "Prenez un comprimé deux fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.geomsahada",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "검사하다",
+      "fr": "examiner, faire un test",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "피를 검사해야 해요.",
+          "fr": "Il faut faire une analyse de sang."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.sante-et-hopital.eodiga-apayo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "어디가 아파요?",
+      "fr": "Où avez-vous mal ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "어디가 아파요? 어디가 불편하세요?",
+          "fr": "Où avez-vous mal ? Qu'est-ce qui vous gêne ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.naegwa",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "내과",
+      "fr": "médecine interne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "내과에서 진료를 받았어요.",
+          "fr": "J'ai consulté en médecine interne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.oegwa",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "외과",
+      "fr": "chirurgie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "외과 의사가 수술했어요.",
+          "fr": "Le chirurgien a opéré."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.angwa",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "안과",
+      "fr": "ophtalmologie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "눈이 아파서 안과에 갔어요.",
+          "fr": "J'avais mal aux yeux, donc je suis allé chez l'ophtalmologue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.pibugwa",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "피부과",
+      "fr": "dermatologie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "피부과에 예약했어요.",
+          "fr": "J'ai pris rendez-vous chez le dermatologue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.jindanseo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "진단서",
+      "fr": "certificat médical",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "회사에 진단서를 냈어요.",
+          "fr": "J'ai remis un certificat médical à l'entreprise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.yeongo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "연고",
+      "fr": "pommade",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "상처에 연고를 발라요.",
+          "fr": "J'applique de la pommade sur la plaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.banchanggo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "반창고",
+      "fr": "pansement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "반창고 하나 주세요.",
+          "fr": "Donnez-moi un pansement, s'il vous plaît."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.bungdae",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "붕대",
+      "fr": "bandage",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "다리에 붕대를 감았어요.",
+          "fr": "J'ai enroulé un bandage autour de la jambe."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.sodok",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "소독",
+      "fr": "désinfection",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "상처를 소독했어요.",
+          "fr": "J'ai désinfecté la plaie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.sigyok",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "식욕",
+      "fr": "appétit",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "감기에 걸려서 식욕이 없어요.",
+          "fr": "J'ai un rhume, donc je n'ai pas d'appétit."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.seolsa",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "설사",
+      "fr": "diarrhée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어제부터 설사를 해요.",
+          "fr": "J'ai la diarrhée depuis hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.eojireoum",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "어지러움",
+      "fr": "vertige, étourdissement",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어지러움이 심해요.",
+          "fr": "J'ai de forts vertiges."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.meolmi",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "멀미",
+      "fr": "mal des transports",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "버스를 타면 멀미가 나요.",
+          "fr": "Quand je prends le bus, j'ai le mal des transports."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.bitamin",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "비타민",
+      "fr": "vitamine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "비타민을 매일 먹어요.",
+          "fr": "Je prends des vitamines tous les jours."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.tohada",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "토하다",
+      "fr": "vomir",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "어제 먹은 걸 다 토했어요.",
+          "fr": "J'ai tout vomi de ce que j'ai mangé hier."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.eojireopda",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "어지럽다",
+      "fr": "avoir le vertige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "일어나면 어지러워요.",
+          "fr": "J'ai le vertige quand je me lève."
+        }
+      ],
+      "forms": {
+        "exemple": "어지러워요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.jaeda",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "재다",
+      "fr": "mesurer, prendre (température)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "체온을 재 보세요.",
+          "fr": "Prenez votre température."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.bareuda",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "바르다",
+      "fr": "appliquer (pommade), étaler",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "연고를 하루에 두 번 바르세요.",
+          "fr": "Appliquez la pommade deux fois par jour."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.sseurida",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "쓰리다",
+      "fr": "brûler, cuire (douleur vive)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "속이 쓰려요.",
+          "fr": "J'ai des brûlures d'estomac."
+        }
+      ],
+      "forms": {
+        "exemple": "쓰려요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.garyeopda",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "가렵다",
+      "fr": "qui démange",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "모기에 물려서 가려워요.",
+          "fr": "Une piqûre de moustique me démange."
+        }
+      ],
+      "forms": {
+        "exemple": "가려워요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.ttagapda",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "따갑다",
+      "fr": "piquant, qui picote",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "목이 따가워요.",
+          "fr": "J'ai la gorge qui picote."
+        }
+      ],
+      "forms": {
+        "exemple": "따가워요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.goeropda",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "괴롭다",
+      "fr": "pénible, douloureux",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "기침 때문에 괴로워요.",
+          "fr": "Je souffre à cause de la toux."
+        }
+      ],
+      "forms": {
+        "exemple": "괴로워요"
+      }
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.sante-et-hopital.ajjilhada",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "아찔하다",
+      "fr": "étourdi, pris de vertige",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "갑자기 아찔했어요.",
+          "fr": "J'ai eu un étourdissement soudain."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.sante-et-hopital.momi-an-joayo",
+      "level": "A2",
+      "tags": [
+        "theme:sante-et-hopital"
+      ],
+      "text": "몸이 안 좋아요",
+      "fr": "Je ne me sens pas bien",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "오늘은 몸이 안 좋아요.",
+          "fr": "Aujourd'hui, je ne me sens pas bien."
+        }
+      ]
+    }
+  ]
+}

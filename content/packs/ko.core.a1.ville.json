@@ -1,0 +1,888 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.a1.ville",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Ville et lieux",
+      "en": "Town and places"
+    },
+    "level": "A1",
+    "tags": [
+      "theme:ville"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 43 entrées A1 (coréen standard). Relecture indépendante (3 relecteurs non natifs par niveau)."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dosi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "도시",
+      "fr": "ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서울은 큰 도시예요.",
+          "fr": "Séoul est une grande ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sinae",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "시내",
+      "fr": "centre-ville",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시내에서 친구를 만나요.",
+          "fr": "Je retrouve mon ami au centre-ville."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geori",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "거리",
+      "fr": "rue, avenue",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "거리에 사람이 많아요.",
+          "fr": "Il y a beaucoup de monde dans la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geonmul",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "건물",
+      "fr": "bâtiment",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "저 건물은 아주 높아요.",
+          "fr": "Ce bâtiment est très haut."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.byeongwon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "병원",
+      "fr": "hôpital",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "병원에 가요.",
+          "fr": "Je vais à l'hôpital."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.yakguk",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "약국",
+      "fr": "pharmacie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "약국에서 약을 사요.",
+          "fr": "J'achète des médicaments à la pharmacie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.hakgyo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "학교",
+      "fr": "école",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "학교가 가까워요.",
+          "fr": "L'école est proche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.syupeomaket",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "슈퍼마켓",
+      "fr": "supermarché",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "슈퍼마켓에서 우유를 사요.",
+          "fr": "J'achète du lait au supermarché."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.hotel",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "호텔",
+      "fr": "hôtel",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "호텔이 아주 깨끗해요.",
+          "fr": "L'hôtel est très propre."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sicheong",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "시청",
+      "fr": "mairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "시청 앞에서 만나요.",
+          "fr": "Retrouvons-nous devant la mairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.seojeom",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "서점",
+      "fr": "librairie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서점에서 책을 사요.",
+          "fr": "J'achète des livres à la librairie."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.gwangjang",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "광장",
+      "fr": "place (publique)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "광장에 사람이 많아요.",
+          "fr": "Il y a beaucoup de monde sur la place."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.golmok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "골목",
+      "fr": "ruelle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "골목에 작은 식당이 있어요.",
+          "fr": "Il y a un petit restaurant dans la ruelle."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dongne",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "동네",
+      "fr": "quartier",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우리 동네는 조용해요.",
+          "fr": "Notre quartier est calme."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geuncheo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "근처",
+      "fr": "environs, à proximité",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "집 근처에 공원이 있어요.",
+          "fr": "Il y a un parc près de chez moi."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.yeop",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "옆",
+      "fr": "côté, à côté",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "은행 옆에 우체국이 있어요.",
+          "fr": "La poste est à côté de la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.ap",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "앞",
+      "fr": "devant, avant",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "학교 앞에서 만나요.",
+          "fr": "Retrouvons-nous devant l'école."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dwi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "뒤",
+      "fr": "derrière",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "건물 뒤에 주차장이 있어요.",
+          "fr": "Il y a un parking derrière le bâtiment."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.wi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "위",
+      "fr": "dessus, haut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "책이 책상 위에 있어요.",
+          "fr": "Le livre est sur le bureau."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.arae",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "아래",
+      "fr": "dessous, bas",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "의자 아래에 가방이 있어요.",
+          "fr": "Le sac est sous la chaise."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.bak",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "밖",
+      "fr": "extérieur, dehors",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "밖에 비가 와요.",
+          "fr": "Il pleut dehors."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sai",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "사이",
+      "fr": "entre, intervalle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "은행과 약국 사이에 있어요.",
+          "fr": "C'est entre la banque et la pharmacie."
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.ville.eodie-isseoyo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "어디에 있어요?",
+      "fr": "Où est-ce ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "화장실이 어디에 있어요?",
+          "fr": "Où sont les toilettes ?"
+        }
+      ]
+    },
+    {
+      "type": "phrase",
+      "id": "exp.ko.ville.gil-jom-allyeo-juseyo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "길 좀 알려 주세요",
+      "fr": "Pouvez-vous m'indiquer le chemin ?",
+      "review": {
+        "status": "ok"
+      },
+      "examples": [
+        {
+          "text": "길 좀 알려 주세요.",
+          "fr": "Pouvez-vous m'indiquer le chemin, s'il vous plaît ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.kkotjip",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "꽃집",
+      "fr": "fleuriste",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "꽃집에서 꽃을 사요.",
+          "fr": "J'achète des fleurs chez le fleuriste."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.setakso",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "세탁소",
+      "fr": "pressing, teinturerie",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "세탁소에 옷을 맡겨요.",
+          "fr": "Je confie mes vêtements au pressing."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geukjang",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "극장",
+      "fr": "théâtre, cinéma",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "극장에서 영화를 봐요.",
+          "fr": "Je regarde un film au cinéma."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dongmurwon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "동물원",
+      "fr": "zoo",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "동물원에 가요.",
+          "fr": "Je vais au zoo."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.suyeongjang",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "수영장",
+      "fr": "piscine",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "수영장에서 수영해요.",
+          "fr": "Je nage à la piscine."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.ipgu",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "입구",
+      "fr": "entrée",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "입구가 어디예요?",
+          "fr": "Où est l'entrée ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.jeongmun",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "정문",
+      "fr": "porte principale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "정문에서 만나요.",
+          "fr": "Retrouvons-nous à la porte principale."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.maeul",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "마을",
+      "fr": "village",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "작은 마을에 살아요.",
+          "fr": "J'habite dans un petit village."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.nara",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "나라",
+      "fr": "pays",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "어느 나라 사람이에요?",
+          "fr": "De quel pays êtes-vous ?"
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sudo",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "수도",
+      "fr": "capitale",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서울은 한국의 수도예요.",
+          "fr": "Séoul est la capitale de la Corée."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sigol",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "시골",
+      "fr": "campagne",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "할머니는 시골에 사세요.",
+          "fr": "Grand-mère habite à la campagne."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.sageori",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "사거리",
+      "fr": "carrefour (croisement de quatre rues)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "사거리에서 왼쪽으로 가세요.",
+          "fr": "Au carrefour, allez à gauche."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.geonneopyeon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "건너편",
+      "fr": "en face (de l'autre côté)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "길 건너편에 은행이 있어요.",
+          "fr": "Il y a une banque de l'autre côté de la rue."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.majeunpyeon",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "맞은편",
+      "fr": "en face, vis-à-vis",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "우체국은 은행 맞은편에 있어요.",
+          "fr": "La poste est en face de la banque."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.motungi",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "모퉁이",
+      "fr": "coin, angle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "모퉁이에 카페가 있어요.",
+          "fr": "Il y a un café au coin."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.dongjjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "동쪽",
+      "fr": "est",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "해는 동쪽에서 떠요.",
+          "fr": "Le soleil se lève à l'est."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.seojjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "서쪽",
+      "fr": "ouest",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "서쪽으로 가세요.",
+          "fr": "Allez vers l'ouest."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.namjjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "남쪽",
+      "fr": "sud",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "부산은 남쪽에 있어요.",
+          "fr": "Busan est dans le sud."
+        }
+      ]
+    },
+    {
+      "type": "vocab",
+      "id": "voc.ko.ville.bukjjok",
+      "level": "A1",
+      "tags": [
+        "theme:ville"
+      ],
+      "text": "북쪽",
+      "fr": "nord",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "북쪽에는 산이 많아요.",
+          "fr": "Il y a beaucoup de montagnes au nord."
+        }
+      ]
+    }
+  ]
+}
