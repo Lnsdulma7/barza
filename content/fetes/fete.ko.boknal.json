@@ -1,0 +1,251 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ko",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ko.fete.boknal",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Boknal, les grandes chaleurs"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-boknal"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ko.fete-boknal",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "fr": "Boknal, les grandes chaleurs",
+   "title": {
+    "fr": "Boknal, les grandes chaleurs"
+   },
+   "body": {
+    "fr": "Boknal, ce sont les jours de grande chaleur de l’été : le **더위** est fort et il fait **덥다**. Pour reprendre des **힘**, des forces, on mange bien, et on se rafraîchit avec une **수박** remplie de **화채**, un punch de fruits, avec de la **얼음**. Le jus est **차갑다** et tout le monde respire."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-boknal.subak",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "수박",
+   "fr": "pastèque",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "수박이 크고 달아요.",
+     "fr": "La pastèque est grosse et sucrée."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-boknal.hwachae",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "화채",
+   "fr": "punch de fruits frais",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "수박 화채를 만들었어요.",
+     "fr": "J’ai fait du punch à la pastèque."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-boknal.eoreum",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "얼음",
+   "fr": "glace, glaçon",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "화채에 얼음을 넣어요.",
+     "fr": "On met des glaçons dans le punch."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-boknal.deowi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "더위",
+   "fr": "chaleur, canicule",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "올여름은 더위가 심해요.",
+     "fr": "Cet été, la chaleur est forte."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-boknal.him",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "힘",
+   "fr": "force, énergie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "잘 먹고 힘을 내요.",
+     "fr": "On mange bien et on reprend des forces."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-boknal.deopda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "덥다",
+   "fr": "avoir chaud, chaud (temps)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "오늘은 정말 더워요.",
+     "fr": "Aujourd’hui, il fait vraiment chaud."
+    }
+   ],
+   "forms": {
+    "exemple": "더워요"
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-boknal.chagapda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "차갑다",
+   "fr": "froid, glacé",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "물이 차가워요.",
+     "fr": "L’eau est froide."
+    }
+   ],
+   "forms": {
+    "exemple": "차가워요"
+   }
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-boknal.siwonhan-yeoreum",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "시원한 여름 보내세요!",
+   "fr": "Un été bien frais !",
+   "review": {
+    "status": "doute",
+    "note": "Salut composé par nous, à faire confirmer par un natif."
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "더위 조심하고 시원한 여름 보내세요!",
+     "fr": "Faites attention à la chaleur et passez un été bien frais !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-boknal.deowi-josimhaseyo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "더위 조심하세요.",
+   "fr": "Faites attention à la chaleur.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "오늘은 덥네요. 더위 조심하세요.",
+     "fr": "Il fait chaud aujourd’hui. Faites attention à la chaleur."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-boknal.subak-deuseyo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-boknal"
+   ],
+   "text": "수박 드세요!",
+   "fr": "Mangez de la pastèque !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "자, 시원한 수박 드세요!",
+     "fr": "Tenez, mangez une pastèque bien fraîche !"
+    }
+   ]
+  }
+ ]
+}

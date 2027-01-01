@@ -1,0 +1,245 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ko",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ko.fete.dongji",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Dongji, le solstice d’hiver"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-dongji"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ko.fete-dongji",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "fr": "Dongji, le solstice d’hiver",
+   "title": {
+    "fr": "Dongji, le solstice d’hiver"
+   },
+   "body": {
+    "fr": "Le 21 ou 22 décembre, c’est **동지**, le jour le plus **짧다** de l’année et la nuit la plus **길다**, en plein **겨울**. On mange une **팥죽**, une bouillie de **팥**, les haricots rouges, avec des boulettes de riz gluant. Elle est bien **따뜻하다** quand il fait froid."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-dongji.dongji",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "동지",
+   "fr": "solstice d’hiver",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "동지는 낮이 가장 짧아요.",
+     "fr": "Au solstice d’hiver, le jour est le plus court."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-dongji.patjuk",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "팥죽",
+   "fr": "bouillie de haricots rouges",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "동지에 팥죽을 먹어요.",
+     "fr": "Au solstice d’hiver, on mange de la bouillie de haricots rouges."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-dongji.gyeoul",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "겨울",
+   "fr": "hiver",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "겨울에는 팥죽을 먹어요.",
+     "fr": "En hiver, on mange de la bouillie de haricots rouges."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-dongji.pat",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "팥",
+   "fr": "haricot rouge",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "팥이 붉은색이에요.",
+     "fr": "Les haricots rouges sont rouges."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-dongji.jjalpda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "짧다",
+   "fr": "court",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "겨울에는 낮이 짧아요.",
+     "fr": "En hiver, les jours sont courts."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-dongji.gilda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "길다",
+   "fr": "long",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "오늘 밤은 길어요.",
+     "fr": "Cette nuit est longue."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-dongji.ttatteuthada",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "따뜻하다",
+   "fr": "chaud, tiède",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "팥죽이 따뜻해요.",
+     "fr": "La bouillie est chaude."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-dongji.ttatteuthan-patjuk",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "따뜻한 팥죽 드세요!",
+   "fr": "Mange une bonne bouillie chaude !",
+   "review": {
+    "status": "doute",
+    "note": "Salut composé par nous, à faire confirmer par un natif."
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "추워요. 따뜻한 팥죽 드세요!",
+     "fr": "Il fait froid. Mange une bonne bouillie chaude !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-dongji.bami-gajang-gireoyo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "밤이 가장 길어요.",
+   "fr": "C’est la nuit la plus longue.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "오늘은 밤이 가장 길어요.",
+     "fr": "Aujourd’hui, c’est la nuit la plus longue."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-dongji.ttatteuthage-jinaeseyo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongji"
+   ],
+   "text": "따뜻하게 지내세요.",
+   "fr": "Restez bien au chaud.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "추운 겨울, 따뜻하게 지내세요.",
+     "fr": "Par ce froid d’hiver, restez bien au chaud."
+    }
+   ]
+  }
+ ]
+}

@@ -383,6 +383,23 @@ if (calJaErrs.length) {
 }
 console.log(`✓ calendrier des fêtes japonais valide : ${calendrierJa.fetes.length} fête(s), ${skinDefsJa.length} skin(s).`)
 
+// Monde coréen : même contrôle ; pas de lecture annotée (hangeul seul, voir checkMondeKo).
+const calendrierKo: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.ko.json'), 'utf8'))
+const calKoErrs = validateCalendrier(calendrierKo, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierKo.fetes) {
+  if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calKoErrs.push(`icône de fête manquante : ${f.id}`)
+  if (f.salut.ruby) calKoErrs.push(`${f.id} : pas de ruby en coréen`)
+}
+calKoErrs.push(...checkMondeKo(calendrierKo.fetes.map((f) => ({ text: f.ro })).concat(calendrierKo.fetes.map((f) => ({ text: f.salut.ro }))), 'calendrier des fêtes coréen'))
+const skinDefsKo: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.ko.json'), 'utf8')).skins
+calKoErrs.push(...validateSkins(skinDefsKo, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsKo) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calKoErrs.push(`icône manquante : ${d.id}`)
+if (calKoErrs.length) {
+  for (const e of calKoErrs) console.error(`✗ [fêtes ko] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes coréen valide : ${calendrierKo.fetes.length} fête(s), ${skinDefsKo.length} skin(s).`)
+
 // Monde grec : même contrôle que le polonais (skins seulement pour les deux fêtes partagées).
 const calendrierEl: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.el.json'), 'utf8'))
 const calElErrs = validateCalendrier(calendrierEl, new Set(packs.map((p) => p.pack.id)))

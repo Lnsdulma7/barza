@@ -67,6 +67,10 @@ export const CADRAGE_SW: Record<string, Cadrage> = {
 export const CADRAGE_JA: Record<string, Cadrage> = {
   tanuki: { s: 0.8, cx: 42, cy: 48 }, tengu: { s: 0.76, cx: 41, cy: 47 }, kitsune: { s: 0.74, cx: 40, cy: 46 }, kodama: { s: 0.74, cx: 40, cy: 47 }, kappa: { s: 0.8, cx: 41, cy: 49 }, nue: { s: 0.8, cx: 42, cy: 49 }, kijimuna: { s: 0.82, cx: 42, cy: 48 }, ryujin: { s: 0.74, cx: 40, cy: 42 }, nurikabe: { s: 0.76, cx: 40, cy: 48 }, chochin: { s: 0.82, cx: 41, cy: 46 }, kasa: { s: 0.78, cx: 40, cy: 46 }, bakeneko: { s: 0.78, cx: 44, cy: 47 }, rokurokubi: { s: 0.78, cx: 38, cy: 45 }, nopperabo: { s: 0.8, cx: 39, cy: 48 }, yamabiko: { s: 0.84, cx: 40, cy: 45 }, zashiki: { s: 0.86, cx: 40, cy: 52 },
 }
+/** Cadrage d'effigie des boss coréens (planche des objets coréens, 2027-01-01). */
+export const CADRAGE_KO: Record<string, Cadrage> = {
+  dokkaebi: { s: 0.76, cx: 42, cy: 46 }, haetae: { s: 0.76, cx: 41, cy: 46 }, gumiho: { s: 0.66, cx: 40, cy: 40 }, jangseung: { s: 0.76, cx: 40, cy: 50 }, bulgasari: { s: 0.78, cx: 40, cy: 48 }, seolmundae: { s: 0.78, cx: 41, cy: 47 }, horangi: { s: 0.8, cx: 38, cy: 48 }, imugi: { s: 0.68, cx: 41, cy: 46 }, samjok: { s: 0.76, cx: 40, cy: 48 }, dalgyal: { s: 0.72, cx: 40, cy: 50 }, bulgae: { s: 0.8, cx: 34, cy: 45 }, cheonma: { s: 0.76, cx: 38, cy: 44 }, bonghwang: { s: 0.74, cx: 40, cy: 46 }, hyeonmu: { s: 0.74, cx: 41, cy: 48 }, eoduksini: { s: 0.82, cx: 38, cy: 52 }, seongju: { s: 0.8, cx: 36, cy: 47 },
+}
 /** Position et taille du dessin d'une effigie dans la médaille (disque centré en 50, 66). */
 export function placement(c: Cadrage | undefined, ew = 66): { x: number; y: number; w: number; h: number } {
   if (!c) return { x: 17, y: 34, w: ew, h: (ew * 90) / 80 }
@@ -153,7 +157,7 @@ export function medaille(def: TropheeDef, p: Palier, w = 86): string {
   s += ring(k)
   s += `<polygon points="${P(INN)}" fill="url(#trg-${k})"/>`
   s += circ(50, 66, 39.6, 20, -Math.PI / 2 + Math.PI / 20).map(([x, y]) => `<circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r=".9" fill="${MET[k][0]}" opacity=".55"/>`).join('')
-  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id] ?? CADRAGE_IT[def.id] ?? CADRAGE_RU[def.id] ?? CADRAGE_PL[def.id] ?? CADRAGE_UK[def.id] ?? CADRAGE_SW[def.id] ?? CADRAGE_JA[def.id] ?? CADRAGE_EL[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
+  const pl = placement(def.cat === 'boss' || def.cat === 'super' ? (CADRAGE_EN[def.id] ?? CADRAGE_ES[def.id] ?? CADRAGE_DE[def.id] ?? CADRAGE_IT[def.id] ?? CADRAGE_RU[def.id] ?? CADRAGE_PL[def.id] ?? CADRAGE_UK[def.id] ?? CADRAGE_SW[def.id] ?? CADRAGE_JA[def.id] ?? CADRAGE_KO[def.id] ?? CADRAGE_EL[def.id]) : undefined), ew = 66, eh = (ew * 90) / 80
   s += `<g clip-path="url(#trci)"><image href="${img}" x="${pl.x.toFixed(2)}" y="${pl.y.toFixed(2)}" width="${pl.w.toFixed(2)}" height="${pl.h.toFixed(2)}" filter="${f}"/>${ic ? `<image href="${ic}" x="${17 + ew * 0.58}" y="${34 + eh * 0.5}" width="${ew * 0.38}" height="${ew * 0.38}" filter="${f}"/>` : ''}</g>`
   for (let i = 0; i < p; i++) { const x = 50 + (i - (p - 1) / 2) * 9; s += loz(x, 96, 3.6, MET[k][0]) + loz(x, 96, 2.6, MET[k][2]) }
   if (p === 3) s += `<g clip-path="url(#trco)" style="mix-blend-mode:screen"><rect class="tr-sheen" x="-40" y="-20" width="34" height="160" fill="url(#trsheen)" transform="rotate(18 50 60)"/></g>`

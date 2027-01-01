@@ -96,6 +96,12 @@ if (BOOT_TARGET_LANG === 'ja' && ICONS.yuzukosho) {
   ICONS.coffre = ICONS['ja-coffre']
   ICONS['coffre-ouvert'] = ICONS['ja-coffre-ouvert']
 }
+// Monde coréen : la pâte de piment gochujang prend la place du piment.
+if (BOOT_TARGET_LANG === 'ko' && ICONS.gochujang) {
+  ICONS.ardei = ICONS.gochujang
+  ICONS.coffre = ICONS['ko-coffre']
+  ICONS['coffre-ouvert'] = ICONS['ko-coffre-ouvert']
+}
 // Monde italien : l'huile pimentée prend la place du piment.
 if (BOOT_TARGET_LANG === 'it' && ICONS.huile) {
   ICONS.ardei = ICONS.huile

@@ -1,0 +1,244 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ko",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ko.fete.seollal",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Seollal, le Nouvel An lunaire"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-seollal"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde coréen, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ko.fete-seollal",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "fr": "Seollal, le Nouvel An lunaire",
+   "title": {
+    "fr": "Seollal, le Nouvel An lunaire"
+   },
+   "body": {
+    "fr": "Seollal ouvre l’année lunaire. On met son plus beau **한복**, le vêtement traditionnel, puis on fait la **세배**, une grande révérence, aux aînés, qui répondent par une **덕담**, des paroles de bon augure. On joue au **윷놀이** en famille et on partage une soupe de **떡국**. Chacun se souhaite beaucoup de **복**, de bonheur, à **받다** toute l’année."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-seollal.hanbok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "한복",
+   "fr": "vêtement traditionnel coréen",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "설날에 한복을 입어요.",
+     "fr": "Au Seollal, on porte un hanbok."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-seollal.sebae",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "세배",
+   "fr": "révérence du Nouvel An (aux aînés)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "할머니께 세배를 해요.",
+     "fr": "Je fais la révérence du Nouvel An à ma grand-mère."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-seollal.deokdam",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "덕담",
+   "fr": "paroles de bon augure",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "할아버지가 좋은 덕담을 해 주셨어요.",
+     "fr": "Grand-père m’a dit de bonnes paroles."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-seollal.yunnori",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "윷놀이",
+   "fr": "jeu de yut (quatre bâtons)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "가족이 모여서 윷놀이를 해요.",
+     "fr": "La famille se réunit et joue au yut."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-seollal.tteokguk",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "떡국",
+   "fr": "soupe de galettes de riz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "설날에는 떡국을 먹어요.",
+     "fr": "Au Seollal, on mange de la soupe de galettes de riz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-seollal.bok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "복",
+   "fr": "bonheur, chance",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "올해는 복이 많아요.",
+     "fr": "Cette année, j’ai beaucoup de chance."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ko.fete-seollal.batda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "받다",
+   "fr": "recevoir",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "선물을 많이 받았어요.",
+     "fr": "J’ai reçu beaucoup de cadeaux."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-seollal.saehae-bok",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "새해 복 많이 받으세요!",
+   "fr": "Bonne année ! (littéralement : recevez beaucoup de bonheur)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "할머니, 새해 복 많이 받으세요!",
+     "fr": "Mamie, bonne année !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-seollal.tteokguk-deuseyo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "떡국 드세요.",
+   "fr": "Mangez de la soupe de galettes de riz.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "자, 떡국 드세요.",
+     "fr": "Tenez, mangez de la soupe de galettes de riz."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ko.fete-seollal.olhaedo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-seollal"
+   ],
+   "text": "올해도 잘 부탁해요.",
+   "fr": "Cette année encore, je compte sur toi.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "친구들, 올해도 잘 부탁해요.",
+     "fr": "Mes amis, cette année encore, je compte sur vous."
+    }
+   ]
+  }
+ ]
+}

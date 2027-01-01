@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.336.0 — 2027-01-02 — Objets et 12 fêtes du monde coréen (langue masquée)
+
+- 3 coffres (paulownia, laque à la nacre, bojagi), gochujang à la place du piment, 6 accessoires (gat, bonnet mandarine, bonnet de tigre, éventail, norigae, janggu), 16 médailles ; 12 fêtes (Seollal, Daeboreum, Jour des enfants, Jour des parents, Anniversaire de Bouddha, Dano, Boknal, Chuseok, Jour du hangeul, Gimjang, Dongji, Noël) avec dates par table 2027-2032 pour les fêtes lunaires, skins, cartes, vœux en coréen (non relus par un natif).
+- Démarrage : les textes de fêtes ukrainien et grec passent à la demande (2 926 Ko sur 3 000).
+
 ## 0.335.0 — 2027-01-02 — Jeu du jour en coréen (langue masquée)
 
 - Marché en sino-coréen (0 à 100, « 삼십칠 원 », particules 은/는 selon le client), pas de Vendange (pas de genre), phrases de Barza et de Vulpița en coréen (해요체), guillemets, « {nom} 씨 ». Test `marche-ko`.
