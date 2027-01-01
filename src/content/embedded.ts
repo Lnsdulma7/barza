@@ -5,7 +5,9 @@ import type { Pack } from '../engine/content-types'
 import type { LangCode } from '../engine/langs'
 import { packLangOfId } from '../db/packs-cache'
 
-const real = import.meta.glob<Pack>('/content/packs/*.json', { import: 'default' })
+// Les packs ja et ko ont leur table à part (embedded-asie.ts) : elle ne doit pas alourdir le code de démarrage.
+const real = import.meta.glob<Pack>(['/content/packs/*.json', '!/content/packs/ja.*.json', '!/content/packs/ko.*.json'], { import: 'default' })
+const asie = () => import('./embedded-asie').then((m) => m.asie)
 const demo = import.meta.env.DEV || import.meta.env.VITE_DEMO === '1'
   ? import.meta.glob<Pack>('/content/demo/*.json', { import: 'default' })
   : {}
@@ -18,13 +20,13 @@ const byLang = new Map<LangCode, Promise<Pack[]>>()
  * pour ne jamais garder les 1 100 packs en mémoire d'un coup.
  */
 export async function* packsEmbarquesParLots(taille = 40): AsyncGenerator<Pack[]> {
-  const chargeurs = [...Object.values(real), ...Object.values(demo)]
+  const chargeurs = [...Object.values(real), ...Object.values(await asie()), ...Object.values(demo)]
   for (let i = 0; i < chargeurs.length; i += taille) yield Promise.all(chargeurs.slice(i, i + taille).map((load) => load()))
 }
 
 /** Tous les packs embarqués (chargés une seule fois, puis gardés en mémoire). */
 export function loadEmbeddedPacks(): Promise<Pack[]> {
-  cache ??= Promise.all([...Object.values(real), ...Object.values(demo)].map((load) => load()))
+  cache ??= asie().then((a) => Promise.all([...Object.values(real), ...Object.values(a), ...Object.values(demo)].map((load) => load())))
   return cache
 }
 
@@ -35,11 +37,13 @@ export function loadEmbeddedPacks(): Promise<Pack[]> {
 export function loadEmbeddedPacksOfLang(lang: LangCode): Promise<Pack[]> {
   let hit = byLang.get(lang)
   if (!hit) {
-    const wanted = Object.entries({ ...real, ...demo }).filter(([path]) => {
-      const owner = packLangOfId(path.split('/').pop()!)
-      return owner === undefined || owner === lang
+    hit = asie().then((a) => {
+      const wanted = Object.entries({ ...real, ...a, ...demo }).filter(([path]) => {
+        const owner = packLangOfId(path.split('/').pop()!)
+        return owner === undefined || owner === lang
+      })
+      return Promise.all(wanted.map(([, load]) => load()))
     })
-    hit = Promise.all(wanted.map(([, load]) => load()))
     byLang.set(lang, hit)
   }
   return hit

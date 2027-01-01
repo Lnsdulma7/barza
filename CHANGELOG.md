@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.334.1 — 2027-01-02 — Démarrage allégé (budget de poids)
+
+- La table de chargement des packs japonais et coréens passe dans un fichier à la demande (`embedded-asie.ts`) : le code de démarrage repasse de 3 030 à 2 992 Ko (budget 3 000 Ko).
+
 ## 0.334.0 — 2027-01-02 — Monde coréen : voyage, quête, scènes, histoires, dessins (langue masquée)
 
 - Voyage coréen de Séoul à Yesan (8 étapes, 6 alliés), quête de 8 villes avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour, 14 histoires (A1-B2)
