@@ -270,5 +270,22 @@ export const DEFI_JA = Object.fromEntries(
   ]),
 ) as typeof DEFI_RO
 
+/** Défis du monde coréen : les alliés du voyage coréen. */
+const KO_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
+  gram: { ally: 'kim', name: 'Kim-harabeoji', ro: '수수께끼예요. “은”일까요, “이”일까요?', fr: 'Une devinette : 은 ou 이 ?' },
+  conj: { ally: 'park', name: 'Park-ajumma', ro: '오늘 오후에 뭐 해요?', fr: 'Que fais-tu cet après-midi ?' },
+  quiz: { ally: 'sungho', name: 'Sung-ho', ro: '질문은 열 개예요. 빨리, 빨리!', fr: 'Dix questions. Vite, vite !' },
+  oral: { ally: 'hyejin', name: 'Hye-jin', ro: '잘 듣고 큰 소리로 말해 봐요!', fr: 'Écoute bien et dis-le à voix haute !' },
+}
+export const DEFI_KO = Object.fromEntries(
+  (Object.keys(KO_LINES) as SugCat[]).map((k) => [
+    k,
+    lazyFields(
+      { ally: KO_LINES[k].ally, name: KO_LINES[k].name, ro: KO_LINES[k].ro, fr: KO_LINES[k].fr, couleur: COULEURS[k] },
+      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+    ),
+  ]),
+) as typeof DEFI_RO
+
 /** Défis du monde actif (roumain, anglais, espagnol, allemand, italien, russe, polonais, ukrainien, swahili, grec ou japonais). */
-export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : BOOT_TARGET_LANG === 'el' ? DEFI_EL : BOOT_TARGET_LANG === 'ja' ? DEFI_JA : DEFI_RO
+export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : BOOT_TARGET_LANG === 'el' ? DEFI_EL : BOOT_TARGET_LANG === 'ja' ? DEFI_JA : BOOT_TARGET_LANG === 'ko' ? DEFI_KO : DEFI_RO

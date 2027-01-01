@@ -1,0 +1,944 @@
+{
+  "version": "1.0.0",
+  "pack": "core.ko.a1",
+  "note": "Scènes de la session du jour en coréen (A1) : 5 éléments par scène, entre crochets ; refs dans l’ordre des crochets. Texte appris sous `text` (hangeul seul, sans ruby). Traductions : français uniquement. Relecture par l’auteur seulement (non natif) ; validation native indispensable.",
+  "scenes": [
+    {
+      "id": "scene.ko.insa",
+      "title": "인사",
+      "where": {
+        "fr": "Dans la gargote de Park-ajumma, à Séoul"
+      },
+      "words": [
+        "exp.ko.salutations.eoseo-oseyo",
+        "exp.ko.salutations.oraenmanieyo",
+        "voc.ko.salutations.annyeonghaseyo",
+        "voc.ko.salutations.gomapseumnida",
+        "exp.ko.salutations.cheonmaneyo"
+      ],
+      "lines": [
+        {
+          "who": "park",
+          "text": "[어서 오세요]! 민준 씨, [오랜만이에요].",
+          "fr": "Bienvenue ! Minjun, ça fait longtemps.",
+          "refs": [
+            "exp.ko.salutations.eoseo-oseyo",
+            "exp.ko.salutations.oraenmanieyo"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "minjun",
+          "text": "[안녕하세요], 박 아줌마.",
+          "fr": "Bonjour, Park-ajumma.",
+          "refs": [
+            "voc.ko.salutations.annyeonghaseyo"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "민준 씨, 배고파요? 여기 김밥이에요.",
+          "fr": "Minjun, tu as faim ? Voici des kimbap.",
+          "refs": []
+        },
+        {
+          "who": "minjun",
+          "text": "와, [고맙습니다]!",
+          "fr": "Oh, merci !",
+          "refs": [
+            "voc.ko.salutations.gomapseumnida"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "park",
+          "text": "[천만에요].",
+          "fr": "Je t’en prie.",
+          "refs": [
+            "exp.ko.salutations.cheonmaneyo"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.ireum",
+      "title": "이름이 뭐예요?",
+      "where": {
+        "fr": "Dans la boutique de thé de Ji-won, à Jeonju"
+      },
+      "words": [
+        "exp.ko.salutations.mannaseo-bangapseumnida",
+        "voc.ko.salutations.ireum",
+        "voc.ko.personnes-et-professions.seonsaengnim",
+        "voc.ko.salutations.aniyo",
+        "exp.ko.salutations.majayo"
+      ],
+      "lines": [
+        {
+          "who": "jiwon",
+          "text": "안녕하세요. 저는 지원이에요. [만나서 반갑습니다].",
+          "fr": "Bonjour. Je m’appelle Ji-won. Enchantée.",
+          "refs": [
+            "exp.ko.salutations.mannaseo-bangapseumnida"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "저도 반가워요. 제 [이름]은 혜진이에요.",
+          "fr": "Moi aussi, je suis contente. Mon nom est Hye-jin.",
+          "refs": [
+            "voc.ko.salutations.ireum"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "혜진 씨는 [선생님]이에요?",
+          "fr": "Vous êtes professeure, Hye-jin ?",
+          "refs": [
+            "voc.ko.personnes-et-professions.seonsaengnim"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "[아니요], 선생님이 아니에요. 저는 황새를 돌봐요.",
+          "fr": "Non, je ne suis pas professeure. Je m’occupe de cigognes.",
+          "refs": [
+            "voc.ko.salutations.aniyo"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "아, 황새를 돌봐요? 동물을 좋아해요?",
+          "fr": "Ah, vous vous occupez de cigognes ? Vous aimez les animaux ?",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "hyejin",
+          "text": "[맞아요]. 아주 좋아해요.",
+          "fr": "Oui, c’est ça. Je les aime beaucoup.",
+          "refs": [
+            "exp.ko.salutations.majayo"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.bap",
+      "title": "밥과 국",
+      "where": {
+        "fr": "Dans la gargote de Park-ajumma, à Séoul"
+      },
+      "words": [
+        "voc.ko.nourriture.bap",
+        "voc.ko.nourriture.guk",
+        "voc.ko.nourriture.gimchi",
+        "voc.ko.nourriture.maepda",
+        "voc.ko.adjectifs.masitda"
+      ],
+      "lines": [
+        {
+          "who": "park",
+          "text": "점심시간이에요. [밥]하고 [국]이 있어요.",
+          "fr": "C’est l’heure du déjeuner. Il y a du riz et de la soupe.",
+          "refs": [
+            "voc.ko.nourriture.bap",
+            "voc.ko.nourriture.guk"
+          ]
+        },
+        {
+          "who": "minjun",
+          "text": "[김치]도 있어요?",
+          "fr": "Il y a aussi du kimchi ?",
+          "refs": [
+            "voc.ko.nourriture.gimchi"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "네, 있어요. 그런데 조금 [매워요].",
+          "fr": "Oui, il y en a. Mais c’est un peu épicé.",
+          "refs": [
+            "voc.ko.nourriture.maepda"
+          ]
+        },
+        {
+          "who": "minjun",
+          "text": "괜찮아요. 저는 매운 음식을 좋아해요. 와, [맛있어요]!",
+          "fr": "Ça va. J’aime les plats épicés. Oh, c’est délicieux !",
+          "refs": [
+            "voc.ko.adjectifs.masitda"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.nokcha",
+      "title": "녹차 한 잔",
+      "where": {
+        "fr": "Dans la boutique de thé de Ji-won, à Jeonju"
+      },
+      "words": [
+        "voc.ko.boissons.cha",
+        "voc.ko.boissons.nokcha",
+        "voc.ko.adjectifs.ttatteutada",
+        "voc.ko.boissons.dalda",
+        "voc.ko.boissons.masida"
+      ],
+      "lines": [
+        {
+          "who": "jiwon",
+          "text": "어서 오세요. [차] 한 잔 어떠세요?",
+          "fr": "Bienvenue. Une tasse de thé, ça vous dit ?",
+          "refs": [
+            "voc.ko.boissons.cha"
+          ]
+        },
+        {
+          "who": "kim",
+          "text": "좋아요. [녹차] 있어요?",
+          "fr": "Volontiers. Vous avez du thé vert ?",
+          "refs": [
+            "voc.ko.boissons.nokcha"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "네, 있어요. [따뜻해요]. 천천히 드세요.",
+          "fr": "Oui. Il est chaud. Prenez votre temps.",
+          "refs": [
+            "voc.ko.adjectifs.ttatteutada"
+          ]
+        },
+        {
+          "who": "kim",
+          "text": "이 차는 안 [달아요]?",
+          "fr": "Ce thé n’est pas sucré ?",
+          "refs": [
+            "voc.ko.boissons.dalda"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "네, 안 달아요. 괜찮으세요?",
+          "fr": "Non, il n’est pas sucré. Ça vous va ?",
+          "refs": []
+        },
+        {
+          "who": "kim",
+          "text": "괜찮아요. 저는 매일 아침 차를 [마셔요].",
+          "fr": "Ça me va. Je bois du thé tous les matins.",
+          "refs": [
+            "voc.ko.boissons.masida"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.gajok",
+      "title": "우리 가족",
+      "where": {
+        "fr": "Devant le stand de Sung-ho, à Busan"
+      },
+      "words": [
+        "voc.ko.famille.gajok",
+        "voc.ko.famille.halmeoni",
+        "voc.ko.famille.ttal",
+        "voc.ko.famille.adeul",
+        "voc.ko.famille.dongsaeng"
+      ],
+      "lines": [
+        {
+          "who": "sungho",
+          "text": "이 사진은 우리 [가족]이에요.",
+          "fr": "Cette photo, c’est notre famille.",
+          "refs": [
+            "voc.ko.famille.gajok"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "와, 많아요! 이분은 누구예요?",
+          "fr": "Oh, vous êtes nombreux ! Qui est cette personne ?",
+          "refs": [],
+          "mood": "surpris"
+        },
+        {
+          "who": "sungho",
+          "text": "이분은 [할머니]예요. 그리고 이 아이는 제 [딸]이에요.",
+          "fr": "C’est ma grand-mère. Et cette enfant est ma fille.",
+          "refs": [
+            "voc.ko.famille.halmeoni",
+            "voc.ko.famille.ttal"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "hyejin",
+          "text": "[아들]도 있어요?",
+          "fr": "Vous avez aussi un fils ?",
+          "refs": [
+            "voc.ko.famille.adeul"
+          ]
+        },
+        {
+          "who": "sungho",
+          "text": "네. 아들은 학교에 가요. 그리고 [동생]은 회사에 다녀요.",
+          "fr": "Oui. Mon fils va à l’école. Et mon petit frère travaille dans une entreprise.",
+          "refs": [
+            "voc.ko.famille.dongsaeng"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.sijang",
+      "title": "시장",
+      "where": {
+        "fr": "Au marché de Busan, devant le stand de fruits de Sung-ho"
+      },
+      "words": [
+        "voc.ko.magasin.sijang",
+        "voc.ko.nourriture.sagwa",
+        "voc.ko.nourriture.ttalgi",
+        "exp.ko.magasin.eolmayeyo",
+        "exp.ko.magasin.igeo-juseyo"
+      ],
+      "lines": [
+        {
+          "who": "jiwon",
+          "text": "와, [시장]에 사람이 많아요!",
+          "fr": "Oh, il y a beaucoup de monde au marché !",
+          "refs": [
+            "voc.ko.magasin.sijang"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "sungho",
+          "text": "어서 오세요. [사과]하고 [딸기]가 있어요. 다 맛있어요.",
+          "fr": "Bienvenue. Il y a des pommes et des fraises. Tout est délicieux.",
+          "refs": [
+            "voc.ko.nourriture.sagwa",
+            "voc.ko.nourriture.ttalgi"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "사과는 [얼마예요]?",
+          "fr": "Les pommes, c’est combien ?",
+          "refs": [
+            "exp.ko.magasin.eolmayeyo"
+          ]
+        },
+        {
+          "who": "sungho",
+          "text": "천 원이에요.",
+          "fr": "C’est mille wons.",
+          "refs": []
+        },
+        {
+          "who": "jiwon",
+          "text": "싸요! [이거 주세요]. 세 개요.",
+          "fr": "C’est bon marché ! Donnez-moi ceci, s’il vous plaît. Trois.",
+          "refs": [
+            "exp.ko.magasin.igeo-juseyo"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.nalssi",
+      "title": "산의 날씨",
+      "where": {
+        "fr": "Au départ d’un sentier de Seoraksan"
+      },
+      "words": [
+        "voc.ko.meteo.nalssi",
+        "voc.ko.meteo.gureum",
+        "voc.ko.meteo.bi",
+        "voc.ko.meteo.baram",
+        "voc.ko.adjectifs.chupda"
+      ],
+      "lines": [
+        {
+          "who": "minjun",
+          "text": "오늘 [날씨]가 어때요?",
+          "fr": "Quel temps fait-il aujourd’hui ?",
+          "refs": [
+            "voc.ko.meteo.nalssi"
+          ]
+        },
+        {
+          "who": "kim",
+          "text": "하늘에 [구름]이 많아요. 곧 [비]가 와요.",
+          "fr": "Il y a beaucoup de nuages dans le ciel. Il va bientôt pleuvoir.",
+          "refs": [
+            "voc.ko.meteo.gureum",
+            "voc.ko.meteo.bi"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "minjun",
+          "text": "[바람]도 불어요.",
+          "fr": "Et il y a du vent.",
+          "refs": [
+            "voc.ko.meteo.baram"
+          ]
+        },
+        {
+          "who": "kim",
+          "text": "산은 [추워요]. 옷을 많이 입어요.",
+          "fr": "Il fait froid en montagne. Mettez beaucoup de vêtements.",
+          "refs": [
+            "voc.ko.adjectifs.chupda"
+          ]
+        },
+        {
+          "who": "minjun",
+          "text": "네, 우산도 있어요.",
+          "fr": "Oui, j’ai aussi un parapluie.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.sigan",
+      "title": "지금 몇 시예요?",
+      "where": {
+        "fr": "Devant la gargote de Park-ajumma, à Séoul"
+      },
+      "words": [
+        "voc.ko.heures-et-moments.jigeum",
+        "exp.ko.heures-et-moments.myeot-siyeyo",
+        "voc.ko.heures-et-moments.ban",
+        "voc.ko.heures-et-moments.jeonyeok",
+        "voc.ko.heures-et-moments.naeil"
+      ],
+      "lines": [
+        {
+          "who": "park",
+          "text": "[지금] [몇 시예요]?",
+          "fr": "Quelle heure est-il maintenant ?",
+          "refs": [
+            "voc.ko.heures-et-moments.jigeum",
+            "exp.ko.heures-et-moments.myeot-siyeyo"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "여섯 시 [반]이에요.",
+          "fr": "Il est six heures et demie.",
+          "refs": [
+            "voc.ko.heures-et-moments.ban"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "벌써 [저녁]이에요! 배고파요.",
+          "fr": "Déjà le soir ! J’ai faim.",
+          "refs": [
+            "voc.ko.heures-et-moments.jeonyeok"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "jiwon",
+          "text": "[내일]은 몇 시에 오세요?",
+          "fr": "Demain, vous venez à quelle heure ?",
+          "refs": [
+            "voc.ko.heures-et-moments.naeil"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "아침 아홉 시에 와요.",
+          "fr": "Je viens à neuf heures du matin.",
+          "refs": []
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.gil",
+      "title": "지하철역이 어디예요?",
+      "where": {
+        "fr": "Dans une rue de Séoul"
+      },
+      "words": [
+        "exp.ko.transports.jihacheoryeogi-eodiyeyo",
+        "voc.ko.transports.ttokbaro",
+        "voc.ko.transports.oreunjjok",
+        "voc.ko.adjectifs.meolda",
+        "voc.ko.ville.geuncheo"
+      ],
+      "lines": [
+        {
+          "who": "kim",
+          "text": "저기요, [지하철역이 어디예요]?",
+          "fr": "Excusez-moi, où est la station de métro ?",
+          "refs": [
+            "exp.ko.transports.jihacheoryeogi-eodiyeyo"
+          ]
+        },
+        {
+          "who": "minjun",
+          "text": "[똑바로] 가세요. 그리고 [오른쪽]으로 가세요.",
+          "fr": "Allez tout droit. Puis allez à droite.",
+          "refs": [
+            "voc.ko.transports.ttokbaro",
+            "voc.ko.transports.oreunjjok"
+          ]
+        },
+        {
+          "who": "kim",
+          "text": "[멀어요]?",
+          "fr": "C’est loin ?",
+          "refs": [
+            "voc.ko.adjectifs.meolda"
+          ]
+        },
+        {
+          "who": "minjun",
+          "text": "아니요, [근처]예요. 오 분이에요.",
+          "fr": "Non, c’est tout près. Cinq minutes.",
+          "refs": [
+            "voc.ko.ville.geuncheo"
+          ]
+        },
+        {
+          "who": "kim",
+          "text": "고맙습니다.",
+          "fr": "Merci.",
+          "refs": [],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.jip",
+      "title": "우리 집",
+      "where": {
+        "fr": "Chez Park-ajumma, à Séoul"
+      },
+      "words": [
+        "voc.ko.maison.geosil",
+        "voc.ko.maison.bueok",
+        "voc.ko.maison.bang",
+        "voc.ko.maison.chimdae",
+        "voc.ko.maison.changmun"
+      ],
+      "lines": [
+        {
+          "who": "park",
+          "text": "우리 집에 어서 오세요. 여기는 [거실]이에요.",
+          "fr": "Bienvenue chez moi. Ici, c’est le salon.",
+          "refs": [
+            "voc.ko.maison.geosil"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "집이 정말 좋아요!",
+          "fr": "Votre maison est vraiment agréable !",
+          "refs": [],
+          "mood": "content"
+        },
+        {
+          "who": "park",
+          "text": "저기는 [부엌]이에요. 그리고 이 [방]은 손님 방이에요.",
+          "fr": "Là-bas, c’est la cuisine. Et cette chambre est la chambre d’amis.",
+          "refs": [
+            "voc.ko.maison.bueok",
+            "voc.ko.maison.bang"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "[침대]가 커요!",
+          "fr": "Le lit est grand !",
+          "refs": [
+            "voc.ko.maison.chimdae"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "park",
+          "text": "[창문]을 열어요. 바람이 시원해요.",
+          "fr": "Ouvrons la fenêtre. Le vent est frais.",
+          "refs": [
+            "voc.ko.maison.changmun"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.gamgi",
+      "title": "감기",
+      "where": {
+        "fr": "Devant le stand de Sung-ho, à Busan"
+      },
+      "words": [
+        "voc.ko.corps.gamgi",
+        "voc.ko.corps.yeol",
+        "voc.ko.corps.gichim",
+        "voc.ko.corps.apeuda",
+        "voc.ko.corps.yak"
+      ],
+      "lines": [
+        {
+          "who": "minjun",
+          "text": "괜찮아요? 얼굴이 안 좋아요.",
+          "fr": "Ça va ? Vous avez mauvaise mine.",
+          "refs": []
+        },
+        {
+          "who": "sungho",
+          "text": "[감기]예요. [열]도 있어요.",
+          "fr": "C’est un rhume. J’ai aussi de la fièvre.",
+          "refs": [
+            "voc.ko.corps.gamgi",
+            "voc.ko.corps.yeol"
+          ],
+          "mood": "pensif"
+        },
+        {
+          "who": "minjun",
+          "text": "[기침]도 해요?",
+          "fr": "Vous toussez aussi ?",
+          "refs": [
+            "voc.ko.corps.gichim"
+          ]
+        },
+        {
+          "who": "sungho",
+          "text": "네. 그리고 목이 [아파요].",
+          "fr": "Oui. Et j’ai mal à la gorge.",
+          "refs": [
+            "voc.ko.corps.apeuda"
+          ]
+        },
+        {
+          "who": "minjun",
+          "text": "여기 [약]이 있어요. 따뜻한 차도 마셔요.",
+          "fr": "Voici des médicaments. Buvez aussi du thé chaud.",
+          "refs": [
+            "voc.ko.corps.yak"
+          ],
+          "mood": "parle"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.saengil",
+      "title": "생일",
+      "where": {
+        "fr": "Chez Park-ajumma, à Séoul ; Sung-ho est de passage"
+      },
+      "words": [
+        "voc.ko.jours-mois-dates.saengil",
+        "exp.ko.salutations.chukahamnida",
+        "voc.ko.nourriture.keikeu",
+        "voc.ko.magasin.seonmul",
+        "voc.ko.nombres-et-compteurs.sal"
+      ],
+      "lines": [
+        {
+          "who": "park",
+          "text": "오늘은 혜진 씨 [생일]이에요!",
+          "fr": "Aujourd’hui, c’est l’anniversaire de Hye-jin !",
+          "refs": [
+            "voc.ko.jours-mois-dates.saengil"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "sungho",
+          "text": "[축하합니다]!",
+          "fr": "Félicitations !",
+          "refs": [
+            "exp.ko.salutations.chukahamnida"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "hyejin",
+          "text": "고맙습니다. 저는 오늘 서른여덟 [살]이에요.",
+          "fr": "Merci. Aujourd’hui, j’ai trente-huit ans.",
+          "refs": [
+            "voc.ko.nombres-et-compteurs.sal"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "여기 [케이크]가 있어요. 그리고 [선물]도 있어요.",
+          "fr": "Voici un gâteau. Et il y a aussi un cadeau.",
+          "refs": [
+            "voc.ko.nourriture.keikeu",
+            "voc.ko.magasin.seonmul"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "와, 정말 고마워요!",
+          "fr": "Oh, merci beaucoup !",
+          "refs": [],
+          "mood": "surpris"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.hwangsae",
+      "title": "황새",
+      "where": {
+        "fr": "Au bord d’une rizière de Yesan"
+      },
+      "words": [
+        "voc.ko.animaux.sae",
+        "voc.ko.adjectifs.keuda",
+        "voc.ko.couleurs.huinsaek",
+        "voc.ko.adjectifs.gwiyeopda",
+        "voc.ko.animaux.dongmul"
+      ],
+      "lines": [
+        {
+          "who": "minjun",
+          "text": "와, [새]가 많아요!",
+          "fr": "Oh, il y a beaucoup d’oiseaux !",
+          "refs": [
+            "voc.ko.animaux.sae"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "hyejin",
+          "text": "네, 황새예요. 황새는 아주 [커요].",
+          "fr": "Oui, ce sont des cigognes. Les cigognes sont très grandes.",
+          "refs": [
+            "voc.ko.adjectifs.keuda"
+          ]
+        },
+        {
+          "who": "minjun",
+          "text": "몸이 [흰색]이에요?",
+          "fr": "Leur corps est blanc ?",
+          "refs": [
+            "voc.ko.couleurs.huinsaek"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "네, 그리고 아기 황새는 [귀여워요].",
+          "fr": "Oui, et les petits sont adorables.",
+          "refs": [
+            "voc.ko.adjectifs.gwiyeopda"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "minjun",
+          "text": "저는 [동물]을 정말 좋아해요.",
+          "fr": "J’aime vraiment les animaux.",
+          "refs": [
+            "voc.ko.animaux.dongmul"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.ot",
+      "title": "새 코트",
+      "where": {
+        "fr": "Dans un magasin de Jeonju"
+      },
+      "words": [
+        "voc.ko.vetements.koteu",
+        "exp.ko.vetements.dareun-saek-isseoyo",
+        "voc.ko.couleurs.paransaek",
+        "exp.ko.vetements.ibeo-bwado-dwaeyo",
+        "exp.ko.vetements.jal-eoullyeoyo"
+      ],
+      "lines": [
+        {
+          "who": "jiwon",
+          "text": "이 [코트] 어떠세요?",
+          "fr": "Ce manteau, comment le trouvez-vous ?",
+          "refs": [
+            "voc.ko.vetements.koteu"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "예뻐요. 그런데 [다른 색 있어요]?",
+          "fr": "Il est joli. Mais avez-vous une autre couleur ?",
+          "refs": [
+            "exp.ko.vetements.dareun-saek-isseoyo"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "네, [파란색]도 있어요.",
+          "fr": "Oui, il y en a aussi un bleu.",
+          "refs": [
+            "voc.ko.couleurs.paransaek"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "[입어 봐도 돼요]?",
+          "fr": "Puis-je l’essayer ?",
+          "refs": [
+            "exp.ko.vetements.ibeo-bwado-dwaeyo"
+          ]
+        },
+        {
+          "who": "jiwon",
+          "text": "네. 와, [잘 어울려요]!",
+          "fr": "Oui. Oh, il vous va bien !",
+          "refs": [
+            "exp.ko.vetements.jal-eoullyeoyo"
+          ],
+          "mood": "content"
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.sikdang",
+      "title": "식당에서",
+      "where": {
+        "fr": "Dans la gargote de Park-ajumma, à Séoul"
+      },
+      "words": [
+        "voc.ko.restaurant-et-cafe.menyu",
+        "exp.ko.restaurant-et-cafe.mul-jom-juseyo",
+        "exp.ko.restaurant-et-cafe.hana-deo-juseyo",
+        "exp.ko.restaurant-et-cafe.masitge-deuseyo",
+        "voc.ko.restaurant-et-cafe.gyesanseo"
+      ],
+      "lines": [
+        {
+          "who": "kim",
+          "text": "[메뉴] 좀 주세요.",
+          "fr": "Le menu, s’il vous plaît.",
+          "refs": [
+            "voc.ko.restaurant-et-cafe.menyu"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "여기 있어요. 오늘은 된장찌개가 맛있어요.",
+          "fr": "Voici. Aujourd’hui, le ragoût à la pâte de soja est délicieux.",
+          "refs": []
+        },
+        {
+          "who": "kim",
+          "text": "그럼 찌개 하나 주세요. 그리고 [물 좀 주세요].",
+          "fr": "Alors un ragoût, s’il vous plaît. Et de l’eau, s’il vous plaît.",
+          "refs": [
+            "exp.ko.restaurant-et-cafe.mul-jom-juseyo"
+          ]
+        },
+        {
+          "who": "park",
+          "text": "네, [맛있게 드세요]!",
+          "fr": "Bien sûr. Bon appétit !",
+          "refs": [
+            "exp.ko.restaurant-et-cafe.masitge-deuseyo"
+          ],
+          "mood": "content"
+        },
+        {
+          "who": "kim",
+          "text": "와, 정말 맛있어요! [하나 더 주세요].",
+          "fr": "Oh, c’est vraiment bon ! Donnez-m’en un de plus, s’il vous plaît.",
+          "refs": [
+            "exp.ko.restaurant-et-cafe.hana-deo-juseyo"
+          ],
+          "mood": "surpris"
+        },
+        {
+          "who": "park",
+          "text": "네, 여기 있어요.",
+          "fr": "Voilà.",
+          "refs": []
+        },
+        {
+          "who": "kim",
+          "text": "잘 먹었어요. [계산서] 주세요.",
+          "fr": "J’ai bien mangé. L’addition, s’il vous plaît.",
+          "refs": [
+            "voc.ko.restaurant-et-cafe.gyesanseo"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "scene.ko.yeoboseyo",
+      "title": "여보세요",
+      "where": {
+        "fr": "Au téléphone, entre Yesan et Andong"
+      },
+      "words": [
+        "voc.ko.salutations.yeoboseyo",
+        "exp.ko.salutations.dasi-malhae-juseyo",
+        "voc.ko.nombres-et-compteurs.jeonhwabeonho",
+        "exp.ko.salutations.jamkkanmanyo",
+        "exp.ko.salutations.tto-mannayo"
+      ],
+      "lines": [
+        {
+          "who": "kim",
+          "text": "[여보세요]?",
+          "fr": "Allô ?",
+          "refs": [
+            "voc.ko.salutations.yeoboseyo"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "김 할아버지, 저 혜진이에요. 내일 안동에 가요.",
+          "fr": "Kim-harabeoji, c’est Hye-jin. Demain, je vais à Andong.",
+          "refs": []
+        },
+        {
+          "who": "kim",
+          "text": "소리가 작아요. [다시 말해 주세요].",
+          "fr": "Le son est faible. Répétez, s’il vous plaît.",
+          "refs": [
+            "exp.ko.salutations.dasi-malhae-juseyo"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "내일 안동에 가요! 제 [전화번호] 있으세요?",
+          "fr": "Demain, je vais à Andong ! Vous avez mon numéro de téléphone ?",
+          "refs": [
+            "voc.ko.nombres-et-compteurs.jeonhwabeonho"
+          ]
+        },
+        {
+          "who": "kim",
+          "text": "네, 있어요. 그런데 [잠깐만요]. 누가 와요.",
+          "fr": "Oui, je l’ai. Mais un instant, s’il vous plaît. Quelqu’un arrive.",
+          "refs": [
+            "exp.ko.salutations.jamkkanmanyo"
+          ]
+        },
+        {
+          "who": "hyejin",
+          "text": "네. 그럼 안동에서 [또 만나요]!",
+          "fr": "D’accord. Alors à la prochaine, à Andong !",
+          "refs": [
+            "exp.ko.salutations.tto-mannayo"
+          ],
+          "mood": "content"
+        }
+      ]
+    }
+  ]
+}

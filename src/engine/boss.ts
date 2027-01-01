@@ -15,6 +15,7 @@ import { UK_GRAM_BOSSES } from './boss-uk'
 import { EL_GRAM_BOSSES } from './boss-el'
 import { SW_GRAM_BOSSES } from './boss-sw'
 import { JA_GRAM_BOSSES } from './boss-ja'
+import { KO_GRAM_BOSSES } from './boss-ko'
 
 export { BOSS_LIFE, BOSS_SHIELDS, BOSS_TOTAL, bossEnd, bossRemaining, hitBoss, isVulnerable, startFight } from './boss-fight'
 export type { BossEnd, BossFight, BossHit } from './boss-fight'
@@ -57,6 +58,7 @@ export const GRAM_BOSSES: GramBoss[] = [
   ...EL_GRAM_BOSSES,
   ...SW_GRAM_BOSSES,
   ...JA_GRAM_BOSSES,
+  ...KO_GRAM_BOSSES,
   gramBoss({
     id: 'zmeu', name: 'Zmeul', stage: 'soroca', stageName: 'Soroca',
     lessons: ['gram.cas.genitif-datif', 'gram.cas.article-possessif', 'gram.cas.datif-personnes'],

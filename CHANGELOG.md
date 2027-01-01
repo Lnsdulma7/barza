@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.334.0 — 2027-01-02 — Monde coréen : voyage, quête, scènes, histoires, dessins (langue masquée)
+
+- Voyage coréen de Séoul à Yesan (8 étapes, 6 alliés), quête de 8 villes avec 8 boss de ville et 8 boss d'Apprendre, 47 scènes de la session du jour, 14 histoires (A1-B2)
+- 96 dessins origami (16 boss et 6 alliés en 4 humeurs, 8 icônes de culture), noms des boss et des étapes dans les 8 langues d'interface
+- Boss de grammaire coréens rattachés aux leçons, défis des alliés, bulles de Barza en coréen
+- Relecture indépendante par 5 relecteurs (non natifs), environ 80 corrections ; aucune relecture par un locuteur natif
+- Pas encore : objets, fêtes, Jeu du jour, traductions des mots ; le coréen reste masqué.
+
 ## 0.333.0 — 2027-01-02 — Coréen : écritures, vocabulaire, grammaire et test de niveau (langue masquée)
 
 - Moteur d'écritures du coréen : page Écritures (lettres, syllabes, entraînement), romanisation révisée masquable sous le hangeul, réponse acceptée en hangeul ou en romanisation

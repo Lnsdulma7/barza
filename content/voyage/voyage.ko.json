@@ -1,0 +1,604 @@
+{
+  "version": "0.1.0",
+  "lang": "ko",
+  "title": "Le voyage à travers la Corée",
+  "reviewNote": "Relecture par l’auteur seulement (non natif). Validation native indispensable.",
+  "note": "Voyage du monde coréen (folklore « selon la tradition », 8 étapes et 6 alliés). Coréen standard poli, en hangeul seul (non natif) ; pas de `ruby`. Source : monde-coreen.md. Les seuils d’XP sont ceux du voyage swahili.",
+  "reviewedAt": "2027-01-01",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "seoul",
+      "name": "Séoul",
+      "xp": 0,
+      "tagline": {
+        "fr": "Bukchon et ses toits de tuiles"
+      },
+      "intro": {
+        "fr": "Séoul, dans le quartier de Bukchon. Park-ajumma t’ouvre la porte de sa gargote : ici commence la recherche de ton frère."
+      },
+      "allies": [
+        "park"
+      ],
+      "greeting": {
+        "text": "어서 오세요! 박 아줌마예요. 북촌에서 작은 식당을 해요.",
+        "fr": "Bienvenue ! Je suis Park-ajumma. Je tiens une petite gargote à Bukchon.",
+        "ally": "park"
+      },
+      "culture": {
+        "icon": "ko-dokkaebi",
+        "title": {
+          "fr": "Le Dokkaebi"
+        },
+        "sub": {
+          "fr": "selon les contes, un lutin farceur au gourdin qui fait surgir les richesses"
+        }
+      },
+      "boss": {
+        "id": "samjok",
+        "name": "Samjok-o",
+        "topic": {
+          "fr": "Séoul · particules 은/는, 이/가, 을/를"
+        }
+      }
+    },
+    {
+      "id": "gyeongju",
+      "name": "Gyeongju",
+      "xp": 1500,
+      "tagline": {
+        "fr": "les vieux toits et les pagodes de pierre"
+      },
+      "intro": {
+        "fr": "Gyeongju, la vieille capitale aux toits de tuiles. Min-jun t’attend devant le temple, une lanterne à la main."
+      },
+      "allies": [
+        "minjun"
+      ],
+      "greeting": {
+        "text": "안녕하세요, 민준이에요. 경주 절에서 손님을 안내해요.",
+        "fr": "Bonjour, je suis Min-jun. Je guide les visiteurs dans les temples de Gyeongju.",
+        "ally": "minjun"
+      },
+      "culture": {
+        "icon": "ko-haetae",
+        "title": {
+          "fr": "Le Haetae"
+        },
+        "sub": {
+          "fr": "selon la tradition, un lion gardien qui éloigne le feu"
+        }
+      },
+      "boss": {
+        "id": "dalgyal",
+        "name": "Dalgyal-gwisin",
+        "topic": {
+          "fr": "Gyeongju · politesse 해요체 / 합니다체"
+        }
+      }
+    },
+    {
+      "id": "jeonju",
+      "name": "Jeonju",
+      "xp": 4000,
+      "tagline": {
+        "fr": "les ruelles de maisons hanok"
+      },
+      "intro": {
+        "fr": "Jeonju, dans ses ruelles de maisons hanok. Ji-won te sert un thé : la vapeur monte dans l’air frais du matin."
+      },
+      "allies": [
+        "jiwon"
+      ],
+      "greeting": {
+        "text": "전주에 어서 오세요. 지원이에요. 차 한잔 드릴까요?",
+        "fr": "Bienvenue à Jeonju. Je suis Ji-won. Je te sers une tasse de thé ?",
+        "ally": "jiwon"
+      },
+      "culture": {
+        "icon": "ko-gumiho",
+        "title": {
+          "fr": "Le Gumiho"
+        },
+        "sub": {
+          "fr": "selon les contes, un renard à neuf queues, rusé et parfois redoutable"
+        }
+      },
+      "boss": {
+        "id": "bulgae",
+        "name": "Bulgae",
+        "topic": {
+          "fr": "Jeonju · nombres et compteurs"
+        }
+      }
+    },
+    {
+      "id": "andong",
+      "name": "Andong",
+      "xp": 8000,
+      "tagline": {
+        "fr": "le village et ses masques"
+      },
+      "intro": {
+        "fr": "Andong, à l’entrée du vieux village. Kim-harabeoji déplie ses masques de bois : il a une histoire pour toi."
+      },
+      "allies": [
+        "kim"
+      ],
+      "greeting": {
+        "text": "어서 와요. 김 할아버지예요. 안동에서 탈놀이를 해요.",
+        "fr": "Bienvenue. Je suis Kim-harabeoji. Je fais du théâtre masqué à Andong.",
+        "ally": "kim"
+      },
+      "culture": {
+        "icon": "ko-jangseung",
+        "title": {
+          "fr": "Les Jangseung"
+        },
+        "sub": {
+          "fr": "selon la tradition, des poteaux sculptés qui gardent l’entrée des villages"
+        }
+      },
+      "boss": {
+        "id": "cheonma",
+        "name": "Cheonma",
+        "topic": {
+          "fr": "Andong · passé -았/었-, négation 안/못"
+        }
+      }
+    },
+    {
+      "id": "busan",
+      "name": "Busan",
+      "xp": 13000,
+      "tagline": {
+        "fr": "le port et les vagues"
+      },
+      "intro": {
+        "fr": "Busan, le long du port. Sung-ho retourne ses brochettes sans les regarder : ça sent le bouillon chaud."
+      },
+      "allies": [
+        "sungho"
+      ],
+      "greeting": {
+        "text": "어서 오세요! 성호예요. 어묵 꼬치, 뜨거울 때 드세요!",
+        "fr": "Bienvenue ! Je suis Sung-ho. Des brochettes de pâte de poisson, à manger bien chaudes !",
+        "ally": "sungho"
+      },
+      "culture": {
+        "icon": "ko-bulgasari",
+        "title": {
+          "fr": "Le Bulgasari"
+        },
+        "sub": {
+          "fr": "selon la légende, un être qui grandit en mangeant du fer"
+        }
+      },
+      "boss": {
+        "id": "bonghwang",
+        "name": "Bonghwang",
+        "topic": {
+          "fr": "Busan · connecteurs -고, -아/어서, -(으)니까"
+        }
+      }
+    },
+    {
+      "id": "jeju",
+      "name": "Île de Jeju",
+      "xp": 19000,
+      "tagline": {
+        "fr": "le vent, la pierre noire et la mer"
+      },
+      "intro": {
+        "fr": "L’île de Jeju, sous le vent de la mer. Min-jun a fait la traversée avec toi : il tient son chapeau à deux mains."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "또 만났네요! 제주 바람이 정말 세지요? 모자를 꼭 잡으세요.",
+        "fr": "Nous nous retrouvons ! Le vent de Jeju est bien fort, n’est-ce pas ? Tiens bien ton chapeau.",
+        "ally": "minjun"
+      },
+      "culture": {
+        "icon": "ko-seolmundae",
+        "title": {
+          "fr": "La Seolmundae"
+        },
+        "sub": {
+          "fr": "selon la légende de Jeju, une géante qui a façonné l’île avec la terre de sa jupe"
+        }
+      },
+      "boss": {
+        "id": "hyeonmu",
+        "name": "Hyeonmu",
+        "topic": {
+          "fr": "Île de Jeju · conditions -(으)면, intentions -(으)ㄹ게요"
+        }
+      }
+    },
+    {
+      "id": "seoraksan",
+      "name": "Seoraksan",
+      "xp": 26000,
+      "tagline": {
+        "fr": "les pics et les vieux pins"
+      },
+      "intro": {
+        "fr": "Seoraksan, entre pics de granit et vieux pins. Kim-harabeoji a fait la route avec toi : il écoute le vent dans les branches."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "또 만났네요. 이 산의 소나무에도 재미있는 이야기가 있어요.",
+        "fr": "Nous nous retrouvons. Les pins de cette montagne ont eux aussi une histoire amusante.",
+        "ally": "kim"
+      },
+      "culture": {
+        "icon": "ko-horangi",
+        "title": {
+          "fr": "Le Horangi"
+        },
+        "sub": {
+          "fr": "selon les peintures populaires, un tigre à la grosse voix et au cœur bon"
+        }
+      },
+      "boss": {
+        "id": "eoduksini",
+        "name": "Eoduksini",
+        "topic": {
+          "fr": "Seoraksan · passif et causatif (이/히/리/기)"
+        }
+      }
+    },
+    {
+      "id": "yesan",
+      "name": "Yesan",
+      "xp": 34000,
+      "tagline": {
+        "fr": "le lac des cigognes"
+      },
+      "intro": {
+        "fr": "Yesan, au bord du lac. Les cigognes orientales, disparues de Corée, y volent de nouveau, réintroduites ici. Hye-jin scrute le ciel : ton frère est tout près."
+      },
+      "allies": [
+        "hyejin"
+      ],
+      "greeting": {
+        "text": "예산에 어서 오세요. 혜진이에요. 여기서 황새를 돌봐요.",
+        "fr": "Bienvenue à Yesan. Je suis Hye-jin. Je m’occupe des cigognes ici.",
+        "ally": "hyejin"
+      },
+      "culture": {
+        "icon": "ko-imugi",
+        "title": {
+          "fr": "L’Imugi"
+        },
+        "sub": {
+          "fr": "selon la légende, un grand serpent qui attend mille ans de devenir dragon"
+        }
+      },
+      "boss": {
+        "id": "seongju",
+        "name": "Seongju-sin",
+        "topic": {
+          "fr": "Yesan · honorifiques -(으)시-"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "park",
+      "name": "Park-ajumma",
+      "age": {
+        "fr": "58 ans"
+      },
+      "place": {
+        "fr": "Séoul"
+      },
+      "bio": {
+        "fr": "Patronne de gargote, elle te ressert avant que tu aies dit non."
+      },
+      "register": {
+        "fr": "Oral poli et chaleureux"
+      },
+      "grammar": {
+        "fr": "Présent poli, adjectifs, nombres"
+      },
+      "themes": {
+        "fr": "Cuisine, quartier, accueil"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "어서 오세요! 박 아줌마예요. 북촌에서 작은 식당을 해요.",
+          "fr": "Bienvenue ! Je suis Park-ajumma. Je tiens une petite gargote à Bukchon."
+        },
+        {
+          "text": "오늘은 비빔밥이 맛있어요. 차도 한잔 드세요.",
+          "fr": "Aujourd’hui, le bibimbap est délicieux. Prends aussi une tasse de thé."
+        },
+        {
+          "text": "우리 식당은 작지만, 손님은 모두 친구예요.",
+          "fr": "Ma gargote est petite, mais les clients sont tous des amis."
+        },
+        {
+          "text": "어젯밤에 크고 하얀 새를 봤어요. 남쪽 옛 도시 쪽으로 날아갔어요.",
+          "fr": "Hier soir, j’ai vu un grand oiseau blanc. Il s’est envolé vers la vieille ville du sud."
+        },
+        {
+          "text": "배고프면 언제든지 오세요.",
+          "fr": "Si tu as faim, viens quand tu veux."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "minjun",
+      "name": "Min-jun",
+      "age": {
+        "fr": "31 ans"
+      },
+      "place": {
+        "fr": "Gyeongju"
+      },
+      "bio": {
+        "fr": "Guide de temple, il connaît l’histoire de chaque pierre, et le meilleur coin d’ombre."
+      },
+      "register": {
+        "fr": "Oral poli et direct"
+      },
+      "grammar": {
+        "fr": "Demandes, conditions, lieux"
+      },
+      "themes": {
+        "fr": "Temples, toits, météo, île"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 1,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "안녕하세요, 민준이에요. 경주 절에서 손님을 안내해요.",
+          "fr": "Bonjour, je suis Min-jun. Je guide les visiteurs dans les temples de Gyeongju."
+        },
+        {
+          "text": "지붕 위에서 보면 도시가 정말 예뻐요. 같이 올라가 볼까요?",
+          "fr": "Vue d’en haut, la ville est vraiment belle. On monte ensemble ?"
+        },
+        {
+          "text": "비가 오면 기와 위로 물이 노래처럼 흘러요.",
+          "fr": "Quand il pleut, l’eau coule sur les tuiles comme une chanson."
+        },
+        {
+          "text": "어제 탑 옆에서 하얀 깃털을 찾았어요. 아직 새것이에요.",
+          "fr": "Hier, j’ai trouvé une plume blanche près de la pagode. Elle est encore toute fraîche."
+        },
+        {
+          "text": "힘들면 무리하지 말고 그늘에서 쉬어요.",
+          "fr": "Si tu es fatigué, ne force pas, repose-toi à l’ombre."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "jiwon",
+      "name": "Ji-won",
+      "age": {
+        "fr": "26 ans"
+      },
+      "place": {
+        "fr": "Jeonju"
+      },
+      "bio": {
+        "fr": "Vendeuse de thé, elle laisse infuser le thé, et les secrets aussi."
+      },
+      "register": {
+        "fr": "Oral poli et doux"
+      },
+      "grammar": {
+        "fr": "Demandes, envie, comparaison"
+      },
+      "themes": {
+        "fr": "Thé, saisons, artisanat"
+      },
+      "voice": {
+        "pitch": 1.05,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "전주에 어서 오세요. 지원이에요. 차 한잔 드릴까요?",
+          "fr": "Bienvenue à Jeonju. Je suis Ji-won. Je te sers une tasse de thé ?"
+        },
+        {
+          "text": "오늘은 좀 쌀쌀해요. 따뜻한 차를 준비할게요.",
+          "fr": "Il fait un peu frais aujourd’hui. Je vais préparer du thé chaud."
+        },
+        {
+          "text": "이 차는 조금 쓰지만 달콤한 과자랑 잘 어울려요.",
+          "fr": "Ce thé est un peu amer, mais il va très bien avec les douceurs."
+        },
+        {
+          "text": "손님 얼굴을 보면 어떤 차가 좋은지 대충 알아요.",
+          "fr": "En regardant le visage des clients, je devine à peu près quel thé leur convient."
+        },
+        {
+          "text": "오늘 아침에 하얀 새가 한옥 지붕 위에서 쉬고 있었어요.",
+          "fr": "Ce matin, un oiseau blanc se reposait sur le toit d’une maison hanok."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "kim",
+      "name": "Kim-harabeoji",
+      "age": {
+        "fr": "74 ans"
+      },
+      "place": {
+        "fr": "Andong"
+      },
+      "bio": {
+        "fr": "Conteur de théâtre masqué, il change de voix à chaque masque, jamais de chute."
+      },
+      "register": {
+        "fr": "Oral chaleureux de conteur"
+      },
+      "grammar": {
+        "fr": "Passé, citations, comparaison"
+      },
+      "themes": {
+        "fr": "Contes, masques, mémoire, montagne"
+      },
+      "voice": {
+        "pitch": 0.8,
+        "rate": 0.85,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "어서 와요. 김 할아버지예요. 안동에서 탈놀이를 해요.",
+          "fr": "Bienvenue. Je suis Kim-harabeoji. Je fais du théâtre masqué à Andong."
+        },
+        {
+          "text": "이 탈은 나보다 훨씬 나이가 많아요.",
+          "fr": "Ce masque est bien plus vieux que moi."
+        },
+        {
+          "text": "탈마다 목소리가 달라요. 전부 내가 직접 해요.",
+          "fr": "Chaque masque a sa voix. Je les fais tous moi-même."
+        },
+        {
+          "text": "아이들이 웃으면 나도 젊어지는 기분이에요.",
+          "fr": "Quand les enfants rient, j’ai l’impression de rajeunir, moi aussi."
+        },
+        {
+          "text": "같은 이야기라도 듣는 사람이 바뀌면 다른 이야기가 돼요.",
+          "fr": "Une même histoire devient différente quand l’auditeur change."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "sungho",
+      "name": "Sung-ho",
+      "age": {
+        "fr": "35 ans"
+      },
+      "place": {
+        "fr": "Busan"
+      },
+      "bio": {
+        "fr": "Cuisinier de rue, il retourne ses brochettes sans regarder et salue tout le port."
+      },
+      "register": {
+        "fr": "Oral rapide et amical"
+      },
+      "grammar": {
+        "fr": "Conditions, conseils, raisons"
+      },
+      "themes": {
+        "fr": "Cuisine de rue, port, mer"
+      },
+      "voice": {
+        "pitch": 1,
+        "rate": 1.1,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "어서 오세요! 성호예요. 어묵 꼬치, 뜨거울 때 드세요!",
+          "fr": "Bienvenue ! Je suis Sung-ho. Des brochettes de pâte de poisson, à manger bien chaudes !"
+        },
+        {
+          "text": "겉은 바삭하고 속은 촉촉해요. 이게 제일 맛있어요.",
+          "fr": "Croustillant dehors, moelleux dedans : c’est comme ça que c’est le meilleur."
+        },
+        {
+          "text": "국물을 너무 많이 넣으면 생선 맛이 안 나요.",
+          "fr": "Si l’on met trop de bouillon, le poisson n’a plus de goût."
+        },
+        {
+          "text": "다리 위에서 기다리면 분명히 하얀 새가 보일 거예요.",
+          "fr": "Si tu attends sur le pont, tu verras sûrement l’oiseau blanc."
+        },
+        {
+          "text": "부산에 왔으면 먹지 않고 가면 안 돼요!",
+          "fr": "Si tu es venu à Busan, pas question de repartir sans avoir mangé !"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "hyejin",
+      "name": "Hye-jin",
+      "age": {
+        "fr": "38 ans"
+      },
+      "place": {
+        "fr": "Yesan"
+      },
+      "bio": {
+        "fr": "Soigneuse de cigognes, elle note chaque bague, chaque nid, chaque retour."
+      },
+      "register": {
+        "fr": "Oral précis et posé"
+      },
+      "grammar": {
+        "fr": "Relatives, passif, honorifiques simples"
+      },
+      "themes": {
+        "fr": "Cigognes, rizières, protection, lac"
+      },
+      "voice": {
+        "pitch": 1,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "예산에 어서 오세요. 혜진이에요. 여기서 황새를 돌봐요.",
+          "fr": "Bienvenue à Yesan. Je suis Hye-jin. Je m’occupe des cigognes ici."
+        },
+        {
+          "text": "황새는 걷는 모습만 봐도 어떤 새인지 금방 알아요.",
+          "fr": "À sa démarche, je sais tout de suite de quelle cigogne il s’agit."
+        },
+        {
+          "text": "한번 사라졌던 새가 다시 하늘을 날기까지 오랜 시간이 걸렸어요.",
+          "fr": "Il a fallu longtemps pour que ces oiseaux disparus volent de nouveau dans le ciel."
+        },
+        {
+          "text": "농부님들이 새의 먹이가 되는 작은 동물이 사는 논을 가꾸고 계세요.",
+          "fr": "Les agriculteurs entretiennent des rizières où vivent les petits animaux dont se nourrissent les oiseaux."
+        },
+        {
+          "text": "네 형을 찾고 있다면, 저녁에 호숫가에서 조용히 기다려 보세요.",
+          "fr": "Si tu cherches ton frère, essaie d’attendre le soir, sans bruit, au bord du lac."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}

@@ -178,7 +178,13 @@
     etangPluie: 'いい あめだね！', plage: 'すなが あったかいね！', etangAutomne: 'おちばが いっぱい！',
     lavandes: 'ラベンダーの いい におい！', chasse: 'きれいな ゆうやけ！', ecole: 'みて、ちょうちょ！',
   }
-  const paire = (cle: string): string[] => [getTargetLang() === 'ja' && JA_REACTIONS[cle] ? JA_REACTIONS[cle] : getTargetLang() === 'el' && EL_REACTIONS[cle] ? EL_REACTIONS[cle] : getTargetLang() === 'sw' && SW_REACTIONS[cle] ? SW_REACTIONS[cle] : getTargetLang() === 'uk' && UK_REACTIONS[cle] ? UK_REACTIONS[cle] : getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  // Coréen : mêmes bulles, en hangeul.
+  const KO_REACTIONS: Record<string, string> = {
+    gadili: '간지러워요!', au: '아야!', fraza: '하나 더 어때요?', feu: '모닥불이 따뜻해요!', etangGele: '얼음이 두꺼워요!',
+    etangPluie: '비가 참 좋아요!', plage: '모래가 따뜻해요!', etangAutomne: '낙엽이 정말 많아요!',
+    lavandes: '라벤더 향이 좋아요!', chasse: '노을이 정말 예뻐요!', ecole: '봐요, 나비예요!',
+  }
+  const paire = (cle: string): string[] => [getTargetLang() === 'ko' && KO_REACTIONS[cle] ? KO_REACTIONS[cle] : getTargetLang() === 'ja' && JA_REACTIONS[cle] ? JA_REACTIONS[cle] : getTargetLang() === 'el' && EL_REACTIONS[cle] ? EL_REACTIONS[cle] : getTargetLang() === 'sw' && SW_REACTIONS[cle] ? SW_REACTIONS[cle] : getTargetLang() === 'uk' && UK_REACTIONS[cle] ? UK_REACTIONS[cle] : getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',
