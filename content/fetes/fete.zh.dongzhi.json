@@ -1,264 +1,374 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "zh",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "zh.fete.dongzhi",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Le solstice d’hiver",
-   "en": "Festival: The Winter Solstice"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-dongzhi"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "zh",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "zh.fete.dongzhi",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
-   }
+    "title": {
+      "fr": "Fête : Le solstice d’hiver",
+      "en": "Festival: The Winter Solstice",
+      "es": "Fiesta: El solsticio de invierno",
+      "de": "Fest: Die Wintersonnenwende",
+      "it": "Festa: Il solstizio d'inverno",
+      "ru": "Праздник: Зимнее солнцестояние",
+      "pl": "Święto: Przesilenie zimowe"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-dongzhi"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.zh.fete-dongzhi",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "fr": "Le solstice d’hiver",
+      "en": "Winter Solstice",
+      "title": {
+        "fr": "Le solstice d’hiver",
+        "en": "Winter Solstice",
+        "es": "El solsticio de invierno",
+        "de": "Die Wintersonnenwende",
+        "it": "Il solstizio d'inverno",
+        "ru": "Зимнее солнцестояние",
+        "pl": "Przesilenie zimowe"
+      },
+      "body": {
+        "fr": "Le **冬至** (Dōngzhì), solstice d’hiver, tombe le 21 ou le 22 décembre, quand le Soleil atteint 270° de longitude : c’est la nuit (**夜晚** yèwǎn) la plus longue de l’année. En plein **冬天** (dōngtiān), quand il fait **冷** (lěng), on mange chaud : des **饺子** (jiǎozi), raviolis, dans le Nord (**北方** běifāng), et des **汤圆** (tāngyuán), boulettes de riz, dans le Sud (**南方** nánfāng).",
+        "en": "**冬至** (Dōngzhì), the winter solstice, falls on December 21st or 22nd, when the Sun reaches 270° of longitude: it is the longest **夜晚** (yèwǎn), night, of the year. In the middle of **冬天** (dōngtiān), winter, when it is **冷** (lěng), cold, people eat something hot: **饺子** (jiǎozi), dumplings, in the North (**北方** běifāng), and **汤圆** (tāngyuán), rice balls, in the South (**南方** nánfāng).",
+        "es": "El **冬至** (Dōngzhì), solsticio de invierno, cae el 21 o el 22 de diciembre, cuando el Sol alcanza los 270° de longitud: es la noche (**夜晚** yèwǎn) más larga del año. En pleno **冬天** (dōngtiān), cuando hace **冷** (lěng), se come caliente: **饺子** (jiǎozi), empanadillas, en el Norte (**北方** běifāng), y **汤圆** (tāngyuán), bolitas de arroz, en el Sur (**南方** nánfāng).",
+        "de": "Das **冬至** (Dōngzhì), die Wintersonnenwende, fällt auf den 21. oder 22. Dezember, wenn die Sonne 270° Länge erreicht: Es ist die längste Nacht (**夜晚** yèwǎn) des Jahres. Mitten im **冬天** (dōngtiān), wenn es **冷** (lěng) ist, isst man Warmes: **饺子** (jiǎozi), Teigtaschen, im Norden (**北方** běifāng), und **汤圆** (tāngyuán), Reisklößchen, im Süden (**南方** nánfāng).",
+        "it": "Il **冬至** (Dōngzhì), il solstizio d'inverno, cade il 21 o il 22 dicembre, quando il Sole raggiunge i 270° di longitudine: è la notte (**夜晚** yèwǎn) più lunga dell'anno. In pieno **冬天** (dōngtiān), quando fa **冷** (lěng), si mangia caldo: **饺子** (jiǎozi), ravioli, al Nord (**北方** běifāng), e **汤圆** (tāngyuán), palline di riso, al Sud (**南方** nánfāng).",
+        "ru": "**冬至** (Dōngzhì), зимнее солнцестояние, приходится на 21 или 22 декабря, когда Солнце достигает долготы 270°: это самая длинная ночь (**夜晚** yèwǎn) в году. В разгар **冬天** (dōngtiān), зимы, когда **冷** (lěng), холодно, едят что-нибудь горячее: **饺子** (jiǎozi), пельмени, на севере (**北方** běifāng) и **汤圆** (tāngyuán), рисовые шарики, на юге (**南方** nánfāng).",
+        "pl": "**冬至** (Dōngzhì), przesilenie zimowe, przypada 21 lub 22 grudnia, gdy Słońce osiąga długość 270°: to najdłuższa w roku noc (**夜晚** yèwǎn). W samym środku **冬天** (dōngtiān), gdy jest **冷** (lěng), je się coś ciepłego: **饺子** (jiǎozi), pierogi, na północy (**北方** běifāng) i **汤圆** (tāngyuán), kulki ryżowe, na południu (**南方** nánfāng)."
+      },
+      "es": "El solsticio de invierno",
+      "de": "Die Wintersonnenwende",
+      "it": "Il solstizio d'inverno",
+      "ru": "Зимнее солнцестояние",
+      "pl": "Przesilenie zimowe"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-dongzhi.dongzhi",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "冬至",
+      "ruby": "冬[dōng]至[zhì]",
+      "fr": "solstice d’hiver",
+      "en": "winter solstice",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "冬至是一年里夜晚最长的一天。",
+          "ruby": "冬[dōng]至[zhì]是[shì]一[yì]年[nián]里[lǐ]夜[yè]晚[wǎn]最[zuì]长[cháng]的[de]一[yì]天[tiān]。",
+          "fr": "Le solstice d’hiver est le jour de l’année où la nuit est la plus longue.",
+          "en": "The winter solstice is the day of the year with the longest night.",
+          "es": "El solsticio de invierno es el día del año en que la noche es más larga.",
+          "de": "Die Wintersonnenwende ist der Tag des Jahres mit der längsten Nacht.",
+          "it": "Il solstizio d'inverno è il giorno dell'anno con la notte più lunga.",
+          "ru": "Зимнее солнцестояние — день в году, когда ночь самая длинная.",
+          "pl": "Przesilenie zimowe to dzień, w którym noc jest najdłuższa w roku."
+        }
+      ],
+      "es": "solsticio de invierno",
+      "de": "Wintersonnenwende",
+      "it": "solstizio d'inverno",
+      "ru": "зимнее солнцестояние",
+      "pl": "przesilenie zimowe"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-dongzhi.dongtian",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "冬天",
+      "ruby": "冬[dōng]天[tiān]",
+      "fr": "hiver",
+      "en": "winter",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "冬天的夜晚很长。",
+          "ruby": "冬[dōng]天[tiān]的[de]夜[yè]晚[wǎn]很[hěn]长[cháng]。",
+          "fr": "En hiver, les nuits sont longues.",
+          "en": "In winter, the nights are long.",
+          "es": "En invierno, las noches son largas.",
+          "de": "Im Winter sind die Nächte lang.",
+          "it": "In inverno le notti sono lunghe.",
+          "ru": "Зимой ночи длинные.",
+          "pl": "Zimą noce są długie."
+        }
+      ],
+      "es": "invierno",
+      "de": "Winter",
+      "it": "inverno",
+      "ru": "зима",
+      "pl": "zima"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-dongzhi.leng",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "冷",
+      "ruby": "冷[lěng]",
+      "fr": "froid",
+      "en": "cold",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "今天真冷，多穿点衣服。",
+          "ruby": "今[jīn]天[tiān]真[zhēn]冷[lěng]，多[duō]穿[chuān]点[diǎn]衣[yī]服[fu]。",
+          "fr": "Il fait vraiment froid aujourd’hui, mets plus de vêtements.",
+          "en": "It is really cold today, put on more clothes.",
+          "es": "Hoy hace mucho frío, ponte más ropa.",
+          "de": "Heute ist es wirklich kalt, zieh dir mehr an.",
+          "it": "Oggi fa davvero freddo, mettiti più vestiti.",
+          "ru": "Сегодня правда холодно, надень побольше одежды.",
+          "pl": "Dziś jest naprawdę zimno, ubierz się cieplej."
+        }
+      ],
+      "es": "frío",
+      "de": "kalt",
+      "it": "freddo",
+      "ru": "холодный, холодно",
+      "pl": "zimno"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-dongzhi.jiaozi",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "饺子",
+      "ruby": "饺[jiǎo]子[zi]",
+      "fr": "jiaozi, raviolis chinois",
+      "en": "jiaozi, Chinese dumplings",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "北方人冬至吃饺子。",
+          "ruby": "北[běi]方[fāng]人[rén]冬[dōng]至[zhì]吃[chī]饺[jiǎo]子[zi]。",
+          "fr": "Dans le Nord, on mange des raviolis au solstice d’hiver.",
+          "en": "In the North, people eat dumplings at the winter solstice.",
+          "es": "En el Norte, se comen empanadillas en el solsticio de invierno.",
+          "de": "Im Norden isst man zur Wintersonnenwende Teigtaschen.",
+          "it": "Al Nord si mangiano i ravioli per il solstizio d'inverno.",
+          "ru": "На севере в день зимнего солнцестояния едят пельмени.",
+          "pl": "Na północy w dniu przesilenia zimowego je się pierogi."
+        }
+      ],
+      "es": "jiaozi, empanadillas chinas",
+      "de": "Jiaozi, chinesische Teigtaschen",
+      "it": "jiaozi, ravioli cinesi",
+      "ru": "цзяоцзы, китайские пельмени",
+      "pl": "jiaozi, chińskie pierogi"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-dongzhi.tangyuan",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "汤圆",
+      "ruby": "汤[tāng]圆[yuán]",
+      "fr": "tangyuan, boulettes de riz gluant",
+      "en": "tangyuan, glutinous rice balls",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "南方人冬至吃汤圆。",
+          "ruby": "南[nán]方[fāng]人[rén]冬[dōng]至[zhì]吃[chī]汤[tāng]圆[yuán]。",
+          "fr": "Dans le Sud, on mange des boulettes de riz au solstice d’hiver.",
+          "en": "In the South, people eat rice balls at the winter solstice.",
+          "es": "En el Sur, se comen bolitas de arroz en el solsticio de invierno.",
+          "de": "Im Süden isst man zur Wintersonnenwende Reisklößchen.",
+          "it": "Al Sud si mangiano le palline di riso per il solstizio d'inverno.",
+          "ru": "На юге в день зимнего солнцестояния едят рисовые шарики.",
+          "pl": "Na południu w dniu przesilenia zimowego je się kulki ryżowe."
+        }
+      ],
+      "es": "tangyuan, bolitas de arroz glutinoso",
+      "de": "Tangyuan, Klebreisklößchen",
+      "it": "tangyuan, palline di riso glutinoso",
+      "ru": "тангъюань, шарики из клейкого риса",
+      "pl": "tangyuan, kulki z kleistego ryżu"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-dongzhi.yewan",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "夜晚",
+      "ruby": "夜[yè]晚[wǎn]",
+      "fr": "nuit, soirée",
+      "en": "night, evening",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "夜晚来得很早。",
+          "ruby": "夜[yè]晚[wǎn]来[lái]得[de]很[hěn]早[zǎo]。",
+          "fr": "La nuit tombe très tôt.",
+          "en": "Night comes very early.",
+          "es": "La noche cae muy temprano.",
+          "de": "Die Nacht bricht sehr früh herein.",
+          "it": "La notte arriva molto presto.",
+          "ru": "Ночь наступает очень рано.",
+          "pl": "Noc zapada bardzo wcześnie."
+        }
+      ],
+      "es": "noche, velada",
+      "de": "Nacht, Abend",
+      "it": "notte, sera",
+      "ru": "ночь, вечер",
+      "pl": "noc, wieczór"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-dongzhi.dongzhikuaile",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "冬至快乐！",
+      "ruby": "冬[dōng]至[zhì]快[kuài]乐[lè]！",
+      "fr": "Joyeux solstice d’hiver !",
+      "en": "Happy Winter Solstice!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "冬至快乐，多吃点热的！",
+          "ruby": "冬[dōng]至[zhì]快[kuài]乐[lè]，多[duō]吃[chī]点[diǎn]热[rè]的[de]！",
+          "fr": "Joyeux solstice d’hiver, mange bien chaud !",
+          "en": "Happy Winter Solstice, eat plenty of something hot!",
+          "es": "¡Feliz solsticio de invierno, come algo bien caliente!",
+          "de": "Frohe Wintersonnenwende, iss schön was Warmes!",
+          "it": "Felice solstizio d'inverno, mangia qualcosa di ben caldo!",
+          "ru": "С зимним солнцестоянием, ешь побольше горячего!",
+          "pl": "Wesołego przesilenia zimowego, zjedz coś ciepłego!"
+        }
+      ],
+      "es": "¡Feliz solsticio de invierno!",
+      "de": "Frohe Wintersonnenwende!",
+      "it": "Felice solstizio d'inverno!",
+      "ru": "С зимним солнцестоянием!",
+      "pl": "Wesołego przesilenia zimowego!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-dongzhi.chijiaozilema",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "吃饺子了吗？",
+      "ruby": "吃[chī]饺[jiǎo]子[zi]了[le]吗[ma]？",
+      "fr": "Tu as mangé des raviolis ?",
+      "en": "Have you had dumplings yet?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "冬至到了，你吃饺子了吗？",
+          "ruby": "冬[dōng]至[zhì]到[dào]了[le]，你[nǐ]吃[chī]饺[jiǎo]子[zi]了[le]吗[ma]？",
+          "fr": "Le solstice est là, as-tu mangé des raviolis ?",
+          "en": "The winter solstice is here, have you had dumplings yet?",
+          "es": "Ya llegó el solsticio, ¿has comido empanadillas?",
+          "de": "Die Wintersonnenwende ist da, hast du Teigtaschen gegessen?",
+          "it": "È arrivato il solstizio, hai mangiato i ravioli?",
+          "ru": "Наступило солнцестояние, ты ел(а) пельмени?",
+          "pl": "Przesilenie już tu jest, jadłeś pierogi?"
+        }
+      ],
+      "es": "¿Has comido empanadillas?",
+      "de": "Hast du Teigtaschen gegessen?",
+      "it": "Hai mangiato i ravioli?",
+      "ru": "Ты ел(а) пельмени?",
+      "pl": "Jadłeś już pierogi?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-dongzhi.tianlengleduochuandian",
+      "level": "A2",
+      "tags": [
+        "theme:fete-dongzhi"
+      ],
+      "text": "天冷了，多穿点！",
+      "ruby": "天[tiān]冷[lěng]了[le]，多[duō]穿[chuān]点[diǎn]！",
+      "fr": "Il fait froid, couvre-toi !",
+      "en": "It's getting cold, wrap up warm!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "冬天到了，天冷了，多穿点！",
+          "ruby": "冬[dōng]天[tiān]到[dào]了[le]，天[tiān]冷[lěng]了[le]，多[duō]穿[chuān]点[diǎn]！",
+          "fr": "L’hiver est là, il fait froid, couvre-toi !",
+          "en": "Winter is here, it's cold, wrap up warm!",
+          "es": "¡Ya llegó el invierno, hace frío, abrígate!",
+          "de": "Der Winter ist da, es ist kalt, zieh dich warm an!",
+          "it": "È arrivato l'inverno, fa freddo, copriti!",
+          "ru": "Наступила зима, похолодало, оденься потеплее!",
+          "pl": "Nadeszła zima, jest zimno, ubierz się cieplej!"
+        }
+      ],
+      "es": "¡Hace frío, abrígate!",
+      "de": "Es ist kalt, zieh dich warm an!",
+      "it": "Fa freddo, copriti!",
+      "ru": "Холодно, оденься потеплее!",
+      "pl": "Jest zimno, ubierz się cieplej!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.zh.fete-dongzhi",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "fr": "Le solstice d’hiver",
-   "en": "Winter Solstice",
-   "title": {
-    "fr": "Le solstice d’hiver",
-    "en": "Winter Solstice"
-   },
-   "body": {
-    "fr": "Le **冬至** (Dōngzhì), solstice d’hiver, tombe le 21 ou le 22 décembre, quand le Soleil atteint 270° de longitude : c’est la nuit (**夜晚** yèwǎn) la plus longue de l’année. En plein **冬天** (dōngtiān), quand il fait **冷** (lěng), on mange chaud : des **饺子** (jiǎozi), raviolis, dans le Nord (**北方** běifāng), et des **汤圆** (tāngyuán), boulettes de riz, dans le Sud (**南方** nánfāng).",
-    "en": "**冬至** (Dōngzhì), the winter solstice, falls on December 21st or 22nd, when the Sun reaches 270° of longitude: it is the longest **夜晚** (yèwǎn), night, of the year. In the middle of **冬天** (dōngtiān), winter, when it is **冷** (lěng), cold, people eat something hot: **饺子** (jiǎozi), dumplings, in the North (**北方** běifāng), and **汤圆** (tāngyuán), rice balls, in the South (**南方** nánfāng)."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-dongzhi.dongzhi",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "冬至",
-   "ruby": "冬[dōng]至[zhì]",
-   "fr": "solstice d’hiver",
-   "en": "winter solstice",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "冬至是一年里夜晚最长的一天。",
-     "ruby": "冬[dōng]至[zhì]是[shì]一[yì]年[nián]里[lǐ]夜[yè]晚[wǎn]最[zuì]长[cháng]的[de]一[yì]天[tiān]。",
-     "fr": "Le solstice d’hiver est le jour de l’année où la nuit est la plus longue.",
-     "en": "The winter solstice is the day of the year with the longest night."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-dongzhi.dongtian",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "冬天",
-   "ruby": "冬[dōng]天[tiān]",
-   "fr": "hiver",
-   "en": "winter",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "冬天的夜晚很长。",
-     "ruby": "冬[dōng]天[tiān]的[de]夜[yè]晚[wǎn]很[hěn]长[cháng]。",
-     "fr": "En hiver, les nuits sont longues.",
-     "en": "In winter, the nights are long."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-dongzhi.leng",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "冷",
-   "ruby": "冷[lěng]",
-   "fr": "froid",
-   "en": "cold",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "adjectif",
-   "examples": [
-    {
-     "text": "今天真冷，多穿点衣服。",
-     "ruby": "今[jīn]天[tiān]真[zhēn]冷[lěng]，多[duō]穿[chuān]点[diǎn]衣[yī]服[fu]。",
-     "fr": "Il fait vraiment froid aujourd’hui, mets plus de vêtements.",
-     "en": "It is really cold today, put on more clothes."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-dongzhi.jiaozi",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "饺子",
-   "ruby": "饺[jiǎo]子[zi]",
-   "fr": "jiaozi, raviolis chinois",
-   "en": "jiaozi, Chinese dumplings",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "北方人冬至吃饺子。",
-     "ruby": "北[běi]方[fāng]人[rén]冬[dōng]至[zhì]吃[chī]饺[jiǎo]子[zi]。",
-     "fr": "Dans le Nord, on mange des raviolis au solstice d’hiver.",
-     "en": "In the North, people eat dumplings at the winter solstice."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-dongzhi.tangyuan",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "汤圆",
-   "ruby": "汤[tāng]圆[yuán]",
-   "fr": "tangyuan, boulettes de riz gluant",
-   "en": "tangyuan, glutinous rice balls",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "南方人冬至吃汤圆。",
-     "ruby": "南[nán]方[fāng]人[rén]冬[dōng]至[zhì]吃[chī]汤[tāng]圆[yuán]。",
-     "fr": "Dans le Sud, on mange des boulettes de riz au solstice d’hiver.",
-     "en": "In the South, people eat rice balls at the winter solstice."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-dongzhi.yewan",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "夜晚",
-   "ruby": "夜[yè]晚[wǎn]",
-   "fr": "nuit, soirée",
-   "en": "night, evening",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "夜晚来得很早。",
-     "ruby": "夜[yè]晚[wǎn]来[lái]得[de]很[hěn]早[zǎo]。",
-     "fr": "La nuit tombe très tôt.",
-     "en": "Night comes very early."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-dongzhi.dongzhikuaile",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "冬至快乐！",
-   "ruby": "冬[dōng]至[zhì]快[kuài]乐[lè]！",
-   "fr": "Joyeux solstice d’hiver !",
-   "en": "Happy Winter Solstice!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "冬至快乐，多吃点热的！",
-     "ruby": "冬[dōng]至[zhì]快[kuài]乐[lè]，多[duō]吃[chī]点[diǎn]热[rè]的[de]！",
-     "fr": "Joyeux solstice d’hiver, mange bien chaud !",
-     "en": "Happy Winter Solstice, eat plenty of something hot!"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-dongzhi.chijiaozilema",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "吃饺子了吗？",
-   "ruby": "吃[chī]饺[jiǎo]子[zi]了[le]吗[ma]？",
-   "fr": "Tu as mangé des raviolis ?",
-   "en": "Have you had dumplings yet?",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "冬至到了，你吃饺子了吗？",
-     "ruby": "冬[dōng]至[zhì]到[dào]了[le]，你[nǐ]吃[chī]饺[jiǎo]子[zi]了[le]吗[ma]？",
-     "fr": "Le solstice est là, as-tu mangé des raviolis ?",
-     "en": "The winter solstice is here, have you had dumplings yet?"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-dongzhi.tianlengleduochuandian",
-   "level": "A2",
-   "tags": [
-    "theme:fete-dongzhi"
-   ],
-   "text": "天冷了，多穿点！",
-   "ruby": "天[tiān]冷[lěng]了[le]，多[duō]穿[chuān]点[diǎn]！",
-   "fr": "Il fait froid, couvre-toi !",
-   "en": "It's getting cold, wrap up warm!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "冬天到了，天冷了，多穿点！",
-     "ruby": "冬[dōng]天[tiān]到[dào]了[le]，天[tiān]冷[lěng]了[le]，多[duō]穿[chuān]点[diǎn]！",
-     "fr": "L’hiver est là, il fait froid, couvre-toi !",
-     "en": "Winter is here, it's cold, wrap up warm!"
-    }
-   ]
-  }
- ]
 }

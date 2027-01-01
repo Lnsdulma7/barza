@@ -1,264 +1,374 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "zh",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "zh.fete.longtaitou",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Le dragon lève la tête",
-   "en": "Festival: The Dragon Raises Its Head"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-longtaitou"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "zh",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "zh.fete.longtaitou",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
-   }
+    "title": {
+      "fr": "Fête : Le dragon lève la tête",
+      "en": "Festival: The Dragon Raises Its Head",
+      "es": "Fiesta: El dragón levanta la cabeza",
+      "de": "Fest: Der Drache hebt den Kopf",
+      "it": "Festa: Il drago alza la testa",
+      "ru": "Праздник: Дракон поднимает голову",
+      "pl": "Święto: Smok unosi głowę"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-longtaitou"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.zh.fete-longtaitou",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "fr": "Le dragon lève la tête",
+      "en": "The Dragon Raises Its Head",
+      "title": {
+        "fr": "Le dragon lève la tête",
+        "en": "The Dragon Raises Its Head",
+        "es": "El dragón levanta la cabeza",
+        "de": "Der Drache hebt den Kopf",
+        "it": "Il drago alza la testa",
+        "ru": "Дракон поднимает голову",
+        "pl": "Smok unosi głowę"
+      },
+      "body": {
+        "fr": "Le **龙抬头** (Lóngtáitóu), « le dragon lève la tête », tombe le 2e jour du deuxième mois lunaire. Le **龙** (lóng) qui apporte la pluie se réveille au **春天** (chūntiān), et la terre attend l’eau. On dit que se faire couper les cheveux, **理发** (lǐfà), ce jour-là porte bonheur : les coiffeurs ne désemplissent pas, et l’on espère que les **头发** (tóufa) repousseront bien. Les premières pluies, **下雨** (xià yǔ), ne sont pas loin.",
+        "en": "**龙抬头** (Lóngtáitóu), “the dragon raises its head”, falls on the 2nd day of the second lunar month. The rain-bringing **龙** (lóng) dragon wakes up in **春天** (chūntiān), spring, and the earth is waiting for water. They say that a haircut, **理发** (lǐfà), on this day brings good luck: barbers are never empty, and people hope their **头发** (tóufa), hair, will grow back well. The first rains, **下雨** (xià yǔ), are not far off.",
+        "es": "El **龙抬头** (Lóngtáitóu), «el dragón levanta la cabeza», cae el segundo día del segundo mes lunar. El **龙** (lóng) que trae la lluvia despierta en **春天** (chūntiān), y la tierra espera el agua. Se dice que cortarse el pelo, **理发** (lǐfà), ese día trae suerte: las peluquerías están siempre llenas, y se espera que el **头发** (tóufa) vuelva a crecer bien. Las primeras lluvias, **下雨** (xià yǔ), no andan lejos.",
+        "de": "Das **龙抬头** (Lóngtáitóu), „der Drache hebt den Kopf“, fällt auf den 2. Tag des zweiten Mondmonats. Der **龙** (lóng), der den Regen bringt, erwacht im **春天** (chūntiān), und die Erde wartet auf das Wasser. Man sagt, dass ein Haarschnitt, **理发** (lǐfà), an diesem Tag Glück bringt: Die Friseure sind voll, und man hofft, dass die **头发** (tóufa) gut nachwachsen. Die ersten Regenfälle, **下雨** (xià yǔ), sind nicht mehr weit.",
+        "it": "Il **龙抬头** (Lóngtáitóu), «il drago alza la testa», cade il 2º giorno del secondo mese lunare. Il **龙** (lóng) che porta la pioggia si sveglia in **春天** (chūntiān), e la terra aspetta l'acqua. Si dice che tagliarsi i capelli, **理发** (lǐfà), in questo giorno porti fortuna: i barbieri sono sempre pieni e si spera che i **头发** (tóufa) ricrescano bene. Le prime piogge, **下雨** (xià yǔ), non sono lontane.",
+        "ru": "**龙抬头** (Lóngtáitóu), «дракон поднимает голову», приходится на 2-й день второго лунного месяца. **龙** (lóng), дракон, приносящий дождь, просыпается **春天** (chūntiān), весной, и земля ждёт воды. Говорят, что подстричься, **理发** (lǐfà), в этот день — к счастью: в парикмахерских не протолкнуться, и люди надеются, что **头发** (tóufa), волосы, хорошо отрастут. Первые дожди, **下雨** (xià yǔ), уже близко.",
+        "pl": "**龙抬头** (Lóngtáitóu), „smok unosi głowę”, przypada drugiego dnia drugiego miesiąca księżycowego. **龙** (lóng), smok niosący deszcz, budzi się wiosną (**春天** chūntiān), a ziemia czeka na wodę. Mówi się, że ostrzyżenie włosów, **理发** (lǐfà), tego dnia przynosi szczęście: fryzjerzy mają pełno klientów i ma się nadzieję, że **头发** (tóufa) dobrze odrosną. Pierwsze deszcze, **下雨** (xià yǔ), są już niedaleko."
+      },
+      "es": "El dragón levanta la cabeza",
+      "de": "Der Drache hebt den Kopf",
+      "it": "Il drago alza la testa",
+      "ru": "Дракон поднимает голову",
+      "pl": "Smok unosi głowę"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-longtaitou.long",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "龙",
+      "ruby": "龙[lóng]",
+      "fr": "dragon",
+      "en": "dragon",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "龙会带来雨水。",
+          "ruby": "龙[lóng]会[huì]带[dài]来[lái]雨[yǔ]水[shuǐ]。",
+          "fr": "Le dragon apporte la pluie.",
+          "en": "The dragon brings rain.",
+          "es": "El dragón trae la lluvia.",
+          "de": "Der Drache bringt Regen.",
+          "it": "Il drago porta la pioggia.",
+          "ru": "Дракон приносит дождь.",
+          "pl": "Smok przynosi deszcz."
+        }
+      ],
+      "es": "dragón",
+      "de": "Drache",
+      "it": "drago",
+      "ru": "дракон",
+      "pl": "smok"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-longtaitou.taitou",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "抬头",
+      "ruby": "抬[tái]头[tóu]",
+      "fr": "lever la tête",
+      "en": "to raise one's head",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "他抬头看天。",
+          "ruby": "他[tā]抬[tái]头[tóu]看[kàn]天[tiān]。",
+          "fr": "Il lève la tête vers le ciel.",
+          "en": "He looks up at the sky.",
+          "es": "Levanta la cabeza hacia el cielo.",
+          "de": "Er hebt den Kopf und schaut zum Himmel.",
+          "it": "Alza la testa verso il cielo.",
+          "ru": "Он поднимает голову и смотрит на небо.",
+          "pl": "Unosi głowę i patrzy w niebo."
+        }
+      ],
+      "es": "levantar la cabeza",
+      "de": "den Kopf heben",
+      "it": "alzare la testa",
+      "ru": "поднять голову",
+      "pl": "unosić głowę"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-longtaitou.xiayu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "下雨",
+      "ruby": "下[xià]雨[yǔ]",
+      "fr": "pleuvoir",
+      "en": "to rain",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "春天常常下雨。",
+          "ruby": "春[chūn]天[tiān]常[cháng]常[cháng]下[xià]雨[yǔ]。",
+          "fr": "Au printemps, il pleut souvent.",
+          "en": "It often rains in spring.",
+          "es": "En primavera llueve a menudo.",
+          "de": "Im Frühling regnet es oft.",
+          "it": "In primavera piove spesso.",
+          "ru": "Весной часто идёт дождь.",
+          "pl": "Wiosną często pada deszcz."
+        }
+      ],
+      "es": "llover",
+      "de": "regnen",
+      "it": "piovere",
+      "ru": "идти (о дожде)",
+      "pl": "padać (o deszczu)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-longtaitou.toufa",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "头发",
+      "ruby": "头[tóu]发[fa]",
+      "fr": "cheveux",
+      "en": "hair",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "我的头发太长了。",
+          "ruby": "我[wǒ]的[de]头[tóu]发[fa]太[tài]长[cháng]了[le]。",
+          "fr": "Mes cheveux sont trop longs.",
+          "en": "My hair is too long.",
+          "es": "Tengo el pelo demasiado largo.",
+          "de": "Meine Haare sind zu lang.",
+          "it": "I miei capelli sono troppo lunghi.",
+          "ru": "Мои волосы слишком длинные.",
+          "pl": "Moje włosy są za długie."
+        }
+      ],
+      "es": "cabello, pelo",
+      "de": "Haare",
+      "it": "capelli",
+      "ru": "волосы",
+      "pl": "włosy"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-longtaitou.lifa",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "理发",
+      "ruby": "理[lǐ]发[fà]",
+      "fr": "se faire couper les cheveux",
+      "en": "to get a haircut",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "我们去理发吧。",
+          "ruby": "我[wǒ]们[men]去[qù]理[lǐ]发[fà]吧[ba]。",
+          "fr": "Allons chez le coiffeur.",
+          "en": "Let's go and get a haircut.",
+          "es": "Vamos a la peluquería.",
+          "de": "Gehen wir zum Friseur.",
+          "it": "Andiamo dal parrucchiere.",
+          "ru": "Пойдём в парикмахерскую.",
+          "pl": "Chodźmy do fryzjera."
+        }
+      ],
+      "es": "cortarse el pelo",
+      "de": "sich die Haare schneiden lassen",
+      "it": "tagliarsi i capelli",
+      "ru": "подстричься",
+      "pl": "obciąć włosy, ostrzyc się"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-longtaitou.chuntian",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "春天",
+      "ruby": "春[chūn]天[tiān]",
+      "fr": "printemps",
+      "en": "spring",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "春天来了，天气暖和了。",
+          "ruby": "春[chūn]天[tiān]来[lái]了[le]，天[tiān]气[qì]暖[nuǎn]和[huo]了[le]。",
+          "fr": "Le printemps est arrivé, le temps s’est réchauffé.",
+          "en": "Spring has come and the weather has warmed up.",
+          "es": "Llegó la primavera, ya hace más calor.",
+          "de": "Der Frühling ist da, es ist wärmer geworden.",
+          "it": "È arrivata la primavera, il tempo si è fatto più caldo.",
+          "ru": "Пришла весна, потеплело.",
+          "pl": "Nadeszła wiosna, zrobiło się ciepło."
+        }
+      ],
+      "es": "primavera",
+      "de": "Frühling",
+      "it": "primavera",
+      "ru": "весна",
+      "pl": "wiosna"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-longtaitou.eryueerlongtaitou",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "二月二，龙抬头！",
+      "ruby": "二[èr]月[yuè]二[èr]，龙[lóng]抬[tái]头[tóu]！",
+      "fr": "Le deuxième du deuxième mois, le dragon lève la tête !",
+      "en": "On the second of the second month, the dragon raises its head!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "二月二，龙抬头，大家去理发。",
+          "ruby": "二[èr]月[yuè]二[èr]，龙[lóng]抬[tái]头[tóu]，大[dà]家[jiā]去[qù]理[lǐ]发[fà]。",
+          "fr": "Le deuxième du deuxième mois, le dragon lève la tête : tout le monde va chez le coiffeur.",
+          "en": "On the second of the second month, the dragon raises its head: everybody goes to the barber.",
+          "es": "El dos del segundo mes, el dragón levanta la cabeza: todos van a cortarse el pelo.",
+          "de": "Am zweiten Tag des zweiten Monats hebt der Drache den Kopf: Alle gehen zum Friseur.",
+          "it": "Il due del secondo mese, il drago alza la testa: tutti vanno dal parrucchiere.",
+          "ru": "Второго числа второго месяца дракон поднимает голову: все идут в парикмахерскую.",
+          "pl": "Drugiego dnia drugiego miesiąca smok unosi głowę: wszyscy idą do fryzjera."
+        }
+      ],
+      "es": "¡El dos del segundo mes, el dragón levanta la cabeza!",
+      "de": "Am zweiten Tag des zweiten Monats hebt der Drache den Kopf!",
+      "it": "Il due del secondo mese, il drago alza la testa!",
+      "ru": "Второго числа второго месяца дракон поднимает голову!",
+      "pl": "Drugiego dnia drugiego miesiąca smok unosi głowę!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-longtaitou.xiayule",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "下雨了！",
+      "ruby": "下[xià]雨[yǔ]了[le]！",
+      "fr": "Il pleut !",
+      "en": "It's raining!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "龙抬头了，下雨了！",
+          "ruby": "龙[lóng]抬[tái]头[tóu]了[le]，下[xià]雨[yǔ]了[le]！",
+          "fr": "Le dragon s’est réveillé, il pleut !",
+          "en": "The dragon has woken up, and it's raining!",
+          "es": "¡El dragón despertó, está lloviendo!",
+          "de": "Der Drache ist erwacht, es regnet!",
+          "it": "Il drago si è svegliato, piove!",
+          "ru": "Дракон проснулся, идёт дождь!",
+          "pl": "Smok się obudził, pada deszcz!"
+        }
+      ],
+      "es": "¡Está lloviendo!",
+      "de": "Es regnet!",
+      "it": "Piove!",
+      "ru": "Идёт дождь!",
+      "pl": "Pada deszcz!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-longtaitou.chuntianlaile",
+      "level": "A2",
+      "tags": [
+        "theme:fete-longtaitou"
+      ],
+      "text": "春天来了！",
+      "ruby": "春[chūn]天[tiān]来[lái]了[le]！",
+      "fr": "Le printemps est là !",
+      "en": "Spring has come!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "春天来了，花开了。",
+          "ruby": "春[chūn]天[tiān]来[lái]了[le]，花[huā]开[kāi]了[le]。",
+          "fr": "Le printemps est là, les fleurs s’ouvrent.",
+          "en": "Spring has come, and the flowers are opening.",
+          "es": "Ha llegado la primavera, las flores se abren.",
+          "de": "Der Frühling ist da, die Blumen blühen auf.",
+          "it": "È arrivata la primavera, i fiori sbocciano.",
+          "ru": "Пришла весна, цветы распускаются.",
+          "pl": "Nadeszła wiosna, kwiaty się otwierają."
+        }
+      ],
+      "es": "¡Ha llegado la primavera!",
+      "de": "Der Frühling ist da!",
+      "it": "È arrivata la primavera!",
+      "ru": "Пришла весна!",
+      "pl": "Nadeszła wiosna!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.zh.fete-longtaitou",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "fr": "Le dragon lève la tête",
-   "en": "The Dragon Raises Its Head",
-   "title": {
-    "fr": "Le dragon lève la tête",
-    "en": "The Dragon Raises Its Head"
-   },
-   "body": {
-    "fr": "Le **龙抬头** (Lóngtáitóu), « le dragon lève la tête », tombe le 2e jour du deuxième mois lunaire. Le **龙** (lóng) qui apporte la pluie se réveille au **春天** (chūntiān), et la terre attend l’eau. On dit que se faire couper les cheveux, **理发** (lǐfà), ce jour-là porte bonheur : les coiffeurs ne désemplissent pas, et l’on espère que les **头发** (tóufa) repousseront bien. Les premières pluies, **下雨** (xià yǔ), ne sont pas loin.",
-    "en": "**龙抬头** (Lóngtáitóu), “the dragon raises its head”, falls on the 2nd day of the second lunar month. The rain-bringing **龙** (lóng) dragon wakes up in **春天** (chūntiān), spring, and the earth is waiting for water. They say that a haircut, **理发** (lǐfà), on this day brings good luck: barbers are never empty, and people hope their **头发** (tóufa), hair, will grow back well. The first rains, **下雨** (xià yǔ), are not far off."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-longtaitou.long",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "龙",
-   "ruby": "龙[lóng]",
-   "fr": "dragon",
-   "en": "dragon",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "龙会带来雨水。",
-     "ruby": "龙[lóng]会[huì]带[dài]来[lái]雨[yǔ]水[shuǐ]。",
-     "fr": "Le dragon apporte la pluie.",
-     "en": "The dragon brings rain."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-longtaitou.taitou",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "抬头",
-   "ruby": "抬[tái]头[tóu]",
-   "fr": "lever la tête",
-   "en": "to raise one's head",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "他抬头看天。",
-     "ruby": "他[tā]抬[tái]头[tóu]看[kàn]天[tiān]。",
-     "fr": "Il lève la tête vers le ciel.",
-     "en": "He looks up at the sky."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-longtaitou.xiayu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "下雨",
-   "ruby": "下[xià]雨[yǔ]",
-   "fr": "pleuvoir",
-   "en": "to rain",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "春天常常下雨。",
-     "ruby": "春[chūn]天[tiān]常[cháng]常[cháng]下[xià]雨[yǔ]。",
-     "fr": "Au printemps, il pleut souvent.",
-     "en": "It often rains in spring."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-longtaitou.toufa",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "头发",
-   "ruby": "头[tóu]发[fa]",
-   "fr": "cheveux",
-   "en": "hair",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "我的头发太长了。",
-     "ruby": "我[wǒ]的[de]头[tóu]发[fa]太[tài]长[cháng]了[le]。",
-     "fr": "Mes cheveux sont trop longs.",
-     "en": "My hair is too long."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-longtaitou.lifa",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "理发",
-   "ruby": "理[lǐ]发[fà]",
-   "fr": "se faire couper les cheveux",
-   "en": "to get a haircut",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "我们去理发吧。",
-     "ruby": "我[wǒ]们[men]去[qù]理[lǐ]发[fà]吧[ba]。",
-     "fr": "Allons chez le coiffeur.",
-     "en": "Let's go and get a haircut."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-longtaitou.chuntian",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "春天",
-   "ruby": "春[chūn]天[tiān]",
-   "fr": "printemps",
-   "en": "spring",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "春天来了，天气暖和了。",
-     "ruby": "春[chūn]天[tiān]来[lái]了[le]，天[tiān]气[qì]暖[nuǎn]和[huo]了[le]。",
-     "fr": "Le printemps est arrivé, le temps s’est réchauffé.",
-     "en": "Spring has come and the weather has warmed up."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-longtaitou.eryueerlongtaitou",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "二月二，龙抬头！",
-   "ruby": "二[èr]月[yuè]二[èr]，龙[lóng]抬[tái]头[tóu]！",
-   "fr": "Le deuxième du deuxième mois, le dragon lève la tête !",
-   "en": "On the second of the second month, the dragon raises its head!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "二月二，龙抬头，大家去理发。",
-     "ruby": "二[èr]月[yuè]二[èr]，龙[lóng]抬[tái]头[tóu]，大[dà]家[jiā]去[qù]理[lǐ]发[fà]。",
-     "fr": "Le deuxième du deuxième mois, le dragon lève la tête : tout le monde va chez le coiffeur.",
-     "en": "On the second of the second month, the dragon raises its head: everybody goes to the barber."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-longtaitou.xiayule",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "下雨了！",
-   "ruby": "下[xià]雨[yǔ]了[le]！",
-   "fr": "Il pleut !",
-   "en": "It's raining!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "龙抬头了，下雨了！",
-     "ruby": "龙[lóng]抬[tái]头[tóu]了[le]，下[xià]雨[yǔ]了[le]！",
-     "fr": "Le dragon s’est réveillé, il pleut !",
-     "en": "The dragon has woken up, and it's raining!"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-longtaitou.chuntianlaile",
-   "level": "A2",
-   "tags": [
-    "theme:fete-longtaitou"
-   ],
-   "text": "春天来了！",
-   "ruby": "春[chūn]天[tiān]来[lái]了[le]！",
-   "fr": "Le printemps est là !",
-   "en": "Spring has come!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "春天来了，花开了。",
-     "ruby": "春[chūn]天[tiān]来[lái]了[le]，花[huā]开[kāi]了[le]。",
-     "fr": "Le printemps est là, les fleurs s’ouvrent.",
-     "en": "Spring has come, and the flowers are opening."
-    }
-   ]
-  }
- ]
 }

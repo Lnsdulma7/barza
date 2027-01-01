@@ -1,264 +1,374 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "zh",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "zh.fete.anniversaire",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : Ton anniversaire",
-   "en": "Festival: Your birthday"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-anniversaire"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "zh",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "zh.fete.anniversaire",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
-   }
+    "title": {
+      "fr": "Fête : Ton anniversaire",
+      "en": "Festival: Your birthday",
+      "es": "Fiesta: Tu cumpleaños",
+      "de": "Fest: Dein Geburtstag",
+      "it": "Festa: Il tuo compleanno",
+      "ru": "Праздник: Твой день рождения",
+      "pl": "Święto: Twoje urodziny"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-anniversaire"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.zh.fete-anniversaire",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "fr": "Ton anniversaire",
+      "en": "Your birthday",
+      "title": {
+        "fr": "Ton anniversaire",
+        "en": "Your birthday",
+        "es": "Tu cumpleaños",
+        "de": "Dein Geburtstag",
+        "it": "Il tuo compleanno",
+        "ru": "Твой день рождения",
+        "pl": "Twoje urodziny"
+      },
+      "body": {
+        "fr": "Un anniversaire, c’est le jour de l’année où l’on est né : on dit **生日** (shēngrì). On prépare un **蛋糕** (dàngāo), on allume des **蜡烛** (làzhú), puis l’on **吹** (chuī) pour les éteindre, en faisant un vœu. Les amis t’offrent un **礼物** (lǐwù). Et toi, tu as quel âge, combien de **岁** (suì) ? Barza ne te le demandera pas.",
+        "en": "A birthday is the day of the year when you were born: in Chinese, **生日** (shēngrì). People make a **蛋糕** (dàngāo), a cake, light **蜡烛** (làzhú), candles, then **吹** (chuī), blow, them out while making a wish. Friends give you a **礼物** (lǐwù), a present. And how old are you, how many **岁** (suì)? Barza will not ask.",
+        "es": "Un cumpleaños es el día del año en que naciste: se dice **生日** (shēngrì). Se prepara un **蛋糕** (dàngāo), se encienden unas **蜡烛** (làzhú) y luego se **吹** (chuī) para apagarlas, pidiendo un deseo. Los amigos te hacen un **礼物** (lǐwù). Y tú, ¿cuántos años tienes, cuántos **岁** (suì)? Barza no te lo preguntará.",
+        "de": "Ein Geburtstag ist der Tag im Jahr, an dem man geboren wurde: Man sagt **生日** (shēngrì). Man bereitet einen **蛋糕** (dàngāo) vor, zündet **蜡烛** (làzhú) an und **吹** (chuī) sie dann aus, während man sich etwas wünscht. Die Freunde schenken dir ein **礼物** (lǐwù). Und du, wie alt bist du, wie viele **岁** (suì)? Barza wird dich nicht danach fragen.",
+        "it": "Un compleanno è il giorno dell'anno in cui si è nati: si dice **生日** (shēngrì). Si prepara una **蛋糕** (dàngāo), si accendono le **蜡烛** (làzhú), poi si **吹** (chuī) per spegnerle, esprimendo un desiderio. Gli amici ti fanno un **礼物** (lǐwù). E tu, quanti anni hai, quanti **岁** (suì)? Barza non te lo chiederà.",
+        "ru": "День рождения — это день в году, когда человек родился: по-китайски **生日** (shēngrì). Готовят **蛋糕** (dàngāo), зажигают **蜡烛** (làzhú), а потом **吹** (chuī) — задувают их, загадывая желание. Друзья дарят тебе **礼物** (lǐwù). А сколько тебе лет, сколько **岁** (suì)? Barza тебя об этом не спросит.",
+        "pl": "Urodziny to dzień w roku, w którym się urodziliśmy: mówi się **生日** (shēngrì). Przygotowuje się **蛋糕** (dàngāo), zapala **蜡烛** (làzhú), a potem **吹** (chuī), żeby je zgasić, pomyślawszy życzenie. Przyjaciele dają ci **礼物** (lǐwù). A ty, ile masz lat, ile **岁** (suì)? Barza cię o to nie zapyta."
+      },
+      "es": "Tu cumpleaños",
+      "de": "Dein Geburtstag",
+      "it": "Il tuo compleanno",
+      "ru": "Твой день рождения",
+      "pl": "Twoje urodziny"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-anniversaire.shengri",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "生日",
+      "ruby": "生[shēng]日[rì]",
+      "fr": "anniversaire (jour de naissance)",
+      "en": "birthday",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "明天是我的生日。",
+          "ruby": "明[míng]天[tiān]是[shì]我[wǒ]的[de]生[shēng]日[rì]。",
+          "fr": "Demain, c’est mon anniversaire.",
+          "en": "Tomorrow is my birthday.",
+          "es": "Mañana es mi cumpleaños.",
+          "de": "Morgen ist mein Geburtstag.",
+          "it": "Domani è il mio compleanno.",
+          "ru": "Завтра мой день рождения.",
+          "pl": "Jutro są moje urodziny."
+        }
+      ],
+      "es": "cumpleaños (día de nacimiento)",
+      "de": "Geburtstag (Tag der Geburt)",
+      "it": "compleanno (giorno di nascita)",
+      "ru": "день рождения",
+      "pl": "urodziny (dzień narodzin)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-anniversaire.dangao",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "蛋糕",
+      "ruby": "蛋[dàn]糕[gāo]",
+      "fr": "gâteau",
+      "en": "cake",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "生日蛋糕真好吃。",
+          "ruby": "生[shēng]日[rì]蛋[dàn]糕[gāo]真[zhēn]好[hǎo]吃[chī]。",
+          "fr": "Le gâteau d’anniversaire est vraiment bon.",
+          "en": "The birthday cake is really good.",
+          "es": "La tarta de cumpleaños está muy rica.",
+          "de": "Die Geburtstagstorte schmeckt wirklich gut.",
+          "it": "La torta di compleanno è davvero buona.",
+          "ru": "Праздничный торт очень вкусный.",
+          "pl": "Tort urodzinowy jest naprawdę pyszny."
+        }
+      ],
+      "es": "pastel, tarta",
+      "de": "Kuchen, Torte",
+      "it": "torta",
+      "ru": "торт",
+      "pl": "tort"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-anniversaire.lazhu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "蜡烛",
+      "ruby": "蜡[là]烛[zhú]",
+      "fr": "bougie",
+      "en": "candle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "蛋糕上有八根蜡烛。",
+          "ruby": "蛋[dàn]糕[gāo]上[shàng]有[yǒu]八[bā]根[gēn]蜡[là]烛[zhú]。",
+          "fr": "Il y a huit bougies sur le gâteau.",
+          "en": "There are eight candles on the cake.",
+          "es": "Hay ocho velas en la tarta.",
+          "de": "Auf der Torte stecken acht Kerzen.",
+          "it": "Ci sono otto candeline sulla torta.",
+          "ru": "На торте восемь свечей.",
+          "pl": "Na torcie jest osiem świeczek."
+        }
+      ],
+      "es": "vela",
+      "de": "Kerze",
+      "it": "candela",
+      "ru": "свеча",
+      "pl": "świeczka"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-anniversaire.liwu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "礼物",
+      "ruby": "礼[lǐ]物[wù]",
+      "fr": "cadeau",
+      "en": "present, gift",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "我收到了很多礼物。",
+          "ruby": "我[wǒ]收[shōu]到[dào]了[le]很[hěn]多[duō]礼[lǐ]物[wù]。",
+          "fr": "J’ai reçu beaucoup de cadeaux.",
+          "en": "I received lots of presents.",
+          "es": "He recibido muchos regalos.",
+          "de": "Ich habe viele Geschenke bekommen.",
+          "it": "Ho ricevuto tanti regali.",
+          "ru": "Мне подарили много подарков.",
+          "pl": "Dostałem dużo prezentów."
+        }
+      ],
+      "es": "regalo",
+      "de": "Geschenk",
+      "it": "regalo",
+      "ru": "подарок",
+      "pl": "prezent"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-anniversaire.sui",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "岁",
+      "ruby": "岁[suì]",
+      "fr": "an (pour l’âge)",
+      "en": "years old (for age)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "classificateur",
+      "examples": [
+        {
+          "text": "我今年十岁。",
+          "ruby": "我[wǒ]今[jīn]年[nián]十[shí]岁[suì]。",
+          "fr": "J’ai dix ans cette année.",
+          "en": "I am ten years old this year.",
+          "es": "Este año cumplo diez años.",
+          "de": "Ich bin dieses Jahr zehn Jahre alt.",
+          "it": "Quest'anno compio dieci anni.",
+          "ru": "Мне в этом году десять лет.",
+          "pl": "W tym roku kończę dziesięć lat."
+        }
+      ],
+      "es": "año (de edad)",
+      "de": "Jahr (beim Alter)",
+      "it": "anni (per l'età)",
+      "ru": "год, лет (о возрасте)",
+      "pl": "lat (o wieku)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-anniversaire.chui",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "吹",
+      "ruby": "吹[chuī]",
+      "fr": "souffler",
+      "en": "to blow",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "他吹灭了蜡烛。",
+          "ruby": "他[tā]吹[chuī]灭[miè]了[le]蜡[là]烛[zhú]。",
+          "fr": "Il a soufflé les bougies.",
+          "en": "He blew out the candles.",
+          "es": "Sopló las velas.",
+          "de": "Er hat die Kerzen ausgeblasen.",
+          "it": "Ha soffiato sulle candeline.",
+          "ru": "Он задул свечи.",
+          "pl": "Zdmuchnął świeczki."
+        }
+      ],
+      "es": "soplar",
+      "de": "pusten, ausblasen",
+      "it": "soffiare",
+      "ru": "дуть, задувать",
+      "pl": "dmuchać"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-anniversaire.shengrikuaile",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "生日快乐！",
+      "ruby": "生[shēng]日[rì]快[kuài]乐[lè]！",
+      "fr": "Joyeux anniversaire !",
+      "en": "Happy birthday!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "祝你生日快乐！",
+          "ruby": "祝[zhù]你[nǐ]生[shēng]日[rì]快[kuài]乐[lè]！",
+          "fr": "Je te souhaite un joyeux anniversaire !",
+          "en": "I wish you a happy birthday!",
+          "es": "¡Te deseo un feliz cumpleaños!",
+          "de": "Ich wünsche dir alles Gute zum Geburtstag!",
+          "it": "Ti auguro un felice compleanno!",
+          "ru": "Поздравляю тебя с днём рождения!",
+          "pl": "Życzę ci wszystkiego najlepszego z okazji urodzin!"
+        }
+      ],
+      "es": "¡Feliz cumpleaños!",
+      "de": "Alles Gute zum Geburtstag!",
+      "it": "Buon compleanno!",
+      "ru": "С днём рождения!",
+      "pl": "Wszystkiego najlepszego!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-anniversaire.xugeyuanba",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "许个愿吧！",
+      "ruby": "许[xǔ]个[gè]愿[yuàn]吧[ba]！",
+      "fr": "Fais un vœu !",
+      "en": "Make a wish!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "吹蜡烛以前，许个愿吧！",
+          "ruby": "吹[chuī]蜡[là]烛[zhú]以[yǐ]前[qián]，许[xǔ]个[gè]愿[yuàn]吧[ba]！",
+          "fr": "Avant de souffler les bougies, fais un vœu !",
+          "en": "Before you blow out the candles, make a wish!",
+          "es": "¡Antes de soplar las velas, pide un deseo!",
+          "de": "Bevor du die Kerzen ausbläst, wünsch dir was!",
+          "it": "Prima di soffiare sulle candeline, esprimi un desiderio!",
+          "ru": "Перед тем как задуть свечи, загадай желание!",
+          "pl": "Zanim zdmuchniesz świeczki, pomyśl życzenie!"
+        }
+      ],
+      "es": "¡Pide un deseo!",
+      "de": "Wünsch dir was!",
+      "it": "Esprimi un desiderio!",
+      "ru": "Загадай желание!",
+      "pl": "Pomyśl życzenie!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-anniversaire.xiexienideliwu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-anniversaire"
+      ],
+      "text": "谢谢你的礼物！",
+      "ruby": "谢[xiè]谢[xie]你[nǐ]的[de]礼[lǐ]物[wù]！",
+      "fr": "Merci pour ton cadeau !",
+      "en": "Thank you for your present!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "谢谢你的礼物，我很喜欢！",
+          "ruby": "谢[xiè]谢[xie]你[nǐ]的[de]礼[lǐ]物[wù]，我[wǒ]很[hěn]喜[xǐ]欢[huan]！",
+          "fr": "Merci pour ton cadeau, il me plaît beaucoup !",
+          "en": "Thank you for your present, I love it!",
+          "es": "¡Gracias por tu regalo, me gusta mucho!",
+          "de": "Danke für dein Geschenk, es gefällt mir sehr!",
+          "it": "Grazie per il tuo regalo, mi piace tantissimo!",
+          "ru": "Спасибо за подарок, он мне очень нравится!",
+          "pl": "Dziękuję za prezent, bardzo mi się podoba!"
+        }
+      ],
+      "es": "¡Gracias por tu regalo!",
+      "de": "Danke für dein Geschenk!",
+      "it": "Grazie per il tuo regalo!",
+      "ru": "Спасибо за подарок!",
+      "pl": "Dziękuję za prezent!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.zh.fete-anniversaire",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "fr": "Ton anniversaire",
-   "en": "Your birthday",
-   "title": {
-    "fr": "Ton anniversaire",
-    "en": "Your birthday"
-   },
-   "body": {
-    "fr": "Un anniversaire, c’est le jour de l’année où l’on est né : on dit **生日** (shēngrì). On prépare un **蛋糕** (dàngāo), on allume des **蜡烛** (làzhú), puis l’on **吹** (chuī) pour les éteindre, en faisant un vœu. Les amis t’offrent un **礼物** (lǐwù). Et toi, tu as quel âge, combien de **岁** (suì) ? Barza ne te le demandera pas.",
-    "en": "A birthday is the day of the year when you were born: in Chinese, **生日** (shēngrì). People make a **蛋糕** (dàngāo), a cake, light **蜡烛** (làzhú), candles, then **吹** (chuī), blow, them out while making a wish. Friends give you a **礼物** (lǐwù), a present. And how old are you, how many **岁** (suì)? Barza will not ask."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-anniversaire.shengri",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "生日",
-   "ruby": "生[shēng]日[rì]",
-   "fr": "anniversaire (jour de naissance)",
-   "en": "birthday",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "明天是我的生日。",
-     "ruby": "明[míng]天[tiān]是[shì]我[wǒ]的[de]生[shēng]日[rì]。",
-     "fr": "Demain, c’est mon anniversaire.",
-     "en": "Tomorrow is my birthday."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-anniversaire.dangao",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "蛋糕",
-   "ruby": "蛋[dàn]糕[gāo]",
-   "fr": "gâteau",
-   "en": "cake",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "生日蛋糕真好吃。",
-     "ruby": "生[shēng]日[rì]蛋[dàn]糕[gāo]真[zhēn]好[hǎo]吃[chī]。",
-     "fr": "Le gâteau d’anniversaire est vraiment bon.",
-     "en": "The birthday cake is really good."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-anniversaire.lazhu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "蜡烛",
-   "ruby": "蜡[là]烛[zhú]",
-   "fr": "bougie",
-   "en": "candle",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "蛋糕上有八根蜡烛。",
-     "ruby": "蛋[dàn]糕[gāo]上[shàng]有[yǒu]八[bā]根[gēn]蜡[là]烛[zhú]。",
-     "fr": "Il y a huit bougies sur le gâteau.",
-     "en": "There are eight candles on the cake."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-anniversaire.liwu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "礼物",
-   "ruby": "礼[lǐ]物[wù]",
-   "fr": "cadeau",
-   "en": "present, gift",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "我收到了很多礼物。",
-     "ruby": "我[wǒ]收[shōu]到[dào]了[le]很[hěn]多[duō]礼[lǐ]物[wù]。",
-     "fr": "J’ai reçu beaucoup de cadeaux.",
-     "en": "I received lots of presents."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-anniversaire.sui",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "岁",
-   "ruby": "岁[suì]",
-   "fr": "an (pour l’âge)",
-   "en": "years old (for age)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "classificateur",
-   "examples": [
-    {
-     "text": "我今年十岁。",
-     "ruby": "我[wǒ]今[jīn]年[nián]十[shí]岁[suì]。",
-     "fr": "J’ai dix ans cette année.",
-     "en": "I am ten years old this year."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-anniversaire.chui",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "吹",
-   "ruby": "吹[chuī]",
-   "fr": "souffler",
-   "en": "to blow",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "他吹灭了蜡烛。",
-     "ruby": "他[tā]吹[chuī]灭[miè]了[le]蜡[là]烛[zhú]。",
-     "fr": "Il a soufflé les bougies.",
-     "en": "He blew out the candles."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-anniversaire.shengrikuaile",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "生日快乐！",
-   "ruby": "生[shēng]日[rì]快[kuài]乐[lè]！",
-   "fr": "Joyeux anniversaire !",
-   "en": "Happy birthday!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "祝你生日快乐！",
-     "ruby": "祝[zhù]你[nǐ]生[shēng]日[rì]快[kuài]乐[lè]！",
-     "fr": "Je te souhaite un joyeux anniversaire !",
-     "en": "I wish you a happy birthday!"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-anniversaire.xugeyuanba",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "许个愿吧！",
-   "ruby": "许[xǔ]个[gè]愿[yuàn]吧[ba]！",
-   "fr": "Fais un vœu !",
-   "en": "Make a wish!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "吹蜡烛以前，许个愿吧！",
-     "ruby": "吹[chuī]蜡[là]烛[zhú]以[yǐ]前[qián]，许[xǔ]个[gè]愿[yuàn]吧[ba]！",
-     "fr": "Avant de souffler les bougies, fais un vœu !",
-     "en": "Before you blow out the candles, make a wish!"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-anniversaire.xiexienideliwu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-anniversaire"
-   ],
-   "text": "谢谢你的礼物！",
-   "ruby": "谢[xiè]谢[xie]你[nǐ]的[de]礼[lǐ]物[wù]！",
-   "fr": "Merci pour ton cadeau !",
-   "en": "Thank you for your present!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "谢谢你的礼物，我很喜欢！",
-     "ruby": "谢[xiè]谢[xie]你[nǐ]的[de]礼[lǐ]物[wù]，我[wǒ]很[hěn]喜[xǐ]欢[huan]！",
-     "fr": "Merci pour ton cadeau, il me plaît beaucoup !",
-     "en": "Thank you for your present, I love it!"
-    }
-   ]
-  }
- ]
 }

@@ -1,597 +1,1057 @@
 {
- "version": "0.1.0",
- "lang": "zh",
- "note": "Quête de Barza dans le monde chinois. Répliques en chinois simplifié, tutoiement (你), sans forme genrée pour l’utilisateur. Répliques des boss d’Apprendre : la réplique « defi » est celle d’apprendre-chinois.md (APP_ZH), les trois autres humeurs sont de nouvelles répliques. Le frère de Barza est désigné par 兄弟, faute de savoir s’il est aîné ou cadet (à trancher avec un natif).",
- "review": {
-  "status": "doute",
-  "note": "Relecture indépendante (non native) à faire. Validation native souhaitable."
- },
- "formatVersion": 3,
- "sources": [
-  "fr"
- ],
- "story": {
-  "title": {
-   "fr": "Le grand vol de Cocor",
-   "en": "Cocor's Great Flight"
+  "version": "0.1.0",
+  "lang": "zh",
+  "note": "Quête de Barza dans le monde chinois. Répliques en chinois simplifié, tutoiement (你), sans forme genrée pour l’utilisateur. Répliques des boss d’Apprendre : la réplique « defi » est celle d’apprendre-chinois.md (APP_ZH), les trois autres humeurs sont de nouvelles répliques. Le frère de Barza est désigné par 兄弟, faute de savoir s’il est aîné ou cadet (à trancher avec un natif).",
+  "review": {
+    "status": "doute",
+    "note": "Relecture indépendante (non native) à faire. Validation native souhaitable."
   },
-  "brother": "Cocor",
-  "defiBarza": {
-   "text": "我在找我的兄弟。你让我过去吗？",
-   "fr": "Je cherche mon frère. Tu me laisses passer ?",
-   "en": "I'm looking for my brother. Will you let me pass?"
-  },
-  "defiBoss": {
-   "text": "那就让我看看你会什么！",
-   "fr": "Alors montre-moi ce que tu sais !",
-   "en": "Then show me what you know!"
-  },
-  "finale": {
-   "text": "你在这儿！我现在也会说中文了。",
-   "fr": "Te voilà ! Moi aussi, je parle chinois maintenant.",
-   "en": "There you are! I speak Chinese now too."
-  }
- },
- "cities": [
-  {
-   "stage": "pekin",
-   "superBoss": {
-    "id": "nian",
-    "name": "Nián",
-    "lines": {
-     "defi": {
-      "text": "我是年！我怕红色，也怕鞭炮的声音。你怕什么？",
-      "fr": "Je suis Nián ! J’ai peur du rouge et du bruit des pétards. Et toi, de quoi as-tu peur ?",
-      "en": "I'm Nián! I'm afraid of red and of the noise of firecrackers. And you, what are you afraid of?"
-     },
-     "moqueur": {
-      "text": "不对！红灯笼，红对联……我都不敢看！",
-      "fr": "Faux ! Les lanternes rouges, les vœux rouges sur les portes… je n’ose pas regarder !",
-      "en": "Wrong! Red lanterns, red couplets on the doors… I don't dare look!"
-     },
-     "touche": {
-      "text": "哎呀！我的尾巴上有红布！",
-      "fr": "Oh ! Il y a un tissu rouge à ma queue !",
-      "en": "Oh! There's a red cloth tied to my tail!"
-     },
-     "vaincu": {
-      "text": "好，好！我走了。你的兄弟往西安去了，去城墙那边找吧。",
-      "fr": "Bon, bon ! Je m’en vais. Ton frère est parti vers Xī’ān, cherche du côté des remparts.",
-      "en": "All right, all right! I'm going. Your brother went towards Xi'an, look around the city walls."
-     }
-    },
-    "place": {
-     "fr": "les hutongs de Pékin, la nuit du Nouvel An",
-     "en": "the hutong alleys of Beijing, on New Year's night"
-    }
-   },
-   "apprendreBoss": {
-    "id": "yutu",
-    "name": "Yùtù",
-    "lines": {
-     "defi": {
-      "text": "月亮上有什么？你知道吗？我知道，你呢？",
-      "fr": "Qu’y a-t-il sur la Lune ? Tu le sais ? Moi oui, et toi ?",
-      "en": "What is there on the Moon? Do you know? I do, and you?"
-     },
-     "moqueur": {
-      "text": "错了！“你呢？”是“你怎么样”的意思。我问你，你要回答！",
-      "fr": "Faux ! « 你呢？ » veut dire « et toi ? ». C’est moi qui te pose la question, à toi de répondre !",
-      "en": "Wrong! “你呢?” means “and you?”. I'm asking you, so you must answer!"
-     },
-     "touche": {
-      "text": "哎哟！我的药杵掉了！",
-      "fr": "Aïe ! Mon pilon est tombé !",
-      "en": "Ouch! My pestle fell!"
-     },
-     "vaincu": {
-      "text": "好！你回答得很好。月亮上有一只兔子，那就是我！",
-      "fr": "Bravo ! Tu as bien répondu. Sur la Lune, il y a un lapin : c’est moi !",
-      "en": "Well done! You answered well. There's a rabbit on the Moon: that's me!"
-     }
-    },
-    "topic": {
-     "fr": "Pékin · questions (吗, 呢, 什么)",
-     "en": "Beijing · questions (吗, 呢, 什么)"
-    }
-   },
-   "souvenir": {
-    "id": "hongbao",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "story": {
     "title": {
-     "fr": "Une enveloppe rouge (hongbao)",
-     "en": "A red envelope (hongbao)"
+      "fr": "Le grand vol de Cocor",
+      "en": "Cocor's Great Flight",
+      "es": "El gran vuelo de Cocor",
+      "de": "Cocors großer Flug",
+      "it": "Il grande volo di Cocor",
+      "ru": "Великий полёт Cocor",
+      "pl": "Wielki lot Cocora"
+    },
+    "brother": "Cocor",
+    "defiBarza": {
+      "text": "我在找我的兄弟。你让我过去吗？",
+      "fr": "Je cherche mon frère. Tu me laisses passer ?",
+      "en": "I'm looking for my brother. Will you let me pass?",
+      "es": "Busco a mi hermano. ¿Me dejas pasar?",
+      "de": "Ich suche meinen Bruder. Lässt du mich vorbei?",
+      "it": "Cerco mio fratello. Mi lasci passare?",
+      "ru": "Я ищу своего брата. Ты пропустишь меня?",
+      "pl": "Szukam brata. Przepuścisz mnie?"
+    },
+    "defiBoss": {
+      "text": "那就让我看看你会什么！",
+      "fr": "Alors montre-moi ce que tu sais !",
+      "en": "Then show me what you know!",
+      "es": "¡Entonces enséñame lo que sabes!",
+      "de": "Dann zeig mir, was du kannst!",
+      "it": "Allora fammi vedere cosa sai fare!",
+      "ru": "Тогда покажи мне, что ты умеешь!",
+      "pl": "Pokaż mi więc, co potrafisz!"
+    },
+    "finale": {
+      "text": "你在这儿！我现在也会说中文了。",
+      "fr": "Te voilà ! Moi aussi, je parle chinois maintenant.",
+      "en": "There you are! I speak Chinese now too.",
+      "es": "¡Aquí estás! Yo también hablo chino ahora.",
+      "de": "Da bist du ja! Ich spreche jetzt auch Chinesisch.",
+      "it": "Eccoti! Anch'io ora parlo cinese.",
+      "ru": "Вот ты где! Я теперь тоже говорю по-китайски.",
+      "pl": "Oto jesteś! Ja też mówię już po chińsku."
     }
-   }
   },
-  {
-   "stage": "xian",
-   "superBoss": {
-    "id": "huli",
-    "name": "Jiǔwěihú",
-    "lines": {
-     "defi": {
-      "text": "我是九尾狐。我有九条尾巴，也有九个问题。第一个：你叫什么名字？",
-      "fr": "Je suis Jiǔwěihú. J’ai neuf queues et neuf questions. La première : comment t’appelles-tu ?",
-      "en": "I'm Jiǔwěihú. I have nine tails and nine questions. The first one: what's your name?"
-     },
-     "moqueur": {
-      "text": "不对！我有九条尾巴，不是八条，也不是十条！",
-      "fr": "Faux ! J’ai neuf queues, pas huit, pas dix non plus !",
-      "en": "Wrong! I have nine tails, not eight, and not ten either!"
-     },
-     "touche": {
-      "text": "哎哟！我的一条尾巴！",
-      "fr": "Aïe ! Une de mes queues !",
-      "en": "Ouch! One of my tails!"
-     },
-     "vaincu": {
-      "text": "好，你真聪明！你的兄弟去成都了。",
-      "fr": "Bravo, tu es malin ! Ton frère est parti pour Chéngdū.",
-      "en": "Well done, you're clever! Your brother has gone to Chengdu."
-     }
+  "cities": [
+    {
+      "stage": "pekin",
+      "superBoss": {
+        "id": "nian",
+        "name": "Nián",
+        "lines": {
+          "defi": {
+            "text": "我是年！我怕红色，也怕鞭炮的声音。你怕什么？",
+            "fr": "Je suis Nián ! J’ai peur du rouge et du bruit des pétards. Et toi, de quoi as-tu peur ?",
+            "en": "I'm Nián! I'm afraid of red and of the noise of firecrackers. And you, what are you afraid of?",
+            "es": "¡Soy Nián! Tengo miedo del rojo y del ruido de los petardos. ¿Y tú, de qué tienes miedo?",
+            "de": "Ich bin Nián! Ich habe Angst vor Rot und vor dem Knall der Knallkörper. Und wovor hast du Angst?",
+            "it": "Sono Nián! Ho paura del rosso e del rumore dei petardi. E tu, di cosa hai paura?",
+            "ru": "Я Nián! Я боюсь красного и звука хлопушек. А ты чего боишься?",
+            "pl": "Jestem Nián! Boję się czerwieni i huku petard. A ty, czego się boisz?"
+          },
+          "moqueur": {
+            "text": "不对！红灯笼，红对联……我都不敢看！",
+            "fr": "Faux ! Les lanternes rouges, les vœux rouges sur les portes… je n’ose pas regarder !",
+            "en": "Wrong! Red lanterns, red couplets on the doors… I don't dare look!",
+            "es": "¡Falso! Los farolillos rojos, los deseos rojos en las puertas… ¡no me atrevo a mirarlos!",
+            "de": "Falsch! Die roten Laternen, die roten Glückwunschspruchbänder an den Türen … ich traue mich gar nicht hinzusehen!",
+            "it": "Sbagliato! Le lanterne rosse, i distici rossi sulle porte… non oso nemmeno guardarli!",
+            "ru": "Неверно! Красные фонарики, красные парные надписи на дверях… я не смею на них смотреть!",
+            "pl": "Źle! Czerwone lampiony, czerwone życzenia na drzwiach… Nie śmiem na to patrzeć!"
+          },
+          "touche": {
+            "text": "哎呀！我的尾巴上有红布！",
+            "fr": "Oh ! Il y a un tissu rouge à ma queue !",
+            "en": "Oh! There's a red cloth tied to my tail!",
+            "es": "¡Oh! ¡Hay una tela roja en mi cola!",
+            "de": "Oh! An meinem Schwanz hängt ein roter Stofffetzen!",
+            "it": "Oh! C'è un pezzo di stoffa rossa sulla mia coda!",
+            "ru": "Ой! У меня на хвосте красная ткань!",
+            "pl": "Ojej! Mam czerwony materiał na ogonie!"
+          },
+          "vaincu": {
+            "text": "好，好！我走了。你的兄弟往西安去了，去城墙那边找吧。",
+            "fr": "Bon, bon ! Je m’en vais. Ton frère est parti vers Xī’ān, cherche du côté des remparts.",
+            "en": "All right, all right! I'm going. Your brother went towards Xi'an, look around the city walls.",
+            "es": "¡Bueno, bueno! Me voy. Tu hermano se fue hacia Xī'ān, búscalo por la zona de las murallas.",
+            "de": "Gut, gut! Ich gehe schon. Dein Bruder ist nach Xī'ān gezogen, such ihn bei der Stadtmauer.",
+            "it": "Va bene, va bene! Me ne vado. Tuo fratello è partito verso Xī'ān, cercalo dalle parti delle mura.",
+            "ru": "Ладно, ладно! Я ухожу. Твой брат ушёл в сторону Xī'ān, ищи у городских стен.",
+            "pl": "Dobra, dobra! Odchodzę. Twój brat poszedł w stronę Xī'ān, szukaj przy murach miejskich."
+          }
+        },
+        "place": {
+          "fr": "les hutongs de Pékin, la nuit du Nouvel An",
+          "en": "the hutong alleys of Beijing, on New Year's night",
+          "es": "los hutongs de Pekín, en la noche de Año Nuevo",
+          "de": "die Hutongs von Peking in der Neujahrsnacht",
+          "it": "gli hutong di Pechino, la notte di Capodanno",
+          "ru": "хутуны Пекина в новогоднюю ночь",
+          "pl": "hutongi Pekinu w noc noworoczną"
+        }
+      },
+      "apprendreBoss": {
+        "id": "yutu",
+        "name": "Yùtù",
+        "lines": {
+          "defi": {
+            "text": "月亮上有什么？你知道吗？我知道，你呢？",
+            "fr": "Qu’y a-t-il sur la Lune ? Tu le sais ? Moi oui, et toi ?",
+            "en": "What is there on the Moon? Do you know? I do, and you?",
+            "es": "¿Qué hay en la Luna? ¿Lo sabes? Yo sí, ¿y tú?",
+            "de": "Was ist auf dem Mond? Weißt du es? Ich weiß es, und du?",
+            "it": "Che cosa c'è sulla Luna? Lo sai? Io sì, e tu?",
+            "ru": "Что есть на Луне? Ты знаешь? Я знаю, а ты?",
+            "pl": "Co jest na Księżycu? Wiesz? Ja wiem, a ty?"
+          },
+          "moqueur": {
+            "text": "错了！“你呢？”是“你怎么样”的意思。我问你，你要回答！",
+            "fr": "Faux ! « 你呢？ » veut dire « et toi ? ». C’est moi qui te pose la question, à toi de répondre !",
+            "en": "Wrong! “你呢?” means “and you?”. I'm asking you, so you must answer!",
+            "es": "¡Falso! «你呢？» significa «¿y tú?». ¡Soy yo quien te pregunta, te toca responder!",
+            "de": "Falsch! „你呢？“ bedeutet „und du?“. Ich stelle dir die Frage, du musst antworten!",
+            "it": "Sbagliato! « 你呢？ » significa « e tu? ». Sono io a farti la domanda, tocca a te rispondere!",
+            "ru": "Неверно! «你呢？» означает «а ты?». Вопрос задаю я, а отвечать должен ты!",
+            "pl": "Źle! „你呢？” znaczy „a ty?”. To ja zadaję ci pytanie, to ty masz odpowiedzieć!"
+          },
+          "touche": {
+            "text": "哎哟！我的药杵掉了！",
+            "fr": "Aïe ! Mon pilon est tombé !",
+            "en": "Ouch! My pestle fell!",
+            "es": "¡Ay! ¡Se me ha caído el mortero!",
+            "de": "Autsch! Mein Stößel ist heruntergefallen!",
+            "it": "Ahi! Mi è caduto il pestello!",
+            "ru": "Ай! Моя ступка с пестиком упала!",
+            "pl": "Auć! Spadł mi tłuczek!"
+          },
+          "vaincu": {
+            "text": "好！你回答得很好。月亮上有一只兔子，那就是我！",
+            "fr": "Bravo ! Tu as bien répondu. Sur la Lune, il y a un lapin : c’est moi !",
+            "en": "Well done! You answered well. There's a rabbit on the Moon: that's me!",
+            "es": "¡Bravo! Has respondido bien. En la Luna hay un conejo: ¡soy yo!",
+            "de": "Bravo! Du hast gut geantwortet. Auf dem Mond gibt es einen Hasen: das bin ich!",
+            "it": "Bravo! Hai risposto bene. Sulla Luna c'è un coniglio: sono io!",
+            "ru": "Отлично! Ты хорошо ответил. На Луне живёт кролик: это я!",
+            "pl": "Brawo! Odpowiedziałeś dobrze. Na Księżycu jest królik: to ja!"
+          }
+        },
+        "topic": {
+          "fr": "Pékin · questions (吗, 呢, 什么)",
+          "en": "Beijing · questions (吗, 呢, 什么)",
+          "es": "Pekín · preguntas (吗, 呢, 什么)",
+          "de": "Peking · Fragen (吗, 呢, 什么)",
+          "it": "Pechino · domande (吗, 呢, 什么)",
+          "ru": "Пекин · вопросы (吗, 呢, 什么)",
+          "pl": "Pekin · pytania (吗, 呢, 什么)"
+        }
+      },
+      "souvenir": {
+        "id": "hongbao",
+        "title": {
+          "fr": "Une enveloppe rouge (hongbao)",
+          "en": "A red envelope (hongbao)",
+          "es": "Un sobre rojo (hongbao)",
+          "de": "Ein roter Umschlag (Hongbao)",
+          "it": "Una busta rossa (hongbao)",
+          "ru": "Красный конверт (хунбао)",
+          "pl": "Czerwona koperta (hongbao)"
+        }
+      }
     },
-    "place": {
-     "fr": "les remparts de Xī’ān, au crépuscule",
-     "en": "the city walls of Xi'an, at dusk"
-    }
-   },
-   "apprendreBoss": {
-    "id": "taotie",
-    "name": "Tāotiè",
-    "lines": {
-     "defi": {
-      "text": "我要吃十个包子，喝八杯茶！这本书也好吃吗？",
-      "fr": "Je veux manger dix petits pains farcis et boire huit tasses de thé ! Et ce livre, il est bon aussi ?",
-      "en": "I want to eat ten stuffed buns and drink eight cups of tea! And this book, is it tasty too?"
-     },
-     "moqueur": {
-      "text": "错了！书要用“本”，茶要用“杯”，包子要用“个”！",
-      "fr": "Faux ! Il faut « 本 » pour un livre, « 杯 » pour le thé, « 个 » pour un petit pain !",
-      "en": "Wrong! You need “本” for a book, “杯” for tea, and “个” for a bun!"
-     },
-     "touche": {
-      "text": "哎哟！我的包子！",
-      "fr": "Aïe ! Mes petits pains !",
-      "en": "Ouch! My buns!"
-     },
-     "vaincu": {
-      "text": "好！你数得很对。我吃饱了，谢谢你！",
-      "fr": "Bravo ! Tu as bien compté. Je suis rassasié, merci !",
-      "en": "Well done! You counted correctly. I'm full, thank you!"
-     }
+    {
+      "stage": "xian",
+      "superBoss": {
+        "id": "huli",
+        "name": "Jiǔwěihú",
+        "lines": {
+          "defi": {
+            "text": "我是九尾狐。我有九条尾巴，也有九个问题。第一个：你叫什么名字？",
+            "fr": "Je suis Jiǔwěihú. J’ai neuf queues et neuf questions. La première : comment t’appelles-tu ?",
+            "en": "I'm Jiǔwěihú. I have nine tails and nine questions. The first one: what's your name?",
+            "es": "Soy Jiǔwěihú. Tengo nueve colas y nueve preguntas. La primera: ¿cómo te llamas?",
+            "de": "Ich bin Jiǔwěihú. Ich habe neun Schwänze und neun Fragen. Die erste: Wie heißt du?",
+            "it": "Sono Jiǔwěihú. Ho nove code e nove domande. La prima: come ti chiami?",
+            "ru": "Я Jiǔwěihú. У меня девять хвостов и девять вопросов. Первый: как тебя зовут?",
+            "pl": "Jestem Jiǔwěihú. Mam dziewięć ogonów i dziewięć pytań. Pierwsze: jak masz na imię?"
+          },
+          "moqueur": {
+            "text": "不对！我有九条尾巴，不是八条，也不是十条！",
+            "fr": "Faux ! J’ai neuf queues, pas huit, pas dix non plus !",
+            "en": "Wrong! I have nine tails, not eight, and not ten either!",
+            "es": "¡Falso! Tengo nueve colas, ¡ni ocho ni diez!",
+            "de": "Falsch! Ich habe neun Schwänze, nicht acht und auch nicht zehn!",
+            "it": "Sbagliato! Ho nove code, non otto, e nemmeno dieci!",
+            "ru": "Неверно! У меня девять хвостов, не восемь и не десять!",
+            "pl": "Źle! Mam dziewięć ogonów, nie osiem, ani też nie dziesięć!"
+          },
+          "touche": {
+            "text": "哎哟！我的一条尾巴！",
+            "fr": "Aïe ! Une de mes queues !",
+            "en": "Ouch! One of my tails!",
+            "es": "¡Ay! ¡Una de mis colas!",
+            "de": "Autsch! Einer meiner Schwänze!",
+            "it": "Ahi! Una delle mie code!",
+            "ru": "Ай! Один из моих хвостов!",
+            "pl": "Auć! Jeden z moich ogonów!"
+          },
+          "vaincu": {
+            "text": "好，你真聪明！你的兄弟去成都了。",
+            "fr": "Bravo, tu es malin ! Ton frère est parti pour Chéngdū.",
+            "en": "Well done, you're clever! Your brother has gone to Chengdu.",
+            "es": "¡Bravo, qué listo eres! Tu hermano se fue a Chéngdū.",
+            "de": "Bravo, du bist klug! Dein Bruder ist nach Chéngdū gegangen.",
+            "it": "Bravo, sei sveglio! Tuo fratello è partito per Chéngdū.",
+            "ru": "Отлично, ты смышлёный! Твой брат ушёл в Chéngdū.",
+            "pl": "Brawo, masz głowę na karku! Twój brat wyruszył do Chéngdū."
+          }
+        },
+        "place": {
+          "fr": "les remparts de Xī’ān, au crépuscule",
+          "en": "the city walls of Xi'an, at dusk",
+          "es": "las murallas de Xī'ān, al atardecer",
+          "de": "die Stadtmauer von Xī'ān in der Abenddämmerung",
+          "it": "le mura di Xī'ān, al crepuscolo",
+          "ru": "городские стены Xī'ān на закате",
+          "pl": "mury miejskie Xī'ān o zmierzchu"
+        }
+      },
+      "apprendreBoss": {
+        "id": "taotie",
+        "name": "Tāotiè",
+        "lines": {
+          "defi": {
+            "text": "我要吃十个包子，喝八杯茶！这本书也好吃吗？",
+            "fr": "Je veux manger dix petits pains farcis et boire huit tasses de thé ! Et ce livre, il est bon aussi ?",
+            "en": "I want to eat ten stuffed buns and drink eight cups of tea! And this book, is it tasty too?",
+            "es": "¡Quiero comer diez bollos rellenos y beber ocho tazas de té! Y este libro, ¿también está bueno?",
+            "de": "Ich will zehn gefüllte Teigtaschen essen und acht Tassen Tee trinken! Und ist dieses Buch auch lecker?",
+            "it": "Voglio mangiare dieci panini ripieni e bere otto tazze di tè! E questo libro, è buono anche lui?",
+            "ru": "Я хочу съесть десять булочек с начинкой и выпить восемь чашек чая! А эта книга тоже вкусная?",
+            "pl": "Chcę zjeść dziesięć nadziewanych bułeczek i wypić osiem filiżanek herbaty! A ta książka też jest smaczna?"
+          },
+          "moqueur": {
+            "text": "错了！书要用“本”，茶要用“杯”，包子要用“个”！",
+            "fr": "Faux ! Il faut « 本 » pour un livre, « 杯 » pour le thé, « 个 » pour un petit pain !",
+            "en": "Wrong! You need “本” for a book, “杯” for tea, and “个” for a bun!",
+            "es": "¡Falso! ¡Para un libro se usa «本», para el té «杯», para un bollo «个»!",
+            "de": "Falsch! Für ein Buch braucht man „本“, für Tee „杯“, für eine Teigtasche „个“!",
+            "it": "Sbagliato! Per un libro ci vuole « 本 », per il tè « 杯 », per un panino « 个 »!",
+            "ru": "Неверно! Для книги нужно «本», для чая — «杯», для булочки — «个»!",
+            "pl": "Źle! Do książki używa się „本”, do herbaty „杯”, do bułeczki „个”!"
+          },
+          "touche": {
+            "text": "哎哟！我的包子！",
+            "fr": "Aïe ! Mes petits pains !",
+            "en": "Ouch! My buns!",
+            "es": "¡Ay! ¡Mis bollos!",
+            "de": "Autsch! Meine Teigtaschen!",
+            "it": "Ahi! I miei panini!",
+            "ru": "Ай! Мои булочки!",
+            "pl": "Auć! Moje bułeczki!"
+          },
+          "vaincu": {
+            "text": "好！你数得很对。我吃饱了，谢谢你！",
+            "fr": "Bravo ! Tu as bien compté. Je suis rassasié, merci !",
+            "en": "Well done! You counted correctly. I'm full, thank you!",
+            "es": "¡Bravo! Has contado bien. ¡Estoy lleno, gracias!",
+            "de": "Bravo! Du hast richtig gezählt. Ich bin satt, danke!",
+            "it": "Bravo! Hai contato bene. Sono sazio, grazie!",
+            "ru": "Отлично! Ты хорошо посчитал. Я наелся, спасибо!",
+            "pl": "Brawo! Dobrze policzone. Jestem syty, dziękuję!"
+          }
+        },
+        "topic": {
+          "fr": "Xī’ān · classificateurs (个, 本, 杯)",
+          "en": "Xi'an · measure words (个, 本, 杯)",
+          "es": "Xī'ān · clasificadores (个, 本, 杯)",
+          "de": "Xī'ān · Zählwörter (个, 本, 杯)",
+          "it": "Xī'ān · classificatori (个, 本, 杯)",
+          "ru": "Xī'ān · счётные слова (个, 本, 杯)",
+          "pl": "Xī'ān · klasyfikatory (个, 本, 杯)"
+        }
+      },
+      "souvenir": {
+        "id": "cavalier",
+        "title": {
+          "fr": "Un petit cavalier en argile",
+          "en": "A little clay horseman",
+          "es": "Un pequeño jinete de arcilla",
+          "de": "Ein kleiner Reiter aus Ton",
+          "it": "Un piccolo cavaliere di argilla",
+          "ru": "Маленький глиняный всадник",
+          "pl": "Mały gliniany jeździec"
+        }
+      }
     },
-    "topic": {
-     "fr": "Xī’ān · classificateurs (个, 本, 杯)",
-     "en": "Xi'an · measure words (个, 本, 杯)"
-    }
-   },
-   "souvenir": {
-    "id": "cavalier",
-    "title": {
-     "fr": "Un petit cavalier en argile",
-     "en": "A little clay horseman"
-    }
-   }
-  },
-  {
-   "stage": "chengdu",
-   "superBoss": {
-    "id": "pixiu",
-    "name": "Píxiū",
-    "lines": {
-     "defi": {
-      "text": "我是貔貅。我吃金子，从来不还。你有多少钱？",
-      "fr": "Je suis Píxiū. Je mange l’or et je ne le rends jamais. Combien as-tu d’argent ?",
-      "en": "I'm Píxiū. I eat gold and never give it back. How much money do you have?"
-     },
-     "moqueur": {
-      "text": "错了！我不小气，我只是在“保管”。",
-      "fr": "Faux ! Je ne suis pas radin, je « garde », c’est tout.",
-      "en": "Wrong! I'm not stingy, I'm just “keeping it safe”."
-     },
-     "touche": {
-      "text": "哎呀！我的金子掉了一块！",
-      "fr": "Oh ! J’ai perdu un morceau d’or !",
-      "en": "Oh! I dropped a piece of gold!"
-     },
-     "vaincu": {
-      "text": "好吧，给你一块金子。你的兄弟去桂林了，那里有很多山。",
-      "fr": "Bon, je te donne un morceau d’or. Ton frère est allé à Guìlín, où il y a beaucoup de montagnes.",
-      "en": "Fine, here's a piece of gold. Your brother has gone to Guilin, where there are many mountains."
-     }
+    {
+      "stage": "chengdu",
+      "superBoss": {
+        "id": "pixiu",
+        "name": "Píxiū",
+        "lines": {
+          "defi": {
+            "text": "我是貔貅。我吃金子，从来不还。你有多少钱？",
+            "fr": "Je suis Píxiū. Je mange l’or et je ne le rends jamais. Combien as-tu d’argent ?",
+            "en": "I'm Píxiū. I eat gold and never give it back. How much money do you have?",
+            "es": "Soy Píxiū. Me como el oro y nunca lo devuelvo. ¿Cuánto dinero tienes?",
+            "de": "Ich bin Píxiū. Ich fresse Gold und gebe es nie zurück. Wie viel Geld hast du?",
+            "it": "Sono Píxiū. Mangio l'oro e non lo restituisco mai. Quanti soldi hai?",
+            "ru": "Я Píxiū. Я ем золото и никогда не возвращаю его. Сколько у тебя денег?",
+            "pl": "Jestem Píxiū. Jem złoto i nigdy go nie oddaję. Ile masz pieniędzy?"
+          },
+          "moqueur": {
+            "text": "错了！我不小气，我只是在“保管”。",
+            "fr": "Faux ! Je ne suis pas radin, je « garde », c’est tout.",
+            "en": "Wrong! I'm not stingy, I'm just “keeping it safe”.",
+            "es": "¡Falso! No soy tacaño, solo lo «guardo».",
+            "de": "Falsch! Ich bin nicht geizig, ich „verwahre“ es nur.",
+            "it": "Sbagliato! Non sono tirchio, io « custodisco », tutto qui.",
+            "ru": "Неверно! Я не скупой, я просто «храню».",
+            "pl": "Źle! Nie jestem skąpy, ja tylko „przechowuję”."
+          },
+          "touche": {
+            "text": "哎呀！我的金子掉了一块！",
+            "fr": "Oh ! J’ai perdu un morceau d’or !",
+            "en": "Oh! I dropped a piece of gold!",
+            "es": "¡Oh! ¡He perdido un trozo de oro!",
+            "de": "Oh! Mir ist ein Stück Gold heruntergefallen!",
+            "it": "Oh! Ho perso un pezzo d'oro!",
+            "ru": "Ой! Я потерял кусочек золота!",
+            "pl": "Ojej! Zgubiłem kawałek złota!"
+          },
+          "vaincu": {
+            "text": "好吧，给你一块金子。你的兄弟去桂林了，那里有很多山。",
+            "fr": "Bon, je te donne un morceau d’or. Ton frère est allé à Guìlín, où il y a beaucoup de montagnes.",
+            "en": "Fine, here's a piece of gold. Your brother has gone to Guilin, where there are many mountains.",
+            "es": "Bueno, te doy un trozo de oro. Tu hermano fue a Guìlín, donde hay muchas montañas.",
+            "de": "Na gut, ich gebe dir ein Stück Gold. Dein Bruder ist nach Guìlín gegangen, wo es viele Berge gibt.",
+            "it": "Va bene, ti do un pezzo d'oro. Tuo fratello è andato a Guìlín, dove ci sono molte montagne.",
+            "ru": "Ладно, дам тебе кусочек золота. Твой брат ушёл в Guìlín, где много гор.",
+            "pl": "Dobrze, dam ci kawałek złota. Twój brat poszedł do Guìlín, gdzie jest dużo gór."
+          }
+        },
+        "place": {
+          "fr": "les maisons de thé de Chéngdū",
+          "en": "the tea houses of Chengdu",
+          "es": "las casas de té de Chéngdū",
+          "de": "die Teehäuser von Chéngdū",
+          "it": "le case da tè di Chéngdū",
+          "ru": "чайные домики Chéngdū",
+          "pl": "herbaciarnie Chéngdū"
+        }
+      },
+      "apprendreBoss": {
+        "id": "jingwei",
+        "name": "Jīngwèi",
+        "lines": {
+          "defi": {
+            "text": "我今天扔了一百块石头！大海还没填满，你已经累了？",
+            "fr": "Aujourd’hui, j’ai jeté cent cailloux ! La mer n’est pas encore comblée, et toi, tu es déjà fatigué ?",
+            "en": "Today I threw a hundred stones! The sea is not filled yet, and you're already tired?",
+            "es": "¡Hoy he tirado cien piedras! El mar aún no está lleno, ¿y tú ya estás cansado?",
+            "de": "Heute habe ich hundert Steine hineingeworfen! Das Meer ist noch nicht aufgefüllt, und du bist schon müde?",
+            "it": "Oggi ho gettato cento sassi! Il mare non è ancora colmato, e tu sei già stanco?",
+            "ru": "Сегодня я бросил сто камней! Море ещё не засыпано, а ты уже устал?",
+            "pl": "Dziś sto kamieni poszło do morza! Morze nie jest jeszcze zasypane, a ty już masz dość?"
+          },
+          "moqueur": {
+            "text": "错了！事情做完了，要说“扔了”，不是只说“扔”！",
+            "fr": "Faux ! Quand c’est fait, on dit « 扔了 », pas seulement « 扔 » !",
+            "en": "Wrong! When it's done, you say “扔了”, not just “扔”!",
+            "es": "¡Falso! Cuando la acción está hecha, se dice «扔了», ¡no solo «扔»!",
+            "de": "Falsch! Wenn etwas erledigt ist, sagt man „扔了“, nicht nur „扔“!",
+            "it": "Sbagliato! Quando l'azione è compiuta, si dice « 扔了 », non solo « 扔 »!",
+            "ru": "Неверно! Когда действие завершено, говорят «扔了», а не просто «扔»!",
+            "pl": "Źle! Gdy czynność jest zakończona, mówi się „扔了”, a nie samo „扔”!"
+          },
+          "touche": {
+            "text": "哎呀！我的石头掉了！",
+            "fr": "Oh ! Mon caillou est tombé !",
+            "en": "Oh! My stone fell!",
+            "es": "¡Oh! ¡Se me ha caído mi piedra!",
+            "de": "Oh! Mein Stein ist heruntergefallen!",
+            "it": "Oh! Mi è caduto il sasso!",
+            "ru": "Ой! Мой камешек упал!",
+            "pl": "Ojej! Spadł mi kamyk!"
+          },
+          "vaincu": {
+            "text": "好！你今天学了很多。我明天再扔一百块！",
+            "fr": "Bravo ! Aujourd’hui, tu as beaucoup appris. Demain, je jetterai encore cent cailloux !",
+            "en": "Well done! You learned a lot today. Tomorrow I'll throw another hundred stones!",
+            "es": "¡Bravo! Hoy has aprendido mucho. ¡Mañana volveré a tirar cien piedras!",
+            "de": "Bravo! Heute hast du viel gelernt. Morgen werfe ich wieder hundert Steine hinein!",
+            "it": "Bravo! Oggi hai imparato molto. Domani getterò ancora cento sassi!",
+            "ru": "Отлично! Сегодня ты многому научился. Завтра я снова брошу сто камней!",
+            "pl": "Brawo! Dziś masz za sobą mnóstwo nauki. Jutro znów rzucę sto kamieni!"
+          }
+        },
+        "topic": {
+          "fr": "Chéngdū · l’action accomplie (了)",
+          "en": "Chengdu · completed actions (了)",
+          "es": "Chéngdū · la acción cumplida (了)",
+          "de": "Chéngdū · die vollendete Handlung (了)",
+          "it": "Chéngdū · l'azione compiuta (了)",
+          "ru": "Chéngdū · завершённое действие (了)",
+          "pl": "Chéngdū · czynność dokonana (了)"
+        }
+      },
+      "souvenir": {
+        "id": "piment",
+        "title": {
+          "fr": "Un piment séché",
+          "en": "A dried chilli",
+          "es": "Un pimiento seco",
+          "de": "Eine getrocknete Chilischote",
+          "it": "Un peperoncino secco",
+          "ru": "Сушёный перец",
+          "pl": "Suszona papryczka"
+        }
+      }
     },
-    "place": {
-     "fr": "les maisons de thé de Chéngdū",
-     "en": "the tea houses of Chengdu"
-    }
-   },
-   "apprendreBoss": {
-    "id": "jingwei",
-    "name": "Jīngwèi",
-    "lines": {
-     "defi": {
-      "text": "我今天扔了一百块石头！大海还没填满，你已经累了？",
-      "fr": "Aujourd’hui, j’ai jeté cent cailloux ! La mer n’est pas encore comblée, et toi, tu es déjà fatigué ?",
-      "en": "Today I threw a hundred stones! The sea is not filled yet, and you're already tired?"
-     },
-     "moqueur": {
-      "text": "错了！事情做完了，要说“扔了”，不是只说“扔”！",
-      "fr": "Faux ! Quand c’est fait, on dit « 扔了 », pas seulement « 扔 » !",
-      "en": "Wrong! When it's done, you say “扔了”, not just “扔”!"
-     },
-     "touche": {
-      "text": "哎呀！我的石头掉了！",
-      "fr": "Oh ! Mon caillou est tombé !",
-      "en": "Oh! My stone fell!"
-     },
-     "vaincu": {
-      "text": "好！你今天学了很多。我明天再扔一百块！",
-      "fr": "Bravo ! Aujourd’hui, tu as beaucoup appris. Demain, je jetterai encore cent cailloux !",
-      "en": "Well done! You learned a lot today. Tomorrow I'll throw another hundred stones!"
-     }
+    {
+      "stage": "guilin",
+      "superBoss": {
+        "id": "qilin",
+        "name": "Qílín",
+        "lines": {
+          "defi": {
+            "text": "我是麒麟。我走路很轻，不会踩弯一根草。你呢？",
+            "fr": "Je suis Qílín. Je marche si doucement que je ne plie pas un brin d’herbe. Et toi ?",
+            "en": "I'm Qílín. I walk so softly I never bend a blade of grass. And you?",
+            "es": "Soy Qílín. Camino tan suavemente que no doblo ni una brizna de hierba. ¿Y tú?",
+            "de": "Ich bin Qílín. Ich gehe so leise, dass ich keinen Grashalm knicke. Und du?",
+            "it": "Sono Qílín. Cammino così piano che non piego un filo d'erba. E tu?",
+            "ru": "Я Qílín. Я хожу так тихо, что не согну и травинки. А ты?",
+            "pl": "Jestem Qílín. Chodzę tak lekko, że nie zegnę ani jednego źdźbła trawy. A ty?"
+          },
+          "moqueur": {
+            "text": "不对！轻轻地走，慢慢地看。你走得太快了！",
+            "fr": "Faux ! Marche doucement, regarde lentement. Tu vas trop vite !",
+            "en": "Wrong! Walk softly, look slowly. You're going too fast!",
+            "es": "¡Falso! Camina despacio, mira con calma. ¡Vas demasiado rápido!",
+            "de": "Falsch! Geh leise, schau langsam. Du gehst viel zu schnell!",
+            "it": "Sbagliato! Cammina piano, guarda lentamente. Vai troppo veloce!",
+            "ru": "Неверно! Ходи тихо, смотри не спеша. Ты идёшь слишком быстро!",
+            "pl": "Źle! Chodź cicho, patrz powoli. Idziesz za szybko!"
+          },
+          "touche": {
+            "text": "哎呀！我的云不见了！",
+            "fr": "Oh ! Mon nuage a disparu !",
+            "en": "Oh! My cloud has vanished!",
+            "es": "¡Oh! ¡Mi nube ha desaparecido!",
+            "de": "Oh! Meine Wolke ist verschwunden!",
+            "it": "Oh! La mia nuvola è sparita!",
+            "ru": "Ой! Моё облако исчезло!",
+            "pl": "Ojej! Moja chmura zniknęła!"
+          },
+          "vaincu": {
+            "text": "你真有礼貌。请过吧。你的兄弟在杭州的西湖边。",
+            "fr": "Tu es vraiment poli. Passe. Ton frère est au bord du lac de l’Ouest, à Hángzhōu.",
+            "en": "You are truly polite. Please pass. Your brother is by West Lake in Hangzhou.",
+            "es": "Eres muy educado. Pasa. Tu hermano está a orillas del Lago del Oeste, en Hángzhōu.",
+            "de": "Du bist wirklich höflich. Geh nur durch. Dein Bruder ist am Westsee in Hángzhōu.",
+            "it": "Sei davvero educato. Puoi passare. Tuo fratello è in riva al Lago dell'Ovest, a Hángzhōu.",
+            "ru": "Ты действительно вежлив. Проходи. Твой брат на берегу Западного озера, в Hángzhōu.",
+            "pl": "Masz naprawdę dobre maniery. Przejdź. Twój brat jest nad Jeziorem Zachodnim w Hángzhōu."
+          }
+        },
+        "place": {
+          "fr": "les pitons de la rivière Lí",
+          "en": "the karst peaks of the Li River",
+          "es": "los picos del río Lí",
+          "de": "die Felsspitzen am Lí-Fluss",
+          "it": "i picchi del fiume Lí",
+          "ru": "пики реки Lí",
+          "pl": "skalne szczyty nad rzeką Lí"
+        }
+      },
+      "apprendreBoss": {
+        "id": "zhulong",
+        "name": "Zhúlóng",
+        "lines": {
+          "defi": {
+            "text": "我不睁眼，天就不亮。昨天我没闭眼，谁都没睡！",
+            "fr": "Si je n’ouvre pas les yeux, le jour ne se lève pas. Hier, je ne les ai pas fermés : personne n’a dormi !",
+            "en": "If I don't open my eyes, the day doesn't break. Yesterday I didn't close them: nobody slept!",
+            "es": "Si no abro los ojos, no amanece. Ayer no los cerré: ¡nadie durmió!",
+            "de": "Wenn ich die Augen nicht öffne, wird es nicht Tag. Gestern habe ich sie nicht geschlossen: Niemand hat geschlafen!",
+            "it": "Se non apro gli occhi, il giorno non sorge. Ieri non li ho chiusi: nessuno ha dormito!",
+            "ru": "Если я не открою глаза, день не наступит. Вчера я не закрывал их: никто не спал!",
+            "pl": "Jeśli nie otworzę oczu, dzień nie zaświta. Wczoraj oczy pozostały otwarte: nikt nie spał!"
+          },
+          "moqueur": {
+            "text": "错了！说昨天的事用“没”，说今天的事用“不”！",
+            "fr": "Faux ! Pour parler d’hier, on dit « 没 » ; pour parler d’aujourd’hui, « 不 » !",
+            "en": "Wrong! For yesterday you use “没”, for today you use “不”!",
+            "es": "¡Falso! Para hablar de ayer se dice «没»; para hablar de hoy, «不»!",
+            "de": "Falsch! Für gestern sagt man „没“, für heute „不“!",
+            "it": "Sbagliato! Per parlare di ieri si dice « 没 »; per parlare di oggi, « 不 »!",
+            "ru": "Неверно! О вчерашнем говорят «没», о сегодняшнем — «不»!",
+            "pl": "Źle! O sprawach wczorajszych mówi się „没”, a o dzisiejszych „不”!"
+          },
+          "touche": {
+            "text": "哎呀！我的眼睛闭上了！",
+            "fr": "Oh ! Mes yeux se sont fermés !",
+            "en": "Oh! My eyes have closed!",
+            "es": "¡Oh! ¡Mis ojos se han cerrado!",
+            "de": "Oh! Meine Augen haben sich geschlossen!",
+            "it": "Oh! I miei occhi si sono chiusi!",
+            "ru": "Ой! Мои глаза закрылись!",
+            "pl": "Ojej! Moje oczy się zamknęły!"
+          },
+          "vaincu": {
+            "text": "好！天亮了！我现在可以睡一会儿。",
+            "fr": "Bravo ! Le jour se lève ! Je peux dormir un moment, maintenant.",
+            "en": "Well done! The day is breaking! Now I can sleep for a while.",
+            "es": "¡Bravo! ¡Amanece! Ahora puedo dormir un rato.",
+            "de": "Bravo! Es wird Tag! Jetzt kann ich ein Weilchen schlafen.",
+            "it": "Bravo! Il giorno sorge! Adesso posso dormire un po'.",
+            "ru": "Отлично! Наступает день! Теперь я могу немного поспать.",
+            "pl": "Brawo! Dzień zaświtał! Teraz mogę się chwilę zdrzemnąć."
+          }
+        },
+        "topic": {
+          "fr": "Guìlín · la négation (不, 没)",
+          "en": "Guilin · negation (不, 没)",
+          "es": "Guìlín · la negación (不, 没)",
+          "de": "Guìlín · die Verneinung (不, 没)",
+          "it": "Guìlín · la negazione (不, 没)",
+          "ru": "Guìlín · отрицание (不, 没)",
+          "pl": "Guìlín · przeczenie (不, 没)"
+        }
+      },
+      "souvenir": {
+        "id": "plume-cormoran",
+        "title": {
+          "fr": "Une plume de cormoran",
+          "en": "A cormorant feather",
+          "es": "Una pluma de cormorán",
+          "de": "Eine Kormoranfeder",
+          "it": "Una piuma di cormorano",
+          "ru": "Перо баклана",
+          "pl": "Pióro kormorana"
+        }
+      }
     },
-    "topic": {
-     "fr": "Chéngdū · l’action accomplie (了)",
-     "en": "Chengdu · completed actions (了)"
-    }
-   },
-   "souvenir": {
-    "id": "piment",
-    "title": {
-     "fr": "Un piment séché",
-     "en": "A dried chilli"
-    }
-   }
-  },
-  {
-   "stage": "guilin",
-   "superBoss": {
-    "id": "qilin",
-    "name": "Qílín",
-    "lines": {
-     "defi": {
-      "text": "我是麒麟。我走路很轻，不会踩弯一根草。你呢？",
-      "fr": "Je suis Qílín. Je marche si doucement que je ne plie pas un brin d’herbe. Et toi ?",
-      "en": "I'm Qílín. I walk so softly I never bend a blade of grass. And you?"
-     },
-     "moqueur": {
-      "text": "不对！轻轻地走，慢慢地看。你走得太快了！",
-      "fr": "Faux ! Marche doucement, regarde lentement. Tu vas trop vite !",
-      "en": "Wrong! Walk softly, look slowly. You're going too fast!"
-     },
-     "touche": {
-      "text": "哎呀！我的云不见了！",
-      "fr": "Oh ! Mon nuage a disparu !",
-      "en": "Oh! My cloud has vanished!"
-     },
-     "vaincu": {
-      "text": "你真有礼貌。请过吧。你的兄弟在杭州的西湖边。",
-      "fr": "Tu es vraiment poli. Passe. Ton frère est au bord du lac de l’Ouest, à Hángzhōu.",
-      "en": "You are truly polite. Please pass. Your brother is by West Lake in Hangzhou."
-     }
+    {
+      "stage": "hangzhou",
+      "superBoss": {
+        "id": "baisu",
+        "name": "Bái Sùzhēn",
+        "lines": {
+          "defi": {
+            "text": "我是白素贞。下雨了，你有伞吗？",
+            "fr": "Je suis Bái Sùzhēn. Il pleut. Tu as un parapluie ?",
+            "en": "I'm Bái Sùzhēn. It's raining. Do you have an umbrella?",
+            "es": "Soy Bái Sùzhēn. Está lloviendo. ¿Tienes paraguas?",
+            "de": "Ich bin Bái Sùzhēn. Es regnet. Hast du einen Regenschirm?",
+            "it": "Sono Bái Sùzhēn. Piove. Hai un ombrello?",
+            "ru": "Я Bái Sùzhēn. Идёт дождь. У тебя есть зонт?",
+            "pl": "Jestem Bái Sùzhēn. Pada deszcz. Masz parasol?"
+          },
+          "moqueur": {
+            "text": "不对！我的伞借给你，你要还给我。别忘了！",
+            "fr": "Faux ! Je te prête mon parapluie, tu me le rendras. Ne l’oublie pas !",
+            "en": "Wrong! I'll lend you my umbrella, and you must give it back. Don't forget!",
+            "es": "¡Falso! Te presto mi paraguas, y me lo devolverás. ¡No lo olvides!",
+            "de": "Falsch! Ich leihe dir meinen Regenschirm, du musst ihn mir zurückgeben. Vergiss es nicht!",
+            "it": "Sbagliato! Ti presto il mio ombrello, me lo restituirai. Non dimenticarlo!",
+            "ru": "Неверно! Я одолжу тебе свой зонт, ты вернёшь его мне. Не забудь!",
+            "pl": "Źle! Pożyczam ci swój parasol, a ty mi go oddasz. Nie zapomnij!"
+          },
+          "touche": {
+            "text": "哎呀！我的伞湿了！",
+            "fr": "Oh ! Mon parapluie est mouillé !",
+            "en": "Oh! My umbrella is wet!",
+            "es": "¡Oh! ¡Mi paraguas está mojado!",
+            "de": "Oh! Mein Regenschirm ist nass!",
+            "it": "Oh! Il mio ombrello è bagnato!",
+            "ru": "Ой! Мой зонт промок!",
+            "pl": "Ojej! Mój parasol jest mokry!"
+          },
+          "vaincu": {
+            "text": "谢谢你还我的伞！你的兄弟往黄山飞去了。山很高，多穿点儿衣服。",
+            "fr": "Merci de m’avoir rendu mon parapluie ! Ton frère s’est envolé vers Huángshān. La montagne est haute, couvre-toi bien.",
+            "en": "Thank you for returning my umbrella! Your brother flew off towards Huangshan. The mountain is high, so wear more clothes.",
+            "es": "¡Gracias por devolverme mi paraguas! Tu hermano voló hacia Huángshān. La montaña es alta, abrígate bien.",
+            "de": "Danke, dass du mir meinen Regenschirm zurückgegeben hast! Dein Bruder ist Richtung Huángshān geflogen. Der Berg ist hoch, zieh dich warm an.",
+            "it": "Grazie di avermi restituito l'ombrello! Tuo fratello è volato verso Huángshān. La montagna è alta, copriti bene.",
+            "ru": "Спасибо, что вернул мне зонт! Твой брат улетел в сторону Huángshān. Гора высокая, оденься потеплее.",
+            "pl": "Dziękuję za zwrot parasola! Twój brat poleciał w stronę Huángshān. Góra jest wysoka, ubierz się ciepło."
+          }
+        },
+        "place": {
+          "fr": "le lac de l’Ouest, sous la pluie",
+          "en": "West Lake, in the rain",
+          "es": "el Lago del Oeste, bajo la lluvia",
+          "de": "der Westsee im Regen",
+          "it": "il Lago dell'Ovest, sotto la pioggia",
+          "ru": "Западное озеро под дождём",
+          "pl": "Jezioro Zachodnie w deszczu"
+        }
+      },
+      "apprendreBoss": {
+        "id": "dapeng",
+        "name": "Dàpéng",
+        "lines": {
+          "defi": {
+            "text": "我比山大，飞得比云更高。谁最厉害？当然是我！",
+            "fr": "Je suis plus grand qu’une montagne, et je vole plus haut encore que les nuages. Qui est le plus fort ? Moi, bien sûr !",
+            "en": "I'm bigger than a mountain, and I fly even higher than the clouds. Who is the strongest? Me, of course!",
+            "es": "Soy más grande que una montaña y vuelo aún más alto que las nubes. ¿Quién es el más fuerte? ¡Yo, por supuesto!",
+            "de": "Ich bin größer als ein Berg und fliege noch höher als die Wolken. Wer ist der Stärkste? Ich natürlich!",
+            "it": "Sono più grande di una montagna e volo ancora più in alto delle nuvole. Chi è il più forte? Io, naturalmente!",
+            "ru": "Я больше горы и лечу выше облаков. Кто сильнее всех? Конечно, я!",
+            "pl": "Jestem większy niż góra i lecę jeszcze wyżej niż chmury. Kto jest najsilniejszy? Oczywiście że ja!"
+          },
+          "moqueur": {
+            "text": "错了！说“A 比 B 大”，我比你大！",
+            "fr": "Faux ! On dit « A 比 B 大 » : je suis plus grand que toi !",
+            "en": "Wrong! You say “A 比 B 大”: I'm bigger than you!",
+            "es": "¡Falso! Se dice «A 比 B 大»: ¡yo soy más grande que tú!",
+            "de": "Falsch! Man sagt „A 比 B 大“: Ich bin größer als du!",
+            "it": "Sbagliato! Si dice « A 比 B 大 »: io sono più grande di te!",
+            "ru": "Неверно! Говорят «A 比 B 大»: я больше тебя!",
+            "pl": "Źle! Mówi się „A 比 B 大”: jestem większy od ciebie!"
+          },
+          "touche": {
+            "text": "哎呀！我的翅膀！",
+            "fr": "Aïe ! Mon aile !",
+            "en": "Ouch! My wing!",
+            "es": "¡Ay! ¡Mi ala!",
+            "de": "Autsch! Mein Flügel!",
+            "it": "Ahi! La mia ala!",
+            "ru": "Ай! Моё крыло!",
+            "pl": "Auć! Moje skrzydło!"
+          },
+          "vaincu": {
+            "text": "好！今天你最厉害。我飞走了！",
+            "fr": "Bravo ! Aujourd’hui, c’est toi le plus fort. Je m’envole !",
+            "en": "Well done! Today you are the strongest. I'm flying away!",
+            "es": "¡Bravo! Hoy el más fuerte eres tú. ¡Me voy volando!",
+            "de": "Bravo! Heute bist du der Stärkste. Ich fliege davon!",
+            "it": "Bravo! Oggi il più forte sei tu. Io volo via!",
+            "ru": "Отлично! Сегодня сильнейший — ты. Я улетаю!",
+            "pl": "Brawo! Dziś ty jesteś górą. Odlatuję!"
+          }
+        },
+        "topic": {
+          "fr": "Hángzhōu · le comparatif (比, 更, 最)",
+          "en": "Hangzhou · comparisons (比, 更, 最)",
+          "es": "Hángzhōu · el comparativo (比, 更, 最)",
+          "de": "Hángzhōu · der Komparativ (比, 更, 最)",
+          "it": "Hángzhōu · il comparativo (比, 更, 最)",
+          "ru": "Hángzhōu · сравнительная степень (比, 更, 最)",
+          "pl": "Hángzhōu · porównanie (比, 更, 最)"
+        }
+      },
+      "souvenir": {
+        "id": "ombrelle",
+        "title": {
+          "fr": "Une ombrelle en papier huilé",
+          "en": "An oiled-paper umbrella",
+          "es": "Una sombrilla de papel aceitado",
+          "de": "Ein Schirm aus Ölpapier",
+          "it": "Un ombrellino di carta oleata",
+          "ru": "Зонтик из промасленной бумаги",
+          "pl": "Parasolka z oliwionego papieru"
+        }
+      }
     },
-    "place": {
-     "fr": "les pitons de la rivière Lí",
-     "en": "the karst peaks of the Li River"
-    }
-   },
-   "apprendreBoss": {
-    "id": "zhulong",
-    "name": "Zhúlóng",
-    "lines": {
-     "defi": {
-      "text": "我不睁眼，天就不亮。昨天我没闭眼，谁都没睡！",
-      "fr": "Si je n’ouvre pas les yeux, le jour ne se lève pas. Hier, je ne les ai pas fermés : personne n’a dormi !",
-      "en": "If I don't open my eyes, the day doesn't break. Yesterday I didn't close them: nobody slept!"
-     },
-     "moqueur": {
-      "text": "错了！说昨天的事用“没”，说今天的事用“不”！",
-      "fr": "Faux ! Pour parler d’hier, on dit « 没 » ; pour parler d’aujourd’hui, « 不 » !",
-      "en": "Wrong! For yesterday you use “没”, for today you use “不”!"
-     },
-     "touche": {
-      "text": "哎呀！我的眼睛闭上了！",
-      "fr": "Oh ! Mes yeux se sont fermés !",
-      "en": "Oh! My eyes have closed!"
-     },
-     "vaincu": {
-      "text": "好！天亮了！我现在可以睡一会儿。",
-      "fr": "Bravo ! Le jour se lève ! Je peux dormir un moment, maintenant.",
-      "en": "Well done! The day is breaking! Now I can sleep for a while."
-     }
+    {
+      "stage": "huangshan",
+      "superBoss": {
+        "id": "fenghuang",
+        "name": "Fènghuáng",
+        "lines": {
+          "defi": {
+            "text": "我是凤凰。我有五种颜色。你说，我的尾巴是什么颜色的？",
+            "fr": "Je suis Fènghuáng. J’ai cinq couleurs. Dis-moi, de quelle couleur est ma queue ?",
+            "en": "I'm Fènghuáng. I have five colours. Tell me, what colour is my tail?",
+            "es": "Soy Fènghuáng. Tengo cinco colores. Dime, ¿de qué color es mi cola?",
+            "de": "Ich bin Fènghuáng. Ich habe fünf Farben. Sag mir, welche Farbe hat mein Schwanz?",
+            "it": "Sono Fènghuáng. Ho cinque colori. Dimmi, di che colore è la mia coda?",
+            "ru": "Я Fènghuáng. У меня пять цветов. Скажи, какого цвета мой хвост?",
+            "pl": "Jestem Fènghuáng. Mam pięć kolorów. Powiedz, jakiego koloru jest mój ogon?"
+          },
+          "moqueur": {
+            "text": "不对！红的、黄的、蓝的、绿的、白的，我都有！",
+            "fr": "Faux ! Rouge, jaune, bleu, vert, blanc : j’ai tout !",
+            "en": "Wrong! Red, yellow, blue, green, white: I have them all!",
+            "es": "¡Falso! Rojo, amarillo, azul, verde, blanco: ¡los tengo todos!",
+            "de": "Falsch! Rot, gelb, blau, grün, weiß: Ich habe alle!",
+            "it": "Sbagliato! Rosso, giallo, blu, verde, bianco: li ho tutti!",
+            "ru": "Неверно! Красный, жёлтый, синий, зелёный, белый: у меня есть все!",
+            "pl": "Źle! Czerwony, żółty, niebieski, zielony, biały: mam wszystkie!"
+          },
+          "touche": {
+            "text": "哎呀！我的一根羽毛！",
+            "fr": "Oh ! Une de mes plumes !",
+            "en": "Oh! One of my feathers!",
+            "es": "¡Oh! ¡Una de mis plumas!",
+            "de": "Oh! Eine meiner Federn!",
+            "it": "Oh! Una delle mie piume!",
+            "ru": "Ой! Одно из моих перьев!",
+            "pl": "Ojej! Moje jedno pióro!"
+          },
+          "vaincu": {
+            "text": "你的眼睛真好！去敦煌吧，你的兄弟在沙漠里。",
+            "fr": "Tu as de bons yeux ! Va à Dūnhuáng, ton frère est dans le désert.",
+            "en": "You have good eyes! Go to Dunhuang, your brother is in the desert.",
+            "es": "¡Tienes buena vista! Ve a Dūnhuáng, tu hermano está en el desierto.",
+            "de": "Du hast gute Augen! Geh nach Dūnhuáng, dein Bruder ist in der Wüste.",
+            "it": "Hai proprio una bella vista! Vai a Dūnhuáng, tuo fratello è nel deserto.",
+            "ru": "У тебя хорошее зрение! Отправляйся в Dūnhuáng, твой брат в пустыне.",
+            "pl": "Masz dobre oczy! Idź do Dūnhuáng, twój brat jest na pustyni."
+          }
+        },
+        "place": {
+          "fr": "la mer de nuages de Huángshān",
+          "en": "the sea of clouds of Huangshan",
+          "es": "el mar de nubes de Huángshān",
+          "de": "das Wolkenmeer von Huángshān",
+          "it": "il mare di nuvole di Huángshān",
+          "ru": "море облаков Huángshān",
+          "pl": "morze chmur Huángshān"
+        }
+      },
+      "apprendreBoss": {
+        "id": "tiangou",
+        "name": "Tiāngǒu",
+        "lines": {
+          "defi": {
+            "text": "我把月亮吞了！要是你答错，你的灯也会被我吞掉！",
+            "fr": "J’ai avalé la Lune ! Si tu te trompes, ta lampe aussi sera avalée !",
+            "en": "I swallowed the Moon! If you answer wrong, your lamp will be swallowed by me too!",
+            "es": "¡Me he tragado la Luna! Si te equivocas, ¡también me tragaré tu lámpara!",
+            "de": "Ich habe den Mond verschluckt! Wenn du falsch antwortest, wird auch deine Lampe verschluckt!",
+            "it": "Ho inghiottito la Luna! Se sbagli risposta, inghiottirò anche la tua lampada!",
+            "ru": "Я проглотил Луну! Если ответишь неправильно, твою лампу я тоже проглочу!",
+            "pl": "Księżyc połknięty! Jeśli się pomylisz, twoja lampa też zostanie połknięta!"
+          },
+          "moqueur": {
+            "text": "错了！“我把灯吞了”，或者“灯被我吞了”，你要看谁做了什么！",
+            "fr": "Faux ! « 我把灯吞了 » ou « 灯被我吞了 » : regarde qui fait quoi !",
+            "en": "Wrong! “我把灯吞了” or “灯被我吞了”: look at who does what!",
+            "es": "¡Falso! «我把灯吞了» o «灯被我吞了»: ¡fíjate en quién hace qué!",
+            "de": "Falsch! „我把灯吞了“ oder „灯被我吞了“: Achte darauf, wer was tut!",
+            "it": "Sbagliato! « 我把灯吞了 » oppure « 灯被我吞了 »: guarda chi fa che cosa!",
+            "ru": "Неверно! Говорят «我把灯吞了» или «灯被我吞了»: смотри, кто что делает!",
+            "pl": "Źle! „我把灯吞了” albo „灯被我吞了”: patrz, kto co robi!"
+          },
+          "touche": {
+            "text": "哎哟！月亮被我吐出来了！",
+            "fr": "Aïe ! J’ai recraché la Lune !",
+            "en": "Ouch! I spat the Moon out!",
+            "es": "¡Ay! ¡He escupido la Luna!",
+            "de": "Autsch! Ich habe den Mond wieder ausgespuckt!",
+            "it": "Ahi! Ho risputato la Luna!",
+            "ru": "Ай! Я выплюнул Луну!",
+            "pl": "Auć! Wypluwam Księżyc!"
+          },
+          "vaincu": {
+            "text": "好！灯还给你。月亮也回到天上去了！",
+            "fr": "Bravo ! Je te rends ta lampe. Et la Lune retourne dans le ciel !",
+            "en": "Well done! I'm giving your lamp back. And the Moon goes back up into the sky!",
+            "es": "¡Bravo! Te devuelvo tu lámpara. ¡Y la Luna vuelve al cielo!",
+            "de": "Bravo! Ich gebe dir deine Lampe zurück. Und der Mond kehrt an den Himmel zurück!",
+            "it": "Bravo! Ti restituisco la lampada. E la Luna torna nel cielo!",
+            "ru": "Отлично! Возвращаю тебе твою лампу. А Луна возвращается на небо!",
+            "pl": "Brawo! Oddaję ci twoją lampę. A Księżyc wraca na niebo!"
+          }
+        },
+        "topic": {
+          "fr": "Huángshān · 把 et 被",
+          "en": "Huangshan · 把 and 被",
+          "es": "Huángshān · 把 y 被",
+          "de": "Huángshān · 把 und 被",
+          "it": "Huángshān · 把 e 被",
+          "ru": "Huángshān · 把 и 被",
+          "pl": "Huángshān · 把 i 被"
+        }
+      },
+      "souvenir": {
+        "id": "pin",
+        "title": {
+          "fr": "Un petit pin de montagne",
+          "en": "A little mountain pine",
+          "es": "Un pequeño pino de montaña",
+          "de": "Eine kleine Bergkiefer",
+          "it": "Un piccolo pino di montagna",
+          "ru": "Маленькая горная сосна",
+          "pl": "Mała górska sosna"
+        }
+      }
     },
-    "topic": {
-     "fr": "Guìlín · la négation (不, 没)",
-     "en": "Guilin · negation (不, 没)"
-    }
-   },
-   "souvenir": {
-    "id": "plume-cormoran",
-    "title": {
-     "fr": "Une plume de cormoran",
-     "en": "A cormorant feather"
-    }
-   }
-  },
-  {
-   "stage": "hangzhou",
-   "superBoss": {
-    "id": "baisu",
-    "name": "Bái Sùzhēn",
-    "lines": {
-     "defi": {
-      "text": "我是白素贞。下雨了，你有伞吗？",
-      "fr": "Je suis Bái Sùzhēn. Il pleut. Tu as un parapluie ?",
-      "en": "I'm Bái Sùzhēn. It's raining. Do you have an umbrella?"
-     },
-     "moqueur": {
-      "text": "不对！我的伞借给你，你要还给我。别忘了！",
-      "fr": "Faux ! Je te prête mon parapluie, tu me le rendras. Ne l’oublie pas !",
-      "en": "Wrong! I'll lend you my umbrella, and you must give it back. Don't forget!"
-     },
-     "touche": {
-      "text": "哎呀！我的伞湿了！",
-      "fr": "Oh ! Mon parapluie est mouillé !",
-      "en": "Oh! My umbrella is wet!"
-     },
-     "vaincu": {
-      "text": "谢谢你还我的伞！你的兄弟往黄山飞去了。山很高，多穿点儿衣服。",
-      "fr": "Merci de m’avoir rendu mon parapluie ! Ton frère s’est envolé vers Huángshān. La montagne est haute, couvre-toi bien.",
-      "en": "Thank you for returning my umbrella! Your brother flew off towards Huangshan. The mountain is high, so wear more clothes."
-     }
+    {
+      "stage": "dunhuang",
+      "superBoss": {
+        "id": "wukong",
+        "name": "Sūn Wùkōng",
+        "lines": {
+          "defi": {
+            "text": "我是孙悟空，我会七十二变！你认识我吗？",
+            "fr": "Je suis Sūn Wùkōng, je connais soixante-douze métamorphoses ! Tu me connais ?",
+            "en": "I'm Sūn Wùkōng, I know seventy-two transformations! Do you know me?",
+            "es": "¡Soy Sūn Wùkōng, conozco setenta y dos transformaciones! ¿Me conoces?",
+            "de": "Ich bin Sūn Wùkōng, ich beherrsche zweiundsiebzig Verwandlungen! Kennst du mich?",
+            "it": "Sono Sūn Wùkōng, conosco settantadue trasformazioni! Mi conosci?",
+            "ru": "Я Sūn Wùkōng, я умею семьдесят два превращения! Ты меня знаешь?",
+            "pl": "Jestem Sūn Wùkōng, znam siedemdziesiąt dwie przemiany! Znasz mnie?"
+          },
+          "moqueur": {
+            "text": "哈哈！我变成了一只小鸟，你没看见！",
+            "fr": "Ha ha ! Je me suis changé en petit oiseau et tu ne m’as pas vu !",
+            "en": "Ha ha! I turned into a little bird and you didn't see me!",
+            "es": "¡Ja, ja! ¡Me he convertido en un pajarito y no me has visto!",
+            "de": "Haha! Ich habe mich in einen kleinen Vogel verwandelt, und du hast mich nicht gesehen!",
+            "it": "Ah ah! Mi sono trasformato in un uccellino e non mi hai visto!",
+            "ru": "Ха-ха! Я превратился в птичку, а ты меня не заметил!",
+            "pl": "Ha ha! Zmieniłem się w małego ptaszka i umknąłem twojemu wzrokowi!"
+          },
+          "touche": {
+            "text": "哎哟！我的金箍棒！",
+            "fr": "Aïe ! Mon bâton !",
+            "en": "Ouch! My staff!",
+            "es": "¡Ay! ¡Mi bastón!",
+            "de": "Autsch! Mein Stab!",
+            "it": "Ahi! Il mio bastone!",
+            "ru": "Ай! Мой посох!",
+            "pl": "Auć! Mój kij!"
+          },
+          "vaincu": {
+            "text": "好，好，我没有耐心了。你的兄弟在鄱阳湖，去找龙王吧！",
+            "fr": "Bon, bon, je n’ai plus de patience. Ton frère est au lac Póyáng, va voir le roi-dragon !",
+            "en": "All right, all right, I've run out of patience. Your brother is at Poyang Lake, go and find the Dragon King!",
+            "es": "Bueno, bueno, ya no tengo paciencia. Tu hermano está en el lago Póyáng, ¡ve a ver al rey dragón!",
+            "de": "Gut, gut, ich habe keine Geduld mehr. Dein Bruder ist am Póyáng-See, geh zum Drachenkönig!",
+            "it": "Va bene, va bene, non ho più pazienza. Tuo fratello è al lago Póyáng, vai dal re drago!",
+            "ru": "Ладно, ладно, у меня не осталось терпения. Твой брат на озере Póyáng, иди к царю-дракону!",
+            "pl": "Dobra, dobra, skończyła mi się cierpliwość. Twój brat jest nad jeziorem Póyáng, idź do Króla Smoków!"
+          }
+        },
+        "place": {
+          "fr": "les dunes de Dūnhuáng",
+          "en": "the dunes of Dunhuang",
+          "es": "las dunas de Dūnhuáng",
+          "de": "die Dünen von Dūnhuáng",
+          "it": "le dune di Dūnhuáng",
+          "ru": "дюны Dūnhuáng",
+          "pl": "wydmy Dūnhuáng"
+        }
+      },
+      "apprendreBoss": {
+        "id": "xiezhi",
+        "name": "Xièzhì",
+        "lines": {
+          "defi": {
+            "text": "虽然我只有一只角，但是我分得清对错。因为我很公平，所以谁错了我就顶谁！",
+            "fr": "Je n’ai qu’une corne, mais je distingue le vrai du faux. Et comme je suis juste, je bouscule celui qui se trompe !",
+            "en": "Although I have only one horn, I can tell right from wrong. And because I'm fair, I butt whoever is wrong!",
+            "es": "Solo tengo un cuerno, pero distingo lo verdadero de lo falso. Y como soy justo, ¡embisto al que se equivoca!",
+            "de": "Ich habe nur ein Horn, aber ich kann Richtig und Falsch unterscheiden. Und weil ich gerecht bin, stoße ich jeden, der sich irrt!",
+            "it": "Ho un solo corno, ma distinguo il giusto dallo sbagliato. E poiché sono giusto, do una cornata a chi sbaglia!",
+            "ru": "У меня всего один рог, но я различаю правду и ложь. А поскольку я справедлив, я бодаю того, кто ошибся!",
+            "pl": "Mam tylko jeden róg, ale odróżniam prawdę od fałszu. A ponieważ jestem sprawiedliwy, kto się myli, tego bodnę!"
+          },
+          "moqueur": {
+            "text": "错了！因为你错了，所以我顶你！你要说“因为……所以……”。",
+            "fr": "Faux ! Comme tu t’es trompé, je te bouscule ! Dis « 因为……所以…… ».",
+            "en": "Wrong! Because you're wrong, I butt you! Say “因为……所以……”.",
+            "es": "¡Falso! Como te has equivocado, ¡te embisto! Di «因为……所以……».",
+            "de": "Falsch! Weil du dich geirrt hast, stoße ich dich! Sag „因为……所以……“.",
+            "it": "Sbagliato! Dato che hai sbagliato, ti do una cornata! Di' « 因为……所以…… ».",
+            "ru": "Неверно! Раз ты ошибся, я тебя бодаю! Скажи «因为……所以……».",
+            "pl": "Źle! Skoro padła błędna odpowiedź, to cię bodnę! Powiedz „因为……所以……”."
+          },
+          "touche": {
+            "text": "哎哟！我的角！",
+            "fr": "Aïe ! Ma corne !",
+            "en": "Ouch! My horn!",
+            "es": "¡Ay! ¡Mi cuerno!",
+            "de": "Autsch! Mein Horn!",
+            "it": "Ahi! Il mio corno!",
+            "ru": "Ай! Мой рог!",
+            "pl": "Auć! Mój róg!"
+          },
+          "vaincu": {
+            "text": "好！虽然你有时候会错，但是你会改。这很好！",
+            "fr": "Bravo ! Même si tu te trompes parfois, tu corriges. C’est très bien !",
+            "en": "Well done! Although you sometimes make mistakes, you correct them. That's very good!",
+            "es": "¡Bravo! Aunque a veces te equivocas, corriges. ¡Eso está muy bien!",
+            "de": "Bravo! Auch wenn du dich manchmal irrst, verbesserst du dich. Das ist sehr gut!",
+            "it": "Bravo! Anche se a volte sbagli, correggi gli errori. È molto bene!",
+            "ru": "Отлично! Даже если ты иногда ошибаешься, ты исправляешься. Это очень хорошо!",
+            "pl": "Brawo! Choć czasem się mylisz, umiesz się poprawić. To bardzo dobrze!"
+          }
+        },
+        "topic": {
+          "fr": "Dūnhuáng · cause et concession (因为…所以, 虽然…但是)",
+          "en": "Dunhuang · cause and concession (因为…所以, 虽然…但是)",
+          "es": "Dūnhuáng · causa y concesión (因为…所以, 虽然…但是)",
+          "de": "Dūnhuáng · Grund und Einräumung (因为…所以, 虽然…但是)",
+          "it": "Dūnhuáng · causa e concessione (因为…所以, 虽然…但是)",
+          "ru": "Dūnhuáng · причина и уступка (因为…所以, 虽然…但是)",
+          "pl": "Dūnhuáng · przyczyna i ustępstwo (因为…所以, 虽然…但是)"
+        }
+      },
+      "souvenir": {
+        "id": "clochette",
+        "title": {
+          "fr": "Une clochette de chameau",
+          "en": "A camel bell",
+          "es": "Una campanilla de camello",
+          "de": "Eine Kamelglocke",
+          "it": "Un campanello di cammello",
+          "ru": "Верблюжий колокольчик",
+          "pl": "Dzwonek wielbłąda"
+        }
+      }
     },
-    "place": {
-     "fr": "le lac de l’Ouest, sous la pluie",
-     "en": "West Lake, in the rain"
+    {
+      "stage": "poyang",
+      "superBoss": {
+        "id": "longwang",
+        "name": "Lóngwáng",
+        "lines": {
+          "defi": {
+            "text": "我是龙王。这个湖是我的。你要找谁？",
+            "fr": "Je suis Lóngwáng. Ce lac est à moi. Qui cherches-tu ?",
+            "en": "I'm Lóngwáng. This lake is mine. Who are you looking for?",
+            "es": "Soy Lóngwáng. Este lago es mío. ¿A quién buscas?",
+            "de": "Ich bin Lóngwáng. Dieser See gehört mir. Wen suchst du?",
+            "it": "Sono Lóngwáng. Questo lago è mio. Chi cerchi?",
+            "ru": "Я Lóngwáng. Это озеро моё. Кого ты ищешь?",
+            "pl": "Jestem Lóngwáng. To jezioro należy do mnie. Kogo szukasz?"
+          },
+          "moqueur": {
+            "text": "不对！雨是我的，云也是我的。你要说清楚！",
+            "fr": "Faux ! La pluie est à moi, les nuages aussi. Parle clairement !",
+            "en": "Wrong! The rain is mine, and the clouds too. Speak clearly!",
+            "es": "¡Falso! La lluvia es mía, las nubes también. ¡Habla claro!",
+            "de": "Falsch! Der Regen gehört mir, die Wolken auch. Sprich deutlich!",
+            "it": "Sbagliato! La pioggia è mia, e anche le nuvole. Parla chiaramente!",
+            "ru": "Неверно! Дождь мой, облака тоже мои. Говори ясно!",
+            "pl": "Źle! Deszcz jest mój, chmury też. Mów jasno!"
+          },
+          "touche": {
+            "text": "哎呀！我的小云散了！",
+            "fr": "Oh ! Mon petit nuage s’est dissipé !",
+            "en": "Oh! My little cloud has scattered!",
+            "es": "¡Oh! ¡Mi nubecilla se ha disipado!",
+            "de": "Oh! Mein Wölkchen hat sich aufgelöst!",
+            "it": "Oh! La mia nuvoletta si è dissolta!",
+            "ru": "Ой! Моё маленькое облако рассеялось!",
+            "pl": "Ojej! Moja chmurka się rozproszyła!"
+          },
+          "vaincu": {
+            "text": "你赢了。你的兄弟就在那边，那个小岛上。去吧，他等你很久了！",
+            "fr": "Tu as gagné. Ton frère est juste là-bas, sur cette petite île. Vas-y, il t’attend depuis longtemps !",
+            "en": "You've won. Your brother is right over there, on that little island. Go, he's been waiting for you a long time!",
+            "es": "Has ganado. Tu hermano está justo allí, en aquella isla pequeña. ¡Ve, te espera desde hace mucho!",
+            "de": "Du hast gewonnen. Dein Bruder ist gleich dort drüben, auf dieser kleinen Insel. Geh nur, er wartet schon lange auf dich!",
+            "it": "Hai vinto. Tuo fratello è proprio là, su quell'isoletta. Vai, ti aspetta da tanto tempo!",
+            "ru": "Ты победил. Твой брат вон там, на том маленьком острове. Иди, он давно тебя ждёт!",
+            "pl": "Wygrana jest twoja. Twój brat jest tuż tam, na tej małej wyspie. Idź, czeka na ciebie od dawna!"
+          }
+        },
+        "place": {
+          "fr": "le lac Póyáng, sous la pluie d’hiver",
+          "en": "Poyang Lake, in the winter rain",
+          "es": "el lago Póyáng, bajo la lluvia de invierno",
+          "de": "der Póyáng-See im Winterregen",
+          "it": "il lago Póyáng, sotto la pioggia d'inverno",
+          "ru": "озеро Póyáng под зимним дождём",
+          "pl": "jezioro Póyáng w zimowym deszczu"
+        }
+      },
+      "apprendreBoss": {
+        "id": "baize",
+        "name": "Báizé",
+        "lines": {
+          "defi": {
+            "text": "天下万物，在下无所不知。阁下可愿赐教一二？……说白了，你行不行？",
+            "fr": "Des êtres de ce monde, je n’ignore rien. Daigneriez-vous m’éclairer ? … Bref : tu sais, ou tu sais pas ?",
+            "en": "Of all the beings in this world, there is nothing I do not know. Would you be so kind as to enlighten me? … In plain words: can you do it or not?",
+            "es": "De los seres de este mundo, nada ignoro. ¿Tendríais a bien ilustrarme? … En resumen: ¿sabes o no sabes?",
+            "de": "Von allen Dingen unter dem Himmel entgeht mir nichts. Würdet Ihr die Güte haben, mich zu belehren? … Klartext: Kannst du es, oder kannst du es nicht?",
+            "it": "Delle cose di questo mondo, non ignoro nulla. Vorrebbe Vossignoria illuminarmi? … Insomma: lo sai, o non lo sai?",
+            "ru": "Нет в этом мире существа, о котором я бы не знал. Не соблаговолите ли вы меня просветить? … Короче: ты можешь или нет?",
+            "pl": "Nie ma na świecie rzeczy, której bym nie znał. Czy zechciałby Pan mnie oświecić? … Krótko mówiąc: umiesz czy nie?"
+          },
+          "moqueur": {
+            "text": "错了！你说得太文了。说白了，就是要说得简单点儿！",
+            "fr": "Faux ! Tu parles de façon trop savante. Bref : dis-le plus simplement !",
+            "en": "Wrong! You speak too formally. In plain words: say it more simply!",
+            "es": "¡Falso! Hablas de forma demasiado culta. En resumen: ¡dilo de forma más sencilla!",
+            "de": "Falsch! Du sprichst zu gestelzt. Klartext: Sag es einfacher!",
+            "it": "Sbagliato! Parli in modo troppo dotto. Insomma: dillo più semplicemente!",
+            "ru": "Неверно! Ты говоришь слишком витиевато. Короче: говори проще!",
+            "pl": "Źle! Mówisz zbyt uczenie. Krótko mówiąc: powiedz to prościej!"
+          },
+          "touche": {
+            "text": "哎呀！我的眼镜！",
+            "fr": "Oh ! Mes lunettes !",
+            "en": "Oh! My glasses!",
+            "es": "¡Oh! ¡Mis gafas!",
+            "de": "Oh! Meine Brille!",
+            "it": "Oh! I miei occhiali!",
+            "ru": "Ой! Мои очки!",
+            "pl": "Ojej! Moje okulary!"
+          },
+          "vaincu": {
+            "text": "好！你行！天下万物我都知道，可是没想到你这么厉害！",
+            "fr": "Bravo ! Tu y arrives ! Je sais tout de ce monde, mais je n’imaginais pas que tu serais si fort !",
+            "en": "Well done! You can do it! I know everything in this world, but I never imagined you'd be this good!",
+            "es": "¡Bravo! ¡Puedes! Lo sé todo de este mundo, ¡pero no imaginaba que fueras tan fuerte!",
+            "de": "Bravo! Du kannst es! Ich weiß alles auf dieser Welt, aber ich hätte nicht gedacht, dass du so stark bist!",
+            "it": "Bravo! Ce la fai! Io so tutto di questo mondo, ma non immaginavo che saresti stato così forte!",
+            "ru": "Отлично! Ты можешь! Я знаю всё на свете, но не думал, что ты окажешься таким сильным!",
+            "pl": "Brawo! Potrafisz! Znam wszystko na tym świecie, ale nie przypuszczałem, że tak dobrze ci pójdzie!"
+          }
+        },
+        "topic": {
+          "fr": "Lac Póyáng · chengyu et registres",
+          "en": "Poyang Lake · chengyu and registers",
+          "es": "Lago Póyáng · chengyu y registros",
+          "de": "Póyáng-See · Chengyu und Sprachregister",
+          "it": "Lago Póyáng · chengyu e registri",
+          "ru": "Озеро Póyáng · чэнъюй и регистры речи",
+          "pl": "Jezioro Póyáng · chengyu i rejestry"
+        }
+      },
+      "souvenir": {
+        "id": "bague",
+        "title": {
+          "fr": "Une bague d’oiseau",
+          "en": "A bird ring",
+          "es": "Una anilla de ave",
+          "de": "Ein Vogelring",
+          "it": "Un anello da uccello",
+          "ru": "Кольцо для птицы",
+          "pl": "Obrączka ptasia"
+        }
+      }
     }
-   },
-   "apprendreBoss": {
-    "id": "dapeng",
-    "name": "Dàpéng",
-    "lines": {
-     "defi": {
-      "text": "我比山大，飞得比云更高。谁最厉害？当然是我！",
-      "fr": "Je suis plus grand qu’une montagne, et je vole plus haut encore que les nuages. Qui est le plus fort ? Moi, bien sûr !",
-      "en": "I'm bigger than a mountain, and I fly even higher than the clouds. Who is the strongest? Me, of course!"
-     },
-     "moqueur": {
-      "text": "错了！说“A 比 B 大”，我比你大！",
-      "fr": "Faux ! On dit « A 比 B 大 » : je suis plus grand que toi !",
-      "en": "Wrong! You say “A 比 B 大”: I'm bigger than you!"
-     },
-     "touche": {
-      "text": "哎呀！我的翅膀！",
-      "fr": "Aïe ! Mon aile !",
-      "en": "Ouch! My wing!"
-     },
-     "vaincu": {
-      "text": "好！今天你最厉害。我飞走了！",
-      "fr": "Bravo ! Aujourd’hui, c’est toi le plus fort. Je m’envole !",
-      "en": "Well done! Today you are the strongest. I'm flying away!"
-     }
-    },
-    "topic": {
-     "fr": "Hángzhōu · le comparatif (比, 更, 最)",
-     "en": "Hangzhou · comparisons (比, 更, 最)"
-    }
-   },
-   "souvenir": {
-    "id": "ombrelle",
-    "title": {
-     "fr": "Une ombrelle en papier huilé",
-     "en": "An oiled-paper umbrella"
-    }
-   }
-  },
-  {
-   "stage": "huangshan",
-   "superBoss": {
-    "id": "fenghuang",
-    "name": "Fènghuáng",
-    "lines": {
-     "defi": {
-      "text": "我是凤凰。我有五种颜色。你说，我的尾巴是什么颜色的？",
-      "fr": "Je suis Fènghuáng. J’ai cinq couleurs. Dis-moi, de quelle couleur est ma queue ?",
-      "en": "I'm Fènghuáng. I have five colours. Tell me, what colour is my tail?"
-     },
-     "moqueur": {
-      "text": "不对！红的、黄的、蓝的、绿的、白的，我都有！",
-      "fr": "Faux ! Rouge, jaune, bleu, vert, blanc : j’ai tout !",
-      "en": "Wrong! Red, yellow, blue, green, white: I have them all!"
-     },
-     "touche": {
-      "text": "哎呀！我的一根羽毛！",
-      "fr": "Oh ! Une de mes plumes !",
-      "en": "Oh! One of my feathers!"
-     },
-     "vaincu": {
-      "text": "你的眼睛真好！去敦煌吧，你的兄弟在沙漠里。",
-      "fr": "Tu as de bons yeux ! Va à Dūnhuáng, ton frère est dans le désert.",
-      "en": "You have good eyes! Go to Dunhuang, your brother is in the desert."
-     }
-    },
-    "place": {
-     "fr": "la mer de nuages de Huángshān",
-     "en": "the sea of clouds of Huangshan"
-    }
-   },
-   "apprendreBoss": {
-    "id": "tiangou",
-    "name": "Tiāngǒu",
-    "lines": {
-     "defi": {
-      "text": "我把月亮吞了！要是你答错，你的灯也会被我吞掉！",
-      "fr": "J’ai avalé la Lune ! Si tu te trompes, ta lampe aussi sera avalée !",
-      "en": "I swallowed the Moon! If you answer wrong, your lamp will be swallowed by me too!"
-     },
-     "moqueur": {
-      "text": "错了！“我把灯吞了”，或者“灯被我吞了”，你要看谁做了什么！",
-      "fr": "Faux ! « 我把灯吞了 » ou « 灯被我吞了 » : regarde qui fait quoi !",
-      "en": "Wrong! “我把灯吞了” or “灯被我吞了”: look at who does what!"
-     },
-     "touche": {
-      "text": "哎哟！月亮被我吐出来了！",
-      "fr": "Aïe ! J’ai recraché la Lune !",
-      "en": "Ouch! I spat the Moon out!"
-     },
-     "vaincu": {
-      "text": "好！灯还给你。月亮也回到天上去了！",
-      "fr": "Bravo ! Je te rends ta lampe. Et la Lune retourne dans le ciel !",
-      "en": "Well done! I'm giving your lamp back. And the Moon goes back up into the sky!"
-     }
-    },
-    "topic": {
-     "fr": "Huángshān · 把 et 被",
-     "en": "Huangshan · 把 and 被"
-    }
-   },
-   "souvenir": {
-    "id": "pin",
-    "title": {
-     "fr": "Un petit pin de montagne",
-     "en": "A little mountain pine"
-    }
-   }
-  },
-  {
-   "stage": "dunhuang",
-   "superBoss": {
-    "id": "wukong",
-    "name": "Sūn Wùkōng",
-    "lines": {
-     "defi": {
-      "text": "我是孙悟空，我会七十二变！你认识我吗？",
-      "fr": "Je suis Sūn Wùkōng, je connais soixante-douze métamorphoses ! Tu me connais ?",
-      "en": "I'm Sūn Wùkōng, I know seventy-two transformations! Do you know me?"
-     },
-     "moqueur": {
-      "text": "哈哈！我变成了一只小鸟，你没看见！",
-      "fr": "Ha ha ! Je me suis changé en petit oiseau et tu ne m’as pas vu !",
-      "en": "Ha ha! I turned into a little bird and you didn't see me!"
-     },
-     "touche": {
-      "text": "哎哟！我的金箍棒！",
-      "fr": "Aïe ! Mon bâton !",
-      "en": "Ouch! My staff!"
-     },
-     "vaincu": {
-      "text": "好，好，我没有耐心了。你的兄弟在鄱阳湖，去找龙王吧！",
-      "fr": "Bon, bon, je n’ai plus de patience. Ton frère est au lac Póyáng, va voir le roi-dragon !",
-      "en": "All right, all right, I've run out of patience. Your brother is at Poyang Lake, go and find the Dragon King!"
-     }
-    },
-    "place": {
-     "fr": "les dunes de Dūnhuáng",
-     "en": "the dunes of Dunhuang"
-    }
-   },
-   "apprendreBoss": {
-    "id": "xiezhi",
-    "name": "Xièzhì",
-    "lines": {
-     "defi": {
-      "text": "虽然我只有一只角，但是我分得清对错。因为我很公平，所以谁错了我就顶谁！",
-      "fr": "Je n’ai qu’une corne, mais je distingue le vrai du faux. Et comme je suis juste, je bouscule celui qui se trompe !",
-      "en": "Although I have only one horn, I can tell right from wrong. And because I'm fair, I butt whoever is wrong!"
-     },
-     "moqueur": {
-      "text": "错了！因为你错了，所以我顶你！你要说“因为……所以……”。",
-      "fr": "Faux ! Comme tu t’es trompé, je te bouscule ! Dis « 因为……所以…… ».",
-      "en": "Wrong! Because you're wrong, I butt you! Say “因为……所以……”."
-     },
-     "touche": {
-      "text": "哎哟！我的角！",
-      "fr": "Aïe ! Ma corne !",
-      "en": "Ouch! My horn!"
-     },
-     "vaincu": {
-      "text": "好！虽然你有时候会错，但是你会改。这很好！",
-      "fr": "Bravo ! Même si tu te trompes parfois, tu corriges. C’est très bien !",
-      "en": "Well done! Although you sometimes make mistakes, you correct them. That's very good!"
-     }
-    },
-    "topic": {
-     "fr": "Dūnhuáng · cause et concession (因为…所以, 虽然…但是)",
-     "en": "Dunhuang · cause and concession (因为…所以, 虽然…但是)"
-    }
-   },
-   "souvenir": {
-    "id": "clochette",
-    "title": {
-     "fr": "Une clochette de chameau",
-     "en": "A camel bell"
-    }
-   }
-  },
-  {
-   "stage": "poyang",
-   "superBoss": {
-    "id": "longwang",
-    "name": "Lóngwáng",
-    "lines": {
-     "defi": {
-      "text": "我是龙王。这个湖是我的。你要找谁？",
-      "fr": "Je suis Lóngwáng. Ce lac est à moi. Qui cherches-tu ?",
-      "en": "I'm Lóngwáng. This lake is mine. Who are you looking for?"
-     },
-     "moqueur": {
-      "text": "不对！雨是我的，云也是我的。你要说清楚！",
-      "fr": "Faux ! La pluie est à moi, les nuages aussi. Parle clairement !",
-      "en": "Wrong! The rain is mine, and the clouds too. Speak clearly!"
-     },
-     "touche": {
-      "text": "哎呀！我的小云散了！",
-      "fr": "Oh ! Mon petit nuage s’est dissipé !",
-      "en": "Oh! My little cloud has scattered!"
-     },
-     "vaincu": {
-      "text": "你赢了。你的兄弟就在那边，那个小岛上。去吧，他等你很久了！",
-      "fr": "Tu as gagné. Ton frère est juste là-bas, sur cette petite île. Vas-y, il t’attend depuis longtemps !",
-      "en": "You've won. Your brother is right over there, on that little island. Go, he's been waiting for you a long time!"
-     }
-    },
-    "place": {
-     "fr": "le lac Póyáng, sous la pluie d’hiver",
-     "en": "Poyang Lake, in the winter rain"
-    }
-   },
-   "apprendreBoss": {
-    "id": "baize",
-    "name": "Báizé",
-    "lines": {
-     "defi": {
-      "text": "天下万物，在下无所不知。阁下可愿赐教一二？……说白了，你行不行？",
-      "fr": "Des êtres de ce monde, je n’ignore rien. Daigneriez-vous m’éclairer ? … Bref : tu sais, ou tu sais pas ?",
-      "en": "Of all the beings in this world, there is nothing I do not know. Would you be so kind as to enlighten me? … In plain words: can you do it or not?"
-     },
-     "moqueur": {
-      "text": "错了！你说得太文了。说白了，就是要说得简单点儿！",
-      "fr": "Faux ! Tu parles de façon trop savante. Bref : dis-le plus simplement !",
-      "en": "Wrong! You speak too formally. In plain words: say it more simply!"
-     },
-     "touche": {
-      "text": "哎呀！我的眼镜！",
-      "fr": "Oh ! Mes lunettes !",
-      "en": "Oh! My glasses!"
-     },
-     "vaincu": {
-      "text": "好！你行！天下万物我都知道，可是没想到你这么厉害！",
-      "fr": "Bravo ! Tu y arrives ! Je sais tout de ce monde, mais je n’imaginais pas que tu serais si fort !",
-      "en": "Well done! You can do it! I know everything in this world, but I never imagined you'd be this good!"
-     }
-    },
-    "topic": {
-     "fr": "Lac Póyáng · chengyu et registres",
-     "en": "Poyang Lake · chengyu and registers"
-    }
-   },
-   "souvenir": {
-    "id": "bague",
-    "title": {
-     "fr": "Une bague d’oiseau",
-     "en": "A bird ring"
-    }
-   }
-  }
- ]
+  ]
 }

@@ -1,264 +1,374 @@
 {
- "$schema": "../schema/pack-3.schema.json",
- "formatVersion": 3,
- "lang": "zh",
- "sources": [
-  "fr"
- ],
- "pack": {
-  "id": "zh.fete.duanwu",
-  "version": "1.0.0",
-  "title": {
-   "fr": "Fête : La fête des bateaux-dragons",
-   "en": "Festival: The Dragon Boat Festival"
-  },
-  "level": "A2",
-  "tags": [
-   "theme:fete-duanwu"
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "zh",
+  "sources": [
+    "fr"
   ],
-  "reviewedAt": "2027-01-01",
-  "changelog": [
-   {
+  "pack": {
+    "id": "zh.fete.duanwu",
     "version": "1.0.0",
-    "date": "2027-01-01",
-    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
-   }
+    "title": {
+      "fr": "Fête : La fête des bateaux-dragons",
+      "en": "Festival: The Dragon Boat Festival",
+      "es": "Fiesta: La fiesta de los barcos del dragón",
+      "de": "Fest: Das Drachenbootfest",
+      "it": "Festa: La festa delle barche drago",
+      "ru": "Праздник: Праздник лодок-драконов",
+      "pl": "Święto: Święto Smoczych Łodzi"
+    },
+    "level": "A2",
+    "tags": [
+      "theme:fete-duanwu"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "1.0.0",
+        "date": "2027-01-01",
+        "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+      }
+    ]
+  },
+  "items": [
+    {
+      "type": "culture",
+      "id": "cult.zh.fete-duanwu",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "fr": "La fête des bateaux-dragons",
+      "en": "Dragon Boat Festival",
+      "title": {
+        "fr": "La fête des bateaux-dragons",
+        "en": "Dragon Boat Festival",
+        "es": "La fiesta de los barcos del dragón",
+        "de": "Das Drachenbootfest",
+        "it": "La festa delle barche drago",
+        "ru": "Праздник лодок-драконов",
+        "pl": "Święto Smoczych Łodzi"
+      },
+      "body": {
+        "fr": "Le **端午节** (Duānwǔjié) tombe le 5e jour du 5e mois lunaire : c’est la fête des bateaux-dragons. Sur l’eau, les équipes **划** (huá) une **龙舟** (lóngzhōu), un bateau-dragon, au rythme d’un **鼓** (gǔ), un tambour. À table, on déballe des **粽子** (zòngzi), pyramides de riz enveloppées de feuilles. **甜** (tián), sucrés, ou **咸** (xián), salés ? Le débat dure.",
+        "en": "**端午节** (Duānwǔjié) falls on the 5th day of the 5th lunar month: it is the Dragon Boat Festival. On the water, teams **划** (huá) paddle a **龙舟** (lóngzhōu), a dragon boat, to the beat of a **鼓** (gǔ), a drum. At the table, people unwrap **粽子** (zòngzi), rice pyramids wrapped in leaves. **甜** (tián), sweet, or **咸** (xián), salty? The debate goes on.",
+        "es": "El **端午节** (Duānwǔjié) cae el quinto día del quinto mes lunar: es la fiesta de los barcos del dragón. En el agua, los equipos **划** (huá) un **龙舟** (lóngzhōu), un barco del dragón, al ritmo de un **鼓** (gǔ), un tambor. En la mesa, se desenvuelven los **粽子** (zòngzi), pirámides de arroz envueltas en hojas. ¿**甜** (tián), dulces, o **咸** (xián), salados? El debate sigue.",
+        "de": "Das **端午节** (Duānwǔjié) fällt auf den 5. Tag des 5. Mondmonats: Es ist das Drachenbootfest. Auf dem Wasser **划** (huá) die Mannschaften ein **龙舟** (lóngzhōu), ein Drachenboot, im Takt einer **鼓** (gǔ), einer Trommel. Bei Tisch wickelt man **粽子** (zòngzi) aus, in Blätter gewickelte Reispyramiden. **甜** (tián), süß, oder **咸** (xián), salzig? Der Streit dauert an.",
+        "it": "Il **端午节** (Duānwǔjié) cade il 5º giorno del 5º mese lunare: è la festa delle barche drago. Sull'acqua, le squadre **划** (huá) una **龙舟** (lóngzhōu), una barca drago, al ritmo di un **鼓** (gǔ), un tamburo. A tavola si scartano i **粽子** (zòngzi), piramidi di riso avvolte in foglie. **甜** (tián), dolci, o **咸** (xián), salati? Il dibattito continua.",
+        "ru": "**端午节** (Duānwǔjié) приходится на 5-й день 5-го лунного месяца: это праздник лодок-драконов. На воде команды **划** (huá) — гребут на **龙舟** (lóngzhōu), лодке-драконе, в ритме **鼓** (gǔ), барабана. За столом разворачивают **粽子** (zòngzi), рисовые пирамидки в листьях. **甜** (tián), сладкие, или **咸** (xián), солёные? Спор не утихает.",
+        "pl": "**端午节** (Duānwǔjié) przypada piątego dnia piątego miesiąca księżycowego: to Święto Smoczych Łodzi. Na wodzie załogi **划** (huá) **龙舟** (lóngzhōu), smoczą łódź, w rytm **鼓** (gǔ), bębna. Przy stole rozpakowuje się **粽子** (zòngzi), ryżowe piramidki zawinięte w liście. **甜** (tián), słodkie, czy **咸** (xián), słone? Spór trwa."
+      },
+      "es": "La fiesta de los barcos del dragón",
+      "de": "Das Drachenbootfest",
+      "it": "La festa delle barche drago",
+      "ru": "Праздник лодок-драконов",
+      "pl": "Święto Smoczych Łodzi"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-duanwu.longzhou",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "龙舟",
+      "ruby": "龙[lóng]舟[zhōu]",
+      "fr": "bateau-dragon",
+      "en": "dragon boat",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "龙舟在河里跑得很快。",
+          "ruby": "龙[lóng]舟[zhōu]在[zài]河[hé]里[li]跑[pǎo]得[de]很[hěn]快[kuài]。",
+          "fr": "Les bateaux-dragons filent sur la rivière.",
+          "en": "The dragon boats race along the river.",
+          "es": "Los barcos del dragón corren veloces por el río.",
+          "de": "Die Drachenboote sausen über den Fluss.",
+          "it": "Le barche drago sfrecciano sul fiume.",
+          "ru": "Лодки-драконы мчатся по реке.",
+          "pl": "Smocze łodzie mkną po rzece."
+        }
+      ],
+      "es": "barco del dragón",
+      "de": "Drachenboot",
+      "it": "barca drago",
+      "ru": "лодка-дракон",
+      "pl": "smocza łódź"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-duanwu.hua",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "划",
+      "ruby": "划[huá]",
+      "fr": "ramer, pagayer",
+      "en": "to row, to paddle",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "verbe",
+      "examples": [
+        {
+          "text": "大家一起划龙舟。",
+          "ruby": "大[dà]家[jiā]一[yì]起[qǐ]划[huá]龙[lóng]舟[zhōu]。",
+          "fr": "Tout le monde rame ensemble sur le bateau-dragon.",
+          "en": "Everyone paddles the dragon boat together.",
+          "es": "Todos reman juntos en el barco del dragón.",
+          "de": "Alle paddeln gemeinsam im Drachenboot.",
+          "it": "Tutti remano insieme sulla barca drago.",
+          "ru": "Все вместе гребут на лодке-драконе.",
+          "pl": "Wszyscy razem wiosłują na smoczej łodzi."
+        }
+      ],
+      "es": "remar",
+      "de": "rudern, paddeln",
+      "it": "remare, vogare",
+      "ru": "грести",
+      "pl": "wiosłować"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-duanwu.zongzi",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "粽子",
+      "ruby": "粽[zòng]子[zi]",
+      "fr": "zongzi (riz gluant enveloppé de feuilles)",
+      "en": "zongzi (sticky rice wrapped in leaves)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "奶奶包的粽子很好吃。",
+          "ruby": "奶[nǎi]奶[nai]包[bāo]的[de]粽[zòng]子[zi]很[hěn]好[hǎo]吃[chī]。",
+          "fr": "Les zongzi que grand-mère a préparés sont délicieux.",
+          "en": "The zongzi Grandma made are delicious.",
+          "es": "Los zongzi que preparó la abuela están deliciosos.",
+          "de": "Die Zongzi, die Oma gemacht hat, sind köstlich.",
+          "it": "Gli zongzi preparati dalla nonna sono deliziosi.",
+          "ru": "Цзунцзы, которые приготовила бабушка, очень вкусные.",
+          "pl": "Zongzi, które zrobiła babcia, są pyszne."
+        }
+      ],
+      "es": "zongzi (arroz glutinoso envuelto en hojas)",
+      "de": "Zongzi (in Blätter gewickelter Klebreis)",
+      "it": "zongzi (riso glutinoso avvolto in foglie)",
+      "ru": "цзунцзы (клейкий рис в листьях)",
+      "pl": "zongzi (kleisty ryż zawinięty w liście)"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-duanwu.tian",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "甜",
+      "ruby": "甜[tián]",
+      "fr": "sucré",
+      "en": "sweet",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "我觉得甜粽子更好吃。",
+          "ruby": "我[wǒ]觉[jué]得[de]甜[tián]粽[zòng]子[zi]更[gèng]好[hǎo]吃[chī]。",
+          "fr": "Je trouve que les zongzi sucrés sont meilleurs.",
+          "en": "I think sweet zongzi taste better.",
+          "es": "Creo que los zongzi dulces están más ricos.",
+          "de": "Ich finde, süße Zongzi schmecken besser.",
+          "it": "Secondo me gli zongzi dolci sono più buoni.",
+          "ru": "Мне кажется, сладкие цзунцзы вкуснее.",
+          "pl": "Uważam, że słodkie zongzi są smaczniejsze."
+        }
+      ],
+      "es": "dulce",
+      "de": "süß",
+      "it": "dolce",
+      "ru": "сладкий",
+      "pl": "słodki"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-duanwu.xian",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "咸",
+      "ruby": "咸[xián]",
+      "fr": "salé",
+      "en": "salty",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "adjectif",
+      "examples": [
+        {
+          "text": "我喜欢吃咸粽子。",
+          "ruby": "我[wǒ]喜[xǐ]欢[huan]吃[chī]咸[xián]粽[zòng]子[zi]。",
+          "fr": "J’aime les zongzi salés.",
+          "en": "I like salty zongzi.",
+          "es": "Me gustan los zongzi salados.",
+          "de": "Ich mag salzige Zongzi.",
+          "it": "Mi piacciono gli zongzi salati.",
+          "ru": "Я люблю солёные цзунцзы.",
+          "pl": "Lubię słone zongzi."
+        }
+      ],
+      "es": "salado",
+      "de": "salzig",
+      "it": "salato",
+      "ru": "солёный",
+      "pl": "słony"
+    },
+    {
+      "type": "vocab",
+      "id": "voc.zh.fete-duanwu.duanwujie",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "端午节",
+      "ruby": "端[duān]午[wǔ]节[jié]",
+      "fr": "fête des bateaux-dragons (Duanwu)",
+      "en": "Dragon Boat Festival (Duanwu)",
+      "review": {
+        "status": "ok"
+      },
+      "pos": "nom",
+      "examples": [
+        {
+          "text": "端午节在五月初五。",
+          "ruby": "端[duān]午[wǔ]节[jié]在[zài]五[wǔ]月[yuè]初[chū]五[wǔ]。",
+          "fr": "Duanwu est le cinquième jour du cinquième mois.",
+          "en": "Duanwu is on the fifth day of the fifth month.",
+          "es": "Duanwu es el quinto día del quinto mes.",
+          "de": "Duanwu ist am fünften Tag des fünften Monats.",
+          "it": "Il Duanwu è il quinto giorno del quinto mese.",
+          "ru": "Дуаньу — пятый день пятого месяца.",
+          "pl": "Duanwu przypada piątego dnia piątego miesiąca."
+        }
+      ],
+      "es": "fiesta de los barcos del dragón (Duanwu)",
+      "de": "Drachenbootfest (Duanwu)",
+      "it": "festa delle barche drago (Duanwu)",
+      "ru": "праздник лодок-драконов (Дуаньу)",
+      "pl": "Święto Smoczych Łodzi (Duanwu)"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-duanwu.duanwuankang",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "端午安康！",
+      "ruby": "端[duān]午[wǔ]安[ān]康[kāng]！",
+      "fr": "Bon Duanwu, santé et sérénité !",
+      "en": "Wishing you health and peace at Duanwu!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "祝你端午安康！",
+          "ruby": "祝[zhù]你[nǐ]端[duān]午[wǔ]安[ān]康[kāng]！",
+          "fr": "Je te souhaite santé et sérénité pour Duanwu !",
+          "en": "I wish you health and peace at Duanwu!",
+          "es": "¡Te deseo salud y serenidad en Duanwu!",
+          "de": "Ich wünsche dir Gesundheit und Frieden zum Duanwu-Fest!",
+          "it": "Ti auguro salute e serenità per il Duanwu!",
+          "ru": "Желаю тебе здоровья и спокойствия на Дуаньу!",
+          "pl": "Życzę ci zdrowia i spokoju na Duanwu!"
+        }
+      ],
+      "es": "¡Feliz Duanwu, salud y serenidad!",
+      "de": "Frohes Duanwu, Gesundheit und Frieden!",
+      "it": "Buon Duanwu, salute e serenità!",
+      "ru": "С Дуаньу, здоровья и спокойствия!",
+      "pl": "Wesołego Duanwu, zdrowia i spokoju!"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-duanwu.tiandehaishixiande",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "甜的还是咸的？",
+      "ruby": "甜[tián]的[de]还[hái]是[shì]咸[xián]的[de]？",
+      "fr": "Sucrés ou salés ?",
+      "en": "Sweet or salty?",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "你喜欢甜的还是咸的？",
+          "ruby": "你[nǐ]喜[xǐ]欢[huan]甜[tián]的[de]还[hái]是[shì]咸[xián]的[de]？",
+          "fr": "Tu les aimes sucrés ou salés ?",
+          "en": "Do you like them sweet or salty?",
+          "es": "¿Los prefieres dulces o salados?",
+          "de": "Magst du sie süß oder salzig?",
+          "it": "Li preferisci dolci o salati?",
+          "ru": "Тебе больше нравятся сладкие или солёные?",
+          "pl": "Wolisz je słodkie czy słone?"
+        }
+      ],
+      "es": "¿Dulces o salados?",
+      "de": "Süß oder salzig?",
+      "it": "Dolci o salati?",
+      "ru": "Сладкие или солёные?",
+      "pl": "Słodkie czy słone?"
+    },
+    {
+      "type": "phrase",
+      "id": "exp.zh.fete-duanwu.dajiayiqihuajiayou",
+      "level": "A2",
+      "tags": [
+        "theme:fete-duanwu"
+      ],
+      "text": "大家一起划，加油！",
+      "ruby": "大[dà]家[jiā]一[yì]起[qǐ]划[huá]，加[jiā]油[yóu]！",
+      "fr": "Tous ensemble, ramez, courage !",
+      "en": "Everyone paddle together, come on!",
+      "review": {
+        "status": "ok"
+      },
+      "register": "courant",
+      "examples": [
+        {
+          "text": "大家一起划，加油，加油！",
+          "ruby": "大[dà]家[jiā]一[yì]起[qǐ]划[huá]，加[jiā]油[yóu]，加[jiā]油[yóu]！",
+          "fr": "Tous ensemble, ramez, courage, courage !",
+          "en": "Everyone paddle together, come on, come on!",
+          "es": "¡Todos juntos, remad, ánimo, ánimo!",
+          "de": "Alle zusammen, rudert, auf geht's, auf geht's!",
+          "it": "Tutti insieme, remate, forza, forza!",
+          "ru": "Все вместе, гребём, держимся, держимся!",
+          "pl": "Wszyscy razem wiosłujemy, dalej, dalej!"
+        }
+      ],
+      "es": "¡Todos juntos, remad, ánimo!",
+      "de": "Alle zusammen, rudert, auf geht's!",
+      "it": "Tutti insieme, remate, forza!",
+      "ru": "Все вместе, гребём, держимся!",
+      "pl": "Wszyscy razem wiosłujemy, do dzieła!"
+    }
   ]
- },
- "items": [
-  {
-   "type": "culture",
-   "id": "cult.zh.fete-duanwu",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "fr": "La fête des bateaux-dragons",
-   "en": "Dragon Boat Festival",
-   "title": {
-    "fr": "La fête des bateaux-dragons",
-    "en": "Dragon Boat Festival"
-   },
-   "body": {
-    "fr": "Le **端午节** (Duānwǔjié) tombe le 5e jour du 5e mois lunaire : c’est la fête des bateaux-dragons. Sur l’eau, les équipes **划** (huá) une **龙舟** (lóngzhōu), un bateau-dragon, au rythme d’un **鼓** (gǔ), un tambour. À table, on déballe des **粽子** (zòngzi), pyramides de riz enveloppées de feuilles. **甜** (tián), sucrés, ou **咸** (xián), salés ? Le débat dure.",
-    "en": "**端午节** (Duānwǔjié) falls on the 5th day of the 5th lunar month: it is the Dragon Boat Festival. On the water, teams **划** (huá) paddle a **龙舟** (lóngzhōu), a dragon boat, to the beat of a **鼓** (gǔ), a drum. At the table, people unwrap **粽子** (zòngzi), rice pyramids wrapped in leaves. **甜** (tián), sweet, or **咸** (xián), salty? The debate goes on."
-   }
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-duanwu.longzhou",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "龙舟",
-   "ruby": "龙[lóng]舟[zhōu]",
-   "fr": "bateau-dragon",
-   "en": "dragon boat",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "龙舟在河里跑得很快。",
-     "ruby": "龙[lóng]舟[zhōu]在[zài]河[hé]里[li]跑[pǎo]得[de]很[hěn]快[kuài]。",
-     "fr": "Les bateaux-dragons filent sur la rivière.",
-     "en": "The dragon boats race along the river."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-duanwu.hua",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "划",
-   "ruby": "划[huá]",
-   "fr": "ramer, pagayer",
-   "en": "to row, to paddle",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "verbe",
-   "examples": [
-    {
-     "text": "大家一起划龙舟。",
-     "ruby": "大[dà]家[jiā]一[yì]起[qǐ]划[huá]龙[lóng]舟[zhōu]。",
-     "fr": "Tout le monde rame ensemble sur le bateau-dragon.",
-     "en": "Everyone paddles the dragon boat together."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-duanwu.zongzi",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "粽子",
-   "ruby": "粽[zòng]子[zi]",
-   "fr": "zongzi (riz gluant enveloppé de feuilles)",
-   "en": "zongzi (sticky rice wrapped in leaves)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "奶奶包的粽子很好吃。",
-     "ruby": "奶[nǎi]奶[nai]包[bāo]的[de]粽[zòng]子[zi]很[hěn]好[hǎo]吃[chī]。",
-     "fr": "Les zongzi que grand-mère a préparés sont délicieux.",
-     "en": "The zongzi Grandma made are delicious."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-duanwu.tian",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "甜",
-   "ruby": "甜[tián]",
-   "fr": "sucré",
-   "en": "sweet",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "adjectif",
-   "examples": [
-    {
-     "text": "我觉得甜粽子更好吃。",
-     "ruby": "我[wǒ]觉[jué]得[de]甜[tián]粽[zòng]子[zi]更[gèng]好[hǎo]吃[chī]。",
-     "fr": "Je trouve que les zongzi sucrés sont meilleurs.",
-     "en": "I think sweet zongzi taste better."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-duanwu.xian",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "咸",
-   "ruby": "咸[xián]",
-   "fr": "salé",
-   "en": "salty",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "adjectif",
-   "examples": [
-    {
-     "text": "我喜欢吃咸粽子。",
-     "ruby": "我[wǒ]喜[xǐ]欢[huan]吃[chī]咸[xián]粽[zòng]子[zi]。",
-     "fr": "J’aime les zongzi salés.",
-     "en": "I like salty zongzi."
-    }
-   ]
-  },
-  {
-   "type": "vocab",
-   "id": "voc.zh.fete-duanwu.duanwujie",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "端午节",
-   "ruby": "端[duān]午[wǔ]节[jié]",
-   "fr": "fête des bateaux-dragons (Duanwu)",
-   "en": "Dragon Boat Festival (Duanwu)",
-   "review": {
-    "status": "ok"
-   },
-   "pos": "nom",
-   "examples": [
-    {
-     "text": "端午节在五月初五。",
-     "ruby": "端[duān]午[wǔ]节[jié]在[zài]五[wǔ]月[yuè]初[chū]五[wǔ]。",
-     "fr": "Duanwu est le cinquième jour du cinquième mois.",
-     "en": "Duanwu is on the fifth day of the fifth month."
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-duanwu.duanwuankang",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "端午安康！",
-   "ruby": "端[duān]午[wǔ]安[ān]康[kāng]！",
-   "fr": "Bon Duanwu, santé et sérénité !",
-   "en": "Wishing you health and peace at Duanwu!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "祝你端午安康！",
-     "ruby": "祝[zhù]你[nǐ]端[duān]午[wǔ]安[ān]康[kāng]！",
-     "fr": "Je te souhaite santé et sérénité pour Duanwu !",
-     "en": "I wish you health and peace at Duanwu!"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-duanwu.tiandehaishixiande",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "甜的还是咸的？",
-   "ruby": "甜[tián]的[de]还[hái]是[shì]咸[xián]的[de]？",
-   "fr": "Sucrés ou salés ?",
-   "en": "Sweet or salty?",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "你喜欢甜的还是咸的？",
-     "ruby": "你[nǐ]喜[xǐ]欢[huan]甜[tián]的[de]还[hái]是[shì]咸[xián]的[de]？",
-     "fr": "Tu les aimes sucrés ou salés ?",
-     "en": "Do you like them sweet or salty?"
-    }
-   ]
-  },
-  {
-   "type": "phrase",
-   "id": "exp.zh.fete-duanwu.dajiayiqihuajiayou",
-   "level": "A2",
-   "tags": [
-    "theme:fete-duanwu"
-   ],
-   "text": "大家一起划，加油！",
-   "ruby": "大[dà]家[jiā]一[yì]起[qǐ]划[huá]，加[jiā]油[yóu]！",
-   "fr": "Tous ensemble, ramez, courage !",
-   "en": "Everyone paddle together, come on!",
-   "review": {
-    "status": "ok"
-   },
-   "register": "courant",
-   "examples": [
-    {
-     "text": "大家一起划，加油，加油！",
-     "ruby": "大[dà]家[jiā]一[yì]起[qǐ]划[huá]，加[jiā]油[yóu]，加[jiā]油[yóu]！",
-     "fr": "Tous ensemble, ramez, courage, courage !",
-     "en": "Everyone paddle together, come on, come on!"
-    }
-   ]
-  }
- ]
 }
