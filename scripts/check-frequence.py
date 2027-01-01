@@ -45,6 +45,8 @@ for f in sorted(Path('content/packs').glob('*.json')):
     lang = pack['lang']
     if lang == 'ro' or 'items' not in pack:
         continue
+    if lang == 'ko':  # wordfreq n'a pas de liste coréenne exploitable ici (découpeur MeCab absent, liste « small » trop lacunaire) : contrôle non fait
+        continue
     if lang == 'ja':  # pas de lexique de noms propres japonais : les mots composés sont jugés sur leur élément le plus rare
         for item in pack['items']:
             if item['type'] != 'vocab' or item.get('level') not in MIN_ZIPF_JA:
