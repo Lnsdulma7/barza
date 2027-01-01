@@ -1,6 +1,6 @@
 # Changelog
 
-## 0.328.1 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
+## 0.329.0 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
 
 - 57 leçons de grammaire japonaise (A1 15, A2 15, B1 15, B2 12) et 470 exercices, en français seul, japonais en kana avec espaces entre les mots : particules, ます, adjectifs, forme en て, ない, た, conditionnels, passif, causatif, keigo, style écrit. Quatre thèmes : bases, formes du verbe, relier et nuancer, politesse et écrit.
 - Test de niveau japonais de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2.
@@ -8,7 +8,7 @@
 - Relecture indépendante des leçons par 4 relecteurs (agents non natifs) : réponses valables ajoutées, distracteurs ambigus remplacés, explications corrigées (environ 75 corrections). Aucune validation par un locuteur natif.
 - Le japonais reste masqué : il n'est pas encore dans les langues proposées.
 
-## 0.327.0 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
+## 0.328.1 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
 
 - Le japonais (`ja`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix ja-JP, schéma des packs.
 - Moteur d'écritures (`src/engine/ecritures-ja.ts`) : tableaux hiragana/katakana, conversion romaji ↔ kana (Hepburn et Kunrei, petit っ, ん, voyelles longues), furigana écrits `食[た]べる` dans un champ `ruby` du mot et des exemples, correction d'une réponse tapée en kana, romaji ou kanji (« presque » si seule la longueur d'une voyelle ou le syllabaire diffère).
@@ -24,6 +24,20 @@
 - Vérifications ajoutées après coup : lectures de 1 700 mots C1, C2 et B2 comparées à Wiktionnaire anglais (aucune lecture fausse, les écarts viennent de l'outil de lecture) ; rétro-traduction à l'aveugle des 5 014 entrées (6 écarts, des synonymes) ; LanguageTool japonais ajouté au contrôle de grammaire (23 alertes sur 5 014 phrases, aucune faute réelle).
 - Contrôle de fréquence des mots ajouté pour le japonais (analyseur janome + table de wordfreq) : 9 avertissements sur 4 000 mots A1-B2, seulement des mots de thème précis ou des artefacts (十一月, 十二月), aucun niveau à changer.
 - Pas encore : la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
+
+## 0.328.0 — 2027-01-01 — Swahili : C1 et C2 ouverts
+
+- Le swahili est ouvert de A1 à C2 (accord de Léo) : 1 417 mots C1/C2 de vocabulaire s'ajoutent aux cartes.
+- C1/C2 : vocabulaire seul, relu par des relecteurs indépendants non natifs et rétro-traduit à l'aveugle ; peu de mots sûrs, proverbes et idiomes non vérifiés un par un.
+- Pas fait : relecture par un locuteur natif, contrôle de grammaire et de fréquence (pas d'outil pour le swahili).
+
+## 0.327.0 — 2026-12-31 — Swahili : cours ouvert de A1 à B2 (C1 et C2 retenus), traduit en 6 langues
+
+- Le swahili rejoint les langues à apprendre (Kiswahili), de A1 à B2. C1 et C2 (1 417 mots) restent masqués en attendant l'accord de Léo.
+- Tout le cours swahili (vocabulaire, 53 leçons, test de niveau, voyage, quête, scènes, histoires, fêtes, objets) est traduit en anglais, espagnol, allemand, italien, russe et polonais (10 764 à 10 893 textes par langue), avec relecture indépendante non native : 12 relecteurs, 6 600 textes relus avec rétro-traduction à l'aveugle, environ 1,3 % corrigés (formes genrées, faux sens, calques, tutoiement).
+- Noms des 16 boss et des 8 étapes traduits dans les 8 langues d'interface.
+- Le Jeu du jour (Marché, Vulpița) était déjà en swahili depuis la 0.326.0.
+- Pas fait : relecture par un locuteur natif, contrôle de grammaire automatique (pas d'outil pour le swahili), contrôle de fréquence (pas de liste), idiomes un par un.
 
 ## 0.326.0 — 2026-12-31 — Jeu du jour en swahili (langue masquée)
 
