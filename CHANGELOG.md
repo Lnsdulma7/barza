@@ -1,5 +1,14 @@
 # Changelog
 
+## 0.331.0 — 2027-01-01 — Monde japonais : objets et fêtes (langue masquée)
+
+- Objets : 3 coffres (jour en boîte de paulownia, boss en laque, fête en furoshiki) et coffre ouvert, yuzu koshō (zeste de yuzu et piment vert, qui pimente comme le piment), 6 accessoires de Barza (feuille du Tanuki, bonnet poulpe, bob de terrain, clochette à ours, bol de matcha, théâtre de papier), 16 médailles de boss avec leur cadrage.
+- 12 fêtes japonaises (Shōgatsu, Setsubun, Hinamatsuri, Hanami, Kodomo no hi, Tanabata, Obon, Tsukimi, jour de la cigogne de Toyooka, Shichi-go-san, Tōji, Ōmisoka), plus l'anniversaire et Ziua Barzei : 14 packs de mots et d'expressions (français seul, kanji avec lectures), un point de grammaire en kana par fête, cartes, skins, couleurs et 12 icônes. L'icône d'Obon est une lanterne (choix de Léo), à la place du cheval de concombre.
+- Dates : fixes, et règle `table` de 2027 à 2032 pour Setsubun, Tsukimi et Tōji. Hanami (27 mars) et Obon (13 août) sont des repères, la date réelle dépend de la région.
+- La fiche de fête et l'écran de fin montrent les furigana des vœux. Contenus japonais chargés à la demande.
+- Doutes : aucun texte relu, ni par un relecteur indépendant, ni par un natif ; quatre vœux composés par nous sont marqués « doute » (Hinamatsuri, Kodomo no hi, Obon, cigogne) ; « バルザ » (Barza) est notre transcription ; le jour de la cigogne est notre fête, pas une journée officielle.
+- Le japonais reste hors de la liste des langues à apprendre : rien ne devient visible.
+
 ## 0.330.0 — 2027-01-01 — Monde japonais : voyage, quête, scènes, histoires, dessins (langue masquée)
 
 - Voyage en 8 étapes (Tokyo, Nikkō, Kyoto, Nara, Osaka, vallée d'Iya, Okinawa, Toyooka), 6 alliés, 8 boss de ville (Tanuki, Tengu, Kitsune, Kodama, Kappa, Nue, Kijimunā, Ryūjin) et 8 boss d'Apprendre (Nurikabe, Chōchin-obake, Kasa-obake, Bakeneko, Rokurokubi, Nopperabō, Yamabiko, Zashiki-warashi) reliés aux leçons de grammaire japonaise.

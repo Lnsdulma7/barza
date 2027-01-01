@@ -90,6 +90,12 @@ if (BOOT_TARGET_LANG === 'sw' && ICONS.achari) {
   ICONS.coffre = ICONS['sw-coffre']
   ICONS['coffre-ouvert'] = ICONS['sw-coffre-ouvert']
 }
+// Monde japonais : le yuzu koshō (zeste de yuzu et piment vert) prend la place du piment.
+if (BOOT_TARGET_LANG === 'ja' && ICONS.yuzukosho) {
+  ICONS.ardei = ICONS.yuzukosho
+  ICONS.coffre = ICONS['ja-coffre']
+  ICONS['coffre-ouvert'] = ICONS['ja-coffre-ouvert']
+}
 // Monde italien : l'huile pimentée prend la place du piment.
 if (BOOT_TARGET_LANG === 'it' && ICONS.huile) {
   ICONS.ardei = ICONS.huile

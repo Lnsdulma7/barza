@@ -59,6 +59,13 @@ export const NOUVEAUX_ACCESSOIRES = {
   ardoise: lazyFields({}, { nom: () => msg('accessoires.ardoise.nom'), avec: () => msg('accessoires.ardoise.avec') }),
   jumellesamina: lazyFields({}, { nom: () => msg('accessoires.jumellesamina.nom'), avec: () => msg('accessoires.jumellesamina.avec') }),
   // Monde swahili : kanga noué (kilemba), chapeau de paille, kofia brodée, petit boutre (dau), ardoise, jumelles d'Amina.
+  // Monde japonais.
+  feuilletanuki: lazyFields({}, { nom: () => msg('accessoires.feuilletanuki.nom'), avec: () => msg('accessoires.feuilletanuki.avec') }),
+  poulpe: lazyFields({}, { nom: () => msg('accessoires.poulpe.nom'), avec: () => msg('accessoires.poulpe.avec') }),
+  bobterrain: lazyFields({}, { nom: () => msg('accessoires.bobterrain.nom'), avec: () => msg('accessoires.bobterrain.avec') }),
+  clocheours: lazyFields({}, { nom: () => msg('accessoires.clocheours.nom'), avec: () => msg('accessoires.clocheours.avec') }),
+  matcha: lazyFields({}, { nom: () => msg('accessoires.matcha.nom'), avec: () => msg('accessoires.matcha.avec') }),
+  kamishibai: lazyFields({}, { nom: () => msg('accessoires.kamishibai.nom'), avec: () => msg('accessoires.kamishibai.avec') }),
   olivier: lazyFields({}, { nom: () => msg('accessoires.olivier.nom'), avec: () => msg('accessoires.olivier.avec') }),
   casquegrimpe: lazyFields({}, { nom: () => msg('accessoires.casquegrimpe.nom'), avec: () => msg('accessoires.casquegrimpe.avec') }),
   kasketo: lazyFields({}, { nom: () => msg('accessoires.kasketo.nom'), avec: () => msg('accessoires.kasketo.avec') }),

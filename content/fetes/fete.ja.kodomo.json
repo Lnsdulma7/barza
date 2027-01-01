@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.kodomo",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Jour des enfants"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-kodomo"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-kodomo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "fr": "Le jour des enfants",
+   "title": {
+    "fr": "Le jour des enfants"
+   },
+   "body": {
+    "fr": "Le 5 mai, de grandes carpes de tissu, les **こいのぼり**, semblent **およぐ** dans le ciel au-dessus des toits. On dit que la **こい** remonte la rivière sans jamais renoncer : on souhaite aux enfants de devenir aussi **つよい**. Au goûter, un **かしわもち** enveloppé dans une feuille de chêne."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-kodomo.koinobori",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "こいのぼり",
+   "fr": "carpe de tissu qui flotte au vent",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "空にこいのぼりが見えます。",
+     "ruby": "空[そら]にこいのぼりが見[み]えます。",
+     "fr": "On voit une carpe de tissu dans le ciel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-kodomo.koi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "鯉",
+   "ruby": "鯉[こい]",
+   "fr": "carpe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "池に大きい鯉がいます。",
+     "ruby": "池[いけ]に大[おお]きい鯉[こい]がいます。",
+     "fr": "Il y a une grosse carpe dans l’étang."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-kodomo.kashiwamochi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "柏餅",
+   "ruby": "柏餅[かしわもち]",
+   "fr": "gâteau de riz fourré, enveloppé dans une feuille de chêne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "おやつに柏餅を食べました。",
+     "ruby": "おやつに柏餅[かしわもち]を食[た]べました。",
+     "fr": "Au goûter, j’ai mangé un gâteau de riz dans sa feuille de chêne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-kodomo.yane",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "屋根",
+   "ruby": "屋根[やね]",
+   "fr": "toit",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "屋根の上に猫がいます。",
+     "ruby": "屋根[やね]の上[うえ]に猫[ねこ]がいます。",
+     "fr": "Il y a un chat sur le toit."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-kodomo.tsuyoi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "強い",
+   "ruby": "強[つよ]い",
+   "fr": "fort",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "今日は風が強いです。",
+     "ruby": "今日[きょう]は風[かぜ]が強[つよ]いです。",
+     "fr": "Aujourd’hui, le vent est fort."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-kodomo.oyogu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "泳ぐ",
+   "ruby": "泳[およ]ぐ",
+   "fr": "nager",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "魚が川で泳いでいます。",
+     "ruby": "魚[さかな]が川[かわ]で泳[およ]いでいます。",
+     "fr": "Les poissons nagent dans la rivière."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-kodomo.ageru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "揚げる",
+   "ruby": "揚[あ]げる",
+   "fr": "hisser, faire monter",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "庭でこいのぼりを揚げます。",
+     "ruby": "庭[にわ]でこいのぼりを揚[あ]げます。",
+     "fr": "On hisse une carpe de tissu dans le jardin."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-kodomo.kodomo-no-hi-omedetou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "こどもの日、おめでとう！",
+   "ruby": "こどもの日[ひ]、おめでとう！",
+   "fr": "Bonne fête des enfants !",
+   "review": {
+    "status": "doute",
+    "note": "Salut composé par nous, à faire confirmer par un natif."
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "みんな、こどもの日、おめでとう！",
+     "ruby": "みんな、こどもの日[ひ]、おめでとう！",
+     "fr": "Bonne fête des enfants, tout le monde !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-kodomo.ookiku-natta-ne",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "大きくなったね！",
+   "ruby": "大[おお]きくなったね！",
+   "fr": "Comme tu as grandi !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "久しぶり！大きくなったね！",
+     "ruby": "久[ひさ]しぶり！大[おお]きくなったね！",
+     "fr": "Ça fait longtemps ! Comme tu as grandi !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-kodomo.genki-ni-sodatte",
+   "level": "A2",
+   "tags": [
+    "theme:fete-kodomo"
+   ],
+   "text": "元気に育ってね。",
+   "ruby": "元気[げんき]に育[そだ]ってね。",
+   "fr": "Grandis bien, en pleine forme.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "みんな、元気に育ってね。",
+     "ruby": "みんな、元気[げんき]に育[そだ]ってね。",
+     "fr": "Grandissez tous bien, en pleine forme."
+    }
+   ]
+  }
+ ]
+}

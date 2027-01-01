@@ -1,0 +1,263 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.toji",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Solstice d’hiver"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-toji"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-toji",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "fr": "Tōji, le solstice d’hiver",
+   "title": {
+    "fr": "Tōji, le solstice d’hiver"
+   },
+   "body": {
+    "fr": "Au jour le plus court de l’année, on se prépare un **ゆずゆ** : dans l’eau chaude, des **ゆず** jaunes viennent **うかぶ** à la surface, et leur **かおり** emplit la pièce. Rien de tel pour **あたたまる**. Au dîner, on mange du **かぼちゃ**, le potiron, pour passer l’hiver en forme."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-toji.yuzu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "柚子",
+   "ruby": "柚子[ゆず]",
+   "fr": "yuzu (agrume jaune très parfumé)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "庭に柚子の木があります。",
+     "ruby": "庭[にわ]に柚子[ゆず]の木[き]があります。",
+     "fr": "Il y a un arbre à yuzus dans le jardin."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-toji.yuzuyu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "柚子湯",
+   "ruby": "柚子湯[ゆずゆ]",
+   "fr": "bain aux yuzus",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬の柚子湯は気持ちがいいです。",
+     "ruby": "冬[ふゆ]の柚子湯[ゆずゆ]は気持[きも]ちがいいです。",
+     "fr": "En hiver, un bain aux yuzus fait du bien."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-toji.kabocha",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "かぼちゃ",
+   "fr": "potiron, courge",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "かぼちゃのスープを作りました。",
+     "ruby": "かぼちゃのスープを作[つく]りました。",
+     "fr": "J’ai préparé une soupe de potiron."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-toji.kaori",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "香り",
+   "ruby": "香[かお]り",
+   "fr": "parfum, bonne odeur",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お茶の香りが好きです。",
+     "ruby": "お茶[ちゃ]の香[かお]りが好[す]きです。",
+     "fr": "J’aime le parfum du thé."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-toji.touji",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "冬至",
+   "ruby": "冬至[とうじ]",
+   "fr": "solstice d’hiver",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬至は十二月です。",
+     "ruby": "冬至[とうじ]は十二月[じゅうにがつ]です。",
+     "fr": "Le solstice d’hiver est en décembre."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-toji.atatamaru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "温まる",
+   "ruby": "温[あたた]まる",
+   "fr": "se réchauffer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "お風呂で体が温まります。",
+     "ruby": "お風呂[ふろ]で体[からだ]が温[あたた]まります。",
+     "fr": "Le bain réchauffe le corps."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-toji.ukabu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "浮かぶ",
+   "ruby": "浮[う]かぶ",
+   "fr": "flotter",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "お湯に柚子が浮かんでいます。",
+     "ruby": "お湯[ゆ]に柚子[ゆず]が浮[う]かんでいます。",
+     "fr": "Des yuzus flottent dans l’eau chaude."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-toji.yuzuyu-de-atatamatte",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "柚子湯で温まってね！",
+   "ruby": "柚子湯[ゆずゆ]で温[あたた]まってね！",
+   "fr": "Réchauffe-toi dans un bain aux yuzus !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "寒いから、柚子湯で温まってね！",
+     "ruby": "寒[さむ]いから、柚子湯[ゆずゆ]で温[あたた]まってね！",
+     "fr": "Il fait froid, alors réchauffe-toi dans un bain aux yuzus !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-toji.ii-kaori",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "いい香りですね。",
+   "ruby": "いい香[かお]りですね。",
+   "fr": "Comme ça sent bon !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "この柚子、いい香りですね。",
+     "ruby": "この柚子[ゆず]、いい香[かお]りですね。",
+     "fr": "Comme ce yuzu sent bon !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-toji.kaze-wo-hikanaide",
+   "level": "A2",
+   "tags": [
+    "theme:fete-toji"
+   ],
+   "text": "風邪をひかないでね。",
+   "ruby": "風邪[かぜ]をひかないでね。",
+   "fr": "N’attrape pas froid.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "外は寒いです。風邪をひかないでね。",
+     "ruby": "外[そと]は寒[さむ]いです。風邪[かぜ]をひかないでね。",
+     "fr": "Il fait froid dehors. N’attrape pas froid."
+    }
+   ]
+  }
+ ]
+}

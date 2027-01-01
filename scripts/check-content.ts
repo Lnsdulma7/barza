@@ -1,7 +1,7 @@
 // npm run check:content — valide tous les packs de content/packs/ et content/fetes/ (bloquant en CI).
 import { readdirSync, readFileSync, existsSync } from 'node:fs'
 import { join } from 'node:path'
-import { checkMondeJa, checkPacks } from './content-check.ts'
+import { checkMondeJa, checkPacks, checkRubyJa } from './content-check.ts'
 
 const dir = 'content/packs'
 // Packs des fêtes (v0.13) : même format, validés avec les autres (IDs uniques sur l'ensemble).
@@ -366,6 +366,22 @@ if (calSwErrs.length) {
   process.exit(1)
 }
 console.log(`✓ calendrier des fêtes swahili valide : ${calendrierSw.fetes.length} fête(s), ${skinDefsSw.length} skin(s).`)
+
+// Monde japonais : même contrôle, plus la lecture des kanji dans les vœux (`salut.ruby`).
+const calendrierJa: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.ja.json'), 'utf8'))
+const calJaErrs = validateCalendrier(calendrierJa, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierJa.fetes) {
+  if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calJaErrs.push(`icône de fête manquante : ${f.id}`)
+  calJaErrs.push(...checkRubyJa({ id: f.id, text: f.ro }), ...checkRubyJa({ id: `${f.id}.salut`, text: f.salut.ro, ruby: f.salut.ruby }))
+}
+const skinDefsJa: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.ja.json'), 'utf8')).skins
+calJaErrs.push(...validateSkins(skinDefsJa, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsJa) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calJaErrs.push(`icône manquante : ${d.id}`)
+if (calJaErrs.length) {
+  for (const e of calJaErrs) console.error(`✗ [fêtes ja] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes japonais valide : ${calendrierJa.fetes.length} fête(s), ${skinDefsJa.length} skin(s).`)
 
 // Monde grec : même contrôle que le polonais (skins seulement pour les deux fêtes partagées).
 const calendrierEl: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.el.json'), 'utf8'))

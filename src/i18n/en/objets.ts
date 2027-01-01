@@ -62,6 +62,7 @@ export const pimenter = {
   nomCwikla: 'jar of ćwikła',
   nomAil: 'jar of pickled garlic',
   nomAchari: 'achari ya embe',
+  nomYuzukosho: 'jar of yuzu koshō',
   nomTyrokafteri: 'jar of tyrokafteri',
   nomHuile: 'chili oil',
   nomClochette: 'little bell',

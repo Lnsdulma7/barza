@@ -7,6 +7,7 @@ import { BOOT_TARGET_LANG, isLangCode, type LangCode } from '../engine/langs'
 import type { Pack } from '../engine/content-types'
 import { feteAchievement, latestFeteDay, occurrencesBetween, pendingFete, type CalendrierFile, type Fete, type Occurrence } from '../engine/fetes'
 import { glossData } from '../engine/gloss'
+import { registerRuby } from '../engine/ruby-lookup'
 import { cardsToCreate, compareSemver, isCardItem, type CardItem } from '../engine/packs'
 import { db, type BarzaDB } from './db'
 
@@ -31,6 +32,9 @@ export const FETE_PACKS = new Map<string, Pack>(
   (await Promise.all(Object.entries(PACKS_FETES).filter(([chemin]) => langDeFichier(chemin) === MONDE).map(([, charge]) => charge())))
     .map((p) => [p.pack.id, glossData(p)]),
 )
+
+// Monde japonais : lectures des kanji (furigana) des mots et des vœux de fête, même si le pack n'est pas installé.
+registerRuby([...FETE_PACKS.values()].map((data) => ({ data })))
 
 /** Anniversaire de Léo (VALIDÉ : 7 août) quand le profil n'en a pas d'autre. */
 export const DEFAULT_BIRTHDAY = '08-07'

@@ -1,0 +1,237 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.anniversaire",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Anniversaire"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-anniversaire"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-anniversaire",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "fr": "Ton anniversaire",
+   "title": {
+    "fr": "Ton anniversaire"
+   },
+   "body": {
+    "fr": "Ton anniversaire, c’est le jour où tu es né : **うまれる**, naître. Les amis préparent une **パーティー** et un gâteau, tu fais un vœu et tu vas **ふきけす** les **ろうそく** d’un seul souffle. On a envie de **おくる** un cadeau bien emballé, avec une petite **カード**. Quel âge as-tu ? Barza ne te le demandera pas."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-anniversaire.rousoku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "ろうそく",
+   "fr": "bougie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ケーキにろうそくが五本あります。",
+     "ruby": "ケーキにろうそくが五本[ごほん]あります。",
+     "fr": "Il y a cinq bougies sur le gâteau."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-anniversaire.paatii",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "パーティー",
+   "fr": "fête, soirée",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "土曜日にパーティーをします。",
+     "ruby": "土曜日[どようび]にパーティーをします。",
+     "fr": "Samedi, nous faisons une fête."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-anniversaire.kaado",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "カード",
+   "fr": "carte",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達にカードを書きました。",
+     "ruby": "友達[ともだち]にカードを書[か]きました。",
+     "fr": "J’ai écrit une carte à un ami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-anniversaire.umareru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "生まれる",
+   "ruby": "生[う]まれる",
+   "fr": "naître",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "私は春に生まれました。",
+     "ruby": "私[わたし]は春[はる]に生[う]まれました。",
+     "fr": "Je suis né au printemps."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-anniversaire.okuru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "贈る",
+   "ruby": "贈[おく]る",
+   "fr": "offrir",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "母に花を贈ります。",
+     "ruby": "母[はは]に花[はな]を贈[おく]ります。",
+     "fr": "J’offre des fleurs à ma mère."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-anniversaire.fukikesu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "吹き消す",
+   "ruby": "吹[ふ]き消[け]す",
+   "fr": "souffler (une bougie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ろうそくを吹き消してください！",
+     "ruby": "ろうそくを吹[ふ]き消[け]してください！",
+     "fr": "Souffle les bougies !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-anniversaire.otanjoubi-omedetou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "お誕生日おめでとう！",
+   "ruby": "お誕生日[たんじょうび]おめでとう！",
+   "fr": "Joyeux anniversaire !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "ユキさん、お誕生日おめでとう！",
+     "ruby": "ユキさん、お誕生日[たんじょうび]おめでとう！",
+     "fr": "Joyeux anniversaire, Yuki !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-anniversaire.suteki-na-ichinen",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "素敵な一年になりますように！",
+   "ruby": "素敵[すてき]な一年[いちねん]になりますように！",
+   "fr": "Que ce soit une merveilleuse année !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "おめでとう！素敵な一年になりますように！",
+     "ruby": "おめでとう！素敵[すてき]な一年[いちねん]になりますように！",
+     "fr": "Félicitations ! Que ce soit une merveilleuse année !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-anniversaire.purezento-wo-douzo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-anniversaire"
+   ],
+   "text": "プレゼントをどうぞ！",
+   "fr": "Voici un cadeau pour toi !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "はい、プレゼントをどうぞ！",
+     "fr": "Tiens, voici un cadeau pour toi !"
+    }
+   ]
+  }
+ ]
+}

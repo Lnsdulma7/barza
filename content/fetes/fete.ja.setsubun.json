@@ -1,0 +1,263 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.setsubun",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Setsubun"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-setsubun"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-setsubun",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "fr": "Setsubun, la veille du printemps",
+   "title": {
+    "fr": "Setsubun, la veille du printemps"
+   },
+   "body": {
+    "fr": "C’est la veille du printemps dans l’ancien calendrier. Un parent met un **おめん** de **おに**, le démon, et les enfants vont **まく** des **まめ**, des haricots de soja grillés, pour le chasser. Ensuite, on mange autant de haricots que l’on a d’années : c’est son **とし**, son âge. Et le **ふく**, le bonheur, entre dans la maison."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-setsubun.mame",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "豆",
+   "ruby": "豆[まめ]",
+   "fr": "haricot, graine",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "豆をたくさん食べました。",
+     "ruby": "豆[まめ]をたくさん食[た]べました。",
+     "fr": "J’ai mangé beaucoup de haricots."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-setsubun.oni",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "鬼",
+   "ruby": "鬼[おに]",
+   "fr": "démon, ogre des contes",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "鬼が来ました！",
+     "ruby": "鬼[おに]が来[き]ました！",
+     "fr": "Le démon est arrivé !"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-setsubun.omen",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "お面",
+   "ruby": "お面[めん]",
+   "fr": "masque",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父はお面をかぶりました。",
+     "ruby": "父[ちち]はお面[めん]をかぶりました。",
+     "fr": "Mon père a mis un masque."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-setsubun.fuku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "福",
+   "ruby": "福[ふく]",
+   "fr": "bonheur, chance",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家に福が来ます。",
+     "ruby": "家[いえ]に福[ふく]が来[き]ます。",
+     "fr": "Le bonheur vient dans la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-setsubun.toshi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "年",
+   "ruby": "年[とし]",
+   "fr": "année, âge",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "年の数だけ豆を食べます。",
+     "ruby": "年[とし]の数[かず]だけ豆[まめ]を食[た]べます。",
+     "fr": "On mange autant de haricots que l’on a d’années."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-setsubun.maku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "まく",
+   "fr": "lancer à la volée, semer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "子供たちが豆をまきます。",
+     "ruby": "子供[こども]たちが豆[まめ]をまきます。",
+     "fr": "Les enfants lancent des haricots."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-setsubun.nigeru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "逃げる",
+   "ruby": "逃[に]げる",
+   "fr": "fuir, s’enfuir",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "鬼は外へ逃げました。",
+     "ruby": "鬼[おに]は外[そと]へ逃[に]げました。",
+     "fr": "Le démon s’est enfui dehors."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-setsubun.oni-wa-soto",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "鬼は外！福は内！",
+   "ruby": "鬼[おに]は外[そと]！福[ふく]は内[うち]！",
+   "fr": "Dehors les démons, dedans le bonheur !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "大きい声で「鬼は外！福は内！」と言います。",
+     "ruby": "大[おお]きい声[こえ]で「鬼[おに]は外[そと]！福[ふく]は内[うち]！」と言[い]います。",
+     "fr": "On crie « Dehors les démons, dedans le bonheur ! »"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-setsubun.mame-wo-makimashou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "豆をまきましょう！",
+   "ruby": "豆[まめ]をまきましょう！",
+   "fr": "Lançons des haricots !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "みんなで豆をまきましょう！",
+     "ruby": "みんなで豆[まめ]をまきましょう！",
+     "fr": "Lançons des haricots tous ensemble !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-setsubun.haru-wa-mousugu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-setsubun"
+   ],
+   "text": "春はもうすぐです。",
+   "ruby": "春[はる]はもうすぐです。",
+   "fr": "Le printemps est tout proche.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "まだ寒いですが、春はもうすぐです。",
+     "ruby": "まだ寒[さむ]いですが、春[はる]はもうすぐです。",
+     "fr": "Il fait encore froid, mais le printemps est tout proche."
+    }
+   ]
+  }
+ ]
+}

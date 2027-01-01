@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.shogatsu",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Nouvel An"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-shogatsu"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-shogatsu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "fr": "Le Nouvel An japonais",
+   "title": {
+    "fr": "Le Nouvel An japonais"
+   },
+   "body": {
+    "fr": "Le 1er janvier ouvre **しょうがつ**, la plus grande fête de l’année. On va **かざる** l’entrée avec le **かどまつ**, un décor de bambou et de pin. Certains se lèvent tôt pour voir le **はつひので**. Puis la famille va **あつまる** autour d’un bol de **おぞうに**, où fond un **もち**."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-shogatsu.kadomatsu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "門松",
+   "ruby": "門松[かどまつ]",
+   "fr": "décor de bambou et de pin placé à l’entrée",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家の前に門松があります。",
+     "ruby": "家[いえ]の前[まえ]に門松[かどまつ]があります。",
+     "fr": "Il y a un décor de bambou et de pin devant la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-shogatsu.mochi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "餅",
+   "ruby": "餅[もち]",
+   "fr": "mochi (gâteau de riz gluant)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お正月に餅を食べます。",
+     "ruby": "お正月[しょうがつ]に餅[もち]を食[た]べます。",
+     "fr": "Au Nouvel An, on mange du mochi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-shogatsu.ozouni",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "お雑煮",
+   "ruby": "お雑煮[ぞうに]",
+   "fr": "soupe du Nouvel An aux mochis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "母のお雑煮はおいしいです。",
+     "ruby": "母[はは]のお雑煮[ぞうに]はおいしいです。",
+     "fr": "La soupe du Nouvel An de ma mère est bonne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-shogatsu.hatsuhinode",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "初日の出",
+   "ruby": "初日[はつひ]の出[で]",
+   "fr": "premier lever de soleil de l’année",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海で初日の出を見ました。",
+     "ruby": "海[うみ]で初日[はつひ]の出[で]を見[み]ました。",
+     "fr": "J’ai vu le premier lever de soleil de l’année à la mer."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-shogatsu.shinnen",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "新年",
+   "ruby": "新年[しんねん]",
+   "fr": "nouvelle année",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新年が始まりました。",
+     "ruby": "新年[しんねん]が始[はじ]まりました。",
+     "fr": "La nouvelle année a commencé."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-shogatsu.atsumaru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "集まる",
+   "ruby": "集[あつ]まる",
+   "fr": "se réunir, se rassembler",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "家族が家に集まります。",
+     "ruby": "家族[かぞく]が家[いえ]に集[あつ]まります。",
+     "fr": "La famille se réunit à la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-shogatsu.kazaru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "飾る",
+   "ruby": "飾[かざ]る",
+   "fr": "décorer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "花で部屋を飾ります。",
+     "ruby": "花[はな]で部屋[へや]を飾[かざ]ります。",
+     "fr": "Je décore la pièce avec des fleurs."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-shogatsu.akemashite-omedetou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "明けましておめでとうございます！",
+   "ruby": "明[あ]けましておめでとうございます！",
+   "fr": "Bonne année !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "明けましておめでとうございます！今年もよろしく！",
+     "ruby": "明[あ]けましておめでとうございます！今年[ことし]もよろしく！",
+     "fr": "Bonne année ! Je compte encore sur toi cette année !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-shogatsu.kotoshi-mo-yoroshiku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "今年もよろしくお願いします。",
+   "ruby": "今年[ことし]もよろしくお願[ねが]いします。",
+   "fr": "Je compte encore sur vous cette année. (formule du Nouvel An)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "先生、今年もよろしくお願いします。",
+     "ruby": "先生[せんせい]、今年[ことし]もよろしくお願[ねが]いします。",
+     "fr": "Professeur, je compte encore sur vous cette année."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-shogatsu.yoi-ichinen",
+   "level": "A2",
+   "tags": [
+    "theme:fete-shogatsu"
+   ],
+   "text": "よい一年になりますように！",
+   "ruby": "よい一年[いちねん]になりますように！",
+   "fr": "Que ce soit une belle année !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "みんなにとって、よい一年になりますように！",
+     "ruby": "みんなにとって、よい一年[いちねん]になりますように！",
+     "fr": "Que ce soit une belle année pour tout le monde !"
+    }
+   ]
+  }
+ ]
+}
