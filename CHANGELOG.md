@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.328.0 — 2027-01-01 — Swahili : C1 et C2 ouverts
+
+- Le swahili est ouvert de A1 à C2 (accord de Léo) : 1 417 mots C1/C2 de vocabulaire s'ajoutent aux cartes.
+- C1/C2 : vocabulaire seul, relu par des relecteurs indépendants non natifs et rétro-traduit à l'aveugle ; peu de mots sûrs, proverbes et idiomes non vérifiés un par un.
+- Pas fait : relecture par un locuteur natif, contrôle de grammaire et de fréquence (pas d'outil pour le swahili).
+
 ## 0.327.0 — 2026-12-31 — Swahili : cours ouvert de A1 à B2 (C1 et C2 retenus), traduit en 6 langues
 
 - Le swahili rejoint les langues à apprendre (Kiswahili), de A1 à B2. C1 et C2 (1 417 mots) restent masqués en attendant l'accord de Léo.
