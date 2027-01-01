@@ -1,27 +1,35 @@
 # Changelog
 
-## 0.332.0 — 2027-01-01 — Coréen : grammaire et test de niveau (langue masquée)
+## 0.333.0 — 2027-01-02 — Coréen : écritures, vocabulaire, grammaire et test de niveau (langue masquée)
 
-- 57 leçons de grammaire coréenne (A1 15, A2 15, B1 15, B2 12) et 477 exercices, en hangeul avec espaces, en 4 thèmes (bases, formes du verbe, relier et nuancer, politesse et nuances), textes du thème en 8 langues
-- Relecture indépendante par 4 relecteurs (non natifs), environ 100 corrections intégrées ; pas de relecture par un locuteur natif
-- Test de niveau coréen de 48 questions (vocabulaire, grammaire, expressions, écoute), avec ses tests
-- Contrôle de qualité : les distracteurs des exercices coréens ne sont plus vérifiés à l'orthographe, ni les indices en français
+- Moteur d'écritures du coréen : page Écritures (lettres, syllabes, entraînement), romanisation révisée masquable sous le hangeul, réponse acceptée en hangeul ou en romanisation
+- 5 004 mots de vocabulaire A1-C2 (130 packs), relus par 18 relecteurs non natifs, rétro-traduction à l'aveugle, contrôle orthographique Hunspell
+- 57 leçons de grammaire A1-B2 (477 exercices), relues par 4 relecteurs non natifs ; test de niveau de 48 questions
+- Aucune relecture par un locuteur natif ; pas de contrôle de fréquence ni de grammaire automatique en coréen
 - Le coréen reste masqué : il n'est pas encore dans les langues proposées.
 
-## 0.331.0 — 2027-01-01 — Coréen : vocabulaire A1-C2 (langue masquée)
+## 0.332.0 — 2027-01-02 — Japonais : Jeu du jour, phrases de Barza, furigana dans tout le monde (langue masquée)
 
-- 5 004 entrées de vocabulaire coréen (A1 826, A2 781, B1 748, B2 893, C1 839, C2 917) en 130 packs, hangeul avec romanisation calculée, exemples en registre poli.
-- Relecture indépendante par 18 relecteurs (non natifs), environ 160 corrections et 24 retraits intégrés ; rétro-traduction à l'aveugle de toutes les entrées (13 écarts de formulation, tous des synonymes). Aucune validation par un locuteur natif.
-- Contrôle de qualité : un exemple coréen contient le mot, son radical, le nom d'un verbe en 하다 ou la forme donnée.
-- Contrôle orthographique coréen (dictionnaire Hunspell, 12 326 mots distincts vérifiés) : 315 mots inconnus relus un à un (emprunts, composés, terminaisons orales, proverbes), ajoutés à content/lexique/ko.txt ; aucune faute de graphie trouvée.
-- Le coréen reste masqué : il n'est pas encore dans les langues proposées.
+- Jeu du jour en japonais : nombres de 0 à 100 en kanji avec lecture, 円 après le nombre, Marché seul (pas de Vendange, le japonais n'a pas de genre), phrases de Vulpița en kana.
+- Phrases de Barza en japonais, noms des 16 boss et des 8 étapes dans les 8 langues d'interface.
+- Furigana et romaji (réglables) dans les scènes, les histoires, les défis de boss, l'étape, le carnet, l'allié et le Marché.
+- Les textes japonais ajoutés n'ont pas été relus par un locuteur natif. Le japonais reste masqué.
 
-## 0.330.0 — 2027-01-01 — Coréen : moteur d'écritures et langue masquée (rien de visible)
+## 0.331.0 — 2027-01-01 — Monde japonais : objets et fêtes (langue masquée)
 
-- Langue `ko` ajoutée au schéma, aux drapeaux, à la voix (ko-KR) et au contrôle du contenu (hangeul seul, pas de jamo isolé).
-- Moteur `ecritures-ko` : romanisation révisée calculée à la prononciation (liaison, nasalisation, ㄹ, ㅎ, palatalisation), correction d'une réponse tapée en hangeul (espaces ignorés) ou en romanisation, entraînement aux lettres et aux syllabes.
-- Page Écritures du coréen (tableaux des lettres, entraînement) et romanisation masquable sous le hangeul, réglage gardé sur l'appareil.
-- Le coréen reste masqué : il n'est pas encore dans les langues proposées.
+- Objets : 3 coffres (jour en boîte de paulownia, boss en laque, fête en furoshiki) et coffre ouvert, yuzu koshō (zeste de yuzu et piment vert, qui pimente comme le piment), 6 accessoires de Barza (feuille du Tanuki, bonnet poulpe, bob de terrain, clochette à ours, bol de matcha, théâtre de papier), 16 médailles de boss avec leur cadrage.
+- 12 fêtes japonaises (Shōgatsu, Setsubun, Hinamatsuri, Hanami, Kodomo no hi, Tanabata, Obon, Tsukimi, jour de la cigogne de Toyooka, Shichi-go-san, Tōji, Ōmisoka), plus l'anniversaire et Ziua Barzei : 14 packs de mots et d'expressions (français seul, kanji avec lectures), un point de grammaire en kana par fête, cartes, skins, couleurs et 12 icônes. L'icône d'Obon est une lanterne (choix de Léo), à la place du cheval de concombre.
+- Dates : fixes, et règle `table` de 2027 à 2032 pour Setsubun, Tsukimi et Tōji. Hanami (27 mars) et Obon (13 août) sont des repères, la date réelle dépend de la région.
+- La fiche de fête et l'écran de fin montrent les furigana des vœux. Contenus japonais chargés à la demande.
+- Doutes : aucun texte relu, ni par un relecteur indépendant, ni par un natif ; quatre vœux composés par nous sont marqués « doute » (Hinamatsuri, Kodomo no hi, Obon, cigogne) ; « バルザ » (Barza) est notre transcription ; le jour de la cigogne est notre fête, pas une journée officielle.
+- Le japonais reste hors de la liste des langues à apprendre : rien ne devient visible.
+
+## 0.330.0 — 2027-01-01 — Monde japonais : voyage, quête, scènes, histoires, dessins (langue masquée)
+
+- Voyage en 8 étapes (Tokyo, Nikkō, Kyoto, Nara, Osaka, vallée d'Iya, Okinawa, Toyooka), 6 alliés, 8 boss de ville (Tanuki, Tengu, Kitsune, Kodama, Kappa, Nue, Kijimunā, Ryūjin) et 8 boss d'Apprendre (Nurikabe, Chōchin-obake, Kasa-obake, Bakeneko, Rokurokubi, Nopperabō, Yamabiko, Zashiki-warashi) reliés aux leçons de grammaire japonaise.
+- 47 scènes et 14 histoires en japonais (kanji avec lectures) et traduction française, 96 dessins origami validés par Léo (boss, alliés, icônes de culture).
+- Relecture indépendante par 3 relecteurs (agents non natifs) : grammaire, traductions, faits culturels (cigognes de Toyooka, pont d'Iya) corrigés. Aucune validation par un locuteur natif.
+- Pas encore : furigana dans les scènes et histoires, objets, fêtes, Jeu du jour. Le japonais reste masqué.
 
 ## 0.329.0 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
 

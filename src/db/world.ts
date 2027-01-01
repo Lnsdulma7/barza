@@ -4,6 +4,7 @@
 import { glossData } from '../engine/gloss'
 import { normalizeLearned, normalizeQuete, type QueteFile } from '../engine/quete'
 import { queteAvecNoms, voyageAvecNoms } from '../engine/noms-monde'
+import { annoterTout } from '../engine/ruby-lookup'
 import type { VoyageFile } from '../engine/journey'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
 
@@ -15,15 +16,17 @@ const suffixe = (lang: LangCode) => (lang === 'ro' ? '' : `.${lang}`)
 async function chargerVoyage(lang: LangCode): Promise<VoyageFile> {
   const brut = await voyages[`../../content/voyage/voyage${suffixe(lang)}.json`]()
   if (lang === 'ro') return brut as unknown as VoyageFile
+  if (lang === 'ja') annoterTout(brut)
   const v = normalizeLearned(brut as Parameters<typeof normalizeLearned>[0]) as VoyageFile
-  return lang === 'it' || lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'el' || lang === 'sw' ? voyageAvecNoms(v) : v
+  return lang === 'it' || lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'el' || lang === 'sw' || lang === 'ja' ? voyageAvecNoms(v) : v
 }
 
 async function chargerQuete(lang: LangCode): Promise<QueteFile> {
   const brut = await quetes[`../../content/quete/quete${suffixe(lang)}.json`]()
   if (lang === 'ro') return glossData(brut) as unknown as QueteFile
+  if (lang === 'ja') annoterTout(brut)
   const q = normalizeQuete(brut as Parameters<typeof normalizeQuete>[0])
-  return lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'el' || lang === 'sw' ? queteAvecNoms(q) : q
+  return lang === 'ru' || lang === 'pl' || lang === 'uk' || lang === 'el' || lang === 'sw' || lang === 'ja' ? queteAvecNoms(q) : q
 }
 
 /** Voyage et quête du monde actif. */

@@ -1,0 +1,287 @@
+{
+ "fetes": [
+  {
+   "id": "shogatsu",
+   "ro": "しょうがつ",
+   "fr": "Le Nouvel An japonais",
+   "salut": {
+    "ro": "明けましておめでとうございます！",
+    "ruby": "明[あ]けましておめでとうございます！",
+    "fr": "Bonne année !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 1,
+    "jour": 1
+   },
+   "icone": "ja-shogatsu",
+   "pack": "ja.fete.shogatsu",
+   "ferie": true
+  },
+  {
+   "id": "setsubun",
+   "ro": "せつぶん",
+   "fr": "Setsubun, la veille du printemps",
+   "salut": {
+    "ro": "鬼は外！福は内！",
+    "ruby": "鬼[おに]は外[そと]！福[ふく]は内[うち]！",
+    "fr": "Dehors les démons, dedans le bonheur !"
+   },
+   "date": {
+    "type": "table",
+    "dates": {
+     "2027": "02-03",
+     "2028": "02-03",
+     "2029": "02-02",
+     "2030": "02-03",
+     "2031": "02-03",
+     "2032": "02-03"
+    }
+   },
+   "quand": {
+    "fr": "2 ou 3 février, veille du printemps"
+   },
+   "icone": "ja-setsubun",
+   "pack": "ja.fete.setsubun",
+   "ferie": false
+  },
+  {
+   "id": "hinamatsuri",
+   "ro": "ひなまつり",
+   "fr": "Hinamatsuri, la fête des filles",
+   "salut": {
+    "ro": "楽しいひな祭りを！",
+    "ruby": "楽[たの]しいひな祭[まつ]りを！",
+    "fr": "Joyeux Hinamatsuri !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 3,
+    "jour": 3
+   },
+   "icone": "ja-hinamatsuri",
+   "pack": "ja.fete.hinamatsuri",
+   "ferie": false
+  },
+  {
+   "id": "hanami",
+   "ro": "はなみ",
+   "fr": "Hanami, les cerisiers en fleur",
+   "salut": {
+    "ro": "お花見に行こう！",
+    "ruby": "お花見[はなみ]に行[い]こう！",
+    "fr": "Allons voir les cerisiers !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 3,
+    "jour": 27
+   },
+   "quand": {
+    "fr": "fin mars ou avril, selon les régions"
+   },
+   "icone": "ja-hanami",
+   "pack": "ja.fete.hanami",
+   "ferie": false
+  },
+  {
+   "id": "kodomo",
+   "ro": "こどものひ",
+   "fr": "Le jour des enfants",
+   "salut": {
+    "ro": "こどもの日、おめでとう！",
+    "ruby": "こどもの日[ひ]、おめでとう！",
+    "fr": "Bonne fête des enfants !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 5,
+    "jour": 5
+   },
+   "icone": "ja-kodomo",
+   "pack": "ja.fete.kodomo",
+   "ferie": true
+  },
+  {
+   "id": "tanabata",
+   "ro": "たなばた",
+   "fr": "Tanabata, la fête des étoiles",
+   "salut": {
+    "ro": "願いが叶いますように！",
+    "ruby": "願[ねが]いが叶[かな]いますように！",
+    "fr": "Que ton vœu se réalise !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 7,
+    "jour": 7
+   },
+   "icone": "ja-tanabata",
+   "pack": "ja.fete.tanabata",
+   "ferie": false
+  },
+  {
+   "id": "obon",
+   "ro": "おぼん",
+   "fr": "Obon, l’été en famille",
+   "salut": {
+    "ro": "よいお盆を。",
+    "ruby": "よいお盆[ぼん]を。",
+    "fr": "Bon Obon."
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 8,
+    "jour": 13
+   },
+   "quand": {
+    "fr": "mi-août (en juillet à Tokyo)"
+   },
+   "icone": "ja-obon",
+   "pack": "ja.fete.obon",
+   "ferie": false
+  },
+  {
+   "id": "tsukimi",
+   "ro": "つきみ",
+   "fr": "Tsukimi, la lune d’automne",
+   "salut": {
+    "ro": "きれいなお月様ですね！",
+    "ruby": "きれいなお月様[つきさま]ですね！",
+    "fr": "Quelle belle lune !"
+   },
+   "date": {
+    "type": "table",
+    "dates": {
+     "2027": "09-15",
+     "2028": "10-03",
+     "2029": "09-22",
+     "2030": "09-12",
+     "2031": "10-01",
+     "2032": "09-19"
+    }
+   },
+   "quand": {
+    "fr": "date lunaire, en septembre ou début octobre"
+   },
+   "icone": "ja-tsukimi",
+   "pack": "ja.fete.tsukimi",
+   "ferie": false
+  },
+  {
+   "id": "kounotori",
+   "ro": "コウノトリのひ",
+   "fr": "Le jour de la cigogne, une fête de Barza",
+   "salut": {
+    "ro": "お帰り、コウノトリ！",
+    "ruby": "お帰[かえ]り、コウノトリ！",
+    "fr": "Bon retour, cigogne !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 9,
+    "jour": 24
+   },
+   "icone": "ja-kounotori",
+   "pack": "ja.fete.kounotori",
+   "ferie": false
+  },
+  {
+   "id": "shichi-go-san",
+   "ro": "しちごさん",
+   "fr": "Shichi-go-san, les trois, cinq et sept ans",
+   "salut": {
+    "ro": "七五三おめでとう！",
+    "ruby": "七五三[しちごさん]おめでとう！",
+    "fr": "Bon Shichi-go-san !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 11,
+    "jour": 15
+   },
+   "icone": "ja-shichi-go-san",
+   "pack": "ja.fete.shichi-go-san",
+   "ferie": false
+  },
+  {
+   "id": "toji",
+   "ro": "とうじ",
+   "fr": "Tōji, le solstice d’hiver",
+   "salut": {
+    "ro": "柚子湯で温まってね！",
+    "ruby": "柚子湯[ゆずゆ]で温[あたた]まってね！",
+    "fr": "Réchauffe-toi dans un bain aux yuzus !"
+   },
+   "date": {
+    "type": "table",
+    "dates": {
+     "2027": "12-22",
+     "2028": "12-21",
+     "2029": "12-21",
+     "2030": "12-22",
+     "2031": "12-22",
+     "2032": "12-21"
+    }
+   },
+   "quand": {
+    "fr": "solstice d’hiver, 21 ou 22 décembre"
+   },
+   "icone": "ja-toji",
+   "pack": "ja.fete.toji",
+   "ferie": false
+  },
+  {
+   "id": "omisoka",
+   "ro": "おおみそか",
+   "fr": "Ōmisoka, le dernier soir de l’année",
+   "salut": {
+    "ro": "よいお年を！",
+    "ruby": "よいお年[とし]を！",
+    "fr": "Bonne fin d’année !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 31
+   },
+   "icone": "ja-omisoka",
+   "pack": "ja.fete.omisoka",
+   "ferie": false
+  },
+  {
+   "id": "anniversaire",
+   "ro": "たんじょうび",
+   "fr": "Ton anniversaire",
+   "salut": {
+    "ro": "お誕生日おめでとう！",
+    "ruby": "お誕生日[たんじょうび]おめでとう！",
+    "fr": "Joyeux anniversaire !"
+   },
+   "date": {
+    "type": "anniversaire"
+   },
+   "icone": "anniversaire",
+   "pack": "ja.fete.anniversaire",
+   "ferie": false
+  },
+  {
+   "id": "ziua-barza",
+   "ro": "バルザの たんじょうび",
+   "fr": "Anniversaire de Barza",
+   "salut": {
+    "ro": "バルザ、お誕生日おめでとう！",
+    "ruby": "バルザ、お誕生日[たんじょうび]おめでとう！",
+    "fr": "Joyeux anniversaire, Barza !"
+   },
+   "date": {
+    "type": "fixe",
+    "mois": 12,
+    "jour": 9
+   },
+   "icone": "ziua-barza",
+   "pack": "ja.fete.ziua-barza",
+   "ferie": false
+  }
+ ]
+}

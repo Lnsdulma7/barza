@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { t } from '../../i18n'
   import { BOOT_TARGET_LANG, gloss, tx } from '../../engine/langs'
   // Fiche d'une étape de « Ta route » : feuille qui monte du bas, ce qu'on y gagne et l'action possible.
@@ -16,6 +17,7 @@
   let { city, node, model, xp, current, finVue, onclose }: { city: PathCity; node: PathNode; model: PathModel; xp: number; current: boolean; /** Le film des retrouvailles a été vu : on peut le revoir. */ finVue: boolean; onclose: () => void } = $props()
   let who = $derived(ALLIES.get(city.stage.greeting.ally))
   let next = $derived(model.cities[city.index + 1])
+  const cadre = (s: string) => `« ${s} »`
   let closeBtn = $state<HTMLButtonElement>()
   let opener: Element | null = null
   onMount(() => {
@@ -58,11 +60,11 @@
     </div>
 
     {#if node.kind === 'arrivee' && who}
-      <p class="say"><span lang={BOOT_TARGET_LANG} class="ro">« {city.stage.greeting.ro} »</span><span class="fr">{gloss(city.stage.greeting)}</span></p>
+      <p class="say"><span lang={BOOT_TARGET_LANG} class="ro"><Cible text={city.stage.greeting.ro} {cadre} /></span><span class="fr">{gloss(city.stage.greeting)}</span></p>
     {:else if node.kind === 'super' && node.state !== 'locked'}
-      <p class="say"><span lang={BOOT_TARGET_LANG} class="ro">« {city.city.superBoss.lines.defi.ro} »</span><span class="fr">{gloss(city.city.superBoss.lines.defi)}</span></p>
+      <p class="say"><span lang={BOOT_TARGET_LANG} class="ro"><Cible text={city.city.superBoss.lines.defi.ro} {cadre} /></span><span class="fr">{gloss(city.city.superBoss.lines.defi)}</span></p>
     {:else if node.kind === 'finale' && node.state === 'open'}
-      <p class="say"><span lang={BOOT_TARGET_LANG} class="ro">« {QUETE.story.finale.ro} »</span><span class="fr">{gloss(QUETE.story.finale)}</span></p>
+      <p class="say"><span lang={BOOT_TARGET_LANG} class="ro"><Cible text={QUETE.story.finale.ro} {cadre} /></span><span class="fr">{gloss(QUETE.story.finale)}</span></p>
     {/if}
     {#if node.kind === 'super'}
       <p class="s">{t('voyage.aGagner', { souvenir: tx(city.city.souvenir.title).toLowerCase(), suite: next ? t('voyage.etLaRoute', { ville: next.stage.name }) : '' })}</p>

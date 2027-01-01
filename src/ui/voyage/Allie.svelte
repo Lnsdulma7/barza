@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { t } from '../../i18n'
   import { BOOT_TARGET_LANG, gloss, tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
@@ -42,7 +43,7 @@
       {#each a.lines as l (l.ro)}
         <button class="line" onclick={() => say(l.ro)}>
           <span style="color:var(--ocre);display:inline-flex"><SonIcone size={18} /></span>
-          <span class="l-t"><span lang={BOOT_TARGET_LANG} class="ro">{l.ro}</span><span class="muted s13">{gloss(l)}</span>
+          <span class="l-t"><span lang={BOOT_TARGET_LANG} class="ro"><Cible text={l.ro} /></span><span class="muted s13">{gloss(l)}</span>
             {#if l.region}<span class="md"><b>{l.region.code.toUpperCase()}</b> {tx(l.region.note)}</span>{/if}</span>
         </button>
       {/each}

@@ -172,7 +172,13 @@
     etangPluie: 'Τι ωραία που βρέχει!', plage: 'Τι ζεστή άμμος!', etangAutomne: 'Πόσα φύλλα!',
     lavandes: 'Τι ωραία μυρίζει η λεβάντα!', chasse: 'Τι όμορφο ηλιοβασίλεμα!', ecole: 'Κοίτα, μια πεταλούδα!',
   }
-  const paire = (cle: string): string[] => [getTargetLang() === 'el' && EL_REACTIONS[cle] ? EL_REACTIONS[cle] : getTargetLang() === 'sw' && SW_REACTIONS[cle] ? SW_REACTIONS[cle] : getTargetLang() === 'uk' && UK_REACTIONS[cle] ? UK_REACTIONS[cle] : getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
+  // Japonais : même principe (en kana, avec espaces : ces bulles n'affichent pas de furigana).
+  const JA_REACTIONS: Record<string, string> = {
+    gadili: 'くすぐったい！', au: 'いたっ！', fraza: 'もう ひとつ、どう？', feu: 'たきびは あったかいね！', etangGele: 'こおりが あついね！',
+    etangPluie: 'いい あめだね！', plage: 'すなが あったかいね！', etangAutomne: 'おちばが いっぱい！',
+    lavandes: 'ラベンダーの いい におい！', chasse: 'きれいな ゆうやけ！', ecole: 'みて、ちょうちょ！',
+  }
+  const paire = (cle: string): string[] => [getTargetLang() === 'ja' && JA_REACTIONS[cle] ? JA_REACTIONS[cle] : getTargetLang() === 'el' && EL_REACTIONS[cle] ? EL_REACTIONS[cle] : getTargetLang() === 'sw' && SW_REACTIONS[cle] ? SW_REACTIONS[cle] : getTargetLang() === 'uk' && UK_REACTIONS[cle] ? UK_REACTIONS[cle] : getTargetLang() === 'pl' && PL_REACTIONS[cle] ? PL_REACTIONS[cle] : getTargetLang() === 'ru' && RU_REACTIONS[cle] ? RU_REACTIONS[cle] : getTargetLang() === 'it' && IT_REACTIONS[cle] ? IT_REACTIONS[cle] : getTargetLang() === 'de' && DE_REACTIONS[cle] ? DE_REACTIONS[cle] : t(`feuReactions.${cle}.${getTargetLang() === 'en' ? 'en' : getTargetLang() === 'es' ? 'es' : 'ro'}` as MessageKey), t(`feuReactions.${cle}.fr` as MessageKey)]
   const PROPRE: Record<SceneId, string> = {
     feu: 'feu',
     'etang-gele': 'etangGele',

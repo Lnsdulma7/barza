@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { BOOT_TARGET_LANG, gloss } from '../../engine/langs'
   import { t } from '../../i18n'
   // S5 · Récompense (maquettes S5-etape et S5-palier, lot 9) : nouvelle étape du voyage ou nouveau palier.
@@ -56,7 +57,7 @@
     </div>
     <button class="say" onclick={() => speakAlly(host, nicuLine)} aria-label={hostName}>
       <span class="who">{hostName}</span>
-      <span lang={BOOT_TARGET_LANG} class="ro">{nicuLine}</span>
+      <span lang={BOOT_TARGET_LANG} class="ro"><Cible text={nicuLine} /></span>
       <span class="muted s13">{nicuFr}</span>
     </button>
     {#if s.accessory || s.allies.length}

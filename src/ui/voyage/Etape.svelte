@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { t } from '../../i18n'
   import { localeOf } from '../../i18n/helpers'
   import { BOOT_TARGET_LANG, gloss, tx } from '../../engine/langs'
@@ -28,7 +29,7 @@
         <img class="ally" src={allySprite(who.id, 'parle')} alt={t('etapeVoyage.parle', { nom: who.name })} width="88" height="94" />
         <div class="say">
           <span class="who">{t('etapeVoyage.agePlace', { nom: who.name, age: tx(who.age) })}</span>
-          <span lang={BOOT_TARGET_LANG} class="ro">{s.greeting.ro}</span>
+          <span lang={BOOT_TARGET_LANG} class="ro"><Cible text={s.greeting.ro} /></span>
           <span class="muted s13">{gloss(s.greeting)}</span>
           <button class="listen" onclick={() => speakAlly(who.id, s.greeting.ro)}>
             <SonIcone size={16} /> {t('voyage.ecouter')}

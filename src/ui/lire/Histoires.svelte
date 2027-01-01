@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { oralOuvert } from '../../engine/offre'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
@@ -24,7 +25,7 @@
     <a class="story" class:cours={state === 'cours'} href={`#/lire/histoire/${s.id}`}>
       <span class="av"><img src={allySprite(s.ally)} alt="" width="40" height="43" /></span>
       <span class="col">
-        <span class="t" lang={getTargetLang()}>{s.title}</span>
+        <span class="t" lang={getTargetLang()}><Cible text={s.title} part="texte" /></span>
         <span class="muted s13">{s.titleFr}</span>
         <span class="muted s12">{t('histoires.lieuMots', { lieu: tx(s.where), n: wordCount(s) })}</span>
       </span>

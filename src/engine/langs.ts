@@ -175,7 +175,7 @@ const CURRENCY: Partial<Record<LangCode, Partial<Record<LangCode, string>>>> = {
 
 /** Guillemets d'une citation écrite dans la langue `lang` : „ ” en roumain et allemand, « » en français, espagnol, italien et russe, “ ” en anglais. */
 export function quoted(text: string, lang: LangCode = currentTargetLang): string {
-  const q: Partial<Record<LangCode, [string, string]>> = { ro: ['„', '”'], de: ['„', '“'], fr: ['« ', ' »'], es: ['«', '»'], it: ['«', '»'], ru: ['«', '»'], pl: ['„', '”'], el: ['«', '»'], uk: ['«', '»'], sw: ['“', '”'] }
+  const q: Partial<Record<LangCode, [string, string]>> = { ro: ['„', '”'], de: ['„', '“'], fr: ['« ', ' »'], es: ['«', '»'], it: ['«', '»'], ru: ['«', '»'], pl: ['„', '”'], el: ['«', '»'], uk: ['«', '»'], sw: ['“', '”'], ja: ['「', '」'] }
   const [open, close] = q[lang] ?? ['“', '”']
   return `${open}${text}${close}`
 }

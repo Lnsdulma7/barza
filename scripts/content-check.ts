@@ -159,6 +159,33 @@ export function checkRubyJa(item: { id: string; text: string; ruby?: string; exa
   return out
 }
 
+/**
+ * Monde japonais (voyage, quête, scènes, histoires) : mêmes règles que les packs pour chaque texte appris (`text`, titre, mot touchable,
+ * question et ses options). Les [crochets] des mots du jour sont retirés avant la comparaison avec `ruby`.
+ */
+export function checkMondeJa(contenu: unknown, nom: string): string[] {
+  const out: string[] = []
+  const un = (chemin: string, brut: unknown, ruby: unknown) => {
+    const text = String(brut).replace(/\[([^\]]+)\]/g, '$1')
+    for (const r of LANG_RULES.ja ?? []) if (r.bad.test(text)) out.push(`${chemin} : ${r.why} (« ${text.slice(0, 40)} »)`)
+    out.push(...checkRubyJa({ id: chemin, text, ruby: ruby as string | undefined }))
+  }
+  const visite = (v: unknown, chemin: string) => {
+    if (!v || typeof v !== 'object') return
+    const o = v as Record<string, unknown>
+    if (typeof o.text === 'string') un(chemin, o.text, o.ruby)
+    if (Array.isArray(o.lines) && typeof o.title === 'string' || Array.isArray(o.blocks)) un(`${chemin}.title`, o.title, o.titleRuby)
+    if (typeof o.q === 'string') {
+      un(`${chemin}.q`, o.q, o.ruby)
+      for (const [i, x] of (o.options as string[]).entries()) un(`${chemin}.options[${i}]`, x, (o.optionsRuby as string[] | undefined)?.[i])
+    }
+    if (o.words && !Array.isArray(o.words)) for (const [mot, w] of Object.entries(o.words)) un(`${chemin}.words`, mot, (w as { ruby?: string }).ruby)
+    for (const [k, x] of Object.entries(o)) visite(x, `${chemin}.${k}`)
+  }
+  visite(contenu, nom)
+  return out
+}
+
 /** Cohérence d'un exercice rédigé (voir ExerciseItem dans content-types.ts). */
 export function checkExercise(item: Extract<ContentItem, { type: 'exercise' }>): string[] {
   const out: string[] = []

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { t } from '../../i18n'
   import { getTargetLang } from '../../engine/langs'
   import { sansTraduction } from '../../engine/phrases-langue'
@@ -8,7 +9,7 @@
   // en toutes lettres, jamais en chiffres ; on rend la monnaie en 1, 2, 5, 10, 20, 50 lei. 6 justes pour gagner.
   import { onMount } from 'svelte'
   import { seededRng } from '../../engine/quiz'
-  import { buildMarche, change, COINS, confusable, MARCHE_CLIENTS, MARCHE_GOAL, marcheHint, marcheWon, nombreEnLettres, prixEnLettres, sommeEnChiffres, type Client } from '../../engine/minijeu'
+  import { buildMarche, change, COINS, confusable, MARCHE_CLIENTS, MARCHE_GOAL, marcheHint, marcheWon, nombreALire, nombreEnLettres, prixEnLettres, sommeEnChiffres, type Client } from '../../engine/minijeu'
   import { answerFeedback } from '../sfx'
   import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { verdictTitle, type Title } from '../../engine/praise'
@@ -94,7 +95,7 @@
     const won = marcheWon(right)
     const retenir: Retenir[] = misses.slice(0, 2).map((m) => {
       const o = confusable(m.price)
-      return { ro: nombreEnLettres(m.price), note: o === undefined ? `${m.price}` : t('marcheJeu.confondre', { prix: m.price, ro: nombreEnLettres(o), n: o }) }
+      return { ro: nombreEnLettres(m.price), note: o === undefined ? `${m.price}` : t('marcheJeu.confondre', { prix: m.price, ro: nombreALire(o), n: o }) }
     })
     const de = clients.find((x) => x.price >= 20 && x.price % 10 !== 0)
     if (getTargetLang() === 'ro' && de && retenir.length < 3) retenir.push({ ro: prixEnLettres(de.price), note: t('marcheJeu.deRegle') })
@@ -123,14 +124,14 @@
     {/key}
     <div class="bubble">
       <span class="who">{t('marcheJeu.vulpitaAlt')}</span>
-      <span lang={getTargetLang()} class="line">{c.line}</span>
+      <span lang={getTargetLang()} class="line"><Cible text={c.line} /></span>
       {#if canSpeak()}<button class="listen" onclick={listen}><SonIcone size={18} /> {t('marcheJeu.ecouter')}</button>{/if}
     </div>
   </div>
 
   {#if reaction}
     {#key reaction.id}
-      <div class="react" class:bad={verdict === 'faux'} role="status"><span lang={getTargetLang()} class="b">{reaction.ro}</span> <span class="muted s13">{reaction.fr}</span></div>
+      <div class="react" class:bad={verdict === 'faux'} role="status"><span lang={getTargetLang()} class="b"><Cible text={reaction.ro} part="texte" /></span> <span class="muted s13">{reaction.fr}</span></div>
     {/key}
   {/if}
 
@@ -143,7 +144,7 @@
     <div class="grow"></div>
     <div class="feedback faux" role="status">
       <span class="v-title" lang={title?.lang}>{title?.text} · {t('marcheJeu.ilFallait', { unite: unit(change(c)) })}</span>
-      <span lang={getTargetLang()} class="s14">{c.paid} − {c.price} = <b>{prixEnLettres(change(c))}</b></span>
+      <span lang={getTargetLang()} class="s14">{c.paid} − {c.price} = <b><Cible text={prixEnLettres(change(c))} /></b></span>
       {#if marcheHint(c)}<span class="muted s13">{marcheHint(c)}</span>{/if}
       <button class="tab-link" onclick={() => (tableau = true)}>{t('marcheJeu.revoir')}</button>
       <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? t('marcheJeu.resultat') : t('marcheJeu.suivant')}</button>
@@ -152,7 +153,7 @@
     <div class="grow"></div>
     <div class="feedback" class:excellent={title?.tone === 'excellent'} role="status" use:eclatVerdict={eclatPourTon(title?.tone ?? 'juste')}>
       <span class="v-title"><span lang={title?.lang}>{title?.text}</span> {unit(change(c))}</span>
-      <span lang={getTargetLang()} class="s14">{prixEnLettres(change(c))}</span>
+      <span lang={getTargetLang()} class="s14"><Cible text={prixEnLettres(change(c))} /></span>
       <button class="btn block" onclick={next}>{i + 1 >= MARCHE_CLIENTS ? t('marcheJeu.resultat') : t('marcheJeu.suivant')}</button>
     </div>
   {:else}

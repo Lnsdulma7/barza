@@ -253,5 +253,22 @@ export const DEFI_EL = Object.fromEntries(
   ]),
 ) as typeof DEFI_RO
 
-/** Défis du monde actif (roumain, anglais, espagnol, allemand, italien, russe, polonais, ukrainien ou swahili). */
-export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : BOOT_TARGET_LANG === 'el' ? DEFI_EL : DEFI_RO
+/** Défis du monde japonais : les alliés du voyage japonais. */
+const JA_LINES: Record<SugCat, { ally: AllyId; name: string; ro: string; fr: string }> = {
+  gram: { ally: 'ota', name: 'Ōta-jiisan', ro: 'なぞなぞだよ。「は」かな、「が」かな？', fr: 'Une devinette : は ou が ?' },
+  conj: { ally: 'tanaka', name: 'Tanaka-san', ro: 'きょうの ごごは なにを しますか？', fr: 'Que fais-tu cet après-midi ?' },
+  quiz: { ally: 'taka', name: 'Taka', ro: 'しつもんは じゅっこ。はやく、はやく！', fr: 'Dix questions. Vite, vite !' },
+  oral: { ally: 'mio', name: 'Mio', ro: 'よく きいて、こえに だして みよう！', fr: 'Écoute bien et dis-le à voix haute !' },
+}
+export const DEFI_JA = Object.fromEntries(
+  (Object.keys(JA_LINES) as SugCat[]).map((k) => [
+    k,
+    lazyFields(
+      { ally: JA_LINES[k].ally, name: JA_LINES[k].name, ro: JA_LINES[k].ro, fr: JA_LINES[k].fr, couleur: COULEURS[k] },
+      { cat: () => msg(`rappelsMoteur.defi.${k}.cat`), cta: () => msg(`rappelsMoteur.defi.${k}.cta`) },
+    ),
+  ]),
+) as typeof DEFI_RO
+
+/** Défis du monde actif (roumain, anglais, espagnol, allemand, italien, russe, polonais, ukrainien, swahili, grec ou japonais). */
+export const DEFI = BOOT_TARGET_LANG === 'en' ? DEFI_EN : BOOT_TARGET_LANG === 'es' ? DEFI_ES : BOOT_TARGET_LANG === 'de' ? DEFI_DE : BOOT_TARGET_LANG === 'it' ? DEFI_IT : BOOT_TARGET_LANG === 'ru' ? DEFI_RU : BOOT_TARGET_LANG === 'pl' ? DEFI_PL : BOOT_TARGET_LANG === 'uk' ? DEFI_UK : BOOT_TARGET_LANG === 'sw' ? DEFI_SW : BOOT_TARGET_LANG === 'el' ? DEFI_EL : BOOT_TARGET_LANG === 'ja' ? DEFI_JA : DEFI_RO

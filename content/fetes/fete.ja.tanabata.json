@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.tanabata",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Fête des étoiles"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-tanabata"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-tanabata",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "fr": "Tanabata, la fête des étoiles",
+   "title": {
+    "fr": "Tanabata, la fête des étoiles"
+   },
+   "body": {
+    "fr": "Deux étoiles amoureuses, séparées par la **あまのがわ**, la Voie lactée, ne se retrouvent qu’une nuit par an, si le ciel veut bien **はれる**. Ce soir-là, chacun écrit un **ねがいごと** sur un **たんざく**, une bande de papier, et va le **むすぶ** à une branche de **ささ**, le bambou."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.negaigoto",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "願い事",
+   "ruby": "願[ねが]い事[ごと]",
+   "fr": "vœu, souhait",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "願い事が一つあります。",
+     "ruby": "願[ねが]い事[ごと]が一[ひと]つあります。",
+     "fr": "J’ai un vœu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.tanzaku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "短冊",
+   "ruby": "短冊[たんざく]",
+   "fr": "bande de papier où l’on écrit son vœu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "青い短冊に名前を書きました。",
+     "ruby": "青[あお]い短冊[たんざく]に名前[なまえ]を書[か]きました。",
+     "fr": "J’ai écrit mon nom sur une bande de papier bleue."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.sasa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "笹",
+   "ruby": "笹[ささ]",
+   "fr": "petit bambou",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅に大きい笹があります。",
+     "ruby": "駅[えき]に大[おお]きい笹[ささ]があります。",
+     "fr": "Il y a un grand bambou à la gare."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.amanogawa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "天の川",
+   "ruby": "天[あま]の川[がわ]",
+   "fr": "Voie lactée",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "山で天の川を見ました。",
+     "ruby": "山[やま]で天[あま]の川[がわ]を見[み]ました。",
+     "fr": "J’ai vu la Voie lactée à la montagne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.kanau",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "叶う",
+   "ruby": "叶[かな]う",
+   "fr": "se réaliser (un vœu, un rêve)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "夢が叶いました。",
+     "ruby": "夢[ゆめ]が叶[かな]いました。",
+     "fr": "Mon rêve s’est réalisé."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.musubu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "結ぶ",
+   "ruby": "結[むす]ぶ",
+   "fr": "nouer, attacher",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "短冊を枝に結びます。",
+     "ruby": "短冊[たんざく]を枝[えだ]に結[むす]びます。",
+     "fr": "J’attache la bande de papier à la branche."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.hareru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "晴れる",
+   "ruby": "晴[は]れる",
+   "fr": "se dégager, faire beau",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今夜は晴れますか？",
+     "ruby": "今夜[こんや]は晴[は]れますか？",
+     "fr": "Est-ce qu’il fera beau cette nuit ?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tanabata.negai-ga-kanaimasu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "願いが叶いますように！",
+   "ruby": "願[ねが]いが叶[かな]いますように！",
+   "fr": "Que ton vœu se réalise !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "みんなの願いが叶いますように！",
+     "ruby": "みんなの願[ねが]いが叶[かな]いますように！",
+     "fr": "Que les vœux de tous se réalisent !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tanabata.negaigoto-wo-kakimashou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "願い事を書きましょう。",
+   "ruby": "願[ねが]い事[ごと]を書[か]きましょう。",
+   "fr": "Écrivons un vœu.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "短冊に願い事を書きましょう。",
+     "ruby": "短冊[たんざく]に願[ねが]い事[ごと]を書[か]きましょう。",
+     "fr": "Écrivons un vœu sur une bande de papier."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tanabata.hoshi-ga-kirei",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "星がきれいですね。",
+   "ruby": "星[ほし]がきれいですね。",
+   "fr": "Comme les étoiles sont belles !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "今夜は星がきれいですね。",
+     "ruby": "今夜[こんや]は星[ほし]がきれいですね。",
+     "fr": "Comme les étoiles sont belles ce soir !"
+    }
+   ]
+  }
+ ]
+}

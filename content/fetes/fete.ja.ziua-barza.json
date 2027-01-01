@@ -1,0 +1,240 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.ziua-barza",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Anniversaire de Barza"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-ziua-barza"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-ziua-barza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "fr": "Anniversaire de Barza",
+   "title": {
+    "fr": "Anniversaire de Barza"
+   },
+   "body": {
+    "fr": "Le 9 décembre, c’est l’anniversaire de Barza, la cigogne. Après un long **たび**, elle revient toujours chez elle. Elle a commencé dans un **たまご**, puis elle a été un tout petit **ひな** au **くちばし** trop court. Aujourd’hui, une **はね** blanche est tombée sur ta table. Merci d’apprendre avec nous, jour après jour !"
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-ziua-barza.hane",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "羽",
+   "ruby": "羽[はね]",
+   "fr": "plume, aile",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "白い羽を見つけました。",
+     "ruby": "白[しろ]い羽[はね]を見[み]つけました。",
+     "fr": "J’ai trouvé une plume blanche."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-ziua-barza.tamago",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "卵",
+   "ruby": "卵[たまご]",
+   "fr": "œuf",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "巣に卵が二つあります。",
+     "ruby": "巣[す]に卵[たまご]が二[ふた]つあります。",
+     "fr": "Il y a deux œufs dans le nid."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-ziua-barza.hina",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "ひな",
+   "fr": "oisillon",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ひなは毎日たくさん食べます。",
+     "ruby": "ひなは毎日[まいにち]たくさん食[た]べます。",
+     "fr": "L’oisillon mange beaucoup chaque jour."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-ziua-barza.kuchibashi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "くちばし",
+   "fr": "bec",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "コウノトリのくちばしは長いです。",
+     "ruby": "コウノトリのくちばしは長[なが]いです。",
+     "fr": "Le bec de la cigogne est long."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-ziua-barza.tabi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "旅",
+   "ruby": "旅[たび]",
+   "fr": "voyage",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "長い旅が終わりました。",
+     "ruby": "長[なが]い旅[たび]が終[お]わりました。",
+     "fr": "Le long voyage est terminé."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-ziua-barza.tobu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "飛ぶ",
+   "ruby": "飛[と]ぶ",
+   "fr": "voler (dans les airs)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "鳥が海の上を飛びます。",
+     "ruby": "鳥[とり]が海[うみ]の上[うえ]を飛[と]びます。",
+     "fr": "L’oiseau vole au-dessus de la mer."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-ziua-barza.barza-omedetou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "バルザ、お誕生日おめでとう！",
+   "ruby": "バルザ、お誕生日[たんじょうび]おめでとう！",
+   "fr": "Joyeux anniversaire, Barza !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "今日は特別な日です。バルザ、お誕生日おめでとう！",
+     "ruby": "今日[きょう]は特別[とくべつ]な日[ひ]です。バルザ、お誕生日[たんじょうび]おめでとう！",
+     "fr": "Aujourd’hui est un jour spécial. Joyeux anniversaire, Barza !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-ziua-barza.okaeri-barza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "お帰り、バルザ！",
+   "ruby": "お帰[かえ]り、バルザ！",
+   "fr": "Bon retour, Barza !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "長い旅でしたね。お帰り、バルザ！",
+     "ruby": "長[なが]い旅[たび]でしたね。お帰[かえ]り、バルザ！",
+     "fr": "Quel long voyage ! Bon retour, Barza !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-ziua-barza.takaku-tonde",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "高く飛んで！",
+   "ruby": "高[たか]く飛[と]んで！",
+   "fr": "Vole haut !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "がんばって、もっと高く飛んで！",
+     "ruby": "がんばって、もっと高[たか]く飛[と]んで！",
+     "fr": "Courage, vole encore plus haut !"
+    }
+   ]
+  }
+ ]
+}

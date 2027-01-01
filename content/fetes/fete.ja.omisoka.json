@@ -1,0 +1,263 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.omisoka",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Dernier soir de l’année"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-omisoka"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-omisoka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "fr": "Ōmisoka, le dernier soir de l’année",
+   "title": {
+    "fr": "Ōmisoka, le dernier soir de l’année"
+   },
+   "body": {
+    "fr": "Le 31 décembre, après le **おおそうじ**, le grand ménage, la maison brille. Le soir, on mange un bol de **としこしそば** : ces **めん** longs et fins promettent une longue vie, et comme ils se coupent facilement, on laisse derrière soi les soucis de l’année. Puis on va **すごす** la soirée en famille, en attendant **らいねん**."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-omisoka.toshikoshisoba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "年越しそば",
+   "ruby": "年越[としこ]しそば",
+   "fr": "nouilles de sarrasin du dernier soir de l’année",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜、年越しそばを食べます。",
+     "ruby": "夜[よる]、年越[としこ]しそばを食[た]べます。",
+     "fr": "Le soir, on mange les nouilles de la fin de l’année."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-omisoka.oosouji",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "大掃除",
+   "ruby": "大掃除[おおそうじ]",
+   "fr": "grand ménage de fin d’année",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昨日、家の大掃除をしました。",
+     "ruby": "昨日[きのう]、家[いえ]の大掃除[おおそうじ]をしました。",
+     "fr": "Hier, nous avons fait le grand ménage de la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-omisoka.men",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "麺",
+   "ruby": "麺[めん]",
+   "fr": "nouilles",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この麺は長いです。",
+     "ruby": "この麺[めん]は長[なが]いです。",
+     "fr": "Ces nouilles sont longues."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-omisoka.tsuyu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "つゆ",
+   "fr": "bouillon, sauce pour les nouilles",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "熱いつゆを飲みました。",
+     "ruby": "熱[あつ]いつゆを飲[の]みました。",
+     "fr": "J’ai bu le bouillon chaud."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-omisoka.rainen",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "来年",
+   "ruby": "来年[らいねん]",
+   "fr": "l’année prochaine",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来年、日本へ行きます。",
+     "ruby": "来年[らいねん]、日本[にほん]へ行[い]きます。",
+     "fr": "L’année prochaine, je vais au Japon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-omisoka.sugosu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "過ごす",
+   "ruby": "過[す]ごす",
+   "fr": "passer (du temps)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "家でゆっくり過ごします。",
+     "ruby": "家[いえ]でゆっくり過[す]ごします。",
+     "fr": "Je passe un moment tranquille à la maison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-omisoka.owaru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "終わる",
+   "ruby": "終[お]わる",
+   "fr": "finir, se terminer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "もうすぐ今年が終わります。",
+     "ruby": "もうすぐ今年[ことし]が終[お]わります。",
+     "fr": "L’année se termine bientôt."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-omisoka.yoi-otoshi-wo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "よいお年を！",
+   "ruby": "よいお年[とし]を！",
+   "fr": "Bonne fin d’année ! (avant le Nouvel An seulement)",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "では、また来年。よいお年を！",
+     "ruby": "では、また来年[らいねん]。よいお年[とし]を！",
+     "fr": "Alors, à l’année prochaine. Bonne fin d’année !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-omisoka.osewa-ni-narimashita",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "今年もお世話になりました。",
+   "ruby": "今年[ことし]もお世話[せわ]になりました。",
+   "fr": "Merci pour tout, cette année encore.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "田中さん、今年もお世話になりました。",
+     "ruby": "田中[たなか]さん、今年[ことし]もお世話[せわ]になりました。",
+     "fr": "Madame Tanaka, merci pour tout, cette année encore."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-omisoka.soba-wo-tabemashou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-omisoka"
+   ],
+   "text": "そばを食べましょう！",
+   "ruby": "そばを食[た]べましょう！",
+   "fr": "Mangeons des nouilles de sarrasin !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "みんなでそばを食べましょう！",
+     "ruby": "みんなでそばを食[た]べましょう！",
+     "fr": "Mangeons des nouilles de sarrasin tous ensemble !"
+    }
+   ]
+  }
+ ]
+}

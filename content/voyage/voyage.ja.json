@@ -1,0 +1,642 @@
+{
+  "version": "0.1.0",
+  "lang": "ja",
+  "title": "Le voyage à travers le Japon",
+  "reviewNote": "Relecture par l’auteur seulement (non natif). Validation native indispensable.",
+  "note": "Voyage du monde japonais (folklore « selon la tradition », 8 étapes et 6 alliés). Japonais standard (non natif) ; lectures des kanji sous `ruby`. Source : monde-japonais.md. Les seuils d’XP sont ceux du voyage swahili.",
+  "reviewedAt": "2027-01-01",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "tokyo",
+      "name": "Tokyo",
+      "xp": 0,
+      "tagline": {
+        "fr": "Asakusa et ses lumières"
+      },
+      "intro": {
+        "fr": "Tokyo, dans le vieux quartier d’Asakusa. Tanaka-san t’ouvre la porte de son izakaya : ici commence la recherche de ton frère."
+      },
+      "allies": [
+        "tanaka"
+      ],
+      "greeting": {
+        "text": "いらっしゃい！田中です。浅草で居酒屋をしています。",
+        "ruby": "いらっしゃい！田中[たなか]です。浅草[あさくさ]で居酒屋[いざかや]をしています。",
+        "fr": "Bienvenue ! Je suis Tanaka. Je tiens un izakaya à Asakusa.",
+        "ally": "tanaka"
+      },
+      "culture": {
+        "icon": "ja-tanuki",
+        "title": {
+          "fr": "Le Tanuki"
+        },
+        "sub": {
+          "fr": "selon les contes, un chien viverrin farceur qui change de forme"
+        }
+      },
+      "boss": {
+        "id": "nurikabe",
+        "name": "Nurikabe",
+        "topic": {
+          "fr": "Tokyo · particules は, を, に, で"
+        }
+      }
+    },
+    {
+      "id": "nikko",
+      "name": "Nikkō",
+      "xp": 1500,
+      "tagline": {
+        "fr": "la montagne et ses cèdres"
+      },
+      "intro": {
+        "fr": "Nikkō, entre cascades et grands cèdres. Kenji t’attend au départ du sentier, sa carte à la main."
+      },
+      "allies": [
+        "kenji"
+      ],
+      "greeting": {
+        "text": "こんにちは、ケンジです。日光の山を案内しています。",
+        "ruby": "こんにちは、ケンジです。日光[にっこう]の山[やま]を案内[あんない]しています。",
+        "fr": "Bonjour, je suis Kenji. Je suis guide dans les montagnes de Nikkō.",
+        "ally": "kenji"
+      },
+      "culture": {
+        "icon": "ja-tengu",
+        "title": {
+          "fr": "Le Tengu"
+        },
+        "sub": {
+          "fr": "selon la tradition, un esprit des montagnes au long nez, maître du vent"
+        }
+      },
+      "boss": {
+        "id": "chochin",
+        "name": "Chōchin-obake",
+        "topic": {
+          "fr": "Nikkō · adjectifs en い et en な"
+        }
+      }
+    },
+    {
+      "id": "kyoto",
+      "name": "Kyoto",
+      "xp": 4000,
+      "tagline": {
+        "fr": "les portes rouges de Fushimi Inari"
+      },
+      "intro": {
+        "fr": "Kyoto, au pied de la colline de Fushimi Inari. Yuki te sert un thé vert : la vapeur monte dans l’air frais du matin."
+      },
+      "allies": [
+        "yuki"
+      ],
+      "greeting": {
+        "text": "京都へようこそ。ユキです。お茶はいかがですか。",
+        "ruby": "京都[きょうと]へようこそ。ユキです。お茶[ちゃ]はいかがですか。",
+        "fr": "Bienvenue à Kyoto. Je suis Yuki. Veux-tu du thé ?",
+        "ally": "yuki"
+      },
+      "culture": {
+        "icon": "ja-kitsune",
+        "title": {
+          "fr": "Le Kitsune"
+        },
+        "sub": {
+          "fr": "selon la tradition, un renard messager d’Inari"
+        }
+      },
+      "boss": {
+        "id": "kasa",
+        "name": "Kasa-obake",
+        "topic": {
+          "fr": "Kyoto · forme en て"
+        }
+      }
+    },
+    {
+      "id": "nara",
+      "name": "Nara",
+      "xp": 8000,
+      "tagline": {
+        "fr": "les vieux arbres et les daims"
+      },
+      "intro": {
+        "fr": "Nara, sous les arbres centenaires du parc. Ōta-jiisan déplie son théâtre de papier : il a une histoire pour toi."
+      },
+      "allies": [
+        "ota"
+      ],
+      "greeting": {
+        "text": "よく来たね。私は太田。公園で紙芝居をやっているんだよ。",
+        "ruby": "よく来[き]たね。私[わたし]は太田[おおた]。公園[こうえん]で紙芝居[かみしばい]をやっているんだよ。",
+        "fr": "Te voilà, c’est bien. Je suis Ōta. Je fais du théâtre de papier dans le parc.",
+        "ally": "ota"
+      },
+      "culture": {
+        "icon": "ja-kodama",
+        "title": {
+          "fr": "Le Kodama"
+        },
+        "sub": {
+          "fr": "selon la tradition, l’esprit d’un très vieil arbre"
+        }
+      },
+      "boss": {
+        "id": "bakeneko",
+        "name": "Bakeneko",
+        "topic": {
+          "fr": "Nara · négation ない et passé た"
+        }
+      }
+    },
+    {
+      "id": "osaka",
+      "name": "Osaka",
+      "xp": 13000,
+      "tagline": {
+        "fr": "les canaux et la cuisine de rue"
+      },
+      "intro": {
+        "fr": "Osaka, le long des canaux. Taka retourne ses takoyaki sans les regarder : ça sent la sauce chaude."
+      },
+      "allies": [
+        "taka"
+      ],
+      "greeting": {
+        "text": "いらっしゃい！タカです。たこ焼き、熱いうちにどうぞ！",
+        "ruby": "いらっしゃい！タカです。たこ焼[や]き、熱[あつ]いうちにどうぞ！",
+        "fr": "Bienvenue ! Je suis Taka. Des takoyaki, à manger bien chauds !",
+        "ally": "taka"
+      },
+      "culture": {
+        "icon": "ja-kappa",
+        "title": {
+          "fr": "Le Kappa"
+        },
+        "sub": {
+          "fr": "selon les contes, un esprit des rivières qui raffole des concombres"
+        }
+      },
+      "boss": {
+        "id": "rokurokubi",
+        "name": "Rokurokubi",
+        "topic": {
+          "fr": "Osaka · conditions たら, ば, と, なら"
+        }
+      }
+    },
+    {
+      "id": "iya",
+      "name": "Vallée d’Iya",
+      "xp": 19000,
+      "tagline": {
+        "fr": "les ponts de lianes de Shikoku"
+      },
+      "intro": {
+        "fr": "La vallée d’Iya, au cœur de Shikoku. Kenji t’a rejoint : un pont de lianes se balance au-dessus de la rivière."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "また会いましたね！このかずら橋を、一緒に渡りましょう。",
+        "ruby": "また会[あ]いましたね！このかずら橋[ばし]を、一緒[いっしょ]に渡[わた]りましょう。",
+        "fr": "Nous nous retrouvons ! Traversons ensemble ce pont de lianes.",
+        "ally": "kenji"
+      },
+      "culture": {
+        "icon": "ja-nue",
+        "title": {
+          "fr": "Le Nue"
+        },
+        "sub": {
+          "fr": "selon la légende, une chimère à tête de singe et à queue de serpent"
+        }
+      },
+      "boss": {
+        "id": "nopperabo",
+        "name": "Nopperabō",
+        "topic": {
+          "fr": "Vallée d’Iya · passif et causatif"
+        }
+      }
+    },
+    {
+      "id": "okinawa",
+      "name": "Okinawa",
+      "xp": 26000,
+      "tagline": {
+        "fr": "les banians et la mer chaude"
+      },
+      "intro": {
+        "fr": "Okinawa, entre la mer et les banians. Ōta-jiisan a fait le voyage avec toi : il écoute le vent dans les feuilles."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "おお、また会えたね。このガジュマルの木にも、面白い話があるんだよ。",
+        "ruby": "おお、また会[あ]えたね。このガジュマルの木[き]にも、面白[おもしろ]い話[はなし]があるんだよ。",
+        "fr": "Oh, nous nous retrouvons. Ce banian aussi a une histoire amusante.",
+        "ally": "ota"
+      },
+      "culture": {
+        "icon": "ja-kijimuna",
+        "title": {
+          "fr": "Le Kijimunā"
+        },
+        "sub": {
+          "fr": "selon les contes d’Okinawa, un lutin roux qui vit dans les banians"
+        }
+      },
+      "boss": {
+        "id": "yamabiko",
+        "name": "Yamabiko",
+        "topic": {
+          "fr": "Okinawa · propositions relatives, こと et の"
+        }
+      }
+    },
+    {
+      "id": "toyooka",
+      "name": "Toyooka",
+      "xp": 34000,
+      "tagline": {
+        "fr": "la plaine des cigognes"
+      },
+      "intro": {
+        "fr": "Toyooka, près de la mer du Japon. Les cigognes orientales y volent de nouveau, après avoir disparu du pays à l’état sauvage. Mio scrute le ciel : ton frère est tout près."
+      },
+      "allies": [
+        "mio"
+      ],
+      "greeting": {
+        "text": "豊岡へようこそ。ミオです。ここでコウノトリの世話をしています。",
+        "ruby": "豊岡[とよおか]へようこそ。ミオです。ここでコウノトリの世話[せわ]をしています。",
+        "fr": "Bienvenue à Toyooka. Je suis Mio. Je m’occupe des cigognes ici.",
+        "ally": "mio"
+      },
+      "culture": {
+        "icon": "ja-ryujin",
+        "title": {
+          "fr": "Le Ryūjin"
+        },
+        "sub": {
+          "fr": "selon la légende, le roi-dragon de la mer, maître des marées"
+        }
+      },
+      "boss": {
+        "id": "zashiki",
+        "name": "Zashiki-warashi",
+        "topic": {
+          "fr": "Toyooka · politesse et keigo"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "tanaka",
+      "name": "Tanaka-san",
+      "age": {
+        "fr": "58 ans"
+      },
+      "place": {
+        "fr": "Tokyo"
+      },
+      "bio": {
+        "fr": "Elle tient un izakaya à Asakusa et retient la commande de chacun, même celle d’il y a dix ans."
+      },
+      "register": {
+        "fr": "Oral poli et chaleureux"
+      },
+      "grammar": {
+        "fr": "Présent poli, adjectifs, nombres"
+      },
+      "themes": {
+        "fr": "Cuisine, quartier, accueil"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "いらっしゃい！田中です。浅草で居酒屋をしています。",
+          "ruby": "いらっしゃい！田中[たなか]です。浅草[あさくさ]で居酒屋[いざかや]をしています。",
+          "fr": "Bienvenue ! Je suis Tanaka. Je tiens un izakaya à Asakusa."
+        },
+        {
+          "text": "今日のおすすめは焼き鳥です。お茶もどうぞ。",
+          "ruby": "今日[きょう]のおすすめは焼[や]き鳥[とり]です。お茶[ちゃ]もどうぞ。",
+          "fr": "Aujourd’hui, je te conseille les brochettes de poulet. Et voici du thé."
+        },
+        {
+          "text": "この店は小さいですが、お客さんはみんな友達です。",
+          "ruby": "この店[みせ]は小[ちい]さいですが、お客[きゃく]さんはみんな友達[ともだち]です。",
+          "fr": "Ce restaurant est petit, mais les clients sont tous des amis."
+        },
+        {
+          "text": "昨日の夜、大きくて白い鳥を見ました。北の山の方へ飛んでいきましたよ。",
+          "ruby": "昨日[きのう]の夜[よる]、大[おお]きくて白[しろ]い鳥[とり]を見[み]ました。北[きた]の山[やま]の方[ほう]へ飛[と]んでいきましたよ。",
+          "fr": "Hier soir, j’ai vu un grand oiseau blanc. Il s’est envolé vers les montagnes du nord."
+        },
+        {
+          "text": "お腹がすいたら、いつでも来てくださいね。",
+          "ruby": "お腹[なか]がすいたら、いつでも来[き]てくださいね。",
+          "fr": "Si tu as faim, viens quand tu veux."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "kenji",
+      "name": "Kenji",
+      "age": {
+        "fr": "31 ans"
+      },
+      "place": {
+        "fr": "Nikkō"
+      },
+      "bio": {
+        "fr": "Guide de montagne, il connaît chaque sentier, et chaque pont de lianes."
+      },
+      "register": {
+        "fr": "Oral poli et direct"
+      },
+      "grammar": {
+        "fr": "Forme en て, demandes, conditions"
+      },
+      "themes": {
+        "fr": "Montagne, météo, sentiers, ponts"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 1,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "こんにちは、ケンジです。日光の山を案内しています。",
+          "ruby": "こんにちは、ケンジです。日光[にっこう]の山[やま]を案内[あんない]しています。",
+          "fr": "Bonjour, je suis Kenji. Je suis guide dans les montagnes de Nikkō."
+        },
+        {
+          "text": "山の天気はすぐに変わります。傘を忘れないでください。",
+          "ruby": "山[やま]の天気[てんき]はすぐに変[か]わります。傘[かさ]を忘[わす]れないでください。",
+          "fr": "Le temps change vite en montagne. N’oublie pas ton parapluie."
+        },
+        {
+          "text": "朝早く起きると、雲の上から朝日が見えますよ。",
+          "ruby": "朝[あさ]早[はや]く起[お]きると、雲[くも]の上[うえ]から朝日[あさひ]が見[み]えますよ。",
+          "fr": "Si l’on se lève tôt, on voit le soleil se lever au-dessus des nuages."
+        },
+        {
+          "text": "昨日、滝の近くで白い羽を見つけました。まだ新しい羽です。",
+          "ruby": "昨日[きのう]、滝[たき]の近[ちか]くで白[しろ]い羽[はね]を見[み]つけました。まだ新[あたら]しい羽[はね]です。",
+          "fr": "Hier, j’ai trouvé une plume blanche près de la cascade. Elle est encore toute fraîche."
+        },
+        {
+          "text": "疲れたら、無理をしないで休みましょう。山は逃げませんから。",
+          "ruby": "疲[つか]れたら、無理[むり]をしないで休[やす]みましょう。山[やま]は逃[に]げませんから。",
+          "fr": "Si tu es fatigué, ne force pas, faisons une pause. La montagne ne va pas s’enfuir."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "yuki",
+      "name": "Yuki",
+      "age": {
+        "fr": "26 ans"
+      },
+      "place": {
+        "fr": "Kyoto"
+      },
+      "bio": {
+        "fr": "Vendeuse de thé, elle choisit ton thé d’après ton humeur, et tombe juste."
+      },
+      "register": {
+        "fr": "Oral poli et doux"
+      },
+      "grammar": {
+        "fr": "Forme en て, envie, comparaison"
+      },
+      "themes": {
+        "fr": "Thé, saisons, artisanat"
+      },
+      "voice": {
+        "pitch": 1.05,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "京都へようこそ。ユキです。お茶はいかがですか。",
+          "ruby": "京都[きょうと]へようこそ。ユキです。お茶[ちゃ]はいかがですか。",
+          "fr": "Bienvenue à Kyoto. Je suis Yuki. Veux-tu du thé ?"
+        },
+        {
+          "text": "今日は少し寒いですね。温かいお茶を入れましょう。",
+          "ruby": "今日[きょう]は少[すこ]し寒[さむ]いですね。温[あたた]かいお茶[ちゃ]を入[い]れましょう。",
+          "fr": "Il fait un peu froid aujourd’hui. Je vais préparer du thé chaud."
+        },
+        {
+          "text": "このお茶は少し苦いですが、甘いお菓子とよく合います。",
+          "ruby": "このお茶[ちゃ]は少[すこ]し苦[にが]いですが、甘[あま]いお菓子[かし]とよく合[あ]います。",
+          "fr": "Ce thé est un peu amer, mais il va très bien avec les douceurs."
+        },
+        {
+          "text": "お客さんの顔を見ると、どのお茶がいいか、だいたいわかるんです。",
+          "ruby": "お客[きゃく]さんの顔[かお]を見[み]ると、どのお茶[ちゃ]がいいか、だいたいわかるんです。",
+          "fr": "En regardant le visage des clients, je devine à peu près quel thé leur convient."
+        },
+        {
+          "text": "今朝、白い鳥が鳥居の上で休んでいましたよ。",
+          "ruby": "今朝[けさ]、白[しろ]い鳥[とり]が鳥居[とりい]の上[うえ]で休[やす]んでいましたよ。",
+          "fr": "Ce matin, un oiseau blanc se reposait sur le portail du sanctuaire."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "ota",
+      "name": "Ōta-jiisan",
+      "age": {
+        "fr": "74 ans"
+      },
+      "place": {
+        "fr": "Nara"
+      },
+      "bio": {
+        "fr": "Conteur de kamishibai : son théâtre de papier se replie en un geste, jamais ses histoires."
+      },
+      "register": {
+        "fr": "Oral familier de conteur"
+      },
+      "grammar": {
+        "fr": "Forme neutre, citations, passé"
+      },
+      "themes": {
+        "fr": "Contes, arbres, mémoire, mer"
+      },
+      "voice": {
+        "pitch": 0.8,
+        "rate": 0.85,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "よく来たね。私は太田。公園で紙芝居をやっているんだよ。",
+          "ruby": "よく来[き]たね。私[わたし]は太田[おおた]。公園[こうえん]で紙芝居[かみしばい]をやっているんだよ。",
+          "fr": "Te voilà, c’est bien. Je suis Ōta. Je fais du théâtre de papier dans le parc."
+        },
+        {
+          "text": "この木は、私のおじいさんより、ずっと年上なんだ。",
+          "ruby": "この木[き]は、私[わたし]のおじいさんより、ずっと年上[としうえ]なんだ。",
+          "fr": "Cet arbre est bien plus vieux que mon grand-père."
+        },
+        {
+          "text": "紙芝居の絵は、全部自分で描いているんだよ。",
+          "ruby": "紙芝居[かみしばい]の絵[え]は、全部[ぜんぶ]自分[じぶん]で描[か]いているんだよ。",
+          "fr": "Les images de mon théâtre de papier, je les dessine toutes moi-même."
+        },
+        {
+          "text": "子供たちが笑うと、私も若くなった気がするんだ。",
+          "ruby": "子供[こども]たちが笑[わら]うと、私[わたし]も若[わか]くなった気[き]がするんだ。",
+          "fr": "Quand les enfants rient, j’ai l’impression de rajeunir, moi aussi."
+        },
+        {
+          "text": "同じ話でも、聞く人が変われば、違う話になるんだよ。",
+          "ruby": "同[おな]じ話[はなし]でも、聞[き]く人[ひと]が変[か]われば、違[ちが]う話[はなし]になるんだよ。",
+          "fr": "Même une histoire identique devient différente quand l’auditeur change."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "taka",
+      "name": "Taka",
+      "age": {
+        "fr": "35 ans"
+      },
+      "place": {
+        "fr": "Osaka"
+      },
+      "bio": {
+        "fr": "Cuisinier de takoyaki, il retourne ses boulettes sans regarder, et sans s’arrêter de parler."
+      },
+      "register": {
+        "fr": "Oral rapide et amical"
+      },
+      "grammar": {
+        "fr": "Conditions, conseils, raisons"
+      },
+      "themes": {
+        "fr": "Cuisine de rue, canaux, base-ball"
+      },
+      "voice": {
+        "pitch": 1,
+        "rate": 1.1,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "いらっしゃい！タカです。たこ焼き、熱いうちにどうぞ！",
+          "ruby": "いらっしゃい！タカです。たこ焼[や]き、熱[あつ]いうちにどうぞ！",
+          "fr": "Bienvenue ! Je suis Taka. Des takoyaki, à manger bien chauds !"
+        },
+        {
+          "text": "外はかりかり、中はとろとろ。これが一番おいしいんです。",
+          "ruby": "外[そと]はかりかり、中[なか]はとろとろ。これが一番[いちばん]おいしいんです。",
+          "fr": "Croustillant dehors, fondant dedans : c’est comme ça que c’est le meilleur."
+        },
+        {
+          "text": "ソースをかけすぎると、タコの味がわからなくなりますよ。",
+          "ruby": "ソースをかけすぎると、タコの味[あじ]がわからなくなりますよ。",
+          "fr": "Si l’on met trop de sauce, on ne sent plus le goût du poulpe."
+        },
+        {
+          "text": "橋の上で待っていれば、きっと白い鳥が見えますよ。",
+          "ruby": "橋[はし]の上[うえ]で待[ま]っていれば、きっと白[しろ]い鳥[とり]が見[み]えますよ。",
+          "fr": "Si tu attends sur le pont, tu verras sûrement l’oiseau blanc."
+        },
+        {
+          "text": "大阪に来たなら、食べないで帰ってはいけません！",
+          "ruby": "大阪[おおさか]に来[き]たなら、食[た]べないで帰[かえ]ってはいけません！",
+          "fr": "Si tu es venu à Osaka, pas question de repartir sans avoir mangé !"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "mio",
+      "name": "Mio",
+      "age": {
+        "fr": "38 ans"
+      },
+      "place": {
+        "fr": "Toyooka"
+      },
+      "bio": {
+        "fr": "Soigneuse de cigognes, elle reconnaît chaque oiseau à sa façon de marcher."
+      },
+      "register": {
+        "fr": "Oral précis et posé"
+      },
+      "grammar": {
+        "fr": "Relatives, passif, keigo simple"
+      },
+      "themes": {
+        "fr": "Cigognes, rizières, protection, mer"
+      },
+      "voice": {
+        "pitch": 1,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "豊岡へようこそ。ミオです。ここでコウノトリの世話をしています。",
+          "ruby": "豊岡[とよおか]へようこそ。ミオです。ここでコウノトリの世話[せわ]をしています。",
+          "fr": "Bienvenue à Toyooka. Je suis Mio. Je m’occupe des cigognes ici."
+        },
+        {
+          "text": "コウノトリは、歩き方を見れば、どの鳥かすぐにわかります。",
+          "ruby": "コウノトリは、歩[ある]き方[かた]を見[み]れば、どの鳥[とり]かすぐにわかります。",
+          "fr": "À sa démarche, je sais tout de suite de quelle cigogne il s’agit."
+        },
+        {
+          "text": "一度いなくなった鳥が、また空を飛ぶようになるまで、長い時間がかかりました。",
+          "ruby": "一度[いちど]いなくなった鳥[とり]が、また空[そら]を飛[と]ぶようになるまで、長[なが]い時間[じかん]がかかりました。",
+          "fr": "Il a fallu longtemps pour que ces oiseaux disparus volent de nouveau dans le ciel."
+        },
+        {
+          "text": "農家の方々が、鳥のえさになる生き物がすめる田んぼを作ってくださっています。",
+          "ruby": "農家[のうか]の方々[かたがた]が、鳥[とり]のえさになる生[い]き物[もの]がすめる田[た]んぼを作[つく]ってくださっています。",
+          "fr": "Les agriculteurs entretiennent des rizières où peuvent vivre les petits animaux dont se nourrissent les oiseaux."
+        },
+        {
+          "text": "お兄さんを探しているのなら、夕方、川の近くで静かに待ってみてください。",
+          "ruby": "お兄[にい]さんを探[さが]しているのなら、夕方[ゆうがた]、川[かわ]の近[ちか]くで静[しず]かに待[ま]ってみてください。",
+          "fr": "Si tu cherches ton frère, essaie d’attendre le soir, sans bruit, près de la rivière."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}

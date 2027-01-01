@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.hanami",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Cerisiers en fleur"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-hanami"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-hanami",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "fr": "Hanami, les cerisiers en fleur",
+   "title": {
+    "fr": "Hanami, les cerisiers en fleur"
+   },
+   "body": {
+    "fr": "Quand les cerisiers sont en **まんかい**, on va **しく** une bâche au pied d’un arbre, on ouvre un **おべんとう** et l’on partage des **だんご** roses, blancs et verts. On vient **ながめる** les fleurs, qui ne durent que quelques jours. Déjà, un **はなびら** tombe dans ton thé."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-hanami.mankai",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "満開",
+   "ruby": "満開[まんかい]",
+   "fr": "pleine floraison",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "公園の桜は満開です。",
+     "ruby": "公園[こうえん]の桜[さくら]は満開[まんかい]です。",
+     "fr": "Les cerisiers du parc sont en pleine floraison."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-hanami.hanabira",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "花びら",
+   "ruby": "花[はな]びら",
+   "fr": "pétale",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "花びらが風で飛んでいます。",
+     "ruby": "花[はな]びらが風[かぜ]で飛[と]んでいます。",
+     "fr": "Les pétales volent au vent."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-hanami.dango",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "団子",
+   "ruby": "団子[だんご]",
+   "fr": "boulettes de riz sur un bâtonnet",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "団子を三本買いました。",
+     "ruby": "団子[だんご]を三本[さんぼん]買[か]いました。",
+     "fr": "J’ai acheté trois brochettes de boulettes de riz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-hanami.obentou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "お弁当",
+   "ruby": "お弁当[べんとう]",
+   "fr": "repas à emporter, pique-nique en boîte",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "木の下でお弁当を食べましょう。",
+     "ruby": "木[き]の下[した]でお弁当[べんとう]を食[た]べましょう。",
+     "fr": "Mangeons notre pique-nique sous l’arbre."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-hanami.eda",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "枝",
+   "ruby": "枝[えだ]",
+   "fr": "branche",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "枝に鳥がいます。",
+     "ruby": "枝[えだ]に鳥[とり]がいます。",
+     "fr": "Il y a un oiseau sur la branche."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-hanami.nagameru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "眺める",
+   "ruby": "眺[なが]める",
+   "fr": "contempler, regarder longuement",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "窓から桜を眺めます。",
+     "ruby": "窓[まど]から桜[さくら]を眺[なが]めます。",
+     "fr": "Je contemple les cerisiers de la fenêtre."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-hanami.shiku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "敷く",
+   "ruby": "敷[し]く",
+   "fr": "étendre, étaler (un tapis, une bâche)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "芝生にシートを敷きました。",
+     "ruby": "芝生[しばふ]にシートを敷[し]きました。",
+     "fr": "J’ai étendu une bâche sur la pelouse."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-hanami.ohanami-ni-ikou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "お花見に行こう！",
+   "ruby": "お花見[はなみ]に行[い]こう！",
+   "fr": "Allons voir les cerisiers !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "明日、お花見に行こう！",
+     "ruby": "明日[あした]、お花見[はなみ]に行[い]こう！",
+     "fr": "Allons voir les cerisiers demain !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-hanami.sakura-ga-mankai",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "桜が満開です！",
+   "ruby": "桜[さくら]が満開[まんかい]です！",
+   "fr": "Les cerisiers sont en pleine floraison !",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "見てください、桜が満開です！",
+     "ruby": "見[み]てください、桜[さくら]が満開[まんかい]です！",
+     "fr": "Regardez, les cerisiers sont en pleine floraison !"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-hanami.shashin-wo-torimashou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-hanami"
+   ],
+   "text": "写真を撮りましょう。",
+   "ruby": "写真[しゃしん]を撮[と]りましょう。",
+   "fr": "Prenons une photo.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "桜の前で写真を撮りましょう。",
+     "ruby": "桜[さくら]の前[まえ]で写真[しゃしん]を撮[と]りましょう。",
+     "fr": "Prenons une photo devant les cerisiers."
+    }
+   ]
+  }
+ ]
+}

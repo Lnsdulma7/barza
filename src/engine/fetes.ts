@@ -30,7 +30,7 @@ export interface Fete {
   ro: string
   fr: string
   /** Vœu du jour, affiché sur l'accueil et la fiche. */
-  salut: { ro: string; fr: string }
+  salut: { ro: string; fr: string; /** Japonais : lectures des kanji, `食[た]べる`. */ ruby?: string }
   date: DateRule
   /** Icône pixel (src/assets/fetes/<icone>.svg). */
   icone: string
