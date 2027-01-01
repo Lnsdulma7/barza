@@ -1,0 +1,406 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.tsukimi",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Lune d’automne",
+   "en": "Festival: Autumn moon",
+   "es": "Fiesta: Luna de otoño",
+   "de": "Fest: Herbstmond",
+   "it": "Festa: Luna d'autunno",
+   "ru": "Праздник: осенняя луна",
+   "pl": "Święto: Jesienny księżyc"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-tsukimi"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-tsukimi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "fr": "Tsukimi, la lune d’automne",
+   "en": "Tsukimi, the autumn moon",
+   "es": "Tsukimi, la luna de otoño",
+   "de": "Tsukimi, der Herbstmond",
+   "it": "Tsukimi, la luna d'autunno",
+   "ru": "Tsukimi, осенняя луна",
+   "pl": "Tsukimi, jesienny księżyc",
+   "title": {
+    "fr": "Tsukimi, la lune d’automne",
+    "en": "Tsukimi, the autumn moon",
+    "es": "Tsukimi, la luna de otoño",
+    "de": "Tsukimi, der Herbstmond",
+    "it": "Tsukimi, la luna d'autunno",
+    "ru": "Tsukimi, осенняя луна",
+    "pl": "Tsukimi, jesienny księżyc"
+   },
+   "body": {
+    "fr": "Un soir d’automne, on éteint la lampe pour regarder la lune : c’est la **まんげつ**, la pleine lune, à un ou deux jours près. À côté de la fenêtre, une pile de boulettes blanches et quelques tiges de **すすき**. Là où d’autres voient un visage, on voit souvent au Japon un **うさぎ** qui pile du riz. Il suffit qu’un **くも** passe pour que tout devienne **しずか**.",
+    "en": "On an autumn evening, you turn off the lamp to look at the moon: it is the **まんげつ**, the full moon, give or take a day or two. Beside the window, a pile of white dumplings and a few stalks of **すすき**. Where others see a face, in Japan people often see a **うさぎ** pounding rice. All it takes is a **くも** passing by for everything to become **しずか**.",
+    "es": "Una noche de otoño, se apaga la lámpara para mirar la luna: es la **まんげつ**, la luna llena, con uno o dos días de diferencia. Junto a la ventana, una pila de bolitas blancas y unos tallos de **すすき**. Donde otros ven una cara, en Japón se ve a menudo un **うさぎ** que machaca arroz. Basta con que pase una **くも** para que todo se vuelva **しずか**.",
+    "de": "An einem Herbstabend löscht man die Lampe, um den Mond zu betrachten: Es ist der **まんげつ**, der Vollmond, auf ein oder zwei Tage genau. Neben dem Fenster liegt ein Stapel weißer Klößchen und stehen ein paar Halme **すすき**. Wo andere ein Gesicht sehen, sieht man in Japan oft einen **うさぎ**, der Reis stampft. Es genügt, dass eine **くも** vorüberzieht, und alles wird **しずか**.",
+    "it": "In una sera d'autunno si spegne la lampada per guardare la luna: è la **まんげつ**, la luna piena, a un giorno o due di distanza. Accanto alla finestra, una pila di polpette bianche e qualche stelo di **すすき**. Dove altri vedono un volto, in Giappone si vede spesso un **うさぎ** che pesta il riso. Basta che passi una **くも** perché tutto diventi **しずか**.",
+    "ru": "Осенним вечером гасят лампу, чтобы смотреть на луну: это **まんげつ**, полнолуние, с точностью до одного-двух дней. Возле окна — горка белых шариков и несколько стеблей **すすき**. Там, где другие видят лицо, в Японии часто видят **うさぎ**, толкущего рис. Стоит пройти **くも**, как всё становится **しずか**.",
+    "pl": "Jesiennym wieczorem gasi się lampę, by patrzeć na księżyc: to **まんげつ**, pełnia, z dokładnością do dnia lub dwóch. Przy oknie stos białych kulek i kilka łodyg **すすき**. Tam, gdzie inni widzą twarz, w Japonii często widzi się **うさぎ** ubijającego ryż. Wystarczy, że przepłynie **くも**, by wszystko stało się **しずか**."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tsukimi.mangetsu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "満月",
+   "ruby": "満月[まんげつ]",
+   "fr": "pleine lune",
+   "en": "full moon",
+   "es": "luna llena",
+   "de": "Vollmond",
+   "it": "luna piena",
+   "ru": "полная луна",
+   "pl": "pełnia księżyca",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今夜は満月です。",
+     "ruby": "今夜[こんや]は満月[まんげつ]です。",
+     "fr": "Ce soir, c’est la pleine lune.",
+     "en": "Tonight is the full moon.",
+     "es": "Esta noche hay luna llena.",
+     "de": "Heute Nacht ist Vollmond.",
+     "it": "Stasera c'è la luna piena.",
+     "ru": "Сегодня вечером полнолуние.",
+     "pl": "Dziś w nocy jest pełnia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tsukimi.susuki",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "すすき",
+   "fr": "herbe haute d’automne, à plumets",
+   "en": "pampas grass, tall autumn grass with plumes",
+   "es": "hierba alta de otoño, con penachos",
+   "de": "hohes Herbstgras mit Federbüscheln",
+   "it": "alte erbe autunnali, a pennacchio",
+   "ru": "высокая осенняя трава с метёлками",
+   "pl": "wysoka jesienna trawa z kłosami (miskant)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "川の近くにすすきがあります。",
+     "ruby": "川[かわ]の近[ちか]くにすすきがあります。",
+     "fr": "Il y a de hautes herbes près de la rivière.",
+     "en": "There is pampas grass near the river.",
+     "es": "Hay hierbas altas cerca del río.",
+     "de": "In der Nähe des Flusses wächst hohes Gras.",
+     "it": "Ci sono alte erbe vicino al fiume.",
+     "ru": "Возле реки растёт высокая трава сусуки.",
+     "pl": "Nad rzeką rosną wysokie trawy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tsukimi.usagi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "うさぎ",
+   "fr": "lapin",
+   "en": "rabbit",
+   "es": "conejo",
+   "de": "Hase, Kaninchen",
+   "it": "coniglio",
+   "ru": "кролик",
+   "pl": "królik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "月にうさぎがいますか？",
+     "ruby": "月[つき]にうさぎがいますか？",
+     "fr": "Y a-t-il un lapin sur la lune ?",
+     "en": "Is there a rabbit on the moon?",
+     "es": "¿Hay un conejo en la luna?",
+     "de": "Gibt es auf dem Mond einen Hasen?",
+     "it": "C'è un coniglio sulla luna?",
+     "ru": "Есть ли на луне кролик?",
+     "pl": "Czy na księżycu jest królik?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tsukimi.kumo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "雲",
+   "ruby": "雲[くも]",
+   "fr": "nuage",
+   "en": "cloud",
+   "es": "nube",
+   "de": "Wolke",
+   "it": "nuvola",
+   "ru": "облако",
+   "pl": "chmura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "雲が月を隠しました。",
+     "ruby": "雲[くも]が月[つき]を隠[かく]しました。",
+     "fr": "Un nuage a caché la lune.",
+     "en": "A cloud hid the moon.",
+     "es": "Una nube ocultó la luna.",
+     "de": "Eine Wolke hat den Mond verdeckt.",
+     "it": "Una nuvola ha nascosto la luna.",
+     "ru": "Облако закрыло луну.",
+     "pl": "Chmura zakryła księżyc."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tsukimi.shizuka",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "静か",
+   "ruby": "静[しず]か",
+   "fr": "calme, silencieux",
+   "en": "quiet, silent",
+   "es": "tranquilo, silencioso",
+   "de": "ruhig, still",
+   "it": "tranquillo, silenzioso",
+   "ru": "тихий, спокойный",
+   "pl": "spokojny, cichy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "夜の庭は静かです。",
+     "ruby": "夜[よる]の庭[にわ]は静[しず]かです。",
+     "fr": "Le jardin est calme la nuit.",
+     "en": "The garden is quiet at night.",
+     "es": "El jardín está tranquilo por la noche.",
+     "de": "Der Garten ist nachts ruhig.",
+     "it": "Il giardino di notte è tranquillo.",
+     "ru": "Ночью сад тих.",
+     "pl": "Ogród nocą jest cichy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tsukimi.terasu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "照らす",
+   "ruby": "照[て]らす",
+   "fr": "éclairer",
+   "en": "to illuminate, shine on",
+   "es": "iluminar",
+   "de": "beleuchten",
+   "it": "illuminare",
+   "ru": "освещать",
+   "pl": "oświetlać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "月が道を照らします。",
+     "ruby": "月[つき]が道[みち]を照[て]らします。",
+     "fr": "La lune éclaire le chemin.",
+     "en": "The moon lights the path.",
+     "es": "La luna ilumina el camino.",
+     "de": "Der Mond beleuchtet den Weg.",
+     "it": "La luna illumina la strada.",
+     "ru": "Луна освещает дорогу.",
+     "pl": "Księżyc oświetla drogę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tsukimi.naraberu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "並べる",
+   "ruby": "並[なら]べる",
+   "fr": "aligner, disposer",
+   "en": "to line up, arrange",
+   "es": "alinear, disponer",
+   "de": "aufreihen, anordnen",
+   "it": "allineare, disporre",
+   "ru": "выстраивать, выкладывать",
+   "pl": "układać w rzędzie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "お団子をきれいに並べました。",
+     "ruby": "お団子[だんご]をきれいに並[なら]べました。",
+     "fr": "J’ai bien disposé les boulettes de riz.",
+     "en": "I arranged the rice dumplings neatly.",
+     "es": "Dispuse bien las bolitas de arroz.",
+     "de": "Ich habe die Reisklößchen schön angeordnet.",
+     "it": "Ho disposto bene le polpette di riso.",
+     "ru": "Я красиво выложил рисовые шарики.",
+     "pl": "Ładnie ułożyłem kulki ryżowe."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tsukimi.kirei-na-otsukisama",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "きれいなお月様ですね！",
+   "ruby": "きれいなお月様[つきさま]ですね！",
+   "fr": "Quelle belle lune !",
+   "en": "What a beautiful moon!",
+   "es": "¡Qué luna tan hermosa!",
+   "de": "Was für ein schöner Mond!",
+   "it": "Che bella luna!",
+   "ru": "Какая красивая луна!",
+   "pl": "Jaki piękny księżyc!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "わあ、きれいなお月様ですね！",
+     "ruby": "わあ、きれいなお月様[つきさま]ですね！",
+     "fr": "Oh, quelle belle lune !",
+     "en": "Oh, what a beautiful moon!",
+     "es": "¡Oh, qué luna tan hermosa!",
+     "de": "Oh, was für ein schöner Mond!",
+     "it": "Oh, che bella luna!",
+     "ru": "О, какая красивая луна!",
+     "pl": "Ojej, jaki piękny księżyc!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tsukimi.tsuki-ga-demashita",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "月が出ました！",
+   "ruby": "月[つき]が出[で]ました！",
+   "fr": "La lune est apparue !",
+   "en": "The moon has come out!",
+   "es": "¡Ha salido la luna!",
+   "de": "Der Mond ist aufgegangen!",
+   "it": "È spuntata la luna!",
+   "ru": "Луна взошла!",
+   "pl": "Księżyc wyszedł!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "見て、月が出ました！",
+     "ruby": "見[み]て、月[つき]が出[で]ました！",
+     "fr": "Regarde, la lune est apparue !",
+     "en": "Look, the moon has come out!",
+     "es": "Mira, ¡ha salido la luna!",
+     "de": "Schau, der Mond ist aufgegangen!",
+     "it": "Guarda, è spuntata la luna!",
+     "ru": "Смотри, луна взошла!",
+     "pl": "Patrz, księżyc wyszedł!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tsukimi.odango-wo-douzo",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tsukimi"
+   ],
+   "text": "お団子をどうぞ。",
+   "ruby": "お団子[だんご]をどうぞ。",
+   "fr": "Voici des boulettes de riz, servez-vous.",
+   "en": "Here are some rice dumplings, please help yourself.",
+   "es": "Aquí tiene bolitas de arroz, sírvase.",
+   "de": "Hier sind Reisklößchen, bitte bedienen Sie sich.",
+   "it": "Ecco dei dango, si serva pure.",
+   "ru": "Вот рисовые шарики, угощайтесь.",
+   "pl": "Oto kulki ryżowe, proszę się częstować.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "お茶とお団子をどうぞ。",
+     "ruby": "お茶[ちゃ]とお団子[だんご]をどうぞ。",
+     "fr": "Voici du thé et des boulettes de riz, servez-vous.",
+     "en": "Here are some tea and rice dumplings, please help yourself.",
+     "es": "Aquí tiene té y bolitas de arroz, sírvase.",
+     "de": "Hier sind Tee und Reisklößchen, bitte bedienen Sie sich.",
+     "it": "Ecco del tè e dei dango, si serva pure.",
+     "ru": "Вот чай и рисовые шарики, угощайтесь.",
+     "pl": "Oto herbata i kulki ryżowe, proszę się częstować."
+    }
+   ]
+  }
+ ]
+}

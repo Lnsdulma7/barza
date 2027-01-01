@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { t } from '../../i18n'
   import { BOOT_TARGET_LANG, tx } from '../../engine/langs'
   // M7 · Carnet de famille (maquette M7-carnet, lot 9) : les alliés rencontrés au fil du voyage.
@@ -22,7 +23,7 @@
       {#if $j.met.includes(id)}
         <a class="card row" href="#/profil/carnet/{id}">
           <img src={allySprite(id, 'content')} alt={a.name} width="56" height="60" />
-          <span class="txt"><b>{a.name}</b><span class="meta">{tx(a.age)} · {tx(a.place)}</span><span lang={BOOT_TARGET_LANG} class="s13">« {a.lines[0].ro} »</span></span>
+          <span class="txt"><b>{a.name}</b><span class="meta">{tx(a.age)} · {tx(a.place)}</span><span lang={BOOT_TARGET_LANG} class="s13"><Cible text={a.lines[0].ro} cadre={(s) => `« ${s} »`} /></span></span>
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text-2)" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg>
         </a>
       {:else}

@@ -50,6 +50,12 @@ import swBossCorps from '../../assets/objets/coffre/sw-boss-corps.svg?url'
 import swBossCouvercle from '../../assets/objets/coffre/sw-boss-couvercle.svg?url'
 import swFeteCorps from '../../assets/objets/coffre/sw-fete-corps.svg?url'
 import swFeteCouvercle from '../../assets/objets/coffre/sw-fete-couvercle.svg?url'
+import jaCorps from '../../assets/objets/coffre/ja-corps.svg?url'
+import jaCouvercle from '../../assets/objets/coffre/ja-couvercle.svg?url'
+import jaBossCorps from '../../assets/objets/coffre/ja-boss-corps.svg?url'
+import jaBossCouvercle from '../../assets/objets/coffre/ja-boss-couvercle.svg?url'
+import jaFeteCorps from '../../assets/objets/coffre/ja-fete-corps.svg?url'
+import jaFeteCouvercle from '../../assets/objets/coffre/ja-fete-couvercle.svg?url'
 import elCorps from '../../assets/objets/coffre/el-corps.svg?url'
 import elCouvercle from '../../assets/objets/coffre/el-couvercle.svg?url'
 import elBossCorps from '../../assets/objets/coffre/el-boss-corps.svg?url'
@@ -73,6 +79,11 @@ export function chestImages(look: ChestLook): ChestImages {
     if (look === 'boss') return { corps: swBossCorps, couvercle: swBossCouvercle, pieces, lueur }
     if (look === 'fete') return { corps: swFeteCorps, couvercle: swFeteCouvercle, pieces, lueur }
     return { corps: swCorps, couvercle: swCouvercle, pieces, lueur }
+  }
+  if (BOOT_TARGET_LANG === 'ja') {
+    if (look === 'boss') return { corps: jaBossCorps, couvercle: jaBossCouvercle, pieces, lueur }
+    if (look === 'fete') return { corps: jaFeteCorps, couvercle: jaFeteCouvercle, pieces, lueur }
+    return { corps: jaCorps, couvercle: jaCouvercle, pieces, lueur }
   }
   if (BOOT_TARGET_LANG === 'el') {
     if (look === 'boss') return { corps: elBossCorps, couvercle: elBossCouvercle, pieces, lueur }

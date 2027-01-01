@@ -1,5 +1,66 @@
 # Changelog
 
+## 0.334.0 — 2027-01-02 — Japonais : C1 et C2 ouverts, traductions vérifiées par rétro-traduction
+
+- Le japonais est ouvert de A1 à C2 (C1 et C2 ouverts à la demande de Léo).
+- Rétro-traduction à l'aveugle de 800 textes par langue (4 800 au total) : 11 vrais écarts corrigés (par exemple « premier étage » en anglais, un proverbe polonais, un idiome allemand).
+- Aucune relecture par un locuteur natif.
+
+## 0.333.0 — 2027-01-02 — Japonais : traduit en 6 langues, cours ouvert de A1 à B2
+
+- Tout le contenu japonais (5 014 mots, 57 leçons, test de niveau, monde, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais (12 573 textes par langue).
+- Relecture indépendante sur un échantillon de 1 200 textes par langue (non-natifs) : 247 corrections, puis corrections de cohérence sur tout le corpus (« to » des verbes anglais, classificateur polonais, déclinaison de Toyooka en russe, etc.).
+- Le japonais devient une langue à apprendre : A1 à B2 en ligne, C1 et C2 écrits mais retenus jusqu'à l'accord de Léo.
+- Aucune relecture par un locuteur natif : le japonais des exemples et les traductions n'ont pas été relus par un natif.
+
+## 0.332.0 — 2027-01-02 — Japonais : Jeu du jour, phrases de Barza, furigana dans tout le monde (langue masquée)
+
+- Jeu du jour en japonais : nombres de 0 à 100 en kanji avec lecture, 円 après le nombre, Marché seul (pas de Vendange, le japonais n'a pas de genre), phrases de Vulpița en kana.
+- Phrases de Barza en japonais, noms des 16 boss et des 8 étapes dans les 8 langues d'interface.
+- Furigana et romaji (réglables) dans les scènes, les histoires, les défis de boss, l'étape, le carnet, l'allié et le Marché.
+- Les textes japonais ajoutés n'ont pas été relus par un locuteur natif. Le japonais reste masqué.
+
+## 0.331.0 — 2027-01-01 — Monde japonais : objets et fêtes (langue masquée)
+
+- Objets : 3 coffres (jour en boîte de paulownia, boss en laque, fête en furoshiki) et coffre ouvert, yuzu koshō (zeste de yuzu et piment vert, qui pimente comme le piment), 6 accessoires de Barza (feuille du Tanuki, bonnet poulpe, bob de terrain, clochette à ours, bol de matcha, théâtre de papier), 16 médailles de boss avec leur cadrage.
+- 12 fêtes japonaises (Shōgatsu, Setsubun, Hinamatsuri, Hanami, Kodomo no hi, Tanabata, Obon, Tsukimi, jour de la cigogne de Toyooka, Shichi-go-san, Tōji, Ōmisoka), plus l'anniversaire et Ziua Barzei : 14 packs de mots et d'expressions (français seul, kanji avec lectures), un point de grammaire en kana par fête, cartes, skins, couleurs et 12 icônes. L'icône d'Obon est une lanterne (choix de Léo), à la place du cheval de concombre.
+- Dates : fixes, et règle `table` de 2027 à 2032 pour Setsubun, Tsukimi et Tōji. Hanami (27 mars) et Obon (13 août) sont des repères, la date réelle dépend de la région.
+- La fiche de fête et l'écran de fin montrent les furigana des vœux. Contenus japonais chargés à la demande.
+- Doutes : aucun texte relu, ni par un relecteur indépendant, ni par un natif ; quatre vœux composés par nous sont marqués « doute » (Hinamatsuri, Kodomo no hi, Obon, cigogne) ; « バルザ » (Barza) est notre transcription ; le jour de la cigogne est notre fête, pas une journée officielle.
+- Le japonais reste hors de la liste des langues à apprendre : rien ne devient visible.
+
+## 0.330.0 — 2027-01-01 — Monde japonais : voyage, quête, scènes, histoires, dessins (langue masquée)
+
+- Voyage en 8 étapes (Tokyo, Nikkō, Kyoto, Nara, Osaka, vallée d'Iya, Okinawa, Toyooka), 6 alliés, 8 boss de ville (Tanuki, Tengu, Kitsune, Kodama, Kappa, Nue, Kijimunā, Ryūjin) et 8 boss d'Apprendre (Nurikabe, Chōchin-obake, Kasa-obake, Bakeneko, Rokurokubi, Nopperabō, Yamabiko, Zashiki-warashi) reliés aux leçons de grammaire japonaise.
+- 47 scènes et 14 histoires en japonais (kanji avec lectures) et traduction française, 96 dessins origami validés par Léo (boss, alliés, icônes de culture).
+- Relecture indépendante par 3 relecteurs (agents non natifs) : grammaire, traductions, faits culturels (cigognes de Toyooka, pont d'Iya) corrigés. Aucune validation par un locuteur natif.
+- Pas encore : furigana dans les scènes et histoires, objets, fêtes, Jeu du jour. Le japonais reste masqué.
+
+## 0.329.0 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
+
+- 57 leçons de grammaire japonaise (A1 15, A2 15, B1 15, B2 12) et 470 exercices, en français seul, japonais en kana avec espaces entre les mots : particules, ます, adjectifs, forme en て, ない, た, conditionnels, passif, causatif, keigo, style écrit. Quatre thèmes : bases, formes du verbe, relier et nuancer, politesse et écrit.
+- Test de niveau japonais de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2.
+- Moteur : un 。 ou un ？ avant l'indice entre parenthèses ne le fait plus lire à voix haute ; le 。 final n'apparaît plus sur les tuiles « remets dans l'ordre ».
+- Relecture indépendante des leçons par 4 relecteurs (agents non natifs) : réponses valables ajoutées, distracteurs ambigus remplacés, explications corrigées (environ 75 corrections). Aucune validation par un locuteur natif.
+- Le japonais reste masqué : il n'est pas encore dans les langues proposées.
+
+## 0.328.1 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
+
+- Le japonais (`ja`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix ja-JP, schéma des packs.
+- Moteur d'écritures (`src/engine/ecritures-ja.ts`) : tableaux hiragana/katakana, conversion romaji ↔ kana (Hepburn et Kunrei, petit っ, ん, voyelles longues), furigana écrits `食[た]べる` dans un champ `ruby` du mot et des exemples, correction d'une réponse tapée en kana, romaji ou kanji (« presque » si seule la longueur d'une voyelle ou le syllabaire diffère).
+- Contrôle du contenu japonais : tout kanji doit avoir sa lecture, `ruby` doit redonner le texte, pas de lettre latine ni de ponctuation latine.
+- Page « Écritures » (Apprendre, visible seulement quand le japonais est la langue apprise, donc pas encore pour les utilisateurs) : tableaux hiragana et katakana (signes de base, voisés, contractés), toucher un signe le lit, romaji masquable, entraînement de 10 questions « quel romaji ? ». Textes dans les 7 langues d'interface.
+- Furigana (lecture au-dessus des kanji) et romaji sous le texte sur les cartes de révision et dans le quiz, réglables depuis la page Écritures ; une réponse tapée en kana, romaji ou kanji est acceptée.
+- Vocabulaire japonais A1 : 695 entrées en 20 thèmes (salutations, famille, nombres, jours et mois, nourriture, ville, transports, verbes, adjectifs…), chacune avec ses lectures furigana, une phrase d'exemple et sa traduction. Relu par 5 relecteurs indépendants non natifs, sans source externe : aucune lecture de kanji fausse repérée, environ 60 corrections de sens et d'exemples intégrées, doublons retirés. Le contrôle de qualité sait chercher un mot japonais dans une phrase sans espaces.
+- Vocabulaire japonais A2 : 817 entrées en 22 thèmes (voyage, santé, travail, sentiments, fêtes et culture, verbes, adverbes…), relu par 4 relecteurs indépendants non natifs : une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés.
+- Vocabulaire japonais B1 : 807 entrées en 20 thèmes (actualités, politique, environnement, technologie, santé, travail, verbes composés, adverbes et onomatopées, expressions figées, géographie du Japon…), relu par 4 relecteurs indépendants non natifs : environ 150 corrections (lectures, exemples, traductions) et 40 doublons supprimés.
+- Vocabulaire japonais B2 : 898 entrées en 22 thèmes (droit, sciences, médecine, économie, médias, histoire, psychologie, keigo, idiomes, catastrophes…), relu par 4 relecteurs indépendants non natifs (environ 60 corrections). Les lectures ont aussi été comparées à l'analyseur janome pour A1-B2 : 406 écarts sur 5 913 textes, tous des choix de l'analyseur (にほん/にっぽん, nombres, 何) et aucune lecture fausse trouvée.
+- Vocabulaire japonais C1 : 899 entrées en 22 thèmes (politique, droit, économie, sciences, philosophie, littérature, verbes et adjectifs N1, proverbes, keigo…), relu par 4 relecteurs indépendants non natifs (environ 70 corrections, un doublon supprimé).
+- Vocabulaire japonais C2 : 898 entrées en 24 thèmes (droit, finance, médecine, philosophie, littérature, histoire, arts, yojijukugo, proverbes, saisons, keigo épistolaire…), relu par 4 relecteurs indépendants non natifs (environ 60 corrections, 2 doublons ou mots rares supprimés). Le japonais compte maintenant 5 014 entrées de A1 à C2, toujours cachées.
+- Vérifications ajoutées après coup : lectures de 1 700 mots C1, C2 et B2 comparées à Wiktionnaire anglais (aucune lecture fausse, les écarts viennent de l'outil de lecture) ; rétro-traduction à l'aveugle des 5 014 entrées (6 écarts, des synonymes) ; LanguageTool japonais ajouté au contrôle de grammaire (23 alertes sur 5 014 phrases, aucune faute réelle).
+- Contrôle de fréquence des mots ajouté pour le japonais (analyseur janome + table de wordfreq) : 9 avertissements sur 4 000 mots A1-B2, seulement des mots de thème précis ou des artefacts (十一月, 十二月), aucun niveau à changer.
+- Pas encore : la grammaire, le monde japonais, la vérification des lectures sur un dictionnaire.
+
 ## 0.328.0 — 2027-01-01 — Swahili : C1 et C2 ouverts
 
 - Le swahili est ouvert de A1 à C2 (accord de Léo) : 1 417 mots C1/C2 de vocabulaire s'ajoutent aux cartes.

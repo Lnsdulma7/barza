@@ -1,0 +1,868 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.magasin",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Magasin et prix",
+   "en": "Shopping and prices"
+  },
+  "level": "A1",
+  "tags": [
+   "theme:magasin"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 25 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.suupaa",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "スーパー",
+   "fr": "supermarché",
+   "en": "supermarket",
+   "es": "supermercado",
+   "de": "Supermarkt",
+   "it": "supermercato",
+   "ru": "супермаркет",
+   "pl": "supermarket",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スーパーで野菜を買います。",
+     "ruby": "スーパーで野菜[やさい]を買[か]います。",
+     "fr": "J'achète des légumes au supermarché.",
+     "en": "I buy vegetables at the supermarket.",
+     "es": "Compro verduras en el supermercado.",
+     "de": "Im Supermarkt kaufe ich Gemüse.",
+     "it": "Compro la verdura al supermercato.",
+     "ru": "Я покупаю овощи в супермаркете.",
+     "pl": "W supermarkecie kupuję warzywa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.depaato",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "デパート",
+   "fr": "grand magasin",
+   "en": "department store",
+   "es": "grandes almacenes",
+   "de": "Kaufhaus",
+   "it": "grande magazzino",
+   "ru": "универмаг",
+   "pl": "dom towarowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "デパートで服を買います。",
+     "ruby": "デパートで服[ふく]を買[か]います。",
+     "fr": "J'achète des vêtements au grand magasin.",
+     "en": "I buy clothes at the department store.",
+     "es": "Compro ropa en los grandes almacenes.",
+     "de": "Im Kaufhaus kaufe ich Kleidung.",
+     "it": "Compro i vestiti al grande magazzino.",
+     "ru": "Я покупаю одежду в универмаге.",
+     "pl": "W domu towarowym kupuję ubrania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.konbini",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "コンビニ",
+   "fr": "supérette ouverte tard (konbini)",
+   "en": "convenience store (konbini)",
+   "es": "tienda abierta hasta tarde (konbini)",
+   "de": "Convenience Store (Konbini, lange geöffnet)",
+   "it": "minimarket aperto fino a tardi (konbini)",
+   "ru": "круглосуточный магазин (комбини)",
+   "pl": "sklep całodobowy, otwarty do późna (konbini)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "コンビニは近いです。",
+     "ruby": "コンビニは近[ちか]いです。",
+     "fr": "La supérette est proche.",
+     "en": "The convenience store is close.",
+     "es": "La tienda de conveniencia está cerca.",
+     "de": "Der Konbini ist in der Nähe.",
+     "it": "Il minimarket è vicino.",
+     "ru": "Круглосуточный магазин близко.",
+     "pl": "Sklep całodobowy jest blisko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.honya",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "本屋",
+   "ruby": "本屋[ほんや]",
+   "fr": "librairie",
+   "en": "bookstore",
+   "es": "librería",
+   "de": "Buchhandlung",
+   "it": "libreria",
+   "ru": "книжный магазин",
+   "pl": "księgarnia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "本屋で本を買います。",
+     "ruby": "本屋[ほんや]で本[ほん]を買[か]います。",
+     "fr": "J'achète un livre à la librairie.",
+     "en": "I buy a book at the bookstore.",
+     "es": "Compro un libro en la librería.",
+     "de": "In der Buchhandlung kaufe ich ein Buch.",
+     "it": "Compro un libro in libreria.",
+     "ru": "Я покупаю книгу в книжном магазине.",
+     "pl": "W księgarni kupuję książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.panya",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "パン屋",
+   "ruby": "パン屋[や]",
+   "fr": "boulangerie",
+   "en": "bakery",
+   "es": "panadería",
+   "de": "Bäckerei",
+   "it": "panetteria",
+   "ru": "булочная",
+   "pl": "piekarnia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "パン屋でパンを買います。",
+     "ruby": "パン屋[や]でパンを買[か]います。",
+     "fr": "J'achète du pain à la boulangerie.",
+     "en": "I buy bread at the bakery.",
+     "es": "Compro pan en la panadería.",
+     "de": "In der Bäckerei kaufe ich Brot.",
+     "it": "Compro il pane in panetteria.",
+     "ru": "Я покупаю хлеб в булочной.",
+     "pl": "W piekarni kupuję chleb."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.hanaya",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "花屋",
+   "ruby": "花屋[はなや]",
+   "fr": "fleuriste",
+   "en": "florist",
+   "es": "floristería",
+   "de": "Blumenladen",
+   "it": "fioraio",
+   "ru": "цветочный магазин",
+   "pl": "kwiaciarnia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "花屋で花を買います。",
+     "ruby": "花屋[はなや]で花[はな]を買[か]います。",
+     "fr": "J'achète des fleurs chez le fleuriste.",
+     "en": "I buy flowers at the florist.",
+     "es": "Compro flores en la floristería.",
+     "de": "Im Blumenladen kaufe ich Blumen.",
+     "it": "Compro dei fiori dal fioraio.",
+     "ru": "Я покупаю цветы в цветочном магазине.",
+     "pl": "W kwiaciarni kupuję kwiaty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.en",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "円",
+   "ruby": "円[えん]",
+   "fr": "yen",
+   "en": "yen",
+   "es": "yen",
+   "de": "Yen",
+   "it": "yen",
+   "ru": "иена",
+   "pl": "jen",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "これは千円です。",
+     "ruby": "これは千円[せんえん]です。",
+     "fr": "Ceci coûte mille yens.",
+     "en": "This costs a thousand yen.",
+     "es": "Esto cuesta mil yenes.",
+     "de": "Das kostet tausend Yen.",
+     "it": "Questo costa mille yen.",
+     "ru": "Это стоит тысячу иен.",
+     "pl": "To kosztuje tysiąc jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.kau",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "買う",
+   "ruby": "買[か]う",
+   "fr": "acheter",
+   "en": "to buy",
+   "es": "comprar",
+   "de": "kaufen",
+   "it": "comprare",
+   "ru": "покупать",
+   "pl": "kupować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "パンを買います。",
+     "ruby": "パンを買[か]います。",
+     "fr": "J'achète du pain.",
+     "en": "I buy bread.",
+     "es": "Compro pan.",
+     "de": "Ich kaufe Brot.",
+     "it": "Compro il pane.",
+     "ru": "Я покупаю хлеб.",
+     "pl": "Kupuję chleb."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.uru",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "売る",
+   "ruby": "売[う]る",
+   "fr": "vendre",
+   "en": "to sell",
+   "es": "vender",
+   "de": "verkaufen",
+   "it": "vendere",
+   "ru": "продавать",
+   "pl": "sprzedawać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この店は魚を売っています。",
+     "ruby": "この店[みせ]は魚[さかな]を売[う]っています。",
+     "fr": "Ce magasin vend du poisson.",
+     "en": "This shop sells fish.",
+     "es": "Esta tienda vende pescado.",
+     "de": "Dieses Geschäft verkauft Fisch.",
+     "it": "Questo negozio vende pesce.",
+     "ru": "Этот магазин продаёт рыбу.",
+     "pl": "Ten sklep sprzedaje ryby."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.otsuri",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "おつり",
+   "fr": "monnaie (rendue)",
+   "en": "change (returned)",
+   "es": "cambio (devuelto)",
+   "de": "Wechselgeld",
+   "it": "resto",
+   "ru": "сдача",
+   "pl": "reszta (wydawana)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "おつりをどうぞ。",
+     "fr": "Voici votre monnaie.",
+     "en": "Here is your change.",
+     "es": "Aquí tiene el cambio.",
+     "de": "Hier ist Ihr Wechselgeld.",
+     "it": "Ecco il suo resto.",
+     "ru": "Вот ваша сдача.",
+     "pl": "Oto reszta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.fukuro",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "袋",
+   "ruby": "袋[ふくろ]",
+   "fr": "sac (en plastique, en papier)",
+   "en": "bag (plastic, paper)",
+   "es": "bolsa (de plástico, de papel)",
+   "de": "Tüte (aus Plastik, aus Papier)",
+   "it": "busta (di plastica, di carta)",
+   "ru": "пакет (пластиковый, бумажный)",
+   "pl": "torba (plastikowa, papierowa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "袋をください。",
+     "ruby": "袋[ふくろ]をください。",
+     "fr": "Donnez-moi un sac, s'il vous plaît.",
+     "en": "A bag, please.",
+     "es": "Deme una bolsa, por favor.",
+     "de": "Eine Tüte, bitte.",
+     "it": "Mi dia una busta, per favore.",
+     "ru": "Дайте мне пакет, пожалуйста.",
+     "pl": "Poproszę torbę."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.magasin.zenbudeikuradesuka",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "全部でいくらですか",
+   "ruby": "全部[ぜんぶ]でいくらですか",
+   "fr": "ça fait combien en tout ?",
+   "en": "how much is it in total?",
+   "es": "¿cuánto es en total?",
+   "de": "wie viel kostet es insgesamt?",
+   "it": "quanto viene in tutto?",
+   "ru": "сколько всего?",
+   "pl": "ile płacę w sumie?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "全部でいくらですか。",
+     "ruby": "全部[ぜんぶ]でいくらですか。",
+     "fr": "Ça fait combien en tout ?",
+     "en": "How much is it in total?",
+     "es": "¿Cuánto es en total?",
+     "de": "Wie viel kostet es insgesamt?",
+     "it": "Quanto viene in tutto?",
+     "ru": "Сколько всего?",
+     "pl": "Ile płacę w sumie?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.magasin.miteirudakedesu",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "見ているだけです",
+   "ruby": "見[み]ているだけです",
+   "fr": "je regarde seulement",
+   "en": "I'm just looking",
+   "es": "solo estoy mirando",
+   "de": "ich schaue nur",
+   "it": "do solo un'occhiata",
+   "ru": "я только смотрю",
+   "pl": "tylko się rozglądam",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "店員に「見ているだけです」と言います。",
+     "ruby": "店員[てんいん]に「見[み]ているだけです」と言[い]います。",
+     "fr": "Je dis au vendeur « je regarde seulement ».",
+     "en": "I tell the shop assistant “I'm just looking.”",
+     "es": "Le digo al dependiente «solo estoy mirando».",
+     "de": "Ich sage dem Verkäufer „Ich schaue nur“.",
+     "it": "Dico al commesso «do solo un'occhiata».",
+     "ru": "Я говорю продавцу: «Я только смотрю».",
+     "pl": "Mówię sprzedawcy „tylko się rozglądam”."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.magasin.yasukunarimasenka",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "安くなりませんか",
+   "ruby": "安[やす]くなりませんか",
+   "fr": "vous ne pouvez pas faire un prix ?",
+   "en": "can you lower the price?",
+   "es": "¿no puede hacerme un descuento?",
+   "de": "können Sie mir einen besseren Preis machen?",
+   "it": "non può fare uno sconto?",
+   "ru": "нельзя ли скинуть цену?",
+   "pl": "czy można taniej?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "安くなりませんか。少し高いです。",
+     "ruby": "安[やす]くなりませんか。少[すこ]し高[たか]いです。",
+     "fr": "Vous ne pouvez pas faire un prix ? C'est un peu cher.",
+     "en": "Can you lower the price? It's a little expensive.",
+     "es": "¿No puede hacerme un descuento? Es un poco caro.",
+     "de": "Können Sie mir einen besseren Preis machen? Es ist ein bisschen teuer.",
+     "it": "Non può fare uno sconto? È un po' caro.",
+     "ru": "Нельзя ли скинуть цену? Немного дороговато.",
+     "pl": "Czy można taniej? To trochę drogo."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.magasin.fukurohairimasen",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "袋はいりません",
+   "ruby": "袋[ふくろ]はいりません",
+   "fr": "je n'ai pas besoin de sac",
+   "en": "I don't need a bag",
+   "es": "no necesito bolsa",
+   "de": "ich brauche keine Tüte",
+   "it": "non mi serve la busta",
+   "ru": "мне не нужен пакет",
+   "pl": "nie potrzebuję torby",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "袋はいりません。ありがとうございます。",
+     "ruby": "袋[ふくろ]はいりません。ありがとうございます。",
+     "fr": "Je n'ai pas besoin de sac, merci.",
+     "en": "I don't need a bag, thank you.",
+     "es": "No necesito bolsa, gracias.",
+     "de": "Ich brauche keine Tüte, danke.",
+     "it": "Non mi serve la busta, grazie.",
+     "ru": "Мне не нужен пакет, спасибо.",
+     "pl": "Nie potrzebuję torby, dziękuję."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.magasin.kaadohatsukaemasuka",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "カードは使えますか",
+   "ruby": "カードは使[つか]えますか",
+   "fr": "on peut payer par carte ?",
+   "en": "can I pay by card?",
+   "es": "¿se puede pagar con tarjeta?",
+   "de": "kann man mit Karte zahlen?",
+   "it": "si può pagare con la carta?",
+   "ru": "можно ли заплатить картой?",
+   "pl": "czy można zapłacić kartą?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "カードは使えますか。",
+     "ruby": "カードは使[つか]えますか。",
+     "fr": "Peut-on payer par carte ?",
+     "en": "Can I pay by card?",
+     "es": "¿Se puede pagar con tarjeta?",
+     "de": "Kann man mit Karte zahlen?",
+     "it": "Si può pagare con la carta?",
+     "ru": "Можно ли заплатить картой?",
+     "pl": "Czy można zapłacić kartą?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.kyaku",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "客",
+   "ruby": "客[きゃく]",
+   "fr": "client, invité",
+   "en": "customer, guest",
+   "es": "cliente, invitado",
+   "de": "Kunde, Gast",
+   "it": "cliente, ospite",
+   "ru": "клиент, гость",
+   "pl": "klient, gość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "客が多いです。",
+     "ruby": "客[きゃく]が多[おお]いです。",
+     "fr": "Il y a beaucoup de clients.",
+     "en": "There are a lot of customers.",
+     "es": "Hay muchos clientes.",
+     "de": "Es gibt viele Kunden.",
+     "it": "Ci sono molti clienti.",
+     "ru": "Много клиентов.",
+     "pl": "Jest dużo klientów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.omiyage",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "お土産",
+   "ruby": "お土産[みやげ]",
+   "fr": "souvenir, cadeau rapporté de voyage",
+   "en": "souvenir, gift brought back from a trip",
+   "es": "recuerdo, regalo traído de un viaje",
+   "de": "Souvenir, Mitbringsel von einer Reise",
+   "it": "souvenir, regalo portato da un viaggio",
+   "ru": "сувенир, подарок, привезённый из поездки",
+   "pl": "pamiątka, prezent przywieziony z podróży",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お土産を買います。",
+     "ruby": "お土産[みやげ]を買[か]います。",
+     "fr": "J'achète des souvenirs.",
+     "en": "I buy souvenirs.",
+     "es": "Compro recuerdos.",
+     "de": "Ich kaufe Souvenirs.",
+     "it": "Compro dei souvenir.",
+     "ru": "Я покупаю сувениры.",
+     "pl": "Kupuję pamiątki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.purezento",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "プレゼント",
+   "fr": "cadeau",
+   "en": "present, gift",
+   "es": "regalo",
+   "de": "Geschenk",
+   "it": "regalo",
+   "ru": "подарок",
+   "pl": "prezent",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達にプレゼントを買います。",
+     "ruby": "友達[ともだち]にプレゼントを買[か]います。",
+     "fr": "J'achète un cadeau pour mon ami.",
+     "en": "I buy a present for my friend.",
+     "es": "Compro un regalo para mi amigo.",
+     "de": "Ich kaufe ein Geschenk für meinen Freund.",
+     "it": "Compro un regalo per il mio amico.",
+     "ru": "Я покупаю подарок для друга.",
+     "pl": "Kupuję prezent dla przyjaciela."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.kaimono",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "買い物",
+   "ruby": "買[か]い物[もの]",
+   "fr": "courses, achats",
+   "en": "shopping, purchases",
+   "es": "compras",
+   "de": "Einkauf, Einkäufe",
+   "it": "spesa, acquisti",
+   "ru": "покупки, шопинг",
+   "pl": "zakupy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "買い物に行きます。",
+     "ruby": "買[か]い物[もの]に行[い]きます。",
+     "fr": "Je vais faire des courses.",
+     "en": "I am going shopping.",
+     "es": "Voy de compras.",
+     "de": "Ich gehe einkaufen.",
+     "it": "Vado a fare la spesa.",
+     "ru": "Я иду за покупками.",
+     "pl": "Idę na zakupy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.muryou",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "無料",
+   "ruby": "無料[むりょう]",
+   "fr": "gratuit",
+   "en": "free (of charge)",
+   "es": "gratuito",
+   "de": "kostenlos",
+   "it": "gratuito",
+   "ru": "бесплатный",
+   "pl": "bezpłatny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この地図は無料です。",
+     "ruby": "この地図[ちず]は無料[むりょう]です。",
+     "fr": "Cette carte est gratuite.",
+     "en": "This map is free.",
+     "es": "Este mapa es gratuito.",
+     "de": "Dieser Stadtplan ist kostenlos.",
+     "it": "Questa mappa è gratuita.",
+     "ru": "Эта карта бесплатная.",
+     "pl": "Ta mapa jest bezpłatna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.zenbu",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "全部",
+   "ruby": "全部[ぜんぶ]",
+   "fr": "tout, en tout",
+   "en": "all, in total",
+   "es": "todo, en total",
+   "de": "alles, insgesamt",
+   "it": "tutto, in tutto",
+   "ru": "всё, всего",
+   "pl": "wszystko, w sumie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "全部で千円です。",
+     "ruby": "全部[ぜんぶ]で千円[せんえん]です。",
+     "fr": "Cela fait mille yens en tout.",
+     "en": "It is a thousand yen in total.",
+     "es": "Son mil yenes en total.",
+     "de": "Insgesamt macht das tausend Yen.",
+     "it": "In tutto fanno mille yen.",
+     "ru": "Всего получается тысяча иен.",
+     "pl": "W sumie to tysiąc jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.hoshii",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "ほしい",
+   "fr": "vouloir (une chose), désirer",
+   "en": "to want (a thing), to desire",
+   "es": "querer (una cosa), desear",
+   "de": "wollen (eine Sache), haben wollen",
+   "it": "volere (una cosa), desiderare",
+   "ru": "хотеть (что-либо), желать",
+   "pl": "chcieć (rzeczy), pragnąć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "新しいかばんがほしいです。",
+     "ruby": "新[あたら]しいかばんがほしいです。",
+     "fr": "Je voudrais un nouveau sac.",
+     "en": "I would like a new bag.",
+     "es": "Quisiera un bolso nuevo.",
+     "de": "Ich hätte gern eine neue Tasche.",
+     "it": "Vorrei una borsa nuova.",
+     "ru": "Я хочу новую сумку.",
+     "pl": "Chciałbym nową torbę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.okane",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "お金",
+   "ruby": "お金[かね]",
+   "fr": "argent",
+   "en": "money",
+   "es": "dinero",
+   "de": "Geld",
+   "it": "denaro, soldi",
+   "ru": "деньги",
+   "pl": "pieniądze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お金がありません。",
+     "ruby": "お金[かね]がありません。",
+     "fr": "Je n'ai pas d'argent.",
+     "en": "I don't have any money.",
+     "es": "No tengo dinero.",
+     "de": "Ich habe kein Geld.",
+     "it": "Non ho soldi.",
+     "ru": "У меня нет денег.",
+     "pl": "Nie mam pieniędzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.magasin.ryougae",
+   "level": "A1",
+   "tags": [
+    "theme:magasin"
+   ],
+   "text": "両替",
+   "ruby": "両替[りょうがえ]",
+   "fr": "change (de devises)",
+   "en": "currency exchange",
+   "es": "cambio (de divisas)",
+   "de": "Geldwechsel (von Währungen)",
+   "it": "cambio (valuta)",
+   "ru": "обмен (валюты)",
+   "pl": "wymiana (walut)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "両替をしたいです。",
+     "ruby": "両替[りょうがえ]をしたいです。",
+     "fr": "Je voudrais changer de l'argent.",
+     "en": "I would like to exchange some money.",
+     "es": "Quisiera cambiar dinero.",
+     "de": "Ich möchte Geld wechseln.",
+     "it": "Vorrei cambiare dei soldi.",
+     "ru": "Я хочу обменять деньги.",
+     "pl": "Chciałbym wymienić pieniądze."
+    }
+   ]
+  }
+ ]
+}

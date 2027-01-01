@@ -3,7 +3,7 @@
   // La page ne montre que deux cartes et trois raccourcis ; le détail est derrière chaque porte.
   import { liveQuery } from 'dexie'
   import { t } from '../../i18n'
-  import { tx } from '../../engine/langs'
+  import { tx, getTargetLang } from '../../engine/langs'
   import { themesWithLessons } from '../../engine/grammar'
   import { GRAM_BOSSES } from '../../engine/boss'
   import { nextLessonStep, solidVerbs } from '../../engine/portes'
@@ -96,6 +96,12 @@
         <button class="btn secondary block" onclick={train}>{t('apprendre.portes.entrainer')}</button>
       {/if}
       <a class="voir" href="#/apprendre/conjugaisons">{t('apprendre.portes.voirTemps')}<span aria-hidden="true">›</span></a>
+    </div>
+  {/if}
+
+  {#if getTargetLang() === 'ja'}
+    <div class="card list">
+      <Ligne icone="tableau" titre={t('ecritures.titre')} sous={t('ecritures.sous')} href="#/apprendre/ecritures" />
     </div>
   {/if}
 

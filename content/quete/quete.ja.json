@@ -1,0 +1,1124 @@
+{
+ "version": "0.1.0",
+ "lang": "ja",
+ "note": "Quête de Barza dans le monde japonais. Japonais standard (non natif) ; lectures des kanji sous `ruby`. Répliques de défi des boss d’Apprendre : celles de apprendre-japonais.md, écrites avec kanji ; les autres humeurs sont de nouvelles répliques.",
+ "review": {
+  "status": "doute",
+  "note": "Relecture par l’auteur seulement (non natif). Validation native indispensable."
+ },
+ "formatVersion": 3,
+ "sources": [
+  "fr"
+ ],
+ "story": {
+  "title": {
+   "fr": "Le nid vide",
+   "en": "The empty nest",
+   "es": "El nido vacío",
+   "de": "Das leere Nest",
+   "it": "Il nido vuoto",
+   "ru": "Пустое гнездо",
+   "pl": "Puste gniazdo"
+  },
+  "brother": "Cocor",
+  "defiBarza": {
+   "text": "兄を探しています。ここを通してくれませんか。",
+   "ruby": "兄[あに]を探[さが]しています。ここを通[とお]してくれませんか。",
+   "fr": "Je cherche mon frère. Tu me laisses passer ?",
+   "en": "I'm looking for my brother. Will you let me through?",
+   "es": "Busco a mi hermano. ¿Me dejas pasar?",
+   "de": "Ich suche meinen Bruder. Lässt du mich durch?",
+   "it": "Cerco mio fratello. Mi lasci passare?",
+   "ru": "Я ищу брата. Пропустишь меня?",
+   "pl": "Szukam brata. Przepuścisz mnie?"
+  },
+  "defiBoss": {
+   "text": "では、知っていることを見せてごらん！",
+   "ruby": "では、知[し]っていることを見[み]せてごらん！",
+   "fr": "Alors montre-moi ce que tu sais !",
+   "en": "Then show me what you know!",
+   "es": "¡Entonces muéstrame lo que sabes!",
+   "de": "Dann zeig mir, was du kannst!",
+   "it": "Allora mostrami quello che sai!",
+   "ru": "Тогда покажи мне, что ты умеешь!",
+   "pl": "To pokaż, co umiesz!"
+  },
+  "finale": {
+   "text": "見つけた！ぼくも、もう日本語が話せるよ。",
+   "ruby": "見[み]つけた！ぼくも、もう日本語[にほんご]が話[はな]せるよ。",
+   "fr": "Te voilà ! Moi aussi, je parle japonais maintenant.",
+   "en": "Found you! I can speak Japanese now too.",
+   "es": "¡Te encontré! Yo también hablo japonés ya.",
+   "de": "Gefunden! Ich spreche jetzt auch Japanisch.",
+   "it": "Trovato! Anch'io ormai parlo giapponese.",
+   "ru": "Нашёл тебя! Я тоже теперь говорю по-японски.",
+   "pl": "Mam cię! Ja też już mówię po japońsku."
+  }
+ },
+ "cities": [
+  {
+   "stage": "tokyo",
+   "superBoss": {
+    "id": "tanuki",
+    "name": "Le Tanuki",
+    "lines": {
+     "defi": {
+      "text": "ぼくはたぬき！葉っぱ一枚で、何でもできるよ。きみの名前は？",
+      "ruby": "ぼくはたぬき！葉[は]っぱ一枚[いちまい]で、何[なん]でもできるよ。きみの名前[なまえ]は？",
+      "fr": "Je suis le Tanuki ! Avec une seule feuille, je peux tout faire. Comment t’appelles-tu ?",
+      "en": "I'm the Tanuki! With just one leaf, I can do anything. What's your name?",
+      "es": "¡Soy el Tanuki! Con una sola hoja puedo hacerlo todo. ¿Cómo te llamas?",
+      "de": "Ich bin der Tanuki! Mit einem einzigen Blatt kann ich alles. Wie heißt du?",
+      "it": "Sono il Tanuki! Con una sola foglia posso fare tutto. Come ti chiami?",
+      "ru": "Я Tanuki! С одним листом я могу всё. Как тебя зовут?",
+      "pl": "Jestem Tanuki! Z jednym listkiem mogę zrobić wszystko. Jak masz na imię?"
+     },
+     "moqueur": {
+      "text": "ちがう、ちがう！夜は「おはよう」じゃなくて、「こんばんは」だよ。ははは！",
+      "ruby": "ちがう、ちがう！夜[よる]は「おはよう」じゃなくて、「こんばんは」だよ。ははは！",
+      "fr": "Non, non ! La nuit, on ne dit pas « おはよう », mais « こんばんは ». Ha, ha !",
+      "en": "No, no! At night you don't say “おはよう,” you say “こんばんは.” Ha ha!",
+      "es": "¡No, no! De noche no se dice «おはよう», sino «こんばんは». ¡Ja, ja!",
+      "de": "Nein, nein! Nachts sagt man nicht „おはよう“, sondern „こんばんは“. Ha, ha!",
+      "it": "No, no! Di notte non si dice «おはよう», ma «こんばんは». Ah, ah!",
+      "ru": "Нет, нет! Ночью говорят не «おはよう», а «こんばんは». Ха-ха!",
+      "pl": "Nie, nie! W nocy nie mówi się „おはよう”, tylko „こんばんは”. Ha, ha!"
+     },
+     "touche": {
+      "text": "わあ！しっぽが見えちゃった！",
+      "ruby": "わあ！しっぽが見[み]えちゃった！",
+      "fr": "Oh ! On a vu ma queue !",
+      "en": "Oh! My tail showed!",
+      "es": "¡Oh! ¡Me han visto la cola!",
+      "de": "Oh! Man hat meinen Schwanz gesehen!",
+      "it": "Oh! Mi hanno visto la coda!",
+      "ru": "Ой! Мой хвост увидели!",
+      "pl": "Ojej! Widać mój ogon!"
+     },
+     "vaincu": {
+      "text": "すごいね！きみのお兄さんは、日光の山へ行ったよ。",
+      "ruby": "すごいね！きみのお兄[にい]さんは、日光[にっこう]の山[やま]へ行[い]ったよ。",
+      "fr": "Bravo ! Ton frère est parti vers les montagnes de Nikkō.",
+      "en": "Well done! Your brother went toward the mountains of Nikkō.",
+      "es": "¡Bravo! Tu hermano se fue hacia las montañas de Nikkō.",
+      "de": "Bravo! Dein Bruder ist in Richtung der Berge von Nikkō gegangen.",
+      "it": "Bravo! Tuo fratello è andato verso le montagne di Nikkō.",
+      "ru": "Молодец! Твой брат ушёл в горы Никко.",
+      "pl": "Brawo! Twój brat poszedł w góry Nikkō."
+     }
+    },
+    "place": {
+     "fr": "le quartier d’Asakusa",
+     "en": "the Asakusa district",
+     "es": "el barrio de Asakusa",
+     "de": "das Viertel Asakusa",
+     "it": "il quartiere di Asakusa",
+     "ru": "район Асакуса",
+     "pl": "dzielnica Asakusa"
+    }
+   },
+   "apprendreBoss": {
+    "id": "nurikabe",
+    "name": "Nurikabe",
+    "lines": {
+     "defi": {
+      "text": "壁がここで道をふさぐ！きみは町に行けるかな？",
+      "ruby": "壁[かべ]がここで道[みち]をふさぐ！きみは町[まち]に行[い]けるかな？",
+      "fr": "Un mur barre la route ici ! Et toi, arriveras-tu en ville ?",
+      "en": "A wall blocks the road here! Can you get to the town?",
+      "es": "¡Un muro cierra aquí el camino! Y tú, ¿llegarás a la ciudad?",
+      "de": "Hier versperrt eine Mauer den Weg! Und du, wirst du es in die Stadt schaffen?",
+      "it": "Qui un muro sbarra la strada! E tu, riuscirai ad arrivare in città?",
+      "ru": "Здесь стена преграждает путь! А ты сможешь добраться до города?",
+      "pl": "Mur zagradza tu drogę! A ty, dotrzesz do miasta?"
+     },
+     "moqueur": {
+      "text": "ちがう！「町で行く」じゃなくて、「町に行く」だ。まだ通さないぞ！",
+      "ruby": "ちがう！「町[まち]で行[い]く」じゃなくて、「町[まち]に行[い]く」だ。まだ通[とお]さないぞ！",
+      "fr": "Non ! On ne dit pas « 町で行く », mais « 町に行く ». Tu ne passeras pas encore !",
+      "en": "No! You don't say “町で行く,” you say “町に行く.” I won't let you through yet!",
+      "es": "¡No! No se dice «町で行く», sino «町に行く». ¡Todavía no pasarás!",
+      "de": "Nein! Man sagt nicht „町で行く“, sondern „町に行く“. Du kommst noch nicht durch!",
+      "it": "No! Non si dice «町で行く», ma «町に行く». Non passerai ancora!",
+      "ru": "Нет! Нельзя говорить „町で行く“, нужно „町に行く“. Ты ещё не пройдёшь!",
+      "pl": "Nie! Nie mówi się „町で行く”, tylko „町に行く”. Jeszcze cię nie przepuszczę!"
+     },
+     "touche": {
+      "text": "おっと！壁にひびが入った！",
+      "ruby": "おっと！壁[かべ]にひびが入[はい]った！",
+      "fr": "Oups ! Le mur s’est fissuré !",
+      "en": "Oops! The wall cracked!",
+      "es": "¡Vaya! ¡El muro se ha agrietado!",
+      "de": "Hoppla! Die Mauer hat einen Riss bekommen!",
+      "it": "Ops! Il muro si è incrinato!",
+      "ru": "Ой! В стене появилась трещина!",
+      "pl": "Ups! Mur pękł!"
+     },
+     "vaincu": {
+      "text": "よくできた！助詞がわかったね。さあ、この道を通って！",
+      "ruby": "よくできた！助詞[じょし]がわかったね。さあ、この道[みち]を通[とお]って！",
+      "fr": "Bien joué ! Tu as compris les particules. Allez, passe par ce chemin !",
+      "en": "Well done! You understand the particles. Go on, take this path!",
+      "es": "¡Bien hecho! Has entendido las partículas. ¡Vamos, pasa por este camino!",
+      "de": "Gut gemacht! Du hast die Partikeln verstanden. Los, nimm diesen Weg!",
+      "it": "Ben fatto! Hai capito le particelle. Forza, passa per questa strada!",
+      "ru": "Отлично! Ты понял частицы. Ну, проходи по этой дороге!",
+      "pl": "Dobrze ci poszło! Rozumiesz partykuły. No, przejdź tą drogą!"
+     }
+    },
+    "topic": {
+     "fr": "Tokyo · particules は, を, に, で",
+     "en": "Tokyo · particles は, を, に, で",
+     "es": "Tokio · partículas は, を, に, で",
+     "de": "Tokio · Partikeln は, を, に, で",
+     "it": "Tokyo · particelle は, を, に, で",
+     "ru": "Токио · частицы は, を, に, で",
+     "pl": "Tokio · partykuły は, を, に, で"
+    }
+   },
+   "souvenir": {
+    "id": "furoshiki",
+    "title": {
+     "fr": "Un petit carré de tissu noué",
+     "en": "A small knotted square of cloth",
+     "es": "Un pequeño cuadrado de tela anudado",
+     "de": "Ein kleines, verknotetes Stofftuch",
+     "it": "Un piccolo quadrato di stoffa annodato",
+     "ru": "Маленький завязанный квадрат ткани",
+     "pl": "Mały kawałek związanej chusty"
+    }
+   }
+  },
+  {
+   "stage": "nikko",
+   "superBoss": {
+    "id": "tengu",
+    "name": "Le Tengu",
+    "lines": {
+     "defi": {
+      "text": "私は天狗。この山の風は、全部私のものだ。山で何を見た？",
+      "ruby": "私[わたし]は天狗[てんぐ]。この山[やま]の風[かぜ]は、全部[ぜんぶ]私[わたし]のものだ。山[やま]で何[なに]を見[み]た？",
+      "fr": "Je suis le Tengu. Tout le vent de cette montagne est à moi. Qu’as-tu vu dans la montagne ?",
+      "en": "I am the Tengu. All the wind of this mountain is mine. What did you see in the mountain?",
+      "es": "Soy el Tengu. Todo el viento de esta montaña es mío. ¿Qué has visto en la montaña?",
+      "de": "Ich bin der Tengu. Der ganze Wind dieses Berges gehört mir. Was hast du in den Bergen gesehen?",
+      "it": "Sono il Tengu. Tutto il vento di questa montagna è mio. Che cosa hai visto in montagna?",
+      "ru": "Я Tengu. Весь ветер этой горы принадлежит мне. Что ты видел в горах?",
+      "pl": "Jestem Tengu. Cały wiatr tej góry należy do mnie. Co widziałeś w górach?"
+     },
+     "moqueur": {
+      "text": "ちがう！山は「大きいの山」ではない。「大きい山」だ！",
+      "ruby": "ちがう！山[やま]は「大[おお]きいの山[やま]」ではない。「大[おお]きい山[やま]」だ！",
+      "fr": "Non ! On ne dit pas « 大きいの山 », mais « 大きい山 » !",
+      "en": "No! You don't say “大きいの山,” you say “大きい山”!",
+      "es": "¡No! La montaña no es «大きいの山», ¡sino «大きい山»!",
+      "de": "Nein! Man sagt nicht „大きいの山“, sondern „大きい山“!",
+      "it": "No! Non si dice «大きいの山», ma «大きい山»!",
+      "ru": "Нет! Нельзя говорить „大きいの山“, нужно „大きい山“!",
+      "pl": "Nie! Nie mówi się „大きいの山”, tylko „大きい山”!"
+     },
+     "touche": {
+      "text": "ああ！私の扇が飛んでいく！",
+      "ruby": "ああ！私[わたし]の扇[おうぎ]が飛[と]んでいく！",
+      "fr": "Ah ! Mon éventail s’envole !",
+      "en": "Ah! My fan is flying away!",
+      "es": "¡Ah! ¡Mi abanico sale volando!",
+      "de": "Ach! Mein Fächer fliegt davon!",
+      "it": "Ah! Il mio ventaglio vola via!",
+      "ru": "Ах! Мой веер улетает!",
+      "pl": "Ach! Mój wachlarz odlatuje!"
+     },
+     "vaincu": {
+      "text": "見事だ。お兄さんは京都へ飛んでいったぞ。",
+      "ruby": "見事[みごと]だ。お兄[にい]さんは京都[きょうと]へ飛[と]んでいったぞ。",
+      "fr": "Magnifique. Ton frère s’est envolé vers Kyoto.",
+      "en": "Splendid. Your brother flew off toward Kyoto.",
+      "es": "Magnífico. Tu hermano voló hacia Kioto.",
+      "de": "Großartig. Dein Bruder ist nach Kyoto geflogen.",
+      "it": "Magnifico. Tuo fratello è volato verso Kyoto.",
+      "ru": "Великолепно. Твой брат улетел в Киото.",
+      "pl": "Wspaniale. Twój brat odleciał do Kioto."
+     }
+    },
+    "place": {
+     "fr": "la forêt de Nikkō",
+     "en": "the forest of Nikkō",
+     "es": "el bosque de Nikkō",
+     "de": "der Wald von Nikkō",
+     "it": "la foresta di Nikkō",
+     "ru": "лес Никко",
+     "pl": "las w Nikkō"
+    }
+   },
+   "apprendreBoss": {
+    "id": "chochin",
+    "name": "Chōchin-obake",
+    "lines": {
+     "defi": {
+      "text": "明るくて元気なおばけだよ！怖い？",
+      "ruby": "明[あか]るくて元気[げんき]なおばけだよ！怖[こわ]い？",
+      "fr": "Je suis un fantôme lumineux et plein d’énergie ! Je te fais peur ?",
+      "en": "I'm a bright, lively ghost! Are you scared?",
+      "es": "¡Soy un fantasma luminoso y lleno de energía! ¿Te doy miedo?",
+      "de": "Ich bin ein fröhliches, lebhaftes Gespenst! Machst du dir Angst vor mir?",
+      "it": "Sono un fantasma luminoso e pieno di energia! Ti faccio paura?",
+      "ru": "Я яркое и бодрое привидение! Тебе страшно?",
+      "pl": "Jestem jasnym i pełnym energii duchem! Boisz się?"
+     },
+     "moqueur": {
+      "text": "ちがうよ！「元気おばけ」じゃなくて、「元気なおばけ」！",
+      "ruby": "ちがうよ！「元気[げんき]おばけ」じゃなくて、「元気[げんき]なおばけ」！",
+      "fr": "Non ! Pas « 元気おばけ », mais « 元気なおばけ » !",
+      "en": "No! Not “元気おばけ,” but “元気なおばけ”!",
+      "es": "¡No! ¡No «元気おばけ», sino «元気なおばけ»!",
+      "de": "Nein! Nicht „元気おばけ“, sondern „元気なおばけ“!",
+      "it": "No! Non «元気おばけ», ma «元気なおばけ»!",
+      "ru": "Нет! Не „元気おばけ“, а „元気なおばけ“!",
+      "pl": "Nie! Nie „元気おばけ”, tylko „元気なおばけ”!"
+     },
+     "touche": {
+      "text": "ひゃあ！火が消えそう！",
+      "ruby": "ひゃあ！火[ひ]が消[き]えそう！",
+      "fr": "Hiii ! Ma flamme va s’éteindre !",
+      "en": "Eek! My flame is about to go out!",
+      "es": "¡Aaay! ¡Mi llama está a punto de apagarse!",
+      "de": "Iiih! Meine Flamme geht gleich aus!",
+      "it": "Aaah! La mia fiamma sta per spegnersi!",
+      "ru": "И-и-и! Моё пламя гаснет!",
+      "pl": "Hiii! Mój płomień zaraz zgaśnie!"
+     },
+     "vaincu": {
+      "text": "すごい！「明るい」も「元気な」も、もう大丈夫だね。",
+      "ruby": "すごい！「明[あか]るい」も「元気[げんき]な」も、もう大丈夫[だいじょうぶ]だね。",
+      "fr": "Bravo ! « 明るい » comme « 元気な », plus de souci pour toi.",
+      "en": "Bravo! Both “明るい” and “元気な,” you've got them down now.",
+      "es": "¡Bravo! «明るい» y «元気な», ya no tienes problema.",
+      "de": "Bravo! „明るい“ wie „元気な“, jetzt hast du keine Sorgen mehr.",
+      "it": "Bravo! «明るい» come «元気な», per te non ci sono più problemi.",
+      "ru": "Молодец! И „明るい“, и „元気な“ — теперь у тебя всё в порядке.",
+      "pl": "Brawo! Zarówno „明るい”, jak i „元気な” — już ci to nie sprawia kłopotu."
+     }
+    },
+    "topic": {
+     "fr": "Nikkō · adjectifs en い et en な",
+     "en": "Nikkō · い- and な-adjectives",
+     "es": "Nikkō · adjetivos en い y en な",
+     "de": "Nikkō · い-Adjektive und な-Adjektive",
+     "it": "Nikkō · aggettivi in い e in な",
+     "ru": "Никко · い-прилагательные и な-прилагательные",
+     "pl": "Nikkō · przymiotniki na い i な"
+    }
+   },
+   "souvenir": {
+    "id": "sugi",
+    "title": {
+     "fr": "Un petit cône de cèdre",
+     "en": "A small cedar cone",
+     "es": "Una pequeña piña de cedro",
+     "de": "Ein kleiner Zedernzapfen",
+     "it": "Una piccola pigna di cedro",
+     "ru": "Маленькая кедровая шишка",
+     "pl": "Mała szyszka cedru"
+    }
+   }
+  },
+  {
+   "stage": "kyoto",
+   "superBoss": {
+    "id": "kitsune",
+    "name": "Le Kitsune",
+    "lines": {
+     "defi": {
+      "text": "私はきつね。手紙を運んでいるの。でも、だれの手紙かは秘密よ。あなたは何をしているの？",
+      "ruby": "私[わたし]はきつね。手紙[てがみ]を運[はこ]んでいるの。でも、だれの手紙[てがみ]かは秘密[ひみつ]よ。あなたは何[なに]をしているの？",
+      "fr": "Je suis le Kitsune. Je porte une lettre. Mais à qui elle est, c’est un secret. Et toi, que fais-tu ?",
+      "en": "I am the Kitsune. I'm carrying a letter. But whose letter it is, that's a secret. And what are you doing?",
+      "es": "Soy el Kitsune. Llevo una carta. Pero de quién es, es un secreto. Y tú, ¿qué haces?",
+      "de": "Ich bin der Kitsune. Ich trage einen Brief. Aber für wen er ist, ist ein Geheimnis. Und du, was machst du?",
+      "it": "Sono la Kitsune. Porto una lettera. Ma di chi sia è un segreto. E tu, che cosa fai?",
+      "ru": "Я Kitsune. Я несу письмо. Но чьё оно — секрет. А ты что делаешь?",
+      "pl": "Jestem Kitsune. Niosę list. Ale czyj to list, to tajemnica. A ty, co robisz?"
+     },
+     "moqueur": {
+      "text": "ちがうわ。その答えは短すぎるの。もう少し話してみて。ふふふ。",
+      "ruby": "ちがうわ。その答[こた]えは短[みじか]すぎるの。もう少[すこ]し話[はな]してみて。ふふふ。",
+      "fr": "Non. Cette réponse est trop courte. Dis-m’en un peu plus. Hi, hi, hi.",
+      "en": "No. That answer is too short. Tell me a little more. Hee hee hee.",
+      "es": "No. Esa respuesta es demasiado corta. Cuéntame un poco más. Ji, ji, ji.",
+      "de": "Nein. Diese Antwort ist zu kurz. Sag mir ein bisschen mehr. Hihi.",
+      "it": "No. Questa risposta è troppo corta. Dimmene un po' di più. Hi, hi, hi.",
+      "ru": "Нет. Этот ответ слишком короткий. Скажи чуть больше. Хи-хи-хи.",
+      "pl": "Nie. Ta odpowiedź jest za krótka. Powiedz trochę więcej. Hi, hi, hi."
+     },
+     "touche": {
+      "text": "あら！手紙が落ちちゃった！",
+      "ruby": "あら！手紙[てがみ]が落[お]ちちゃった！",
+      "fr": "Oh ! J’ai fait tomber ma lettre !",
+      "en": "Oh! I dropped my letter!",
+      "es": "¡Ay! ¡Se me ha caído la carta!",
+      "de": "Oh! Mein Brief ist heruntergefallen!",
+      "it": "Oh! Mi è caduta la lettera!",
+      "ru": "Ой! Я уронила письмо!",
+      "pl": "Ojej! Upuściłam list!"
+     },
+     "vaincu": {
+      "text": "上手ね。お兄さんは奈良にいるわ。古い木の下で休んでいるの。",
+      "ruby": "上手[じょうず]ね。お兄[にい]さんは奈良[なら]にいるわ。古[ふる]い木[き]の下[した]で休[やす]んでいるの。",
+      "fr": "Bien joué. Ton frère est à Nara. Il se repose sous un vieil arbre.",
+      "en": "Well done. Your brother is in Nara. He's resting under an old tree.",
+      "es": "Bien hecho. Tu hermano está en Nara. Descansa bajo un árbol viejo.",
+      "de": "Gut gemacht. Dein Bruder ist in Nara. Er ruht sich unter einem alten Baum aus.",
+      "it": "Ben fatto. Tuo fratello è a Nara. Si riposa sotto un vecchio albero.",
+      "ru": "Молодец. Твой брат в Наре. Он отдыхает под старым деревом.",
+      "pl": "Dobrze ci poszło. Twój brat jest w Narze. Odpoczywa pod starym drzewem."
+     }
+    },
+    "place": {
+     "fr": "les portes de Fushimi Inari",
+     "en": "the gates of Fushimi Inari",
+     "es": "los portales de Fushimi Inari",
+     "de": "die Tore von Fushimi Inari",
+     "it": "i portali di Fushimi Inari",
+     "ru": "ворота Фусими-Инари",
+     "pl": "bramy Fushimi Inari"
+    }
+   },
+   "apprendreBoss": {
+    "id": "kasa",
+    "name": "Kasa-obake",
+    "lines": {
+     "defi": {
+      "text": "跳ねて、回って、舌を出して…つかまえてみて！",
+      "ruby": "跳[は]ねて、回[まわ]って、舌[した]を出[だ]して…つかまえてみて！",
+      "fr": "Je bondis, je tourne, je tire la langue… Essaie de m’attraper !",
+      "en": "I hop, I spin, I stick out my tongue… Try and catch me!",
+      "es": "Salto, giro, saco la lengua… ¡Intenta atraparme!",
+      "de": "Ich hüpfe, ich drehe mich, ich strecke die Zunge heraus … Versuch mich zu fangen!",
+      "it": "Salto, giro, faccio la linguaccia… Prova a prendermi!",
+      "ru": "Я прыгаю, кручусь, показываю язык… Попробуй меня поймать!",
+      "pl": "Skaczę, kręcę się, pokazuję język… Spróbuj mnie złapać!"
+     },
+     "moqueur": {
+      "text": "ちがうよ！「待つて」じゃなくて、「待って」！べーっ！",
+      "ruby": "ちがうよ！「待[ま]つて」じゃなくて、「待[ま]って」！べーっ！",
+      "fr": "Non ! Pas « 待つて », mais « 待って » ! Et je te tire la langue !",
+      "en": "No! Not “待つて,” but “待って”! And I stick my tongue out at you!",
+      "es": "¡No! ¡No «待つて», sino «待って»! ¡Y te saco la lengua!",
+      "de": "Nein! Nicht „待つて“, sondern „待って“! Und ich strecke dir die Zunge heraus!",
+      "it": "No! Non «待つて», ma «待って»! E ti faccio la linguaccia!",
+      "ru": "Нет! Не „待つて“, а „待って“! И я показываю тебе язык!",
+      "pl": "Nie! Nie „待つて”, tylko „待って”! I pokazuję ci język!"
+     },
+     "touche": {
+      "text": "うわっ、転んじゃった！足が一本しかないのに！",
+      "ruby": "うわっ、転[ころ]んじゃった！足[あし]が一本[いっぽん]しかないのに！",
+      "fr": "Ouah, je suis tombé ! Je n’ai pourtant qu’une seule jambe !",
+      "en": "Whoa, I fell! And I only have one leg!",
+      "es": "¡Uy, me he caído! ¡Y eso que solo tengo una pierna!",
+      "de": "Hui, ich bin hingefallen! Dabei habe ich nur ein einziges Bein!",
+      "it": "Uh, sono caduto! Eppure ho una gamba sola!",
+      "ru": "Ух ты, я упал! А ведь у меня всего одна нога!",
+      "pl": "Ojej, przewróciłem się! A mam przecież tylko jedną nogę!"
+     },
+     "vaincu": {
+      "text": "やられた！跳んで、笑って、楽しかったよ。またね！",
+      "ruby": "やられた！跳[と]んで、笑[わら]って、楽[たの]しかったよ。またね！",
+      "fr": "Tu m’as eu ! J’ai sauté, j’ai ri, je me suis bien amusé. À bientôt !",
+      "en": "You got me! I jumped, I laughed, I had fun. See you soon!",
+      "es": "¡Me has pillado! Salté, me reí, me divertí mucho. ¡Hasta pronto!",
+      "de": "Du hast mich erwischt! Ich bin gesprungen, habe gelacht und hatte viel Spaß. Bis bald!",
+      "it": "Mi hai preso! Ho saltato, ho riso, mi sono divertito. A presto!",
+      "ru": "Ты меня поймал! Я попрыгал, посмеялся, мне было весело. До скорого!",
+      "pl": "Pokonałeś mnie! Skakałem, śmiałem się, świetnie się bawiłem. Do zobaczenia!"
+     }
+    },
+    "topic": {
+     "fr": "Kyoto · forme en て",
+     "en": "Kyoto · て-form",
+     "es": "Kioto · forma en て",
+     "de": "Kyoto · て-Form",
+     "it": "Kyoto · forma in て",
+     "ru": "Киото · форма て",
+     "pl": "Kioto · forma て"
+    }
+   },
+   "souvenir": {
+    "id": "suzu",
+    "title": {
+     "fr": "Une petite clochette",
+     "en": "A small bell",
+     "es": "Una pequeña campanilla",
+     "de": "Ein kleines Glöckchen",
+     "it": "Un piccolo campanello",
+     "ru": "Маленький колокольчик",
+     "pl": "Mały dzwoneczek"
+    }
+   }
+  },
+  {
+   "stage": "nara",
+   "superBoss": {
+    "id": "kodama",
+    "name": "Le Kodama",
+    "lines": {
+     "defi": {
+      "text": "私はこだま。この木に長い間住んでいる。昔のことを話してごらん。昨日、何をした？",
+      "ruby": "私[わたし]はこだま。この木[き]に長[なが]い間[あいだ]住[す]んでいる。昔[むかし]のことを話[はな]してごらん。昨日[きのう]、何[なに]をした？",
+      "fr": "Je suis le Kodama. J’habite cet arbre depuis longtemps. Parle-moi du passé : qu’as-tu fait hier ?",
+      "en": "I am the Kodama. I have lived in this tree for a long time. Tell me about the past: what did you do yesterday?",
+      "es": "Soy el Kodama. Vivo en este árbol desde hace mucho tiempo. Háblame del pasado: ¿qué hiciste ayer?",
+      "de": "Ich bin der Kodama. Ich wohne schon lange in diesem Baum. Erzähl mir von der Vergangenheit: Was hast du gestern gemacht?",
+      "it": "Sono il Kodama. Abito in quest'albero da molto tempo. Parlami del passato: che cosa hai fatto ieri?",
+      "ru": "Я Kodama. Я давно живу в этом дереве. Расскажи мне о прошлом: что ты делал вчера?",
+      "pl": "Jestem Kodama. Mieszkam w tym drzewie od dawna. Opowiedz mi o przeszłości: co robiłeś wczoraj?"
+     },
+     "moqueur": {
+      "text": "ちがうよ。昨日のことなら、「行く」ではなくて「行った」だよ。",
+      "ruby": "ちがうよ。昨日[きのう]のことなら、「行[い]く」ではなくて「行[い]った」だよ。",
+      "fr": "Non. Si c’était hier, ce n’est pas « 行く », mais « 行った ».",
+      "en": "No. If it was yesterday, it's not “行く,” it's “行った.”",
+      "es": "No. Si fue ayer, no es «行く», sino «行った».",
+      "de": "Nein. Wenn es gestern war, heißt es nicht „行く“, sondern „行った“.",
+      "it": "No. Se era ieri, non è «行く», ma «行った».",
+      "ru": "Нет. Если это было вчера, то не „行く“, а „行った“.",
+      "pl": "Nie. Jeśli to było wczoraj, to nie „行く”, tylko „行った”."
+     },
+     "touche": {
+      "text": "おお、葉が落ちていく…！",
+      "ruby": "おお、葉[は]が落[お]ちていく…！",
+      "fr": "Oh, mes feuilles tombent… !",
+      "en": "Oh, my leaves are falling…!",
+      "es": "¡Oh, se me caen las hojas…!",
+      "de": "Oh, meine Blätter fallen ab …!",
+      "it": "Oh, le mie foglie cadono…!",
+      "ru": "О, мои листья опадают…!",
+      "pl": "Och, moje liście opadają…!"
+     },
+     "vaincu": {
+      "text": "よく話してくれたね。お兄さんは大阪の川の方へ飛んでいったよ。",
+      "ruby": "よく話[はな]してくれたね。お兄[にい]さんは大阪[おおさか]の川[かわ]の方[ほう]へ飛[と]んでいったよ。",
+      "fr": "Tu as bien raconté. Ton frère s’est envolé vers les rivières d’Osaka.",
+      "en": "You told it well. Your brother flew off toward the rivers of Osaka.",
+      "es": "Has contado muy bien. Tu hermano voló hacia los ríos de Osaka.",
+      "de": "Du hast gut erzählt. Dein Bruder ist zu den Flüssen von Osaka geflogen.",
+      "it": "Hai raccontato bene. Tuo fratello è volato verso i fiumi di Osaka.",
+      "ru": "Хорошо рассказал. Твой брат улетел в сторону рек Осаки.",
+      "pl": "Dobrze opowiedziałeś. Twój brat poleciał w stronę rzek Osaki."
+     }
+    },
+    "place": {
+     "fr": "les vieux arbres de Nara",
+     "en": "the old trees of Nara",
+     "es": "los árboles viejos de Nara",
+     "de": "die alten Bäume von Nara",
+     "it": "i vecchi alberi di Nara",
+     "ru": "старые деревья Нары",
+     "pl": "stare drzewa w Narze"
+    }
+   },
+   "apprendreBoss": {
+    "id": "bakeneko",
+    "name": "Bakeneko",
+    "lines": {
+     "defi": {
+      "text": "油をなめたのは私じゃない！何も見なかったよね？",
+      "ruby": "油[あぶら]をなめたのは私[わたし]じゃない！何[なに]も見[み]なかったよね？",
+      "fr": "Ce n’est pas moi qui ai léché l’huile ! Tu n’as rien vu, hein ?",
+      "en": "It wasn't me who licked the oil! You didn't see anything, right?",
+      "es": "¡No fui yo quien lamió el aceite! No has visto nada, ¿verdad?",
+      "de": "Ich war es nicht, die das Öl geleckt hat! Du hast nichts gesehen, oder?",
+      "it": "Non sono stato io a leccare l'olio! Non hai visto niente, vero?",
+      "ru": "Это не я слизал масло! Ты ведь ничего не видел, правда?",
+      "pl": "To nie ja wylizałem olej! Nic nie widziałeś, prawda?"
+     },
+     "moqueur": {
+      "text": "ちがうにゃ！「食べるない」じゃなくて、「食べない」だにゃ！",
+      "ruby": "ちがうにゃ！「食[た]べるない」じゃなくて、「食[た]べない」だにゃ！",
+      "fr": "Non, miaou ! Pas « 食べるない », mais « 食べない », miaou !",
+      "en": "No, meow! Not “食べるない,” but “食べない,” meow!",
+      "es": "¡No, miau! ¡No «食べるない», sino «食べない», miau!",
+      "de": "Nein, miau! Nicht „食べるない“, sondern „食べない“, miau!",
+      "it": "No, miao! Non «食べるない», ma «食べない», miao!",
+      "ru": "Нет, мяу! Не „食べるない“, а „食べない“, мяу!",
+      "pl": "Nie, miau! Nie „食べるない”, tylko „食べない”, miau!"
+     },
+     "touche": {
+      "text": "にゃっ！しっぽを踏まないで！",
+      "ruby": "にゃっ！しっぽを踏[ふ]まないで！",
+      "fr": "Miaou ! Ne me marche pas sur la queue !",
+      "en": "Meow! Don't step on my tail!",
+      "es": "¡Miau! ¡No me pises la cola!",
+      "de": "Miau! Tritt mir nicht auf den Schwanz!",
+      "it": "Miao! Non pestarmi la coda!",
+      "ru": "Мяу! Не наступай на хвост!",
+      "pl": "Miau! Nie nadeptuj mi na ogon!"
+     },
+     "vaincu": {
+      "text": "ごめんにゃ。本当は、私がなめた。もうしないにゃ！",
+      "ruby": "ごめんにゃ。本当[ほんとう]は、私[わたし]がなめた。もうしないにゃ！",
+      "fr": "Pardon, miaou. En vérité, c’est moi qui l’ai léchée. Je ne le ferai plus, miaou !",
+      "en": "Sorry, meow. Truth is, I'm the one who licked it. I won't do it again, meow!",
+      "es": "Perdón, miau. En verdad fui yo quien la lamió. ¡No lo haré más, miau!",
+      "de": "Verzeihung, miau. In Wahrheit habe ich es geleckt. Ich mache es nie wieder, miau!",
+      "it": "Scusa, miao. In verità l'ho leccato io. Non lo farò più, miao!",
+      "ru": "Прости, мяу. На самом деле это я слизал. Больше не буду, мяу!",
+      "pl": "Przepraszam, miau. Naprawdę to ja go wylizałem. Już nie będę, miau!"
+     }
+    },
+    "topic": {
+     "fr": "Nara · négation ない et passé た",
+     "en": "Nara · negation ない and past た",
+     "es": "Nara · negación ない y pasado た",
+     "de": "Nara · Verneinung ない und Vergangenheit た",
+     "it": "Nara · negazione ない e passato た",
+     "ru": "Нара · отрицание ない и прошедшее время た",
+     "pl": "Nara · przeczenie ない i czas przeszły た"
+    }
+   },
+   "souvenir": {
+    "id": "donguri",
+    "title": {
+     "fr": "Un gland",
+     "en": "An acorn",
+     "es": "Una bellota",
+     "de": "Eine Eichel",
+     "it": "Una ghianda",
+     "ru": "Жёлудь",
+     "pl": "Żołądź"
+    }
+   }
+  },
+  {
+   "stage": "osaka",
+   "superBoss": {
+    "id": "kappa",
+    "name": "Le Kappa",
+    "lines": {
+     "defi": {
+      "text": "おれはかっぱ。この川で一番強い！きゅうりをくれたら、いいことを教えてやるよ。どうする？",
+      "ruby": "おれはかっぱ。この川[かわ]で一番[いちばん]強[つよ]い！きゅうりをくれたら、いいことを教[おし]えてやるよ。どうする？",
+      "fr": "Je suis le Kappa, le plus fort de cette rivière ! Si tu me donnes un concombre, je te dirai quelque chose d’utile. Que fais-tu ?",
+      "en": "I am the Kappa, the strongest in this river! If you give me a cucumber, I'll tell you something useful. What do you do?",
+      "es": "¡Soy el Kappa, el más fuerte de este río! Si me das un pepino, te diré algo útil. ¿Qué haces?",
+      "de": "Ich bin der Kappa, der Stärkste in diesem Fluss! Wenn du mir eine Gurke gibst, sage ich dir etwas Nützliches. Was tust du?",
+      "it": "Sono il Kappa, il più forte di questo fiume! Se mi dai un cetriolo, ti dirò qualcosa di utile. Che cosa fai?",
+      "ru": "Я Kappa, самый сильный в этой реке! Если дашь мне огурец, я скажу тебе кое-что полезное. Что ты делаешь?",
+      "pl": "Jestem Kappa, najsilniejszy w tej rzece! Jeśli dasz mi ogórek, powiem ci coś pożytecznego. Co robisz?"
+     },
+     "moqueur": {
+      "text": "だめだめ！「もし」と言ったら、そのあとも最後まで言わなくちゃ！",
+      "ruby": "だめだめ！「もし」と言[い]ったら、そのあとも最後[さいご]まで言[い]わなくちゃ！",
+      "fr": "Non, non ! Si tu commences par « もし », il faut aller au bout de la phrase !",
+      "en": "No, no! If you start with “もし,” you have to go through to the end of the sentence!",
+      "es": "¡No, no! Si empiezas con «もし», ¡hay que llegar hasta el final de la frase!",
+      "de": "Nein, nein! Wenn du mit „もし“ anfängst, musst du den Satz auch zu Ende führen!",
+      "it": "No, no! Se cominci con «もし», devi arrivare in fondo alla frase!",
+      "ru": "Нет, нет! Если начинаешь с «もし», нужно договорить предложение до конца!",
+      "pl": "Nie, nie! Jeśli zaczynasz od „もし”, musisz dokończyć zdanie do końca!"
+     },
+     "touche": {
+      "text": "しまった！頭の水がこぼれた！",
+      "ruby": "しまった！頭[あたま]の水[みず]がこぼれた！",
+      "fr": "Zut ! L’eau de ma tête s’est renversée !",
+      "en": "Darn! The water on my head spilled!",
+      "es": "¡Maldición! ¡Se me ha derramado el agua de la cabeza!",
+      "de": "Mist! Das Wasser auf meinem Kopf ist verschüttet!",
+      "it": "Accidenti! L'acqua della mia testa si è rovesciata!",
+      "ru": "Чёрт! Вода с моей головы пролилась!",
+      "pl": "Cholera! Woda z mojej głowy się wylała!"
+     },
+     "vaincu": {
+      "text": "まいった！お兄さんなら、四国の祖谷へ行ったよ。橋に気をつけてな！",
+      "ruby": "まいった！お兄[にい]さんなら、四国[しこく]の祖谷[いや]へ行[い]ったよ。橋[はし]に気[き]をつけてな！",
+      "fr": "J’abandonne ! Ton frère est parti à Iya, dans l’île de Shikoku. Fais attention au pont !",
+      "en": "I give up! Your brother went to Iya, on the island of Shikoku. Watch out for the bridge!",
+      "es": "¡Me rindo! Tu hermano se fue a Iya, en la isla de Shikoku. ¡Cuidado con el puente!",
+      "de": "Ich gebe auf! Dein Bruder ist nach Iya auf der Insel Shikoku gegangen. Pass auf die Brücke auf!",
+      "it": "Mi arrendo! Tuo fratello è andato a Iya, nell'isola di Shikoku. Attento al ponte!",
+      "ru": "Сдаюсь! Твой брат ушёл в Ию на острове Сикоку. Осторожнее с мостом!",
+      "pl": "Poddaję się! Twój brat poszedł do Iya na wyspie Shikoku. Uważaj na most!"
+     }
+    },
+    "place": {
+     "fr": "les canaux d’Osaka",
+     "en": "the canals of Osaka",
+     "es": "los canales de Osaka",
+     "de": "die Kanäle von Osaka",
+     "it": "i canali di Osaka",
+     "ru": "каналы Осаки",
+     "pl": "kanały Osaki"
+    }
+   },
+   "apprendreBoss": {
+    "id": "rokurokubi",
+    "name": "Rokurokubi",
+    "lines": {
+     "defi": {
+      "text": "寝ると首が伸びるの。間違えたら、もっと伸びるよ！",
+      "ruby": "寝[ね]ると首[くび]が伸[の]びるの。間違[まちが]えたら、もっと伸[の]びるよ！",
+      "fr": "Quand je dors, mon cou s’allonge. Et si tu te trompes, il s’allonge encore !",
+      "en": "When I sleep, my neck stretches. And if you get it wrong, it stretches even more!",
+      "es": "Cuando duermo, mi cuello se alarga. Y si te equivocas, ¡se alarga todavía más!",
+      "de": "Wenn ich schlafe, wird mein Hals länger. Und wenn du dich irrst, wird er noch länger!",
+      "it": "Quando dormo, il mio collo si allunga. E se sbagli, si allunga ancora di più!",
+      "ru": "Когда я сплю, моя шея вытягивается. А если ошибёшься, вытянется ещё сильнее!",
+      "pl": "Gdy śpię, wydłuża mi się szyja. A jeśli się pomylisz, wydłuża się jeszcze bardziej!"
+     },
+     "moqueur": {
+      "text": "残念！「雨が降るなら、地面がぬれる」じゃなくて、「雨が降ると、地面がぬれる」よ。ほら、また伸びた！",
+      "ruby": "残念[ざんねん]！「雨[あめ]が降[ふ]るなら、地面[じめん]がぬれる」じゃなくて、「雨[あめ]が降[ふ]ると、地面[じめん]がぬれる」よ。ほら、また伸[の]びた！",
+      "fr": "Dommage ! Pas « 雨が降るなら、地面がぬれる », mais « 雨が降ると、地面がぬれる ». Et voilà, il s’allonge encore !",
+      "en": "Too bad! Not “雨が降るなら、地面がぬれる,” but “雨が降ると、地面がぬれる.” See, it stretched again!",
+      "es": "¡Qué lástima! No «雨が降るなら、地面がぬれる», sino «雨が降ると、地面がぬれる». ¡Mira, se ha alargado otra vez!",
+      "de": "Schade! Nicht „雨が降るなら、地面がぬれる“, sondern „雨が降ると、地面がぬれる“. Und schon wird er noch länger!",
+      "it": "Peccato! Non «雨が降るなら、地面がぬれる», ma «雨が降ると、地面がぬれる». Ecco, si è allungato ancora!",
+      "ru": "Жаль! Не „雨が降るなら、地面がぬれる“, а „雨が降ると、地面がぬれる“. Вот, она вытянулась ещё сильнее!",
+      "pl": "Szkoda! Nie „雨が降るなら、地面がぬれる”, tylko „雨が降ると、地面がぬれる”. No i znów się wydłużyła!"
+     },
+     "touche": {
+      "text": "あっ！首が絡まっちゃった！",
+      "ruby": "あっ！首[くび]が絡[から]まっちゃった！",
+      "fr": "Ah ! Mon cou s’est emmêlé !",
+      "en": "Ah! My neck got tangled!",
+      "es": "¡Ah! ¡Se me ha enredado el cuello!",
+      "de": "Ach! Mein Hals hat sich verknotet!",
+      "it": "Ah! Mi si è aggrovigliato il collo!",
+      "ru": "Ах! Моя шея запуталась!",
+      "pl": "Ach! Moja szyja się splątała!"
+     },
+     "vaincu": {
+      "text": "あなたの勝ちね。勉強すれば、もっと上手になるわ。眠くなったら、ちゃんと寝てね。",
+      "ruby": "あなたの勝[か]ちね。勉強[べんきょう]すれば、もっと上手[じょうず]になるわ。眠[ねむ]くなったら、ちゃんと寝[ね]てね。",
+      "fr": "Tu as gagné. Si tu étudies, tu progresseras encore. Et si tu as sommeil, dors bien.",
+      "en": "You win. If you study, you'll get even better. And if you get sleepy, sleep well.",
+      "es": "Has ganado. Si estudias, mejorarás aún más. Y si tienes sueño, duerme bien.",
+      "de": "Du hast gewonnen. Wenn du lernst, wirst du noch besser. Und wenn du müde bist, schlaf gut.",
+      "it": "Hai vinto. Se studi, migliorerai ancora. E se hai sonno, dormi bene.",
+      "ru": "Ты победил. Если будешь учиться, станешь ещё лучше. А когда захочется спать, как следует выспись.",
+      "pl": "Wygrałeś. Jeśli będziesz się uczyć, będziesz jeszcze lepszy. A gdy zrobisz się śpiący, porządnie się wyśpij."
+     }
+    },
+    "topic": {
+     "fr": "Osaka · conditions たら, ば, と, なら",
+     "en": "Osaka · conditionals たら, ば, と, なら",
+     "es": "Osaka · condiciones たら, ば, と, なら",
+     "de": "Osaka · Konditionalformen たら, ば, と, なら",
+     "it": "Osaka · condizionali たら, ば, と, なら",
+     "ru": "Осака · условные формы たら, ば, と, なら",
+     "pl": "Osaka · warunki たら, ば, と, なら"
+    }
+   },
+   "souvenir": {
+    "id": "omamori",
+    "title": {
+     "fr": "Un porte-bonheur en forme de concombre",
+     "en": "A cucumber-shaped lucky charm",
+     "es": "Un amuleto en forma de pepino",
+     "de": "Ein Glücksbringer in Form einer Gurke",
+     "it": "Un portafortuna a forma di cetriolo",
+     "ru": "Талисман в форме огурца",
+     "pl": "Amulet w kształcie ogórka"
+    }
+   }
+  },
+  {
+   "stage": "iya",
+   "superBoss": {
+    "id": "nue",
+    "name": "Le Nue",
+    "lines": {
+     "defi": {
+      "text": "私はぬえ。猿だと言われたり、蛇だと言われたりする。おまえには、何に見える？",
+      "ruby": "私[わたし]はぬえ。猿[さる]だと言[い]われたり、蛇[へび]だと言[い]われたりする。おまえには、何[なに]に見[み]える？",
+      "fr": "Je suis le Nue. Les uns me disent singe, les autres serpent. Et pour toi, à quoi est-ce que je ressemble ?",
+      "en": "I am the Nue. Some call me a monkey, others a snake. And what do I look like to you?",
+      "es": "Soy el Nue. Unos dicen que soy un mono; otros, una serpiente. Y para ti, ¿a qué me parezco?",
+      "de": "Ich bin der Nue. Manche sagen, ich sei ein Affe, andere, eine Schlange. Und wie sehe ich für dich aus?",
+      "it": "Sono il Nue. Alcuni mi dicono scimmia, altri serpente. E a te a che cosa somiglio?",
+      "ru": "Я Nue. Одни говорят, что я обезьяна, другие — что змея. А на кого, по-твоему, я похож?",
+      "pl": "Jestem Nue. Jedni mówią, że jestem małpą, inni, że wężem. A jak ja ci wyglądam?"
+     },
+     "moqueur": {
+      "text": "ふん、それだけか。見えたものを、もっと詳しく説明してみろ！",
+      "ruby": "ふん、それだけか。見[み]えたものを、もっと詳[くわ]しく説明[せつめい]してみろ！",
+      "fr": "Hum, c’est tout ? Décris donc plus précisément ce que tu as vu !",
+      "en": "Hmph, is that all? Describe what you saw in more detail!",
+      "es": "Hum, ¿eso es todo? ¡Describe con más detalle lo que has visto!",
+      "de": "Hm, war das alles? Beschreibe genauer, was du gesehen hast!",
+      "it": "Uhm, tutto qui? Descrivi con più precisione ciò che hai visto!",
+      "ru": "Хм, и это всё? Опиши подробнее то, что ты увидел!",
+      "pl": "Hm, to wszystko? Opisz dokładniej, co zobaczyłeś!"
+     },
+     "touche": {
+      "text": "うっ…！尻尾にまで笑われた！",
+      "ruby": "うっ…！尻尾[しっぽ]にまで笑[わら]われた！",
+      "fr": "Aïe… ! Même ma queue s’est moquée de moi !",
+      "en": "Ugh…! Even my tail laughed at me!",
+      "es": "¡Ay…! ¡Hasta mi cola se ha reído de mí!",
+      "de": "Aua …! Sogar mein Schwanz hat mich ausgelacht!",
+      "it": "Ahi…! Persino la mia coda ha riso di me!",
+      "ru": "Ох…! Даже хвост надо мной посмеялся!",
+      "pl": "Au…! Nawet mój ogon się ze mnie śmiał!"
+     },
+     "vaincu": {
+      "text": "私の姿を、よく見てくれたな。おまえの兄は、南の島、沖縄へ向かったぞ。",
+      "ruby": "私[わたし]の姿[すがた]を、よく見[み]てくれたな。おまえの兄[あに]は、南[みなみ]の島[しま]、沖縄[おきなわ]へ向[む]かったぞ。",
+      "fr": "Tu as bien su me regarder. Ton frère est parti vers Okinawa, l’île du Sud.",
+      "en": "You looked at me well. Your brother headed for Okinawa, the southern island.",
+      "es": "Me has sabido mirar bien. Tu hermano se dirigió hacia Okinawa, la isla del sur.",
+      "de": "Du hast mich gut angesehen. Dein Bruder ist in Richtung Okinawa, der Insel im Süden, aufgebrochen.",
+      "it": "Hai saputo guardarmi bene. Tuo fratello è andato verso Okinawa, l'isola del Sud.",
+      "ru": "Ты хорошо меня рассмотрел. Твой брат направился на Окинаву, южный остров.",
+      "pl": "Dobrze mi się przyjrzałeś. Twój brat ruszył na południe, na wyspę Okinawa."
+     }
+    },
+    "place": {
+     "fr": "la vallée d’Iya",
+     "en": "the Iya Valley",
+     "es": "el valle de Iya",
+     "de": "das Iya-Tal",
+     "it": "la valle di Iya",
+     "ru": "долина Ия",
+     "pl": "dolina Iya"
+    }
+   },
+   "apprendreBoss": {
+    "id": "nopperabo",
+    "name": "Nopperabō",
+    "lines": {
+     "defi": {
+      "text": "顔を盗まれた！朝まできみに探させるよ！",
+      "ruby": "顔[かお]を盗[ぬす]まれた！朝[あさ]まできみに探[さが]させるよ！",
+      "fr": "On m’a volé mon visage ! Je te ferai chercher jusqu’au matin !",
+      "en": "My face has been stolen! I'll make you search until morning!",
+      "es": "¡Me han robado la cara! ¡Te haré buscar hasta la mañana!",
+      "de": "Man hat mir mein Gesicht gestohlen! Ich lasse dich bis zum Morgen suchen!",
+      "it": "Mi hanno rubato la faccia! Ti farò cercare fino al mattino!",
+      "ru": "У меня украли лицо! Я заставлю тебя искать его до самого утра!",
+      "pl": "Ukradziono mi twarz! Będziesz jej szukać do rana!"
+     },
+     "moqueur": {
+      "text": "ちがうよ！「先生が私にほめられた」じゃない。「私が先生にほめられた」だよ！",
+      "ruby": "ちがうよ！「先生[せんせい]が私[わたし]にほめられた」じゃない。「私[わたし]が先生[せんせい]にほめられた」だよ！",
+      "fr": "Non ! Pas « 先生が私にほめられた », mais « 私が先生にほめられた » !",
+      "en": "No! Not “先生が私にほめられた,” but “私が先生にほめられた”!",
+      "es": "¡No! ¡No «先生が私にほめられた», sino «私が先生にほめられた»!",
+      "de": "Nein! Nicht „先生が私にほめられた“, sondern „私が先生にほめられた“!",
+      "it": "No! Non «先生が私にほめられた», ma «私が先生にほめられた»!",
+      "ru": "Нет! Не „先生が私にほめられた“, а „私が先生にほめられた“!",
+      "pl": "Nie! Nie „先生が私にほめられた”, tylko „私が先生にほめられた”!"
+     },
+     "touche": {
+      "text": "ああ、扇まで取られた！どんな顔をすればいいんだ！",
+      "ruby": "ああ、扇[おうぎ]まで取[と]られた！どんな顔[かお]をすればいいんだ！",
+      "fr": "Ah, on m’a même pris mon éventail ! Quelle tête dois-je faire ?",
+      "en": "Ah, they even took my fan! What face am I supposed to make?",
+      "es": "¡Ah, hasta me han quitado el abanico! ¿Qué cara pongo ahora?",
+      "de": "Ach, sogar mein Fächer wurde mir weggenommen! Was für ein Gesicht soll ich machen?",
+      "it": "Ah, mi hanno preso perfino il ventaglio! Che faccia devo fare?",
+      "ru": "Ах, у меня забрали даже веер! Какое лицо мне теперь делать?",
+      "pl": "Ach, nawet wachlarz mi zabrano! Jaką mam teraz zrobić minę?"
+     },
+     "vaincu": {
+      "text": "参った、笑わせてくれるね。お礼に、熱いそばを食べさせてあげよう。",
+      "ruby": "参[まい]った、笑[わら]わせてくれるね。お礼[れい]に、熱[あつ]いそばを食[た]べさせてあげよう。",
+      "fr": "Je m’avoue vaincu, tu me fais bien rire. Pour te remercier, je vais t’offrir des nouilles soba bien chaudes.",
+      "en": "I give up, you make me laugh. To thank you, I'll treat you to some piping hot soba.",
+      "es": "Me doy por vencido, me haces reír. Como agradecimiento, te invitaré a unos soba bien calientes.",
+      "de": "Ich gebe mich geschlagen, du bringst mich zum Lachen. Als Dank biete ich dir heiße Soba-Nudeln an.",
+      "it": "Mi arrendo, mi fai proprio ridere. Per ringraziarti, ti offrirò dei soba ben caldi.",
+      "ru": "Сдаюсь, ты меня рассмешил. В благодарность угощу тебя горячей лапшой soba.",
+      "pl": "Poddaję się, rozśmieszasz mnie. W podziękowaniu poczęstuję cię gorącym soba."
+     }
+    },
+    "topic": {
+     "fr": "Vallée d’Iya · passif et causatif",
+     "en": "Iya Valley · passive and causative",
+     "es": "Valle de Iya · pasiva y causativa",
+     "de": "Iya-Tal · Passiv und Kausativ",
+     "it": "Valle di Iya · passivo e causativo",
+     "ru": "Долина Ия · страдательный и побудительный залоги",
+     "pl": "Dolina Iya · strona bierna i sprawcza"
+    }
+   },
+   "souvenir": {
+    "id": "kazura",
+    "title": {
+     "fr": "Un brin de liane tressé",
+     "en": "A braided strand of vine",
+     "es": "Una hebra de liana trenzada",
+     "de": "Ein geflochtener Lianenstrang",
+     "it": "Un filo di liana intrecciato",
+     "ru": "Прядь сплетённой лианы",
+     "pl": "Kawałek spleciony z liany"
+    }
+   }
+  },
+  {
+   "stage": "okinawa",
+   "superBoss": {
+    "id": "kijimuna",
+    "name": "Le Kijimunā",
+    "lines": {
+     "defi": {
+      "text": "ぼくはキジムナー！この木に住んで、魚を捕るのが大好きなんだ。きみが一番好きなことは何？どうして好きなの？",
+      "ruby": "ぼくはキジムナー！この木[き]に住[す]んで、魚[さかな]を捕[と]るのが大好[だいす]きなんだ。きみが一番[いちばん]好[す]きなことは何[なに]？どうして好[す]きなの？",
+      "fr": "Je suis le Kijimunā ! J’habite cet arbre et j’adore attraper des poissons. Et toi, qu’aimes-tu le plus ? Et pourquoi ?",
+      "en": "I'm the Kijimunā! I live in this tree and I love catching fish. And you, what do you like best? And why?",
+      "es": "¡Soy el Kijimunā! Vivo en este árbol y me encanta pescar. Y a ti, ¿qué es lo que más te gusta? ¿Y por qué?",
+      "de": "Ich bin der Kijimunā! Ich wohne in diesem Baum und fange furchtbar gern Fische. Und du, was magst du am liebsten? Und warum?",
+      "it": "Sono il Kijimunā! Abito in quest'albero e adoro prendere i pesci. E tu, che cosa ami di più? E perché?",
+      "ru": "Я Kijimunā! Я живу в этом дереве и обожаю ловить рыбу. А что любишь больше всего ты? И почему?",
+      "pl": "Jestem Kijimunā! Mieszkam w tym drzewie i uwielbiam łowić ryby. A co ty lubisz najbardziej? I dlaczego?"
+     },
+     "moqueur": {
+      "text": "えー、それだけ？理由も言わないと、魚は分けてあげないよ！",
+      "ruby": "えー、それだけ？理由[りゆう]も言[い]わないと、魚[さかな]は分[わ]けてあげないよ！",
+      "fr": "Hein, c’est tout ? Si tu ne donnes pas la raison, je ne partage pas mon poisson !",
+      "en": "Huh, that's all? If you don't give a reason, I won't share my fish!",
+      "es": "¿Eh, solo eso? ¡Si no dices la razón, no comparto mi pescado!",
+      "de": "Hä, das war alles? Wenn du den Grund nicht nennst, teile ich meinen Fisch nicht!",
+      "it": "Eh, tutto qui? Se non dici anche il motivo, il mio pesce non lo divido!",
+      "ru": "Что, и всё? Если не назовёшь причину, я не поделюсь рыбой!",
+      "pl": "E, to wszystko? Jak nie podasz powodu, nie podzielę się rybą!"
+     },
+     "touche": {
+      "text": "わっ！木から落ちるところだった！",
+      "ruby": "わっ！木[き]から落[お]ちるところだった！",
+      "fr": "Ouah ! J’ai failli tomber de l’arbre !",
+      "en": "Whoa! I almost fell out of the tree!",
+      "es": "¡Uf! ¡Por poco me caigo del árbol!",
+      "de": "Huch! Ich wäre fast vom Baum gefallen!",
+      "it": "Uh! Stavo per cadere dall'albero!",
+      "ru": "Ух! Я чуть не упал с дерева!",
+      "pl": "Ups! Prawie spadłem z drzewa!"
+     },
+     "vaincu": {
+      "text": "きみはもう友達だ！お兄さんは、仲間がいる北の町へ帰ったよ。豊岡という町さ。",
+      "ruby": "きみはもう友達[ともだち]だ！お兄[にい]さんは、仲間[なかま]がいる北[きた]の町[まち]へ帰[かえ]ったよ。豊岡[とよおか]という町[まち]さ。",
+      "fr": "Te voilà mon ami ! Ton frère est reparti vers le nord, dans la ville où vivent les siens. Elle s’appelle Toyooka.",
+      "en": "Now you're my friend! Your brother has gone back north, to the town where his kind live. It's called Toyooka.",
+      "es": "¡Ya eres mi amigo! Tu hermano volvió hacia el norte, a la ciudad donde están los suyos. Se llama Toyooka.",
+      "de": "Jetzt bist du mein Freund! Dein Bruder ist wieder nach Norden gegangen, in die Stadt, in der die Seinen leben. Sie heißt Toyooka.",
+      "it": "Ora sei mio amico! Tuo fratello è tornato a nord, nella città dove vivono i suoi simili. Si chiama Toyooka.",
+      "ru": "Теперь ты мой друг! Твой брат вернулся на север, в город, где живут его сородичи. Он называется Тоёока.",
+      "pl": "Jesteś już moim przyjacielem! Twój brat wrócił na północ, do miasta, gdzie są jego pobratymcy. Nazywa się Toyooka."
+     }
+    },
+    "place": {
+     "fr": "les banians d’Okinawa",
+     "en": "the banyan trees of Okinawa",
+     "es": "los banianos de Okinawa",
+     "de": "die Banyanbäume von Okinawa",
+     "it": "i banyan di Okinawa",
+     "ru": "баньяны Окинавы",
+     "pl": "figowce gajumaru na Okinawie"
+    }
+   },
+   "apprendreBoss": {
+    "id": "yamabiko",
+    "name": "Yamabiko",
+    "lines": {
+     "defi": {
+      "text": "きみが言ったことを全部返すよ。まねするのが得意なんだ！",
+      "ruby": "きみが言[い]ったことを全部[ぜんぶ]返[かえ]すよ。まねするのが得意[とくい]なんだ！",
+      "fr": "Je te renvoie tout ce que tu as dit. Imiter, c’est ma spécialité !",
+      "en": "I'll repeat back everything you said. Mimicking is my specialty!",
+      "es": "Te devuelvo todo lo que has dicho. ¡Imitar es mi especialidad!",
+      "de": "Ich gebe dir alles zurück, was du gesagt hast. Nachahmen ist meine Spezialität!",
+      "it": "Ti rimando indietro tutto quello che hai detto. Imitare è la mia specialità!",
+      "ru": "Я верну тебе всё, что ты сказал. Подражать — моя специальность!",
+      "pl": "Odsyłam ci wszystko, co powiedziałeś. Naśladowanie to moja specjalność!"
+     },
+     "moqueur": {
+      "text": "ちがうよー！「昨日見たの夢」じゃなくて、「昨日見た夢」だよー！",
+      "ruby": "ちがうよー！「昨日[きのう]見[み]たの夢[ゆめ]」じゃなくて、「昨日[きのう]見[み]た夢[ゆめ]」だよー！",
+      "fr": "Nooon ! Pas « 昨日見たの夢 », mais « 昨日見た夢 » !",
+      "en": "Noooo! Not “昨日見たの夢,” but “昨日見た夢”!",
+      "es": "¡Nooo! ¡No «昨日見たの夢», sino «昨日見た夢»!",
+      "de": "Neiiin! Nicht „昨日見たの夢“, sondern „昨日見た夢“!",
+      "it": "Noooo! Non «昨日見たの夢», ma «昨日見た夢»!",
+      "ru": "Не-е-ет! Не „昨日見たの夢“, а „昨日見た夢“!",
+      "pl": "Nieee! Nie „昨日見たの夢”, tylko „昨日見た夢”!"
+     },
+     "touche": {
+      "text": "あれ？私の声が、先に返ってきた！",
+      "ruby": "あれ？私[わたし]の声[こえ]が、先[さき]に返[かえ]ってきた！",
+      "fr": "Tiens ? C’est ma voix qui est revenue en premier !",
+      "en": "Huh? My own voice came back first!",
+      "es": "¿Eh? ¡Mi voz ha vuelto primero!",
+      "de": "Nanu? Meine Stimme ist zuerst zurückgekommen!",
+      "it": "Ehi? È tornata per prima la mia voce!",
+      "ru": "Э? Мой голос вернулся первым!",
+      "pl": "Hę? Mój głos wrócił pierwszy!"
+     },
+     "vaincu": {
+      "text": "きみが話すのを聞くのは楽しかった。歩いてきた道を、忘れないでね。",
+      "ruby": "きみが話[はな]すのを聞[き]くのは楽[たの]しかった。歩[ある]いてきた道[みち]を、忘[わす]れないでね。",
+      "fr": "J’ai aimé t’entendre parler. N’oublie pas le chemin que tu as parcouru.",
+      "en": "I enjoyed hearing you speak. Don't forget the road you've walked.",
+      "es": "Me ha gustado oírte hablar. No olvides el camino que has recorrido.",
+      "de": "Es hat mir gefallen, dir beim Sprechen zuzuhören. Vergiss den Weg nicht, den du zurückgelegt hast.",
+      "it": "Mi è piaciuto sentirti parlare. Non dimenticare la strada che hai percorso.",
+      "ru": "Мне было приятно слушать, как ты говоришь. Не забывай дорогу, которую ты прошёл.",
+      "pl": "Lubiłem słuchać, jak mówisz. Nie zapomnij drogi, którą przeszedłeś."
+     }
+    },
+    "topic": {
+     "fr": "Okinawa · propositions relatives, こと et の",
+     "en": "Okinawa · relative clauses, こと and の",
+     "es": "Okinawa · oraciones de relativo, こと y の",
+     "de": "Okinawa · Relativsätze, こと und の",
+     "it": "Okinawa · proposizioni relative, こと e の",
+     "ru": "Окинава · определительные обороты, こと и の",
+     "pl": "Okinawa · zdania względne, こと i の"
+    }
+   },
+   "souvenir": {
+    "id": "kai",
+    "title": {
+     "fr": "Un petit coquillage",
+     "en": "A small seashell",
+     "es": "Una pequeña concha",
+     "de": "Eine kleine Muschel",
+     "it": "Una piccola conchiglia",
+     "ru": "Маленькая ракушка",
+     "pl": "Mała muszelka"
+    }
+   }
+  },
+  {
+   "stage": "toyooka",
+   "superBoss": {
+    "id": "ryujin",
+    "name": "Le Ryūjin",
+    "lines": {
+     "defi": {
+      "text": "私は海の王、竜神である。長い旅をしてきた者よ、この旅で何を学んだのか、聞かせてほしい。",
+      "ruby": "私[わたし]は海[うみ]の王[おう]、竜神[りゅうじん]である。長[なが]い旅[たび]をしてきた者[もの]よ、この旅[たび]で何[なに]を学[まな]んだのか、聞[き]かせてほしい。",
+      "fr": "Je suis Ryūjin, roi de la mer. Toi qui as fait un long voyage, raconte-moi ce que tu y as appris.",
+      "en": "I am Ryūjin, king of the sea. You who have made a long journey, tell me what you have learned on it.",
+      "es": "Soy Ryūjin, rey del mar. Tú, que has hecho un largo viaje, cuéntame lo que has aprendido en él.",
+      "de": "Ich bin Ryūjin, der König des Meeres. Du, der du eine lange Reise gemacht hast, erzähle mir, was du dabei gelernt hast.",
+      "it": "Sono Ryūjin, re del mare. Tu che hai fatto un lungo viaggio, raccontami che cosa hai imparato.",
+      "ru": "Я Ryūjin, владыка моря. Ты, совершивший долгое путешествие, расскажи, чему ты научился в этом пути.",
+      "pl": "Jestem Ryūjin, król morza. Ty, który odbyłeś długą podróż, opowiedz mi, czego się w niej nauczyłeś."
+     },
+     "moqueur": {
+      "text": "まだ足りぬ。波でさえ、もっと長く語るものだ。もう一度話してみよ。",
+      "ruby": "まだ足[た]りぬ。波[なみ]でさえ、もっと長[なが]く語[かた]るものだ。もう一度[いちど]話[はな]してみよ。",
+      "fr": "Ce n’est pas assez. Même les vagues en racontent davantage. Essaie encore.",
+      "en": "That is not enough. Even the waves tell more. Try again.",
+      "es": "No es suficiente. Hasta las olas cuentan más. Inténtalo de nuevo.",
+      "de": "Das genügt nicht. Selbst die Wellen erzählen mehr. Versuche es noch einmal.",
+      "it": "Non basta. Persino le onde raccontano di più. Riprova.",
+      "ru": "Этого мало. Даже волны рассказывают больше. Попробуй ещё раз.",
+      "pl": "To za mało. Nawet fale opowiadają dłużej. Spróbuj jeszcze raz."
+     },
+     "touche": {
+      "text": "なんと！私の波が止められるとは！",
+      "ruby": "なんと！私[わたし]の波[なみ]が止[と]められるとは！",
+      "fr": "Quoi ! Mes vagues, arrêtées !",
+      "en": "What! My waves, stopped!",
+      "es": "¡Cómo! ¡Mis olas, detenidas!",
+      "de": "Was! Meine Wellen, aufgehalten!",
+      "it": "Come! Le mie onde, fermate!",
+      "ru": "Что такое! Мои волны остановлены!",
+      "pl": "Cóż to! Moje fale zatrzymane!"
+     },
+     "vaincu": {
+      "text": "見事な言葉であった。顔を上げてみよ。田んぼの向こうで、おまえの兄が待っている。",
+      "ruby": "見事[みごと]な言葉[ことば]であった。顔[かお]を上[あ]げてみよ。田[た]んぼの向[む]こうで、おまえの兄[あに]が待[ま]っている。",
+      "fr": "Tes mots étaient splendides. Lève la tête : de l’autre côté des rizières, ton frère t’attend.",
+      "en": "Your words were splendid. Lift your head: beyond the rice fields, your brother is waiting for you.",
+      "es": "Tus palabras fueron espléndidas. Alza la cabeza: al otro lado de los arrozales, tu hermano te espera.",
+      "de": "Deine Worte waren prächtig. Hebe den Kopf: Jenseits der Reisfelder wartet dein Bruder auf dich.",
+      "it": "Le tue parole sono state splendide. Alza la testa: al di là delle risaie, tuo fratello ti aspetta.",
+      "ru": "Твои слова были великолепны. Подними голову: за рисовыми полями тебя ждёт брат.",
+      "pl": "Twoje słowa były wspaniałe. Podnieś głowę: za polami ryżowymi czeka twój brat."
+     }
+    },
+    "place": {
+     "fr": "la côte de la mer du Japon",
+     "en": "the Sea of Japan coast",
+     "es": "la costa del mar del Japón",
+     "de": "die Küste des Japanischen Meeres",
+     "it": "la costa del mar del Giappone",
+     "ru": "побережье Японского моря",
+     "pl": "wybrzeże Morza Japońskiego"
+    }
+   },
+   "apprendreBoss": {
+    "id": "zashiki",
+    "name": "Zashiki-warashi",
+    "lines": {
+     "defi": {
+      "text": "ようこそおいでくださいました。お名前を伺ってもよろしいでしょうか。",
+      "ruby": "ようこそおいでくださいました。お名前[なまえ]を伺[うかが]ってもよろしいでしょうか。",
+      "fr": "Soyez le bienvenu. Puis-je vous demander votre nom ?",
+      "en": "Welcome. May I ask your name?",
+      "es": "Sea usted bienvenido. ¿Me permite preguntarle su nombre?",
+      "de": "Seien Sie willkommen. Darf ich Sie nach Ihrem Namen fragen?",
+      "it": "Sia il benvenuto. Posso chiederle il suo nome?",
+      "ru": "Добро пожаловать. Позвольте узнать ваше имя?",
+      "pl": "Witamy serdecznie. Czy mogę zapytać o pańskie imię?"
+     },
+     "moqueur": {
+      "text": "あら、ご自分のことは「いらっしゃる」ではなく、「参る」とおっしゃってくださいね。",
+      "ruby": "あら、ご自分[じぶん]のことは「いらっしゃる」ではなく、「参[まい]る」とおっしゃってくださいね。",
+      "fr": "Oh, pour parler de vous-même, ne dites pas « いらっしゃる », mais « 参る », je vous prie.",
+      "en": "Oh, when speaking of yourself, please don't say “いらっしゃる,” but “参る.”",
+      "es": "Oh, para hablar de usted mismo, no diga «いらっしゃる», sino «参る», por favor.",
+      "de": "Oh, wenn Sie von sich selbst sprechen, sagen Sie bitte nicht „いらっしゃる“, sondern „参る“.",
+      "it": "Oh, per parlare di sé, non dica «いらっしゃる», ma «参る», la prego.",
+      "ru": "О, говоря о себе, не говорите «いらっしゃる», а прошу вас, говорите «参る».",
+      "pl": "Ach, mówiąc o sobie, proszę nie używać „いらっしゃる”, tylko „参る”."
+     },
+     "touche": {
+      "text": "まあ！びっくりして、まりを落としてしまいました。",
+      "ruby": "まあ！びっくりして、まりを落[お]としてしまいました。",
+      "fr": "Oh ! De surprise, j’ai laissé tomber ma balle.",
+      "en": "Oh my! I was so startled that I dropped my ball.",
+      "es": "¡Oh! De la sorpresa, se me ha caído la pelota.",
+      "de": "Oh! Vor Schreck ist mir der Ball heruntergefallen.",
+      "it": "Oh! Per la sorpresa, mi è caduta la palla.",
+      "ru": "Ах! От неожиданности я уронила мяч.",
+      "pl": "Ojej! Ze zdziwienia upuściłam piłkę."
+     },
+     "vaincu": {
+      "text": "お見事でございます。どうぞ、この家に幸せがありますように。またお越しくださいませ。",
+      "ruby": "お見事[みごと]でございます。どうぞ、この家[いえ]に幸[しあわ]せがありますように。またお越[こ]しくださいませ。",
+      "fr": "C’est admirable. Que le bonheur soit sur cette maison. Revenez nous voir.",
+      "en": "That was admirable. May happiness be upon this house. Please come again.",
+      "es": "Es admirable. Que la felicidad reine en esta casa. Vuelva a visitarnos.",
+      "de": "Das ist bewundernswert. Möge Glück über diesem Haus liegen. Kommen Sie uns bald wieder besuchen.",
+      "it": "È ammirevole. Che la felicità sia su questa casa. Torni a trovarci.",
+      "ru": "Это великолепно. Да будет счастье в этом доме. Приходите к нам ещё.",
+      "pl": "Wspaniale. Niech szczęście zagości w tym domu. Zapraszamy ponownie."
+     }
+    },
+    "topic": {
+     "fr": "Toyooka · politesse et keigo",
+     "en": "Toyooka · politeness and keigo",
+     "es": "Toyooka · cortesía y keigo",
+     "de": "Toyooka · Höflichkeit und Keigo",
+     "it": "Toyooka · cortesia e keigo",
+     "ru": "Тоёока · вежливость и keigo",
+     "pl": "Toyooka · grzeczność i keigo"
+    }
+   },
+   "souvenir": {
+    "id": "hane",
+    "title": {
+     "fr": "Une plume de cigogne",
+     "en": "A stork feather",
+     "es": "Una pluma de cigüeña",
+     "de": "Eine Storchenfeder",
+     "it": "Una piuma di cicogna",
+     "ru": "Перо аиста",
+     "pl": "Pióro bociana"
+    }
+   }
+  }
+ ]
+}

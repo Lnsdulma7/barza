@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   // Temps 1 « Devine » de la session du jour (demande de Léo, 2026-12-29) : avant la scène, 2 mots du jour à deviner.
   // Effet de pré-test : essayer avant de voir aide à retenir, même si on se trompe. Rien n'est noté : ni XP, ni cœur, ni carte.
   import { getTargetLang } from '../../engine/langs'
@@ -41,7 +42,7 @@
       <span class="dots" role="img" aria-label={t('devine.mot', { n: i + 1, total: words.length })}>
         {#each words as _, k}<i class:on={k === i}></i>{/each}
       </span>
-      <span lang={getTargetLang()} class="word">{item.text}</span>
+      <span lang={getTargetLang()} class="word"><Cible text={item.text} /></span>
       <div class="row">
         {#if canSpeak() && !silent}
           <button class="listen" aria-label={t('commun.ecouter')} onclick={() => speakTarget(item.text)}>

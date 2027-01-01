@@ -3,6 +3,7 @@
   import { t } from '../../i18n'
   import { tx } from '../../engine/langs'
   import SonIcone from '../SonIcone.svelte'
+  import Cible from '../Cible.svelte'
   // E1 · Fiche de la fête (maquette E1-fiche, lot 10) : courte explication, note MD, phrases du jour,
   // puis la session de fête (12 exercices sur ses mots). Aussi rejouable depuis le calendrier (E4).
   import SubHead from '../progress/SubHead.svelte'
@@ -57,7 +58,7 @@
     <div class="card say">
       <span class="label">{t('fete.adire')}</span>
       {#each [{ text: fete.salut.ro, fr: fete.salut.fr }, ...phrases] as p (p.text)}
-        <div class="row"><span class="r-t"><b lang={getTargetLang()}>{p.text}</b><span class="muted s13">{p.fr}</span></span>{@render listen(p.text)}</div>
+        <div class="row"><span class="r-t"><b lang={getTargetLang()}><Cible text={p.text} /></b><span class="muted s13">{p.fr}</span></span>{@render listen(p.text)}</div>
       {/each}
     </div>
     <div class="spacer"></div>

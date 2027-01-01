@@ -1,0 +1,1284 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.personnes-et-professions",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Personnes et professions",
+   "en": "People and jobs"
+  },
+  "level": "A1",
+  "tags": [
+   "theme:personnes-et-professions"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 37 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.hito",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "人",
+   "ruby": "人[ひと]",
+   "fr": "personne, gens",
+   "en": "person, people",
+   "es": "persona, gente",
+   "de": "Person, Mensch, Leute",
+   "it": "persona, gente",
+   "ru": "человек, люди",
+   "pl": "osoba, ludzie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あの人は誰ですか。",
+     "ruby": "あの人[ひと]は誰[だれ]ですか。",
+     "fr": "Qui est cette personne ?",
+     "en": "Who is that person?",
+     "es": "¿Quién es esa persona?",
+     "de": "Wer ist diese Person?",
+     "it": "Chi è quella persona?",
+     "ru": "Кто этот человек?",
+     "pl": "Kim jest ta osoba?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.otokonohito",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "男の人",
+   "ruby": "男[おとこ]の人[ひと]",
+   "fr": "homme",
+   "en": "man",
+   "es": "hombre",
+   "de": "Mann",
+   "it": "uomo",
+   "ru": "мужчина",
+   "pl": "mężczyzna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "男の人が駅にいます。",
+     "ruby": "男[おとこ]の人[ひと]が駅[えき]にいます。",
+     "fr": "Il y a un homme à la gare.",
+     "en": "There is a man at the station.",
+     "es": "Hay un hombre en la estación.",
+     "de": "Am Bahnhof steht ein Mann.",
+     "it": "C'è un uomo alla stazione.",
+     "ru": "На вокзале стоит мужчина.",
+     "pl": "Na dworcu jest mężczyzna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.onnanohito",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "女の人",
+   "ruby": "女[おんな]の人[ひと]",
+   "fr": "femme",
+   "en": "woman",
+   "es": "mujer",
+   "de": "Frau",
+   "it": "donna",
+   "ru": "женщина",
+   "pl": "kobieta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "女の人が電話しています。",
+     "ruby": "女[おんな]の人[ひと]が電話[でんわ]しています。",
+     "fr": "Une femme est au téléphone.",
+     "en": "A woman is on the phone.",
+     "es": "Una mujer está hablando por teléfono.",
+     "de": "Eine Frau telefoniert.",
+     "it": "Una donna è al telefono.",
+     "ru": "Женщина говорит по телефону.",
+     "pl": "Kobieta rozmawia przez telefon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.otokonoko",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "男の子",
+   "ruby": "男[おとこ]の子[こ]",
+   "fr": "garçon",
+   "en": "boy",
+   "es": "chico, niño",
+   "de": "Junge",
+   "it": "ragazzo, maschietto",
+   "ru": "мальчик",
+   "pl": "chłopiec",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "男の子が走っています。",
+     "ruby": "男[おとこ]の子[こ]が走[はし]っています。",
+     "fr": "Un garçon court.",
+     "en": "A boy is running.",
+     "es": "Un niño corre.",
+     "de": "Ein Junge rennt.",
+     "it": "Un ragazzo corre.",
+     "ru": "Мальчик бежит.",
+     "pl": "Biegnie chłopiec."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.onnanoko",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "女の子",
+   "ruby": "女[おんな]の子[こ]",
+   "fr": "fille (enfant)",
+   "en": "girl (child)",
+   "es": "chica, niña",
+   "de": "Mädchen (Kind)",
+   "it": "ragazza, bambina",
+   "ru": "девочка",
+   "pl": "dziewczynka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "女の子は五歳です。",
+     "ruby": "女[おんな]の子[こ]は五歳[ごさい]です。",
+     "fr": "La petite fille a cinq ans.",
+     "en": "The little girl is five years old.",
+     "es": "La niña tiene cinco años.",
+     "de": "Das kleine Mädchen ist fünf Jahre alt.",
+     "it": "La bambina ha cinque anni.",
+     "ru": "Девочке пять лет.",
+     "pl": "Ta dziewczynka ma pięć lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.otona",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "大人",
+   "ruby": "大人[おとな]",
+   "fr": "adulte",
+   "en": "adult",
+   "es": "adulto",
+   "de": "Erwachsener",
+   "it": "adulto",
+   "ru": "взрослый",
+   "pl": "dorosły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大人は千円です。",
+     "ruby": "大人[おとな]は千円[せんえん]です。",
+     "fr": "Le tarif adulte est de mille yens.",
+     "en": "The adult fare is a thousand yen.",
+     "es": "La entrada de adulto cuesta mil yenes.",
+     "de": "Der Preis für Erwachsene beträgt tausend Yen.",
+     "it": "Il biglietto per adulti costa mille yen.",
+     "ru": "Билет для взрослых стоит тысячу иен.",
+     "pl": "Bilet dla dorosłych kosztuje tysiąc jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.nihonjin",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "日本人",
+   "ruby": "日本人[にほんじん]",
+   "fr": "Japonais, Japonaise",
+   "en": "Japanese (person)",
+   "es": "japonés, japonesa",
+   "de": "Japaner, Japanerin",
+   "it": "giapponese (persona)",
+   "ru": "японец, японка",
+   "pl": "Japończyk, Japonka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "田中さんは日本人です。",
+     "ruby": "田中[たなか]さんは日本人[にほんじん]です。",
+     "fr": "M. Tanaka est japonais.",
+     "en": "Mr. Tanaka is Japanese.",
+     "es": "El señor Tanaka es japonés.",
+     "de": "Herr Tanaka ist Japaner.",
+     "it": "Il signor Tanaka è giapponese.",
+     "ru": "Танака-сан — японец.",
+     "pl": "Pan Tanaka jest Japończykiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.gaikokujin",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "外国人",
+   "ruby": "外国人[がいこくじん]",
+   "fr": "étranger, étrangère",
+   "en": "foreigner",
+   "es": "extranjero, extranjera",
+   "de": "Ausländer, Ausländerin",
+   "it": "straniero, straniera",
+   "ru": "иностранец, иностранка",
+   "pl": "cudzoziemiec, cudzoziemka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は外国人です。",
+     "ruby": "私[わたし]は外国人[がいこくじん]です。",
+     "fr": "Je suis étranger.",
+     "en": "I am a foreigner.",
+     "es": "Soy extranjero.",
+     "de": "Ich bin Ausländer.",
+     "it": "Sono straniero.",
+     "ru": "Я иностранец.",
+     "pl": "Jestem cudzoziemcem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.furansujin",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "フランス人",
+   "ruby": "フランス人[じん]",
+   "fr": "Français, Française",
+   "en": "French (person)",
+   "es": "francés, francesa",
+   "de": "Franzose, Französin",
+   "it": "francese (persona)",
+   "ru": "француз, француженка",
+   "pl": "Francuz, Francuzka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私の友達はフランス人です。",
+     "ruby": "私[わたし]の友達[ともだち]はフランス人[じん]です。",
+     "fr": "Mon ami est français.",
+     "en": "My friend is French.",
+     "es": "Mi amigo es francés.",
+     "de": "Mein Freund ist Franzose.",
+     "it": "Il mio amico è francese.",
+     "ru": "Мой друг — француз.",
+     "pl": "Mój przyjaciel jest Francuzem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.kare",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "彼",
+   "ruby": "彼[かれ]",
+   "fr": "il, lui ; petit ami",
+   "en": "he, him; boyfriend",
+   "es": "él; novio",
+   "de": "er; fester Freund",
+   "it": "lui; fidanzato",
+   "ru": "он; парень (возлюбленный)",
+   "pl": "on; chłopak",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "彼は学生ではありません。",
+     "ruby": "彼[かれ]は学生[がくせい]ではありません。",
+     "fr": "Il n'est pas étudiant.",
+     "en": "He is not a student.",
+     "es": "Él no es estudiante.",
+     "de": "Er ist kein Student.",
+     "it": "Non è studente.",
+     "ru": "Он не студент.",
+     "pl": "On nie jest studentem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.kanojo",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "彼女",
+   "ruby": "彼女[かのじょ]",
+   "fr": "elle ; petite amie",
+   "en": "she, her; girlfriend",
+   "es": "ella; novia",
+   "de": "sie; feste Freundin",
+   "it": "lei; fidanzata",
+   "ru": "она; девушка (возлюбленная)",
+   "pl": "ona; dziewczyna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "彼女は先生です。",
+     "ruby": "彼女[かのじょ]は先生[せんせい]です。",
+     "fr": "Elle est professeure.",
+     "en": "She is a teacher.",
+     "es": "Ella es profesora.",
+     "de": "Sie ist Lehrerin.",
+     "it": "È insegnante.",
+     "ru": "Она — преподавательница.",
+     "pl": "Ona jest nauczycielką."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.watashitachi",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "私たち",
+   "ruby": "私[わたし]たち",
+   "fr": "nous",
+   "en": "we, us",
+   "es": "nosotros",
+   "de": "wir",
+   "it": "noi",
+   "ru": "мы",
+   "pl": "my",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "私たちは毎日ここで勉強します。",
+     "ruby": "私[わたし]たちは毎日[まいにち]ここで勉強[べんきょう]します。",
+     "fr": "Nous étudions ici tous les jours.",
+     "en": "We study here every day.",
+     "es": "Estudiamos aquí todos los días.",
+     "de": "Wir lernen hier jeden Tag.",
+     "it": "Studiamo qui ogni giorno.",
+     "ru": "Мы занимаемся здесь каждый день.",
+     "pl": "Codziennie uczymy się tutaj."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.dare",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "誰",
+   "ruby": "誰[だれ]",
+   "fr": "qui",
+   "en": "who",
+   "es": "quién",
+   "de": "wer",
+   "it": "chi",
+   "ru": "кто",
+   "pl": "kto",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "誰が来ますか。",
+     "ruby": "誰[だれ]が来[き]ますか。",
+     "fr": "Qui vient ?",
+     "en": "Who is coming?",
+     "es": "¿Quién viene?",
+     "de": "Wer kommt?",
+     "it": "Chi viene?",
+     "ru": "Кто придёт?",
+     "pl": "Kto przychodzi?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.donata",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "どなた",
+   "fr": "qui (poli)",
+   "en": "who (polite)",
+   "es": "quién (cortés)",
+   "de": "wer (höflich)",
+   "it": "chi (cortese)",
+   "ru": "кто (вежливо)",
+   "pl": "kto (grzecznie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "どなたですか。",
+     "fr": "Qui est-ce, s'il vous plaît ?",
+     "en": "Who is it, please?",
+     "es": "¿Quién es, por favor?",
+     "de": "Wer ist da, bitte?",
+     "it": "Chi è, per favore?",
+     "ru": "Кто вы, скажите, пожалуйста?",
+     "pl": "Kto to, proszę?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.minasan",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "皆さん",
+   "ruby": "皆[みな]さん",
+   "fr": "tout le monde, chers tous",
+   "en": "everyone, ladies and gentlemen",
+   "es": "todos, estimados todos",
+   "de": "alle, liebe Anwesende",
+   "it": "a tutti, cari tutti",
+   "ru": "все, дорогие присутствующие",
+   "pl": "wszyscy, drodzy państwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "皆さん、こちらは田中さんです。",
+     "ruby": "皆[みな]さん、こちらは田中[たなか]さんです。",
+     "fr": "Tout le monde, voici M. Tanaka.",
+     "en": "Everyone, this is Mr. Tanaka.",
+     "es": "Todos, les presento al señor Tanaka.",
+     "de": "Alle zusammen, das hier ist Herr Tanaka.",
+     "it": "A tutti, ecco il signor Tanaka.",
+     "ru": "Все, это Танака-сан.",
+     "pl": "Wszyscy, oto pan Tanaka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.okyakusan",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "お客さん",
+   "ruby": "お客[きゃく]さん",
+   "fr": "client, invité",
+   "en": "customer, guest",
+   "es": "cliente, invitado",
+   "de": "Kunde, Gast",
+   "it": "cliente, ospite",
+   "ru": "клиент, гость",
+   "pl": "klient, gość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お客さんが三人来ました。",
+     "ruby": "お客[きゃく]さんが三人[さんにん]来[き]ました。",
+     "fr": "Trois clients sont venus.",
+     "en": "Three customers came.",
+     "es": "Han venido tres clientes.",
+     "de": "Drei Kunden sind gekommen.",
+     "it": "Sono venuti tre clienti.",
+     "ru": "Пришли три клиента.",
+     "pl": "Przyszło trzech klientów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.kaishain",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "会社員",
+   "ruby": "会社員[かいしゃいん]",
+   "fr": "employé de bureau, salarié",
+   "en": "office worker, employee",
+   "es": "empleado de oficina, asalariado",
+   "de": "Angestellter, Büroangestellter",
+   "it": "impiegato, dipendente",
+   "ru": "служащий компании, офисный работник",
+   "pl": "pracownik biurowy, pracownik firmy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は会社員です。",
+     "ruby": "私[わたし]は会社員[かいしゃいん]です。",
+     "fr": "Je suis employé de bureau.",
+     "en": "I am an office worker.",
+     "es": "Soy empleado de oficina.",
+     "de": "Ich bin Büroangestellter.",
+     "it": "Sono impiegato.",
+     "ru": "Я офисный работник.",
+     "pl": "Jestem pracownikiem biurowym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.isha",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "医者",
+   "ruby": "医者[いしゃ]",
+   "fr": "médecin",
+   "en": "doctor",
+   "es": "médico",
+   "de": "Arzt, Ärztin",
+   "it": "medico",
+   "ru": "врач",
+   "pl": "lekarz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姉は医者です。",
+     "ruby": "姉[あね]は医者[いしゃ]です。",
+     "fr": "Ma grande sœur est médecin.",
+     "en": "My older sister is a doctor.",
+     "es": "Mi hermana mayor es médica.",
+     "de": "Meine große Schwester ist Ärztin.",
+     "it": "Mia sorella maggiore è medico.",
+     "ru": "Моя старшая сестра — врач.",
+     "pl": "Moja starsza siostra jest lekarką."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.haisha",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "歯医者",
+   "ruby": "歯医者[はいしゃ]",
+   "fr": "dentiste",
+   "en": "dentist",
+   "es": "dentista",
+   "de": "Zahnarzt, Zahnärztin",
+   "it": "dentista",
+   "ru": "стоматолог",
+   "pl": "dentysta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "明日、歯医者に行きます。",
+     "ruby": "明日[あした]、歯医者[はいしゃ]に行[い]きます。",
+     "fr": "Demain, je vais chez le dentiste.",
+     "en": "Tomorrow, I am going to the dentist.",
+     "es": "Mañana voy al dentista.",
+     "de": "Morgen gehe ich zum Zahnarzt.",
+     "it": "Domani vado dal dentista.",
+     "ru": "Завтра я иду к стоматологу.",
+     "pl": "Jutro idę do dentysty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.kangoshi",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "看護師",
+   "ruby": "看護師[かんごし]",
+   "fr": "infirmier, infirmière",
+   "en": "nurse",
+   "es": "enfermero, enfermera",
+   "de": "Krankenpfleger, Krankenschwester",
+   "it": "infermiere, infermiera",
+   "ru": "медбрат, медсестра",
+   "pl": "pielęgniarz, pielęgniarka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姉は看護師です。",
+     "ruby": "姉[あね]は看護師[かんごし]です。",
+     "fr": "Ma grande sœur est infirmière.",
+     "en": "My older sister is a nurse.",
+     "es": "Mi hermana mayor es enfermera.",
+     "de": "Meine große Schwester ist Krankenschwester.",
+     "it": "Mia sorella maggiore è infermiera.",
+     "ru": "Моя старшая сестра — медсестра.",
+     "pl": "Moja starsza siostra jest pielęgniarką."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.seito",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "生徒",
+   "ruby": "生徒[せいと]",
+   "fr": "élève (collège, lycée)",
+   "en": "pupil, student (middle school, high school)",
+   "es": "alumno (secundaria, bachillerato)",
+   "de": "Schüler (Mittel- und Oberstufe)",
+   "it": "alunno (medie, liceo)",
+   "ru": "ученик, школьник (средняя и старшая школа)",
+   "pl": "uczeń (gimnazjum, liceum)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "生徒が教室にいます。",
+     "ruby": "生徒[せいと]が教室[きょうしつ]にいます。",
+     "fr": "Les élèves sont dans la salle de classe.",
+     "en": "The students are in the classroom.",
+     "es": "Los alumnos están en el aula.",
+     "de": "Die Schüler sind im Klassenzimmer.",
+     "it": "Gli alunni sono in classe.",
+     "ru": "Ученики в классе.",
+     "pl": "Uczniowie są w sali lekcyjnej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.daigakusei",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "大学生",
+   "ruby": "大学生[だいがくせい]",
+   "fr": "étudiant (université)",
+   "en": "university student",
+   "es": "universitario, estudiante (universidad)",
+   "de": "Student (Universität)",
+   "it": "studente (università)",
+   "ru": "студент (университета)",
+   "pl": "student (uniwersytet)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "弟は大学生です。",
+     "ruby": "弟[おとうと]は大学生[だいがくせい]です。",
+     "fr": "Mon petit frère est étudiant.",
+     "en": "My younger brother is a university student.",
+     "es": "Mi hermano menor es universitario.",
+     "de": "Mein kleiner Bruder ist Student.",
+     "it": "Mio fratello minore è studente universitario.",
+     "ru": "Мой младший брат — студент.",
+     "pl": "Mój młodszy brat jest studentem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.ryuugakusei",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "留学生",
+   "ruby": "留学生[りゅうがくせい]",
+   "fr": "étudiant étranger",
+   "en": "international student",
+   "es": "estudiante extranjero",
+   "de": "ausländische Studenten, ausländischer Student",
+   "it": "studente straniero",
+   "ru": "иностранный студент",
+   "pl": "student zagraniczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "クラスに留学生が二人います。",
+     "ruby": "クラスに留学生[りゅうがくせい]が二人[ふたり]います。",
+     "fr": "Il y a deux étudiants étrangers dans la classe.",
+     "en": "There are two international students in the class.",
+     "es": "Hay dos estudiantes extranjeros en la clase.",
+     "de": "In der Klasse sind zwei ausländische Studenten.",
+     "it": "Nella classe ci sono due studenti stranieri.",
+     "ru": "В классе два иностранных студента.",
+     "pl": "W klasie jest dwóch studentów zagranicznych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.shougakusei",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "小学生",
+   "ruby": "小学生[しょうがくせい]",
+   "fr": "écolier (primaire)",
+   "en": "elementary school student",
+   "es": "escolar (primaria)",
+   "de": "Grundschüler",
+   "it": "scolaro (elementari)",
+   "ru": "школьник (начальная школа)",
+   "pl": "uczeń (szkoła podstawowa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "小学生が歩いています。",
+     "ruby": "小学生[しょうがくせい]が歩[ある]いています。",
+     "fr": "Des écoliers marchent.",
+     "en": "Elementary school students are walking.",
+     "es": "Unos escolares caminan.",
+     "de": "Grundschüler gehen zu Fuß.",
+     "it": "Degli scolari camminano.",
+     "ru": "Идут школьники.",
+     "pl": "Uczniowie szkoły podstawowej idą pieszo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.tenin",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "店員",
+   "ruby": "店員[てんいん]",
+   "fr": "vendeur, employé de magasin",
+   "en": "shop assistant, store clerk",
+   "es": "dependiente, empleado de tienda",
+   "de": "Verkäufer, Angestellter eines Geschäfts",
+   "it": "commesso, addetto del negozio",
+   "ru": "продавец, работник магазина",
+   "pl": "sprzedawca, pracownik sklepu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "店員に聞きます。",
+     "ruby": "店員[てんいん]に聞[き]きます。",
+     "fr": "Je demande à un employé du magasin.",
+     "en": "I ask a shop assistant.",
+     "es": "Le pregunto a un dependiente.",
+     "de": "Ich frage einen Verkäufer.",
+     "it": "Chiedo a un commesso.",
+     "ru": "Я спрашиваю у продавца.",
+     "pl": "Pytam pracownika sklepu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.ginkouin",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "銀行員",
+   "ruby": "銀行員[ぎんこういん]",
+   "fr": "employé de banque",
+   "en": "bank clerk",
+   "es": "empleado de banco",
+   "de": "Bankangestellter",
+   "it": "impiegato di banca",
+   "ru": "банковский служащий",
+   "pl": "pracownik banku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄は銀行員です。",
+     "ruby": "兄[あに]は銀行員[ぎんこういん]です。",
+     "fr": "Mon grand frère est employé de banque.",
+     "en": "My older brother is a bank clerk.",
+     "es": "Mi hermano mayor es empleado de banco.",
+     "de": "Mein großer Bruder ist Bankangestellter.",
+     "it": "Mio fratello maggiore è impiegato di banca.",
+     "ru": "Мой старший брат — банковский служащий.",
+     "pl": "Mój starszy brat jest pracownikiem banku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.keisatsukan",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "警察官",
+   "ruby": "警察官[けいさつかん]",
+   "fr": "policier",
+   "en": "police officer",
+   "es": "policía",
+   "de": "Polizist",
+   "it": "poliziotto",
+   "ru": "полицейский",
+   "pl": "policjant",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "警察官が道を教えてくれました。",
+     "ruby": "警察官[けいさつかん]が道[みち]を教[おし]えてくれました。",
+     "fr": "Le policier m'a indiqué le chemin.",
+     "en": "The police officer showed me the way.",
+     "es": "El policía me indicó el camino.",
+     "de": "Der Polizist hat mir den Weg gezeigt.",
+     "it": "Il poliziotto mi ha indicato la strada.",
+     "ru": "Полицейский показал мне дорогу.",
+     "pl": "Policjant wskazał mi drogę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.untenshu",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "運転手",
+   "ruby": "運転手[うんてんしゅ]",
+   "fr": "chauffeur, conducteur",
+   "en": "driver",
+   "es": "conductor",
+   "de": "Fahrer",
+   "it": "autista, conducente",
+   "ru": "водитель",
+   "pl": "kierowca",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "タクシーの運転手は親切です。",
+     "ruby": "タクシーの運転手[うんてんしゅ]は親切[しんせつ]です。",
+     "fr": "Le chauffeur de taxi est aimable.",
+     "en": "The taxi driver is kind.",
+     "es": "El taxista es amable.",
+     "de": "Der Taxifahrer ist freundlich.",
+     "it": "L'autista del taxi è gentile.",
+     "ru": "Водитель такси любезен.",
+     "pl": "Kierowca taksówki jest uprzejmy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.ryourinin",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "料理人",
+   "ruby": "料理人[りょうりにん]",
+   "fr": "cuisinier",
+   "en": "cook, chef",
+   "es": "cocinero",
+   "de": "Koch",
+   "it": "cuoco",
+   "ru": "повар",
+   "pl": "kucharz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あの料理人の店はおいしいです。",
+     "ruby": "あの料理人[りょうりにん]の店[みせ]はおいしいです。",
+     "fr": "Le restaurant de ce cuisinier est délicieux.",
+     "en": "That chef's restaurant is delicious.",
+     "es": "El restaurante de ese cocinero es delicioso.",
+     "de": "Das Restaurant dieses Kochs ist köstlich.",
+     "it": "Il ristorante di quel cuoco è delizioso.",
+     "ru": "Ресторан этого повара очень вкусный.",
+     "pl": "Restauracja tego kucharza jest pyszna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.kashu",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "歌手",
+   "ruby": "歌手[かしゅ]",
+   "fr": "chanteur, chanteuse",
+   "en": "singer",
+   "es": "cantante",
+   "de": "Sänger, Sängerin",
+   "it": "cantante",
+   "ru": "певец, певица",
+   "pl": "piosenkarz, piosenkarka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は歌手になりたいです。",
+     "ruby": "私[わたし]は歌手[かしゅ]になりたいです。",
+     "fr": "Je veux devenir chanteur.",
+     "en": "I want to become a singer.",
+     "es": "Quiero ser cantante.",
+     "de": "Ich möchte Sänger werden.",
+     "it": "Voglio diventare cantante.",
+     "ru": "Я хочу стать певцом.",
+     "pl": "Chcę zostać piosenkarzem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.shufu",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "主婦",
+   "ruby": "主婦[しゅふ]",
+   "fr": "femme au foyer",
+   "en": "housewife, homemaker",
+   "es": "ama de casa",
+   "de": "Hausfrau",
+   "it": "casalinga",
+   "ru": "домохозяйка",
+   "pl": "gospodyni domowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖母は主婦でした。",
+     "ruby": "祖母[そぼ]は主婦[しゅふ]でした。",
+     "fr": "Ma grand-mère était femme au foyer.",
+     "en": "My grandmother was a homemaker.",
+     "es": "Mi abuela era ama de casa.",
+     "de": "Meine Großmutter war Hausfrau.",
+     "it": "Mia nonna era casalinga.",
+     "ru": "Моя бабушка была домохозяйкой.",
+     "pl": "Moja babcia była gospodynią domową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.shachou",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "社長",
+   "ruby": "社長[しゃちょう]",
+   "fr": "directeur, président d'une entreprise",
+   "en": "company president, boss",
+   "es": "director, presidente de una empresa",
+   "de": "Direktor, Firmenchef",
+   "it": "direttore, presidente di un'azienda",
+   "ru": "директор, президент компании",
+   "pl": "dyrektor, prezes firmy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "社長は今、会社にいません。",
+     "ruby": "社長[しゃちょう]は今[いま]、会社[かいしゃ]にいません。",
+     "fr": "Le directeur n'est pas dans l'entreprise en ce moment.",
+     "en": "The president is not at the company right now.",
+     "es": "El director no está en la empresa en este momento.",
+     "de": "Der Direktor ist im Moment nicht in der Firma.",
+     "it": "Il direttore al momento non è in azienda.",
+     "ru": "Директора сейчас нет в компании.",
+     "pl": "Prezesa teraz nie ma w firmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.enjinia",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "エンジニア",
+   "fr": "ingénieur",
+   "en": "engineer",
+   "es": "ingeniero",
+   "de": "Ingenieur",
+   "it": "ingegnere",
+   "ru": "инженер",
+   "pl": "inżynier",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄はエンジニアです。",
+     "ruby": "兄[あに]はエンジニアです。",
+     "fr": "Mon grand frère est ingénieur.",
+     "en": "My older brother is an engineer.",
+     "es": "Mi hermano mayor es ingeniero.",
+     "de": "Mein großer Bruder ist Ingenieur.",
+     "it": "Mio fratello maggiore è ingegnere.",
+     "ru": "Мой старший брат — инженер.",
+     "pl": "Mój starszy brat jest inżynierem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.shigoto",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "仕事",
+   "ruby": "仕事[しごと]",
+   "fr": "travail, métier",
+   "en": "work, job",
+   "es": "trabajo, oficio",
+   "de": "Arbeit, Beruf",
+   "it": "lavoro, mestiere",
+   "ru": "работа, профессия",
+   "pl": "praca, zawód",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "仕事は何ですか。",
+     "ruby": "仕事[しごと]は何[なん]ですか。",
+     "fr": "Quel est votre métier ?",
+     "en": "What do you do for a living?",
+     "es": "¿A qué se dedica?",
+     "de": "Was sind Sie von Beruf?",
+     "it": "Che lavoro fa?",
+     "ru": "Кем вы работаете?",
+     "pl": "Jaki jest twój zawód?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.kaisha",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "会社",
+   "ruby": "会社[かいしゃ]",
+   "fr": "entreprise, société",
+   "en": "company",
+   "es": "empresa, compañía",
+   "de": "Firma, Unternehmen",
+   "it": "azienda, società",
+   "ru": "компания, фирма",
+   "pl": "firma, przedsiębiorstwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社は駅の近くです。",
+     "ruby": "会社[かいしゃ]は駅[えき]の近[ちか]くです。",
+     "fr": "Mon entreprise est près de la gare.",
+     "en": "My company is near the station.",
+     "es": "Mi empresa está cerca de la estación.",
+     "de": "Meine Firma liegt in der Nähe des Bahnhofs.",
+     "it": "La mia azienda è vicino alla stazione.",
+     "ru": "Моя компания находится недалеко от вокзала.",
+     "pl": "Moja firma jest blisko dworca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.personnes-et-professions.hataraku",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "働く",
+   "ruby": "働[はたら]く",
+   "fr": "travailler",
+   "en": "to work",
+   "es": "trabajar",
+   "de": "arbeiten",
+   "it": "lavorare",
+   "ru": "работать",
+   "pl": "pracować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "銀行で働きます。",
+     "ruby": "銀行[ぎんこう]で働[はたら]きます。",
+     "fr": "Je travaille dans une banque.",
+     "en": "I work at a bank.",
+     "es": "Trabajo en un banco.",
+     "de": "Ich arbeite in einer Bank.",
+     "it": "Lavoro in una banca.",
+     "ru": "Я работаю в банке.",
+     "pl": "Pracuję w banku."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.personnes-et-professions.oshigotohanandesuka",
+   "level": "A1",
+   "tags": [
+    "theme:personnes-et-professions"
+   ],
+   "text": "お仕事は何ですか",
+   "ruby": "お仕事[しごと]は何[なん]ですか",
+   "fr": "quel est votre métier ?",
+   "en": "what do you do for a living?",
+   "es": "¿a qué se dedica?",
+   "de": "was machen Sie beruflich?",
+   "it": "che lavoro fa?",
+   "ru": "кем вы работаете?",
+   "pl": "czym się pan/pani zajmuje?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お仕事は何ですか。会社員です。",
+     "ruby": "お仕事[しごと]は何[なん]ですか。会社員[かいしゃいん]です。",
+     "fr": "Quel est votre métier ? Je suis employé de bureau.",
+     "en": "What do you do for a living? I'm an office worker.",
+     "es": "¿A qué se dedica? Soy empleado de oficina.",
+     "de": "Was machen Sie beruflich? Ich bin Büroangestellter.",
+     "it": "Che lavoro fa? Sono impiegato.",
+     "ru": "Кем вы работаете? Я офисный работник.",
+     "pl": "Czym się pan zajmuje? Jestem pracownikiem biurowym."
+    }
+   ]
+  }
+ ]
+}

@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { getTargetLang, quoted } from '../../engine/langs'
   // B0 · Intro d'un boss de grammaire (lot 15, VALIDÉ le 2026-12-11).
   import { t } from '../../i18n'
@@ -34,7 +35,7 @@
     <span class="kicker">{t('bossIntro.kicker', { etape: boss.stageName })}</span>
     <h1>{titre[0]}</h1>
     {#if titre[1]}<span class="sujet">{titre[1]}</span>{/if}
-    <span lang={getTargetLang()} class="muted">{quoted(boss.intro.ro)}</span>
+    <span lang={getTargetLang()} class="muted"><Cible text={boss.intro.ro} cadre={quoted} /></span>
   </div>
   <div class="frise" aria-hidden="true"></div>
   <div class="card facts">

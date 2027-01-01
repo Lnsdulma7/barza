@@ -13,6 +13,7 @@ export const PHRASE_VOIX: Record<LangCode, string> = {
   pl: 'Witaj! Miło cię poznać.',
   el: 'Καλώς ήρθες! Χαίρομαι που σε γνωρίζω.',
   sw: 'Karibu! Nimefurahi kukutana nawe.',
+  ja: 'ようこそ！お会いできて嬉しいです。',
   uk: 'Ласкаво просимо! Приємно познайомитися.',
 }
 

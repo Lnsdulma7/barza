@@ -16,6 +16,8 @@ export const calendrierFetes = {
   noteUk: 'These holidays come from Ukraine. Orthodox Easter and Masnytsia change date every year; since the 2023 calendar reform Christmas is on December 25, but many families keep January 7.',
   sousSw: 'Holidays of Tanzania and the Swahili coast, and birthdays',
   noteSw: 'These holidays come from Tanzania and the Swahili coast. Easter, Idd el-Fitr and Idd el-Hajj change date every year; the two Idds follow the moon and are given to within a day (table for 2027 to 2032). Mwaka Kogwa is placed around July 23.',
+  sousJa: 'Japanese holidays and birthdays',
+  noteJa: 'These holidays come from Japan. Setsubun and Tōji sometimes shift by a day, and Tsukimi follows the moon (table for 2027 to 2032). Hanami is placed at the end of March: cherry trees bloom earlier in the south, later in the north. Obon is celebrated in July in Tokyo.',
   sousEl: 'Greek holidays and birthdays',
   noteEl: 'These holidays come from Greece. Orthodox Easter, Tsiknopempti and Kathara Deftera change date every year; Christmas is on December 25.',
   noteIt: 'These holidays come from Italy. Easter and Shrove Tuesday change date every year; All Saints’ Day and April 25 are quiet, solemn days.',

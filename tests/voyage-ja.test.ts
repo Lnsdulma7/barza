@@ -1,0 +1,63 @@
+import { describe, expect, it } from 'vitest'
+import { existsSync, readFileSync } from 'node:fs'
+import { JA_ALLY_IDS, validateVoyage, type VoyageFile } from '../src/engine/journey'
+import { normalizeLearned, normalizeQuete } from '../src/engine/quete'
+import { MINI_BOSSES_JA } from '../src/engine/duel'
+import { voyageOf, queteOfLang, VOYAGE_JA, QUETE_JA } from '../src/db/world-all'
+
+const queteJa = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.ja.json', 'utf8')))
+
+describe('voyage japonais (monde japonais)', () => {
+  const raw = JSON.parse(readFileSync('content/voyage/voyage.ja.json', 'utf8'))
+  const v = normalizeLearned(raw) as VoyageFile
+
+  it('est valide : 8 étapes alignées sur la quête, 6 alliés, chacun rencontré une fois', () => {
+    expect(validateVoyage(v)).toEqual([])
+    expect(v.stages.map((s) => s.id)).toEqual(queteJa.cities.map((c) => c.stage))
+    expect(v.allies.map((a) => a.id)).toEqual(['tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio'])
+  })
+
+  it('chaque étape garde le boss d’Apprendre de sa ville', () => {
+    for (const [i, c] of queteJa.cities.entries()) expect(v.stages[i].boss.id).toBe(c.apprendreBoss.id)
+  })
+
+  it('le texte appris est lisible sous `ro` après normalisation', () => {
+    for (const s of v.stages) expect(s.greeting.ro).toMatch(/\p{L}/u)
+    for (const a of v.allies) {
+      expect(a.lines).toHaveLength(5)
+      for (const l of a.lines) expect(l.ro).toMatch(/\p{L}/u)
+    }
+  })
+
+  it('les dessins des 6 alliés (4 humeurs) et des 16 boss (4 humeurs) existent', () => {
+    for (const id of JA_ALLY_IDS) for (const m of ['content', 'parle', 'surpris', 'pensif']) expect(existsSync(`src/assets/allies/${id}-${m}.svg`)).toBe(true)
+    for (const c of queteJa.cities) for (const b of [c.superBoss.id, c.apprendreBoss.id]) for (const m of ['defi', 'moqueur', 'touche', 'vaincu']) expect(existsSync(`src/assets/boss/${b}-${m}.svg`)).toBe(true)
+  })
+
+  it('chaque étape a sa propre icône de culture japonaise, dessinée', () => {
+    const icons = v.stages.map((s) => s.culture.icon)
+    expect(new Set(icons).size).toBe(8)
+    for (const id of icons) {
+      expect(id).toMatch(/^ja-/)
+      expect(existsSync(`src/assets/icones/${id}.svg`)).toBe(true)
+    }
+  })
+
+  it('le monde japonais est choisi par la langue ja, sans toucher aux autres', () => {
+    expect(voyageOf('ja')).toBe(VOYAGE_JA)
+    expect(queteOfLang('ja')).toBe(QUETE_JA)
+    expect(voyageOf('ro')).not.toBe(VOYAGE_JA)
+  })
+
+  it('les identifiants du Japon ne recouvrent pas ceux des autres mondes (progression sûre)', () => {
+    const others = new Set([...JSON.parse(readFileSync('content/voyage/voyage.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.en.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.es.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.de.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.it.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.ru.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.pl.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.uk.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.el.json', 'utf8')).stages, ...JSON.parse(readFileSync('content/voyage/voyage.sw.json', 'utf8')).stages].map((s: { id: string }) => s.id))
+    for (const s of v.stages) expect(others.has(s.id)).toBe(false)
+  })
+
+  it('les boss japonais ne reprennent aucun identifiant d’un autre monde, et le duel connaît les huit boss d’Apprendre', () => {
+    const idsOf = (f: string) => normalizeQuete(JSON.parse(readFileSync(`content/quete/${f}`, 'utf8'))).cities.flatMap((c) => [c.superBoss.id, c.apprendreBoss.id])
+    const others = new Set(['quete.json', 'quete.en.json', 'quete.es.json', 'quete.de.json', 'quete.it.json', 'quete.ru.json', 'quete.pl.json', 'quete.uk.json', 'quete.el.json', 'quete.sw.json'].flatMap(idsOf))
+    for (const id of idsOf('quete.ja.json')) expect(others.has(id), id).toBe(false)
+    expect(MINI_BOSSES_JA.map((b) => ({ id: b.id, name: b.name }))).toEqual(queteJa.cities.map((c) => ({ id: c.apprendreBoss.id, name: c.apprendreBoss.name })))
+  })
+})

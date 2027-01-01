@@ -1,0 +1,918 @@
+{
+ "id": "placement.ja.v1",
+ "version": "1.0.0",
+ "reviewedAt": "2027-01-01",
+ "skills": {
+  "vocab-quotidien": {
+   "fr": "Vocabulaire du quotidien",
+   "en": "Everyday vocabulary"
+  },
+  "expressions": {
+   "fr": "Expressions toutes faites",
+   "en": "Ready-made expressions"
+  },
+  "grammaire-base": {
+   "fr": "Grammaire de base (particules, formes en -masu et en -te, passé)",
+   "en": "Basic grammar (particles, -masu and -te forms, past)"
+  },
+  "temps-modes": {
+   "fr": "Conditionnel, passif, causatif et langage de politesse",
+   "en": "Conditional, passive, causative and honorific language"
+  },
+  "ecoute": {
+   "fr": "Compréhension orale",
+   "en": "Listening comprehension"
+  }
+ },
+ "blocks": [
+  {
+   "id": "vocab",
+   "title": {
+    "fr": "Vocabulaire",
+    "en": "Vocabulary"
+   },
+   "questions": [
+    {
+     "id": "placement.ja.vocab.mizu",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "つめたい **みず**を のみます。",
+     "answer": "l'eau",
+     "distractors": [
+      "le lait",
+      "le thé",
+      "le café"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.inu",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "うちに **いぬ**が います。",
+     "answer": "un chien",
+     "distractors": [
+      "un chat",
+      "un oiseau",
+      "un poisson"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.gakkou",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "まいにち **がっこう**へ いきます。",
+     "answer": "l'école",
+     "distractors": [
+      "le bureau",
+      "la gare",
+      "l'hôpital"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.tenki",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "あしたの **てんき**は どうですか。",
+     "answer": "le temps (la météo)",
+     "distractors": [
+      "le programme",
+      "le repas",
+      "le rendez-vous"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.kusuri",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "まいあさ **くすり**を のみます。",
+     "answer": "un médicament",
+     "distractors": [
+      "un jus de fruits",
+      "une soupe",
+      "un café"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.karimashita",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "としょかんで ほんを **かりました**。",
+     "answer": "j'ai emprunté",
+     "distractors": [
+      "j'ai rendu",
+      "j'ai lu",
+      "j'ai oublié"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.keiken",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "かいがいで はたらいた **けいけん**が あります。",
+     "answer": "l'expérience",
+     "distractors": [
+      "la permission",
+      "l'intention",
+      "la chance"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.yoyaku",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "レストランの **よやく**を わすれて いました。",
+     "answer": "la réservation",
+     "distractors": [
+      "l'adresse",
+      "l'addition",
+      "le nom"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.akirameru",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "かれは ゆめを **あきらめませんでした**。",
+     "answer": "il n'a pas abandonné",
+     "distractors": [
+      "il n'a pas raconté",
+      "il n'a pas compris",
+      "il n'a pas réalisé"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.eikyou",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "たいふうの **えいきょう**で でんしゃが とまりました。",
+     "answer": "l'effet, l'influence",
+     "distractors": [
+      "l'annonce",
+      "l'approche",
+      "la crainte"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.kaiketsu",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "この もんだいの **かいけつ**には じかんが かかります。",
+     "answer": "la résolution",
+     "distractors": [
+      "l'explication",
+      "la rédaction",
+      "la discussion"
+     ]
+    },
+    {
+     "id": "placement.ja.vocab.aimai",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "かれの へんじは いつも **あいまい**です。",
+     "answer": "vague",
+     "distractors": [
+      "sincère",
+      "sec",
+      "amusant"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammaire",
+   "title": {
+    "fr": "Grammaire",
+    "en": "Grammar"
+   },
+   "questions": [
+    {
+     "id": "placement.ja.grammaire.wa",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "わたし ____ がくせいです。",
+     "answer": "は",
+     "distractors": [
+      "を",
+      "に",
+      "へ"
+     ],
+     "fr": "Je suis étudiant.",
+     "en": "I am a student.",
+     "es": "Soy estudiante.",
+     "de": "Ich bin Student.",
+     "it": "Sono uno studente.",
+     "ru": "Я студент.",
+     "pl": "Jestem studentem."
+    },
+    {
+     "id": "placement.ja.grammaire.o",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "まいあさ パン ____ たべます。",
+     "answer": "を",
+     "distractors": [
+      "が",
+      "に",
+      "で"
+     ],
+     "fr": "Chaque matin, je mange du pain.",
+     "en": "Every morning, I eat bread.",
+     "es": "Cada mañana como pan.",
+     "de": "Jeden Morgen esse ich Brot.",
+     "it": "Ogni mattina mangio pane.",
+     "ru": "Каждое утро я ем хлеб.",
+     "pl": "Co rano jem chleb."
+    },
+    {
+     "id": "placement.ja.grammaire.mimashita",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "きのう えいがを ____。",
+     "answer": "みました",
+     "distractors": [
+      "みます",
+      "みません",
+      "みましょう"
+     ],
+     "fr": "Hier, j'ai regardé un film.",
+     "en": "Yesterday, I watched a movie.",
+     "es": "Ayer vi una película.",
+     "de": "Gestern habe ich einen Film angesehen.",
+     "it": "Ieri ho guardato un film.",
+     "ru": "Вчера я посмотрел фильм.",
+     "pl": "Wczoraj obejrzałem film."
+    },
+    {
+     "id": "placement.ja.grammaire.de",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "バス ____ かいしゃへ いきます。",
+     "answer": "で",
+     "distractors": [
+      "を",
+      "に",
+      "と"
+     ],
+     "fr": "Je vais au travail en bus.",
+     "en": "I go to work by bus.",
+     "es": "Voy al trabajo en autobús.",
+     "de": "Ich fahre mit dem Bus zur Arbeit.",
+     "it": "Vado al lavoro in autobus.",
+     "ru": "Я езжу на работу на автобусе.",
+     "pl": "Jadę do pracy autobusem."
+    },
+    {
+     "id": "placement.ja.grammaire.toranaide",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "ここで しゃしんを ____ ください。",
+     "answer": "とらないで",
+     "distractors": [
+      "とらなくて",
+      "とって",
+      "とらない"
+     ],
+     "fr": "Ne prenez pas de photos ici, s'il vous plaît.",
+     "en": "Please don't take photos here.",
+     "es": "Por favor, no tome fotos aquí.",
+     "de": "Bitte machen Sie hier keine Fotos.",
+     "it": "Non scattate foto qui, per favore.",
+     "ru": "Пожалуйста, не фотографируйте здесь.",
+     "pl": "Proszę tu nie robić zdjęć."
+    },
+    {
+     "id": "placement.ja.grammaire.itta-koto",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "にほんへ ____ ことが あります。",
+     "answer": "いった",
+     "distractors": [
+      "いく",
+      "いって",
+      "いき"
+     ],
+     "fr": "Je suis déjà allé au Japon.",
+     "en": "I have been to Japan before.",
+     "es": "Ya he estado en Japón.",
+     "de": "Ich war schon einmal in Japan.",
+     "it": "Sono già stato in Giappone.",
+     "ru": "Я уже бывал в Японии.",
+     "pl": "Byłem już w Japonii."
+    },
+    {
+     "id": "placement.ja.grammaire.areba",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "じかんが ____、てつだいます。",
+     "answer": "あれば",
+     "distractors": [
+      "あるので",
+      "あっても",
+      "あるのに"
+     ],
+     "fr": "Si j'ai le temps, je vous aiderai.",
+     "en": "If I have time, I will help you.",
+     "es": "Si tengo tiempo, le ayudaré.",
+     "de": "Wenn ich Zeit habe, helfe ich Ihnen.",
+     "it": "Se ho tempo, la aiuterò.",
+     "ru": "Если у меня будет время, я вам помогу.",
+     "pl": "Jeśli będę miał czas, pomogę Państwu."
+    },
+    {
+     "id": "placement.ja.grammaire.nusumaremashita",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "どろぼうに さいふを ____。",
+     "answer": "ぬすまれました",
+     "distractors": [
+      "ぬすみました",
+      "ぬすませました",
+      "ぬすめました"
+     ],
+     "fr": "Je me suis fait voler mon portefeuille par un voleur.",
+     "en": "I had my wallet stolen by a thief.",
+     "es": "Un ladrón me robó la cartera.",
+     "de": "Mir wurde von einem Dieb die Geldbörse gestohlen.",
+     "it": "Mi è stato rubato il portafoglio da un ladro.",
+     "ru": "Вор украл у меня кошелёк.",
+     "pl": "Złodziej ukradł mi portfel."
+    },
+    {
+     "id": "placement.ja.grammaire.you-ni",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "まいにち れんしゅうして、およげる ____ なりました。",
+     "answer": "ように",
+     "distractors": [
+      "ことに",
+      "ために",
+      "そうに"
+     ],
+     "fr": "À force de m'entraîner tous les jours, je suis devenu capable de nager.",
+     "en": "By practicing every day, I became able to swim.",
+     "es": "A fuerza de practicar todos los días, he llegado a poder nadar.",
+     "de": "Durch tägliches Üben bin ich fähig geworden zu schwimmen.",
+     "it": "A forza di allenarmi ogni giorno, sono diventato capace di nuotare.",
+     "ru": "Занимаясь каждый день, я научился плавать.",
+     "pl": "Dzięki codziennym ćwiczeniom nauczyłem się pływać."
+    },
+    {
+     "id": "placement.ja.grammaire.maniatta",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "もっと はやく でて いれば、でんしゃに ____。",
+     "answer": "まにあったでしょう",
+     "distractors": [
+      "まにあわなかったでしょう",
+      "まにあいませんでした",
+      "まにあうでしょう"
+     ],
+     "fr": "Si j'étais parti plus tôt, j'aurais eu mon train.",
+     "en": "If I had left earlier, I would have caught my train.",
+     "es": "Si hubiera salido antes, habría llegado a mi tren.",
+     "de": "Wäre ich früher losgegangen, hätte ich meinen Zug erreicht.",
+     "it": "Se fossi partito prima, avrei preso il treno.",
+     "ru": "Если бы я вышел пораньше, я бы успел на поезд.",
+     "pl": "Gdybym wyszedł wcześniej, zdążyłbym na pociąg."
+    },
+    {
+     "id": "placement.ja.grammaire.saseraremashita",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "わかい ころ、ちちに まいにち ピアノを ____。",
+     "answer": "れんしゅうさせられました",
+     "distractors": [
+      "れんしゅうさせました",
+      "れんしゅうして もらいました",
+      "れんしゅうして あげました"
+     ],
+     "fr": "Quand j'étais jeune, mon père m'obligeait à travailler mon piano tous les jours.",
+     "en": "When I was young, my father made me practice the piano every day.",
+     "es": "Cuando era joven, mi padre me obligaba a practicar piano todos los días.",
+     "de": "Als ich jung war, zwang mich mein Vater, jeden Tag Klavier zu üben.",
+     "it": "Quand'ero giovane, mio padre mi obbligava a esercitarmi al pianoforte ogni giorno.",
+     "ru": "Когда я был молод, отец заставлял меня каждый день заниматься на пианино.",
+     "pl": "Gdy byłem młody, ojciec kazał mi codziennie ćwiczyć na pianinie."
+    },
+    {
+     "id": "placement.ja.grammaire.meshiagarimashita",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "せんせい、もう ひるごはんを ____か。",
+     "answer": "めしあがりました",
+     "distractors": [
+      "いただきました",
+      "もうしあげました",
+      "はいけんしました"
+     ],
+     "fr": "Professeur, avez-vous déjà déjeuné ? (forme respectueuse)",
+     "en": "Professor, have you already had lunch? (respectful form)",
+     "es": "Profesor, ¿ya ha almorzado? (forma respetuosa)",
+     "de": "Herr Lehrer, haben Sie bereits zu Mittag gegessen? (Respektform)",
+     "it": "Professore, ha già pranzato? (forma rispettosa)",
+     "ru": "Учитель, вы уже пообедали? (почтительная форма)",
+     "pl": "Panie profesorze, czy zjadł już pan obiad? (forma honoryfikatywna)"
+    }
+   ]
+  },
+  {
+   "id": "expressions",
+   "title": {
+    "fr": "Expressions",
+    "en": "Expressions"
+   },
+   "questions": [
+    {
+     "id": "placement.ja.expressions.ohayou",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**おはよう ございます。**",
+     "answer": "Bonjour (le matin).",
+     "distractors": [
+      "Bonsoir.",
+      "Bonne nuit.",
+      "Au revoir."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.arigatou",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**ありがとう ございます。**",
+     "answer": "Merci beaucoup.",
+     "distractors": [
+      "Excusez-moi.",
+      "De rien.",
+      "Enchanté."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.itadakimasu",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**いただきます。**",
+     "answer": "Formule dite avant de manger",
+     "distractors": [
+      "Formule dite après le repas",
+      "Formule dite en trinquant",
+      "Formule dite en quittant la maison"
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.osaki-ni",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**おさきに しつれいします。**",
+     "answer": "Je pars avant vous, excusez-moi.",
+     "distractors": [
+      "Après vous, je vous en prie.",
+      "Entrez, je vous en prie.",
+      "Excusez-moi d'être en retard."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.odaiji-ni",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**おだいじに。**",
+     "answer": "Soignez-vous bien.",
+     "distractors": [
+      "Toutes mes félicitations.",
+      "Faites bon voyage.",
+      "Faites comme chez vous."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.hisashiburi",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**ひさしぶりですね。**",
+     "answer": "Ça fait longtemps !",
+     "distractors": [
+      "C'est dommage !",
+      "Vous êtes en avance !",
+      "Il fait bon aujourd'hui !"
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.osewa",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**おせわに なりました。**",
+     "answer": "Merci pour tout ce que vous avez fait pour moi.",
+     "distractors": [
+      "Je vais m'occuper de vous.",
+      "Désolé de vous avoir fait attendre.",
+      "J'ai été ravi de vous aider."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.shikata-ga-nai",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**しかたが ない。**",
+     "answer": "On n'y peut rien.",
+     "distractors": [
+      "Ce n'est pas juste.",
+      "Cela ne me regarde pas.",
+      "Il n'y a pas d'urgence."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.ki-ni-shinaide",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**きに しないで ください。**",
+     "answer": "Ne vous en faites pas.",
+     "distractors": [
+      "Ne touchez à rien.",
+      "Faites attention.",
+      "Ne le dites à personne."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.osoreirimasu",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**おいそがしい ところ、おそれいります。**",
+     "answer": "Je suis désolé de vous déranger alors que vous êtes occupé.",
+     "distractors": [
+      "Je suis malheureusement trop occupé pour vous recevoir.",
+      "Merci de vous dépêcher, c'est urgent.",
+      "Je reviendrai quand je serai moins occupé."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.saru-mo-ki",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**さるも きから おちる。**",
+     "answer": "Même les experts se trompent parfois.",
+     "distractors": [
+      "Qui se ressemble s'assemble.",
+      "Il faut battre le fer tant qu'il est chaud.",
+      "L'habit ne fait pas le moine."
+     ]
+    },
+    {
+     "id": "placement.ja.expressions.nenrei-o-towazu",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**ねんれいを とわず**",
+     "answer": "Quel que soit l'âge",
+     "distractors": [
+      "Selon l'âge",
+      "En raison de l'âge",
+      "Malgré son âge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecoute",
+   "title": {
+    "fr": "Écoute",
+    "en": "Listening"
+   },
+   "audio": true,
+   "questions": [
+    {
+     "id": "placement.ja.ecoute.namae",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "わたしの なまえは ゆきです。",
+     "answer": "Je m'appelle Yuki.",
+     "distractors": [
+      "Mon amie s'appelle Yuki.",
+      "Je cherche Yuki.",
+      "Je viens avec Yuki."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.toire",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "トイレは どこですか。",
+     "answer": "Où sont les toilettes ?",
+     "distractors": [
+      "Où est la sortie ?",
+      "Les toilettes sont ici.",
+      "Il n'y a pas de toilettes ?"
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.koohii",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "コーヒーが すきです。",
+     "answer": "J'aime le café.",
+     "distractors": [
+      "Je n'aime pas le café.",
+      "Je bois un café.",
+      "Je prépare du café."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.eiga",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "あした ともだちと えいがを みに いきます。",
+     "answer": "Demain, je vais voir un film avec un ami.",
+     "distractors": [
+      "Hier, je suis allé voir un film avec un ami.",
+      "Demain, je vais voir un film tout seul.",
+      "Demain, un ami vient dîner chez moi."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.takushii",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "あめが ふって いますから、タクシーで いきましょう。",
+     "answer": "Il pleut, alors allons-y en taxi.",
+     "distractors": [
+      "Il pleut, alors restons ici.",
+      "Il ne pleut plus, allons-y à pied.",
+      "Il va pleuvoir, prenons un parapluie."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.eki-no-mae",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "えきの まえで さんじに あいましょう。",
+     "answer": "Retrouvons-nous devant la gare à trois heures.",
+     "distractors": [
+      "Retrouvons-nous derrière la gare à trois heures.",
+      "Retrouvons-nous devant la gare à quatre heures.",
+      "Le train part de la gare à trois heures."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.tsuku-hazu",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "かれは まだ きて いませんが、もうすぐ つく はずです。",
+     "answer": "Il n'est pas encore là, mais il devrait bientôt arriver.",
+     "distractors": [
+      "Il est déjà là, mais il doit bientôt repartir.",
+      "Il n'est pas venu et il ne viendra sans doute pas.",
+      "Il vient d'arriver, mais il est en retard."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.tabete-shimau",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "おとうとが わたしの ケーキを たべて しまいました。",
+     "answer": "Mon petit frère a mangé mon gâteau.",
+     "distractors": [
+      "Mon petit frère m'a préparé un gâteau.",
+      "J'ai mangé le gâteau de mon petit frère.",
+      "Mon petit frère n'a pas fini son gâteau."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.nonda-noni",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "くすりを のんだのに、ねつが さがりません。",
+     "answer": "J'ai pris un médicament, pourtant la fièvre ne baisse pas.",
+     "distractors": [
+      "J'ai pris un médicament, donc la fièvre a baissé.",
+      "Si je prends un médicament, la fièvre baissera.",
+      "Je n'ai pas pris de médicament, car je n'ai pas de fièvre."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.shitte-itara",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "あの とき しって いたら、てつだって あげたのに。",
+     "answer": "Si je l'avais su à ce moment-là, je t'aurais aidé.",
+     "distractors": [
+      "Comme je le savais à ce moment-là, je t'ai aidé.",
+      "Si tu me préviens à temps, je t'aiderai.",
+      "Je le savais, mais je n'ai pas pu t'aider."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.seki-o-hazusu",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "ぶちょうは ただいま せきを はずして おります。",
+     "answer": "Le directeur n'est pas à son bureau pour le moment.",
+     "distractors": [
+      "Le directeur a quitté l'entreprise.",
+      "Le directeur va vous recevoir tout de suite.",
+      "Le directeur vous attend à son bureau."
+     ]
+    },
+    {
+     "id": "placement.ja.ecoute.enki",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "かいぎは らいしゅうに えんきされる ことに なりました。",
+     "answer": "Il a été décidé de reporter la réunion à la semaine prochaine.",
+     "distractors": [
+      "La réunion de la semaine prochaine a été annulée.",
+      "La réunion a été avancée à cette semaine.",
+      "Il faut préparer la réunion de la semaine prochaine."
+     ]
+    }
+   ]
+  }
+ ]
+}

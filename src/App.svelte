@@ -208,6 +208,8 @@
       {#key route.sub}{#await import('./ui/screens/GramSession.svelte') then m}<m.default mode="boss" bossId={route.sub.split('/')[2]} />{/await}{/key}
     {:else if route.sub.startsWith('grammaire/boss/')}
       {#key route.sub}{#await import('./ui/boss/BossIntro.svelte') then m}<m.default bossId={route.sub.slice(15)} />{/await}{/key}
+    {:else if route.sub === 'ecritures'}
+      {#await import('./ui/ecritures/Kana.svelte') then m}<m.default />{/await}
     {:else if route.sub === 'grammaire/memo'}
       {#await import('./ui/screens/Memo.svelte') then m}<m.default  />{/await}
     {:else if route.sub === 'conjugaisons/verbes'}

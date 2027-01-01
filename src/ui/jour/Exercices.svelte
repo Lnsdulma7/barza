@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { frNb } from '../../engine/histoires'
   import SignalerLien from '../signalement/SignalerLien.svelte'
   import { getTargetLang } from '../../engine/langs'
@@ -10,6 +11,7 @@
   import { chrono } from '../../engine/chrono'
   import { gradeText, normalize } from '../../engine/quiz'
   import type { CardItem } from '../../engine/packs'
+  import { rubyParts } from '../../engine/ruby-lookup'
   import { LISTENING_KINDS, plainLine, type JourEx, type Scene } from '../../engine/jour'
   import { recordJourAnswer } from '../../db/jour-data'
   import { recordGramAnswer, recordLessonResult } from '../../db/grammar-data'
@@ -282,22 +284,22 @@
           </button>
           <button class="slow" aria-label={t('exercices.lentAria')} onclick={() => listen(ex, true)}>{t('exercices.lent')}</button>
         {:else}
-          <span lang={getTargetLang()} class="big">{ex.speak}</span>
+          <span lang={getTargetLang()} class="big"><Cible text={ex.speak} /></span>
         {/if}
       </div>
-      {#if verdict}<p lang={getTargetLang()} class="said">{ex.speak}</p>{/if}
+      {#if verdict}<p lang={getTargetLang()} class="said"><Cible text={ex.speak} /></p>{/if}
     {:else if ex.kind === 'taper'}
       <p class="big" class:mot={ex.prompt.length < 15} class:long={ex.prompt.length > 34}>{ex.prompt}</p>
     {:else if ex.kind === 'compr'}
       <div class="line">
         <div class="who"><img src={allySprite(ex.who, 'parle')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
-        <p class="bubble" lang={getTargetLang()}>{ex.ro}</p>
+        <p class="bubble" lang={getTargetLang()}><Cible text={ex.ro} /></p>
       </div>
       {#if scene}
         <button class="link-scene" aria-expanded={showScene} onclick={() => (showScene = !showScene)}>{showScene ? t('exercices.cacherScene') : t('exercices.voirScene')}</button>
         {#if showScene}
           <ul class="scene-ref" lang={getTargetLang()}>
-            {#each scene.lines as l}<li><b>{allyShort(l.who)}</b> {plainLine(l.ro)}</li>{/each}
+            {#each scene.lines as l}<li><b>{allyShort(l.who)}</b> <Cible text={plainLine(l.ro)} /></li>{/each}
           </ul>
         {/if}
       {/if}
@@ -309,11 +311,13 @@
       </div>
       {#if ex.fr}<p class="muted small13">{frNb(ex.fr)}</p>{/if}
     {:else if ex.kind === 'trous'}
+      {@const bouts = [ex.before, ex.choices[ex.answerIndex], ex.after]}
+      {@const rubies = rubyParts(bouts.join(''), bouts)}
       <div class="line">
         {#if ex.who}
           <div class="who"><img src={allySprite(ex.who, 'pensif')} alt="" width="40" height="43" /><span>{allyShort(ex.who)}</span></div>
         {/if}
-        <p class="bubble" lang={getTargetLang()}>{ex.before}<span class="hole">{picked !== undefined ? ex.choices[picked] : ' '}</span>{ex.after}</p>
+        <p class="bubble" lang={getTargetLang()}><Cible text={ex.before} ruby={rubies[0]} part="texte" /><span class="hole">{picked !== undefined ? ex.choices[picked] : ' '}</span><Cible text={ex.after} ruby={rubies[2]} part="texte" /></p>
       </div>
       <p class="muted small13 tr">{frNb(ex.fr)}</p>
     {:else if ex.kind === 'ordre'}
@@ -330,7 +334,7 @@
         {#each ex.pairs as p, k}
           {@const r = ex.right[k]}
           <button class="pair" lang={getTargetLang()} class:ok={found.includes(k)} class:hit={justFound === k} class:sel={left === k} class:ko={wrongPair?.[0] === k}
-            disabled={found.includes(k) || !!verdict} onclick={() => (left = k)}>{p.ro}</button>
+            disabled={found.includes(k) || !!verdict} onclick={() => (left = k)}><Cible text={p.ro} /></button>
           <button class="pair" class:ok={found.includes(r)} class:hit={justFound === r} class:ko={wrongPair?.[1] === k}
             disabled={found.includes(r) || !!verdict} onclick={() => tapRight(k)}>{ex.pairs[r].fr}</button>
         {/each}
@@ -356,7 +360,7 @@
         {#each ex.choices ?? [] as c, k}
           <button role="radio" aria-checked={picked === k} class="choice" lang={ex.kind === 'ecoute' || ex.kind === 'compr' ? undefined : 'ro'}
             class:sel={picked === k && !verdict} class:ok={!!verdict && isAnswer(ex, c, k)} class:ko={verdict === 'faux' && picked === k}
-            disabled={!!verdict} onclick={() => (picked = k)}>{c}</button>
+            disabled={!!verdict} onclick={() => (picked = k)}>{#if ex.kind === 'qcm-prod' || ex.kind === 'trous'}<Cible text={c} />{:else}{c}{/if}</button>
         {/each}
       </div>
     {/if}

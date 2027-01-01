@@ -1,12 +1,16 @@
 // Nombres et prix en toutes lettres, de 1 à 100, dans la langue apprise : le Marché du Jeu du jour les fait écouter et lire.
 // Le roumain garde ses fonctions d'origine dans `minijeu.ts` (numberRo, leiRo).
 import type { LangCode } from './langs'
+import { readingOf } from './ecritures-ja'
+import { annoter, rubyFor } from './ruby-lookup'
 
 type Accord = 'one' | 'few' | 'autre'
 
 export interface LangueDuMarche {
   /** Nombre seul, comme on compte : « uno », « veintiuno ». */
   nombre: (n: number) => string
+  /** Nombre en kana (japonais), pour une phrase d'aide qui ne montre pas les furigana. */
+  lecture?: (n: number) => string
   /** Monnaie du monde, accordée avec le nombre : « рубль », « рубля », « рублей ». */
   monnaie: (n: number) => string
   /** Prix complet, avec la forme du nombre qu'il faut devant la monnaie : « veintiún doblones ». */
@@ -107,6 +111,15 @@ function swahili(n: number): string {
   const d = n < 20 ? 'kumi' : SW_DIZAINES[dizaine(n)]
   return unite(n) ? `${d} na ${SW_PETITS[unite(n)]}` : d
 }
+const JA_UNITES = ['', '一[いち]', '二[に]', '三[さん]', '四[よん]', '五[ご]', '六[ろく]', '七[なな]', '八[はち]', '九[きゅう]']
+/** « 三十七[さんじゅうなな] » : chaque kanji avec sa lecture (よん, なな et きゅう, les formes qu'on emploie pour compter et pour les prix). */
+function japonaisRuby(n: number): string {
+  if (n === 0) return '零[れい]'
+  if (n === 100) return '百[ひゃく]'
+  const d = dizaine(n)
+  return (d > 1 ? JA_UNITES[d] : '') + (d ? '十[じゅう]' : '') + JA_UNITES[unite(n)]
+}
+const annote = (texte: string) => rubyFor(texte) ?? texte
 const russe = slave(RU_PETITS, RU_DIZAINES, 'сто')
 const polonais = slave(PL_PETITS, PL_DIZAINES, 'sto')
 
@@ -194,6 +207,18 @@ const LANGUES: Partial<Record<LangCode, LangueDuMarche>> = {
     feminin: {},
     pieges: [[4, 8], [6, 7], [30, 80], [60, 70], [70, 90]],
   }),
+  // Le yen s'écrit après le nombre, sans espace ; 四 se lit « よ » devant 円 (四円, 十四円).
+  ja: {
+    nombre: (n) => annoter(japonaisRuby(n)),
+    lecture: (n) => readingOf(japonaisRuby(n)),
+    monnaie: () => '円',
+    prix: (n) => annoter(`${japonaisRuby(n).replace(/四\[よん\]$/, '四[よ]')}円[えん]`),
+    clients: ['おばあさん', 'おじいさん', '女[おんな]の人[ひと]', '男[おとこ]の人[ひと]', '女[おんな]の子[こ]', '男[おとこ]の子[こ]', '隣[となり]の人[ひと]', '運転手[うんてんしゅ]さん'].map(annoter),
+    replique: (prix, client, billet) => annoter(`${annote(prix)}です。${annote(client)}は${annote(billet)}円[えん]を出[だ]します。`),
+    feminin: {},
+    // « じゅうさん » et « さんじゅう » : les mêmes sons dans l'autre ordre.
+    pieges: [[12, 20], ...FIN_DU_MOT],
+  },
   el: langue({
     nombre: grec,
     monnaie: () => 'ευρώ',

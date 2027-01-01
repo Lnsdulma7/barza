@@ -1,0 +1,1214 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.aeroport-et-douane",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Aéroport et douane",
+   "en": "Airport and customs"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:aeroport-et-douane"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 35 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.zeikan",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "税関",
+   "ruby": "税関[ぜいかん]",
+   "fr": "douane",
+   "en": "customs",
+   "es": "aduana",
+   "de": "Zoll",
+   "it": "dogana",
+   "ru": "таможня",
+   "pl": "urząd celny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "税関で荷物を見せます。",
+     "ruby": "税関[ぜいかん]で荷物[にもつ]を見[み]せます。",
+     "fr": "Je montre mes bagages à la douane.",
+     "en": "I show my luggage at customs.",
+     "es": "Enseño mi equipaje en la aduana.",
+     "de": "Ich zeige am Zoll mein Gepäck.",
+     "it": "Mostro i bagagli alla dogana.",
+     "ru": "Я показываю багаж на таможне.",
+     "pl": "Pokazuję bagaż na odprawie celnej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.nyuukoku",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "入国",
+   "ruby": "入国[にゅうこく]",
+   "fr": "entrée dans un pays",
+   "en": "entry into a country",
+   "es": "entrada a un país",
+   "de": "Einreise",
+   "it": "ingresso in un paese",
+   "ru": "въезд в страну",
+   "pl": "wjazd do kraju",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "入国の目的は観光です。",
+     "ruby": "入国[にゅうこく]の目的[もくてき]は観光[かんこう]です。",
+     "fr": "Le but de mon entrée dans le pays est le tourisme.",
+     "en": "The purpose of my entry is tourism.",
+     "es": "El motivo de mi entrada en el país es el turismo.",
+     "de": "Der Zweck meiner Einreise ist Tourismus.",
+     "it": "Lo scopo del mio ingresso nel paese è il turismo.",
+     "ru": "Цель моего въезда в страну — туризм.",
+     "pl": "Celem mojego wjazdu jest turystyka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.shukkoku",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "出国",
+   "ruby": "出国[しゅっこく]",
+   "fr": "sortie du pays",
+   "en": "departure from a country",
+   "es": "salida del país",
+   "de": "Ausreise",
+   "it": "uscita dal paese",
+   "ru": "выезд из страны",
+   "pl": "wyjazd z kraju",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "出国の手続きは二階です。",
+     "ruby": "出国[しゅっこく]の手続[てつづ]きは二階[にかい]です。",
+     "fr": "Les formalités de sortie du pays sont au premier étage.",
+     "en": "The departure procedures are on the second floor.",
+     "es": "Los trámites de salida del país están en el primer piso.",
+     "de": "Die Ausreiseformalitäten sind im ersten Stock.",
+     "it": "Le formalità di uscita dal paese sono al primo piano.",
+     "ru": "Формальности при выезде из страны — на втором этаже.",
+     "pl": "Formalności przy wyjeździe z kraju są na pierwszym piętrze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.biza",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "ビザ",
+   "fr": "visa",
+   "en": "visa",
+   "es": "visado",
+   "de": "Visum",
+   "it": "visto",
+   "ru": "виза",
+   "pl": "wiza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本に行くのにビザが要りますか。",
+     "ruby": "日本[にほん]に行[い]くのにビザが要[い]りますか。",
+     "fr": "Faut-il un visa pour aller au Japon ?",
+     "en": "Do I need a visa to go to Japan?",
+     "es": "¿Hace falta visado para ir a Japón?",
+     "de": "Braucht man für Japan ein Visum?",
+     "it": "Serve il visto per andare in Giappone?",
+     "ru": "Нужна ли виза, чтобы поехать в Японию?",
+     "pl": "Czy do Japonii potrzebna jest wiza?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.tenimotsu",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "手荷物",
+   "ruby": "手荷物[てにもつ]",
+   "fr": "bagages à main",
+   "en": "carry-on baggage",
+   "es": "equipaje de mano",
+   "de": "Handgepäck",
+   "it": "bagaglio a mano",
+   "ru": "ручная кладь",
+   "pl": "bagaż podręczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "手荷物は小さいかばんだけです。",
+     "ruby": "手荷物[てにもつ]は小[ちい]さいかばんだけです。",
+     "fr": "Mon bagage à main, c'est seulement un petit sac.",
+     "en": "My carry-on is just a small bag.",
+     "es": "Mi equipaje de mano es solo un bolso pequeño.",
+     "de": "Mein Handgepäck ist nur eine kleine Tasche.",
+     "it": "Il mio bagaglio a mano è solo una piccola borsa.",
+     "ru": "Моя ручная кладь — только маленькая сумка.",
+     "pl": "Mój bagaż podręczny to tylko mała torba."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.touchaku",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "到着",
+   "ruby": "到着[とうちゃく]",
+   "fr": "arrivée",
+   "en": "arrival",
+   "es": "llegada",
+   "de": "Ankunft",
+   "it": "arrivo",
+   "ru": "прибытие",
+   "pl": "przylot, przybycie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "飛行機は十時に到着します。",
+     "ruby": "飛行機[ひこうき]は十時[じゅうじ]に到着[とうちゃく]します。",
+     "fr": "L'avion arrive à dix heures.",
+     "en": "The plane arrives at ten o'clock.",
+     "es": "El avión llega a las diez.",
+     "de": "Das Flugzeug kommt um zehn Uhr an.",
+     "it": "L'aereo arriva alle dieci.",
+     "ru": "Самолёт прибывает в десять часов.",
+     "pl": "Samolot przylatuje o dziesiątej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.bin",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "便",
+   "ruby": "便[びん]",
+   "fr": "vol (avion)",
+   "en": "flight",
+   "es": "vuelo (avión)",
+   "de": "Flug",
+   "it": "volo (aereo)",
+   "ru": "рейс (самолёт)",
+   "pl": "lot (samolot)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "東京行きの便は何時ですか。",
+     "ruby": "東京行[とうきょうゆ]きの便[びん]は何時[なんじ]ですか。",
+     "fr": "À quelle heure est le vol pour Tokyo ?",
+     "en": "What time is the flight to Tokyo?",
+     "es": "¿A qué hora es el vuelo a Tokio?",
+     "de": "Wann geht der Flug nach Tokyo?",
+     "it": "A che ora è il volo per Tokyo?",
+     "ru": "Во сколько рейс до Токио?",
+     "pl": "O której jest lot do Tokio?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kokusaisen",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "国際線",
+   "ruby": "国際線[こくさいせん]",
+   "fr": "vols internationaux",
+   "en": "international flights",
+   "es": "vuelos internacionales",
+   "de": "internationale Flüge",
+   "it": "voli internazionali",
+   "ru": "международные рейсы",
+   "pl": "loty międzynarodowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "国際線は三階です。",
+     "ruby": "国際線[こくさいせん]は三階[さんがい]です。",
+     "fr": "Les vols internationaux sont au deuxième étage.",
+     "en": "International flights are on the third floor.",
+     "es": "Los vuelos internacionales están en el segundo piso.",
+     "de": "Die internationalen Flüge sind im zweiten Stock.",
+     "it": "I voli internazionali sono al secondo piano.",
+     "ru": "Международные рейсы — на третьем этаже.",
+     "pl": "Loty międzynarodowe są na drugim piętrze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kokunaisen",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "国内線",
+   "ruby": "国内線[こくないせん]",
+   "fr": "vols intérieurs",
+   "en": "domestic flights",
+   "es": "vuelos nacionales",
+   "de": "Inlandsflüge",
+   "it": "voli nazionali",
+   "ru": "внутренние рейсы",
+   "pl": "loty krajowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "国内線のカウンターはこちらです。",
+     "ruby": "国内線[こくないせん]のカウンターはこちらです。",
+     "fr": "Le comptoir des vols intérieurs est par ici.",
+     "en": "The domestic flights counter is this way.",
+     "es": "El mostrador de vuelos nacionales está por aquí.",
+     "de": "Der Schalter für Inlandsflüge ist hier entlang.",
+     "it": "Il banco dei voli nazionali è da questa parte.",
+     "ru": "Стойка внутренних рейсов здесь.",
+     "pl": "Stanowisko lotów krajowych jest tutaj."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.toujouguchi",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "搭乗口",
+   "ruby": "搭乗口[とうじょうぐち]",
+   "fr": "porte d'embarquement",
+   "en": "boarding gate",
+   "es": "puerta de embarque",
+   "de": "Flugsteig, Gate",
+   "it": "uscita d'imbarco",
+   "ru": "выход на посадку",
+   "pl": "wyjście do samolotu (gate)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "搭乗口は十二番です。",
+     "ruby": "搭乗口[とうじょうぐち]は十二番[じゅうにばん]です。",
+     "fr": "La porte d'embarquement est la numéro douze.",
+     "en": "The boarding gate is number twelve.",
+     "es": "La puerta de embarque es la número doce.",
+     "de": "Der Flugsteig ist Nummer zwölf.",
+     "it": "L'uscita d'imbarco è la numero dodici.",
+     "ru": "Выход на посадку — номер двенадцать.",
+     "pl": "Wyjście do samolotu to numer dwanaście."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.toujouken",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "搭乗券",
+   "ruby": "搭乗券[とうじょうけん]",
+   "fr": "carte d'embarquement",
+   "en": "boarding pass",
+   "es": "tarjeta de embarque",
+   "de": "Bordkarte",
+   "it": "carta d'imbarco",
+   "ru": "посадочный талон",
+   "pl": "karta pokładowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "搭乗券を見せてください。",
+     "ruby": "搭乗券[とうじょうけん]を見[み]せてください。",
+     "fr": "Montrez votre carte d'embarquement, s'il vous plaît.",
+     "en": "Please show your boarding pass.",
+     "es": "Muestre su tarjeta de embarque, por favor.",
+     "de": "Bitte zeigen Sie Ihre Bordkarte.",
+     "it": "Mostri la carta d'imbarco, per favore.",
+     "ru": "Покажите посадочный талон, пожалуйста.",
+     "pl": "Proszę pokazać kartę pokładową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.zaseki",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "座席",
+   "ruby": "座席[ざせき]",
+   "fr": "siège, place assise",
+   "en": "seat",
+   "es": "asiento, plaza sentada",
+   "de": "Sitz, Sitzplatz",
+   "it": "posto a sedere",
+   "ru": "место, сиденье",
+   "pl": "miejsce siedzące",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "座席は窓側です。",
+     "ruby": "座席[ざせき]は窓側[まどがわ]です。",
+     "fr": "Ma place est côté fenêtre.",
+     "en": "My seat is by the window.",
+     "es": "Mi asiento es junto a la ventanilla.",
+     "de": "Mein Platz ist am Fenster.",
+     "it": "Il mio posto è lato finestrino.",
+     "ru": "Моё место у окна.",
+     "pl": "Moje miejsce jest przy oknie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.madogawa",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "窓側",
+   "ruby": "窓側[まどがわ]",
+   "fr": "côté fenêtre",
+   "en": "window side",
+   "es": "lado de la ventanilla",
+   "de": "Fensterseite",
+   "it": "lato finestrino",
+   "ru": "место у окна",
+   "pl": "przy oknie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "窓側の席をお願いします。",
+     "ruby": "窓側[まどがわ]の席[せき]をお願[ねが]いします。",
+     "fr": "Une place côté fenêtre, s'il vous plaît.",
+     "en": "A window seat, please.",
+     "es": "Un asiento junto a la ventanilla, por favor.",
+     "de": "Einen Fensterplatz, bitte.",
+     "it": "Un posto lato finestrino, per favore.",
+     "ru": "Место у окна, пожалуйста.",
+     "pl": "Proszę o miejsce przy oknie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.tsuurogawa",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "通路側",
+   "ruby": "通路側[つうろがわ]",
+   "fr": "côté couloir",
+   "en": "aisle side",
+   "es": "lado del pasillo",
+   "de": "Gangseite",
+   "it": "lato corridoio",
+   "ru": "место у прохода",
+   "pl": "przy przejściu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "通路側の席がいいです。",
+     "ruby": "通路側[つうろがわ]の席[せき]がいいです。",
+     "fr": "Je préfère une place côté couloir.",
+     "en": "I would prefer an aisle seat.",
+     "es": "Prefiero un asiento de pasillo.",
+     "de": "Ich hätte lieber einen Gangplatz.",
+     "it": "Preferisco un posto lato corridoio.",
+     "ru": "Я предпочитаю место у прохода.",
+     "pl": "Wolę miejsce przy przejściu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.shinkoku",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "申告",
+   "ruby": "申告[しんこく]",
+   "fr": "déclaration (à la douane)",
+   "en": "declaration (at customs)",
+   "es": "declaración (en la aduana)",
+   "de": "Anmeldung, Deklaration (beim Zoll)",
+   "it": "dichiarazione (in dogana)",
+   "ru": "декларация (на таможне)",
+   "pl": "deklaracja (celna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "申告するものはありますか。",
+     "ruby": "申告[しんこく]するものはありますか。",
+     "fr": "Avez-vous quelque chose à déclarer ?",
+     "en": "Do you have anything to declare?",
+     "es": "¿Tiene algo que declarar?",
+     "de": "Haben Sie etwas zu verzollen?",
+     "it": "Ha qualcosa da dichiarare?",
+     "ru": "Есть ли у вас что-нибудь для декларирования?",
+     "pl": "Czy ma Pan/Pani coś do oclenia?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.mochikomu",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "持ち込む",
+   "ruby": "持[も]ち込[こ]む",
+   "fr": "apporter, emporter avec soi",
+   "en": "to bring in, to carry in",
+   "es": "llevar consigo, introducir",
+   "de": "mitbringen, mit hineinnehmen",
+   "it": "portare, portare con sé",
+   "ru": "проносить, ввозить с собой",
+   "pl": "wnosić, zabierać ze sobą",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "水は機内に持ち込めません。",
+     "ruby": "水[みず]は機内[きない]に持[も]ち込[こ]めません。",
+     "fr": "On ne peut pas emporter d'eau dans l'avion.",
+     "en": "You can't bring water onto the plane.",
+     "es": "No se puede subir agua al avión.",
+     "de": "Wasser darf man nicht mit ins Flugzeug nehmen.",
+     "it": "Non si può portare l'acqua in aereo.",
+     "ru": "Воду в самолёт проносить нельзя.",
+     "pl": "Wody nie można wnosić do samolotu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.joukyaku",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "乗客",
+   "ruby": "乗客[じょうきゃく]",
+   "fr": "passager",
+   "en": "passenger",
+   "es": "pasajero",
+   "de": "Passagier, Fluggast",
+   "it": "passeggero",
+   "ru": "пассажир",
+   "pl": "pasażer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "乗客は三百人です。",
+     "ruby": "乗客[じょうきゃく]は三百人[さんびゃくにん]です。",
+     "fr": "Il y a trois cents passagers.",
+     "en": "There are three hundred passengers.",
+     "es": "Hay trescientos pasajeros.",
+     "de": "Es gibt dreihundert Passagiere.",
+     "it": "Ci sono trecento passeggeri.",
+     "ru": "Пассажиров триста человек.",
+     "pl": "Jest trzystu pasażerów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kakariin",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "係員",
+   "ruby": "係員[かかりいん]",
+   "fr": "employé, agent (de service)",
+   "en": "staff member, attendant",
+   "es": "empleado, encargado (de un servicio)",
+   "de": "Angestellter, zuständiger Mitarbeiter",
+   "it": "addetto, incaricato (di un servizio)",
+   "ru": "сотрудник, служащий",
+   "pl": "pracownik, obsługa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "係員に聞いてください。",
+     "ruby": "係員[かかりいん]に聞[き]いてください。",
+     "fr": "Demandez à l'agent, s'il vous plaît.",
+     "en": "Please ask the attendant.",
+     "es": "Pregunte al empleado, por favor.",
+     "de": "Bitte fragen Sie den Mitarbeiter.",
+     "it": "Chieda all'addetto, per favore.",
+     "ru": "Спросите у сотрудника, пожалуйста.",
+     "pl": "Proszę zapytać pracownika obsługi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.jisa",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "時差",
+   "ruby": "時差[じさ]",
+   "fr": "décalage horaire",
+   "en": "time difference",
+   "es": "diferencia horaria",
+   "de": "Zeitverschiebung",
+   "it": "fuso orario",
+   "ru": "разница во времени",
+   "pl": "różnica czasu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本とフランスには時差があります。",
+     "ruby": "日本[にほん]とフランスには時差[じさ]があります。",
+     "fr": "Il y a un décalage horaire entre le Japon et la France.",
+     "en": "There is a time difference between Japan and France.",
+     "es": "Hay diferencia horaria entre Japón y Francia.",
+     "de": "Zwischen Japan und Frankreich gibt es eine Zeitverschiebung.",
+     "it": "C'è una differenza di fuso orario tra il Giappone e la Francia.",
+     "ru": "Между Японией и Францией есть разница во времени.",
+     "pl": "Między Japonią a Francją jest różnica czasu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.jisaboke",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "時差ぼけ",
+   "ruby": "時差[じさ]ぼけ",
+   "fr": "fatigue due au décalage horaire",
+   "en": "jet lag",
+   "es": "jet lag, malestar por el desfase horario",
+   "de": "Jetlag",
+   "it": "jet lag",
+   "ru": "усталость из-за смены часовых поясов",
+   "pl": "zmęczenie spowodowane zmianą strefy czasowej",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "時差ぼけで眠いです。",
+     "ruby": "時差[じさ]ぼけで眠[ねむ]いです。",
+     "fr": "J'ai sommeil à cause du décalage horaire.",
+     "en": "I'm sleepy because of jet lag.",
+     "es": "Tengo sueño por el jet lag.",
+     "de": "Wegen des Jetlags bin ich müde.",
+     "it": "Ho sonno per il jet lag.",
+     "ru": "Из-за смены часовых поясов хочется спать.",
+     "pl": "Jestem śpiący(-a) z powodu zmiany strefy czasowej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.menzeiten",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "免税店",
+   "ruby": "免税店[めんぜいてん]",
+   "fr": "boutique hors taxes",
+   "en": "duty-free shop",
+   "es": "tienda libre de impuestos",
+   "de": "Duty-free-Shop",
+   "it": "negozio duty free",
+   "ru": "магазин беспошлинной торговли",
+   "pl": "sklep wolnocłowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "免税店でお土産を買いました。",
+     "ruby": "免税店[めんぜいてん]でお土産[みやげ]を買[か]いました。",
+     "fr": "J'ai acheté des souvenirs à la boutique hors taxes.",
+     "en": "I bought souvenirs at the duty-free shop.",
+     "es": "Compré recuerdos en la tienda libre de impuestos.",
+     "de": "Im Duty-free-Shop habe ich Souvenirs gekauft.",
+     "it": "Ho comprato dei souvenir al negozio duty free.",
+     "ru": "Я купил(а) сувениры в магазине беспошлинной торговли.",
+     "pl": "Kupiłem(-am) pamiątki w sklepie wolnocłowym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.maigo",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "迷子",
+   "ruby": "迷子[まいご]",
+   "fr": "enfant perdu, personne égarée",
+   "en": "lost child, lost person",
+   "es": "niño perdido, persona extraviada",
+   "de": "verirrtes Kind, verirrte Person",
+   "it": "bambino smarrito, persona smarrita",
+   "ru": "потерявшийся ребёнок, заблудившийся человек",
+   "pl": "zagubione dziecko, zagubiona osoba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "空港で迷子になりました。",
+     "ruby": "空港[くうこう]で迷子[まいご]になりました。",
+     "fr": "Je me suis perdu à l'aéroport.",
+     "en": "I got lost at the airport.",
+     "es": "Me perdí en el aeropuerto.",
+     "de": "Ich habe mich am Flughafen verirrt.",
+     "it": "Mi sono perso all'aeroporto.",
+     "ru": "Я заблудился (заблудилась) в аэропорту.",
+     "pl": "Zgubiłem(-am) się na lotnisku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.demukae",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "出迎え",
+   "ruby": "出迎[でむか]え",
+   "fr": "accueil (venir chercher quelqu'un)",
+   "en": "meeting (picking someone up)",
+   "es": "recibimiento (ir a buscar a alguien)",
+   "de": "Abholung (jemanden empfangen)",
+   "it": "accoglienza (andare a prendere qualcuno)",
+   "ru": "встреча (приезд встречать кого-то)",
+   "pl": "powitanie (wyjście po kogoś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達が空港に出迎えに来ます。",
+     "ruby": "友達[ともだち]が空港[くうこう]に出迎[でむか]えに来[き]ます。",
+     "fr": "Un ami vient me chercher à l'aéroport.",
+     "en": "A friend is coming to meet me at the airport.",
+     "es": "Un amigo viene a recogerme al aeropuerto.",
+     "de": "Ein Freund holt mich am Flughafen ab.",
+     "it": "Un amico viene a prendermi all'aeroporto.",
+     "ru": "Друг приедет встречать меня в аэропорт.",
+     "pl": "Przyjaciel przyjeżdża po mnie na lotnisko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.miokuru",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "見送る",
+   "ruby": "見送[みおく]る",
+   "fr": "accompagner (au départ), raccompagner",
+   "en": "to see off",
+   "es": "despedir (a alguien que se va), acompañar",
+   "de": "verabschieden, begleiten (beim Abschied)",
+   "it": "accompagnare (alla partenza), salutare alla partenza",
+   "ru": "провожать",
+   "pl": "odprowadzać (przy wyjeździe)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "空港で友達を見送りました。",
+     "ruby": "空港[くうこう]で友達[ともだち]を見送[みおく]りました。",
+     "fr": "J'ai accompagné mon ami à l'aéroport pour son départ.",
+     "en": "I saw my friend off at the airport.",
+     "es": "Despedí a mi amigo en el aeropuerto.",
+     "de": "Ich habe meinen Freund am Flughafen verabschiedet.",
+     "it": "Ho accompagnato il mio amico all'aeroporto per la partenza.",
+     "ru": "Я проводил(а) друга в аэропорту.",
+     "pl": "Odprowadziłem(-am) przyjaciela na lotnisko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kinai",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "機内",
+   "ruby": "機内[きない]",
+   "fr": "intérieur de l'avion",
+   "en": "inside the plane",
+   "es": "interior del avión",
+   "de": "Flugzeuginneres, an Bord",
+   "it": "interno dell'aereo",
+   "ru": "салон самолёта",
+   "pl": "wnętrze samolotu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "機内で映画を見ました。",
+     "ruby": "機内[きない]で映画[えいが]を見[み]ました。",
+     "fr": "J'ai regardé un film dans l'avion.",
+     "en": "I watched a movie on the plane.",
+     "es": "Vi una película en el avión.",
+     "de": "Im Flugzeug habe ich einen Film gesehen.",
+     "it": "Ho guardato un film in aereo.",
+     "ru": "Я посмотрел(а) фильм в самолёте.",
+     "pl": "W samolocie obejrzałem(-am) film."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kinaishoku",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "機内食",
+   "ruby": "機内食[きないしょく]",
+   "fr": "repas servi en vol",
+   "en": "in-flight meal",
+   "es": "comida servida en vuelo",
+   "de": "Bordessen",
+   "it": "pasto servito in volo",
+   "ru": "питание на борту самолёта",
+   "pl": "posiłek podawany w samolocie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "機内食はおいしかったです。",
+     "ruby": "機内食[きないしょく]はおいしかったです。",
+     "fr": "Le repas dans l'avion était bon.",
+     "en": "The in-flight meal was good.",
+     "es": "La comida del avión estaba rica.",
+     "de": "Das Bordessen war lecker.",
+     "it": "Il pasto in aereo era buono.",
+     "ru": "Еда в самолёте была вкусной.",
+     "pl": "Posiłek w samolocie był smaczny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.shiitoberuto",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "シートベルト",
+   "fr": "ceinture de sécurité",
+   "en": "seat belt",
+   "es": "cinturón de seguridad",
+   "de": "Sicherheitsgurt",
+   "it": "cintura di sicurezza",
+   "ru": "ремень безопасности",
+   "pl": "pas bezpieczeństwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "シートベルトをしてください。",
+     "fr": "Attachez votre ceinture, s'il vous plaît.",
+     "en": "Please fasten your seat belt.",
+     "es": "Abróchese el cinturón de seguridad, por favor.",
+     "de": "Bitte schnallen Sie sich an.",
+     "it": "Allacci la cintura di sicurezza, per favore.",
+     "ru": "Пристегните ремень безопасности, пожалуйста.",
+     "pl": "Proszę zapiąć pasy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.mokuteki",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "目的",
+   "ruby": "目的[もくてき]",
+   "fr": "but, objectif",
+   "en": "purpose, aim",
+   "es": "objetivo, propósito",
+   "de": "Zweck, Ziel",
+   "it": "scopo, obiettivo",
+   "ru": "цель",
+   "pl": "cel",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "旅行の目的は何ですか。",
+     "ruby": "旅行[りょこう]の目的[もくてき]は何[なん]ですか。",
+     "fr": "Quel est le but de votre voyage ?",
+     "en": "What is the purpose of your trip?",
+     "es": "¿Cuál es el motivo de su viaje?",
+     "de": "Was ist der Zweck Ihrer Reise?",
+     "it": "Qual è lo scopo del suo viaggio?",
+     "ru": "Какова цель вашей поездки?",
+     "pl": "Jaki jest cel Pana/Pani podróży?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.taizai",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "滞在",
+   "ruby": "滞在[たいざい]",
+   "fr": "séjour",
+   "en": "stay",
+   "es": "estancia",
+   "de": "Aufenthalt",
+   "it": "soggiorno",
+   "ru": "пребывание",
+   "pl": "pobyt",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "滞在は一週間です。",
+     "ruby": "滞在[たいざい]は一週間[いっしゅうかん]です。",
+     "fr": "Mon séjour dure une semaine.",
+     "en": "My stay is one week.",
+     "es": "Mi estancia es de una semana.",
+     "de": "Mein Aufenthalt dauert eine Woche.",
+     "it": "Il mio soggiorno dura una settimana.",
+     "ru": "Моё пребывание длится неделю.",
+     "pl": "Mój pobyt trwa tydzień."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kokuseki",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "国籍",
+   "ruby": "国籍[こくせき]",
+   "fr": "nationalité",
+   "en": "nationality",
+   "es": "nacionalidad",
+   "de": "Staatsangehörigkeit",
+   "it": "nazionalità",
+   "ru": "гражданство",
+   "pl": "obywatelstwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "国籍はフランスです。",
+     "ruby": "国籍[こくせき]はフランスです。",
+     "fr": "Ma nationalité est française.",
+     "en": "My nationality is French.",
+     "es": "Mi nacionalidad es francesa.",
+     "de": "Meine Staatsangehörigkeit ist französisch.",
+     "it": "La mia nazionalità è francese.",
+     "ru": "Моё гражданство — французское.",
+     "pl": "Moje obywatelstwo jest francuskie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kauntaa",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "カウンター",
+   "fr": "comptoir",
+   "en": "counter",
+   "es": "mostrador",
+   "de": "Schalter",
+   "it": "banco, sportello",
+   "ru": "стойка",
+   "pl": "stanowisko, lada",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "カウンターで荷物を預けます。",
+     "ruby": "カウンターで荷物[にもつ]を預[あず]けます。",
+     "fr": "Je dépose mes bagages au comptoir.",
+     "en": "I check my luggage at the counter.",
+     "es": "Facturo mi equipaje en el mostrador.",
+     "de": "Am Schalter gebe ich mein Gepäck auf.",
+     "it": "Lascio i bagagli al banco.",
+     "ru": "Я сдаю багаж на стойке.",
+     "pl": "Nadaję bagaż przy stanowisku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.noritsugi",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "乗り継ぎ",
+   "ruby": "乗[の]り継[つ]ぎ",
+   "fr": "correspondance",
+   "en": "transfer, connection",
+   "es": "conexión, transbordo",
+   "de": "Umsteigen, Anschluss",
+   "it": "coincidenza, scalo",
+   "ru": "пересадка",
+   "pl": "przesiadka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "乗り継ぎの時間は二時間です。",
+     "ruby": "乗[の]り継[つ]ぎの時間[じかん]は二時間[にじかん]です。",
+     "fr": "Le temps de correspondance est de deux heures.",
+     "en": "The connection time is two hours.",
+     "es": "El tiempo de conexión es de dos horas.",
+     "de": "Die Umsteigezeit beträgt zwei Stunden.",
+     "it": "Il tempo di coincidenza è di due ore.",
+     "ru": "Время пересадки — два часа.",
+     "pl": "Czas na przesiadkę to dwie godziny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.aeroport-et-douane.kekkou",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "欠航",
+   "ruby": "欠航[けっこう]",
+   "fr": "annulation d'un vol",
+   "en": "flight cancellation",
+   "es": "cancelación de un vuelo",
+   "de": "Flugausfall, Annullierung eines Flugs",
+   "it": "cancellazione di un volo",
+   "ru": "отмена рейса",
+   "pl": "odwołanie lotu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "台風で欠航になりました。",
+     "ruby": "台風[たいふう]で欠航[けっこう]になりました。",
+     "fr": "Le vol a été annulé à cause du typhon.",
+     "en": "The flight was canceled because of the typhoon.",
+     "es": "El vuelo fue cancelado por el tifón.",
+     "de": "Der Flug wurde wegen des Taifuns annulliert.",
+     "it": "Il volo è stato cancellato a causa del tifone.",
+     "ru": "Рейс отменили из-за тайфуна.",
+     "pl": "Lot został odwołany z powodu tajfunu."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.aeroport-et-douane.shinkokusurumonohaarimasen",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "申告するものはありません",
+   "ruby": "申告[しんこく]するものはありません",
+   "fr": "Je n'ai rien à déclarer",
+   "en": "I have nothing to declare",
+   "es": "No tengo nada que declarar",
+   "de": "Ich habe nichts zu verzollen",
+   "it": "Non ho niente da dichiarare",
+   "ru": "Мне нечего декларировать",
+   "pl": "Nie mam nic do oclenia",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "税関で「申告するものはありません」と言いました。",
+     "ruby": "税関[ぜいかん]で「申告[しんこく]するものはありません」と言[い]いました。",
+     "fr": "J'ai dit à la douane : « Je n'ai rien à déclarer. »",
+     "en": "At customs, I said, “I have nothing to declare.”",
+     "es": "En la aduana dije: «No tengo nada que declarar».",
+     "de": "Am Zoll habe ich gesagt: „Ich habe nichts zu verzollen.“",
+     "it": "Alla dogana ho detto: «Non ho niente da dichiarare.»",
+     "ru": "На таможне я сказал(а): «Мне нечего декларировать».",
+     "pl": "Powiedziałem(-am) na odprawie celnej: „Nie mam nic do oclenia”."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.aeroport-et-douane.nimotsugadetekimasen",
+   "level": "A2",
+   "tags": [
+    "theme:aeroport-et-douane"
+   ],
+   "text": "荷物が出てきません",
+   "ruby": "荷物[にもつ]が出[で]てきません",
+   "fr": "Mes bagages ne sortent pas (tapis à bagages)",
+   "en": "My luggage is not coming out (baggage carousel)",
+   "es": "Mi equipaje no sale (cinta de equipajes)",
+   "de": "Mein Gepäck kommt nicht heraus (Gepäckband)",
+   "it": "I miei bagagli non escono (nastro bagagli)",
+   "ru": "Мой багаж не выезжает (багажная лента)",
+   "pl": "Mój bagaż nie wyjeżdża (taśma bagażowa)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "荷物が出てきません。どうすればいいですか。",
+     "ruby": "荷物[にもつ]が出[で]てきません。どうすればいいですか。",
+     "fr": "Mes bagages ne sortent pas. Que dois-je faire ?",
+     "en": "My luggage is not coming out. What should I do?",
+     "es": "Mi equipaje no sale. ¿Qué debo hacer?",
+     "de": "Mein Gepäck kommt nicht heraus. Was soll ich tun?",
+     "it": "I miei bagagli non escono. Che cosa devo fare?",
+     "ru": "Мой багаж не выезжает. Что мне делать?",
+     "pl": "Mój bagaż nie wyjeżdża. Co mam zrobić?"
+    }
+   ]
+  }
+ ]
+}

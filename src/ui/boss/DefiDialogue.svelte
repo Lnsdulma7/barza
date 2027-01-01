@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import SonIcone from '../SonIcone.svelte'
@@ -26,7 +27,7 @@
     {#each bubbles as b, i (i)}
       <div class="bub {b.who}" style:animation-delay="{i * 0.45}s">
         <span class="who">{b.who === 'boss' ? name : 'Barza'}</span>
-        <span lang={getTargetLang()} class="ro">{b.ro}</span>
+        <span lang={getTargetLang()} class="ro"><Cible text={b.ro} /></span>
         <span class="fr">{b.fr}</span>
         <button class="ear" aria-label={t('defiDialogue.ecouter')} onclick={() => speakTarget(b.ro)}>
           <SonIcone size={16} />

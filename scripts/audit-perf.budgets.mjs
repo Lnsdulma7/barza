@@ -1,6 +1,6 @@
 // Budgets de performance par écran (mesurés par scripts/audit-perf.mjs, processeur ralenti 4×). Voir ce fichier avant d'en relever un :
 // un budget qui monte est une régression à comprendre, pas un chiffre à ajuster.
-export const LANGUES_PAR_DEFAUT = ['ro', 'en', 'es', 'de', 'it', 'ru', 'pl', 'uk', 'el', 'sw']
+export const LANGUES_PAR_DEFAUT = ['ro', 'en', 'es', 'de', 'it', 'ru', 'pl', 'uk', 'el', 'sw', 'ja']
 
 export const ECRANS = [
   { nom: 'accueil', route: '' },

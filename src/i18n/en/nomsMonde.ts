@@ -80,6 +80,22 @@ export const nomsBoss = {
   kinyonga: 'Kinyonga the Chameleon',
   kanga: 'Kanga the Guineafowl',
   kakakuona: 'Kakakuona the Pangolin',
+  tanuki: 'The Tanuki',
+  tengu: 'The Tengu',
+  kitsune: 'The Kitsune',
+  kodama: 'The Kodama',
+  kappa: 'The Kappa',
+  nue: 'The Nue',
+  kijimuna: 'The Kijimunā',
+  ryujin: 'Ryūjin',
+  nurikabe: 'Nurikabe',
+  chochin: 'Chōchin-obake',
+  kasa: 'Kasa-obake',
+  bakeneko: 'Bakeneko',
+  rokurokubi: 'Rokurokubi',
+  nopperabo: 'Nopperabō',
+  yamabiko: 'Yamabiko',
+  zashiki: 'Zashiki-warashi',
 }
 
 export const nomsEtapes = {
@@ -126,6 +142,14 @@ export const nomsEtapes = {
   mwanza: 'Mwanza',
   moshi: 'Moshi',
   serengeti: 'Serengeti',
+  tokyo: 'Tokyo',
+  nikko: 'Nikkō',
+  kyoto: 'Kyoto',
+  nara: 'Nara',
+  osaka: 'Osaka',
+  iya: 'Iya Valley',
+  okinawa: 'Okinawa',
+  toyooka: 'Toyooka',
 }
 
 export const nomsAllies = {

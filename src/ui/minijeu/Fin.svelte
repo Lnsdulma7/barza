@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   // J3 (gagné, +2 cœurs) et J6 (raté, on rejoue) du lot 14.
   import { avecPrenom } from '../compte/etat.svelte'
   import { t } from '../../i18n'
@@ -45,7 +46,7 @@
   <div class="card ret">
     <span class="label">{t('minijeuFin.aRetenir')}</span>
     {#each retenir as r, k (k)}
-      <span><b lang={getTargetLang()}>{r.ro}</b> <span class="muted">· {r.note}</span></span>
+      <span><b lang={getTargetLang()}><Cible text={r.ro} part="texte" /></b> <span class="muted">· {r.note}</span></span>
     {/each}
     <span class="muted s12">{won ? demain : t('minijeuFin.aucunCoeur')}</span>
   </div>

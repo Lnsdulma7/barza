@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { prenomJoueur } from '../compte/etat.svelte'
   import { avecNom } from '../../engine/compte'
   import SignalerLien from '../signalement/SignalerLien.svelte'
@@ -457,7 +458,7 @@
       {:else if q.promptLang === 'ro'}
         <div class="with-listen">
           {@render listen(q.speak)}
-          <span lang={langue} class="big-prompt" class:mot={q.prompt.length < 15} class:long={q.prompt.length > 45}>{q.prompt}</span>
+          <span lang={langue} class="big-prompt" class:mot={q.prompt.length < 15} class:long={q.prompt.length > 45}><Cible text={q.prompt} /></span>
         </div>
       {:else}
         <span class="big-prompt" class:mot={q.prompt.length < 15} class:long={q.prompt.length > 45}>{frNb(q.prompt)}</span>
@@ -476,7 +477,7 @@
         <div class="choices" role="radiogroup" aria-label={t('quiz.propositions')}>
           {#each q.choices as c, i}
             <button role="radio" aria-checked={picked === i} class="choice" class:sel={picked === i} class:off={keep && !keep.has(i)} disabled={keep && !keep.has(i)}
-              lang={q.kind === 'qcm-prod' ? 'ro' : undefined} onclick={() => (picked = i)}>{c}</button>
+              lang={q.kind === 'qcm-prod' ? 'ro' : undefined} onclick={() => (picked = i)}>{#if q.kind === 'qcm-prod'}<Cible text={c} />{:else}{c}{/if}</button>
           {/each}
         </div>
       {:else if q.tiles}

@@ -1,6 +1,7 @@
 <script lang="ts">
   // E3 · Fête accomplie (maquette E3-fin, lot 10) : la fête est marquée faite dès cet écran, souvenir
   // rangé dans le calendrier, XP de la session, et proposition d'ajouter ses mots aux révisions.
+  import Cible from '../Cible.svelte'
   import { getTargetLang } from '../../engine/langs'
   import { t } from '../../i18n'
   import { feteTrophee, type TropheeUp } from '../../db/trophees-data'
@@ -52,7 +53,7 @@
   <section class="fin">
     <div class="head">
       <span class="label ocre">{t('feteFinFetes.accomplie')}</span>
-      <h1 lang={getTargetLang()}>{fete.salut.ro}</h1>
+      <h1 lang={getTargetLang()}><Cible text={fete.salut.ro} /></h1>
       <span class="muted s14">{t('feteFinFetes.bonnes', { n: firstTry, total })}</span>
     </div>
     {#if tropheeUps.length}<TropheeGagne ups={tropheeUps} />{/if}

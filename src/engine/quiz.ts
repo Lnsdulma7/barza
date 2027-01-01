@@ -80,6 +80,9 @@ export function shuffle<T>(list: readonly T[], rng: Rng): T[] {
   return a
 }
 
+import { acceptedJa, gradeJa, isJapanese } from './ecritures-ja'
+import { rubyFor } from './ruby-lookup'
+
 // ————— Normalisation et correction —————
 
 /** Cédilles (ş ţ) → virgules (ș ț) : un clavier à cédille n'est pas une faute de l'apprenant. */
@@ -105,6 +108,8 @@ export function stripDiacritics(s: string): string {
 
 /** Réponses acceptées pour un élément roumain : « a merge » accepte aussi « merge ». */
 export function acceptedForms(ro: string): string[] {
+  // Japonais : l'écriture normale et la lecture en kana (les furigana du pack) sont toutes deux justes.
+  if (isJapanese(ro)) return acceptedJa(ro, rubyFor(ro))
   const n = normalize(ro)
   const out = [n]
   if (n.startsWith('a ')) out.push(n.slice(2))
@@ -113,6 +118,7 @@ export function acceptedForms(ro: string): string[] {
 
 /** Correction d'une réponse tapée. */
 export function gradeText(input: string, accepted: string[]): Verdict {
+  if (accepted.some(isJapanese)) return gradeJa(input, accepted)
   const n = normalize(input)
   if (!n) return 'faux'
   const acc = accepted.map(normalize)
@@ -132,7 +138,7 @@ export function grade(q: Question, answer: number | string): Verdict {
 
 /** Mots d'une phrase pour « mots dans l'ordre » : ponctuation finale retirée, le reste collé aux mots. */
 export function sentenceTiles(ro: string): string[] {
-  return ro.replace(/[.!?…]+$/u, '').trim().split(/\s+/)
+  return ro.replace(/[.!?…。！？]+$/u, '').trim().split(/\s+/)
 }
 
 /** Exemple utilisable pour « mots dans l'ordre » : 3 à 9 mots, pas de dialogue. */

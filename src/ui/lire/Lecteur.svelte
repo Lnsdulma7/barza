@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { getTargetLang } from '../../engine/langs'
   import { prenomJoueur } from '../compte/etat.svelte'
   import { t } from '../../i18n'
@@ -23,6 +24,7 @@
   import { verdictTitle, type Title } from '../../engine/praise'
   import { canSpeak, speakTarget, stopSpeech } from '../speech'
   import { allySprite } from '../voyage/assets'
+  import { rubyParts } from '../../engine/ruby-lookup'
   import { ALL_ITEMS, itemsReady } from './store'
   import { eclatPourTon } from '../../engine/verdict-fx'
   import { eclatVerdict } from '../fx/verdict'
@@ -219,6 +221,18 @@
   if (story) for (const g of pages) for (const [k, v] of sectionTitles(g.map((i) => story.blocks[i]), nameOf)) titles.set(g[k], v)
 </script>
 
+<!-- Texte d'un bloc : mots touchables, avec leurs furigana en japonais, puis le romaji du bloc entier. -->
+{#snippet texte(b: StoryBlock, bi: number)}
+  {@const segs = segments(b.ro)}
+  {@const rubies = rubyParts(plain(b.ro), segs.map((x) => x.t))}
+  {#each segs as seg, k}
+    {#if seg.key}
+      <button class="w" class:k={learned(story?.words[seg.key]?.ref)} class:open={open?.key === seg.key && open.block === bi} onclick={() => tap(seg.key!, bi)}><Cible text={seg.t} ruby={rubies[k]} part="texte" /></button>
+    {:else}<Cible text={seg.t} ruby={rubies[k]} part="texte" />{/if}
+  {/each}
+  <Cible text={plain(b.ro)} part="romaji" />
+{/snippet}
+
 {#if !story}
   <section class="card"><p>{t('lecteur.inexistante')}</p><a href="#/lire/histoires">{t('lecteur.retourHistoires')}</a></section>
 {:else if phase === 'lire'}
@@ -228,7 +242,7 @@
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </a>
       <div class="titles">
-        <h1 lang={getTargetLang()}>{story.title}</h1>
+        <h1 lang={getTargetLang()}><Cible text={story.title} part="texte" /></h1>
         <span class="muted s12">{t('lecteur.sousTitre', { niveau: story.level, lieu: tx(story.where), n: page + 1, total: pages.length })}</span>
       </div>
       <button class="round aa" onclick={cycleSize} aria-label={t('lecteur.tailleAria', { n: size })}>{t('lecteur.aa')}</button>
@@ -243,12 +257,7 @@
             {#if titles.has(bi)}<h2 class="sec" class:talk={!!b.who}>{titles.get(bi)}</h2>{/if}
             {#if !b.who}
               <p lang={getTargetLang()} class="para" class:on={speaking === bi || (pi === page && speaking === null && pi > 0 && bi === g[0])}>
-                {#each segments(b.ro) as seg}
-                  {#if seg.key}
-                    {@const w = story.words[seg.key]}
-                    <button class="w" class:k={learned(w?.ref)} class:open={open?.key === seg.key && open.block === bi} onclick={() => tap(seg.key!, bi)}>{seg.t}</button>
-                  {:else}{seg.t}{/if}
-                {/each}
+                {@render texte(b, bi)}
                 {#if showFr}<span class="fr">{frNb(b.fr)}</span>{/if}
               </p>
             {:else}
@@ -264,12 +273,7 @@
                 </div>
                 <div class="bubble" class:on={speaking === bi}>
                   <span lang={getTargetLang()}>
-                    {#each segments(b.ro) as seg}
-                      {#if seg.key}
-                        {@const w = story.words[seg.key]}
-                        <button class="w" class:k={learned(w?.ref)} class:open={open?.key === seg.key && open.block === bi} onclick={() => tap(seg.key!, bi)}>{seg.t}</button>
-                      {:else}{seg.t}{/if}
-                    {/each}
+                    {@render texte(b, bi)}
                   </span>
                   {#if showFr}<span class="fr">{frNb(b.fr)}</span>{/if}
                 </div>
@@ -314,7 +318,7 @@
     <div class="sheet" role="dialog" aria-label={t('lecteur.motAria', { mot: open.key })}>
       <span class="grip" aria-hidden="true"></span>
       <div class="sh-head">
-        <span class="sh-w" lang={getTargetLang()}>{segments(`[${open.key}]`)[0].t}</span>
+        <span class="sh-w" lang={getTargetLang()}><Cible text={segments(`[${open.key}]`)[0].t} ruby={w?.ruby} /></span>
         {#if canSpeak()}
           <button class="round" aria-label={t('commun.ecouter')} onclick={() => speakTarget(open!.key, { rate: slow ? 0.8 : 1 })}>
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 9.5h3.5L12 5.5v13l-4.5-4H4z"/><path d="M15.5 9a4 4 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11"/></svg>
@@ -325,7 +329,7 @@
       {#if it}
         <div class="sh-base">
           <span class="label">{t('lecteur.formeBase')}</span>
-          <span lang={getTargetLang()}><b>{it.text}</b></span>
+          <span lang={getTargetLang()}><b><Cible text={it.text} /></b></span>
           <span class="muted s13">{frNb(it.fr)}</span>
           {#if it.region}<span class="s12"><b class="mdtag">MD</b> {tx(it.region.note)}</span>{/if}
         </div>
@@ -350,19 +354,19 @@
       <button class="round" aria-label={t('lecteur.revenirLecture')} onclick={() => (phase = 'lire')}>
         <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="var(--text)" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg>
       </button>
-      <div class="titles"><h1 lang={getTargetLang()}>{story.title}</h1><span class="muted s12">{t('lecteur.questionN', { n: qi + 1, total: qs.length })}</span></div>
+      <div class="titles"><h1 lang={getTargetLang()}><Cible text={story.title} part="texte" /></h1><span class="muted s12">{t('lecteur.questionN', { n: qi + 1, total: qs.length })}</span></div>
     </header>
     <div class="steps" aria-hidden="true">
       {#each qs as _, i}<span class:ok={results[i] === true} class:ko={results[i] === false} class:cur={i === qi && results[i] === undefined}></span>{/each}
     </div>
     <div class="ask">
       <img src={allySprite(story.ally, 'pensif')} alt="" width="56" height="60" />
-      <div class="ask-b"><span lang={getTargetLang()} class="ask-q">{q.q}</span><span class="muted s13">{frNb(q.fr)}</span></div>
+      <div class="ask-b"><span lang={getTargetLang()} class="ask-q"><Cible text={q.q} /></span><span class="muted s13">{frNb(q.fr)}</span></div>
     </div>
     <div class="opts" role="radiogroup" aria-label={t('lecteur.reponsesAria')}>
       {#each q.options as o, i}
         <button role="radio" aria-checked={picked === i} class="opt" class:good={picked !== null && i === q.answer} class:bad={picked === i && i !== q.answer} disabled={picked !== null && picked !== i && i !== q.answer} onclick={() => choose(i)}>
-          <span lang={getTargetLang()}>{o}</span>
+          <span lang={getTargetLang()}><Cible text={o} /></span>
           {#if picked !== null && i === q.answer}<span class="tick" aria-hidden="true">✓</span>{/if}
         </button>
       {/each}
@@ -371,7 +375,7 @@
       <span class="grow"></span>
       <div class="feedback" class:faux={picked !== q.answer} class:excellent={picked === q.answer && qTitle?.tone === 'excellent'} role="status" use:eclatVerdict={eclatPourTon(picked === q.answer ? (qTitle?.tone ?? 'juste') : 'faux')}>
         <span class="v-title" lang={qTitle?.lang}>{qTitle?.text}</span>
-        <span lang={getTargetLang()}>« {q.proof} »</span>
+        <span lang={getTargetLang()}><Cible text={q.proof} cadre={(s) => `« ${s} »`} /></span>
         <span class="muted s12">{t('lecteur.phraseProuve')}</span>
         <button class="btn block big" onclick={nextQuestion}>{qi < qs.length - 1 ? t('lecteur.continuer') : t('lecteur.voirBilan')}</button>
       </div>
@@ -383,7 +387,7 @@
       <Cigogne humeur={good === qs.length ? 'fiere' : good >= qs.length / 2 ? 'contente' : 'encourage'} taille={84} />
       <div class="col">
         <span class="label">{t('lecteur.terminee')}</span>
-        <span class="b-t" lang={getTargetLang()}>{story.title}</span>
+        <span class="b-t" lang={getTargetLang()}><Cible text={story.title} part="texte" /></span>
         <span class="muted s14">{t('lecteur.bilanQuestions', { n: good, total: qs.length, mots: wordCount(story) })}</span>
       </div>
     </div>
@@ -408,7 +412,7 @@
         {@const w = story.words[k]}
         {@const it = itemsOk && w?.ref ? ALL_ITEMS.get(w.ref) : undefined}
         <div class="wrow">
-          <span class="col"><b lang={getTargetLang()}>{it?.text ?? k}</b><span class="muted s13">{it?.fr ?? w?.fr}</span></span>
+          <span class="col"><b lang={getTargetLang()}><Cible text={it?.text ?? k} /></b><span class="muted s13">{it?.fr ?? w?.fr}</span></span>
           {#if !it}
             <span class="muted s12">{t('lecteur.sansCarteCourt')}</span>
           {:else if states.get(it.id) === 'apprise' || states.get(it.id) === 'prioritaire'}

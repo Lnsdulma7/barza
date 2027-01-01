@@ -3,6 +3,7 @@ import Ajv from 'ajv'
 import schema from '../content/schema/pack-3.schema.json' with { type: 'json' }
 import { ID_PREFIX, type ContentItem, type Pack } from '../src/engine/content-types.ts'
 import { LANGS, type LangCode } from '../src/engine/langs.ts'
+import { hasKanji, parseRuby, plainOf } from '../src/engine/ecritures-ja.ts'
 
 export interface Problem {
   pack: string
@@ -22,6 +23,7 @@ const LANG_RULES: Partial<Record<LangCode, LangRule[]>> = {
   el: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte grec (alphabet grec seul)' }],
   sw: [{ name: 'cyrillique', bad: /\p{Script=Cyrillic}|\p{Script=Greek}/u, why: 'lettre cyrillique ou grecque dans un texte swahili (alphabet latin seul)' }, { name: 'accent', bad: /[áàâãäéèêëíìîïóòôõöúùûüñç]/iu, why: 'lettre accentuée dans un texte swahili : l’orthographe courante n’emploie aucun accent' }],
   uk: [{ name: 'lettre russe', bad: /[ыэъёЫЭЪЁ]/u, why: 'lettre russe (ы э ъ ё) dans un texte ukrainien : utiliser і ї є ґ' }, { name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte ukrainien (cyrillique seul)' }],
+  ja: [{ name: 'latin', bad: /[A-Za-z]/, why: 'lettre latine dans un texte japonais (kana et kanji seuls ; le romaji se calcule)' }, { name: 'ruby', bad: /\[[^\]]*[A-Za-z\p{Script=Han}][^\]]*\]/u, why: 'annotation [lecture] qui n’est pas en kana' }, { name: 'ponctuation', bad: /[.,!?]/, why: 'ponctuation latine dans un texte japonais : utiliser 。、！？' }],
   es: [], de: [], it: [], en: [], fr: [],
 }
 /** Règle commune à toutes les langues : jamais de cédille roumaine, où que ce soit (ancien contrôle conservé). */
@@ -136,9 +138,50 @@ export function checkLanguages(pack: Pack): string[] {
     if (item.type === 'lesson') for (const [i, e] of (item.examples ?? []).entries()) rules(pack.lang, `${item.id}.examples[${i}].text`, e.text)
     if (item.type !== 'vocab' && item.type !== 'phrase') continue
     rules(pack.lang, `${item.id}.text`, item.text)
+    if (pack.lang === 'ja') out.push(...checkRubyJa(item))
     for (const [i, a] of (item.alt ?? []).entries()) rules(pack.lang, `${item.id}.alt[${i}].text`, a.text)
     for (const [i, e] of item.examples.entries()) rules(pack.lang, `${item.id}.examples[${i}].text`, e.text)
   }
+  return out
+}
+
+/** Japonais : `ruby` redonne le texte, et tout kanji du texte a sa lecture (furigana). */
+export function checkRubyJa(item: { id: string; text: string; ruby?: string; examples?: { text: string; ruby?: string }[] }): string[] {
+  const out: string[] = []
+  const one = (path: string, text: string, ruby: string | undefined) => {
+    if (hasKanji(text) && !ruby) out.push(`${path} : kanji sans lecture (champ « ruby » manquant)`)
+    if (ruby && plainOf(ruby) !== text) out.push(`${path} : « ruby » (${plainOf(ruby)}) ne redonne pas le texte (${text})`)
+    if (ruby && parseRuby(ruby).some((g) => !g.reading && hasKanji(g.base))) out.push(`${path} : kanji non annoté dans « ruby »`)
+  }
+  one(`${item.id}.text`, item.text, item.ruby)
+  for (const [i, e] of (item.examples ?? []).entries()) one(`${item.id}.examples[${i}].text`, e.text, e.ruby)
+  return out
+}
+
+/**
+ * Monde japonais (voyage, quête, scènes, histoires) : mêmes règles que les packs pour chaque texte appris (`text`, titre, mot touchable,
+ * question et ses options). Les [crochets] des mots du jour sont retirés avant la comparaison avec `ruby`.
+ */
+export function checkMondeJa(contenu: unknown, nom: string): string[] {
+  const out: string[] = []
+  const un = (chemin: string, brut: unknown, ruby: unknown) => {
+    const text = String(brut).replace(/\[([^\]]+)\]/g, '$1')
+    for (const r of LANG_RULES.ja ?? []) if (r.bad.test(text)) out.push(`${chemin} : ${r.why} (« ${text.slice(0, 40)} »)`)
+    out.push(...checkRubyJa({ id: chemin, text, ruby: ruby as string | undefined }))
+  }
+  const visite = (v: unknown, chemin: string) => {
+    if (!v || typeof v !== 'object') return
+    const o = v as Record<string, unknown>
+    if (typeof o.text === 'string') un(chemin, o.text, o.ruby)
+    if (Array.isArray(o.lines) && typeof o.title === 'string' || Array.isArray(o.blocks)) un(`${chemin}.title`, o.title, o.titleRuby)
+    if (typeof o.q === 'string') {
+      un(`${chemin}.q`, o.q, o.ruby)
+      for (const [i, x] of (o.options as string[]).entries()) un(`${chemin}.options[${i}]`, x, (o.optionsRuby as string[] | undefined)?.[i])
+    }
+    if (o.words && !Array.isArray(o.words)) for (const [mot, w] of Object.entries(o.words)) un(`${chemin}.words`, mot, (w as { ruby?: string }).ruby)
+    for (const [k, x] of Object.entries(o)) visite(x, `${chemin}.${k}`)
+  }
+  visite(contenu, nom)
   return out
 }
 

@@ -1,0 +1,408 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.fete.tanabata",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Fête des étoiles",
+   "en": "Festival: Star festival",
+   "es": "Fiesta: Fiesta de las estrellas",
+   "de": "Fest: Sternenfest",
+   "it": "Festa: Festa delle stelle",
+   "ru": "Праздник: праздник звёзд",
+   "pl": "Święto: Święto gwiazd"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-tanabata"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde japonais, français seul. Relecture indépendante (non native) faite : corrections appliquées ; aucune validation native."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.ja.fete-tanabata",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "fr": "Tanabata, la fête des étoiles",
+   "en": "Tanabata, the star festival",
+   "es": "Tanabata, la fiesta de las estrellas",
+   "de": "Tanabata, das Sternenfest",
+   "it": "Tanabata, la festa delle stelle",
+   "ru": "Tanabata, праздник звёзд",
+   "pl": "Tanabata, święto gwiazd",
+   "title": {
+    "fr": "Tanabata, la fête des étoiles",
+    "en": "Tanabata, the star festival",
+    "es": "Tanabata, la fiesta de las estrellas",
+    "de": "Tanabata, das Sternenfest",
+    "it": "Tanabata, la festa delle stelle",
+    "ru": "Tanabata, праздник звёзд",
+    "pl": "Tanabata, święto gwiazd"
+   },
+   "body": {
+    "fr": "Deux étoiles amoureuses, séparées par la **あまのがわ**, la Voie lactée, ne se retrouvent qu’une nuit par an, si le ciel veut bien **はれる**. Ce soir-là, chacun écrit un **ねがいごと** sur un **たんざく**, une bande de papier, et va le **むすぶ** à une branche de **ささ**, le bambou.",
+    "en": "Two lovers among the stars, separated by the **あまのがわ**, the Milky Way, meet only one night a year, if the sky is willing to **はれる**. That evening, everyone writes a **ねがいごと** on a **たんざく**, a strip of paper, and goes to **むすぶ** it to a branch of **ささ**, the bamboo.",
+    "es": "Dos estrellas enamoradas, separadas por la **あまのがわ**, la Vía Láctea, solo se reencuentran una noche al año, si el cielo tiene a bien **はれる**. Esa noche, cada uno escribe un **ねがいごと** en un **たんざく**, una tira de papel, y la va a **むすぶ** a una rama de **ささ**, el bambú.",
+    "de": "Zwei verliebte Sterne, getrennt durch die **あまのがわ**, die Milchstraße, finden nur eine Nacht im Jahr zueinander, sofern der Himmel **はれる** will. An diesem Abend schreibt jeder einen **ねがいごと** auf ein **たんざく**, einen Papierstreifen, und **むすぶ** ihn an einen Zweig des **ささ**, des Bambus.",
+    "it": "Due stelle innamorate, separate dall'**あまのがわ**, la Via Lattea, si ritrovano una sola notte all'anno, se il cielo vuole **はれる**. Quella sera ciascuno scrive un **ねがいごと** su un **たんざく**, una striscia di carta, e va a **むすぶ** a un ramo di **ささ**, il bambù.",
+    "ru": "Две влюблённые звезды, разделённые **あまのがわ**, Млечным Путём, встречаются лишь одну ночь в году, если небо соизволит **はれる**. В тот вечер каждый пишет **ねがいごと** на **たんざく**, полоске бумаги, и идёт **むすぶ** её на ветку **ささ**, бамбука.",
+    "pl": "Dwie zakochane gwiazdy, rozdzielone przez **あまのがわ**, Drogę Mleczną, spotykają się tylko jedną noc w roku, jeśli niebo raczy się **はれる**. Tego wieczoru każdy pisze **ねがいごと** na **たんざく**, pasku papieru, i idzie go **むすぶ** do gałęzi **ささ**, bambusa."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.negaigoto",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "願い事",
+   "ruby": "願[ねが]い事[ごと]",
+   "fr": "vœu, souhait",
+   "en": "wish",
+   "es": "deseo, anhelo",
+   "de": "Wunsch",
+   "it": "desiderio, augurio",
+   "ru": "желание, пожелание",
+   "pl": "życzenie, prośba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "願い事が一つあります。",
+     "ruby": "願[ねが]い事[ごと]が一[ひと]つあります。",
+     "fr": "J’ai un vœu.",
+     "en": "I have one wish.",
+     "es": "Tengo un deseo.",
+     "de": "Ich habe einen Wunsch.",
+     "it": "Ho un desiderio.",
+     "ru": "У меня есть одно желание.",
+     "pl": "Mam jedno życzenie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.tanzaku",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "短冊",
+   "ruby": "短冊[たんざく]",
+   "fr": "bande de papier où l’on écrit son vœu",
+   "en": "paper strip on which one writes a wish",
+   "es": "tira de papel donde se escribe el deseo",
+   "de": "Papierstreifen, auf den man seinen Wunsch schreibt",
+   "it": "striscia di carta su cui si scrive il proprio desiderio",
+   "ru": "бумажная полоска, на которой пишут желание",
+   "pl": "pasek papieru, na którym pisze się życzenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "青い短冊に名前を書きました。",
+     "ruby": "青[あお]い短冊[たんざく]に名前[なまえ]を書[か]きました。",
+     "fr": "J’ai écrit mon nom sur une bande de papier bleue.",
+     "en": "I wrote my name on a blue paper strip.",
+     "es": "Escribí mi nombre en una tira de papel azul.",
+     "de": "Ich habe meinen Namen auf einen blauen Papierstreifen geschrieben.",
+     "it": "Ho scritto il mio nome su una striscia di carta blu.",
+     "ru": "Я написал своё имя на голубой бумажной полоске.",
+     "pl": "Na niebieskim pasku papieru napisałem swoje imię."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.sasa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "笹",
+   "ruby": "笹[ささ]",
+   "fr": "petit bambou",
+   "en": "small bamboo",
+   "es": "bambú pequeño",
+   "de": "kleiner Bambus",
+   "it": "piccolo bambù",
+   "ru": "небольшой бамбук",
+   "pl": "mały bambus",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅に大きい笹があります。",
+     "ruby": "駅[えき]に大[おお]きい笹[ささ]があります。",
+     "fr": "Il y a un grand bambou à la gare.",
+     "en": "There is a big bamboo at the station.",
+     "es": "Hay un gran bambú en la estación.",
+     "de": "Am Bahnhof steht ein großer Bambus.",
+     "it": "C'è un grande bambù alla stazione.",
+     "ru": "На вокзале стоит большой бамбук.",
+     "pl": "Na stacji stoi duży bambus."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.amanogawa",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "天の川",
+   "ruby": "天[あま]の川[がわ]",
+   "fr": "Voie lactée",
+   "en": "Milky Way",
+   "es": "Vía Láctea",
+   "de": "Milchstraße",
+   "it": "Via Lattea",
+   "ru": "Млечный Путь",
+   "pl": "Droga Mleczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "山で天の川を見ました。",
+     "ruby": "山[やま]で天[あま]の川[がわ]を見[み]ました。",
+     "fr": "J’ai vu la Voie lactée à la montagne.",
+     "en": "I saw the Milky Way in the mountains.",
+     "es": "Vi la Vía Láctea en la montaña.",
+     "de": "Ich habe in den Bergen die Milchstraße gesehen.",
+     "it": "Ho visto la Via Lattea in montagna.",
+     "ru": "В горах я видел Млечный Путь.",
+     "pl": "Widziałem Drogę Mleczną w górach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.kanau",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "叶う",
+   "ruby": "叶[かな]う",
+   "fr": "se réaliser (un vœu, un rêve)",
+   "en": "to come true (a wish, a dream)",
+   "es": "cumplirse (un deseo, un sueño)",
+   "de": "in Erfüllung gehen (Wunsch, Traum)",
+   "it": "avverarsi (un desiderio, un sogno)",
+   "ru": "сбываться (желание, мечта)",
+   "pl": "spełniać się (życzenie, marzenie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "夢が叶いました。",
+     "ruby": "夢[ゆめ]が叶[かな]いました。",
+     "fr": "Mon rêve s’est réalisé.",
+     "en": "My dream came true.",
+     "es": "Mi sueño se ha cumplido.",
+     "de": "Mein Traum ist in Erfüllung gegangen.",
+     "it": "Il mio sogno si è avverato.",
+     "ru": "Моя мечта сбылась.",
+     "pl": "Moje marzenie się spełniło."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.musubu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "結ぶ",
+   "ruby": "結[むす]ぶ",
+   "fr": "nouer, attacher",
+   "en": "to tie, knot",
+   "es": "anudar, atar",
+   "de": "knoten, festbinden",
+   "it": "annodare, legare",
+   "ru": "завязывать, привязывать",
+   "pl": "wiązać, zawiązywać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "短冊を枝に結びます。",
+     "ruby": "短冊[たんざく]を枝[えだ]に結[むす]びます。",
+     "fr": "J’attache la bande de papier à la branche.",
+     "en": "I tie the paper strip to the branch.",
+     "es": "Ato la tira de papel a la rama.",
+     "de": "Ich binde den Papierstreifen an den Zweig.",
+     "it": "Lego la striscia di carta al ramo.",
+     "ru": "Я привязываю бумажную полоску к ветке.",
+     "pl": "Przywiązuję pasek papieru do gałęzi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fete-tanabata.hareru",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "晴れる",
+   "ruby": "晴[は]れる",
+   "fr": "se dégager, faire beau",
+   "en": "to clear up, turn fine",
+   "es": "despejarse, hacer buen tiempo",
+   "de": "aufklaren, schön werden (Wetter)",
+   "it": "schiarirsi, fare bel tempo",
+   "ru": "проясняться, быть ясным",
+   "pl": "wypogodzić się, być pogodnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今夜は晴れますか？",
+     "ruby": "今夜[こんや]は晴[は]れますか？",
+     "fr": "Est-ce qu’il fera beau cette nuit ?",
+     "en": "Will it be clear tonight?",
+     "es": "¿Hará buen tiempo esta noche?",
+     "de": "Wird es heute Nacht klar?",
+     "it": "Stanotte sarà sereno?",
+     "ru": "Сегодня ночью будет ясно?",
+     "pl": "Czy dziś w nocy będzie pogoda?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tanabata.negai-ga-kanaimasu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "願いが叶いますように！",
+   "ruby": "願[ねが]いが叶[かな]いますように！",
+   "fr": "Que ton vœu se réalise !",
+   "en": "May your wish come true!",
+   "es": "¡Que se cumpla tu deseo!",
+   "de": "Mögen deine Wünsche in Erfüllung gehen!",
+   "it": "Che il tuo desiderio si avveri!",
+   "ru": "Пусть твоё желание исполнится!",
+   "pl": "Oby twoje życzenie się spełniło!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "みんなの願いが叶いますように！",
+     "ruby": "みんなの願[ねが]いが叶[かな]いますように！",
+     "fr": "Que les vœux de tous se réalisent !",
+     "en": "May everyone's wishes come true!",
+     "es": "¡Que se cumplan los deseos de todos!",
+     "de": "Mögen die Wünsche aller in Erfüllung gehen!",
+     "it": "Che i desideri di tutti si avverino!",
+     "ru": "Пусть желания всех сбудутся!",
+     "pl": "Oby życzenia wszystkich się spełniły!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tanabata.negaigoto-wo-kakimashou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "願い事を書きましょう。",
+   "ruby": "願[ねが]い事[ごと]を書[か]きましょう。",
+   "fr": "Écrivons un vœu.",
+   "en": "Let's write a wish.",
+   "es": "Escribamos un deseo.",
+   "de": "Schreiben wir einen Wunsch auf.",
+   "it": "Scriviamo un desiderio.",
+   "ru": "Давайте напишем желание.",
+   "pl": "Napiszmy życzenie.",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "短冊に願い事を書きましょう。",
+     "ruby": "短冊[たんざく]に願[ねが]い事[ごと]を書[か]きましょう。",
+     "fr": "Écrivons un vœu sur une bande de papier.",
+     "en": "Let's write a wish on a paper strip.",
+     "es": "Escribamos un deseo en una tira de papel.",
+     "de": "Schreiben wir einen Wunsch auf einen Papierstreifen.",
+     "it": "Scriviamo un desiderio su una striscia di carta.",
+     "ru": "Давайте напишем желание на бумажной полоске.",
+     "pl": "Napiszmy życzenie na pasku papieru."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.fete-tanabata.hoshi-ga-kirei",
+   "level": "A2",
+   "tags": [
+    "theme:fete-tanabata"
+   ],
+   "text": "星がきれいですね。",
+   "ruby": "星[ほし]がきれいですね。",
+   "fr": "Comme les étoiles sont belles !",
+   "en": "The stars are beautiful, aren't they?",
+   "es": "¡Qué bonitas son las estrellas!",
+   "de": "Wie schön die Sterne sind!",
+   "it": "Come sono belle le stelle!",
+   "ru": "Как красивы звёзды!",
+   "pl": "Jakie piękne są gwiazdy!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "今夜は星がきれいですね。",
+     "ruby": "今夜[こんや]は星[ほし]がきれいですね。",
+     "fr": "Comme les étoiles sont belles ce soir !",
+     "en": "The stars are beautiful tonight, aren't they?",
+     "es": "¡Qué bonitas son las estrellas esta noche!",
+     "de": "Wie schön die Sterne heute Abend sind!",
+     "it": "Come sono belle le stelle stasera!",
+     "ru": "Как красивы сегодня вечером звёзды!",
+     "pl": "Jak pięknie wyglądają dziś gwiazdy!"
+    }
+   ]
+  }
+ ]
+}

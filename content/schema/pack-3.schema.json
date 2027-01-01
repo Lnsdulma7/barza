@@ -110,6 +110,13 @@
         },
         "sw": {
           "$ref": "#/definitions/text"
+        },
+        "ja": {
+          "$ref": "#/definitions/text"
+        },
+        "ruby": {
+          "type": "string",
+          "minLength": 1
         }
       },
       "minProperties": 2
@@ -554,6 +561,9 @@
                   },
                   "sw": {
                     "$ref": "#/definitions/text"
+                  },
+                  "ja": {
+                    "$ref": "#/definitions/text"
                   }
                 },
                 "minProperties": 2
@@ -743,6 +753,10 @@
           "items": {
             "$ref": "#/definitions/id"
           }
+        },
+        "ruby": {
+          "type": "string",
+          "minLength": 1
         }
       }
     },
@@ -758,7 +772,8 @@
         "pl",
         "el",
         "uk",
-        "sw"
+        "sw",
+        "ja"
       ]
     },
     "localized": {

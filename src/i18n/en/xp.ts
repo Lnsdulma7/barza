@@ -100,6 +100,7 @@ export const xpFin = {
   cwikla: 'Ćwikła bonus',
   ail: 'Pickled garlic bonus',
   achari: 'Achari ya embe bonus',
+  yuzukosho: 'Yuzu koshō bonus',
   tyrokafteri: 'Tyrokafteri bonus',
   huile: 'Chili oil bonus',
   pimenton: 'Pimentón bonus',

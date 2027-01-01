@@ -56,7 +56,7 @@ export interface VendangeRule {
 }
 
 /** Genres à attraper dans chaque langue, dans l'ordre de rotation (les trois si rien n'est précisé). */
-const GENRES: Partial<Record<LangCode, Gender[]>> = { en: [], sw: [], es: ['f', 'm'], it: ['f', 'm'], fr: ['f', 'm'] }
+const GENRES: Partial<Record<LangCode, Gender[]>> = { en: [], sw: [], ja: [], es: ['f', 'm'], it: ['f', 'm'], fr: ['f', 'm'] }
 const genresDe = (lang: LangCode): Gender[] => GENRES[lang] ?? ['f', 'm', 'n']
 
 /** La Vendange n'existe que si les noms de la langue ont un genre. */
@@ -258,6 +258,9 @@ export function leiRo(n: number): string {
 /** Nombre en lettres dans la langue apprise. */
 export const nombreEnLettres = (n: number): string => langueDuMarche(getTargetLang())?.nombre(n) ?? numberRo(n)
 
+/** Le même, lisible sans furigana : en kana pour le japonais (« さんじゅう »). */
+export const nombreALire = (n: number): string => langueDuMarche(getTargetLang())?.lecture?.(n) ?? nombreEnLettres(n)
+
 /** Prix en lettres dans la langue apprise : « treizeci și șapte de lei », « treinta y siete doblones ». */
 export const prixEnLettres = (n: number): string => langueDuMarche(getTargetLang())?.prix(n) ?? leiRo(n)
 
@@ -329,7 +332,7 @@ export function marcheHint(c: Pick<Client, 'price'>): string | undefined {
   const o = confusable(c.price)
   if (o === undefined) return undefined
   const [teen, ten] = c.price < o ? [c.price, o] : [o, c.price]
-  return msg('minijeuMoteur.piege', { dizaine: nombreEnLettres(ten), nDizaine: ten, ado: nombreEnLettres(teen), nAdo: teen })
+  return msg('minijeuMoteur.piege', { dizaine: nombreALire(ten), nDizaine: ten, ado: nombreALire(teen), nAdo: teen })
 }
 
 // ---------------------------------------------------------------- Tableau des nombres (v0.16.3)

@@ -1,0 +1,1070 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.maison",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Maison et objets",
+   "en": "Home and objects"
+  },
+  "level": "A1",
+  "tags": [
+   "theme:maison"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 31 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.heya",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "部屋",
+   "ruby": "部屋[へや]",
+   "fr": "pièce, chambre",
+   "en": "room",
+   "es": "habitación, cuarto",
+   "de": "Zimmer, Raum",
+   "it": "stanza, camera",
+   "ru": "комната",
+   "pl": "pokój",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私の部屋はきれいです。",
+     "ruby": "私[わたし]の部屋[へや]はきれいです。",
+     "fr": "Ma chambre est propre.",
+     "en": "My room is clean.",
+     "es": "Mi habitación está limpia.",
+     "de": "Mein Zimmer ist sauber.",
+     "it": "La mia camera è pulita.",
+     "ru": "Моя комната чистая.",
+     "pl": "Mój pokój jest czysty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.doa",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "ドア",
+   "fr": "porte",
+   "en": "door",
+   "es": "puerta",
+   "de": "Tür",
+   "it": "porta",
+   "ru": "дверь",
+   "pl": "drzwi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ドアを開けてください。",
+     "ruby": "ドアを開[あ]けてください。",
+     "fr": "Ouvrez la porte, s'il vous plaît.",
+     "en": "Please open the door.",
+     "es": "Abra la puerta, por favor.",
+     "de": "Öffnen Sie bitte die Tür.",
+     "it": "Apra la porta, per favore.",
+     "ru": "Откройте дверь, пожалуйста.",
+     "pl": "Proszę otworzyć drzwi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.mado",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "窓",
+   "ruby": "窓[まど]",
+   "fr": "fenêtre",
+   "en": "window",
+   "es": "ventana",
+   "de": "Fenster",
+   "it": "finestra",
+   "ru": "окно",
+   "pl": "okno",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "窓を閉めます。",
+     "ruby": "窓[まど]を閉[し]めます。",
+     "fr": "Je ferme la fenêtre.",
+     "en": "I close the window.",
+     "es": "Cierro la ventana.",
+     "de": "Ich schließe das Fenster.",
+     "it": "Chiudo la finestra.",
+     "ru": "Я закрываю окно.",
+     "pl": "Zamykam okno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.daidokoro",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "台所",
+   "ruby": "台所[だいどころ]",
+   "fr": "cuisine (pièce)",
+   "en": "kitchen (room)",
+   "es": "cocina (habitación)",
+   "de": "Küche (Raum)",
+   "it": "cucina (stanza)",
+   "ru": "кухня (помещение)",
+   "pl": "kuchnia (pomieszczenie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "母は台所にいます。",
+     "ruby": "母[はは]は台所[だいどころ]にいます。",
+     "fr": "Ma mère est dans la cuisine.",
+     "en": "My mother is in the kitchen.",
+     "es": "Mi madre está en la cocina.",
+     "de": "Meine Mutter ist in der Küche.",
+     "it": "Mia madre è in cucina.",
+     "ru": "Моя мама на кухне.",
+     "pl": "Moja mama jest w kuchni."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.toire",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "トイレ",
+   "fr": "toilettes",
+   "en": "restroom",
+   "es": "servicios, baño",
+   "de": "Toilette",
+   "it": "bagno (toilette)",
+   "ru": "туалет",
+   "pl": "toaleta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "トイレはどこですか。",
+     "fr": "Où sont les toilettes ?",
+     "en": "Where is the restroom?",
+     "es": "¿Dónde están los servicios?",
+     "de": "Wo ist die Toilette?",
+     "it": "Dov'è il bagno?",
+     "ru": "Где туалет?",
+     "pl": "Gdzie jest toaleta?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.ofuro",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "お風呂",
+   "ruby": "お風呂[ふろ]",
+   "fr": "bain, salle de bain",
+   "en": "bath, bathroom",
+   "es": "baño (bañera), cuarto de baño",
+   "de": "Bad, Badezimmer",
+   "it": "bagno, vasca",
+   "ru": "ванна, ванная комната",
+   "pl": "kąpiel, łazienka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜、お風呂に入ります。",
+     "ruby": "夜[よる]、お風呂[ふろ]に入[はい]ります。",
+     "fr": "Le soir, je prends un bain.",
+     "en": "In the evening, I take a bath.",
+     "es": "Por la noche me doy un baño.",
+     "de": "Abends nehme ich ein Bad.",
+     "it": "La sera faccio il bagno.",
+     "ru": "Вечером я принимаю ванну.",
+     "pl": "Wieczorem biorę kąpiel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.niwa",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "庭",
+   "ruby": "庭[にわ]",
+   "fr": "jardin",
+   "en": "garden",
+   "es": "jardín",
+   "de": "Garten",
+   "it": "giardino",
+   "ru": "сад",
+   "pl": "ogród",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "庭に花があります。",
+     "ruby": "庭[にわ]に花[はな]があります。",
+     "fr": "Il y a des fleurs dans le jardin.",
+     "en": "There are flowers in the garden.",
+     "es": "Hay flores en el jardín.",
+     "de": "Im Garten gibt es Blumen.",
+     "it": "Ci sono dei fiori in giardino.",
+     "ru": "В саду есть цветы.",
+     "pl": "W ogrodzie są kwiaty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.kaidan",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "階段",
+   "ruby": "階段[かいだん]",
+   "fr": "escalier",
+   "en": "stairs",
+   "es": "escalera",
+   "de": "Treppe",
+   "it": "scala",
+   "ru": "лестница",
+   "pl": "schody",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "階段は右にあります。",
+     "ruby": "階段[かいだん]は右[みぎ]にあります。",
+     "fr": "L'escalier est à droite.",
+     "en": "The stairs are on the right.",
+     "es": "La escalera está a la derecha.",
+     "de": "Die Treppe ist rechts.",
+     "it": "La scala è a destra.",
+     "ru": "Лестница справа.",
+     "pl": "Schody są po prawej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.genkan",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "玄関",
+   "ruby": "玄関[げんかん]",
+   "fr": "entrée (de la maison)",
+   "en": "entrance (of a house)",
+   "es": "entrada (de la casa)",
+   "de": "Eingangsbereich (des Hauses)",
+   "it": "ingresso (della casa)",
+   "ru": "прихожая (входная часть дома)",
+   "pl": "wejście (do domu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "玄関で靴を脱ぎます。",
+     "ruby": "玄関[げんかん]で靴[くつ]を脱[ぬ]ぎます。",
+     "fr": "On enlève ses chaussures à l'entrée.",
+     "en": "You take off your shoes at the entrance.",
+     "es": "Uno se quita los zapatos en la entrada.",
+     "de": "Im Eingangsbereich zieht man die Schuhe aus.",
+     "it": "All'ingresso ci si toglie le scarpe.",
+     "ru": "В прихожей снимают обувь.",
+     "pl": "W wejściu zdejmuje się buty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.tsukue",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "机",
+   "ruby": "机[つくえ]",
+   "fr": "bureau, table de travail",
+   "en": "desk, work table",
+   "es": "escritorio, mesa de trabajo",
+   "de": "Schreibtisch, Arbeitstisch",
+   "it": "scrivania, tavolo da lavoro",
+   "ru": "письменный стол, рабочий стол",
+   "pl": "biurko, stół do pracy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "机の上に本があります。",
+     "ruby": "机[つくえ]の上[うえ]に本[ほん]があります。",
+     "fr": "Il y a un livre sur le bureau.",
+     "en": "There is a book on the desk.",
+     "es": "Hay un libro sobre el escritorio.",
+     "de": "Auf dem Schreibtisch liegt ein Buch.",
+     "it": "C'è un libro sulla scrivania.",
+     "ru": "На столе лежит книга.",
+     "pl": "Na biurku leży książka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.isu",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "椅子",
+   "ruby": "椅子[いす]",
+   "fr": "chaise",
+   "en": "chair",
+   "es": "silla",
+   "de": "Stuhl",
+   "it": "sedia",
+   "ru": "стул",
+   "pl": "krzesło",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この椅子は高いです。",
+     "ruby": "この椅子[いす]は高[たか]いです。",
+     "fr": "Cette chaise est chère.",
+     "en": "This chair is expensive.",
+     "es": "Esta silla es cara.",
+     "de": "Dieser Stuhl ist teuer.",
+     "it": "Questa sedia è cara.",
+     "ru": "Этот стул дорогой.",
+     "pl": "To krzesło jest drogie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.teeburu",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "テーブル",
+   "fr": "table",
+   "en": "table",
+   "es": "mesa",
+   "de": "Tisch",
+   "it": "tavolo",
+   "ru": "стол",
+   "pl": "stół",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "テーブルの上にりんごがあります。",
+     "ruby": "テーブルの上[うえ]にりんごがあります。",
+     "fr": "Il y a des pommes sur la table.",
+     "en": "There are apples on the table.",
+     "es": "Hay manzanas sobre la mesa.",
+     "de": "Auf dem Tisch liegen Äpfel.",
+     "it": "Ci sono delle mele sul tavolo.",
+     "ru": "На столе лежат яблоки.",
+     "pl": "Na stole są jabłka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.beddo",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "ベッド",
+   "fr": "lit",
+   "en": "bed",
+   "es": "cama",
+   "de": "Bett",
+   "it": "letto",
+   "ru": "кровать",
+   "pl": "łóżko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ベッドは大きいです。",
+     "ruby": "ベッドは大[おお]きいです。",
+     "fr": "Le lit est grand.",
+     "en": "The bed is big.",
+     "es": "La cama es grande.",
+     "de": "Das Bett ist groß.",
+     "it": "Il letto è grande.",
+     "ru": "Кровать большая.",
+     "pl": "Łóżko jest duże."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.denwa",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "電話",
+   "ruby": "電話[でんわ]",
+   "fr": "téléphone",
+   "en": "telephone",
+   "es": "teléfono",
+   "de": "Telefon",
+   "it": "telefono",
+   "ru": "телефон",
+   "pl": "telefon",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電話はどこですか。",
+     "ruby": "電話[でんわ]はどこですか。",
+     "fr": "Où est le téléphone ?",
+     "en": "Where is the telephone?",
+     "es": "¿Dónde está el teléfono?",
+     "de": "Wo ist das Telefon?",
+     "it": "Dov'è il telefono?",
+     "ru": "Где телефон?",
+     "pl": "Gdzie jest telefon?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.terebi",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "テレビ",
+   "fr": "télévision",
+   "en": "television",
+   "es": "televisión",
+   "de": "Fernseher",
+   "it": "televisione",
+   "ru": "телевизор",
+   "pl": "telewizja, telewizor",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜、テレビを見ます。",
+     "ruby": "夜[よる]、テレビを見[み]ます。",
+     "fr": "Le soir, je regarde la télévision.",
+     "en": "In the evening, I watch television.",
+     "es": "Por la noche veo la televisión.",
+     "de": "Abends sehe ich fern.",
+     "it": "La sera guardo la televisione.",
+     "ru": "Вечером я смотрю телевизор.",
+     "pl": "Wieczorem oglądam telewizję."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.kagi",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "かぎ",
+   "fr": "clé",
+   "en": "key",
+   "es": "llave",
+   "de": "Schlüssel",
+   "it": "chiave",
+   "ru": "ключ",
+   "pl": "klucz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "かぎがありません。",
+     "fr": "Je n'ai pas la clé.",
+     "en": "I don't have the key.",
+     "es": "No tengo la llave.",
+     "de": "Ich habe den Schlüssel nicht.",
+     "it": "Non ho la chiave.",
+     "ru": "У меня нет ключа.",
+     "pl": "Nie mam klucza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.kaban",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "かばん",
+   "fr": "sac, cartable",
+   "en": "bag, satchel",
+   "es": "bolso, mochila",
+   "de": "Tasche, Schultasche",
+   "it": "borsa, cartella",
+   "ru": "сумка, портфель",
+   "pl": "torba, plecak szkolny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "かばんの中に本があります。",
+     "ruby": "かばんの中[なか]に本[ほん]があります。",
+     "fr": "Il y a un livre dans le sac.",
+     "en": "There is a book in the bag.",
+     "es": "Hay un libro en el bolso.",
+     "de": "In der Tasche ist ein Buch.",
+     "it": "C'è un libro nella borsa.",
+     "ru": "В сумке лежит книга.",
+     "pl": "W torbie jest książka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.kasa",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "傘",
+   "ruby": "傘[かさ]",
+   "fr": "parapluie",
+   "en": "umbrella",
+   "es": "paraguas",
+   "de": "Regenschirm",
+   "it": "ombrello",
+   "ru": "зонт",
+   "pl": "parasol",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "傘を持っていますか。",
+     "ruby": "傘[かさ]を持[も]っていますか。",
+     "fr": "Avez-vous un parapluie ?",
+     "en": "Do you have an umbrella?",
+     "es": "¿Tiene paraguas?",
+     "de": "Haben Sie einen Regenschirm?",
+     "it": "Ha un ombrello?",
+     "ru": "У вас есть зонт?",
+     "pl": "Masz parasol?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.hon",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "本",
+   "ruby": "本[ほん]",
+   "fr": "livre",
+   "en": "book",
+   "es": "libro",
+   "de": "Buch",
+   "it": "libro",
+   "ru": "книга",
+   "pl": "książka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この本は面白いです。",
+     "ruby": "この本[ほん]は面白[おもしろ]いです。",
+     "fr": "Ce livre est intéressant.",
+     "en": "This book is interesting.",
+     "es": "Este libro es interesante.",
+     "de": "Dieses Buch ist interessant.",
+     "it": "Questo libro è interessante.",
+     "ru": "Эта книга интересная.",
+     "pl": "Ta książka jest ciekawa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.shinbun",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "新聞",
+   "ruby": "新聞[しんぶん]",
+   "fr": "journal",
+   "en": "newspaper",
+   "es": "periódico",
+   "de": "Zeitung",
+   "it": "giornale",
+   "ru": "газета",
+   "pl": "gazeta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父は新聞を読みます。",
+     "ruby": "父[ちち]は新聞[しんぶん]を読[よ]みます。",
+     "fr": "Mon père lit le journal.",
+     "en": "My father reads the newspaper.",
+     "es": "Mi padre lee el periódico.",
+     "de": "Mein Vater liest die Zeitung.",
+     "it": "Mio padre legge il giornale.",
+     "ru": "Мой отец читает газету.",
+     "pl": "Mój ojciec czyta gazetę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.kami",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "紙",
+   "ruby": "紙[かみ]",
+   "fr": "papier",
+   "en": "paper",
+   "es": "papel",
+   "de": "Papier",
+   "it": "carta",
+   "ru": "бумага",
+   "pl": "papier",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "紙をください。",
+     "ruby": "紙[かみ]をください。",
+     "fr": "Donnez-moi du papier, s'il vous plaît.",
+     "en": "Please give me some paper.",
+     "es": "Deme papel, por favor.",
+     "de": "Geben Sie mir bitte Papier.",
+     "it": "Mi dia della carta, per favore.",
+     "ru": "Дайте мне бумагу, пожалуйста.",
+     "pl": "Poproszę papier."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.pen",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "ペン",
+   "fr": "stylo",
+   "en": "pen",
+   "es": "bolígrafo",
+   "de": "Stift",
+   "it": "penna",
+   "ru": "ручка",
+   "pl": "długopis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ペンを貸してください。",
+     "ruby": "ペンを貸[か]してください。",
+     "fr": "Prêtez-moi un stylo, s'il vous plaît.",
+     "en": "Please lend me a pen.",
+     "es": "Présteme un bolígrafo, por favor.",
+     "de": "Leihen Sie mir bitte einen Stift.",
+     "it": "Mi presti una penna, per favore.",
+     "ru": "Одолжите мне ручку, пожалуйста.",
+     "pl": "Pożycz mi długopis."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.enpitsu",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "鉛筆",
+   "ruby": "鉛筆[えんぴつ]",
+   "fr": "crayon",
+   "en": "pencil",
+   "es": "lápiz",
+   "de": "Bleistift",
+   "it": "matita",
+   "ru": "карандаш",
+   "pl": "ołówek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "鉛筆で書きます。",
+     "ruby": "鉛筆[えんぴつ]で書[か]きます。",
+     "fr": "J'écris au crayon.",
+     "en": "I write in pencil.",
+     "es": "Escribo con lápiz.",
+     "de": "Ich schreibe mit Bleistift.",
+     "it": "Scrivo a matita.",
+     "ru": "Я пишу карандашом.",
+     "pl": "Piszę ołówkiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.jisho",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "辞書",
+   "ruby": "辞書[じしょ]",
+   "fr": "dictionnaire",
+   "en": "dictionary",
+   "es": "diccionario",
+   "de": "Wörterbuch",
+   "it": "dizionario",
+   "ru": "словарь",
+   "pl": "słownik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "辞書を使います。",
+     "ruby": "辞書[じしょ]を使[つか]います。",
+     "fr": "J'utilise un dictionnaire.",
+     "en": "I use a dictionary.",
+     "es": "Uso un diccionario.",
+     "de": "Ich benutze ein Wörterbuch.",
+     "it": "Uso un dizionario.",
+     "ru": "Я пользуюсь словарём.",
+     "pl": "Korzystam ze słownika."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.kamera",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "カメラ",
+   "fr": "appareil photo",
+   "en": "camera",
+   "es": "cámara de fotos",
+   "de": "Kamera",
+   "it": "macchina fotografica",
+   "ru": "фотоаппарат",
+   "pl": "aparat fotograficzny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "カメラを買いました。",
+     "ruby": "カメラを買[か]いました。",
+     "fr": "J'ai acheté un appareil photo.",
+     "en": "I bought a camera.",
+     "es": "Compré una cámara de fotos.",
+     "de": "Ich habe eine Kamera gekauft.",
+     "it": "Ho comprato una macchina fotografica.",
+     "ru": "Я купил фотоаппарат.",
+     "pl": "Kupiłem aparat fotograficzny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.osara",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "お皿",
+   "ruby": "お皿[さら]",
+   "fr": "assiette, plat",
+   "en": "plate, dish",
+   "es": "plato",
+   "de": "Teller, Schale",
+   "it": "piatto",
+   "ru": "тарелка, блюдо",
+   "pl": "talerz, naczynie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お皿を洗います。",
+     "ruby": "お皿[さら]を洗[あら]います。",
+     "fr": "Je lave les assiettes.",
+     "en": "I wash the plates.",
+     "es": "Lavo los platos.",
+     "de": "Ich wasche die Teller.",
+     "it": "Lavo i piatti.",
+     "ru": "Я мою тарелки.",
+     "pl": "Myję talerze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.hashi",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "はし",
+   "fr": "baguettes",
+   "en": "chopsticks",
+   "es": "palillos",
+   "de": "Essstäbchen",
+   "it": "bacchette",
+   "ru": "палочки для еды",
+   "pl": "pałeczki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "はしで食べます。",
+     "ruby": "はしで食[た]べます。",
+     "fr": "Je mange avec des baguettes.",
+     "en": "I eat with chopsticks.",
+     "es": "Como con palillos.",
+     "de": "Ich esse mit Essstäbchen.",
+     "it": "Mangio con le bacchette.",
+     "ru": "Я ем палочками.",
+     "pl": "Jem pałeczkami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.reizouko",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "冷蔵庫",
+   "ruby": "冷蔵庫[れいぞうこ]",
+   "fr": "réfrigérateur",
+   "en": "refrigerator",
+   "es": "frigorífico, nevera",
+   "de": "Kühlschrank",
+   "it": "frigorifero",
+   "ru": "холодильник",
+   "pl": "lodówka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冷蔵庫に牛乳があります。",
+     "ruby": "冷蔵庫[れいぞうこ]に牛乳[ぎゅうにゅう]があります。",
+     "fr": "Il y a du lait dans le réfrigérateur.",
+     "en": "There is milk in the refrigerator.",
+     "es": "Hay leche en el frigorífico.",
+     "de": "Im Kühlschrank ist Milch.",
+     "it": "C'è del latte nel frigorifero.",
+     "ru": "В холодильнике есть молоко.",
+     "pl": "W lodówce jest mleko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.denki",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "電気",
+   "ruby": "電気[でんき]",
+   "fr": "électricité, lumière électrique",
+   "en": "electricity, electric light",
+   "es": "electricidad, luz eléctrica",
+   "de": "Strom, elektrisches Licht",
+   "it": "elettricità, luce elettrica",
+   "ru": "электричество, электрический свет",
+   "pl": "elektryczność, światło elektryczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電気をつけてください。",
+     "ruby": "電気[でんき]をつけてください。",
+     "fr": "Allumez la lumière, s'il vous plaît.",
+     "en": "Please turn on the light.",
+     "es": "Encienda la luz, por favor.",
+     "de": "Machen Sie bitte das Licht an.",
+     "it": "Accenda la luce, per favore.",
+     "ru": "Включите свет, пожалуйста.",
+     "pl": "Proszę zapalić światło."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.shashin",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "写真",
+   "ruby": "写真[しゃしん]",
+   "fr": "photo",
+   "en": "photo",
+   "es": "foto",
+   "de": "Foto",
+   "it": "foto",
+   "ru": "фотография",
+   "pl": "zdjęcie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "写真を撮ります。",
+     "ruby": "写真[しゃしん]を撮[と]ります。",
+     "fr": "Je prends une photo.",
+     "en": "I take a photo.",
+     "es": "Hago una foto.",
+     "de": "Ich mache ein Foto.",
+     "it": "Faccio una foto.",
+     "ru": "Я делаю фотографию.",
+     "pl": "Robię zdjęcie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.maison.taoru",
+   "level": "A1",
+   "tags": [
+    "theme:maison"
+   ],
+   "text": "タオル",
+   "fr": "serviette (de toilette)",
+   "en": "towel",
+   "es": "toalla",
+   "de": "Handtuch",
+   "it": "asciugamano",
+   "ru": "полотенце",
+   "pl": "ręcznik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "タオルをください。",
+     "fr": "Donnez-moi une serviette, s'il vous plaît.",
+     "en": "A towel, please.",
+     "es": "Deme una toalla, por favor.",
+     "de": "Geben Sie mir bitte ein Handtuch.",
+     "it": "Mi dia un asciugamano, per favore.",
+     "ru": "Дайте мне полотенце, пожалуйста.",
+     "pl": "Poproszę ręcznik."
+    }
+   ]
+  }
+ ]
+}

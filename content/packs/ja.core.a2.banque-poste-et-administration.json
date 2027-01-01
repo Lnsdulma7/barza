@@ -1,0 +1,1352 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.banque-poste-et-administration",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Banque, poste et administration",
+   "en": "Bank, post office and administration"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:banque-poste-et-administration"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 39 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.kouza",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "口座",
+   "ruby": "口座[こうざ]",
+   "fr": "compte bancaire",
+   "en": "bank account",
+   "es": "cuenta bancaria",
+   "de": "Bankkonto",
+   "it": "conto bancario",
+   "ru": "банковский счёт",
+   "pl": "konto bankowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "銀行で口座を作ります。",
+     "ruby": "銀行[ぎんこう]で口座[こうざ]を作[つく]ります。",
+     "fr": "J'ouvre un compte à la banque.",
+     "en": "I open an account at the bank.",
+     "es": "Abro una cuenta en el banco.",
+     "de": "Ich eröffne bei der Bank ein Konto.",
+     "it": "Apro un conto in banca.",
+     "ru": "Я открываю счёт в банке.",
+     "pl": "Zakładam konto w banku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.yokin",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "預金",
+   "ruby": "預金[よきん]",
+   "fr": "dépôt, épargne",
+   "en": "deposit, savings",
+   "es": "depósito, ahorros",
+   "de": "Einlage, Ersparnisse",
+   "it": "deposito, risparmi",
+   "ru": "вклад, сбережения",
+   "pl": "depozyt, oszczędności",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "預金が少しあります。",
+     "ruby": "預金[よきん]が少[すこ]しあります。",
+     "fr": "J'ai un peu d'épargne.",
+     "en": "I have a little savings.",
+     "es": "Tengo unos pocos ahorros.",
+     "de": "Ich habe ein wenig Erspartes.",
+     "it": "Ho un po' di risparmi.",
+     "ru": "У меня есть небольшие сбережения.",
+     "pl": "Mam trochę oszczędności."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.hikidasu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "引き出す",
+   "ruby": "引[ひ]き出[だ]す",
+   "fr": "retirer (de l'argent)",
+   "en": "to withdraw (money)",
+   "es": "retirar (dinero)",
+   "de": "abheben (Geld)",
+   "it": "prelevare (denaro)",
+   "ru": "снимать (деньги)",
+   "pl": "wypłacać (pieniądze)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "お金を引き出します。",
+     "ruby": "お金[かね]を引[ひ]き出[だ]します。",
+     "fr": "Je retire de l'argent.",
+     "en": "I withdraw money.",
+     "es": "Retiro dinero.",
+     "de": "Ich hebe Geld ab.",
+     "it": "Prelevo dei soldi.",
+     "ru": "Я снимаю деньги.",
+     "pl": "Wypłacam pieniądze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.furikomu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "振り込む",
+   "ruby": "振[ふ]り込[こ]む",
+   "fr": "virer (de l'argent)",
+   "en": "to transfer (money)",
+   "es": "transferir (dinero)",
+   "de": "überweisen (Geld)",
+   "it": "fare un bonifico (di denaro)",
+   "ru": "переводить (деньги)",
+   "pl": "przelewać (pieniądze)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "友達に五千円を振り込みました。",
+     "ruby": "友達[ともだち]に五千円[ごせんえん]を振[ふ]り込[こ]みました。",
+     "fr": "J'ai viré cinq mille yens à un ami.",
+     "en": "I transferred five thousand yen to a friend.",
+     "es": "Transferí cinco mil yenes a un amigo.",
+     "de": "Ich habe einem Freund fünftausend Yen überwiesen.",
+     "it": "Ho fatto un bonifico di cinquemila yen a un amico.",
+     "ru": "Я перевёл (перевела) другу пять тысяч иен.",
+     "pl": "Przelałem(-am) przyjacielowi pięć tysięcy jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.anshoubangou",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "暗証番号",
+   "ruby": "暗証番号[あんしょうばんごう]",
+   "fr": "code confidentiel (PIN)",
+   "en": "PIN",
+   "es": "código secreto (PIN)",
+   "de": "Geheimzahl (PIN)",
+   "it": "codice segreto (PIN)",
+   "ru": "пин-код",
+   "pl": "kod PIN",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "暗証番号を入れてください。",
+     "ruby": "暗証番号[あんしょうばんごう]を入[い]れてください。",
+     "fr": "Entrez votre code confidentiel, s'il vous plaît.",
+     "en": "Please enter your PIN.",
+     "es": "Introduzca su código secreto, por favor.",
+     "de": "Bitte geben Sie Ihre Geheimzahl ein.",
+     "it": "Inserisca il suo codice PIN, per favore.",
+     "ru": "Введите пин-код, пожалуйста.",
+     "pl": "Proszę wprowadzić kod PIN."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.tsuuchou",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "通帳",
+   "ruby": "通帳[つうちょう]",
+   "fr": "livret bancaire",
+   "en": "passbook",
+   "es": "libreta bancaria",
+   "de": "Sparbuch",
+   "it": "libretto di risparmio",
+   "ru": "банковская книжка",
+   "pl": "książeczka bankowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "通帳をなくしました。",
+     "ruby": "通帳[つうちょう]をなくしました。",
+     "fr": "J'ai perdu mon livret bancaire.",
+     "en": "I lost my passbook.",
+     "es": "Perdí mi libreta bancaria.",
+     "de": "Ich habe mein Sparbuch verloren.",
+     "it": "Ho perso il mio libretto di risparmio.",
+     "ru": "Я потерял(а) банковскую книжку.",
+     "pl": "Zgubiłem(-am) książeczkę bankową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.tesuuryou",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "手数料",
+   "ruby": "手数料[てすうりょう]",
+   "fr": "frais, commission",
+   "en": "fee, commission",
+   "es": "comisión, gastos",
+   "de": "Gebühr, Provision",
+   "it": "spese, commissione",
+   "ru": "комиссия, плата за услугу",
+   "pl": "opłata, prowizja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "手数料は百円です。",
+     "ruby": "手数料[てすうりょう]は百円[ひゃくえん]です。",
+     "fr": "Les frais sont de cent yens.",
+     "en": "The fee is one hundred yen.",
+     "es": "La comisión es de cien yenes.",
+     "de": "Die Gebühr beträgt hundert Yen.",
+     "it": "Le spese sono di cento yen.",
+     "ru": "Комиссия — сто иен.",
+     "pl": "Opłata wynosi sto jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.tegami",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "手紙",
+   "ruby": "手紙[てがみ]",
+   "fr": "lettre",
+   "en": "letter",
+   "es": "carta",
+   "de": "Brief",
+   "it": "lettera",
+   "ru": "письмо",
+   "pl": "list",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "母に手紙を書きます。",
+     "ruby": "母[はは]に手紙[てがみ]を書[か]きます。",
+     "fr": "J'écris une lettre à ma mère.",
+     "en": "I write a letter to my mother.",
+     "es": "Escribo una carta a mi madre.",
+     "de": "Ich schreibe meiner Mutter einen Brief.",
+     "it": "Scrivo una lettera a mia madre.",
+     "ru": "Я пишу письмо маме.",
+     "pl": "Piszę list do mamy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.hagaki",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "葉書",
+   "ruby": "葉書[はがき]",
+   "fr": "carte postale",
+   "en": "postcard",
+   "es": "postal",
+   "de": "Postkarte",
+   "it": "cartolina",
+   "ru": "открытка",
+   "pl": "pocztówka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "葉書を三枚買いました。",
+     "ruby": "葉書[はがき]を三枚[さんまい]買[か]いました。",
+     "fr": "J'ai acheté trois cartes postales.",
+     "en": "I bought three postcards.",
+     "es": "Compré tres postales.",
+     "de": "Ich habe drei Postkarten gekauft.",
+     "it": "Ho comprato tre cartoline.",
+     "ru": "Я купил(а) три открытки.",
+     "pl": "Kupiłem(-am) trzy pocztówki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.fuutou",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "封筒",
+   "ruby": "封筒[ふうとう]",
+   "fr": "enveloppe",
+   "en": "envelope",
+   "es": "sobre",
+   "de": "Briefumschlag",
+   "it": "busta",
+   "ru": "конверт",
+   "pl": "koperta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "封筒をください。",
+     "ruby": "封筒[ふうとう]をください。",
+     "fr": "Donnez-moi une enveloppe, s'il vous plaît.",
+     "en": "Please give me an envelope.",
+     "es": "Deme un sobre, por favor.",
+     "de": "Einen Briefumschlag, bitte.",
+     "it": "Mi dia una busta, per favore.",
+     "ru": "Дайте мне конверт, пожалуйста.",
+     "pl": "Proszę o kopertę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.kitte",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "切手",
+   "ruby": "切手[きって]",
+   "fr": "timbre",
+   "en": "stamp",
+   "es": "sello",
+   "de": "Briefmarke",
+   "it": "francobollo",
+   "ru": "почтовая марка",
+   "pl": "znaczek pocztowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "切手を三枚ください。",
+     "ruby": "切手[きって]を三枚[さんまい]ください。",
+     "fr": "Trois timbres, s'il vous plaît.",
+     "en": "Three stamps, please.",
+     "es": "Tres sellos, por favor.",
+     "de": "Drei Briefmarken, bitte.",
+     "it": "Tre francobolli, per favore.",
+     "ru": "Три марки, пожалуйста.",
+     "pl": "Proszę o trzy znaczki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.kozutsumi",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "小包",
+   "ruby": "小包[こづつみ]",
+   "fr": "colis postal",
+   "en": "parcel",
+   "es": "paquete postal",
+   "de": "Paket",
+   "it": "pacco postale",
+   "ru": "посылка",
+   "pl": "paczka pocztowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "小包を送ります。",
+     "ruby": "小包[こづつみ]を送[おく]ります。",
+     "fr": "J'envoie un colis.",
+     "en": "I send a parcel.",
+     "es": "Envío un paquete.",
+     "de": "Ich schicke ein Paket.",
+     "it": "Spedisco un pacco.",
+     "ru": "Я отправляю посылку.",
+     "pl": "Wysyłam paczkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.takuhaibin",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "宅配便",
+   "ruby": "宅配便[たくはいびん]",
+   "fr": "livraison à domicile (colis)",
+   "en": "home delivery (parcels)",
+   "es": "entrega a domicilio (paquetes)",
+   "de": "Paketlieferdienst (Haustürzustellung)",
+   "it": "consegna a domicilio (pacchi)",
+   "ru": "курьерская доставка (на дом)",
+   "pl": "dostawa paczek do domu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "宅配便で荷物を送ります。",
+     "ruby": "宅配便[たくはいびん]で荷物[にもつ]を送[おく]ります。",
+     "fr": "J'envoie un colis par service de livraison.",
+     "en": "I send my luggage by delivery service.",
+     "es": "Envío el paquete por servicio de mensajería.",
+     "de": "Ich schicke das Gepäck per Paketdienst.",
+     "it": "Spedisco un pacco con il servizio di consegna a domicilio.",
+     "ru": "Я отправляю багаж курьерской доставкой.",
+     "pl": "Wysyłam bagaż kurierem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.juusho",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "住所",
+   "ruby": "住所[じゅうしょ]",
+   "fr": "adresse",
+   "en": "address",
+   "es": "dirección",
+   "de": "Adresse",
+   "it": "indirizzo",
+   "ru": "адрес",
+   "pl": "adres",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "住所を書いてください。",
+     "ruby": "住所[じゅうしょ]を書[か]いてください。",
+     "fr": "Écrivez votre adresse, s'il vous plaît.",
+     "en": "Please write your address.",
+     "es": "Escriba su dirección, por favor.",
+     "de": "Schreiben Sie bitte Ihre Adresse auf.",
+     "it": "Scriva il suo indirizzo, per favore.",
+     "ru": "Напишите свой адрес, пожалуйста.",
+     "pl": "Proszę wpisać adres."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.moushikomu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "申し込む",
+   "ruby": "申[もう]し込[こ]む",
+   "fr": "s'inscrire, faire une demande",
+   "en": "to sign up, to apply",
+   "es": "inscribirse, presentar una solicitud",
+   "de": "sich anmelden, beantragen",
+   "it": "iscriversi, fare domanda",
+   "ru": "записываться, подавать заявку",
+   "pl": "zapisywać się, składać wniosek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "コースに申し込みます。",
+     "ruby": "コースに申[もう]し込[こ]みます。",
+     "fr": "Je m'inscris au cours.",
+     "en": "I sign up for the course.",
+     "es": "Me inscribo en el curso.",
+     "de": "Ich melde mich für den Kurs an.",
+     "it": "Mi iscrivo al corso.",
+     "ru": "Я записываюсь на курс.",
+     "pl": "Zapisuję się na kurs."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.moushikomisho",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "申込書",
+   "ruby": "申込書[もうしこみしょ]",
+   "fr": "formulaire de demande",
+   "en": "application form",
+   "es": "formulario de solicitud",
+   "de": "Antragsformular",
+   "it": "modulo di domanda",
+   "ru": "бланк заявления",
+   "pl": "formularz zgłoszeniowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "申込書に名前を書きます。",
+     "ruby": "申込書[もうしこみしょ]に名前[なまえ]を書[か]きます。",
+     "fr": "J'écris mon nom sur le formulaire de demande.",
+     "en": "I write my name on the application form.",
+     "es": "Escribo mi nombre en el formulario de solicitud.",
+     "de": "Ich schreibe meinen Namen auf das Antragsformular.",
+     "it": "Scrivo il mio nome sul modulo di domanda.",
+     "ru": "Я пишу своё имя на бланке заявления.",
+     "pl": "Wpisuję imię i nazwisko w formularzu zgłoszeniowym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.shiyakusho",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "市役所",
+   "ruby": "市役所[しやくしょ]",
+   "fr": "mairie (d'une ville)",
+   "en": "city hall",
+   "es": "ayuntamiento (de una ciudad)",
+   "de": "Rathaus (einer Stadt)",
+   "it": "municipio (di una città)",
+   "ru": "мэрия (города)",
+   "pl": "urząd miasta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "市役所は駅の隣です。",
+     "ruby": "市役所[しやくしょ]は駅[えき]の隣[となり]です。",
+     "fr": "La mairie est à côté de la gare.",
+     "en": "City hall is next to the station.",
+     "es": "El ayuntamiento está al lado de la estación.",
+     "de": "Das Rathaus ist neben dem Bahnhof.",
+     "it": "Il municipio è accanto alla stazione.",
+     "ru": "Мэрия находится рядом со станцией.",
+     "pl": "Urząd miasta jest obok dworca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.zeikin",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "税金",
+   "ruby": "税金[ぜいきん]",
+   "fr": "impôts, taxes",
+   "en": "taxes",
+   "es": "impuestos",
+   "de": "Steuern",
+   "it": "imposte, tasse",
+   "ru": "налоги",
+   "pl": "podatki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "税金を払います。",
+     "ruby": "税金[ぜいきん]を払[はら]います。",
+     "fr": "Je paie mes impôts.",
+     "en": "I pay my taxes.",
+     "es": "Pago mis impuestos.",
+     "de": "Ich zahle meine Steuern.",
+     "it": "Pago le tasse.",
+     "ru": "Я плачу налоги.",
+     "pl": "Płacę podatki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.zairyuukaado",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "在留カード",
+   "ruby": "在留[ざいりゅう]カード",
+   "fr": "carte de résident",
+   "en": "residence card",
+   "es": "tarjeta de residente",
+   "de": "Aufenthaltskarte",
+   "it": "carta di residenza",
+   "ru": "карта резидента",
+   "pl": "karta pobytu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "在留カードを見せてください。",
+     "ruby": "在留[ざいりゅう]カードを見[み]せてください。",
+     "fr": "Montrez votre carte de résident, s'il vous plaît.",
+     "en": "Please show your residence card.",
+     "es": "Muestre su tarjeta de residente, por favor.",
+     "de": "Bitte zeigen Sie Ihre Aufenthaltskarte.",
+     "it": "Mostri la carta di residenza, per favore.",
+     "ru": "Покажите карту резидента, пожалуйста.",
+     "pl": "Proszę pokazać kartę pobytu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.inkan",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "印鑑",
+   "ruby": "印鑑[いんかん]",
+   "fr": "sceau personnel (tampon)",
+   "en": "personal seal (stamp)",
+   "es": "sello personal (tampón)",
+   "de": "persönliches Siegel (Stempel)",
+   "it": "sigillo personale (timbro)",
+   "ru": "личная печать (штамп)",
+   "pl": "osobista pieczęć (hanko)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ここに印鑑を押してください。",
+     "ruby": "ここに印鑑[いんかん]を押[お]してください。",
+     "fr": "Apposez votre sceau ici, s'il vous plaît.",
+     "en": "Please stamp your seal here.",
+     "es": "Ponga su sello aquí, por favor.",
+     "de": "Bitte drücken Sie hier Ihren Namensstempel auf.",
+     "it": "Apponga qui il suo sigillo, per favore.",
+     "ru": "Поставьте здесь свою печать, пожалуйста.",
+     "pl": "Proszę tutaj przyłożyć pieczęć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.shomei",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "署名",
+   "ruby": "署名[しょめい]",
+   "fr": "signature",
+   "en": "signature",
+   "es": "firma",
+   "de": "Unterschrift",
+   "it": "firma",
+   "ru": "подпись",
+   "pl": "podpis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ここに署名してください。",
+     "ruby": "ここに署名[しょめい]してください。",
+     "fr": "Signez ici, s'il vous plaît.",
+     "en": "Please sign here.",
+     "es": "Firme aquí, por favor.",
+     "de": "Bitte unterschreiben Sie hier.",
+     "it": "Firmi qui, per favore.",
+     "ru": "Распишитесь здесь, пожалуйста.",
+     "pl": "Proszę tutaj się podpisać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.madoguchi",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "窓口",
+   "ruby": "窓口[まどぐち]",
+   "fr": "guichet",
+   "en": "service window, counter",
+   "es": "ventanilla",
+   "de": "Schalter",
+   "it": "sportello",
+   "ru": "окошко, окно обслуживания",
+   "pl": "okienko, punkt obsługi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "窓口で申し込みます。",
+     "ruby": "窓口[まどぐち]で申[もう]し込[こ]みます。",
+     "fr": "Je fais ma demande au guichet.",
+     "en": "I apply at the window.",
+     "es": "Hago mi solicitud en la ventanilla.",
+     "de": "Ich stelle den Antrag am Schalter.",
+     "it": "Faccio la domanda allo sportello.",
+     "ru": "Я подаю заявление в окошке.",
+     "pl": "Składam wniosek w okienku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.kinyuu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "記入",
+   "ruby": "記入[きにゅう]",
+   "fr": "remplissage (d'un formulaire)",
+   "en": "filling in (a form)",
+   "es": "cumplimentación (de un formulario)",
+   "de": "Ausfüllen (eines Formulars)",
+   "it": "compilazione (di un modulo)",
+   "ru": "заполнение (бланка)",
+   "pl": "wypełnianie (formularza)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "名前と住所を記入してください。",
+     "ruby": "名前[なまえ]と住所[じゅうしょ]を記入[きにゅう]してください。",
+     "fr": "Inscrivez votre nom et votre adresse, s'il vous plaît.",
+     "en": "Please fill in your name and address.",
+     "es": "Anote su nombre y su dirección, por favor.",
+     "de": "Tragen Sie bitte Ihren Namen und Ihre Adresse ein.",
+     "it": "Compili il nome e l'indirizzo, per favore.",
+     "ru": "Впишите своё имя и адрес, пожалуйста.",
+     "pl": "Proszę wpisać imię, nazwisko i adres."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.youshi",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "用紙",
+   "ruby": "用紙[ようし]",
+   "fr": "formulaire, feuille imprimée",
+   "en": "form, printed sheet",
+   "es": "formulario, hoja impresa",
+   "de": "Formular, Vordruck",
+   "it": "modulo, foglio stampato",
+   "ru": "бланк, печатный лист",
+   "pl": "formularz, druk",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この用紙に書いてください。",
+     "ruby": "この用紙[ようし]に書[か]いてください。",
+     "fr": "Écrivez sur ce formulaire, s'il vous plaît.",
+     "en": "Please write on this form.",
+     "es": "Escriba en este formulario, por favor.",
+     "de": "Bitte schreiben Sie auf dieses Formular.",
+     "it": "Scriva su questo modulo, per favore.",
+     "ru": "Напишите на этом бланке, пожалуйста.",
+     "pl": "Proszę napisać na tym formularzu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.tetsuzuki",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "手続き",
+   "ruby": "手続[てつづ]き",
+   "fr": "démarches, formalités",
+   "en": "procedures, formalities",
+   "es": "trámites, gestiones",
+   "de": "Formalitäten, Behördengänge",
+   "it": "pratiche, formalità",
+   "ru": "оформление, формальности",
+   "pl": "formalności, procedury",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "手続きは簡単です。",
+     "ruby": "手続[てつづ]きは簡単[かんたん]です。",
+     "fr": "Les formalités sont simples.",
+     "en": "The procedures are simple.",
+     "es": "Los trámites son sencillos.",
+     "de": "Die Formalitäten sind einfach.",
+     "it": "Le formalità sono semplici.",
+     "ru": "Формальности простые.",
+     "pl": "Formalności są proste."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.seinengappi",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "生年月日",
+   "ruby": "生年月日[せいねんがっぴ]",
+   "fr": "date de naissance",
+   "en": "date of birth",
+   "es": "fecha de nacimiento",
+   "de": "Geburtsdatum",
+   "it": "data di nascita",
+   "ru": "дата рождения",
+   "pl": "data urodzenia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "生年月日を書いてください。",
+     "ruby": "生年月日[せいねんがっぴ]を書[か]いてください。",
+     "fr": "Écrivez votre date de naissance, s'il vous plaît.",
+     "en": "Please write your date of birth.",
+     "es": "Escriba su fecha de nacimiento, por favor.",
+     "de": "Schreiben Sie bitte Ihr Geburtsdatum auf.",
+     "it": "Scriva la sua data di nascita, per favore.",
+     "ru": "Напишите дату рождения, пожалуйста.",
+     "pl": "Proszę wpisać datę urodzenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.sokutatsu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "速達",
+   "ruby": "速達[そくたつ]",
+   "fr": "courrier express",
+   "en": "express mail",
+   "es": "correo urgente",
+   "de": "Eilpost, Express",
+   "it": "posta espresso",
+   "ru": "срочная почта",
+   "pl": "poczta ekspresowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "速達でお願いします。",
+     "ruby": "速達[そくたつ]でお願[ねが]いします。",
+     "fr": "En courrier express, s'il vous plaît.",
+     "en": "By express mail, please.",
+     "es": "Por correo urgente, por favor.",
+     "de": "Bitte per Eilpost.",
+     "it": "Per espresso, per favore.",
+     "ru": "Срочной почтой, пожалуйста.",
+     "pl": "Proszę o wysyłkę ekspresową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.koukuubin",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "航空便",
+   "ruby": "航空便[こうくうびん]",
+   "fr": "courrier aérien",
+   "en": "airmail",
+   "es": "correo aéreo",
+   "de": "Luftpost",
+   "it": "posta aerea",
+   "ru": "авиапочта",
+   "pl": "poczta lotnicza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "航空便で送ります。",
+     "ruby": "航空便[こうくうびん]で送[おく]ります。",
+     "fr": "J'envoie par avion.",
+     "en": "I send it by airmail.",
+     "es": "Lo envío por avión.",
+     "de": "Ich schicke es per Luftpost.",
+     "it": "Spedisco per via aerea.",
+     "ru": "Я отправляю авиапочтой.",
+     "pl": "Wysyłam pocztą lotniczą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.soukin",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "送金",
+   "ruby": "送金[そうきん]",
+   "fr": "envoi d'argent, virement",
+   "en": "sending money, money transfer",
+   "es": "envío de dinero, transferencia",
+   "de": "Geldüberweisung, Geldsendung",
+   "it": "invio di denaro, bonifico",
+   "ru": "денежный перевод",
+   "pl": "przekaz pieniężny, przelew",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "フランスへ送金したいです。",
+     "ruby": "フランスへ送金[そうきん]したいです。",
+     "fr": "Je voudrais envoyer de l'argent en France.",
+     "en": "I would like to send money to France.",
+     "es": "Quisiera enviar dinero a Francia.",
+     "de": "Ich möchte Geld nach Frankreich überweisen.",
+     "it": "Vorrei inviare dei soldi in Francia.",
+     "ru": "Я хочу отправить деньги во Францию.",
+     "pl": "Chciałbym(-abym) przesłać pieniądze do Francji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.mibunshoumeisho",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "身分証明書",
+   "ruby": "身分証明書[みぶんしょうめいしょ]",
+   "fr": "pièce d'identité",
+   "en": "ID, identification document",
+   "es": "documento de identidad",
+   "de": "Ausweis",
+   "it": "documento d'identità",
+   "ru": "документ, удостоверяющий личность",
+   "pl": "dokument tożsamości",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "身分証明書を見せてください。",
+     "ruby": "身分証明書[みぶんしょうめいしょ]を見[み]せてください。",
+     "fr": "Montrez votre pièce d'identité, s'il vous plaît.",
+     "en": "Please show your ID.",
+     "es": "Muestre su documento de identidad, por favor.",
+     "de": "Bitte zeigen Sie Ihren Ausweis.",
+     "it": "Mostri un documento d'identità, per favore.",
+     "ru": "Покажите документ, удостоверяющий личность, пожалуйста.",
+     "pl": "Proszę pokazać dokument tożsamości."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.posuto",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "ポスト",
+   "fr": "boîte aux lettres (publique)",
+   "en": "mailbox (public)",
+   "es": "buzón (público)",
+   "de": "Briefkasten (öffentlich)",
+   "it": "cassetta delle lettere (pubblica)",
+   "ru": "почтовый ящик (уличный)",
+   "pl": "skrzynka pocztowa (publiczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ポストはあそこです。",
+     "fr": "La boîte aux lettres est là-bas.",
+     "en": "The mailbox is over there.",
+     "es": "El buzón está allí.",
+     "de": "Der Briefkasten ist dort drüben.",
+     "it": "La cassetta delle lettere è laggiù.",
+     "ru": "Почтовый ящик вон там.",
+     "pl": "Skrzynka pocztowa jest tam."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.banque-poste-et-administration.kouzaohirakitaidesu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "口座を開きたいです",
+   "ruby": "口座[こうざ]を開[ひら]きたいです",
+   "fr": "Je voudrais ouvrir un compte",
+   "en": "I would like to open an account",
+   "es": "Quisiera abrir una cuenta",
+   "de": "Ich möchte ein Konto eröffnen",
+   "it": "Vorrei aprire un conto",
+   "ru": "Я хочу открыть счёт",
+   "pl": "Chciałbym(-abym) otworzyć konto",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "銀行で「口座を開きたいです」と言います。",
+     "ruby": "銀行[ぎんこう]で「口座[こうざ]を開[ひら]きたいです」と言[い]います。",
+     "fr": "À la banque, on dit : « Je voudrais ouvrir un compte. »",
+     "en": "At the bank, you say, “I would like to open an account.”",
+     "es": "En el banco se dice: «Quisiera abrir una cuenta».",
+     "de": "Bei der Bank sagt man: „Ich möchte ein Konto eröffnen.“",
+     "it": "In banca si dice: «Vorrei aprire un conto.»",
+     "ru": "В банке говорят: «Я хочу открыть счёт».",
+     "pl": "W banku mówi się: „Chciałbym(-abym) otworzyć konto”."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.banque-poste-et-administration.okaneooroshitaidesu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "お金を下ろしたいです",
+   "ruby": "お金[かね]を下[お]ろしたいです",
+   "fr": "Je voudrais retirer de l'argent",
+   "en": "I would like to withdraw money",
+   "es": "Quisiera retirar dinero",
+   "de": "Ich möchte Geld abheben",
+   "it": "Vorrei prelevare dei soldi",
+   "ru": "Я хочу снять деньги",
+   "pl": "Chciałbym(-abym) wypłacić pieniądze",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すみません、お金を下ろしたいです。",
+     "ruby": "すみません、お金[かね]を下[お]ろしたいです。",
+     "fr": "Excusez-moi, je voudrais retirer de l'argent.",
+     "en": "Excuse me, I would like to withdraw money.",
+     "es": "Disculpe, quisiera retirar dinero.",
+     "de": "Entschuldigung, ich möchte Geld abheben.",
+     "it": "Scusi, vorrei prelevare dei soldi.",
+     "ru": "Извините, я хочу снять деньги.",
+     "pl": "Przepraszam, chciałbym(-abym) wypłacić pieniądze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.zandaka",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "残高",
+   "ruby": "残高[ざんだか]",
+   "fr": "solde (d'un compte)",
+   "en": "balance (of an account)",
+   "es": "saldo (de una cuenta)",
+   "de": "Kontostand",
+   "it": "saldo (di un conto)",
+   "ru": "остаток (на счёте)",
+   "pl": "saldo (konta)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "残高を見ます。",
+     "ruby": "残高[ざんだか]を見[み]ます。",
+     "fr": "Je regarde le solde.",
+     "en": "I check the balance.",
+     "es": "Miro el saldo.",
+     "de": "Ich sehe mir den Kontostand an.",
+     "it": "Guardo il saldo.",
+     "ru": "Я смотрю остаток.",
+     "pl": "Sprawdzam saldo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.nyuukin",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "入金",
+   "ruby": "入金[にゅうきん]",
+   "fr": "versement",
+   "en": "deposit (payment into an account)",
+   "es": "ingreso",
+   "de": "Einzahlung, Geldeingang",
+   "it": "versamento",
+   "ru": "зачисление, внесение денег",
+   "pl": "wpłata",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "入金は明日です。",
+     "ruby": "入金[にゅうきん]は明日[あした]です。",
+     "fr": "Le versement a lieu demain.",
+     "en": "The deposit is tomorrow.",
+     "es": "El ingreso es mañana.",
+     "de": "Die Einzahlung erfolgt morgen.",
+     "it": "Il versamento è domani.",
+     "ru": "Зачисление будет завтра.",
+     "pl": "Wpłata będzie jutro."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.yuubinbangou",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "郵便番号",
+   "ruby": "郵便番号[ゆうびんばんごう]",
+   "fr": "code postal",
+   "en": "postal code",
+   "es": "código postal",
+   "de": "Postleitzahl",
+   "it": "codice postale",
+   "ru": "почтовый индекс",
+   "pl": "kod pocztowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "郵便番号を書いてください。",
+     "ruby": "郵便番号[ゆうびんばんごう]を書[か]いてください。",
+     "fr": "Écrivez votre code postal, s'il vous plaît.",
+     "en": "Please write your postal code.",
+     "es": "Escriba su código postal, por favor.",
+     "de": "Schreiben Sie bitte Ihre Postleitzahl auf.",
+     "it": "Scriva il suo codice postale, per favore.",
+     "ru": "Напишите почтовый индекс, пожалуйста.",
+     "pl": "Proszę wpisać kod pocztowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.shoumeisho",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "証明書",
+   "ruby": "証明書[しょうめいしょ]",
+   "fr": "certificat, attestation",
+   "en": "certificate, proof",
+   "es": "certificado, justificante",
+   "de": "Bescheinigung, Nachweis",
+   "it": "certificato, attestato",
+   "ru": "справка, свидетельство",
+   "pl": "zaświadczenie, poświadczenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "証明書が必要です。",
+     "ruby": "証明書[しょうめいしょ]が必要[ひつよう]です。",
+     "fr": "Un certificat est nécessaire.",
+     "en": "A certificate is necessary.",
+     "es": "Se necesita un certificado.",
+     "de": "Eine Bescheinigung ist nötig.",
+     "it": "Serve un certificato.",
+     "ru": "Нужна справка.",
+     "pl": "Potrzebne jest zaświadczenie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.yakusho",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "役所",
+   "ruby": "役所[やくしょ]",
+   "fr": "administration locale, bureau public",
+   "en": "local government office, public office",
+   "es": "administración local, oficina pública",
+   "de": "Behörde, Amt",
+   "it": "amministrazione locale, ufficio pubblico",
+   "ru": "местная администрация, государственное учреждение",
+   "pl": "urząd, biuro publiczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "役所は九時に開きます。",
+     "ruby": "役所[やくしょ]は九時[くじ]に開[あ]きます。",
+     "fr": "L'administration ouvre à neuf heures.",
+     "en": "The office opens at nine o'clock.",
+     "es": "La administración abre a las nueve.",
+     "de": "Die Behörde öffnet um neun Uhr.",
+     "it": "L'ufficio pubblico apre alle nove.",
+     "ru": "Администрация открывается в девять часов.",
+     "pl": "Urząd otwiera się o dziewiątej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.banque-poste-et-administration.hikkosu",
+   "level": "A2",
+   "tags": [
+    "theme:banque-poste-et-administration"
+   ],
+   "text": "引っ越す",
+   "ruby": "引[ひ]っ越[こ]す",
+   "fr": "déménager",
+   "en": "to move (house)",
+   "es": "mudarse",
+   "de": "umziehen",
+   "it": "traslocare",
+   "ru": "переезжать",
+   "pl": "przeprowadzać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "来月、東京に引っ越します。",
+     "ruby": "来月[らいげつ]、東京[とうきょう]に引[ひ]っ越[こ]します。",
+     "fr": "Le mois prochain, je déménage à Tokyo.",
+     "en": "Next month, I am moving to Tokyo.",
+     "es": "El mes que viene me mudo a Tokio.",
+     "de": "Nächsten Monat ziehe ich nach Tokyo um.",
+     "it": "Il mese prossimo mi trasferisco a Tokyo.",
+     "ru": "В следующем месяце я переезжаю в Токио.",
+     "pl": "W przyszłym miesiącu przeprowadzam się do Tokio."
+    }
+   ]
+  }
+ ]
+}

@@ -2,8 +2,9 @@
 // lei de première lecture (xpLog), et ajout des mots touchés aux révisions (cartes « picked »).
 import { glossData } from '../engine/gloss'
 import { BOOT_TARGET_LANG, type LangCode } from '../engine/langs'
-import { addableRefs, questionExercise, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
+import { addableRefs, plain, questionExercise, sentences, storyLei, type ShadowProgress, type StoriesFile, type Story, type StoryProgress } from '../engine/histoires'
 import { cardId, isNew, newCard } from '../engine/srs'
+import { annoter, annoterTout, rubyParts } from '../engine/ruby-lookup'
 import { dayKey } from '../engine/xp'
 import { db, DEFAULT_PROFILE, type BarzaDB, type Recording } from './db'
 
@@ -26,10 +27,31 @@ const FILES: Partial<Record<LangCode, () => Promise<unknown[]>>> = {
   uk: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-uk-${n}.json`))),
   el: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-el-${n}.json`))),
   sw: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-sw-${n}.json`))),
+  ja: () => Promise.all([1, 2, 3, 4].map((n) => import(`../../content/histoires/histoires-ja-${n}.json`))),
 }
 export async function storiesOfLang(lang: LangCode): Promise<Story[]> {
   const load = FILES[lang]
-  return load ? storiesOf((await load()).map((m) => (m as { default: unknown }).default)) : []
+  if (!load) return []
+  const files = (await load()).map((m) => (m as { default: unknown }).default)
+  const stories = storiesOf(files)
+  if (lang === 'ja') annoterHistoires(files, stories)
+  return stories
+}
+
+/** Furigana des histoires : blocs, titres et questions, puis les extraits qu'on affiche seuls (phrases du mode Répéter, preuves). */
+function annoterHistoires(files: unknown[], stories: Story[]) {
+  annoterTout(files)
+  for (const s of stories) {
+    for (const b of s.blocks) {
+      const texte = plain(b.ro)
+      const phrases = sentences(b.ro)
+      if (phrases.join('') === texte) rubyParts(texte, phrases).forEach(annoter)
+      for (const { proof } of s.questions) {
+        const i = texte.indexOf(proof)
+        if (i >= 0) annoter(rubyParts(texte, [texte.slice(0, i), proof])[1])
+      }
+    }
+  }
 }
 
 /** Histoires du monde actif, dans l'ordre de lecture conseillé. Remplies par `storiesReady` : l'attendre avant de les lire. */

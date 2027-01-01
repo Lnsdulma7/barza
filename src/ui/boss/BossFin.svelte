@@ -1,4 +1,5 @@
 <script lang="ts">
+  import Cible from '../Cible.svelte'
   import { getTargetLang, quoted } from '../../engine/langs'
   // B2 · Boss vaincu (butin) et B3 · boss raté (À retenir), lot 15. La cigogne est triste seulement ici (boss raté).
   import { t } from '../../i18n'
@@ -55,7 +56,7 @@
     </div>
     <span class="kicker">{won ? t('bossFin.kickerVaincu', { etape: boss.stageName }) : t('bossFin.kicker', { etape: boss.stageName })}</span>
     <h1>{won ? t('bossFin.sIncline', { nom: boss.name }) : t('bossFin.gagne', { nom: boss.name })}</h1>
-    {#if won}<span lang={getTargetLang()} class="muted s15">{quoted(boss.win.ro)}</span>{/if}
+    {#if won}<span lang={getTargetLang()} class="muted s15"><Cible text={boss.win.ro} cadre={quoted} /></span>{/if}
     <span class="muted s14">{sub}</span>
   </div>
 
@@ -80,7 +81,7 @@
     <div class="card ret">
       <span class="label">{t('bossFin.aRetenir')}</span>
       {#each retenir as r, k (k)}
-        <span><b lang={getTargetLang()}>{r.ro}</b> <span class="muted">· {r.note}</span></span>
+        <span><b lang={getTargetLang()}><Cible text={r.ro} part="texte" /></b> <span class="muted">· {r.note}</span></span>
       {/each}
       <span class="muted s12">{t('bossFin.repartent')}</span>
     </div>
