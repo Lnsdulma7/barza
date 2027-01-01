@@ -1,1020 +1,1560 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c2.technologie-et-industrie-specialisees",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Technologie et industrie spécialisées",
-      "en": "Specialised technology and industry"
-    },
-    "level": "C2",
-    "tags": [
-      "theme:technologie-et-industrie-specialisees"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées C2 (japonais standard). C2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c2.technologie-et-industrie-specialisees",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Technologie et industrie spécialisées",
+   "en": "Specialised technology and industry"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.shuusekikairo",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "集積回路",
-      "ruby": "集積回路[しゅうせきかいろ]",
-      "fr": "circuit intégré",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "集積回路の発明によって、電子機器は飛躍的に小型化しました。",
-          "ruby": "集積回路[しゅうせきかいろ]の発明[はつめい]によって、電子機器[でんしきき]は飛躍的[ひやくてき]に小型化[こがたか]しました。",
-          "fr": "L'invention du circuit intégré a permis une miniaturisation spectaculaire des appareils électroniques."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.budomari",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "歩留まり",
-      "ruby": "歩留[ぶど]まり",
-      "fr": "rendement de production (part de produits conformes)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "歩留まりが悪いと、一個当たりの製造コストが上がります。",
-          "ruby": "歩留[ぶど]まりが悪[わる]いと、一個当[いっこあ]たりの製造[せいぞう]コストが上[あ]がります。",
-          "fr": "Quand le taux de pièces conformes est faible, le coût de fabrication unitaire augmente."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.naiseikasuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "内製化する",
-      "ruby": "内製化[ないせいか]する",
-      "fr": "internaliser (une production)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "外部に委託していた部品の製造を、来年から内製化します。",
-          "ruby": "外部[がいぶ]に委託[いたく]していた部品[ぶひん]の製造[せいぞう]を、来年[らいねん]から内製化[ないせいか]します。",
-          "fr": "À partir de l'an prochain, nous internaliserons la fabrication de pièces jusqu'ici sous-traitée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.ryousansuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "量産する",
-      "ruby": "量産[りょうさん]する",
-      "fr": "produire en série",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "試験に合格した新型の電池を、秋から量産する計画です。",
-          "ruby": "試験[しけん]に合格[ごうかく]した新型[しんがた]の電池[でんち]を、秋[あき]から量産[りょうさん]する計画[けいかく]です。",
-          "fr": "Il est prévu de produire en série dès l'automne la nouvelle batterie, qui a passé les tests avec succès."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kanagata",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "金型",
-      "ruby": "金型[かながた]",
-      "fr": "moule métallique, matrice",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "溶けた樹脂を金型に流し込んで、部品を成形します。",
-          "ruby": "溶[と]けた樹脂[じゅし]を金型[かながた]に流[なが]し込[こ]んで、部品[ぶひん]を成形[せいけい]します。",
-          "fr": "On forme les pièces en coulant de la résine fondue dans un moule métallique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.imono",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "鋳物",
-      "ruby": "鋳物[いもの]",
-      "fr": "fonte, objet en métal moulé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "南部鉄器は、岩手県で作られる鋳物です。",
-          "ruby": "南部鉄器[なんぶてっき]は、岩手県[いわてけん]で作[つく]られる鋳物[いもの]です。",
-          "fr": "Les objets en fonte de Nanbu sont fabriqués dans la préfecture d'Iwate."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.tanzousuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "鍛造する",
-      "ruby": "鍛造[たんぞう]する",
-      "fr": "forger (industrie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "金属を鍛造すると、内部の組織が緻密になります。",
-          "ruby": "金属[きんぞく]を鍛造[たんぞう]すると、内部[ないぶ]の組織[そしき]が緻密[ちみつ]になります。",
-          "fr": "Forger le métal rend sa structure interne plus dense."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.yousetsusuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "溶接する",
-      "ruby": "溶接[ようせつ]する",
-      "fr": "souder",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "職人は、火花を散らしながら鉄板を溶接しています。",
-          "ruby": "職人[しょくにん]は、火花[ひばな]を散[ち]らしながら鉄板[てっぱん]を溶接[ようせつ]しています。",
-          "fr": "L'ouvrier soude les tôles dans une gerbe d'étincelles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.senban",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "旋盤",
-      "ruby": "旋盤[せんばん]",
-      "fr": "tour (machine-outil)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "旋盤は、材料を回転させながら刃物で削る機械です。",
-          "ruby": "旋盤[せんばん]は、材料[ざいりょう]を回転[かいてん]させながら刃物[はもの]で削[けず]る機械[きかい]です。",
-          "fr": "Le tour est une machine qui usine la pièce avec un outil tranchant en la faisant tourner."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kenmasuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "研磨する",
-      "ruby": "研磨[けんま]する",
-      "fr": "polir, meuler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "レンズの表面を、滑らかになるまで研磨します。",
-          "ruby": "レンズの表面[ひょうめん]を、滑[なめ]らかになるまで研磨[けんま]します。",
-          "fr": "On polit la surface de la lentille jusqu'à ce qu'elle soit parfaitement lisse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kinzokuhirou",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "金属疲労",
-      "ruby": "金属疲労[きんぞくひろう]",
-      "fr": "fatigue du métal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "事故の原因は、翼の付け根に生じた金属疲労でした。",
-          "ruby": "事故[じこ]の原因[げんいん]は、翼[つばさ]の付[つ]け根[ね]に生[しょう]じた金属疲労[きんぞくひろう]でした。",
-          "fr": "L'accident était dû à une fatigue du métal à l'emplanture de l'aile."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.tansoseni",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "炭素繊維",
-      "ruby": "炭素繊維[たんそせんい]",
-      "fr": "fibre de carbone",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "軽くて強い炭素繊維は、航空機の機体にも使われています。",
-          "ruby": "軽[かる]くて強[つよ]い炭素繊維[たんそせんい]は、航空機[こうくうき]の機体[きたい]にも使[つか]われています。",
-          "fr": "Légère et résistante, la fibre de carbone est utilisée jusque dans le fuselage des avions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kouro",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "高炉",
-      "ruby": "高炉[こうろ]",
-      "fr": "haut-fourneau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "高炉では、鉄鉱石とコークスから鉄を作ります。",
-          "ruby": "高炉[こうろ]では、鉄鉱石[てっこうせき]とコークスから鉄[てつ]を作[つく]ります。",
-          "fr": "Dans un haut-fourneau, on produit de la fonte à partir de minerai de fer et de coke."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.seirensuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "精錬する",
-      "ruby": "精錬[せいれん]する",
-      "fr": "affiner (un métal)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "鉱石から取り出した銅を精錬して、純度を高めます。",
-          "ruby": "鉱石[こうせき]から取[と]り出[だ]した銅[どう]を精錬[せいれん]して、純度[じゅんど]を高[たか]めます。",
-          "fr": "On affine le cuivre extrait du minerai pour en augmenter la pureté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.seiseisuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "精製する",
-      "ruby": "精製[せいせい]する",
-      "fr": "raffiner, purifier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "原油を精製すると、ガソリンや灯油が得られます。",
-          "ruby": "原油[げんゆ]を精製[せいせい]すると、ガソリンや灯油[とうゆ]が得[え]られます。",
-          "fr": "En raffinant le pétrole brut, on obtient de l'essence et du kérosène."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.nainenkikan",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "内燃機関",
-      "ruby": "内燃機関[ないねんきかん]",
-      "fr": "moteur à combustion interne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ガソリンエンジンは、代表的な内燃機関です。",
-          "ruby": "ガソリンエンジンは、代表的[だいひょうてき]な内燃機関[ないねんきかん]です。",
-          "fr": "Le moteur à essence est un exemple typique de moteur à combustion interne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.nenryoudenchi",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "燃料電池",
-      "ruby": "燃料電池[ねんりょうでんち]",
-      "fr": "pile à combustible",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "燃料電池は、水素と酸素を反応させて電気を作ります。",
-          "ruby": "燃料電池[ねんりょうでんち]は、水素[すいそ]と酸素[さんそ]を反応[はんのう]させて電気[でんき]を作[つく]ります。",
-          "fr": "La pile à combustible produit de l'électricité en faisant réagir de l'hydrogène et de l'oxygène."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.henatsuki",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "変圧器",
-      "ruby": "変圧器[へんあつき]",
-      "fr": "transformateur (électrique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電柱の変圧器で、電圧を家庭用に下げています。",
-          "ruby": "電柱[でんちゅう]の変圧器[へんあつき]で、電圧[でんあつ]を家庭用[かていよう]に下[さ]げています。",
-          "fr": "Le transformateur du poteau électrique abaisse la tension pour l'usage domestique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.denjiyuudou",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "電磁誘導",
-      "ruby": "電磁誘導[でんじゆうどう]",
-      "fr": "induction électromagnétique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "発電機は、電磁誘導の原理を利用しています。",
-          "ruby": "発電機[はつでんき]は、電磁誘導[でんじゆうどう]の原理[げんり]を利用[りよう]しています。",
-          "fr": "Les générateurs exploitent le principe de l'induction électromagnétique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.angoukasuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "暗号化する",
-      "ruby": "暗号化[あんごうか]する",
-      "fr": "chiffrer, crypter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "顧客の個人情報は、すべて暗号化して保存しています。",
-          "ruby": "顧客[こきゃく]の個人情報[こじんじょうほう]は、すべて暗号化[あんごうか]して保存[ほぞん]しています。",
-          "fr": "Toutes les données personnelles des clients sont conservées sous forme chiffrée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.seitaininshou",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "生体認証",
-      "ruby": "生体認証[せいたいにんしょう]",
-      "fr": "authentification biométrique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "指紋や顔を使う生体認証が、スマートフォンで普及しました。",
-          "ruby": "指紋[しもん]や顔[かお]を使[つか]う生体認証[せいたいにんしょう]が、スマートフォンで普及[ふきゅう]しました。",
-          "fr": "L'authentification biométrique par empreinte ou par reconnaissance faciale s'est généralisée sur les téléphones."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.zeijakusei",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "脆弱性",
-      "ruby": "脆弱性[ぜいじゃくせい]",
-      "fr": "vulnérabilité, faille (de sécurité)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ソフトウェアの脆弱性を突いた攻撃で、大量の情報が盗まれました。",
-          "ruby": "ソフトウェアの脆弱性[ぜいじゃくせい]を突[つ]いた攻撃[こうげき]で、大量[たいりょう]の情報[じょうほう]が盗[ぬす]まれました。",
-          "fr": "Une attaque exploitant une faille logicielle a permis de voler quantité de données."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.jouchousei",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "冗長性",
-      "ruby": "冗長性[じょうちょうせい]",
-      "fr": "redondance (sécurité d'un système)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "予備の回線を設けて、システムに冗長性を持たせます。",
-          "ruby": "予備[よび]の回線[かいせん]を設[もう]けて、システムに冗長性[じょうちょうせい]を持[も]たせます。",
-          "fr": "On dote le système d'une redondance en prévoyant une ligne de secours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.shinsougakushuu",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "深層学習",
-      "ruby": "深層学習[しんそうがくしゅう]",
-      "fr": "apprentissage profond",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "深層学習の登場によって、画像認識の精度が大幅に向上しました。",
-          "ruby": "深層学習[しんそうがくしゅう]の登場[とうじょう]によって、画像認識[がぞうにんしき]の精度[せいど]が大幅[おおはば]に向上[こうじょう]しました。",
-          "fr": "L'arrivée de l'apprentissage profond a considérablement amélioré la précision de la reconnaissance d'images."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.shizengengoshori",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "自然言語処理",
-      "ruby": "自然言語処理[しぜんげんごしょり]",
-      "fr": "traitement automatique des langues",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "機械翻訳は、自然言語処理の代表的な応用例です。",
-          "ruby": "機械翻訳[きかいほんやく]は、自然言語処理[しぜんげんごしょり]の代表的[だいひょうてき]な応用例[おうようれい]です。",
-          "fr": "La traduction automatique est une application emblématique du traitement automatique des langues."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kagakushuu",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "過学習",
-      "ruby": "過学習[かがくしゅう]",
-      "fr": "surapprentissage (d'un modèle statistique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "過学習が起きると、未知のデータをうまく予測できなくなります。",
-          "ruby": "過学習[かがくしゅう]が起[お]きると、未知[みち]のデータをうまく予測[よそく]できなくなります。",
-          "fr": "En cas de surapprentissage, le modèle ne parvient plus à bien prédire des données inconnues."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.enkakusousasuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "遠隔操作する",
-      "ruby": "遠隔操作[えんかくそうさ]する",
-      "fr": "commander à distance, téléopérer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "人が近づけない場所のロボットを、離れた部屋から遠隔操作します。",
-          "ruby": "人[ひと]が近[ちか]づけない場所[ばしょ]のロボットを、離[はな]れた部屋[へや]から遠隔操作[えんかくそうさ]します。",
-          "fr": "On commande depuis une autre pièce un robot placé là où l'homme ne peut approcher."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.seishikidou",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "静止軌道",
-      "ruby": "静止軌道[せいしきどう]",
-      "fr": "orbite géostationnaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "気象衛星「ひまわり」は、赤道上空の静止軌道を回っています。",
-          "ruby": "気象衛星[きしょうえいせい]「ひまわり」は、赤道上空[せきどうじょうくう]の静止軌道[せいしきどう]を回[まわ]っています。",
-          "fr": "Le satellite météorologique Himawari est placé en orbite géostationnaire au-dessus de l'équateur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.menshinkouzou",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "免震構造",
-      "ruby": "免震構造[めんしんこうぞう]",
-      "fr": "structure parasismique à isolation de la base",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "免震構造の建物には、地面の揺れが直接伝わりにくいです。",
-          "ruby": "免震構造[めんしんこうぞう]の建物[たてもの]には、地面[じめん]の揺[ゆ]れが直接[ちょくせつ]伝[つた]わりにくいです。",
-          "fr": "Dans un bâtiment à isolation parasismique, les secousses du sol se transmettent moins directement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.tekkinkonkuriito",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "鉄筋コンクリート",
-      "ruby": "鉄筋[てっきん]コンクリート",
-      "fr": "béton armé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この学校は、鉄筋コンクリートの四階建てです。",
-          "ruby": "この学校[がっこう]は、鉄筋[てっきん]コンクリートの四階建[よんかいだ]てです。",
-          "fr": "Cette école est un bâtiment de trois étages en béton armé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kussakusuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "掘削する",
-      "ruby": "掘削[くっさく]する",
-      "fr": "creuser, forer, excaver",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "巨大な機械で、地下のトンネルを掘削しています。",
-          "ruby": "巨大[きょだい]な機械[きかい]で、地下[ちか]のトンネルを掘削[くっさく]しています。",
-          "fr": "Un engin gigantesque creuse un tunnel souterrain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.shunsetsusuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "浚渫する",
-      "ruby": "浚渫[しゅんせつ]する",
-      "fr": "draguer (un fond)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "大型船が入れるように、港の底を浚渫しました。",
-          "ruby": "大型船[おおがたせん]が入[はい]れるように、港[みなと]の底[そこ]を浚渫[しゅんせつ]しました。",
-          "fr": "On a dragué le fond du port afin que les gros navires puissent y entrer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.jibanchinka",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "地盤沈下",
-      "ruby": "地盤沈下[じばんちんか]",
-      "fr": "affaissement de terrain ; déclin (d'une région)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "地下水のくみ上げすぎで、地盤沈下が起きました。",
-          "ruby": "地下水[ちかすい]のくみ上[あ]げすぎで、地盤沈下[じばんちんか]が起[お]きました。",
-          "fr": "Le pompage excessif des eaux souterraines a provoqué un affaissement du sol."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kangaisuru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "灌漑する",
-      "ruby": "灌漑[かんがい]する",
-      "fr": "irriguer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "乾燥した土地を灌漑して、小麦を育てています。",
-          "ruby": "乾燥[かんそう]した土地[とち]を灌漑[かんがい]して、小麦[こむぎ]を育[そだ]てています。",
-          "fr": "On cultive du blé en irriguant des terres arides."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.yousuihatsuden",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "揚水発電",
-      "ruby": "揚水発電[ようすいはつでん]",
-      "fr": "pompage-turbinage (hydroélectricité)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "揚水発電は、余った電力で水を高い所にくみ上げておく仕組みです。",
-          "ruby": "揚水発電[ようすいはつでん]は、余[あま]った電力[でんりょく]で水[みず]を高[たか]い所[ところ]にくみ上[あ]げておく仕組[しく]みです。",
-          "fr": "Le pompage-turbinage consiste à remonter de l'eau en hauteur grâce au surplus d'électricité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.youjoufuuryokuhatsuden",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "洋上風力発電",
-      "ruby": "洋上風力発電[ようじょうふうりょくはつでん]",
-      "fr": "éolien en mer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海に囲まれた国では、洋上風力発電への期待が高まっています。",
-          "ruby": "海[うみ]に囲[かこ]まれた国[くに]では、洋上風力発電[ようじょうふうりょくはつでん]への期待[きたい]が高[たか]まっています。",
-          "fr": "Dans les pays entourés par la mer, l'éolien en mer suscite de plus en plus d'espoirs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.roshinyouyuu",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "炉心溶融",
-      "ruby": "炉心溶融[ろしんようゆう]",
-      "fr": "fusion du cœur (d'un réacteur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冷却できなくなった原子炉で、炉心溶融が起こりました。",
-          "ruby": "冷却[れいきゃく]できなくなった原子炉[げんしろ]で、炉心溶融[ろしんようゆう]が起[お]こりました。",
-          "fr": "Une fusion du cœur s'est produite dans le réacteur, privé de refroidissement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.seizoubutsusekinin",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "製造物責任",
-      "ruby": "製造物責任[せいぞうぶつせきにん]",
-      "fr": "responsabilité du fait des produits défectueux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "製品の欠陥でけがをした客が、製造物責任を問う訴えを起こしました。",
-          "ruby": "製品[せいひん]の欠陥[けっかん]でけがをした客[きゃく]が、製造物責任[せいぞうぶつせきにん]を問[と]う訴[うった]えを起[お]こしました。",
-          "fr": "Un client blessé par un produit défectueux a intenté une action en responsabilité contre le fabricant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.shiyousho",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "仕様書",
-      "ruby": "仕様書[しようしょ]",
-      "fr": "cahier des charges, fiche technique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "仕様書に書かれた条件を満たさない製品は、納入できません。",
-          "ruby": "仕様書[しようしょ]に書[か]かれた条件[じょうけん]を満[み]たさない製品[せいひん]は、納入[のうにゅう]できません。",
-          "fr": "Un produit non conforme au cahier des charges ne peut être livré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.gokansei",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "互換性",
-      "ruby": "互換性[ごかんせい]",
-      "fr": "compatibilité, interchangeabilité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新しい機種は、古い周辺機器との互換性がありません。",
-          "ruby": "新[あたら]しい機種[きしゅ]は、古[ふる]い周辺機器[しゅうへんきき]との互換性[ごかんせい]がありません。",
-          "fr": "Le nouveau modèle n'est pas compatible avec les anciens périphériques."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.hanyousei",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "汎用性",
-      "ruby": "汎用性[はんようせい]",
-      "fr": "polyvalence, adaptabilité à divers usages",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この工具は汎用性が高く、様々な作業に使えます。",
-          "ruby": "この工具[こうぐ]は汎用性[はんようせい]が高[たか]く、様々[さまざま]な作業[さぎょう]に使[つか]えます。",
-          "fr": "Très polyvalent, cet outil sert à toutes sortes de travaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.machikouba",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "町工場",
-      "ruby": "町工場[まちこうば]",
-      "fr": "petit atelier industriel de quartier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "宇宙開発に使われる部品を、小さな町工場が作っています。",
-          "ruby": "宇宙開発[うちゅうかいはつ]に使[つか]われる部品[ぶひん]を、小[ちい]さな町工場[まちこうば]が作[つく]っています。",
-          "fr": "Un petit atelier de quartier fabrique des pièces destinées au spatial."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.kyoukyuumou",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "供給網",
-      "ruby": "供給網[きょうきゅうもう]",
-      "fr": "chaîne d'approvisionnement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海外の工場が止まり、自動車の供給網が混乱しました。",
-          "ruby": "海外[かいがい]の工場[こうじょう]が止[と]まり、自動車[じどうしゃ]の供給網[きょうきゅうもう]が混乱[こんらん]しました。",
-          "fr": "L'arrêt d'usines à l'étranger a désorganisé la chaîne d'approvisionnement automobile."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.sokuryou",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "測量",
-      "ruby": "測量[そくりょう]",
-      "fr": "arpentage, levé topographique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "伊能忠敬は、日本各地の測量を行って正確な地図を作りました。",
-          "ruby": "伊能忠敬[いのうただたか]は、日本各地[にほんかくち]の測量[そくりょう]を行[おこな]って正確[せいかく]な地図[ちず]を作[つく]りました。",
-          "fr": "Inō Tadataka a effectué des levés dans tout le Japon et dressé une carte précise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.technologie-et-industrie-specialisees.suriawaseru",
-      "level": "C2",
-      "tags": [
-        "theme:technologie-et-industrie-specialisees"
-      ],
-      "text": "擦り合わせる",
-      "ruby": "擦[す]り合[あ]わせる",
-      "fr": "harmoniser, ajuster (points de vue, pièces)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会議の前に、関係部署の意見を擦り合わせておきます。",
-          "ruby": "会議[かいぎ]の前[まえ]に、関係部署[かんけいぶしょ]の意見[いけん]を擦[す]り合[あ]わせておきます。",
-          "fr": "Avant la réunion, nous harmonisons les points de vue des services concernés."
-        }
-      ]
-    }
+  "level": "C2",
+  "tags": [
+   "theme:technologie-et-industrie-specialisees"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées C2 (japonais standard). C2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.shuusekikairo",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "集積回路",
+   "ruby": "集積回路[しゅうせきかいろ]",
+   "fr": "circuit intégré",
+   "en": "integrated circuit",
+   "es": "circuito integrado",
+   "de": "integrierter Schaltkreis",
+   "it": "circuito integrato",
+   "ru": "интегральная схема",
+   "pl": "układ scalony",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "集積回路の発明によって、電子機器は飛躍的に小型化しました。",
+     "ruby": "集積回路[しゅうせきかいろ]の発明[はつめい]によって、電子機器[でんしきき]は飛躍的[ひやくてき]に小型化[こがたか]しました。",
+     "fr": "L'invention du circuit intégré a permis une miniaturisation spectaculaire des appareils électroniques.",
+     "en": "The invention of the integrated circuit led to a dramatic miniaturization of electronic devices.",
+     "es": "La invención del circuito integrado permitió una miniaturización espectacular de los aparatos electrónicos.",
+     "de": "Die Erfindung des integrierten Schaltkreises ermöglichte eine enorme Miniaturisierung elektronischer Geräte.",
+     "it": "L'invenzione del circuito integrato ha permesso una spettacolare miniaturizzazione dei dispositivi elettronici.",
+     "ru": "Изобретение интегральной схемы позволило стремительно уменьшить размеры электронных устройств.",
+     "pl": "Wynalezienie układu scalonego pozwoliło na ogromną miniaturyzację urządzeń elektronicznych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.budomari",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "歩留まり",
+   "ruby": "歩留[ぶど]まり",
+   "fr": "rendement de production (part de produits conformes)",
+   "en": "production yield (share of conforming products)",
+   "es": "rendimiento de producción (proporción de piezas conformes)",
+   "de": "Ausbeute (Anteil einwandfreier Produkte)",
+   "it": "resa produttiva (quota di prodotti conformi)",
+   "ru": "выход годной продукции (доля изделий без брака)",
+   "pl": "wydajność produkcji (odsetek zgodnych wyrobów)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "歩留まりが悪いと、一個当たりの製造コストが上がります。",
+     "ruby": "歩留[ぶど]まりが悪[わる]いと、一個当[いっこあ]たりの製造[せいぞう]コストが上[あ]がります。",
+     "fr": "Quand le taux de pièces conformes est faible, le coût de fabrication unitaire augmente.",
+     "en": "When the yield is low, the manufacturing cost per unit goes up.",
+     "es": "Cuando la tasa de piezas conformes es baja, el coste de fabricación por unidad aumenta.",
+     "de": "Bei niedriger Ausbeute steigen die Fertigungskosten pro Stück.",
+     "it": "Quando la percentuale di pezzi conformi è bassa, il costo di fabbricazione unitario aumenta.",
+     "ru": "Когда выход годных деталей низок, себестоимость единицы продукции растёт.",
+     "pl": "Gdy odsetek zgodnych elementów jest niski, rośnie jednostkowy koszt produkcji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.naiseikasuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "内製化する",
+   "ruby": "内製化[ないせいか]する",
+   "fr": "internaliser (une production)",
+   "en": "to bring (production) in-house",
+   "es": "internalizar (una producción)",
+   "de": "(eine Produktion) ins eigene Haus holen",
+   "it": "internalizzare (una produzione)",
+   "ru": "перевести (производство) на собственные мощности",
+   "pl": "przenosić do produkcji własnej (insourcing)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "外部に委託していた部品の製造を、来年から内製化します。",
+     "ruby": "外部[がいぶ]に委託[いたく]していた部品[ぶひん]の製造[せいぞう]を、来年[らいねん]から内製化[ないせいか]します。",
+     "fr": "À partir de l'an prochain, nous internaliserons la fabrication de pièces jusqu'ici sous-traitée.",
+     "en": "Starting next year, we will bring in-house the manufacture of parts that had been outsourced.",
+     "es": "A partir del año que viene, internalizaremos la fabricación de piezas que hasta ahora se subcontrataba.",
+     "de": "Ab nächstem Jahr holen wir die bisher ausgelagerte Teilefertigung ins eigene Haus.",
+     "it": "Dal prossimo anno internalizzeremo la fabbricazione di pezzi finora in subappalto.",
+     "ru": "Со следующего года мы будем сами производить детали, которые раньше отдавали на аутсорсинг.",
+     "pl": "Od przyszłego roku przeniesiemy do własnej produkcji wytwarzanie części dotychczas zlecanych na zewnątrz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.ryousansuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "量産する",
+   "ruby": "量産[りょうさん]する",
+   "fr": "produire en série",
+   "en": "to mass-produce",
+   "es": "producir en serie",
+   "de": "in Serie produzieren",
+   "it": "produrre in serie",
+   "ru": "запускать в серийное производство",
+   "pl": "produkować masowo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "試験に合格した新型の電池を、秋から量産する計画です。",
+     "ruby": "試験[しけん]に合格[ごうかく]した新型[しんがた]の電池[でんち]を、秋[あき]から量産[りょうさん]する計画[けいかく]です。",
+     "fr": "Il est prévu de produire en série dès l'automne la nouvelle batterie, qui a passé les tests avec succès.",
+     "en": "The new battery, which passed testing, is planned to go into mass production this fall.",
+     "es": "Está previsto fabricar en serie desde el otoño la nueva batería, que superó con éxito las pruebas.",
+     "de": "Der neue Akku, der die Tests bestanden hat, soll ab Herbst in Serie produziert werden.",
+     "it": "È previsto di produrre in serie già dall'autunno la nuova batteria, che ha superato con successo i test.",
+     "ru": "Новую аккумуляторную батарею, прошедшую испытания, планируется запустить в серийное производство с осени.",
+     "pl": "Planuje się, że od jesieni ruszy masowa produkcja nowej baterii, która pomyślnie przeszła testy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kanagata",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "金型",
+   "ruby": "金型[かながた]",
+   "fr": "moule métallique, matrice",
+   "en": "metal mold, die",
+   "es": "molde metálico, matriz",
+   "de": "Metallform, Gussform",
+   "it": "stampo metallico, matrice",
+   "ru": "металлическая форма, пресс-форма",
+   "pl": "forma metalowa, matryca",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "溶けた樹脂を金型に流し込んで、部品を成形します。",
+     "ruby": "溶[と]けた樹脂[じゅし]を金型[かながた]に流[なが]し込[こ]んで、部品[ぶひん]を成形[せいけい]します。",
+     "fr": "On forme les pièces en coulant de la résine fondue dans un moule métallique.",
+     "en": "Parts are formed by pouring molten resin into a metal mold.",
+     "es": "Las piezas se forman vertiendo resina fundida en un molde metálico.",
+     "de": "Die Teile werden geformt, indem man geschmolzenes Harz in eine Metallform gießt.",
+     "it": "I pezzi si formano versando resina fusa in uno stampo metallico.",
+     "ru": "Детали формируют, заливая расплавленную смолу в металлическую форму.",
+     "pl": "Części formuje się, wlewając stopioną żywicę do formy metalowej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.imono",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "鋳物",
+   "ruby": "鋳物[いもの]",
+   "fr": "fonte, objet en métal moulé",
+   "en": "casting, cast metal object",
+   "es": "fundición, objeto de metal fundido",
+   "de": "Gusseisenware, gegossener Metallgegenstand",
+   "it": "ghisa, oggetto in metallo fuso",
+   "ru": "литьё, литое металлическое изделие",
+   "pl": "odlew, przedmiot odlewany z metalu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "南部鉄器は、岩手県で作られる鋳物です。",
+     "ruby": "南部鉄器[なんぶてっき]は、岩手県[いわてけん]で作[つく]られる鋳物[いもの]です。",
+     "fr": "Les objets en fonte de Nanbu sont fabriqués dans la préfecture d'Iwate.",
+     "en": "Nanbu ironware is cast ironware made in Iwate Prefecture.",
+     "es": "Los objetos de hierro fundido de Nanbu se fabrican en la prefectura de Iwate.",
+     "de": "Nanbu-Gusseisenwaren werden in der Präfektur Iwate hergestellt.",
+     "it": "Gli oggetti in ghisa di Nanbu sono fabbricati nella prefettura di Iwate.",
+     "ru": "Литые изделия Nanbu делают в префектуре Иватэ.",
+     "pl": "Wyroby żeliwne Nanbu to odlewy produkowane w prefekturze Iwate."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.tanzousuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "鍛造する",
+   "ruby": "鍛造[たんぞう]する",
+   "fr": "forger (industrie)",
+   "en": "to forge (industry)",
+   "es": "forjar (industria)",
+   "de": "schmieden (Industrie)",
+   "it": "forgiare (industria)",
+   "ru": "ковать (промышленность)",
+   "pl": "kuć (przemysł)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "金属を鍛造すると、内部の組織が緻密になります。",
+     "ruby": "金属[きんぞく]を鍛造[たんぞう]すると、内部[ないぶ]の組織[そしき]が緻密[ちみつ]になります。",
+     "fr": "Forger le métal rend sa structure interne plus dense.",
+     "en": "Forging metal makes its internal structure denser.",
+     "es": "Forjar el metal hace que su estructura interna sea más densa.",
+     "de": "Durch das Schmieden von Metall wird dessen Innengefüge dichter.",
+     "it": "Forgiare il metallo rende più densa la sua struttura interna.",
+     "ru": "При ковке металла его внутренняя структура становится плотнее.",
+     "pl": "Kucie metalu zagęszcza jego strukturę wewnętrzną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.yousetsusuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "溶接する",
+   "ruby": "溶接[ようせつ]する",
+   "fr": "souder",
+   "en": "to weld",
+   "es": "soldar",
+   "de": "schweißen",
+   "it": "saldare",
+   "ru": "сваривать",
+   "pl": "spawać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "職人は、火花を散らしながら鉄板を溶接しています。",
+     "ruby": "職人[しょくにん]は、火花[ひばな]を散[ち]らしながら鉄板[てっぱん]を溶接[ようせつ]しています。",
+     "fr": "L'ouvrier soude les tôles dans une gerbe d'étincelles.",
+     "en": "The craftsman welds the steel plates, scattering sparks.",
+     "es": "El operario suelda las chapas entre una lluvia de chispas.",
+     "de": "Der Handwerker schweißt die Bleche, während die Funken sprühen.",
+     "it": "L'operaio salda le lamiere in un getto di scintille.",
+     "ru": "Мастер сваривает стальные листы, рассыпая искры.",
+     "pl": "Rzemieślnik spawa blachy, sypiąc wokół iskrami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.senban",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "旋盤",
+   "ruby": "旋盤[せんばん]",
+   "fr": "tour (machine-outil)",
+   "en": "lathe (machine tool)",
+   "es": "torno (máquina herramienta)",
+   "de": "Drehbank (Werkzeugmaschine)",
+   "it": "tornio (macchina utensile)",
+   "ru": "токарный станок",
+   "pl": "tokarka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "旋盤は、材料を回転させながら刃物で削る機械です。",
+     "ruby": "旋盤[せんばん]は、材料[ざいりょう]を回転[かいてん]させながら刃物[はもの]で削[けず]る機械[きかい]です。",
+     "fr": "Le tour est une machine qui usine la pièce avec un outil tranchant en la faisant tourner.",
+     "en": "A lathe is a machine that cuts material with a blade while rotating it.",
+     "es": "El torno es una máquina que mecaniza la pieza con una herramienta cortante mientras la hace girar.",
+     "de": "Eine Drehbank ist eine Maschine, die das Werkstück in Drehung versetzt und mit einem Schneidwerkzeug bearbeitet.",
+     "it": "Il tornio è una macchina che lavora il pezzo con un utensile tagliente mentre lo fa ruotare.",
+     "ru": "Токарный станок — это машина, которая обрабатывает заготовку резцом, вращая её.",
+     "pl": "Tokarka to maszyna, która obrabia materiał ostrym narzędziem, obracając go."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kenmasuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "研磨する",
+   "ruby": "研磨[けんま]する",
+   "fr": "polir, meuler",
+   "en": "to polish, grind",
+   "es": "pulir, rectificar",
+   "de": "polieren, schleifen",
+   "it": "lucidare, rettificare",
+   "ru": "полировать, шлифовать",
+   "pl": "polerować, szlifować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "レンズの表面を、滑らかになるまで研磨します。",
+     "ruby": "レンズの表面[ひょうめん]を、滑[なめ]らかになるまで研磨[けんま]します。",
+     "fr": "On polit la surface de la lentille jusqu'à ce qu'elle soit parfaitement lisse.",
+     "en": "The surface of the lens is polished until it is perfectly smooth.",
+     "es": "Se pule la superficie de la lente hasta que queda perfectamente lisa.",
+     "de": "Die Oberfläche der Linse wird geschliffen, bis sie vollkommen glatt ist.",
+     "it": "Si lucida la superficie della lente finché non è perfettamente liscia.",
+     "ru": "Поверхность линзы полируют до идеальной гладкости.",
+     "pl": "Powierzchnię soczewki poleruje się, aż będzie idealnie gładka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kinzokuhirou",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "金属疲労",
+   "ruby": "金属疲労[きんぞくひろう]",
+   "fr": "fatigue du métal",
+   "en": "metal fatigue",
+   "es": "fatiga del metal",
+   "de": "Metallermüdung",
+   "it": "fatica del metallo",
+   "ru": "усталость металла",
+   "pl": "zmęczenie metalu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "事故の原因は、翼の付け根に生じた金属疲労でした。",
+     "ruby": "事故[じこ]の原因[げんいん]は、翼[つばさ]の付[つ]け根[ね]に生[しょう]じた金属疲労[きんぞくひろう]でした。",
+     "fr": "L'accident était dû à une fatigue du métal à l'emplanture de l'aile.",
+     "en": "The cause of the accident was metal fatigue at the base of the wing.",
+     "es": "El accidente se debió a una fatiga del metal en la raíz del ala.",
+     "de": "Ursache des Unfalls war eine Metallermüdung am Flügelansatz.",
+     "it": "L'incidente era dovuto a una fatica del metallo all'attacco dell'ala.",
+     "ru": "Причиной аварии стала усталость металла в месте крепления крыла.",
+     "pl": "Przyczyną wypadku było zmęczenie metalu w miejscu mocowania skrzydła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.tansoseni",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "炭素繊維",
+   "ruby": "炭素繊維[たんそせんい]",
+   "fr": "fibre de carbone",
+   "en": "carbon fiber",
+   "es": "fibra de carbono",
+   "de": "Kohlenstofffaser, Carbonfaser",
+   "it": "fibra di carbonio",
+   "ru": "углеродное волокно",
+   "pl": "włókno węglowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "軽くて強い炭素繊維は、航空機の機体にも使われています。",
+     "ruby": "軽[かる]くて強[つよ]い炭素繊維[たんそせんい]は、航空機[こうくうき]の機体[きたい]にも使[つか]われています。",
+     "fr": "Légère et résistante, la fibre de carbone est utilisée jusque dans le fuselage des avions.",
+     "en": "Light and strong, carbon fiber is used even in aircraft fuselages.",
+     "es": "Ligera y resistente, la fibra de carbono se utiliza incluso en el fuselaje de los aviones.",
+     "de": "Leicht und stabil, wird Carbonfaser sogar im Rumpf von Flugzeugen verwendet.",
+     "it": "Leggera e resistente, la fibra di carbonio è usata perfino nella fusoliera degli aerei.",
+     "ru": "Лёгкое и прочное углеродное волокно применяют даже в фюзеляжах самолётов.",
+     "pl": "Lekkie i wytrzymałe włókno węglowe stosuje się nawet w kadłubach samolotów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kouro",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "高炉",
+   "ruby": "高炉[こうろ]",
+   "fr": "haut-fourneau",
+   "en": "blast furnace",
+   "es": "alto horno",
+   "de": "Hochofen",
+   "it": "altoforno",
+   "ru": "доменная печь",
+   "pl": "wielki piec",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "高炉では、鉄鉱石とコークスから鉄を作ります。",
+     "ruby": "高炉[こうろ]では、鉄鉱石[てっこうせき]とコークスから鉄[てつ]を作[つく]ります。",
+     "fr": "Dans un haut-fourneau, on produit de la fonte à partir de minerai de fer et de coke.",
+     "en": "In a blast furnace, iron is produced from iron ore and coke.",
+     "es": "En un alto horno se produce hierro a partir de mineral de hierro y coque.",
+     "de": "Im Hochofen wird aus Eisenerz und Koks Roheisen gewonnen.",
+     "it": "In un altoforno si produce la ghisa a partire da minerale di ferro e coke.",
+     "ru": "В доменной печи из железной руды и кокса получают чугун.",
+     "pl": "W wielkim piecu z rudy żelaza i koksu otrzymuje się surówkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.seirensuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "精錬する",
+   "ruby": "精錬[せいれん]する",
+   "fr": "affiner (un métal)",
+   "en": "to refine (a metal), smelt",
+   "es": "refinar (un metal)",
+   "de": "(ein Metall) raffinieren, verhütten",
+   "it": "raffinare (un metallo)",
+   "ru": "очищать, рафинировать (металл)",
+   "pl": "rafinować (metal)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "鉱石から取り出した銅を精錬して、純度を高めます。",
+     "ruby": "鉱石[こうせき]から取[と]り出[だ]した銅[どう]を精錬[せいれん]して、純度[じゅんど]を高[たか]めます。",
+     "fr": "On affine le cuivre extrait du minerai pour en augmenter la pureté.",
+     "en": "Copper extracted from ore is refined to increase its purity.",
+     "es": "El cobre extraído del mineral se refina para aumentar su pureza.",
+     "de": "Das aus dem Erz gewonnene Kupfer wird raffiniert, um seine Reinheit zu erhöhen.",
+     "it": "Si raffina il rame estratto dal minerale per aumentarne la purezza.",
+     "ru": "Медь, добытую из руды, рафинируют, чтобы повысить её чистоту.",
+     "pl": "Miedź wydobytą z rudy rafinuje się, aby zwiększyć jej czystość."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.seiseisuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "精製する",
+   "ruby": "精製[せいせい]する",
+   "fr": "raffiner, purifier",
+   "en": "to refine, purify",
+   "es": "refinar, purificar",
+   "de": "raffinieren, reinigen",
+   "it": "raffinare, purificare",
+   "ru": "очищать, перегонять",
+   "pl": "rafinować, oczyszczać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "原油を精製すると、ガソリンや灯油が得られます。",
+     "ruby": "原油[げんゆ]を精製[せいせい]すると、ガソリンや灯油[とうゆ]が得[え]られます。",
+     "fr": "En raffinant le pétrole brut, on obtient de l'essence et du kérosène.",
+     "en": "Refining crude oil yields gasoline and kerosene.",
+     "es": "Al refinar el petróleo crudo se obtienen gasolina y queroseno.",
+     "de": "Durch das Raffinieren von Rohöl erhält man Benzin und Kerosin.",
+     "it": "Raffinando il petrolio greggio si ottengono benzina e cherosene.",
+     "ru": "При переработке сырой нефти получают бензин и керосин.",
+     "pl": "Po rafinacji ropy naftowej otrzymuje się benzynę i naftę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.nainenkikan",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "内燃機関",
+   "ruby": "内燃機関[ないねんきかん]",
+   "fr": "moteur à combustion interne",
+   "en": "internal combustion engine",
+   "es": "motor de combustión interna",
+   "de": "Verbrennungsmotor",
+   "it": "motore a combustione interna",
+   "ru": "двигатель внутреннего сгорания",
+   "pl": "silnik spalinowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ガソリンエンジンは、代表的な内燃機関です。",
+     "ruby": "ガソリンエンジンは、代表的[だいひょうてき]な内燃機関[ないねんきかん]です。",
+     "fr": "Le moteur à essence est un exemple typique de moteur à combustion interne.",
+     "en": "The gasoline engine is a typical internal combustion engine.",
+     "es": "El motor de gasolina es un ejemplo típico de motor de combustión interna.",
+     "de": "Der Benzinmotor ist ein typisches Beispiel für einen Verbrennungsmotor.",
+     "it": "Il motore a benzina è un esempio tipico di motore a combustione interna.",
+     "ru": "Бензиновый двигатель — типичный пример двигателя внутреннего сгорания.",
+     "pl": "Silnik benzynowy jest typowym przykładem silnika spalinowego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.nenryoudenchi",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "燃料電池",
+   "ruby": "燃料電池[ねんりょうでんち]",
+   "fr": "pile à combustible",
+   "en": "fuel cell",
+   "es": "pila de combustible",
+   "de": "Brennstoffzelle",
+   "it": "cella a combustibile",
+   "ru": "топливный элемент",
+   "pl": "ogniwo paliwowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "燃料電池は、水素と酸素を反応させて電気を作ります。",
+     "ruby": "燃料電池[ねんりょうでんち]は、水素[すいそ]と酸素[さんそ]を反応[はんのう]させて電気[でんき]を作[つく]ります。",
+     "fr": "La pile à combustible produit de l'électricité en faisant réagir de l'hydrogène et de l'oxygène.",
+     "en": "A fuel cell produces electricity by making hydrogen and oxygen react.",
+     "es": "La pila de combustible produce electricidad haciendo reaccionar hidrógeno y oxígeno.",
+     "de": "Die Brennstoffzelle erzeugt Strom, indem sie Wasserstoff und Sauerstoff reagieren lässt.",
+     "it": "La cella a combustibile produce elettricità facendo reagire idrogeno e ossigeno.",
+     "ru": "Топливный элемент вырабатывает электричество, заставляя водород реагировать с кислородом.",
+     "pl": "Ogniwo paliwowe wytwarza prąd dzięki reakcji wodoru z tlenem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.henatsuki",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "変圧器",
+   "ruby": "変圧器[へんあつき]",
+   "fr": "transformateur (électrique)",
+   "en": "transformer (electrical)",
+   "es": "transformador (eléctrico)",
+   "de": "Transformator (elektrisch)",
+   "it": "trasformatore (elettrico)",
+   "ru": "трансформатор (электрический)",
+   "pl": "transformator (elektryczny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電柱の変圧器で、電圧を家庭用に下げています。",
+     "ruby": "電柱[でんちゅう]の変圧器[へんあつき]で、電圧[でんあつ]を家庭用[かていよう]に下[さ]げています。",
+     "fr": "Le transformateur du poteau électrique abaisse la tension pour l'usage domestique.",
+     "en": "The transformer on the utility pole steps the voltage down for household use.",
+     "es": "El transformador del poste eléctrico reduce la tensión para el uso doméstico.",
+     "de": "Der Transformator am Strommast senkt die Spannung für den Hausgebrauch.",
+     "it": "Il trasformatore sul palo della luce abbassa la tensione per l'uso domestico.",
+     "ru": "Трансформатор на электрическом столбе понижает напряжение для бытового использования.",
+     "pl": "Transformator na słupie energetycznym obniża napięcie do użytku domowego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.denjiyuudou",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "電磁誘導",
+   "ruby": "電磁誘導[でんじゆうどう]",
+   "fr": "induction électromagnétique",
+   "en": "electromagnetic induction",
+   "es": "inducción electromagnética",
+   "de": "elektromagnetische Induktion",
+   "it": "induzione elettromagnetica",
+   "ru": "электромагнитная индукция",
+   "pl": "indukcja elektromagnetyczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "発電機は、電磁誘導の原理を利用しています。",
+     "ruby": "発電機[はつでんき]は、電磁誘導[でんじゆうどう]の原理[げんり]を利用[りよう]しています。",
+     "fr": "Les générateurs exploitent le principe de l'induction électromagnétique.",
+     "en": "Generators make use of the principle of electromagnetic induction.",
+     "es": "Los generadores aprovechan el principio de la inducción electromagnética.",
+     "de": "Generatoren nutzen das Prinzip der elektromagnetischen Induktion.",
+     "it": "I generatori sfruttano il principio dell'induzione elettromagnetica.",
+     "ru": "Генераторы используют принцип электромагнитной индукции.",
+     "pl": "Generatory wykorzystują zasadę indukcji elektromagnetycznej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.angoukasuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "暗号化する",
+   "ruby": "暗号化[あんごうか]する",
+   "fr": "chiffrer, crypter",
+   "en": "to encrypt",
+   "es": "cifrar, encriptar",
+   "de": "verschlüsseln",
+   "it": "cifrare, criptare",
+   "ru": "шифровать",
+   "pl": "szyfrować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "顧客の個人情報は、すべて暗号化して保存しています。",
+     "ruby": "顧客[こきゃく]の個人情報[こじんじょうほう]は、すべて暗号化[あんごうか]して保存[ほぞん]しています。",
+     "fr": "Toutes les données personnelles des clients sont conservées sous forme chiffrée.",
+     "en": "All customers' personal information is stored in encrypted form.",
+     "es": "Todos los datos personales de los clientes se conservan cifrados.",
+     "de": "Alle persönlichen Daten der Kunden werden verschlüsselt gespeichert.",
+     "it": "Tutti i dati personali dei clienti sono conservati in forma cifrata.",
+     "ru": "Все личные данные клиентов хранятся в зашифрованном виде.",
+     "pl": "Wszystkie dane osobowe klientów przechowujemy w postaci zaszyfrowanej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.seitaininshou",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "生体認証",
+   "ruby": "生体認証[せいたいにんしょう]",
+   "fr": "authentification biométrique",
+   "en": "biometric authentication",
+   "es": "autenticación biométrica",
+   "de": "biometrische Authentifizierung",
+   "it": "autenticazione biometrica",
+   "ru": "биометрическая аутентификация",
+   "pl": "uwierzytelnianie biometryczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "指紋や顔を使う生体認証が、スマートフォンで普及しました。",
+     "ruby": "指紋[しもん]や顔[かお]を使[つか]う生体認証[せいたいにんしょう]が、スマートフォンで普及[ふきゅう]しました。",
+     "fr": "L'authentification biométrique par empreinte ou par reconnaissance faciale s'est généralisée sur les téléphones.",
+     "en": "Biometric authentication using fingerprints or faces has become widespread on smartphones.",
+     "es": "La autenticación biométrica mediante huella dactilar o reconocimiento facial se ha generalizado en los teléfonos.",
+     "de": "Die biometrische Authentifizierung per Fingerabdruck oder Gesichtserkennung hat sich bei Smartphones durchgesetzt.",
+     "it": "L'autenticazione biometrica tramite impronta o riconoscimento facciale si è diffusa sugli smartphone.",
+     "ru": "Биометрическая аутентификация по отпечатку пальца или лицу получила распространение на смартфонах.",
+     "pl": "Uwierzytelnianie biometryczne za pomocą odcisku palca lub twarzy upowszechniło się w smartfonach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.zeijakusei",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "脆弱性",
+   "ruby": "脆弱性[ぜいじゃくせい]",
+   "fr": "vulnérabilité, faille (de sécurité)",
+   "en": "vulnerability (security)",
+   "es": "vulnerabilidad, fallo (de seguridad)",
+   "de": "Schwachstelle, Sicherheitslücke",
+   "it": "vulnerabilità (di sicurezza)",
+   "ru": "уязвимость (в системе безопасности)",
+   "pl": "podatność, luka (w zabezpieczeniach)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ソフトウェアの脆弱性を突いた攻撃で、大量の情報が盗まれました。",
+     "ruby": "ソフトウェアの脆弱性[ぜいじゃくせい]を突[つ]いた攻撃[こうげき]で、大量[たいりょう]の情報[じょうほう]が盗[ぬす]まれました。",
+     "fr": "Une attaque exploitant une faille logicielle a permis de voler quantité de données.",
+     "en": "An attack exploiting a software vulnerability led to the theft of a large amount of data.",
+     "es": "Un ataque que explotó una vulnerabilidad del software permitió robar una enorme cantidad de datos.",
+     "de": "Ein Angriff, der eine Softwareschwachstelle ausnutzte, ermöglichte den Diebstahl zahlreicher Daten.",
+     "it": "Un attacco che sfruttava una vulnerabilità del software ha permesso di rubare una grande quantità di dati.",
+     "ru": "Атака, использовавшая уязвимость программного обеспечения, привела к краже большого объёма данных.",
+     "pl": "Atak wykorzystujący lukę w oprogramowaniu doprowadził do kradzieży ogromnej ilości danych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.jouchousei",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "冗長性",
+   "ruby": "冗長性[じょうちょうせい]",
+   "fr": "redondance (sécurité d'un système)",
+   "en": "redundancy (system reliability)",
+   "es": "redundancia (seguridad de un sistema)",
+   "de": "Redundanz (Systemsicherheit)",
+   "it": "ridondanza (sicurezza di un sistema)",
+   "ru": "избыточность (надёжность системы)",
+   "pl": "redundancja (bezpieczeństwo systemu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "予備の回線を設けて、システムに冗長性を持たせます。",
+     "ruby": "予備[よび]の回線[かいせん]を設[もう]けて、システムに冗長性[じょうちょうせい]を持[も]たせます。",
+     "fr": "On dote le système d'une redondance en prévoyant une ligne de secours.",
+     "en": "The system is given redundancy by providing a backup line.",
+     "es": "Se dota al sistema de redundancia previendo una línea de respaldo.",
+     "de": "Man stattet das System mit Redundanz aus, indem man eine Ersatzleitung vorsieht.",
+     "it": "Si dota il sistema di ridondanza prevedendo una linea di riserva.",
+     "ru": "Систему наделяют избыточностью, предусматривая резервную линию связи.",
+     "pl": "Zapewnia się systemowi redundancję, przewidując zapasowe łącze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.shinsougakushuu",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "深層学習",
+   "ruby": "深層学習[しんそうがくしゅう]",
+   "fr": "apprentissage profond",
+   "en": "deep learning",
+   "es": "aprendizaje profundo",
+   "de": "Deep Learning, tiefes Lernen",
+   "it": "apprendimento profondo",
+   "ru": "глубокое обучение",
+   "pl": "głębokie uczenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "深層学習の登場によって、画像認識の精度が大幅に向上しました。",
+     "ruby": "深層学習[しんそうがくしゅう]の登場[とうじょう]によって、画像認識[がぞうにんしき]の精度[せいど]が大幅[おおはば]に向上[こうじょう]しました。",
+     "fr": "L'arrivée de l'apprentissage profond a considérablement amélioré la précision de la reconnaissance d'images.",
+     "en": "The advent of deep learning has greatly improved the accuracy of image recognition.",
+     "es": "La llegada del aprendizaje profundo mejoró considerablemente la precisión del reconocimiento de imágenes.",
+     "de": "Mit dem Aufkommen des Deep Learning hat sich die Genauigkeit der Bilderkennung erheblich verbessert.",
+     "it": "L'arrivo del deep learning ha migliorato notevolmente la precisione del riconoscimento delle immagini.",
+     "ru": "С появлением глубокого обучения точность распознавания изображений значительно повысилась.",
+     "pl": "Pojawienie się głębokiego uczenia znacznie poprawiło dokładność rozpoznawania obrazów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.shizengengoshori",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "自然言語処理",
+   "ruby": "自然言語処理[しぜんげんごしょり]",
+   "fr": "traitement automatique des langues",
+   "en": "natural language processing",
+   "es": "procesamiento del lenguaje natural",
+   "de": "maschinelle Sprachverarbeitung",
+   "it": "elaborazione del linguaggio naturale",
+   "ru": "обработка естественного языка",
+   "pl": "przetwarzanie języka naturalnego",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "機械翻訳は、自然言語処理の代表的な応用例です。",
+     "ruby": "機械翻訳[きかいほんやく]は、自然言語処理[しぜんげんごしょり]の代表的[だいひょうてき]な応用例[おうようれい]です。",
+     "fr": "La traduction automatique est une application emblématique du traitement automatique des langues.",
+     "en": "Machine translation is a representative application of natural language processing.",
+     "es": "La traducción automática es una aplicación emblemática del procesamiento del lenguaje natural.",
+     "de": "Die maschinelle Übersetzung ist eine typische Anwendung der maschinellen Sprachverarbeitung.",
+     "it": "La traduzione automatica è un'applicazione emblematica dell'elaborazione del linguaggio naturale.",
+     "ru": "Машинный перевод — типичный пример применения обработки естественного языка.",
+     "pl": "Tłumaczenie maszynowe jest reprezentatywnym zastosowaniem przetwarzania języka naturalnego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kagakushuu",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "過学習",
+   "ruby": "過学習[かがくしゅう]",
+   "fr": "surapprentissage (d'un modèle statistique)",
+   "en": "overfitting (of a statistical model)",
+   "es": "sobreajuste (de un modelo estadístico)",
+   "de": "Überanpassung (eines statistischen Modells)",
+   "it": "overfitting (di un modello statistico)",
+   "ru": "переобучение (статистической модели)",
+   "pl": "nadmierne dopasowanie (modelu statystycznego)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "過学習が起きると、未知のデータをうまく予測できなくなります。",
+     "ruby": "過学習[かがくしゅう]が起[お]きると、未知[みち]のデータをうまく予測[よそく]できなくなります。",
+     "fr": "En cas de surapprentissage, le modèle ne parvient plus à bien prédire des données inconnues.",
+     "en": "When overfitting occurs, the model can no longer predict unseen data well.",
+     "es": "Cuando se produce sobreajuste, el modelo ya no logra predecir bien datos desconocidos.",
+     "de": "Bei Überanpassung kann das Modell unbekannte Daten nicht mehr gut vorhersagen.",
+     "it": "In caso di overfitting, il modello non riesce più a prevedere bene dati sconosciuti.",
+     "ru": "При переобучении модель перестаёт хорошо предсказывать неизвестные данные.",
+     "pl": "Gdy dochodzi do nadmiernego dopasowania, model nie potrafi dobrze przewidywać nieznanych danych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.enkakusousasuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "遠隔操作する",
+   "ruby": "遠隔操作[えんかくそうさ]する",
+   "fr": "commander à distance, téléopérer",
+   "en": "to operate remotely",
+   "es": "controlar a distancia, teleoperar",
+   "de": "fernsteuern, fernbedienen",
+   "it": "comandare a distanza, teleoperare",
+   "ru": "управлять дистанционно",
+   "pl": "sterować zdalnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "人が近づけない場所のロボットを、離れた部屋から遠隔操作します。",
+     "ruby": "人[ひと]が近[ちか]づけない場所[ばしょ]のロボットを、離[はな]れた部屋[へや]から遠隔操作[えんかくそうさ]します。",
+     "fr": "On commande depuis une autre pièce un robot placé là où l'homme ne peut approcher.",
+     "en": "A robot in a place people cannot approach is operated remotely from a room far away.",
+     "es": "Un robot situado donde las personas no pueden acercarse se controla a distancia desde otra sala.",
+     "de": "Von einem anderen Raum aus steuert man einen Roboter fern, der an einem für Menschen unzugänglichen Ort steht.",
+     "it": "Si comanda da un'altra stanza un robot posto dove l'uomo non può avvicinarsi.",
+     "ru": "Робота в месте, куда не может подойти человек, управляют дистанционно из соседнего помещения.",
+     "pl": "Robotem umieszczonym tam, gdzie człowiek nie może się zbliżyć, steruje się zdalnie z innego pomieszczenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.seishikidou",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "静止軌道",
+   "ruby": "静止軌道[せいしきどう]",
+   "fr": "orbite géostationnaire",
+   "en": "geostationary orbit",
+   "es": "órbita geoestacionaria",
+   "de": "geostationäre Umlaufbahn",
+   "it": "orbita geostazionaria",
+   "ru": "геостационарная орбита",
+   "pl": "orbita geostacjonarna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "気象衛星「ひまわり」は、赤道上空の静止軌道を回っています。",
+     "ruby": "気象衛星[きしょうえいせい]「ひまわり」は、赤道上空[せきどうじょうくう]の静止軌道[せいしきどう]を回[まわ]っています。",
+     "fr": "Le satellite météorologique Himawari est placé en orbite géostationnaire au-dessus de l'équateur.",
+     "en": "The weather satellite Himawari circles in geostationary orbit above the equator.",
+     "es": "El satélite meteorológico Himawari gira en órbita geoestacionaria sobre el ecuador.",
+     "de": "Der Wettersatellit Himawari befindet sich in einer geostationären Umlaufbahn über dem Äquator.",
+     "it": "Il satellite meteorologico Himawari si trova in orbita geostazionaria sopra l'equatore.",
+     "ru": "Метеорологический спутник «Химавари» вращается на геостационарной орбите над экватором.",
+     "pl": "Satelita meteorologiczny Himawari krąży po orbicie geostacjonarnej nad równikiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.menshinkouzou",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "免震構造",
+   "ruby": "免震構造[めんしんこうぞう]",
+   "fr": "structure parasismique à isolation de la base",
+   "en": "base-isolated structure (seismic)",
+   "es": "estructura antisísmica con aislamiento de base",
+   "de": "erdbebensichere Gebäudestruktur mit Basisisolierung",
+   "it": "struttura antisismica con isolamento alla base",
+   "ru": "сейсмоизолированная конструкция",
+   "pl": "konstrukcja z izolacją sejsmiczną podstawy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "免震構造の建物には、地面の揺れが直接伝わりにくいです。",
+     "ruby": "免震構造[めんしんこうぞう]の建物[たてもの]には、地面[じめん]の揺[ゆ]れが直接[ちょくせつ]伝[つた]わりにくいです。",
+     "fr": "Dans un bâtiment à isolation parasismique, les secousses du sol se transmettent moins directement.",
+     "en": "In a base-isolated building, ground shaking is less directly transmitted.",
+     "es": "En un edificio con aislamiento sísmico, las sacudidas del suelo se transmiten con menos facilidad.",
+     "de": "Bei einem Gebäude mit Basisisolierung übertragen sich die Bodenerschütterungen weniger direkt.",
+     "it": "In un edificio con isolamento sismico, le scosse del suolo si trasmettono meno direttamente.",
+     "ru": "В зданиях с сейсмоизоляцией колебания грунта передаются хуже.",
+     "pl": "Drgania gruntu w mniejszym stopniu przenoszą się bezpośrednio na budynek o konstrukcji z izolacją sejsmiczną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.tekkinkonkuriito",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "鉄筋コンクリート",
+   "ruby": "鉄筋[てっきん]コンクリート",
+   "fr": "béton armé",
+   "en": "reinforced concrete",
+   "es": "hormigón armado",
+   "de": "Stahlbeton",
+   "it": "cemento armato",
+   "ru": "железобетон",
+   "pl": "żelbet",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この学校は、鉄筋コンクリートの四階建てです。",
+     "ruby": "この学校[がっこう]は、鉄筋[てっきん]コンクリートの四階建[よんかいだ]てです。",
+     "fr": "Cette école est un bâtiment de trois étages en béton armé.",
+     "en": "This school is a four-story reinforced concrete building.",
+     "es": "Esta escuela es un edificio de cuatro plantas de hormigón armado.",
+     "de": "Diese Schule ist ein dreistöckiges Gebäude aus Stahlbeton.",
+     "it": "Questa scuola è un edificio di quattro piani in cemento armato.",
+     "ru": "Это школа — четырёхэтажное здание из железобетона.",
+     "pl": "Ta szkoła to czterokondygnacyjny budynek żelbetowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kussakusuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "掘削する",
+   "ruby": "掘削[くっさく]する",
+   "fr": "creuser, forer, excaver",
+   "en": "to excavate, drill",
+   "es": "excavar, perforar",
+   "de": "graben, bohren, ausheben",
+   "it": "scavare, perforare",
+   "ru": "копать, бурить, проходить (породу)",
+   "pl": "kopać, drążyć, wiercić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "巨大な機械で、地下のトンネルを掘削しています。",
+     "ruby": "巨大[きょだい]な機械[きかい]で、地下[ちか]のトンネルを掘削[くっさく]しています。",
+     "fr": "Un engin gigantesque creuse un tunnel souterrain.",
+     "en": "A huge machine is excavating an underground tunnel.",
+     "es": "Una gigantesca máquina excava un túnel subterráneo.",
+     "de": "Eine riesige Maschine gräbt einen unterirdischen Tunnel.",
+     "it": "Una macchina gigantesca scava una galleria sotterranea.",
+     "ru": "Огромная машина прокладывает подземный туннель.",
+     "pl": "Gigantyczna maszyna drąży podziemny tunel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.shunsetsusuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "浚渫する",
+   "ruby": "浚渫[しゅんせつ]する",
+   "fr": "draguer (un fond)",
+   "en": "to dredge",
+   "es": "dragar (un fondo)",
+   "de": "(einen Grund) ausbaggern",
+   "it": "dragare (un fondale)",
+   "ru": "производить дноуглубительные работы",
+   "pl": "pogłębiać (dno)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "大型船が入れるように、港の底を浚渫しました。",
+     "ruby": "大型船[おおがたせん]が入[はい]れるように、港[みなと]の底[そこ]を浚渫[しゅんせつ]しました。",
+     "fr": "On a dragué le fond du port afin que les gros navires puissent y entrer.",
+     "en": "The harbor floor was dredged so that large ships could enter.",
+     "es": "Se dragó el fondo del puerto para que pudieran entrar los grandes barcos.",
+     "de": "Der Hafengrund wurde ausgebaggert, damit große Schiffe einlaufen können.",
+     "it": "Hanno dragato il fondale del porto perché potessero entrarvi le grandi navi.",
+     "ru": "Чтобы в порт могли заходить большие суда, дно порта углубили.",
+     "pl": "Pogłębiono dno portu, aby mogły do niego wpływać duże statki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.jibanchinka",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "地盤沈下",
+   "ruby": "地盤沈下[じばんちんか]",
+   "fr": "affaissement de terrain ; déclin (d'une région)",
+   "en": "land subsidence; decline (of a region)",
+   "es": "hundimiento del terreno; declive (de una región)",
+   "de": "Bodensenkung; Niedergang (einer Region)",
+   "it": "subsidenza del terreno; declino (di una regione)",
+   "ru": "просадка грунта; упадок (региона)",
+   "pl": "osiadanie gruntu; upadek (regionu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "地下水のくみ上げすぎで、地盤沈下が起きました。",
+     "ruby": "地下水[ちかすい]のくみ上[あ]げすぎで、地盤沈下[じばんちんか]が起[お]きました。",
+     "fr": "Le pompage excessif des eaux souterraines a provoqué un affaissement du sol.",
+     "en": "Excessive pumping of groundwater caused land subsidence.",
+     "es": "La extracción excesiva de aguas subterráneas provocó un hundimiento del terreno.",
+     "de": "Durch übermäßiges Abpumpen von Grundwasser kam es zu einer Bodensenkung.",
+     "it": "L'eccessivo pompaggio delle acque sotterranee ha provocato una subsidenza del suolo.",
+     "ru": "Из-за чрезмерной откачки грунтовых вод произошла просадка грунта.",
+     "pl": "Nadmierne pompowanie wód gruntowych spowodowało osiadanie gruntu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kangaisuru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "灌漑する",
+   "ruby": "灌漑[かんがい]する",
+   "fr": "irriguer",
+   "en": "to irrigate",
+   "es": "irrigar, regar",
+   "de": "bewässern",
+   "it": "irrigare",
+   "ru": "орошать",
+   "pl": "nawadniać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "乾燥した土地を灌漑して、小麦を育てています。",
+     "ruby": "乾燥[かんそう]した土地[とち]を灌漑[かんがい]して、小麦[こむぎ]を育[そだ]てています。",
+     "fr": "On cultive du blé en irriguant des terres arides.",
+     "en": "Wheat is grown by irrigating dry land.",
+     "es": "Se cultiva trigo irrigando tierras áridas.",
+     "de": "Man baut Weizen an, indem man trockenes Land bewässert.",
+     "it": "Si coltiva il grano irrigando terre aride.",
+     "ru": "Орошая засушливые земли, там выращивают пшеницу.",
+     "pl": "Uprawia się pszenicę, nawadniając suche tereny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.yousuihatsuden",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "揚水発電",
+   "ruby": "揚水発電[ようすいはつでん]",
+   "fr": "pompage-turbinage (hydroélectricité)",
+   "en": "pumped-storage hydroelectricity",
+   "es": "central hidroeléctrica de bombeo",
+   "de": "Pumpspeicherkraftwerk (Wasserkraft)",
+   "it": "pompaggio-turbinaggio (energia idroelettrica)",
+   "ru": "гидроаккумулирующая электростанция",
+   "pl": "elektrownia szczytowo-pompowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "揚水発電は、余った電力で水を高い所にくみ上げておく仕組みです。",
+     "ruby": "揚水発電[ようすいはつでん]は、余[あま]った電力[でんりょく]で水[みず]を高[たか]い所[ところ]にくみ上[あ]げておく仕組[しく]みです。",
+     "fr": "Le pompage-turbinage consiste à remonter de l'eau en hauteur grâce au surplus d'électricité.",
+     "en": "Pumped-storage hydroelectricity is a system that uses surplus electricity to pump water to a higher place.",
+     "es": "La central de bombeo consiste en subir agua a un lugar alto aprovechando la electricidad sobrante.",
+     "de": "Ein Pumpspeicherkraftwerk pumpt mithilfe überschüssigen Stroms Wasser in die Höhe.",
+     "it": "Il pompaggio-turbinaggio consiste nel portare l'acqua in quota grazie all'elettricità in eccesso.",
+     "ru": "Гидроаккумулирующая станция устроена так, что излишки электроэнергии используются для подъёма воды наверх.",
+     "pl": "Elektrownia szczytowo-pompowa polega na pompowaniu wody na wysokość za pomocą nadwyżek prądu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.youjoufuuryokuhatsuden",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "洋上風力発電",
+   "ruby": "洋上風力発電[ようじょうふうりょくはつでん]",
+   "fr": "éolien en mer",
+   "en": "offshore wind power",
+   "es": "eólica marina",
+   "de": "Offshore-Windenergie",
+   "it": "eolico offshore",
+   "ru": "морская ветроэнергетика",
+   "pl": "morska energetyka wiatrowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海に囲まれた国では、洋上風力発電への期待が高まっています。",
+     "ruby": "海[うみ]に囲[かこ]まれた国[くに]では、洋上風力発電[ようじょうふうりょくはつでん]への期待[きたい]が高[たか]まっています。",
+     "fr": "Dans les pays entourés par la mer, l'éolien en mer suscite de plus en plus d'espoirs.",
+     "en": "In countries surrounded by sea, expectations for offshore wind power are rising.",
+     "es": "En los países rodeados por el mar, la energía eólica marina despierta cada vez más esperanzas.",
+     "de": "In Ländern, die vom Meer umgeben sind, setzt man zunehmend Hoffnungen auf Offshore-Windenergie.",
+     "it": "Nei paesi circondati dal mare, l'eolico offshore suscita aspettative crescenti.",
+     "ru": "В странах, окружённых морем, растут надежды на морскую ветроэнергетику.",
+     "pl": "W krajach otoczonych morzem rośnie nadzieja związana z morską energetyką wiatrową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.roshinyouyuu",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "炉心溶融",
+   "ruby": "炉心溶融[ろしんようゆう]",
+   "fr": "fusion du cœur (d'un réacteur)",
+   "en": "core meltdown (of a reactor)",
+   "es": "fusión del núcleo (de un reactor)",
+   "de": "Kernschmelze (eines Reaktors)",
+   "it": "fusione del nocciolo (di un reattore)",
+   "ru": "расплавление активной зоны (реактора)",
+   "pl": "stopienie rdzenia (reaktora)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冷却できなくなった原子炉で、炉心溶融が起こりました。",
+     "ruby": "冷却[れいきゃく]できなくなった原子炉[げんしろ]で、炉心溶融[ろしんようゆう]が起[お]こりました。",
+     "fr": "Une fusion du cœur s'est produite dans le réacteur, privé de refroidissement.",
+     "en": "A core meltdown occurred in the reactor, which could no longer be cooled.",
+     "es": "Se produjo una fusión del núcleo en el reactor, que ya no podía refrigerarse.",
+     "de": "In dem nicht mehr kühlbaren Reaktor kam es zu einer Kernschmelze.",
+     "it": "Nel reattore, rimasto senza raffreddamento, si è verificata la fusione del nocciolo.",
+     "ru": "В реакторе, потерявшем охлаждение, произошло расплавление активной зоны.",
+     "pl": "W reaktorze pozbawionym chłodzenia doszło do stopienia rdzenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.seizoubutsusekinin",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "製造物責任",
+   "ruby": "製造物責任[せいぞうぶつせきにん]",
+   "fr": "responsabilité du fait des produits défectueux",
+   "en": "product liability",
+   "es": "responsabilidad por productos defectuosos",
+   "de": "Produkthaftung",
+   "it": "responsabilità per danno da prodotti difettosi",
+   "ru": "ответственность за вред от дефектной продукции",
+   "pl": "odpowiedzialność za produkt niebezpieczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "製品の欠陥でけがをした客が、製造物責任を問う訴えを起こしました。",
+     "ruby": "製品[せいひん]の欠陥[けっかん]でけがをした客[きゃく]が、製造物責任[せいぞうぶつせきにん]を問[と]う訴[うった]えを起[お]こしました。",
+     "fr": "Un client blessé par un produit défectueux a intenté une action en responsabilité contre le fabricant.",
+     "en": "A customer injured by a product defect filed a product liability suit.",
+     "es": "Un cliente herido por un producto defectuoso presentó una demanda por responsabilidad contra el fabricante.",
+     "de": "Ein Kunde, der durch ein fehlerhaftes Produkt verletzt wurde, hat den Hersteller auf Produkthaftung verklagt.",
+     "it": "Un cliente ferito da un prodotto difettoso ha intentato causa per responsabilità contro il produttore.",
+     "ru": "Покупатель, получивший травму из-за дефекта изделия, подал иск об ответственности производителя за вред от продукции.",
+     "pl": "Klient poszkodowany przez wadliwy produkt wniósł przeciwko producentowi pozew o odpowiedzialność za produkt."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.shiyousho",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "仕様書",
+   "ruby": "仕様書[しようしょ]",
+   "fr": "cahier des charges, fiche technique",
+   "en": "specifications, spec sheet",
+   "es": "pliego de condiciones, ficha técnica",
+   "de": "Pflichtenheft, Spezifikation",
+   "it": "capitolato, scheda tecnica",
+   "ru": "техническое задание, спецификация",
+   "pl": "specyfikacja, karta techniczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "仕様書に書かれた条件を満たさない製品は、納入できません。",
+     "ruby": "仕様書[しようしょ]に書[か]かれた条件[じょうけん]を満[み]たさない製品[せいひん]は、納入[のうにゅう]できません。",
+     "fr": "Un produit non conforme au cahier des charges ne peut être livré.",
+     "en": "A product that does not meet the conditions stated in the specifications cannot be delivered.",
+     "es": "Un producto que no cumple el pliego de condiciones no puede entregarse.",
+     "de": "Ein Produkt, das der Spezifikation nicht entspricht, darf nicht geliefert werden.",
+     "it": "Un prodotto non conforme al capitolato non può essere consegnato.",
+     "ru": "Изделие, не соответствующее условиям спецификации, не может быть поставлено.",
+     "pl": "Produktu niespełniającego warunków opisanych w specyfikacji nie można dostarczyć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.gokansei",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "互換性",
+   "ruby": "互換性[ごかんせい]",
+   "fr": "compatibilité, interchangeabilité",
+   "en": "compatibility, interchangeability",
+   "es": "compatibilidad, intercambiabilidad",
+   "de": "Kompatibilität, Austauschbarkeit",
+   "it": "compatibilità, intercambiabilità",
+   "ru": "совместимость, взаимозаменяемость",
+   "pl": "zgodność, wymienność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新しい機種は、古い周辺機器との互換性がありません。",
+     "ruby": "新[あたら]しい機種[きしゅ]は、古[ふる]い周辺機器[しゅうへんきき]との互換性[ごかんせい]がありません。",
+     "fr": "Le nouveau modèle n'est pas compatible avec les anciens périphériques.",
+     "en": "The new model is not compatible with older peripherals.",
+     "es": "El nuevo modelo no es compatible con los periféricos antiguos.",
+     "de": "Das neue Modell ist mit den alten Peripheriegeräten nicht kompatibel.",
+     "it": "Il nuovo modello non è compatibile con le vecchie periferiche.",
+     "ru": "Новая модель несовместима со старыми периферийными устройствами.",
+     "pl": "Nowy model nie jest zgodny ze starymi urządzeniami peryferyjnymi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.hanyousei",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "汎用性",
+   "ruby": "汎用性[はんようせい]",
+   "fr": "polyvalence, adaptabilité à divers usages",
+   "en": "versatility, general-purpose usability",
+   "es": "versatilidad, adaptabilidad a diversos usos",
+   "de": "Vielseitigkeit, Eignung für verschiedene Zwecke",
+   "it": "versatilità, adattabilità a usi diversi",
+   "ru": "универсальность, применимость для разных целей",
+   "pl": "uniwersalność, wszechstronność zastosowań",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この工具は汎用性が高く、様々な作業に使えます。",
+     "ruby": "この工具[こうぐ]は汎用性[はんようせい]が高[たか]く、様々[さまざま]な作業[さぎょう]に使[つか]えます。",
+     "fr": "Très polyvalent, cet outil sert à toutes sortes de travaux.",
+     "en": "This tool is very versatile and can be used for all kinds of work.",
+     "es": "Muy versátil, esta herramienta sirve para todo tipo de trabajos.",
+     "de": "Dieses Werkzeug ist sehr vielseitig und dient für alle möglichen Arbeiten.",
+     "it": "Molto versatile, questo attrezzo serve per lavori di ogni tipo.",
+     "ru": "Этот инструмент очень универсален и подходит для самых разных работ.",
+     "pl": "To narzędzie jest bardzo uniwersalne i nadaje się do różnych prac."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.machikouba",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "町工場",
+   "ruby": "町工場[まちこうば]",
+   "fr": "petit atelier industriel de quartier",
+   "en": "small neighborhood factory",
+   "es": "pequeño taller industrial de barrio",
+   "de": "kleine Handwerksfabrik im Stadtviertel",
+   "it": "piccola officina industriale di quartiere",
+   "ru": "небольшая городская мастерская (малое предприятие)",
+   "pl": "mały zakład przemysłowy w dzielnicy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "宇宙開発に使われる部品を、小さな町工場が作っています。",
+     "ruby": "宇宙開発[うちゅうかいはつ]に使[つか]われる部品[ぶひん]を、小[ちい]さな町工場[まちこうば]が作[つく]っています。",
+     "fr": "Un petit atelier de quartier fabrique des pièces destinées au spatial.",
+     "en": "A small neighborhood factory makes parts used in space development.",
+     "es": "Un pequeño taller de barrio fabrica piezas destinadas a la industria espacial.",
+     "de": "Eine kleine Fabrik im Viertel stellt Teile für die Raumfahrt her.",
+     "it": "Una piccola officina di quartiere fabbrica componenti destinati allo spazio.",
+     "ru": "Детали для космической отрасли изготавливает маленькая городская мастерская.",
+     "pl": "Mały zakład z miasteczka produkuje części wykorzystywane w eksploracji kosmosu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.kyoukyuumou",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "供給網",
+   "ruby": "供給網[きょうきゅうもう]",
+   "fr": "chaîne d'approvisionnement",
+   "en": "supply chain",
+   "es": "cadena de suministro",
+   "de": "Lieferkette",
+   "it": "catena di approvvigionamento",
+   "ru": "цепочка поставок",
+   "pl": "łańcuch dostaw",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海外の工場が止まり、自動車の供給網が混乱しました。",
+     "ruby": "海外[かいがい]の工場[こうじょう]が止[と]まり、自動車[じどうしゃ]の供給網[きょうきゅうもう]が混乱[こんらん]しました。",
+     "fr": "L'arrêt d'usines à l'étranger a désorganisé la chaîne d'approvisionnement automobile.",
+     "en": "The shutdown of factories overseas disrupted the automotive supply chain.",
+     "es": "La parada de fábricas en el extranjero desorganizó la cadena de suministro del automóvil.",
+     "de": "Der Stillstand von Fabriken im Ausland hat die Lieferkette der Autoindustrie durcheinandergebracht.",
+     "it": "Il blocco di fabbriche all'estero ha sconvolto la catena di approvvigionamento dell'automobile.",
+     "ru": "Остановка заводов за границей нарушила цепочку поставок автомобилей.",
+     "pl": "Zatrzymanie zagranicznych fabryk zdezorganizowało łańcuch dostaw branży motoryzacyjnej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.sokuryou",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "測量",
+   "ruby": "測量[そくりょう]",
+   "fr": "arpentage, levé topographique",
+   "en": "surveying",
+   "es": "agrimensura, levantamiento topográfico",
+   "de": "Vermessung, Landvermessung",
+   "it": "rilievo topografico, agrimensura",
+   "ru": "геодезическая съёмка, топографическая съёмка",
+   "pl": "pomiar geodezyjny, geodezja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "伊能忠敬は、日本各地の測量を行って正確な地図を作りました。",
+     "ruby": "伊能忠敬[いのうただたか]は、日本各地[にほんかくち]の測量[そくりょう]を行[おこな]って正確[せいかく]な地図[ちず]を作[つく]りました。",
+     "fr": "Inō Tadataka a effectué des levés dans tout le Japon et dressé une carte précise.",
+     "en": "Inō Tadataka surveyed all over Japan and made an accurate map.",
+     "es": "Inō Tadataka realizó levantamientos topográficos por todo Japón y elaboró un mapa preciso.",
+     "de": "Inō Tadataka vermaß ganz Japan und erstellte eine genaue Karte.",
+     "it": "Inō Tadataka ha effettuato rilievi in tutto il Giappone e ha disegnato una mappa precisa.",
+     "ru": "Inō Tadataka провёл съёмку по всей Японии и составил точную карту.",
+     "pl": "Inō Tadataka przeprowadził pomiary w całej Japonii i sporządził dokładną mapę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.technologie-et-industrie-specialisees.suriawaseru",
+   "level": "C2",
+   "tags": [
+    "theme:technologie-et-industrie-specialisees"
+   ],
+   "text": "擦り合わせる",
+   "ruby": "擦[す]り合[あ]わせる",
+   "fr": "harmoniser, ajuster (points de vue, pièces)",
+   "en": "to reconcile, align (views, parts)",
+   "es": "armonizar, ajustar (puntos de vista, piezas)",
+   "de": "abstimmen, aufeinander abgleichen (Standpunkte, Teile)",
+   "it": "armonizzare, conciliare (punti di vista, pezzi)",
+   "ru": "согласовывать, сверять (мнения, детали)",
+   "pl": "uzgadniać, dopasowywać (stanowiska, elementy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会議の前に、関係部署の意見を擦り合わせておきます。",
+     "ruby": "会議[かいぎ]の前[まえ]に、関係部署[かんけいぶしょ]の意見[いけん]を擦[す]り合[あ]わせておきます。",
+     "fr": "Avant la réunion, nous harmonisons les points de vue des services concernés.",
+     "en": "Before the meeting, we align the opinions of the departments concerned.",
+     "es": "Antes de la reunión, armonizamos las opiniones de los departamentos implicados.",
+     "de": "Vor der Besprechung stimmen wir die Standpunkte der beteiligten Abteilungen aufeinander ab.",
+     "it": "Prima della riunione armonizziamo i punti di vista dei reparti interessati.",
+     "ru": "Перед совещанием мы заранее согласовываем мнения заинтересованных подразделений.",
+     "pl": "Przed zebraniem uzgadniamy opinie zaangażowanych działów."
+    }
+   ]
+  }
+ ]
 }

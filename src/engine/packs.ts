@@ -13,7 +13,7 @@ export function isCardItem(item: ContentItem): item is CardItem {
 }
 
 /** Niveaux écrits mais pas encore en ligne : Léo décide de leur publication. Vider la liste d'une langue suffit à les ouvrir. */
-const NIVEAUX_RETENUS: Partial<Record<LangCode, CefrLevel[]>> = { pl: ['C1', 'C2'] }
+const NIVEAUX_RETENUS: Partial<Record<LangCode, CefrLevel[]>> = { pl: ['C1', 'C2'], ja: ['C1', 'C2'] }
 
 /** Pack retenu : il peut être installé, mais ne donne ni carte ni affichage. */
 export function estRetenu(pack: Pack): boolean {

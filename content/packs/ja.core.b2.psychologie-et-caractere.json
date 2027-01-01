@@ -1,1013 +1,1553 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.psychologie-et-caractere",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Psychologie et caractère",
-      "en": "Psychology and character"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:psychologie-et-caractere"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.psychologie-et-caractere",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Psychologie et caractère",
+   "en": "Psychology and character"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.jinkaku",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "人格",
-      "ruby": "人格[じんかく]",
-      "fr": "personnalité, caractère moral",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "子供の人格を大切にするべきです。",
-          "ruby": "子供[こども]の人格[じんかく]を大切[たいせつ]にするべきです。",
-          "fr": "Il faut respecter la personnalité de l'enfant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.honnou",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "本能",
-      "ruby": "本能[ほんのう]",
-      "fr": "instinct",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "動物は本能で危険を感じます。",
-          "ruby": "動物[どうぶつ]は本能[ほんのう]で危険[きけん]を感[かん]じます。",
-          "fr": "Les animaux sentent le danger par instinct."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.shinri",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "心理",
-      "ruby": "心理[しんり]",
-      "fr": "psychologie, état d'esprit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この広告は客の心理をうまく利用しています。",
-          "ruby": "この広告[こうこく]は客[きゃく]の心理[しんり]をうまく利用[りよう]しています。",
-          "fr": "Cette publicité exploite habilement la psychologie des clients."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.koukishin",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "好奇心",
-      "ruby": "好奇心[こうきしん]",
-      "fr": "curiosité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この子は好奇心が強くて、何でも聞きます。",
-          "ruby": "この子[こ]は好奇心[こうきしん]が強[つよ]くて、何[なん]でも聞[き]きます。",
-          "fr": "Cet enfant est très curieux et pose des questions sur tout."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.iyoku",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "意欲",
-      "ruby": "意欲[いよく]",
-      "fr": "motivation, volonté (de faire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新しい社員は仕事への意欲があります。",
-          "ruby": "新[あたら]しい社員[しゃいん]は仕事[しごと]への意欲[いよく]があります。",
-          "fr": "Le nouvel employé est motivé par son travail."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.ishi",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "意志",
-      "ruby": "意志[いし]",
-      "fr": "volonté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女は意志が強い人です。",
-          "ruby": "彼女[かのじょ]は意志[いし]が強[つよ]い人[ひと]です。",
-          "fr": "C'est une femme qui a une forte volonté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.shinchou",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "慎重",
-      "ruby": "慎重[しんちょう]",
-      "fr": "prudent, circonspect",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "大切なことなので、慎重に決めましょう。",
-          "ruby": "大切[たいせつ]なことなので、慎重[しんちょう]に決[き]めましょう。",
-          "fr": "C'est important, alors décidons avec prudence."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.reisei",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "冷静",
-      "ruby": "冷静[れいせい]",
-      "fr": "calme, qui garde son sang-froid",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "事故のときも、彼は冷静でした。",
-          "ruby": "事故[じこ]のときも、彼[かれ]は冷静[れいせい]でした。",
-          "fr": "Même au moment de l'accident, il a gardé son sang-froid."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.sotchoku",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "率直",
-      "ruby": "率直[そっちょく]",
-      "fr": "franc, direct",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "率直な意見を聞かせてください。",
-          "ruby": "率直[そっちょく]な意見[いけん]を聞[き]かせてください。",
-          "fr": "Donnez-moi votre avis en toute franchise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.kenkyo",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "謙虚",
-      "ruby": "謙虚[けんきょ]",
-      "fr": "modeste, humble",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "彼は有名になっても謙虚です。",
-          "ruby": "彼[かれ]は有名[ゆうめい]になっても謙虚[けんきょ]です。",
-          "fr": "Il reste modeste malgré sa célébrité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.seijitsu",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "誠実",
-      "ruby": "誠実[せいじつ]",
-      "fr": "sincère, honnête",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "誠実な人と結婚したいです。",
-          "ruby": "誠実[せいじつ]な人[ひと]と結婚[けっこん]したいです。",
-          "fr": "Je voudrais épouser quelqu'un de sincère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.youki",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "陽気",
-      "ruby": "陽気[ようき]",
-      "fr": "gai, jovial",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "陽気な叔父が来ると、家がにぎやかになります。",
-          "ruby": "陽気[ようき]な叔父[おじ]が来[く]ると、家[いえ]がにぎやかになります。",
-          "fr": "Quand mon oncle, toujours jovial, vient chez nous, la maison s'anime."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.yuukan",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "勇敢",
-      "ruby": "勇敢[ゆうかん]",
-      "fr": "courageux, brave",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "勇敢な若者が子供を火事から救いました。",
-          "ruby": "勇敢[ゆうかん]な若者[わかもの]が子供[こども]を火事[かじ]から救[すく]いました。",
-          "fr": "Un jeune homme courageux a sauvé un enfant d'un incendie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.okubyou",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "臆病",
-      "ruby": "臆病[おくびょう]",
-      "fr": "peureux, craintif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "うちの犬は臆病で、雷が大嫌いです。",
-          "ruby": "うちの犬[いぬ]は臆病[おくびょう]で、雷[かみなり]が大嫌[だいきら]いです。",
-          "fr": "Notre chien est peureux et déteste l'orage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.hikyou",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "卑怯",
-      "ruby": "卑怯[ひきょう]",
-      "fr": "lâche, déloyal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "うそをついて逃げるのは卑怯です。",
-          "ruby": "うそをついて逃[に]げるのは卑怯[ひきょう]です。",
-          "fr": "Mentir pour se défiler, c'est lâche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.namaiki",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "生意気",
-      "ruby": "生意気[なまいき]",
-      "fr": "insolent, effronté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "弟は最近、生意気なことばかり言います。",
-          "ruby": "弟[おとうと]は最近[さいきん]、生意気[なまいき]なことばかり言[い]います。",
-          "fr": "Ces derniers temps, mon petit frère n'arrête pas de dire des insolences."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.zuuzuushii",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "図々しい",
-      "ruby": "図々[ずうずう]しい",
-      "fr": "sans-gêne, culotté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "毎日ただで食べに来るなんて、図々しいですね。",
-          "ruby": "毎日[まいにち]ただで食[た]べに来[く]るなんて、図々[ずうずう]しいですね。",
-          "fr": "Venir manger gratis tous les jours, quel sans-gêne !"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.daitan",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "大胆",
-      "ruby": "大胆[だいたん]",
-      "fr": "audacieux, hardi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "社長は大胆な計画を発表しました。",
-          "ruby": "社長[しゃちょう]は大胆[だいたん]な計画[けいかく]を発表[はっぴょう]しました。",
-          "fr": "Le président de la société a annoncé un projet audacieux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.binkan",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "敏感",
-      "ruby": "敏感[びんかん]",
-      "fr": "sensible (à)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "犬は音に敏感です。",
-          "ruby": "犬[いぬ]は音[おと]に敏感[びんかん]です。",
-          "fr": "Les chiens sont sensibles aux bruits."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.nibui",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "鈍い",
-      "ruby": "鈍[にぶ]い",
-      "fr": "lent (à réagir), peu perspicace ; émoussé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "疲れていて、今日は頭の働きが鈍いです。",
-          "ruby": "疲[つか]れていて、今日[きょう]は頭[あたま]の働[はたら]きが鈍[にぶ]いです。",
-          "fr": "Je suis fatigué et j'ai l'esprit lent aujourd'hui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.shinkeishitsu",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "神経質",
-      "ruby": "神経質[しんけいしつ]",
-      "fr": "hypersensible, anxieux, pointilleux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "兄は神経質で、小さな音でも眠れません。",
-          "ruby": "兄[あに]は神経質[しんけいしつ]で、小[ちい]さな音[おと]でも眠[ねむ]れません。",
-          "fr": "Mon grand frère est hypersensible : le moindre bruit l'empêche de dormir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.shoukyokuteki",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "消極的",
-      "ruby": "消極的[しょうきょくてき]",
-      "fr": "passif, peu entreprenant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "彼は新しいことに消極的です。",
-          "ruby": "彼[かれ]は新[あたら]しいことに消極的[しょうきょくてき]です。",
-          "fr": "Il est peu enclin à la nouveauté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.gouin",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "強引",
-      "ruby": "強引[ごういん]",
-      "fr": "qui force la main, autoritaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "強引なやり方では誰もついてきません。",
-          "ruby": "強引[ごういん]なやり方[かた]では誰[だれ]もついてきません。",
-          "fr": "Avec des méthodes autoritaires, personne ne vous suivra."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.kimagure",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "気まぐれ",
-      "ruby": "気[き]まぐれ",
-      "fr": "capricieux, changeant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "猫は気まぐれなところがかわいいです。",
-          "ruby": "猫[ねこ]は気[き]まぐれなところがかわいいです。",
-          "fr": "Ce qui est mignon chez les chats, c'est leur côté capricieux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.tanomoshii",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "頼もしい",
-      "ruby": "頼[たの]もしい",
-      "fr": "digne de confiance, sur qui on peut compter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "困ったときに助けてくれる頼もしい先輩です。",
-          "ruby": "困[こま]ったときに助[たす]けてくれる頼[たの]もしい先輩[せんぱい]です。",
-          "fr": "C'est un aîné sur qui je peux compter en cas de difficulté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.darashinai",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "だらしない",
-      "fr": "négligé, débraillé, sans rigueur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "彼はお金にだらしないので、貸さないほうがいいです。",
-          "ruby": "彼[かれ]はお金[かね]にだらしないので、貸[か]さないほうがいいです。",
-          "fr": "Il n'est pas sérieux avec l'argent, mieux vaut ne pas lui en prêter."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.iikagen",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "いい加減",
-      "ruby": "いい加減[かげん]",
-      "fr": "peu sérieux, bâclé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "いい加減な返事をしないでください。",
-          "ruby": "いい加減[かげん]な返事[へんじ]をしないでください。",
-          "fr": "Ne répondez pas à la légère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.sosokkashii",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "そそっかしい",
-      "fr": "étourdi, distrait",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "妹はそそっかしくて、よく忘れ物をします。",
-          "ruby": "妹[いもうと]はそそっかしくて、よく忘[わす]れ物[もの]をします。",
-          "fr": "Ma petite sœur est étourdie et oublie souvent ses affaires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.nonki",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "のんき",
-      "fr": "insouciant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "試験の前なのに、彼はのんきに寝ています。",
-          "ruby": "試験[しけん]の前[まえ]なのに、彼[かれ]はのんきに寝[ね]ています。",
-          "fr": "Il dort sans souci alors que l'examen approche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.makezugirai",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "負けず嫌い",
-      "ruby": "負[ま]けず嫌[ぎら]い",
-      "fr": "qui déteste perdre, combatif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "娘は負けず嫌いで、勝つまでやめません。",
-          "ruby": "娘[むすめ]は負[ま]けず嫌[ぎら]いで、勝[か]つまでやめません。",
-          "fr": "Ma fille déteste perdre et ne s'arrête pas avant d'avoir gagné."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.kyoufu",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "恐怖",
-      "ruby": "恐怖[きょうふ]",
-      "fr": "peur, terreur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "恐怖で体が動きませんでした。",
-          "ruby": "恐怖[きょうふ]で体[からだ]が動[うご]きませんでした。",
-          "fr": "J'étais paralysé par la peur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.nikumu",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "憎む",
-      "ruby": "憎[にく]む",
-      "fr": "haïr, détester",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "人を憎んでも幸せにはなれません。",
-          "ruby": "人[ひと]を憎[にく]んでも幸[しあわ]せにはなれません。",
-          "fr": "Haïr les autres ne rend pas heureux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.uramu",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "恨む",
-      "ruby": "恨[うら]む",
-      "fr": "en vouloir à, garder rancune à",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼は今でも昔の上司を恨んでいます。",
-          "ruby": "彼[かれ]は今[いま]でも昔[むかし]の上司[じょうし]を恨[うら]んでいます。",
-          "fr": "Il en veut encore à son ancien chef."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.jimansuru",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "自慢する",
-      "ruby": "自慢[じまん]する",
-      "fr": "se vanter de, être fier de",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼はいつも新しい車を自慢しています。",
-          "ruby": "彼[かれ]はいつも新[あたら]しい車[くるま]を自慢[じまん]しています。",
-          "fr": "Il se vante sans cesse de sa nouvelle voiture."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.ibaru",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "威張る",
-      "ruby": "威張[いば]る",
-      "fr": "prendre de grands airs, se donner de l'importance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "部長は偉くなってから威張っています。",
-          "ruby": "部長[ぶちょう]は偉[えら]くなってから威張[いば]っています。",
-          "fr": "Depuis sa promotion, le directeur prend de grands airs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.amaeru",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "甘える",
-      "ruby": "甘[あま]える",
-      "fr": "se faire dorloter, compter sur la gentillesse de",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "末の娘はまだ母親に甘えています。",
-          "ruby": "末[すえ]の娘[むすめ]はまだ母親[ははおや]に甘[あま]えています。",
-          "fr": "Ma plus jeune fille cherche encore les câlins de sa mère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.amayakasu",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "甘やかす",
-      "ruby": "甘[あま]やかす",
-      "fr": "gâter (un enfant)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "祖父母は孫を甘やかしすぎます。",
-          "ruby": "祖父母[そふぼ]は孫[まご]を甘[あま]やかしすぎます。",
-          "fr": "Les grands-parents gâtent trop leurs petits-enfants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.akireru",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "あきれる",
-      "fr": "être consterné, ne pas en revenir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼の無責任な態度にはあきれました。",
-          "ruby": "彼[かれ]の無責任[むせきにん]な態度[たいど]にはあきれました。",
-          "fr": "Son attitude irresponsable m'a consterné."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.kioku",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "記憶",
-      "ruby": "記憶[きおく]",
-      "fr": "mémoire, souvenir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "そのときのことは、はっきり記憶に残っています。",
-          "ruby": "そのときのことは、はっきり記憶[きおく]に残[のこ]っています。",
-          "fr": "Ce moment est resté clairement gravé dans ma mémoire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.risei",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "理性",
-      "ruby": "理性[りせい]",
-      "fr": "raison (faculté)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "怒りで理性を失ってはいけません。",
-          "ruby": "怒[いか]りで理性[りせい]を失[うしな]ってはいけません。",
-          "fr": "Il ne faut pas perdre la raison sous l'effet de la colère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.tamerau",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "ためらう",
-      "fr": "hésiter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "本当のことを言うのをためらいました。",
-          "ruby": "本当[ほんとう]のことを言[い]うのをためらいました。",
-          "fr": "J'ai hésité à dire la vérité."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.kokorozuyoi",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "心強い",
-      "ruby": "心強[こころづよ]い",
-      "fr": "rassurant, réconfortant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "あなたが一緒にいてくれると心強いです。",
-          "ruby": "あなたが一緒[いっしょ]にいてくれると心強[こころづよ]いです。",
-          "fr": "C'est rassurant de vous avoir à mes côtés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.psychologie-et-caractere.kokorobosoi",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "心細い",
-      "ruby": "心細[こころぼそ]い",
-      "fr": "inquiet, qui se sent seul et sans appui",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "知らない町で一人になると心細いです。",
-          "ruby": "知[し]らない町[まち]で一人[ひとり]になると心細[こころぼそ]いです。",
-          "fr": "On se sent bien seul dans une ville inconnue."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.psychologie-et-caractere.kigatsuyoi",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "気が強い",
-      "ruby": "気[き]が強[つよ]い",
-      "fr": "avoir du caractère, être combatif",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "姉は気が強くて、誰にも負けません。",
-          "ruby": "姉[あね]は気[き]が強[つよ]くて、誰[だれ]にも負[ま]けません。",
-          "fr": "Ma grande sœur a du caractère et ne cède devant personne."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.psychologie-et-caractere.kigakiku",
-      "level": "B2",
-      "tags": [
-        "theme:psychologie-et-caractere"
-      ],
-      "text": "気が利く",
-      "ruby": "気[き]が利[き]く",
-      "fr": "être prévenant, attentif",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "彼女は気が利く人で、すぐにお茶を出してくれました。",
-          "ruby": "彼女[かのじょ]は気[き]が利[き]く人[ひと]で、すぐにお茶[ちゃ]を出[だ]してくれました。",
-          "fr": "C'est une personne prévenante : elle m'a tout de suite servi du thé."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:psychologie-et-caractere"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.jinkaku",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "人格",
+   "ruby": "人格[じんかく]",
+   "fr": "personnalité, caractère moral",
+   "en": "personality, character",
+   "es": "personalidad, carácter moral",
+   "de": "Persönlichkeit, Charakter",
+   "it": "personalità, carattere morale",
+   "ru": "личность, моральный облик",
+   "pl": "osobowość, charakter moralny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "子供の人格を大切にするべきです。",
+     "ruby": "子供[こども]の人格[じんかく]を大切[たいせつ]にするべきです。",
+     "fr": "Il faut respecter la personnalité de l'enfant.",
+     "en": "We should respect a child's personality.",
+     "es": "Hay que respetar la personalidad del niño.",
+     "de": "Man sollte die Persönlichkeit des Kindes respektieren.",
+     "it": "Bisogna rispettare la personalità del bambino.",
+     "ru": "Нужно уважать личность ребёнка.",
+     "pl": "Trzeba szanować osobowość dziecka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.honnou",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "本能",
+   "ruby": "本能[ほんのう]",
+   "fr": "instinct",
+   "en": "instinct",
+   "es": "instinto",
+   "de": "Instinkt",
+   "it": "istinto",
+   "ru": "инстинкт",
+   "pl": "instynkt",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "動物は本能で危険を感じます。",
+     "ruby": "動物[どうぶつ]は本能[ほんのう]で危険[きけん]を感[かん]じます。",
+     "fr": "Les animaux sentent le danger par instinct.",
+     "en": "Animals sense danger by instinct.",
+     "es": "Los animales perciben el peligro por instinto.",
+     "de": "Tiere spüren Gefahr instinktiv.",
+     "it": "Gli animali avvertono il pericolo per istinto.",
+     "ru": "Животные чувствуют опасность инстинктивно.",
+     "pl": "Zwierzęta wyczuwają niebezpieczeństwo instynktownie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.shinri",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "心理",
+   "ruby": "心理[しんり]",
+   "fr": "psychologie, état d'esprit",
+   "en": "psychology, state of mind",
+   "es": "psicología, estado de ánimo",
+   "de": "Psychologie, Gemütsverfassung",
+   "it": "psicologia, stato d'animo",
+   "ru": "психология, душевное состояние",
+   "pl": "psychologia, stan psychiczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この広告は客の心理をうまく利用しています。",
+     "ruby": "この広告[こうこく]は客[きゃく]の心理[しんり]をうまく利用[りよう]しています。",
+     "fr": "Cette publicité exploite habilement la psychologie des clients.",
+     "en": "This advertisement skillfully exploits customer psychology.",
+     "es": "Este anuncio aprovecha hábilmente la psicología de los clientes.",
+     "de": "Diese Werbung nutzt die Psychologie der Kunden geschickt aus.",
+     "it": "Questa pubblicità sfrutta abilmente la psicologia dei clienti.",
+     "ru": "Эта реклама умело использует психологию покупателей.",
+     "pl": "Ta reklama zręcznie wykorzystuje psychologię klientów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.koukishin",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "好奇心",
+   "ruby": "好奇心[こうきしん]",
+   "fr": "curiosité",
+   "en": "curiosity",
+   "es": "curiosidad",
+   "de": "Neugier",
+   "it": "curiosità",
+   "ru": "любопытство",
+   "pl": "ciekawość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この子は好奇心が強くて、何でも聞きます。",
+     "ruby": "この子[こ]は好奇心[こうきしん]が強[つよ]くて、何[なん]でも聞[き]きます。",
+     "fr": "Cet enfant est très curieux et pose des questions sur tout.",
+     "en": "This child is very curious and asks about everything.",
+     "es": "Este niño es muy curioso y pregunta por todo.",
+     "de": "Dieses Kind ist sehr neugierig und fragt nach allem.",
+     "it": "Questo bambino è molto curioso e fa domande su tutto.",
+     "ru": "Этот ребёнок очень любопытен и спрашивает обо всём.",
+     "pl": "To dziecko jest bardzo ciekawskie i o wszystko pyta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.iyoku",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "意欲",
+   "ruby": "意欲[いよく]",
+   "fr": "motivation, volonté (de faire)",
+   "en": "motivation, drive",
+   "es": "motivación, voluntad (de hacer)",
+   "de": "Motivation, Antrieb",
+   "it": "motivazione, volontà (di fare)",
+   "ru": "стремление, желание (делать)",
+   "pl": "motywacja, chęć (do działania)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新しい社員は仕事への意欲があります。",
+     "ruby": "新[あたら]しい社員[しゃいん]は仕事[しごと]への意欲[いよく]があります。",
+     "fr": "Le nouvel employé est motivé par son travail.",
+     "en": "The new employee is motivated about the job.",
+     "es": "El nuevo empleado está motivado con su trabajo.",
+     "de": "Der neue Mitarbeiter ist motiviert für seine Arbeit.",
+     "it": "Il nuovo dipendente è motivato nel suo lavoro.",
+     "ru": "Новый сотрудник полон желания работать.",
+     "pl": "Nowy pracownik jest zmotywowany do pracy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.ishi",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "意志",
+   "ruby": "意志[いし]",
+   "fr": "volonté",
+   "en": "will, willpower",
+   "es": "voluntad",
+   "de": "Wille",
+   "it": "volontà",
+   "ru": "воля",
+   "pl": "wola",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女は意志が強い人です。",
+     "ruby": "彼女[かのじょ]は意志[いし]が強[つよ]い人[ひと]です。",
+     "fr": "C'est une femme qui a une forte volonté.",
+     "en": "She is a strong-willed person.",
+     "es": "Es una mujer de fuerte voluntad.",
+     "de": "Sie ist eine Frau mit starkem Willen.",
+     "it": "È una donna dalla forte volontà.",
+     "ru": "Она — женщина с сильной волей.",
+     "pl": "To kobieta o silnej woli."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.shinchou",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "慎重",
+   "ruby": "慎重[しんちょう]",
+   "fr": "prudent, circonspect",
+   "en": "careful, cautious",
+   "es": "prudente, cauteloso",
+   "de": "vorsichtig, umsichtig",
+   "it": "prudente, cauto",
+   "ru": "осторожный, осмотрительный",
+   "pl": "ostrożny, rozważny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "大切なことなので、慎重に決めましょう。",
+     "ruby": "大切[たいせつ]なことなので、慎重[しんちょう]に決[き]めましょう。",
+     "fr": "C'est important, alors décidons avec prudence.",
+     "en": "This is important, so let's decide carefully.",
+     "es": "Es importante, así que decidamos con prudencia.",
+     "de": "Es ist wichtig, also entscheiden wir mit Bedacht.",
+     "it": "È importante, quindi decidiamo con prudenza.",
+     "ru": "Это важно, так что давайте решать осмотрительно.",
+     "pl": "To ważna sprawa, więc decydujmy rozważnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.reisei",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "冷静",
+   "ruby": "冷静[れいせい]",
+   "fr": "calme, qui garde son sang-froid",
+   "en": "calm, composed",
+   "es": "sereno, que mantiene la sangre fría",
+   "de": "ruhig, besonnen",
+   "it": "calmo, che mantiene il sangue freddo",
+   "ru": "спокойный, хладнокровный",
+   "pl": "spokojny, opanowany",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "事故のときも、彼は冷静でした。",
+     "ruby": "事故[じこ]のときも、彼[かれ]は冷静[れいせい]でした。",
+     "fr": "Même au moment de l'accident, il a gardé son sang-froid.",
+     "en": "Even at the time of the accident, he stayed calm.",
+     "es": "Incluso en el momento del accidente, él mantuvo la calma.",
+     "de": "Selbst beim Unfall blieb er besonnen.",
+     "it": "Anche al momento dell'incidente ha mantenuto il sangue freddo.",
+     "ru": "Даже во время аварии он сохранял хладнокровие.",
+     "pl": "Nawet w chwili wypadku zachował zimną krew."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.sotchoku",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "率直",
+   "ruby": "率直[そっちょく]",
+   "fr": "franc, direct",
+   "en": "frank, candid",
+   "es": "franco, directo",
+   "de": "offen, direkt",
+   "it": "franco, diretto",
+   "ru": "откровенный, прямой",
+   "pl": "szczery, bezpośredni",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "率直な意見を聞かせてください。",
+     "ruby": "率直[そっちょく]な意見[いけん]を聞[き]かせてください。",
+     "fr": "Donnez-moi votre avis en toute franchise.",
+     "en": "Please give me your frank opinion.",
+     "es": "Deme su opinión con toda franqueza.",
+     "de": "Sagen Sie mir bitte offen Ihre Meinung.",
+     "it": "Mi dia la Sua opinione con franchezza.",
+     "ru": "Выскажите мне своё мнение откровенно.",
+     "pl": "Proszę powiedzieć mi swoje zdanie całkiem szczerze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.kenkyo",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "謙虚",
+   "ruby": "謙虚[けんきょ]",
+   "fr": "modeste, humble",
+   "en": "modest, humble",
+   "es": "modesto, humilde",
+   "de": "bescheiden",
+   "it": "modesto, umile",
+   "ru": "скромный",
+   "pl": "skromny, pokorny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "彼は有名になっても謙虚です。",
+     "ruby": "彼[かれ]は有名[ゆうめい]になっても謙虚[けんきょ]です。",
+     "fr": "Il reste modeste malgré sa célébrité.",
+     "en": "He remains modest even though he has become famous.",
+     "es": "Se mantiene modesto a pesar de ser famoso.",
+     "de": "Er bleibt bescheiden, obwohl er berühmt geworden ist.",
+     "it": "Rimane modesto nonostante la sua fama.",
+     "ru": "Даже став знаменитым, он остаётся скромным.",
+     "pl": "Mimo że stał się sławny, pozostaje skromny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.seijitsu",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "誠実",
+   "ruby": "誠実[せいじつ]",
+   "fr": "sincère, honnête",
+   "en": "sincere, honest",
+   "es": "sincero, honesto",
+   "de": "aufrichtig, ehrlich",
+   "it": "sincero, onesto",
+   "ru": "искренний, честный",
+   "pl": "szczery, uczciwy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "誠実な人と結婚したいです。",
+     "ruby": "誠実[せいじつ]な人[ひと]と結婚[けっこん]したいです。",
+     "fr": "Je voudrais épouser quelqu'un de sincère.",
+     "en": "I'd like to marry someone sincere.",
+     "es": "Me gustaría casarme con una persona sincera.",
+     "de": "Ich möchte einen aufrichtigen Menschen heiraten.",
+     "it": "Vorrei sposare una persona sincera.",
+     "ru": "Я хотел бы выйти замуж за искреннего человека.",
+     "pl": "Chciałbym poślubić kogoś szczerego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.youki",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "陽気",
+   "ruby": "陽気[ようき]",
+   "fr": "gai, jovial",
+   "en": "cheerful, jovial",
+   "es": "alegre, jovial",
+   "de": "fröhlich, heiter",
+   "it": "allegro, gioviale",
+   "ru": "весёлый, жизнерадостный",
+   "pl": "wesoły, pogodny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "陽気な叔父が来ると、家がにぎやかになります。",
+     "ruby": "陽気[ようき]な叔父[おじ]が来[く]ると、家[いえ]がにぎやかになります。",
+     "fr": "Quand mon oncle, toujours jovial, vient chez nous, la maison s'anime.",
+     "en": "When my cheerful uncle comes, the house becomes lively.",
+     "es": "Cuando viene mi tío, siempre tan jovial, la casa se anima.",
+     "de": "Wenn mein stets heiterer Onkel zu Besuch kommt, wird es lebhaft im Haus.",
+     "it": "Quando viene mio zio, sempre gioviale, la casa si anima.",
+     "ru": "Когда приезжает мой жизнерадостный дядя, в доме становится шумно и весело.",
+     "pl": "Gdy przychodzi mój zawsze pogodny wujek, w domu robi się gwarno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.yuukan",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "勇敢",
+   "ruby": "勇敢[ゆうかん]",
+   "fr": "courageux, brave",
+   "en": "courageous, brave",
+   "es": "valiente, bravo",
+   "de": "mutig, tapfer",
+   "it": "coraggioso, valoroso",
+   "ru": "храбрый, смелый",
+   "pl": "odważny, dzielny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "勇敢な若者が子供を火事から救いました。",
+     "ruby": "勇敢[ゆうかん]な若者[わかもの]が子供[こども]を火事[かじ]から救[すく]いました。",
+     "fr": "Un jeune homme courageux a sauvé un enfant d'un incendie.",
+     "en": "A brave young man saved a child from a fire.",
+     "es": "Un joven valiente salvó a un niño de un incendio.",
+     "de": "Ein mutiger junger Mann hat ein Kind aus einem Brand gerettet.",
+     "it": "Un giovane coraggioso ha salvato un bambino da un incendio.",
+     "ru": "Храбрый юноша спас ребёнка из пожара.",
+     "pl": "Odważny młodzieniec uratował dziecko z pożaru."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.okubyou",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "臆病",
+   "ruby": "臆病[おくびょう]",
+   "fr": "peureux, craintif",
+   "en": "timid, cowardly",
+   "es": "miedoso, temeroso",
+   "de": "ängstlich, furchtsam",
+   "it": "pauroso, timoroso",
+   "ru": "трусливый, боязливый",
+   "pl": "tchórzliwy, bojaźliwy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "うちの犬は臆病で、雷が大嫌いです。",
+     "ruby": "うちの犬[いぬ]は臆病[おくびょう]で、雷[かみなり]が大嫌[だいきら]いです。",
+     "fr": "Notre chien est peureux et déteste l'orage.",
+     "en": "Our dog is timid and hates thunder.",
+     "es": "Nuestro perro es miedoso y odia las tormentas.",
+     "de": "Unser Hund ist ängstlich und hasst Gewitter.",
+     "it": "Il nostro cane è pauroso e odia i temporali.",
+     "ru": "Наша собака трусливая и страшно боится грома.",
+     "pl": "Nasz pies jest bojaźliwy i nienawidzi burzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.hikyou",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "卑怯",
+   "ruby": "卑怯[ひきょう]",
+   "fr": "lâche, déloyal",
+   "en": "cowardly, unfair",
+   "es": "cobarde, desleal",
+   "de": "feige, unfair",
+   "it": "vile, sleale",
+   "ru": "подлый, низкий",
+   "pl": "podły, tchórzliwy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "うそをついて逃げるのは卑怯です。",
+     "ruby": "うそをついて逃[に]げるのは卑怯[ひきょう]です。",
+     "fr": "Mentir pour se défiler, c'est lâche.",
+     "en": "Lying to run away is cowardly.",
+     "es": "Mentir para escaquearse es de cobardes.",
+     "de": "Zu lügen, um sich davonzumachen, ist feige.",
+     "it": "Mentire per scappare è da vigliacchi.",
+     "ru": "Лгать, чтобы улизнуть, — это подло.",
+     "pl": "Kłamać, żeby się wymigać, to podłe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.namaiki",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "生意気",
+   "ruby": "生意気[なまいき]",
+   "fr": "insolent, effronté",
+   "en": "cheeky, impudent",
+   "es": "insolente, descarado",
+   "de": "frech, vorlaut",
+   "it": "sfrontato, impertinente",
+   "ru": "дерзкий, нахальный",
+   "pl": "zuchwały, bezczelny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "弟は最近、生意気なことばかり言います。",
+     "ruby": "弟[おとうと]は最近[さいきん]、生意気[なまいき]なことばかり言[い]います。",
+     "fr": "Ces derniers temps, mon petit frère n'arrête pas de dire des insolences.",
+     "en": "Lately, my little brother keeps saying cheeky things.",
+     "es": "Últimamente, mi hermano pequeño no para de decir insolencias.",
+     "de": "In letzter Zeit sagt mein kleiner Bruder nur noch freche Dinge.",
+     "it": "Ultimamente mio fratello minore dice solo impertinenze.",
+     "ru": "Мой младший брат в последнее время говорит одни дерзости.",
+     "pl": "Mój młodszy brat ostatnio mówi same bezczelności."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.zuuzuushii",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "図々しい",
+   "ruby": "図々[ずうずう]しい",
+   "fr": "sans-gêne, culotté",
+   "en": "shameless, brazen",
+   "es": "descarado, caradura",
+   "de": "unverschämt, dreist",
+   "it": "sfacciato, senza ritegno",
+   "ru": "бесцеремонный, наглый",
+   "pl": "bezwstydny, nachalny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "毎日ただで食べに来るなんて、図々しいですね。",
+     "ruby": "毎日[まいにち]ただで食[た]べに来[く]るなんて、図々[ずうずう]しいですね。",
+     "fr": "Venir manger gratis tous les jours, quel sans-gêne !",
+     "en": "Coming to eat for free every day, how shameless!",
+     "es": "Venir a comer gratis todos los días, ¡qué caradura!",
+     "de": "Jeden Tag umsonst zum Essen zu kommen, wie dreist!",
+     "it": "Venire a mangiare a sbafo ogni giorno, che sfacciataggine!",
+     "ru": "Приходить есть бесплатно каждый день — какая наглость!",
+     "pl": "Przychodzić codziennie jeść za darmo, co za tupet!"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.daitan",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "大胆",
+   "ruby": "大胆[だいたん]",
+   "fr": "audacieux, hardi",
+   "en": "bold, daring",
+   "es": "audaz, atrevido",
+   "de": "kühn, verwegen",
+   "it": "audace, ardito",
+   "ru": "смелый, дерзкий",
+   "pl": "śmiały, odważny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "社長は大胆な計画を発表しました。",
+     "ruby": "社長[しゃちょう]は大胆[だいたん]な計画[けいかく]を発表[はっぴょう]しました。",
+     "fr": "Le président de la société a annoncé un projet audacieux.",
+     "en": "The company president announced a bold plan.",
+     "es": "El presidente de la empresa anunció un proyecto audaz.",
+     "de": "Der Firmenchef hat ein kühnes Vorhaben angekündigt.",
+     "it": "Il presidente della società ha annunciato un progetto audace.",
+     "ru": "Президент компании объявил смелый проект.",
+     "pl": "Prezes firmy ogłosił śmiały plan."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.binkan",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "敏感",
+   "ruby": "敏感[びんかん]",
+   "fr": "sensible (à)",
+   "en": "sensitive (to)",
+   "es": "sensible (a)",
+   "de": "empfindlich, sensibel (gegenüber)",
+   "it": "sensibile (a)",
+   "ru": "чувствительный (к)",
+   "pl": "wrażliwy (na)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "犬は音に敏感です。",
+     "ruby": "犬[いぬ]は音[おと]に敏感[びんかん]です。",
+     "fr": "Les chiens sont sensibles aux bruits.",
+     "en": "Dogs are sensitive to sounds.",
+     "es": "Los perros son sensibles a los ruidos.",
+     "de": "Hunde reagieren empfindlich auf Geräusche.",
+     "it": "I cani sono sensibili ai rumori.",
+     "ru": "Собаки чувствительны к звукам.",
+     "pl": "Psy są wrażliwe na dźwięki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.nibui",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "鈍い",
+   "ruby": "鈍[にぶ]い",
+   "fr": "lent (à réagir), peu perspicace ; émoussé",
+   "en": "slow (to react), dull; blunt",
+   "es": "lento (en reaccionar), poco perspicaz; embotado",
+   "de": "begriffsstutzig, träge (im Reagieren); stumpf",
+   "it": "lento (a reagire), poco perspicace; ottuso",
+   "ru": "тупой, несообразительный; притуплённый",
+   "pl": "wolny (w reakcji), mało domyślny; tępy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "疲れていて、今日は頭の働きが鈍いです。",
+     "ruby": "疲[つか]れていて、今日[きょう]は頭[あたま]の働[はたら]きが鈍[にぶ]いです。",
+     "fr": "Je suis fatigué et j'ai l'esprit lent aujourd'hui.",
+     "en": "I'm tired and my mind is slow today.",
+     "es": "Estoy cansado y hoy tengo la mente embotada.",
+     "de": "Ich bin müde und heute ist mein Kopf schwerfällig.",
+     "it": "Sono stanco e oggi ho la mente lenta.",
+     "ru": "Я устал, и сегодня голова плохо соображает.",
+     "pl": "Jestem zmęczony i dziś kiepsko mi się myśli."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.shinkeishitsu",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "神経質",
+   "ruby": "神経質[しんけいしつ]",
+   "fr": "hypersensible, anxieux, pointilleux",
+   "en": "nervous, high-strung, fussy",
+   "es": "hipersensible, ansioso, quisquilloso",
+   "de": "überempfindlich, ängstlich, pingelig",
+   "it": "ipersensibile, ansioso, pignolo",
+   "ru": "мнительный, нервный, придирчивый",
+   "pl": "przewrażliwiony, lękliwy, drobiazgowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "兄は神経質で、小さな音でも眠れません。",
+     "ruby": "兄[あに]は神経質[しんけいしつ]で、小[ちい]さな音[おと]でも眠[ねむ]れません。",
+     "fr": "Mon grand frère est hypersensible : le moindre bruit l'empêche de dormir.",
+     "en": "My older brother is high-strung: even a small noise keeps him from sleeping.",
+     "es": "Mi hermano mayor es hipersensible: el más mínimo ruido le impide dormir.",
+     "de": "Mein großer Bruder ist überempfindlich: Schon ein leises Geräusch hält ihn vom Schlafen ab.",
+     "it": "Mio fratello maggiore è ipersensibile: anche un rumore minimo gli impedisce di dormire.",
+     "ru": "Мой старший брат мнительный: не может заснуть даже от тихого звука.",
+     "pl": "Mój starszy brat jest przewrażliwiony: nawet cichy dźwięk nie pozwala mu spać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.shoukyokuteki",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "消極的",
+   "ruby": "消極的[しょうきょくてき]",
+   "fr": "passif, peu entreprenant",
+   "en": "passive, unassertive",
+   "es": "pasivo, poco emprendedor",
+   "de": "passiv, unternehmungsunlustig",
+   "it": "passivo, poco intraprendente",
+   "ru": "пассивный, несмелый",
+   "pl": "bierny, mało przedsiębiorczy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "彼は新しいことに消極的です。",
+     "ruby": "彼[かれ]は新[あたら]しいことに消極的[しょうきょくてき]です。",
+     "fr": "Il est peu enclin à la nouveauté.",
+     "en": "He is reluctant to try new things.",
+     "es": "Se muestra poco dispuesto a las novedades.",
+     "de": "Er steht Neuem ablehnend gegenüber.",
+     "it": "È poco incline alle novità.",
+     "ru": "Он настороженно относится ко всему новому.",
+     "pl": "Jest niechętny nowościom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.gouin",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "強引",
+   "ruby": "強引[ごういん]",
+   "fr": "qui force la main, autoritaire",
+   "en": "pushy, forceful",
+   "es": "que fuerza las cosas, autoritario",
+   "de": "aufdringlich, rücksichtslos, autoritär",
+   "it": "prepotente, autoritario",
+   "ru": "напористый, принуждающий",
+   "pl": "natarczywy, autorytarny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "強引なやり方では誰もついてきません。",
+     "ruby": "強引[ごういん]なやり方[かた]では誰[だれ]もついてきません。",
+     "fr": "Avec des méthodes autoritaires, personne ne vous suivra.",
+     "en": "With pushy methods, no one will follow you.",
+     "es": "Con métodos autoritarios, nadie le seguirá.",
+     "de": "Mit einer rücksichtslosen Art folgt Ihnen niemand.",
+     "it": "Con metodi autoritari, nessuno La seguirà.",
+     "ru": "Если действовать напролом, никто за вами не пойдёт.",
+     "pl": "Przy natarczywych metodach nikt za tobą nie pójdzie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.kimagure",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "気まぐれ",
+   "ruby": "気[き]まぐれ",
+   "fr": "capricieux, changeant",
+   "en": "capricious, fickle",
+   "es": "caprichoso, cambiante",
+   "de": "launisch, wechselhaft",
+   "it": "capriccioso, volubile",
+   "ru": "капризный, переменчивый",
+   "pl": "kapryśny, zmienny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "猫は気まぐれなところがかわいいです。",
+     "ruby": "猫[ねこ]は気[き]まぐれなところがかわいいです。",
+     "fr": "Ce qui est mignon chez les chats, c'est leur côté capricieux.",
+     "en": "What's cute about cats is their capricious side.",
+     "es": "Lo que tienen de mono los gatos es su lado caprichoso.",
+     "de": "Das Niedliche an Katzen ist ihre Launenhaftigkeit.",
+     "it": "I gatti sono carini per il loro lato capriccioso.",
+     "ru": "В кошках мило то, что они капризны.",
+     "pl": "Koty są urocze w swojej kapryśności."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.tanomoshii",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "頼もしい",
+   "ruby": "頼[たの]もしい",
+   "fr": "digne de confiance, sur qui on peut compter",
+   "en": "reliable, dependable",
+   "es": "digno de confianza, con quien se puede contar",
+   "de": "verlässlich, zuverlässig",
+   "it": "affidabile, su cui si può contare",
+   "ru": "надёжный, внушающий доверие",
+   "pl": "godny zaufania, na którym można polegać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "困ったときに助けてくれる頼もしい先輩です。",
+     "ruby": "困[こま]ったときに助[たす]けてくれる頼[たの]もしい先輩[せんぱい]です。",
+     "fr": "C'est un aîné sur qui je peux compter en cas de difficulté.",
+     "en": "He's a dependable senior who helps me when I'm in trouble.",
+     "es": "Es un sénior con quien puedo contar en caso de dificultad.",
+     "de": "Er ist ein verlässlicher Senior, der mir hilft, wenn ich in Schwierigkeiten bin.",
+     "it": "È un senpai affidabile che mi aiuta quando sono in difficoltà.",
+     "ru": "Это надёжный старший товарищ, который помогает в трудную минуту.",
+     "pl": "To starszy kolega, na którego mogę liczyć w trudnej chwili."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.darashinai",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "だらしない",
+   "fr": "négligé, débraillé, sans rigueur",
+   "en": "slovenly, sloppy, lax",
+   "es": "descuidado, desaliñado, sin rigor",
+   "de": "nachlässig, schlampig, unordentlich",
+   "it": "trasandato, sciatto, senza rigore",
+   "ru": "неряшливый, расхлябанный",
+   "pl": "niedbały, zaniedbany, bez dyscypliny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "彼はお金にだらしないので、貸さないほうがいいです。",
+     "ruby": "彼[かれ]はお金[かね]にだらしないので、貸[か]さないほうがいいです。",
+     "fr": "Il n'est pas sérieux avec l'argent, mieux vaut ne pas lui en prêter.",
+     "en": "He is careless with money, so it's better not to lend him any.",
+     "es": "No es serio con el dinero, es mejor no prestarle.",
+     "de": "Er geht nachlässig mit Geld um, man sollte ihm besser nichts leihen.",
+     "it": "Con i soldi non è serio, è meglio non prestargliene.",
+     "ru": "Он безответственно относится к деньгам, лучше ему не одалживать.",
+     "pl": "Nie jest poważny, jeśli chodzi o pieniądze, lepiej mu nie pożyczać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.iikagen",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "いい加減",
+   "ruby": "いい加減[かげん]",
+   "fr": "peu sérieux, bâclé",
+   "en": "half-hearted, careless",
+   "es": "poco serio, chapucero",
+   "de": "unseriös, oberflächlich",
+   "it": "poco serio, sbrigativo",
+   "ru": "несерьёзный, небрежный",
+   "pl": "niepoważny, byle jaki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "いい加減な返事をしないでください。",
+     "ruby": "いい加減[かげん]な返事[へんじ]をしないでください。",
+     "fr": "Ne répondez pas à la légère.",
+     "en": "Please don't give a careless answer.",
+     "es": "No responda a la ligera.",
+     "de": "Antworten Sie bitte nicht oberflächlich.",
+     "it": "Non dia risposte approssimative.",
+     "ru": "Не отвечайте спустя рукава.",
+     "pl": "Proszę nie odpowiadać byle jak."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.sosokkashii",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "そそっかしい",
+   "fr": "étourdi, distrait",
+   "en": "careless, scatterbrained",
+   "es": "atolondrado, distraído",
+   "de": "schusselig, zerstreut",
+   "it": "sventato, distratto",
+   "ru": "рассеянный, неосмотрительный",
+   "pl": "roztrzepany, nieuważny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "妹はそそっかしくて、よく忘れ物をします。",
+     "ruby": "妹[いもうと]はそそっかしくて、よく忘[わす]れ物[もの]をします。",
+     "fr": "Ma petite sœur est étourdie et oublie souvent ses affaires.",
+     "en": "My little sister is scatterbrained and often leaves her things behind.",
+     "es": "Mi hermana pequeña es atolondrada y se olvida a menudo de sus cosas.",
+     "de": "Meine kleine Schwester ist schusselig und vergisst oft ihre Sachen.",
+     "it": "Mia sorella minore è sventata e dimentica spesso le sue cose.",
+     "ru": "Моя младшая сестра рассеянная и часто забывает вещи.",
+     "pl": "Moja młodsza siostra jest roztrzepana i często coś zostawia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.nonki",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "のんき",
+   "fr": "insouciant",
+   "en": "carefree",
+   "es": "despreocupado",
+   "de": "unbekümmert, sorglos",
+   "it": "spensierato",
+   "ru": "беззаботный",
+   "pl": "beztroski",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "試験の前なのに、彼はのんきに寝ています。",
+     "ruby": "試験[しけん]の前[まえ]なのに、彼[かれ]はのんきに寝[ね]ています。",
+     "fr": "Il dort sans souci alors que l'examen approche.",
+     "en": "He's sleeping without a care even though the exam is coming up.",
+     "es": "Duerme sin preocupación aunque se acerca el examen.",
+     "de": "Obwohl die Prüfung bevorsteht, schläft er seelenruhig.",
+     "it": "Dorme senza pensieri nonostante l'esame sia vicino.",
+     "ru": "Перед экзаменом он беззаботно спит.",
+     "pl": "Choć zbliża się egzamin, on beztrosko śpi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.makezugirai",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "負けず嫌い",
+   "ruby": "負[ま]けず嫌[ぎら]い",
+   "fr": "qui déteste perdre, combatif",
+   "en": "hating to lose, competitive",
+   "es": "que odia perder, combativo",
+   "de": "jemand, der ungern verliert, kämpferisch",
+   "it": "che odia perdere, combattivo",
+   "ru": "не любящий проигрывать, азартный",
+   "pl": "niecierpiący przegrywać, ambitny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "娘は負けず嫌いで、勝つまでやめません。",
+     "ruby": "娘[むすめ]は負[ま]けず嫌[ぎら]いで、勝[か]つまでやめません。",
+     "fr": "Ma fille déteste perdre et ne s'arrête pas avant d'avoir gagné.",
+     "en": "My daughter hates to lose and won't stop until she wins.",
+     "es": "Mi hija odia perder y no para hasta ganar.",
+     "de": "Meine Tochter verliert ungern und hört erst auf, wenn sie gewonnen hat.",
+     "it": "Mia figlia odia perdere e non smette finché non vince.",
+     "ru": "Моя дочь терпеть не может проигрывать и не останавливается, пока не выиграет.",
+     "pl": "Moja córka nie znosi przegrywać i nie przestaje, dopóki nie wygra."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.kyoufu",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "恐怖",
+   "ruby": "恐怖[きょうふ]",
+   "fr": "peur, terreur",
+   "en": "fear, terror",
+   "es": "miedo, terror",
+   "de": "Angst, Schrecken",
+   "it": "paura, terrore",
+   "ru": "страх, ужас",
+   "pl": "strach, przerażenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "恐怖で体が動きませんでした。",
+     "ruby": "恐怖[きょうふ]で体[からだ]が動[うご]きませんでした。",
+     "fr": "J'étais paralysé par la peur.",
+     "en": "I was paralyzed with fear.",
+     "es": "Estaba paralizado por el miedo.",
+     "de": "Vor Angst konnte ich mich nicht rühren.",
+     "it": "Ero paralizzato dalla paura.",
+     "ru": "Я был парализован страхом.",
+     "pl": "Strach mnie sparaliżował."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.nikumu",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "憎む",
+   "ruby": "憎[にく]む",
+   "fr": "haïr, détester",
+   "en": "to hate, to detest",
+   "es": "odiar, detestar",
+   "de": "hassen, verabscheuen",
+   "it": "odiare, detestare",
+   "ru": "ненавидеть",
+   "pl": "nienawidzić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "人を憎んでも幸せにはなれません。",
+     "ruby": "人[ひと]を憎[にく]んでも幸[しあわ]せにはなれません。",
+     "fr": "Haïr les autres ne rend pas heureux.",
+     "en": "Hating others won't make you happy.",
+     "es": "Odiar a los demás no hace feliz a nadie.",
+     "de": "Andere zu hassen macht nicht glücklich.",
+     "it": "Odiare gli altri non rende felici.",
+     "ru": "Ненавидя людей, счастливым не станешь.",
+     "pl": "Nienawiść do innych nie uszczęśliwia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.uramu",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "恨む",
+   "ruby": "恨[うら]む",
+   "fr": "en vouloir à, garder rancune à",
+   "en": "to resent, to hold a grudge against",
+   "es": "guardar rencor, tener resentimiento",
+   "de": "grollen, nachtragend sein",
+   "it": "serbare rancore, avercela con",
+   "ru": "затаить обиду, обижаться на",
+   "pl": "żywić urazę, mieć pretensje",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼は今でも昔の上司を恨んでいます。",
+     "ruby": "彼[かれ]は今[いま]でも昔[むかし]の上司[じょうし]を恨[うら]んでいます。",
+     "fr": "Il en veut encore à son ancien chef.",
+     "en": "He still resents his former boss.",
+     "es": "Todavía guarda rencor a su antiguo jefe.",
+     "de": "Er grollt seinem früheren Chef noch immer.",
+     "it": "Ce l'ha ancora con il suo vecchio capo.",
+     "ru": "Он до сих пор держит обиду на бывшего начальника.",
+     "pl": "Nadal ma żal do swojego dawnego szefa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.jimansuru",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "自慢する",
+   "ruby": "自慢[じまん]する",
+   "fr": "se vanter de, être fier de",
+   "en": "to boast about, to be proud of",
+   "es": "presumir de, estar orgulloso de",
+   "de": "prahlen, stolz sein auf",
+   "it": "vantarsi di, essere fiero di",
+   "ru": "хвастаться, гордиться",
+   "pl": "chwalić się, szczycić się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼はいつも新しい車を自慢しています。",
+     "ruby": "彼[かれ]はいつも新[あたら]しい車[くるま]を自慢[じまん]しています。",
+     "fr": "Il se vante sans cesse de sa nouvelle voiture.",
+     "en": "He's always boasting about his new car.",
+     "es": "Presume sin parar de su coche nuevo.",
+     "de": "Er gibt ständig mit seinem neuen Auto an.",
+     "it": "Si vanta continuamente della sua macchina nuova.",
+     "ru": "Он постоянно хвастается своей новой машиной.",
+     "pl": "Bez przerwy chwali się swoim nowym samochodem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.ibaru",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "威張る",
+   "ruby": "威張[いば]る",
+   "fr": "prendre de grands airs, se donner de l'importance",
+   "en": "to act high and mighty, to throw one's weight around",
+   "es": "darse aires, darse importancia",
+   "de": "sich aufspielen, großtun",
+   "it": "darsi arie, darsi importanza",
+   "ru": "важничать, задаваться",
+   "pl": "wywyższać się, zadzierać nosa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "部長は偉くなってから威張っています。",
+     "ruby": "部長[ぶちょう]は偉[えら]くなってから威張[いば]っています。",
+     "fr": "Depuis sa promotion, le directeur prend de grands airs.",
+     "en": "Since being promoted, the manager has been throwing his weight around.",
+     "es": "Desde su ascenso, el director se da aires.",
+     "de": "Seit seiner Beförderung spielt sich der Abteilungsleiter auf.",
+     "it": "Da quando è stato promosso, il direttore si dà arie.",
+     "ru": "С тех пор как он получил повышение, начальник отдела важничает.",
+     "pl": "Od awansu dyrektor zadziera nosa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.amaeru",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "甘える",
+   "ruby": "甘[あま]える",
+   "fr": "se faire dorloter, compter sur la gentillesse de",
+   "en": "to act spoiled, to depend on someone's kindness",
+   "es": "mimarse, aprovecharse de la amabilidad de",
+   "de": "sich verwöhnen lassen, auf jemandes Güte bauen",
+   "it": "farsi coccolare, approfittare della gentilezza di",
+   "ru": "капризничать, ластиться; пользоваться добротой",
+   "pl": "dawać się rozpieszczać, polegać na czyjejś dobroci",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "末の娘はまだ母親に甘えています。",
+     "ruby": "末[すえ]の娘[むすめ]はまだ母親[ははおや]に甘[あま]えています。",
+     "fr": "Ma plus jeune fille cherche encore les câlins de sa mère.",
+     "en": "My youngest daughter still clings to her mother.",
+     "es": "Mi hija menor todavía busca los mimos de su madre.",
+     "de": "Meine jüngste Tochter lässt sich von ihrer Mutter noch immer verwöhnen.",
+     "it": "La mia figlia più piccola cerca ancora le coccole della mamma.",
+     "ru": "Моя младшая дочь всё ещё ластится к матери.",
+     "pl": "Moja najmłodsza córka wciąż lgnie do matki i daje się rozpieszczać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.amayakasu",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "甘やかす",
+   "ruby": "甘[あま]やかす",
+   "fr": "gâter (un enfant)",
+   "en": "to spoil (a child)",
+   "es": "consentir (a un niño)",
+   "de": "verwöhnen (ein Kind)",
+   "it": "viziare (un bambino)",
+   "ru": "баловать (ребёнка)",
+   "pl": "rozpieszczać (dziecko)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "祖父母は孫を甘やかしすぎます。",
+     "ruby": "祖父母[そふぼ]は孫[まご]を甘[あま]やかしすぎます。",
+     "fr": "Les grands-parents gâtent trop leurs petits-enfants.",
+     "en": "Grandparents spoil their grandchildren too much.",
+     "es": "Los abuelos consienten demasiado a sus nietos.",
+     "de": "Die Großeltern verwöhnen ihre Enkel zu sehr.",
+     "it": "I nonni viziano troppo i nipoti.",
+     "ru": "Бабушка с дедушкой слишком балуют внуков.",
+     "pl": "Dziadkowie zbyt rozpieszczają wnuki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.akireru",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "あきれる",
+   "fr": "être consterné, ne pas en revenir",
+   "en": "to be appalled, to be dumbfounded",
+   "es": "quedarse consternado, no dar crédito",
+   "de": "fassungslos sein, entgeistert sein",
+   "it": "restare sconcertato, non credere ai propri occhi",
+   "ru": "быть ошеломлённым, не веря своим глазам",
+   "pl": "być zdumionym, nie móc się nadziwić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼の無責任な態度にはあきれました。",
+     "ruby": "彼[かれ]の無責任[むせきにん]な態度[たいど]にはあきれました。",
+     "fr": "Son attitude irresponsable m'a consterné.",
+     "en": "His irresponsible attitude appalled me.",
+     "es": "Su actitud irresponsable me dejó consternado.",
+     "de": "Über sein verantwortungsloses Verhalten war ich fassungslos.",
+     "it": "Il suo atteggiamento irresponsabile mi ha lasciato sconcertato.",
+     "ru": "Меня ошеломило его безответственное отношение.",
+     "pl": "Jego nieodpowiedzialna postawa mnie zdumiała."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.kioku",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "記憶",
+   "ruby": "記憶[きおく]",
+   "fr": "mémoire, souvenir",
+   "en": "memory, recollection",
+   "es": "memoria, recuerdo",
+   "de": "Gedächtnis, Erinnerung",
+   "it": "memoria, ricordo",
+   "ru": "память, воспоминание",
+   "pl": "pamięć, wspomnienie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "そのときのことは、はっきり記憶に残っています。",
+     "ruby": "そのときのことは、はっきり記憶[きおく]に残[のこ]っています。",
+     "fr": "Ce moment est resté clairement gravé dans ma mémoire.",
+     "en": "That moment remains clearly etched in my memory.",
+     "es": "Ese momento ha quedado claramente grabado en mi memoria.",
+     "de": "Dieser Moment ist mir klar im Gedächtnis geblieben.",
+     "it": "Quel momento è rimasto chiaramente impresso nella mia memoria.",
+     "ru": "Тот момент отчётливо запечатлелся у меня в памяти.",
+     "pl": "Ta chwila wyraźnie zapadła mi w pamięć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.risei",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "理性",
+   "ruby": "理性[りせい]",
+   "fr": "raison (faculté)",
+   "en": "reason (faculty)",
+   "es": "razón (facultad)",
+   "de": "Vernunft",
+   "it": "ragione (facoltà)",
+   "ru": "разум (способность)",
+   "pl": "rozum (władza umysłowa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "怒りで理性を失ってはいけません。",
+     "ruby": "怒[いか]りで理性[りせい]を失[うしな]ってはいけません。",
+     "fr": "Il ne faut pas perdre la raison sous l'effet de la colère.",
+     "en": "You must not lose your reason in anger.",
+     "es": "No hay que perder la razón por la ira.",
+     "de": "Man darf vor Wut nicht die Vernunft verlieren.",
+     "it": "Non bisogna perdere la ragione per la rabbia.",
+     "ru": "Нельзя терять рассудок из-за гнева.",
+     "pl": "Nie wolno tracić rozsądku pod wpływem gniewu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.tamerau",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "ためらう",
+   "fr": "hésiter",
+   "en": "to hesitate",
+   "es": "dudar, vacilar",
+   "de": "zögern",
+   "it": "esitare",
+   "ru": "колебаться",
+   "pl": "wahać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "本当のことを言うのをためらいました。",
+     "ruby": "本当[ほんとう]のことを言[い]うのをためらいました。",
+     "fr": "J'ai hésité à dire la vérité.",
+     "en": "I hesitated to tell the truth.",
+     "es": "Dudé en decir la verdad.",
+     "de": "Ich habe gezögert, die Wahrheit zu sagen.",
+     "it": "Ho esitato a dire la verità.",
+     "ru": "Я колебался, говорить ли правду.",
+     "pl": "Wahałem się, czy powiedzieć prawdę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.kokorozuyoi",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "心強い",
+   "ruby": "心強[こころづよ]い",
+   "fr": "rassurant, réconfortant",
+   "en": "reassuring, encouraging",
+   "es": "tranquilizador, reconfortante",
+   "de": "beruhigend, ermutigend",
+   "it": "rassicurante, confortante",
+   "ru": "обнадёживающий, ободряющий",
+   "pl": "dodający otuchy, krzepiący",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "あなたが一緒にいてくれると心強いです。",
+     "ruby": "あなたが一緒[いっしょ]にいてくれると心強[こころづよ]いです。",
+     "fr": "C'est rassurant de vous avoir à mes côtés.",
+     "en": "It's reassuring to have you with me.",
+     "es": "Es tranquilizador tenerte a mi lado.",
+     "de": "Es ist beruhigend, dass du bei mir bist.",
+     "it": "È rassicurante averti accanto.",
+     "ru": "Вы рядом — и это меня очень ободряет.",
+     "pl": "Krzepiące jest mieć cię przy sobie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.psychologie-et-caractere.kokorobosoi",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "心細い",
+   "ruby": "心細[こころぼそ]い",
+   "fr": "inquiet, qui se sent seul et sans appui",
+   "en": "uneasy, feeling lonely and helpless",
+   "es": "inquieto, que se siente solo y sin apoyo",
+   "de": "verunsichert, einsam und hilflos",
+   "it": "inquieto, che si sente solo e senza appoggio",
+   "ru": "одинокий, беззащитный, неуверенный",
+   "pl": "niespokojny, czujący się samotnie i bez oparcia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "知らない町で一人になると心細いです。",
+     "ruby": "知[し]らない町[まち]で一人[ひとり]になると心細[こころぼそ]いです。",
+     "fr": "On se sent bien seul dans une ville inconnue.",
+     "en": "You feel uneasy when you're alone in an unfamiliar town.",
+     "es": "Uno se siente muy solo en una ciudad desconocida.",
+     "de": "In einer fremden Stadt fühlt man sich allein recht verloren.",
+     "it": "Ci si sente molto soli in una città sconosciuta.",
+     "ru": "Оказаться одному в незнакомом городе тоскливо и тревожно.",
+     "pl": "W nieznanym mieście, gdy jest się samemu, czuje się lęk."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.psychologie-et-caractere.kigatsuyoi",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "気が強い",
+   "ruby": "気[き]が強[つよ]い",
+   "fr": "avoir du caractère, être combatif",
+   "en": "to be strong-willed, to be feisty",
+   "es": "tener carácter, ser combativo",
+   "de": "durchsetzungsstark sein, ein starkes Wesen haben",
+   "it": "avere carattere, essere combattivo",
+   "ru": "быть волевым, иметь твёрдый характер",
+   "pl": "mieć silny charakter, być wojowniczym",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "姉は気が強くて、誰にも負けません。",
+     "ruby": "姉[あね]は気[き]が強[つよ]くて、誰[だれ]にも負[ま]けません。",
+     "fr": "Ma grande sœur a du caractère et ne cède devant personne.",
+     "en": "My older sister is strong-willed and never yields to anyone.",
+     "es": "Mi hermana mayor tiene carácter y no se deja vencer por nadie.",
+     "de": "Meine große Schwester hat ein starkes Wesen und lässt sich von niemandem unterkriegen.",
+     "it": "Mia sorella maggiore ha carattere e non cede davanti a nessuno.",
+     "ru": "Моя старшая сестра волевая и никому не уступает.",
+     "pl": "Moja starsza siostra ma silny charakter i nikomu nie ustępuje."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.psychologie-et-caractere.kigakiku",
+   "level": "B2",
+   "tags": [
+    "theme:psychologie-et-caractere"
+   ],
+   "text": "気が利く",
+   "ruby": "気[き]が利[き]く",
+   "fr": "être prévenant, attentif",
+   "en": "to be thoughtful, to be attentive",
+   "es": "ser atento, detallista",
+   "de": "aufmerksam sein, umsichtig sein",
+   "it": "essere premuroso, attento",
+   "ru": "быть внимательным, предупредительным",
+   "pl": "być taktownym, uważnym",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "彼女は気が利く人で、すぐにお茶を出してくれました。",
+     "ruby": "彼女[かのじょ]は気[き]が利[き]く人[ひと]で、すぐにお茶[ちゃ]を出[だ]してくれました。",
+     "fr": "C'est une personne prévenante : elle m'a tout de suite servi du thé.",
+     "en": "She's a thoughtful person: she served me tea right away.",
+     "es": "Es una persona atenta: enseguida me sirvió té.",
+     "de": "Sie ist ein aufmerksamer Mensch: Sie hat mir sofort Tee gebracht.",
+     "it": "È una persona premurosa: mi ha subito servito il tè.",
+     "ru": "Она очень предупредительная: тут же подала мне чай.",
+     "pl": "To osoba taktowna: od razu podała mi herbatę."
+    }
+   ]
+  }
+ ]
 }

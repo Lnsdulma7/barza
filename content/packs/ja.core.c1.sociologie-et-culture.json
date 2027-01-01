@@ -1,1017 +1,1557 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c1.sociologie-et-culture",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Sociologie et culture",
-      "en": "Sociology and culture"
-    },
-    "level": "C1",
-    "tags": [
-      "theme:sociologie-et-culture"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c1.sociologie-et-culture",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Sociologie et culture",
+   "en": "Sociology and culture"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kaisou",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "階層",
-      "ruby": "階層[かいそう]",
-      "fr": "couche (sociale), strate",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "政党の支持者は、社会の様々な階層に広がっています。",
-          "ruby": "政党[せいとう]の支持者[しじしゃ]は、社会[しゃかい]の様々[さまざま]な階層[かいそう]に広[ひろ]がっています。",
-          "fr": "Les partisans de ce parti se recrutent dans diverses couches de la société."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kaso",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "過疎",
-      "ruby": "過疎[かそ]",
-      "fr": "dépeuplement (des campagnes)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "過疎に悩む村が、移住者に空き家を無料で提供しています。",
-          "ruby": "過疎[かそ]に悩[なや]む村[むら]が、移住者[いじゅうしゃ]に空[あ]き家[や]を無料[むりょう]で提供[ていきょう]しています。",
-          "fr": "Un village touché par le dépeuplement offre gratuitement des maisons vides aux nouveaux arrivants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.shoushikoureika",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "少子高齢化",
-      "ruby": "少子高齢化[しょうしこうれいか]",
-      "fr": "dénatalité et vieillissement de la population",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "少子高齢化が進み、介護の現場では人手が足りません。",
-          "ruby": "少子高齢化[しょうしこうれいか]が進[すす]み、介護[かいご]の現場[げんば]では人手[ひとで]が足[た]りません。",
-          "fr": "Avec la dénatalité et le vieillissement, le secteur de l'aide aux personnes âgées manque de bras."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.tokumeisei",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "匿名性",
-      "ruby": "匿名性[とくめいせい]",
-      "fr": "anonymat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "インターネットの匿名性は、自由な発言を可能にする一方で、中傷も生みます。",
-          "ruby": "インターネットの匿名性[とくめいせい]は、自由[じゆう]な発言[はつげん]を可能[かのう]にする一方[いっぽう]で、中傷[ちゅうしょう]も生[う]みます。",
-          "fr": "L'anonymat d'Internet permet de s'exprimer librement, mais engendre aussi la diffamation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kizokuishiki",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "帰属意識",
-      "ruby": "帰属意識[きぞくいしき]",
-      "fr": "sentiment d'appartenance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "在宅勤務が続くと、会社への帰属意識が薄れる人もいます。",
-          "ruby": "在宅勤務[ざいたくきんむ]が続[つづ]くと、会社[かいしゃ]への帰属意識[きぞくいしき]が薄[うす]れる人[ひと]もいます。",
-          "fr": "À force de télétravail, certains voient s'estomper leur sentiment d'appartenance à l'entreprise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.douchouatsuryoku",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "同調圧力",
-      "ruby": "同調圧力[どうちょうあつりょく]",
-      "fr": "pression du groupe, pression à la conformité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "誰も帰らないので帰りにくいというのは、同調圧力の一例です。",
-          "ruby": "誰[だれ]も帰[かえ]らないので帰[かえ]りにくいというのは、同調圧力[どうちょうあつりょく]の一例[いちれい]です。",
-          "fr": "Ne pas oser partir parce que personne ne part, voilà un exemple de pression du groupe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.doukasuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "同化する",
-      "ruby": "同化[どうか]する",
-      "fr": "s'assimiler (à une culture)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "移民の子孫は、数世代のうちに現地の社会に同化していきました。",
-          "ruby": "移民[いみん]の子孫[しそん]は、数世代[すうせだい]のうちに現地[げんち]の社会[しゃかい]に同化[どうか]していきました。",
-          "fr": "En quelques générations, les descendants d'immigrés se sont assimilés à la société locale."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.geigousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "迎合する",
-      "ruby": "迎合[げいごう]する",
-      "fr": "flatter (l'opinion), se plier complaisamment à",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "視聴者に迎合した番組ばかりでは、つまらないです。",
-          "ruby": "視聴者[しちょうしゃ]に迎合[げいごう]した番組[ばんぐみ]ばかりでは、つまらないです。",
-          "fr": "S'il n'y a que des émissions qui flattent le public, c'est ennuyeux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.sogaikan",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "疎外感",
-      "ruby": "疎外感[そがいかん]",
-      "fr": "sentiment d'exclusion, d'être mis à l'écart",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "周りの冗談がわからず、疎外感を覚えたことがあります。",
-          "ruby": "周[まわ]りの冗談[じょうだん]がわからず、疎外感[そがいかん]を覚[おぼ]えたことがあります。",
-          "fr": "Il m'est arrivé de me sentir exclu, faute de comprendre les plaisanteries autour de moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kihan",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "規範",
-      "ruby": "規範[きはん]",
-      "fr": "norme (sociale, morale)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "社会の規範は、時代とともに変化します。",
-          "ruby": "社会[しゃかい]の規範[きはん]は、時代[じだい]とともに変化[へんか]します。",
-          "fr": "Les normes sociales évoluent avec le temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.keishousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "継承する",
-      "ruby": "継承[けいしょう]する",
-      "fr": "hériter de, perpétuer (une tradition, une charge)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "地元の若者が、三百年続く踊りを継承しています。",
-          "ruby": "地元[じもと]の若者[わかもの]が、三百年[さんびゃくねん]続[つづ]く踊[おど]りを継承[けいしょう]しています。",
-          "fr": "Des jeunes de la région perpétuent une danse vieille de trois cents ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.taishuu",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "大衆",
-      "ruby": "大衆[たいしゅう]",
-      "fr": "les masses, le grand public",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "映画は二十世紀に大衆の娯楽として発展しました。",
-          "ruby": "映画[えいが]は二十世紀[にじゅっせいき]に大衆[たいしゅう]の娯楽[ごらく]として発展[はってん]しました。",
-          "fr": "Le cinéma s'est développé au XXe siècle comme divertissement de masse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.minzokugaku",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "民俗学",
-      "ruby": "民俗学[みんぞくがく]",
-      "fr": "études folkloriques, ethnographie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "柳田國男は、日本の民俗学の基礎を築きました。",
-          "ruby": "柳田國男[やなぎたくにお]は、日本[にほん]の民俗学[みんぞくがく]の基礎[きそ]を築[きず]きました。",
-          "fr": "Kunio Yanagita a jeté les bases des études folkloriques au Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.girei",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "儀礼",
-      "ruby": "儀礼[ぎれい]",
-      "fr": "rite, cérémonial, étiquette",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "成人式は、大人になったことを祝う儀礼です。",
-          "ruby": "成人式[せいじんしき]は、大人[おとな]になったことを祝[いわ]う儀礼[ぎれい]です。",
-          "fr": "La cérémonie de la majorité est un rite qui célèbre l'entrée dans l'âge adulte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kinki",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "禁忌",
-      "ruby": "禁忌[きんき]",
-      "fr": "tabou, interdit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "特定の動物を食べることを禁忌とする宗教があります。",
-          "ruby": "特定[とくてい]の動物[どうぶつ]を食[た]べることを禁忌[きんき]とする宗教[しゅうきょう]があります。",
-          "fr": "Dans certaines religions, manger certains animaux est un interdit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.sekentei",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "世間体",
-      "ruby": "世間体[せけんてい]",
-      "fr": "le qu'en-dira-t-on, les apparences",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "両親は世間体を気にして、私の離婚に反対しました。",
-          "ruby": "両親[りょうしん]は世間体[せけんてい]を気[き]にして、私[わたし]の離婚[りこん]に反対[はんたい]しました。",
-          "fr": "Soucieux du qu'en-dira-t-on, mes parents se sont opposés à mon divorce."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kankonsousai",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "冠婚葬祭",
-      "ruby": "冠婚葬祭[かんこんそうさい]",
-      "fr": "grandes cérémonies de la vie (majorité, mariage, funérailles, culte des ancêtres)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冠婚葬祭のマナーを知らないと、恥をかくことがあります。",
-          "ruby": "冠婚葬祭[かんこんそうさい]のマナーを知[し]らないと、恥[はじ]をかくことがあります。",
-          "fr": "Si l'on ignore les usages des grandes cérémonies, on risque de se couvrir de honte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.murahachibu",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "村八分",
-      "ruby": "村八分[むらはちぶ]",
-      "fr": "ostracisme, mise au ban (d'une communauté)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔の農村では、掟を破った家が村八分にされることがありました。",
-          "ruby": "昔[むかし]の農村[のうそん]では、掟[おきて]を破[やぶ]った家[いえ]が村八分[むらはちぶ]にされることがありました。",
-          "fr": "Autrefois, dans les villages agricoles, une famille qui enfreignait les règles pouvait être mise au ban."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.sesou",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "世相",
-      "ruby": "世相[せそう]",
-      "fr": "air du temps, état de la société",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この漫画は、当時の世相をよく映し出しています。",
-          "ruby": "この漫画[まんが]は、当時[とうじ]の世相[せそう]をよく映[うつ]し出[だ]しています。",
-          "fr": "Ce manga reflète bien l'état de la société de l'époque."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.nezuyoi",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "根強い",
-      "ruby": "根強[ねづよ]い",
-      "fr": "tenace, profondément enraciné",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この歌手は、中高年の間に根強い人気があります。",
-          "ruby": "この歌手[かしゅ]は、中高年[ちゅうこうねん]の間[あいだ]に根強[ねづよ]い人気[にんき]があります。",
-          "fr": "Ce chanteur jouit d'une popularité durable auprès du public d'âge mûr."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.teichakusuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "定着する",
-      "ruby": "定着[ていちゃく]する",
-      "fr": "s'implanter, s'enraciner (usage, habitude)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ハロウィーンは、日本でもすっかり秋の行事として定着しました。",
-          "ruby": "ハロウィーンは、日本[にほん]でもすっかり秋[あき]の行事[ぎょうじ]として定着[ていちゃく]しました。",
-          "fr": "Au Japon aussi, Halloween s'est bel et bien implanté parmi les festivités d'automne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.manensuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "蔓延する",
-      "ruby": "蔓延[まんえん]する",
-      "fr": "se propager, sévir (fléau)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "職場に諦めの空気が蔓延しています。",
-          "ruby": "職場[しょくば]に諦[あきら]めの空気[くうき]が蔓延[まんえん]しています。",
-          "fr": "Un climat de résignation s'est répandu dans l'entreprise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.oukousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "横行する",
-      "ruby": "横行[おうこう]する",
-      "fr": "sévir, proliférer (pratiques malhonnêtes)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "高齢者を狙った詐欺が横行しているので、気をつけてください。",
-          "ruby": "高齢者[こうれいしゃ]を狙[ねら]った詐欺[さぎ]が横行[おうこう]しているので、気[き]をつけてください。",
-          "fr": "Les escroqueries visant les personnes âgées se multiplient, soyez prudent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kencho",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "顕著",
-      "ruby": "顕著[けんちょ]",
-      "fr": "marquant, manifeste, net",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "都市部への人口集中は、特に若い世代で顕著です。",
-          "ruby": "都市部[としぶ]への人口集中[じんこうしゅうちゅう]は、特[とく]に若[わか]い世代[せだい]で顕著[けんちょ]です。",
-          "fr": "La concentration de la population dans les zones urbaines est particulièrement nette chez les jeunes générations."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.taitousuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "台頭する",
-      "ruby": "台頭[たいとう]する",
-      "fr": "émerger, monter en puissance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "新しい勢力が台頭すると、古い秩序は揺らぎます。",
-          "ruby": "新[あたら]しい勢力[せいりょく]が台頭[たいとう]すると、古[ふる]い秩序[ちつじょ]は揺[ゆ]らぎます。",
-          "fr": "Quand une nouvelle force émerge, l'ordre ancien vacille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kyoudoutai",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "共同体",
-      "ruby": "共同体[きょうどうたい]",
-      "fr": "communauté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祭りの準備は、共同体の結びつきを強める役割を果たしています。",
-          "ruby": "祭[まつ]りの準備[じゅんび]は、共同体[きょうどうたい]の結[むす]びつきを強[つよ]める役割[やくわり]を果[は]たしています。",
-          "fr": "La préparation de la fête contribue à resserrer les liens de la communauté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.rentaikan",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "連帯感",
-      "ruby": "連帯感[れんたいかん]",
-      "fr": "sentiment de solidarité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "同じ苦労を経験した仲間の間には、強い連帯感が生まれました。",
-          "ruby": "同[おな]じ苦労[くろう]を経験[けいけん]した仲間[なかま]の間[あいだ]には、強[つよ]い連帯感[れんたいかん]が生[う]まれました。",
-          "fr": "Un fort sentiment de solidarité est né entre ces camarades qui avaient connu les mêmes difficultés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.senjuumin",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "先住民",
-      "ruby": "先住民[せんじゅうみん]",
-      "fr": "peuple autochtone",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "アイヌは、北海道を中心に暮らしてきた先住民です。",
-          "ruby": "アイヌは、北海道[ほっかいどう]を中心[ちゅうしん]に暮[く]らしてきた先住民[せんじゅうみん]です。",
-          "fr": "Les Aïnous sont un peuple autochtone établi de longue date, principalement à Hokkaido."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.konin",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "婚姻",
-      "ruby": "婚姻[こんいん]",
-      "fr": "mariage, union (terme juridique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外国で結婚した場合も、市役所に婚姻の届けを出します。",
-          "ruby": "外国[がいこく]で結婚[けっこん]した場合[ばあい]も、市役所[しやくしょ]に婚姻[こんいん]の届[とど]けを出[だ]します。",
-          "fr": "Même si l'on s'est marié à l'étranger, on déclare son mariage à la mairie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.bankonka",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "晩婚化",
-      "ruby": "晩婚化[ばんこんか]",
-      "fr": "recul de l'âge du mariage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "晩婚化の背景には、経済的な不安もあると考えられます。",
-          "ruby": "晩婚化[ばんこんか]の背景[はいけい]には、経済的[けいざいてき]な不安[ふあん]もあると考[かんが]えられます。",
-          "fr": "Le recul de l'âge du mariage s'expliquerait aussi par l'insécurité économique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kodokushi",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "孤独死",
-      "ruby": "孤独死[こどくし]",
-      "fr": "mort solitaire (sans que personne ne s'en aperçoive)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "孤独死を防ぐため、町内会が一人暮らしの高齢者を訪問しています。",
-          "ruby": "孤独死[こどくし]を防[ふせ]ぐため、町内会[ちょうないかい]が一人暮[ひとりぐ]らしの高齢者[こうれいしゃ]を訪問[ほうもん]しています。",
-          "fr": "Pour éviter les morts solitaires, l'association de quartier rend visite aux personnes âgées qui vivent seules."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.itsudatsusuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "逸脱する",
-      "ruby": "逸脱[いつだつ]する",
-      "fr": "s'écarter de, dévier (d'une norme)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼の行為は、常識の範囲を逸脱しています。",
-          "ruby": "彼[かれ]の行為[こうい]は、常識[じょうしき]の範囲[はんい]を逸脱[いつだつ]しています。",
-          "fr": "Son comportement sort des limites du bon sens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.keni",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "権威",
-      "ruby": "権威[けんい]",
-      "fr": "autorité ; sommité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔の父親は、家庭の中で絶対的な権威を持っていました。",
-          "ruby": "昔[むかし]の父親[ちちおや]は、家庭[かてい]の中[なか]で絶対的[ぜったいてき]な権威[けんい]を持[も]っていました。",
-          "fr": "Autrefois, le père détenait une autorité absolue au sein du foyer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kakuitsuteki",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "画一的",
-      "ruby": "画一的[かくいつてき]",
-      "fr": "uniforme, standardisé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "画一的な教育では、個性を伸ばすことが難しいです。",
-          "ruby": "画一的[かくいつてき]な教育[きょういく]では、個性[こせい]を伸[の]ばすことが難[むずか]しいです。",
-          "fr": "Avec un enseignement uniforme, il est difficile de développer la personnalité de chacun."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.fuukasuru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "風化する",
-      "ruby": "風化[ふうか]する",
-      "fr": "s'effacer avec le temps (souvenir) ; s'éroder (roche)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "災害の記憶を風化させないために、毎年式典が開かれます。",
-          "ruby": "災害[さいがい]の記憶[きおく]を風化[ふうか]させないために、毎年[まいとし]式典[しきてん]が開[ひら]かれます。",
-          "fr": "Une cérémonie a lieu chaque année pour que le souvenir de la catastrophe ne s'efface pas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.haitateki",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "排他的",
-      "ruby": "排他的[はいたてき]",
-      "fr": "fermé, exclusif, hostile aux étrangers",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "このグループは排他的で、新しい人がなかなか入れません。",
-          "ruby": "このグループは排他的[はいたてき]で、新[あたら]しい人[ひと]がなかなか入[はい]れません。",
-          "fr": "C'est un groupe très fermé, où les nouveaux ont du mal à entrer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.houkenteki",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "封建的",
-      "ruby": "封建的[ほうけんてき]",
-      "fr": "féodal, archaïque",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "女性は家にいるべきだという封建的な考えには賛成できません。",
-          "ruby": "女性[じょせい]は家[いえ]にいるべきだという封建的[ほうけんてき]な考[かんが]えには賛成[さんせい]できません。",
-          "fr": "Je ne peux pas approuver cette idée d'un autre âge selon laquelle la place des femmes est à la maison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.teisai",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "体裁",
-      "ruby": "体裁[ていさい]",
-      "fr": "apparence, présentation ; les convenances",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "資料の内容はいいのですが、体裁を整える必要があります。",
-          "ruby": "資料[しりょう]の内容[ないよう]はいいのですが、体裁[ていさい]を整[ととの]える必要[ひつよう]があります。",
-          "fr": "Le contenu du document est bon, mais il faut en soigner la présentation."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.sociologie-et-culture.katamigasemai",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "肩身が狭い",
-      "ruby": "肩身[かたみ]が狭[せま]い",
-      "fr": "se sentir mal à l'aise, ne pas être à sa place",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "禁煙の店が増え、たばこを吸う人は肩身が狭いようです。",
-          "ruby": "禁煙[きんえん]の店[みせ]が増[ふ]え、たばこを吸[す]う人[ひと]は肩身[かたみ]が狭[せま]いようです。",
-          "fr": "Les établissements non-fumeurs se multiplient, et les fumeurs ne se sentent plus à leur place."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.sociologie-et-culture.ushiroyubiosasareru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "後ろ指を指される",
-      "ruby": "後[うし]ろ指[ゆび]を指[さ]される",
-      "fr": "être montré du doigt, être critiqué dans son dos",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "後ろ指を指されるようなことは、何もしていません。",
-          "ruby": "後[うし]ろ指[ゆび]を指[さ]されるようなことは、何[なに]もしていません。",
-          "fr": "Je n'ai rien fait qui mérite qu'on me montre du doigt."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.inshuu",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "因習",
-      "ruby": "因習[いんしゅう]",
-      "fr": "vieille coutume (néfaste), tradition surannée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "若い二人は、村の古い因習に縛られて結婚できませんでした。",
-          "ruby": "若[わか]い二人[ふたり]は、村[むら]の古[ふる]い因習[いんしゅう]に縛[しば]られて結婚[けっこん]できませんでした。",
-          "fr": "Prisonniers des vieilles coutumes du village, les deux jeunes gens n'ont pas pu se marier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.dochaku",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "土着",
-      "ruby": "土着[どちゃく]",
-      "fr": "(caractère) indigène, local, du terroir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外来の宗教が土着の信仰と混ざり合いました。",
-          "ruby": "外来[がいらい]の宗教[しゅうきょう]が土着[どちゃく]の信仰[しんこう]と混[ま]ざり合[あ]いました。",
-          "fr": "Une religion venue d'ailleurs s'est mêlée aux croyances locales."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.kafuchousei",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "家父長制",
-      "ruby": "家父長制[かふちょうせい]",
-      "fr": "patriarcat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "戦後の民法改正は、家父長制を支えていた制度を廃止しました。",
-          "ruby": "戦後[せんご]の民法改正[みんぽうかいせい]は、家父長制[かふちょうせい]を支[ささ]えていた制度[せいど]を廃止[はいし]しました。",
-          "fr": "La réforme du Code civil d'après-guerre a aboli le système qui soutenait le patriarcat."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sociologie-et-culture.tousei",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "統制",
-      "ruby": "統制[とうせい]",
-      "fr": "contrôle, encadrement (par une autorité)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "戦争中は、食料品の販売も国の統制を受けました。",
-          "ruby": "戦争中[せんそうちゅう]は、食料品[しょくりょうひん]の販売[はんばい]も国[くに]の統制[とうせい]を受[う]けました。",
-          "fr": "Pendant la guerre, même la vente des denrées était soumise au contrôle de l'État."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.sociologie-et-culture.iromeganedemiru",
-      "level": "C1",
-      "tags": [
-        "theme:sociologie-et-culture"
-      ],
-      "text": "色眼鏡で見る",
-      "ruby": "色眼鏡[いろめがね]で見[み]る",
-      "fr": "regarder avec des préjugés",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "出身地だけで人を色眼鏡で見るのはやめましょう。",
-          "ruby": "出身地[しゅっしんち]だけで人[ひと]を色眼鏡[いろめがね]で見[み]るのはやめましょう。",
-          "fr": "Cessons de regarder les gens avec des préjugés du seul fait de leur origine."
-        }
-      ]
-    }
+  "level": "C1",
+  "tags": [
+   "theme:sociologie-et-culture"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées C1 (japonais standard). C1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kaisou",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "階層",
+   "ruby": "階層[かいそう]",
+   "fr": "couche (sociale), strate",
+   "en": "social class, stratum",
+   "es": "capa (social), estrato",
+   "de": "Schicht (gesellschaftlich)",
+   "it": "strato (sociale), ceto",
+   "ru": "слой (общества), страта",
+   "pl": "warstwa (społeczna), klasa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "政党の支持者は、社会の様々な階層に広がっています。",
+     "ruby": "政党[せいとう]の支持者[しじしゃ]は、社会[しゃかい]の様々[さまざま]な階層[かいそう]に広[ひろ]がっています。",
+     "fr": "Les partisans de ce parti se recrutent dans diverses couches de la société.",
+     "en": "This party's supporters are found across various strata of society.",
+     "es": "Los simpatizantes de este partido proceden de diversas capas de la sociedad.",
+     "de": "Die Anhänger dieser Partei stammen aus den verschiedensten gesellschaftlichen Schichten.",
+     "it": "I sostenitori di questo partito provengono da vari strati della società.",
+     "ru": "Сторонники этой партии принадлежат к разным слоям общества.",
+     "pl": "Zwolennicy tej partii pochodzą z różnych warstw społeczeństwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kaso",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "過疎",
+   "ruby": "過疎[かそ]",
+   "fr": "dépeuplement (des campagnes)",
+   "en": "depopulation (of rural areas)",
+   "es": "despoblación (del medio rural)",
+   "de": "Entvölkerung (ländlicher Gebiete)",
+   "it": "spopolamento (delle campagne)",
+   "ru": "обезлюдение (сельской местности)",
+   "pl": "wyludnianie się (wsi)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "過疎に悩む村が、移住者に空き家を無料で提供しています。",
+     "ruby": "過疎[かそ]に悩[なや]む村[むら]が、移住者[いじゅうしゃ]に空[あ]き家[や]を無料[むりょう]で提供[ていきょう]しています。",
+     "fr": "Un village touché par le dépeuplement offre gratuitement des maisons vides aux nouveaux arrivants.",
+     "en": "A village suffering from depopulation is offering empty houses free of charge to newcomers.",
+     "es": "Un pueblo afectado por la despoblación ofrece gratis casas vacías a los recién llegados.",
+     "de": "Ein von Abwanderung betroffenes Dorf stellt Zuzüglern leerstehende Häuser kostenlos zur Verfügung.",
+     "it": "Un villaggio colpito dallo spopolamento offre gratuitamente case vuote ai nuovi arrivati.",
+     "ru": "Деревня, страдающая от обезлюдения, бесплатно предоставляет переселенцам пустующие дома.",
+     "pl": "Wieś dotknięta wyludnianiem oferuje nowym mieszkańcom puste domy za darmo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.shoushikoureika",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "少子高齢化",
+   "ruby": "少子高齢化[しょうしこうれいか]",
+   "fr": "dénatalité et vieillissement de la population",
+   "en": "declining birthrate and aging population",
+   "es": "baja natalidad y envejecimiento de la población",
+   "de": "Geburtenrückgang und Überalterung der Gesellschaft",
+   "it": "calo delle nascite e invecchiamento della popolazione",
+   "ru": "снижение рождаемости и старение населения",
+   "pl": "niski przyrost naturalny i starzenie się społeczeństwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "少子高齢化が進み、介護の現場では人手が足りません。",
+     "ruby": "少子高齢化[しょうしこうれいか]が進[すす]み、介護[かいご]の現場[げんば]では人手[ひとで]が足[た]りません。",
+     "fr": "Avec la dénatalité et le vieillissement, le secteur de l'aide aux personnes âgées manque de bras.",
+     "en": "With the declining birthrate and aging population, elder care facilities are short of staff.",
+     "es": "Con la baja natalidad y el envejecimiento, el sector de la atención a mayores carece de personal.",
+     "de": "Durch Geburtenrückgang und Überalterung fehlt es in der Altenpflege an Personal.",
+     "it": "Con il calo delle nascite e l'invecchiamento, nel settore dell'assistenza agli anziani manca il personale.",
+     "ru": "С ростом снижения рождаемости и старения населения в сфере ухода за пожилыми не хватает рук.",
+     "pl": "Wraz z niskim przyrostem i starzeniem się społeczeństwa w opiece nad osobami starszymi brakuje rąk do pracy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.tokumeisei",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "匿名性",
+   "ruby": "匿名性[とくめいせい]",
+   "fr": "anonymat",
+   "en": "anonymity",
+   "es": "anonimato",
+   "de": "Anonymität",
+   "it": "anonimato",
+   "ru": "анонимность",
+   "pl": "anonimowość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "インターネットの匿名性は、自由な発言を可能にする一方で、中傷も生みます。",
+     "ruby": "インターネットの匿名性[とくめいせい]は、自由[じゆう]な発言[はつげん]を可能[かのう]にする一方[いっぽう]で、中傷[ちゅうしょう]も生[う]みます。",
+     "fr": "L'anonymat d'Internet permet de s'exprimer librement, mais engendre aussi la diffamation.",
+     "en": "The anonymity of the Internet allows people to speak freely, but it also breeds slander.",
+     "es": "El anonimato de Internet permite expresarse libremente, pero también engendra difamación.",
+     "de": "Die Anonymität des Internets ermöglicht freie Meinungsäußerung, bringt aber auch Verleumdung hervor.",
+     "it": "L'anonimato di Internet permette di esprimersi liberamente, ma genera anche diffamazione.",
+     "ru": "Анонимность интернета позволяет свободно высказываться, но порождает и клевету.",
+     "pl": "Anonimowość internetu umożliwia swobodne wypowiedzi, ale rodzi też zniesławienie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kizokuishiki",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "帰属意識",
+   "ruby": "帰属意識[きぞくいしき]",
+   "fr": "sentiment d'appartenance",
+   "en": "sense of belonging",
+   "es": "sentimiento de pertenencia",
+   "de": "Zugehörigkeitsgefühl",
+   "it": "senso di appartenenza",
+   "ru": "чувство принадлежности",
+   "pl": "poczucie przynależności",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "在宅勤務が続くと、会社への帰属意識が薄れる人もいます。",
+     "ruby": "在宅勤務[ざいたくきんむ]が続[つづ]くと、会社[かいしゃ]への帰属意識[きぞくいしき]が薄[うす]れる人[ひと]もいます。",
+     "fr": "À force de télétravail, certains voient s'estomper leur sentiment d'appartenance à l'entreprise.",
+     "en": "As remote work continues, some people's sense of belonging to the company fades.",
+     "es": "A fuerza de teletrabajo, algunos ven difuminarse su sentimiento de pertenencia a la empresa.",
+     "de": "Bei dauerhafter Heimarbeit schwindet bei manchen das Zugehörigkeitsgefühl zum Unternehmen.",
+     "it": "Con il prolungarsi dello smart working, per alcuni il senso di appartenenza all'azienda si affievolisce.",
+     "ru": "При долгой удалённой работе у некоторых ослабевает чувство принадлежности к компании.",
+     "pl": "Przy długiej pracy zdalnej niektórym słabnie poczucie przynależności do firmy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.douchouatsuryoku",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "同調圧力",
+   "ruby": "同調圧力[どうちょうあつりょく]",
+   "fr": "pression du groupe, pression à la conformité",
+   "en": "peer pressure, pressure to conform",
+   "es": "presión del grupo, presión de conformidad",
+   "de": "Gruppendruck, Anpassungsdruck",
+   "it": "pressione del gruppo, pressione al conformismo",
+   "ru": "давление группы, конформизм",
+   "pl": "presja grupy, presja konformizmu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "誰も帰らないので帰りにくいというのは、同調圧力の一例です。",
+     "ruby": "誰[だれ]も帰[かえ]らないので帰[かえ]りにくいというのは、同調圧力[どうちょうあつりょく]の一例[いちれい]です。",
+     "fr": "Ne pas oser partir parce que personne ne part, voilà un exemple de pression du groupe.",
+     "en": "Finding it hard to leave because no one else is leaving is an example of pressure to conform.",
+     "es": "No atreverse a irse porque nadie se va es un ejemplo de presión del grupo.",
+     "de": "Nicht zu gehen, weil niemand geht, ist ein Beispiel für Gruppendruck.",
+     "it": "Non osare andarsene perché nessuno se ne va è un esempio di pressione del gruppo.",
+     "ru": "Когда никто не уходит, и потому неловко уйти, — пример давления группы.",
+     "pl": "Nie śmieć wyjść, bo nikt nie wychodzi, to przykład presji grupy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.doukasuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "同化する",
+   "ruby": "同化[どうか]する",
+   "fr": "s'assimiler (à une culture)",
+   "en": "to assimilate (into a culture)",
+   "es": "asimilarse (a una cultura)",
+   "de": "sich assimilieren (an eine Kultur)",
+   "it": "assimilarsi (a una cultura)",
+   "ru": "ассимилироваться (в культуре)",
+   "pl": "asymilować się (z kulturą)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "移民の子孫は、数世代のうちに現地の社会に同化していきました。",
+     "ruby": "移民[いみん]の子孫[しそん]は、数世代[すうせだい]のうちに現地[げんち]の社会[しゃかい]に同化[どうか]していきました。",
+     "fr": "En quelques générations, les descendants d'immigrés se sont assimilés à la société locale.",
+     "en": "Within a few generations, immigrants' descendants assimilated into the local society.",
+     "es": "En pocas generaciones, los descendientes de inmigrantes se asimilaron a la sociedad local.",
+     "de": "Innerhalb weniger Generationen haben sich die Nachkommen der Einwanderer an die örtliche Gesellschaft angepasst.",
+     "it": "In poche generazioni i discendenti degli immigrati si sono assimilati alla società locale.",
+     "ru": "За несколько поколений потомки иммигрантов ассимилировались в местном обществе.",
+     "pl": "W ciągu kilku pokoleń potomkowie imigrantów zasymilowali się z miejscowym społeczeństwem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.geigousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "迎合する",
+   "ruby": "迎合[げいごう]する",
+   "fr": "flatter (l'opinion), se plier complaisamment à",
+   "en": "to pander to, to cater to",
+   "es": "halagar (a la opinión pública), plegarse con complacencia a",
+   "de": "sich anbiedern, sich gefällig anpassen",
+   "it": "adulare (l'opinione pubblica), assecondare con compiacenza",
+   "ru": "угождать, потакать (общественному мнению)",
+   "pl": "schlebiać (opinii), przymilać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "視聴者に迎合した番組ばかりでは、つまらないです。",
+     "ruby": "視聴者[しちょうしゃ]に迎合[げいごう]した番組[ばんぐみ]ばかりでは、つまらないです。",
+     "fr": "S'il n'y a que des émissions qui flattent le public, c'est ennuyeux.",
+     "en": "It's boring if there are only programs that pander to viewers.",
+     "es": "Si solo hay programas que halagan al público, resulta aburrido.",
+     "de": "Wenn es nur Sendungen gibt, die sich dem Publikum anbiedern, ist das langweilig.",
+     "it": "Se ci sono solo programmi che assecondano il pubblico, è noioso.",
+     "ru": "Если одни передачи потакают зрителям, то скучно.",
+     "pl": "Same programy schlebiające widzom są nudne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.sogaikan",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "疎外感",
+   "ruby": "疎外感[そがいかん]",
+   "fr": "sentiment d'exclusion, d'être mis à l'écart",
+   "en": "sense of alienation, of being left out",
+   "es": "sentimiento de exclusión, de ser dejado de lado",
+   "de": "Gefühl der Ausgrenzung, Außenseitergefühl",
+   "it": "senso di esclusione, di essere messo da parte",
+   "ru": "чувство отчуждения, изоляции",
+   "pl": "poczucie wykluczenia, bycia na marginesie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "周りの冗談がわからず、疎外感を覚えたことがあります。",
+     "ruby": "周[まわ]りの冗談[じょうだん]がわからず、疎外感[そがいかん]を覚[おぼ]えたことがあります。",
+     "fr": "Il m'est arrivé de me sentir exclu, faute de comprendre les plaisanteries autour de moi.",
+     "en": "There have been times I felt left out because I didn't understand the jokes around me.",
+     "es": "A veces me he sentido excluido por no entender las bromas de mi alrededor.",
+     "de": "Manchmal habe ich mich ausgeschlossen gefühlt, weil ich die Witze um mich herum nicht verstand.",
+     "it": "Mi è capitato di sentirmi escluso perché non capivo le battute intorno a me.",
+     "ru": "Случалось, что я чувствовал себя чужим, не понимая шуток вокруг.",
+     "pl": "Zdarzyło mi się czuć wykluczonym, bo nie rozumiałem żartów wokół."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kihan",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "規範",
+   "ruby": "規範[きはん]",
+   "fr": "norme (sociale, morale)",
+   "en": "norm (social, moral)",
+   "es": "norma (social, moral)",
+   "de": "Norm (sozial, moralisch)",
+   "it": "norma (sociale, morale)",
+   "ru": "норма (социальная, моральная)",
+   "pl": "norma (społeczna, moralna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "社会の規範は、時代とともに変化します。",
+     "ruby": "社会[しゃかい]の規範[きはん]は、時代[じだい]とともに変化[へんか]します。",
+     "fr": "Les normes sociales évoluent avec le temps.",
+     "en": "Social norms change with the times.",
+     "es": "Las normas sociales cambian con el tiempo.",
+     "de": "Gesellschaftliche Normen wandeln sich mit der Zeit.",
+     "it": "Le norme sociali cambiano con il tempo.",
+     "ru": "Социальные нормы меняются со временем.",
+     "pl": "Normy społeczne zmieniają się z czasem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.keishousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "継承する",
+   "ruby": "継承[けいしょう]する",
+   "fr": "hériter de, perpétuer (une tradition, une charge)",
+   "en": "to inherit, to carry on (a tradition, a title)",
+   "es": "heredar, perpetuar (una tradición, un cargo)",
+   "de": "übernehmen, weiterführen (eine Tradition, ein Amt)",
+   "it": "ereditare, perpetuare (una tradizione, un incarico)",
+   "ru": "унаследовать, продолжать (традицию, должность)",
+   "pl": "dziedziczyć, kontynuować (tradycję, urząd)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "地元の若者が、三百年続く踊りを継承しています。",
+     "ruby": "地元[じもと]の若者[わかもの]が、三百年[さんびゃくねん]続[つづ]く踊[おど]りを継承[けいしょう]しています。",
+     "fr": "Des jeunes de la région perpétuent une danse vieille de trois cents ans.",
+     "en": "Young people in the area carry on a dance that is three hundred years old.",
+     "es": "Jóvenes de la zona perpetúan un baile de trescientos años.",
+     "de": "Junge Leute aus der Gegend führen einen dreihundert Jahre alten Tanz weiter.",
+     "it": "I giovani del posto perpetuano una danza vecchia di trecento anni.",
+     "ru": "Местная молодёжь продолжает танец, которому триста лет.",
+     "pl": "Miejscowa młodzież kontynuuje taniec liczący trzysta lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.taishuu",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "大衆",
+   "ruby": "大衆[たいしゅう]",
+   "fr": "les masses, le grand public",
+   "en": "the masses, the general public",
+   "es": "las masas, el gran público",
+   "de": "die Massen, die breite Öffentlichkeit",
+   "it": "le masse, il grande pubblico",
+   "ru": "массы, широкая публика",
+   "pl": "masy, szeroka publiczność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "映画は二十世紀に大衆の娯楽として発展しました。",
+     "ruby": "映画[えいが]は二十世紀[にじゅっせいき]に大衆[たいしゅう]の娯楽[ごらく]として発展[はってん]しました。",
+     "fr": "Le cinéma s'est développé au XXe siècle comme divertissement de masse.",
+     "en": "Cinema developed in the 20th century as entertainment for the masses.",
+     "es": "El cine se desarrolló en el siglo XX como entretenimiento de masas.",
+     "de": "Das Kino entwickelte sich im 20. Jahrhundert als Massenunterhaltung.",
+     "it": "Il cinema si è sviluppato nel XX secolo come intrattenimento di massa.",
+     "ru": "Кино развилось в XX веке как развлечение для масс.",
+     "pl": "Kino rozwinęło się w XX wieku jako rozrywka masowa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.minzokugaku",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "民俗学",
+   "ruby": "民俗学[みんぞくがく]",
+   "fr": "études folkloriques, ethnographie",
+   "en": "folklore studies, ethnography",
+   "es": "estudios folclóricos, etnografía",
+   "de": "Volkskunde, Ethnografie",
+   "it": "studi folklorici, etnografia",
+   "ru": "этнография, фольклористика",
+   "pl": "folklorystyka, etnografia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "柳田國男は、日本の民俗学の基礎を築きました。",
+     "ruby": "柳田國男[やなぎたくにお]は、日本[にほん]の民俗学[みんぞくがく]の基礎[きそ]を築[きず]きました。",
+     "fr": "Kunio Yanagita a jeté les bases des études folkloriques au Japon.",
+     "en": "Kunio Yanagita laid the foundations of folklore studies in Japan.",
+     "es": "Kunio Yanagita sentó las bases de los estudios folclóricos en Japón.",
+     "de": "Kunio Yanagita legte die Grundlagen der Volkskunde in Japan.",
+     "it": "Kunio Yanagita ha gettato le basi degli studi folklorici in Giappone.",
+     "ru": "Кунио Янагита заложил основы японской фольклористики.",
+     "pl": "Kunio Yanagita położył podwaliny pod japońską folklorystykę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.girei",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "儀礼",
+   "ruby": "儀礼[ぎれい]",
+   "fr": "rite, cérémonial, étiquette",
+   "en": "rite, ritual, etiquette",
+   "es": "rito, ceremonial, etiqueta",
+   "de": "Ritus, Zeremoniell, Etikette",
+   "it": "rito, cerimoniale, etichetta",
+   "ru": "обряд, церемониал, этикет",
+   "pl": "obrzęd, ceremoniał, etykieta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "成人式は、大人になったことを祝う儀礼です。",
+     "ruby": "成人式[せいじんしき]は、大人[おとな]になったことを祝[いわ]う儀礼[ぎれい]です。",
+     "fr": "La cérémonie de la majorité est un rite qui célèbre l'entrée dans l'âge adulte.",
+     "en": "The Coming-of-Age ceremony is a rite celebrating becoming an adult.",
+     "es": "La ceremonia de la mayoría de edad es un rito que celebra la entrada en la edad adulta.",
+     "de": "Die Volljährigkeitsfeier ist ein Ritus, der den Eintritt ins Erwachsenenalter feiert.",
+     "it": "La cerimonia della maggiore età è un rito che celebra l'ingresso nell'età adulta.",
+     "ru": "Церемония совершеннолетия — обряд, отмечающий вступление во взрослую жизнь.",
+     "pl": "Uroczystość pełnoletności to obrzęd celebrujący wejście w dorosłość."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kinki",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "禁忌",
+   "ruby": "禁忌[きんき]",
+   "fr": "tabou, interdit",
+   "en": "taboo, prohibition",
+   "es": "tabú, prohibición",
+   "de": "Tabu, Verbot",
+   "it": "tabù, divieto",
+   "ru": "табу, запрет",
+   "pl": "tabu, zakaz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "特定の動物を食べることを禁忌とする宗教があります。",
+     "ruby": "特定[とくてい]の動物[どうぶつ]を食[た]べることを禁忌[きんき]とする宗教[しゅうきょう]があります。",
+     "fr": "Dans certaines religions, manger certains animaux est un interdit.",
+     "en": "Some religions treat eating certain animals as taboo.",
+     "es": "En algunas religiones, comer ciertos animales es un tabú.",
+     "de": "In manchen Religionen ist es tabu, bestimmte Tiere zu essen.",
+     "it": "In alcune religioni mangiare certi animali è un tabù.",
+     "ru": "В некоторых религиях употребление в пищу определённых животных запрещено.",
+     "pl": "W niektórych religiach spożywanie pewnych zwierząt jest tabu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.sekentei",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "世間体",
+   "ruby": "世間体[せけんてい]",
+   "fr": "le qu'en-dira-t-on, les apparences",
+   "en": "appearances, what others think",
+   "es": "el qué dirán, las apariencias",
+   "de": "der Ruf, die Außenwirkung, was die Leute sagen",
+   "it": "il «che cosa dirà la gente», le apparenze",
+   "ru": "людская молва, приличия",
+   "pl": "opinia ludzka, pozory",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "両親は世間体を気にして、私の離婚に反対しました。",
+     "ruby": "両親[りょうしん]は世間体[せけんてい]を気[き]にして、私[わたし]の離婚[りこん]に反対[はんたい]しました。",
+     "fr": "Soucieux du qu'en-dira-t-on, mes parents se sont opposés à mon divorce.",
+     "en": "Worried about what people would think, my parents opposed my divorce.",
+     "es": "Preocupados por el qué dirán, mis padres se opusieron a mi divorcio.",
+     "de": "Meine Eltern waren aus Sorge um ihren Ruf gegen meine Scheidung.",
+     "it": "Preoccupati di ciò che avrebbe detto la gente, i miei genitori si sono opposti al mio divorzio.",
+     "ru": "Заботясь о том, что скажут люди, родители возражали против моего развода.",
+     "pl": "Rodzice, dbając o opinię ludzką, sprzeciwili się mojemu rozwodowi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kankonsousai",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "冠婚葬祭",
+   "ruby": "冠婚葬祭[かんこんそうさい]",
+   "fr": "grandes cérémonies de la vie (majorité, mariage, funérailles, culte des ancêtres)",
+   "en": "major life ceremonies (coming of age, weddings, funerals, ancestor rites)",
+   "es": "grandes ceremonias de la vida (mayoría de edad, boda, funerales, culto a los antepasados)",
+   "de": "die großen Lebensfeiern (Volljährigkeit, Hochzeit, Beerdigung, Ahnenfeiern)",
+   "it": "grandi cerimonie della vita (maggiore età, matrimonio, funerali, culto degli antenati)",
+   "ru": "важнейшие жизненные церемонии (совершеннолетие, свадьба, похороны, поминовение предков)",
+   "pl": "wielkie uroczystości życia (pełnoletność, ślub, pogrzeb, kult przodków)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冠婚葬祭のマナーを知らないと、恥をかくことがあります。",
+     "ruby": "冠婚葬祭[かんこんそうさい]のマナーを知[し]らないと、恥[はじ]をかくことがあります。",
+     "fr": "Si l'on ignore les usages des grandes cérémonies, on risque de se couvrir de honte.",
+     "en": "If you don't know the etiquette for major life ceremonies, you may end up embarrassing yourself.",
+     "es": "Si se ignoran los usos de las grandes ceremonias, uno puede quedar en ridículo.",
+     "de": "Wer die Umgangsformen bei Hochzeiten und Trauerfeiern nicht kennt, kann sich blamieren.",
+     "it": "Se non si conoscono le usanze delle grandi cerimonie, si rischia di fare brutta figura.",
+     "ru": "Если не знать этикета важных жизненных церемоний, можно опозориться.",
+     "pl": "Jeśli nie zna się zasad etykiety przy wielkich uroczystościach, można się skompromitować."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.murahachibu",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "村八分",
+   "ruby": "村八分[むらはちぶ]",
+   "fr": "ostracisme, mise au ban (d'une communauté)",
+   "en": "ostracism (from a community)",
+   "es": "ostracismo, expulsión (de una comunidad)",
+   "de": "Ächtung, Ausschluss (aus einer Gemeinschaft)",
+   "it": "ostracismo, messa al bando (da una comunità)",
+   "ru": "остракизм, изгнание из общины",
+   "pl": "ostracyzm, wykluczenie (ze wspólnoty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔の農村では、掟を破った家が村八分にされることがありました。",
+     "ruby": "昔[むかし]の農村[のうそん]では、掟[おきて]を破[やぶ]った家[いえ]が村八分[むらはちぶ]にされることがありました。",
+     "fr": "Autrefois, dans les villages agricoles, une famille qui enfreignait les règles pouvait être mise au ban.",
+     "en": "In farming villages long ago, a family that broke the rules could be ostracized.",
+     "es": "Antiguamente, en los pueblos agrícolas, una familia que infringía las reglas podía ser marginada por la comunidad.",
+     "de": "Früher konnte in Bauerndörfern eine Familie, die gegen die Regeln verstoßen hatte, aus der Dorfgemeinschaft ausgestoßen werden.",
+     "it": "Un tempo, nei villaggi agricoli, una famiglia che infrangeva le regole poteva essere messa al bando.",
+     "ru": "Раньше в земледельческих деревнях семью, нарушившую правила, могли подвергнуть остракизму.",
+     "pl": "Dawniej na wsiach rodzina łamiąca zasady mogła zostać wykluczona ze wspólnoty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.sesou",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "世相",
+   "ruby": "世相[せそう]",
+   "fr": "air du temps, état de la société",
+   "en": "the state of society, the mood of the times",
+   "es": "ambiente de la época, estado de la sociedad",
+   "de": "Zeitgeist, Zustand der Gesellschaft",
+   "it": "spirito dei tempi, stato della società",
+   "ru": "дух времени, состояние общества",
+   "pl": "duch czasu, stan społeczeństwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この漫画は、当時の世相をよく映し出しています。",
+     "ruby": "この漫画[まんが]は、当時[とうじ]の世相[せそう]をよく映[うつ]し出[だ]しています。",
+     "fr": "Ce manga reflète bien l'état de la société de l'époque.",
+     "en": "This manga reflects the mood of the times well.",
+     "es": "Este manga refleja bien el estado de la sociedad de la época.",
+     "de": "Dieser Manga spiegelt den Zeitgeist jener Zeit gut wider.",
+     "it": "Questo manga rispecchia bene lo stato della società dell'epoca.",
+     "ru": "Эта манга хорошо отражает состояние общества того времени.",
+     "pl": "Ta manga dobrze oddaje stan społeczeństwa tamtych czasów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.nezuyoi",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "根強い",
+   "ruby": "根強[ねづよ]い",
+   "fr": "tenace, profondément enraciné",
+   "en": "persistent, deep-rooted",
+   "es": "tenaz, profundamente arraigado",
+   "de": "hartnäckig, tief verwurzelt",
+   "it": "tenace, profondamente radicato",
+   "ru": "прочный, глубоко укоренившийся",
+   "pl": "trwały, głęboko zakorzeniony",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この歌手は、中高年の間に根強い人気があります。",
+     "ruby": "この歌手[かしゅ]は、中高年[ちゅうこうねん]の間[あいだ]に根強[ねづよ]い人気[にんき]があります。",
+     "fr": "Ce chanteur jouit d'une popularité durable auprès du public d'âge mûr.",
+     "en": "This singer enjoys lasting popularity among middle-aged and older people.",
+     "es": "Este cantante goza de una popularidad duradera entre el público de mediana edad.",
+     "de": "Dieser Sänger genießt beim Publikum mittleren Alters anhaltende Beliebtheit.",
+     "it": "Questo cantante gode di una popolarità duratura presso il pubblico di mezza età.",
+     "ru": "Этот певец пользуется прочной популярностью у людей среднего и старшего возраста.",
+     "pl": "Ten piosenkarz cieszy się trwałą popularnością wśród osób w średnim wieku i starszych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.teichakusuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "定着する",
+   "ruby": "定着[ていちゃく]する",
+   "fr": "s'implanter, s'enraciner (usage, habitude)",
+   "en": "to take root, to become established (custom, habit)",
+   "es": "arraigarse, implantarse (costumbre, hábito)",
+   "de": "sich etablieren, sich einbürgern (Brauch, Gewohnheit)",
+   "it": "radicarsi, attecchire (usanza, abitudine)",
+   "ru": "укореняться, закрепляться (обычай, привычка)",
+   "pl": "zadomowić się, zakorzenić się (zwyczaj, nawyk)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ハロウィーンは、日本でもすっかり秋の行事として定着しました。",
+     "ruby": "ハロウィーンは、日本[にほん]でもすっかり秋[あき]の行事[ぎょうじ]として定着[ていちゃく]しました。",
+     "fr": "Au Japon aussi, Halloween s'est bel et bien implanté parmi les festivités d'automne.",
+     "en": "In Japan too, Halloween has firmly established itself as an autumn event.",
+     "es": "En Japón también, Halloween se ha arraigado por completo entre las celebraciones de otoño.",
+     "de": "Auch in Japan hat sich Halloween als herbstliches Ereignis fest etabliert.",
+     "it": "Anche in Giappone Halloween si è ormai radicato tra le festività autunnali.",
+     "ru": "Хеллоуин в Японии тоже прочно закрепился как осенний праздник.",
+     "pl": "W Japonii Halloween na dobre zadomowiło się wśród jesiennych wydarzeń."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.manensuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "蔓延する",
+   "ruby": "蔓延[まんえん]する",
+   "fr": "se propager, sévir (fléau)",
+   "en": "to spread, to be rampant (plague)",
+   "es": "propagarse, cundir (plaga)",
+   "de": "sich ausbreiten, grassieren (Übel)",
+   "it": "diffondersi, dilagare (flagello)",
+   "ru": "распространяться, свирепствовать (бедствие)",
+   "pl": "rozprzestrzeniać się, szerzyć się (plaga)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "職場に諦めの空気が蔓延しています。",
+     "ruby": "職場[しょくば]に諦[あきら]めの空気[くうき]が蔓延[まんえん]しています。",
+     "fr": "Un climat de résignation s'est répandu dans l'entreprise.",
+     "en": "An atmosphere of resignation has spread through the workplace.",
+     "es": "En la empresa ha cundido un clima de resignación.",
+     "de": "Im Betrieb hat sich eine Stimmung der Resignation breitgemacht.",
+     "it": "Nell'azienda si è diffuso un clima di rassegnazione.",
+     "ru": "На работе воцарилась атмосфера смирения.",
+     "pl": "W firmie rozlała się atmosfera rezygnacji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.oukousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "横行する",
+   "ruby": "横行[おうこう]する",
+   "fr": "sévir, proliférer (pratiques malhonnêtes)",
+   "en": "to run rampant, to be widespread (dishonest practices)",
+   "es": "proliferar, campar a sus anchas (prácticas deshonestas)",
+   "de": "grassieren, um sich greifen (unlautere Praktiken)",
+   "it": "imperversare, proliferare (pratiche disoneste)",
+   "ru": "свирепствовать, процветать (недобросовестные практики)",
+   "pl": "szerzyć się, rozpleniać się (nieuczciwe praktyki)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "高齢者を狙った詐欺が横行しているので、気をつけてください。",
+     "ruby": "高齢者[こうれいしゃ]を狙[ねら]った詐欺[さぎ]が横行[おうこう]しているので、気[き]をつけてください。",
+     "fr": "Les escroqueries visant les personnes âgées se multiplient, soyez prudent.",
+     "en": "Scams targeting the elderly are rampant, so please be careful.",
+     "es": "Proliferan las estafas dirigidas a personas mayores, tenga cuidado.",
+     "de": "Betrügereien gegen ältere Menschen nehmen überhand, seien Sie also vorsichtig.",
+     "it": "Le truffe ai danni degli anziani dilagano, fate attenzione.",
+     "ru": "Мошенничество, нацеленное на пожилых, расцвело, будьте осторожны.",
+     "pl": "Oszustwa wymierzone w osoby starsze się mnożą, więc uważaj."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kencho",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "顕著",
+   "ruby": "顕著[けんちょ]",
+   "fr": "marquant, manifeste, net",
+   "en": "marked, striking, conspicuous",
+   "es": "notable, manifiesto, marcado",
+   "de": "auffällig, deutlich, markant",
+   "it": "evidente, manifesto, netto",
+   "ru": "заметный, ярко выраженный",
+   "pl": "wyraźny, znaczący, ewidentny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "都市部への人口集中は、特に若い世代で顕著です。",
+     "ruby": "都市部[としぶ]への人口集中[じんこうしゅうちゅう]は、特[とく]に若[わか]い世代[せだい]で顕著[けんちょ]です。",
+     "fr": "La concentration de la population dans les zones urbaines est particulièrement nette chez les jeunes générations.",
+     "en": "The concentration of the population in urban areas is especially pronounced among younger generations.",
+     "es": "La concentración de la población en las zonas urbanas es especialmente marcada entre las generaciones jóvenes.",
+     "de": "Die Konzentration der Bevölkerung in den Städten ist besonders bei den jüngeren Generationen auffällig.",
+     "it": "La concentrazione della popolazione nelle aree urbane è particolarmente evidente tra le generazioni più giovani.",
+     "ru": "Концентрация населения в городах особенно заметна среди молодого поколения.",
+     "pl": "Koncentracja ludności w miastach jest szczególnie wyraźna wśród młodszych pokoleń."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.taitousuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "台頭する",
+   "ruby": "台頭[たいとう]する",
+   "fr": "émerger, monter en puissance",
+   "en": "to rise, to gain power",
+   "es": "emerger, cobrar fuerza",
+   "de": "aufkommen, erstarken",
+   "it": "emergere, salire in potenza",
+   "ru": "подниматься, набирать силу",
+   "pl": "wyłaniać się, wzrastać w siłę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "新しい勢力が台頭すると、古い秩序は揺らぎます。",
+     "ruby": "新[あたら]しい勢力[せいりょく]が台頭[たいとう]すると、古[ふる]い秩序[ちつじょ]は揺[ゆ]らぎます。",
+     "fr": "Quand une nouvelle force émerge, l'ordre ancien vacille.",
+     "en": "When a new force rises, the old order wavers.",
+     "es": "Cuando emerge una nueva fuerza, el orden antiguo se tambalea.",
+     "de": "Wenn eine neue Kraft erstarkt, gerät die alte Ordnung ins Wanken.",
+     "it": "Quando emerge una nuova forza, il vecchio ordine vacilla.",
+     "ru": "Когда набирает силу новая сила, старый порядок шатается.",
+     "pl": "Gdy wyłania się nowa siła, stary porządek się chwieje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kyoudoutai",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "共同体",
+   "ruby": "共同体[きょうどうたい]",
+   "fr": "communauté",
+   "en": "community",
+   "es": "comunidad",
+   "de": "Gemeinschaft",
+   "it": "comunità",
+   "ru": "сообщество",
+   "pl": "wspólnota",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祭りの準備は、共同体の結びつきを強める役割を果たしています。",
+     "ruby": "祭[まつ]りの準備[じゅんび]は、共同体[きょうどうたい]の結[むす]びつきを強[つよ]める役割[やくわり]を果[は]たしています。",
+     "fr": "La préparation de la fête contribue à resserrer les liens de la communauté.",
+     "en": "Preparing for the festival plays a role in strengthening the community's bonds.",
+     "es": "La preparación de la fiesta contribuye a estrechar los lazos de la comunidad.",
+     "de": "Die Vorbereitung des Festes trägt dazu bei, die Bindungen der Gemeinschaft zu stärken.",
+     "it": "I preparativi per la festa contribuiscono a rafforzare i legami della comunità.",
+     "ru": "Подготовка к празднику укрепляет связи в сообществе.",
+     "pl": "Przygotowania do festynu umacniają więzi wspólnoty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.rentaikan",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "連帯感",
+   "ruby": "連帯感[れんたいかん]",
+   "fr": "sentiment de solidarité",
+   "en": "sense of solidarity",
+   "es": "sentimiento de solidaridad",
+   "de": "Gefühl der Solidarität",
+   "it": "senso di solidarietà",
+   "ru": "чувство солидарности",
+   "pl": "poczucie solidarności",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "同じ苦労を経験した仲間の間には、強い連帯感が生まれました。",
+     "ruby": "同[おな]じ苦労[くろう]を経験[けいけん]した仲間[なかま]の間[あいだ]には、強[つよ]い連帯感[れんたいかん]が生[う]まれました。",
+     "fr": "Un fort sentiment de solidarité est né entre ces camarades qui avaient connu les mêmes difficultés.",
+     "en": "A strong sense of solidarity was born among comrades who had gone through the same hardships.",
+     "es": "Entre estos compañeros que habían pasado las mismas penalidades nació un fuerte sentimiento de solidaridad.",
+     "de": "Unter Kameraden, die dieselben Mühen erlebt hatten, entstand ein starkes Gefühl der Solidarität.",
+     "it": "Tra i compagni che avevano vissuto le stesse difficoltà è nato un forte senso di solidarietà.",
+     "ru": "Между товарищами, пережившими одни и те же трудности, возникло сильное чувство солидарности.",
+     "pl": "Wśród towarzyszy, którzy przeżyli te same trudy, narodziło się silne poczucie solidarności."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.senjuumin",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "先住民",
+   "ruby": "先住民[せんじゅうみん]",
+   "fr": "peuple autochtone",
+   "en": "indigenous people",
+   "es": "pueblo indígena",
+   "de": "indigenes Volk, Ureinwohner",
+   "it": "popolo autoctono",
+   "ru": "коренной народ",
+   "pl": "lud tubylczy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "アイヌは、北海道を中心に暮らしてきた先住民です。",
+     "ruby": "アイヌは、北海道[ほっかいどう]を中心[ちゅうしん]に暮[く]らしてきた先住民[せんじゅうみん]です。",
+     "fr": "Les Aïnous sont un peuple autochtone établi de longue date, principalement à Hokkaido.",
+     "en": "The Ainu are an indigenous people who have lived mainly in Hokkaido.",
+     "es": "Los ainu son un pueblo indígena asentado desde hace mucho, principalmente en Hokkaido.",
+     "de": "Die Ainu sind ein indigenes Volk, das seit langem vor allem in Hokkaido lebt.",
+     "it": "Gli Ainu sono un popolo autoctono che vive da tempo soprattutto in Hokkaido.",
+     "ru": "Айны — коренной народ, издавна проживающий главным образом на Хоккайдо.",
+     "pl": "Ajnowie to lud tubylczy, od dawna zamieszkujący głównie Hokkaido."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.konin",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "婚姻",
+   "ruby": "婚姻[こんいん]",
+   "fr": "mariage, union (terme juridique)",
+   "en": "marriage, union (legal term)",
+   "es": "matrimonio, unión (término jurídico)",
+   "de": "Ehe, Eheschließung (juristisch)",
+   "it": "matrimonio, unione (termine giuridico)",
+   "ru": "брак, супружество (юридический термин)",
+   "pl": "małżeństwo, związek (termin prawny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外国で結婚した場合も、市役所に婚姻の届けを出します。",
+     "ruby": "外国[がいこく]で結婚[けっこん]した場合[ばあい]も、市役所[しやくしょ]に婚姻[こんいん]の届[とど]けを出[だ]します。",
+     "fr": "Même si l'on s'est marié à l'étranger, on déclare son mariage à la mairie.",
+     "en": "Even if you married abroad, you file a notice of marriage at the city hall.",
+     "es": "Aunque uno se haya casado en el extranjero, se declara el matrimonio en el ayuntamiento.",
+     "de": "Auch wenn man im Ausland geheiratet hat, meldet man die Eheschließung beim Rathaus an.",
+     "it": "Anche se ci si è sposati all'estero, si registra il matrimonio in municipio.",
+     "ru": "Даже если брак заключён за границей, о нём нужно сообщить в мэрию.",
+     "pl": "Nawet jeśli ślub odbył się za granicą, zgłasza się małżeństwo w urzędzie miasta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.bankonka",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "晩婚化",
+   "ruby": "晩婚化[ばんこんか]",
+   "fr": "recul de l'âge du mariage",
+   "en": "trend toward later marriage",
+   "es": "retraso de la edad del matrimonio",
+   "de": "Anstieg des Heiratsalters",
+   "it": "posticipo dell'età del matrimonio",
+   "ru": "повышение возраста вступления в брак",
+   "pl": "późniejsze wchodzenie w związki małżeńskie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "晩婚化の背景には、経済的な不安もあると考えられます。",
+     "ruby": "晩婚化[ばんこんか]の背景[はいけい]には、経済的[けいざいてき]な不安[ふあん]もあると考[かんが]えられます。",
+     "fr": "Le recul de l'âge du mariage s'expliquerait aussi par l'insécurité économique.",
+     "en": "The trend toward later marriage is thought to be partly due to economic insecurity.",
+     "es": "Se considera que el retraso de la edad del matrimonio también se explica por la inseguridad económica.",
+     "de": "Hinter dem Anstieg des Heiratsalters vermutet man auch wirtschaftliche Unsicherheit.",
+     "it": "Il posticipo dell'età del matrimonio sarebbe dovuto anche all'insicurezza economica.",
+     "ru": "Считается, что за повышением брачного возраста стоит и экономическая неуверенность.",
+     "pl": "Późniejsze zawieranie małżeństw tłumaczy się też niepewnością ekonomiczną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kodokushi",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "孤独死",
+   "ruby": "孤独死[こどくし]",
+   "fr": "mort solitaire (sans que personne ne s'en aperçoive)",
+   "en": "solitary death (unnoticed by anyone)",
+   "es": "muerte en soledad (sin que nadie se dé cuenta)",
+   "de": "einsamer Tod (unbemerkt von anderen)",
+   "it": "morte solitaria (senza che nessuno se ne accorga)",
+   "ru": "одинокая смерть (когда никто не замечает)",
+   "pl": "samotna śmierć (niezauważona przez nikogo)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "孤独死を防ぐため、町内会が一人暮らしの高齢者を訪問しています。",
+     "ruby": "孤独死[こどくし]を防[ふせ]ぐため、町内会[ちょうないかい]が一人暮[ひとりぐ]らしの高齢者[こうれいしゃ]を訪問[ほうもん]しています。",
+     "fr": "Pour éviter les morts solitaires, l'association de quartier rend visite aux personnes âgées qui vivent seules.",
+     "en": "To prevent solitary deaths, the neighborhood association visits elderly people who live alone.",
+     "es": "Para evitar las muertes en soledad, la asociación de vecinos visita a las personas mayores que viven solas.",
+     "de": "Um einsame Todesfälle zu verhindern, besucht die Nachbarschaftsvereinigung allein lebende ältere Menschen.",
+     "it": "Per evitare le morti solitarie, l'associazione di quartiere fa visita agli anziani che vivono soli.",
+     "ru": "Чтобы предотвратить одинокую смерть, совет квартала навещает одиноко живущих пожилых.",
+     "pl": "Aby zapobiegać samotnym śmierciom, samorząd osiedlowy odwiedza samotnie mieszkających seniorów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.itsudatsusuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "逸脱する",
+   "ruby": "逸脱[いつだつ]する",
+   "fr": "s'écarter de, dévier (d'une norme)",
+   "en": "to deviate from, to depart (from a norm)",
+   "es": "apartarse de, desviarse (de una norma)",
+   "de": "abweichen von, sich entfernen von (einer Norm)",
+   "it": "allontanarsi da, deviare (da una norma)",
+   "ru": "отклоняться, выходить за рамки (нормы)",
+   "pl": "odbiegać od, odchodzić (od normy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼の行為は、常識の範囲を逸脱しています。",
+     "ruby": "彼[かれ]の行為[こうい]は、常識[じょうしき]の範囲[はんい]を逸脱[いつだつ]しています。",
+     "fr": "Son comportement sort des limites du bon sens.",
+     "en": "His behavior goes beyond the bounds of common sense.",
+     "es": "Su comportamiento se sale de los límites del sentido común.",
+     "de": "Sein Verhalten überschreitet die Grenzen des gesunden Menschenverstands.",
+     "it": "Il suo comportamento esce dai limiti del buon senso.",
+     "ru": "Его поступок выходит за рамки здравого смысла.",
+     "pl": "Jego zachowanie wykracza poza granice zdrowego rozsądku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.keni",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "権威",
+   "ruby": "権威[けんい]",
+   "fr": "autorité ; sommité",
+   "en": "authority; leading figure",
+   "es": "autoridad; eminencia",
+   "de": "Autorität; Kapazität",
+   "it": "autorità; luminare",
+   "ru": "авторитет; признанный специалист",
+   "pl": "autorytet; sława",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔の父親は、家庭の中で絶対的な権威を持っていました。",
+     "ruby": "昔[むかし]の父親[ちちおや]は、家庭[かてい]の中[なか]で絶対的[ぜったいてき]な権威[けんい]を持[も]っていました。",
+     "fr": "Autrefois, le père détenait une autorité absolue au sein du foyer.",
+     "en": "In the past, the father held absolute authority within the household.",
+     "es": "Antiguamente, el padre detentaba una autoridad absoluta en el hogar.",
+     "de": "Früher hatte der Vater innerhalb der Familie eine absolute Autorität.",
+     "it": "Un tempo il padre deteneva un'autorità assoluta all'interno della famiglia.",
+     "ru": "Раньше отец обладал в семье абсолютным авторитетом.",
+     "pl": "Dawniej ojciec miał w rodzinie absolutny autorytet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kakuitsuteki",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "画一的",
+   "ruby": "画一的[かくいつてき]",
+   "fr": "uniforme, standardisé",
+   "en": "uniform, standardized",
+   "es": "uniforme, estandarizado",
+   "de": "einheitlich, standardisiert",
+   "it": "uniforme, standardizzato",
+   "ru": "единообразный, шаблонный",
+   "pl": "jednolity, ujednolicony",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "画一的な教育では、個性を伸ばすことが難しいです。",
+     "ruby": "画一的[かくいつてき]な教育[きょういく]では、個性[こせい]を伸[の]ばすことが難[むずか]しいです。",
+     "fr": "Avec un enseignement uniforme, il est difficile de développer la personnalité de chacun.",
+     "en": "With uniform education, it is hard to develop individuality.",
+     "es": "Con una enseñanza uniforme, es difícil desarrollar la personalidad de cada uno.",
+     "de": "Bei einer einheitlichen Erziehung ist es schwierig, die Persönlichkeit jedes Einzelnen zu fördern.",
+     "it": "Con un insegnamento uniforme è difficile sviluppare la personalità di ciascuno.",
+     "ru": "При шаблонном обучении трудно развивать индивидуальность.",
+     "pl": "Przy jednolitym nauczaniu trudno rozwijać indywidualność każdego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.fuukasuru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "風化する",
+   "ruby": "風化[ふうか]する",
+   "fr": "s'effacer avec le temps (souvenir) ; s'éroder (roche)",
+   "en": "to fade with time (memory); to weather (rock)",
+   "es": "borrarse con el tiempo (recuerdo); erosionarse (roca)",
+   "de": "mit der Zeit verblassen (Erinnerung); verwittern (Gestein)",
+   "it": "sbiadire col tempo (ricordo); erodersi (roccia)",
+   "ru": "выветриваться, стираться со временем (память); выветриваться (порода)",
+   "pl": "zacierać się z czasem (wspomnienie); erodować (skała)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "災害の記憶を風化させないために、毎年式典が開かれます。",
+     "ruby": "災害[さいがい]の記憶[きおく]を風化[ふうか]させないために、毎年[まいとし]式典[しきてん]が開[ひら]かれます。",
+     "fr": "Une cérémonie a lieu chaque année pour que le souvenir de la catastrophe ne s'efface pas.",
+     "en": "A ceremony is held every year so that the memory of the disaster does not fade.",
+     "es": "Cada año se celebra una ceremonia para que el recuerdo de la catástrofe no se borre.",
+     "de": "Damit die Erinnerung an die Katastrophe nicht verblasst, findet jedes Jahr eine Gedenkfeier statt.",
+     "it": "Ogni anno si tiene una cerimonia perché il ricordo della catastrofe non svanisca.",
+     "ru": "Ежегодно проводится церемония, чтобы память о бедствии не стиралась.",
+     "pl": "Co roku odbywa się uroczystość, by pamięć o katastrofie nie zatarła się."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.haitateki",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "排他的",
+   "ruby": "排他的[はいたてき]",
+   "fr": "fermé, exclusif, hostile aux étrangers",
+   "en": "exclusive, closed, hostile to outsiders",
+   "es": "cerrado, exclusivo, hostil a los extraños",
+   "de": "abgeschottet, exklusiv, fremdenfeindlich",
+   "it": "chiuso, esclusivo, ostile agli estranei",
+   "ru": "замкнутый, исключающий чужих",
+   "pl": "zamknięty, wykluczający, niechętny obcym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "このグループは排他的で、新しい人がなかなか入れません。",
+     "ruby": "このグループは排他的[はいたてき]で、新[あたら]しい人[ひと]がなかなか入[はい]れません。",
+     "fr": "C'est un groupe très fermé, où les nouveaux ont du mal à entrer.",
+     "en": "This group is very closed, and newcomers have a hard time getting in.",
+     "es": "Es un grupo muy cerrado, al que los nuevos tienen dificultades para entrar.",
+     "de": "Diese Gruppe ist sehr abgeschottet, und Neue kommen kaum hinein.",
+     "it": "È un gruppo molto chiuso, in cui i nuovi arrivati faticano a entrare.",
+     "ru": "Это очень замкнутая группа, в которую новичкам трудно попасть.",
+     "pl": "To bardzo zamknięta grupa, do której nowym trudno się dostać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.houkenteki",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "封建的",
+   "ruby": "封建的[ほうけんてき]",
+   "fr": "féodal, archaïque",
+   "en": "feudal, antiquated",
+   "es": "feudal, arcaico",
+   "de": "feudal, rückständig",
+   "it": "feudale, arcaico",
+   "ru": "феодальный, устаревший",
+   "pl": "feudalny, przestarzały",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "女性は家にいるべきだという封建的な考えには賛成できません。",
+     "ruby": "女性[じょせい]は家[いえ]にいるべきだという封建的[ほうけんてき]な考[かんが]えには賛成[さんせい]できません。",
+     "fr": "Je ne peux pas approuver cette idée d'un autre âge selon laquelle la place des femmes est à la maison.",
+     "en": "I cannot agree with the outdated idea that women should stay at home.",
+     "es": "No puedo aprobar esa idea anticuada según la cual el lugar de las mujeres es la casa.",
+     "de": "Dieser überholten Vorstellung, dass Frauen ins Haus gehören, kann ich nicht zustimmen.",
+     "it": "Non posso approvare quell'idea d'altri tempi secondo cui il posto delle donne è in casa.",
+     "ru": "Я не могу согласиться с этим устаревшим представлением, будто место женщины дома.",
+     "pl": "Nie mogę poprzeć tego przestarzałego poglądu, że miejsce kobiety jest w domu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.teisai",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "体裁",
+   "ruby": "体裁[ていさい]",
+   "fr": "apparence, présentation ; les convenances",
+   "en": "appearance, presentation; propriety",
+   "es": "apariencia, presentación; las formas",
+   "de": "äußere Form, Aufmachung; der gute Schein",
+   "it": "apparenza, presentazione; le convenienze",
+   "ru": "внешний вид, оформление; приличия",
+   "pl": "wygląd, prezencja; konwenanse",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "資料の内容はいいのですが、体裁を整える必要があります。",
+     "ruby": "資料[しりょう]の内容[ないよう]はいいのですが、体裁[ていさい]を整[ととの]える必要[ひつよう]があります。",
+     "fr": "Le contenu du document est bon, mais il faut en soigner la présentation.",
+     "en": "The content of the document is good, but the presentation needs to be tidied up.",
+     "es": "El contenido del documento es bueno, pero hay que cuidar su presentación.",
+     "de": "Der Inhalt des Dokuments ist gut, aber die Aufmachung muss noch in Ordnung gebracht werden.",
+     "it": "Il contenuto del documento è buono, ma bisogna curarne la presentazione.",
+     "ru": "Содержание документа хорошее, но оформление нужно привести в порядок.",
+     "pl": "Treść dokumentu jest dobra, ale trzeba poprawić jego wygląd."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.sociologie-et-culture.katamigasemai",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "肩身が狭い",
+   "ruby": "肩身[かたみ]が狭[せま]い",
+   "fr": "se sentir mal à l'aise, ne pas être à sa place",
+   "en": "to feel small, to feel out of place",
+   "es": "sentirse incómodo, no estar en su lugar",
+   "de": "sich fehl am Platz fühlen, sich unwohl fühlen",
+   "it": "sentirsi a disagio, non sentirsi al proprio posto",
+   "ru": "чувствовать себя неловко, не на своём месте",
+   "pl": "czuć się nieswojo, nie mieć miejsca dla siebie",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "禁煙の店が増え、たばこを吸う人は肩身が狭いようです。",
+     "ruby": "禁煙[きんえん]の店[みせ]が増[ふ]え、たばこを吸[す]う人[ひと]は肩身[かたみ]が狭[せま]いようです。",
+     "fr": "Les établissements non-fumeurs se multiplient, et les fumeurs ne se sentent plus à leur place.",
+     "en": "As smoke-free establishments increase, smokers seem to feel out of place.",
+     "es": "Cada vez hay más establecimientos sin tabaco y parece que los fumadores ya no se sienten a gusto.",
+     "de": "Immer mehr Lokale sind rauchfrei, und Raucher scheinen sich nicht mehr wohlzufühlen.",
+     "it": "I locali non fumatori aumentano e i fumatori sembrano sentirsi fuori posto.",
+     "ru": "Заведений для некурящих становится больше, и курильщики, похоже, чувствуют себя не в своей тарелке.",
+     "pl": "Przybywa lokali bez palenia i palacze czują się coraz bardziej niechciani."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.sociologie-et-culture.ushiroyubiosasareru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "後ろ指を指される",
+   "ruby": "後[うし]ろ指[ゆび]を指[さ]される",
+   "fr": "être montré du doigt, être critiqué dans son dos",
+   "en": "to be pointed at, to be criticized behind one's back",
+   "es": "ser señalado con el dedo, ser criticado a sus espaldas",
+   "de": "mit dem Finger auf einen gezeigt werden, hinter dem Rücken kritisiert werden",
+   "it": "essere messo alla berlina, essere criticato alle spalle",
+   "ru": "становиться объектом пересудов, когда тычут пальцем за спиной",
+   "pl": "być wytykanym palcami, być obgadywanym za plecami",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "後ろ指を指されるようなことは、何もしていません。",
+     "ruby": "後[うし]ろ指[ゆび]を指[さ]されるようなことは、何[なに]もしていません。",
+     "fr": "Je n'ai rien fait qui mérite qu'on me montre du doigt.",
+     "en": "I haven't done anything that would make people talk behind my back.",
+     "es": "No he hecho nada que merezca que me señalen con el dedo.",
+     "de": "Ich habe nichts getan, wofür man mit dem Finger auf mich zeigen könnte.",
+     "it": "Non ho fatto nulla che meriti di essere messo alla berlina.",
+     "ru": "Я не сделал ничего, за что на меня можно было бы показывать пальцем.",
+     "pl": "Nie zrobiłem niczego, za co należałoby mnie wytykać palcami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.inshuu",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "因習",
+   "ruby": "因習[いんしゅう]",
+   "fr": "vieille coutume (néfaste), tradition surannée",
+   "en": "old (harmful) custom, outdated tradition",
+   "es": "vieja costumbre (nociva), tradición anticuada",
+   "de": "überkommener (schädlicher) Brauch, verstaubte Tradition",
+   "it": "vecchia usanza (dannosa), tradizione superata",
+   "ru": "устаревший обычай (вредный), пережиток",
+   "pl": "stary (zgubny) zwyczaj, przestarzała tradycja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "若い二人は、村の古い因習に縛られて結婚できませんでした。",
+     "ruby": "若[わか]い二人[ふたり]は、村[むら]の古[ふる]い因習[いんしゅう]に縛[しば]られて結婚[けっこん]できませんでした。",
+     "fr": "Prisonniers des vieilles coutumes du village, les deux jeunes gens n'ont pas pu se marier.",
+     "en": "Bound by the village's old customs, the two young people couldn't marry.",
+     "es": "Prisioneros de las viejas costumbres del pueblo, los dos jóvenes no pudieron casarse.",
+     "de": "Gefangen in den alten Bräuchen des Dorfes, konnten die beiden jungen Leute nicht heiraten.",
+     "it": "Prigionieri delle vecchie usanze del villaggio, i due giovani non hanno potuto sposarsi.",
+     "ru": "Связанные старыми деревенскими пережитками, двое молодых не смогли пожениться.",
+     "pl": "Uwięzieni w dawnych zwyczajach wsi, dwoje młodych nie mogło się pobrać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.dochaku",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "土着",
+   "ruby": "土着[どちゃく]",
+   "fr": "(caractère) indigène, local, du terroir",
+   "en": "indigenous, native, local",
+   "es": "(carácter) autóctono, local, del terruño",
+   "de": "einheimisch, bodenständig, heimisch",
+   "it": "(carattere) indigeno, locale, del territorio",
+   "ru": "местный, коренной, исконный",
+   "pl": "(charakter) rodzimy, miejscowy, ludowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外来の宗教が土着の信仰と混ざり合いました。",
+     "ruby": "外来[がいらい]の宗教[しゅうきょう]が土着[どちゃく]の信仰[しんこう]と混[ま]ざり合[あ]いました。",
+     "fr": "Une religion venue d'ailleurs s'est mêlée aux croyances locales.",
+     "en": "A foreign religion blended with the local beliefs.",
+     "es": "Una religión venida de fuera se mezcló con las creencias locales.",
+     "de": "Eine fremde Religion vermischte sich mit dem einheimischen Glauben.",
+     "it": "Una religione venuta da fuori si è mescolata alle credenze locali.",
+     "ru": "Пришлая религия смешалась с исконными верованиями.",
+     "pl": "Obca religia zmieszała się z miejscowymi wierzeniami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.kafuchousei",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "家父長制",
+   "ruby": "家父長制[かふちょうせい]",
+   "fr": "patriarcat",
+   "en": "patriarchy",
+   "es": "patriarcado",
+   "de": "Patriarchat",
+   "it": "patriarcato",
+   "ru": "патриархат",
+   "pl": "patriarchat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "戦後の民法改正は、家父長制を支えていた制度を廃止しました。",
+     "ruby": "戦後[せんご]の民法改正[みんぽうかいせい]は、家父長制[かふちょうせい]を支[ささ]えていた制度[せいど]を廃止[はいし]しました。",
+     "fr": "La réforme du Code civil d'après-guerre a aboli le système qui soutenait le patriarcat.",
+     "en": "The postwar Civil Code reform abolished the system that supported patriarchy.",
+     "es": "La reforma del Código Civil de posguerra abolió el sistema que sostenía el patriarcado.",
+     "de": "Die Reform des Zivilgesetzbuches nach dem Krieg schaffte das System ab, das das Patriarchat gestützt hatte.",
+     "it": "La riforma del Codice civile del dopoguerra ha abolito il sistema che sosteneva il patriarcato.",
+     "ru": "Послевоенная реформа Гражданского кодекса отменила систему, поддерживавшую патриархат.",
+     "pl": "Powojenna reforma Kodeksu cywilnego zniosła system podtrzymujący patriarchat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sociologie-et-culture.tousei",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "統制",
+   "ruby": "統制[とうせい]",
+   "fr": "contrôle, encadrement (par une autorité)",
+   "en": "control, regulation (by an authority)",
+   "es": "control, regulación (por una autoridad)",
+   "de": "Kontrolle, Lenkung (durch eine Behörde)",
+   "it": "controllo, inquadramento (da parte di un'autorità)",
+   "ru": "контроль, регулирование (со стороны власти)",
+   "pl": "kontrola, regulacja (przez władzę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "戦争中は、食料品の販売も国の統制を受けました。",
+     "ruby": "戦争中[せんそうちゅう]は、食料品[しょくりょうひん]の販売[はんばい]も国[くに]の統制[とうせい]を受[う]けました。",
+     "fr": "Pendant la guerre, même la vente des denrées était soumise au contrôle de l'État.",
+     "en": "During the war, even the sale of foodstuffs was under state control.",
+     "es": "Durante la guerra, incluso la venta de alimentos estaba sometida al control del Estado.",
+     "de": "Im Krieg unterlag sogar der Verkauf von Lebensmitteln der staatlichen Kontrolle.",
+     "it": "Durante la guerra anche la vendita dei generi alimentari era sottoposta al controllo dello Stato.",
+     "ru": "Во время войны даже продажа продуктов находилась под государственным контролем.",
+     "pl": "W czasie wojny nawet sprzedaż żywności podlegała kontroli państwa."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.sociologie-et-culture.iromeganedemiru",
+   "level": "C1",
+   "tags": [
+    "theme:sociologie-et-culture"
+   ],
+   "text": "色眼鏡で見る",
+   "ruby": "色眼鏡[いろめがね]で見[み]る",
+   "fr": "regarder avec des préjugés",
+   "en": "to view with prejudice",
+   "es": "mirar con prejuicios",
+   "de": "mit Vorurteilen betrachten",
+   "it": "guardare con pregiudizi",
+   "ru": "смотреть предвзято",
+   "pl": "patrzeć przez uprzedzenia",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "出身地だけで人を色眼鏡で見るのはやめましょう。",
+     "ruby": "出身地[しゅっしんち]だけで人[ひと]を色眼鏡[いろめがね]で見[み]るのはやめましょう。",
+     "fr": "Cessons de regarder les gens avec des préjugés du seul fait de leur origine.",
+     "en": "Let's stop viewing people with prejudice just because of where they come from.",
+     "es": "Dejemos de mirar con prejuicios a las personas solo por su procedencia.",
+     "de": "Hören wir auf, Menschen allein wegen ihrer Herkunft mit Vorurteilen zu betrachten.",
+     "it": "Smettiamo di guardare le persone con pregiudizi solo per la loro provenienza.",
+     "ru": "Давайте перестанем судить людей предвзято только по месту их происхождения.",
+     "pl": "Przestańmy patrzeć na ludzi przez uprzedzenia tylko ze względu na ich pochodzenie."
+    }
+   ]
+  }
+ ]
 }

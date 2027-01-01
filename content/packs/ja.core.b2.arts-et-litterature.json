@@ -1,1018 +1,1558 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.arts-et-litterature",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Arts et littérature",
-      "en": "Arts and literature"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:arts-et-litterature"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.arts-et-litterature",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Arts et littérature",
+   "en": "Arts and literature"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.choukoku",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "彫刻",
-      "ruby": "彫刻[ちょうこく]",
-      "fr": "sculpture",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "公園の入り口に石の彫刻があります。",
-          "ruby": "公園[こうえん]の入[い]り口[ぐち]に石[いし]の彫刻[ちょうこく]があります。",
-          "fr": "Il y a une sculpture en pierre à l'entrée du parc."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.kaiga",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "絵画",
-      "ruby": "絵画[かいが]",
-      "fr": "peinture, tableau (art)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この美術館は十九世紀の絵画で有名です。",
-          "ruby": "この美術館[びじゅつかん]は十九世紀[じゅうきゅうせいき]の絵画[かいが]で有名[ゆうめい]です。",
-          "fr": "Ce musée est célèbre pour ses peintures du XIXe siècle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.aburae",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "油絵",
-      "ruby": "油絵[あぶらえ]",
-      "fr": "peinture à l'huile",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "退職してから油絵を習い始めました。",
-          "ruby": "退職[たいしょく]してから油絵[あぶらえ]を習[なら]い始[はじ]めました。",
-          "fr": "J'ai commencé à apprendre la peinture à l'huile après ma retraite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.hanga",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "版画",
-      "ruby": "版画[はんが]",
-      "fr": "estampe, gravure",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "葛飾北斎の版画は世界中で知られています。",
-          "ruby": "葛飾北斎[かつしかほくさい]の版画[はんが]は世界中[せかいじゅう]で知[し]られています。",
-          "fr": "Les estampes de Katsushika Hokusai sont connues dans le monde entier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.touki",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "陶器",
-      "ruby": "陶器[とうき]",
-      "fr": "poterie, faïence",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "旅行のお土産に陶器の皿を買いました。",
-          "ruby": "旅行[りょこう]のお土産[みやげ]に陶器[とうき]の皿[さら]を買[か]いました。",
-          "fr": "En souvenir de voyage, j'ai acheté une assiette en poterie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.sakusha",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "作者",
-      "ruby": "作者[さくしゃ]",
-      "fr": "auteur (d'une œuvre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この絵の作者はまだわかっていません。",
-          "ruby": "この絵[え]の作者[さくしゃ]はまだわかっていません。",
-          "fr": "On ne sait toujours pas qui est l'auteur de ce tableau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.chosha",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "著者",
-      "ruby": "著者[ちょしゃ]",
-      "fr": "auteur (d'un livre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "著者の考えが最後の章に書かれています。",
-          "ruby": "著者[ちょしゃ]の考[かんが]えが最後[さいご]の章[しょう]に書[か]かれています。",
-          "fr": "La pensée de l'auteur est exposée dans le dernier chapitre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.sakkyokusuru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "作曲する",
-      "ruby": "作曲[さっきょく]する",
-      "fr": "composer (de la musique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼は五歳のときに初めて作曲しました。",
-          "ruby": "彼[かれ]は五歳[ごさい]のときに初[はじ]めて作曲[さっきょく]しました。",
-          "fr": "Il a composé sa première œuvre à cinq ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.shikisha",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "指揮者",
-      "ruby": "指揮者[しきしゃ]",
-      "fr": "chef d'orchestre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "指揮者が手を上げると、演奏が始まりました。",
-          "ruby": "指揮者[しきしゃ]が手[て]を上[あ]げると、演奏[えんそう]が始[はじ]まりました。",
-          "fr": "Quand le chef d'orchestre a levé la main, le concert a commencé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.gasshou",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "合唱",
-      "ruby": "合唱[がっしょう]",
-      "fr": "chœur, chant choral",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "中学校では毎年合唱のコンクールがあります。",
-          "ruby": "中学校[ちゅうがっこう]では毎年[まいとし]合唱[がっしょう]のコンクールがあります。",
-          "fr": "Au collège, il y a chaque année un concours de chant choral."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.gakufu",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "楽譜",
-      "ruby": "楽譜[がくふ]",
-      "fr": "partition",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "楽譜が読めなくても、ギターは弾けます。",
-          "ruby": "楽譜[がくふ]が読[よ]めなくても、ギターは弾[ひ]けます。",
-          "fr": "On peut jouer de la guitare même sans savoir lire une partition."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.hakushusuru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "拍手する",
-      "ruby": "拍手[はくしゅ]する",
-      "fr": "applaudir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "演奏が終わると、皆が立って拍手しました。",
-          "ruby": "演奏[えんそう]が終[お]わると、皆[みな]が立[た]って拍手[はくしゅ]しました。",
-          "fr": "À la fin du concert, tout le monde s'est levé pour applaudir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.kanshousuru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "鑑賞する",
-      "ruby": "鑑賞[かんしょう]する",
-      "fr": "apprécier, admirer (une œuvre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "週末は家で古い映画を鑑賞します。",
-          "ruby": "週末[しゅうまつ]は家[いえ]で古[ふる]い映画[えいが]を鑑賞[かんしょう]します。",
-          "fr": "Le week-end, je regarde de vieux films chez moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.tenjisuru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "展示する",
-      "ruby": "展示[てんじ]する",
-      "fr": "exposer (des objets)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "学生の作品がロビーに展示されています。",
-          "ruby": "学生[がくせい]の作品[さくひん]がロビーに展示[てんじ]されています。",
-          "fr": "Les œuvres des étudiants sont exposées dans le hall."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.meisaku",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "名作",
-      "ruby": "名作[めいさく]",
-      "fr": "chef-d'œuvre, grand classique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この映画は何度見ても感動する名作です。",
-          "ruby": "この映画[えいが]は何度[なんど]見[み]ても感動[かんどう]する名作[めいさく]です。",
-          "fr": "Ce film est un grand classique, émouvant à chaque fois qu'on le voit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.kessaku",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "傑作",
-      "ruby": "傑作[けっさく]",
-      "fr": "chef-d'œuvre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この小説は彼の最高の傑作だと思います。",
-          "ruby": "この小説[しょうせつ]は彼[かれ]の最高[さいこう]の傑作[けっさく]だと思[おも]います。",
-          "fr": "Je pense que ce roman est son plus grand chef-d'œuvre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.shi",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "詩",
-      "ruby": "詩[し]",
-      "fr": "poème, poésie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女は故郷の海についての詩を書きました。",
-          "ruby": "彼女[かのじょ]は故郷[こきょう]の海[うみ]についての詩[し]を書[か]きました。",
-          "fr": "Elle a écrit un poème sur la mer de son pays natal."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.shijin",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "詩人",
-      "ruby": "詩人[しじん]",
-      "fr": "poète",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この詩人の言葉は簡単ですが、心に残ります。",
-          "ruby": "この詩人[しじん]の言葉[ことば]は簡単[かんたん]ですが、心[こころ]に残[のこ]ります。",
-          "fr": "Les mots de ce poète sont simples, mais ils marquent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.zuihitsu",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "随筆",
-      "ruby": "随筆[ずいひつ]",
-      "fr": "essai (littéraire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "作家の日常を書いた随筆を読みました。",
-          "ruby": "作家[さっか]の日常[にちじょう]を書[か]いた随筆[ずいひつ]を読[よ]みました。",
-          "fr": "J'ai lu un essai où un écrivain raconte son quotidien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.tanpen",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "短編",
-      "ruby": "短編[たんぺん]",
-      "fr": "nouvelle, court récit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "寝る前に短編を一つ読むのが習慣です。",
-          "ruby": "寝[ね]る前[まえ]に短編[たんぺん]を一[ひと]つ読[よ]むのが習慣[しゅうかん]です。",
-          "fr": "J'ai l'habitude de lire une nouvelle avant de dormir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.chouhen",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "長編",
-      "ruby": "長編[ちょうへん]",
-      "fr": "œuvre longue (roman, film)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この長編を読み終わるのに一か月かかりました。",
-          "ruby": "この長編[ちょうへん]を読[よ]み終[お]わるのに一[いっ]か月[げつ]かかりました。",
-          "fr": "J'ai mis un mois à finir ce long roman."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.bunshou",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "文章",
-      "ruby": "文章[ぶんしょう]",
-      "fr": "texte, prose, écrit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼の文章は短くて読みやすいです。",
-          "ruby": "彼[かれ]の文章[ぶんしょう]は短[みじか]くて読[よ]みやすいです。",
-          "fr": "Ses textes sont courts et faciles à lire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.daimei",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "題名",
-      "ruby": "題名[だいめい]",
-      "fr": "titre (d'une œuvre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "映画の題名がどうしても思い出せません。",
-          "ruby": "映画[えいが]の題名[だいめい]がどうしても思[おも]い出[だ]せません。",
-          "fr": "Je n'arrive vraiment pas à me rappeler le titre du film."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.toujoujinbutsu",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "登場人物",
-      "ruby": "登場人物[とうじょうじんぶつ]",
-      "fr": "personnage (d'une histoire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "登場人物が多くて、名前が覚えられません。",
-          "ruby": "登場人物[とうじょうじんぶつ]が多[おお]くて、名前[なまえ]が覚[おぼ]えられません。",
-          "fr": "Il y a tellement de personnages que je ne retiens pas leurs noms."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.shuyaku",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "主役",
-      "ruby": "主役[しゅやく]",
-      "fr": "rôle principal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "若い俳優がドラマの主役に選ばれました。",
-          "ruby": "若[わか]い俳優[はいゆう]がドラマの主役[しゅやく]に選[えら]ばれました。",
-          "fr": "Un jeune acteur a été choisi pour le rôle principal de la série."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.higeki",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "悲劇",
-      "ruby": "悲劇[ひげき]",
-      "fr": "tragédie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「ロミオとジュリエット」は有名な悲劇です。",
-          "ruby": "「ロミオとジュリエット」は有名[ゆうめい]な悲劇[ひげき]です。",
-          "fr": "« Roméo et Juliette » est une tragédie célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.kigeki",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "喜劇",
-      "ruby": "喜劇[きげき]",
-      "fr": "comédie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "劇場で古い喜劇を見て、大笑いしました。",
-          "ruby": "劇場[げきじょう]で古[ふる]い喜劇[きげき]を見[み]て、大笑[おおわら]いしました。",
-          "fr": "J'ai vu une vieille comédie au théâtre et j'ai ri aux éclats."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.shibai",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "芝居",
-      "ruby": "芝居[しばい]",
-      "fr": "pièce de théâtre, jeu (d'acteur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昨日の芝居は三時間もありました。",
-          "ruby": "昨日[きのう]の芝居[しばい]は三時間[さんじかん]もありました。",
-          "fr": "La pièce d'hier durait pas moins de trois heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.maku",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "幕",
-      "ruby": "幕[まく]",
-      "fr": "rideau (de scène), acte",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "幕が上がると、会場は静かになりました。",
-          "ruby": "幕[まく]が上[あ]がると、会場[かいじょう]は静[しず]かになりました。",
-          "fr": "Quand le rideau s'est levé, la salle s'est tue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.kankyaku",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "観客",
-      "ruby": "観客[かんきゃく]",
-      "fr": "spectateur, public",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "観客の中には泣いている人もいました。",
-          "ruby": "観客[かんきゃく]の中[なか]には泣[な]いている人[ひと]もいました。",
-          "fr": "Certains spectateurs pleuraient."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.sousakusuru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "創作する",
-      "ruby": "創作[そうさく]する",
-      "fr": "créer (une œuvre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼は山の中の家で作品を創作しています。",
-          "ruby": "彼[かれ]は山[やま]の中[なか]の家[いえ]で作品[さくひん]を創作[そうさく]しています。",
-          "fr": "Il crée ses œuvres dans une maison en pleine montagne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.chuushouteki",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "抽象的",
-      "ruby": "抽象的[ちゅうしょうてき]",
-      "fr": "abstrait",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "話が抽象的で、よくわかりませんでした。",
-          "ruby": "話[はなし]が抽象的[ちゅうしょうてき]で、よくわかりませんでした。",
-          "fr": "Le propos était abstrait et je n'ai pas bien compris."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.gutaiteki",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "具体的",
-      "ruby": "具体的[ぐたいてき]",
-      "fr": "concret",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "具体的な例を挙げて説明してください。",
-          "ruby": "具体的[ぐたいてき]な例[れい]を挙[あ]げて説明[せつめい]してください。",
-          "fr": "Expliquez en donnant des exemples concrets."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.moyou",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "模様",
-      "ruby": "模様[もよう]",
-      "fr": "motif (décoratif)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "花の模様が入った茶碗を使っています。",
-          "ruby": "花[はな]の模様[もよう]が入[はい]った茶碗[ちゃわん]を使[つか]っています。",
-          "fr": "J'utilise un bol à motif de fleurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.haikei",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "背景",
-      "ruby": "背景[はいけい]",
-      "fr": "arrière-plan, contexte",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この絵の背景には富士山が描かれています。",
-          "ruby": "この絵[え]の背景[はいけい]には富士山[ふじさん]が描[えが]かれています。",
-          "fr": "Le mont Fuji est peint à l'arrière-plan de ce tableau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.bunkobon",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "文庫本",
-      "ruby": "文庫本[ぶんこぼん]",
-      "fr": "livre de poche",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電車で読むために文庫本を持ち歩いています。",
-          "ruby": "電車[でんしゃ]で読[よ]むために文庫本[ぶんこぼん]を持[も]ち歩[ある]いています。",
-          "fr": "J'ai toujours sur moi un livre de poche à lire dans le train."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.douwa",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "童話",
-      "ruby": "童話[どうわ]",
-      "fr": "conte pour enfants",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "アンデルセンの童話は世界中の子供に読まれています。",
-          "ruby": "アンデルセンの童話[どうわ]は世界中[せかいじゅう]の子供[こども]に読[よ]まれています。",
-          "fr": "Les contes d'Andersen sont lus par les enfants du monde entier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.mukashibanashi",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "昔話",
-      "ruby": "昔話[むかしばなし]",
-      "fr": "conte traditionnel ; histoire du temps passé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「桃太郎」は日本の有名な昔話です。",
-          "ruby": "「桃太郎[ももたろう]」は日本[にほん]の有名[ゆうめい]な昔話[むかしばなし]です。",
-          "fr": "« Momotaro » est un conte traditionnel japonais célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.mokuji",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "目次",
-      "ruby": "目次[もくじ]",
-      "fr": "table des matières",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "本を買う前に目次を見ます。",
-          "ruby": "本[ほん]を買[か]う前[まえ]に目次[もくじ]を見[み]ます。",
-          "fr": "Avant d'acheter un livre, je regarde la table des matières."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.sugureru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "優れる",
-      "ruby": "優[すぐ]れる",
-      "fr": "exceller, être remarquable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼女は音楽の才能に優れています。",
-          "ruby": "彼女[かのじょ]は音楽[おんがく]の才能[さいのう]に優[すぐ]れています。",
-          "fr": "Elle est remarquablement douée pour la musique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.miryokuteki",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "魅力的",
-      "ruby": "魅力的[みりょくてき]",
-      "fr": "séduisant, attirant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この物語の主人公はとても魅力的です。",
-          "ruby": "この物語[ものがたり]の主人公[しゅじんこう]はとても魅力的[みりょくてき]です。",
-          "fr": "Le héros de cette histoire est très attachant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.satsueisuru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "撮影する",
-      "ruby": "撮影[さつえい]する",
-      "fr": "filmer, photographier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この映画は北海道で撮影されました。",
-          "ruby": "この映画[えいが]は北海道[ほっかいどう]で撮影[さつえい]されました。",
-          "fr": "Ce film a été tourné à Hokkaido."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.arts-et-litterature.eizou",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "映像",
-      "ruby": "映像[えいぞう]",
-      "fr": "images (vidéo, film)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "自然の美しい映像に見入ってしまいました。",
-          "ruby": "自然[しぜん]の美[うつく]しい映像[えいぞう]に見入[みい]ってしまいました。",
-          "fr": "J'ai été captivé par les belles images de la nature."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.arts-et-litterature.kokorooutsu",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "心を打つ",
-      "ruby": "心[こころ]を打[う]つ",
-      "fr": "toucher, émouvoir profondément",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "この歌の歌詞は聞く人の心を打ちます。",
-          "ruby": "この歌[うた]の歌詞[かし]は聞[き]く人[ひと]の心[こころ]を打[う]ちます。",
-          "fr": "Les paroles de cette chanson touchent profondément ceux qui l'écoutent."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.arts-et-litterature.meoubawareru",
-      "level": "B2",
-      "tags": [
-        "theme:arts-et-litterature"
-      ],
-      "text": "目を奪われる",
-      "ruby": "目[め]を奪[うば]われる",
-      "fr": "être captivé, fasciné (par la beauté)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "美しい色に目を奪われて、絵の前から動けませんでした。",
-          "ruby": "美[うつく]しい色[いろ]に目[め]を奪[うば]われて、絵[え]の前[まえ]から動[うご]けませんでした。",
-          "fr": "Fasciné par la beauté des couleurs, je n'arrivais pas à m'éloigner du tableau."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:arts-et-litterature"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.choukoku",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "彫刻",
+   "ruby": "彫刻[ちょうこく]",
+   "fr": "sculpture",
+   "en": "sculpture",
+   "es": "escultura",
+   "de": "Skulptur, Bildhauerei",
+   "it": "scultura",
+   "ru": "скульптура",
+   "pl": "rzeźba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "公園の入り口に石の彫刻があります。",
+     "ruby": "公園[こうえん]の入[い]り口[ぐち]に石[いし]の彫刻[ちょうこく]があります。",
+     "fr": "Il y a une sculpture en pierre à l'entrée du parc.",
+     "en": "There is a stone sculpture at the entrance to the park.",
+     "es": "A la entrada del parque hay una escultura de piedra.",
+     "de": "Am Parkeingang steht eine Steinskulptur.",
+     "it": "All'ingresso del parco c'è una scultura di pietra.",
+     "ru": "У входа в парк стоит каменная скульптура.",
+     "pl": "Przy wejściu do parku stoi kamienna rzeźba."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.kaiga",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "絵画",
+   "ruby": "絵画[かいが]",
+   "fr": "peinture, tableau (art)",
+   "en": "painting (art)",
+   "es": "pintura, cuadro (arte)",
+   "de": "Gemälde, Malerei",
+   "it": "pittura, dipinto (arte)",
+   "ru": "живопись, картина (искусство)",
+   "pl": "malarstwo, obraz (sztuka)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この美術館は十九世紀の絵画で有名です。",
+     "ruby": "この美術館[びじゅつかん]は十九世紀[じゅうきゅうせいき]の絵画[かいが]で有名[ゆうめい]です。",
+     "fr": "Ce musée est célèbre pour ses peintures du XIXe siècle.",
+     "en": "This museum is famous for its nineteenth-century paintings.",
+     "es": "Este museo es famoso por sus pinturas del siglo XIX.",
+     "de": "Dieses Museum ist für seine Gemälde aus dem 19. Jahrhundert berühmt.",
+     "it": "Questo museo è famoso per i suoi dipinti dell'Ottocento.",
+     "ru": "Этот музей известен своей живописью XIX века.",
+     "pl": "To muzeum słynie z malarstwa dziewiętnastowiecznego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.aburae",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "油絵",
+   "ruby": "油絵[あぶらえ]",
+   "fr": "peinture à l'huile",
+   "en": "oil painting",
+   "es": "óleo, pintura al óleo",
+   "de": "Ölmalerei, Ölgemälde",
+   "it": "pittura a olio",
+   "ru": "масляная живопись",
+   "pl": "malarstwo olejne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "退職してから油絵を習い始めました。",
+     "ruby": "退職[たいしょく]してから油絵[あぶらえ]を習[なら]い始[はじ]めました。",
+     "fr": "J'ai commencé à apprendre la peinture à l'huile après ma retraite.",
+     "en": "I started learning oil painting after I retired.",
+     "es": "Empecé a aprender pintura al óleo después de jubilarme.",
+     "de": "Nach meiner Pensionierung habe ich angefangen, Ölmalerei zu lernen.",
+     "it": "Ho iniziato a imparare la pittura a olio dopo essere andato in pensione.",
+     "ru": "После выхода на пенсию я начал учиться масляной живописи.",
+     "pl": "Po przejściu na emeryturę zacząłem uczyć się malarstwa olejnego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.hanga",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "版画",
+   "ruby": "版画[はんが]",
+   "fr": "estampe, gravure",
+   "en": "woodblock print, print",
+   "es": "estampa, grabado",
+   "de": "Holzschnitt, Druckgrafik",
+   "it": "stampa, xilografia",
+   "ru": "гравюра, эстамп",
+   "pl": "drzeworyt, grafika",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "葛飾北斎の版画は世界中で知られています。",
+     "ruby": "葛飾北斎[かつしかほくさい]の版画[はんが]は世界中[せかいじゅう]で知[し]られています。",
+     "fr": "Les estampes de Katsushika Hokusai sont connues dans le monde entier.",
+     "en": "Katsushika Hokusai's prints are known all over the world.",
+     "es": "Las estampas de Katsushika Hokusai son conocidas en todo el mundo.",
+     "de": "Die Holzschnitte von Katsushika Hokusai sind weltweit bekannt.",
+     "it": "Le stampe di Katsushika Hokusai sono conosciute in tutto il mondo.",
+     "ru": "Гравюры Кацусики Хокусая известны во всём мире.",
+     "pl": "Drzeworyty Katsushiki Hokusaia są znane na całym świecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.touki",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "陶器",
+   "ruby": "陶器[とうき]",
+   "fr": "poterie, faïence",
+   "en": "pottery, ceramics",
+   "es": "cerámica, loza",
+   "de": "Töpferware, Keramik",
+   "it": "ceramica, terracotta",
+   "ru": "керамика, фаянс",
+   "pl": "ceramika, wyroby garncarskie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "旅行のお土産に陶器の皿を買いました。",
+     "ruby": "旅行[りょこう]のお土産[みやげ]に陶器[とうき]の皿[さら]を買[か]いました。",
+     "fr": "En souvenir de voyage, j'ai acheté une assiette en poterie.",
+     "en": "As a travel souvenir, I bought a ceramic plate.",
+     "es": "Como recuerdo del viaje, compré un plato de cerámica.",
+     "de": "Als Reiseandenken habe ich einen Teller aus Keramik gekauft.",
+     "it": "Come souvenir del viaggio, ho comprato un piatto di ceramica.",
+     "ru": "В качестве сувенира из поездки я купил керамическую тарелку.",
+     "pl": "Na pamiątkę z podróży kupiłem ceramiczny talerz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.sakusha",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "作者",
+   "ruby": "作者[さくしゃ]",
+   "fr": "auteur (d'une œuvre)",
+   "en": "creator (of a work)",
+   "es": "autor (de una obra)",
+   "de": "Urheber, Schöpfer (eines Werks)",
+   "it": "autore (di un'opera)",
+   "ru": "автор (произведения)",
+   "pl": "autor (dzieła)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この絵の作者はまだわかっていません。",
+     "ruby": "この絵[え]の作者[さくしゃ]はまだわかっていません。",
+     "fr": "On ne sait toujours pas qui est l'auteur de ce tableau.",
+     "en": "It is still unknown who made this painting.",
+     "es": "Todavía no se sabe quién es el autor de este cuadro.",
+     "de": "Wer das Bild gemalt hat, weiß man noch nicht.",
+     "it": "Non si sa ancora chi sia l'autore di questo dipinto.",
+     "ru": "Автор этой картины до сих пор неизвестен.",
+     "pl": "Nie wiadomo jeszcze, kto jest autorem tego obrazu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.chosha",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "著者",
+   "ruby": "著者[ちょしゃ]",
+   "fr": "auteur (d'un livre)",
+   "en": "author (of a book)",
+   "es": "autor (de un libro)",
+   "de": "Autor, Verfasser (eines Buches)",
+   "it": "autore (di un libro)",
+   "ru": "автор (книги)",
+   "pl": "autor (książki)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "著者の考えが最後の章に書かれています。",
+     "ruby": "著者[ちょしゃ]の考[かんが]えが最後[さいご]の章[しょう]に書[か]かれています。",
+     "fr": "La pensée de l'auteur est exposée dans le dernier chapitre.",
+     "en": "The author's thoughts are written in the last chapter.",
+     "es": "El pensamiento del autor se expone en el último capítulo.",
+     "de": "Die Gedanken des Autors stehen im letzten Kapitel.",
+     "it": "Il pensiero dell'autore è esposto nell'ultimo capitolo.",
+     "ru": "Мысли автора изложены в последней главе.",
+     "pl": "Poglądy autora przedstawiono w ostatnim rozdziale."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.sakkyokusuru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "作曲する",
+   "ruby": "作曲[さっきょく]する",
+   "fr": "composer (de la musique)",
+   "en": "to compose (music)",
+   "es": "componer (música)",
+   "de": "komponieren",
+   "it": "comporre (musica)",
+   "ru": "сочинять (музыку)",
+   "pl": "komponować (muzykę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼は五歳のときに初めて作曲しました。",
+     "ruby": "彼[かれ]は五歳[ごさい]のときに初[はじ]めて作曲[さっきょく]しました。",
+     "fr": "Il a composé sa première œuvre à cinq ans.",
+     "en": "He composed his first piece at the age of five.",
+     "es": "Compuso su primera obra a los cinco años.",
+     "de": "Mit fünf Jahren hat er sein erstes Stück komponiert.",
+     "it": "Ha composto la sua prima opera a cinque anni.",
+     "ru": "Он сочинил своё первое произведение в пять лет.",
+     "pl": "Swój pierwszy utwór skomponował w wieku pięciu lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.shikisha",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "指揮者",
+   "ruby": "指揮者[しきしゃ]",
+   "fr": "chef d'orchestre",
+   "en": "conductor",
+   "es": "director de orquesta",
+   "de": "Dirigent",
+   "it": "direttore d'orchestra",
+   "ru": "дирижёр",
+   "pl": "dyrygent",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "指揮者が手を上げると、演奏が始まりました。",
+     "ruby": "指揮者[しきしゃ]が手[て]を上[あ]げると、演奏[えんそう]が始[はじ]まりました。",
+     "fr": "Quand le chef d'orchestre a levé la main, le concert a commencé.",
+     "en": "When the conductor raised his hand, the performance began.",
+     "es": "Cuando el director levantó la mano, comenzó el concierto.",
+     "de": "Als der Dirigent die Hand hob, begann das Konzert.",
+     "it": "Quando il direttore d'orchestra ha alzato la mano, il concerto è iniziato.",
+     "ru": "Когда дирижёр поднял руку, началось исполнение.",
+     "pl": "Gdy dyrygent podniósł rękę, rozpoczął się koncert."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.gasshou",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "合唱",
+   "ruby": "合唱[がっしょう]",
+   "fr": "chœur, chant choral",
+   "en": "chorus, choral singing",
+   "es": "coro, canto coral",
+   "de": "Chor, Chorgesang",
+   "it": "coro, canto corale",
+   "ru": "хор, хоровое пение",
+   "pl": "chór, śpiew chóralny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "中学校では毎年合唱のコンクールがあります。",
+     "ruby": "中学校[ちゅうがっこう]では毎年[まいとし]合唱[がっしょう]のコンクールがあります。",
+     "fr": "Au collège, il y a chaque année un concours de chant choral.",
+     "en": "At junior high school, there is a choral competition every year.",
+     "es": "En el instituto hay cada año un concurso de canto coral.",
+     "de": "In der Mittelschule gibt es jedes Jahr einen Chorwettbewerb.",
+     "it": "Alle medie ogni anno c'è un concorso di canto corale.",
+     "ru": "В средней школе каждый год проходит конкурс хорового пения.",
+     "pl": "W gimnazjum co roku odbywa się konkurs chórów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.gakufu",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "楽譜",
+   "ruby": "楽譜[がくふ]",
+   "fr": "partition",
+   "en": "sheet music, musical score",
+   "es": "partitura",
+   "de": "Noten",
+   "it": "spartito",
+   "ru": "ноты",
+   "pl": "nuty, partytura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "楽譜が読めなくても、ギターは弾けます。",
+     "ruby": "楽譜[がくふ]が読[よ]めなくても、ギターは弾[ひ]けます。",
+     "fr": "On peut jouer de la guitare même sans savoir lire une partition.",
+     "en": "You can play the guitar even if you can't read sheet music.",
+     "es": "Se puede tocar la guitarra aunque no se sepa leer una partitura.",
+     "de": "Gitarre kann man auch spielen, ohne Noten lesen zu können.",
+     "it": "Si può suonare la chitarra anche senza saper leggere uno spartito.",
+     "ru": "Играть на гитаре можно, даже не умея читать ноты.",
+     "pl": "Na gitarze można grać, nawet nie umiejąc czytać nut."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.hakushusuru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "拍手する",
+   "ruby": "拍手[はくしゅ]する",
+   "fr": "applaudir",
+   "en": "to applaud, to clap",
+   "es": "aplaudir",
+   "de": "applaudieren, klatschen",
+   "it": "applaudire",
+   "ru": "аплодировать",
+   "pl": "klaskać, bić brawo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "演奏が終わると、皆が立って拍手しました。",
+     "ruby": "演奏[えんそう]が終[お]わると、皆[みな]が立[た]って拍手[はくしゅ]しました。",
+     "fr": "À la fin du concert, tout le monde s'est levé pour applaudir.",
+     "en": "When the performance ended, everyone stood up and applauded.",
+     "es": "Al terminar el concierto, todos se levantaron para aplaudir.",
+     "de": "Am Ende des Konzerts standen alle auf und applaudierten.",
+     "it": "Alla fine del concerto, tutti si sono alzati per applaudire.",
+     "ru": "Когда концерт закончился, все встали и зааплодировали.",
+     "pl": "Po zakończeniu koncertu wszyscy wstali i zaczęli klaskać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.kanshousuru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "鑑賞する",
+   "ruby": "鑑賞[かんしょう]する",
+   "fr": "apprécier, admirer (une œuvre)",
+   "en": "to appreciate, to enjoy (a work of art)",
+   "es": "apreciar, contemplar (una obra)",
+   "de": "betrachten, genießen (ein Werk)",
+   "it": "apprezzare, ammirare (un'opera)",
+   "ru": "наслаждаться, любоваться (произведением)",
+   "pl": "podziwiać, oglądać (dzieło)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "週末は家で古い映画を鑑賞します。",
+     "ruby": "週末[しゅうまつ]は家[いえ]で古[ふる]い映画[えいが]を鑑賞[かんしょう]します。",
+     "fr": "Le week-end, je regarde de vieux films chez moi.",
+     "en": "On weekends, I watch old movies at home.",
+     "es": "Los fines de semana veo películas antiguas en casa.",
+     "de": "Am Wochenende sehe ich mir zu Hause alte Filme an.",
+     "it": "Nel fine settimana guardo vecchi film a casa.",
+     "ru": "По выходным я дома смотрю старые фильмы.",
+     "pl": "W weekendy oglądam w domu stare filmy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.tenjisuru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "展示する",
+   "ruby": "展示[てんじ]する",
+   "fr": "exposer (des objets)",
+   "en": "to exhibit, to display",
+   "es": "exponer (objetos)",
+   "de": "ausstellen",
+   "it": "esporre (oggetti)",
+   "ru": "выставлять (экспонаты)",
+   "pl": "wystawiać (przedmioty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "学生の作品がロビーに展示されています。",
+     "ruby": "学生[がくせい]の作品[さくひん]がロビーに展示[てんじ]されています。",
+     "fr": "Les œuvres des étudiants sont exposées dans le hall.",
+     "en": "The students' works are on display in the lobby.",
+     "es": "Las obras de los estudiantes están expuestas en el vestíbulo.",
+     "de": "Die Werke der Studierenden sind in der Lobby ausgestellt.",
+     "it": "Le opere degli studenti sono esposte nell'atrio.",
+     "ru": "Работы студентов выставлены в холле.",
+     "pl": "Prace studentów są wystawione w holu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.meisaku",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "名作",
+   "ruby": "名作[めいさく]",
+   "fr": "chef-d'œuvre, grand classique",
+   "en": "masterpiece, great classic",
+   "es": "obra maestra, gran clásico",
+   "de": "Meisterwerk, Klassiker",
+   "it": "capolavoro, grande classico",
+   "ru": "шедевр, классика",
+   "pl": "arcydzieło, klasyk",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この映画は何度見ても感動する名作です。",
+     "ruby": "この映画[えいが]は何度[なんど]見[み]ても感動[かんどう]する名作[めいさく]です。",
+     "fr": "Ce film est un grand classique, émouvant à chaque fois qu'on le voit.",
+     "en": "This film is a masterpiece that moves you every time you watch it.",
+     "es": "Esta película es un gran clásico, emociona cada vez que se ve.",
+     "de": "Dieser Film ist ein Klassiker, der einen jedes Mal berührt.",
+     "it": "Questo film è un grande classico, emozionante a ogni visione.",
+     "ru": "Этот фильм — классика, он трогает при каждом просмотре.",
+     "pl": "To film-klasyk, który wzrusza za każdym razem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.kessaku",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "傑作",
+   "ruby": "傑作[けっさく]",
+   "fr": "chef-d'œuvre",
+   "en": "masterpiece",
+   "es": "obra maestra",
+   "de": "Meisterwerk",
+   "it": "capolavoro",
+   "ru": "шедевр",
+   "pl": "arcydzieło",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この小説は彼の最高の傑作だと思います。",
+     "ruby": "この小説[しょうせつ]は彼[かれ]の最高[さいこう]の傑作[けっさく]だと思[おも]います。",
+     "fr": "Je pense que ce roman est son plus grand chef-d'œuvre.",
+     "en": "I think this novel is his greatest masterpiece.",
+     "es": "Creo que esta novela es su mayor obra maestra.",
+     "de": "Ich finde, dieser Roman ist sein größtes Meisterwerk.",
+     "it": "Penso che questo romanzo sia il suo più grande capolavoro.",
+     "ru": "Я думаю, этот роман — его лучшее произведение.",
+     "pl": "Uważam, że ta powieść jest jego największym arcydziełem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.shi",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "詩",
+   "ruby": "詩[し]",
+   "fr": "poème, poésie",
+   "en": "poem, poetry",
+   "es": "poema, poesía",
+   "de": "Gedicht, Poesie",
+   "it": "poesia, componimento poetico",
+   "ru": "стихотворение, поэзия",
+   "pl": "wiersz, poezja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女は故郷の海についての詩を書きました。",
+     "ruby": "彼女[かのじょ]は故郷[こきょう]の海[うみ]についての詩[し]を書[か]きました。",
+     "fr": "Elle a écrit un poème sur la mer de son pays natal.",
+     "en": "She wrote a poem about the sea of her hometown.",
+     "es": "Escribió un poema sobre el mar de su tierra natal.",
+     "de": "Sie hat ein Gedicht über das Meer ihrer Heimat geschrieben.",
+     "it": "Ha scritto una poesia sul mare della sua terra natale.",
+     "ru": "Она написала стихотворение о море своей родины.",
+     "pl": "Napisała wiersz o morzu swojej rodzinnej ziemi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.shijin",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "詩人",
+   "ruby": "詩人[しじん]",
+   "fr": "poète",
+   "en": "poet",
+   "es": "poeta",
+   "de": "Dichter",
+   "it": "poeta",
+   "ru": "поэт",
+   "pl": "poeta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この詩人の言葉は簡単ですが、心に残ります。",
+     "ruby": "この詩人[しじん]の言葉[ことば]は簡単[かんたん]ですが、心[こころ]に残[のこ]ります。",
+     "fr": "Les mots de ce poète sont simples, mais ils marquent.",
+     "en": "This poet's words are simple, but they stay with you.",
+     "es": "Las palabras de este poeta son sencillas, pero dejan huella.",
+     "de": "Die Worte dieses Dichters sind einfach, aber sie bleiben im Gedächtnis.",
+     "it": "Le parole di questo poeta sono semplici, ma restano impresse.",
+     "ru": "Слова этого поэта просты, но запоминаются.",
+     "pl": "Słowa tego poety są proste, ale zostają w pamięci."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.zuihitsu",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "随筆",
+   "ruby": "随筆[ずいひつ]",
+   "fr": "essai (littéraire)",
+   "en": "essay (literary)",
+   "es": "ensayo (literario)",
+   "de": "Essay (literarisch)",
+   "it": "saggio (letterario)",
+   "ru": "эссе",
+   "pl": "esej (literacki)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "作家の日常を書いた随筆を読みました。",
+     "ruby": "作家[さっか]の日常[にちじょう]を書[か]いた随筆[ずいひつ]を読[よ]みました。",
+     "fr": "J'ai lu un essai où un écrivain raconte son quotidien.",
+     "en": "I read an essay in which a writer described his daily life.",
+     "es": "Leí un ensayo en el que un escritor cuenta su vida cotidiana.",
+     "de": "Ich habe einen Essay gelesen, in dem ein Schriftsteller seinen Alltag schildert.",
+     "it": "Ho letto un saggio in cui uno scrittore racconta la sua vita quotidiana.",
+     "ru": "Я прочитал эссе, в котором писатель рассказывает о своей повседневной жизни.",
+     "pl": "Przeczytałem esej, w którym pisarz opisuje swoją codzienność."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.tanpen",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "短編",
+   "ruby": "短編[たんぺん]",
+   "fr": "nouvelle, court récit",
+   "en": "short story",
+   "es": "cuento, relato breve",
+   "de": "Erzählung, Kurzgeschichte",
+   "it": "racconto breve",
+   "ru": "рассказ, короткое произведение",
+   "pl": "opowiadanie, krótka forma",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "寝る前に短編を一つ読むのが習慣です。",
+     "ruby": "寝[ね]る前[まえ]に短編[たんぺん]を一[ひと]つ読[よ]むのが習慣[しゅうかん]です。",
+     "fr": "J'ai l'habitude de lire une nouvelle avant de dormir.",
+     "en": "It's my habit to read one short story before going to sleep.",
+     "es": "Tengo la costumbre de leer un cuento antes de dormir.",
+     "de": "Es ist meine Gewohnheit, vor dem Schlafen eine Kurzgeschichte zu lesen.",
+     "it": "Ho l'abitudine di leggere un racconto prima di dormire.",
+     "ru": "У меня привычка читать один рассказ перед сном.",
+     "pl": "Mam zwyczaj przeczytać jedno opowiadanie przed snem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.chouhen",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "長編",
+   "ruby": "長編[ちょうへん]",
+   "fr": "œuvre longue (roman, film)",
+   "en": "long work (novel, film)",
+   "es": "obra larga (novela, película)",
+   "de": "Langwerk (Roman, Film)",
+   "it": "opera lunga (romanzo, film)",
+   "ru": "крупное произведение (роман, фильм)",
+   "pl": "utwór długi (powieść, film)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この長編を読み終わるのに一か月かかりました。",
+     "ruby": "この長編[ちょうへん]を読[よ]み終[お]わるのに一[いっ]か月[げつ]かかりました。",
+     "fr": "J'ai mis un mois à finir ce long roman.",
+     "en": "It took me a month to finish this long novel.",
+     "es": "Tardé un mes en terminar esta novela larga.",
+     "de": "Ich habe einen Monat gebraucht, um diesen langen Roman zu Ende zu lesen.",
+     "it": "Ci ho messo un mese per finire questo lungo romanzo.",
+     "ru": "На то, чтобы дочитать этот объёмный роман, мне потребовался месяц.",
+     "pl": "Przeczytanie tej długiej powieści zajęło mi miesiąc."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.bunshou",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "文章",
+   "ruby": "文章[ぶんしょう]",
+   "fr": "texte, prose, écrit",
+   "en": "text, writing, prose",
+   "es": "texto, prosa, escrito",
+   "de": "Text, Prosa, Schreibstil",
+   "it": "testo, prosa, scritto",
+   "ru": "текст, проза, написанное",
+   "pl": "tekst, proza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼の文章は短くて読みやすいです。",
+     "ruby": "彼[かれ]の文章[ぶんしょう]は短[みじか]くて読[よ]みやすいです。",
+     "fr": "Ses textes sont courts et faciles à lire.",
+     "en": "His writing is short and easy to read.",
+     "es": "Sus textos son breves y fáciles de leer.",
+     "de": "Seine Texte sind kurz und leicht zu lesen.",
+     "it": "I suoi testi sono brevi e facili da leggere.",
+     "ru": "Его тексты короткие и легко читаются.",
+     "pl": "Jego teksty są krótkie i łatwe w czytaniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.daimei",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "題名",
+   "ruby": "題名[だいめい]",
+   "fr": "titre (d'une œuvre)",
+   "en": "title (of a work)",
+   "es": "título (de una obra)",
+   "de": "Titel (eines Werks)",
+   "it": "titolo (di un'opera)",
+   "ru": "название (произведения)",
+   "pl": "tytuł (dzieła)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "映画の題名がどうしても思い出せません。",
+     "ruby": "映画[えいが]の題名[だいめい]がどうしても思[おも]い出[だ]せません。",
+     "fr": "Je n'arrive vraiment pas à me rappeler le titre du film.",
+     "en": "I really can't remember the title of the movie.",
+     "es": "De verdad que no consigo recordar el título de la película.",
+     "de": "Ich kann mich einfach nicht an den Titel des Films erinnern.",
+     "it": "Proprio non riesco a ricordare il titolo del film.",
+     "ru": "Никак не могу вспомнить название фильма.",
+     "pl": "Za nic nie mogę przypomnieć sobie tytułu filmu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.toujoujinbutsu",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "登場人物",
+   "ruby": "登場人物[とうじょうじんぶつ]",
+   "fr": "personnage (d'une histoire)",
+   "en": "character (in a story)",
+   "es": "personaje (de una historia)",
+   "de": "Figur (einer Geschichte)",
+   "it": "personaggio (di una storia)",
+   "ru": "персонаж (истории)",
+   "pl": "postać (w opowieści)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "登場人物が多くて、名前が覚えられません。",
+     "ruby": "登場人物[とうじょうじんぶつ]が多[おお]くて、名前[なまえ]が覚[おぼ]えられません。",
+     "fr": "Il y a tellement de personnages que je ne retiens pas leurs noms.",
+     "en": "There are so many characters that I can't remember their names.",
+     "es": "Hay tantos personajes que no me aprendo sus nombres.",
+     "de": "Es gibt so viele Figuren, dass ich mir die Namen nicht merken kann.",
+     "it": "Ci sono così tanti personaggi che non ricordo i loro nomi.",
+     "ru": "Персонажей так много, что я не запоминаю их имена.",
+     "pl": "Jest tylu bohaterów, że nie mogę zapamiętać ich imion."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.shuyaku",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "主役",
+   "ruby": "主役[しゅやく]",
+   "fr": "rôle principal",
+   "en": "leading role",
+   "es": "papel principal",
+   "de": "Hauptrolle",
+   "it": "ruolo principale",
+   "ru": "главная роль",
+   "pl": "główna rola",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "若い俳優がドラマの主役に選ばれました。",
+     "ruby": "若[わか]い俳優[はいゆう]がドラマの主役[しゅやく]に選[えら]ばれました。",
+     "fr": "Un jeune acteur a été choisi pour le rôle principal de la série.",
+     "en": "A young actor was chosen for the leading role in the drama.",
+     "es": "Un joven actor fue elegido para el papel principal de la serie.",
+     "de": "Ein junger Schauspieler wurde für die Hauptrolle der Serie ausgewählt.",
+     "it": "Un giovane attore è stato scelto per il ruolo principale della serie.",
+     "ru": "На главную роль в сериале выбрали молодого актёра.",
+     "pl": "Na odtwórcę głównej roli w serialu wybrano młodego aktora."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.higeki",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "悲劇",
+   "ruby": "悲劇[ひげき]",
+   "fr": "tragédie",
+   "en": "tragedy",
+   "es": "tragedia",
+   "de": "Tragödie",
+   "it": "tragedia",
+   "ru": "трагедия",
+   "pl": "tragedia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「ロミオとジュリエット」は有名な悲劇です。",
+     "ruby": "「ロミオとジュリエット」は有名[ゆうめい]な悲劇[ひげき]です。",
+     "fr": "« Roméo et Juliette » est une tragédie célèbre.",
+     "en": "“Romeo and Juliet” is a famous tragedy.",
+     "es": "«Romeo y Julieta» es una famosa tragedia.",
+     "de": "„Romeo und Julia“ ist eine berühmte Tragödie.",
+     "it": "«Romeo e Giulietta» è una famosa tragedia.",
+     "ru": "«Ромео и Джульетта» — знаменитая трагедия.",
+     "pl": "„Romeo i Julia” to słynna tragedia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.kigeki",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "喜劇",
+   "ruby": "喜劇[きげき]",
+   "fr": "comédie",
+   "en": "comedy",
+   "es": "comedia",
+   "de": "Komödie",
+   "it": "commedia",
+   "ru": "комедия",
+   "pl": "komedia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "劇場で古い喜劇を見て、大笑いしました。",
+     "ruby": "劇場[げきじょう]で古[ふる]い喜劇[きげき]を見[み]て、大笑[おおわら]いしました。",
+     "fr": "J'ai vu une vieille comédie au théâtre et j'ai ri aux éclats.",
+     "en": "I saw an old comedy at the theater and laughed out loud.",
+     "es": "Vi una comedia antigua en el teatro y me reí a carcajadas.",
+     "de": "Im Theater habe ich eine alte Komödie gesehen und herzlich gelacht.",
+     "it": "Ho visto una vecchia commedia a teatro e ho riso a crepapelle.",
+     "ru": "В театре я посмотрел старую комедию и хохотал от души.",
+     "pl": "Obejrzałem w teatrze starą komedię i śmiałem się do łez."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.shibai",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "芝居",
+   "ruby": "芝居[しばい]",
+   "fr": "pièce de théâtre, jeu (d'acteur)",
+   "en": "play, acting",
+   "es": "obra de teatro, interpretación (de un actor)",
+   "de": "Theaterstück, Schauspiel",
+   "it": "spettacolo teatrale, recitazione",
+   "ru": "спектакль, игра (актёра)",
+   "pl": "sztuka teatralna, gra (aktora)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昨日の芝居は三時間もありました。",
+     "ruby": "昨日[きのう]の芝居[しばい]は三時間[さんじかん]もありました。",
+     "fr": "La pièce d'hier durait pas moins de trois heures.",
+     "en": "Yesterday's play lasted as long as three hours.",
+     "es": "La obra de ayer duró nada menos que tres horas.",
+     "de": "Das Stück gestern dauerte ganze drei Stunden.",
+     "it": "Lo spettacolo di ieri è durato ben tre ore.",
+     "ru": "Вчерашний спектакль длился целых три часа.",
+     "pl": "Wczorajsze przedstawienie trwało aż trzy godziny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.maku",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "幕",
+   "ruby": "幕[まく]",
+   "fr": "rideau (de scène), acte",
+   "en": "curtain, act",
+   "es": "telón, acto",
+   "de": "Vorhang, Akt",
+   "it": "sipario, atto",
+   "ru": "занавес, действие",
+   "pl": "kurtyna (sceniczna), akt",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "幕が上がると、会場は静かになりました。",
+     "ruby": "幕[まく]が上[あ]がると、会場[かいじょう]は静[しず]かになりました。",
+     "fr": "Quand le rideau s'est levé, la salle s'est tue.",
+     "en": "When the curtain rose, the hall fell silent.",
+     "es": "Cuando se levantó el telón, la sala se quedó en silencio.",
+     "de": "Als sich der Vorhang hob, wurde es im Saal still.",
+     "it": "Quando si è alzato il sipario, la sala è piombata nel silenzio.",
+     "ru": "Когда поднялся занавес, зал затих.",
+     "pl": "Gdy kurtyna poszła w górę, na sali zapadła cisza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.kankyaku",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "観客",
+   "ruby": "観客[かんきゃく]",
+   "fr": "spectateur, public",
+   "en": "audience, spectators",
+   "es": "espectador, público",
+   "de": "Zuschauer, Publikum",
+   "it": "spettatore, pubblico",
+   "ru": "зритель, публика",
+   "pl": "widz, publiczność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "観客の中には泣いている人もいました。",
+     "ruby": "観客[かんきゃく]の中[なか]には泣[な]いている人[ひと]もいました。",
+     "fr": "Certains spectateurs pleuraient.",
+     "en": "Some people in the audience were crying.",
+     "es": "Algunos espectadores lloraban.",
+     "de": "Manche im Publikum weinten.",
+     "it": "Alcuni spettatori piangevano.",
+     "ru": "Среди зрителей были и те, кто плакал.",
+     "pl": "Wśród widzów byli tacy, którzy płakali."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.sousakusuru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "創作する",
+   "ruby": "創作[そうさく]する",
+   "fr": "créer (une œuvre)",
+   "en": "to create (a work)",
+   "es": "crear (una obra)",
+   "de": "schaffen, erschaffen (ein Werk)",
+   "it": "creare (un'opera)",
+   "ru": "творить, создавать (произведение)",
+   "pl": "tworzyć (dzieło)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼は山の中の家で作品を創作しています。",
+     "ruby": "彼[かれ]は山[やま]の中[なか]の家[いえ]で作品[さくひん]を創作[そうさく]しています。",
+     "fr": "Il crée ses œuvres dans une maison en pleine montagne.",
+     "en": "He creates his works in a house deep in the mountains.",
+     "es": "Crea sus obras en una casa en plena montaña.",
+     "de": "Er schafft seine Werke in einem Haus mitten in den Bergen.",
+     "it": "Crea le sue opere in una casa in mezzo alle montagne.",
+     "ru": "Он создаёт свои произведения в доме глубоко в горах.",
+     "pl": "Tworzy swoje dzieła w domu w głębi gór."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.chuushouteki",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "抽象的",
+   "ruby": "抽象的[ちゅうしょうてき]",
+   "fr": "abstrait",
+   "en": "abstract",
+   "es": "abstracto",
+   "de": "abstrakt",
+   "it": "astratto",
+   "ru": "абстрактный",
+   "pl": "abstrakcyjny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "話が抽象的で、よくわかりませんでした。",
+     "ruby": "話[はなし]が抽象的[ちゅうしょうてき]で、よくわかりませんでした。",
+     "fr": "Le propos était abstrait et je n'ai pas bien compris.",
+     "en": "The talk was abstract and I didn't understand it well.",
+     "es": "El discurso era abstracto y no lo entendí bien.",
+     "de": "Die Rede war abstrakt, und ich habe sie nicht gut verstanden.",
+     "it": "Il discorso era astratto e non l'ho capito bene.",
+     "ru": "Разговор был абстрактным, и я плохо понял.",
+     "pl": "Wypowiedź była abstrakcyjna i niezbyt ją zrozumiałem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.gutaiteki",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "具体的",
+   "ruby": "具体的[ぐたいてき]",
+   "fr": "concret",
+   "en": "concrete",
+   "es": "concreto",
+   "de": "konkret",
+   "it": "concreto",
+   "ru": "конкретный",
+   "pl": "konkretny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "具体的な例を挙げて説明してください。",
+     "ruby": "具体的[ぐたいてき]な例[れい]を挙[あ]げて説明[せつめい]してください。",
+     "fr": "Expliquez en donnant des exemples concrets.",
+     "en": "Please explain by giving concrete examples.",
+     "es": "Explíquelo poniendo ejemplos concretos.",
+     "de": "Erklären Sie es bitte anhand konkreter Beispiele.",
+     "it": "Spieghi facendo esempi concreti.",
+     "ru": "Объясните, приводя конкретные примеры.",
+     "pl": "Proszę wyjaśnić, podając konkretne przykłady."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.moyou",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "模様",
+   "ruby": "模様[もよう]",
+   "fr": "motif (décoratif)",
+   "en": "pattern, design",
+   "es": "motivo (decorativo)",
+   "de": "Muster (dekorativ)",
+   "it": "motivo (decorativo)",
+   "ru": "узор, орнамент",
+   "pl": "wzór (dekoracyjny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "花の模様が入った茶碗を使っています。",
+     "ruby": "花[はな]の模様[もよう]が入[はい]った茶碗[ちゃわん]を使[つか]っています。",
+     "fr": "J'utilise un bol à motif de fleurs.",
+     "en": "I use a rice bowl with a flower pattern.",
+     "es": "Uso un cuenco con motivos de flores.",
+     "de": "Ich benutze eine Reisschale mit Blumenmuster.",
+     "it": "Uso una ciotola con un motivo di fiori.",
+     "ru": "Я пользуюсь чашкой с цветочным узором.",
+     "pl": "Używam miseczki w kwiatowy wzór."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.haikei",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "背景",
+   "ruby": "背景[はいけい]",
+   "fr": "arrière-plan, contexte",
+   "en": "background, backdrop",
+   "es": "fondo, contexto",
+   "de": "Hintergrund",
+   "it": "sfondo, contesto",
+   "ru": "фон, задний план",
+   "pl": "tło, kontekst",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この絵の背景には富士山が描かれています。",
+     "ruby": "この絵[え]の背景[はいけい]には富士山[ふじさん]が描[えが]かれています。",
+     "fr": "Le mont Fuji est peint à l'arrière-plan de ce tableau.",
+     "en": "Mount Fuji is painted in the background of this picture.",
+     "es": "En el fondo de este cuadro está pintado el monte Fuji.",
+     "de": "Im Hintergrund dieses Bildes ist der Fuji gemalt.",
+     "it": "Sullo sfondo di questo dipinto è raffigurato il monte Fuji.",
+     "ru": "На заднем плане этой картины изображена гора Фудзи.",
+     "pl": "Na tle tego obrazu namalowano górę Fudżi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.bunkobon",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "文庫本",
+   "ruby": "文庫本[ぶんこぼん]",
+   "fr": "livre de poche",
+   "en": "pocket paperback",
+   "es": "libro de bolsillo",
+   "de": "Taschenbuch",
+   "it": "libro tascabile",
+   "ru": "книга карманного формата",
+   "pl": "książka w formacie kieszonkowym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電車で読むために文庫本を持ち歩いています。",
+     "ruby": "電車[でんしゃ]で読[よ]むために文庫本[ぶんこぼん]を持[も]ち歩[ある]いています。",
+     "fr": "J'ai toujours sur moi un livre de poche à lire dans le train.",
+     "en": "I always carry a paperback with me to read on the train.",
+     "es": "Siempre llevo un libro de bolsillo para leer en el tren.",
+     "de": "Ich habe immer ein Taschenbuch dabei, um im Zug zu lesen.",
+     "it": "Porto sempre con me un tascabile da leggere in treno.",
+     "ru": "Я всегда ношу с собой книгу карманного формата, чтобы читать в поезде.",
+     "pl": "Zawsze noszę ze sobą kieszonkową książkę do czytania w pociągu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.douwa",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "童話",
+   "ruby": "童話[どうわ]",
+   "fr": "conte pour enfants",
+   "en": "children's story, fairy tale",
+   "es": "cuento infantil",
+   "de": "Kindermärchen",
+   "it": "fiaba per bambini",
+   "ru": "детская сказка",
+   "pl": "bajka dla dzieci",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "アンデルセンの童話は世界中の子供に読まれています。",
+     "ruby": "アンデルセンの童話[どうわ]は世界中[せかいじゅう]の子供[こども]に読[よ]まれています。",
+     "fr": "Les contes d'Andersen sont lus par les enfants du monde entier.",
+     "en": "Andersen's fairy tales are read by children all over the world.",
+     "es": "Los cuentos de Andersen son leídos por niños de todo el mundo.",
+     "de": "Andersens Märchen werden von Kindern auf der ganzen Welt gelesen.",
+     "it": "Le fiabe di Andersen sono lette dai bambini di tutto il mondo.",
+     "ru": "Сказки Андерсена читают дети всего мира.",
+     "pl": "Baśnie Andersena czytają dzieci na całym świecie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.mukashibanashi",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "昔話",
+   "ruby": "昔話[むかしばなし]",
+   "fr": "conte traditionnel ; histoire du temps passé",
+   "en": "folktale; story from long ago",
+   "es": "cuento tradicional; historia de antaño",
+   "de": "überlieferte Volkserzählung, Märchen aus alter Zeit",
+   "it": "racconto tradizionale; storia di un tempo",
+   "ru": "народная сказка; предание о былых временах",
+   "pl": "legenda ludowa, dawna opowieść",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「桃太郎」は日本の有名な昔話です。",
+     "ruby": "「桃太郎[ももたろう]」は日本[にほん]の有名[ゆうめい]な昔話[むかしばなし]です。",
+     "fr": "« Momotaro » est un conte traditionnel japonais célèbre.",
+     "en": "“Momotaro” is a famous Japanese folktale.",
+     "es": "«Momotarō» es un famoso cuento tradicional japonés.",
+     "de": "„Momotarō“ ist ein berühmtes japanisches Volksmärchen.",
+     "it": "«Momotarō» è un famoso racconto tradizionale giapponese.",
+     "ru": "«Момотаро» — знаменитая японская народная сказка.",
+     "pl": "„Momotarō” to słynna japońska opowieść ludowa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.mokuji",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "目次",
+   "ruby": "目次[もくじ]",
+   "fr": "table des matières",
+   "en": "table of contents",
+   "es": "índice, tabla de contenidos",
+   "de": "Inhaltsverzeichnis",
+   "it": "indice",
+   "ru": "оглавление",
+   "pl": "spis treści",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "本を買う前に目次を見ます。",
+     "ruby": "本[ほん]を買[か]う前[まえ]に目次[もくじ]を見[み]ます。",
+     "fr": "Avant d'acheter un livre, je regarde la table des matières.",
+     "en": "Before buying a book, I look at the table of contents.",
+     "es": "Antes de comprar un libro, miro el índice.",
+     "de": "Bevor ich ein Buch kaufe, sehe ich mir das Inhaltsverzeichnis an.",
+     "it": "Prima di comprare un libro, guardo l'indice.",
+     "ru": "Перед покупкой книги я смотрю оглавление.",
+     "pl": "Przed kupnem książki sprawdzam spis treści."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.sugureru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "優れる",
+   "ruby": "優[すぐ]れる",
+   "fr": "exceller, être remarquable",
+   "en": "to excel, to be outstanding",
+   "es": "sobresalir, ser excelente",
+   "de": "sich auszeichnen, hervorragend sein",
+   "it": "eccellere, essere notevole",
+   "ru": "превосходить, выдаваться",
+   "pl": "wyróżniać się, przewyższać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼女は音楽の才能に優れています。",
+     "ruby": "彼女[かのじょ]は音楽[おんがく]の才能[さいのう]に優[すぐ]れています。",
+     "fr": "Elle est remarquablement douée pour la musique.",
+     "en": "She is outstandingly talented in music.",
+     "es": "Ella destaca notablemente por su talento musical.",
+     "de": "Sie ist musikalisch außerordentlich begabt.",
+     "it": "Lei è straordinariamente dotata per la musica.",
+     "ru": "У неё выдающийся музыкальный талант.",
+     "pl": "Ma wybitny talent muzyczny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.miryokuteki",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "魅力的",
+   "ruby": "魅力的[みりょくてき]",
+   "fr": "séduisant, attirant",
+   "en": "attractive, charming",
+   "es": "atractivo, seductor",
+   "de": "anziehend, reizvoll",
+   "it": "seducente, attraente",
+   "ru": "привлекательный, обаятельный",
+   "pl": "pociągający, urzekający",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この物語の主人公はとても魅力的です。",
+     "ruby": "この物語[ものがたり]の主人公[しゅじんこう]はとても魅力的[みりょくてき]です。",
+     "fr": "Le héros de cette histoire est très attachant.",
+     "en": "The hero of this story is very charming.",
+     "es": "El protagonista de esta historia es muy atractivo.",
+     "de": "Der Held dieser Geschichte ist sehr anziehend.",
+     "it": "Il protagonista di questa storia è molto affascinante.",
+     "ru": "Главный герой этой истории очень обаятелен.",
+     "pl": "Bohater tej historii jest bardzo pociągający."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.satsueisuru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "撮影する",
+   "ruby": "撮影[さつえい]する",
+   "fr": "filmer, photographier",
+   "en": "to film, to photograph",
+   "es": "filmar, fotografiar",
+   "de": "filmen, fotografieren",
+   "it": "filmare, fotografare",
+   "ru": "снимать (фильм), фотографировать",
+   "pl": "filmować, fotografować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この映画は北海道で撮影されました。",
+     "ruby": "この映画[えいが]は北海道[ほっかいどう]で撮影[さつえい]されました。",
+     "fr": "Ce film a été tourné à Hokkaido.",
+     "en": "This movie was shot in Hokkaido.",
+     "es": "Esta película se rodó en Hokkaidō.",
+     "de": "Dieser Film wurde in Hokkaido gedreht.",
+     "it": "Questo film è stato girato a Hokkaidō.",
+     "ru": "Этот фильм снимали на Хоккайдо.",
+     "pl": "Ten film nakręcono na Hokkaido."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.arts-et-litterature.eizou",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "映像",
+   "ruby": "映像[えいぞう]",
+   "fr": "images (vidéo, film)",
+   "en": "images, footage (video, film)",
+   "es": "imágenes (vídeo, película)",
+   "de": "Bilder (Video, Film)",
+   "it": "immagini (video, film)",
+   "ru": "изображение, кадры (видео, фильм)",
+   "pl": "obraz (wideo, film)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "自然の美しい映像に見入ってしまいました。",
+     "ruby": "自然[しぜん]の美[うつく]しい映像[えいぞう]に見入[みい]ってしまいました。",
+     "fr": "J'ai été captivé par les belles images de la nature.",
+     "en": "I was captivated by the beautiful images of nature.",
+     "es": "Quedé cautivado por las hermosas imágenes de la naturaleza.",
+     "de": "Die schönen Naturaufnahmen haben mich gefesselt.",
+     "it": "Sono rimasto incantato dalle belle immagini della natura.",
+     "ru": "Меня заворожили красивые кадры природы.",
+     "pl": "Zafascynowały mnie piękne obrazy przyrody."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.arts-et-litterature.kokorooutsu",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "心を打つ",
+   "ruby": "心[こころ]を打[う]つ",
+   "fr": "toucher, émouvoir profondément",
+   "en": "to touch, to deeply move",
+   "es": "conmover, emocionar profundamente",
+   "de": "tief berühren, ergreifen",
+   "it": "toccare, commuovere profondamente",
+   "ru": "глубоко трогать, волновать",
+   "pl": "poruszyć, wzruszyć do głębi",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "この歌の歌詞は聞く人の心を打ちます。",
+     "ruby": "この歌[うた]の歌詞[かし]は聞[き]く人[ひと]の心[こころ]を打[う]ちます。",
+     "fr": "Les paroles de cette chanson touchent profondément ceux qui l'écoutent.",
+     "en": "The lyrics of this song deeply move those who listen to it.",
+     "es": "La letra de esta canción conmueve profundamente a quien la escucha.",
+     "de": "Der Text dieses Liedes berührt die Zuhörenden tief.",
+     "it": "Le parole di questa canzone toccano profondamente chi le ascolta.",
+     "ru": "Слова этой песни глубоко трогают тех, кто её слушает.",
+     "pl": "Słowa tej piosenki poruszają słuchaczy do głębi."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.arts-et-litterature.meoubawareru",
+   "level": "B2",
+   "tags": [
+    "theme:arts-et-litterature"
+   ],
+   "text": "目を奪われる",
+   "ruby": "目[め]を奪[うば]われる",
+   "fr": "être captivé, fasciné (par la beauté)",
+   "en": "to be captivated, to be enthralled (by beauty)",
+   "es": "quedar cautivado, fascinado (por la belleza)",
+   "de": "gefesselt sein, den Blick nicht abwenden können (von Schönheit)",
+   "it": "essere rapiti, affascinati (dalla bellezza)",
+   "ru": "быть заворожённым (красотой)",
+   "pl": "być zauroczonym (pięknem)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "美しい色に目を奪われて、絵の前から動けませんでした。",
+     "ruby": "美[うつく]しい色[いろ]に目[め]を奪[うば]われて、絵[え]の前[まえ]から動[うご]けませんでした。",
+     "fr": "Fasciné par la beauté des couleurs, je n'arrivais pas à m'éloigner du tableau.",
+     "en": "Enthralled by the beautiful colors, I couldn't move away from the painting.",
+     "es": "Fascinado por la belleza de los colores, no podía apartarme del cuadro.",
+     "de": "Gefesselt von den schönen Farben konnte ich mich nicht vom Bild lösen.",
+     "it": "Rapito dalla bellezza dei colori, non riuscivo ad allontanarmi dal dipinto.",
+     "ru": "Заворожённый красотой красок, я не мог отойти от картины.",
+     "pl": "Zauroczony pięknem barw, nie mogłem oderwać się od obrazu."
+    }
+   ]
+  }
+ ]
 }

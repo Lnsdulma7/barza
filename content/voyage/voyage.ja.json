@@ -1,642 +1,1326 @@
 {
-  "version": "0.1.0",
-  "lang": "ja",
-  "title": "Le voyage à travers le Japon",
-  "reviewNote": "Relecture par l’auteur seulement (non natif). Validation native indispensable.",
-  "note": "Voyage du monde japonais (folklore « selon la tradition », 8 étapes et 6 alliés). Japonais standard (non natif) ; lectures des kanji sous `ruby`. Source : monde-japonais.md. Les seuils d’XP sont ceux du voyage swahili.",
-  "reviewedAt": "2027-01-01",
-  "formatVersion": 3,
-  "sources": [
-    "fr"
-  ],
-  "stages": [
-    {
-      "id": "tokyo",
-      "name": "Tokyo",
-      "xp": 0,
-      "tagline": {
-        "fr": "Asakusa et ses lumières"
-      },
-      "intro": {
-        "fr": "Tokyo, dans le vieux quartier d’Asakusa. Tanaka-san t’ouvre la porte de son izakaya : ici commence la recherche de ton frère."
-      },
-      "allies": [
-        "tanaka"
-      ],
-      "greeting": {
-        "text": "いらっしゃい！田中です。浅草で居酒屋をしています。",
-        "ruby": "いらっしゃい！田中[たなか]です。浅草[あさくさ]で居酒屋[いざかや]をしています。",
-        "fr": "Bienvenue ! Je suis Tanaka. Je tiens un izakaya à Asakusa.",
-        "ally": "tanaka"
-      },
-      "culture": {
-        "icon": "ja-tanuki",
-        "title": {
-          "fr": "Le Tanuki"
-        },
-        "sub": {
-          "fr": "selon les contes, un chien viverrin farceur qui change de forme"
-        }
-      },
-      "boss": {
-        "id": "nurikabe",
-        "name": "Nurikabe",
-        "topic": {
-          "fr": "Tokyo · particules は, を, に, で"
-        }
-      }
+ "version": "0.1.0",
+ "lang": "ja",
+ "title": "Le voyage à travers le Japon",
+ "reviewNote": "Relecture par l’auteur seulement (non natif). Validation native indispensable.",
+ "note": "Voyage du monde japonais (folklore « selon la tradition », 8 étapes et 6 alliés). Japonais standard (non natif) ; lectures des kanji sous `ruby`. Source : monde-japonais.md. Les seuils d’XP sont ceux du voyage swahili.",
+ "reviewedAt": "2027-01-01",
+ "formatVersion": 3,
+ "sources": [
+  "fr"
+ ],
+ "stages": [
+  {
+   "id": "tokyo",
+   "name": "Tokyo",
+   "xp": 0,
+   "tagline": {
+    "fr": "Asakusa et ses lumières",
+    "en": "Asakusa and its lights",
+    "es": "Asakusa y sus luces",
+    "de": "Asakusa und seine Lichter",
+    "it": "Asakusa e le sue luci",
+    "ru": "Асакуса и её огни",
+    "pl": "Asakusa i jej światła"
+   },
+   "intro": {
+    "fr": "Tokyo, dans le vieux quartier d’Asakusa. Tanaka-san t’ouvre la porte de son izakaya : ici commence la recherche de ton frère.",
+    "en": "Tokyo, in the old quarter of Asakusa. Tanaka-san opens the door of her izakaya for you: here begins the search for your brother.",
+    "es": "Tokio, en el viejo barrio de Asakusa. La señora Tanaka te abre la puerta de su izakaya: aquí comienza la búsqueda de tu hermano.",
+    "de": "Tokio, im alten Stadtviertel Asakusa. Herr Tanaka öffnet dir die Tür seiner Izakaya: Hier beginnt die Suche nach deinem Bruder.",
+    "it": "Tokyo, nel vecchio quartiere di Asakusa. Tanaka-san ti apre la porta del suo izakaya: qui comincia la ricerca di tuo fratello.",
+    "ru": "Токио, старый квартал Асакуса. Tanaka-san открывает тебе дверь своей izakaya: здесь начинаются поиски твоего брата.",
+    "pl": "Tokio, w starej dzielnicy Asakusa. Pani Tanaka otwiera ci drzwi swojej izakai: tu zaczyna się poszukiwanie twojego brata."
+   },
+   "allies": [
+    "tanaka"
+   ],
+   "greeting": {
+    "text": "いらっしゃい！田中です。浅草で居酒屋をしています。",
+    "ruby": "いらっしゃい！田中[たなか]です。浅草[あさくさ]で居酒屋[いざかや]をしています。",
+    "fr": "Bienvenue ! Je suis Tanaka. Je tiens un izakaya à Asakusa.",
+    "en": "Welcome! I'm Tanaka. I run an izakaya in Asakusa.",
+    "es": "¡Bienvenido! Soy Tanaka. Tengo un izakaya en Asakusa.",
+    "de": "Willkommen! Ich bin Tanaka. Ich führe eine Izakaya in Asakusa.",
+    "it": "Benvenuto! Sono Tanaka. Gestisco un izakaya ad Asakusa.",
+    "ru": "Добро пожаловать! Я Tanaka. Я держу izakaya в Асакусе.",
+    "pl": "Witamy! Jestem Tanaka. Prowadzę izakayę w Asakusie.",
+    "ally": "tanaka"
+   },
+   "culture": {
+    "icon": "ja-tanuki",
+    "title": {
+     "fr": "Le Tanuki",
+     "en": "The Tanuki",
+     "es": "El Tanuki",
+     "de": "Der Tanuki",
+     "it": "Il Tanuki",
+     "ru": "Tanuki",
+     "pl": "Tanuki"
     },
-    {
-      "id": "nikko",
-      "name": "Nikkō",
-      "xp": 1500,
-      "tagline": {
-        "fr": "la montagne et ses cèdres"
-      },
-      "intro": {
-        "fr": "Nikkō, entre cascades et grands cèdres. Kenji t’attend au départ du sentier, sa carte à la main."
-      },
-      "allies": [
-        "kenji"
-      ],
-      "greeting": {
-        "text": "こんにちは、ケンジです。日光の山を案内しています。",
-        "ruby": "こんにちは、ケンジです。日光[にっこう]の山[やま]を案内[あんない]しています。",
-        "fr": "Bonjour, je suis Kenji. Je suis guide dans les montagnes de Nikkō.",
-        "ally": "kenji"
-      },
-      "culture": {
-        "icon": "ja-tengu",
-        "title": {
-          "fr": "Le Tengu"
-        },
-        "sub": {
-          "fr": "selon la tradition, un esprit des montagnes au long nez, maître du vent"
-        }
-      },
-      "boss": {
-        "id": "chochin",
-        "name": "Chōchin-obake",
-        "topic": {
-          "fr": "Nikkō · adjectifs en い et en な"
-        }
-      }
-    },
-    {
-      "id": "kyoto",
-      "name": "Kyoto",
-      "xp": 4000,
-      "tagline": {
-        "fr": "les portes rouges de Fushimi Inari"
-      },
-      "intro": {
-        "fr": "Kyoto, au pied de la colline de Fushimi Inari. Yuki te sert un thé vert : la vapeur monte dans l’air frais du matin."
-      },
-      "allies": [
-        "yuki"
-      ],
-      "greeting": {
-        "text": "京都へようこそ。ユキです。お茶はいかがですか。",
-        "ruby": "京都[きょうと]へようこそ。ユキです。お茶[ちゃ]はいかがですか。",
-        "fr": "Bienvenue à Kyoto. Je suis Yuki. Veux-tu du thé ?",
-        "ally": "yuki"
-      },
-      "culture": {
-        "icon": "ja-kitsune",
-        "title": {
-          "fr": "Le Kitsune"
-        },
-        "sub": {
-          "fr": "selon la tradition, un renard messager d’Inari"
-        }
-      },
-      "boss": {
-        "id": "kasa",
-        "name": "Kasa-obake",
-        "topic": {
-          "fr": "Kyoto · forme en て"
-        }
-      }
-    },
-    {
-      "id": "nara",
-      "name": "Nara",
-      "xp": 8000,
-      "tagline": {
-        "fr": "les vieux arbres et les daims"
-      },
-      "intro": {
-        "fr": "Nara, sous les arbres centenaires du parc. Ōta-jiisan déplie son théâtre de papier : il a une histoire pour toi."
-      },
-      "allies": [
-        "ota"
-      ],
-      "greeting": {
-        "text": "よく来たね。私は太田。公園で紙芝居をやっているんだよ。",
-        "ruby": "よく来[き]たね。私[わたし]は太田[おおた]。公園[こうえん]で紙芝居[かみしばい]をやっているんだよ。",
-        "fr": "Te voilà, c’est bien. Je suis Ōta. Je fais du théâtre de papier dans le parc.",
-        "ally": "ota"
-      },
-      "culture": {
-        "icon": "ja-kodama",
-        "title": {
-          "fr": "Le Kodama"
-        },
-        "sub": {
-          "fr": "selon la tradition, l’esprit d’un très vieil arbre"
-        }
-      },
-      "boss": {
-        "id": "bakeneko",
-        "name": "Bakeneko",
-        "topic": {
-          "fr": "Nara · négation ない et passé た"
-        }
-      }
-    },
-    {
-      "id": "osaka",
-      "name": "Osaka",
-      "xp": 13000,
-      "tagline": {
-        "fr": "les canaux et la cuisine de rue"
-      },
-      "intro": {
-        "fr": "Osaka, le long des canaux. Taka retourne ses takoyaki sans les regarder : ça sent la sauce chaude."
-      },
-      "allies": [
-        "taka"
-      ],
-      "greeting": {
-        "text": "いらっしゃい！タカです。たこ焼き、熱いうちにどうぞ！",
-        "ruby": "いらっしゃい！タカです。たこ焼[や]き、熱[あつ]いうちにどうぞ！",
-        "fr": "Bienvenue ! Je suis Taka. Des takoyaki, à manger bien chauds !",
-        "ally": "taka"
-      },
-      "culture": {
-        "icon": "ja-kappa",
-        "title": {
-          "fr": "Le Kappa"
-        },
-        "sub": {
-          "fr": "selon les contes, un esprit des rivières qui raffole des concombres"
-        }
-      },
-      "boss": {
-        "id": "rokurokubi",
-        "name": "Rokurokubi",
-        "topic": {
-          "fr": "Osaka · conditions たら, ば, と, なら"
-        }
-      }
-    },
-    {
-      "id": "iya",
-      "name": "Vallée d’Iya",
-      "xp": 19000,
-      "tagline": {
-        "fr": "les ponts de lianes de Shikoku"
-      },
-      "intro": {
-        "fr": "La vallée d’Iya, au cœur de Shikoku. Kenji t’a rejoint : un pont de lianes se balance au-dessus de la rivière."
-      },
-      "allies": [],
-      "greeting": {
-        "text": "また会いましたね！このかずら橋を、一緒に渡りましょう。",
-        "ruby": "また会[あ]いましたね！このかずら橋[ばし]を、一緒[いっしょ]に渡[わた]りましょう。",
-        "fr": "Nous nous retrouvons ! Traversons ensemble ce pont de lianes.",
-        "ally": "kenji"
-      },
-      "culture": {
-        "icon": "ja-nue",
-        "title": {
-          "fr": "Le Nue"
-        },
-        "sub": {
-          "fr": "selon la légende, une chimère à tête de singe et à queue de serpent"
-        }
-      },
-      "boss": {
-        "id": "nopperabo",
-        "name": "Nopperabō",
-        "topic": {
-          "fr": "Vallée d’Iya · passif et causatif"
-        }
-      }
-    },
-    {
-      "id": "okinawa",
-      "name": "Okinawa",
-      "xp": 26000,
-      "tagline": {
-        "fr": "les banians et la mer chaude"
-      },
-      "intro": {
-        "fr": "Okinawa, entre la mer et les banians. Ōta-jiisan a fait le voyage avec toi : il écoute le vent dans les feuilles."
-      },
-      "allies": [],
-      "greeting": {
-        "text": "おお、また会えたね。このガジュマルの木にも、面白い話があるんだよ。",
-        "ruby": "おお、また会[あ]えたね。このガジュマルの木[き]にも、面白[おもしろ]い話[はなし]があるんだよ。",
-        "fr": "Oh, nous nous retrouvons. Ce banian aussi a une histoire amusante.",
-        "ally": "ota"
-      },
-      "culture": {
-        "icon": "ja-kijimuna",
-        "title": {
-          "fr": "Le Kijimunā"
-        },
-        "sub": {
-          "fr": "selon les contes d’Okinawa, un lutin roux qui vit dans les banians"
-        }
-      },
-      "boss": {
-        "id": "yamabiko",
-        "name": "Yamabiko",
-        "topic": {
-          "fr": "Okinawa · propositions relatives, こと et の"
-        }
-      }
-    },
-    {
-      "id": "toyooka",
-      "name": "Toyooka",
-      "xp": 34000,
-      "tagline": {
-        "fr": "la plaine des cigognes"
-      },
-      "intro": {
-        "fr": "Toyooka, près de la mer du Japon. Les cigognes orientales y volent de nouveau, après avoir disparu du pays à l’état sauvage. Mio scrute le ciel : ton frère est tout près."
-      },
-      "allies": [
-        "mio"
-      ],
-      "greeting": {
-        "text": "豊岡へようこそ。ミオです。ここでコウノトリの世話をしています。",
-        "ruby": "豊岡[とよおか]へようこそ。ミオです。ここでコウノトリの世話[せわ]をしています。",
-        "fr": "Bienvenue à Toyooka. Je suis Mio. Je m’occupe des cigognes ici.",
-        "ally": "mio"
-      },
-      "culture": {
-        "icon": "ja-ryujin",
-        "title": {
-          "fr": "Le Ryūjin"
-        },
-        "sub": {
-          "fr": "selon la légende, le roi-dragon de la mer, maître des marées"
-        }
-      },
-      "boss": {
-        "id": "zashiki",
-        "name": "Zashiki-warashi",
-        "topic": {
-          "fr": "Toyooka · politesse et keigo"
-        }
-      }
+    "sub": {
+     "fr": "selon les contes, un chien viverrin farceur qui change de forme",
+     "en": "in folk tales, a mischievous raccoon dog that changes shape",
+     "es": "según los cuentos, un perro mapache travieso que cambia de forma",
+     "de": "laut den Märchen ein schelmischer Marderhund, der seine Gestalt wandeln kann",
+     "it": "secondo le fiabe, un cane procione burlone che cambia forma",
+     "ru": "по сказкам, енотовидная собака-шутник, меняющая облик",
+     "pl": "według opowieści: figlarny jenot, który zmienia postać"
     }
-  ],
-  "allies": [
-    {
-      "id": "tanaka",
-      "name": "Tanaka-san",
-      "age": {
-        "fr": "58 ans"
-      },
-      "place": {
-        "fr": "Tokyo"
-      },
-      "bio": {
-        "fr": "Elle tient un izakaya à Asakusa et retient la commande de chacun, même celle d’il y a dix ans."
-      },
-      "register": {
-        "fr": "Oral poli et chaleureux"
-      },
-      "grammar": {
-        "fr": "Présent poli, adjectifs, nombres"
-      },
-      "themes": {
-        "fr": "Cuisine, quartier, accueil"
-      },
-      "voice": {
-        "pitch": 0.95,
-        "rate": 0.95,
-        "gender": "f"
-      },
-      "lines": [
-        {
-          "text": "いらっしゃい！田中です。浅草で居酒屋をしています。",
-          "ruby": "いらっしゃい！田中[たなか]です。浅草[あさくさ]で居酒屋[いざかや]をしています。",
-          "fr": "Bienvenue ! Je suis Tanaka. Je tiens un izakaya à Asakusa."
-        },
-        {
-          "text": "今日のおすすめは焼き鳥です。お茶もどうぞ。",
-          "ruby": "今日[きょう]のおすすめは焼[や]き鳥[とり]です。お茶[ちゃ]もどうぞ。",
-          "fr": "Aujourd’hui, je te conseille les brochettes de poulet. Et voici du thé."
-        },
-        {
-          "text": "この店は小さいですが、お客さんはみんな友達です。",
-          "ruby": "この店[みせ]は小[ちい]さいですが、お客[きゃく]さんはみんな友達[ともだち]です。",
-          "fr": "Ce restaurant est petit, mais les clients sont tous des amis."
-        },
-        {
-          "text": "昨日の夜、大きくて白い鳥を見ました。北の山の方へ飛んでいきましたよ。",
-          "ruby": "昨日[きのう]の夜[よる]、大[おお]きくて白[しろ]い鳥[とり]を見[み]ました。北[きた]の山[やま]の方[ほう]へ飛[と]んでいきましたよ。",
-          "fr": "Hier soir, j’ai vu un grand oiseau blanc. Il s’est envolé vers les montagnes du nord."
-        },
-        {
-          "text": "お腹がすいたら、いつでも来てくださいね。",
-          "ruby": "お腹[なか]がすいたら、いつでも来[き]てくださいね。",
-          "fr": "Si tu as faim, viens quand tu veux."
-        }
-      ],
-      "review": {
-        "status": "doute"
-      }
-    },
-    {
-      "id": "kenji",
-      "name": "Kenji",
-      "age": {
-        "fr": "31 ans"
-      },
-      "place": {
-        "fr": "Nikkō"
-      },
-      "bio": {
-        "fr": "Guide de montagne, il connaît chaque sentier, et chaque pont de lianes."
-      },
-      "register": {
-        "fr": "Oral poli et direct"
-      },
-      "grammar": {
-        "fr": "Forme en て, demandes, conditions"
-      },
-      "themes": {
-        "fr": "Montagne, météo, sentiers, ponts"
-      },
-      "voice": {
-        "pitch": 0.95,
-        "rate": 1,
-        "gender": "m"
-      },
-      "lines": [
-        {
-          "text": "こんにちは、ケンジです。日光の山を案内しています。",
-          "ruby": "こんにちは、ケンジです。日光[にっこう]の山[やま]を案内[あんない]しています。",
-          "fr": "Bonjour, je suis Kenji. Je suis guide dans les montagnes de Nikkō."
-        },
-        {
-          "text": "山の天気はすぐに変わります。傘を忘れないでください。",
-          "ruby": "山[やま]の天気[てんき]はすぐに変[か]わります。傘[かさ]を忘[わす]れないでください。",
-          "fr": "Le temps change vite en montagne. N’oublie pas ton parapluie."
-        },
-        {
-          "text": "朝早く起きると、雲の上から朝日が見えますよ。",
-          "ruby": "朝[あさ]早[はや]く起[お]きると、雲[くも]の上[うえ]から朝日[あさひ]が見[み]えますよ。",
-          "fr": "Si l’on se lève tôt, on voit le soleil se lever au-dessus des nuages."
-        },
-        {
-          "text": "昨日、滝の近くで白い羽を見つけました。まだ新しい羽です。",
-          "ruby": "昨日[きのう]、滝[たき]の近[ちか]くで白[しろ]い羽[はね]を見[み]つけました。まだ新[あたら]しい羽[はね]です。",
-          "fr": "Hier, j’ai trouvé une plume blanche près de la cascade. Elle est encore toute fraîche."
-        },
-        {
-          "text": "疲れたら、無理をしないで休みましょう。山は逃げませんから。",
-          "ruby": "疲[つか]れたら、無理[むり]をしないで休[やす]みましょう。山[やま]は逃[に]げませんから。",
-          "fr": "Si tu es fatigué, ne force pas, faisons une pause. La montagne ne va pas s’enfuir."
-        }
-      ],
-      "review": {
-        "status": "doute"
-      }
-    },
-    {
-      "id": "yuki",
-      "name": "Yuki",
-      "age": {
-        "fr": "26 ans"
-      },
-      "place": {
-        "fr": "Kyoto"
-      },
-      "bio": {
-        "fr": "Vendeuse de thé, elle choisit ton thé d’après ton humeur, et tombe juste."
-      },
-      "register": {
-        "fr": "Oral poli et doux"
-      },
-      "grammar": {
-        "fr": "Forme en て, envie, comparaison"
-      },
-      "themes": {
-        "fr": "Thé, saisons, artisanat"
-      },
-      "voice": {
-        "pitch": 1.05,
-        "rate": 0.95,
-        "gender": "f"
-      },
-      "lines": [
-        {
-          "text": "京都へようこそ。ユキです。お茶はいかがですか。",
-          "ruby": "京都[きょうと]へようこそ。ユキです。お茶[ちゃ]はいかがですか。",
-          "fr": "Bienvenue à Kyoto. Je suis Yuki. Veux-tu du thé ?"
-        },
-        {
-          "text": "今日は少し寒いですね。温かいお茶を入れましょう。",
-          "ruby": "今日[きょう]は少[すこ]し寒[さむ]いですね。温[あたた]かいお茶[ちゃ]を入[い]れましょう。",
-          "fr": "Il fait un peu froid aujourd’hui. Je vais préparer du thé chaud."
-        },
-        {
-          "text": "このお茶は少し苦いですが、甘いお菓子とよく合います。",
-          "ruby": "このお茶[ちゃ]は少[すこ]し苦[にが]いですが、甘[あま]いお菓子[かし]とよく合[あ]います。",
-          "fr": "Ce thé est un peu amer, mais il va très bien avec les douceurs."
-        },
-        {
-          "text": "お客さんの顔を見ると、どのお茶がいいか、だいたいわかるんです。",
-          "ruby": "お客[きゃく]さんの顔[かお]を見[み]ると、どのお茶[ちゃ]がいいか、だいたいわかるんです。",
-          "fr": "En regardant le visage des clients, je devine à peu près quel thé leur convient."
-        },
-        {
-          "text": "今朝、白い鳥が鳥居の上で休んでいましたよ。",
-          "ruby": "今朝[けさ]、白[しろ]い鳥[とり]が鳥居[とりい]の上[うえ]で休[やす]んでいましたよ。",
-          "fr": "Ce matin, un oiseau blanc se reposait sur le portail du sanctuaire."
-        }
-      ],
-      "review": {
-        "status": "doute"
-      }
-    },
-    {
-      "id": "ota",
-      "name": "Ōta-jiisan",
-      "age": {
-        "fr": "74 ans"
-      },
-      "place": {
-        "fr": "Nara"
-      },
-      "bio": {
-        "fr": "Conteur de kamishibai : son théâtre de papier se replie en un geste, jamais ses histoires."
-      },
-      "register": {
-        "fr": "Oral familier de conteur"
-      },
-      "grammar": {
-        "fr": "Forme neutre, citations, passé"
-      },
-      "themes": {
-        "fr": "Contes, arbres, mémoire, mer"
-      },
-      "voice": {
-        "pitch": 0.8,
-        "rate": 0.85,
-        "gender": "m"
-      },
-      "lines": [
-        {
-          "text": "よく来たね。私は太田。公園で紙芝居をやっているんだよ。",
-          "ruby": "よく来[き]たね。私[わたし]は太田[おおた]。公園[こうえん]で紙芝居[かみしばい]をやっているんだよ。",
-          "fr": "Te voilà, c’est bien. Je suis Ōta. Je fais du théâtre de papier dans le parc."
-        },
-        {
-          "text": "この木は、私のおじいさんより、ずっと年上なんだ。",
-          "ruby": "この木[き]は、私[わたし]のおじいさんより、ずっと年上[としうえ]なんだ。",
-          "fr": "Cet arbre est bien plus vieux que mon grand-père."
-        },
-        {
-          "text": "紙芝居の絵は、全部自分で描いているんだよ。",
-          "ruby": "紙芝居[かみしばい]の絵[え]は、全部[ぜんぶ]自分[じぶん]で描[か]いているんだよ。",
-          "fr": "Les images de mon théâtre de papier, je les dessine toutes moi-même."
-        },
-        {
-          "text": "子供たちが笑うと、私も若くなった気がするんだ。",
-          "ruby": "子供[こども]たちが笑[わら]うと、私[わたし]も若[わか]くなった気[き]がするんだ。",
-          "fr": "Quand les enfants rient, j’ai l’impression de rajeunir, moi aussi."
-        },
-        {
-          "text": "同じ話でも、聞く人が変われば、違う話になるんだよ。",
-          "ruby": "同[おな]じ話[はなし]でも、聞[き]く人[ひと]が変[か]われば、違[ちが]う話[はなし]になるんだよ。",
-          "fr": "Même une histoire identique devient différente quand l’auditeur change."
-        }
-      ],
-      "review": {
-        "status": "doute"
-      }
-    },
-    {
-      "id": "taka",
-      "name": "Taka",
-      "age": {
-        "fr": "35 ans"
-      },
-      "place": {
-        "fr": "Osaka"
-      },
-      "bio": {
-        "fr": "Cuisinier de takoyaki, il retourne ses boulettes sans regarder, et sans s’arrêter de parler."
-      },
-      "register": {
-        "fr": "Oral rapide et amical"
-      },
-      "grammar": {
-        "fr": "Conditions, conseils, raisons"
-      },
-      "themes": {
-        "fr": "Cuisine de rue, canaux, base-ball"
-      },
-      "voice": {
-        "pitch": 1,
-        "rate": 1.1,
-        "gender": "m"
-      },
-      "lines": [
-        {
-          "text": "いらっしゃい！タカです。たこ焼き、熱いうちにどうぞ！",
-          "ruby": "いらっしゃい！タカです。たこ焼[や]き、熱[あつ]いうちにどうぞ！",
-          "fr": "Bienvenue ! Je suis Taka. Des takoyaki, à manger bien chauds !"
-        },
-        {
-          "text": "外はかりかり、中はとろとろ。これが一番おいしいんです。",
-          "ruby": "外[そと]はかりかり、中[なか]はとろとろ。これが一番[いちばん]おいしいんです。",
-          "fr": "Croustillant dehors, fondant dedans : c’est comme ça que c’est le meilleur."
-        },
-        {
-          "text": "ソースをかけすぎると、タコの味がわからなくなりますよ。",
-          "ruby": "ソースをかけすぎると、タコの味[あじ]がわからなくなりますよ。",
-          "fr": "Si l’on met trop de sauce, on ne sent plus le goût du poulpe."
-        },
-        {
-          "text": "橋の上で待っていれば、きっと白い鳥が見えますよ。",
-          "ruby": "橋[はし]の上[うえ]で待[ま]っていれば、きっと白[しろ]い鳥[とり]が見[み]えますよ。",
-          "fr": "Si tu attends sur le pont, tu verras sûrement l’oiseau blanc."
-        },
-        {
-          "text": "大阪に来たなら、食べないで帰ってはいけません！",
-          "ruby": "大阪[おおさか]に来[き]たなら、食[た]べないで帰[かえ]ってはいけません！",
-          "fr": "Si tu es venu à Osaka, pas question de repartir sans avoir mangé !"
-        }
-      ],
-      "review": {
-        "status": "doute"
-      }
-    },
-    {
-      "id": "mio",
-      "name": "Mio",
-      "age": {
-        "fr": "38 ans"
-      },
-      "place": {
-        "fr": "Toyooka"
-      },
-      "bio": {
-        "fr": "Soigneuse de cigognes, elle reconnaît chaque oiseau à sa façon de marcher."
-      },
-      "register": {
-        "fr": "Oral précis et posé"
-      },
-      "grammar": {
-        "fr": "Relatives, passif, keigo simple"
-      },
-      "themes": {
-        "fr": "Cigognes, rizières, protection, mer"
-      },
-      "voice": {
-        "pitch": 1,
-        "rate": 0.95,
-        "gender": "f"
-      },
-      "lines": [
-        {
-          "text": "豊岡へようこそ。ミオです。ここでコウノトリの世話をしています。",
-          "ruby": "豊岡[とよおか]へようこそ。ミオです。ここでコウノトリの世話[せわ]をしています。",
-          "fr": "Bienvenue à Toyooka. Je suis Mio. Je m’occupe des cigognes ici."
-        },
-        {
-          "text": "コウノトリは、歩き方を見れば、どの鳥かすぐにわかります。",
-          "ruby": "コウノトリは、歩[ある]き方[かた]を見[み]れば、どの鳥[とり]かすぐにわかります。",
-          "fr": "À sa démarche, je sais tout de suite de quelle cigogne il s’agit."
-        },
-        {
-          "text": "一度いなくなった鳥が、また空を飛ぶようになるまで、長い時間がかかりました。",
-          "ruby": "一度[いちど]いなくなった鳥[とり]が、また空[そら]を飛[と]ぶようになるまで、長[なが]い時間[じかん]がかかりました。",
-          "fr": "Il a fallu longtemps pour que ces oiseaux disparus volent de nouveau dans le ciel."
-        },
-        {
-          "text": "農家の方々が、鳥のえさになる生き物がすめる田んぼを作ってくださっています。",
-          "ruby": "農家[のうか]の方々[かたがた]が、鳥[とり]のえさになる生[い]き物[もの]がすめる田[た]んぼを作[つく]ってくださっています。",
-          "fr": "Les agriculteurs entretiennent des rizières où peuvent vivre les petits animaux dont se nourrissent les oiseaux."
-        },
-        {
-          "text": "お兄さんを探しているのなら、夕方、川の近くで静かに待ってみてください。",
-          "ruby": "お兄[にい]さんを探[さが]しているのなら、夕方[ゆうがた]、川[かわ]の近[ちか]くで静[しず]かに待[ま]ってみてください。",
-          "fr": "Si tu cherches ton frère, essaie d’attendre le soir, sans bruit, près de la rivière."
-        }
-      ],
-      "review": {
-        "status": "doute"
-      }
+   },
+   "boss": {
+    "id": "nurikabe",
+    "name": "Nurikabe",
+    "topic": {
+     "fr": "Tokyo · particules は, を, に, で",
+     "en": "Tokyo · particles は, を, に, で",
+     "es": "Tokio · partículas は, を, に, で",
+     "de": "Tokio · Partikeln は, を, に, で",
+     "it": "Tokyo · particelle は, を, に, で",
+     "ru": "Токио · частицы は, を, に, で",
+     "pl": "Tokio · partykuły は, を, に, で"
     }
-  ]
+   }
+  },
+  {
+   "id": "nikko",
+   "name": "Nikkō",
+   "xp": 1500,
+   "tagline": {
+    "fr": "la montagne et ses cèdres",
+    "en": "the mountain and its cedars",
+    "es": "la montaña y sus cedros",
+    "de": "der Berg und seine Zedern",
+    "it": "la montagna e i suoi cedri",
+    "ru": "гора и её криптомерии",
+    "pl": "góra i jej cedry"
+   },
+   "intro": {
+    "fr": "Nikkō, entre cascades et grands cèdres. Kenji t’attend au départ du sentier, sa carte à la main.",
+    "en": "Nikkō, among waterfalls and tall cedars. Kenji is waiting at the start of the trail, map in hand.",
+    "es": "Nikkō, entre cascadas y grandes cedros. Kenji te espera al comienzo del sendero, con su mapa en la mano.",
+    "de": "Nikkō, zwischen Wasserfällen und großen Zedern. Kenji erwartet dich am Anfang des Wanderwegs, die Karte in der Hand.",
+    "it": "Nikkō, tra cascate e grandi cedri. Kenji ti aspetta all'inizio del sentiero, con la mappa in mano.",
+    "ru": "Никко, среди водопадов и огромных криптомерий. Kenji ждёт тебя в начале тропы с картой в руках.",
+    "pl": "Nikkō, wśród wodospadów i wielkich cedrów. Kenji czeka na ciebie na początku szlaku z mapą w ręku."
+   },
+   "allies": [
+    "kenji"
+   ],
+   "greeting": {
+    "text": "こんにちは、ケンジです。日光の山を案内しています。",
+    "ruby": "こんにちは、ケンジです。日光[にっこう]の山[やま]を案内[あんない]しています。",
+    "fr": "Bonjour, je suis Kenji. Je suis guide dans les montagnes de Nikkō.",
+    "en": "Hello, I'm Kenji. I'm a guide in the mountains of Nikkō.",
+    "es": "Hola, soy Kenji. Soy guía en las montañas de Nikkō.",
+    "de": "Guten Tag, ich bin Kenji. Ich bin Bergführer in den Bergen von Nikkō.",
+    "it": "Buongiorno, sono Kenji. Faccio la guida sulle montagne di Nikkō.",
+    "ru": "Здравствуйте, я Kenji. Я проводник в горах Никко.",
+    "pl": "Dzień dobry, jestem Kenji. Jestem przewodnikiem po górach Nikkō.",
+    "ally": "kenji"
+   },
+   "culture": {
+    "icon": "ja-tengu",
+    "title": {
+     "fr": "Le Tengu",
+     "en": "The Tengu",
+     "es": "El Tengu",
+     "de": "Der Tengu",
+     "it": "Il Tengu",
+     "ru": "Tengu",
+     "pl": "Tengu"
+    },
+    "sub": {
+     "fr": "selon la tradition, un esprit des montagnes au long nez, maître du vent",
+     "en": "in tradition, a long-nosed mountain spirit, master of the wind",
+     "es": "según la tradición, un espíritu de las montañas de larga nariz, señor del viento",
+     "de": "laut der Überlieferung ein langnasiger Berggeist, Herr des Windes",
+     "it": "secondo la tradizione, uno spirito delle montagne dal lungo naso, signore del vento",
+     "ru": "по преданию, горный дух с длинным носом, повелитель ветра",
+     "pl": "według tradycji: długonosy duch gór, pan wiatru"
+    }
+   },
+   "boss": {
+    "id": "chochin",
+    "name": "Chōchin-obake",
+    "topic": {
+     "fr": "Nikkō · adjectifs en い et en な",
+     "en": "Nikkō · い- and な-adjectives",
+     "es": "Nikkō · adjetivos en い y en な",
+     "de": "Nikkō · い-Adjektive und な-Adjektive",
+     "it": "Nikkō · aggettivi in い e in な",
+     "ru": "Никко · い-прилагательные и な-прилагательные",
+     "pl": "Nikkō · przymiotniki na い i な"
+    }
+   }
+  },
+  {
+   "id": "kyoto",
+   "name": "Kyoto",
+   "xp": 4000,
+   "tagline": {
+    "fr": "les portes rouges de Fushimi Inari",
+    "en": "the red gates of Fushimi Inari",
+    "es": "los portales rojos de Fushimi Inari",
+    "de": "die roten Tore von Fushimi Inari",
+    "it": "i portali rossi di Fushimi Inari",
+    "ru": "красные ворота Фусими-Инари",
+    "pl": "czerwone bramy Fushimi Inari"
+   },
+   "intro": {
+    "fr": "Kyoto, au pied de la colline de Fushimi Inari. Yuki te sert un thé vert : la vapeur monte dans l’air frais du matin.",
+    "en": "Kyoto, at the foot of Fushimi Inari hill. Yuki serves you green tea: the steam rises in the cool morning air.",
+    "es": "Kioto, al pie de la colina de Fushimi Inari. Yuki te sirve un té verde: el vapor sube en el aire fresco de la mañana.",
+    "de": "Kyoto, am Fuß des Hügels von Fushimi Inari. Yuki schenkt dir grünen Tee ein: Der Dampf steigt in die frische Morgenluft.",
+    "it": "Kyoto, ai piedi della collina di Fushimi Inari. Yuki ti serve un tè verde: il vapore sale nell'aria fresca del mattino.",
+    "ru": "Киото, у подножия холма Фусими-Инари. Yuki подаёт тебе зелёный чай: пар поднимается в свежем утреннем воздухе.",
+    "pl": "Kioto, u stóp wzgórza Fushimi Inari. Yuki podaje ci zieloną herbatę: para unosi się w chłodnym porannym powietrzu."
+   },
+   "allies": [
+    "yuki"
+   ],
+   "greeting": {
+    "text": "京都へようこそ。ユキです。お茶はいかがですか。",
+    "ruby": "京都[きょうと]へようこそ。ユキです。お茶[ちゃ]はいかがですか。",
+    "fr": "Bienvenue à Kyoto. Je suis Yuki. Veux-tu du thé ?",
+    "en": "Welcome to Kyoto. I'm Yuki. Would you like some tea?",
+    "es": "Bienvenido a Kioto. Soy Yuki. ¿Quieres té?",
+    "de": "Willkommen in Kyoto. Ich bin Yuki. Möchtest du Tee?",
+    "it": "Benvenuto a Kyoto. Sono Yuki. Vuoi del tè?",
+    "ru": "Добро пожаловать в Киото. Я Yuki. Хотите чаю?",
+    "pl": "Witamy w Kioto. Jestem Yuki. Napijesz się herbaty?",
+    "ally": "yuki"
+   },
+   "culture": {
+    "icon": "ja-kitsune",
+    "title": {
+     "fr": "Le Kitsune",
+     "en": "The Kitsune",
+     "es": "El Kitsune",
+     "de": "Der Kitsune",
+     "it": "La Kitsune",
+     "ru": "Kitsune",
+     "pl": "Kitsune"
+    },
+    "sub": {
+     "fr": "selon la tradition, un renard messager d’Inari",
+     "en": "in tradition, a fox messenger of Inari",
+     "es": "según la tradición, un zorro mensajero de Inari",
+     "de": "laut der Überlieferung ein Fuchs, der als Bote Inaris dient",
+     "it": "secondo la tradizione, una volpe messaggera di Inari",
+     "ru": "по преданию, лиса-посланница Инари",
+     "pl": "według tradycji: lis, posłaniec Inari"
+    }
+   },
+   "boss": {
+    "id": "kasa",
+    "name": "Kasa-obake",
+    "topic": {
+     "fr": "Kyoto · forme en て",
+     "en": "Kyoto · て-form",
+     "es": "Kioto · forma en て",
+     "de": "Kyoto · て-Form",
+     "it": "Kyoto · forma in て",
+     "ru": "Киото · форма て",
+     "pl": "Kioto · forma て"
+    }
+   }
+  },
+  {
+   "id": "nara",
+   "name": "Nara",
+   "xp": 8000,
+   "tagline": {
+    "fr": "les vieux arbres et les daims",
+    "en": "the old trees and the deer",
+    "es": "los árboles viejos y los ciervos",
+    "de": "die alten Bäume und die Hirsche",
+    "it": "i vecchi alberi e i daini",
+    "ru": "старые деревья и олени",
+    "pl": "stare drzewa i jelenie"
+   },
+   "intro": {
+    "fr": "Nara, sous les arbres centenaires du parc. Ōta-jiisan déplie son théâtre de papier : il a une histoire pour toi.",
+    "en": "Nara, under the centuries-old trees of the park. Ōta-jiisan unfolds his kamishibai: he has a story for you.",
+    "es": "Nara, bajo los árboles centenarios del parque. El abuelo Ōta despliega su teatro de papel: tiene una historia para ti.",
+    "de": "Nara, unter den jahrhundertealten Bäumen des Parks. Großvater Ōta entfaltet sein Kamishibai: Er hat eine Geschichte für dich.",
+    "it": "Nara, sotto gli alberi centenari del parco. Nonno Ōta apre il suo kamishibai: ha una storia per te.",
+    "ru": "Нара, под вековыми деревьями парка. Ōta-jiisan раскладывает свой камисибаи: у него есть для тебя история.",
+    "pl": "Nara, pod stuletnimi drzewami w parku. Dziadek Ōta rozkłada swój teatr papierowy: ma dla ciebie opowieść."
+   },
+   "allies": [
+    "ota"
+   ],
+   "greeting": {
+    "text": "よく来たね。私は太田。公園で紙芝居をやっているんだよ。",
+    "ruby": "よく来[き]たね。私[わたし]は太田[おおた]。公園[こうえん]で紙芝居[かみしばい]をやっているんだよ。",
+    "fr": "Te voilà, c’est bien. Je suis Ōta. Je fais du théâtre de papier dans le parc.",
+    "en": "There you are, good. I'm Ōta. I do kamishibai in the park.",
+    "es": "Ya estás aquí, qué bien. Soy Ōta. Hago teatro de papel en el parque.",
+    "de": "Da bist du ja, schön. Ich bin Ōta. Ich spiele im Park Kamishibai.",
+    "it": "Eccoti, bene. Sono Ōta. Faccio kamishibai nel parco.",
+    "ru": "Вот и ты, это хорошо. Я Ōta. Я показываю камисибаи в парке.",
+    "pl": "Jesteś, to dobrze. Jestem Ōta. Opowiadam kamishibai w parku.",
+    "ally": "ota"
+   },
+   "culture": {
+    "icon": "ja-kodama",
+    "title": {
+     "fr": "Le Kodama",
+     "en": "The Kodama",
+     "es": "El Kodama",
+     "de": "Der Kodama",
+     "it": "Il Kodama",
+     "ru": "Kodama",
+     "pl": "Kodama"
+    },
+    "sub": {
+     "fr": "selon la tradition, l’esprit d’un très vieil arbre",
+     "en": "in tradition, the spirit of a very old tree",
+     "es": "según la tradición, el espíritu de un árbol muy viejo",
+     "de": "laut der Überlieferung der Geist eines sehr alten Baumes",
+     "it": "secondo la tradizione, lo spirito di un albero molto vecchio",
+     "ru": "по преданию, дух очень старого дерева",
+     "pl": "według tradycji: duch bardzo starego drzewa"
+    }
+   },
+   "boss": {
+    "id": "bakeneko",
+    "name": "Bakeneko",
+    "topic": {
+     "fr": "Nara · négation ない et passé た",
+     "en": "Nara · negation ない and past た",
+     "es": "Nara · negación ない y pasado た",
+     "de": "Nara · Verneinung ない und Vergangenheit た",
+     "it": "Nara · negazione ない e passato た",
+     "ru": "Нара · отрицание ない и прошедшее время た",
+     "pl": "Nara · przeczenie ない i czas przeszły た"
+    }
+   }
+  },
+  {
+   "id": "osaka",
+   "name": "Osaka",
+   "xp": 13000,
+   "tagline": {
+    "fr": "les canaux et la cuisine de rue",
+    "en": "the canals and street food",
+    "es": "los canales y la comida callejera",
+    "de": "die Kanäle und das Straßenessen",
+    "it": "i canali e il cibo di strada",
+    "ru": "каналы и уличная еда",
+    "pl": "kanały i jedzenie uliczne"
+   },
+   "intro": {
+    "fr": "Osaka, le long des canaux. Taka retourne ses takoyaki sans les regarder : ça sent la sauce chaude.",
+    "en": "Osaka, along the canals. Taka flips his takoyaki without looking: the air smells of hot sauce.",
+    "es": "Osaka, a lo largo de los canales. Taka da la vuelta a sus takoyaki sin mirarlos: huele a salsa caliente.",
+    "de": "Osaka, entlang der Kanäle. Taka wendet seine Takoyaki, ohne hinzusehen: Es duftet nach heißer Sauce.",
+    "it": "Osaka, lungo i canali. Taka gira i suoi takoyaki senza guardarli: c'è profumo di salsa calda.",
+    "ru": "Осака, вдоль каналов. Taka переворачивает takoyaki, не глядя: пахнет горячим соусом.",
+    "pl": "Osaka, wzdłuż kanałów. Taka przewraca takoyaki, nie patrząc na nie: pachnie gorącym sosem."
+   },
+   "allies": [
+    "taka"
+   ],
+   "greeting": {
+    "text": "いらっしゃい！タカです。たこ焼き、熱いうちにどうぞ！",
+    "ruby": "いらっしゃい！タカです。たこ焼[や]き、熱[あつ]いうちにどうぞ！",
+    "fr": "Bienvenue ! Je suis Taka. Des takoyaki, à manger bien chauds !",
+    "en": "Welcome! I'm Taka. Takoyaki, best eaten piping hot!",
+    "es": "¡Bienvenido! Soy Taka. ¡Takoyaki, para comer bien calientes!",
+    "de": "Willkommen! Ich bin Taka. Takoyaki, solange sie heiß sind!",
+    "it": "Benvenuto! Sono Taka. Takoyaki, da mangiare ben caldi!",
+    "ru": "Добро пожаловать! Я Taka. Takoyaki — ешьте, пока горячие!",
+    "pl": "Witamy! Jestem Taka. Takoyaki, jedz, póki gorące!",
+    "ally": "taka"
+   },
+   "culture": {
+    "icon": "ja-kappa",
+    "title": {
+     "fr": "Le Kappa",
+     "en": "The Kappa",
+     "es": "El Kappa",
+     "de": "Der Kappa",
+     "it": "Il Kappa",
+     "ru": "Kappa",
+     "pl": "Kappa"
+    },
+    "sub": {
+     "fr": "selon les contes, un esprit des rivières qui raffole des concombres",
+     "en": "in folk tales, a river spirit that loves cucumbers",
+     "es": "según los cuentos, un espíritu de los ríos al que le encantan los pepinos",
+     "de": "laut den Märchen ein Flussgeist, der ganz versessen auf Gurken ist",
+     "it": "secondo le fiabe, uno spirito dei fiumi ghiotto di cetrioli",
+     "ru": "по сказкам, речной дух, без ума от огурцов",
+     "pl": "według opowieści: rzeczny duch, który przepada za ogórkami"
+    }
+   },
+   "boss": {
+    "id": "rokurokubi",
+    "name": "Rokurokubi",
+    "topic": {
+     "fr": "Osaka · conditions たら, ば, と, なら",
+     "en": "Osaka · conditionals たら, ば, と, なら",
+     "es": "Osaka · condiciones たら, ば, と, なら",
+     "de": "Osaka · Konditionalformen たら, ば, と, なら",
+     "it": "Osaka · condizionali たら, ば, と, なら",
+     "ru": "Осака · условные формы たら, ば, と, なら",
+     "pl": "Osaka · warunki たら, ば, と, なら"
+    }
+   }
+  },
+  {
+   "id": "iya",
+   "name": "Vallée d’Iya",
+   "xp": 19000,
+   "tagline": {
+    "fr": "les ponts de lianes de Shikoku",
+    "en": "the vine bridges of Shikoku",
+    "es": "los puentes de lianas de Shikoku",
+    "de": "die Lianenbrücken von Shikoku",
+    "it": "i ponti di liane di Shikoku",
+    "ru": "мосты из лиан Сикоку",
+    "pl": "mosty z lian na Shikoku"
+   },
+   "intro": {
+    "fr": "La vallée d’Iya, au cœur de Shikoku. Kenji t’a rejoint : un pont de lianes se balance au-dessus de la rivière.",
+    "en": "The Iya Valley, deep in Shikoku. Kenji has joined you: a vine bridge sways above the river.",
+    "es": "El valle de Iya, en el corazón de Shikoku. Kenji se ha reunido contigo: un puente de lianas se balancea sobre el río.",
+    "de": "Das Iya-Tal, mitten auf Shikoku. Kenji ist zu dir gestoßen: Eine Lianenbrücke schwankt über dem Fluss.",
+    "it": "La valle di Iya, nel cuore di Shikoku. Kenji ti ha raggiunto: un ponte di liane oscilla sopra il fiume.",
+    "ru": "Долина Ия, в глубине Сикоку. Kenji присоединился к тебе: над рекой качается мост из лиан.",
+    "pl": "Dolina Iya, w sercu Shikoku. Kenji dołączył do ciebie: most z lian kołysze się nad rzeką."
+   },
+   "allies": [],
+   "greeting": {
+    "text": "また会いましたね！このかずら橋を、一緒に渡りましょう。",
+    "ruby": "また会[あ]いましたね！このかずら橋[ばし]を、一緒[いっしょ]に渡[わた]りましょう。",
+    "fr": "Nous nous retrouvons ! Traversons ensemble ce pont de lianes.",
+    "en": "We meet again! Let's cross this vine bridge together.",
+    "es": "¡Volvemos a vernos! Crucemos juntos este puente de lianas.",
+    "de": "Wir sehen uns wieder! Überqueren wir diese Lianenbrücke gemeinsam.",
+    "it": "Ci rivediamo! Attraversiamo insieme questo ponte di liane.",
+    "ru": "Мы снова встретились! Давайте вместе перейдём этот мост из лиан.",
+    "pl": "Znów się spotykamy! Przejdźmy razem przez ten most z lian.",
+    "ally": "kenji"
+   },
+   "culture": {
+    "icon": "ja-nue",
+    "title": {
+     "fr": "Le Nue",
+     "en": "The Nue",
+     "es": "El Nue",
+     "de": "Der Nue",
+     "it": "Il Nue",
+     "ru": "Nue",
+     "pl": "Nue"
+    },
+    "sub": {
+     "fr": "selon la légende, une chimère à tête de singe et à queue de serpent",
+     "en": "in legend, a chimera with a monkey's head and a snake's tail",
+     "es": "según la leyenda, una quimera con cabeza de mono y cola de serpiente",
+     "de": "laut der Legende ein Mischwesen mit Affenkopf und Schlangenschwanz",
+     "it": "secondo la leggenda, una chimera con testa di scimmia e coda di serpente",
+     "ru": "по легенде, химера с головой обезьяны и хвостом змеи",
+     "pl": "według legendy: chimera z głową małpy i ogonem węża"
+    }
+   },
+   "boss": {
+    "id": "nopperabo",
+    "name": "Nopperabō",
+    "topic": {
+     "fr": "Vallée d’Iya · passif et causatif",
+     "en": "Iya Valley · passive and causative",
+     "es": "Valle de Iya · pasiva y causativa",
+     "de": "Iya-Tal · Passiv und Kausativ",
+     "it": "Valle di Iya · passivo e causativo",
+     "ru": "Долина Ия · страдательный и побудительный залоги",
+     "pl": "Dolina Iya · strona bierna i sprawcza"
+    }
+   }
+  },
+  {
+   "id": "okinawa",
+   "name": "Okinawa",
+   "xp": 26000,
+   "tagline": {
+    "fr": "les banians et la mer chaude",
+    "en": "the banyan trees and the warm sea",
+    "es": "los banianos y el mar cálido",
+    "de": "die Banyanbäume und das warme Meer",
+    "it": "i banyan e il mare caldo",
+    "ru": "баньяны и тёплое море",
+    "pl": "figowce gajumaru i ciepłe morze"
+   },
+   "intro": {
+    "fr": "Okinawa, entre la mer et les banians. Ōta-jiisan a fait le voyage avec toi : il écoute le vent dans les feuilles.",
+    "en": "Okinawa, between the sea and the banyan trees. Ōta-jiisan made the trip with you: he listens to the wind in the leaves.",
+    "es": "Okinawa, entre el mar y los banianos. El abuelo Ōta ha hecho el viaje contigo: escucha el viento en las hojas.",
+    "de": "Okinawa, zwischen Meer und Banyanbäumen. Großvater Ōta ist mit dir gereist: Er lauscht dem Wind in den Blättern.",
+    "it": "Okinawa, tra il mare e i banyan. Nonno Ōta ha fatto il viaggio con te: ascolta il vento tra le foglie.",
+    "ru": "Окинава, между морем и баньянами. Ōta-jiisan проделал путь вместе с тобой: он слушает ветер в листве.",
+    "pl": "Okinawa, między morzem a figowcami gajumaru. Dziadek Ōta odbył z tobą podróż: słucha wiatru w liściach."
+   },
+   "allies": [],
+   "greeting": {
+    "text": "おお、また会えたね。このガジュマルの木にも、面白い話があるんだよ。",
+    "ruby": "おお、また会[あ]えたね。このガジュマルの木[き]にも、面白[おもしろ]い話[はなし]があるんだよ。",
+    "fr": "Oh, nous nous retrouvons. Ce banian aussi a une histoire amusante.",
+    "en": "Oh, we meet again. This banyan tree has an amusing story too.",
+    "es": "Oh, volvemos a encontrarnos. Este baniano también tiene una historia divertida.",
+    "de": "Oh, wir sehen uns wieder. Auch zu diesem Banyanbaum gibt es eine lustige Geschichte.",
+    "it": "Oh, ci rivediamo. Anche questo banyan ha una storia divertente.",
+    "ru": "О, мы снова встретились. У этого баньяна тоже есть забавная история.",
+    "pl": "O, znów się spotykamy. Ten figowiec też ma zabawną opowieść.",
+    "ally": "ota"
+   },
+   "culture": {
+    "icon": "ja-kijimuna",
+    "title": {
+     "fr": "Le Kijimunā",
+     "en": "The Kijimunā",
+     "es": "El Kijimunā",
+     "de": "Der Kijimunā",
+     "it": "Il Kijimunā",
+     "ru": "Kijimunā",
+     "pl": "Kijimunā"
+    },
+    "sub": {
+     "fr": "selon les contes d’Okinawa, un lutin roux qui vit dans les banians",
+     "en": "in Okinawan folk tales, a red-haired sprite that lives in banyan trees",
+     "es": "según los cuentos de Okinawa, un duende pelirrojo que vive en los banianos",
+     "de": "laut den Erzählungen aus Okinawa ein rothaariger Kobold, der in Banyanbäumen lebt",
+     "it": "secondo le fiabe di Okinawa, un folletto dai capelli rossi che vive nei banyan",
+     "ru": "по сказаниям Окинавы, рыжий лесной дух, живущий в баньянах",
+     "pl": "według opowieści z Okinawy: rudy skrzat mieszkający w figowcach gajumaru"
+    }
+   },
+   "boss": {
+    "id": "yamabiko",
+    "name": "Yamabiko",
+    "topic": {
+     "fr": "Okinawa · propositions relatives, こと et の",
+     "en": "Okinawa · relative clauses, こと and の",
+     "es": "Okinawa · oraciones de relativo, こと y の",
+     "de": "Okinawa · Relativsätze, こと und の",
+     "it": "Okinawa · proposizioni relative, こと e の",
+     "ru": "Окинава · определительные обороты, こと и の",
+     "pl": "Okinawa · zdania względne, こと i の"
+    }
+   }
+  },
+  {
+   "id": "toyooka",
+   "name": "Toyooka",
+   "xp": 34000,
+   "tagline": {
+    "fr": "la plaine des cigognes",
+    "en": "the plain of the storks",
+    "es": "la llanura de las cigüeñas",
+    "de": "die Ebene der Störche",
+    "it": "la pianura delle cicogne",
+    "ru": "равнина аистов",
+    "pl": "równina bocianów"
+   },
+   "intro": {
+    "fr": "Toyooka, près de la mer du Japon. Les cigognes orientales y volent de nouveau, après avoir disparu du pays à l’état sauvage. Mio scrute le ciel : ton frère est tout près.",
+    "en": "Toyooka, near the Sea of Japan. Oriental storks fly here again, after having vanished from the country in the wild. Mio scans the sky: your brother is very close.",
+    "es": "Toyooka, cerca del mar del Japón. Las cigüeñas orientales vuelven a volar allí, tras haber desaparecido del país en estado salvaje. Mio escruta el cielo: tu hermano está muy cerca.",
+    "de": "Toyooka, nahe dem Japanischen Meer. Die Orientalischen Störche fliegen hier wieder, nachdem sie in freier Wildbahn aus dem Land verschwunden waren. Mio späht zum Himmel: Dein Bruder ist ganz in der Nähe.",
+    "it": "Toyooka, vicino al mar del Giappone. Le cicogne orientali vi volano di nuovo, dopo essere scomparse dal paese allo stato selvatico. Mio scruta il cielo: tuo fratello è vicinissimo.",
+    "ru": "Тоёока, неподалёку от Японского моря. Восточные аисты снова летают здесь, после того как исчезли в стране из дикой природы. Mio всматривается в небо: твой брат совсем рядом.",
+    "pl": "Toyooka, niedaleko Morza Japońskiego. Bociany orientalne znów tu latają, po tym jak zniknęły z kraju na wolności. Mio wpatruje się w niebo: twój brat jest tuż-tuż."
+   },
+   "allies": [
+    "mio"
+   ],
+   "greeting": {
+    "text": "豊岡へようこそ。ミオです。ここでコウノトリの世話をしています。",
+    "ruby": "豊岡[とよおか]へようこそ。ミオです。ここでコウノトリの世話[せわ]をしています。",
+    "fr": "Bienvenue à Toyooka. Je suis Mio. Je m’occupe des cigognes ici.",
+    "en": "Welcome to Toyooka. I'm Mio. I take care of the storks here.",
+    "es": "Bienvenido a Toyooka. Soy Mio. Aquí me ocupo de las cigüeñas.",
+    "de": "Willkommen in Toyooka. Ich bin Mio. Ich kümmere mich hier um die Störche.",
+    "it": "Benvenuto a Toyooka. Sono Mio. Mi occupo delle cicogne qui.",
+    "ru": "Добро пожаловать в Тоёоке. Я Mio. Я ухаживаю здесь за аистами.",
+    "pl": "Witamy w Toyooce. Jestem Mio. Opiekuję się tu bocianami.",
+    "ally": "mio"
+   },
+   "culture": {
+    "icon": "ja-ryujin",
+    "title": {
+     "fr": "Le Ryūjin",
+     "en": "The Ryūjin",
+     "es": "El Ryūjin",
+     "de": "Der Ryūjin",
+     "it": "Il Ryūjin",
+     "ru": "Ryūjin",
+     "pl": "Ryūjin"
+    },
+    "sub": {
+     "fr": "selon la légende, le roi-dragon de la mer, maître des marées",
+     "en": "in legend, the dragon king of the sea, master of the tides",
+     "es": "según la leyenda, el rey dragón del mar, señor de las mareas",
+     "de": "laut der Legende der Drachenkönig des Meeres, Herr der Gezeiten",
+     "it": "secondo la leggenda, il re drago del mare, signore delle maree",
+     "ru": "по легенде, морской король-дракон, повелитель приливов",
+     "pl": "według legendy: król-smok morza, pan pływów"
+    }
+   },
+   "boss": {
+    "id": "zashiki",
+    "name": "Zashiki-warashi",
+    "topic": {
+     "fr": "Toyooka · politesse et keigo",
+     "en": "Toyooka · politeness and keigo",
+     "es": "Toyooka · cortesía y keigo",
+     "de": "Toyooka · Höflichkeit und Keigo",
+     "it": "Toyooka · cortesia e keigo",
+     "ru": "Тоёока · вежливость и keigo",
+     "pl": "Toyooka · grzeczność i keigo"
+    }
+   }
+  }
+ ],
+ "allies": [
+  {
+   "id": "tanaka",
+   "name": "Tanaka-san",
+   "age": {
+    "fr": "58 ans",
+    "en": "58 years old",
+    "es": "58 años",
+    "de": "58 Jahre",
+    "it": "58 anni",
+    "ru": "58 лет",
+    "pl": "58 lat"
+   },
+   "place": {
+    "fr": "Tokyo",
+    "en": "Tokyo",
+    "es": "Tokio",
+    "de": "Tokio",
+    "it": "Tokyo",
+    "ru": "Токио",
+    "pl": "Tokio"
+   },
+   "bio": {
+    "fr": "Elle tient un izakaya à Asakusa et retient la commande de chacun, même celle d’il y a dix ans.",
+    "en": "She runs an izakaya in Asakusa and remembers everyone's order, even one from ten years ago.",
+    "es": "Tiene un izakaya en Asakusa y recuerda el pedido de cada cliente, incluso el de hace diez años.",
+    "de": "Sie führt eine Izakaya in Asakusa und merkt sich die Bestellung jedes Gastes, sogar die von vor zehn Jahren.",
+    "it": "Gestisce un izakaya ad Asakusa e ricorda l'ordinazione di ciascuno, anche quella di dieci anni fa.",
+    "ru": "Она держит izakaya в Асакусе и помнит заказ каждого, даже десятилетней давности.",
+    "pl": "Prowadzi izakayę w Asakusie i pamięta zamówienie każdego, nawet to sprzed dziesięciu lat."
+   },
+   "register": {
+    "fr": "Oral poli et chaleureux",
+    "en": "Polite, warm speech",
+    "es": "Lenguaje oral cortés y cálido",
+    "de": "Höfliche, herzliche Umgangssprache",
+    "it": "Parlato cortese e caloroso",
+    "ru": "Вежливая и тёплая устная речь",
+    "pl": "Grzeczna, serdeczna mowa"
+   },
+   "grammar": {
+    "fr": "Présent poli, adjectifs, nombres",
+    "en": "Polite present tense, adjectives, numbers",
+    "es": "Presente cortés, adjetivos, números",
+    "de": "Höfliche Gegenwart, Adjektive, Zahlen",
+    "it": "Presente cortese, aggettivi, numeri",
+    "ru": "Вежливое настоящее время, прилагательные, числительные",
+    "pl": "Grzeczny czas teraźniejszy, przymiotniki, liczby"
+   },
+   "themes": {
+    "fr": "Cuisine, quartier, accueil",
+    "en": "Cooking, neighborhood, hospitality",
+    "es": "Cocina, barrio, acogida",
+    "de": "Küche, Viertel, Gastfreundschaft",
+    "it": "Cucina, quartiere, accoglienza",
+    "ru": "Кухня, район, гостеприимство",
+    "pl": "Kuchnia, dzielnica, powitanie"
+   },
+   "voice": {
+    "pitch": 0.95,
+    "rate": 0.95,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "いらっしゃい！田中です。浅草で居酒屋をしています。",
+     "ruby": "いらっしゃい！田中[たなか]です。浅草[あさくさ]で居酒屋[いざかや]をしています。",
+     "fr": "Bienvenue ! Je suis Tanaka. Je tiens un izakaya à Asakusa.",
+     "en": "Welcome! I'm Tanaka. I run an izakaya in Asakusa.",
+     "es": "¡Bienvenido! Soy Tanaka. Tengo un izakaya en Asakusa.",
+     "de": "Willkommen! Ich bin Tanaka. Ich führe eine Izakaya in Asakusa.",
+     "it": "Benvenuto! Sono Tanaka. Gestisco un izakaya ad Asakusa.",
+     "ru": "Добро пожаловать! Я Tanaka. Я держу izakaya в Асакусе.",
+     "pl": "Witamy! Jestem Tanaka. Prowadzę izakayę w Asakusie."
+    },
+    {
+     "text": "今日のおすすめは焼き鳥です。お茶もどうぞ。",
+     "ruby": "今日[きょう]のおすすめは焼[や]き鳥[とり]です。お茶[ちゃ]もどうぞ。",
+     "fr": "Aujourd’hui, je te conseille les brochettes de poulet. Et voici du thé.",
+     "en": "Today, I recommend the yakitori. And here is some tea.",
+     "es": "Hoy te recomiendo las brochetas de pollo. Y aquí tienes té.",
+     "de": "Heute empfehle ich dir die Hähnchenspieße. Und hier ist Tee.",
+     "it": "Oggi ti consiglio gli spiedini di pollo. Ed ecco del tè.",
+     "ru": "Сегодня советую тебе якитори — куриные шашлычки. А вот и чай.",
+     "pl": "Dziś polecam jakitori. A oto herbata."
+    },
+    {
+     "text": "この店は小さいですが、お客さんはみんな友達です。",
+     "ruby": "この店[みせ]は小[ちい]さいですが、お客[きゃく]さんはみんな友達[ともだち]です。",
+     "fr": "Ce restaurant est petit, mais les clients sont tous des amis.",
+     "en": "This restaurant is small, but all the customers are friends.",
+     "es": "Este restaurante es pequeño, pero los clientes son todos amigos.",
+     "de": "Dieses Restaurant ist klein, aber die Gäste sind alle Freunde.",
+     "it": "Questo locale è piccolo, ma i clienti sono tutti amici.",
+     "ru": "Этот ресторан маленький, но все посетители — друзья.",
+     "pl": "Ta restauracja jest mała, ale wszyscy klienci są przyjaciółmi."
+    },
+    {
+     "text": "昨日の夜、大きくて白い鳥を見ました。北の山の方へ飛んでいきましたよ。",
+     "ruby": "昨日[きのう]の夜[よる]、大[おお]きくて白[しろ]い鳥[とり]を見[み]ました。北[きた]の山[やま]の方[ほう]へ飛[と]んでいきましたよ。",
+     "fr": "Hier soir, j’ai vu un grand oiseau blanc. Il s’est envolé vers les montagnes du nord.",
+     "en": "Last night, I saw a big white bird. It flew off toward the mountains in the north.",
+     "es": "Anoche vi un pájaro grande y blanco. Voló hacia las montañas del norte.",
+     "de": "Gestern Abend habe ich einen großen weißen Vogel gesehen. Er ist zu den Bergen im Norden geflogen.",
+     "it": "Ieri sera ho visto un grande uccello bianco. Si è alzato in volo verso le montagne del nord.",
+     "ru": "Вчера вечером я видела большую белую птицу. Она улетела в сторону северных гор.",
+     "pl": "Wczoraj wieczorem widziałam duży biały ptak. Odleciał w stronę północnych gór."
+    },
+    {
+     "text": "お腹がすいたら、いつでも来てくださいね。",
+     "ruby": "お腹[なか]がすいたら、いつでも来[き]てくださいね。",
+     "fr": "Si tu as faim, viens quand tu veux.",
+     "en": "If you're hungry, come by any time.",
+     "es": "Si tienes hambre, ven cuando quieras.",
+     "de": "Wenn du Hunger hast, komm jederzeit vorbei.",
+     "it": "Se hai fame, vieni quando vuoi.",
+     "ru": "Если проголодаешься, заходи в любое время.",
+     "pl": "Jeśli zgłodniejesz, przyjdź, kiedy chcesz."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "kenji",
+   "name": "Kenji",
+   "age": {
+    "fr": "31 ans",
+    "en": "31 years old",
+    "es": "31 años",
+    "de": "31 Jahre",
+    "it": "31 anni",
+    "ru": "31 год",
+    "pl": "31 lat"
+   },
+   "place": {
+    "fr": "Nikkō",
+    "en": "Nikkō",
+    "es": "Nikkō",
+    "de": "Nikkō",
+    "it": "Nikkō",
+    "ru": "Никко",
+    "pl": "Nikkō"
+   },
+   "bio": {
+    "fr": "Guide de montagne, il connaît chaque sentier, et chaque pont de lianes.",
+    "en": "A mountain guide, he knows every trail, and every vine bridge.",
+    "es": "Guía de montaña, conoce cada sendero y cada puente de lianas.",
+    "de": "Als Bergführer kennt er jeden Pfad und jede Lianenbrücke.",
+    "it": "Guida di montagna, conosce ogni sentiero e ogni ponte di liane.",
+    "ru": "Горный проводник, он знает каждую тропу и каждый мост из лиан.",
+    "pl": "Przewodnik górski, zna każdy szlak i każdy most z lian."
+   },
+   "register": {
+    "fr": "Oral poli et direct",
+    "en": "Polite, direct speech",
+    "es": "Lenguaje oral cortés y directo",
+    "de": "Höfliche, direkte Umgangssprache",
+    "it": "Parlato cortese e diretto",
+    "ru": "Вежливая и прямая устная речь",
+    "pl": "Grzeczna, bezpośrednia mowa"
+   },
+   "grammar": {
+    "fr": "Forme en て, demandes, conditions",
+    "en": "て-form, requests, conditionals",
+    "es": "Forma en て, peticiones, condiciones",
+    "de": "て-Form, Bitten, Bedingungen",
+    "it": "Forma in て, richieste, condizioni",
+    "ru": "Форма て, просьбы, условия",
+    "pl": "Forma て, prośby, warunki"
+   },
+   "themes": {
+    "fr": "Montagne, météo, sentiers, ponts",
+    "en": "Mountains, weather, trails, bridges",
+    "es": "Montaña, tiempo, senderos, puentes",
+    "de": "Berg, Wetter, Wanderwege, Brücken",
+    "it": "Montagna, meteo, sentieri, ponti",
+    "ru": "Горы, погода, тропы, мосты",
+    "pl": "Góry, pogoda, szlaki, mosty"
+   },
+   "voice": {
+    "pitch": 0.95,
+    "rate": 1,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "こんにちは、ケンジです。日光の山を案内しています。",
+     "ruby": "こんにちは、ケンジです。日光[にっこう]の山[やま]を案内[あんない]しています。",
+     "fr": "Bonjour, je suis Kenji. Je suis guide dans les montagnes de Nikkō.",
+     "en": "Hello, I'm Kenji. I'm a guide in the mountains of Nikkō.",
+     "es": "Hola, soy Kenji. Soy guía en las montañas de Nikkō.",
+     "de": "Guten Tag, ich bin Kenji. Ich bin Bergführer in den Bergen von Nikkō.",
+     "it": "Buongiorno, sono Kenji. Faccio la guida sulle montagne di Nikkō.",
+     "ru": "Здравствуйте, я Kenji. Я проводник в горах Никко.",
+     "pl": "Dzień dobry, jestem Kenji. Jestem przewodnikiem po górach Nikkō."
+    },
+    {
+     "text": "山の天気はすぐに変わります。傘を忘れないでください。",
+     "ruby": "山[やま]の天気[てんき]はすぐに変[か]わります。傘[かさ]を忘[わす]れないでください。",
+     "fr": "Le temps change vite en montagne. N’oublie pas ton parapluie.",
+     "en": "The weather in the mountains changes quickly. Don't forget your umbrella.",
+     "es": "El tiempo cambia rápido en la montaña. No olvides tu paraguas.",
+     "de": "Das Wetter in den Bergen ändert sich schnell. Vergiss deinen Regenschirm nicht.",
+     "it": "Il tempo cambia in fretta in montagna. Non dimenticare l'ombrello.",
+     "ru": "В горах погода быстро меняется. Не забудь зонт.",
+     "pl": "Pogoda w górach szybko się zmienia. Nie zapomnij parasola."
+    },
+    {
+     "text": "朝早く起きると、雲の上から朝日が見えますよ。",
+     "ruby": "朝[あさ]早[はや]く起[お]きると、雲[くも]の上[うえ]から朝日[あさひ]が見[み]えますよ。",
+     "fr": "Si l’on se lève tôt, on voit le soleil se lever au-dessus des nuages.",
+     "en": "If you get up early, you can see the sunrise above the clouds.",
+     "es": "Si uno madruga, ve salir el sol por encima de las nubes.",
+     "de": "Wenn man früh aufsteht, sieht man die Sonne über den Wolken aufgehen.",
+     "it": "Se ci si alza presto, si vede il sole sorgere sopra le nuvole.",
+     "ru": "Если встать рано, увидишь, как над облаками восходит солнце.",
+     "pl": "Jeśli wstanie się wcześnie rano, widać wschód słońca nad chmurami."
+    },
+    {
+     "text": "昨日、滝の近くで白い羽を見つけました。まだ新しい羽です。",
+     "ruby": "昨日[きのう]、滝[たき]の近[ちか]くで白[しろ]い羽[はね]を見[み]つけました。まだ新[あたら]しい羽[はね]です。",
+     "fr": "Hier, j’ai trouvé une plume blanche près de la cascade. Elle est encore toute fraîche.",
+     "en": "Yesterday, I found a white feather near the waterfall. It's still fresh.",
+     "es": "Ayer encontré una pluma blanca cerca de la cascada. Todavía está fresca.",
+     "de": "Gestern habe ich in der Nähe des Wasserfalls eine weiße Feder gefunden. Sie ist noch ganz frisch.",
+     "it": "Ieri ho trovato una piuma bianca vicino alla cascata. È ancora freschissima.",
+     "ru": "Вчера у водопада я нашёл белое перо. Оно ещё совсем свежее.",
+     "pl": "Wczoraj znalazłem białe piórko w pobliżu wodospadu. Wciąż jest świeże."
+    },
+    {
+     "text": "疲れたら、無理をしないで休みましょう。山は逃げませんから。",
+     "ruby": "疲[つか]れたら、無理[むり]をしないで休[やす]みましょう。山[やま]は逃[に]げませんから。",
+     "fr": "Si tu es fatigué, ne force pas, faisons une pause. La montagne ne va pas s’enfuir.",
+     "en": "If you're tired, don't push yourself, let's take a break. The mountain isn't going anywhere.",
+     "es": "Si estás cansado, no te fuerces, hagamos una pausa. La montaña no se va a escapar.",
+     "de": "Wenn du müde bist, überanstrenge dich nicht, machen wir eine Pause. Der Berg läuft nicht weg.",
+     "it": "Se sei stanco, non sforzarti, facciamo una pausa. La montagna non scappa.",
+     "ru": "Если устанешь, не насилуй себя, сделаем передышку. Гора никуда не убежит.",
+     "pl": "Jeśli jesteś zmęczony, nie forsuj się, zróbmy przerwę. Góra nie ucieknie."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "yuki",
+   "name": "Yuki",
+   "age": {
+    "fr": "26 ans",
+    "en": "26 years old",
+    "es": "26 años",
+    "de": "26 Jahre",
+    "it": "26 anni",
+    "ru": "26 лет",
+    "pl": "26 lat"
+   },
+   "place": {
+    "fr": "Kyoto",
+    "en": "Kyoto",
+    "es": "Kioto",
+    "de": "Kyoto",
+    "it": "Kyoto",
+    "ru": "Киото",
+    "pl": "Kioto"
+   },
+   "bio": {
+    "fr": "Vendeuse de thé, elle choisit ton thé d’après ton humeur, et tombe juste.",
+    "en": "A tea seller, she picks your tea according to your mood, and gets it right.",
+    "es": "Vendedora de té, elige tu té según tu estado de ánimo y acierta.",
+    "de": "Als Teeverkäuferin wählt sie deinen Tee nach deiner Stimmung aus und trifft genau ins Schwarze.",
+    "it": "Venditrice di tè, sceglie il tuo tè in base al tuo umore, e ci azzecca.",
+    "ru": "Продавщица чая, она подбирает чай по твоему настроению и всегда попадает в точку.",
+    "pl": "Sprzedawczyni herbaty, dobiera herbatę według twojego nastroju i trafia w dziesiątkę."
+   },
+   "register": {
+    "fr": "Oral poli et doux",
+    "en": "Polite, gentle speech",
+    "es": "Lenguaje oral cortés y suave",
+    "de": "Höfliche, sanfte Umgangssprache",
+    "it": "Parlato cortese e dolce",
+    "ru": "Вежливая и мягкая устная речь",
+    "pl": "Grzeczna, łagodna mowa"
+   },
+   "grammar": {
+    "fr": "Forme en て, envie, comparaison",
+    "en": "て-form, desire, comparison",
+    "es": "Forma en て, deseo, comparación",
+    "de": "て-Form, Wunsch, Vergleich",
+    "it": "Forma in て, desiderio, confronto",
+    "ru": "Форма て, желание, сравнение",
+    "pl": "Forma て, chęć, porównanie"
+   },
+   "themes": {
+    "fr": "Thé, saisons, artisanat",
+    "en": "Tea, seasons, crafts",
+    "es": "Té, estaciones, artesanía",
+    "de": "Tee, Jahreszeiten, Kunsthandwerk",
+    "it": "Tè, stagioni, artigianato",
+    "ru": "Чай, времена года, ремёсла",
+    "pl": "Herbata, pory roku, rzemiosło"
+   },
+   "voice": {
+    "pitch": 1.05,
+    "rate": 0.95,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "京都へようこそ。ユキです。お茶はいかがですか。",
+     "ruby": "京都[きょうと]へようこそ。ユキです。お茶[ちゃ]はいかがですか。",
+     "fr": "Bienvenue à Kyoto. Je suis Yuki. Veux-tu du thé ?",
+     "en": "Welcome to Kyoto. I'm Yuki. Would you like some tea?",
+     "es": "Bienvenido a Kioto. Soy Yuki. ¿Quieres té?",
+     "de": "Willkommen in Kyoto. Ich bin Yuki. Möchtest du Tee?",
+     "it": "Benvenuto a Kyoto. Sono Yuki. Vuoi del tè?",
+     "ru": "Добро пожаловать в Киото. Я Yuki. Хотите чаю?",
+     "pl": "Witamy w Kioto. Jestem Yuki. Napijesz się herbaty?"
+    },
+    {
+     "text": "今日は少し寒いですね。温かいお茶を入れましょう。",
+     "ruby": "今日[きょう]は少[すこ]し寒[さむ]いですね。温[あたた]かいお茶[ちゃ]を入[い]れましょう。",
+     "fr": "Il fait un peu froid aujourd’hui. Je vais préparer du thé chaud.",
+     "en": "It's a little cold today. I'll make some hot tea.",
+     "es": "Hoy hace un poco de frío. Voy a preparar té caliente.",
+     "de": "Heute ist es ein bisschen kalt. Ich bereite warmen Tee zu.",
+     "it": "Oggi fa un po' freddo. Preparo del tè caldo.",
+     "ru": "Сегодня немного холодно. Я заварю горячий чай.",
+     "pl": "Dziś jest trochę zimno. Zaparzę ciepłą herbatę."
+    },
+    {
+     "text": "このお茶は少し苦いですが、甘いお菓子とよく合います。",
+     "ruby": "このお茶[ちゃ]は少[すこ]し苦[にが]いですが、甘[あま]いお菓子[かし]とよく合[あ]います。",
+     "fr": "Ce thé est un peu amer, mais il va très bien avec les douceurs.",
+     "en": "This tea is a little bitter, but it goes very well with sweets.",
+     "es": "Este té es un poco amargo, pero combina muy bien con los dulces.",
+     "de": "Dieser Tee ist ein wenig bitter, passt aber sehr gut zu Süßigkeiten.",
+     "it": "Questo tè è un po' amaro, ma sta benissimo con i dolci.",
+     "ru": "Этот чай немного горьковат, но прекрасно сочетается со сладостями.",
+     "pl": "Ta herbata jest trochę gorzka, ale bardzo dobrze pasuje do słodyczy."
+    },
+    {
+     "text": "お客さんの顔を見ると、どのお茶がいいか、だいたいわかるんです。",
+     "ruby": "お客[きゃく]さんの顔[かお]を見[み]ると、どのお茶[ちゃ]がいいか、だいたいわかるんです。",
+     "fr": "En regardant le visage des clients, je devine à peu près quel thé leur convient.",
+     "en": "By looking at customers' faces, I can more or less tell which tea suits them.",
+     "es": "Mirando la cara de los clientes, más o menos adivino qué té les conviene.",
+     "de": "Wenn ich das Gesicht der Gäste ansehe, errate ich ungefähr, welcher Tee zu ihnen passt.",
+     "it": "Guardando il volto dei clienti, indovino più o meno quale tè fa per loro.",
+     "ru": "Глядя на лицо посетителя, я примерно понимаю, какой чай ему подойдёт.",
+     "pl": "Patrząc na twarze klientów, mniej więcej wiem, jaka herbata będzie dla nich dobra."
+    },
+    {
+     "text": "今朝、白い鳥が鳥居の上で休んでいましたよ。",
+     "ruby": "今朝[けさ]、白[しろ]い鳥[とり]が鳥居[とりい]の上[うえ]で休[やす]んでいましたよ。",
+     "fr": "Ce matin, un oiseau blanc se reposait sur le portail du sanctuaire.",
+     "en": "This morning, a white bird was resting on top of the shrine gate.",
+     "es": "Esta mañana, un pájaro blanco descansaba sobre el portal del santuario.",
+     "de": "Heute Morgen ruhte ein weißer Vogel auf dem Tor des Schreins.",
+     "it": "Stamattina un uccello bianco si riposava sul portale del santuario.",
+     "ru": "Сегодня утром на воротах святилища отдыхала белая птица.",
+     "pl": "Dziś rano na bramie torii odpoczywał biały ptak."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "ota",
+   "name": "Ōta-jiisan",
+   "age": {
+    "fr": "74 ans",
+    "en": "74 years old",
+    "es": "74 años",
+    "de": "74 Jahre",
+    "it": "74 anni",
+    "ru": "74 года",
+    "pl": "74 lata"
+   },
+   "place": {
+    "fr": "Nara",
+    "en": "Nara",
+    "es": "Nara",
+    "de": "Nara",
+    "it": "Nara",
+    "ru": "Нара",
+    "pl": "Nara"
+   },
+   "bio": {
+    "fr": "Conteur de kamishibai : son théâtre de papier se replie en un geste, jamais ses histoires.",
+    "en": "A kamishibai storyteller: his paper theater folds up in one motion, but never his stories.",
+    "es": "Narrador de kamishibai: su teatro de papel se pliega en un gesto, nunca sus historias.",
+    "de": "Kamishibai-Erzähler: Sein Papiertheater faltet sich mit einem Handgriff zusammen, seine Geschichten nie.",
+    "it": "Narratore di kamishibai: il suo teatro di carta si ripiega in un gesto, mai le sue storie.",
+    "ru": "Рассказчик kamishibai: его театр бумажных картинок складывается в одно движение, а истории — никогда.",
+    "pl": "Opowiadacz kamishibai: jego teatr papierowy składa się jednym ruchem, ale jego opowieści nigdy."
+   },
+   "register": {
+    "fr": "Oral familier de conteur",
+    "en": "Casual storyteller's speech",
+    "es": "Lenguaje oral coloquial de narrador",
+    "de": "Umgangssprache eines Erzählers",
+    "it": "Parlato familiare da narratore",
+    "ru": "Непринуждённая устная речь рассказчика",
+    "pl": "Swobodna mowa opowiadacza"
+   },
+   "grammar": {
+    "fr": "Forme neutre, citations, passé",
+    "en": "Plain form, quotations, past tense",
+    "es": "Forma neutra, citas, pasado",
+    "de": "Neutrale Form, Zitate, Vergangenheit",
+    "it": "Forma neutra, citazioni, passato",
+    "ru": "Нейтральная форма, цитаты, прошедшее время",
+    "pl": "Forma prosta, cytaty, czas przeszły"
+   },
+   "themes": {
+    "fr": "Contes, arbres, mémoire, mer",
+    "en": "Tales, trees, memory, sea",
+    "es": "Cuentos, árboles, memoria, mar",
+    "de": "Märchen, Bäume, Erinnerung, Meer",
+    "it": "Fiabe, alberi, memoria, mare",
+    "ru": "Сказки, деревья, память, море",
+    "pl": "Opowieści, drzewa, pamięć, morze"
+   },
+   "voice": {
+    "pitch": 0.8,
+    "rate": 0.85,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "よく来たね。私は太田。公園で紙芝居をやっているんだよ。",
+     "ruby": "よく来[き]たね。私[わたし]は太田[おおた]。公園[こうえん]で紙芝居[かみしばい]をやっているんだよ。",
+     "fr": "Te voilà, c’est bien. Je suis Ōta. Je fais du théâtre de papier dans le parc.",
+     "en": "There you are, good. I'm Ōta. I do kamishibai in the park.",
+     "es": "Ya estás aquí, qué bien. Soy Ōta. Hago teatro de papel en el parque.",
+     "de": "Da bist du ja, schön. Ich bin Ōta. Ich spiele im Park Kamishibai.",
+     "it": "Eccoti, bene. Sono Ōta. Faccio kamishibai nel parco.",
+     "ru": "Вот и ты, это хорошо. Я Ōta. Я показываю камисибаи в парке.",
+     "pl": "Jesteś, to dobrze. Jestem Ōta. Opowiadam kamishibai w parku."
+    },
+    {
+     "text": "この木は、私のおじいさんより、ずっと年上なんだ。",
+     "ruby": "この木[き]は、私[わたし]のおじいさんより、ずっと年上[としうえ]なんだ。",
+     "fr": "Cet arbre est bien plus vieux que mon grand-père.",
+     "en": "This tree is much older than my grandfather.",
+     "es": "Este árbol es mucho más viejo que mi abuelo.",
+     "de": "Dieser Baum ist viel älter als mein Großvater.",
+     "it": "Quest'albero è molto più vecchio di mio nonno.",
+     "ru": "Это дерево намного старше моего дедушки.",
+     "pl": "To drzewo jest dużo starsze od mojego dziadka."
+    },
+    {
+     "text": "紙芝居の絵は、全部自分で描いているんだよ。",
+     "ruby": "紙芝居[かみしばい]の絵[え]は、全部[ぜんぶ]自分[じぶん]で描[か]いているんだよ。",
+     "fr": "Les images de mon théâtre de papier, je les dessine toutes moi-même.",
+     "en": "I draw all the pictures for my kamishibai myself.",
+     "es": "Las imágenes de mi teatro de papel las dibujo todas yo mismo.",
+     "de": "Die Bilder für mein Kamishibai zeichne ich alle selbst.",
+     "it": "Le immagini del mio kamishibai le disegno tutte io stesso.",
+     "ru": "Картинки для моего камисибаи я рисую все сам.",
+     "pl": "Obrazy do mojego kamishibai wszystkie rysuję sam."
+    },
+    {
+     "text": "子供たちが笑うと、私も若くなった気がするんだ。",
+     "ruby": "子供[こども]たちが笑[わら]うと、私[わたし]も若[わか]くなった気[き]がするんだ。",
+     "fr": "Quand les enfants rient, j’ai l’impression de rajeunir, moi aussi.",
+     "en": "When the children laugh, I feel like I'm getting younger too.",
+     "es": "Cuando los niños ríen, siento que yo también rejuvenezco.",
+     "de": "Wenn die Kinder lachen, fühle ich mich auch selbst jünger.",
+     "it": "Quando i bambini ridono, mi sembra di ringiovanire anch'io.",
+     "ru": "Когда дети смеются, мне кажется, что и я молодею.",
+     "pl": "Gdy dzieci się śmieją, mam wrażenie, że ja też młodnieję."
+    },
+    {
+     "text": "同じ話でも、聞く人が変われば、違う話になるんだよ。",
+     "ruby": "同[おな]じ話[はなし]でも、聞[き]く人[ひと]が変[か]われば、違[ちが]う話[はなし]になるんだよ。",
+     "fr": "Même une histoire identique devient différente quand l’auditeur change.",
+     "en": "Even the same story becomes a different one when the listener changes.",
+     "es": "Incluso una misma historia se vuelve distinta cuando cambia el oyente.",
+     "de": "Selbst dieselbe Geschichte wird anders, wenn sich die Zuhörer ändern.",
+     "it": "Anche una storia identica diventa diversa quando cambia l'ascoltatore.",
+     "ru": "Даже одна и та же история становится другой, когда меняется слушатель.",
+     "pl": "Nawet ta sama opowieść staje się inna, gdy zmieni się słuchacz."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "taka",
+   "name": "Taka",
+   "age": {
+    "fr": "35 ans",
+    "en": "35 years old",
+    "es": "35 años",
+    "de": "35 Jahre",
+    "it": "35 anni",
+    "ru": "35 лет",
+    "pl": "35 lat"
+   },
+   "place": {
+    "fr": "Osaka",
+    "en": "Osaka",
+    "es": "Osaka",
+    "de": "Osaka",
+    "it": "Osaka",
+    "ru": "Осака",
+    "pl": "Osaka"
+   },
+   "bio": {
+    "fr": "Cuisinier de takoyaki, il retourne ses boulettes sans regarder, et sans s’arrêter de parler.",
+    "en": "A takoyaki cook, he flips his dumplings without looking, and without ever stopping talking.",
+    "es": "Cocinero de takoyaki, da la vuelta a sus bolitas sin mirar y sin dejar de hablar.",
+    "de": "Als Takoyaki-Koch wendet er seine Bällchen, ohne hinzusehen und ohne mit dem Reden aufzuhören.",
+    "it": "Cuoco di takoyaki, gira le sue polpette senza guardare, e senza smettere di parlare.",
+    "ru": "Повар, готовящий takoyaki: он переворачивает шарики не глядя и не переставая разговаривать.",
+    "pl": "Kucharz takoyaki, przewraca kulki, nie patrząc na nie i nie przestając mówić."
+   },
+   "register": {
+    "fr": "Oral rapide et amical",
+    "en": "Fast, friendly speech",
+    "es": "Lenguaje oral rápido y amistoso",
+    "de": "Schnelle, freundschaftliche Umgangssprache",
+    "it": "Parlato rapido e amichevole",
+    "ru": "Быстрая и дружеская устная речь",
+    "pl": "Szybka, przyjacielska mowa"
+   },
+   "grammar": {
+    "fr": "Conditions, conseils, raisons",
+    "en": "Conditionals, advice, reasons",
+    "es": "Condiciones, consejos, razones",
+    "de": "Bedingungen, Ratschläge, Gründe",
+    "it": "Condizioni, consigli, motivi",
+    "ru": "Условия, советы, причины",
+    "pl": "Warunki, rady, powody"
+   },
+   "themes": {
+    "fr": "Cuisine de rue, canaux, base-ball",
+    "en": "Street food, canals, baseball",
+    "es": "Comida callejera, canales, béisbol",
+    "de": "Straßenessen, Kanäle, Baseball",
+    "it": "Cibo di strada, canali, baseball",
+    "ru": "Уличная еда, каналы, бейсбол",
+    "pl": "Jedzenie uliczne, kanały, baseball"
+   },
+   "voice": {
+    "pitch": 1,
+    "rate": 1.1,
+    "gender": "m"
+   },
+   "lines": [
+    {
+     "text": "いらっしゃい！タカです。たこ焼き、熱いうちにどうぞ！",
+     "ruby": "いらっしゃい！タカです。たこ焼[や]き、熱[あつ]いうちにどうぞ！",
+     "fr": "Bienvenue ! Je suis Taka. Des takoyaki, à manger bien chauds !",
+     "en": "Welcome! I'm Taka. Takoyaki, best eaten piping hot!",
+     "es": "¡Bienvenido! Soy Taka. ¡Takoyaki, para comer bien calientes!",
+     "de": "Willkommen! Ich bin Taka. Takoyaki, solange sie heiß sind!",
+     "it": "Benvenuto! Sono Taka. Takoyaki, da mangiare ben caldi!",
+     "ru": "Добро пожаловать! Я Taka. Takoyaki — ешьте, пока горячие!",
+     "pl": "Witamy! Jestem Taka. Takoyaki, jedz, póki gorące!"
+    },
+    {
+     "text": "外はかりかり、中はとろとろ。これが一番おいしいんです。",
+     "ruby": "外[そと]はかりかり、中[なか]はとろとろ。これが一番[いちばん]おいしいんです。",
+     "fr": "Croustillant dehors, fondant dedans : c’est comme ça que c’est le meilleur.",
+     "en": "Crispy outside, gooey inside: that's when it's the best.",
+     "es": "Crujiente por fuera, cremoso por dentro: así es como están mejor.",
+     "de": "Außen knusprig, innen zart: So sind sie am besten.",
+     "it": "Croccante fuori, morbido dentro: così è il massimo.",
+     "ru": "Снаружи хрустящие, внутри нежные — вот так они вкуснее всего.",
+     "pl": "Chrupiące na zewnątrz, rozpływające się w środku: tak jest najlepsze."
+    },
+    {
+     "text": "ソースをかけすぎると、タコの味がわからなくなりますよ。",
+     "ruby": "ソースをかけすぎると、タコの味[あじ]がわからなくなりますよ。",
+     "fr": "Si l’on met trop de sauce, on ne sent plus le goût du poulpe.",
+     "en": "If you put on too much sauce, you can't taste the octopus anymore.",
+     "es": "Si se echa demasiada salsa, ya no se nota el sabor del pulpo.",
+     "de": "Wenn man zu viel Sauce darübergibt, schmeckt man den Oktopus nicht mehr.",
+     "it": "Se si mette troppa salsa, non si sente più il sapore del polpo.",
+     "ru": "Если полить слишком много соуса, вкус осьминога пропадёт.",
+     "pl": "Jeśli da się za dużo sosu, nie czuje się smaku ośmiornicy."
+    },
+    {
+     "text": "橋の上で待っていれば、きっと白い鳥が見えますよ。",
+     "ruby": "橋[はし]の上[うえ]で待[ま]っていれば、きっと白[しろ]い鳥[とり]が見[み]えますよ。",
+     "fr": "Si tu attends sur le pont, tu verras sûrement l’oiseau blanc.",
+     "en": "If you wait on the bridge, you'll surely see the white bird.",
+     "es": "Si esperas en el puente, seguro que verás el pájaro blanco.",
+     "de": "Wenn du auf der Brücke wartest, siehst du bestimmt den weißen Vogel.",
+     "it": "Se aspetti sul ponte, vedrai sicuramente l'uccello bianco.",
+     "ru": "Если подождёшь на мосту, обязательно увидишь белую птицу.",
+     "pl": "Jeśli poczekasz na moście, na pewno zobaczysz białego ptaka."
+    },
+    {
+     "text": "大阪に来たなら、食べないで帰ってはいけません！",
+     "ruby": "大阪[おおさか]に来[き]たなら、食[た]べないで帰[かえ]ってはいけません！",
+     "fr": "Si tu es venu à Osaka, pas question de repartir sans avoir mangé !",
+     "en": "If you've come to Osaka, you can't go home without eating!",
+     "es": "Si has venido a Osaka, ¡ni hablar de irte sin haber comido!",
+     "de": "Wenn du nach Osaka gekommen bist, kommt es nicht infrage, wieder abzureisen, ohne gegessen zu haben!",
+     "it": "Se sei venuto a Osaka, non se ne parla di ripartire senza aver mangiato!",
+     "ru": "Раз уж ты приехал в Осаку, уезжать, не поев, нельзя!",
+     "pl": "Skoro przyjechałeś do Osaki, nie wolno ci wracać bez jedzenia!"
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  },
+  {
+   "id": "mio",
+   "name": "Mio",
+   "age": {
+    "fr": "38 ans",
+    "en": "38 years old",
+    "es": "38 años",
+    "de": "38 Jahre",
+    "it": "38 anni",
+    "ru": "38 лет",
+    "pl": "38 lat"
+   },
+   "place": {
+    "fr": "Toyooka",
+    "en": "Toyooka",
+    "es": "Toyooka",
+    "de": "Toyooka",
+    "it": "Toyooka",
+    "ru": "Тоёока",
+    "pl": "Toyooka"
+   },
+   "bio": {
+    "fr": "Soigneuse de cigognes, elle reconnaît chaque oiseau à sa façon de marcher.",
+    "en": "A stork keeper, she recognizes each bird by the way it walks.",
+    "es": "Cuidadora de cigüeñas, reconoce a cada ave por su forma de caminar.",
+    "de": "Als Storchenpflegerin erkennt sie jeden Vogel an seinem Gang.",
+    "it": "Curatrice di cicogne, riconosce ogni uccello dal suo modo di camminare.",
+    "ru": "Смотрительница аистов, она узнаёт каждую птицу по походке.",
+    "pl": "Opiekunka bocianów, rozpoznaje każdego ptaka po sposobie chodzenia."
+   },
+   "register": {
+    "fr": "Oral précis et posé",
+    "en": "Precise, calm speech",
+    "es": "Lenguaje oral preciso y sereno",
+    "de": "Präzise, ruhige Umgangssprache",
+    "it": "Parlato preciso e posato",
+    "ru": "Точная и спокойная устная речь",
+    "pl": "Dokładna, spokojna mowa"
+   },
+   "grammar": {
+    "fr": "Relatives, passif, keigo simple",
+    "en": "Relative clauses, passive, basic keigo",
+    "es": "Oraciones de relativo, pasiva, keigo sencillo",
+    "de": "Relativsätze, Passiv, einfaches Keigo",
+    "it": "Relative, passivo, keigo semplice",
+    "ru": "Определительные обороты, страдательный залог, простой keigo",
+    "pl": "Zdania względne, strona bierna, prosty keigo"
+   },
+   "themes": {
+    "fr": "Cigognes, rizières, protection, mer",
+    "en": "Storks, rice fields, conservation, sea",
+    "es": "Cigüeñas, arrozales, protección, mar",
+    "de": "Störche, Reisfelder, Schutz, Meer",
+    "it": "Cicogne, risaie, protezione, mare",
+    "ru": "Аисты, рисовые поля, охрана, море",
+    "pl": "Bociany, pola ryżowe, ochrona, morze"
+   },
+   "voice": {
+    "pitch": 1,
+    "rate": 0.95,
+    "gender": "f"
+   },
+   "lines": [
+    {
+     "text": "豊岡へようこそ。ミオです。ここでコウノトリの世話をしています。",
+     "ruby": "豊岡[とよおか]へようこそ。ミオです。ここでコウノトリの世話[せわ]をしています。",
+     "fr": "Bienvenue à Toyooka. Je suis Mio. Je m’occupe des cigognes ici.",
+     "en": "Welcome to Toyooka. I'm Mio. I take care of the storks here.",
+     "es": "Bienvenido a Toyooka. Soy Mio. Aquí me ocupo de las cigüeñas.",
+     "de": "Willkommen in Toyooka. Ich bin Mio. Ich kümmere mich hier um die Störche.",
+     "it": "Benvenuto a Toyooka. Sono Mio. Mi occupo delle cicogne qui.",
+     "ru": "Добро пожаловать в Тоёоке. Я Mio. Я ухаживаю здесь за аистами.",
+     "pl": "Witamy w Toyooce. Jestem Mio. Opiekuję się tu bocianami."
+    },
+    {
+     "text": "コウノトリは、歩き方を見れば、どの鳥かすぐにわかります。",
+     "ruby": "コウノトリは、歩[ある]き方[かた]を見[み]れば、どの鳥[とり]かすぐにわかります。",
+     "fr": "À sa démarche, je sais tout de suite de quelle cigogne il s’agit.",
+     "en": "From the way it walks, I know right away which stork it is.",
+     "es": "Por su forma de caminar, sé enseguida de qué cigüeña se trata.",
+     "de": "Am Gang erkenne ich sofort, um welchen Storch es sich handelt.",
+     "it": "Dall'andatura capisco subito di quale cicogna si tratti.",
+     "ru": "По походке я сразу понимаю, какой это аист.",
+     "pl": "Po sposobie chodzenia od razu wiem, który to bocian."
+    },
+    {
+     "text": "一度いなくなった鳥が、また空を飛ぶようになるまで、長い時間がかかりました。",
+     "ruby": "一度[いちど]いなくなった鳥[とり]が、また空[そら]を飛[と]ぶようになるまで、長[なが]い時間[じかん]がかかりました。",
+     "fr": "Il a fallu longtemps pour que ces oiseaux disparus volent de nouveau dans le ciel.",
+     "en": "It took a long time for the birds that had vanished to fly in the sky again.",
+     "es": "Hizo falta mucho tiempo para que esas aves desaparecidas volvieran a volar por el cielo.",
+     "de": "Es hat lange gedauert, bis diese einmal verschwundenen Vögel wieder am Himmel flogen.",
+     "it": "C'è voluto molto tempo prima che questi uccelli scomparsi tornassero a volare nel cielo.",
+     "ru": "Понадобилось много времени, чтобы исчезнувшие птицы снова полетели в небе.",
+     "pl": "Minęło dużo czasu, zanim ptaki, które zniknęły, znów zaczęły latać po niebie."
+    },
+    {
+     "text": "農家の方々が、鳥のえさになる生き物がすめる田んぼを作ってくださっています。",
+     "ruby": "農家[のうか]の方々[かたがた]が、鳥[とり]のえさになる生[い]き物[もの]がすめる田[た]んぼを作[つく]ってくださっています。",
+     "fr": "Les agriculteurs entretiennent des rizières où peuvent vivre les petits animaux dont se nourrissent les oiseaux.",
+     "en": "The farmers maintain rice fields where the small animals that the birds feed on can live.",
+     "es": "Los agricultores mantienen arrozales donde pueden vivir los animalitos de los que se alimentan las aves.",
+     "de": "Die Landwirte pflegen Reisfelder, in denen die Kleintiere leben können, von denen sich die Vögel ernähren.",
+     "it": "Gli agricoltori curano risaie in cui possano vivere i piccoli animali di cui si nutrono gli uccelli.",
+     "ru": "Фермеры создают рисовые поля, где могут жить мелкие животные, которыми питаются птицы.",
+     "pl": "Rolnicy utrzymują pola ryżowe, na których mogą żyć małe zwierzęta, którymi żywią się ptaki."
+    },
+    {
+     "text": "お兄さんを探しているのなら、夕方、川の近くで静かに待ってみてください。",
+     "ruby": "お兄[にい]さんを探[さが]しているのなら、夕方[ゆうがた]、川[かわ]の近[ちか]くで静[しず]かに待[ま]ってみてください。",
+     "fr": "Si tu cherches ton frère, essaie d’attendre le soir, sans bruit, près de la rivière.",
+     "en": "If you're looking for your brother, try waiting quietly near the river in the evening.",
+     "es": "Si buscas a tu hermano, prueba a esperar al atardecer, en silencio, cerca del río.",
+     "de": "Wenn du deinen Bruder suchst, versuche abends still am Fluss zu warten.",
+     "it": "Se cerchi tuo fratello, prova ad aspettare la sera, in silenzio, vicino al fiume.",
+     "ru": "Если ты ищешь брата, попробуй вечером тихо подождать у реки.",
+     "pl": "Jeśli szukasz brata, spróbuj zaczekać wieczorem, cicho, nad rzeką."
+    }
+   ],
+   "review": {
+    "status": "doute"
+   }
+  }
+ ]
 }

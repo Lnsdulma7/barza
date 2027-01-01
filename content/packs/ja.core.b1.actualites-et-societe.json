@@ -1,1106 +1,1694 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b1.actualites-et-societe",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Actualités et société",
-      "en": "News and society"
-    },
-    "level": "B1",
-    "tags": [
-      "theme:actualites-et-societe"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 49 entrées B1 (japonais standard). B1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b1.actualites-et-societe",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Actualités et société",
+   "en": "News and society"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.jiken",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "事件",
-      "ruby": "事件[じけん]",
-      "fr": "affaire, incident criminel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昨日、近くで事件があったそうです。",
-          "ruby": "昨日[きのう]、近[ちか]くで事件[じけん]があったそうです。",
-          "fr": "Il paraît qu'il y a eu un incident près d'ici hier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.hannin",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "犯人",
-      "ruby": "犯人[はんにん]",
-      "fr": "coupable, auteur d'un crime",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "警察は犯人を捜しています。",
-          "ruby": "警察[けいさつ]は犯人[はんにん]を捜[さが]しています。",
-          "fr": "La police recherche le coupable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.taihosuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "逮捕する",
-      "ruby": "逮捕[たいほ]する",
-      "fr": "arrêter (police)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "警察は男を逮捕しました。",
-          "ruby": "警察[けいさつ]は男[おとこ]を逮捕[たいほ]しました。",
-          "fr": "La police a arrêté l'homme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.higai",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "被害",
-      "ruby": "被害[ひがい]",
-      "fr": "dégâts, préjudice",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "台風で大きな被害が出ました。",
-          "ruby": "台風[たいふう]で大[おお]きな被害[ひがい]が出[で]ました。",
-          "fr": "Le typhon a causé de gros dégâts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.saigai",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "災害",
-      "ruby": "災害[さいがい]",
-      "fr": "catastrophe naturelle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本は災害が多い国です。",
-          "ruby": "日本[にほん]は災害[さいがい]が多[おお]い国[くに]です。",
-          "fr": "Le Japon est un pays où les catastrophes naturelles sont fréquentes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.hinansuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "避難する",
-      "ruby": "避難[ひなん]する",
-      "fr": "évacuer, se réfugier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "地震のあと、住民は学校に避難しました。",
-          "ruby": "地震[じしん]のあと、住民[じゅうみん]は学校[がっこう]に避難[ひなん]しました。",
-          "fr": "Après le séisme, les habitants se sont réfugiés à l'école."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.juumin",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "住民",
-      "ruby": "住民[じゅうみん]",
-      "fr": "habitants, résidents",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この町の住民は親切な人ばかりです。",
-          "ruby": "この町[まち]の住民[じゅうみん]は親切[しんせつ]な人[ひと]ばかりです。",
-          "fr": "Les habitants de cette ville sont tous gentils."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.houdou",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "報道",
-      "ruby": "報道[ほうどう]",
-      "fr": "reportage, couverture médiatique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "そのニュースは新聞でも大きく報道されました。",
-          "ruby": "そのニュースは新聞[しんぶん]でも大[おお]きく報道[ほうどう]されました。",
-          "fr": "Cette nouvelle a aussi été largement relayée dans les journaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.kisha",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "記者",
-      "ruby": "記者[きしゃ]",
-      "fr": "journaliste",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "記者は市長にいくつか質問をしました。",
-          "ruby": "記者[きしゃ]は市長[しちょう]にいくつか質問[しつもん]をしました。",
-          "fr": "Le journaliste a posé plusieurs questions au maire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.chousa",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "調査",
-      "ruby": "調査[ちょうさ]",
-      "fr": "enquête, sondage, étude",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "調査によると、若者の半数が新聞を読まないそうです。",
-          "ruby": "調査[ちょうさ]によると、若者[わかもの]の半数[はんすう]が新聞[しんぶん]を読[よ]まないそうです。",
-          "fr": "Selon l'enquête, la moitié des jeunes ne lisent pas le journal."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.koureisha",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "高齢者",
-      "ruby": "高齢者[こうれいしゃ]",
-      "fr": "personnes âgées",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "高齢者が増えて、介護の問題が大きくなっています。",
-          "ruby": "高齢者[こうれいしゃ]が増[ふ]えて、介護[かいご]の問題[もんだい]が大[おお]きくなっています。",
-          "fr": "Les personnes âgées sont de plus en plus nombreuses et le problème de la prise en charge grandit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.shoushika",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "少子化",
-      "ruby": "少子化[しょうしか]",
-      "fr": "baisse de la natalité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "少子化は日本の大きな問題の一つです。",
-          "ruby": "少子化[しょうしか]は日本[にほん]の大[おお]きな問題[もんだい]の一[ひと]つです。",
-          "fr": "La baisse de la natalité est l'un des grands problèmes du Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.jinkou",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "人口",
-      "ruby": "人口[じんこう]",
-      "fr": "population",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "東京は人口が多すぎると言われています。",
-          "ruby": "東京[とうきょう]は人口[じんこう]が多[おお]すぎると言[い]われています。",
-          "fr": "On dit que Tokyo a trop d'habitants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.hanzai",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "犯罪",
-      "ruby": "犯罪[はんざい]",
-      "fr": "crime, délinquance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "最近、ネットを使った犯罪が増えています。",
-          "ruby": "最近[さいきん]、ネットを使[つか]った犯罪[はんざい]が増[ふ]えています。",
-          "fr": "Récemment, les crimes commis via Internet augmentent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.saiban",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "裁判",
-      "ruby": "裁判[さいばん]",
-      "fr": "procès",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "その裁判は三年も続きました。",
-          "ruby": "その裁判[さいばん]は三年[さんねん]も続[つづ]きました。",
-          "fr": "Ce procès a duré trois ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.houritsu",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "法律",
-      "ruby": "法律[ほうりつ]",
-      "fr": "loi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新しい法律ができたので、ルールが変わります。",
-          "ruby": "新[あたら]しい法律[ほうりつ]ができたので、ルールが変[か]わります。",
-          "fr": "Une nouvelle loi a été adoptée, donc les règles vont changer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.sabetsu",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "差別",
-      "ruby": "差別[さべつ]",
-      "fr": "discrimination",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "どんな差別も許してはいけないと思います。",
-          "ruby": "どんな差別[さべつ]も許[ゆる]してはいけないと思[おも]います。",
-          "fr": "Je pense qu'on ne doit tolérer aucune discrimination."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.kakusa",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "格差",
-      "ruby": "格差[かくさ]",
-      "fr": "écart, inégalité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "収入の格差が広がっています。",
-          "ruby": "収入[しゅうにゅう]の格差[かくさ]が広[ひろ]がっています。",
-          "fr": "Les écarts de revenus se creusent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.hinkon",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "貧困",
-      "ruby": "貧困[ひんこん]",
-      "fr": "pauvreté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "貧困に苦しむ子どもたちを助けたいです。",
-          "ruby": "貧困[ひんこん]に苦[くる]しむ子[こ]どもたちを助[たす]けたいです。",
-          "fr": "Je voudrais aider les enfants qui souffrent de la pauvreté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.borantia",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "ボランティア",
-      "fr": "bénévole, bénévolat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "週末はボランティアとして働いています。",
-          "ruby": "週末[しゅうまつ]はボランティアとして働[はたら]いています。",
-          "fr": "Le week-end, je travaille comme bénévole."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.kifu",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "寄付",
-      "ruby": "寄付[きふ]",
-      "fr": "don (charité)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "地震のあと、たくさんの人が寄付をしました。",
-          "ruby": "地震[じしん]のあと、たくさんの人[ひと]が寄付[きふ]をしました。",
-          "fr": "Après le séisme, beaucoup de gens ont fait des dons."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.shien",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "支援",
-      "ruby": "支援[しえん]",
-      "fr": "soutien, aide",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "被災地への支援を続けるつもりです。",
-          "ruby": "被災地[ひさいち]への支援[しえん]を続[つづ]けるつもりです。",
-          "fr": "J'ai l'intention de continuer à soutenir les zones sinistrées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.shimin",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "市民",
-      "ruby": "市民[しみん]",
-      "fr": "citoyen, habitants d'une ville",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "市民の意見を聞く会が開かれました。",
-          "ruby": "市民[しみん]の意見[いけん]を聞[き]く会[かい]が開[ひら]かれました。",
-          "fr": "Une réunion pour écouter l'avis des citoyens a eu lieu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.chiiki",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "地域",
-      "ruby": "地域[ちいき]",
-      "fr": "région, quartier, localité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この地域では毎年お祭りがあります。",
-          "ruby": "この地域[ちいき]では毎年[まいとし]お祭[まつ]りがあります。",
-          "fr": "Dans cette localité, il y a une fête chaque année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.yoron",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "世論",
-      "ruby": "世論[よろん]",
-      "fr": "opinion publique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "世論は政府の決定に反対しています。",
-          "ruby": "世論[よろん]は政府[せいふ]の決定[けってい]に反対[はんたい]しています。",
-          "fr": "L'opinion publique est opposée à la décision du gouvernement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.wadai",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "話題",
-      "ruby": "話題[わだい]",
-      "fr": "sujet de conversation, buzz",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "その映画は今、話題になっています。",
-          "ruby": "その映画[えいが]は今[いま]、話題[わだい]になっています。",
-          "fr": "Ce film fait beaucoup parler de lui en ce moment."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.uwasa",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "噂",
-      "ruby": "噂[うわさ]",
-      "fr": "rumeur, bruit qui court",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会社がなくなるという噂を聞きました。",
-          "ruby": "会社[かいしゃ]がなくなるという噂[うわさ]を聞[き]きました。",
-          "fr": "J'ai entendu la rumeur que l'entreprise allait disparaître."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.jijitsu",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "事実",
-      "ruby": "事実[じじつ]",
-      "fr": "fait, réalité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "それが事実かどうか、まだわかりません。",
-          "ruby": "それが事実[じじつ]かどうか、まだわかりません。",
-          "fr": "On ne sait pas encore si c'est un fait avéré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.genin",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "原因",
-      "ruby": "原因[げんいん]",
-      "fr": "cause",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "事故の原因を調べています。",
-          "ruby": "事故[じこ]の原因[げんいん]を調[しら]べています。",
-          "fr": "On enquête sur la cause de l'accident."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.eikyou",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "影響",
-      "ruby": "影響[えいきょう]",
-      "fr": "influence, effet",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ニュースの影響で、株が下がりました。",
-          "ruby": "ニュースの影響[えいきょう]で、株[かぶ]が下[さ]がりました。",
-          "fr": "À cause de cette information, les actions ont baissé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.hasseisuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "発生する",
-      "ruby": "発生[はっせい]する",
-      "fr": "se produire, survenir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "昨夜、駅の近くで火事が発生しました。",
-          "ruby": "昨夜[さくや]、駅[えき]の近[ちか]くで火事[かじ]が発生[はっせい]しました。",
-          "fr": "Hier soir, un incendie s'est déclaré près de la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.zoukasuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "増加する",
-      "ruby": "増加[ぞうか]する",
-      "fr": "augmenter (en nombre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "外国人観光客は年々増加しています。",
-          "ruby": "外国人観光客[がいこくじんかんこうきゃく]は年々[ねんねん]増加[ぞうか]しています。",
-          "fr": "Le nombre de touristes étrangers augmente d'année en année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.genshousuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "減少する",
-      "ruby": "減少[げんしょう]する",
-      "fr": "diminuer, baisser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この町の人口は少しずつ減少しています。",
-          "ruby": "この町[まち]の人口[じんこう]は少[すこ]しずつ減少[げんしょう]しています。",
-          "fr": "La population de cette ville diminue petit à petit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.mokugekisuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "目撃する",
-      "ruby": "目撃[もくげき]する",
-      "fr": "être témoin (de), voir de ses yeux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "事故を目撃した人は警察に連絡してください。",
-          "ruby": "事故[じこ]を目撃[もくげき]した人[ひと]は警察[けいさつ]に連絡[れんらく]してください。",
-          "fr": "Que les témoins de l'accident préviennent la police."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.higaisha",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "被害者",
-      "ruby": "被害者[ひがいしゃ]",
-      "fr": "victime",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "被害者の家族は犯人を許せないと話しています。",
-          "ruby": "被害者[ひがいしゃ]の家族[かぞく]は犯人[はんにん]を許[ゆる]せないと話[はな]しています。",
-          "fr": "La famille de la victime dit qu'elle ne peut pas pardonner au coupable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.yougisha",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "容疑者",
-      "ruby": "容疑者[ようぎしゃ]",
-      "fr": "suspect",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "容疑者は事件への関係を否定しています。",
-          "ruby": "容疑者[ようぎしゃ]は事件[じけん]への関係[かんけい]を否定[ひてい]しています。",
-          "fr": "Le suspect nie toute implication dans l'affaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.kyuujosuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "救助する",
-      "ruby": "救助[きゅうじょ]する",
-      "fr": "secourir, sauver",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "消防士は川に落ちた子どもを救助しました。",
-          "ruby": "消防士[しょうぼうし]は川[かわ]に落[お]ちた子[こ]どもを救助[きゅうじょ]しました。",
-          "fr": "Le pompier a sauvé l'enfant tombé dans la rivière."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.kasai",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "火災",
-      "ruby": "火災[かさい]",
-      "fr": "incendie (sinistre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "古いビルで火災が起きました。",
-          "ruby": "古[ふる]いビルで火災[かさい]が起[お]きました。",
-          "fr": "Un incendie s'est déclaré dans un vieil immeuble."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.shoubou",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "消防",
-      "ruby": "消防[しょうぼう]",
-      "fr": "pompiers, lutte contre l'incendie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "火事のときは、すぐに消防に電話してください。",
-          "ruby": "火事[かじ]のときは、すぐに消防[しょうぼう]に電話[でんわ]してください。",
-          "fr": "En cas d'incendie, appelez tout de suite les pompiers."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.hisaichi",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "被災地",
-      "ruby": "被災地[ひさいち]",
-      "fr": "zone sinistrée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "被災地では、まだ多くの人が不便な生活をしています。",
-          "ruby": "被災地[ひさいち]では、まだ多[おお]くの人[ひと]が不便[ふべん]な生活[せいかつ]をしています。",
-          "fr": "Dans la zone sinistrée, beaucoup de gens vivent encore dans des conditions difficiles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.chian",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "治安",
-      "ruby": "治安[ちあん]",
-      "fr": "sécurité publique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本は治安がいいので、夜でも歩けます。",
-          "ruby": "日本[にほん]は治安[ちあん]がいいので、夜[よる]でも歩[ある]けます。",
-          "fr": "Le Japon est sûr, donc on peut se promener même la nuit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.ihan",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "違反",
-      "ruby": "違反[いはん]",
-      "fr": "infraction, violation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ルール違反をすると、罰金を払わなければなりません。",
-          "ruby": "ルール違反[いはん]をすると、罰金[ばっきん]を払[はら]わなければなりません。",
-          "fr": "Si on enfreint le règlement, il faut payer une amende."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.masukomi",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "マスコミ",
-      "fr": "médias de masse, presse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "マスコミは毎日この事件を取り上げています。",
-          "ruby": "マスコミは毎日[まいにち]この事件[じけん]を取[と]り上[あ]げています。",
-          "fr": "Les médias traitent cette affaire tous les jours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.tsuuhousuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "通報する",
-      "ruby": "通報[つうほう]する",
-      "fr": "alerter (police, pompiers)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "怪しい人を見たので、警察に通報しました。",
-          "ruby": "怪[あや]しい人[ひと]を見[み]たので、警察[けいさつ]に通報[つうほう]しました。",
-          "fr": "J'ai vu une personne suspecte, alors j'ai alerté la police."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.sagi",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "詐欺",
-      "ruby": "詐欺[さぎ]",
-      "fr": "escroquerie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お年寄りをねらった電話詐欺が増えています。",
-          "ruby": "お年寄[としよ]りをねらった電話[でんわ]詐欺[さぎ]が増[ふ]えています。",
-          "fr": "Les escroqueries par téléphone ciblant les personnes âgées augmentent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.sedai",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "世代",
-      "ruby": "世代[せだい]",
-      "fr": "génération",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "世代によって、考え方はだいぶ違います。",
-          "ruby": "世代[せだい]によって、考[かんが]え方[かた]はだいぶ違[ちが]います。",
-          "fr": "La façon de penser varie beaucoup selon les générations."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.keikokusuru",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "警告する",
-      "ruby": "警告[けいこく]する",
-      "fr": "avertir, mettre en garde",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "専門家は、大雨に注意するよう警告しました。",
-          "ruby": "専門家[せんもんか]は、大雨[おおあめ]に注意[ちゅうい]するよう警告[けいこく]しました。",
-          "fr": "Les experts ont mis en garde contre les fortes pluies."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.kinkyuu",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "緊急",
-      "ruby": "緊急[きんきゅう]",
-      "fr": "urgence",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "緊急の場合は、このボタンを押してください。",
-          "ruby": "緊急[きんきゅう]の場合[ばあい]は、このボタンを押[お]してください。",
-          "fr": "En cas d'urgence, appuyez sur ce bouton."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.actualites-et-societe.senmonka",
-      "level": "B1",
-      "tags": [
-        "theme:actualites-et-societe"
-      ],
-      "text": "専門家",
-      "ruby": "専門家[せんもんか]",
-      "fr": "expert, spécialiste",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "テレビで、専門家が経済の話をしていました。",
-          "ruby": "テレビで、専門家[せんもんか]が経済[けいざい]の話[はなし]をしていました。",
-          "fr": "À la télévision, un expert parlait d'économie."
-        }
-      ]
-    }
+  "level": "B1",
+  "tags": [
+   "theme:actualites-et-societe"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 49 entrées B1 (japonais standard). B1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.jiken",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "事件",
+   "ruby": "事件[じけん]",
+   "fr": "affaire, incident criminel",
+   "en": "case, criminal incident",
+   "es": "caso, incidente delictivo",
+   "de": "Vorfall, Verbrechen",
+   "it": "caso, fatto criminale",
+   "ru": "происшествие, преступление",
+   "pl": "sprawa, incydent kryminalny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昨日、近くで事件があったそうです。",
+     "ruby": "昨日[きのう]、近[ちか]くで事件[じけん]があったそうです。",
+     "fr": "Il paraît qu'il y a eu un incident près d'ici hier.",
+     "en": "I heard there was an incident nearby yesterday.",
+     "es": "Dicen que ayer hubo un incidente cerca de aquí.",
+     "de": "Gestern soll sich in der Nähe ein Vorfall ereignet haben.",
+     "it": "Pare che ieri ci sia stato un incidente qui vicino.",
+     "ru": "Говорят, вчера поблизости произошло происшествие.",
+     "pl": "Podobno wczoraj w pobliżu doszło do incydentu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.hannin",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "犯人",
+   "ruby": "犯人[はんにん]",
+   "fr": "coupable, auteur d'un crime",
+   "en": "culprit, perpetrator",
+   "es": "culpable, autor de un delito",
+   "de": "Täter, Verbrecher",
+   "it": "colpevole, autore di un crimine",
+   "ru": "преступник, виновный",
+   "pl": "sprawca, przestępca",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "警察は犯人を捜しています。",
+     "ruby": "警察[けいさつ]は犯人[はんにん]を捜[さが]しています。",
+     "fr": "La police recherche le coupable.",
+     "en": "The police are looking for the culprit.",
+     "es": "La policía busca al culpable.",
+     "de": "Die Polizei sucht den Täter.",
+     "it": "La polizia è alla ricerca del colpevole.",
+     "ru": "Полиция ищет преступника.",
+     "pl": "Policja szuka sprawcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.taihosuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "逮捕する",
+   "ruby": "逮捕[たいほ]する",
+   "fr": "arrêter (police)",
+   "en": "to arrest (police)",
+   "es": "detener, arrestar (policía)",
+   "de": "verhaften, festnehmen (Polizei)",
+   "it": "arrestare (polizia)",
+   "ru": "арестовывать (полиция)",
+   "pl": "aresztować (policja)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "警察は男を逮捕しました。",
+     "ruby": "警察[けいさつ]は男[おとこ]を逮捕[たいほ]しました。",
+     "fr": "La police a arrêté l'homme.",
+     "en": "The police arrested the man.",
+     "es": "La policía ha detenido al hombre.",
+     "de": "Die Polizei hat den Mann festgenommen.",
+     "it": "La polizia ha arrestato l'uomo.",
+     "ru": "Полиция арестовала мужчину.",
+     "pl": "Policja aresztowała mężczyznę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.higai",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "被害",
+   "ruby": "被害[ひがい]",
+   "fr": "dégâts, préjudice",
+   "en": "damage, harm",
+   "es": "daños, perjuicio",
+   "de": "Schaden",
+   "it": "danni, pregiudizio",
+   "ru": "ущерб, урон",
+   "pl": "szkody, straty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "台風で大きな被害が出ました。",
+     "ruby": "台風[たいふう]で大[おお]きな被害[ひがい]が出[で]ました。",
+     "fr": "Le typhon a causé de gros dégâts.",
+     "en": "The typhoon caused major damage.",
+     "es": "El tifón causó grandes daños.",
+     "de": "Der Taifun hat großen Schaden angerichtet.",
+     "it": "Il tifone ha causato gravi danni.",
+     "ru": "Тайфун нанёс большой ущерб.",
+     "pl": "Tajfun spowodował duże szkody."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.saigai",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "災害",
+   "ruby": "災害[さいがい]",
+   "fr": "catastrophe naturelle",
+   "en": "natural disaster",
+   "es": "catástrofe natural",
+   "de": "Naturkatastrophe",
+   "it": "calamità naturale",
+   "ru": "стихийное бедствие",
+   "pl": "klęska żywiołowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本は災害が多い国です。",
+     "ruby": "日本[にほん]は災害[さいがい]が多[おお]い国[くに]です。",
+     "fr": "Le Japon est un pays où les catastrophes naturelles sont fréquentes.",
+     "en": "Japan is a country with many natural disasters.",
+     "es": "Japón es un país donde abundan las catástrofes naturales.",
+     "de": "Japan ist ein Land mit vielen Naturkatastrophen.",
+     "it": "Il Giappone è un paese dove le calamità naturali sono frequenti.",
+     "ru": "Япония — страна, где часто случаются стихийные бедствия.",
+     "pl": "Japonia to kraj, w którym często zdarzają się klęski żywiołowe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.hinansuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "避難する",
+   "ruby": "避難[ひなん]する",
+   "fr": "évacuer, se réfugier",
+   "en": "to evacuate, to take shelter",
+   "es": "evacuar, refugiarse",
+   "de": "evakuieren, sich in Sicherheit bringen",
+   "it": "evacuare, mettersi al riparo",
+   "ru": "эвакуироваться, укрываться",
+   "pl": "ewakuować się, schronić się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "地震のあと、住民は学校に避難しました。",
+     "ruby": "地震[じしん]のあと、住民[じゅうみん]は学校[がっこう]に避難[ひなん]しました。",
+     "fr": "Après le séisme, les habitants se sont réfugiés à l'école.",
+     "en": "After the earthquake, the residents took shelter at the school.",
+     "es": "Tras el terremoto, los habitantes se refugiaron en la escuela.",
+     "de": "Nach dem Erdbeben brachten sich die Einwohner in der Schule in Sicherheit.",
+     "it": "Dopo il terremoto, gli abitanti si sono rifugiati nella scuola.",
+     "ru": "После землетрясения жители укрылись в школе.",
+     "pl": "Po trzęsieniu ziemi mieszkańcy schronili się w szkole."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.juumin",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "住民",
+   "ruby": "住民[じゅうみん]",
+   "fr": "habitants, résidents",
+   "en": "residents, inhabitants",
+   "es": "habitantes, residentes",
+   "de": "Einwohner, Bewohner",
+   "it": "abitanti, residenti",
+   "ru": "жители, население",
+   "pl": "mieszkańcy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この町の住民は親切な人ばかりです。",
+     "ruby": "この町[まち]の住民[じゅうみん]は親切[しんせつ]な人[ひと]ばかりです。",
+     "fr": "Les habitants de cette ville sont tous gentils.",
+     "en": "The residents of this town are all kind.",
+     "es": "Los habitantes de esta ciudad son todos amables.",
+     "de": "Die Einwohner dieser Stadt sind alle freundlich.",
+     "it": "Gli abitanti di questa città sono tutti gentili.",
+     "ru": "Все жители этого города очень добрые.",
+     "pl": "Mieszkańcy tego miasta są bardzo mili."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.houdou",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "報道",
+   "ruby": "報道[ほうどう]",
+   "fr": "reportage, couverture médiatique",
+   "en": "news coverage, reporting",
+   "es": "reportaje, cobertura informativa",
+   "de": "Berichterstattung, Medienberichte",
+   "it": "notizie, servizio giornalistico",
+   "ru": "репортаж, освещение в СМИ",
+   "pl": "relacja, doniesienia medialne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "そのニュースは新聞でも大きく報道されました。",
+     "ruby": "そのニュースは新聞[しんぶん]でも大[おお]きく報道[ほうどう]されました。",
+     "fr": "Cette nouvelle a aussi été largement relayée dans les journaux.",
+     "en": "That news was also widely covered in the newspapers.",
+     "es": "Esta noticia también fue ampliamente difundida en los periódicos.",
+     "de": "Diese Nachricht wurde auch in den Zeitungen groß gemeldet.",
+     "it": "Anche i giornali hanno dato ampio risalto a questa notizia.",
+     "ru": "Эта новость широко освещалась и в газетах.",
+     "pl": "Ta wiadomość była też szeroko opisywana w gazetach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.kisha",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "記者",
+   "ruby": "記者[きしゃ]",
+   "fr": "journaliste",
+   "en": "reporter, journalist",
+   "es": "periodista",
+   "de": "Journalist, Reporter",
+   "it": "giornalista",
+   "ru": "журналист",
+   "pl": "dziennikarz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "記者は市長にいくつか質問をしました。",
+     "ruby": "記者[きしゃ]は市長[しちょう]にいくつか質問[しつもん]をしました。",
+     "fr": "Le journaliste a posé plusieurs questions au maire.",
+     "en": "The reporter asked the mayor several questions.",
+     "es": "El periodista hizo varias preguntas al alcalde.",
+     "de": "Der Journalist stellte dem Bürgermeister mehrere Fragen.",
+     "it": "Il giornalista ha rivolto alcune domande al sindaco.",
+     "ru": "Журналист задал мэру несколько вопросов.",
+     "pl": "Dziennikarz zadał burmistrzowi kilka pytań."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.chousa",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "調査",
+   "ruby": "調査[ちょうさ]",
+   "fr": "enquête, sondage, étude",
+   "en": "survey, investigation, study",
+   "es": "encuesta, sondeo, estudio",
+   "de": "Untersuchung, Umfrage, Studie",
+   "it": "indagine, sondaggio, inchiesta",
+   "ru": "опрос, исследование",
+   "pl": "badanie, ankieta, sondaż",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "調査によると、若者の半数が新聞を読まないそうです。",
+     "ruby": "調査[ちょうさ]によると、若者[わかもの]の半数[はんすう]が新聞[しんぶん]を読[よ]まないそうです。",
+     "fr": "Selon l'enquête, la moitié des jeunes ne lisent pas le journal.",
+     "en": "According to the survey, half of young people don't read the newspaper.",
+     "es": "Según la encuesta, la mitad de los jóvenes no lee el periódico.",
+     "de": "Laut der Umfrage lesen die Hälfte der jungen Leute keine Zeitung.",
+     "it": "Secondo l'indagine, metà dei giovani non legge il giornale.",
+     "ru": "Согласно опросу, половина молодёжи не читает газет.",
+     "pl": "Według badania połowa młodych ludzi nie czyta gazet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.koureisha",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "高齢者",
+   "ruby": "高齢者[こうれいしゃ]",
+   "fr": "personnes âgées",
+   "en": "elderly people",
+   "es": "personas mayores",
+   "de": "ältere Menschen, Senioren",
+   "it": "anziani",
+   "ru": "пожилые люди",
+   "pl": "osoby starsze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "高齢者が増えて、介護の問題が大きくなっています。",
+     "ruby": "高齢者[こうれいしゃ]が増[ふ]えて、介護[かいご]の問題[もんだい]が大[おお]きくなっています。",
+     "fr": "Les personnes âgées sont de plus en plus nombreuses et le problème de la prise en charge grandit.",
+     "en": "The number of elderly people is growing, and the problem of caregiving is getting bigger.",
+     "es": "Hay cada vez más personas mayores y el problema de los cuidados crece.",
+     "de": "Es gibt immer mehr ältere Menschen, und das Problem der Pflege wird größer.",
+     "it": "Gli anziani aumentano e il problema dell'assistenza cresce.",
+     "ru": "Пожилых людей становится всё больше, и проблема ухода за ними обостряется.",
+     "pl": "Osób starszych przybywa i rośnie problem opieki nad nimi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.shoushika",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "少子化",
+   "ruby": "少子化[しょうしか]",
+   "fr": "baisse de la natalité",
+   "en": "declining birthrate",
+   "es": "descenso de la natalidad",
+   "de": "Geburtenrückgang",
+   "it": "calo della natalità",
+   "ru": "снижение рождаемости",
+   "pl": "spadek liczby urodzeń",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "少子化は日本の大きな問題の一つです。",
+     "ruby": "少子化[しょうしか]は日本[にほん]の大[おお]きな問題[もんだい]の一[ひと]つです。",
+     "fr": "La baisse de la natalité est l'un des grands problèmes du Japon.",
+     "en": "The declining birthrate is one of Japan's major problems.",
+     "es": "El descenso de la natalidad es uno de los grandes problemas de Japón.",
+     "de": "Der Geburtenrückgang ist eines der großen Probleme Japans.",
+     "it": "Il calo della natalità è uno dei grandi problemi del Giappone.",
+     "ru": "Снижение рождаемости — одна из главных проблем Японии.",
+     "pl": "Spadek liczby urodzeń to jeden z wielkich problemów Japonii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.jinkou",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "人口",
+   "ruby": "人口[じんこう]",
+   "fr": "population",
+   "en": "population",
+   "es": "población",
+   "de": "Bevölkerung",
+   "it": "popolazione",
+   "ru": "население",
+   "pl": "ludność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "東京は人口が多すぎると言われています。",
+     "ruby": "東京[とうきょう]は人口[じんこう]が多[おお]すぎると言[い]われています。",
+     "fr": "On dit que Tokyo a trop d'habitants.",
+     "en": "Tokyo is said to have too many people.",
+     "es": "Se dice que Tokio tiene demasiados habitantes.",
+     "de": "Man sagt, Tokyo habe zu viele Einwohner.",
+     "it": "Si dice che Tokyo abbia troppi abitanti.",
+     "ru": "Говорят, что в Токио слишком много жителей.",
+     "pl": "Mówi się, że Tokio ma zbyt wielu mieszkańców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.hanzai",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "犯罪",
+   "ruby": "犯罪[はんざい]",
+   "fr": "crime, délinquance",
+   "en": "crime",
+   "es": "crimen, delincuencia",
+   "de": "Verbrechen, Kriminalität",
+   "it": "crimine, criminalità",
+   "ru": "преступность, преступление",
+   "pl": "przestępczość, przestępstwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "最近、ネットを使った犯罪が増えています。",
+     "ruby": "最近[さいきん]、ネットを使[つか]った犯罪[はんざい]が増[ふ]えています。",
+     "fr": "Récemment, les crimes commis via Internet augmentent.",
+     "en": "Recently, crimes committed over the internet are increasing.",
+     "es": "Últimamente aumentan los delitos cometidos a través de internet.",
+     "de": "In letzter Zeit nehmen Verbrechen über das Internet zu.",
+     "it": "Di recente aumentano i crimini commessi tramite internet.",
+     "ru": "В последнее время растёт число преступлений, совершаемых через интернет.",
+     "pl": "Ostatnio przybywa przestępstw popełnianych przez internet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.saiban",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "裁判",
+   "ruby": "裁判[さいばん]",
+   "fr": "procès",
+   "en": "trial",
+   "es": "juicio, proceso",
+   "de": "Gerichtsverfahren, Prozess",
+   "it": "processo",
+   "ru": "судебный процесс",
+   "pl": "proces (sądowy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "その裁判は三年も続きました。",
+     "ruby": "その裁判[さいばん]は三年[さんねん]も続[つづ]きました。",
+     "fr": "Ce procès a duré trois ans.",
+     "en": "That trial lasted three years.",
+     "es": "Ese juicio duró tres años.",
+     "de": "Dieser Prozess dauerte ganze drei Jahre.",
+     "it": "Quel processo è durato tre anni.",
+     "ru": "Этот процесс тянулся целых три года.",
+     "pl": "Ten proces trwał aż trzy lata."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.houritsu",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "法律",
+   "ruby": "法律[ほうりつ]",
+   "fr": "loi",
+   "en": "law",
+   "es": "ley",
+   "de": "Gesetz",
+   "it": "legge",
+   "ru": "закон",
+   "pl": "prawo, ustawa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新しい法律ができたので、ルールが変わります。",
+     "ruby": "新[あたら]しい法律[ほうりつ]ができたので、ルールが変[か]わります。",
+     "fr": "Une nouvelle loi a été adoptée, donc les règles vont changer.",
+     "en": "A new law has been passed, so the rules will change.",
+     "es": "Se ha aprobado una nueva ley, así que las reglas van a cambiar.",
+     "de": "Es wurde ein neues Gesetz erlassen, daher ändern sich die Regeln.",
+     "it": "È stata approvata una nuova legge, quindi le regole cambieranno.",
+     "ru": "Принят новый закон, поэтому правила изменятся.",
+     "pl": "Uchwalono nową ustawę, więc zasady się zmienią."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.sabetsu",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "差別",
+   "ruby": "差別[さべつ]",
+   "fr": "discrimination",
+   "en": "discrimination",
+   "es": "discriminación",
+   "de": "Diskriminierung",
+   "it": "discriminazione",
+   "ru": "дискриминация",
+   "pl": "dyskryminacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "どんな差別も許してはいけないと思います。",
+     "ruby": "どんな差別[さべつ]も許[ゆる]してはいけないと思[おも]います。",
+     "fr": "Je pense qu'on ne doit tolérer aucune discrimination.",
+     "en": "I think no kind of discrimination should be tolerated.",
+     "es": "Creo que no se debe tolerar ninguna discriminación.",
+     "de": "Ich finde, man darf keinerlei Diskriminierung dulden.",
+     "it": "Penso che non si debba tollerare alcuna discriminazione.",
+     "ru": "Я считаю, что никакая дискриминация недопустима.",
+     "pl": "Uważam, że nie wolno tolerować żadnej dyskryminacji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.kakusa",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "格差",
+   "ruby": "格差[かくさ]",
+   "fr": "écart, inégalité",
+   "en": "gap, inequality",
+   "es": "brecha, desigualdad",
+   "de": "Kluft, Ungleichheit",
+   "it": "divario, disuguaglianza",
+   "ru": "разрыв, неравенство",
+   "pl": "różnica, nierówność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "収入の格差が広がっています。",
+     "ruby": "収入[しゅうにゅう]の格差[かくさ]が広[ひろ]がっています。",
+     "fr": "Les écarts de revenus se creusent.",
+     "en": "The income gap is widening.",
+     "es": "La brecha de ingresos se está ampliando.",
+     "de": "Die Einkommensunterschiede werden größer.",
+     "it": "I divari di reddito si stanno ampliando.",
+     "ru": "Разрыв в доходах увеличивается.",
+     "pl": "Różnice w dochodach się pogłębiają."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.hinkon",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "貧困",
+   "ruby": "貧困[ひんこん]",
+   "fr": "pauvreté",
+   "en": "poverty",
+   "es": "pobreza",
+   "de": "Armut",
+   "it": "povertà",
+   "ru": "бедность",
+   "pl": "ubóstwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "貧困に苦しむ子どもたちを助けたいです。",
+     "ruby": "貧困[ひんこん]に苦[くる]しむ子[こ]どもたちを助[たす]けたいです。",
+     "fr": "Je voudrais aider les enfants qui souffrent de la pauvreté.",
+     "en": "I'd like to help children who suffer from poverty.",
+     "es": "Quisiera ayudar a los niños que sufren pobreza.",
+     "de": "Ich möchte Kindern helfen, die unter Armut leiden.",
+     "it": "Vorrei aiutare i bambini che soffrono per la povertà.",
+     "ru": "Я хотел бы помочь детям, страдающим от бедности.",
+     "pl": "Chciałbym pomagać dzieciom cierpiącym z powodu ubóstwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.borantia",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "ボランティア",
+   "fr": "bénévole, bénévolat",
+   "en": "volunteer, volunteering",
+   "es": "voluntario, voluntariado",
+   "de": "Freiwilliger, ehrenamtliche Arbeit",
+   "it": "volontario, volontariato",
+   "ru": "волонтёр, волонтёрство",
+   "pl": "wolontariusz, wolontariat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "週末はボランティアとして働いています。",
+     "ruby": "週末[しゅうまつ]はボランティアとして働[はたら]いています。",
+     "fr": "Le week-end, je travaille comme bénévole.",
+     "en": "On weekends, I work as a volunteer.",
+     "es": "Los fines de semana trabajo como voluntario.",
+     "de": "Am Wochenende arbeite ich ehrenamtlich.",
+     "it": "Nel fine settimana lavoro come volontario.",
+     "ru": "По выходным я работаю волонтёром.",
+     "pl": "W weekendy pracuję jako wolontariusz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.kifu",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "寄付",
+   "ruby": "寄付[きふ]",
+   "fr": "don (charité)",
+   "en": "donation (charity)",
+   "es": "donación (caridad)",
+   "de": "Spende",
+   "it": "donazione (beneficenza)",
+   "ru": "пожертвование (благотворительность)",
+   "pl": "darowizna (dobroczynna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "地震のあと、たくさんの人が寄付をしました。",
+     "ruby": "地震[じしん]のあと、たくさんの人[ひと]が寄付[きふ]をしました。",
+     "fr": "Après le séisme, beaucoup de gens ont fait des dons.",
+     "en": "After the earthquake, many people made donations.",
+     "es": "Tras el terremoto, mucha gente hizo donaciones.",
+     "de": "Nach dem Erdbeben haben viele Menschen gespendet.",
+     "it": "Dopo il terremoto molte persone hanno fatto donazioni.",
+     "ru": "После землетрясения многие люди делали пожертвования.",
+     "pl": "Po trzęsieniu ziemi wiele osób przekazało darowizny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.shien",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "支援",
+   "ruby": "支援[しえん]",
+   "fr": "soutien, aide",
+   "en": "support, aid",
+   "es": "apoyo, ayuda",
+   "de": "Unterstützung, Hilfe",
+   "it": "sostegno, aiuto",
+   "ru": "поддержка, помощь",
+   "pl": "wsparcie, pomoc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "被災地への支援を続けるつもりです。",
+     "ruby": "被災地[ひさいち]への支援[しえん]を続[つづ]けるつもりです。",
+     "fr": "J'ai l'intention de continuer à soutenir les zones sinistrées.",
+     "en": "I intend to keep supporting the disaster-stricken areas.",
+     "es": "Tengo la intención de seguir apoyando a las zonas siniestradas.",
+     "de": "Ich habe vor, die Katastrophengebiete weiter zu unterstützen.",
+     "it": "Ho intenzione di continuare a sostenere le zone colpite dal disastro.",
+     "ru": "Я намерен и дальше поддерживать пострадавшие районы.",
+     "pl": "Zamierzam dalej wspierać obszary dotknięte katastrofą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.shimin",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "市民",
+   "ruby": "市民[しみん]",
+   "fr": "citoyen, habitants d'une ville",
+   "en": "citizen, resident of a city",
+   "es": "ciudadano, habitante de una ciudad",
+   "de": "Bürger, Stadtbewohner",
+   "it": "cittadino, abitante di una città",
+   "ru": "гражданин, житель города",
+   "pl": "obywatel, mieszkaniec miasta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "市民の意見を聞く会が開かれました。",
+     "ruby": "市民[しみん]の意見[いけん]を聞[き]く会[かい]が開[ひら]かれました。",
+     "fr": "Une réunion pour écouter l'avis des citoyens a eu lieu.",
+     "en": "A meeting to hear the citizens' opinions was held.",
+     "es": "Se celebró una reunión para escuchar la opinión de los ciudadanos.",
+     "de": "Es fand eine Versammlung statt, um die Meinung der Bürger zu hören.",
+     "it": "Si è tenuta una riunione per ascoltare il parere dei cittadini.",
+     "ru": "Прошла встреча, на которой выслушивали мнение горожан.",
+     "pl": "Odbyło się spotkanie, na którym wysłuchano opinii mieszkańców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.chiiki",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "地域",
+   "ruby": "地域[ちいき]",
+   "fr": "région, quartier, localité",
+   "en": "region, area, locality",
+   "es": "región, barrio, localidad",
+   "de": "Region, Gegend, Viertel",
+   "it": "regione, quartiere, zona",
+   "ru": "район, местность",
+   "pl": "region, okolica, społeczność lokalna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この地域では毎年お祭りがあります。",
+     "ruby": "この地域[ちいき]では毎年[まいとし]お祭[まつ]りがあります。",
+     "fr": "Dans cette localité, il y a une fête chaque année.",
+     "en": "In this area, there is a festival every year.",
+     "es": "En esta localidad hay una fiesta todos los años.",
+     "de": "In dieser Gegend gibt es jedes Jahr ein Fest.",
+     "it": "In questa zona ogni anno c'è una festa.",
+     "ru": "В этой местности каждый год проходит праздник.",
+     "pl": "W tej okolicy co roku odbywa się festiwal."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.yoron",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "世論",
+   "ruby": "世論[よろん]",
+   "fr": "opinion publique",
+   "en": "public opinion",
+   "es": "opinión pública",
+   "de": "öffentliche Meinung",
+   "it": "opinione pubblica",
+   "ru": "общественное мнение",
+   "pl": "opinia publiczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "世論は政府の決定に反対しています。",
+     "ruby": "世論[よろん]は政府[せいふ]の決定[けってい]に反対[はんたい]しています。",
+     "fr": "L'opinion publique est opposée à la décision du gouvernement.",
+     "en": "Public opinion is against the government's decision.",
+     "es": "La opinión pública se opone a la decisión del gobierno.",
+     "de": "Die öffentliche Meinung lehnt die Entscheidung der Regierung ab.",
+     "it": "L'opinione pubblica è contraria alla decisione del governo.",
+     "ru": "Общественное мнение выступает против решения правительства.",
+     "pl": "Opinia publiczna sprzeciwia się decyzji rządu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.wadai",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "話題",
+   "ruby": "話題[わだい]",
+   "fr": "sujet de conversation, buzz",
+   "en": "topic of conversation, buzz",
+   "es": "tema de conversación, comentario popular",
+   "de": "Gesprächsthema, Stadtgespräch",
+   "it": "argomento di conversazione, tema del momento",
+   "ru": "тема для разговоров, предмет обсуждения",
+   "pl": "temat rozmów, głośna sprawa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "その映画は今、話題になっています。",
+     "ruby": "その映画[えいが]は今[いま]、話題[わだい]になっています。",
+     "fr": "Ce film fait beaucoup parler de lui en ce moment.",
+     "en": "That movie is getting a lot of buzz right now.",
+     "es": "Esa película da mucho que hablar ahora.",
+     "de": "Dieser Film ist derzeit in aller Munde.",
+     "it": "Quel film in questo periodo fa molto parlare di sé.",
+     "ru": "Этот фильм сейчас у всех на устах.",
+     "pl": "O tym filmie teraz dużo się mówi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.uwasa",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "噂",
+   "ruby": "噂[うわさ]",
+   "fr": "rumeur, bruit qui court",
+   "en": "rumor",
+   "es": "rumor",
+   "de": "Gerücht",
+   "it": "diceria, voce che circola",
+   "ru": "слух, молва",
+   "pl": "plotka, pogłoska",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社がなくなるという噂を聞きました。",
+     "ruby": "会社[かいしゃ]がなくなるという噂[うわさ]を聞[き]きました。",
+     "fr": "J'ai entendu la rumeur que l'entreprise allait disparaître.",
+     "en": "I heard a rumor that the company would disappear.",
+     "es": "Oí el rumor de que la empresa iba a desaparecer.",
+     "de": "Ich habe das Gerücht gehört, dass die Firma verschwinden wird.",
+     "it": "Ho sentito la voce che l'azienda chiuderà.",
+     "ru": "Я слышал слух, что компания закроется.",
+     "pl": "Usłyszałem plotkę, że firma przestanie istnieć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.jijitsu",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "事実",
+   "ruby": "事実[じじつ]",
+   "fr": "fait, réalité",
+   "en": "fact, reality",
+   "es": "hecho, realidad",
+   "de": "Tatsache, Wirklichkeit",
+   "it": "fatto, realtà",
+   "ru": "факт, действительность",
+   "pl": "fakt, rzeczywistość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "それが事実かどうか、まだわかりません。",
+     "ruby": "それが事実[じじつ]かどうか、まだわかりません。",
+     "fr": "On ne sait pas encore si c'est un fait avéré.",
+     "en": "We still don't know whether that's a fact.",
+     "es": "Todavía no se sabe si es un hecho.",
+     "de": "Ob das eine Tatsache ist, weiß man noch nicht.",
+     "it": "Non si sa ancora se sia un fatto accertato.",
+     "ru": "Пока неизвестно, так ли это на самом деле.",
+     "pl": "Nie wiadomo jeszcze, czy to prawda."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.genin",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "原因",
+   "ruby": "原因[げんいん]",
+   "fr": "cause",
+   "en": "cause",
+   "es": "causa",
+   "de": "Ursache",
+   "it": "causa",
+   "ru": "причина",
+   "pl": "przyczyna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "事故の原因を調べています。",
+     "ruby": "事故[じこ]の原因[げんいん]を調[しら]べています。",
+     "fr": "On enquête sur la cause de l'accident.",
+     "en": "They are investigating the cause of the accident.",
+     "es": "Se está investigando la causa del accidente.",
+     "de": "Man untersucht die Ursache des Unfalls.",
+     "it": "Si sta indagando sulla causa dell'incidente.",
+     "ru": "Выясняют причину аварии.",
+     "pl": "Bada się przyczynę wypadku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.eikyou",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "影響",
+   "ruby": "影響[えいきょう]",
+   "fr": "influence, effet",
+   "en": "influence, effect",
+   "es": "influencia, efecto",
+   "de": "Einfluss, Wirkung",
+   "it": "influenza, effetto",
+   "ru": "влияние, воздействие",
+   "pl": "wpływ, oddziaływanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ニュースの影響で、株が下がりました。",
+     "ruby": "ニュースの影響[えいきょう]で、株[かぶ]が下[さ]がりました。",
+     "fr": "À cause de cette information, les actions ont baissé.",
+     "en": "Because of that news, stocks fell.",
+     "es": "Por efecto de la noticia, bajaron las acciones.",
+     "de": "Wegen dieser Nachricht sind die Aktien gefallen.",
+     "it": "A causa di quella notizia, le azioni sono calate.",
+     "ru": "Из-за этой новости акции упали.",
+     "pl": "Pod wpływem tej wiadomości akcje spadły."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.hasseisuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "発生する",
+   "ruby": "発生[はっせい]する",
+   "fr": "se produire, survenir",
+   "en": "to occur, to break out",
+   "es": "producirse, ocurrir",
+   "de": "auftreten, entstehen",
+   "it": "verificarsi, accadere",
+   "ru": "происходить, возникать",
+   "pl": "wystąpić, zdarzyć się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "昨夜、駅の近くで火事が発生しました。",
+     "ruby": "昨夜[さくや]、駅[えき]の近[ちか]くで火事[かじ]が発生[はっせい]しました。",
+     "fr": "Hier soir, un incendie s'est déclaré près de la gare.",
+     "en": "Last night, a fire broke out near the station.",
+     "es": "Anoche se declaró un incendio cerca de la estación.",
+     "de": "Gestern Abend brach in der Nähe des Bahnhofs ein Feuer aus.",
+     "it": "Ieri sera è scoppiato un incendio vicino alla stazione.",
+     "ru": "Вчера вечером возле вокзала начался пожар.",
+     "pl": "Wczoraj wieczorem w pobliżu stacji wybuchł pożar."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.zoukasuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "増加する",
+   "ruby": "増加[ぞうか]する",
+   "fr": "augmenter (en nombre)",
+   "en": "to increase (in number)",
+   "es": "aumentar (en número)",
+   "de": "zunehmen (an Zahl)",
+   "it": "aumentare (di numero)",
+   "ru": "увеличиваться (в числе)",
+   "pl": "zwiększać się (liczebnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "外国人観光客は年々増加しています。",
+     "ruby": "外国人観光客[がいこくじんかんこうきゃく]は年々[ねんねん]増加[ぞうか]しています。",
+     "fr": "Le nombre de touristes étrangers augmente d'année en année.",
+     "en": "The number of foreign tourists is increasing year by year.",
+     "es": "El número de turistas extranjeros aumenta año tras año.",
+     "de": "Die Zahl der ausländischen Touristen nimmt von Jahr zu Jahr zu.",
+     "it": "Il numero di turisti stranieri aumenta di anno in anno.",
+     "ru": "Число иностранных туристов растёт с каждым годом.",
+     "pl": "Liczba zagranicznych turystów rośnie z roku na rok."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.genshousuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "減少する",
+   "ruby": "減少[げんしょう]する",
+   "fr": "diminuer, baisser",
+   "en": "to decrease, to decline",
+   "es": "disminuir, bajar",
+   "de": "abnehmen, zurückgehen",
+   "it": "diminuire, calare",
+   "ru": "уменьшаться, сокращаться",
+   "pl": "zmniejszać się, spadać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この町の人口は少しずつ減少しています。",
+     "ruby": "この町[まち]の人口[じんこう]は少[すこ]しずつ減少[げんしょう]しています。",
+     "fr": "La population de cette ville diminue petit à petit.",
+     "en": "This town's population is gradually declining.",
+     "es": "La población de esta ciudad disminuye poco a poco.",
+     "de": "Die Einwohnerzahl dieser Stadt geht allmählich zurück.",
+     "it": "La popolazione di questa città diminuisce a poco a poco.",
+     "ru": "Население этого города понемногу сокращается.",
+     "pl": "Liczba mieszkańców tego miasta stopniowo maleje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.mokugekisuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "目撃する",
+   "ruby": "目撃[もくげき]する",
+   "fr": "être témoin (de), voir de ses yeux",
+   "en": "to witness, to see with one's own eyes",
+   "es": "presenciar, ver con los propios ojos",
+   "de": "Zeuge sein (von), mit eigenen Augen sehen",
+   "it": "essere testimone (di), vedere con i propri occhi",
+   "ru": "быть свидетелем, видеть своими глазами",
+   "pl": "być naocznym świadkiem, widzieć na własne oczy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "事故を目撃した人は警察に連絡してください。",
+     "ruby": "事故[じこ]を目撃[もくげき]した人[ひと]は警察[けいさつ]に連絡[れんらく]してください。",
+     "fr": "Que les témoins de l'accident préviennent la police.",
+     "en": "Anyone who witnessed the accident, please contact the police.",
+     "es": "Quienes presenciaron el accidente, por favor avisen a la policía.",
+     "de": "Wer den Unfall beobachtet hat, möge sich bitte bei der Polizei melden.",
+     "it": "Chi ha assistito all'incidente avvisi la polizia.",
+     "ru": "Тех, кто видел аварию, просим сообщить в полицию.",
+     "pl": "Osoby, które były świadkami wypadku, proszone są o kontakt z policją."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.higaisha",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "被害者",
+   "ruby": "被害者[ひがいしゃ]",
+   "fr": "victime",
+   "en": "victim",
+   "es": "víctima",
+   "de": "Opfer, Geschädigter",
+   "it": "vittima",
+   "ru": "пострадавший, жертва",
+   "pl": "ofiara",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "被害者の家族は犯人を許せないと話しています。",
+     "ruby": "被害者[ひがいしゃ]の家族[かぞく]は犯人[はんにん]を許[ゆる]せないと話[はな]しています。",
+     "fr": "La famille de la victime dit qu'elle ne peut pas pardonner au coupable.",
+     "en": "The victim's family says they cannot forgive the culprit.",
+     "es": "La familia de la víctima dice que no puede perdonar al culpable.",
+     "de": "Die Familie des Opfers sagt, sie könne dem Täter nicht verzeihen.",
+     "it": "La famiglia della vittima dice di non poter perdonare il colpevole.",
+     "ru": "Семья пострадавшего говорит, что не может простить преступника.",
+     "pl": "Rodzina ofiary mówi, że nie potrafi wybaczyć sprawcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.yougisha",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "容疑者",
+   "ruby": "容疑者[ようぎしゃ]",
+   "fr": "suspect",
+   "en": "suspect",
+   "es": "sospechoso",
+   "de": "Verdächtiger",
+   "it": "sospettato",
+   "ru": "подозреваемый",
+   "pl": "podejrzany",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "容疑者は事件への関係を否定しています。",
+     "ruby": "容疑者[ようぎしゃ]は事件[じけん]への関係[かんけい]を否定[ひてい]しています。",
+     "fr": "Le suspect nie toute implication dans l'affaire.",
+     "en": "The suspect denies any involvement in the case.",
+     "es": "El sospechoso niega toda relación con el caso.",
+     "de": "Der Verdächtige bestreitet jede Beteiligung an der Tat.",
+     "it": "Il sospettato nega ogni coinvolgimento nel caso.",
+     "ru": "Подозреваемый отрицает свою причастность к делу.",
+     "pl": "Podejrzany zaprzecza, że ma związek ze sprawą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.kyuujosuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "救助する",
+   "ruby": "救助[きゅうじょ]する",
+   "fr": "secourir, sauver",
+   "en": "to rescue, to save",
+   "es": "rescatar, salvar",
+   "de": "retten, bergen",
+   "it": "soccorrere, salvare",
+   "ru": "спасать",
+   "pl": "ratować, ocalić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "消防士は川に落ちた子どもを救助しました。",
+     "ruby": "消防士[しょうぼうし]は川[かわ]に落[お]ちた子[こ]どもを救助[きゅうじょ]しました。",
+     "fr": "Le pompier a sauvé l'enfant tombé dans la rivière.",
+     "en": "The firefighter rescued the child who had fallen into the river.",
+     "es": "El bombero rescató al niño que cayó al río.",
+     "de": "Der Feuerwehrmann hat das in den Fluss gefallene Kind gerettet.",
+     "it": "Il pompiere ha salvato il bambino caduto nel fiume.",
+     "ru": "Пожарный спас ребёнка, упавшего в реку.",
+     "pl": "Strażak uratował dziecko, które wpadło do rzeki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.kasai",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "火災",
+   "ruby": "火災[かさい]",
+   "fr": "incendie (sinistre)",
+   "en": "fire (disaster)",
+   "es": "incendio (siniestro)",
+   "de": "Brand (Schadenfeuer)",
+   "it": "incendio (sinistro)",
+   "ru": "пожар (бедствие)",
+   "pl": "pożar (katastrofa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "古いビルで火災が起きました。",
+     "ruby": "古[ふる]いビルで火災[かさい]が起[お]きました。",
+     "fr": "Un incendie s'est déclaré dans un vieil immeuble.",
+     "en": "A fire broke out in an old building.",
+     "es": "Se declaró un incendio en un edificio viejo.",
+     "de": "In einem alten Gebäude ist ein Brand ausgebrochen.",
+     "it": "In un vecchio edificio è scoppiato un incendio.",
+     "ru": "В старом здании произошёл пожар.",
+     "pl": "W starym budynku wybuchł pożar."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.shoubou",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "消防",
+   "ruby": "消防[しょうぼう]",
+   "fr": "pompiers, lutte contre l'incendie",
+   "en": "fire department, firefighting",
+   "es": "bomberos, lucha contra incendios",
+   "de": "Feuerwehr, Brandbekämpfung",
+   "it": "vigili del fuoco, antincendio",
+   "ru": "пожарная охрана, тушение пожаров",
+   "pl": "straż pożarna, gaszenie pożarów",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "火事のときは、すぐに消防に電話してください。",
+     "ruby": "火事[かじ]のときは、すぐに消防[しょうぼう]に電話[でんわ]してください。",
+     "fr": "En cas d'incendie, appelez tout de suite les pompiers.",
+     "en": "In case of fire, call the fire department right away.",
+     "es": "En caso de incendio, llame enseguida a los bomberos.",
+     "de": "Rufen Sie im Brandfall sofort die Feuerwehr an.",
+     "it": "In caso di incendio, chiami subito i vigili del fuoco.",
+     "ru": "При пожаре сразу же звоните в пожарную службу.",
+     "pl": "W razie pożaru proszę natychmiast zadzwonić po straż pożarną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.hisaichi",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "被災地",
+   "ruby": "被災地[ひさいち]",
+   "fr": "zone sinistrée",
+   "en": "disaster area",
+   "es": "zona siniestrada",
+   "de": "Katastrophengebiet",
+   "it": "zona colpita da un disastro",
+   "ru": "пострадавший район",
+   "pl": "obszar dotknięty katastrofą",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "被災地では、まだ多くの人が不便な生活をしています。",
+     "ruby": "被災地[ひさいち]では、まだ多[おお]くの人[ひと]が不便[ふべん]な生活[せいかつ]をしています。",
+     "fr": "Dans la zone sinistrée, beaucoup de gens vivent encore dans des conditions difficiles.",
+     "en": "In the disaster area, many people are still living in difficult conditions.",
+     "es": "En la zona siniestrada, mucha gente sigue viviendo en condiciones difíciles.",
+     "de": "Im Katastrophengebiet leben noch viele Menschen unter schwierigen Bedingungen.",
+     "it": "Nella zona colpita dal disastro molte persone vivono ancora in condizioni difficili.",
+     "ru": "Во многих пострадавших районах люди до сих пор живут в тяжёлых условиях.",
+     "pl": "Na obszarze dotkniętym katastrofą wiele osób nadal żyje w trudnych warunkach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.chian",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "治安",
+   "ruby": "治安[ちあん]",
+   "fr": "sécurité publique",
+   "en": "public safety, public order",
+   "es": "seguridad pública",
+   "de": "öffentliche Sicherheit",
+   "it": "sicurezza pubblica",
+   "ru": "общественная безопасность, правопорядок",
+   "pl": "bezpieczeństwo publiczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本は治安がいいので、夜でも歩けます。",
+     "ruby": "日本[にほん]は治安[ちあん]がいいので、夜[よる]でも歩[ある]けます。",
+     "fr": "Le Japon est sûr, donc on peut se promener même la nuit.",
+     "en": "Japan is safe, so you can walk around even at night.",
+     "es": "Japón es seguro, así que se puede pasear incluso de noche.",
+     "de": "Japan ist sicher, daher kann man auch nachts spazieren gehen.",
+     "it": "Il Giappone è sicuro, quindi si può passeggiare anche di notte.",
+     "ru": "В Японии безопасно, поэтому можно гулять даже ночью.",
+     "pl": "W Japonii jest bezpiecznie, więc można spacerować nawet nocą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.ihan",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "違反",
+   "ruby": "違反[いはん]",
+   "fr": "infraction, violation",
+   "en": "violation, breach",
+   "es": "infracción, violación",
+   "de": "Verstoß, Übertretung",
+   "it": "infrazione, violazione",
+   "ru": "нарушение",
+   "pl": "naruszenie, wykroczenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ルール違反をすると、罰金を払わなければなりません。",
+     "ruby": "ルール違反[いはん]をすると、罰金[ばっきん]を払[はら]わなければなりません。",
+     "fr": "Si on enfreint le règlement, il faut payer une amende.",
+     "en": "If you break the rules, you have to pay a fine.",
+     "es": "Si se infringe la norma, hay que pagar una multa.",
+     "de": "Wenn man gegen die Regeln verstößt, muss man eine Geldstrafe zahlen.",
+     "it": "Se si infrange il regolamento, bisogna pagare una multa.",
+     "ru": "За нарушение правил нужно платить штраф.",
+     "pl": "Za naruszenie przepisów trzeba zapłacić grzywnę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.masukomi",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "マスコミ",
+   "fr": "médias de masse, presse",
+   "en": "mass media, the press",
+   "es": "medios de comunicación, prensa",
+   "de": "Massenmedien, Presse",
+   "it": "mass media, stampa",
+   "ru": "СМИ, пресса",
+   "pl": "media masowe, prasa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "マスコミは毎日この事件を取り上げています。",
+     "ruby": "マスコミは毎日[まいにち]この事件[じけん]を取[と]り上[あ]げています。",
+     "fr": "Les médias traitent cette affaire tous les jours.",
+     "en": "The media cover this case every day.",
+     "es": "Los medios tratan este caso todos los días.",
+     "de": "Die Medien berichten jeden Tag über diesen Fall.",
+     "it": "I media si occupano di questo caso ogni giorno.",
+     "ru": "СМИ каждый день освещают это дело.",
+     "pl": "Media codziennie poruszają tę sprawę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.tsuuhousuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "通報する",
+   "ruby": "通報[つうほう]する",
+   "fr": "alerter (police, pompiers)",
+   "en": "to report (to police, fire department)",
+   "es": "dar el aviso (a la policía, a los bomberos)",
+   "de": "melden (Polizei, Feuerwehr)",
+   "it": "segnalare (alla polizia, ai vigili del fuoco)",
+   "ru": "сообщать (в полицию, пожарным)",
+   "pl": "zgłosić (policji, straży pożarnej)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "怪しい人を見たので、警察に通報しました。",
+     "ruby": "怪[あや]しい人[ひと]を見[み]たので、警察[けいさつ]に通報[つうほう]しました。",
+     "fr": "J'ai vu une personne suspecte, alors j'ai alerté la police.",
+     "en": "I saw a suspicious person, so I reported it to the police.",
+     "es": "Vi a una persona sospechosa, así que avisé a la policía.",
+     "de": "Ich habe eine verdächtige Person gesehen und deshalb die Polizei gerufen.",
+     "it": "Ho visto una persona sospetta, così ho avvisato la polizia.",
+     "ru": "Я увидел подозрительного человека и сообщил в полицию.",
+     "pl": "Zobaczyłem podejrzaną osobę, więc zgłosiłem to policji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.sagi",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "詐欺",
+   "ruby": "詐欺[さぎ]",
+   "fr": "escroquerie",
+   "en": "fraud, scam",
+   "es": "estafa",
+   "de": "Betrug",
+   "it": "truffa",
+   "ru": "мошенничество",
+   "pl": "oszustwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お年寄りをねらった電話詐欺が増えています。",
+     "ruby": "お年寄[としよ]りをねらった電話[でんわ]詐欺[さぎ]が増[ふ]えています。",
+     "fr": "Les escroqueries par téléphone ciblant les personnes âgées augmentent.",
+     "en": "Phone scams targeting the elderly are increasing.",
+     "es": "Aumentan las estafas telefónicas dirigidas a personas mayores.",
+     "de": "Telefonbetrug, der es auf ältere Menschen abgesehen hat, nimmt zu.",
+     "it": "Aumentano le truffe telefoniche rivolte agli anziani.",
+     "ru": "Растёт число телефонных мошенничеств, нацеленных на пожилых людей.",
+     "pl": "Przybywa oszustw telefonicznych wymierzonych w osoby starsze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.sedai",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "世代",
+   "ruby": "世代[せだい]",
+   "fr": "génération",
+   "en": "generation",
+   "es": "generación",
+   "de": "Generation",
+   "it": "generazione",
+   "ru": "поколение",
+   "pl": "pokolenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "世代によって、考え方はだいぶ違います。",
+     "ruby": "世代[せだい]によって、考[かんが]え方[かた]はだいぶ違[ちが]います。",
+     "fr": "La façon de penser varie beaucoup selon les générations.",
+     "en": "The way of thinking differs a lot from one generation to another.",
+     "es": "La forma de pensar varía mucho según la generación.",
+     "de": "Die Denkweise unterscheidet sich je nach Generation beträchtlich.",
+     "it": "Il modo di pensare varia molto da una generazione all'altra.",
+     "ru": "Образ мыслей сильно различается у разных поколений.",
+     "pl": "Sposób myślenia bardzo się różni w zależności od pokolenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.keikokusuru",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "警告する",
+   "ruby": "警告[けいこく]する",
+   "fr": "avertir, mettre en garde",
+   "en": "to warn, to caution",
+   "es": "advertir, prevenir",
+   "de": "warnen, verwarnen",
+   "it": "avvertire, mettere in guardia",
+   "ru": "предупреждать, предостерегать",
+   "pl": "ostrzegać, przestrzegać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "専門家は、大雨に注意するよう警告しました。",
+     "ruby": "専門家[せんもんか]は、大雨[おおあめ]に注意[ちゅうい]するよう警告[けいこく]しました。",
+     "fr": "Les experts ont mis en garde contre les fortes pluies.",
+     "en": "Experts warned people to be careful about heavy rain.",
+     "es": "Los expertos advirtieron de las fuertes lluvias.",
+     "de": "Die Experten haben vor Starkregen gewarnt.",
+     "it": "Gli esperti hanno messo in guardia contro le forti piogge.",
+     "ru": "Эксперты предупредили о необходимости быть осторожными из-за сильных дождей.",
+     "pl": "Eksperci ostrzegli przed ulewnymi deszczami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.kinkyuu",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "緊急",
+   "ruby": "緊急[きんきゅう]",
+   "fr": "urgence",
+   "en": "emergency",
+   "es": "urgencia",
+   "de": "Notfall, Dringlichkeit",
+   "it": "emergenza",
+   "ru": "чрезвычайная ситуация, срочность",
+   "pl": "nagły wypadek, pilna potrzeba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "緊急の場合は、このボタンを押してください。",
+     "ruby": "緊急[きんきゅう]の場合[ばあい]は、このボタンを押[お]してください。",
+     "fr": "En cas d'urgence, appuyez sur ce bouton.",
+     "en": "In an emergency, press this button.",
+     "es": "En caso de urgencia, pulse este botón.",
+     "de": "Drücken Sie im Notfall diesen Knopf.",
+     "it": "In caso di emergenza, prema questo pulsante.",
+     "ru": "В случае чрезвычайной ситуации нажмите эту кнопку.",
+     "pl": "W razie nagłego wypadku proszę nacisnąć ten przycisk."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.actualites-et-societe.senmonka",
+   "level": "B1",
+   "tags": [
+    "theme:actualites-et-societe"
+   ],
+   "text": "専門家",
+   "ruby": "専門家[せんもんか]",
+   "fr": "expert, spécialiste",
+   "en": "expert, specialist",
+   "es": "experto, especialista",
+   "de": "Experte, Fachmann",
+   "it": "esperto, specialista",
+   "ru": "эксперт, специалист",
+   "pl": "ekspert, specjalista",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "テレビで、専門家が経済の話をしていました。",
+     "ruby": "テレビで、専門家[せんもんか]が経済[けいざい]の話[はなし]をしていました。",
+     "fr": "À la télévision, un expert parlait d'économie.",
+     "en": "On TV, an expert was talking about the economy.",
+     "es": "En la televisión, un experto hablaba de economía.",
+     "de": "Im Fernsehen sprach ein Experte über die Wirtschaft.",
+     "it": "In televisione un esperto parlava di economia.",
+     "ru": "По телевизору эксперт рассказывал об экономике.",
+     "pl": "W telewizji ekspert mówił o gospodarce."
+    }
+   ]
+  }
+ ]
 }

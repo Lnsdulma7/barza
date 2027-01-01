@@ -1,907 +1,1387 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.nombres-et-compteurs",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Nombres et compteurs",
-      "en": "Numbers and counters"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:nombres-et-compteurs"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.nombres-et-compteurs",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Nombres et compteurs",
+   "en": "Numbers and counters"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ichi",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一",
-      "ruby": "一[いち]",
-      "fr": "un",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "「一、二、三」と数えます。",
-          "ruby": "「一[いち]、二[に]、三[さん]」と数[かぞ]えます。",
-          "fr": "On compte « un, deux, trois »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ni",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "二",
-      "ruby": "二[に]",
-      "fr": "deux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "二と二で四です。",
-          "ruby": "二[に]と二[に]で四[よん]です。",
-          "fr": "Deux et deux font quatre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.san",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "三",
-      "ruby": "三[さん]",
-      "fr": "trois",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "三は私の好きな数字です。",
-          "ruby": "三[さん]は私[わたし]の好[す]きな数字[すうじ]です。",
-          "fr": "Trois est mon chiffre préféré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.yon",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "四",
-      "ruby": "四[よん]",
-      "fr": "quatre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "四は「し」とも読みます。",
-          "ruby": "四[よん]は「し」とも読[よ]みます。",
-          "fr": "Quatre se lit aussi « shi »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.go",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "五",
-      "ruby": "五[ご]",
-      "fr": "cinq",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "手には指が五本あります。",
-          "ruby": "手[て]には指[ゆび]が五[ご]本[ほん]あります。",
-          "fr": "Une main a cinq doigts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.roku",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "六",
-      "ruby": "六[ろく]",
-      "fr": "six",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "部屋の番号は六です。",
-          "ruby": "部屋[へや]の番号[ばんごう]は六[ろく]です。",
-          "fr": "Le numéro de la chambre est le six."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.nana",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "七",
-      "ruby": "七[なな]",
-      "fr": "sept",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "七は「しち」とも言います。",
-          "ruby": "七[なな]は「しち」とも言[い]います。",
-          "fr": "Sept se dit aussi « shichi »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.hachi",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "八",
-      "ruby": "八[はち]",
-      "fr": "huit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "八と八で十六です。",
-          "ruby": "八[はち]と八[はち]で十六[じゅうろく]です。",
-          "fr": "Huit et huit font seize."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.kyuu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "九",
-      "ruby": "九[きゅう]",
-      "fr": "neuf",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "九は「く」とも言います。",
-          "ruby": "九[きゅう]は「く」とも言[い]います。",
-          "fr": "Neuf se dit aussi « ku »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.juu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "十",
-      "ruby": "十[じゅう]",
-      "fr": "dix",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "十まで数えてください。",
-          "ruby": "十[じゅう]まで数[かぞ]えてください。",
-          "fr": "Comptez jusqu'à dix, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.zero",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "ゼロ",
-      "fr": "zéro",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "テストの点数はゼロでした。",
-          "ruby": "テストの点数[てんすう]はゼロでした。",
-          "fr": "Ma note au test était zéro."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.hyaku",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "百",
-      "ruby": "百[ひゃく]",
-      "fr": "cent",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "百まで数えます。",
-          "ruby": "百[ひゃく]まで数[かぞ]えます。",
-          "fr": "Je compte jusqu'à cent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.sen",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "千",
-      "ruby": "千[せん]",
-      "fr": "mille",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "ここから東京まで千キロぐらいです。",
-          "ruby": "ここから東京[とうきょう]まで千[せん]キロぐらいです。",
-          "fr": "D'ici à Tokyo, il y a environ mille kilomètres."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.man",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "万",
-      "ruby": "万[まん]",
-      "fr": "dix mille",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "この時計は三万円です。",
-          "ruby": "この時計[とけい]は三万[さんまん]円[えん]です。",
-          "fr": "Cette montre coûte trente mille yens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.hanbun",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "半分",
-      "ruby": "半分[はんぶん]",
-      "fr": "moitié",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ケーキを半分食べます。",
-          "ruby": "ケーキを半分[はんぶん]食[た]べます。",
-          "fr": "Je mange la moitié du gâteau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.hitotsu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一つ",
-      "ruby": "一[ひと]つ",
-      "fr": "un (objet), une pièce",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "りんごを一つください。",
-          "ruby": "りんごを一[ひと]つください。",
-          "fr": "Donnez-moi une pomme, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.futatsu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "二つ",
-      "ruby": "二[ふた]つ",
-      "fr": "deux (objets)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "ケーキを二つ買いました。",
-          "ruby": "ケーキを二[ふた]つ買[か]いました。",
-          "fr": "J'ai acheté deux gâteaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.mittsu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "三つ",
-      "ruby": "三[みっ]つ",
-      "fr": "trois (objets)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "みかんが三つあります。",
-          "ruby": "みかんが三[みっ]つあります。",
-          "fr": "Il y a trois mandarines."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.yottsu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "四つ",
-      "ruby": "四[よっ]つ",
-      "fr": "quatre (objets)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "卵が四つあります。",
-          "ruby": "卵[たまご]が四[よっ]つあります。",
-          "fr": "Il y a quatre œufs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.itsutsu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "五つ",
-      "ruby": "五[いつ]つ",
-      "fr": "cinq (objets)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "パンを五つ買いました。",
-          "ruby": "パンを五[いつ]つ買[か]いました。",
-          "fr": "J'ai acheté cinq pains."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ikutsu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "いくつ",
-      "fr": "combien (objets), quel âge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "りんごはいくつありますか。",
-          "fr": "Combien y a-t-il de pommes ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.futari",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "二人",
-      "ruby": "二人[ふたり]",
-      "fr": "deux personnes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "二人で食事します。",
-          "ruby": "二人[ふたり]で食事[しょくじ]します。",
-          "fr": "Nous mangeons à deux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.sannin",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "三人",
-      "ruby": "三人[さんにん]",
-      "fr": "trois personnes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "クラスに三人の留学生がいます。",
-          "ruby": "クラスに三人[さんにん]の留学生[りゅうがくせい]がいます。",
-          "fr": "Il y a trois étudiants étrangers dans la classe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.nannin",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "何人",
-      "ruby": "何人[なんにん]",
-      "fr": "combien de personnes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "クラスに何人いますか。",
-          "ruby": "クラスに何人[なんにん]いますか。",
-          "fr": "Combien de personnes y a-t-il dans la classe ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ichimai",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一枚",
-      "ruby": "一枚[いちまい]",
-      "fr": "une feuille, un billet (objet plat)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "切符を一枚ください。",
-          "ruby": "切符[きっぷ]を一枚[いちまい]ください。",
-          "fr": "Un billet, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ippon",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一本",
-      "ruby": "一本[いっぽん]",
-      "fr": "un objet long (stylo, bouteille)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "ペンを一本貸してください。",
-          "ruby": "ペンを一本[いっぽん]貸[か]してください。",
-          "fr": "Prêtez-moi un stylo, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ikko",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一個",
-      "ruby": "一個[いっこ]",
-      "fr": "une pièce (petit objet)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "りんごを一個食べます。",
-          "ruby": "りんごを一個[いっこ]食[た]べます。",
-          "fr": "Je mange une pomme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.issatsu",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一冊",
-      "ruby": "一冊[いっさつ]",
-      "fr": "un volume (livre, cahier)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "本を一冊買いました。",
-          "ruby": "本[ほん]を一冊[いっさつ]買[か]いました。",
-          "fr": "J'ai acheté un livre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ichidai",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一台",
-      "ruby": "一台[いちだい]",
-      "fr": "un véhicule ou appareil",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "車が一台あります。",
-          "ruby": "車[くるま]が一台[いちだい]あります。",
-          "fr": "Il y a une voiture."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ippiki",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一匹",
-      "ruby": "一匹[いっぴき]",
-      "fr": "un petit animal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "猫が一匹います。",
-          "ruby": "猫[ねこ]が一匹[いっぴき]います。",
-          "fr": "Il y a un chat."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ippai",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一杯",
-      "ruby": "一杯[いっぱい]",
-      "fr": "un verre, une tasse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "コーヒーを一杯飲みます。",
-          "ruby": "コーヒーを一杯[いっぱい]飲[の]みます。",
-          "fr": "Je bois une tasse de café."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ikkai",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一回",
-      "ruby": "一回[いっかい]",
-      "fr": "une fois",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "週に一回日本語を勉強します。",
-          "ruby": "週[しゅう]に一回[いっかい]日本語[にほんご]を勉強[べんきょう]します。",
-          "fr": "J'étudie le japonais une fois par semaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.hyakuen",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "百円",
-      "ruby": "百円[ひゃくえん]",
-      "fr": "cent yens",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "このりんごは百円です。",
-          "ruby": "このりんごは百円[ひゃくえん]です。",
-          "fr": "Cette pomme coûte cent yens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.sangai",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "三階",
-      "ruby": "三階[さんがい]",
-      "fr": "3e niveau (2e étage en France)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "トイレは三階です。",
-          "ruby": "トイレは三階[さんがい]です。",
-          "fr": "Les toilettes sont au troisième niveau (2e étage en France)."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.hatachi",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "二十歳",
-      "ruby": "二十歳[はたち]",
-      "fr": "vingt ans (âge)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "兄は二十歳です。",
-          "ruby": "兄[あに]は二十歳[はたち]です。",
-          "fr": "Mon grand frère a vingt ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.nansai",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "何歳",
-      "ruby": "何歳[なんさい]",
-      "fr": "quel âge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "お子さんは何歳ですか。",
-          "ruby": "お子[こ]さんは何歳[なんさい]ですか。",
-          "fr": "Quel âge a votre enfant ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.suuji",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "数字",
-      "ruby": "数字[すうじ]",
-      "fr": "chiffre, nombre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この数字を読んでください。",
-          "ruby": "この数字[すうじ]を読[よ]んでください。",
-          "fr": "Lisez ce chiffre, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.bangou",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "番号",
-      "ruby": "番号[ばんごう]",
-      "fr": "numéro",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電話番号を教えてください。",
-          "ruby": "電話[でんわ]番号[ばんごう]を教[おし]えてください。",
-          "fr": "Donnez-moi votre numéro de téléphone, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.ichiban",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "一番",
-      "ruby": "一番[いちばん]",
-      "fr": "numéro un ; le plus, le meilleur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私は日本料理が一番好きです。",
-          "ruby": "私[わたし]は日本[にほん]料理[りょうり]が一番[いちばん]好[す]きです。",
-          "fr": "J'aime la cuisine japonaise par-dessus tout."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nombres-et-compteurs.nangai",
-      "level": "A1",
-      "tags": [
-        "theme:nombres-et-compteurs"
-      ],
-      "text": "何階",
-      "ruby": "何階[なんがい]",
-      "fr": "quel étage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "numéral",
-      "examples": [
-        {
-          "text": "レストランは何階ですか。",
-          "ruby": "レストランは何階[なんがい]ですか。",
-          "fr": "À quel étage est le restaurant ?"
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:nombres-et-compteurs"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ichi",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一",
+   "ruby": "一[いち]",
+   "fr": "un",
+   "en": "one",
+   "es": "uno",
+   "de": "eins",
+   "it": "uno",
+   "ru": "один",
+   "pl": "jeden",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "「一、二、三」と数えます。",
+     "ruby": "「一[いち]、二[に]、三[さん]」と数[かぞ]えます。",
+     "fr": "On compte « un, deux, trois ».",
+     "en": "We count “one, two, three”.",
+     "es": "Se cuenta «uno, dos, tres».",
+     "de": "Man zählt „eins, zwei, drei“.",
+     "it": "Si conta «uno, due, tre».",
+     "ru": "Считают: «раз, два, три».",
+     "pl": "Liczymy „jeden, dwa, trzy”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ni",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "二",
+   "ruby": "二[に]",
+   "fr": "deux",
+   "en": "two",
+   "es": "dos",
+   "de": "zwei",
+   "it": "due",
+   "ru": "два",
+   "pl": "dwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "二と二で四です。",
+     "ruby": "二[に]と二[に]で四[よん]です。",
+     "fr": "Deux et deux font quatre.",
+     "en": "Two and two make four.",
+     "es": "Dos y dos son cuatro.",
+     "de": "Zwei und zwei ist vier.",
+     "it": "Due più due fa quattro.",
+     "ru": "Два и два — четыре.",
+     "pl": "Dwa i dwa to cztery."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.san",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "三",
+   "ruby": "三[さん]",
+   "fr": "trois",
+   "en": "three",
+   "es": "tres",
+   "de": "drei",
+   "it": "tre",
+   "ru": "три",
+   "pl": "trzy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "三は私の好きな数字です。",
+     "ruby": "三[さん]は私[わたし]の好[す]きな数字[すうじ]です。",
+     "fr": "Trois est mon chiffre préféré.",
+     "en": "Three is my favorite number.",
+     "es": "El tres es mi número favorito.",
+     "de": "Drei ist meine Lieblingszahl.",
+     "it": "Il tre è il mio numero preferito.",
+     "ru": "Три — моя любимая цифра.",
+     "pl": "Trzy to moja ulubiona cyfra."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.yon",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "四",
+   "ruby": "四[よん]",
+   "fr": "quatre",
+   "en": "four",
+   "es": "cuatro",
+   "de": "vier",
+   "it": "quattro",
+   "ru": "четыре",
+   "pl": "cztery",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "四は「し」とも読みます。",
+     "ruby": "四[よん]は「し」とも読[よ]みます。",
+     "fr": "Quatre se lit aussi « shi ».",
+     "en": "Four can also be read “shi”.",
+     "es": "El cuatro también se lee «shi».",
+     "de": "Vier liest man auch „shi“.",
+     "it": "Il quattro si legge anche «shi».",
+     "ru": "Четыре читается также «shi».",
+     "pl": "Cztery czyta się też „shi”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.go",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "五",
+   "ruby": "五[ご]",
+   "fr": "cinq",
+   "en": "five",
+   "es": "cinco",
+   "de": "fünf",
+   "it": "cinque",
+   "ru": "пять",
+   "pl": "pięć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "手には指が五本あります。",
+     "ruby": "手[て]には指[ゆび]が五[ご]本[ほん]あります。",
+     "fr": "Une main a cinq doigts.",
+     "en": "A hand has five fingers.",
+     "es": "Una mano tiene cinco dedos.",
+     "de": "Eine Hand hat fünf Finger.",
+     "it": "Una mano ha cinque dita.",
+     "ru": "На руке пять пальцев.",
+     "pl": "Dłoń ma pięć palców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.roku",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "六",
+   "ruby": "六[ろく]",
+   "fr": "six",
+   "en": "six",
+   "es": "seis",
+   "de": "sechs",
+   "it": "sei",
+   "ru": "шесть",
+   "pl": "sześć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "部屋の番号は六です。",
+     "ruby": "部屋[へや]の番号[ばんごう]は六[ろく]です。",
+     "fr": "Le numéro de la chambre est le six.",
+     "en": "The room number is six.",
+     "es": "El número de la habitación es el seis.",
+     "de": "Die Zimmernummer ist sechs.",
+     "it": "Il numero della camera è il sei.",
+     "ru": "Номер комнаты — шесть.",
+     "pl": "Numer pokoju to sześć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.nana",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "七",
+   "ruby": "七[なな]",
+   "fr": "sept",
+   "en": "seven",
+   "es": "siete",
+   "de": "sieben",
+   "it": "sette",
+   "ru": "семь",
+   "pl": "siedem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "七は「しち」とも言います。",
+     "ruby": "七[なな]は「しち」とも言[い]います。",
+     "fr": "Sept se dit aussi « shichi ».",
+     "en": "Seven can also be said “shichi”.",
+     "es": "El siete también se dice «shichi».",
+     "de": "Sieben sagt man auch „shichi“.",
+     "it": "Il sette si dice anche «shichi».",
+     "ru": "Семь называют также «shichi».",
+     "pl": "Siedem mówi się też „shichi”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.hachi",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "八",
+   "ruby": "八[はち]",
+   "fr": "huit",
+   "en": "eight",
+   "es": "ocho",
+   "de": "acht",
+   "it": "otto",
+   "ru": "восемь",
+   "pl": "osiem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "八と八で十六です。",
+     "ruby": "八[はち]と八[はち]で十六[じゅうろく]です。",
+     "fr": "Huit et huit font seize.",
+     "en": "Eight and eight make sixteen.",
+     "es": "Ocho y ocho son dieciséis.",
+     "de": "Acht und acht ist sechzehn.",
+     "it": "Otto più otto fa sedici.",
+     "ru": "Восемь и восемь — шестнадцать.",
+     "pl": "Osiem i osiem to szesnaście."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.kyuu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "九",
+   "ruby": "九[きゅう]",
+   "fr": "neuf",
+   "en": "nine",
+   "es": "nueve",
+   "de": "neun",
+   "it": "nove",
+   "ru": "девять",
+   "pl": "dziewięć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "九は「く」とも言います。",
+     "ruby": "九[きゅう]は「く」とも言[い]います。",
+     "fr": "Neuf se dit aussi « ku ».",
+     "en": "Nine can also be said “ku”.",
+     "es": "El nueve también se dice «ku».",
+     "de": "Neun sagt man auch „ku“.",
+     "it": "Il nove si dice anche «ku».",
+     "ru": "Девять называют также «ku».",
+     "pl": "Dziewięć mówi się też „ku”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.juu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "十",
+   "ruby": "十[じゅう]",
+   "fr": "dix",
+   "en": "ten",
+   "es": "diez",
+   "de": "zehn",
+   "it": "dieci",
+   "ru": "десять",
+   "pl": "dziesięć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "十まで数えてください。",
+     "ruby": "十[じゅう]まで数[かぞ]えてください。",
+     "fr": "Comptez jusqu'à dix, s'il vous plaît.",
+     "en": "Please count up to ten.",
+     "es": "Cuente hasta diez, por favor.",
+     "de": "Zählen Sie bitte bis zehn.",
+     "it": "Conti fino a dieci, per favore.",
+     "ru": "Сосчитайте до десяти, пожалуйста.",
+     "pl": "Proszę policzyć do dziesięciu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.zero",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "ゼロ",
+   "fr": "zéro",
+   "en": "zero",
+   "es": "cero",
+   "de": "null",
+   "it": "zero",
+   "ru": "ноль",
+   "pl": "zero",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "テストの点数はゼロでした。",
+     "ruby": "テストの点数[てんすう]はゼロでした。",
+     "fr": "Ma note au test était zéro.",
+     "en": "My test score was zero.",
+     "es": "Mi nota en el examen fue cero.",
+     "de": "Meine Punktzahl im Test war null.",
+     "it": "Al test ho preso zero.",
+     "ru": "Мой балл за тест был нулевым.",
+     "pl": "Z testu dostałem zero punktów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.hyaku",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "百",
+   "ruby": "百[ひゃく]",
+   "fr": "cent",
+   "en": "hundred",
+   "es": "cien",
+   "de": "hundert",
+   "it": "cento",
+   "ru": "сто",
+   "pl": "sto",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "百まで数えます。",
+     "ruby": "百[ひゃく]まで数[かぞ]えます。",
+     "fr": "Je compte jusqu'à cent.",
+     "en": "I count up to a hundred.",
+     "es": "Cuento hasta cien.",
+     "de": "Ich zähle bis hundert.",
+     "it": "Conto fino a cento.",
+     "ru": "Я считаю до ста.",
+     "pl": "Liczę do stu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.sen",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "千",
+   "ruby": "千[せん]",
+   "fr": "mille",
+   "en": "thousand",
+   "es": "mil",
+   "de": "tausend",
+   "it": "mille",
+   "ru": "тысяча",
+   "pl": "tysiąc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "ここから東京まで千キロぐらいです。",
+     "ruby": "ここから東京[とうきょう]まで千[せん]キロぐらいです。",
+     "fr": "D'ici à Tokyo, il y a environ mille kilomètres.",
+     "en": "From here to Tokyo, it is about a thousand kilometers.",
+     "es": "De aquí a Tokio hay unos mil kilómetros.",
+     "de": "Von hier bis Tokyo sind es etwa tausend Kilometer.",
+     "it": "Da qui a Tokyo ci sono circa mille chilometri.",
+     "ru": "Отсюда до Токио около тысячи километров.",
+     "pl": "Stąd do Tokio jest około tysiąca kilometrów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.man",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "万",
+   "ruby": "万[まん]",
+   "fr": "dix mille",
+   "en": "ten thousand",
+   "es": "diez mil",
+   "de": "zehntausend",
+   "it": "diecimila",
+   "ru": "десять тысяч",
+   "pl": "dziesięć tysięcy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "この時計は三万円です。",
+     "ruby": "この時計[とけい]は三万[さんまん]円[えん]です。",
+     "fr": "Cette montre coûte trente mille yens.",
+     "en": "This watch costs thirty thousand yen.",
+     "es": "Este reloj cuesta treinta mil yenes.",
+     "de": "Diese Uhr kostet dreißigtausend Yen.",
+     "it": "Questo orologio costa trentamila yen.",
+     "ru": "Эти часы стоят тридцать тысяч иен.",
+     "pl": "Ten zegarek kosztuje trzydzieści tysięcy jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.hanbun",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "半分",
+   "ruby": "半分[はんぶん]",
+   "fr": "moitié",
+   "en": "half",
+   "es": "mitad",
+   "de": "Hälfte",
+   "it": "metà",
+   "ru": "половина",
+   "pl": "połowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ケーキを半分食べます。",
+     "ruby": "ケーキを半分[はんぶん]食[た]べます。",
+     "fr": "Je mange la moitié du gâteau.",
+     "en": "I eat half of the cake.",
+     "es": "Me como la mitad del pastel.",
+     "de": "Ich esse die Hälfte des Kuchens.",
+     "it": "Mangio metà della torta.",
+     "ru": "Я съедаю половину торта.",
+     "pl": "Zjadam połowę ciasta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.hitotsu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一つ",
+   "ruby": "一[ひと]つ",
+   "fr": "un (objet), une pièce",
+   "en": "one (object), one piece",
+   "es": "uno (objeto), una pieza",
+   "de": "eins (Gegenstand), ein Stück",
+   "it": "uno (oggetto), un pezzo",
+   "ru": "один (предмет), одна штука",
+   "pl": "jeden (przedmiot), jedna sztuka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "りんごを一つください。",
+     "ruby": "りんごを一[ひと]つください。",
+     "fr": "Donnez-moi une pomme, s'il vous plaît.",
+     "en": "One apple, please.",
+     "es": "Deme una manzana, por favor.",
+     "de": "Geben Sie mir bitte einen Apfel.",
+     "it": "Mi dia una mela, per favore.",
+     "ru": "Дайте мне одно яблоко, пожалуйста.",
+     "pl": "Poproszę jedno jabłko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.futatsu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "二つ",
+   "ruby": "二[ふた]つ",
+   "fr": "deux (objets)",
+   "en": "two (objects)",
+   "es": "dos (objetos)",
+   "de": "zwei (Gegenstände)",
+   "it": "due (oggetti)",
+   "ru": "два (предмета)",
+   "pl": "dwa (przedmioty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "ケーキを二つ買いました。",
+     "ruby": "ケーキを二[ふた]つ買[か]いました。",
+     "fr": "J'ai acheté deux gâteaux.",
+     "en": "I bought two cakes.",
+     "es": "Compré dos pasteles.",
+     "de": "Ich habe zwei Kuchen gekauft.",
+     "it": "Ho comprato due torte.",
+     "ru": "Я купил два торта.",
+     "pl": "Kupiłem dwa ciastka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.mittsu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "三つ",
+   "ruby": "三[みっ]つ",
+   "fr": "trois (objets)",
+   "en": "three (objects)",
+   "es": "tres (objetos)",
+   "de": "drei (Gegenstände)",
+   "it": "tre (oggetti)",
+   "ru": "три (предмета)",
+   "pl": "trzy (przedmioty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "みかんが三つあります。",
+     "ruby": "みかんが三[みっ]つあります。",
+     "fr": "Il y a trois mandarines.",
+     "en": "There are three mandarin oranges.",
+     "es": "Hay tres mandarinas.",
+     "de": "Da sind drei Mandarinen.",
+     "it": "Ci sono tre mandarini.",
+     "ru": "Там три мандарина.",
+     "pl": "Są trzy mandarynki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.yottsu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "四つ",
+   "ruby": "四[よっ]つ",
+   "fr": "quatre (objets)",
+   "en": "four (objects)",
+   "es": "cuatro (objetos)",
+   "de": "vier (Gegenstände)",
+   "it": "quattro (oggetti)",
+   "ru": "четыре (предмета)",
+   "pl": "cztery (przedmioty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "卵が四つあります。",
+     "ruby": "卵[たまご]が四[よっ]つあります。",
+     "fr": "Il y a quatre œufs.",
+     "en": "There are four eggs.",
+     "es": "Hay cuatro huevos.",
+     "de": "Da sind vier Eier.",
+     "it": "Ci sono quattro uova.",
+     "ru": "Там четыре яйца.",
+     "pl": "Są cztery jajka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.itsutsu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "五つ",
+   "ruby": "五[いつ]つ",
+   "fr": "cinq (objets)",
+   "en": "five (objects)",
+   "es": "cinco (objetos)",
+   "de": "fünf (Gegenstände)",
+   "it": "cinque (oggetti)",
+   "ru": "пять (предметов)",
+   "pl": "pięć (przedmiotów)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "パンを五つ買いました。",
+     "ruby": "パンを五[いつ]つ買[か]いました。",
+     "fr": "J'ai acheté cinq pains.",
+     "en": "I bought five loaves of bread.",
+     "es": "Compré cinco panes.",
+     "de": "Ich habe fünf Brote gekauft.",
+     "it": "Ho comprato cinque pani.",
+     "ru": "Я купил пять булочек.",
+     "pl": "Kupiłem pięć bułek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ikutsu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "いくつ",
+   "fr": "combien (objets), quel âge",
+   "en": "how many (objects), how old",
+   "es": "cuántos (objetos), qué edad",
+   "de": "wie viele (Gegenstände), wie alt",
+   "it": "quanti (oggetti), quanti anni",
+   "ru": "сколько (предметов), сколько лет",
+   "pl": "ile (przedmiotów), ile lat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "りんごはいくつありますか。",
+     "fr": "Combien y a-t-il de pommes ?",
+     "en": "How many apples are there?",
+     "es": "¿Cuántas manzanas hay?",
+     "de": "Wie viele Äpfel gibt es?",
+     "it": "Quante mele ci sono?",
+     "ru": "Сколько там яблок?",
+     "pl": "Ile jest jabłek?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.futari",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "二人",
+   "ruby": "二人[ふたり]",
+   "fr": "deux personnes",
+   "en": "two people",
+   "es": "dos personas",
+   "de": "zwei Personen",
+   "it": "due persone",
+   "ru": "два человека",
+   "pl": "dwie osoby",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "二人で食事します。",
+     "ruby": "二人[ふたり]で食事[しょくじ]します。",
+     "fr": "Nous mangeons à deux.",
+     "en": "The two of us eat together.",
+     "es": "Comemos los dos juntos.",
+     "de": "Wir essen zu zweit.",
+     "it": "Mangiamo in due.",
+     "ru": "Мы едим вдвоём.",
+     "pl": "Jemy we dwoje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.sannin",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "三人",
+   "ruby": "三人[さんにん]",
+   "fr": "trois personnes",
+   "en": "three people",
+   "es": "tres personas",
+   "de": "drei Personen",
+   "it": "tre persone",
+   "ru": "три человека",
+   "pl": "trzy osoby",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "クラスに三人の留学生がいます。",
+     "ruby": "クラスに三人[さんにん]の留学生[りゅうがくせい]がいます。",
+     "fr": "Il y a trois étudiants étrangers dans la classe.",
+     "en": "There are three international students in the class.",
+     "es": "Hay tres estudiantes extranjeros en la clase.",
+     "de": "In der Klasse sind drei ausländische Studenten.",
+     "it": "Nella classe ci sono tre studenti stranieri.",
+     "ru": "В классе три иностранных студента.",
+     "pl": "W klasie jest troje studentów zagranicznych."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.nannin",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "何人",
+   "ruby": "何人[なんにん]",
+   "fr": "combien de personnes",
+   "en": "how many people",
+   "es": "cuántas personas",
+   "de": "wie viele Personen",
+   "it": "quante persone",
+   "ru": "сколько человек",
+   "pl": "ile osób",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "クラスに何人いますか。",
+     "ruby": "クラスに何人[なんにん]いますか。",
+     "fr": "Combien de personnes y a-t-il dans la classe ?",
+     "en": "How many people are in the class?",
+     "es": "¿Cuántas personas hay en la clase?",
+     "de": "Wie viele Personen sind in der Klasse?",
+     "it": "Quante persone ci sono nella classe?",
+     "ru": "Сколько человек в классе?",
+     "pl": "Ile osób jest w klasie?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ichimai",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一枚",
+   "ruby": "一枚[いちまい]",
+   "fr": "une feuille, un billet (objet plat)",
+   "en": "one sheet, one ticket (flat object)",
+   "es": "una hoja, un billete (objeto plano)",
+   "de": "ein Blatt, eine Fahrkarte (flacher Gegenstand)",
+   "it": "un foglio, un biglietto (oggetto piatto)",
+   "ru": "один лист, один билет (плоский предмет)",
+   "pl": "jedna kartka, jeden bilet (przedmiot płaski)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "切符を一枚ください。",
+     "ruby": "切符[きっぷ]を一枚[いちまい]ください。",
+     "fr": "Un billet, s'il vous plaît.",
+     "en": "One ticket, please.",
+     "es": "Un billete, por favor.",
+     "de": "Eine Fahrkarte, bitte.",
+     "it": "Un biglietto, per favore.",
+     "ru": "Один билет, пожалуйста.",
+     "pl": "Poproszę jeden bilet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ippon",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一本",
+   "ruby": "一本[いっぽん]",
+   "fr": "un objet long (stylo, bouteille)",
+   "en": "one long object (pen, bottle)",
+   "es": "un objeto largo (bolígrafo, botella)",
+   "de": "ein langer Gegenstand (Stift, Flasche)",
+   "it": "un oggetto lungo (penna, bottiglia)",
+   "ru": "один длинный предмет (ручка, бутылка)",
+   "pl": "jeden przedmiot długi (długopis, butelka)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "ペンを一本貸してください。",
+     "ruby": "ペンを一本[いっぽん]貸[か]してください。",
+     "fr": "Prêtez-moi un stylo, s'il vous plaît.",
+     "en": "Please lend me a pen.",
+     "es": "Présteme un bolígrafo, por favor.",
+     "de": "Leihen Sie mir bitte einen Stift.",
+     "it": "Mi presti una penna, per favore.",
+     "ru": "Одолжите мне ручку, пожалуйста.",
+     "pl": "Pożycz mi długopis."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ikko",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一個",
+   "ruby": "一個[いっこ]",
+   "fr": "une pièce (petit objet)",
+   "en": "one piece (small object)",
+   "es": "una pieza (objeto pequeño)",
+   "de": "ein Stück (kleiner Gegenstand)",
+   "it": "un pezzo (piccolo oggetto)",
+   "ru": "одна штука (небольшой предмет)",
+   "pl": "jedna sztuka (mały przedmiot)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "りんごを一個食べます。",
+     "ruby": "りんごを一個[いっこ]食[た]べます。",
+     "fr": "Je mange une pomme.",
+     "en": "I eat one apple.",
+     "es": "Como una manzana.",
+     "de": "Ich esse einen Apfel.",
+     "it": "Mangio una mela.",
+     "ru": "Я ем одно яблоко.",
+     "pl": "Jem jedno jabłko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.issatsu",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一冊",
+   "ruby": "一冊[いっさつ]",
+   "fr": "un volume (livre, cahier)",
+   "en": "one volume (book, notebook)",
+   "es": "un volumen (libro, cuaderno)",
+   "de": "ein Band (Buch, Heft)",
+   "it": "un volume (libro, quaderno)",
+   "ru": "один том (книга, тетрадь)",
+   "pl": "jeden tom (książka, zeszyt)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "本を一冊買いました。",
+     "ruby": "本[ほん]を一冊[いっさつ]買[か]いました。",
+     "fr": "J'ai acheté un livre.",
+     "en": "I bought a book.",
+     "es": "Compré un libro.",
+     "de": "Ich habe ein Buch gekauft.",
+     "it": "Ho comprato un libro.",
+     "ru": "Я купил одну книгу.",
+     "pl": "Kupiłem jedną książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ichidai",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一台",
+   "ruby": "一台[いちだい]",
+   "fr": "un véhicule ou appareil",
+   "en": "one vehicle or machine",
+   "es": "un vehículo o aparato",
+   "de": "ein Fahrzeug oder Gerät",
+   "it": "un veicolo o apparecchio",
+   "ru": "одна единица техники или транспорта",
+   "pl": "jeden pojazd lub urządzenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "車が一台あります。",
+     "ruby": "車[くるま]が一台[いちだい]あります。",
+     "fr": "Il y a une voiture.",
+     "en": "There is a car.",
+     "es": "Hay un coche.",
+     "de": "Da ist ein Auto.",
+     "it": "C'è una macchina.",
+     "ru": "Там одна машина.",
+     "pl": "Jest jeden samochód."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ippiki",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一匹",
+   "ruby": "一匹[いっぴき]",
+   "fr": "un petit animal",
+   "en": "one small animal",
+   "es": "un animal pequeño",
+   "de": "ein kleines Tier",
+   "it": "un piccolo animale",
+   "ru": "одно маленькое животное",
+   "pl": "jedno małe zwierzę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "猫が一匹います。",
+     "ruby": "猫[ねこ]が一匹[いっぴき]います。",
+     "fr": "Il y a un chat.",
+     "en": "There is a cat.",
+     "es": "Hay un gato.",
+     "de": "Da ist eine Katze.",
+     "it": "C'è un gatto.",
+     "ru": "Там одна кошка.",
+     "pl": "Jest jeden kot."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ippai",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一杯",
+   "ruby": "一杯[いっぱい]",
+   "fr": "un verre, une tasse",
+   "en": "one glass, one cup",
+   "es": "un vaso, una taza",
+   "de": "ein Glas, eine Tasse",
+   "it": "un bicchiere, una tazza",
+   "ru": "один стакан, одна чашка",
+   "pl": "jedna szklanka, jedna filiżanka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "コーヒーを一杯飲みます。",
+     "ruby": "コーヒーを一杯[いっぱい]飲[の]みます。",
+     "fr": "Je bois une tasse de café.",
+     "en": "I drink a cup of coffee.",
+     "es": "Bebo una taza de café.",
+     "de": "Ich trinke eine Tasse Kaffee.",
+     "it": "Bevo una tazza di caffè.",
+     "ru": "Я пью чашку кофе.",
+     "pl": "Piję jedną filiżankę kawy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ikkai",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一回",
+   "ruby": "一回[いっかい]",
+   "fr": "une fois",
+   "en": "one time, once",
+   "es": "una vez",
+   "de": "einmal",
+   "it": "una volta",
+   "ru": "один раз",
+   "pl": "jeden raz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "週に一回日本語を勉強します。",
+     "ruby": "週[しゅう]に一回[いっかい]日本語[にほんご]を勉強[べんきょう]します。",
+     "fr": "J'étudie le japonais une fois par semaine.",
+     "en": "I study Japanese once a week.",
+     "es": "Estudio japonés una vez por semana.",
+     "de": "Ich lerne einmal pro Woche Japanisch.",
+     "it": "Studio giapponese una volta alla settimana.",
+     "ru": "Я занимаюсь японским языком раз в неделю.",
+     "pl": "Uczę się japońskiego raz w tygodniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.hyakuen",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "百円",
+   "ruby": "百円[ひゃくえん]",
+   "fr": "cent yens",
+   "en": "one hundred yen",
+   "es": "cien yenes",
+   "de": "hundert Yen",
+   "it": "cento yen",
+   "ru": "сто иен",
+   "pl": "sto jenów",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "このりんごは百円です。",
+     "ruby": "このりんごは百円[ひゃくえん]です。",
+     "fr": "Cette pomme coûte cent yens.",
+     "en": "This apple costs one hundred yen.",
+     "es": "Esta manzana cuesta cien yenes.",
+     "de": "Dieser Apfel kostet hundert Yen.",
+     "it": "Questa mela costa cento yen.",
+     "ru": "Это яблоко стоит сто иен.",
+     "pl": "To jabłko kosztuje sto jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.sangai",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "三階",
+   "ruby": "三階[さんがい]",
+   "fr": "3e niveau (2e étage en France)",
+   "en": "3rd floor (2nd floor in the UK)",
+   "es": "3.ª planta (2.º piso en España)",
+   "de": "dritte Ebene (2. Stock in Deutschland)",
+   "it": "3º piano (secondo piano in Italia)",
+   "ru": "третий этаж",
+   "pl": "3. kondygnacja (w Polsce: 2. piętro)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "トイレは三階です。",
+     "ruby": "トイレは三階[さんがい]です。",
+     "fr": "Les toilettes sont au troisième niveau (2e étage en France).",
+     "en": "The restroom is on the third floor.",
+     "es": "Los servicios están en la tercera planta (segundo piso en España).",
+     "de": "Die Toiletten sind im 3. Stock (2. Obergeschoss in Deutschland).",
+     "it": "Il bagno è al terzo piano (secondo piano in Italia).",
+     "ru": "Туалеты на третьем этаже.",
+     "pl": "Toaleta jest na trzeciej kondygnacji (w Polsce: na 2. piętrze)."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.hatachi",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "二十歳",
+   "ruby": "二十歳[はたち]",
+   "fr": "vingt ans (âge)",
+   "en": "twenty years old (age)",
+   "es": "veinte años (edad)",
+   "de": "zwanzig Jahre (Alter)",
+   "it": "vent'anni (età)",
+   "ru": "двадцать лет (возраст)",
+   "pl": "dwadzieścia lat (wiek)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "兄は二十歳です。",
+     "ruby": "兄[あに]は二十歳[はたち]です。",
+     "fr": "Mon grand frère a vingt ans.",
+     "en": "My older brother is twenty years old.",
+     "es": "Mi hermano mayor tiene veinte años.",
+     "de": "Mein großer Bruder ist zwanzig Jahre alt.",
+     "it": "Mio fratello maggiore ha vent'anni.",
+     "ru": "Моему старшему брату двадцать лет.",
+     "pl": "Mój starszy brat ma dwadzieścia lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.nansai",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "何歳",
+   "ruby": "何歳[なんさい]",
+   "fr": "quel âge",
+   "en": "how old",
+   "es": "qué edad",
+   "de": "wie alt",
+   "it": "quanti anni",
+   "ru": "сколько лет",
+   "pl": "ile lat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "お子さんは何歳ですか。",
+     "ruby": "お子[こ]さんは何歳[なんさい]ですか。",
+     "fr": "Quel âge a votre enfant ?",
+     "en": "How old is your child?",
+     "es": "¿Cuántos años tiene su hijo?",
+     "de": "Wie alt ist Ihr Kind?",
+     "it": "Quanti anni ha suo figlio?",
+     "ru": "Сколько лет вашему ребёнку?",
+     "pl": "Ile lat ma twoje dziecko?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.suuji",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "数字",
+   "ruby": "数字[すうじ]",
+   "fr": "chiffre, nombre",
+   "en": "digit, number",
+   "es": "cifra, número",
+   "de": "Ziffer, Zahl",
+   "it": "cifra, numero",
+   "ru": "цифра, число",
+   "pl": "cyfra, liczba",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この数字を読んでください。",
+     "ruby": "この数字[すうじ]を読[よ]んでください。",
+     "fr": "Lisez ce chiffre, s'il vous plaît.",
+     "en": "Please read this number.",
+     "es": "Lea esta cifra, por favor.",
+     "de": "Lesen Sie bitte diese Zahl.",
+     "it": "Legga questa cifra, per favore.",
+     "ru": "Прочитайте эту цифру, пожалуйста.",
+     "pl": "Proszę przeczytać tę cyfrę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.bangou",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "番号",
+   "ruby": "番号[ばんごう]",
+   "fr": "numéro",
+   "en": "number",
+   "es": "número",
+   "de": "Nummer",
+   "it": "numero",
+   "ru": "номер",
+   "pl": "numer",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電話番号を教えてください。",
+     "ruby": "電話[でんわ]番号[ばんごう]を教[おし]えてください。",
+     "fr": "Donnez-moi votre numéro de téléphone, s'il vous plaît.",
+     "en": "Please tell me your phone number.",
+     "es": "Deme su número de teléfono, por favor.",
+     "de": "Geben Sie mir bitte Ihre Telefonnummer.",
+     "it": "Mi dia il suo numero di telefono, per favore.",
+     "ru": "Сообщите мне ваш номер телефона, пожалуйста.",
+     "pl": "Proszę podać numer telefonu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.ichiban",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "一番",
+   "ruby": "一番[いちばん]",
+   "fr": "numéro un ; le plus, le meilleur",
+   "en": "number one; the most, the best",
+   "es": "número uno; el más, el mejor",
+   "de": "die Nummer eins; am meisten, am besten",
+   "it": "numero uno; il più, il migliore",
+   "ru": "номер один; самый, лучший",
+   "pl": "numer jeden; najbardziej, najlepszy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は日本料理が一番好きです。",
+     "ruby": "私[わたし]は日本[にほん]料理[りょうり]が一番[いちばん]好[す]きです。",
+     "fr": "J'aime la cuisine japonaise par-dessus tout.",
+     "en": "I like Japanese food the most.",
+     "es": "Me gusta la cocina japonesa por encima de todo.",
+     "de": "Die japanische Küche mag ich am liebsten.",
+     "it": "Amo la cucina giapponese più di tutte.",
+     "ru": "Больше всего я люблю японскую кухню.",
+     "pl": "Najbardziej lubię kuchnię japońską."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nombres-et-compteurs.nangai",
+   "level": "A1",
+   "tags": [
+    "theme:nombres-et-compteurs"
+   ],
+   "text": "何階",
+   "ruby": "何階[なんがい]",
+   "fr": "quel étage",
+   "en": "which floor",
+   "es": "qué piso",
+   "de": "welcher Stock",
+   "it": "che piano",
+   "ru": "какой этаж",
+   "pl": "które piętro",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "numéral",
+   "examples": [
+    {
+     "text": "レストランは何階ですか。",
+     "ruby": "レストランは何階[なんがい]ですか。",
+     "fr": "À quel étage est le restaurant ?",
+     "en": "Which floor is the restaurant on?",
+     "es": "¿En qué piso está el restaurante?",
+     "de": "In welchem Stock ist das Restaurant?",
+     "it": "A che piano è il ristorante?",
+     "ru": "На каком этаже ресторан?",
+     "pl": "Na którym piętrze jest restauracja?"
+    }
+   ]
+  }
+ ]
 }

@@ -1,690 +1,1050 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c2.nature-paysages",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Flore, faune et paysages",
-      "en": "Flora, fauna and landscapes"
-    },
-    "level": "C2",
-    "tags": [
-      "theme:nature-paysages"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 30 entrées C2 (japonais standard). C2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c2.nature-paysages",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Flore, faune et paysages",
+   "en": "Flora, fauna and landscapes"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.kikyou",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "桔梗",
-      "ruby": "桔梗[ききょう]",
-      "fr": "platycodon (campanule du Japon)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "桔梗は秋の七草の一つに数えられます。",
-          "ruby": "桔梗[ききょう]は秋[あき]の七草[ななくさ]の一[ひと]つに数[かぞ]えられます。",
-          "fr": "Le platycodon compte parmi les sept herbes de l'automne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.hagi",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "萩",
-      "ruby": "萩[はぎ]",
-      "fr": "lespédéza (arbuste à fleurs d'automne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "寺の参道に、白い萩の花がこぼれるように咲いています。",
-          "ruby": "寺[てら]の参道[さんどう]に、白[しろ]い萩[はぎ]の花[はな]がこぼれるように咲[さ]いています。",
-          "fr": "Dans l'allée du temple, les lespédézas blancs fleurissent en cascade."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.susuki",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "薄",
-      "ruby": "薄[すすき]",
-      "fr": "miscanthus, herbe des pampas du Japon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "高原では、薄の穂が風に波打っていました。",
-          "ruby": "高原[こうげん]では、薄[すすき]の穂[ほ]が風[かぜ]に波打[なみう]っていました。",
-          "fr": "Sur le plateau, les épis de miscanthus ondulaient au vent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.sazanka",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "山茶花",
-      "ruby": "山茶花[さざんか]",
-      "fr": "camélia d'automne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "山茶花の花びらが、生け垣の下に散っています。",
-          "ruby": "山茶花[さざんか]の花[はな]びらが、生[い]け垣[がき]の下[した]に散[ち]っています。",
-          "fr": "Des pétales de camélia d'automne jonchent le pied de la haie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.jinchouge",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "沈丁花",
-      "ruby": "沈丁花[じんちょうげ]",
-      "fr": "daphné odorant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夜道を歩いていると、沈丁花の香りがふと漂ってきました。",
-          "ruby": "夜道[よみち]を歩[ある]いていると、沈丁花[じんちょうげ]の香[かお]りがふと漂[ただよ]ってきました。",
-          "fr": "Alors que je marchais dans la nuit, un parfum de daphné m'est soudain parvenu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.kinmokusei",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "金木犀",
-      "ruby": "金木犀[きんもくせい]",
-      "fr": "osmanthe odorant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "金木犀が香ると、秋が来たと感じます。",
-          "ruby": "金木犀[きんもくせい]が香[かお]ると、秋[あき]が来[き]たと感[かん]じます。",
-          "fr": "Quand l'osmanthe embaume, je sens que l'automne est là."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.rindou",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "竜胆",
-      "ruby": "竜胆[りんどう]",
-      "fr": "gentiane",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "登山道の脇で、青紫の竜胆を見つけました。",
-          "ruby": "登山道[とざんどう]の脇[わき]で、青紫[あおむらさき]の竜胆[りんどう]を見[み]つけました。",
-          "fr": "Au bord du sentier de montagne, j'ai trouvé une gentiane bleu-violet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.sarusuberi",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "百日紅",
-      "ruby": "百日紅[さるすべり]",
-      "fr": "lilas des Indes, lagerstroemia",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "百日紅は幹がつるつるしていて、夏の間長く花をつけます。",
-          "ruby": "百日紅[さるすべり]は幹[みき]がつるつるしていて、夏[なつ]の間[あいだ]長[なが]く花[はな]をつけます。",
-          "fr": "Le lilas des Indes a un tronc lisse et reste longtemps en fleur pendant l'été."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.higanbana",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "彼岸花",
-      "ruby": "彼岸花[ひがんばな]",
-      "fr": "lycoris rouge, amaryllis du Japon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "田んぼのあぜ道が、真っ赤な彼岸花で縁取られていました。",
-          "ruby": "田[た]んぼのあぜ道[みち]が、真[ま]っ赤[か]な彼岸花[ひがんばな]で縁取[ふちど]られていました。",
-          "fr": "Les talus des rizières étaient bordés de lycoris d'un rouge éclatant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.suiren",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "睡蓮",
-      "ruby": "睡蓮[すいれん]",
-      "fr": "nénuphar",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "画家モネは、自宅の池の睡蓮を何度も描きました。",
-          "ruby": "画家[がか]モネは、自宅[じたく]の池[いけ]の睡蓮[すいれん]を何度[なんど]も描[えが]きました。",
-          "fr": "Le peintre Monet a maintes fois représenté les nénuphars de son étang."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.keyaki",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "欅",
-      "ruby": "欅[けやき]",
-      "fr": "zelkova du Japon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大通りの両側に、立派な欅の並木が続いています。",
-          "ruby": "大通[おおどお]りの両側[りょうがわ]に、立派[りっぱ]な欅[けやき]の並木[なみき]が続[つづ]いています。",
-          "fr": "De superbes zelkovas s'alignent des deux côtés de l'avenue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.hibari",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "雲雀",
-      "ruby": "雲雀[ひばり]",
-      "fr": "alouette",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "麦畑の上で、雲雀が高くさえずっています。",
-          "ruby": "麦畑[むぎばたけ]の上[うえ]で、雲雀[ひばり]が高[たか]くさえずっています。",
-          "fr": "Au-dessus du champ de blé, une alouette chante haut dans le ciel."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.uguisu",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "鶯",
-      "ruby": "鶯[うぐいす]",
-      "fr": "bouscarle chanteuse, « rossignol » du Japon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "早春の山里で、鶯の初音を聞きました。",
-          "ruby": "早春[そうしゅん]の山里[やまざと]で、鶯[うぐいす]の初音[はつね]を聞[き]きました。",
-          "fr": "Dans un hameau de montagne, au début du printemps, j'ai entendu le premier chant de la bouscarle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.tsubame",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "燕",
-      "ruby": "燕[つばめ]",
-      "fr": "hirondelle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅の軒下に、今年も燕が巣を作りました。",
-          "ruby": "駅[えき]の軒下[のきした]に、今年[ことし]も燕[つばめ]が巣[す]を作[つく]りました。",
-          "fr": "Cette année encore, des hirondelles ont fait leur nid sous l'auvent de la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.gan",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "雁",
-      "ruby": "雁[がん]",
-      "fr": "oie sauvage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夕暮れの空を、雁の群れが列をなして渡っていきます。",
-          "ruby": "夕暮[ゆうぐ]れの空[そら]を、雁[がん]の群[む]れが列[れつ]をなして渡[わた]っていきます。",
-          "fr": "Dans le ciel du soir passe un vol d'oies sauvages en formation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.oshidori",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "鴛鴦",
-      "ruby": "鴛鴦[おしどり]",
-      "fr": "canard mandarin ; symbole du couple uni",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "鴛鴦の雄は、色鮮やかな羽を持っています。",
-          "ruby": "鴛鴦[おしどり]の雄[おす]は、色鮮[いろあざ]やかな羽[はね]を持[も]っています。",
-          "fr": "Le mâle du canard mandarin a un plumage aux couleurs vives."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.fukurou",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "梟",
-      "ruby": "梟[ふくろう]",
-      "fr": "chouette, hibou",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "森の奥から、梟の低い声が聞こえてきました。",
-          "ruby": "森[もり]の奥[おく]から、梟[ふくろう]の低[ひく]い声[こえ]が聞[き]こえてきました。",
-          "fr": "Du fond de la forêt nous est parvenu le cri grave d'une chouette."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.higurashi",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "蜩",
-      "ruby": "蜩[ひぐらし]",
-      "fr": "cigale du soir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夕方になると、裏山で蜩が寂しげに鳴きます。",
-          "ruby": "夕方[ゆうがた]になると、裏山[うらやま]で蜩[ひぐらし]が寂[さび]しげに鳴[な]きます。",
-          "fr": "Le soir venu, les cigales du soir chantent mélancoliquement dans la colline derrière la maison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.suzumushi",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "鈴虫",
-      "ruby": "鈴虫[すずむし]",
-      "fr": "grillon-clochette",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父は虫かごで鈴虫を飼い、その音色を楽しんでいます。",
-          "ruby": "祖父[そふ]は虫[むし]かごで鈴虫[すずむし]を飼[か]い、その音色[ねいろ]を楽[たの]しんでいます。",
-          "fr": "Mon grand-père élève des grillons-clochettes en cage et savoure leur chant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.oborozuki",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "朧月",
-      "ruby": "朧月[おぼろづき]",
-      "fr": "lune voilée (printemps)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朧月の下、桜がほのかに白く浮かんでいます。",
-          "ruby": "朧月[おぼろづき]の下[した]、桜[さくら]がほのかに白[しろ]く浮[う]かんでいます。",
-          "fr": "Sous la lune voilée, les cerisiers se détachent en une blancheur diffuse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.zansetsu",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "残雪",
-      "ruby": "残雪[ざんせつ]",
-      "fr": "neige persistante",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "五月になっても、北側の谷には残雪が見られます。",
-          "ruby": "五月[ごがつ]になっても、北側[きたがわ]の谷[たに]には残雪[ざんせつ]が見[み]られます。",
-          "fr": "Même en mai, on voit encore de la neige dans les vallées du versant nord."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.kodachi",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "木立",
-      "ruby": "木立[こだち]",
-      "fr": "bosquet, groupe d'arbres",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "別荘は静かな木立の中に建っています。",
-          "ruby": "別荘[べっそう]は静[しず]かな木立[こだち]の中[なか]に建[た]っています。",
-          "fr": "La villa se dresse au milieu d'un bosquet paisible."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.shinonome",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "東雲",
-      "ruby": "東雲[しののめ]",
-      "fr": "aube, première lueur (poétique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "東雲の空が、少しずつ赤みを帯びてきました。",
-          "ruby": "東雲[しののめ]の空[そら]が、少[すこ]しずつ赤[あか]みを帯[お]びてきました。",
-          "fr": "Peu à peu, le ciel de l'aube a pris une teinte rosée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.zoukibayashi",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "雑木林",
-      "ruby": "雑木林[ぞうきばやし]",
-      "fr": "bois de feuillus, taillis",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "子供のころ、近所の雑木林でカブトムシを捕りました。",
-          "ruby": "子供[こども]のころ、近所[きんじょ]の雑木林[ぞうきばやし]でカブトムシを捕[と]りました。",
-          "fr": "Enfant, j'attrapais des scarabées-rhinocéros dans le petit bois du quartier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.juhyou",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "樹氷",
-      "ruby": "樹氷[じゅひょう]",
-      "fr": "arbres givrés, givre des montagnes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "蔵王の樹氷を見るために、多くの観光客が訪れます。",
-          "ruby": "蔵王[ざおう]の樹氷[じゅひょう]を見[み]るために、多[おお]くの観光客[かんこうきゃく]が訪[おとず]れます。",
-          "fr": "De nombreux touristes viennent voir les arbres givrés du mont Zao."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.shinkirou",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "蜃気楼",
-      "ruby": "蜃気楼[しんきろう]",
-      "fr": "mirage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "富山湾は蜃気楼が見られる場所として有名です。",
-          "ruby": "富山湾[とやまわん]は蜃気楼[しんきろう]が見[み]られる場所[ばしょ]として有名[ゆうめい]です。",
-          "fr": "La baie de Toyama est célèbre pour ses mirages."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.nagi",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "凪",
-      "ruby": "凪[なぎ]",
-      "fr": "calme plat, accalmie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夕方の凪の時間、海は鏡のように静かです。",
-          "ruby": "夕方[ゆうがた]の凪[なぎ]の時間[じかん]、海[うみ]は鏡[かがみ]のように静[しず]かです。",
-          "fr": "À l'heure de l'accalmie du soir, la mer est lisse comme un miroir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.susono",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "裾野",
-      "ruby": "裾野[すその]",
-      "fr": "contreforts, plaine au pied d'une montagne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "富士山の裾野には、広大な森が広がっています。",
-          "ruby": "富士山[ふじさん]の裾野[すその]には、広大[こうだい]な森[もり]が広[ひろ]がっています。",
-          "fr": "Une immense forêt s'étend au pied du mont Fuji."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.tanada",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "棚田",
-      "ruby": "棚田[たなだ]",
-      "fr": "rizières en terrasses",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "田植え前の棚田に、夕焼け空が映っていました。",
-          "ruby": "田植[たう]え前[まえ]の棚田[たなだ]に、夕焼[ゆうや]け空[ぞら]が映[うつ]っていました。",
-          "fr": "Le ciel embrasé du soir se reflétait dans les rizières en terrasses avant le repiquage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.nature-paysages.wakimizu",
-      "level": "C2",
-      "tags": [
-        "theme:nature-paysages"
-      ],
-      "text": "湧き水",
-      "ruby": "湧[わ]き水[みず]",
-      "fr": "source, eau de source",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "登山客は冷たい湧き水で喉を潤しました。",
-          "ruby": "登山客[とざんきゃく]は冷[つめ]たい湧[わ]き水[みず]で喉[のど]を潤[うるお]しました。",
-          "fr": "Les randonneurs se sont désaltérés à une source d'eau fraîche."
-        }
-      ]
-    }
+  "level": "C2",
+  "tags": [
+   "theme:nature-paysages"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 30 entrées C2 (japonais standard). C2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.kikyou",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "桔梗",
+   "ruby": "桔梗[ききょう]",
+   "fr": "platycodon (campanule du Japon)",
+   "en": "balloon flower (Japanese bellflower)",
+   "es": "platicodón (campanilla china)",
+   "de": "Ballonblume (Platycodon)",
+   "it": "platycodon (campanula giapponese)",
+   "ru": "платикодон (колокольчик японский)",
+   "pl": "dzwonek chiński (platycodon)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "桔梗は秋の七草の一つに数えられます。",
+     "ruby": "桔梗[ききょう]は秋[あき]の七草[ななくさ]の一[ひと]つに数[かぞ]えられます。",
+     "fr": "Le platycodon compte parmi les sept herbes de l'automne.",
+     "en": "The balloon flower is counted among the seven autumn flowers.",
+     "es": "El platicodón se cuenta entre las siete hierbas del otoño.",
+     "de": "Die Ballonblume zählt zu den sieben Herbstgräsern.",
+     "it": "Il platycodon è annoverato tra le sette erbe dell'autunno.",
+     "ru": "Платикодон входит в число семи осенних трав.",
+     "pl": "Rozwar wielkokwiatowy zaliczany jest do siedmiu jesiennych ziół."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.hagi",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "萩",
+   "ruby": "萩[はぎ]",
+   "fr": "lespédéza (arbuste à fleurs d'automne)",
+   "en": "bush clover (autumn-flowering shrub)",
+   "es": "lespedeza (arbusto de flores otoñales)",
+   "de": "Buschklee (Lespedeza)",
+   "it": "lespedeza (arbusto a fioritura autunnale)",
+   "ru": "леспедеца (осенний цветущий кустарник)",
+   "pl": "lespedeza (krzew kwitnący jesienią)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "寺の参道に、白い萩の花がこぼれるように咲いています。",
+     "ruby": "寺[てら]の参道[さんどう]に、白[しろ]い萩[はぎ]の花[はな]がこぼれるように咲[さ]いています。",
+     "fr": "Dans l'allée du temple, les lespédézas blancs fleurissent en cascade.",
+     "en": "Along the temple approach, white bush clover blossoms are spilling over in bloom.",
+     "es": "En el camino del templo, las lespedezas blancas florecen en cascada.",
+     "de": "Am Tempelweg blühen weiße Buschkleeblüten in herabhängenden Rispen.",
+     "it": "Lungo il viale del tempio, i fiori bianchi della lespedeza sbocciano a cascata.",
+     "ru": "На храмовой аллее белые цветы леспедецы осыпаются, как струи.",
+     "pl": "Na alei prowadzącej do świątyni białe lespedezy kwitną kaskadą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.susuki",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "薄",
+   "ruby": "薄[すすき]",
+   "fr": "miscanthus, herbe des pampas du Japon",
+   "en": "Japanese pampas grass, silvergrass",
+   "es": "miscanto, hierba de las pampas japonesa",
+   "de": "Chinaschilf, Japanisches Pampasgras",
+   "it": "miscanto, erba della pampa giapponese",
+   "ru": "мискант, японская пампасная трава",
+   "pl": "miskant, trawa pampasowa japońska",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "高原では、薄の穂が風に波打っていました。",
+     "ruby": "高原[こうげん]では、薄[すすき]の穂[ほ]が風[かぜ]に波打[なみう]っていました。",
+     "fr": "Sur le plateau, les épis de miscanthus ondulaient au vent.",
+     "en": "On the plateau, the plumes of silvergrass rippled in the wind.",
+     "es": "En la meseta, las espigas de miscanto ondulaban al viento.",
+     "de": "Auf der Hochebene wogten die Rispen des Chinaschilfs im Wind.",
+     "it": "Sull'altopiano, le spighe di miscanto ondeggiavano al vento.",
+     "ru": "На плоскогорье колосья мисканта колыхались на ветру.",
+     "pl": "Na płaskowyżu kłosy miskanta falowały na wietrze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.sazanka",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "山茶花",
+   "ruby": "山茶花[さざんか]",
+   "fr": "camélia d'automne",
+   "en": "sasanqua camellia",
+   "es": "camelia de otoño",
+   "de": "Herbstkamelie (Sasanqua)",
+   "it": "camelia d'autunno",
+   "ru": "осенняя камелия (сазанка)",
+   "pl": "kamelia jesienna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "山茶花の花びらが、生け垣の下に散っています。",
+     "ruby": "山茶花[さざんか]の花[はな]びらが、生[い]け垣[がき]の下[した]に散[ち]っています。",
+     "fr": "Des pétales de camélia d'automne jonchent le pied de la haie.",
+     "en": "Sasanqua petals are scattered at the foot of the hedge.",
+     "es": "Pétalos de camelia de otoño cubren el pie del seto.",
+     "de": "Die Blütenblätter der Herbstkamelie liegen am Fuß der Hecke verstreut.",
+     "it": "I petali della camelia d'autunno sono sparsi ai piedi della siepe.",
+     "ru": "Лепестки сазанки рассыпаны у подножия живой изгороди.",
+     "pl": "Płatki kamelii jesiennej zaścielają ziemię u stóp żywopłotu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.jinchouge",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "沈丁花",
+   "ruby": "沈丁花[じんちょうげ]",
+   "fr": "daphné odorant",
+   "en": "winter daphne",
+   "es": "dafne olorosa",
+   "de": "Duftender Seidelbast (Daphne)",
+   "it": "dafne odorosa",
+   "ru": "дафна душистая",
+   "pl": "wawrzynek pachnący",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜道を歩いていると、沈丁花の香りがふと漂ってきました。",
+     "ruby": "夜道[よみち]を歩[ある]いていると、沈丁花[じんちょうげ]の香[かお]りがふと漂[ただよ]ってきました。",
+     "fr": "Alors que je marchais dans la nuit, un parfum de daphné m'est soudain parvenu.",
+     "en": "As I walked along the night road, the scent of daphne suddenly drifted over.",
+     "es": "Mientras caminaba de noche, de pronto me llegó un perfume de dafne.",
+     "de": "Als ich nachts spazieren ging, wehte mir plötzlich der Duft von Seidelbast entgegen.",
+     "it": "Mentre camminavo di notte, mi è arrivato all'improvviso il profumo della dafne.",
+     "ru": "Когда я шёл ночной дорогой, вдруг донёсся аромат дафны.",
+     "pl": "Gdy szedłem nocą drogą, nagle doleciał mnie zapach wawrzynka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.kinmokusei",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "金木犀",
+   "ruby": "金木犀[きんもくせい]",
+   "fr": "osmanthe odorant",
+   "en": "fragrant osmanthus",
+   "es": "osmanto oloroso",
+   "de": "Duftblüte (Osmanthus)",
+   "it": "osmanto odoroso",
+   "ru": "османтус душистый",
+   "pl": "osmantus pachnący",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "金木犀が香ると、秋が来たと感じます。",
+     "ruby": "金木犀[きんもくせい]が香[かお]ると、秋[あき]が来[き]たと感[かん]じます。",
+     "fr": "Quand l'osmanthe embaume, je sens que l'automne est là.",
+     "en": "When the osmanthus blooms, I feel that autumn has come.",
+     "es": "Cuando el osmanto perfuma el aire, siento que ha llegado el otoño.",
+     "de": "Wenn der Osmanthus duftet, merke ich, dass der Herbst gekommen ist.",
+     "it": "Quando l'osmanto emana il suo profumo, sento che è arrivato l'autunno.",
+     "ru": "Когда благоухает османтус, я чувствую, что пришла осень.",
+     "pl": "Gdy pachnie osmantus, czuję, że nadeszła jesień."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.rindou",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "竜胆",
+   "ruby": "竜胆[りんどう]",
+   "fr": "gentiane",
+   "en": "gentian",
+   "es": "genciana",
+   "de": "Enzian",
+   "it": "genziana",
+   "ru": "горечавка",
+   "pl": "goryczka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "登山道の脇で、青紫の竜胆を見つけました。",
+     "ruby": "登山道[とざんどう]の脇[わき]で、青紫[あおむらさき]の竜胆[りんどう]を見[み]つけました。",
+     "fr": "Au bord du sentier de montagne, j'ai trouvé une gentiane bleu-violet.",
+     "en": "At the side of the mountain trail, I found a blue-violet gentian.",
+     "es": "Al borde del sendero de montaña encontré una genciana azul violáceo.",
+     "de": "Am Rand des Bergpfads fand ich einen blauvioletten Enzian.",
+     "it": "Al bordo del sentiero di montagna ho trovato una genziana blu-viola.",
+     "ru": "У горной тропы я нашёл сине-фиолетовую горечавку.",
+     "pl": "Przy górskim szlaku znalazłem niebieskofioletową goryczkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.sarusuberi",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "百日紅",
+   "ruby": "百日紅[さるすべり]",
+   "fr": "lilas des Indes, lagerstroemia",
+   "en": "crape myrtle",
+   "es": "árbol de Júpiter, lagerstroemia",
+   "de": "Kräuselmyrte (Lagerstroemia)",
+   "it": "lagerstroemia (albero di Giuda indiano)",
+   "ru": "лагерстремия (индийская сирень)",
+   "pl": "lagerstremia, krzew jedwabny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "百日紅は幹がつるつるしていて、夏の間長く花をつけます。",
+     "ruby": "百日紅[さるすべり]は幹[みき]がつるつるしていて、夏[なつ]の間[あいだ]長[なが]く花[はな]をつけます。",
+     "fr": "Le lilas des Indes a un tronc lisse et reste longtemps en fleur pendant l'été.",
+     "en": "The crape myrtle has a smooth trunk and flowers for a long time in summer.",
+     "es": "El árbol de Júpiter tiene el tronco liso y permanece mucho tiempo en flor durante el verano.",
+     "de": "Die Kräuselmyrte hat einen glatten Stamm und blüht im Sommer lange.",
+     "it": "La lagerstroemia ha il tronco liscio e fiorisce a lungo durante l'estate.",
+     "ru": "У лагерстремии гладкий ствол, и она долго цветёт летом.",
+     "pl": "Lagerstremia ma gładki pień i długo kwitnie latem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.higanbana",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "彼岸花",
+   "ruby": "彼岸花[ひがんばな]",
+   "fr": "lycoris rouge, amaryllis du Japon",
+   "en": "red spider lily",
+   "es": "licoris rojo, amarilis japonés",
+   "de": "Rote Spinnenlilie",
+   "it": "licoride rossa, amarillide giapponese",
+   "ru": "красный ликорис, паучья лилия",
+   "pl": "czerwona lycoris, amarylis japoński",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "田んぼのあぜ道が、真っ赤な彼岸花で縁取られていました。",
+     "ruby": "田[た]んぼのあぜ道[みち]が、真[ま]っ赤[か]な彼岸花[ひがんばな]で縁取[ふちど]られていました。",
+     "fr": "Les talus des rizières étaient bordés de lycoris d'un rouge éclatant.",
+     "en": "The paths between the rice paddies were lined with bright red spider lilies.",
+     "es": "Los ribazos de los arrozales estaban bordeados de licoris de un rojo intenso.",
+     "de": "Die Dämme der Reisfelder waren von leuchtend roten Spinnenlilien gesäumt.",
+     "it": "Gli argini delle risaie erano bordati di licoridi di un rosso acceso.",
+     "ru": "Межи на рисовых полях были обрамлены ярко-красными ликорисами.",
+     "pl": "Miedze pól ryżowych były obrzeżone jaskrawoczerwonymi liliami pajęczymi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.suiren",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "睡蓮",
+   "ruby": "睡蓮[すいれん]",
+   "fr": "nénuphar",
+   "en": "water lily",
+   "es": "nenúfar",
+   "de": "Seerose",
+   "it": "ninfea",
+   "ru": "кувшинка",
+   "pl": "lilia wodna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "画家モネは、自宅の池の睡蓮を何度も描きました。",
+     "ruby": "画家[がか]モネは、自宅[じたく]の池[いけ]の睡蓮[すいれん]を何度[なんど]も描[えが]きました。",
+     "fr": "Le peintre Monet a maintes fois représenté les nénuphars de son étang.",
+     "en": "The painter Monet painted the water lilies in his pond many times.",
+     "es": "El pintor Monet representó muchas veces los nenúfares de su estanque.",
+     "de": "Der Maler Monet malte die Seerosen in seinem Teich viele Male.",
+     "it": "Il pittore Monet raffigurò più volte le ninfee del suo stagno.",
+     "ru": "Художник Моне много раз писал кувшинки из своего пруда.",
+     "pl": "Malarz Monet wielokrotnie malował lilie wodne ze swojego stawu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.keyaki",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "欅",
+   "ruby": "欅[けやき]",
+   "fr": "zelkova du Japon",
+   "en": "Japanese zelkova",
+   "es": "zelkova japonesa",
+   "de": "Japanische Zelkove",
+   "it": "zelkova giapponese",
+   "ru": "дзельква японская",
+   "pl": "zelkowa japońska",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大通りの両側に、立派な欅の並木が続いています。",
+     "ruby": "大通[おおどお]りの両側[りょうがわ]に、立派[りっぱ]な欅[けやき]の並木[なみき]が続[つづ]いています。",
+     "fr": "De superbes zelkovas s'alignent des deux côtés de l'avenue.",
+     "en": "Magnificent zelkova trees line both sides of the avenue.",
+     "es": "Magníficas hileras de zelkovas se alinean a ambos lados de la avenida.",
+     "de": "Zu beiden Seiten der Allee zieht sich eine Reihe prächtiger Zelkoven.",
+     "it": "Splendidi filari di zelkove si susseguono sui due lati del viale.",
+     "ru": "По обе стороны проспекта тянется аллея великолепных дзелькв.",
+     "pl": "Po obu stronach alei ciągną się okazałe szpalery zelkowy japońskiej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.hibari",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "雲雀",
+   "ruby": "雲雀[ひばり]",
+   "fr": "alouette",
+   "en": "skylark",
+   "es": "alondra",
+   "de": "Feldlerche",
+   "it": "allodola",
+   "ru": "жаворонок",
+   "pl": "skowronek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "麦畑の上で、雲雀が高くさえずっています。",
+     "ruby": "麦畑[むぎばたけ]の上[うえ]で、雲雀[ひばり]が高[たか]くさえずっています。",
+     "fr": "Au-dessus du champ de blé, une alouette chante haut dans le ciel.",
+     "en": "Above the wheat field, a skylark sings high in the sky.",
+     "es": "Sobre el campo de trigo, una alondra canta en lo alto del cielo.",
+     "de": "Über dem Weizenfeld singt eine Lerche hoch oben am Himmel.",
+     "it": "Sopra il campo di grano, un'allodola canta alta nel cielo.",
+     "ru": "Над пшеничным полем высоко в небе поёт жаворонок.",
+     "pl": "Nad polem pszenicy skowronek śpiewa wysoko na niebie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.uguisu",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "鶯",
+   "ruby": "鶯[うぐいす]",
+   "fr": "bouscarle chanteuse, « rossignol » du Japon",
+   "en": "Japanese bush warbler",
+   "es": "ruiseñor japonés (uguisu)",
+   "de": "Japanbuschsänger, japanische „Nachtigall“",
+   "it": "usignolo giapponese (cettia)",
+   "ru": "японская камышевка, «соловей» Японии",
+   "pl": "uguisu, „słowik” japoński",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "早春の山里で、鶯の初音を聞きました。",
+     "ruby": "早春[そうしゅん]の山里[やまざと]で、鶯[うぐいす]の初音[はつね]を聞[き]きました。",
+     "fr": "Dans un hameau de montagne, au début du printemps, j'ai entendu le premier chant de la bouscarle.",
+     "en": "In a mountain hamlet in early spring, I heard the bush warbler's first song.",
+     "es": "En una aldea de montaña, a principios de la primavera, oí el primer canto del ruiseñor japonés.",
+     "de": "In einem Bergdorf im Vorfrühling hörte ich den ersten Gesang des Buschsängers.",
+     "it": "In un borgo di montagna, all'inizio della primavera, ho sentito il primo canto dell'usignolo.",
+     "ru": "В горной деревушке ранней весной я услышал первую песню камышевки.",
+     "pl": "We wczesną wiosnę w górskiej wiosce usłyszałem pierwszy śpiew uguisu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.tsubame",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "燕",
+   "ruby": "燕[つばめ]",
+   "fr": "hirondelle",
+   "en": "swallow",
+   "es": "golondrina",
+   "de": "Schwalbe",
+   "it": "rondine",
+   "ru": "ласточка",
+   "pl": "jaskółka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅の軒下に、今年も燕が巣を作りました。",
+     "ruby": "駅[えき]の軒下[のきした]に、今年[ことし]も燕[つばめ]が巣[す]を作[つく]りました。",
+     "fr": "Cette année encore, des hirondelles ont fait leur nid sous l'auvent de la gare.",
+     "en": "This year again, swallows have built a nest under the eaves of the station.",
+     "es": "Este año otra vez, unas golondrinas han hecho su nido bajo el alero de la estación.",
+     "de": "Auch dieses Jahr haben Schwalben unter dem Dachvorsprung des Bahnhofs ein Nest gebaut.",
+     "it": "Anche quest'anno delle rondini hanno fatto il nido sotto la gronda della stazione.",
+     "ru": "Ласточки и в этом году свили гнездо под карнизом вокзала.",
+     "pl": "Także w tym roku jaskółki uwiły gniazdo pod okapem dworca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.gan",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "雁",
+   "ruby": "雁[がん]",
+   "fr": "oie sauvage",
+   "en": "wild goose",
+   "es": "ganso salvaje",
+   "de": "Wildgans",
+   "it": "oca selvatica",
+   "ru": "дикий гусь",
+   "pl": "gęś dzika",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夕暮れの空を、雁の群れが列をなして渡っていきます。",
+     "ruby": "夕暮[ゆうぐ]れの空[そら]を、雁[がん]の群[む]れが列[れつ]をなして渡[わた]っていきます。",
+     "fr": "Dans le ciel du soir passe un vol d'oies sauvages en formation.",
+     "en": "In the evening sky, a flock of wild geese passes in formation.",
+     "es": "En el cielo del atardecer pasa una bandada de gansos salvajes en formación.",
+     "de": "Am Abendhimmel ziehen Wildgänse in Formation vorüber.",
+     "it": "Nel cielo della sera passa uno stormo di oche selvatiche in formazione.",
+     "ru": "В вечернем небе клином пролетает стая гусей.",
+     "pl": "Na wieczornym niebie przelatuje klucz dzikich gęsi w szyku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.oshidori",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "鴛鴦",
+   "ruby": "鴛鴦[おしどり]",
+   "fr": "canard mandarin ; symbole du couple uni",
+   "en": "mandarin duck; symbol of a devoted couple",
+   "es": "pato mandarín; símbolo de la pareja unida",
+   "de": "Mandarinente; Symbol eines innigen Ehepaars",
+   "it": "anatra mandarina; simbolo della coppia affiatata",
+   "ru": "мандаринка; символ дружной пары",
+   "pl": "mandarynka (kaczka); symbol zgodnego małżeństwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "鴛鴦の雄は、色鮮やかな羽を持っています。",
+     "ruby": "鴛鴦[おしどり]の雄[おす]は、色鮮[いろあざ]やかな羽[はね]を持[も]っています。",
+     "fr": "Le mâle du canard mandarin a un plumage aux couleurs vives.",
+     "en": "The male mandarin duck has brightly colored feathers.",
+     "es": "El macho del pato mandarín tiene un plumaje de colores vivos.",
+     "de": "Das Männchen der Mandarinente hat ein farbenprächtiges Gefieder.",
+     "it": "Il maschio dell'anatra mandarina ha un piumaggio dai colori vivaci.",
+     "ru": "У самца мандаринки ярко окрашенное оперение.",
+     "pl": "Samiec kaczki mandarynki ma jaskrawe pióra."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.fukurou",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "梟",
+   "ruby": "梟[ふくろう]",
+   "fr": "chouette, hibou",
+   "en": "owl",
+   "es": "búho, lechuza",
+   "de": "Eule, Uhu",
+   "it": "civetta, gufo",
+   "ru": "сова, филин",
+   "pl": "sowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "森の奥から、梟の低い声が聞こえてきました。",
+     "ruby": "森[もり]の奥[おく]から、梟[ふくろう]の低[ひく]い声[こえ]が聞[き]こえてきました。",
+     "fr": "Du fond de la forêt nous est parvenu le cri grave d'une chouette.",
+     "en": "From deep in the forest came the low hooting of an owl.",
+     "es": "Desde lo hondo del bosque nos llegó el grave ulular de un búho.",
+     "de": "Aus der Tiefe des Waldes drang der tiefe Ruf einer Eule herüber.",
+     "it": "Dal fondo della foresta è giunto il verso grave di un gufo.",
+     "ru": "Из глубины леса донёсся низкий голос совы.",
+     "pl": "Z głębi lasu dobiegł niski głos sowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.higurashi",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "蜩",
+   "ruby": "蜩[ひぐらし]",
+   "fr": "cigale du soir",
+   "en": "evening cicada (higurashi)",
+   "es": "cigarra del atardecer (higurashi)",
+   "de": "Abendzikade (Higurashi)",
+   "it": "cicala del crepuscolo (higurashi)",
+   "ru": "цикада-хигураси (вечерняя)",
+   "pl": "cykada higurashi (wieczorna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夕方になると、裏山で蜩が寂しげに鳴きます。",
+     "ruby": "夕方[ゆうがた]になると、裏山[うらやま]で蜩[ひぐらし]が寂[さび]しげに鳴[な]きます。",
+     "fr": "Le soir venu, les cigales du soir chantent mélancoliquement dans la colline derrière la maison.",
+     "en": "When evening comes, evening cicadas sing mournfully in the hill behind the house.",
+     "es": "Al caer la tarde, las cigarras higurashi cantan melancólicamente en la colina tras la casa.",
+     "de": "Am Abend singen die Higurashi-Zikaden wehmütig im Hügel hinter dem Haus.",
+     "it": "Al calar della sera, nella collina dietro casa le cicale higurashi cantano con malinconia.",
+     "ru": "С наступлением вечера на холме позади дома грустно поют цикады-хигураси.",
+     "pl": "Wieczorem w górze za domem cykady higurashi śpiewają tęsknie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.suzumushi",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "鈴虫",
+   "ruby": "鈴虫[すずむし]",
+   "fr": "grillon-clochette",
+   "en": "bell cricket",
+   "es": "grillo campanilla",
+   "de": "Glockengrille (Suzumushi)",
+   "it": "grillo campanella",
+   "ru": "сверчок-колокольчик",
+   "pl": "świerszcz dzwoneczkowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父は虫かごで鈴虫を飼い、その音色を楽しんでいます。",
+     "ruby": "祖父[そふ]は虫[むし]かごで鈴虫[すずむし]を飼[か]い、その音色[ねいろ]を楽[たの]しんでいます。",
+     "fr": "Mon grand-père élève des grillons-clochettes en cage et savoure leur chant.",
+     "en": "My grandfather keeps bell crickets in an insect cage and enjoys their song.",
+     "es": "Mi abuelo cría grillos campanilla en una jaula y disfruta de su canto.",
+     "de": "Mein Großvater hält Glockengrillen im Insektenkäfig und genießt ihren Gesang.",
+     "it": "Mio nonno alleva grilli campanella in gabbia e si gode il loro canto.",
+     "ru": "Дед держит в садке сверчков-колокольчиков и наслаждается их пением.",
+     "pl": "Dziadek hoduje świerszcze dzwoneczkowe w klatce i rozkoszuje się ich śpiewem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.oborozuki",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "朧月",
+   "ruby": "朧月[おぼろづき]",
+   "fr": "lune voilée (printemps)",
+   "en": "hazy moon (spring)",
+   "es": "luna velada (primavera)",
+   "de": "verschleierter Mond (Frühling)",
+   "it": "luna velata (primavera)",
+   "ru": "подёрнутая дымкой луна (весной)",
+   "pl": "zamglony księżyc (wiosna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朧月の下、桜がほのかに白く浮かんでいます。",
+     "ruby": "朧月[おぼろづき]の下[した]、桜[さくら]がほのかに白[しろ]く浮[う]かんでいます。",
+     "fr": "Sous la lune voilée, les cerisiers se détachent en une blancheur diffuse.",
+     "en": "Under the hazy moon, the cherry trees stand out in a faint white.",
+     "es": "Bajo la luna velada, los cerezos se destacan con una blancura difusa.",
+     "de": "Unter dem verschleierten Mond schimmern die Kirschbäume schwach weiß.",
+     "it": "Sotto la luna velata, i ciliegi emergono di un bianco diffuso.",
+     "ru": "Под туманной луной сакура светится бледной белизной.",
+     "pl": "Pod zamglonym księżycem wiśnie rysują się delikatną bielą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.zansetsu",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "残雪",
+   "ruby": "残雪[ざんせつ]",
+   "fr": "neige persistante",
+   "en": "lingering snow",
+   "es": "nieve persistente",
+   "de": "Restschnee, liegen gebliebener Schnee",
+   "it": "neve residua",
+   "ru": "остатки снега, не растаявший снег",
+   "pl": "resztki śniegu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "五月になっても、北側の谷には残雪が見られます。",
+     "ruby": "五月[ごがつ]になっても、北側[きたがわ]の谷[たに]には残雪[ざんせつ]が見[み]られます。",
+     "fr": "Même en mai, on voit encore de la neige dans les vallées du versant nord.",
+     "en": "Even in May, lingering snow can be seen in the valleys on the north side.",
+     "es": "Aunque sea mayo, todavía se ve nieve en los valles de la vertiente norte.",
+     "de": "Selbst im Mai sieht man in den Tälern auf der Nordseite noch Schnee.",
+     "it": "Anche a maggio si vede ancora neve nelle valli sul versante nord.",
+     "ru": "Даже в мае в долинах северного склона ещё виден снег.",
+     "pl": "Nawet w maju w dolinach po północnej stronie widać jeszcze resztki śniegu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.kodachi",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "木立",
+   "ruby": "木立[こだち]",
+   "fr": "bosquet, groupe d'arbres",
+   "en": "grove, cluster of trees",
+   "es": "arboleda, grupo de árboles",
+   "de": "Baumgruppe, Wäldchen",
+   "it": "boschetto, gruppo di alberi",
+   "ru": "рощица, группа деревьев",
+   "pl": "zagajnik, kępa drzew",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "別荘は静かな木立の中に建っています。",
+     "ruby": "別荘[べっそう]は静[しず]かな木立[こだち]の中[なか]に建[た]っています。",
+     "fr": "La villa se dresse au milieu d'un bosquet paisible.",
+     "en": "The villa stands in the middle of a quiet grove.",
+     "es": "La villa se alza en medio de una arboleda tranquila.",
+     "de": "Die Villa steht inmitten eines ruhigen Gehölzes.",
+     "it": "La villa sorge in mezzo a un tranquillo boschetto.",
+     "ru": "Вилла стоит среди тихой рощицы.",
+     "pl": "Willa stoi pośród cichego zagajnika."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.shinonome",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "東雲",
+   "ruby": "東雲[しののめ]",
+   "fr": "aube, première lueur (poétique)",
+   "en": "dawn, first light (poetic)",
+   "es": "alba, primera luz (poético)",
+   "de": "Morgendämmerung, erstes Licht (poetisch)",
+   "it": "alba, primo chiarore (poetico)",
+   "ru": "рассвет, первый свет зари (поэт.)",
+   "pl": "jutrzenka, pierwszy brzask (poetycko)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "東雲の空が、少しずつ赤みを帯びてきました。",
+     "ruby": "東雲[しののめ]の空[そら]が、少[すこ]しずつ赤[あか]みを帯[お]びてきました。",
+     "fr": "Peu à peu, le ciel de l'aube a pris une teinte rosée.",
+     "en": "Little by little, the dawn sky took on a rosy tint.",
+     "es": "Poco a poco, el cielo del alba fue tomando un tinte rosado.",
+     "de": "Nach und nach färbte sich der Himmel der Morgendämmerung rosa.",
+     "it": "A poco a poco il cielo dell'alba ha preso una tinta rosata.",
+     "ru": "Небо на заре постепенно окрашивалось розовым.",
+     "pl": "Niebo o świcie stopniowo nabierało różowej barwy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.zoukibayashi",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "雑木林",
+   "ruby": "雑木林[ぞうきばやし]",
+   "fr": "bois de feuillus, taillis",
+   "en": "deciduous woodland, coppice",
+   "es": "bosque de árboles de hoja caduca, monte bajo",
+   "de": "Laubmischwald, Niederwald",
+   "it": "bosco di latifoglie, ceduo",
+   "ru": "смешанный лиственный лес, перелесок",
+   "pl": "las liściasty, zagajnik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "子供のころ、近所の雑木林でカブトムシを捕りました。",
+     "ruby": "子供[こども]のころ、近所[きんじょ]の雑木林[ぞうきばやし]でカブトムシを捕[と]りました。",
+     "fr": "Enfant, j'attrapais des scarabées-rhinocéros dans le petit bois du quartier.",
+     "en": "As a child, I caught rhinoceros beetles in the neighborhood woods.",
+     "es": "De niño, cazaba escarabajos rinoceronte en el bosquecillo del barrio.",
+     "de": "Als Kind habe ich im Wäldchen der Nachbarschaft Nashornkäfer gefangen.",
+     "it": "Da bambino catturavo scarabei rinoceronte nel boschetto del quartiere.",
+     "ru": "В детстве я ловил жуков-носорогов в соседнем перелеске.",
+     "pl": "W dzieciństwie łapałem żuki nosorożce w pobliskim zagajniku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.juhyou",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "樹氷",
+   "ruby": "樹氷[じゅひょう]",
+   "fr": "arbres givrés, givre des montagnes",
+   "en": "rime-covered trees, snow monsters",
+   "es": "árboles escarchados, escarcha de montaña",
+   "de": "Raureifbäume, Reifbäume im Gebirge",
+   "it": "alberi ricoperti di brina, brina di montagna",
+   "ru": "деревья в инее, горный иней",
+   "pl": "oszronione drzewa, górski szron",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "蔵王の樹氷を見るために、多くの観光客が訪れます。",
+     "ruby": "蔵王[ざおう]の樹氷[じゅひょう]を見[み]るために、多[おお]くの観光客[かんこうきゃく]が訪[おとず]れます。",
+     "fr": "De nombreux touristes viennent voir les arbres givrés du mont Zao.",
+     "en": "Many tourists come to see the rime-covered trees of Mount Zao.",
+     "es": "Muchos turistas acuden a ver los árboles escarchados del monte Zaō.",
+     "de": "Viele Touristen kommen, um die Reifbäume des Zaō zu sehen.",
+     "it": "Molti turisti vengono a vedere gli alberi ghiacciati del monte Zaō.",
+     "ru": "Многие туристы приезжают посмотреть на заиндевелые деревья горы Дзао.",
+     "pl": "Wielu turystów przyjeżdża oglądać oszronione drzewa na górze Zaō."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.shinkirou",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "蜃気楼",
+   "ruby": "蜃気楼[しんきろう]",
+   "fr": "mirage",
+   "en": "mirage",
+   "es": "espejismo",
+   "de": "Fata Morgana",
+   "it": "miraggio",
+   "ru": "мираж",
+   "pl": "fatamorgana",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "富山湾は蜃気楼が見られる場所として有名です。",
+     "ruby": "富山湾[とやまわん]は蜃気楼[しんきろう]が見[み]られる場所[ばしょ]として有名[ゆうめい]です。",
+     "fr": "La baie de Toyama est célèbre pour ses mirages.",
+     "en": "Toyama Bay is famous as a place where mirages can be seen.",
+     "es": "La bahía de Toyama es famosa por ser un lugar donde se ven espejismos.",
+     "de": "Die Bucht von Toyama ist berühmt dafür, dass man dort Fata Morganas sehen kann.",
+     "it": "La baia di Toyama è famosa per i suoi miraggi.",
+     "ru": "Залив Тояма известен тем, что там можно увидеть миражи.",
+     "pl": "Zatoka Toyama słynie jako miejsce, gdzie można zobaczyć fatamorganę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.nagi",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "凪",
+   "ruby": "凪[なぎ]",
+   "fr": "calme plat, accalmie",
+   "en": "calm, lull (of wind and waves)",
+   "es": "calma chicha, bonanza",
+   "de": "Windstille, Flaute",
+   "it": "bonaccia, calma piatta",
+   "ru": "штиль, затишье",
+   "pl": "bezwietrzna cisza, flauta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夕方の凪の時間、海は鏡のように静かです。",
+     "ruby": "夕方[ゆうがた]の凪[なぎ]の時間[じかん]、海[うみ]は鏡[かがみ]のように静[しず]かです。",
+     "fr": "À l'heure de l'accalmie du soir, la mer est lisse comme un miroir.",
+     "en": "In the evening calm, the sea is still as a mirror.",
+     "es": "A la hora de la bonanza del atardecer, el mar está liso como un espejo.",
+     "de": "In der abendlichen Flaute liegt das Meer still wie ein Spiegel.",
+     "it": "Nell'ora di bonaccia della sera, il mare è liscio come uno specchio.",
+     "ru": "В час вечернего штиля море гладко, как зеркало.",
+     "pl": "W wieczornej porze flauty morze jest gładkie jak lustro."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.susono",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "裾野",
+   "ruby": "裾野[すその]",
+   "fr": "contreforts, plaine au pied d'une montagne",
+   "en": "foothills, plain at the foot of a mountain",
+   "es": "estribaciones, llanura al pie de una montaña",
+   "de": "Ausläufer, Ebene am Fuß eines Berges",
+   "it": "falde, pianura ai piedi di una montagna",
+   "ru": "подножие горы, равнина у подножия",
+   "pl": "podnóże, równina u stóp góry",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "富士山の裾野には、広大な森が広がっています。",
+     "ruby": "富士山[ふじさん]の裾野[すその]には、広大[こうだい]な森[もり]が広[ひろ]がっています。",
+     "fr": "Une immense forêt s'étend au pied du mont Fuji.",
+     "en": "A vast forest spreads out at the foot of Mount Fuji.",
+     "es": "Un inmenso bosque se extiende al pie del monte Fuji.",
+     "de": "Am Fuß des Fuji breitet sich ein riesiger Wald aus.",
+     "it": "Ai piedi del monte Fuji si estende una vasta foresta.",
+     "ru": "У подножия горы Фудзи раскинулся огромный лес.",
+     "pl": "U podnóża góry Fuji rozciąga się rozległy las."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.tanada",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "棚田",
+   "ruby": "棚田[たなだ]",
+   "fr": "rizières en terrasses",
+   "en": "terraced rice fields",
+   "es": "arrozales en terrazas",
+   "de": "Reisterrassen",
+   "it": "risaie a terrazze",
+   "ru": "рисовые террасы",
+   "pl": "tarasowe pola ryżowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "田植え前の棚田に、夕焼け空が映っていました。",
+     "ruby": "田植[たう]え前[まえ]の棚田[たなだ]に、夕焼[ゆうや]け空[ぞら]が映[うつ]っていました。",
+     "fr": "Le ciel embrasé du soir se reflétait dans les rizières en terrasses avant le repiquage.",
+     "en": "The blazing evening sky was reflected in the terraced rice fields before planting.",
+     "es": "El cielo encendido del atardecer se reflejaba en los arrozales en terrazas antes del trasplante.",
+     "de": "Der glühende Abendhimmel spiegelte sich in den Reisterrassen vor dem Setzen der Setzlinge.",
+     "it": "Il cielo infuocato del tramonto si rifletteva nelle risaie a terrazze prima del trapianto.",
+     "ru": "В террасных рисовых полях перед посадкой отражалось закатное небо.",
+     "pl": "W tarasowych polach ryżowych przed sadzeniem odbijało się płonące wieczorne niebo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.nature-paysages.wakimizu",
+   "level": "C2",
+   "tags": [
+    "theme:nature-paysages"
+   ],
+   "text": "湧き水",
+   "ruby": "湧[わ]き水[みず]",
+   "fr": "source, eau de source",
+   "en": "spring, spring water",
+   "es": "manantial, agua de manantial",
+   "de": "Quelle, Quellwasser",
+   "it": "sorgente, acqua di sorgente",
+   "ru": "родник, родниковая вода",
+   "pl": "źródło, woda źródlana",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "登山客は冷たい湧き水で喉を潤しました。",
+     "ruby": "登山客[とざんきゃく]は冷[つめ]たい湧[わ]き水[みず]で喉[のど]を潤[うるお]しました。",
+     "fr": "Les randonneurs se sont désaltérés à une source d'eau fraîche.",
+     "en": "The hikers quenched their thirst at a spring of cold water.",
+     "es": "Los excursionistas saciaron su sed en un manantial de agua fresca.",
+     "de": "Die Wanderer stillten ihren Durst an einer Quelle mit kaltem Wasser.",
+     "it": "Gli escursionisti si sono dissetati a una sorgente di acqua fresca.",
+     "ru": "Туристы утолили жажду холодной родниковой водой.",
+     "pl": "Turyści ugasili pragnienie zimną wodą ze źródła."
+    }
+   ]
+  }
+ ]
 }

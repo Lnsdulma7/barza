@@ -1,927 +1,1431 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a2.adverbes-et-connecteurs",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Adverbes et connecteurs",
-      "en": "Adverbs and connectors"
-    },
-    "level": "A2",
-    "tags": [
-      "theme:adverbes-et-connecteurs"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 42 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.adverbes-et-connecteurs",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Adverbes et connecteurs",
+   "en": "Adverbs and connectors"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.totemo",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "とても",
-      "fr": "très",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "この料理はとてもおいしいです。",
-          "ruby": "この料理[りょうり]はとてもおいしいです。",
-          "fr": "Ce plat est très bon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.sukoshi",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "少し",
-      "ruby": "少[すこ]し",
-      "fr": "un peu",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "少し休みましょう。",
-          "ruby": "少[すこ]し休[やす]みましょう。",
-          "fr": "Reposons-nous un peu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.takusan",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "たくさん",
-      "fr": "beaucoup",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "昨日はたくさん歩きました。",
-          "ruby": "昨日[きのう]はたくさん歩[ある]きました。",
-          "fr": "Hier, j'ai beaucoup marché."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.motto",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "もっと",
-      "fr": "plus, davantage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "もっとゆっくり話してください。",
-          "ruby": "もっとゆっくり話[はな]してください。",
-          "fr": "Parlez plus lentement, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.zenzen",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "全然",
-      "ruby": "全然[ぜんぜん]",
-      "fr": "pas du tout (avec négation)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "全然わかりません。",
-          "ruby": "全然[ぜんぜん]わかりません。",
-          "fr": "Je ne comprends pas du tout."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.amari",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "あまり",
-      "fr": "pas très, pas beaucoup (avec négation)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "私はあまりお酒を飲みません。",
-          "ruby": "私[わたし]はあまりお酒[さけ]を飲[の]みません。",
-          "fr": "Je ne bois pas beaucoup d'alcool."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.daitai",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "大体",
-      "ruby": "大体[だいたい]",
-      "fr": "à peu près, en gros",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "駅まで大体十分です。",
-          "ruby": "駅[えき]まで大体[だいたい]十分[じゅっぷん]です。",
-          "fr": "Il faut environ dix minutes jusqu'à la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.hontouni",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "本当に",
-      "ruby": "本当[ほんとう]に",
-      "fr": "vraiment",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "本当にありがとうございます。",
-          "ruby": "本当[ほんとう]にありがとうございます。",
-          "fr": "Merci vraiment."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.tokuni",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "特に",
-      "ruby": "特[とく]に",
-      "fr": "surtout, en particulier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "特に寿司が好きです。",
-          "ruby": "特[とく]に寿司[すし]が好[す]きです。",
-          "fr": "J'aime surtout les sushis."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.kanarazu",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "必ず",
-      "ruby": "必[かなら]ず",
-      "fr": "sans faute, à coup sûr",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "明日は必ず来てください。",
-          "ruby": "明日[あした]は必[かなら]ず来[き]てください。",
-          "fr": "Venez sans faute demain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.kitto",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "きっと",
-      "fr": "sûrement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "明日はきっと晴れます。",
-          "ruby": "明日[あした]はきっと晴[は]れます。",
-          "fr": "Demain, il fera sûrement beau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.tabun",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "たぶん",
-      "fr": "probablement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "彼はたぶん来ません。",
-          "ruby": "彼[かれ]はたぶん来[き]ません。",
-          "fr": "Il ne viendra probablement pas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.yatto",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "やっと",
-      "fr": "enfin (après une attente ou des efforts)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "やっと宿題が終わりました。",
-          "ruby": "やっと宿題[しゅくだい]が終[お]わりました。",
-          "fr": "J'ai enfin fini mes devoirs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.zutto",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "ずっと",
-      "fr": "tout le temps ; bien plus",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "ずっと家にいました。",
-          "ruby": "ずっと家[いえ]にいました。",
-          "fr": "Je suis resté à la maison tout le temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.yukkuri",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "ゆっくり",
-      "fr": "lentement, tranquillement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "ゆっくり歩きましょう。",
-          "ruby": "ゆっくり歩[ある]きましょう。",
-          "fr": "Marchons tranquillement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.hakkiri",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "はっきり",
-      "fr": "clairement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "はっきり言ってください。",
-          "ruby": "はっきり言[い]ってください。",
-          "fr": "Dites-le clairement, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.shikkari",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "しっかり",
-      "fr": "fermement, bien, sérieusement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "しっかり勉強してください。",
-          "ruby": "しっかり勉強[べんきょう]してください。",
-          "fr": "Étudiez bien, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.isshoni",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "一緒に",
-      "ruby": "一緒[いっしょ]に",
-      "fr": "ensemble",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "一緒にご飯を食べましょう。",
-          "ruby": "一緒[いっしょ]にご飯[はん]を食[た]べましょう。",
-          "fr": "Mangeons ensemble."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.kyuuni",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "急に",
-      "ruby": "急[きゅう]に",
-      "fr": "soudainement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "急に雨が降ってきました。",
-          "ruby": "急[きゅう]に雨[あめ]が降[ふ]ってきました。",
-          "fr": "Il s'est mis à pleuvoir soudainement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.totsuzen",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "突然",
-      "ruby": "突然[とつぜん]",
-      "fr": "tout à coup",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "突然電話が鳴りました。",
-          "ruby": "突然[とつぜん]電話[でんわ]が鳴[な]りました。",
-          "fr": "Le téléphone a soudain sonné."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.jitsuha",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "実は",
-      "ruby": "実[じつ]は",
-      "fr": "en fait, à vrai dire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "実は、まだ食べていません。",
-          "ruby": "実[じつ]は、まだ食[た]べていません。",
-          "fr": "En fait, je n'ai pas encore mangé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.demo",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "でも",
-      "fr": "mais (oral)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "高いです。でも、おいしいです。",
-          "ruby": "高[たか]いです。でも、おいしいです。",
-          "fr": "C'est cher. Mais c'est bon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.shikashi",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "しかし",
-      "fr": "cependant, mais",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "古いです。しかし、便利です。",
-          "ruby": "古[ふる]いです。しかし、便利[べんり]です。",
-          "fr": "C'est vieux. Cependant, c'est pratique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.dakara",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "だから",
-      "fr": "donc, c'est pourquoi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "雨です。だから、家にいます。",
-          "ruby": "雨[あめ]です。だから、家[いえ]にいます。",
-          "fr": "Il pleut. Alors je reste à la maison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.sorekara",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "それから",
-      "fr": "et ensuite, après cela",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "パンを買いました。それから、牛乳も買いました。",
-          "ruby": "パンを買[か]いました。それから、牛乳[ぎゅうにゅう]も買[か]いました。",
-          "fr": "J'ai acheté du pain. Ensuite, j'ai aussi acheté du lait."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.soshite",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "そして",
-      "fr": "et, puis",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "昨日は映画を見ました。そして、食事をしました。",
-          "ruby": "昨日[きのう]は映画[えいが]を見[み]ました。そして、食事[しょくじ]をしました。",
-          "fr": "Hier, j'ai vu un film. Puis j'ai mangé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.sorede",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "それで",
-      "fr": "alors, c'est pourquoi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "道が込んでいました。それで、遅れました。",
-          "ruby": "道[みち]が込[こ]んでいました。それで、遅[おく]れました。",
-          "fr": "Il y avait des embouteillages. C'est pourquoi je suis arrivé en retard."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.mata",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "また",
-      "fr": "encore, de nouveau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "来週、また来ます。",
-          "ruby": "来週[らいしゅう]、また来[き]ます。",
-          "fr": "Je reviendrai la semaine prochaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.tatoeba",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "例えば",
-      "ruby": "例[たと]えば",
-      "fr": "par exemple",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "日本の料理、例えば寿司や天ぷらが好きです。",
-          "ruby": "日本[にほん]の料理[りょうり]、例[たと]えば寿司[すし]や天[てん]ぷらが好[す]きです。",
-          "fr": "J'aime la cuisine japonaise, par exemple les sushis et les tempuras."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.tokorode",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "ところで",
-      "fr": "au fait",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "ところで、週末は何をしましたか。",
-          "ruby": "ところで、週末[しゅうまつ]は何[なに]をしましたか。",
-          "fr": "Au fait, qu'avez-vous fait ce week-end ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.mochiron",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "もちろん",
-      "fr": "bien sûr",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "もちろん、いいですよ。",
-          "fr": "Bien sûr, pas de problème."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.hajimete",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "初めて",
-      "ruby": "初[はじ]めて",
-      "fr": "pour la première fois",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "日本に来たのは初めてです。",
-          "ruby": "日本[にほん]に来[き]たのは初[はじ]めてです。",
-          "fr": "C'est la première fois que je viens au Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.saisho",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "最初",
-      "ruby": "最初[さいしょ]",
-      "fr": "début, premier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "最初に名前を書いてください。",
-          "ruby": "最初[さいしょ]に名前[なまえ]を書[か]いてください。",
-          "fr": "Écrivez d'abord votre nom, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.saigo",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "最後",
-      "ruby": "最後[さいご]",
-      "fr": "fin, dernier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "最後に、お金を払います。",
-          "ruby": "最後[さいご]に、お金[かね]を払[はら]います。",
-          "fr": "À la fin, je paie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.hotondo",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "ほとんど",
-      "fr": "presque, la plupart du temps",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "ほとんど毎日歩きます。",
-          "ruby": "ほとんど毎日[まいにち]歩[ある]きます。",
-          "fr": "Je marche presque tous les jours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.zuibun",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "ずいぶん",
-      "fr": "bien, considérablement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "ずいぶん寒くなりました。",
-          "ruby": "ずいぶん寒[さむ]くなりました。",
-          "fr": "Il fait bien plus froid maintenant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.kekkyoku",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "結局",
-      "ruby": "結局[けっきょく]",
-      "fr": "finalement, au bout du compte",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "結局、行きませんでした。",
-          "ruby": "結局[けっきょく]、行[い]きませんでした。",
-          "fr": "Finalement, je n'y suis pas allé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.soretomo",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "それとも",
-      "fr": "ou bien",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "コーヒーですか。それとも、お茶ですか。",
-          "ruby": "コーヒーですか。それとも、お茶[ちゃ]ですか。",
-          "fr": "Du café ? Ou plutôt du thé ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.mataha",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "または",
-      "fr": "ou (écrit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "conjonction",
-      "examples": [
-        {
-          "text": "現金またはカードで払えます。",
-          "ruby": "現金[げんきん]またはカードで払[はら]えます。",
-          "fr": "On peut payer en espèces ou par carte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.naze",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "なぜ",
-      "fr": "pourquoi (soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "なぜ日本語を勉強していますか。",
-          "ruby": "なぜ日本語[にほんご]を勉強[べんきょう]していますか。",
-          "fr": "Pourquoi étudiez-vous le japonais ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.doushite",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "どうして",
-      "fr": "pourquoi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "どうして遅れたんですか。",
-          "ruby": "どうして遅[おく]れたんですか。",
-          "fr": "Pourquoi avez-vous été en retard ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adverbes-et-connecteurs.betsuni",
-      "level": "A2",
-      "tags": [
-        "theme:adverbes-et-connecteurs"
-      ],
-      "text": "別に",
-      "ruby": "別[べつ]に",
-      "fr": "particulièrement (avec négation)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "別に問題はありません。",
-          "ruby": "別[べつ]に問題[もんだい]はありません。",
-          "fr": "Il n'y a pas de problème particulier."
-        }
-      ]
-    }
+  "level": "A2",
+  "tags": [
+   "theme:adverbes-et-connecteurs"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 42 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.totemo",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "とても",
+   "fr": "très",
+   "en": "very",
+   "es": "muy",
+   "de": "sehr",
+   "it": "molto",
+   "ru": "очень",
+   "pl": "bardzo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "この料理はとてもおいしいです。",
+     "ruby": "この料理[りょうり]はとてもおいしいです。",
+     "fr": "Ce plat est très bon.",
+     "en": "This dish is very good.",
+     "es": "Este plato está muy rico.",
+     "de": "Dieses Gericht ist sehr lecker.",
+     "it": "Questo piatto è molto buono.",
+     "ru": "Это блюдо очень вкусное.",
+     "pl": "To danie jest bardzo smaczne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.sukoshi",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "少し",
+   "ruby": "少[すこ]し",
+   "fr": "un peu",
+   "en": "a little",
+   "es": "un poco",
+   "de": "ein wenig",
+   "it": "un po'",
+   "ru": "немного",
+   "pl": "trochę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "少し休みましょう。",
+     "ruby": "少[すこ]し休[やす]みましょう。",
+     "fr": "Reposons-nous un peu.",
+     "en": "Let's rest a little.",
+     "es": "Descansemos un poco.",
+     "de": "Lass uns ein wenig ausruhen.",
+     "it": "Riposiamoci un po'.",
+     "ru": "Давайте немного отдохнём.",
+     "pl": "Odpocznijmy trochę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.takusan",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "たくさん",
+   "fr": "beaucoup",
+   "en": "a lot",
+   "es": "mucho",
+   "de": "viel",
+   "it": "tanto, molto",
+   "ru": "много",
+   "pl": "dużo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "昨日はたくさん歩きました。",
+     "ruby": "昨日[きのう]はたくさん歩[ある]きました。",
+     "fr": "Hier, j'ai beaucoup marché.",
+     "en": "Yesterday, I walked a lot.",
+     "es": "Ayer caminé mucho.",
+     "de": "Gestern bin ich viel gelaufen.",
+     "it": "Ieri ho camminato molto.",
+     "ru": "Вчера я много ходил(а) пешком.",
+     "pl": "Wczoraj dużo chodziłem(-am)."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.motto",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "もっと",
+   "fr": "plus, davantage",
+   "en": "more",
+   "es": "más",
+   "de": "mehr, noch mehr",
+   "it": "di più, ancora",
+   "ru": "ещё больше, более",
+   "pl": "więcej, jeszcze bardziej",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "もっとゆっくり話してください。",
+     "ruby": "もっとゆっくり話[はな]してください。",
+     "fr": "Parlez plus lentement, s'il vous plaît.",
+     "en": "Please speak more slowly.",
+     "es": "Hable más despacio, por favor.",
+     "de": "Bitte sprechen Sie langsamer.",
+     "it": "Parli più lentamente, per favore.",
+     "ru": "Говорите помедленнее, пожалуйста.",
+     "pl": "Proszę mówić wolniej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.zenzen",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "全然",
+   "ruby": "全然[ぜんぜん]",
+   "fr": "pas du tout (avec négation)",
+   "en": "not at all (with negative)",
+   "es": "en absoluto (con negación)",
+   "de": "überhaupt nicht (mit Verneinung)",
+   "it": "per niente (con negazione)",
+   "ru": "совсем не (с отрицанием)",
+   "pl": "wcale (z przeczeniem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "全然わかりません。",
+     "ruby": "全然[ぜんぜん]わかりません。",
+     "fr": "Je ne comprends pas du tout.",
+     "en": "I don't understand at all.",
+     "es": "No entiendo nada.",
+     "de": "Ich verstehe überhaupt nichts.",
+     "it": "Non capisco per niente.",
+     "ru": "Я совсем не понимаю.",
+     "pl": "Wcale nie rozumiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.amari",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "あまり",
+   "fr": "pas très, pas beaucoup (avec négation)",
+   "en": "not very, not much (with negative)",
+   "es": "no muy, no mucho (con negación)",
+   "de": "nicht sehr, nicht viel (mit Verneinung)",
+   "it": "non molto, poco (con negazione)",
+   "ru": "не очень, не слишком (с отрицанием)",
+   "pl": "niezbyt, nie bardzo (z przeczeniem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "私はあまりお酒を飲みません。",
+     "ruby": "私[わたし]はあまりお酒[さけ]を飲[の]みません。",
+     "fr": "Je ne bois pas beaucoup d'alcool.",
+     "en": "I don't drink much alcohol.",
+     "es": "No bebo mucho alcohol.",
+     "de": "Ich trinke nicht viel Alkohol.",
+     "it": "Non bevo molto alcol.",
+     "ru": "Я не очень много пью алкоголя.",
+     "pl": "Nie piję dużo alkoholu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.daitai",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "大体",
+   "ruby": "大体[だいたい]",
+   "fr": "à peu près, en gros",
+   "en": "roughly, more or less",
+   "es": "más o menos, en general",
+   "de": "ungefähr, im Großen und Ganzen",
+   "it": "più o meno, all'incirca",
+   "ru": "примерно, в основном",
+   "pl": "mniej więcej, z grubsza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "駅まで大体十分です。",
+     "ruby": "駅[えき]まで大体[だいたい]十分[じゅっぷん]です。",
+     "fr": "Il faut environ dix minutes jusqu'à la gare.",
+     "en": "It takes about ten minutes to the station.",
+     "es": "Hasta la estación son unos diez minutos.",
+     "de": "Bis zum Bahnhof braucht man ungefähr zehn Minuten.",
+     "it": "Ci vogliono circa dieci minuti fino alla stazione.",
+     "ru": "До станции примерно десять минут.",
+     "pl": "Do dworca jest mniej więcej dziesięć minut."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.hontouni",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "本当に",
+   "ruby": "本当[ほんとう]に",
+   "fr": "vraiment",
+   "en": "really",
+   "es": "de verdad",
+   "de": "wirklich",
+   "it": "davvero",
+   "ru": "по-настоящему, действительно",
+   "pl": "naprawdę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "本当にありがとうございます。",
+     "ruby": "本当[ほんとう]にありがとうございます。",
+     "fr": "Merci vraiment.",
+     "en": "Thank you very much.",
+     "es": "Muchas gracias de verdad.",
+     "de": "Vielen herzlichen Dank.",
+     "it": "Grazie davvero.",
+     "ru": "Большое спасибо.",
+     "pl": "Naprawdę dziękuję."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.tokuni",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "特に",
+   "ruby": "特[とく]に",
+   "fr": "surtout, en particulier",
+   "en": "especially, in particular",
+   "es": "sobre todo, en particular",
+   "de": "besonders, insbesondere",
+   "it": "soprattutto, in particolare",
+   "ru": "особенно",
+   "pl": "szczególnie, zwłaszcza",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "特に寿司が好きです。",
+     "ruby": "特[とく]に寿司[すし]が好[す]きです。",
+     "fr": "J'aime surtout les sushis.",
+     "en": "I especially like sushi.",
+     "es": "Me gusta sobre todo el sushi.",
+     "de": "Ich mag besonders Sushi.",
+     "it": "Mi piace soprattutto il sushi.",
+     "ru": "Особенно я люблю суши.",
+     "pl": "Szczególnie lubię sushi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.kanarazu",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "必ず",
+   "ruby": "必[かなら]ず",
+   "fr": "sans faute, à coup sûr",
+   "en": "without fail, definitely",
+   "es": "sin falta, sin duda",
+   "de": "unbedingt, auf jeden Fall",
+   "it": "senz'altro, di sicuro",
+   "ru": "обязательно, непременно",
+   "pl": "na pewno, koniecznie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "明日は必ず来てください。",
+     "ruby": "明日[あした]は必[かなら]ず来[き]てください。",
+     "fr": "Venez sans faute demain.",
+     "en": "Please come tomorrow without fail.",
+     "es": "Venga mañana sin falta.",
+     "de": "Kommen Sie morgen unbedingt.",
+     "it": "Venga domani senza fallo.",
+     "ru": "Завтра обязательно приходите.",
+     "pl": "Proszę koniecznie przyjść jutro."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.kitto",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "きっと",
+   "fr": "sûrement",
+   "en": "surely, certainly",
+   "es": "seguro que",
+   "de": "sicher, bestimmt",
+   "it": "sicuramente",
+   "ru": "наверняка",
+   "pl": "z pewnością",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "明日はきっと晴れます。",
+     "ruby": "明日[あした]はきっと晴[は]れます。",
+     "fr": "Demain, il fera sûrement beau.",
+     "en": "Tomorrow will surely be sunny.",
+     "es": "Mañana seguro que hará buen tiempo.",
+     "de": "Morgen wird es bestimmt schön.",
+     "it": "Domani farà sicuramente bel tempo.",
+     "ru": "Завтра наверняка будет ясно.",
+     "pl": "Jutro na pewno będzie ładna pogoda."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.tabun",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "たぶん",
+   "fr": "probablement",
+   "en": "probably",
+   "es": "probablemente",
+   "de": "wahrscheinlich",
+   "it": "probabilmente",
+   "ru": "наверное, вероятно",
+   "pl": "prawdopodobnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "彼はたぶん来ません。",
+     "ruby": "彼[かれ]はたぶん来[き]ません。",
+     "fr": "Il ne viendra probablement pas.",
+     "en": "He probably won't come.",
+     "es": "Probablemente no vendrá.",
+     "de": "Er kommt wahrscheinlich nicht.",
+     "it": "Probabilmente non verrà.",
+     "ru": "Он, наверное, не придёт.",
+     "pl": "Prawdopodobnie nie przyjdzie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.yatto",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "やっと",
+   "fr": "enfin (après une attente ou des efforts)",
+   "en": "at last (after waiting or effort)",
+   "es": "por fin (tras una espera o esfuerzos)",
+   "de": "endlich (nach Warten oder Mühe)",
+   "it": "finalmente (dopo un'attesa o degli sforzi)",
+   "ru": "наконец-то (после ожидания или усилий)",
+   "pl": "wreszcie (po oczekiwaniu lub wysiłku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "やっと宿題が終わりました。",
+     "ruby": "やっと宿題[しゅくだい]が終[お]わりました。",
+     "fr": "J'ai enfin fini mes devoirs.",
+     "en": "I have finally finished my homework.",
+     "es": "Por fin he terminado los deberes.",
+     "de": "Ich bin endlich mit den Hausaufgaben fertig.",
+     "it": "Ho finalmente finito i compiti.",
+     "ru": "Я наконец-то закончил(а) домашнее задание.",
+     "pl": "Wreszcie skończyłem(-am) pracę domową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.zutto",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "ずっと",
+   "fr": "tout le temps ; bien plus",
+   "en": "all the time; far more",
+   "es": "todo el tiempo; mucho más",
+   "de": "die ganze Zeit; viel mehr",
+   "it": "sempre, per tutto il tempo; molto più",
+   "ru": "всё время; гораздо",
+   "pl": "cały czas; o wiele",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "ずっと家にいました。",
+     "ruby": "ずっと家[いえ]にいました。",
+     "fr": "Je suis resté à la maison tout le temps.",
+     "en": "I stayed home the whole time.",
+     "es": "Me quedé en casa todo el tiempo.",
+     "de": "Ich war die ganze Zeit zu Hause.",
+     "it": "Sono stato a casa tutto il tempo.",
+     "ru": "Я всё время был(а) дома.",
+     "pl": "Cały czas byłem(-am) w domu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.yukkuri",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "ゆっくり",
+   "fr": "lentement, tranquillement",
+   "en": "slowly, leisurely",
+   "es": "despacio, con calma",
+   "de": "langsam, gemütlich",
+   "it": "lentamente, con calma",
+   "ru": "медленно, не спеша",
+   "pl": "powoli, spokojnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "ゆっくり歩きましょう。",
+     "ruby": "ゆっくり歩[ある]きましょう。",
+     "fr": "Marchons tranquillement.",
+     "en": "Let's walk at a leisurely pace.",
+     "es": "Caminemos con calma.",
+     "de": "Lass uns gemütlich gehen.",
+     "it": "Camminiamo con calma.",
+     "ru": "Пойдёмте не спеша.",
+     "pl": "Idźmy powoli."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.hakkiri",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "はっきり",
+   "fr": "clairement",
+   "en": "clearly",
+   "es": "claramente",
+   "de": "deutlich",
+   "it": "chiaramente",
+   "ru": "чётко, ясно",
+   "pl": "wyraźnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "はっきり言ってください。",
+     "ruby": "はっきり言[い]ってください。",
+     "fr": "Dites-le clairement, s'il vous plaît.",
+     "en": "Please say it clearly.",
+     "es": "Dígalo claramente, por favor.",
+     "de": "Bitte sagen Sie es deutlich.",
+     "it": "Lo dica chiaramente, per favore.",
+     "ru": "Скажите это ясно, пожалуйста.",
+     "pl": "Proszę powiedzieć to wyraźnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.shikkari",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "しっかり",
+   "fr": "fermement, bien, sérieusement",
+   "en": "firmly, properly, seriously",
+   "es": "firmemente, bien, en serio",
+   "de": "fest, gründlich, ordentlich",
+   "it": "saldamente, bene, seriamente",
+   "ru": "крепко, как следует, основательно",
+   "pl": "solidnie, porządnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "しっかり勉強してください。",
+     "ruby": "しっかり勉強[べんきょう]してください。",
+     "fr": "Étudiez bien, s'il vous plaît.",
+     "en": "Please study properly.",
+     "es": "Estudie en serio, por favor.",
+     "de": "Lernen Sie bitte gründlich.",
+     "it": "Studi bene, per favore.",
+     "ru": "Занимайтесь как следует, пожалуйста.",
+     "pl": "Proszę się porządnie uczyć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.isshoni",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "一緒に",
+   "ruby": "一緒[いっしょ]に",
+   "fr": "ensemble",
+   "en": "together",
+   "es": "juntos",
+   "de": "zusammen",
+   "it": "insieme",
+   "ru": "вместе",
+   "pl": "razem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "一緒にご飯を食べましょう。",
+     "ruby": "一緒[いっしょ]にご飯[はん]を食[た]べましょう。",
+     "fr": "Mangeons ensemble.",
+     "en": "Let's eat together.",
+     "es": "Comamos juntos.",
+     "de": "Lass uns zusammen essen.",
+     "it": "Mangiamo insieme.",
+     "ru": "Давайте поедим вместе.",
+     "pl": "Zjedzmy razem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.kyuuni",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "急に",
+   "ruby": "急[きゅう]に",
+   "fr": "soudainement",
+   "en": "suddenly",
+   "es": "de repente",
+   "de": "plötzlich",
+   "it": "all'improvviso",
+   "ru": "внезапно",
+   "pl": "nagle",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "急に雨が降ってきました。",
+     "ruby": "急[きゅう]に雨[あめ]が降[ふ]ってきました。",
+     "fr": "Il s'est mis à pleuvoir soudainement.",
+     "en": "It suddenly started to rain.",
+     "es": "De repente se puso a llover.",
+     "de": "Es hat plötzlich zu regnen begonnen.",
+     "it": "Si è messo a piovere all'improvviso.",
+     "ru": "Внезапно пошёл дождь.",
+     "pl": "Nagle zaczęło padać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.totsuzen",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "突然",
+   "ruby": "突然[とつぜん]",
+   "fr": "tout à coup",
+   "en": "all of a sudden",
+   "es": "de pronto",
+   "de": "auf einmal",
+   "it": "di colpo",
+   "ru": "вдруг",
+   "pl": "niespodziewanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "突然電話が鳴りました。",
+     "ruby": "突然[とつぜん]電話[でんわ]が鳴[な]りました。",
+     "fr": "Le téléphone a soudain sonné.",
+     "en": "The phone suddenly rang.",
+     "es": "De pronto sonó el teléfono.",
+     "de": "Auf einmal klingelte das Telefon.",
+     "it": "Il telefono ha squillato di colpo.",
+     "ru": "Вдруг зазвонил телефон.",
+     "pl": "Nagle zadzwonił telefon."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.jitsuha",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "実は",
+   "ruby": "実[じつ]は",
+   "fr": "en fait, à vrai dire",
+   "en": "actually, to tell the truth",
+   "es": "en realidad, a decir verdad",
+   "de": "eigentlich, um ehrlich zu sein",
+   "it": "in realtà, a dire il vero",
+   "ru": "на самом деле, по правде говоря",
+   "pl": "właściwie, prawdę mówiąc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "実は、まだ食べていません。",
+     "ruby": "実[じつ]は、まだ食[た]べていません。",
+     "fr": "En fait, je n'ai pas encore mangé.",
+     "en": "Actually, I haven't eaten yet.",
+     "es": "En realidad, todavía no he comido.",
+     "de": "Eigentlich habe ich noch nicht gegessen.",
+     "it": "In realtà non ho ancora mangiato.",
+     "ru": "На самом деле я ещё не ел(а).",
+     "pl": "Właściwie jeszcze nie jadłem(-am)."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.demo",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "でも",
+   "fr": "mais (oral)",
+   "en": "but (spoken)",
+   "es": "pero (lenguaje oral)",
+   "de": "aber (mündlich)",
+   "it": "ma (parlato)",
+   "ru": "но (разг.)",
+   "pl": "ale (w mowie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "高いです。でも、おいしいです。",
+     "ruby": "高[たか]いです。でも、おいしいです。",
+     "fr": "C'est cher. Mais c'est bon.",
+     "en": "It's expensive. But it's delicious.",
+     "es": "Es caro. Pero está rico.",
+     "de": "Es ist teuer. Aber es ist lecker.",
+     "it": "È caro. Ma è buono.",
+     "ru": "Дорого. Но вкусно.",
+     "pl": "Jest drogo. Ale jest smacznie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.shikashi",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "しかし",
+   "fr": "cependant, mais",
+   "en": "however, but",
+   "es": "sin embargo, pero",
+   "de": "jedoch, aber",
+   "it": "tuttavia, ma",
+   "ru": "однако, но",
+   "pl": "jednak, ale",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "古いです。しかし、便利です。",
+     "ruby": "古[ふる]いです。しかし、便利[べんり]です。",
+     "fr": "C'est vieux. Cependant, c'est pratique.",
+     "en": "It's old. However, it's convenient.",
+     "es": "Es viejo. Sin embargo, es práctico.",
+     "de": "Es ist alt. Jedoch ist es praktisch.",
+     "it": "È vecchio. Tuttavia è comodo.",
+     "ru": "Старое. Однако удобное.",
+     "pl": "Jest stare. Jednak jest wygodne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.dakara",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "だから",
+   "fr": "donc, c'est pourquoi",
+   "en": "so, therefore",
+   "es": "por lo tanto, por eso",
+   "de": "deshalb, darum",
+   "it": "quindi, per questo",
+   "ru": "поэтому, потому",
+   "pl": "dlatego, więc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "雨です。だから、家にいます。",
+     "ruby": "雨[あめ]です。だから、家[いえ]にいます。",
+     "fr": "Il pleut. Alors je reste à la maison.",
+     "en": "It's raining. So I'm staying home.",
+     "es": "Llueve. Por eso me quedo en casa.",
+     "de": "Es regnet. Deshalb bleibe ich zu Hause.",
+     "it": "Piove. Quindi resto a casa.",
+     "ru": "Идёт дождь. Поэтому я остаюсь дома.",
+     "pl": "Pada deszcz. Dlatego zostaję w domu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.sorekara",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "それから",
+   "fr": "et ensuite, après cela",
+   "en": "and then, after that",
+   "es": "y luego, después de eso",
+   "de": "und danach, anschließend",
+   "it": "e poi, dopo di che",
+   "ru": "а потом, после этого",
+   "pl": "a potem, po tym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "パンを買いました。それから、牛乳も買いました。",
+     "ruby": "パンを買[か]いました。それから、牛乳[ぎゅうにゅう]も買[か]いました。",
+     "fr": "J'ai acheté du pain. Ensuite, j'ai aussi acheté du lait.",
+     "en": "I bought bread. Then I also bought milk.",
+     "es": "Compré pan. Después, también compré leche.",
+     "de": "Ich habe Brot gekauft. Danach habe ich auch Milch gekauft.",
+     "it": "Ho comprato del pane. Poi ho comprato anche del latte.",
+     "ru": "Я купил(а) хлеб. Потом купил(а) ещё и молоко.",
+     "pl": "Kupiłem(-am) chleb. Potem kupiłem(-am) też mleko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.soshite",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "そして",
+   "fr": "et, puis",
+   "en": "and, then",
+   "es": "y, luego",
+   "de": "und, dann",
+   "it": "e, poi",
+   "ru": "и, затем",
+   "pl": "i, a potem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "昨日は映画を見ました。そして、食事をしました。",
+     "ruby": "昨日[きのう]は映画[えいが]を見[み]ました。そして、食事[しょくじ]をしました。",
+     "fr": "Hier, j'ai vu un film. Puis j'ai mangé.",
+     "en": "Yesterday, I watched a movie. Then I ate a meal.",
+     "es": "Ayer vi una película. Luego comí.",
+     "de": "Gestern habe ich einen Film gesehen. Dann habe ich gegessen.",
+     "it": "Ieri ho visto un film. Poi ho mangiato.",
+     "ru": "Вчера я посмотрел(а) фильм. Затем поел(а).",
+     "pl": "Wczoraj obejrzałem(-am) film. A potem zjadłem(-am) posiłek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.sorede",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "それで",
+   "fr": "alors, c'est pourquoi",
+   "en": "and so, that is why",
+   "es": "así que, por eso",
+   "de": "daher, und deshalb",
+   "it": "quindi, perciò",
+   "ru": "поэтому, в связи с этим",
+   "pl": "więc, dlatego",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "道が込んでいました。それで、遅れました。",
+     "ruby": "道[みち]が込[こ]んでいました。それで、遅[おく]れました。",
+     "fr": "Il y avait des embouteillages. C'est pourquoi je suis arrivé en retard.",
+     "en": "The roads were congested. That's why I was late.",
+     "es": "Había atasco. Por eso llegué tarde.",
+     "de": "Es war viel Verkehr. Deshalb bin ich zu spät gekommen.",
+     "it": "C'era traffico. Per questo sono arrivato in ritardo.",
+     "ru": "На дорогах были пробки. Поэтому я опоздал(а).",
+     "pl": "Były korki. Dlatego się spóźniłem(-am)."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.mata",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "また",
+   "fr": "encore, de nouveau",
+   "en": "again",
+   "es": "de nuevo, otra vez",
+   "de": "wieder, noch einmal",
+   "it": "ancora, di nuovo",
+   "ru": "снова, опять",
+   "pl": "znowu, jeszcze raz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "来週、また来ます。",
+     "ruby": "来週[らいしゅう]、また来[き]ます。",
+     "fr": "Je reviendrai la semaine prochaine.",
+     "en": "I'll come again next week.",
+     "es": "Volveré la semana que viene.",
+     "de": "Nächste Woche komme ich wieder.",
+     "it": "La settimana prossima verrò di nuovo.",
+     "ru": "На следующей неделе я приду снова.",
+     "pl": "W przyszłym tygodniu znowu przyjdę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.tatoeba",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "例えば",
+   "ruby": "例[たと]えば",
+   "fr": "par exemple",
+   "en": "for example",
+   "es": "por ejemplo",
+   "de": "zum Beispiel",
+   "it": "per esempio",
+   "ru": "например",
+   "pl": "na przykład",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "日本の料理、例えば寿司や天ぷらが好きです。",
+     "ruby": "日本[にほん]の料理[りょうり]、例[たと]えば寿司[すし]や天[てん]ぷらが好[す]きです。",
+     "fr": "J'aime la cuisine japonaise, par exemple les sushis et les tempuras.",
+     "en": "I like Japanese food, for example sushi and tempura.",
+     "es": "Me gusta la cocina japonesa, por ejemplo el sushi y la tempura.",
+     "de": "Ich mag japanisches Essen, zum Beispiel Sushi und Tempura.",
+     "it": "Mi piace la cucina giapponese, per esempio il sushi e la tempura.",
+     "ru": "Я люблю японскую кухню, например суши и тэмпуру.",
+     "pl": "Lubię kuchnię japońską, na przykład sushi i tempurę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.tokorode",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "ところで",
+   "fr": "au fait",
+   "en": "by the way",
+   "es": "por cierto",
+   "de": "übrigens",
+   "it": "a proposito",
+   "ru": "кстати",
+   "pl": "à propos",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "ところで、週末は何をしましたか。",
+     "ruby": "ところで、週末[しゅうまつ]は何[なに]をしましたか。",
+     "fr": "Au fait, qu'avez-vous fait ce week-end ?",
+     "en": "By the way, what did you do this weekend?",
+     "es": "Por cierto, ¿qué hizo usted este fin de semana?",
+     "de": "Übrigens, was haben Sie am Wochenende gemacht?",
+     "it": "A proposito, che cosa ha fatto questo fine settimana?",
+     "ru": "Кстати, что вы делали на выходных?",
+     "pl": "À propos, co robiłeś(-aś) w weekend?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.mochiron",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "もちろん",
+   "fr": "bien sûr",
+   "en": "of course",
+   "es": "por supuesto",
+   "de": "natürlich, selbstverständlich",
+   "it": "certo, naturalmente",
+   "ru": "конечно",
+   "pl": "oczywiście",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "もちろん、いいですよ。",
+     "fr": "Bien sûr, pas de problème.",
+     "en": "Of course, no problem.",
+     "es": "Por supuesto, no hay problema.",
+     "de": "Natürlich, kein Problem.",
+     "it": "Certo, nessun problema.",
+     "ru": "Конечно, без проблем.",
+     "pl": "Oczywiście, nie ma problemu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.hajimete",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "初めて",
+   "ruby": "初[はじ]めて",
+   "fr": "pour la première fois",
+   "en": "for the first time",
+   "es": "por primera vez",
+   "de": "zum ersten Mal",
+   "it": "per la prima volta",
+   "ru": "впервые",
+   "pl": "po raz pierwszy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "日本に来たのは初めてです。",
+     "ruby": "日本[にほん]に来[き]たのは初[はじ]めてです。",
+     "fr": "C'est la première fois que je viens au Japon.",
+     "en": "This is my first time coming to Japan.",
+     "es": "Es la primera vez que vengo a Japón.",
+     "de": "Ich bin zum ersten Mal in Japan.",
+     "it": "È la prima volta che vengo in Giappone.",
+     "ru": "Я приехал(а) в Японию впервые.",
+     "pl": "Jestem w Japonii po raz pierwszy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.saisho",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "最初",
+   "ruby": "最初[さいしょ]",
+   "fr": "début, premier",
+   "en": "beginning, first",
+   "es": "principio, primero",
+   "de": "Anfang, Erstes",
+   "it": "inizio, primo",
+   "ru": "начало, первый",
+   "pl": "początek, pierwszy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "最初に名前を書いてください。",
+     "ruby": "最初[さいしょ]に名前[なまえ]を書[か]いてください。",
+     "fr": "Écrivez d'abord votre nom, s'il vous plaît.",
+     "en": "Please write your name first.",
+     "es": "Escriba primero su nombre, por favor.",
+     "de": "Schreiben Sie bitte zuerst Ihren Namen.",
+     "it": "Scriva prima di tutto il suo nome, per favore.",
+     "ru": "Сначала напишите своё имя, пожалуйста.",
+     "pl": "Proszę najpierw wpisać imię i nazwisko."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.saigo",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "最後",
+   "ruby": "最後[さいご]",
+   "fr": "fin, dernier",
+   "en": "end, last",
+   "es": "final, último",
+   "de": "Ende, Letztes",
+   "it": "fine, ultimo",
+   "ru": "конец, последний",
+   "pl": "koniec, ostatni",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "最後に、お金を払います。",
+     "ruby": "最後[さいご]に、お金[かね]を払[はら]います。",
+     "fr": "À la fin, je paie.",
+     "en": "At the end, I pay.",
+     "es": "Al final, pago.",
+     "de": "Zum Schluss bezahle ich.",
+     "it": "Alla fine pago.",
+     "ru": "В конце я плачу.",
+     "pl": "Na końcu płacę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.hotondo",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "ほとんど",
+   "fr": "presque, la plupart du temps",
+   "en": "almost, mostly",
+   "es": "casi, la mayor parte del tiempo",
+   "de": "fast, meistens",
+   "it": "quasi, per lo più",
+   "ru": "почти, в основном",
+   "pl": "prawie, w większości",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "ほとんど毎日歩きます。",
+     "ruby": "ほとんど毎日[まいにち]歩[ある]きます。",
+     "fr": "Je marche presque tous les jours.",
+     "en": "I walk almost every day.",
+     "es": "Camino casi todos los días.",
+     "de": "Ich gehe fast jeden Tag zu Fuß.",
+     "it": "Cammino quasi tutti i giorni.",
+     "ru": "Я хожу пешком почти каждый день.",
+     "pl": "Prawie codziennie chodzę pieszo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.zuibun",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "ずいぶん",
+   "fr": "bien, considérablement",
+   "en": "quite, considerably",
+   "es": "bastante, considerablemente",
+   "de": "ziemlich, ganz schön",
+   "it": "parecchio, notevolmente",
+   "ru": "довольно, заметно",
+   "pl": "bardzo, znacznie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "ずいぶん寒くなりました。",
+     "ruby": "ずいぶん寒[さむ]くなりました。",
+     "fr": "Il fait bien plus froid maintenant.",
+     "en": "It has gotten quite a bit colder.",
+     "es": "Ahora hace bastante más frío.",
+     "de": "Es ist ziemlich kalt geworden.",
+     "it": "Ora fa molto più freddo.",
+     "ru": "Стало заметно холоднее.",
+     "pl": "Zrobiło się już o wiele zimniej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.kekkyoku",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "結局",
+   "ruby": "結局[けっきょく]",
+   "fr": "finalement, au bout du compte",
+   "en": "in the end, after all",
+   "es": "al final, a fin de cuentas",
+   "de": "schließlich, am Ende",
+   "it": "alla fine, in definitiva",
+   "ru": "в конце концов, в итоге",
+   "pl": "w końcu, ostatecznie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "結局、行きませんでした。",
+     "ruby": "結局[けっきょく]、行[い]きませんでした。",
+     "fr": "Finalement, je n'y suis pas allé.",
+     "en": "In the end, I didn't go.",
+     "es": "Al final, no fui.",
+     "de": "Am Ende bin ich nicht hingegangen.",
+     "it": "Alla fine non ci sono andato.",
+     "ru": "В итоге я не пошёл (пошла).",
+     "pl": "W końcu nie poszedłem(-am)."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.soretomo",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "それとも",
+   "fr": "ou bien",
+   "en": "or (else)",
+   "es": "o bien",
+   "de": "oder (Entscheidungsfrage)",
+   "it": "oppure",
+   "ru": "или же",
+   "pl": "czy, albo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "コーヒーですか。それとも、お茶ですか。",
+     "ruby": "コーヒーですか。それとも、お茶[ちゃ]ですか。",
+     "fr": "Du café ? Ou plutôt du thé ?",
+     "en": "Coffee? Or tea instead?",
+     "es": "¿Café? ¿O prefiere té?",
+     "de": "Kaffee? Oder lieber Tee?",
+     "it": "Caffè? Oppure tè?",
+     "ru": "Кофе? Или всё-таки чай?",
+     "pl": "Kawa? A może herbata?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.mataha",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "または",
+   "fr": "ou (écrit)",
+   "en": "or (written)",
+   "es": "o (escrito)",
+   "de": "oder (schriftlich)",
+   "it": "o (scritto)",
+   "ru": "или (письменное)",
+   "pl": "lub (styl pisany)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "conjonction",
+   "examples": [
+    {
+     "text": "現金またはカードで払えます。",
+     "ruby": "現金[げんきん]またはカードで払[はら]えます。",
+     "fr": "On peut payer en espèces ou par carte.",
+     "en": "You can pay by cash or card.",
+     "es": "Se puede pagar en efectivo o con tarjeta.",
+     "de": "Man kann bar oder mit Karte bezahlen.",
+     "it": "Si può pagare in contanti o con carta.",
+     "ru": "Можно заплатить наличными или картой.",
+     "pl": "Można płacić gotówką lub kartą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.naze",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "なぜ",
+   "fr": "pourquoi (soutenu)",
+   "en": "why (formal)",
+   "es": "por qué (formal)",
+   "de": "warum (gehoben)",
+   "it": "perché (registro elevato)",
+   "ru": "почему (возвышенное)",
+   "pl": "dlaczego (styl wyższy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "なぜ日本語を勉強していますか。",
+     "ruby": "なぜ日本語[にほんご]を勉強[べんきょう]していますか。",
+     "fr": "Pourquoi étudiez-vous le japonais ?",
+     "en": "Why are you studying Japanese?",
+     "es": "¿Por qué estudia usted japonés?",
+     "de": "Warum lernen Sie Japanisch?",
+     "it": "Perché studia il giapponese?",
+     "ru": "Почему вы изучаете японский?",
+     "pl": "Dlaczego uczy się Pan/Pani japońskiego?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.doushite",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "どうして",
+   "fr": "pourquoi",
+   "en": "why",
+   "es": "por qué",
+   "de": "warum",
+   "it": "perché",
+   "ru": "почему",
+   "pl": "dlaczego",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "どうして遅れたんですか。",
+     "ruby": "どうして遅[おく]れたんですか。",
+     "fr": "Pourquoi avez-vous été en retard ?",
+     "en": "Why were you late?",
+     "es": "¿Por qué llegó tarde?",
+     "de": "Warum sind Sie zu spät gekommen?",
+     "it": "Perché è arrivato in ritardo?",
+     "ru": "Почему вы опоздали?",
+     "pl": "Dlaczego Pan/Pani się spóźnił(a)?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adverbes-et-connecteurs.betsuni",
+   "level": "A2",
+   "tags": [
+    "theme:adverbes-et-connecteurs"
+   ],
+   "text": "別に",
+   "ruby": "別[べつ]に",
+   "fr": "particulièrement (avec négation)",
+   "en": "particularly (with negative)",
+   "es": "en particular (con negación)",
+   "de": "besonders (mit Verneinung)",
+   "it": "in particolare (con negazione)",
+   "ru": "особенно (с отрицанием)",
+   "pl": "szczególnie (z przeczeniem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "別に問題はありません。",
+     "ruby": "別[べつ]に問題[もんだい]はありません。",
+     "fr": "Il n'y a pas de problème particulier.",
+     "en": "There is no particular problem.",
+     "es": "No hay ningún problema en particular.",
+     "de": "Es gibt kein besonderes Problem.",
+     "it": "Non ci sono problemi in particolare.",
+     "ru": "Особых проблем нет.",
+     "pl": "Nie ma żadnego szczególnego problemu."
+    }
+   ]
+  }
+ ]
 }

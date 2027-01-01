@@ -1,1017 +1,1557 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.economie-et-finance",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Économie et finance",
-      "en": "Economy and finance"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:economie-et-finance"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.economie-et-finance",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Économie et finance",
+   "en": "Economy and finance"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.kinyuu",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "金融",
-      "ruby": "金融[きんゆう]",
-      "fr": "finance, secteur financier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "兄は東京の金融機関で働いています。",
-          "ruby": "兄[あに]は東京[とうきょう]の金融[きんゆう]機関[きかん]で働[はたら]いています。",
-          "fr": "Mon grand frère travaille dans un établissement financier à Tokyo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.toushisuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "投資する",
-      "ruby": "投資[とうし]する",
-      "fr": "investir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼は貯金の一部を株に投資しています。",
-          "ruby": "彼[かれ]は貯金[ちょきん]の一部[いちぶ]を株[かぶ]に投資[とうし]しています。",
-          "fr": "Il investit une partie de ses économies en actions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.kabuka",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "株価",
-      "ruby": "株価[かぶか]",
-      "fr": "cours des actions",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今朝、株価が急に下がりました。",
-          "ruby": "今朝[けさ]、株価[かぶか]が急[きゅう]に下[さ]がりました。",
-          "fr": "Ce matin, le cours des actions a brusquement chuté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.kabushikigaisha",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "株式会社",
-      "ruby": "株式会社[かぶしきがいしゃ]",
-      "fr": "société par actions",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "友人と二人で小さな株式会社を作りました。",
-          "ruby": "友人[ゆうじん]と二人[ふたり]で小[ちい]さな株式会社[かぶしきがいしゃ]を作[つく]りました。",
-          "fr": "Avec un ami, j'ai créé une petite société par actions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.rishi",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "利子",
-      "ruby": "利子[りし]",
-      "fr": "intérêts (sur un prêt, un dépôt)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "銀行に預けても利子はほとんどつきません。",
-          "ruby": "銀行[ぎんこう]に預[あず]けても利子[りし]はほとんどつきません。",
-          "fr": "Même en déposant son argent à la banque, on ne touche presque pas d'intérêts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.kinri",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "金利",
-      "ruby": "金利[きんり]",
-      "fr": "taux d'intérêt",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "金利が低いうちに家を買いたいです。",
-          "ruby": "金利[きんり]が低[ひく]いうちに家[いえ]を買[か]いたいです。",
-          "fr": "Je voudrais acheter une maison tant que les taux d'intérêt sont bas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shakkin",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "借金",
-      "ruby": "借金[しゃっきん]",
-      "fr": "dette, emprunt",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は五年かけて借金を返しました。",
-          "ruby": "彼[かれ]は五年[ごねん]かけて借金[しゃっきん]を返[かえ]しました。",
-          "fr": "Il a mis cinq ans à rembourser sa dette."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.zaisan",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "財産",
-      "ruby": "財産[ざいさん]",
-      "fr": "fortune, biens",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖母は財産をすべて寄付しました。",
-          "ruby": "祖母[そぼ]は財産[ざいさん]をすべて寄付[きふ]しました。",
-          "fr": "Ma grand-mère a fait don de tous ses biens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shikin",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "資金",
-      "ruby": "資金[しきん]",
-      "fr": "fonds, capitaux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "店を開くための資金を集めています。",
-          "ruby": "店[みせ]を開[ひら]くための資金[しきん]を集[あつ]めています。",
-          "fr": "Je réunis les fonds pour ouvrir un magasin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.zaisei",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "財政",
-      "ruby": "財政[ざいせい]",
-      "fr": "finances publiques",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "市の財政は年々苦しくなっています。",
-          "ruby": "市[し]の財政[ざいせい]は年々[ねんねん]苦[くる]しくなっています。",
-          "fr": "Les finances de la ville se dégradent d'année en année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.juyou",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "需要",
-      "ruby": "需要[じゅよう]",
-      "fr": "demande (économie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夏は電力の需要が増えます。",
-          "ruby": "夏[なつ]は電力[でんりょく]の需要[じゅよう]が増[ふ]えます。",
-          "fr": "La demande d'électricité augmente en été."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shouhisha",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "消費者",
-      "ruby": "消費者[しょうひしゃ]",
-      "fr": "consommateur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "消費者の声を聞いて商品を改良しました。",
-          "ruby": "消費者[しょうひしゃ]の声[こえ]を聞[き]いて商品[しょうひん]を改良[かいりょう]しました。",
-          "fr": "Nous avons amélioré le produit en écoutant les consommateurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shouhizei",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "消費税",
-      "ruby": "消費税[しょうひぜい]",
-      "fr": "taxe sur la consommation, TVA",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この値段には消費税が含まれています。",
-          "ruby": "この値段[ねだん]には消費税[しょうひぜい]が含[ふく]まれています。",
-          "fr": "La taxe sur la consommation est comprise dans ce prix."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.seisansuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "生産する",
-      "ruby": "生産[せいさん]する",
-      "fr": "produire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この工場では一日に千台の車を生産しています。",
-          "ruby": "この工場[こうじょう]では一日[いちにち]に千台[せんだい]の車[くるま]を生産[せいさん]しています。",
-          "fr": "Cette usine produit mille voitures par jour."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.fukeiki",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "不景気",
-      "ruby": "不景気[ふけいき]",
-      "fr": "récession, mauvaise conjoncture",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "不景気で店の客が減りました。",
-          "ruby": "不景気[ふけいき]で店[みせ]の客[きゃく]が減[へ]りました。",
-          "fr": "Avec la mauvaise conjoncture, le magasin a perdu des clients."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.joushousuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "上昇する",
-      "ruby": "上昇[じょうしょう]する",
-      "fr": "augmenter, monter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "去年から物価が上昇しています。",
-          "ruby": "去年[きょねん]から物価[ぶっか]が上昇[じょうしょう]しています。",
-          "fr": "Les prix augmentent depuis l'année dernière."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.teikasuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "低下する",
-      "ruby": "低下[ていか]する",
-      "fr": "baisser, diminuer (niveau, qualité)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "物価が上がると、お金の価値が低下します。",
-          "ruby": "物価[ぶっか]が上[あ]がると、お金[かね]の価値[かち]が低下[ていか]します。",
-          "fr": "Quand les prix montent, la valeur de l'argent baisse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.anteisuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "安定する",
-      "ruby": "安定[あんてい]する",
-      "fr": "se stabiliser, être stable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "やっと収入が安定してきました。",
-          "ruby": "やっと収入[しゅうにゅう]が安定[あんてい]してきました。",
-          "fr": "Mes revenus commencent enfin à se stabiliser."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shotoku",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "所得",
-      "ruby": "所得[しょとく]",
-      "fr": "revenu (imposable)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "税金の額は所得によって違います。",
-          "ruby": "税金[ぜいきん]の額[がく]は所得[しょとく]によって違[ちが]います。",
-          "fr": "Le montant de l'impôt varie selon le revenu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shuunyuu",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "収入",
-      "ruby": "収入[しゅうにゅう]",
-      "fr": "revenus, recettes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今月は収入より支出のほうが多いです。",
-          "ruby": "今月[こんげつ]は収入[しゅうにゅう]より支出[ししゅつ]のほうが多[おお]いです。",
-          "fr": "Ce mois-ci, mes dépenses dépassent mes revenus."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shishutsu",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "支出",
-      "ruby": "支出[ししゅつ]",
-      "fr": "dépenses, sorties d'argent (contraire de revenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家計簿をつけて支出を減らしました。",
-          "ruby": "家計簿[かけいぼ]をつけて支出[ししゅつ]を減[へ]らしました。",
-          "fr": "En tenant mes comptes, j'ai réduit mes dépenses."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.osameru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "納める",
-      "ruby": "納[おさ]める",
-      "fr": "payer, verser (impôts, frais)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "国民には税金を納める義務があります。",
-          "ruby": "国民[こくみん]には税金[ぜいきん]を納[おさ]める義務[ぎむ]があります。",
-          "fr": "Les citoyens ont l'obligation de payer des impôts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.tsuuka",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "通貨",
-      "ruby": "通貨[つうか]",
-      "fr": "monnaie, devise",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ユーロは多くの国で使われている通貨です。",
-          "ruby": "ユーロは多[おお]くの国[くに]で使[つか]われている通貨[つうか]です。",
-          "fr": "L'euro est une monnaie utilisée dans de nombreux pays."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shihei",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "紙幣",
-      "ruby": "紙幣[しへい]",
-      "fr": "billet de banque",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この機械では新しい紙幣が使えません。",
-          "ruby": "この機械[きかい]では新[あたら]しい紙幣[しへい]が使[つか]えません。",
-          "fr": "Cette machine n'accepte pas les nouveaux billets."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.kouka",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "硬貨",
-      "ruby": "硬貨[こうか]",
-      "fr": "pièce de monnaie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "財布の中が硬貨でいっぱいです。",
-          "ruby": "財布[さいふ]の中[なか]が硬貨[こうか]でいっぱいです。",
-          "fr": "Mon portefeuille est plein de pièces."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.dokusensuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "独占する",
-      "ruby": "独占[どくせん]する",
-      "fr": "monopoliser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "一つの会社が市場を独占しています。",
-          "ruby": "一[ひと]つの会社[かいしゃ]が市場[しじょう]を独占[どくせん]しています。",
-          "fr": "Une seule entreprise monopolise le marché."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shougyou",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "商業",
-      "ruby": "商業[しょうぎょう]",
-      "fr": "commerce (secteur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この町は昔から商業が盛んです。",
-          "ruby": "この町[まち]は昔[むかし]から商業[しょうぎょう]が盛[さか]んです。",
-          "fr": "Le commerce est florissant depuis longtemps dans cette ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.kougyou",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "工業",
-      "ruby": "工業[こうぎょう]",
-      "fr": "industrie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "戦後、日本の工業は急速に発展しました。",
-          "ruby": "戦後[せんご]、日本[にほん]の工業[こうぎょう]は急速[きゅうそく]に発展[はってん]しました。",
-          "fr": "Après la guerre, l'industrie japonaise s'est développée rapidement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.gyogyou",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "漁業",
-      "ruby": "漁業[ぎょぎょう]",
-      "fr": "pêche (secteur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この村の人の多くは漁業で生活しています。",
-          "ruby": "この村[むら]の人[ひと]の多[おお]くは漁業[ぎょぎょう]で生活[せいかつ]しています。",
-          "fr": "Beaucoup d'habitants de ce village vivent de la pêche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.chuushoukigyou",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "中小企業",
-      "ruby": "中小企業[ちゅうしょうきぎょう]",
-      "fr": "petites et moyennes entreprises, PME",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の会社のほとんどは中小企業です。",
-          "ruby": "日本[にほん]の会社[かいしゃ]のほとんどは中小企業[ちゅうしょうきぎょう]です。",
-          "fr": "La plupart des sociétés japonaises sont des PME."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.hasansuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "破産する",
-      "ruby": "破産[はさん]する",
-      "fr": "faire faillite (personne ou société)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼は事業に失敗して破産しました。",
-          "ruby": "彼[かれ]は事業[じぎょう]に失敗[しっぱい]して破産[はさん]しました。",
-          "fr": "Ses affaires ont échoué et il a fait faillite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.sonshitsu",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "損失",
-      "ruby": "損失[そんしつ]",
-      "fr": "perte (financière)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会社は一億円の損失を出しました。",
-          "ruby": "会社[かいしゃ]は一億円[いちおくえん]の損失[そんしつ]を出[だ]しました。",
-          "fr": "L'entreprise a enregistré une perte de cent millions de yens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shuppi",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "出費",
-      "ruby": "出費[しゅっぴ]",
-      "fr": "dépense, frais",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "引っ越しをしたので、今月は出費が多かったです。",
-          "ruby": "引[ひ]っ越[こ]しをしたので、今月[こんげつ]は出費[しゅっぴ]が多[おお]かったです。",
-          "fr": "Comme j'ai déménagé, j'ai eu beaucoup de frais ce mois-ci."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.setsuyakusuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "節約する",
-      "ruby": "節約[せつやく]する",
-      "fr": "économiser, faire des économies",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "外食をやめて食費を節約しています。",
-          "ruby": "外食[がいしょく]をやめて食費[しょくひ]を節約[せつやく]しています。",
-          "fr": "J'économise sur la nourriture en ne mangeant plus au restaurant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.moukaru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "もうかる",
-      "fr": "être rentable, rapporter (de l'argent)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この商売はあまりもうかりません。",
-          "ruby": "この商売[しょうばい]はあまりもうかりません。",
-          "fr": "Ce commerce ne rapporte pas beaucoup."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.nenkin",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "年金",
-      "ruby": "年金[ねんきん]",
-      "fr": "pension de retraite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父母は年金で暮らしています。",
-          "ruby": "祖父母[そふぼ]は年金[ねんきん]で暮[く]らしています。",
-          "fr": "Mes grands-parents vivent de leur retraite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.kyuuyo",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "給与",
-      "ruby": "給与[きゅうよ]",
-      "fr": "salaire, rémunération (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "給与は毎月二十五日に支払われます。",
-          "ruby": "給与[きゅうよ]は毎月[まいつき]二十五日[にじゅうごにち]に支払[しはら]われます。",
-          "fr": "Le salaire est versé le 25 de chaque mois."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.futansuru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "負担する",
-      "ruby": "負担[ふたん]する",
-      "fr": "prendre en charge (des frais)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "交通費は会社が負担します。",
-          "ruby": "交通費[こうつうひ]は会社[かいしゃ]が負担[ふたん]します。",
-          "fr": "L'entreprise prend en charge les frais de transport."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.genryou",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "原料",
-      "ruby": "原料[げんりょう]",
-      "fr": "matière première",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本酒の原料は米です。",
-          "ruby": "日本酒[にほんしゅ]の原料[げんりょう]は米[こめ]です。",
-          "fr": "La matière première du saké est le riz."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.teika",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "定価",
-      "ruby": "定価[ていか]",
-      "fr": "prix catalogue, prix officiel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この本を定価の半額で買いました。",
-          "ruby": "この本[ほん]を定価[ていか]の半額[はんがく]で買[か]いました。",
-          "fr": "J'ai acheté ce livre à la moitié du prix catalogue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shihonshugi",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "資本主義",
-      "ruby": "資本主義[しほんしゅぎ]",
-      "fr": "capitalisme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "授業で資本主義の歴史を学びました。",
-          "ruby": "授業[じゅぎょう]で資本主義[しほんしゅぎ]の歴史[れきし]を学[まな]びました。",
-          "fr": "Nous avons étudié en cours l'histoire du capitalisme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.shoukengaisha",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "証券会社",
-      "ruby": "証券会社[しょうけんがいしゃ]",
-      "fr": "société de Bourse, courtier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "証券会社に口座を作って、株を買いました。",
-          "ruby": "証券会社[しょうけんがいしゃ]に口座[こうざ]を作[つく]って、株[かぶ]を買[か]いました。",
-          "fr": "J'ai ouvert un compte chez un courtier et acheté des actions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.economie-et-finance.hojokin",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "補助金",
-      "ruby": "補助金[ほじょきん]",
-      "fr": "subvention",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "農家は国から補助金をもらえます。",
-          "ruby": "農家[のうか]は国[くに]から補助金[ほじょきん]をもらえます。",
-          "fr": "Les agriculteurs peuvent recevoir des subventions de l'État."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.economie-et-finance.motootoru",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "元を取る",
-      "ruby": "元[もと]を取[と]る",
-      "fr": "rentrer dans ses frais, amortir",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "年間パスは三回使えば元を取れます。",
-          "ruby": "年間[ねんかん]パスは三回[さんかい]使[つか]えば元[もと]を取[と]れます。",
-          "fr": "Le pass annuel est amorti au bout de trois utilisations."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.economie-et-finance.wariniawanai",
-      "level": "B2",
-      "tags": [
-        "theme:economie-et-finance"
-      ],
-      "text": "割に合わない",
-      "ruby": "割[わり]に合[あ]わない",
-      "fr": "ne pas en valoir la peine (effort/gain)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "こんなに働いてこの給料では、割に合わないです。",
-          "ruby": "こんなに働[はたら]いてこの給料[きゅうりょう]では、割[わり]に合[あ]わないです。",
-          "fr": "Travailler autant pour ce salaire, ça n'en vaut pas la peine."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:economie-et-finance"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.kinyuu",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "金融",
+   "ruby": "金融[きんゆう]",
+   "fr": "finance, secteur financier",
+   "en": "finance, financial sector",
+   "es": "finanzas, sector financiero",
+   "de": "Finanzwesen, Finanzsektor",
+   "it": "finanza, settore finanziario",
+   "ru": "финансы, финансовая сфера",
+   "pl": "finanse, sektor finansowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄は東京の金融機関で働いています。",
+     "ruby": "兄[あに]は東京[とうきょう]の金融[きんゆう]機関[きかん]で働[はたら]いています。",
+     "fr": "Mon grand frère travaille dans un établissement financier à Tokyo.",
+     "en": "My older brother works at a financial institution in Tokyo.",
+     "es": "Mi hermano mayor trabaja en una entidad financiera de Tokio.",
+     "de": "Mein großer Bruder arbeitet bei einem Finanzinstitut in Tokio.",
+     "it": "Mio fratello maggiore lavora in un istituto finanziario a Tokyo.",
+     "ru": "Мой старший брат работает в финансовом учреждении в Токио.",
+     "pl": "Mój starszy brat pracuje w instytucji finansowej w Tokio."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.toushisuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "投資する",
+   "ruby": "投資[とうし]する",
+   "fr": "investir",
+   "en": "to invest",
+   "es": "invertir",
+   "de": "investieren",
+   "it": "investire",
+   "ru": "инвестировать",
+   "pl": "inwestować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼は貯金の一部を株に投資しています。",
+     "ruby": "彼[かれ]は貯金[ちょきん]の一部[いちぶ]を株[かぶ]に投資[とうし]しています。",
+     "fr": "Il investit une partie de ses économies en actions.",
+     "en": "He invests part of his savings in stocks.",
+     "es": "Invierte una parte de sus ahorros en acciones.",
+     "de": "Er legt einen Teil seiner Ersparnisse in Aktien an.",
+     "it": "Investe una parte dei suoi risparmi in azioni.",
+     "ru": "Он вкладывает часть сбережений в акции.",
+     "pl": "Część oszczędności inwestuje w akcje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.kabuka",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "株価",
+   "ruby": "株価[かぶか]",
+   "fr": "cours des actions",
+   "en": "stock price",
+   "es": "cotización de las acciones",
+   "de": "Aktienkurs",
+   "it": "corso delle azioni",
+   "ru": "курс акций",
+   "pl": "kurs akcji",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今朝、株価が急に下がりました。",
+     "ruby": "今朝[けさ]、株価[かぶか]が急[きゅう]に下[さ]がりました。",
+     "fr": "Ce matin, le cours des actions a brusquement chuté.",
+     "en": "This morning, stock prices suddenly dropped.",
+     "es": "Esta mañana la cotización de las acciones cayó bruscamente.",
+     "de": "Heute Morgen ist der Aktienkurs plötzlich gefallen.",
+     "it": "Stamattina il corso delle azioni è crollato all'improvviso.",
+     "ru": "Сегодня утром курс акций резко упал.",
+     "pl": "Dziś rano kurs akcji gwałtownie spadł."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.kabushikigaisha",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "株式会社",
+   "ruby": "株式会社[かぶしきがいしゃ]",
+   "fr": "société par actions",
+   "en": "joint-stock company",
+   "es": "sociedad anónima",
+   "de": "Aktiengesellschaft",
+   "it": "società per azioni",
+   "ru": "акционерное общество",
+   "pl": "spółka akcyjna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友人と二人で小さな株式会社を作りました。",
+     "ruby": "友人[ゆうじん]と二人[ふたり]で小[ちい]さな株式会社[かぶしきがいしゃ]を作[つく]りました。",
+     "fr": "Avec un ami, j'ai créé une petite société par actions.",
+     "en": "A friend and I set up a small joint-stock company.",
+     "es": "Con un amigo, creé una pequeña sociedad anónima.",
+     "de": "Mit einem Freund habe ich eine kleine Aktiengesellschaft gegründet.",
+     "it": "Con un amico ho fondato una piccola società per azioni.",
+     "ru": "Вместе с другом мы создали небольшое акционерное общество.",
+     "pl": "Razem z przyjacielem założyłem małą spółkę akcyjną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.rishi",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "利子",
+   "ruby": "利子[りし]",
+   "fr": "intérêts (sur un prêt, un dépôt)",
+   "en": "interest (on a loan, a deposit)",
+   "es": "intereses (de un préstamo, un depósito)",
+   "de": "Zinsen (auf ein Darlehen, eine Einlage)",
+   "it": "interessi (su un prestito, un deposito)",
+   "ru": "проценты (по кредиту, вкладу)",
+   "pl": "odsetki (od pożyczki, lokaty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "銀行に預けても利子はほとんどつきません。",
+     "ruby": "銀行[ぎんこう]に預[あず]けても利子[りし]はほとんどつきません。",
+     "fr": "Même en déposant son argent à la banque, on ne touche presque pas d'intérêts.",
+     "en": "Even if you deposit your money in the bank, you earn almost no interest.",
+     "es": "Aunque se deposite el dinero en el banco, casi no se cobran intereses.",
+     "de": "Selbst wenn man sein Geld auf die Bank legt, bekommt man kaum Zinsen.",
+     "it": "Anche depositando i soldi in banca, non si ricevono quasi interessi.",
+     "ru": "Даже если положить деньги в банк, процентов почти не получишь.",
+     "pl": "Nawet gdy wpłaci się pieniądze do banku, odsetki są prawie zerowe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.kinri",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "金利",
+   "ruby": "金利[きんり]",
+   "fr": "taux d'intérêt",
+   "en": "interest rate",
+   "es": "tipo de interés",
+   "de": "Zinssatz",
+   "it": "tasso d'interesse",
+   "ru": "процентная ставка",
+   "pl": "stopa procentowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "金利が低いうちに家を買いたいです。",
+     "ruby": "金利[きんり]が低[ひく]いうちに家[いえ]を買[か]いたいです。",
+     "fr": "Je voudrais acheter une maison tant que les taux d'intérêt sont bas.",
+     "en": "I'd like to buy a house while interest rates are low.",
+     "es": "Me gustaría comprar una casa mientras los tipos de interés sigan bajos.",
+     "de": "Ich möchte ein Haus kaufen, solange die Zinsen niedrig sind.",
+     "it": "Vorrei comprare una casa finché i tassi d'interesse sono bassi.",
+     "ru": "Я хотел бы купить дом, пока процентные ставки низкие.",
+     "pl": "Chciałbym kupić dom, póki stopy procentowe są niskie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shakkin",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "借金",
+   "ruby": "借金[しゃっきん]",
+   "fr": "dette, emprunt",
+   "en": "debt, loan",
+   "es": "deuda, préstamo",
+   "de": "Schulden, Kredit",
+   "it": "debito, prestito",
+   "ru": "долг, заём",
+   "pl": "dług, pożyczka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は五年かけて借金を返しました。",
+     "ruby": "彼[かれ]は五年[ごねん]かけて借金[しゃっきん]を返[かえ]しました。",
+     "fr": "Il a mis cinq ans à rembourser sa dette.",
+     "en": "It took him five years to pay off his debt.",
+     "es": "Tardó cinco años en pagar su deuda.",
+     "de": "Er hat fünf Jahre gebraucht, um seine Schulden zurückzuzahlen.",
+     "it": "Ci ha messo cinque anni a ripagare il suo debito.",
+     "ru": "Он выплачивал долг пять лет.",
+     "pl": "Spłacał swój dług przez pięć lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.zaisan",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "財産",
+   "ruby": "財産[ざいさん]",
+   "fr": "fortune, biens",
+   "en": "fortune, assets",
+   "es": "fortuna, bienes",
+   "de": "Vermögen, Besitz",
+   "it": "patrimonio, beni",
+   "ru": "состояние, имущество",
+   "pl": "majątek, mienie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖母は財産をすべて寄付しました。",
+     "ruby": "祖母[そぼ]は財産[ざいさん]をすべて寄付[きふ]しました。",
+     "fr": "Ma grand-mère a fait don de tous ses biens.",
+     "en": "My grandmother donated all her assets.",
+     "es": "Mi abuela donó todos sus bienes.",
+     "de": "Meine Großmutter hat ihr gesamtes Vermögen gespendet.",
+     "it": "Mia nonna ha donato tutti i suoi beni.",
+     "ru": "Моя бабушка пожертвовала всё своё имущество.",
+     "pl": "Moja babcia przekazała cały majątek na cele dobroczynne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shikin",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "資金",
+   "ruby": "資金[しきん]",
+   "fr": "fonds, capitaux",
+   "en": "funds, capital",
+   "es": "fondos, capital",
+   "de": "Mittel, Kapital",
+   "it": "fondi, capitali",
+   "ru": "средства, капитал",
+   "pl": "fundusze, kapitał",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "店を開くための資金を集めています。",
+     "ruby": "店[みせ]を開[ひら]くための資金[しきん]を集[あつ]めています。",
+     "fr": "Je réunis les fonds pour ouvrir un magasin.",
+     "en": "I'm raising funds to open a shop.",
+     "es": "Estoy reuniendo los fondos para abrir una tienda.",
+     "de": "Ich sammle Geld, um ein Geschäft zu eröffnen.",
+     "it": "Sto raccogliendo i fondi per aprire un negozio.",
+     "ru": "Я собираю средства, чтобы открыть магазин.",
+     "pl": "Zbieram fundusze na otwarcie sklepu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.zaisei",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "財政",
+   "ruby": "財政[ざいせい]",
+   "fr": "finances publiques",
+   "en": "public finances",
+   "es": "finanzas públicas",
+   "de": "öffentliche Finanzen",
+   "it": "finanze pubbliche",
+   "ru": "государственные финансы, бюджет",
+   "pl": "finanse publiczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "市の財政は年々苦しくなっています。",
+     "ruby": "市[し]の財政[ざいせい]は年々[ねんねん]苦[くる]しくなっています。",
+     "fr": "Les finances de la ville se dégradent d'année en année.",
+     "en": "The city's finances are getting worse year by year.",
+     "es": "Las finanzas de la ciudad empeoran año tras año.",
+     "de": "Die Finanzlage der Stadt verschlechtert sich von Jahr zu Jahr.",
+     "it": "Le finanze della città peggiorano di anno in anno.",
+     "ru": "Финансовое положение города с каждым годом ухудшается.",
+     "pl": "Finanse miasta pogarszają się z roku na rok."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.juyou",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "需要",
+   "ruby": "需要[じゅよう]",
+   "fr": "demande (économie)",
+   "en": "demand (economics)",
+   "es": "demanda (economía)",
+   "de": "Nachfrage (Wirtschaft)",
+   "it": "domanda (economia)",
+   "ru": "спрос (экономика)",
+   "pl": "popyt (ekonomia)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夏は電力の需要が増えます。",
+     "ruby": "夏[なつ]は電力[でんりょく]の需要[じゅよう]が増[ふ]えます。",
+     "fr": "La demande d'électricité augmente en été.",
+     "en": "Demand for electricity rises in summer.",
+     "es": "En verano aumenta la demanda de electricidad.",
+     "de": "Im Sommer steigt die Nachfrage nach Strom.",
+     "it": "In estate aumenta la domanda di elettricità.",
+     "ru": "Летом спрос на электроэнергию растёт.",
+     "pl": "Latem popyt na energię elektryczną rośnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shouhisha",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "消費者",
+   "ruby": "消費者[しょうひしゃ]",
+   "fr": "consommateur",
+   "en": "consumer",
+   "es": "consumidor",
+   "de": "Verbraucher",
+   "it": "consumatore",
+   "ru": "потребитель",
+   "pl": "konsument",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "消費者の声を聞いて商品を改良しました。",
+     "ruby": "消費者[しょうひしゃ]の声[こえ]を聞[き]いて商品[しょうひん]を改良[かいりょう]しました。",
+     "fr": "Nous avons amélioré le produit en écoutant les consommateurs.",
+     "en": "We improved the product by listening to consumers.",
+     "es": "Mejoramos el producto escuchando a los consumidores.",
+     "de": "Wir haben das Produkt verbessert, indem wir auf die Verbraucher gehört haben.",
+     "it": "Abbiamo migliorato il prodotto ascoltando i consumatori.",
+     "ru": "Мы улучшили товар, прислушавшись к потребителям.",
+     "pl": "Ulepszyliśmy produkt, słuchając konsumentów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shouhizei",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "消費税",
+   "ruby": "消費税[しょうひぜい]",
+   "fr": "taxe sur la consommation, TVA",
+   "en": "consumption tax, VAT",
+   "es": "impuesto sobre el consumo, IVA",
+   "de": "Verbrauchsteuer, Mehrwertsteuer",
+   "it": "imposta sui consumi, IVA",
+   "ru": "потребительский налог, НДС",
+   "pl": "podatek od konsumpcji, VAT",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この値段には消費税が含まれています。",
+     "ruby": "この値段[ねだん]には消費税[しょうひぜい]が含[ふく]まれています。",
+     "fr": "La taxe sur la consommation est comprise dans ce prix.",
+     "en": "Consumption tax is included in this price.",
+     "es": "El impuesto sobre el consumo está incluido en este precio.",
+     "de": "Die Verbrauchsteuer ist in diesem Preis enthalten.",
+     "it": "L'imposta sui consumi è inclusa in questo prezzo.",
+     "ru": "Потребительский налог включён в эту цену.",
+     "pl": "Podatek od konsumpcji jest wliczony w tę cenę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.seisansuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "生産する",
+   "ruby": "生産[せいさん]する",
+   "fr": "produire",
+   "en": "to produce",
+   "es": "producir",
+   "de": "produzieren, herstellen",
+   "it": "produrre",
+   "ru": "производить",
+   "pl": "produkować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この工場では一日に千台の車を生産しています。",
+     "ruby": "この工場[こうじょう]では一日[いちにち]に千台[せんだい]の車[くるま]を生産[せいさん]しています。",
+     "fr": "Cette usine produit mille voitures par jour.",
+     "en": "This factory produces a thousand cars a day.",
+     "es": "Esta fábrica produce mil coches al día.",
+     "de": "Diese Fabrik stellt täglich tausend Autos her.",
+     "it": "Questa fabbrica produce mille auto al giorno.",
+     "ru": "Этот завод производит тысячу автомобилей в день.",
+     "pl": "Ta fabryka produkuje tysiąc samochodów dziennie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.fukeiki",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "不景気",
+   "ruby": "不景気[ふけいき]",
+   "fr": "récession, mauvaise conjoncture",
+   "en": "recession, bad economy",
+   "es": "recesión, mala coyuntura",
+   "de": "Rezession, schlechte Konjunktur",
+   "it": "recessione, cattiva congiuntura",
+   "ru": "спад, плохая конъюнктура",
+   "pl": "recesja, zła koniunktura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "不景気で店の客が減りました。",
+     "ruby": "不景気[ふけいき]で店[みせ]の客[きゃく]が減[へ]りました。",
+     "fr": "Avec la mauvaise conjoncture, le magasin a perdu des clients.",
+     "en": "Because of the recession, the shop lost customers.",
+     "es": "Con la mala coyuntura, la tienda perdió clientes.",
+     "de": "Wegen der schlechten Konjunktur hat das Geschäft Kunden verloren.",
+     "it": "A causa della cattiva congiuntura, il negozio ha perso clienti.",
+     "ru": "Из-за плохой конъюнктуры у магазина стало меньше покупателей.",
+     "pl": "Przez złą koniunkturę sklep stracił klientów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.joushousuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "上昇する",
+   "ruby": "上昇[じょうしょう]する",
+   "fr": "augmenter, monter",
+   "en": "to rise, to go up",
+   "es": "aumentar, subir",
+   "de": "steigen, ansteigen",
+   "it": "aumentare, salire",
+   "ru": "расти, повышаться",
+   "pl": "rosnąć, wzrastać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "去年から物価が上昇しています。",
+     "ruby": "去年[きょねん]から物価[ぶっか]が上昇[じょうしょう]しています。",
+     "fr": "Les prix augmentent depuis l'année dernière.",
+     "en": "Prices have been rising since last year.",
+     "es": "Los precios suben desde el año pasado.",
+     "de": "Die Preise steigen seit letztem Jahr.",
+     "it": "I prezzi aumentano dall'anno scorso.",
+     "ru": "Цены растут с прошлого года.",
+     "pl": "Ceny rosną od zeszłego roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.teikasuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "低下する",
+   "ruby": "低下[ていか]する",
+   "fr": "baisser, diminuer (niveau, qualité)",
+   "en": "to decline, to fall (level, quality)",
+   "es": "bajar, disminuir (nivel, calidad)",
+   "de": "sinken, nachlassen (Niveau, Qualität)",
+   "it": "calare, diminuire (livello, qualità)",
+   "ru": "снижаться, падать (уровень, качество)",
+   "pl": "spadać, obniżać się (poziom, jakość)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "物価が上がると、お金の価値が低下します。",
+     "ruby": "物価[ぶっか]が上[あ]がると、お金[かね]の価値[かち]が低下[ていか]します。",
+     "fr": "Quand les prix montent, la valeur de l'argent baisse.",
+     "en": "When prices rise, the value of money declines.",
+     "es": "Cuando suben los precios, el valor del dinero baja.",
+     "de": "Wenn die Preise steigen, sinkt der Wert des Geldes.",
+     "it": "Quando i prezzi salgono, il valore del denaro cala.",
+     "ru": "Когда цены растут, ценность денег падает.",
+     "pl": "Gdy ceny rosną, wartość pieniądza spada."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.anteisuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "安定する",
+   "ruby": "安定[あんてい]する",
+   "fr": "se stabiliser, être stable",
+   "en": "to stabilize, to be stable",
+   "es": "estabilizarse, ser estable",
+   "de": "sich stabilisieren, stabil sein",
+   "it": "stabilizzarsi, essere stabile",
+   "ru": "стабилизироваться, быть стабильным",
+   "pl": "stabilizować się, być stabilnym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "やっと収入が安定してきました。",
+     "ruby": "やっと収入[しゅうにゅう]が安定[あんてい]してきました。",
+     "fr": "Mes revenus commencent enfin à se stabiliser.",
+     "en": "My income is finally starting to stabilize.",
+     "es": "Por fin mis ingresos empiezan a estabilizarse.",
+     "de": "Mein Einkommen beginnt sich endlich zu stabilisieren.",
+     "it": "Le mie entrate cominciano finalmente a stabilizzarsi.",
+     "ru": "Мой доход наконец начал стабилизироваться.",
+     "pl": "Moje dochody wreszcie zaczynają się stabilizować."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shotoku",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "所得",
+   "ruby": "所得[しょとく]",
+   "fr": "revenu (imposable)",
+   "en": "income (taxable)",
+   "es": "renta (imponible)",
+   "de": "Einkommen (steuerpflichtig)",
+   "it": "reddito (imponibile)",
+   "ru": "доход (облагаемый налогом)",
+   "pl": "dochód (podlegający opodatkowaniu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "税金の額は所得によって違います。",
+     "ruby": "税金[ぜいきん]の額[がく]は所得[しょとく]によって違[ちが]います。",
+     "fr": "Le montant de l'impôt varie selon le revenu.",
+     "en": "The amount of tax varies according to income.",
+     "es": "El importe del impuesto varía según la renta.",
+     "de": "Die Höhe der Steuer hängt vom Einkommen ab.",
+     "it": "L'importo delle tasse varia in base al reddito.",
+     "ru": "Размер налога зависит от дохода.",
+     "pl": "Wysokość podatku zależy od dochodu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shuunyuu",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "収入",
+   "ruby": "収入[しゅうにゅう]",
+   "fr": "revenus, recettes",
+   "en": "income, revenue",
+   "es": "ingresos",
+   "de": "Einnahmen, Einkünfte",
+   "it": "entrate, introiti",
+   "ru": "доходы, поступления",
+   "pl": "dochody, wpływy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今月は収入より支出のほうが多いです。",
+     "ruby": "今月[こんげつ]は収入[しゅうにゅう]より支出[ししゅつ]のほうが多[おお]いです。",
+     "fr": "Ce mois-ci, mes dépenses dépassent mes revenus.",
+     "en": "This month, my spending exceeds my income.",
+     "es": "Este mes mis gastos superan mis ingresos.",
+     "de": "Diesen Monat sind meine Ausgaben höher als meine Einnahmen.",
+     "it": "Questo mese le mie spese superano le entrate.",
+     "ru": "В этом месяце мои расходы превышают доходы.",
+     "pl": "W tym miesiącu wydatki przewyższają moje dochody."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shishutsu",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "支出",
+   "ruby": "支出[ししゅつ]",
+   "fr": "dépenses, sorties d'argent (contraire de revenu)",
+   "en": "expenditure, outgoings (opposite of income)",
+   "es": "gastos, salidas de dinero (contrario de ingreso)",
+   "de": "Ausgaben (Gegenteil von Einnahmen)",
+   "it": "spese, uscite di denaro (contrario di entrata)",
+   "ru": "расходы, выплаты (противоположность дохода)",
+   "pl": "wydatki, wypływ pieniędzy (przeciwieństwo dochodu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家計簿をつけて支出を減らしました。",
+     "ruby": "家計簿[かけいぼ]をつけて支出[ししゅつ]を減[へ]らしました。",
+     "fr": "En tenant mes comptes, j'ai réduit mes dépenses.",
+     "en": "By keeping a household ledger, I reduced my spending.",
+     "es": "Llevando las cuentas, he reducido mis gastos.",
+     "de": "Indem ich ein Haushaltsbuch führe, habe ich meine Ausgaben gesenkt.",
+     "it": "Tenendo il conto delle spese di casa, ho ridotto le uscite.",
+     "ru": "Ведя учёт семейного бюджета, я сократил расходы.",
+     "pl": "Prowadząc budżet domowy, zmniejszyłem wydatki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.osameru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "納める",
+   "ruby": "納[おさ]める",
+   "fr": "payer, verser (impôts, frais)",
+   "en": "to pay (taxes, fees)",
+   "es": "pagar, abonar (impuestos, cuotas)",
+   "de": "zahlen, entrichten (Steuern, Gebühren)",
+   "it": "pagare, versare (tasse, quote)",
+   "ru": "уплачивать, вносить (налоги, взносы)",
+   "pl": "płacić, wpłacać (podatki, opłaty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "国民には税金を納める義務があります。",
+     "ruby": "国民[こくみん]には税金[ぜいきん]を納[おさ]める義務[ぎむ]があります。",
+     "fr": "Les citoyens ont l'obligation de payer des impôts.",
+     "en": "Citizens have a duty to pay taxes.",
+     "es": "Los ciudadanos tienen la obligación de pagar impuestos.",
+     "de": "Die Bürger sind verpflichtet, Steuern zu zahlen.",
+     "it": "I cittadini hanno l'obbligo di pagare le tasse.",
+     "ru": "Граждане обязаны платить налоги.",
+     "pl": "Obywatele mają obowiązek płacenia podatków."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.tsuuka",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "通貨",
+   "ruby": "通貨[つうか]",
+   "fr": "monnaie, devise",
+   "en": "currency",
+   "es": "moneda, divisa",
+   "de": "Währung",
+   "it": "moneta, valuta",
+   "ru": "валюта",
+   "pl": "waluta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ユーロは多くの国で使われている通貨です。",
+     "ruby": "ユーロは多[おお]くの国[くに]で使[つか]われている通貨[つうか]です。",
+     "fr": "L'euro est une monnaie utilisée dans de nombreux pays.",
+     "en": "The euro is a currency used in many countries.",
+     "es": "El euro es una moneda utilizada en muchos países.",
+     "de": "Der Euro ist eine Währung, die in vielen Ländern verwendet wird.",
+     "it": "L'euro è una valuta usata in molti paesi.",
+     "ru": "Евро — валюта, используемая во многих странах.",
+     "pl": "Euro to waluta używana w wielu krajach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shihei",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "紙幣",
+   "ruby": "紙幣[しへい]",
+   "fr": "billet de banque",
+   "en": "banknote",
+   "es": "billete de banco",
+   "de": "Banknote, Geldschein",
+   "it": "banconota",
+   "ru": "банкнота",
+   "pl": "banknot",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この機械では新しい紙幣が使えません。",
+     "ruby": "この機械[きかい]では新[あたら]しい紙幣[しへい]が使[つか]えません。",
+     "fr": "Cette machine n'accepte pas les nouveaux billets.",
+     "en": "This machine doesn't accept the new banknotes.",
+     "es": "Esta máquina no acepta los billetes nuevos.",
+     "de": "Dieser Automat akzeptiert die neuen Scheine nicht.",
+     "it": "Questa macchina non accetta le nuove banconote.",
+     "ru": "Этот аппарат не принимает новые банкноты.",
+     "pl": "Ta maszyna nie przyjmuje nowych banknotów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.kouka",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "硬貨",
+   "ruby": "硬貨[こうか]",
+   "fr": "pièce de monnaie",
+   "en": "coin",
+   "es": "moneda (pieza)",
+   "de": "Münze",
+   "it": "moneta (metallica)",
+   "ru": "монета",
+   "pl": "moneta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "財布の中が硬貨でいっぱいです。",
+     "ruby": "財布[さいふ]の中[なか]が硬貨[こうか]でいっぱいです。",
+     "fr": "Mon portefeuille est plein de pièces.",
+     "en": "My wallet is full of coins.",
+     "es": "Mi cartera está llena de monedas.",
+     "de": "Mein Portemonnaie ist voller Münzen.",
+     "it": "Il mio portafoglio è pieno di monete.",
+     "ru": "Мой кошелёк полон монет.",
+     "pl": "Mój portfel jest pełen monet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.dokusensuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "独占する",
+   "ruby": "独占[どくせん]する",
+   "fr": "monopoliser",
+   "en": "to monopolize",
+   "es": "monopolizar",
+   "de": "monopolisieren, beherrschen",
+   "it": "monopolizzare",
+   "ru": "монополизировать",
+   "pl": "monopolizować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "一つの会社が市場を独占しています。",
+     "ruby": "一[ひと]つの会社[かいしゃ]が市場[しじょう]を独占[どくせん]しています。",
+     "fr": "Une seule entreprise monopolise le marché.",
+     "en": "A single company monopolizes the market.",
+     "es": "Una sola empresa monopoliza el mercado.",
+     "de": "Ein einziges Unternehmen beherrscht den Markt.",
+     "it": "Una sola azienda monopolizza il mercato.",
+     "ru": "Одна-единственная компания монополизировала рынок.",
+     "pl": "Jedna firma monopolizuje rynek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shougyou",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "商業",
+   "ruby": "商業[しょうぎょう]",
+   "fr": "commerce (secteur)",
+   "en": "commerce (sector)",
+   "es": "comercio (sector)",
+   "de": "Handel (Wirtschaftszweig)",
+   "it": "commercio (settore)",
+   "ru": "торговля (отрасль)",
+   "pl": "handel (sektor)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この町は昔から商業が盛んです。",
+     "ruby": "この町[まち]は昔[むかし]から商業[しょうぎょう]が盛[さか]んです。",
+     "fr": "Le commerce est florissant depuis longtemps dans cette ville.",
+     "en": "Commerce has long been thriving in this town.",
+     "es": "El comercio lleva mucho tiempo floreciendo en esta ciudad.",
+     "de": "In dieser Stadt blüht der Handel seit jeher.",
+     "it": "In questa città il commercio è fiorente da sempre.",
+     "ru": "В этом городе с давних пор процветает торговля.",
+     "pl": "Handel w tym mieście kwitnie od dawna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.kougyou",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "工業",
+   "ruby": "工業[こうぎょう]",
+   "fr": "industrie",
+   "en": "industry",
+   "es": "industria",
+   "de": "Industrie",
+   "it": "industria",
+   "ru": "промышленность",
+   "pl": "przemysł",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "戦後、日本の工業は急速に発展しました。",
+     "ruby": "戦後[せんご]、日本[にほん]の工業[こうぎょう]は急速[きゅうそく]に発展[はってん]しました。",
+     "fr": "Après la guerre, l'industrie japonaise s'est développée rapidement.",
+     "en": "After the war, Japanese industry developed rapidly.",
+     "es": "Después de la guerra, la industria japonesa se desarrolló rápidamente.",
+     "de": "Nach dem Krieg entwickelte sich die japanische Industrie rasch.",
+     "it": "Dopo la guerra, l'industria giapponese si è sviluppata rapidamente.",
+     "ru": "После войны японская промышленность быстро развилась.",
+     "pl": "Po wojnie japoński przemysł szybko się rozwinął."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.gyogyou",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "漁業",
+   "ruby": "漁業[ぎょぎょう]",
+   "fr": "pêche (secteur)",
+   "en": "fishing (sector)",
+   "es": "pesca (sector)",
+   "de": "Fischerei (Wirtschaftszweig)",
+   "it": "pesca (settore)",
+   "ru": "рыболовство (отрасль)",
+   "pl": "rybołówstwo (sektor)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この村の人の多くは漁業で生活しています。",
+     "ruby": "この村[むら]の人[ひと]の多[おお]くは漁業[ぎょぎょう]で生活[せいかつ]しています。",
+     "fr": "Beaucoup d'habitants de ce village vivent de la pêche.",
+     "en": "Many people in this village make their living from fishing.",
+     "es": "Muchos habitantes de este pueblo viven de la pesca.",
+     "de": "Viele Einwohner dieses Dorfes leben von der Fischerei.",
+     "it": "Molti abitanti di questo villaggio vivono di pesca.",
+     "ru": "Многие жители этой деревни живут рыболовством.",
+     "pl": "Wielu mieszkańców tej wsi utrzymuje się z rybołówstwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.chuushoukigyou",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "中小企業",
+   "ruby": "中小企業[ちゅうしょうきぎょう]",
+   "fr": "petites et moyennes entreprises, PME",
+   "en": "small and medium-sized enterprises, SMEs",
+   "es": "pequeñas y medianas empresas, pymes",
+   "de": "kleine und mittlere Unternehmen, KMU",
+   "it": "piccole e medie imprese, PMI",
+   "ru": "малые и средние предприятия, МСП",
+   "pl": "małe i średnie przedsiębiorstwa, MŚP",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の会社のほとんどは中小企業です。",
+     "ruby": "日本[にほん]の会社[かいしゃ]のほとんどは中小企業[ちゅうしょうきぎょう]です。",
+     "fr": "La plupart des sociétés japonaises sont des PME.",
+     "en": "Most Japanese companies are SMEs.",
+     "es": "La mayoría de las empresas japonesas son pymes.",
+     "de": "Die meisten japanischen Firmen sind KMU.",
+     "it": "La maggior parte delle società giapponesi sono PMI.",
+     "ru": "Большинство японских компаний — малые и средние предприятия.",
+     "pl": "Większość japońskich firm to MŚP."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.hasansuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "破産する",
+   "ruby": "破産[はさん]する",
+   "fr": "faire faillite (personne ou société)",
+   "en": "to go bankrupt (person or company)",
+   "es": "quebrar, declararse en quiebra (persona o empresa)",
+   "de": "Bankrott gehen, Konkurs anmelden (Person oder Firma)",
+   "it": "fallire (persona o società)",
+   "ru": "обанкротиться (человек или компания)",
+   "pl": "zbankrutować (osoba lub firma)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼は事業に失敗して破産しました。",
+     "ruby": "彼[かれ]は事業[じぎょう]に失敗[しっぱい]して破産[はさん]しました。",
+     "fr": "Ses affaires ont échoué et il a fait faillite.",
+     "en": "His business failed and he went bankrupt.",
+     "es": "Su negocio fracasó y se declaró en quiebra.",
+     "de": "Seine Geschäfte sind gescheitert, und er ist in Konkurs gegangen.",
+     "it": "Gli affari sono andati male ed è fallito.",
+     "ru": "Его дело провалилось, и он обанкротился.",
+     "pl": "Jego interes upadł i zbankrutował."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.sonshitsu",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "損失",
+   "ruby": "損失[そんしつ]",
+   "fr": "perte (financière)",
+   "en": "loss (financial)",
+   "es": "pérdida (financiera)",
+   "de": "Verlust (finanziell)",
+   "it": "perdita (finanziaria)",
+   "ru": "потеря, убыток (финансовый)",
+   "pl": "strata (finansowa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社は一億円の損失を出しました。",
+     "ruby": "会社[かいしゃ]は一億円[いちおくえん]の損失[そんしつ]を出[だ]しました。",
+     "fr": "L'entreprise a enregistré une perte de cent millions de yens.",
+     "en": "The company recorded a loss of one hundred million yen.",
+     "es": "La empresa registró una pérdida de cien millones de yenes.",
+     "de": "Das Unternehmen hat einen Verlust von hundert Millionen Yen gemacht.",
+     "it": "L'azienda ha registrato una perdita di cento milioni di yen.",
+     "ru": "Компания понесла убыток в сто миллионов иен.",
+     "pl": "Firma odnotowała stratę stu milionów jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shuppi",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "出費",
+   "ruby": "出費[しゅっぴ]",
+   "fr": "dépense, frais",
+   "en": "expense, outlay",
+   "es": "gasto, desembolso",
+   "de": "Ausgabe, Kosten",
+   "it": "spesa, costi",
+   "ru": "расход, затраты",
+   "pl": "wydatek, koszt",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "引っ越しをしたので、今月は出費が多かったです。",
+     "ruby": "引[ひ]っ越[こ]しをしたので、今月[こんげつ]は出費[しゅっぴ]が多[おお]かったです。",
+     "fr": "Comme j'ai déménagé, j'ai eu beaucoup de frais ce mois-ci.",
+     "en": "I moved, so I had a lot of expenses this month.",
+     "es": "Como me mudé, este mes tuve muchos gastos.",
+     "de": "Weil ich umgezogen bin, hatte ich diesen Monat viele Ausgaben.",
+     "it": "Dato che ho traslocato, questo mese ho avuto molte spese.",
+     "ru": "Я переехал, поэтому в этом месяце у меня было много расходов.",
+     "pl": "Przeprowadziłem się, więc w tym miesiącu miałem dużo wydatków."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.setsuyakusuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "節約する",
+   "ruby": "節約[せつやく]する",
+   "fr": "économiser, faire des économies",
+   "en": "to save, to economize",
+   "es": "ahorrar, economizar",
+   "de": "sparen, Geld sparen",
+   "it": "risparmiare, economizzare",
+   "ru": "экономить",
+   "pl": "oszczędzać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "外食をやめて食費を節約しています。",
+     "ruby": "外食[がいしょく]をやめて食費[しょくひ]を節約[せつやく]しています。",
+     "fr": "J'économise sur la nourriture en ne mangeant plus au restaurant.",
+     "en": "I'm saving on food by no longer eating out.",
+     "es": "Ahorro en comida dejando de comer fuera.",
+     "de": "Ich spare beim Essen, indem ich nicht mehr auswärts esse.",
+     "it": "Risparmio sul cibo non mangiando più al ristorante.",
+     "ru": "Я экономлю на питании: перестал есть в ресторанах.",
+     "pl": "Oszczędzam na jedzeniu, przestając jadać w restauracjach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.moukaru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "もうかる",
+   "fr": "être rentable, rapporter (de l'argent)",
+   "en": "to be profitable, to make money",
+   "es": "ser rentable, dar dinero",
+   "de": "sich lohnen, Gewinn abwerfen",
+   "it": "essere redditizio, fruttare (denaro)",
+   "ru": "быть прибыльным, приносить доход",
+   "pl": "być opłacalnym, przynosić zyski",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この商売はあまりもうかりません。",
+     "ruby": "この商売[しょうばい]はあまりもうかりません。",
+     "fr": "Ce commerce ne rapporte pas beaucoup.",
+     "en": "This business doesn't make much money.",
+     "es": "Este negocio no da mucho dinero.",
+     "de": "Dieses Geschäft wirft nicht viel ab.",
+     "it": "Questa attività non rende molto.",
+     "ru": "Этот бизнес приносит не очень большой доход.",
+     "pl": "Ten interes nie jest zbyt opłacalny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.nenkin",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "年金",
+   "ruby": "年金[ねんきん]",
+   "fr": "pension de retraite",
+   "en": "pension",
+   "es": "pensión de jubilación",
+   "de": "Rente, Pension",
+   "it": "pensione",
+   "ru": "пенсия",
+   "pl": "emerytura, renta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父母は年金で暮らしています。",
+     "ruby": "祖父母[そふぼ]は年金[ねんきん]で暮[く]らしています。",
+     "fr": "Mes grands-parents vivent de leur retraite.",
+     "en": "My grandparents live on their pension.",
+     "es": "Mis abuelos viven de su pensión.",
+     "de": "Meine Großeltern leben von ihrer Rente.",
+     "it": "I miei nonni vivono di pensione.",
+     "ru": "Мои бабушка и дедушка живут на пенсию.",
+     "pl": "Moi dziadkowie żyją z emerytury."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.kyuuyo",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "給与",
+   "ruby": "給与[きゅうよ]",
+   "fr": "salaire, rémunération (formel)",
+   "en": "salary, pay (formal)",
+   "es": "salario, remuneración (formal)",
+   "de": "Gehalt, Bezüge (formell)",
+   "it": "stipendio, retribuzione (formale)",
+   "ru": "зарплата, вознаграждение (формальное)",
+   "pl": "wynagrodzenie, pensja (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "給与は毎月二十五日に支払われます。",
+     "ruby": "給与[きゅうよ]は毎月[まいつき]二十五日[にじゅうごにち]に支払[しはら]われます。",
+     "fr": "Le salaire est versé le 25 de chaque mois.",
+     "en": "Salary is paid on the 25th of every month.",
+     "es": "El salario se abona el día 25 de cada mes.",
+     "de": "Das Gehalt wird jeden Monat am 25. gezahlt.",
+     "it": "Lo stipendio viene versato il 25 di ogni mese.",
+     "ru": "Зарплата выплачивается 25-го числа каждого месяца.",
+     "pl": "Wynagrodzenie jest wypłacane 25. dnia każdego miesiąca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.futansuru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "負担する",
+   "ruby": "負担[ふたん]する",
+   "fr": "prendre en charge (des frais)",
+   "en": "to bear (costs)",
+   "es": "hacerse cargo (de los gastos)",
+   "de": "übernehmen (Kosten)",
+   "it": "farsi carico di (spese)",
+   "ru": "брать на себя (расходы)",
+   "pl": "pokrywać (koszty)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "交通費は会社が負担します。",
+     "ruby": "交通費[こうつうひ]は会社[かいしゃ]が負担[ふたん]します。",
+     "fr": "L'entreprise prend en charge les frais de transport.",
+     "en": "The company bears the transportation costs.",
+     "es": "La empresa se hace cargo de los gastos de transporte.",
+     "de": "Die Fahrtkosten übernimmt die Firma.",
+     "it": "Le spese di trasporto sono a carico dell'azienda.",
+     "ru": "Транспортные расходы оплачивает компания.",
+     "pl": "Koszty dojazdu pokrywa firma."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.genryou",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "原料",
+   "ruby": "原料[げんりょう]",
+   "fr": "matière première",
+   "en": "raw material",
+   "es": "materia prima",
+   "de": "Rohstoff",
+   "it": "materia prima",
+   "ru": "сырьё",
+   "pl": "surowiec",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本酒の原料は米です。",
+     "ruby": "日本酒[にほんしゅ]の原料[げんりょう]は米[こめ]です。",
+     "fr": "La matière première du saké est le riz.",
+     "en": "The raw material of sake is rice.",
+     "es": "La materia prima del sake es el arroz.",
+     "de": "Der Rohstoff von Sake ist Reis.",
+     "it": "La materia prima del sake è il riso.",
+     "ru": "Сырьё для сакэ — рис.",
+     "pl": "Surowcem do produkcji sake jest ryż."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.teika",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "定価",
+   "ruby": "定価[ていか]",
+   "fr": "prix catalogue, prix officiel",
+   "en": "list price, official price",
+   "es": "precio de catálogo, precio oficial",
+   "de": "Listenpreis, offizieller Preis",
+   "it": "prezzo di listino, prezzo ufficiale",
+   "ru": "номинальная цена, официальная цена",
+   "pl": "cena katalogowa, cena oficjalna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この本を定価の半額で買いました。",
+     "ruby": "この本[ほん]を定価[ていか]の半額[はんがく]で買[か]いました。",
+     "fr": "J'ai acheté ce livre à la moitié du prix catalogue.",
+     "en": "I bought this book at half the list price.",
+     "es": "Compré este libro a la mitad del precio de catálogo.",
+     "de": "Ich habe dieses Buch zum halben Listenpreis gekauft.",
+     "it": "Ho comprato questo libro a metà del prezzo di listino.",
+     "ru": "Эту книгу я купил за половину номинальной цены.",
+     "pl": "Kupiłem tę książkę za połowę ceny katalogowej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shihonshugi",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "資本主義",
+   "ruby": "資本主義[しほんしゅぎ]",
+   "fr": "capitalisme",
+   "en": "capitalism",
+   "es": "capitalismo",
+   "de": "Kapitalismus",
+   "it": "capitalismo",
+   "ru": "капитализм",
+   "pl": "kapitalizm",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "授業で資本主義の歴史を学びました。",
+     "ruby": "授業[じゅぎょう]で資本主義[しほんしゅぎ]の歴史[れきし]を学[まな]びました。",
+     "fr": "Nous avons étudié en cours l'histoire du capitalisme.",
+     "en": "In class, we studied the history of capitalism.",
+     "es": "En clase estudiamos la historia del capitalismo.",
+     "de": "Im Unterricht haben wir die Geschichte des Kapitalismus gelernt.",
+     "it": "A lezione abbiamo studiato la storia del capitalismo.",
+     "ru": "На занятии мы изучали историю капитализма.",
+     "pl": "Na zajęciach uczyliśmy się o historii kapitalizmu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.shoukengaisha",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "証券会社",
+   "ruby": "証券会社[しょうけんがいしゃ]",
+   "fr": "société de Bourse, courtier",
+   "en": "securities company, broker",
+   "es": "sociedad de bolsa, corredor de bolsa",
+   "de": "Wertpapierfirma, Broker",
+   "it": "società di intermediazione mobiliare, broker",
+   "ru": "брокерская компания, брокер",
+   "pl": "dom maklerski, makler",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "証券会社に口座を作って、株を買いました。",
+     "ruby": "証券会社[しょうけんがいしゃ]に口座[こうざ]を作[つく]って、株[かぶ]を買[か]いました。",
+     "fr": "J'ai ouvert un compte chez un courtier et acheté des actions.",
+     "en": "I opened an account with a brokerage and bought stocks.",
+     "es": "Abrí una cuenta en una sociedad de bolsa y compré acciones.",
+     "de": "Ich habe bei einem Broker ein Konto eröffnet und Aktien gekauft.",
+     "it": "Ho aperto un conto presso un broker e ho comprato delle azioni.",
+     "ru": "Я открыл счёт у брокера и купил акции.",
+     "pl": "Założyłem konto w domu maklerskim i kupiłem akcje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.economie-et-finance.hojokin",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "補助金",
+   "ruby": "補助金[ほじょきん]",
+   "fr": "subvention",
+   "en": "subsidy",
+   "es": "subvención",
+   "de": "Subvention",
+   "it": "sovvenzione",
+   "ru": "субсидия",
+   "pl": "dotacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "農家は国から補助金をもらえます。",
+     "ruby": "農家[のうか]は国[くに]から補助金[ほじょきん]をもらえます。",
+     "fr": "Les agriculteurs peuvent recevoir des subventions de l'État.",
+     "en": "Farmers can receive subsidies from the government.",
+     "es": "Los agricultores pueden recibir subvenciones del Estado.",
+     "de": "Landwirte können vom Staat Subventionen erhalten.",
+     "it": "Gli agricoltori possono ricevere sovvenzioni dallo Stato.",
+     "ru": "Фермеры могут получать субсидии от государства.",
+     "pl": "Rolnicy mogą otrzymywać dotacje od państwa."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.economie-et-finance.motootoru",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "元を取る",
+   "ruby": "元[もと]を取[と]る",
+   "fr": "rentrer dans ses frais, amortir",
+   "en": "to recoup one's costs, to get one's money's worth",
+   "es": "recuperar lo invertido, amortizar",
+   "de": "seine Kosten wieder hereinholen, sich amortisieren",
+   "it": "rientrare nelle spese, ammortizzare",
+   "ru": "окупить затраты, отбить вложения",
+   "pl": "odzyskać włożone pieniądze, zamortyzować",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "年間パスは三回使えば元を取れます。",
+     "ruby": "年間[ねんかん]パスは三回[さんかい]使[つか]えば元[もと]を取[と]れます。",
+     "fr": "Le pass annuel est amorti au bout de trois utilisations.",
+     "en": "The annual pass pays for itself after three uses.",
+     "es": "El abono anual se amortiza con tres usos.",
+     "de": "Die Jahreskarte amortisiert sich nach dreimaliger Nutzung.",
+     "it": "L'abbonamento annuale si ammortizza dopo tre utilizzi.",
+     "ru": "Годовой абонемент окупается после трёх использований.",
+     "pl": "Roczny karnet zwraca się po trzech użyciach."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.economie-et-finance.wariniawanai",
+   "level": "B2",
+   "tags": [
+    "theme:economie-et-finance"
+   ],
+   "text": "割に合わない",
+   "ruby": "割[わり]に合[あ]わない",
+   "fr": "ne pas en valoir la peine (effort/gain)",
+   "en": "to not be worth it (effort vs. reward)",
+   "es": "no compensar (esfuerzo/ganancia)",
+   "de": "sich nicht lohnen (Aufwand/Ertrag)",
+   "it": "non valere la pena (sforzo/guadagno)",
+   "ru": "не окупать усилий, не стоить того (труд/выгода)",
+   "pl": "nie opłacać się (wysiłek i zysk)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "こんなに働いてこの給料では、割に合わないです。",
+     "ruby": "こんなに働[はたら]いてこの給料[きゅうりょう]では、割[わり]に合[あ]わないです。",
+     "fr": "Travailler autant pour ce salaire, ça n'en vaut pas la peine.",
+     "en": "Working this hard for this salary isn't worth it.",
+     "es": "Trabajar tanto por este sueldo no compensa.",
+     "de": "So viel zu arbeiten für dieses Gehalt, das lohnt sich nicht.",
+     "it": "Lavorare tanto per questo stipendio non ne vale la pena.",
+     "ru": "Столько работать за такую зарплату — это не стоит того.",
+     "pl": "Tak dużo pracować za taką pensję to się nie opłaca."
+    }
+   ]
+  }
+ ]
 }

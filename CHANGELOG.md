@@ -1,5 +1,12 @@
 # Changelog
 
+## 0.333.0 — 2027-01-02 — Japonais : traduit en 6 langues, cours ouvert de A1 à B2
+
+- Tout le contenu japonais (5 014 mots, 57 leçons, test de niveau, monde, fêtes) est traduit en anglais, espagnol, allemand, italien, russe et polonais (12 573 textes par langue).
+- Relecture indépendante sur un échantillon de 1 200 textes par langue (non-natifs) : 247 corrections, puis corrections de cohérence sur tout le corpus (« to » des verbes anglais, classificateur polonais, déclinaison de Toyooka en russe, etc.).
+- Le japonais devient une langue à apprendre : A1 à B2 en ligne, C1 et C2 écrits mais retenus jusqu'à l'accord de Léo.
+- Aucune relecture par un locuteur natif : le japonais des exemples et les traductions n'ont pas été relus par un natif.
+
 ## 0.332.0 — 2027-01-02 — Japonais : Jeu du jour, phrases de Barza, furigana dans tout le monde (langue masquée)
 
 - Jeu du jour en japonais : nombres de 0 à 100 en kanji avec lecture, 円 après le nombre, Marché seul (pas de Vendange, le japonais n'a pas de genre), phrases de Vulpița en kana.

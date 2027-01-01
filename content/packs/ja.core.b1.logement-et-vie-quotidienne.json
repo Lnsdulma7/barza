@@ -1,1019 +1,1559 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b1.logement-et-vie-quotidienne",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Logement et vie quotidienne",
-      "en": "Housing and daily life"
-    },
-    "level": "B1",
-    "tags": [
-      "theme:logement-et-vie-quotidienne"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B1 (japonais standard). B1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b1.logement-et-vie-quotidienne",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Logement et vie quotidienne",
+   "en": "Housing and daily life"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.fudousan",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "不動産",
-      "ruby": "不動産[ふどうさん]",
-      "fr": "immobilier, bien immobilier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "不動産屋で、安くていい部屋を紹介してもらいました。",
-          "ruby": "不動産屋[ふどうさんや]で、安[やす]くていい部屋[へや]を紹介[しょうかい]してもらいました。",
-          "fr": "À l'agence immobilière, on m'a proposé un bon appartement pas cher."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kanrinin",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "管理人",
-      "ruby": "管理人[かんりにん]",
-      "fr": "gardien, gestionnaire d'immeuble",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "困ったことがあれば、管理人に相談してください。",
-          "ruby": "困[こま]ったことがあれば、管理人[かんりにん]に相談[そうだん]してください。",
-          "fr": "En cas de problème, adressez-vous au gardien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.sawagu",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "騒ぐ",
-      "ruby": "騒[さわ]ぐ",
-      "fr": "faire du bruit, s'agiter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "夜遅く騒ぐと、近所に迷惑です。",
-          "ruby": "夜[よる]遅[おそ]く騒[さわ]ぐと、近所[きんじょ]に迷惑[めいわく]です。",
-          "fr": "Faire du bruit tard le soir dérange le voisinage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.chirakaru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "散らかる",
-      "ruby": "散[ち]らかる",
-      "fr": "être en désordre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "子どもがいると、部屋はすぐ散らかります。",
-          "ruby": "子[こ]どもがいると、部屋[へや]はすぐ散[ち]らかります。",
-          "fr": "Avec des enfants, la chambre est vite en désordre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.shuunou",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "収納",
-      "ruby": "収納[しゅうのう]",
-      "fr": "rangement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この部屋は収納が多くて便利です。",
-          "ruby": "この部屋[へや]は収納[しゅうのう]が多[おお]くて便利[べんり]です。",
-          "fr": "Cette pièce a beaucoup de rangements, c'est pratique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kagu",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "家具",
-      "ruby": "家具[かぐ]",
-      "fr": "meubles",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "引っ越しのとき、古い家具を捨てました。",
-          "ruby": "引[ひ]っ越[こ]しのとき、古[ふる]い家具[かぐ]を捨[す]てました。",
-          "fr": "En déménageant, j'ai jeté de vieux meubles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kaden",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "家電",
-      "ruby": "家電[かでん]",
-      "fr": "électroménager",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "新生活のために、家電を一つずつ買いそろえました。",
-          "ruby": "新生活[しんせいかつ]のために、家電[かでん]を一[ひと]つずつ買[か]いそろえました。",
-          "fr": "Pour ma nouvelle vie, j'ai acheté l'électroménager petit à petit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.shuurisuru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "修理する",
-      "ruby": "修理[しゅうり]する",
-      "fr": "réparer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "洗濯機が壊れたので、修理してもらいました。",
-          "ruby": "洗濯機[せんたくき]が壊[こわ]れたので、修理[しゅうり]してもらいました。",
-          "fr": "Le lave-linge était cassé, alors je l'ai fait réparer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.suidou",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "水道",
-      "ruby": "水道[すいどう]",
-      "fr": "eau courante, plomberie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "水道から水が出なくなって、困りました。",
-          "ruby": "水道[すいどう]から水[みず]が出[で]なくなって、困[こま]りました。",
-          "fr": "L'eau ne coulait plus du robinet et j'ai été embêté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.denkidai",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "電気代",
-      "ruby": "電気代[でんきだい]",
-      "fr": "facture d'électricité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冬はエアコンを使うので、電気代が高くなります。",
-          "ruby": "冬[ふゆ]はエアコンを使[つか]うので、電気代[でんきだい]が高[たか]くなります。",
-          "fr": "En hiver, on se chauffe avec le climatiseur, donc la facture d'électricité grimpe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kounetsuhi",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "光熱費",
-      "ruby": "光熱費[こうねつひ]",
-      "fr": "dépenses d'énergie et d'eau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家賃のほかに、光熱費もかかります。",
-          "ruby": "家賃[やちん]のほかに、光熱費[こうねつひ]もかかります。",
-          "fr": "En plus du loyer, il y a aussi les charges."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kakei",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "家計",
-      "ruby": "家計[かけい]",
-      "fr": "budget du foyer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "物価が上がって、家計が苦しくなりました。",
-          "ruby": "物価[ぶっか]が上[あ]がって、家計[かけい]が苦[くる]しくなりました。",
-          "fr": "Les prix ont augmenté et le budget du foyer est devenu serré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.chokinsuru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "貯金する",
-      "ruby": "貯金[ちょきん]する",
-      "fr": "économiser, épargner",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "旅行のために、毎月一万円貯金しています。",
-          "ruby": "旅行[りょこう]のために、毎月[まいつき]一万円[いちまんえん]貯金[ちょきん]しています。",
-          "fr": "Je mets de côté dix mille yens par mois pour un voyage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.seikyuusho",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "請求書",
-      "ruby": "請求書[せいきゅうしょ]",
-      "fr": "facture",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今月の請求書が届きました。",
-          "ruby": "今月[こんげつ]の請求書[せいきゅうしょ]が届[とど]きました。",
-          "fr": "La facture de ce mois est arrivée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.shiharau",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "支払う",
-      "ruby": "支払[しはら]う",
-      "fr": "payer, régler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "家賃は月末までに支払います。",
-          "ruby": "家賃[やちん]は月末[げつまつ]までに支払[しはら]います。",
-          "fr": "Le loyer se règle avant la fin du mois."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.jisuisuru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "自炊する",
-      "ruby": "自炊[じすい]する",
-      "fr": "cuisiner soi-même",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "お金がないので、できるだけ自炊しています。",
-          "ruby": "お金[かね]がないので、できるだけ自炊[じすい]しています。",
-          "fr": "Je n'ai pas d'argent, alors je cuisine moi-même autant que possible."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.senzai",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "洗剤",
-      "ruby": "洗剤[せんざい]",
-      "fr": "lessive, produit lavant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スーパーで洗剤と歯磨き粉を買いました。",
-          "ruby": "スーパーで洗剤[せんざい]と歯磨[はみが]き粉[こ]を買[か]いました。",
-          "fr": "J'ai acheté de la lessive et du dentifrice au supermarché."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.rouka",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "廊下",
-      "ruby": "廊下[ろうか]",
-      "fr": "couloir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "廊下で走ってはいけません。",
-          "ruby": "廊下[ろうか]で走[はし]ってはいけません。",
-          "fr": "Il ne faut pas courir dans le couloir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.yuubinuke",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "郵便受け",
-      "ruby": "郵便受[ゆうびんう]け",
-      "fr": "boîte aux lettres",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "郵便受けに荷物の通知が入っていました。",
-          "ruby": "郵便受[ゆうびんう]けに荷物[にもつ]の通知[つうち]が入[はい]っていました。",
-          "fr": "Il y avait un avis de colis dans la boîte aux lettres."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.nichiyouhin",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "日用品",
-      "ruby": "日用品[にちようひん]",
-      "fr": "articles du quotidien",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日用品は百円ショップで買っています。",
-          "ruby": "日用品[にちようひん]は百円[ひゃくえん]ショップで買[か]っています。",
-          "fr": "J'achète mes articles du quotidien dans un magasin à cent yens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.seikatsuhi",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "生活費",
-      "ruby": "生活費[せいかつひ]",
-      "fr": "dépenses courantes, coût de la vie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大学生の生活費は、一か月いくらくらいですか。",
-          "ruby": "大学生[だいがくせい]の生活費[せいかつひ]は、一[いっ]か月[げつ]いくらくらいですか。",
-          "fr": "Combien coûte à peu près la vie d'un étudiant par mois ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.hitorigurashi",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "一人暮らし",
-      "ruby": "一人暮[ひとりぐ]らし",
-      "fr": "fait de vivre seul",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "一人暮らしを始めてから、料理が上手になりました。",
-          "ruby": "一人暮[ひとりぐ]らしを始[はじ]めてから、料理[りょうり]が上手[じょうず]になりました。",
-          "fr": "Depuis que je vis seul, je cuisine mieux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kinjozukiai",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "近所付き合い",
-      "ruby": "近所付[きんじょづ]き合[あ]い",
-      "fr": "relations de voisinage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "マンションでは、近所付き合いも大切です。",
-          "ruby": "マンションでは、近所付[きんじょづ]き合[あ]いも大切[たいせつ]です。",
-          "fr": "Dans un immeuble, les relations de voisinage comptent aussi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.gomishuushuubi",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "ゴミ収集日",
-      "ruby": "ゴミ収集日[しゅうしゅうび]",
-      "fr": "jour de ramassage des ordures",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ゴミ収集日を間違えると、近所の人に注意されます。",
-          "ruby": "ゴミ収集日[しゅうしゅうび]を間違[まちが]えると、近所[きんじょ]の人[ひと]に注意[ちゅうい]されます。",
-          "fr": "Si l'on se trompe de jour de ramassage, les voisins vous le font remarquer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.gasu",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "ガス",
-      "fr": "gaz",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "引っ越しの日に、ガス会社の人が来ました。",
-          "ruby": "引[ひ]っ越[こ]しの日[ひ]に、ガス会社[がいしゃ]の人[ひと]が来[き]ました。",
-          "fr": "Le jour du déménagement, quelqu'un de la compagnie du gaz est venu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.chintai",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "賃貸",
-      "ruby": "賃貸[ちんたい]",
-      "fr": "location (logement)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今は賃貸のマンションに住んでいます。",
-          "ruby": "今[いま]は賃貸[ちんたい]のマンションに住[す]んでいます。",
-          "fr": "J'habite actuellement dans un appartement en location."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.shikikin",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "敷金",
-      "ruby": "敷金[しききん]",
-      "fr": "dépôt de garantie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "引っ越すとき、敷金の一部が戻ってきました。",
-          "ruby": "引[ひ]っ越[こ]すとき、敷金[しききん]の一部[いちぶ]が戻[もど]ってきました。",
-          "fr": "Quand j'ai déménagé, on m'a rendu une partie du dépôt de garantie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.madori",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "間取り",
-      "ruby": "間取[まど]り",
-      "fr": "plan, agencement des pièces",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この部屋は間取りがよくて、使いやすいです。",
-          "ruby": "この部屋[へや]は間取[まど]りがよくて、使[つか]いやすいです。",
-          "fr": "Cet appartement est bien agencé et pratique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.ooya",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "大家",
-      "ruby": "大家[おおや]",
-      "fr": "propriétaire (bailleur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大家さんが家賃の話をしに来ました。",
-          "ruby": "大家[おおや]さんが家賃[やちん]の話[はなし]をしに来[き]ました。",
-          "fr": "Le propriétaire est venu parler du loyer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.chuurinjou",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "駐輪場",
-      "ruby": "駐輪場[ちゅうりんじょう]",
-      "fr": "parking à vélos",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "アパートの駐輪場に自転車を置いています。",
-          "ruby": "アパートの駐輪場[ちゅうりんじょう]に自転車[じてんしゃ]を置[お]いています。",
-          "fr": "Je laisse mon vélo dans le parking à vélos de l'immeuble."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kankisuru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "換気する",
-      "ruby": "換気[かんき]する",
-      "fr": "aérer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "料理のあとは、窓を開けて換気します。",
-          "ruby": "料理[りょうり]のあとは、窓[まど]を開[あ]けて換気[かんき]します。",
-          "fr": "Après avoir cuisiné, j'ouvre la fenêtre pour aérer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.shikke",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "湿気",
-      "ruby": "湿気[しっけ]",
-      "fr": "humidité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "梅雨は湿気が多くて、洗濯物が乾きません。",
-          "ruby": "梅雨[つゆ]は湿気[しっけ]が多[おお]くて、洗濯物[せんたくもの]が乾[かわ]きません。",
-          "fr": "Pendant la saison des pluies, il y a beaucoup d'humidité et le linge ne sèche pas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.reibou",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "冷房",
-      "ruby": "冷房[れいぼう]",
-      "fr": "climatisation (froid)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "冷房が効きすぎて、寒いです。",
-          "ruby": "冷房[れいぼう]が効[き]きすぎて、寒[さむ]いです。",
-          "fr": "La climatisation est trop forte, j'ai froid."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.dansuisuru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "断水する",
-      "ruby": "断水[だんすい]する",
-      "fr": "avoir une coupure d'eau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "工事のため、明日の朝は断水します。",
-          "ruby": "工事[こうじ]のため、明日[あした]の朝[あさ]は断水[だんすい]します。",
-          "fr": "À cause de travaux, il y aura une coupure d'eau demain matin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.teidensuru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "停電する",
-      "ruby": "停電[ていでん]する",
-      "fr": "avoir une panne de courant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "台風で、一晩停電しました。",
-          "ruby": "台風[たいふう]で、一晩[ひとばん]停電[ていでん]しました。",
-          "fr": "À cause du typhon, il y a eu une coupure de courant toute la nuit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kanrihi",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "管理費",
-      "ruby": "管理費[かんりひ]",
-      "fr": "charges d'entretien (de l'immeuble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家賃のほかに、管理費も払っています。",
-          "ruby": "家賃[やちん]のほかに、管理費[かんりひ]も払[はら]っています。",
-          "fr": "En plus du loyer, je paie aussi les charges d'entretien de l'immeuble."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kaiyakusuru",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "解約する",
-      "ruby": "解約[かいやく]する",
-      "fr": "résilier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "引っ越すので、電話の契約を解約しました。",
-          "ruby": "引[ひ]っ越[こ]すので、電話[でんわ]の契約[けいやく]を解約[かいやく]しました。",
-          "fr": "Comme je déménage, j'ai résilié mon contrat de téléphone."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.sodaigomi",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "粗大ごみ",
-      "ruby": "粗大[そだい]ごみ",
-      "fr": "encombrants",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "古いテーブルは粗大ごみとして出します。",
-          "ruby": "古[ふる]いテーブルは粗大[そだい]ごみとして出[だ]します。",
-          "fr": "La vieille table sera sortie avec les encombrants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.chounaikai",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "町内会",
-      "ruby": "町内会[ちょうないかい]",
-      "fr": "association de quartier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "町内会の掃除が日曜日にあります。",
-          "ruby": "町内会[ちょうないかい]の掃除[そうじ]が日曜日[にちようび]にあります。",
-          "fr": "Il y a un nettoyage organisé par l'association de quartier dimanche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.tomobataraki",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "共働き",
-      "ruby": "共働[ともばたら]き",
-      "fr": "couple où les deux travaillent",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "うちは共働きなので、家事を分けています。",
-          "ruby": "うちは共働[ともばたら]きなので、家事[かじ]を分[わ]けています。",
-          "fr": "Nous travaillons tous les deux, alors nous nous partageons les tâches ménagères."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.ikuji",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "育児",
-      "ruby": "育児[いくじ]",
-      "fr": "éducation des tout-petits, soins aux enfants",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "育児と仕事を両立させるのは大変です。",
-          "ruby": "育児[いくじ]と仕事[しごと]を両立[りょうりつ]させるのは大変[たいへん]です。",
-          "fr": "Concilier travail et soins aux enfants est difficile."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.kosodate",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "子育て",
-      "ruby": "子育[こそだ]て",
-      "fr": "éducation des enfants",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この町は子育てしやすいと言われています。",
-          "ruby": "この町[まち]は子育[こそだ]てしやすいと言[い]われています。",
-          "fr": "On dit que cette ville est agréable pour élever des enfants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.naraigoto",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "習い事",
-      "ruby": "習[なら]い事[ごと]",
-      "fr": "activité extrascolaire, cours privé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "娘は週に二回、習い事に通っています。",
-          "ruby": "娘[むすめ]は週[しゅう]に二回[にかい]、習[なら]い事[ごと]に通[かよ]っています。",
-          "fr": "Ma fille va à des cours extrascolaires deux fois par semaine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.nikka",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "日課",
-      "ruby": "日課[にっか]",
-      "fr": "routine quotidienne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝の散歩は私の日課です。",
-          "ruby": "朝[あさ]の散歩[さんぽ]は私[わたし]の日課[にっか]です。",
-          "fr": "La promenade du matin fait partie de ma routine quotidienne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.logement-et-vie-quotidienne.sentakumono",
-      "level": "B1",
-      "tags": [
-        "theme:logement-et-vie-quotidienne"
-      ],
-      "text": "洗濯物",
-      "ruby": "洗濯物[せんたくもの]",
-      "fr": "linge à laver, linge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "雨が降りそうなので、洗濯物を取り込みました。",
-          "ruby": "雨[あめ]が降[ふ]りそうなので、洗濯物[せんたくもの]を取[と]り込[こ]みました。",
-          "fr": "Il allait pleuvoir, alors j'ai rentré le linge."
-        }
-      ]
-    }
+  "level": "B1",
+  "tags": [
+   "theme:logement-et-vie-quotidienne"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B1 (japonais standard). B1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.fudousan",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "不動産",
+   "ruby": "不動産[ふどうさん]",
+   "fr": "immobilier, bien immobilier",
+   "en": "real estate, property",
+   "es": "inmueble, bien inmobiliario",
+   "de": "Immobilie, Immobilien",
+   "it": "immobili, bene immobile",
+   "ru": "недвижимость",
+   "pl": "nieruchomość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "不動産屋で、安くていい部屋を紹介してもらいました。",
+     "ruby": "不動産屋[ふどうさんや]で、安[やす]くていい部屋[へや]を紹介[しょうかい]してもらいました。",
+     "fr": "À l'agence immobilière, on m'a proposé un bon appartement pas cher.",
+     "en": "At the real estate agency, they showed me a good, cheap apartment.",
+     "es": "En la inmobiliaria me ofrecieron un buen piso barato.",
+     "de": "Beim Immobilienmakler hat man mir eine gute, günstige Wohnung vorgestellt.",
+     "it": "All'agenzia immobiliare mi hanno proposto un bell'appartamento a buon prezzo.",
+     "ru": "В агентстве недвижимости мне предложили хорошую недорогую квартиру.",
+     "pl": "W biurze nieruchomości zaproponowano mi dobre, tanie mieszkanie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kanrinin",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "管理人",
+   "ruby": "管理人[かんりにん]",
+   "fr": "gardien, gestionnaire d'immeuble",
+   "en": "building manager, caretaker",
+   "es": "conserje, administrador de un edificio",
+   "de": "Hausmeister, Hausverwalter",
+   "it": "portiere, amministratore di condominio",
+   "ru": "управляющий, комендант (здания)",
+   "pl": "dozorca, zarządca budynku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "困ったことがあれば、管理人に相談してください。",
+     "ruby": "困[こま]ったことがあれば、管理人[かんりにん]に相談[そうだん]してください。",
+     "fr": "En cas de problème, adressez-vous au gardien.",
+     "en": "If you have any trouble, please talk to the building manager.",
+     "es": "Si tiene algún problema, consulte al conserje.",
+     "de": "Bei Problemen wenden Sie sich bitte an den Hausmeister.",
+     "it": "In caso di problemi, si rivolga al portiere.",
+     "ru": "Если возникнут проблемы, обратитесь к коменданту.",
+     "pl": "W razie problemów proszę zwrócić się do dozorcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.sawagu",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "騒ぐ",
+   "ruby": "騒[さわ]ぐ",
+   "fr": "faire du bruit, s'agiter",
+   "en": "to make noise, to make a racket",
+   "es": "hacer ruido, alborotar",
+   "de": "Lärm machen, toben",
+   "it": "fare rumore, fare baccano",
+   "ru": "шуметь, галдеть",
+   "pl": "hałasować, awanturować się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "夜遅く騒ぐと、近所に迷惑です。",
+     "ruby": "夜[よる]遅[おそ]く騒[さわ]ぐと、近所[きんじょ]に迷惑[めいわく]です。",
+     "fr": "Faire du bruit tard le soir dérange le voisinage.",
+     "en": "Making noise late at night bothers the neighbors.",
+     "es": "Hacer ruido hasta tarde por la noche molesta al vecindario.",
+     "de": "Spätabends Lärm zu machen, belästigt die Nachbarschaft.",
+     "it": "Fare baccano a tarda sera disturba il vicinato.",
+     "ru": "Шуметь поздно вечером — значит беспокоить соседей.",
+     "pl": "Hałasowanie późnym wieczorem przeszkadza sąsiadom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.chirakaru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "散らかる",
+   "ruby": "散[ち]らかる",
+   "fr": "être en désordre",
+   "en": "to be messy",
+   "es": "estar desordenado",
+   "de": "unordentlich sein",
+   "it": "essere in disordine",
+   "ru": "быть в беспорядке, разбросанным",
+   "pl": "być w nieładzie, być rozrzuconym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "子どもがいると、部屋はすぐ散らかります。",
+     "ruby": "子[こ]どもがいると、部屋[へや]はすぐ散[ち]らかります。",
+     "fr": "Avec des enfants, la chambre est vite en désordre.",
+     "en": "With children around, the room quickly gets messy.",
+     "es": "Con niños, la habitación se desordena enseguida.",
+     "de": "Mit Kindern ist das Zimmer schnell unordentlich.",
+     "it": "Con i bambini, la stanza va subito in disordine.",
+     "ru": "Когда есть дети, в комнате быстро становится беспорядок.",
+     "pl": "Gdy są dzieci, w pokoju szybko robi się bałagan."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.shuunou",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "収納",
+   "ruby": "収納[しゅうのう]",
+   "fr": "rangement",
+   "en": "storage",
+   "es": "espacio de almacenaje",
+   "de": "Stauraum",
+   "it": "spazi per riporre le cose",
+   "ru": "места для хранения",
+   "pl": "miejsce do przechowywania",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この部屋は収納が多くて便利です。",
+     "ruby": "この部屋[へや]は収納[しゅうのう]が多[おお]くて便利[べんり]です。",
+     "fr": "Cette pièce a beaucoup de rangements, c'est pratique.",
+     "en": "This room has lots of storage, which is convenient.",
+     "es": "Esta habitación tiene mucho espacio de almacenaje, es práctica.",
+     "de": "Dieses Zimmer hat viel Stauraum, das ist praktisch.",
+     "it": "Questa stanza ha molto spazio per riporre le cose, è comodo.",
+     "ru": "В этой комнате много мест для хранения, это удобно.",
+     "pl": "Ten pokój ma dużo miejsca do przechowywania, jest wygodny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kagu",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "家具",
+   "ruby": "家具[かぐ]",
+   "fr": "meubles",
+   "en": "furniture",
+   "es": "muebles",
+   "de": "Möbel",
+   "it": "mobili",
+   "ru": "мебель",
+   "pl": "meble",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "引っ越しのとき、古い家具を捨てました。",
+     "ruby": "引[ひ]っ越[こ]しのとき、古[ふる]い家具[かぐ]を捨[す]てました。",
+     "fr": "En déménageant, j'ai jeté de vieux meubles.",
+     "en": "When I moved, I threw away some old furniture.",
+     "es": "Al mudarme, tiré muebles viejos.",
+     "de": "Beim Umzug habe ich alte Möbel weggeworfen.",
+     "it": "Durante il trasloco ho buttato via dei vecchi mobili.",
+     "ru": "При переезде я выбросил старую мебель.",
+     "pl": "Przeprowadzając się, wyrzuciłem stare meble."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kaden",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "家電",
+   "ruby": "家電[かでん]",
+   "fr": "électroménager",
+   "en": "home appliances",
+   "es": "electrodomésticos",
+   "de": "Elektrogeräte",
+   "it": "elettrodomestici",
+   "ru": "бытовая техника",
+   "pl": "sprzęt AGD",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新生活のために、家電を一つずつ買いそろえました。",
+     "ruby": "新生活[しんせいかつ]のために、家電[かでん]を一[ひと]つずつ買[か]いそろえました。",
+     "fr": "Pour ma nouvelle vie, j'ai acheté l'électroménager petit à petit.",
+     "en": "For my new life, I bought home appliances one by one.",
+     "es": "Para mi nueva vida, fui comprando los electrodomésticos uno a uno.",
+     "de": "Für mein neues Leben habe ich die Elektrogeräte nach und nach gekauft.",
+     "it": "Per la mia nuova vita ho comprato gli elettrodomestici a poco a poco.",
+     "ru": "Для новой жизни я покупал бытовую технику постепенно, по одной вещи.",
+     "pl": "Na nowe życie kupowałem sprzęt AGD po kolei."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.shuurisuru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "修理する",
+   "ruby": "修理[しゅうり]する",
+   "fr": "réparer",
+   "en": "to repair",
+   "es": "reparar",
+   "de": "reparieren",
+   "it": "riparare",
+   "ru": "чинить, ремонтировать",
+   "pl": "naprawiać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "洗濯機が壊れたので、修理してもらいました。",
+     "ruby": "洗濯機[せんたくき]が壊[こわ]れたので、修理[しゅうり]してもらいました。",
+     "fr": "Le lave-linge était cassé, alors je l'ai fait réparer.",
+     "en": "The washing machine was broken, so I had it repaired.",
+     "es": "La lavadora se rompió, así que la hice reparar.",
+     "de": "Die Waschmaschine war kaputt, also habe ich sie reparieren lassen.",
+     "it": "La lavatrice si era rotta, così l'ho fatta riparare.",
+     "ru": "Стиральная машина сломалась, и я отдал её в ремонт.",
+     "pl": "Pralka się zepsuła, więc oddałem ją do naprawy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.suidou",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "水道",
+   "ruby": "水道[すいどう]",
+   "fr": "eau courante, plomberie",
+   "en": "water supply, plumbing",
+   "es": "agua corriente, fontanería",
+   "de": "Wasserversorgung, Wasserleitung",
+   "it": "acqua corrente, impianto idraulico",
+   "ru": "водопровод, водоснабжение",
+   "pl": "woda w kranie, wodociągi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "水道から水が出なくなって、困りました。",
+     "ruby": "水道[すいどう]から水[みず]が出[で]なくなって、困[こま]りました。",
+     "fr": "L'eau ne coulait plus du robinet et j'ai été embêté.",
+     "en": "No water came out of the tap, and I was in trouble.",
+     "es": "Dejó de salir agua del grifo y me vi en apuros.",
+     "de": "Aus dem Hahn kam kein Wasser mehr, und ich war ratlos.",
+     "it": "Dal rubinetto non usciva più acqua e mi sono trovato in difficoltà.",
+     "ru": "Из крана перестала идти вода, и я оказался в затруднении.",
+     "pl": "Z kranu przestała lecieć woda i miałem kłopot."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.denkidai",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "電気代",
+   "ruby": "電気代[でんきだい]",
+   "fr": "facture d'électricité",
+   "en": "electricity bill",
+   "es": "factura de la luz",
+   "de": "Stromrechnung",
+   "it": "bolletta della luce",
+   "ru": "плата за электричество",
+   "pl": "rachunek za prąd",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬はエアコンを使うので、電気代が高くなります。",
+     "ruby": "冬[ふゆ]はエアコンを使[つか]うので、電気代[でんきだい]が高[たか]くなります。",
+     "fr": "En hiver, on se chauffe avec le climatiseur, donc la facture d'électricité grimpe.",
+     "en": "In winter we use the air conditioner, so the electricity bill goes up.",
+     "es": "En invierno se usa el aire acondicionado, así que la factura de la luz sube.",
+     "de": "Im Winter heizen wir mit der Klimaanlage, daher steigt die Stromrechnung.",
+     "it": "In inverno si usa il condizionatore, quindi la bolletta della luce sale.",
+     "ru": "Зимой мы пользуемся кондиционером, поэтому счёт за электричество растёт.",
+     "pl": "Zimą używa się klimatyzatora do ogrzewania, więc rachunek za prąd rośnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kounetsuhi",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "光熱費",
+   "ruby": "光熱費[こうねつひ]",
+   "fr": "dépenses d'énergie et d'eau",
+   "en": "utility costs",
+   "es": "gastos de suministros (luz, gas, agua)",
+   "de": "Energie- und Wasserkosten",
+   "it": "spese per luce, gas e acqua",
+   "ru": "расходы на коммунальные услуги",
+   "pl": "opłaty za media (prąd, gaz, woda)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家賃のほかに、光熱費もかかります。",
+     "ruby": "家賃[やちん]のほかに、光熱費[こうねつひ]もかかります。",
+     "fr": "En plus du loyer, il y a aussi les charges.",
+     "en": "Besides the rent, there are utility costs too.",
+     "es": "Además del alquiler, también hay que pagar los suministros.",
+     "de": "Zusätzlich zur Miete fallen auch Nebenkosten an.",
+     "it": "Oltre all'affitto, ci sono anche le spese per le utenze.",
+     "ru": "Кроме арендной платы, есть ещё и коммунальные расходы.",
+     "pl": "Oprócz czynszu są jeszcze opłaty za media."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kakei",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "家計",
+   "ruby": "家計[かけい]",
+   "fr": "budget du foyer",
+   "en": "household budget",
+   "es": "presupuesto familiar",
+   "de": "Haushaltsbudget",
+   "it": "bilancio familiare",
+   "ru": "семейный бюджет",
+   "pl": "budżet domowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "物価が上がって、家計が苦しくなりました。",
+     "ruby": "物価[ぶっか]が上[あ]がって、家計[かけい]が苦[くる]しくなりました。",
+     "fr": "Les prix ont augmenté et le budget du foyer est devenu serré.",
+     "en": "Prices went up and the household budget became tight.",
+     "es": "Los precios subieron y el presupuesto familiar se volvió ajustado.",
+     "de": "Die Preise sind gestiegen, und das Haushaltsbudget ist knapp geworden.",
+     "it": "I prezzi sono aumentati e il bilancio familiare è diventato difficile.",
+     "ru": "Цены выросли, и семейный бюджет стал трещать по швам.",
+     "pl": "Ceny wzrosły i budżet domowy zrobił się napięty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.chokinsuru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "貯金する",
+   "ruby": "貯金[ちょきん]する",
+   "fr": "économiser, épargner",
+   "en": "to save money",
+   "es": "ahorrar",
+   "de": "sparen, Geld zurücklegen",
+   "it": "risparmiare, mettere da parte",
+   "ru": "копить, откладывать деньги",
+   "pl": "oszczędzać, odkładać pieniądze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "旅行のために、毎月一万円貯金しています。",
+     "ruby": "旅行[りょこう]のために、毎月[まいつき]一万円[いちまんえん]貯金[ちょきん]しています。",
+     "fr": "Je mets de côté dix mille yens par mois pour un voyage.",
+     "en": "I put aside ten thousand yen a month for a trip.",
+     "es": "Ahorro diez mil yenes al mes para un viaje.",
+     "de": "Ich lege jeden Monat zehntausend Yen für eine Reise zurück.",
+     "it": "Metto da parte diecimila yen al mese per un viaggio.",
+     "ru": "Я откладываю по десять тысяч иен в месяц на поездку.",
+     "pl": "Co miesiąc odkładam dziesięć tysięcy jenów na podróż."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.seikyuusho",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "請求書",
+   "ruby": "請求書[せいきゅうしょ]",
+   "fr": "facture",
+   "en": "bill, invoice",
+   "es": "factura",
+   "de": "Rechnung",
+   "it": "fattura, conto",
+   "ru": "счёт, счёт к оплате",
+   "pl": "rachunek, faktura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今月の請求書が届きました。",
+     "ruby": "今月[こんげつ]の請求書[せいきゅうしょ]が届[とど]きました。",
+     "fr": "La facture de ce mois est arrivée.",
+     "en": "This month's bill has arrived.",
+     "es": "Ha llegado la factura de este mes.",
+     "de": "Die Rechnung für diesen Monat ist angekommen.",
+     "it": "È arrivata la fattura di questo mese.",
+     "ru": "Пришёл счёт за этот месяц.",
+     "pl": "Przyszedł rachunek za ten miesiąc."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.shiharau",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "支払う",
+   "ruby": "支払[しはら]う",
+   "fr": "payer, régler",
+   "en": "to pay",
+   "es": "pagar, abonar",
+   "de": "bezahlen, begleichen",
+   "it": "pagare, saldare",
+   "ru": "платить, оплачивать",
+   "pl": "płacić, uiszczać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "家賃は月末までに支払います。",
+     "ruby": "家賃[やちん]は月末[げつまつ]までに支払[しはら]います。",
+     "fr": "Le loyer se règle avant la fin du mois.",
+     "en": "The rent is paid by the end of the month.",
+     "es": "El alquiler se paga antes de fin de mes.",
+     "de": "Die Miete wird bis Ende des Monats bezahlt.",
+     "it": "L'affitto si paga entro la fine del mese.",
+     "ru": "Арендную плату вносят до конца месяца.",
+     "pl": "Czynsz płaci się do końca miesiąca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.jisuisuru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "自炊する",
+   "ruby": "自炊[じすい]する",
+   "fr": "cuisiner soi-même",
+   "en": "to cook for oneself",
+   "es": "cocinar uno mismo",
+   "de": "selbst kochen",
+   "it": "cucinare da sé",
+   "ru": "готовить самому",
+   "pl": "gotować samemu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "お金がないので、できるだけ自炊しています。",
+     "ruby": "お金[かね]がないので、できるだけ自炊[じすい]しています。",
+     "fr": "Je n'ai pas d'argent, alors je cuisine moi-même autant que possible.",
+     "en": "I have no money, so I cook for myself as much as possible.",
+     "es": "No tengo dinero, así que cocino yo mismo siempre que puedo.",
+     "de": "Ich habe kein Geld, also koche ich so viel wie möglich selbst.",
+     "it": "Non ho soldi, quindi cucino da solo il più possibile.",
+     "ru": "У меня нет денег, поэтому я по возможности готовлю сам.",
+     "pl": "Nie mam pieniędzy, więc gotuję sam, ile tylko mogę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.senzai",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "洗剤",
+   "ruby": "洗剤[せんざい]",
+   "fr": "lessive, produit lavant",
+   "en": "detergent",
+   "es": "detergente",
+   "de": "Waschmittel, Reinigungsmittel",
+   "it": "detersivo",
+   "ru": "стиральный порошок, моющее средство",
+   "pl": "proszek do prania, środek czyszczący",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スーパーで洗剤と歯磨き粉を買いました。",
+     "ruby": "スーパーで洗剤[せんざい]と歯磨[はみが]き粉[こ]を買[か]いました。",
+     "fr": "J'ai acheté de la lessive et du dentifrice au supermarché.",
+     "en": "I bought detergent and toothpaste at the supermarket.",
+     "es": "Compré detergente y pasta de dientes en el supermercado.",
+     "de": "Im Supermarkt habe ich Waschmittel und Zahnpasta gekauft.",
+     "it": "Al supermercato ho comprato il detersivo e il dentifricio.",
+     "ru": "В супермаркете я купил стиральный порошок и зубную пасту.",
+     "pl": "W supermarkecie kupiłem proszek do prania i pastę do zębów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.rouka",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "廊下",
+   "ruby": "廊下[ろうか]",
+   "fr": "couloir",
+   "en": "corridor, hallway",
+   "es": "pasillo",
+   "de": "Flur",
+   "it": "corridoio",
+   "ru": "коридор",
+   "pl": "korytarz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "廊下で走ってはいけません。",
+     "ruby": "廊下[ろうか]で走[はし]ってはいけません。",
+     "fr": "Il ne faut pas courir dans le couloir.",
+     "en": "You must not run in the corridor.",
+     "es": "No se debe correr por el pasillo.",
+     "de": "Im Flur darf man nicht rennen.",
+     "it": "Non si deve correre nel corridoio.",
+     "ru": "В коридоре бегать нельзя.",
+     "pl": "Na korytarzu nie wolno biegać."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.yuubinuke",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "郵便受け",
+   "ruby": "郵便受[ゆうびんう]け",
+   "fr": "boîte aux lettres",
+   "en": "mailbox",
+   "es": "buzón",
+   "de": "Briefkasten",
+   "it": "cassetta della posta",
+   "ru": "почтовый ящик",
+   "pl": "skrzynka pocztowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "郵便受けに荷物の通知が入っていました。",
+     "ruby": "郵便受[ゆうびんう]けに荷物[にもつ]の通知[つうち]が入[はい]っていました。",
+     "fr": "Il y avait un avis de colis dans la boîte aux lettres.",
+     "en": "There was a package notice in the mailbox.",
+     "es": "En el buzón había un aviso de paquete.",
+     "de": "Im Briefkasten lag eine Paketbenachrichtigung.",
+     "it": "Nella cassetta della posta c'era un avviso di pacco.",
+     "ru": "В почтовом ящике лежало уведомление о посылке.",
+     "pl": "W skrzynce pocztowej było awizo o paczce."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.nichiyouhin",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "日用品",
+   "ruby": "日用品[にちようひん]",
+   "fr": "articles du quotidien",
+   "en": "daily necessities",
+   "es": "artículos de uso diario",
+   "de": "Gebrauchsgegenstände des Alltags",
+   "it": "articoli di uso quotidiano",
+   "ru": "предметы повседневного обихода",
+   "pl": "artykuły codziennego użytku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日用品は百円ショップで買っています。",
+     "ruby": "日用品[にちようひん]は百円[ひゃくえん]ショップで買[か]っています。",
+     "fr": "J'achète mes articles du quotidien dans un magasin à cent yens.",
+     "en": "I buy my daily necessities at a hundred-yen shop.",
+     "es": "Compro mis artículos de uso diario en una tienda de cien yenes.",
+     "de": "Meine Alltagsartikel kaufe ich im Hundert-Yen-Laden.",
+     "it": "Compro gli articoli di uso quotidiano in un negozio da cento yen.",
+     "ru": "Предметы повседневного обихода я покупаю в магазине «всё по сто иен».",
+     "pl": "Artykuły codziennego użytku kupuję w sklepie za sto jenów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.seikatsuhi",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "生活費",
+   "ruby": "生活費[せいかつひ]",
+   "fr": "dépenses courantes, coût de la vie",
+   "en": "living expenses",
+   "es": "gastos corrientes, coste de la vida",
+   "de": "laufende Ausgaben, Lebenshaltungskosten",
+   "it": "spese correnti, costo della vita",
+   "ru": "расходы на жизнь, стоимость жизни",
+   "pl": "koszty utrzymania, wydatki bieżące",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大学生の生活費は、一か月いくらくらいですか。",
+     "ruby": "大学生[だいがくせい]の生活費[せいかつひ]は、一[いっ]か月[げつ]いくらくらいですか。",
+     "fr": "Combien coûte à peu près la vie d'un étudiant par mois ?",
+     "en": "About how much are a university student's living expenses per month?",
+     "es": "¿Cuánto cuesta más o menos la vida de un universitario al mes?",
+     "de": "Wie hoch sind etwa die monatlichen Lebenshaltungskosten eines Studenten?",
+     "it": "Quanto costa all'incirca al mese la vita di uno studente universitario?",
+     "ru": "Сколько примерно стоит месяц жизни студента?",
+     "pl": "Ile mniej więcej wynoszą miesięczne koszty utrzymania studenta?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.hitorigurashi",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "一人暮らし",
+   "ruby": "一人暮[ひとりぐ]らし",
+   "fr": "fait de vivre seul",
+   "en": "living alone",
+   "es": "vivir solo",
+   "de": "allein leben",
+   "it": "il vivere da soli",
+   "ru": "самостоятельная жизнь, жизнь в одиночку",
+   "pl": "mieszkanie samemu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "一人暮らしを始めてから、料理が上手になりました。",
+     "ruby": "一人暮[ひとりぐ]らしを始[はじ]めてから、料理[りょうり]が上手[じょうず]になりました。",
+     "fr": "Depuis que je vis seul, je cuisine mieux.",
+     "en": "Since I started living alone, I've gotten better at cooking.",
+     "es": "Desde que vivo solo, cocino mejor.",
+     "de": "Seit ich allein wohne, koche ich besser.",
+     "it": "Da quando vivo da solo, cucino meglio.",
+     "ru": "С тех пор как я начал жить один, я стал лучше готовить.",
+     "pl": "Odkąd zacząłem mieszkać sam, lepiej gotuję."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kinjozukiai",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "近所付き合い",
+   "ruby": "近所付[きんじょづ]き合[あ]い",
+   "fr": "relations de voisinage",
+   "en": "relations with neighbors",
+   "es": "relaciones vecinales",
+   "de": "nachbarschaftliche Beziehungen",
+   "it": "rapporti di vicinato",
+   "ru": "отношения с соседями",
+   "pl": "stosunki sąsiedzkie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "マンションでは、近所付き合いも大切です。",
+     "ruby": "マンションでは、近所付[きんじょづ]き合[あ]いも大切[たいせつ]です。",
+     "fr": "Dans un immeuble, les relations de voisinage comptent aussi.",
+     "en": "In an apartment building, relations with neighbors matter too.",
+     "es": "En un edificio de pisos, las relaciones vecinales también son importantes.",
+     "de": "In einem Mehrfamilienhaus sind auch nachbarschaftliche Beziehungen wichtig.",
+     "it": "In un condominio anche i rapporti di vicinato sono importanti.",
+     "ru": "В многоквартирном доме отношения с соседями тоже важны.",
+     "pl": "W bloku stosunki sąsiedzkie też są ważne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.gomishuushuubi",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "ゴミ収集日",
+   "ruby": "ゴミ収集日[しゅうしゅうび]",
+   "fr": "jour de ramassage des ordures",
+   "en": "garbage collection day",
+   "es": "día de recogida de basura",
+   "de": "Müllabfuhrtag",
+   "it": "giorno di raccolta dei rifiuti",
+   "ru": "день вывоза мусора",
+   "pl": "dzień odbioru śmieci",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ゴミ収集日を間違えると、近所の人に注意されます。",
+     "ruby": "ゴミ収集日[しゅうしゅうび]を間違[まちが]えると、近所[きんじょ]の人[ひと]に注意[ちゅうい]されます。",
+     "fr": "Si l'on se trompe de jour de ramassage, les voisins vous le font remarquer.",
+     "en": "If you get the garbage collection day wrong, the neighbors will point it out.",
+     "es": "Si te equivocas de día de recogida de basura, los vecinos te llaman la atención.",
+     "de": "Wenn man sich im Müllabfuhrtag irrt, wird man von den Nachbarn darauf hingewiesen.",
+     "it": "Se si sbaglia il giorno di raccolta, i vicini te lo fanno notare.",
+     "ru": "Если перепутать день вывоза мусора, соседи сделают замечание.",
+     "pl": "Jeśli pomylisz dzień odbioru śmieci, sąsiedzi zwrócą ci uwagę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.gasu",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "ガス",
+   "fr": "gaz",
+   "en": "gas",
+   "es": "gas",
+   "de": "Gas",
+   "it": "gas",
+   "ru": "газ",
+   "pl": "gaz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "引っ越しの日に、ガス会社の人が来ました。",
+     "ruby": "引[ひ]っ越[こ]しの日[ひ]に、ガス会社[がいしゃ]の人[ひと]が来[き]ました。",
+     "fr": "Le jour du déménagement, quelqu'un de la compagnie du gaz est venu.",
+     "en": "On moving day, someone from the gas company came.",
+     "es": "El día de la mudanza vino alguien de la compañía del gas.",
+     "de": "Am Umzugstag kam jemand von der Gasgesellschaft.",
+     "it": "Il giorno del trasloco è venuto qualcuno della compagnia del gas.",
+     "ru": "В день переезда пришёл сотрудник газовой компании.",
+     "pl": "W dniu przeprowadzki przyszedł ktoś z gazowni."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.chintai",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "賃貸",
+   "ruby": "賃貸[ちんたい]",
+   "fr": "location (logement)",
+   "en": "rental (housing)",
+   "es": "alquiler (vivienda)",
+   "de": "Miete (Wohnung), zur Miete",
+   "it": "affitto (alloggio), locazione",
+   "ru": "аренда (жилья)",
+   "pl": "wynajem (mieszkania)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今は賃貸のマンションに住んでいます。",
+     "ruby": "今[いま]は賃貸[ちんたい]のマンションに住[す]んでいます。",
+     "fr": "J'habite actuellement dans un appartement en location.",
+     "en": "I currently live in a rental apartment.",
+     "es": "Ahora vivo en un piso de alquiler.",
+     "de": "Ich wohne derzeit in einer Mietwohnung.",
+     "it": "Attualmente abito in un appartamento in affitto.",
+     "ru": "Сейчас я живу в съёмной квартире.",
+     "pl": "Obecnie mieszkam w wynajmowanym mieszkaniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.shikikin",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "敷金",
+   "ruby": "敷金[しききん]",
+   "fr": "dépôt de garantie",
+   "en": "security deposit",
+   "es": "fianza",
+   "de": "Kaution",
+   "it": "deposito cauzionale",
+   "ru": "залог (при аренде жилья)",
+   "pl": "kaucja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "引っ越すとき、敷金の一部が戻ってきました。",
+     "ruby": "引[ひ]っ越[こ]すとき、敷金[しききん]の一部[いちぶ]が戻[もど]ってきました。",
+     "fr": "Quand j'ai déménagé, on m'a rendu une partie du dépôt de garantie.",
+     "en": "When I moved out, part of the security deposit was returned to me.",
+     "es": "Al mudarme, me devolvieron una parte de la fianza.",
+     "de": "Beim Auszug habe ich einen Teil der Kaution zurückbekommen.",
+     "it": "Quando ho traslocato, mi hanno restituito una parte del deposito cauzionale.",
+     "ru": "Когда я съезжал, мне вернули часть залога.",
+     "pl": "Gdy się wyprowadzałem, oddano mi część kaucji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.madori",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "間取り",
+   "ruby": "間取[まど]り",
+   "fr": "plan, agencement des pièces",
+   "en": "floor plan, room layout",
+   "es": "plano, distribución de las habitaciones",
+   "de": "Grundriss, Raumaufteilung",
+   "it": "pianta, disposizione delle stanze",
+   "ru": "планировка, расположение комнат",
+   "pl": "rozkład pomieszczeń",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この部屋は間取りがよくて、使いやすいです。",
+     "ruby": "この部屋[へや]は間取[まど]りがよくて、使[つか]いやすいです。",
+     "fr": "Cet appartement est bien agencé et pratique.",
+     "en": "This apartment has a good layout and is easy to use.",
+     "es": "Este piso está bien distribuido y es práctico.",
+     "de": "Diese Wohnung hat einen guten Grundriss und ist praktisch.",
+     "it": "Questo appartamento ha una buona disposizione ed è pratico.",
+     "ru": "У этой квартиры хорошая планировка, в ней удобно жить.",
+     "pl": "To mieszkanie ma dobry rozkład i jest wygodne w użytkowaniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.ooya",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "大家",
+   "ruby": "大家[おおや]",
+   "fr": "propriétaire (bailleur)",
+   "en": "landlord",
+   "es": "propietario (arrendador)",
+   "de": "Vermieter",
+   "it": "proprietario (locatore)",
+   "ru": "домовладелец (арендодатель)",
+   "pl": "właściciel (wynajmujący)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大家さんが家賃の話をしに来ました。",
+     "ruby": "大家[おおや]さんが家賃[やちん]の話[はなし]をしに来[き]ました。",
+     "fr": "Le propriétaire est venu parler du loyer.",
+     "en": "The landlord came to talk about the rent.",
+     "es": "El propietario vino a hablar del alquiler.",
+     "de": "Der Vermieter kam vorbei, um über die Miete zu sprechen.",
+     "it": "Il proprietario è venuto a parlare dell'affitto.",
+     "ru": "Домовладелец приходил поговорить об арендной плате.",
+     "pl": "Właściciel przyszedł porozmawiać o czynszu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.chuurinjou",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "駐輪場",
+   "ruby": "駐輪場[ちゅうりんじょう]",
+   "fr": "parking à vélos",
+   "en": "bicycle parking area",
+   "es": "aparcamiento de bicicletas",
+   "de": "Fahrradabstellplatz",
+   "it": "parcheggio per biciclette",
+   "ru": "парковка для велосипедов",
+   "pl": "parking dla rowerów",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "アパートの駐輪場に自転車を置いています。",
+     "ruby": "アパートの駐輪場[ちゅうりんじょう]に自転車[じてんしゃ]を置[お]いています。",
+     "fr": "Je laisse mon vélo dans le parking à vélos de l'immeuble.",
+     "en": "I leave my bicycle in the apartment's bicycle parking area.",
+     "es": "Dejo mi bicicleta en el aparcamiento de bicicletas del edificio.",
+     "de": "Mein Fahrrad steht im Fahrradabstellplatz des Hauses.",
+     "it": "Lascio la bici nel parcheggio per biciclette del palazzo.",
+     "ru": "Свой велосипед я оставляю на велопарковке у дома.",
+     "pl": "Swój rower zostawiam na parkingu rowerowym przy budynku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kankisuru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "換気する",
+   "ruby": "換気[かんき]する",
+   "fr": "aérer",
+   "en": "to ventilate, to air out",
+   "es": "ventilar",
+   "de": "lüften",
+   "it": "arieggiare",
+   "ru": "проветривать",
+   "pl": "wietrzyć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "料理のあとは、窓を開けて換気します。",
+     "ruby": "料理[りょうり]のあとは、窓[まど]を開[あ]けて換気[かんき]します。",
+     "fr": "Après avoir cuisiné, j'ouvre la fenêtre pour aérer.",
+     "en": "After cooking, I open the window to air the room out.",
+     "es": "Después de cocinar, abro la ventana para ventilar.",
+     "de": "Nach dem Kochen öffne ich das Fenster zum Lüften.",
+     "it": "Dopo aver cucinato, apro la finestra per arieggiare.",
+     "ru": "После готовки я открываю окно, чтобы проветрить.",
+     "pl": "Po gotowaniu otwieram okno i wietrzę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.shikke",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "湿気",
+   "ruby": "湿気[しっけ]",
+   "fr": "humidité",
+   "en": "humidity, dampness",
+   "es": "humedad",
+   "de": "Feuchtigkeit",
+   "it": "umidità",
+   "ru": "влажность, сырость",
+   "pl": "wilgoć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "梅雨は湿気が多くて、洗濯物が乾きません。",
+     "ruby": "梅雨[つゆ]は湿気[しっけ]が多[おお]くて、洗濯物[せんたくもの]が乾[かわ]きません。",
+     "fr": "Pendant la saison des pluies, il y a beaucoup d'humidité et le linge ne sèche pas.",
+     "en": "During the rainy season there is a lot of humidity and the laundry doesn't dry.",
+     "es": "En la estación de las lluvias hay mucha humedad y la colada no se seca.",
+     "de": "In der Regenzeit ist es sehr feucht, und die Wäsche trocknet nicht.",
+     "it": "Nella stagione delle piogge c'è molta umidità e il bucato non si asciuga.",
+     "ru": "В сезон дождей сырость сильная, и бельё не сохнет.",
+     "pl": "W porze deszczowej jest dużo wilgoci i pranie nie chce wyschnąć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.reibou",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "冷房",
+   "ruby": "冷房[れいぼう]",
+   "fr": "climatisation (froid)",
+   "en": "air conditioning (cooling)",
+   "es": "aire acondicionado (frío)",
+   "de": "Klimaanlage (Kühlung)",
+   "it": "aria condizionata (fredda)",
+   "ru": "кондиционирование (охлаждение)",
+   "pl": "klimatyzacja (chłodzenie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冷房が効きすぎて、寒いです。",
+     "ruby": "冷房[れいぼう]が効[き]きすぎて、寒[さむ]いです。",
+     "fr": "La climatisation est trop forte, j'ai froid.",
+     "en": "The air conditioning is too strong, and I'm cold.",
+     "es": "El aire acondicionado está demasiado fuerte y tengo frío.",
+     "de": "Die Klimaanlage ist zu stark eingestellt, mir ist kalt.",
+     "it": "L'aria condizionata è troppo forte, ho freddo.",
+     "ru": "Кондиционер слишком сильно дует, мне холодно.",
+     "pl": "Klimatyzacja jest za mocna, jest mi zimno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.dansuisuru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "断水する",
+   "ruby": "断水[だんすい]する",
+   "fr": "avoir une coupure d'eau",
+   "en": "to have a water outage",
+   "es": "sufrir un corte de agua",
+   "de": "Wasser abgestellt bekommen",
+   "it": "avere un'interruzione dell'acqua",
+   "ru": "остаться без воды (отключение воды)",
+   "pl": "mieć przerwę w dostawie wody",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "工事のため、明日の朝は断水します。",
+     "ruby": "工事[こうじ]のため、明日[あした]の朝[あさ]は断水[だんすい]します。",
+     "fr": "À cause de travaux, il y aura une coupure d'eau demain matin.",
+     "en": "Because of construction work, the water will be shut off tomorrow morning.",
+     "es": "Por obras, mañana por la mañana habrá un corte de agua.",
+     "de": "Wegen Bauarbeiten wird morgen früh das Wasser abgestellt.",
+     "it": "A causa dei lavori, domani mattina ci sarà un'interruzione dell'acqua.",
+     "ru": "Из-за работ завтра утром отключат воду.",
+     "pl": "Z powodu prac jutro rano nie będzie wody."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.teidensuru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "停電する",
+   "ruby": "停電[ていでん]する",
+   "fr": "avoir une panne de courant",
+   "en": "to have a power outage",
+   "es": "sufrir un apagón",
+   "de": "Stromausfall haben",
+   "it": "avere un'interruzione di corrente",
+   "ru": "остаться без электричества (отключение)",
+   "pl": "mieć przerwę w dostawie prądu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "台風で、一晩停電しました。",
+     "ruby": "台風[たいふう]で、一晩[ひとばん]停電[ていでん]しました。",
+     "fr": "À cause du typhon, il y a eu une coupure de courant toute la nuit.",
+     "en": "Because of the typhoon, the power was out all night.",
+     "es": "Por el tifón, hubo un apagón durante toda la noche.",
+     "de": "Wegen des Taifuns gab es die ganze Nacht einen Stromausfall.",
+     "it": "A causa del tifone c'è stato un blackout per tutta la notte.",
+     "ru": "Из-за тайфуна всю ночь не было электричества.",
+     "pl": "Z powodu tajfunu przez całą noc nie było prądu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kanrihi",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "管理費",
+   "ruby": "管理費[かんりひ]",
+   "fr": "charges d'entretien (de l'immeuble)",
+   "en": "maintenance fees (for the building)",
+   "es": "gastos de comunidad (del edificio)",
+   "de": "Nebenkosten (für das Gebäude)",
+   "it": "spese condominiali (di gestione dell'edificio)",
+   "ru": "плата за содержание (здания)",
+   "pl": "opłaty administracyjne (za budynek)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家賃のほかに、管理費も払っています。",
+     "ruby": "家賃[やちん]のほかに、管理費[かんりひ]も払[はら]っています。",
+     "fr": "En plus du loyer, je paie aussi les charges d'entretien de l'immeuble.",
+     "en": "Besides the rent, I also pay building maintenance fees.",
+     "es": "Además del alquiler, también pago los gastos de comunidad del edificio.",
+     "de": "Zusätzlich zur Miete zahle ich auch die Hausnebenkosten.",
+     "it": "Oltre all'affitto, pago anche le spese condominiali.",
+     "ru": "Кроме арендной платы, я плачу ещё и за содержание дома.",
+     "pl": "Oprócz czynszu płacę też opłaty administracyjne za budynek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kaiyakusuru",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "解約する",
+   "ruby": "解約[かいやく]する",
+   "fr": "résilier",
+   "en": "to cancel",
+   "es": "rescindir, dar de baja",
+   "de": "kündigen",
+   "it": "disdire, recedere da un contratto",
+   "ru": "расторгнуть (договор)",
+   "pl": "wypowiedzieć (umowę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "引っ越すので、電話の契約を解約しました。",
+     "ruby": "引[ひ]っ越[こ]すので、電話[でんわ]の契約[けいやく]を解約[かいやく]しました。",
+     "fr": "Comme je déménage, j'ai résilié mon contrat de téléphone.",
+     "en": "Since I'm moving, I canceled my phone contract.",
+     "es": "Como me mudo, di de baja mi contrato de teléfono.",
+     "de": "Weil ich umziehe, habe ich meinen Telefonvertrag gekündigt.",
+     "it": "Dato che mi trasferisco, ho disdetto il contratto del telefono.",
+     "ru": "Так как я переезжаю, я расторг договор на телефон.",
+     "pl": "Przeprowadzam się, więc wypowiedziałem umowę telefoniczną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.sodaigomi",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "粗大ごみ",
+   "ruby": "粗大[そだい]ごみ",
+   "fr": "encombrants",
+   "en": "bulky waste",
+   "es": "enseres voluminosos",
+   "de": "Sperrmüll",
+   "it": "rifiuti ingombranti",
+   "ru": "крупногабаритный мусор",
+   "pl": "odpady wielkogabarytowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "古いテーブルは粗大ごみとして出します。",
+     "ruby": "古[ふる]いテーブルは粗大[そだい]ごみとして出[だ]します。",
+     "fr": "La vieille table sera sortie avec les encombrants.",
+     "en": "The old table will be put out as bulky waste.",
+     "es": "La mesa vieja se saca como enser voluminoso.",
+     "de": "Der alte Tisch wird als Sperrmüll herausgestellt.",
+     "it": "Il vecchio tavolo verrà smaltito come rifiuto ingombrante.",
+     "ru": "Старый стол я выставлю как крупногабаритный мусор.",
+     "pl": "Stary stół wystawię jako odpad wielkogabarytowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.chounaikai",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "町内会",
+   "ruby": "町内会[ちょうないかい]",
+   "fr": "association de quartier",
+   "en": "neighborhood association",
+   "es": "asociación de vecinos",
+   "de": "Nachbarschaftsverein",
+   "it": "associazione di quartiere",
+   "ru": "районный совет, совет жильцов квартала",
+   "pl": "samorząd osiedlowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "町内会の掃除が日曜日にあります。",
+     "ruby": "町内会[ちょうないかい]の掃除[そうじ]が日曜日[にちようび]にあります。",
+     "fr": "Il y a un nettoyage organisé par l'association de quartier dimanche.",
+     "en": "The neighborhood association has a cleanup on Sunday.",
+     "es": "El domingo hay una limpieza organizada por la asociación de vecinos.",
+     "de": "Am Sonntag findet eine Putzaktion des Nachbarschaftsvereins statt.",
+     "it": "Domenica c'è una pulizia organizzata dall'associazione di quartiere.",
+     "ru": "В воскресенье районный совет проводит уборку.",
+     "pl": "W niedzielę samorząd osiedlowy organizuje sprzątanie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.tomobataraki",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "共働き",
+   "ruby": "共働[ともばたら]き",
+   "fr": "couple où les deux travaillent",
+   "en": "dual-income household",
+   "es": "pareja en la que ambos trabajan",
+   "de": "Paar, bei dem beide arbeiten",
+   "it": "coppia in cui lavorano entrambi",
+   "ru": "семья, в которой работают оба супруга",
+   "pl": "małżeństwo, w którym oboje pracują",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "うちは共働きなので、家事を分けています。",
+     "ruby": "うちは共働[ともばたら]きなので、家事[かじ]を分[わ]けています。",
+     "fr": "Nous travaillons tous les deux, alors nous nous partageons les tâches ménagères.",
+     "en": "We both work, so we share the housework.",
+     "es": "Los dos trabajamos, así que nos repartimos las tareas del hogar.",
+     "de": "Wir arbeiten beide, also teilen wir uns die Hausarbeit.",
+     "it": "Lavoriamo entrambi, quindi ci dividiamo i lavori di casa.",
+     "ru": "Мы оба работаем, поэтому делим домашние дела.",
+     "pl": "Oboje pracujemy, więc dzielimy się obowiązkami domowymi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.ikuji",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "育児",
+   "ruby": "育児[いくじ]",
+   "fr": "éducation des tout-petits, soins aux enfants",
+   "en": "childcare, raising young children",
+   "es": "cuidado de los bebés y niños pequeños",
+   "de": "Kleinkindererziehung, Kinderbetreuung",
+   "it": "cura dei neonati e dei bambini piccoli",
+   "ru": "уход за малышами, воспитание младенцев",
+   "pl": "opieka nad małymi dziećmi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "育児と仕事を両立させるのは大変です。",
+     "ruby": "育児[いくじ]と仕事[しごと]を両立[りょうりつ]させるのは大変[たいへん]です。",
+     "fr": "Concilier travail et soins aux enfants est difficile.",
+     "en": "Balancing work and childcare is hard.",
+     "es": "Conciliar el trabajo y el cuidado de los niños pequeños es difícil.",
+     "de": "Beruf und Kinderbetreuung zu vereinbaren ist schwierig.",
+     "it": "Conciliare lavoro e cura dei figli piccoli è difficile.",
+     "ru": "Совмещать работу и уход за малышом нелегко.",
+     "pl": "Pogodzenie pracy z opieką nad małymi dziećmi jest trudne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.kosodate",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "子育て",
+   "ruby": "子育[こそだ]て",
+   "fr": "éducation des enfants",
+   "en": "child-rearing",
+   "es": "crianza de los hijos",
+   "de": "Kindererziehung",
+   "it": "educazione dei figli",
+   "ru": "воспитание детей",
+   "pl": "wychowywanie dzieci",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この町は子育てしやすいと言われています。",
+     "ruby": "この町[まち]は子育[こそだ]てしやすいと言[い]われています。",
+     "fr": "On dit que cette ville est agréable pour élever des enfants.",
+     "en": "This town is said to be a pleasant place to raise children.",
+     "es": "Dicen que esta ciudad es agradable para criar hijos.",
+     "de": "Man sagt, in dieser Stadt lasse es sich gut Kinder großziehen.",
+     "it": "Si dice che questa città sia un buon posto per crescere i figli.",
+     "ru": "Говорят, что в этом городе удобно растить детей.",
+     "pl": "Mówi się, że w tym mieście dobrze się wychowuje dzieci."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.naraigoto",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "習い事",
+   "ruby": "習[なら]い事[ごと]",
+   "fr": "activité extrascolaire, cours privé",
+   "en": "extracurricular activity, private lessons",
+   "es": "actividad extraescolar, clase particular",
+   "de": "außerschulische Aktivität, Privatunterricht",
+   "it": "attività extrascolastica, corso privato",
+   "ru": "кружок, дополнительные занятия",
+   "pl": "zajęcia dodatkowe, prywatne lekcje",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "娘は週に二回、習い事に通っています。",
+     "ruby": "娘[むすめ]は週[しゅう]に二回[にかい]、習[なら]い事[ごと]に通[かよ]っています。",
+     "fr": "Ma fille va à des cours extrascolaires deux fois par semaine.",
+     "en": "My daughter goes to extracurricular lessons twice a week.",
+     "es": "Mi hija va a clases extraescolares dos veces por semana.",
+     "de": "Meine Tochter geht zweimal pro Woche zu Freizeitkursen.",
+     "it": "Mia figlia frequenta corsi extrascolastici due volte a settimana.",
+     "ru": "Моя дочь два раза в неделю ходит на кружки.",
+     "pl": "Moja córka chodzi na zajęcia dodatkowe dwa razy w tygodniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.nikka",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "日課",
+   "ruby": "日課[にっか]",
+   "fr": "routine quotidienne",
+   "en": "daily routine",
+   "es": "rutina diaria",
+   "de": "Tagesroutine",
+   "it": "routine quotidiana",
+   "ru": "распорядок дня, ежедневное дело",
+   "pl": "codzienna rutyna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝の散歩は私の日課です。",
+     "ruby": "朝[あさ]の散歩[さんぽ]は私[わたし]の日課[にっか]です。",
+     "fr": "La promenade du matin fait partie de ma routine quotidienne.",
+     "en": "The morning walk is part of my daily routine.",
+     "es": "El paseo de la mañana forma parte de mi rutina diaria.",
+     "de": "Der Morgenspaziergang gehört zu meiner täglichen Routine.",
+     "it": "La passeggiata del mattino fa parte della mia routine quotidiana.",
+     "ru": "Утренняя прогулка — часть моего распорядка дня.",
+     "pl": "Poranny spacer jest częścią mojej codziennej rutyny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.logement-et-vie-quotidienne.sentakumono",
+   "level": "B1",
+   "tags": [
+    "theme:logement-et-vie-quotidienne"
+   ],
+   "text": "洗濯物",
+   "ruby": "洗濯物[せんたくもの]",
+   "fr": "linge à laver, linge",
+   "en": "laundry, washing",
+   "es": "colada, ropa para lavar",
+   "de": "Wäsche, Waschwäsche",
+   "it": "bucato, panni da lavare",
+   "ru": "бельё для стирки, постиранное бельё",
+   "pl": "pranie, rzeczy do prania",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "雨が降りそうなので、洗濯物を取り込みました。",
+     "ruby": "雨[あめ]が降[ふ]りそうなので、洗濯物[せんたくもの]を取[と]り込[こ]みました。",
+     "fr": "Il allait pleuvoir, alors j'ai rentré le linge.",
+     "en": "It looked like rain, so I brought the laundry in.",
+     "es": "Iba a llover, así que recogí la colada.",
+     "de": "Es sah nach Regen aus, also habe ich die Wäsche hereingeholt.",
+     "it": "Stava per piovere, così ho ritirato il bucato.",
+     "ru": "Собирался дождь, поэтому я занёс бельё.",
+     "pl": "Zanosiło się na deszcz, więc zebrałem pranie."
+    }
+   ]
+  }
+ ]
 }

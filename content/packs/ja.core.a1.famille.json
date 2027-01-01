@@ -1,901 +1,1381 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.famille",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Famille",
-      "en": "Family"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:famille"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.famille",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Famille",
+   "en": "Family"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.kazoku",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "家族",
-      "ruby": "家族[かぞく]",
-      "fr": "famille",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私の家族は四人です。",
-          "ruby": "私[わたし]の家族[かぞく]は四人[よにん]です。",
-          "fr": "Ma famille compte quatre personnes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.chichi",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "父",
-      "ruby": "父[ちち]",
-      "fr": "père (le mien)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "父は会社員です。",
-          "ruby": "父[ちち]は会社員[かいしゃいん]です。",
-          "fr": "Mon père est employé de bureau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.haha",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "母",
-      "ruby": "母[はは]",
-      "fr": "mère (la mienne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "母は料理が上手です。",
-          "ruby": "母[はは]は料理[りょうり]が上手[じょうず]です。",
-          "fr": "Ma mère cuisine bien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.otousan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "お父さん",
-      "ruby": "お父[とう]さん",
-      "fr": "père (celui d'autrui), papa",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お父さんはどこですか。",
-          "ruby": "お父[とう]さんはどこですか。",
-          "fr": "Où est ton papa ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.okaasan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "お母さん",
-      "ruby": "お母[かあ]さん",
-      "fr": "mère (celle d'autrui), maman",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お母さんはやさしいです。",
-          "ruby": "お母[かあ]さんはやさしいです。",
-          "fr": "Ta maman est gentille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.ani",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "兄",
-      "ruby": "兄[あに]",
-      "fr": "grand frère (le mien)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "兄は大学生です。",
-          "ruby": "兄[あに]は大学生[だいがくせい]です。",
-          "fr": "Mon grand frère est étudiant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.oniisan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "お兄さん",
-      "ruby": "お兄[にい]さん",
-      "fr": "grand frère (celui d'autrui)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お兄さんは何歳ですか。",
-          "ruby": "お兄[にい]さんは何歳[なんさい]ですか。",
-          "fr": "Quel âge a ton grand frère ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.ane",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "姉",
-      "ruby": "姉[あね]",
-      "fr": "grande sœur (la mienne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "姉は東京に住んでいます。",
-          "ruby": "姉[あね]は東京[とうきょう]に住[す]んでいます。",
-          "fr": "Ma grande sœur habite à Tokyo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.oneesan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "お姉さん",
-      "ruby": "お姉[ねえ]さん",
-      "fr": "grande sœur (celle d'autrui)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お姉さんは先生ですか。",
-          "ruby": "お姉[ねえ]さんは先生[せんせい]ですか。",
-          "fr": "Ta grande sœur est-elle professeure ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.otouto",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "弟",
-      "ruby": "弟[おとうと]",
-      "fr": "petit frère",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "弟は十歳です。",
-          "ruby": "弟[おとうと]は十歳[じゅっさい]です。",
-          "fr": "Mon petit frère a dix ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.imouto",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "妹",
-      "ruby": "妹[いもうと]",
-      "fr": "petite sœur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "妹は犬が好きです。",
-          "ruby": "妹[いもうと]は犬[いぬ]が好[す]きです。",
-          "fr": "Ma petite sœur aime les chiens."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.sofu",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "祖父",
-      "ruby": "祖父[そふ]",
-      "fr": "grand-père (le mien)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父は八十歳です。",
-          "ruby": "祖父[そふ]は八十歳[はちじゅっさい]です。",
-          "fr": "Mon grand-père a quatre-vingts ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.sobo",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "祖母",
-      "ruby": "祖母[そぼ]",
-      "fr": "grand-mère (la mienne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖母は京都に住んでいます。",
-          "ruby": "祖母[そぼ]は京都[きょうと]に住[す]んでいます。",
-          "fr": "Ma grand-mère habite à Kyoto."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.ojiisan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "おじいさん",
-      "fr": "grand-père (celui d'autrui), vieil homme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "おじいさんは公園にいます。",
-          "ruby": "おじいさんは公園[こうえん]にいます。",
-          "fr": "Le grand-père est dans le parc."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.obaasan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "おばあさん",
-      "fr": "grand-mère (celle d'autrui), vieille dame",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "おばあさんは本を読んでいます。",
-          "ruby": "おばあさんは本[ほん]を読[よ]んでいます。",
-          "fr": "La grand-mère est en train de lire un livre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.ryoushin",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "両親",
-      "ruby": "両親[りょうしん]",
-      "fr": "parents (père et mère)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "両親は元気です。",
-          "ruby": "両親[りょうしん]は元気[げんき]です。",
-          "fr": "Mes parents vont bien."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.kyoudai",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "兄弟",
-      "ruby": "兄弟[きょうだい]",
-      "fr": "frères et sœurs, fratrie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "兄弟が三人います。",
-          "ruby": "兄弟[きょうだい]が三人[さんにん]います。",
-          "fr": "J'ai trois frères et sœurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.shimai",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "姉妹",
-      "ruby": "姉妹[しまい]",
-      "fr": "sœurs",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私たちは姉妹です。",
-          "ruby": "私[わたし]たちは姉妹[しまい]です。",
-          "fr": "Nous sommes sœurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.kodomo",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "子供",
-      "ruby": "子供[こども]",
-      "fr": "enfant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "子供が二人います。",
-          "ruby": "子供[こども]が二人[ふたり]います。",
-          "fr": "J'ai deux enfants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.musuko",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "息子",
-      "ruby": "息子[むすこ]",
-      "fr": "fils",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "息子は小学生です。",
-          "ruby": "息子[むすこ]は小学生[しょうがくせい]です。",
-          "fr": "Mon fils est à l'école primaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.musume",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "娘",
-      "ruby": "娘[むすめ]",
-      "fr": "fille (par rapport aux parents)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "娘は三歳です。",
-          "ruby": "娘[むすめ]は三歳[さんさい]です。",
-          "fr": "Ma fille a trois ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.otto",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "夫",
-      "ruby": "夫[おっと]",
-      "fr": "mari (le mien)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夫は会社で働いています。",
-          "ruby": "夫[おっと]は会社[かいしゃ]で働[はたら]いています。",
-          "fr": "Mon mari travaille dans une entreprise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.tsuma",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "妻",
-      "ruby": "妻[つま]",
-      "fr": "épouse (la mienne)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "妻は医者です。",
-          "ruby": "妻[つま]は医者[いしゃ]です。",
-          "fr": "Ma femme est médecin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.okusan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "奥さん",
-      "ruby": "奥[おく]さん",
-      "fr": "épouse (celle d'autrui), madame",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "田中さんの奥さんは親切です。",
-          "ruby": "田中[たなか]さんの奥[おく]さんは親切[しんせつ]です。",
-          "fr": "L'épouse de M. Tanaka est aimable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.akachan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "赤ちゃん",
-      "ruby": "赤[あか]ちゃん",
-      "fr": "bébé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "赤ちゃんが寝ています。",
-          "ruby": "赤[あか]ちゃんが寝[ね]ています。",
-          "fr": "Le bébé dort."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.ojisan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "おじさん",
-      "fr": "oncle, monsieur (d'âge mûr)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "おじさんは車で来ました。",
-          "ruby": "おじさんは車[くるま]で来[き]ました。",
-          "fr": "Mon oncle est venu en voiture."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.obasan",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "おばさん",
-      "fr": "tante, madame (d'âge mûr)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "おばさんの家に行きます。",
-          "ruby": "おばさんの家[いえ]に行[い]きます。",
-          "fr": "Je vais chez ma tante."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.itoko",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "いとこ",
-      "fr": "cousin, cousine",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "いとこと遊びます。",
-          "ruby": "いとこと遊[あそ]びます。",
-          "fr": "Je joue avec mon cousin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.mago",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "孫",
-      "ruby": "孫[まご]",
-      "fr": "petit-enfant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "孫が三人います。",
-          "ruby": "孫[まご]が三人[さんにん]います。",
-          "fr": "J'ai trois petits-enfants."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.oya",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "親",
-      "ruby": "親[おや]",
-      "fr": "parent, parents",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "親に電話します。",
-          "ruby": "親[おや]に電話[でんわ]します。",
-          "fr": "J'appelle mes parents."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.ie",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "家",
-      "ruby": "家[いえ]",
-      "fr": "maison, foyer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私の家は駅の近くです。",
-          "ruby": "私[わたし]の家[いえ]は駅[えき]の近[ちか]くです。",
-          "fr": "Ma maison est près de la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.petto",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "ペット",
-      "fr": "animal de compagnie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家にペットはいますか。",
-          "ruby": "家[いえ]にペットはいますか。",
-          "fr": "Avez-vous un animal de compagnie à la maison ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.inu",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "犬",
-      "ruby": "犬[いぬ]",
-      "fr": "chien",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私の家に犬がいます。",
-          "ruby": "私[わたし]の家[いえ]に犬[いぬ]がいます。",
-          "fr": "Il y a un chien chez moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.neko",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "猫",
-      "ruby": "猫[ねこ]",
-      "fr": "chat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "猫は部屋にいます。",
-          "ruby": "猫[ねこ]は部屋[へや]にいます。",
-          "fr": "Le chat est dans la chambre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.kekkon",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "結婚",
-      "ruby": "結婚[けっこん]",
-      "fr": "mariage (se marier, verbe composé avec « faire »)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "兄は去年結婚しました。",
-          "ruby": "兄[あに]は去年[きょねん]結婚[けっこん]しました。",
-          "fr": "Mon grand frère s'est marié l'année dernière."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.fuufu",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "夫婦",
-      "ruby": "夫婦[ふうふ]",
-      "fr": "couple marié, époux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "あの夫婦はとても親切です。",
-          "ruby": "あの夫婦[ふうふ]はとても親切[しんせつ]です。",
-          "fr": "Ce couple est très aimable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.futago",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "ふたご",
-      "fr": "jumeaux, jumelles",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ふたごの姉妹がいます。",
-          "ruby": "ふたごの姉妹[しまい]がいます。",
-          "fr": "J'ai des sœurs jumelles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.famille.hitorikko",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "一人っ子",
-      "ruby": "一人[ひとり]っ子[こ]",
-      "fr": "enfant unique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私は一人っ子です。",
-          "ruby": "私[わたし]は一人[ひとり]っ子[こ]です。",
-          "fr": "Je suis enfant unique."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.famille.nanninkazokudesuka",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "何人家族ですか",
-      "ruby": "何人家族[なんにんかぞく]ですか",
-      "fr": "vous êtes combien dans la famille ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "何人家族ですか。五人です。",
-          "ruby": "何人家族[なんにんかぞく]ですか。五人[ごにん]です。",
-          "fr": "Vous êtes combien dans la famille ? Nous sommes cinq."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.famille.kyoudaihaimasuka",
-      "level": "A1",
-      "tags": [
-        "theme:famille"
-      ],
-      "text": "兄弟はいますか",
-      "ruby": "兄弟[きょうだい]はいますか",
-      "fr": "as-tu des frères et sœurs ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "兄弟はいますか。はい、姉が一人います。",
-          "ruby": "兄弟[きょうだい]はいますか。はい、姉[あね]が一人[ひとり]います。",
-          "fr": "Tu as des frères et sœurs ? Oui, j'ai une grande sœur."
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:famille"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 40 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.kazoku",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "家族",
+   "ruby": "家族[かぞく]",
+   "fr": "famille",
+   "en": "family",
+   "es": "familia",
+   "de": "Familie",
+   "it": "famiglia",
+   "ru": "семья",
+   "pl": "rodzina",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私の家族は四人です。",
+     "ruby": "私[わたし]の家族[かぞく]は四人[よにん]です。",
+     "fr": "Ma famille compte quatre personnes.",
+     "en": "My family has four people.",
+     "es": "Mi familia tiene cuatro miembros.",
+     "de": "Meine Familie hat vier Mitglieder.",
+     "it": "La mia famiglia è composta da quattro persone.",
+     "ru": "В моей семье четыре человека.",
+     "pl": "Moja rodzina liczy cztery osoby."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.chichi",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "父",
+   "ruby": "父[ちち]",
+   "fr": "père (le mien)",
+   "en": "father (my own)",
+   "es": "padre (el mío)",
+   "de": "Vater (mein eigener)",
+   "it": "padre (il mio)",
+   "ru": "отец (мой)",
+   "pl": "ojciec (mój)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父は会社員です。",
+     "ruby": "父[ちち]は会社員[かいしゃいん]です。",
+     "fr": "Mon père est employé de bureau.",
+     "en": "My father is an office worker.",
+     "es": "Mi padre es empleado de oficina.",
+     "de": "Mein Vater ist Angestellter.",
+     "it": "Mio padre è impiegato.",
+     "ru": "Мой отец — служащий компании.",
+     "pl": "Mój ojciec jest pracownikiem biurowym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.haha",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "母",
+   "ruby": "母[はは]",
+   "fr": "mère (la mienne)",
+   "en": "mother (my own)",
+   "es": "madre (la mía)",
+   "de": "Mutter (meine eigene)",
+   "it": "madre (la mia)",
+   "ru": "мать (моя)",
+   "pl": "matka (moja)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "母は料理が上手です。",
+     "ruby": "母[はは]は料理[りょうり]が上手[じょうず]です。",
+     "fr": "Ma mère cuisine bien.",
+     "en": "My mother is good at cooking.",
+     "es": "Mi madre cocina bien.",
+     "de": "Meine Mutter kocht gut.",
+     "it": "Mia madre cucina bene.",
+     "ru": "Моя мама хорошо готовит.",
+     "pl": "Moja mama dobrze gotuje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.otousan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "お父さん",
+   "ruby": "お父[とう]さん",
+   "fr": "père (celui d'autrui), papa",
+   "en": "father (someone else's), dad",
+   "es": "padre (el de otra persona), papá",
+   "de": "Vater (einer anderen Person), Papa",
+   "it": "padre (di un altro), papà",
+   "ru": "отец (чужой), папа",
+   "pl": "ojciec (cudzy), tata",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お父さんはどこですか。",
+     "ruby": "お父[とう]さんはどこですか。",
+     "fr": "Où est ton papa ?",
+     "en": "Where is your dad?",
+     "es": "¿Dónde está tu papá?",
+     "de": "Wo ist dein Papa?",
+     "it": "Dov'è il tuo papà?",
+     "ru": "Где твой папа?",
+     "pl": "Gdzie jest twój tata?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.okaasan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "お母さん",
+   "ruby": "お母[かあ]さん",
+   "fr": "mère (celle d'autrui), maman",
+   "en": "mother (someone else's), mom",
+   "es": "madre (la de otra persona), mamá",
+   "de": "Mutter (die anderer), Mama",
+   "it": "madre (di un altro), mamma",
+   "ru": "мать (чужая), мама",
+   "pl": "matka (cudza), mama",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お母さんはやさしいです。",
+     "ruby": "お母[かあ]さんはやさしいです。",
+     "fr": "Ta maman est gentille.",
+     "en": "Your mom is kind.",
+     "es": "Tu mamá es amable.",
+     "de": "Deine Mama ist nett.",
+     "it": "La tua mamma è gentile.",
+     "ru": "Твоя мама добрая.",
+     "pl": "Twoja mama jest miła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.ani",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "兄",
+   "ruby": "兄[あに]",
+   "fr": "grand frère (le mien)",
+   "en": "older brother (my own)",
+   "es": "hermano mayor (el mío)",
+   "de": "älterer Bruder (mein eigener)",
+   "it": "fratello maggiore (il mio)",
+   "ru": "старший брат (мой)",
+   "pl": "starszy brat (mój)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄は大学生です。",
+     "ruby": "兄[あに]は大学生[だいがくせい]です。",
+     "fr": "Mon grand frère est étudiant.",
+     "en": "My older brother is a university student.",
+     "es": "Mi hermano mayor es universitario.",
+     "de": "Mein großer Bruder ist Student.",
+     "it": "Mio fratello maggiore è studente universitario.",
+     "ru": "Мой старший брат — студент.",
+     "pl": "Mój starszy brat jest studentem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.oniisan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "お兄さん",
+   "ruby": "お兄[にい]さん",
+   "fr": "grand frère (celui d'autrui)",
+   "en": "older brother (someone else's)",
+   "es": "hermano mayor (el de otra persona)",
+   "de": "älterer Bruder (der anderer)",
+   "it": "fratello maggiore (di un altro)",
+   "ru": "старший брат (чужой)",
+   "pl": "starszy brat (cudzy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お兄さんは何歳ですか。",
+     "ruby": "お兄[にい]さんは何歳[なんさい]ですか。",
+     "fr": "Quel âge a ton grand frère ?",
+     "en": "How old is your older brother?",
+     "es": "¿Cuántos años tiene tu hermano mayor?",
+     "de": "Wie alt ist dein großer Bruder?",
+     "it": "Quanti anni ha tuo fratello maggiore?",
+     "ru": "Сколько лет твоему старшему брату?",
+     "pl": "Ile lat ma twój starszy brat?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.ane",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "姉",
+   "ruby": "姉[あね]",
+   "fr": "grande sœur (la mienne)",
+   "en": "older sister (my own)",
+   "es": "hermana mayor (la mía)",
+   "de": "ältere Schwester (meine eigene)",
+   "it": "sorella maggiore (la mia)",
+   "ru": "старшая сестра (моя)",
+   "pl": "starsza siostra (moja)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姉は東京に住んでいます。",
+     "ruby": "姉[あね]は東京[とうきょう]に住[す]んでいます。",
+     "fr": "Ma grande sœur habite à Tokyo.",
+     "en": "My older sister lives in Tokyo.",
+     "es": "Mi hermana mayor vive en Tokio.",
+     "de": "Meine große Schwester wohnt in Tokyo.",
+     "it": "Mia sorella maggiore abita a Tokyo.",
+     "ru": "Моя старшая сестра живёт в Токио.",
+     "pl": "Moja starsza siostra mieszka w Tokio."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.oneesan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "お姉さん",
+   "ruby": "お姉[ねえ]さん",
+   "fr": "grande sœur (celle d'autrui)",
+   "en": "older sister (someone else's)",
+   "es": "hermana mayor (la de otra persona)",
+   "de": "ältere Schwester (die anderer)",
+   "it": "sorella maggiore (di un altro)",
+   "ru": "старшая сестра (чужая)",
+   "pl": "starsza siostra (cudza)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お姉さんは先生ですか。",
+     "ruby": "お姉[ねえ]さんは先生[せんせい]ですか。",
+     "fr": "Ta grande sœur est-elle professeure ?",
+     "en": "Is your older sister a teacher?",
+     "es": "¿Tu hermana mayor es profesora?",
+     "de": "Ist deine große Schwester Lehrerin?",
+     "it": "Tua sorella maggiore è insegnante?",
+     "ru": "Ваша старшая сестра — преподавательница?",
+     "pl": "Czy twoja starsza siostra jest nauczycielką?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.otouto",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "弟",
+   "ruby": "弟[おとうと]",
+   "fr": "petit frère",
+   "en": "younger brother",
+   "es": "hermano menor",
+   "de": "jüngerer Bruder",
+   "it": "fratello minore",
+   "ru": "младший брат",
+   "pl": "młodszy brat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "弟は十歳です。",
+     "ruby": "弟[おとうと]は十歳[じゅっさい]です。",
+     "fr": "Mon petit frère a dix ans.",
+     "en": "My younger brother is ten years old.",
+     "es": "Mi hermano menor tiene diez años.",
+     "de": "Mein kleiner Bruder ist zehn Jahre alt.",
+     "it": "Mio fratello minore ha dieci anni.",
+     "ru": "Моему младшему брату десять лет.",
+     "pl": "Mój młodszy brat ma dziesięć lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.imouto",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "妹",
+   "ruby": "妹[いもうと]",
+   "fr": "petite sœur",
+   "en": "younger sister",
+   "es": "hermana menor",
+   "de": "jüngere Schwester",
+   "it": "sorella minore",
+   "ru": "младшая сестра",
+   "pl": "młodsza siostra",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "妹は犬が好きです。",
+     "ruby": "妹[いもうと]は犬[いぬ]が好[す]きです。",
+     "fr": "Ma petite sœur aime les chiens.",
+     "en": "My younger sister likes dogs.",
+     "es": "A mi hermana menor le gustan los perros.",
+     "de": "Meine kleine Schwester mag Hunde.",
+     "it": "Mia sorella minore ama i cani.",
+     "ru": "Моя младшая сестра любит собак.",
+     "pl": "Moja młodsza siostra lubi psy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.sofu",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "祖父",
+   "ruby": "祖父[そふ]",
+   "fr": "grand-père (le mien)",
+   "en": "grandfather (my own)",
+   "es": "abuelo (el mío)",
+   "de": "Großvater (mein eigener)",
+   "it": "nonno (il mio)",
+   "ru": "дедушка (мой)",
+   "pl": "dziadek (mój)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父は八十歳です。",
+     "ruby": "祖父[そふ]は八十歳[はちじゅっさい]です。",
+     "fr": "Mon grand-père a quatre-vingts ans.",
+     "en": "My grandfather is eighty years old.",
+     "es": "Mi abuelo tiene ochenta años.",
+     "de": "Mein Großvater ist achtzig Jahre alt.",
+     "it": "Mio nonno ha ottant'anni.",
+     "ru": "Моему дедушке восемьдесят лет.",
+     "pl": "Mój dziadek ma osiemdziesiąt lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.sobo",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "祖母",
+   "ruby": "祖母[そぼ]",
+   "fr": "grand-mère (la mienne)",
+   "en": "grandmother (my own)",
+   "es": "abuela (la mía)",
+   "de": "Großmutter (meine eigene)",
+   "it": "nonna (la mia)",
+   "ru": "бабушка (моя)",
+   "pl": "babcia (moja)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖母は京都に住んでいます。",
+     "ruby": "祖母[そぼ]は京都[きょうと]に住[す]んでいます。",
+     "fr": "Ma grand-mère habite à Kyoto.",
+     "en": "My grandmother lives in Kyoto.",
+     "es": "Mi abuela vive en Kioto.",
+     "de": "Meine Großmutter wohnt in Kyoto.",
+     "it": "Mia nonna abita a Kyoto.",
+     "ru": "Моя бабушка живёт в Киото.",
+     "pl": "Moja babcia mieszka w Kioto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.ojiisan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "おじいさん",
+   "fr": "grand-père (celui d'autrui), vieil homme",
+   "en": "grandfather (someone else's), old man",
+   "es": "abuelo (el de otra persona), anciano",
+   "de": "Großvater (der anderer), alter Mann",
+   "it": "nonno (di un altro), vecchietto",
+   "ru": "дедушка (чужой), старик",
+   "pl": "dziadek (cudzy), starszy pan",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "おじいさんは公園にいます。",
+     "ruby": "おじいさんは公園[こうえん]にいます。",
+     "fr": "Le grand-père est dans le parc.",
+     "en": "The grandfather is in the park.",
+     "es": "El abuelo está en el parque.",
+     "de": "Der Großvater ist im Park.",
+     "it": "Il nonno è nel parco.",
+     "ru": "Дедушка в парке.",
+     "pl": "Dziadek jest w parku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.obaasan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "おばあさん",
+   "fr": "grand-mère (celle d'autrui), vieille dame",
+   "en": "grandmother (someone else's), old woman",
+   "es": "abuela (la de otra persona), anciana",
+   "de": "Großmutter (die anderer), alte Dame",
+   "it": "nonna (di un altro), vecchietta",
+   "ru": "бабушка (чужая), старушка",
+   "pl": "babcia (cudza), starsza pani",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "おばあさんは本を読んでいます。",
+     "ruby": "おばあさんは本[ほん]を読[よ]んでいます。",
+     "fr": "La grand-mère est en train de lire un livre.",
+     "en": "The grandmother is reading a book.",
+     "es": "La abuela está leyendo un libro.",
+     "de": "Die Großmutter liest gerade ein Buch.",
+     "it": "La nonna sta leggendo un libro.",
+     "ru": "Бабушка читает книгу.",
+     "pl": "Babcia czyta książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.ryoushin",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "両親",
+   "ruby": "両親[りょうしん]",
+   "fr": "parents (père et mère)",
+   "en": "parents (father and mother)",
+   "es": "padres (padre y madre)",
+   "de": "Eltern (Vater und Mutter)",
+   "it": "genitori (padre e madre)",
+   "ru": "родители (отец и мать)",
+   "pl": "rodzice (ojciec i matka)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "両親は元気です。",
+     "ruby": "両親[りょうしん]は元気[げんき]です。",
+     "fr": "Mes parents vont bien.",
+     "en": "My parents are doing well.",
+     "es": "Mis padres están bien.",
+     "de": "Meinen Eltern geht es gut.",
+     "it": "I miei genitori stanno bene.",
+     "ru": "Мои родители здоровы.",
+     "pl": "Moi rodzice mają się dobrze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.kyoudai",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "兄弟",
+   "ruby": "兄弟[きょうだい]",
+   "fr": "frères et sœurs, fratrie",
+   "en": "siblings, brothers and sisters",
+   "es": "hermanos, hermanos y hermanas",
+   "de": "Geschwister",
+   "it": "fratelli e sorelle, fratellanza",
+   "ru": "братья и сёстры",
+   "pl": "rodzeństwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄弟が三人います。",
+     "ruby": "兄弟[きょうだい]が三人[さんにん]います。",
+     "fr": "J'ai trois frères et sœurs.",
+     "en": "I have three siblings.",
+     "es": "Tengo tres hermanos.",
+     "de": "Ich habe drei Geschwister.",
+     "it": "Ho tre fratelli e sorelle.",
+     "ru": "У меня трое братьев и сестёр.",
+     "pl": "Mam troje rodzeństwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.shimai",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "姉妹",
+   "ruby": "姉妹[しまい]",
+   "fr": "sœurs",
+   "en": "sisters",
+   "es": "hermanas",
+   "de": "Schwestern",
+   "it": "sorelle",
+   "ru": "сёстры",
+   "pl": "siostry",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私たちは姉妹です。",
+     "ruby": "私[わたし]たちは姉妹[しまい]です。",
+     "fr": "Nous sommes sœurs.",
+     "en": "We are sisters.",
+     "es": "Somos hermanas.",
+     "de": "Wir sind Schwestern.",
+     "it": "Siamo sorelle.",
+     "ru": "Мы сёстры.",
+     "pl": "Jesteśmy siostrami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.kodomo",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "子供",
+   "ruby": "子供[こども]",
+   "fr": "enfant",
+   "en": "child",
+   "es": "niño, hijo",
+   "de": "Kind",
+   "it": "figlio, bambino",
+   "ru": "ребёнок",
+   "pl": "dziecko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "子供が二人います。",
+     "ruby": "子供[こども]が二人[ふたり]います。",
+     "fr": "J'ai deux enfants.",
+     "en": "I have two children.",
+     "es": "Tengo dos hijos.",
+     "de": "Ich habe zwei Kinder.",
+     "it": "Ho due figli.",
+     "ru": "У меня двое детей.",
+     "pl": "Mam dwoje dzieci."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.musuko",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "息子",
+   "ruby": "息子[むすこ]",
+   "fr": "fils",
+   "en": "son",
+   "es": "hijo",
+   "de": "Sohn",
+   "it": "figlio (maschio)",
+   "ru": "сын",
+   "pl": "syn",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "息子は小学生です。",
+     "ruby": "息子[むすこ]は小学生[しょうがくせい]です。",
+     "fr": "Mon fils est à l'école primaire.",
+     "en": "My son is in elementary school.",
+     "es": "Mi hijo está en primaria.",
+     "de": "Mein Sohn geht in die Grundschule.",
+     "it": "Mio figlio è alle elementari.",
+     "ru": "Мой сын учится в начальной школе.",
+     "pl": "Mój syn chodzi do szkoły podstawowej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.musume",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "娘",
+   "ruby": "娘[むすめ]",
+   "fr": "fille (par rapport aux parents)",
+   "en": "daughter (in relation to parents)",
+   "es": "hija (en relación con los padres)",
+   "de": "Tochter (im Verhältnis zu den Eltern)",
+   "it": "figlia (rispetto ai genitori)",
+   "ru": "дочь (по отношению к родителям)",
+   "pl": "córka (względem rodziców)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "娘は三歳です。",
+     "ruby": "娘[むすめ]は三歳[さんさい]です。",
+     "fr": "Ma fille a trois ans.",
+     "en": "My daughter is three years old.",
+     "es": "Mi hija tiene tres años.",
+     "de": "Meine Tochter ist drei Jahre alt.",
+     "it": "Mia figlia ha tre anni.",
+     "ru": "Моей дочери три года.",
+     "pl": "Moja córka ma trzy lata."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.otto",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "夫",
+   "ruby": "夫[おっと]",
+   "fr": "mari (le mien)",
+   "en": "husband (my own)",
+   "es": "marido (el mío)",
+   "de": "Ehemann (mein eigener)",
+   "it": "marito (il mio)",
+   "ru": "муж (мой)",
+   "pl": "mąż (mój)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夫は会社で働いています。",
+     "ruby": "夫[おっと]は会社[かいしゃ]で働[はたら]いています。",
+     "fr": "Mon mari travaille dans une entreprise.",
+     "en": "My husband works at a company.",
+     "es": "Mi marido trabaja en una empresa.",
+     "de": "Mein Mann arbeitet in einer Firma.",
+     "it": "Mio marito lavora in un'azienda.",
+     "ru": "Мой муж работает в компании.",
+     "pl": "Mój mąż pracuje w firmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.tsuma",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "妻",
+   "ruby": "妻[つま]",
+   "fr": "épouse (la mienne)",
+   "en": "wife (my own)",
+   "es": "esposa (la mía)",
+   "de": "Ehefrau (meine eigene)",
+   "it": "moglie (la mia)",
+   "ru": "жена (моя)",
+   "pl": "żona (moja)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "妻は医者です。",
+     "ruby": "妻[つま]は医者[いしゃ]です。",
+     "fr": "Ma femme est médecin.",
+     "en": "My wife is a doctor.",
+     "es": "Mi mujer es médica.",
+     "de": "Meine Frau ist Ärztin.",
+     "it": "Mia moglie è medico.",
+     "ru": "Моя жена — врач.",
+     "pl": "Moja żona jest lekarką."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.okusan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "奥さん",
+   "ruby": "奥[おく]さん",
+   "fr": "épouse (celle d'autrui), madame",
+   "en": "wife (someone else's), madam",
+   "es": "esposa (la de otra persona), señora",
+   "de": "Ehefrau (die anderer), gnädige Frau",
+   "it": "moglie (di un altro), signora",
+   "ru": "жена (чужая), госпожа",
+   "pl": "żona (cudza), pani",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "田中さんの奥さんは親切です。",
+     "ruby": "田中[たなか]さんの奥[おく]さんは親切[しんせつ]です。",
+     "fr": "L'épouse de M. Tanaka est aimable.",
+     "en": "Mr. Tanaka's wife is kind.",
+     "es": "La esposa del señor Tanaka es amable.",
+     "de": "Die Frau von Herrn Tanaka ist freundlich.",
+     "it": "La moglie del signor Tanaka è gentile.",
+     "ru": "Жена Танаки-сана любезна.",
+     "pl": "Żona pana Tanaki jest uprzejma."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.akachan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "赤ちゃん",
+   "ruby": "赤[あか]ちゃん",
+   "fr": "bébé",
+   "en": "baby",
+   "es": "bebé",
+   "de": "Baby",
+   "it": "neonato",
+   "ru": "младенец",
+   "pl": "niemowlę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "赤ちゃんが寝ています。",
+     "ruby": "赤[あか]ちゃんが寝[ね]ています。",
+     "fr": "Le bébé dort.",
+     "en": "The baby is sleeping.",
+     "es": "El bebé está durmiendo.",
+     "de": "Das Baby schläft.",
+     "it": "Il neonato dorme.",
+     "ru": "Младенец спит.",
+     "pl": "Niemowlę śpi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.ojisan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "おじさん",
+   "fr": "oncle, monsieur (d'âge mûr)",
+   "en": "uncle, middle-aged man",
+   "es": "tío, señor (de edad madura)",
+   "de": "Onkel, Herr (älteren Alters)",
+   "it": "zio, signore (di mezza età)",
+   "ru": "дядя, мужчина (в возрасте)",
+   "pl": "wuj, pan (w średnim wieku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "おじさんは車で来ました。",
+     "ruby": "おじさんは車[くるま]で来[き]ました。",
+     "fr": "Mon oncle est venu en voiture.",
+     "en": "My uncle came by car.",
+     "es": "Mi tío vino en coche.",
+     "de": "Mein Onkel ist mit dem Auto gekommen.",
+     "it": "Mio zio è venuto in macchina.",
+     "ru": "Мой дядя приехал на машине.",
+     "pl": "Wujek przyjechał samochodem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.obasan",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "おばさん",
+   "fr": "tante, madame (d'âge mûr)",
+   "en": "aunt, middle-aged woman",
+   "es": "tía, señora (de edad madura)",
+   "de": "Tante, Frau (mittleren Alters)",
+   "it": "zia, signora (di mezza età)",
+   "ru": "тётя, женщина (в возрасте)",
+   "pl": "ciocia, pani (w średnim wieku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "おばさんの家に行きます。",
+     "ruby": "おばさんの家[いえ]に行[い]きます。",
+     "fr": "Je vais chez ma tante.",
+     "en": "I am going to my aunt's house.",
+     "es": "Voy a casa de mi tía.",
+     "de": "Ich gehe zu meiner Tante.",
+     "it": "Vado da mia zia.",
+     "ru": "Я иду к тёте.",
+     "pl": "Idę do cioci."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.itoko",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "いとこ",
+   "fr": "cousin, cousine",
+   "en": "cousin",
+   "es": "primo, prima",
+   "de": "Cousin, Cousine",
+   "it": "cugino, cugina",
+   "ru": "двоюродный брат, двоюродная сестра",
+   "pl": "kuzyn, kuzynka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "いとこと遊びます。",
+     "ruby": "いとこと遊[あそ]びます。",
+     "fr": "Je joue avec mon cousin.",
+     "en": "I play with my cousin.",
+     "es": "Juego con mi primo.",
+     "de": "Ich spiele mit meinem Cousin.",
+     "it": "Gioco con mio cugino.",
+     "ru": "Я играю с двоюродным братом.",
+     "pl": "Bawię się z kuzynem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.mago",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "孫",
+   "ruby": "孫[まご]",
+   "fr": "petit-enfant",
+   "en": "grandchild",
+   "es": "nieto, nieta",
+   "de": "Enkelkind",
+   "it": "nipote (di nonni)",
+   "ru": "внук, внучка",
+   "pl": "wnuk, wnuczka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "孫が三人います。",
+     "ruby": "孫[まご]が三人[さんにん]います。",
+     "fr": "J'ai trois petits-enfants.",
+     "en": "I have three grandchildren.",
+     "es": "Tengo tres nietos.",
+     "de": "Ich habe drei Enkelkinder.",
+     "it": "Ho tre nipoti.",
+     "ru": "У меня трое внуков.",
+     "pl": "Mam troje wnuków."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.oya",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "親",
+   "ruby": "親[おや]",
+   "fr": "parent, parents",
+   "en": "parent, parents",
+   "es": "padre o madre, padres",
+   "de": "Elternteil, Eltern",
+   "it": "genitore, genitori",
+   "ru": "родитель, родители",
+   "pl": "rodzic, rodzice",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "親に電話します。",
+     "ruby": "親[おや]に電話[でんわ]します。",
+     "fr": "J'appelle mes parents.",
+     "en": "I call my parents.",
+     "es": "Llamo por teléfono a mis padres.",
+     "de": "Ich rufe meine Eltern an.",
+     "it": "Telefono ai miei genitori.",
+     "ru": "Я звоню родителям.",
+     "pl": "Dzwonię do rodziców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.ie",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "家",
+   "ruby": "家[いえ]",
+   "fr": "maison, foyer",
+   "en": "house, home",
+   "es": "casa, hogar",
+   "de": "Haus, Zuhause",
+   "it": "casa, focolare",
+   "ru": "дом, домашний очаг",
+   "pl": "dom, dom rodzinny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私の家は駅の近くです。",
+     "ruby": "私[わたし]の家[いえ]は駅[えき]の近[ちか]くです。",
+     "fr": "Ma maison est près de la gare.",
+     "en": "My house is near the station.",
+     "es": "Mi casa está cerca de la estación.",
+     "de": "Mein Haus liegt in der Nähe des Bahnhofs.",
+     "it": "Casa mia è vicino alla stazione.",
+     "ru": "Мой дом недалеко от вокзала.",
+     "pl": "Mój dom jest blisko dworca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.petto",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "ペット",
+   "fr": "animal de compagnie",
+   "en": "pet",
+   "es": "mascota",
+   "de": "Haustier",
+   "it": "animale domestico",
+   "ru": "домашнее животное",
+   "pl": "zwierzę domowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家にペットはいますか。",
+     "ruby": "家[いえ]にペットはいますか。",
+     "fr": "Avez-vous un animal de compagnie à la maison ?",
+     "en": "Do you have a pet at home?",
+     "es": "¿Tiene mascota en casa?",
+     "de": "Haben Sie zu Hause ein Haustier?",
+     "it": "Ha un animale domestico in casa?",
+     "ru": "У вас дома есть домашние животные?",
+     "pl": "Masz w domu zwierzę?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.inu",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "犬",
+   "ruby": "犬[いぬ]",
+   "fr": "chien",
+   "en": "dog",
+   "es": "perro",
+   "de": "Hund",
+   "it": "cane",
+   "ru": "собака",
+   "pl": "pies",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私の家に犬がいます。",
+     "ruby": "私[わたし]の家[いえ]に犬[いぬ]がいます。",
+     "fr": "Il y a un chien chez moi.",
+     "en": "There is a dog at my house.",
+     "es": "En mi casa hay un perro.",
+     "de": "Bei mir zu Hause gibt es einen Hund.",
+     "it": "A casa mia c'è un cane.",
+     "ru": "У меня дома есть собака.",
+     "pl": "W moim domu jest pies."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.neko",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "猫",
+   "ruby": "猫[ねこ]",
+   "fr": "chat",
+   "en": "cat",
+   "es": "gato",
+   "de": "Katze",
+   "it": "gatto",
+   "ru": "кошка",
+   "pl": "kot",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "猫は部屋にいます。",
+     "ruby": "猫[ねこ]は部屋[へや]にいます。",
+     "fr": "Le chat est dans la chambre.",
+     "en": "The cat is in the room.",
+     "es": "El gato está en la habitación.",
+     "de": "Die Katze ist im Zimmer.",
+     "it": "Il gatto è in camera.",
+     "ru": "Кошка в комнате.",
+     "pl": "Kot jest w pokoju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.kekkon",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "結婚",
+   "ruby": "結婚[けっこん]",
+   "fr": "mariage (se marier, verbe composé avec « faire »)",
+   "en": "marriage (to get married, compound verb with “to do”)",
+   "es": "matrimonio (casarse, verbo compuesto con «hacer»)",
+   "de": "Heirat (heiraten, zusammengesetztes Verb mit „machen“)",
+   "it": "matrimonio (sposarsi, verbo composto con «fare»)",
+   "ru": "брак (жениться, выходить замуж; составной глагол со «делать»)",
+   "pl": "małżeństwo (pobrać się, czasownik złożony z „robić”)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄は去年結婚しました。",
+     "ruby": "兄[あに]は去年[きょねん]結婚[けっこん]しました。",
+     "fr": "Mon grand frère s'est marié l'année dernière.",
+     "en": "My older brother got married last year.",
+     "es": "Mi hermano mayor se casó el año pasado.",
+     "de": "Mein großer Bruder hat letztes Jahr geheiratet.",
+     "it": "Mio fratello maggiore si è sposato l'anno scorso.",
+     "ru": "Мой старший брат женился в прошлом году.",
+     "pl": "Mój starszy brat ożenił się w zeszłym roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.fuufu",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "夫婦",
+   "ruby": "夫婦[ふうふ]",
+   "fr": "couple marié, époux",
+   "en": "married couple, spouses",
+   "es": "matrimonio, cónyuges",
+   "de": "Ehepaar, Eheleute",
+   "it": "coppia sposata, coniugi",
+   "ru": "супружеская пара, супруги",
+   "pl": "małżeństwo, małżonkowie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "あの夫婦はとても親切です。",
+     "ruby": "あの夫婦[ふうふ]はとても親切[しんせつ]です。",
+     "fr": "Ce couple est très aimable.",
+     "en": "That couple is very kind.",
+     "es": "Ese matrimonio es muy amable.",
+     "de": "Dieses Ehepaar ist sehr freundlich.",
+     "it": "Quella coppia è molto gentile.",
+     "ru": "Эта супружеская пара очень любезна.",
+     "pl": "To małżeństwo jest bardzo uprzejme."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.futago",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "ふたご",
+   "fr": "jumeaux, jumelles",
+   "en": "twins",
+   "es": "gemelos, gemelas",
+   "de": "Zwillinge",
+   "it": "gemelli, gemelle",
+   "ru": "близнецы",
+   "pl": "bliźnięta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ふたごの姉妹がいます。",
+     "ruby": "ふたごの姉妹[しまい]がいます。",
+     "fr": "J'ai des sœurs jumelles.",
+     "en": "I have twin sisters.",
+     "es": "Tengo unas hermanas gemelas.",
+     "de": "Ich habe Zwillingsschwestern.",
+     "it": "Ho due sorelle gemelle.",
+     "ru": "У меня сёстры-близнецы.",
+     "pl": "Mam siostry bliźniaczki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.famille.hitorikko",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "一人っ子",
+   "ruby": "一人[ひとり]っ子[こ]",
+   "fr": "enfant unique",
+   "en": "only child",
+   "es": "hijo único",
+   "de": "Einzelkind",
+   "it": "figlio unico",
+   "ru": "единственный ребёнок",
+   "pl": "jedynak, jedynaczka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は一人っ子です。",
+     "ruby": "私[わたし]は一人[ひとり]っ子[こ]です。",
+     "fr": "Je suis enfant unique.",
+     "en": "I am an only child.",
+     "es": "Soy hijo único.",
+     "de": "Ich bin Einzelkind.",
+     "it": "Sono figlio unico.",
+     "ru": "Я единственный ребёнок в семье.",
+     "pl": "Jestem jedynakiem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.famille.nanninkazokudesuka",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "何人家族ですか",
+   "ruby": "何人家族[なんにんかぞく]ですか",
+   "fr": "vous êtes combien dans la famille ?",
+   "en": "how many people are in your family?",
+   "es": "¿cuántos son en la familia?",
+   "de": "wie viele seid ihr in der Familie?",
+   "it": "quante persone siete in famiglia?",
+   "ru": "сколько человек в вашей семье?",
+   "pl": "ile osób liczy rodzina?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "何人家族ですか。五人です。",
+     "ruby": "何人家族[なんにんかぞく]ですか。五人[ごにん]です。",
+     "fr": "Vous êtes combien dans la famille ? Nous sommes cinq.",
+     "en": "How many people are in your family? There are five of us.",
+     "es": "¿Cuántos son en la familia? Somos cinco.",
+     "de": "Wie viele sind Sie in der Familie? Wir sind fünf.",
+     "it": "Quante persone siete in famiglia? Siamo in cinque.",
+     "ru": "Сколько человек в вашей семье? Нас пятеро.",
+     "pl": "Ile osób liczy twoja rodzina? Jest nas pięcioro."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.famille.kyoudaihaimasuka",
+   "level": "A1",
+   "tags": [
+    "theme:famille"
+   ],
+   "text": "兄弟はいますか",
+   "ruby": "兄弟[きょうだい]はいますか",
+   "fr": "as-tu des frères et sœurs ?",
+   "en": "do you have any siblings?",
+   "es": "¿tienes hermanos?",
+   "de": "hast du Geschwister?",
+   "it": "hai fratelli o sorelle?",
+   "ru": "есть ли у тебя братья и сёстры?",
+   "pl": "czy masz rodzeństwo?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "兄弟はいますか。はい、姉が一人います。",
+     "ruby": "兄弟[きょうだい]はいますか。はい、姉[あね]が一人[ひとり]います。",
+     "fr": "Tu as des frères et sœurs ? Oui, j'ai une grande sœur.",
+     "en": "Do you have any siblings? Yes, I have one older sister.",
+     "es": "¿Tienes hermanos? Sí, tengo una hermana mayor.",
+     "de": "Hast du Geschwister? Ja, ich habe eine große Schwester.",
+     "it": "Hai fratelli o sorelle? Sì, ho una sorella maggiore.",
+     "ru": "Есть ли у тебя братья и сёстры? Да, у меня есть старшая сестра.",
+     "pl": "Masz rodzeństwo? Tak, mam starszą siostrę."
+    }
+   ]
+  }
+ ]
 }

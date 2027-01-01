@@ -1,702 +1,1086 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c2.proverbes",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Proverbes et dictons",
-      "en": "Proverbs and sayings"
-    },
-    "level": "C2",
-    "tags": [
-      "theme:proverbes"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 32 entrées C2 (japonais standard). C2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c2.proverbes",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Proverbes et dictons",
+   "en": "Proverbs and sayings"
   },
-  "items": [
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.kappanokawanagare",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "河童の川流れ",
-      "ruby": "河童[かっぱ]の川流[かわなが]れ",
-      "fr": "même les experts se trompent",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "水泳選手が足をつるとは、まさに河童の川流れですね。",
-          "ruby": "水泳選手[すいえいせんしゅ]が足[あし]をつるとは、まさに河童[かっぱ]の川流[かわなが]れですね。",
-          "fr": "Un champion de natation pris d'une crampe : même les experts ont leurs ratés !"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.koubounimofudenoayamari",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "弘法にも筆の誤り",
-      "ruby": "弘法[こうぼう]にも筆[ふで]の誤[あやま]り",
-      "fr": "nul n'est infaillible, même un maître peut se tromper",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "先生が漢字を間違えるなんて、弘法にも筆の誤りです。",
-          "ruby": "先生[せんせい]が漢字[かんじ]を間違[まちが]えるなんて、弘法[こうぼう]にも筆[ふで]の誤[あやま]りです。",
-          "fr": "Le professeur qui se trompe de caractère : comme quoi, même les maîtres font des erreurs."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.fukusuibonnikaerazu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "覆水盆に返らず",
-      "ruby": "覆水[ふくすい]盆[ぼん]に返[かえ]らず",
-      "fr": "ce qui est fait est fait",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "今さら謝られても、覆水盆に返らずです。",
-          "ruby": "今[いま]さら謝[あやま]られても、覆水[ふくすい]盆[ぼん]に返[かえ]らずです。",
-          "fr": "Inutile de s'excuser maintenant : ce qui est fait est fait."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.koketsuniirazunbakojioezu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "虎穴に入らずんば虎子を得ず",
-      "ruby": "虎穴[こけつ]に入[い]らずんば虎子[こじ]を得[え]ず",
-      "fr": "qui ne risque rien n'a rien",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "虎穴に入らずんば虎子を得ずと言いますから、思い切って出資しました。",
-          "ruby": "虎穴[こけつ]に入[い]らずんば虎子[こじ]を得[え]ずと言[い]いますから、思[おも]い切[き]って出資[しゅっし]しました。",
-          "fr": "Qui ne risque rien n'a rien, dit-on : j'ai donc osé investir."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.nitoooumonohaittoomoezu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "二兎を追う者は一兎をも得ず",
-      "ruby": "二兎[にと]を追[お]う者[もの]は一兎[いっと]をも得[え]ず",
-      "fr": "qui court deux lièvres à la fois n'en prend aucun",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "二兎を追う者は一兎をも得ずですから、まず一つに絞りましょう。",
-          "ruby": "二兎[にと]を追[お]う者[もの]は一兎[いっと]をも得[え]ずですから、まず一[ひと]つに絞[しぼ]りましょう。",
-          "fr": "Qui court deux lièvres n'en prend aucun : concentrons-nous d'abord sur une seule chose."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.kouinyanogotoshi",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "光陰矢の如し",
-      "ruby": "光陰[こういん]矢[や]の如[ごと]し",
-      "fr": "le temps file comme une flèche",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "光陰矢の如しで、卒業からもう二十年です。",
-          "ruby": "光陰[こういん]矢[や]の如[ごと]しで、卒業[そつぎょう]からもう二十年[にじゅうねん]です。",
-          "fr": "Le temps file : voilà déjà vingt ans que nous avons quitté l'école."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.nasakehahitonotamenarazu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "情けは人の為ならず",
-      "ruby": "情[なさ]けは人[ひと]の為[ため]ならず",
-      "fr": "un bienfait n'est jamais perdu (pour son auteur)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "昔助けた人に救われ、情けは人の為ならずだと実感しました。",
-          "ruby": "昔[むかし]助[たす]けた人[ひと]に救[すく]われ、情[なさ]けは人[ひと]の為[ため]ならずだと実感[じっかん]しました。",
-          "fr": "Sauvé par quelqu'un que j'avais jadis aidé, j'ai compris qu'un bienfait n'est jamais perdu."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.obinimijikashitasukininagashi",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "帯に短し襷に長し",
-      "ruby": "帯[おび]に短[みじか]し襷[たすき]に長[なが]し",
-      "fr": "qui ne convient ni à une chose ni à l'autre",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "候補の物件はどれも帯に短し襷に長しで、決まりません。",
-          "ruby": "候補[こうほ]の物件[ぶっけん]はどれも帯[おび]に短[みじか]し襷[たすき]に長[なが]しで、決[き]まりません。",
-          "fr": "Aucun des logements envisagés ne convient tout à fait, et nous n'arrivons pas à nous décider."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.sendouookushitefuneyamaninoboru",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "船頭多くして船山に上る",
-      "ruby": "船頭[せんどう]多[おお]くして船[ふね]山[やま]に上[のぼ]る",
-      "fr": "trop de chefs font échouer l'entreprise",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "船頭多くして船山に上ると言うように、指示する人は一人で十分です。",
-          "ruby": "船頭[せんどう]多[おお]くして船[ふね]山[やま]に上[のぼ]ると言[い]うように、指示[しじ]する人[ひと]は一人[ひとり]で十分[じゅうぶん]です。",
-          "fr": "Trop de chefs font tout échouer : une seule personne suffit pour diriger."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.hinonaitokoronikemurihatatanu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "火のない所に煙は立たぬ",
-      "ruby": "火[ひ]のない所[ところ]に煙[けむり]は立[た]たぬ",
-      "fr": "il n'y a pas de fumée sans feu",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "噂は否定されましたが、火のない所に煙は立たぬとも言います。",
-          "ruby": "噂[うわさ]は否定[ひてい]されましたが、火[ひ]のない所[ところ]に煙[けむり]は立[た]たぬとも言[い]います。",
-          "fr": "La rumeur a été démentie, mais il n'y a pas de fumée sans feu."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.suterukamiarebahiroukamiari",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "捨てる神あれば拾う神あり",
-      "ruby": "捨[す]てる神[かみ]あれば拾[ひろ]う神[かみ]あり",
-      "fr": "une porte se ferme, une autre s'ouvre",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "失業した翌週に仕事が決まり、捨てる神あれば拾う神ありだと思いました。",
-          "ruby": "失業[しつぎょう]した翌週[よくしゅう]に仕事[しごと]が決[き]まり、捨[す]てる神[かみ]あれば拾[ひろ]う神[かみ]ありだと思[おも]いました。",
-          "fr": "J'ai retrouvé un emploi une semaine après avoir perdu le mien : une porte se ferme, une autre s'ouvre."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.hitonouwasamoshichijuugonichi",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "人の噂も七十五日",
-      "ruby": "人[ひと]の噂[うわさ]も七十五日[しちじゅうごにち]",
-      "fr": "les rumeurs finissent toujours par s'éteindre",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "人の噂も七十五日ですから、気にしないほうがいいですよ。",
-          "ruby": "人[ひと]の噂[うわさ]も七十五日[しちじゅうごにち]ですから、気[き]にしないほうがいいですよ。",
-          "fr": "Les rumeurs finissent toujours par passer, ne vous en souciez pas."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.tonbigatakaoumu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "鳶が鷹を生む",
-      "ruby": "鳶[とんび]が鷹[たか]を生[う]む",
-      "fr": "enfant brillant né de parents ordinaires",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "娘が医者になり、父は鳶が鷹を生むとはこのことだと喜びました。",
-          "ruby": "娘[むすめ]が医者[いしゃ]になり、父[ちち]は鳶[とんび]が鷹[たか]を生[う]むとはこのことだと喜[よろこ]びました。",
-          "fr": "Sa fille devenue médecin, le père s'est réjoui de voir une enfant si brillante naître de gens si ordinaires."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.shunimajiwarebaakakunaru",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "朱に交われば赤くなる",
-      "ruby": "朱[しゅ]に交[まじ]われば赤[あか]くなる",
-      "fr": "on devient semblable à ceux que l'on fréquente",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "朱に交われば赤くなると言いますから、友人は慎重に選びなさい。",
-          "ruby": "朱[しゅ]に交[まじ]われば赤[あか]くなると言[い]いますから、友人[ゆうじん]は慎重[しんちょう]に選[えら]びなさい。",
-          "fr": "On finit par ressembler à ceux que l'on fréquente : choisis bien tes amis."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.aohaaiyoriideteaiyoriaoshi",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "青は藍より出でて藍より青し",
-      "ruby": "青[あお]は藍[あい]より出[い]でて藍[あい]より青[あお]し",
-      "fr": "l'élève dépasse le maître",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "師匠を超えた弟子を見て、青は藍より出でて藍より青しと評しました。",
-          "ruby": "師匠[ししょう]を超[こ]えた弟子[でし]を見[み]て、青[あお]は藍[あい]より出[い]でて藍[あい]より青[あお]しと評[ひょう]しました。",
-          "fr": "Voyant un disciple surpasser son maître, on a dit que l'élève avait dépassé le maître."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.sugitaruhanaooyobazarugagotoshi",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "過ぎたるは猶及ばざるが如し",
-      "ruby": "過[す]ぎたるは猶[なお]及[およ]ばざるが如[ごと]し",
-      "fr": "l'excès est aussi nuisible que le manque",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "過ぎたるは猶及ばざるが如しで、運動もやり過ぎは体に毒です。",
-          "ruby": "過[す]ぎたるは猶[なお]及[およ]ばざるが如[ごと]しで、運動[うんどう]もやり過[す]ぎは体[からだ]に毒[どく]です。",
-          "fr": "L'excès nuit autant que le manque : même le sport, à trop forte dose, est mauvais pour la santé."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.kiomitemoriomizu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "木を見て森を見ず",
-      "ruby": "木[き]を見[み]て森[もり]を見[み]ず",
-      "fr": "se perdre dans les détails et ne pas voir l'ensemble",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "細部にこだわりすぎると、木を見て森を見ずになりかねません。",
-          "ruby": "細部[さいぶ]にこだわりすぎると、木[き]を見[み]て森[もり]を見[み]ずになりかねません。",
-          "fr": "À trop s'attacher aux détails, on risque de laisser l'arbre cacher la forêt."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.ningenbanjisaiougauma",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "人間万事塞翁が馬",
-      "ruby": "人間万事[にんげんばんじ]塞翁[さいおう]が馬[うま]",
-      "fr": "le malheur peut tourner en bonheur, et l'inverse",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "落選が転機になったのですから、人間万事塞翁が馬です。",
-          "ruby": "落選[らくせん]が転機[てんき]になったのですから、人間万事[にんげんばんじ]塞翁[さいおう]が馬[うま]です。",
-          "fr": "Son échec électoral a changé sa vie en bien : à quelque chose malheur est bon."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.rikanikanmuriotadasazu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "李下に冠を正さず",
-      "ruby": "李下[りか]に冠[かんむり]を正[ただ]さず",
-      "fr": "éviter toute conduite prêtant au soupçon",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "李下に冠を正さずの心得で、業者との会食は断っています。",
-          "ruby": "李下[りか]に冠[かんむり]を正[ただ]さずの心得[こころえ]で、業者[ぎょうしゃ]との会食[かいしょく]は断[ことわ]っています。",
-          "fr": "Pour ne prêter à aucun soupçon, je refuse les repas avec les fournisseurs."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.sanninyorebamonjunochie",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "三人寄れば文殊の知恵",
-      "ruby": "三人[さんにん]寄[よ]れば文殊[もんじゅ]の知恵[ちえ]",
-      "fr": "à plusieurs, on trouve toujours une idée",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "三人寄れば文殊の知恵ですから、皆で相談してみましょう。",
-          "ruby": "三人[さんにん]寄[よ]れば文殊[もんじゅ]の知恵[ちえ]ですから、皆[みな]で相談[そうだん]してみましょう。",
-          "fr": "À plusieurs, on trouve toujours une idée : parlons-en tous ensemble."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.mikaradetasabi",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "身から出た錆",
-      "ruby": "身[み]から出[で]た錆[さび]",
-      "fr": "juste conséquence de ses propres fautes",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "信用を失ったのは、身から出た錆と言うほかありません。",
-          "ruby": "信用[しんよう]を失[うしな]ったのは、身[み]から出[で]た錆[さび]と言[い]うほかありません。",
-          "fr": "S'il a perdu tout crédit, il ne peut s'en prendre qu'à lui-même."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.nodomotosugirebaatsusaowasureru",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "喉元過ぎれば熱さを忘れる",
-      "ruby": "喉元[のどもと]過[す]ぎれば熱[あつ]さを忘[わす]れる",
-      "fr": "le danger passé, on oublie la leçon",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "喉元過ぎれば熱さを忘れるもので、防災意識は年々薄れます。",
-          "ruby": "喉元[のどもと]過[す]ぎれば熱[あつ]さを忘[わす]れるもので、防災意識[ぼうさいいしき]は年々[ねんねん]薄[うす]れます。",
-          "fr": "Le danger passé, on oublie : la vigilance face aux catastrophes s'émousse d'année en année."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.kahouhanetemate",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "果報は寝て待て",
-      "ruby": "果報[かほう]は寝[ね]て待[ま]て",
-      "fr": "tout vient à point à qui sait attendre",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "やるべきことはやったので、あとは果報は寝て待てです。",
-          "ruby": "やるべきことはやったので、あとは果報[かほう]は寝[ね]て待[ま]てです。",
-          "fr": "J'ai fait ce qu'il fallait ; maintenant, tout vient à point à qui sait attendre."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.kyuusonekookamu",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "窮鼠猫を噛む",
-      "ruby": "窮鼠[きゅうそ]猫[ねこ]を噛[か]む",
-      "fr": "acculé, le faible se retourne contre le fort",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "窮鼠猫を噛むと言いますから、相手を追い詰めすぎてはいけません。",
-          "ruby": "窮鼠[きゅうそ]猫[ねこ]を噛[か]むと言[い]いますから、相手[あいて]を追[お]い詰[つ]めすぎてはいけません。",
-          "fr": "Acculé, même le faible mord : il ne faut pas trop pousser l'adversaire à bout."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.tabinohajihakakisute",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "旅の恥はかき捨て",
-      "ruby": "旅[たび]の恥[はじ]はかき捨[す]て",
-      "fr": "en voyage, on se permet ce dont on aurait honte chez soi",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "旅の恥はかき捨てと言っても、宿で騒ぐのは迷惑です。",
-          "ruby": "旅[たび]の恥[はじ]はかき捨[す]てと言[い]っても、宿[やど]で騒[さわ]ぐのは迷惑[めいわく]です。",
-          "fr": "On a beau dire qu'en voyage tout est permis, faire du tapage à l'auberge dérange les autres."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.mochihamochiya",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "餅は餅屋",
-      "ruby": "餅[もち]は餅屋[もちや]",
-      "fr": "à chacun son métier",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "餅は餅屋で、屋根の修理は職人さんに頼みました。",
-          "ruby": "餅[もち]は餅屋[もちや]で、屋根[やね]の修理[しゅうり]は職人[しょくにん]さんに頼[たの]みました。",
-          "fr": "À chacun son métier : pour réparer le toit, j'ai fait appel à un artisan."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.watarusekennionihanai",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "渡る世間に鬼はない",
-      "ruby": "渡[わた]る世間[せけん]に鬼[おに]はない",
-      "fr": "il y a toujours de bonnes gens en ce monde",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "見知らぬ人に助けられ、渡る世間に鬼はないと感じました。",
-          "ruby": "見知[みし]らぬ人[ひと]に助[たす]けられ、渡[わた]る世間[せけん]に鬼[おに]はないと感[かん]じました。",
-          "fr": "Secouru par un inconnu, je me suis dit qu'il y a toujours de bonnes gens en ce monde."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.ryouyakuhakuchininigashi",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "良薬は口に苦し",
-      "ruby": "良薬[りょうやく]は口[くち]に苦[にが]し",
-      "fr": "les bons conseils sont durs à entendre",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "良薬は口に苦しですから、この批判も素直に受け止めます。",
-          "ruby": "良薬[りょうやく]は口[くち]に苦[にが]しですから、この批判[ひはん]も素直[すなお]に受[う]け止[と]めます。",
-          "fr": "Les bons conseils sont durs à entendre : j'accepte donc cette critique de bonne grâce."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.waraukadonihafukukitaru",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "笑う門には福来る",
-      "ruby": "笑[わら]う門[かど]には福来[ふくきた]る",
-      "fr": "le bonheur vient aux maisons où l'on rit",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "笑う門には福来るの言葉通り、祖母の家はいつも明るいです。",
-          "ruby": "笑[わら]う門[かど]には福来[ふくきた]るの言葉通[ことばどお]り、祖母[そぼ]の家[いえ]はいつも明[あか]るいです。",
-          "fr": "Comme le veut le dicton, le bonheur sourit à qui rit : la maison de ma grand-mère est toujours gaie."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.akujisenriohashiru",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "悪事千里を走る",
-      "ruby": "悪事[あくじ]千里[せんり]を走[はし]る",
-      "fr": "les mauvaises actions s'ébruitent vite",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "悪事千里を走るで、不正の噂は翌日には広まっていました。",
-          "ruby": "悪事[あくじ]千里[せんり]を走[はし]るで、不正[ふせい]の噂[うわさ]は翌日[よくじつ]には広[ひろ]まっていました。",
-          "fr": "Les mauvaises actions s'ébruitent vite : dès le lendemain, la rumeur de fraude circulait."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.ishanofuyoujou",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "医者の不養生",
-      "ruby": "医者[いしゃ]の不養生[ふようじょう]",
-      "fr": "les cordonniers sont les plus mal chaussés",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "健康を説く本人が徹夜続きとは、医者の不養生ですね。",
-          "ruby": "健康[けんこう]を説[と]く本人[ほんにん]が徹夜続[てつやつづ]きとは、医者[いしゃ]の不養生[ふようじょう]ですね。",
-          "fr": "Lui qui prêche la santé enchaîne les nuits blanches : les cordonniers sont les plus mal chaussés."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.proverbes.ishokutaritereisetsuoshiru",
-      "level": "C2",
-      "tags": [
-        "theme:proverbes"
-      ],
-      "text": "衣食足りて礼節を知る",
-      "ruby": "衣食[いしょく]足[た]りて礼節[れいせつ]を知[し]る",
-      "fr": "il faut avoir de quoi vivre pour songer aux convenances",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "衣食足りて礼節を知ると言われるように、治安の改善には貧困対策が必要です。",
-          "ruby": "衣食[いしょく]足[た]りて礼節[れいせつ]を知[し]ると言[い]われるように、治安[ちあん]の改善[かいぜん]には貧困対策[ひんこんたいさく]が必要[ひつよう]です。",
-          "fr": "Comme on dit, il faut avoir de quoi vivre pour songer aux convenances : améliorer la sécurité passe par la lutte contre la pauvreté."
-        }
-      ]
-    }
+  "level": "C2",
+  "tags": [
+   "theme:proverbes"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 32 entrées C2 (japonais standard). C2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.kappanokawanagare",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "河童の川流れ",
+   "ruby": "河童[かっぱ]の川流[かわなが]れ",
+   "fr": "même les experts se trompent",
+   "en": "even experts make mistakes",
+   "es": "hasta los expertos se equivocan",
+   "de": "auch Experten machen Fehler",
+   "it": "anche gli esperti sbagliano",
+   "ru": "даже специалисты ошибаются",
+   "pl": "nawet eksperci się mylą",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "水泳選手が足をつるとは、まさに河童の川流れですね。",
+     "ruby": "水泳選手[すいえいせんしゅ]が足[あし]をつるとは、まさに河童[かっぱ]の川流[かわなが]れですね。",
+     "fr": "Un champion de natation pris d'une crampe : même les experts ont leurs ratés !",
+     "en": "A champion swimmer getting a cramp: even experts slip up!",
+     "es": "¡Un campeón de natación con un calambre: hasta los expertos tienen sus fallos!",
+     "de": "Ein Schwimmchampion mit Wadenkrampf – auch Experten haben ihre Pannen!",
+     "it": "Un campione di nuoto colto da un crampo: anche gli esperti hanno i loro passi falsi!",
+     "ru": "Чемпион по плаванию с судорогой в ноге — что ж, и на старуху бывает проруха!",
+     "pl": "Mistrz pływacki z kurczem w nodze — nawet specjalistom zdarzają się wpadki!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.koubounimofudenoayamari",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "弘法にも筆の誤り",
+   "ruby": "弘法[こうぼう]にも筆[ふで]の誤[あやま]り",
+   "fr": "nul n'est infaillible, même un maître peut se tromper",
+   "en": "nobody is infallible, even a master can err",
+   "es": "nadie es infalible, hasta un maestro puede equivocarse",
+   "de": "niemand ist unfehlbar, auch ein Meister kann sich irren",
+   "it": "nessuno è infallibile, anche un maestro può sbagliare",
+   "ru": "и мастер может ошибиться",
+   "pl": "nikt nie jest nieomylny, nawet mistrz może się pomylić",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "先生が漢字を間違えるなんて、弘法にも筆の誤りです。",
+     "ruby": "先生[せんせい]が漢字[かんじ]を間違[まちが]えるなんて、弘法[こうぼう]にも筆[ふで]の誤[あやま]りです。",
+     "fr": "Le professeur qui se trompe de caractère : comme quoi, même les maîtres font des erreurs.",
+     "en": "The teacher making a mistake in a kanji: just goes to show that even masters make errors.",
+     "es": "Que el profesor se equivoque de carácter: hasta los maestros cometen errores.",
+     "de": "Dass der Lehrer ein Schriftzeichen falsch schreibt – selbst Meister machen eben Fehler.",
+     "it": "Un professore che sbaglia un kanji: appunto, anche i maestri sbagliano.",
+     "ru": "Учитель ошибся в иероглифе: видно, и мастер может ошибиться.",
+     "pl": "Nauczyciel myli znak kanji — widać, że nawet mistrzom zdarzają się błędy."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.fukusuibonnikaerazu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "覆水盆に返らず",
+   "ruby": "覆水[ふくすい]盆[ぼん]に返[かえ]らず",
+   "fr": "ce qui est fait est fait",
+   "en": "what's done is done",
+   "es": "a lo hecho, pecho",
+   "de": "geschehen ist geschehen",
+   "it": "ciò che è fatto è fatto",
+   "ru": "сделанного не воротишь",
+   "pl": "co się stało, to się nie odstanie",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "今さら謝られても、覆水盆に返らずです。",
+     "ruby": "今[いま]さら謝[あやま]られても、覆水[ふくすい]盆[ぼん]に返[かえ]らずです。",
+     "fr": "Inutile de s'excuser maintenant : ce qui est fait est fait.",
+     "en": "It's no use apologizing now: what's done is done.",
+     "es": "No sirve de nada disculparse ahora: a lo hecho, pecho.",
+     "de": "Eine Entschuldigung bringt jetzt nichts mehr: Geschehen ist geschehen.",
+     "it": "Inutile scusarsi adesso: ciò che è fatto è fatto.",
+     "ru": "Сейчас извиняться бесполезно: сделанного не воротишь.",
+     "pl": "Nie ma sensu teraz przepraszać: co się stało, to się nie odstanie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.koketsuniirazunbakojioezu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "虎穴に入らずんば虎子を得ず",
+   "ruby": "虎穴[こけつ]に入[い]らずんば虎子[こじ]を得[え]ず",
+   "fr": "qui ne risque rien n'a rien",
+   "en": "nothing ventured, nothing gained",
+   "es": "quien no arriesga no gana",
+   "de": "wer nicht wagt, der nicht gewinnt",
+   "it": "chi non risica non rosica",
+   "ru": "кто не рискует, тот не пьёт шампанского",
+   "pl": "kto nie ryzykuje, ten nie zyskuje",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "虎穴に入らずんば虎子を得ずと言いますから、思い切って出資しました。",
+     "ruby": "虎穴[こけつ]に入[い]らずんば虎子[こじ]を得[え]ずと言[い]いますから、思[おも]い切[き]って出資[しゅっし]しました。",
+     "fr": "Qui ne risque rien n'a rien, dit-on : j'ai donc osé investir.",
+     "en": "As the saying goes, nothing ventured, nothing gained, so I took the plunge and invested.",
+     "es": "Dicen que quien no arriesga no gana, así que me atreví a invertir.",
+     "de": "Wer nicht wagt, der nicht gewinnt, heißt es; also habe ich mutig investiert.",
+     "it": "Chi non risica non rosica, si dice: così ho osato investire.",
+     "ru": "Говорят, кто не рискует, тот не пьёт шампанского, поэтому я решился вложить деньги.",
+     "pl": "Kto nie ryzykuje, ten nie zyskuje, więc odważyłem się zainwestować."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.nitoooumonohaittoomoezu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "二兎を追う者は一兎をも得ず",
+   "ruby": "二兎[にと]を追[お]う者[もの]は一兎[いっと]をも得[え]ず",
+   "fr": "qui court deux lièvres à la fois n'en prend aucun",
+   "en": "he who chases two hares catches neither",
+   "es": "quien persigue dos liebres a la vez no atrapa ninguna",
+   "de": "wer zwei Hasen jagt, fängt keinen",
+   "it": "chi insegue due lepri non ne prende nessuna",
+   "ru": "за двумя зайцами погонишься — ни одного не поймаешь",
+   "pl": "kto dwa zające goni, żadnego nie złapie",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "二兎を追う者は一兎をも得ずですから、まず一つに絞りましょう。",
+     "ruby": "二兎[にと]を追[お]う者[もの]は一兎[いっと]をも得[え]ずですから、まず一[ひと]つに絞[しぼ]りましょう。",
+     "fr": "Qui court deux lièvres n'en prend aucun : concentrons-nous d'abord sur une seule chose.",
+     "en": "He who chases two hares catches neither: let's first focus on just one thing.",
+     "es": "Quien persigue dos liebres no atrapa ninguna: centrémonos primero en una sola cosa.",
+     "de": "Wer zwei Hasen jagt, fängt keinen: Konzentrieren wir uns zuerst auf eine Sache.",
+     "it": "Chi insegue due lepri non ne prende nessuna: concentriamoci prima su una cosa sola.",
+     "ru": "За двумя зайцами погонишься — ни одного не поймаешь, так что давайте сначала сосредоточимся на чём-то одном.",
+     "pl": "Kto dwa zające goni, żadnego nie złapie, więc skupmy się najpierw na jednej rzeczy."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.kouinyanogotoshi",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "光陰矢の如し",
+   "ruby": "光陰[こういん]矢[や]の如[ごと]し",
+   "fr": "le temps file comme une flèche",
+   "en": "time flies like an arrow",
+   "es": "el tiempo vuela como una flecha",
+   "de": "die Zeit vergeht wie im Flug",
+   "it": "il tempo vola come una freccia",
+   "ru": "время летит как стрела",
+   "pl": "czas leci jak strzała",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "光陰矢の如しで、卒業からもう二十年です。",
+     "ruby": "光陰[こういん]矢[や]の如[ごと]しで、卒業[そつぎょう]からもう二十年[にじゅうねん]です。",
+     "fr": "Le temps file : voilà déjà vingt ans que nous avons quitté l'école.",
+     "en": "Time flies: it has already been twenty years since we graduated.",
+     "es": "El tiempo vuela: ya han pasado veinte años desde que terminamos la escuela.",
+     "de": "Die Zeit vergeht wie im Flug: Schon zwanzig Jahre seit dem Schulabschluss.",
+     "it": "Il tempo vola: sono già vent'anni che abbiamo finito la scuola.",
+     "ru": "Время летит: с выпуска прошло уже двадцать лет.",
+     "pl": "Czas leci: to już dwadzieścia lat od ukończenia szkoły."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.nasakehahitonotamenarazu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "情けは人の為ならず",
+   "ruby": "情[なさ]けは人[ひと]の為[ため]ならず",
+   "fr": "un bienfait n'est jamais perdu (pour son auteur)",
+   "en": "a kindness is never wasted (on the giver)",
+   "es": "un favor nunca se pierde (para quien lo hace)",
+   "de": "eine gute Tat geht nie verloren",
+   "it": "un beneficio non va mai perduto (per chi lo fa)",
+   "ru": "добро никогда не пропадает (для того, кто его сделал)",
+   "pl": "dobry uczynek nigdy nie idzie na marne (dla jego sprawcy)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "昔助けた人に救われ、情けは人の為ならずだと実感しました。",
+     "ruby": "昔[むかし]助[たす]けた人[ひと]に救[すく]われ、情[なさ]けは人[ひと]の為[ため]ならずだと実感[じっかん]しました。",
+     "fr": "Sauvé par quelqu'un que j'avais jadis aidé, j'ai compris qu'un bienfait n'est jamais perdu.",
+     "en": "Rescued by someone I had once helped, I realized that a kindness is never wasted.",
+     "es": "Salvado por alguien a quien había ayudado antaño, comprendí que un favor nunca se pierde.",
+     "de": "Von jemandem gerettet, dem ich früher geholfen hatte, begriff ich: Eine gute Tat geht nie verloren.",
+     "it": "Salvato da qualcuno che avevo aiutato tempo fa, ho capito che il bene fatto non va mai perduto.",
+     "ru": "Когда меня спас человек, которому я когда-то помог, я по-настоящему понял, что добро не пропадает даром.",
+     "pl": "Uratował mnie ktoś, komu kiedyś pomogłem, i zrozumiałem, że dobry uczynek nigdy nie idzie na marne."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.obinimijikashitasukininagashi",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "帯に短し襷に長し",
+   "ruby": "帯[おび]に短[みじか]し襷[たすき]に長[なが]し",
+   "fr": "qui ne convient ni à une chose ni à l'autre",
+   "en": "suited to neither one purpose nor the other",
+   "es": "que no sirve ni para una cosa ni para otra",
+   "de": "was für das eine zu kurz und für das andere zu lang ist",
+   "it": "che non va bene né per una cosa né per l'altra",
+   "ru": "ни то ни сё, не подходит ни для того, ни для другого",
+   "pl": "ani do jednego, ani do drugiego się nie nadaje",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "候補の物件はどれも帯に短し襷に長しで、決まりません。",
+     "ruby": "候補[こうほ]の物件[ぶっけん]はどれも帯[おび]に短[みじか]し襷[たすき]に長[なが]しで、決[き]まりません。",
+     "fr": "Aucun des logements envisagés ne convient tout à fait, et nous n'arrivons pas à nous décider.",
+     "en": "None of the candidate properties is quite right, and we can't decide.",
+     "es": "Ninguno de los alojamientos candidatos nos convence del todo, y no logramos decidirnos.",
+     "de": "Keine der infrage kommenden Wohnungen passt so recht, und wir können uns nicht entscheiden.",
+     "it": "Nessuno degli alloggi presi in considerazione va del tutto bene e non riusciamo a decidere.",
+     "ru": "Ни один из рассматриваемых вариантов жилья не подходит полностью, и мы никак не можем решиться.",
+     "pl": "Żadne z rozważanych mieszkań nie jest w pełni odpowiednie i nie możemy się zdecydować."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.sendouookushitefuneyamaninoboru",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "船頭多くして船山に上る",
+   "ruby": "船頭[せんどう]多[おお]くして船[ふね]山[やま]に上[のぼ]る",
+   "fr": "trop de chefs font échouer l'entreprise",
+   "en": "too many cooks spoil the broth",
+   "es": "demasiados jefes arruinan la empresa",
+   "de": "viele Köche verderben den Brei",
+   "it": "troppi capi fanno fallire l'impresa",
+   "ru": "у семи нянек дитя без глаза",
+   "pl": "gdzie kucharek sześć, tam nie ma co jeść",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "船頭多くして船山に上ると言うように、指示する人は一人で十分です。",
+     "ruby": "船頭[せんどう]多[おお]くして船[ふね]山[やま]に上[のぼ]ると言[い]うように、指示[しじ]する人[ひと]は一人[ひとり]で十分[じゅうぶん]です。",
+     "fr": "Trop de chefs font tout échouer : une seule personne suffit pour diriger.",
+     "en": "Too many cooks spoil the broth: one person giving instructions is enough.",
+     "es": "Demasiados jefes lo arruinan todo: basta con una sola persona para dar las instrucciones.",
+     "de": "Viele Köche verderben den Brei, wie man sagt: Eine einzige Person für die Anweisungen genügt.",
+     "it": "Troppi galli a cantare non fa mai giorno: una sola persona basta per dare le direttive.",
+     "ru": "У семи нянек дитя без глаза: распоряжаться должен один человек.",
+     "pl": "Gdzie kucharek sześć, tam nie ma co jeść: wystarczy jedna osoba, która wydaje polecenia."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.hinonaitokoronikemurihatatanu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "火のない所に煙は立たぬ",
+   "ruby": "火[ひ]のない所[ところ]に煙[けむり]は立[た]たぬ",
+   "fr": "il n'y a pas de fumée sans feu",
+   "en": "there's no smoke without fire",
+   "es": "cuando el río suena, agua lleva",
+   "de": "wo Rauch ist, ist auch Feuer",
+   "it": "non c'è fumo senza arrosto",
+   "ru": "нет дыма без огня",
+   "pl": "nie ma dymu bez ognia",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "噂は否定されましたが、火のない所に煙は立たぬとも言います。",
+     "ruby": "噂[うわさ]は否定[ひてい]されましたが、火[ひ]のない所[ところ]に煙[けむり]は立[た]たぬとも言[い]います。",
+     "fr": "La rumeur a été démentie, mais il n'y a pas de fumée sans feu.",
+     "en": "The rumor was denied, but they say there's no smoke without fire.",
+     "es": "El rumor fue desmentido, pero dicen que cuando el río suena, agua lleva.",
+     "de": "Das Gerücht wurde dementiert, aber es heißt ja: Wo Rauch ist, ist auch Feuer.",
+     "it": "La voce è stata smentita, ma si dice anche che non c'è fumo senza arrosto.",
+     "ru": "Слух опровергли, но ведь говорят: нет дыма без огня.",
+     "pl": "Plotkę zdementowano, ale mówi się też, że nie ma dymu bez ognia."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.suterukamiarebahiroukamiari",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "捨てる神あれば拾う神あり",
+   "ruby": "捨[す]てる神[かみ]あれば拾[ひろ]う神[かみ]あり",
+   "fr": "une porte se ferme, une autre s'ouvre",
+   "en": "when one door closes, another opens",
+   "es": "una puerta se cierra, otra se abre",
+   "de": "wenn sich eine Tür schließt, öffnet sich eine andere",
+   "it": "una porta si chiude, un'altra si apre",
+   "ru": "где одна дверь закрывается, там другая открывается",
+   "pl": "gdy jedne drzwi się zamykają, inne się otwierają",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "失業した翌週に仕事が決まり、捨てる神あれば拾う神ありだと思いました。",
+     "ruby": "失業[しつぎょう]した翌週[よくしゅう]に仕事[しごと]が決[き]まり、捨[す]てる神[かみ]あれば拾[ひろ]う神[かみ]ありだと思[おも]いました。",
+     "fr": "J'ai retrouvé un emploi une semaine après avoir perdu le mien : une porte se ferme, une autre s'ouvre.",
+     "en": "I found a job a week after losing mine: when one door closes, another opens.",
+     "es": "Conseguí un trabajo una semana después de perder el mío: una puerta se cierra, otra se abre.",
+     "de": "Eine Woche nach meinem Jobverlust hatte ich eine neue Stelle: Wenn sich eine Tür schließt, öffnet sich eine andere.",
+     "it": "Ho trovato un nuovo lavoro una settimana dopo aver perso il mio: quando una porta si chiude, si apre un portone.",
+     "ru": "Через неделю после потери работы я нашёл новую и подумал: одна дверь закрывается, другая открывается.",
+     "pl": "Tydzień po utracie pracy znalazłem nową i pomyślałem, że gdy jedne drzwi się zamykają, inne się otwierają."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.hitonouwasamoshichijuugonichi",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "人の噂も七十五日",
+   "ruby": "人[ひと]の噂[うわさ]も七十五日[しちじゅうごにち]",
+   "fr": "les rumeurs finissent toujours par s'éteindre",
+   "en": "rumors always die down in time",
+   "es": "los rumores siempre acaban por apagarse",
+   "de": "Gerüchte vergehen mit der Zeit",
+   "it": "le voci finiscono sempre per spegnersi",
+   "ru": "слухи рано или поздно стихают",
+   "pl": "plotki zawsze w końcu cichną",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "人の噂も七十五日ですから、気にしないほうがいいですよ。",
+     "ruby": "人[ひと]の噂[うわさ]も七十五日[しちじゅうごにち]ですから、気[き]にしないほうがいいですよ。",
+     "fr": "Les rumeurs finissent toujours par passer, ne vous en souciez pas.",
+     "en": "Rumors always pass in time, so don't worry about it.",
+     "es": "Los rumores siempre acaban por pasar, no se preocupe por ellos.",
+     "de": "Gerüchte vergehen mit der Zeit, machen Sie sich keine Gedanken.",
+     "it": "Le voci finiscono sempre per passare, non darci peso.",
+     "ru": "Слухи всё равно утихнут, так что не обращайте внимания.",
+     "pl": "Plotki zawsze w końcu cichną, więc nie przejmuj się nimi."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.tonbigatakaoumu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "鳶が鷹を生む",
+   "ruby": "鳶[とんび]が鷹[たか]を生[う]む",
+   "fr": "enfant brillant né de parents ordinaires",
+   "en": "a brilliant child born to ordinary parents",
+   "es": "hijo brillante nacido de padres corrientes",
+   "de": "aus gewöhnlichen Eltern ein besonders begabtes Kind",
+   "it": "figlio brillante nato da genitori comuni",
+   "ru": "у обычных родителей — необыкновенный ребёнок",
+   "pl": "zdolne dziecko zwykłych rodziców",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "娘が医者になり、父は鳶が鷹を生むとはこのことだと喜びました。",
+     "ruby": "娘[むすめ]が医者[いしゃ]になり、父[ちち]は鳶[とんび]が鷹[たか]を生[う]むとはこのことだと喜[よろこ]びました。",
+     "fr": "Sa fille devenue médecin, le père s'est réjoui de voir une enfant si brillante naître de gens si ordinaires.",
+     "en": "When his daughter became a doctor, the father was delighted, saying this was a case of a kite giving birth to a hawk.",
+     "es": "Cuando su hija llegó a ser médica, el padre se alegró de ver nacer a una hija tan brillante de gente tan corriente.",
+     "de": "Als seine Tochter Ärztin wurde, freute sich der Vater: Aus so gewöhnlichen Eltern ein so begabtes Kind!",
+     "it": "Sua figlia è diventata medico, e il padre si è rallegrato di vedere una figlia così brillante nata da persone tanto semplici.",
+     "ru": "Дочь стала врачом, и отец радовался: у простых людей — и такой необыкновенный ребёнок.",
+     "pl": "Gdy córka została lekarką, ojciec cieszył się, że z tak zwykłych ludzi wyrosło tak zdolne dziecko."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.shunimajiwarebaakakunaru",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "朱に交われば赤くなる",
+   "ruby": "朱[しゅ]に交[まじ]われば赤[あか]くなる",
+   "fr": "on devient semblable à ceux que l'on fréquente",
+   "en": "you become like those you keep company with",
+   "es": "uno acaba pareciéndose a quienes frecuenta",
+   "de": "man wird so wie die, mit denen man verkehrt",
+   "it": "si diventa simili a chi si frequenta",
+   "ru": "с кем поведёшься, от того и наберёшься",
+   "pl": "człowiek upodabnia się do tych, z którymi przestaje",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "朱に交われば赤くなると言いますから、友人は慎重に選びなさい。",
+     "ruby": "朱[しゅ]に交[まじ]われば赤[あか]くなると言[い]いますから、友人[ゆうじん]は慎重[しんちょう]に選[えら]びなさい。",
+     "fr": "On finit par ressembler à ceux que l'on fréquente : choisis bien tes amis.",
+     "en": "You end up like the company you keep, so choose your friends carefully.",
+     "es": "Uno acaba pareciéndose a quienes frecuenta: elige bien a tus amigos.",
+     "de": "Man wird so wie die, mit denen man verkehrt: Wähle deine Freunde mit Bedacht.",
+     "it": "Si finisce per somigliare a chi si frequenta: scegli con cura i tuoi amici.",
+     "ru": "С кем поведёшься, от того и наберёшься, так что выбирай друзей осторожно.",
+     "pl": "Z kim przestajesz, takim się stajesz — wybieraj więc przyjaciół ostrożnie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.aohaaiyoriideteaiyoriaoshi",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "青は藍より出でて藍より青し",
+   "ruby": "青[あお]は藍[あい]より出[い]でて藍[あい]より青[あお]し",
+   "fr": "l'élève dépasse le maître",
+   "en": "the student surpasses the master",
+   "es": "el discípulo supera al maestro",
+   "de": "der Schüler übertrifft den Meister",
+   "it": "l'allievo supera il maestro",
+   "ru": "ученик превзошёл учителя",
+   "pl": "uczeń przerasta mistrza",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "師匠を超えた弟子を見て、青は藍より出でて藍より青しと評しました。",
+     "ruby": "師匠[ししょう]を超[こ]えた弟子[でし]を見[み]て、青[あお]は藍[あい]より出[い]でて藍[あい]より青[あお]しと評[ひょう]しました。",
+     "fr": "Voyant un disciple surpasser son maître, on a dit que l'élève avait dépassé le maître.",
+     "en": "Seeing a disciple surpass his master, people said the student had outdone the teacher.",
+     "es": "Al ver a un discípulo superar a su maestro, se dijo que el alumno había superado al maestro.",
+     "de": "Als man sah, wie der Schüler seinen Meister übertraf, sagte man: Der Schüler hat den Lehrer überflügelt.",
+     "it": "Vedendo un discepolo superare il proprio maestro, si disse che l'allievo aveva superato il maestro.",
+     "ru": "Увидев, что ученик превзошёл учителя, сказали: «синька из индиго, а синее индиго».",
+     "pl": "Widząc ucznia, który prześcignął nauczyciela, powiedziano, że uczeń przerósł mistrza."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.sugitaruhanaooyobazarugagotoshi",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "過ぎたるは猶及ばざるが如し",
+   "ruby": "過[す]ぎたるは猶[なお]及[およ]ばざるが如[ごと]し",
+   "fr": "l'excès est aussi nuisible que le manque",
+   "en": "too much is as bad as too little",
+   "es": "el exceso es tan dañino como la carencia",
+   "de": "zu viel ist so schädlich wie zu wenig",
+   "it": "l'eccesso nuoce quanto la mancanza",
+   "ru": "излишество так же вредно, как недостаток",
+   "pl": "nadmiar szkodzi tak samo jak niedobór",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "過ぎたるは猶及ばざるが如しで、運動もやり過ぎは体に毒です。",
+     "ruby": "過[す]ぎたるは猶[なお]及[およ]ばざるが如[ごと]しで、運動[うんどう]もやり過[す]ぎは体[からだ]に毒[どく]です。",
+     "fr": "L'excès nuit autant que le manque : même le sport, à trop forte dose, est mauvais pour la santé.",
+     "en": "Too much is as bad as too little: even exercise, overdone, is bad for the body.",
+     "es": "El exceso perjudica tanto como la carencia: incluso el deporte, en dosis demasiado fuertes, es malo para la salud.",
+     "de": "Zu viel schadet ebenso wie zu wenig: Selbst Sport ist im Übermaß schlecht für den Körper.",
+     "it": "L'eccesso nuoce quanto la mancanza: anche lo sport, se esagerato, fa male alla salute.",
+     "ru": "Излишество вредит не меньше недостатка: даже спорт в чрезмерных дозах вреден для здоровья.",
+     "pl": "Nadmiar szkodzi tak samo jak niedobór: nawet sport w zbyt dużej dawce szkodzi zdrowiu."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.kiomitemoriomizu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "木を見て森を見ず",
+   "ruby": "木[き]を見[み]て森[もり]を見[み]ず",
+   "fr": "se perdre dans les détails et ne pas voir l'ensemble",
+   "en": "lose sight of the whole by focusing on the details",
+   "es": "perderse en los detalles y no ver el conjunto",
+   "de": "den Wald vor lauter Bäumen nicht sehen",
+   "it": "perdersi nei dettagli senza vedere l'insieme",
+   "ru": "за деревьями не видеть леса",
+   "pl": "gubić się w szczegółach i nie widzieć całości",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "細部にこだわりすぎると、木を見て森を見ずになりかねません。",
+     "ruby": "細部[さいぶ]にこだわりすぎると、木[き]を見[み]て森[もり]を見[み]ずになりかねません。",
+     "fr": "À trop s'attacher aux détails, on risque de laisser l'arbre cacher la forêt.",
+     "en": "If you obsess over details, you may end up not seeing the forest for the trees.",
+     "es": "Si uno se aferra demasiado a los detalles, corre el riesgo de que los árboles no le dejen ver el bosque.",
+     "de": "Wer sich zu sehr an Einzelheiten festklammert, sieht womöglich den Wald vor lauter Bäumen nicht.",
+     "it": "A forza di attaccarsi ai dettagli, si rischia di non vedere la foresta per gli alberi.",
+     "ru": "Если слишком цепляться за детали, можно за деревьями не увидеть леса.",
+     "pl": "Gdy za bardzo przywiązuje się wagę do szczegółów, można za drzewami nie widzieć lasu."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.ningenbanjisaiougauma",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "人間万事塞翁が馬",
+   "ruby": "人間万事[にんげんばんじ]塞翁[さいおう]が馬[うま]",
+   "fr": "le malheur peut tourner en bonheur, et l'inverse",
+   "en": "misfortune may turn into fortune, and vice versa",
+   "es": "la desgracia puede volverse dicha, y viceversa",
+   "de": "Unglück kann in Glück umschlagen und umgekehrt",
+   "it": "la sventura può tramutarsi in fortuna, e viceversa",
+   "ru": "несчастье может обернуться счастьем, и наоборот",
+   "pl": "nieszczęście może zamienić się w szczęście i odwrotnie",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "落選が転機になったのですから、人間万事塞翁が馬です。",
+     "ruby": "落選[らくせん]が転機[てんき]になったのですから、人間万事[にんげんばんじ]塞翁[さいおう]が馬[うま]です。",
+     "fr": "Son échec électoral a changé sa vie en bien : à quelque chose malheur est bon.",
+     "en": "Losing the election became a turning point for him, so it really is true that fortune and misfortune are hard to tell apart.",
+     "es": "Su derrota electoral le cambió la vida para bien: no hay mal que por bien no venga.",
+     "de": "Seine Wahlniederlage wurde zum Wendepunkt zum Guten: Wer weiß, wofür es gut ist.",
+     "it": "La sconfitta elettorale è stata una svolta: non tutto il male vien per nuocere.",
+     "ru": "Поражение на выборах стало поворотным моментом: нет худа без добра.",
+     "pl": "Przegrane wybory stały się punktem zwrotnym, więc nie ma tego złego, co by na dobre nie wyszło."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.rikanikanmuriotadasazu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "李下に冠を正さず",
+   "ruby": "李下[りか]に冠[かんむり]を正[ただ]さず",
+   "fr": "éviter toute conduite prêtant au soupçon",
+   "en": "avoid any conduct that invites suspicion",
+   "es": "evitar cualquier conducta que dé pie a sospechas",
+   "de": "jeden Verdacht erregenden Anschein vermeiden",
+   "it": "evitare ogni condotta che presti il fianco al sospetto",
+   "ru": "избегать любых действий, вызывающих подозрение",
+   "pl": "unikać wszelkiego zachowania budzącego podejrzenia",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "李下に冠を正さずの心得で、業者との会食は断っています。",
+     "ruby": "李下[りか]に冠[かんむり]を正[ただ]さずの心得[こころえ]で、業者[ぎょうしゃ]との会食[かいしょく]は断[ことわ]っています。",
+     "fr": "Pour ne prêter à aucun soupçon, je refuse les repas avec les fournisseurs.",
+     "en": "Mindful not to invite suspicion, I decline meals with suppliers.",
+     "es": "Para no dar pie a ninguna sospecha, rechazo las comidas con los proveedores.",
+     "de": "Um keinen Verdacht zu erregen, lehne ich Essenseinladungen von Lieferanten ab.",
+     "it": "Per non prestare il fianco a sospetti, rifiuto i pranzi con i fornitori.",
+     "ru": "Чтобы не вызывать никаких подозрений, я отказываюсь от совместных обедов с подрядчиками.",
+     "pl": "Aby nie budzić żadnych podejrzeń, odmawiam wspólnych posiłków z dostawcami."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.sanninyorebamonjunochie",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "三人寄れば文殊の知恵",
+   "ruby": "三人[さんにん]寄[よ]れば文殊[もんじゅ]の知恵[ちえ]",
+   "fr": "à plusieurs, on trouve toujours une idée",
+   "en": "two heads are better than one",
+   "es": "entre varios, siempre se encuentra una idea",
+   "de": "gemeinsam findet man immer eine Idee",
+   "it": "in molti si trova sempre un'idea",
+   "ru": "ум хорошо, а два лучше",
+   "pl": "co głowa, to nie jedna; we trójkę zawsze coś wymyślą",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "三人寄れば文殊の知恵ですから、皆で相談してみましょう。",
+     "ruby": "三人[さんにん]寄[よ]れば文殊[もんじゅ]の知恵[ちえ]ですから、皆[みな]で相談[そうだん]してみましょう。",
+     "fr": "À plusieurs, on trouve toujours une idée : parlons-en tous ensemble.",
+     "en": "Two heads are better than one, so let's all talk it over.",
+     "es": "Entre varios, siempre se encuentra una idea: consultémoslo entre todos.",
+     "de": "Gemeinsam findet man immer eine Idee: Lasst uns alle zusammen beraten.",
+     "it": "In molti si trova sempre un'idea: parliamone tutti insieme.",
+     "ru": "Ум хорошо, а три лучше: давайте обсудим всё вместе.",
+     "pl": "Co głowa, to nie jedna: porozmawiajmy wszyscy razem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.mikaradetasabi",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "身から出た錆",
+   "ruby": "身[み]から出[で]た錆[さび]",
+   "fr": "juste conséquence de ses propres fautes",
+   "en": "the just consequence of one's own faults",
+   "es": "justa consecuencia de las propias faltas",
+   "de": "gerechte Folge der eigenen Fehler",
+   "it": "giusta conseguenza dei propri errori",
+   "ru": "заслуженное следствие собственных ошибок",
+   "pl": "sprawiedliwa konsekwencja własnych błędów",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "信用を失ったのは、身から出た錆と言うほかありません。",
+     "ruby": "信用[しんよう]を失[うしな]ったのは、身[み]から出[で]た錆[さび]と言[い]うほかありません。",
+     "fr": "S'il a perdu tout crédit, il ne peut s'en prendre qu'à lui-même.",
+     "en": "That he lost his credibility is nothing but the result of his own doing.",
+     "es": "Si ha perdido todo su crédito, solo puede culparse a sí mismo.",
+     "de": "Dass er sein Ansehen verloren hat, kann man nur als selbstverschuldet bezeichnen.",
+     "it": "Se ha perso ogni credibilità, può prendersela solo con se stesso.",
+     "ru": "Потеря доверия — это, иначе не скажешь, плоды его собственных ошибок.",
+     "pl": "Że stracił zaufanie, może mieć pretensje tylko do siebie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.nodomotosugirebaatsusaowasureru",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "喉元過ぎれば熱さを忘れる",
+   "ruby": "喉元[のどもと]過[す]ぎれば熱[あつ]さを忘[わす]れる",
+   "fr": "le danger passé, on oublie la leçon",
+   "en": "once the danger has passed, the lesson is forgotten",
+   "es": "pasado el peligro, se olvida la lección",
+   "de": "ist die Gefahr vorüber, vergisst man die Lehre",
+   "it": "passato il pericolo, si dimentica la lezione",
+   "ru": "когда опасность миновала, урок забывается",
+   "pl": "gdy niebezpieczeństwo minie, zapomina się o lekcji",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "喉元過ぎれば熱さを忘れるもので、防災意識は年々薄れます。",
+     "ruby": "喉元[のどもと]過[す]ぎれば熱[あつ]さを忘[わす]れるもので、防災意識[ぼうさいいしき]は年々[ねんねん]薄[うす]れます。",
+     "fr": "Le danger passé, on oublie : la vigilance face aux catastrophes s'émousse d'année en année.",
+     "en": "Once the danger has passed, we forget: disaster awareness fades year by year.",
+     "es": "Pasado el peligro, se olvida la lección: la vigilancia ante las catástrofes se debilita año tras año.",
+     "de": "Ist die Gefahr vorbei, ist die Lektion vergessen: Das Katastrophenbewusstsein schwindet von Jahr zu Jahr.",
+     "it": "Passato il pericolo, si dimentica: la consapevolezza dei disastri si attenua di anno in anno.",
+     "ru": "Опасность миновала — и урок забыт: бдительность в отношении катастроф слабеет с каждым годом.",
+     "pl": "Gdy niebezpieczeństwo minie, zapomina się o nim: czujność wobec katastrof słabnie z roku na rok."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.kahouhanetemate",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "果報は寝て待て",
+   "ruby": "果報[かほう]は寝[ね]て待[ま]て",
+   "fr": "tout vient à point à qui sait attendre",
+   "en": "all things come to those who wait",
+   "es": "todo llega a su tiempo para quien sabe esperar",
+   "de": "Gut Ding will Weile haben",
+   "it": "tutto viene a tempo a chi sa aspettare",
+   "ru": "всё приходит вовремя к тому, кто умеет ждать",
+   "pl": "cierpliwy doczeka się dobrego losu",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "やるべきことはやったので、あとは果報は寝て待てです。",
+     "ruby": "やるべきことはやったので、あとは果報[かほう]は寝[ね]て待[ま]てです。",
+     "fr": "J'ai fait ce qu'il fallait ; maintenant, tout vient à point à qui sait attendre.",
+     "en": "I've done what I had to do; now all that's left is to wait and let good fortune come.",
+     "es": "Hice lo que había que hacer; ahora, todo llega a su tiempo para quien sabe esperar.",
+     "de": "Ich habe getan, was zu tun war; jetzt heißt es: abwarten und Tee trinken.",
+     "it": "Ho fatto quel che dovevo; ora, tutto viene a tempo a chi sa aspettare.",
+     "ru": "Я сделал всё, что нужно, остаётся только ждать: всё приходит вовремя к тому, кто умеет ждать.",
+     "pl": "Zrobiłem, co trzeba; teraz cierpliwy doczeka się dobrego losu."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.kyuusonekookamu",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "窮鼠猫を噛む",
+   "ruby": "窮鼠[きゅうそ]猫[ねこ]を噛[か]む",
+   "fr": "acculé, le faible se retourne contre le fort",
+   "en": "cornered, the weak turn on the strong",
+   "es": "acorralado, el débil se revuelve contra el fuerte",
+   "de": "in die Enge getrieben, wehrt sich der Schwache gegen den Starken",
+   "it": "messo alle strette, il debole si rivolta contro il forte",
+   "ru": "загнанный в угол слабый бросается на сильного",
+   "pl": "przyparty do muru słaby zwraca się przeciw silnemu",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "窮鼠猫を噛むと言いますから、相手を追い詰めすぎてはいけません。",
+     "ruby": "窮鼠[きゅうそ]猫[ねこ]を噛[か]むと言[い]いますから、相手[あいて]を追[お]い詰[つ]めすぎてはいけません。",
+     "fr": "Acculé, même le faible mord : il ne faut pas trop pousser l'adversaire à bout.",
+     "en": "A cornered rat will bite the cat, so don't push your opponent too far.",
+     "es": "Acorralado, hasta el débil muerde: no hay que llevar demasiado al límite al adversario.",
+     "de": "In die Enge getrieben, beißt selbst der Schwache zu: Man darf den Gegner nicht zu sehr bedrängen.",
+     "it": "Messo alle strette, anche il debole morde: non bisogna spingere troppo l'avversario all'angolo.",
+     "ru": "Загнанная в угол мышь кусает кошку, поэтому не стоит слишком прижимать соперника.",
+     "pl": "Przyparty do muru nawet słaby gryzie, więc nie wolno zapędzać przeciwnika w kozi róg."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.tabinohajihakakisute",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "旅の恥はかき捨て",
+   "ruby": "旅[たび]の恥[はじ]はかき捨[す]て",
+   "fr": "en voyage, on se permet ce dont on aurait honte chez soi",
+   "en": "when traveling, one does what one would be ashamed to do at home",
+   "es": "de viaje, uno se permite lo que le daría vergüenza en su casa",
+   "de": "auf Reisen erlaubt man sich, was man zu Hause nie täte",
+   "it": "in viaggio ci si permette ciò di cui a casa ci si vergognerebbe",
+   "ru": "в путешествии позволяешь себе то, чего дома стыдился бы",
+   "pl": "w podróży pozwala się sobie na to, czego w domu by się wstydziło",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "旅の恥はかき捨てと言っても、宿で騒ぐのは迷惑です。",
+     "ruby": "旅[たび]の恥[はじ]はかき捨[す]てと言[い]っても、宿[やど]で騒[さわ]ぐのは迷惑[めいわく]です。",
+     "fr": "On a beau dire qu'en voyage tout est permis, faire du tapage à l'auberge dérange les autres.",
+     "en": "Even if they say that on a trip anything goes, making noise at the inn bothers others.",
+     "es": "Aunque se diga que de viaje todo vale, armar jaleo en la posada molesta a los demás.",
+     "de": "Auch wenn man sagt, auf Reisen sei alles erlaubt, ist Lärm in der Herberge eine Belästigung.",
+     "it": "Anche se si dice che in viaggio tutto è permesso, far chiasso in albergo dà fastidio agli altri.",
+     "ru": "Говорят, в поездке стыд не в счёт, но шуметь в гостинице — значит мешать другим.",
+     "pl": "Choć mówi się, że w podróży wszystko wolno, hałasowanie w gospodzie przeszkadza innym."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.mochihamochiya",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "餅は餅屋",
+   "ruby": "餅[もち]は餅屋[もちや]",
+   "fr": "à chacun son métier",
+   "en": "to each his own trade",
+   "es": "cada cual a su oficio",
+   "de": "jeder soll bei seinem Handwerk bleiben",
+   "it": "a ciascuno il suo mestiere",
+   "ru": "каждому своё дело",
+   "pl": "każdy zna się na swoim fachu",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "餅は餅屋で、屋根の修理は職人さんに頼みました。",
+     "ruby": "餅[もち]は餅屋[もちや]で、屋根[やね]の修理[しゅうり]は職人[しょくにん]さんに頼[たの]みました。",
+     "fr": "À chacun son métier : pour réparer le toit, j'ai fait appel à un artisan.",
+     "en": "To each his own trade: I asked a craftsman to repair the roof.",
+     "es": "Cada cual a su oficio: para reparar el tejado, recurrí a un artesano.",
+     "de": "Schuster, bleib bei deinen Leisten: Für die Dachreparatur habe ich einen Handwerker geholt.",
+     "it": "A ciascuno il suo mestiere: per riparare il tetto ho chiamato un artigiano.",
+     "ru": "Каждому своё дело: крышу я поручил отремонтировать мастеру.",
+     "pl": "Każdy zna się na swoim fachu: naprawę dachu zleciłem rzemieślnikowi."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.watarusekennionihanai",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "渡る世間に鬼はない",
+   "ruby": "渡[わた]る世間[せけん]に鬼[おに]はない",
+   "fr": "il y a toujours de bonnes gens en ce monde",
+   "en": "there are always kind people in the world",
+   "es": "siempre hay buena gente en este mundo",
+   "de": "es gibt immer gute Menschen auf der Welt",
+   "it": "al mondo ci sono sempre persone buone",
+   "ru": "в мире всегда есть добрые люди",
+   "pl": "na świecie zawsze są dobrzy ludzie",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "見知らぬ人に助けられ、渡る世間に鬼はないと感じました。",
+     "ruby": "見知[みし]らぬ人[ひと]に助[たす]けられ、渡[わた]る世間[せけん]に鬼[おに]はないと感[かん]じました。",
+     "fr": "Secouru par un inconnu, je me suis dit qu'il y a toujours de bonnes gens en ce monde.",
+     "en": "Helped by a stranger, I felt that there are always kind people in the world.",
+     "es": "Socorrido por un desconocido, pensé que siempre hay buena gente en este mundo.",
+     "de": "Von einem Fremden gerettet, dachte ich: Es gibt immer gute Menschen auf der Welt.",
+     "it": "Soccorso da uno sconosciuto, ho pensato che al mondo ci sono sempre persone buone.",
+     "ru": "Меня выручил незнакомый человек, и я подумал, что в мире всегда есть добрые люди.",
+     "pl": "Gdy pomógł mi nieznajomy, pomyślałem, że na świecie zawsze są dobrzy ludzie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.ryouyakuhakuchininigashi",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "良薬は口に苦し",
+   "ruby": "良薬[りょうやく]は口[くち]に苦[にが]し",
+   "fr": "les bons conseils sont durs à entendre",
+   "en": "good advice is hard to swallow",
+   "es": "los buenos consejos cuesta escucharlos",
+   "de": "gute Ratschläge sind schwer zu hören",
+   "it": "i buoni consigli sono duri da ascoltare",
+   "ru": "хорошие советы слушать нелегко",
+   "pl": "dobre rady bywają trudne do przyjęcia",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "良薬は口に苦しですから、この批判も素直に受け止めます。",
+     "ruby": "良薬[りょうやく]は口[くち]に苦[にが]しですから、この批判[ひはん]も素直[すなお]に受[う]け止[と]めます。",
+     "fr": "Les bons conseils sont durs à entendre : j'accepte donc cette critique de bonne grâce.",
+     "en": "Good advice is hard to swallow, so I will take this criticism graciously.",
+     "es": "Los buenos consejos cuesta escucharlos, así que acepto de buen grado esta crítica.",
+     "de": "Gute Ratschläge schmecken bitter, daher nehme ich auch diese Kritik offen an.",
+     "it": "I buoni consigli sono duri da ascoltare: accetto quindi di buon grado anche questa critica.",
+     "ru": "Хорошие советы слушать нелегко, поэтому и эту критику я приму без обид.",
+     "pl": "Dobre rady bywają gorzkie jak lekarstwo, więc przyjmuję tę krytykę z otwartym sercem."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.waraukadonihafukukitaru",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "笑う門には福来る",
+   "ruby": "笑[わら]う門[かど]には福来[ふくきた]る",
+   "fr": "le bonheur vient aux maisons où l'on rit",
+   "en": "happiness comes to the house where there is laughter",
+   "es": "la dicha llega a las casas donde se ríe",
+   "de": "dem Haus, in dem gelacht wird, kommt das Glück",
+   "it": "la felicità viene nelle case dove si ride",
+   "ru": "счастье приходит в дом, где смеются",
+   "pl": "szczęście przychodzi do domów, w których się śmieje",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "笑う門には福来るの言葉通り、祖母の家はいつも明るいです。",
+     "ruby": "笑[わら]う門[かど]には福来[ふくきた]るの言葉通[ことばどお]り、祖母[そぼ]の家[いえ]はいつも明[あか]るいです。",
+     "fr": "Comme le veut le dicton, le bonheur sourit à qui rit : la maison de ma grand-mère est toujours gaie.",
+     "en": "True to the saying that happiness comes to those who laugh, my grandmother's house is always cheerful.",
+     "es": "Como dice el refrán, la dicha llega a las casas donde se ríe: la casa de mi abuela siempre es alegre.",
+     "de": "Wie das Sprichwort sagt, kommt das Glück zu denen, die lachen: Das Haus meiner Großmutter ist immer fröhlich.",
+     "it": "Come dice il proverbio, la felicità arriva dove si ride: la casa di mia nonna è sempre allegra.",
+     "ru": "Как гласит пословица, счастье приходит в дом, где смеются: у бабушки дома всегда светло.",
+     "pl": "Jak głosi przysłowie, szczęście przychodzi tam, gdzie się śmieją: dom babci jest zawsze pogodny."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.akujisenriohashiru",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "悪事千里を走る",
+   "ruby": "悪事[あくじ]千里[せんり]を走[はし]る",
+   "fr": "les mauvaises actions s'ébruitent vite",
+   "en": "bad deeds travel fast",
+   "es": "las malas acciones se saben enseguida",
+   "de": "böse Taten sprechen sich schnell herum",
+   "it": "le brutte azioni vengono presto risapute",
+   "ru": "дурные дела быстро становятся известны",
+   "pl": "złe uczynki szybko wychodzą na jaw",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "悪事千里を走るで、不正の噂は翌日には広まっていました。",
+     "ruby": "悪事[あくじ]千里[せんり]を走[はし]るで、不正[ふせい]の噂[うわさ]は翌日[よくじつ]には広[ひろ]まっていました。",
+     "fr": "Les mauvaises actions s'ébruitent vite : dès le lendemain, la rumeur de fraude circulait.",
+     "en": "Bad deeds travel fast: by the next day, the rumor of fraud had spread.",
+     "es": "Las malas acciones se saben enseguida: al día siguiente, el rumor del fraude ya circulaba.",
+     "de": "Böse Taten sprechen sich schnell herum: Schon am nächsten Tag ging das Gerücht über den Betrug um.",
+     "it": "Le cattive azioni fanno presto a saltare fuori: il giorno dopo la voce della frode girava già.",
+     "ru": "Дурные вести бегут быстро: слух о мошенничестве разошёлся уже на следующий день.",
+     "pl": "Złe uczynki szybko wychodzą na jaw: już następnego dnia rozeszła się plotka o oszustwie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.ishanofuyoujou",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "医者の不養生",
+   "ruby": "医者[いしゃ]の不養生[ふようじょう]",
+   "fr": "les cordonniers sont les plus mal chaussés",
+   "en": "the doctor doesn't follow his own advice",
+   "es": "en casa del herrero, cuchillo de palo",
+   "de": "der Schuster trägt die schlechtesten Schuhe",
+   "it": "il calzolaio ha le scarpe rotte",
+   "ru": "сапожник без сапог",
+   "pl": "szewc bez butów chodzi",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "健康を説く本人が徹夜続きとは、医者の不養生ですね。",
+     "ruby": "健康[けんこう]を説[と]く本人[ほんにん]が徹夜続[てつやつづ]きとは、医者[いしゃ]の不養生[ふようじょう]ですね。",
+     "fr": "Lui qui prêche la santé enchaîne les nuits blanches : les cordonniers sont les plus mal chaussés.",
+     "en": "The very person who preaches health is pulling all-nighters: the cobbler's children have no shoes.",
+     "es": "Quien predica la salud encadena noches en vela: en casa del herrero, cuchillo de palo.",
+     "de": "Er predigt Gesundheit und macht eine Nacht nach der anderen durch: Der Schuster trägt die schlechtesten Schuhe.",
+     "it": "Uno che predica la salute e passa una notte in bianco dopo l'altra: il calzolaio ha le scarpe rotte.",
+     "ru": "Тот, кто проповедует здоровье, сам не спит ночами: сапожник без сапог.",
+     "pl": "Sam głosi zdrowie, a zarywa noc za nocą: szewc bez butów chodzi."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.proverbes.ishokutaritereisetsuoshiru",
+   "level": "C2",
+   "tags": [
+    "theme:proverbes"
+   ],
+   "text": "衣食足りて礼節を知る",
+   "ruby": "衣食[いしょく]足[た]りて礼節[れいせつ]を知[し]る",
+   "fr": "il faut avoir de quoi vivre pour songer aux convenances",
+   "en": "people must have enough to live on before they care about manners",
+   "es": "hay que tener asegurado el sustento para pensar en las buenas maneras",
+   "de": "erst wenn man genug zum Leben hat, denkt man an Anstand",
+   "it": "bisogna avere di che vivere per pensare alle convenienze",
+   "ru": "сытому и одетому до приличий есть дело",
+   "pl": "trzeba mieć z czego żyć, by myśleć o dobrych manierach",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "衣食足りて礼節を知ると言われるように、治安の改善には貧困対策が必要です。",
+     "ruby": "衣食[いしょく]足[た]りて礼節[れいせつ]を知[し]ると言[い]われるように、治安[ちあん]の改善[かいぜん]には貧困対策[ひんこんたいさく]が必要[ひつよう]です。",
+     "fr": "Comme on dit, il faut avoir de quoi vivre pour songer aux convenances : améliorer la sécurité passe par la lutte contre la pauvreté.",
+     "en": "As the saying goes, people must have enough to live on before they care about manners: improving public safety requires measures against poverty.",
+     "es": "Como se dice, hay que tener asegurado el sustento para pensar en las buenas maneras: mejorar la seguridad pasa por luchar contra la pobreza.",
+     "de": "Wie man sagt: Erst kommt das Fressen, dann die Moral. Für mehr Sicherheit ist Armutsbekämpfung nötig.",
+     "it": "Come si dice, bisogna avere di che vivere per pensare alle buone maniere: migliorare la sicurezza richiede la lotta alla povertà.",
+     "ru": "Как говорится, сытому и одетому до приличий есть дело: чтобы улучшить общественную безопасность, нужна борьба с бедностью.",
+     "pl": "Jak mówią, trzeba mieć z czego żyć, by myśleć o manierach: poprawa bezpieczeństwa wymaga walki z ubóstwem."
+    }
+   ]
+  }
+ ]
 }

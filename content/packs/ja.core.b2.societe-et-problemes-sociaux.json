@@ -1,1015 +1,1555 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.societe-et-problemes-sociaux",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Société et problèmes sociaux",
-      "en": "Society and social issues"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:societe-et-problemes-sociaux"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.societe-et-problemes-sociaux",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Société et problèmes sociaux",
+   "en": "Society and social issues"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.koureika",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "高齢化",
-      "ruby": "高齢化[こうれいか]",
-      "fr": "vieillissement de la population",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "農村では高齢化が進んでいます。",
-          "ruby": "農村[のうそん]では高齢化[こうれいか]が進[すす]んでいます。",
-          "fr": "Le vieillissement de la population s'accentue dans les campagnes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.jinken",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "人権",
-      "ruby": "人権[じんけん]",
-      "fr": "droits de l'homme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "すべての人の人権を守らなければなりません。",
-          "ruby": "すべての人[ひと]の人権[じんけん]を守[まも]らなければなりません。",
-          "fr": "Il faut protéger les droits de chaque être humain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.gyakutai",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "虐待",
-      "ruby": "虐待[ぎゃくたい]",
-      "fr": "maltraitance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "子供への虐待は絶対に許されません。",
-          "ruby": "子供[こども]への虐待[ぎゃくたい]は絶対[ぜったい]に許[ゆる]されません。",
-          "fr": "La maltraitance des enfants est absolument inadmissible."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.ijime",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "いじめ",
-      "fr": "harcèlement (scolaire), brimades",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "学校はいじめをなくすために努力しています。",
-          "ruby": "学校[がっこう]はいじめをなくすために努力[どりょく]しています。",
-          "fr": "L'école s'efforce d'éliminer le harcèlement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.henken",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "偏見",
-      "ruby": "偏見[へんけん]",
-      "fr": "préjugé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外国人に対する偏見をなくしたいです。",
-          "ruby": "外国人[がいこくじん]に対[たい]する偏見[へんけん]をなくしたいです。",
-          "fr": "Je voudrais faire disparaître les préjugés envers les étrangers."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.fukushi",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "福祉",
-      "ruby": "福祉[ふくし]",
-      "fr": "protection sociale, action sociale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大学で福祉を勉強して、老人ホームに就職しました。",
-          "ruby": "大学[だいがく]で福祉[ふくし]を勉強[べんきょう]して、老人[ろうじん]ホームに就職[しゅうしょく]しました。",
-          "fr": "J'ai étudié l'action sociale à l'université et trouvé un emploi dans une maison de retraite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.imin",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "移民",
-      "ruby": "移民[いみん]",
-      "fr": "immigré, émigré, immigration",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この町には南米からの移民が多いです。",
-          "ruby": "この町[まち]には南米[なんべい]からの移民[いみん]が多[おお]いです。",
-          "fr": "Beaucoup d'immigrés d'Amérique du Sud vivent dans cette ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.nanmin",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "難民",
-      "ruby": "難民[なんみん]",
-      "fr": "réfugié",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "戦争で多くの難民が生まれました。",
-          "ruby": "戦争[せんそう]で多[おお]くの難民[なんみん]が生[う]まれました。",
-          "fr": "La guerre a fait de nombreux réfugiés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.demo",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "デモ",
-      "fr": "manifestation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅前で大きなデモがありました。",
-          "ruby": "駅前[えきまえ]で大[おお]きなデモがありました。",
-          "fr": "Il y a eu une grande manifestation devant la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.kougisuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "抗議する",
-      "ruby": "抗議[こうぎ]する",
-      "fr": "protester",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "住民はダムの建設に抗議しています。",
-          "ruby": "住民[じゅうみん]はダムの建設[けんせつ]に抗議[こうぎ]しています。",
-          "fr": "Les habitants protestent contre la construction du barrage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.tairitsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "対立する",
-      "ruby": "対立[たいりつ]する",
-      "fr": "s'opposer, être en conflit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この問題では、二つの政党が対立しています。",
-          "ruby": "この問題[もんだい]では、二[ふた]つの政党[せいとう]が対立[たいりつ]しています。",
-          "fr": "Sur cette question, deux partis s'opposent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.arasou",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "争う",
-      "ruby": "争[あらそ]う",
-      "fr": "se disputer, lutter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "兄弟が親の財産をめぐって争っています。",
-          "ruby": "兄弟[きょうだい]が親[おや]の財産[ざいさん]をめぐって争[あらそ]っています。",
-          "fr": "Les frères se disputent la fortune de leurs parents."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.kaishousuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "解消する",
-      "ruby": "解消[かいしょう]する",
-      "fr": "faire disparaître, dissiper, résoudre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "駅の混雑を解消するために、出口を増やしました。",
-          "ruby": "駅[えき]の混雑[こんざつ]を解消[かいしょう]するために、出口[でぐち]を増[ふ]やしました。",
-          "fr": "Pour désengorger la gare, on a ajouté des sorties."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.kaizensuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "改善する",
-      "ruby": "改善[かいぜん]する",
-      "fr": "améliorer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "会社は働く環境を改善しました。",
-          "ruby": "会社[かいしゃ]は働[はたら]く環境[かんきょう]を改善[かいぜん]しました。",
-          "fr": "L'entreprise a amélioré les conditions de travail."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.akkasuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "悪化する",
-      "ruby": "悪化[あっか]する",
-      "fr": "s'aggraver, se détériorer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "二つの国の関係が急に悪化しました。",
-          "ruby": "二[ふた]つの国[くに]の関係[かんけい]が急[きゅう]に悪化[あっか]しました。",
-          "fr": "Les relations entre les deux pays se sont brusquement détériorées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.shinkoku",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "深刻",
-      "ruby": "深刻[しんこく]",
-      "fr": "grave, sérieux (problème)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この地域の医者不足は深刻です。",
-          "ruby": "この地域[ちいき]の医者不足[いしゃぶそく]は深刻[しんこく]です。",
-          "fr": "Le manque de médecins dans cette région est grave."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.taishosuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "対処する",
-      "ruby": "対処[たいしょ]する",
-      "fr": "faire face à, gérer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "問題が小さいうちに対処したほうがいいです。",
-          "ruby": "問題[もんだい]が小[ちい]さいうちに対処[たいしょ]したほうがいいです。",
-          "fr": "Mieux vaut s'occuper du problème tant qu'il est mineur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.misuteru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "見捨てる",
-      "ruby": "見捨[みす]てる",
-      "fr": "abandonner, laisser tomber",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "困っている友達を見捨てることはできません。",
-          "ruby": "困[こま]っている友達[ともだち]を見捨[みす]てることはできません。",
-          "fr": "Je ne peux pas abandonner un ami en difficulté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.tasukeau",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "助け合う",
-      "ruby": "助[たす]け合[あ]う",
-      "fr": "s'entraider",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "地震のあと、近所の人たちが助け合いました。",
-          "ruby": "地震[じしん]のあと、近所[きんじょ]の人[ひと]たちが助[たす]け合[あ]いました。",
-          "fr": "Après le séisme, les voisins se sont entraidés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.tayousei",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "多様性",
-      "ruby": "多様性[たようせい]",
-      "fr": "diversité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "会社にとって、社員の多様性は大きな力です。",
-          "ruby": "会社[かいしゃ]にとって、社員[しゃいん]の多様性[たようせい]は大[おお]きな力[ちから]です。",
-          "fr": "Pour une entreprise, la diversité du personnel est une grande force."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.danjobyoudou",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "男女平等",
-      "ruby": "男女平等[だんじょびょうどう]",
-      "fr": "égalité des sexes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "男女平等について授業で話し合いました。",
-          "ruby": "男女平等[だんじょびょうどう]について授業[じゅぎょう]で話[はな]し合[あ]いました。",
-          "fr": "Nous avons discuté en cours de l'égalité des sexes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.rikonsuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "離婚する",
-      "ruby": "離婚[りこん]する",
-      "fr": "divorcer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "両親は私が十歳のときに離婚しました。",
-          "ruby": "両親[りょうしん]は私[わたし]が十歳[じゅっさい]のときに離婚[りこん]しました。",
-          "fr": "Mes parents ont divorcé quand j'avais dix ans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.kakukazoku",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "核家族",
-      "ruby": "核家族[かくかぞく]",
-      "fr": "famille nucléaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "都会では核家族が一般的です。",
-          "ruby": "都会[とかい]では核家族[かくかぞく]が一般的[いっぱんてき]です。",
-          "fr": "En ville, la famille nucléaire est la norme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.dokushin",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "独身",
-      "ruby": "独身[どくしん]",
-      "fr": "célibataire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "四十歳ですが、まだ独身です。",
-          "ruby": "四十歳[よんじゅっさい]ですが、まだ独身[どくしん]です。",
-          "fr": "J'ai quarante ans, mais je suis encore célibataire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.roujinhoomu",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "老人ホーム",
-      "ruby": "老人[ろうじん]ホーム",
-      "fr": "maison de retraite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖母は去年から老人ホームで暮らしています。",
-          "ruby": "祖母[そぼ]は去年[きょねん]から老人[ろうじん]ホームで暮[く]らしています。",
-          "fr": "Ma grand-mère vit en maison de retraite depuis l'an dernier."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.hoikuen",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "保育園",
-      "ruby": "保育園[ほいくえん]",
-      "fr": "crèche, garderie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "仕事の前に息子を保育園に連れて行きます。",
-          "ruby": "仕事[しごと]の前[まえ]に息子[むすこ]を保育園[ほいくえん]に連[つ]れて行[い]きます。",
-          "fr": "Avant le travail, j'emmène mon fils à la crèche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.futoukou",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "不登校",
-      "ruby": "不登校[ふとうこう]",
-      "fr": "refus scolaire, déscolarisation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "不登校の子供のための教室があります。",
-          "ruby": "不登校[ふとうこう]の子供[こども]のための教室[きょうしつ]があります。",
-          "fr": "Il existe des classes pour les enfants qui ne vont plus à l'école."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.hikikomori",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "引きこもり",
-      "ruby": "引[ひ]きこもり",
-      "fr": "reclus chez soi, repli social",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "引きこもりの若者を支援する団体です。",
-          "ruby": "引[ひ]きこもりの若者[わかもの]を支援[しえん]する団体[だんたい]です。",
-          "fr": "C'est une association d'aide aux jeunes qui vivent reclus chez eux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.inshuunten",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "飲酒運転",
-      "ruby": "飲酒運転[いんしゅうんてん]",
-      "fr": "conduite en état d'ivresse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "飲酒運転は絶対にやめてください。",
-          "ruby": "飲酒運転[いんしゅうんてん]は絶対[ぜったい]にやめてください。",
-          "fr": "Ne conduisez surtout pas après avoir bu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.mayaku",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "麻薬",
-      "ruby": "麻薬[まやく]",
-      "fr": "drogue, stupéfiant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "空港で麻薬が見つかりました。",
-          "ruby": "空港[くうこう]で麻薬[まやく]が見[み]つかりました。",
-          "fr": "De la drogue a été découverte à l'aéroport."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.bouryoku",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "暴力",
-      "ruby": "暴力[ぼうりょく]",
-      "fr": "violence",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "どんな理由があっても、暴力はいけません。",
-          "ruby": "どんな理由[りゆう]があっても、暴力[ぼうりょく]はいけません。",
-          "fr": "Quelle qu'en soit la raison, la violence est inacceptable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.seishounen",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "青少年",
-      "ruby": "青少年[せいしょうねん]",
-      "fr": "jeunes, adolescents",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このセンターは青少年のための施設です。",
-          "ruby": "このセンターは青少年[せいしょうねん]のための施設[しせつ]です。",
-          "fr": "Ce centre est un établissement destiné aux jeunes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.yononaka",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "世の中",
-      "ruby": "世[よ]の中[なか]",
-      "fr": "le monde, la société",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "世の中には、いろいろな考えの人がいます。",
-          "ruby": "世[よ]の中[なか]には、いろいろな考[かんが]えの人[ひと]がいます。",
-          "fr": "Dans le monde, il y a des gens de toutes opinions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.mijika",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "身近",
-      "ruby": "身近[みぢか]",
-      "fr": "proche, familier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "ごみの問題は私たちにとって身近な問題です。",
-          "ruby": "ごみの問題[もんだい]は私[わたし]たちにとって身近[みぢか]な問題[もんだい]です。",
-          "fr": "Le problème des déchets nous touche de près."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.bokin",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "募金",
-      "ruby": "募金[ぼきん]",
-      "fr": "collecte de fonds",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅前で学生たちが募金を呼びかけていました。",
-          "ruby": "駅前[えきまえ]で学生[がくせい]たちが募金[ぼきん]を呼[よ]びかけていました。",
-          "fr": "Des étudiants appelaient aux dons devant la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.kenketsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "献血する",
-      "ruby": "献血[けんけつ]する",
-      "fr": "donner son sang",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "健康な人は年に何回か献血することができます。",
-          "ruby": "健康[けんこう]な人[ひと]は年[ねん]に何回[なんかい]か献血[けんけつ]することができます。",
-          "fr": "Une personne en bonne santé peut donner son sang plusieurs fois par an."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.koukyou",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "公共",
-      "ruby": "公共[こうきょう]",
-      "fr": "public, collectif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "公共の交通機関を使って来てください。",
-          "ruby": "公共[こうきょう]の交通機関[こうつうきかん]を使[つか]って来[き]てください。",
-          "fr": "Veuillez venir par les transports en commun."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.chitsujo",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "秩序",
-      "ruby": "秩序[ちつじょ]",
-      "fr": "ordre (social)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "警察は社会の秩序を守っています。",
-          "ruby": "警察[けいさつ]は社会[しゃかい]の秩序[ちつじょ]を守[まも]っています。",
-          "fr": "La police veille à l'ordre public."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.hitodebusoku",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "人手不足",
-      "ruby": "人手不足[ひとでぶそく]",
-      "fr": "manque de main-d'œuvre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "人手不足で、店の営業時間が短くなりました。",
-          "ruby": "人手不足[ひとでぶそく]で、店[みせ]の営業時間[えいぎょうじかん]が短[みじか]くなりました。",
-          "fr": "Faute de personnel, le magasin a réduit ses horaires d'ouverture."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.roudousha",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "労働者",
-      "ruby": "労働者[ろうどうしゃ]",
-      "fr": "travailleur, ouvrier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外国人の労働者が年々増えています。",
-          "ruby": "外国人[がいこくじん]の労働者[ろうどうしゃ]が年々[ねんねん]増[ふ]えています。",
-          "fr": "Le nombre de travailleurs étrangers augmente d'année en année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.roudoukumiai",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "労働組合",
-      "ruby": "労働組合[ろうどうくみあい]",
-      "fr": "syndicat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "労働組合は会社に給料を上げるよう求めました。",
-          "ruby": "労働組合[ろうどうくみあい]は会社[かいしゃ]に給料[きゅうりょう]を上[あ]げるよう求[もと]めました。",
-          "fr": "Le syndicat a demandé à l'entreprise d'augmenter les salaires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.sutoraiki",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "ストライキ",
-      "fr": "grève",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "明日は電車のストライキがあるそうです。",
-          "ruby": "明日[あした]は電車[でんしゃ]のストライキがあるそうです。",
-          "fr": "Il paraît qu'il y a une grève des trains demain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.societe-et-problemes-sociaux.gisei",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "犠牲",
-      "ruby": "犠牲[ぎせい]",
-      "fr": "sacrifice, victime",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は家族との時間を犠牲にして働きました。",
-          "ruby": "彼[かれ]は家族[かぞく]との時間[じかん]を犠牲[ぎせい]にして働[はたら]きました。",
-          "fr": "Il a travaillé en sacrifiant le temps passé en famille."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.societe-et-problemes-sociaux.meiwakuokakeru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "迷惑をかける",
-      "ruby": "迷惑[めいわく]をかける",
-      "fr": "causer des ennuis, déranger",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "皆さんに迷惑をかけて、申し訳ありませんでした。",
-          "ruby": "皆[みな]さんに迷惑[めいわく]をかけて、申[もう]し訳[わけ]ありませんでした。",
-          "fr": "Je suis vraiment désolé de vous avoir causé des ennuis à tous."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.societe-et-problemes-sociaux.miteminufuriosuru",
-      "level": "B2",
-      "tags": [
-        "theme:societe-et-problemes-sociaux"
-      ],
-      "text": "見て見ぬふりをする",
-      "ruby": "見[み]て見[み]ぬふりをする",
-      "fr": "fermer les yeux sur, faire semblant de ne pas voir",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "いじめを見て見ぬふりをするのはよくありません。",
-          "ruby": "いじめを見[み]て見[み]ぬふりをするのはよくありません。",
-          "fr": "Ce n'est pas bien de fermer les yeux sur le harcèlement."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:societe-et-problemes-sociaux"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.koureika",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "高齢化",
+   "ruby": "高齢化[こうれいか]",
+   "fr": "vieillissement de la population",
+   "en": "population aging",
+   "es": "envejecimiento de la población",
+   "de": "Alterung der Bevölkerung",
+   "it": "invecchiamento della popolazione",
+   "ru": "старение населения",
+   "pl": "starzenie się społeczeństwa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "農村では高齢化が進んでいます。",
+     "ruby": "農村[のうそん]では高齢化[こうれいか]が進[すす]んでいます。",
+     "fr": "Le vieillissement de la population s'accentue dans les campagnes.",
+     "en": "Population aging is advancing in rural villages.",
+     "es": "El envejecimiento de la población se acentúa en el campo.",
+     "de": "Auf dem Land schreitet die Alterung der Bevölkerung voran.",
+     "it": "Nelle campagne l'invecchiamento della popolazione si accentua.",
+     "ru": "В сельской местности старение населения усиливается.",
+     "pl": "Na wsi starzenie się społeczeństwa postępuje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.jinken",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "人権",
+   "ruby": "人権[じんけん]",
+   "fr": "droits de l'homme",
+   "en": "human rights",
+   "es": "derechos humanos",
+   "de": "Menschenrechte",
+   "it": "diritti umani",
+   "ru": "права человека",
+   "pl": "prawa człowieka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "すべての人の人権を守らなければなりません。",
+     "ruby": "すべての人[ひと]の人権[じんけん]を守[まも]らなければなりません。",
+     "fr": "Il faut protéger les droits de chaque être humain.",
+     "en": "We must protect the human rights of every person.",
+     "es": "Hay que proteger los derechos de cada ser humano.",
+     "de": "Die Rechte jedes Menschen müssen geschützt werden.",
+     "it": "Bisogna tutelare i diritti di ogni essere umano.",
+     "ru": "Необходимо защищать права каждого человека.",
+     "pl": "Trzeba chronić prawa każdego człowieka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.gyakutai",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "虐待",
+   "ruby": "虐待[ぎゃくたい]",
+   "fr": "maltraitance",
+   "en": "abuse, mistreatment",
+   "es": "maltrato",
+   "de": "Misshandlung",
+   "it": "maltrattamento",
+   "ru": "жестокое обращение",
+   "pl": "znęcanie się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "子供への虐待は絶対に許されません。",
+     "ruby": "子供[こども]への虐待[ぎゃくたい]は絶対[ぜったい]に許[ゆる]されません。",
+     "fr": "La maltraitance des enfants est absolument inadmissible.",
+     "en": "Child abuse is absolutely unacceptable.",
+     "es": "El maltrato infantil es absolutamente inadmisible.",
+     "de": "Die Misshandlung von Kindern ist absolut unzulässig.",
+     "it": "Il maltrattamento dei bambini è assolutamente inammissibile.",
+     "ru": "Жестокое обращение с детьми абсолютно недопустимо.",
+     "pl": "Znęcanie się nad dziećmi jest absolutnie niedopuszczalne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.ijime",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "いじめ",
+   "fr": "harcèlement (scolaire), brimades",
+   "en": "bullying",
+   "es": "acoso (escolar), vejaciones",
+   "de": "Mobbing, Schikane",
+   "it": "bullismo (scolastico), angherie",
+   "ru": "травля (в школе), издевательства",
+   "pl": "dokuczanie, prześladowanie (w szkole)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "学校はいじめをなくすために努力しています。",
+     "ruby": "学校[がっこう]はいじめをなくすために努力[どりょく]しています。",
+     "fr": "L'école s'efforce d'éliminer le harcèlement.",
+     "en": "The school is working to eliminate bullying.",
+     "es": "La escuela se esfuerza por eliminar el acoso.",
+     "de": "Die Schule bemüht sich, Mobbing zu beseitigen.",
+     "it": "La scuola si impegna per eliminare il bullismo.",
+     "ru": "Школа старается искоренить травлю.",
+     "pl": "Szkoła stara się wyeliminować prześladowanie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.henken",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "偏見",
+   "ruby": "偏見[へんけん]",
+   "fr": "préjugé",
+   "en": "prejudice",
+   "es": "prejuicio",
+   "de": "Vorurteil",
+   "it": "pregiudizio",
+   "ru": "предрассудок, предвзятость",
+   "pl": "uprzedzenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外国人に対する偏見をなくしたいです。",
+     "ruby": "外国人[がいこくじん]に対[たい]する偏見[へんけん]をなくしたいです。",
+     "fr": "Je voudrais faire disparaître les préjugés envers les étrangers.",
+     "en": "I'd like to eliminate prejudice against foreigners.",
+     "es": "Quisiera hacer desaparecer los prejuicios hacia los extranjeros.",
+     "de": "Ich möchte die Vorurteile gegenüber Ausländern abbauen.",
+     "it": "Vorrei far scomparire i pregiudizi verso gli stranieri.",
+     "ru": "Я хотел бы избавиться от предрассудков по отношению к иностранцам.",
+     "pl": "Chciałbym wykorzenić uprzedzenia wobec cudzoziemców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.fukushi",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "福祉",
+   "ruby": "福祉[ふくし]",
+   "fr": "protection sociale, action sociale",
+   "en": "welfare, social work",
+   "es": "protección social, acción social",
+   "de": "Sozialwesen, Sozialarbeit, Wohlfahrt",
+   "it": "assistenza sociale, welfare",
+   "ru": "социальное обеспечение, социальная помощь",
+   "pl": "pomoc społeczna, opieka społeczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大学で福祉を勉強して、老人ホームに就職しました。",
+     "ruby": "大学[だいがく]で福祉[ふくし]を勉強[べんきょう]して、老人[ろうじん]ホームに就職[しゅうしょく]しました。",
+     "fr": "J'ai étudié l'action sociale à l'université et trouvé un emploi dans une maison de retraite.",
+     "en": "I studied social welfare at university and got a job at a nursing home.",
+     "es": "Estudié trabajo social en la universidad y encontré empleo en una residencia de ancianos.",
+     "de": "Ich habe an der Universität Sozialarbeit studiert und in einem Altenheim eine Stelle gefunden.",
+     "it": "Ho studiato assistenza sociale all'università e ho trovato lavoro in una casa di riposo.",
+     "ru": "В университете я изучал социальную работу и устроился в дом престарелых.",
+     "pl": "Na uniwersytecie studiowałem pomoc społeczną i znalazłem pracę w domu opieki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.imin",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "移民",
+   "ruby": "移民[いみん]",
+   "fr": "immigré, émigré, immigration",
+   "en": "immigrant, emigrant, immigration",
+   "es": "inmigrante, emigrante, inmigración",
+   "de": "Einwanderer, Auswanderer, Einwanderung",
+   "it": "immigrato, emigrato, immigrazione",
+   "ru": "иммигрант, эмигрант, иммиграция",
+   "pl": "imigrant, emigrant, imigracja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この町には南米からの移民が多いです。",
+     "ruby": "この町[まち]には南米[なんべい]からの移民[いみん]が多[おお]いです。",
+     "fr": "Beaucoup d'immigrés d'Amérique du Sud vivent dans cette ville.",
+     "en": "Many immigrants from South America live in this town.",
+     "es": "En esta ciudad hay muchos inmigrantes de Sudamérica.",
+     "de": "In dieser Stadt leben viele Einwanderer aus Südamerika.",
+     "it": "In questa città ci sono molti immigrati dal Sud America.",
+     "ru": "В этом городе много иммигрантов из Южной Америки.",
+     "pl": "W tym mieście mieszka wielu imigrantów z Ameryki Południowej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.nanmin",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "難民",
+   "ruby": "難民[なんみん]",
+   "fr": "réfugié",
+   "en": "refugee",
+   "es": "refugiado",
+   "de": "Flüchtling",
+   "it": "rifugiato",
+   "ru": "беженец",
+   "pl": "uchodźca",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "戦争で多くの難民が生まれました。",
+     "ruby": "戦争[せんそう]で多[おお]くの難民[なんみん]が生[う]まれました。",
+     "fr": "La guerre a fait de nombreux réfugiés.",
+     "en": "The war created many refugees.",
+     "es": "La guerra ha generado muchos refugiados.",
+     "de": "Der Krieg hat viele Flüchtlinge hervorgebracht.",
+     "it": "La guerra ha creato molti rifugiati.",
+     "ru": "Война породила множество беженцев.",
+     "pl": "Wojna wytworzyła wielu uchodźców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.demo",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "デモ",
+   "fr": "manifestation",
+   "en": "demonstration, protest march",
+   "es": "manifestación",
+   "de": "Demonstration",
+   "it": "manifestazione",
+   "ru": "демонстрация",
+   "pl": "demonstracja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅前で大きなデモがありました。",
+     "ruby": "駅前[えきまえ]で大[おお]きなデモがありました。",
+     "fr": "Il y a eu une grande manifestation devant la gare.",
+     "en": "There was a large demonstration in front of the station.",
+     "es": "Hubo una gran manifestación delante de la estación.",
+     "de": "Vor dem Bahnhof gab es eine große Demonstration.",
+     "it": "Davanti alla stazione c'è stata una grande manifestazione.",
+     "ru": "Перед вокзалом прошла большая демонстрация.",
+     "pl": "Przed dworcem odbyła się duża demonstracja."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.kougisuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "抗議する",
+   "ruby": "抗議[こうぎ]する",
+   "fr": "protester",
+   "en": "to protest",
+   "es": "protestar",
+   "de": "protestieren",
+   "it": "protestare",
+   "ru": "протестовать",
+   "pl": "protestować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "住民はダムの建設に抗議しています。",
+     "ruby": "住民[じゅうみん]はダムの建設[けんせつ]に抗議[こうぎ]しています。",
+     "fr": "Les habitants protestent contre la construction du barrage.",
+     "en": "The residents are protesting against the construction of the dam.",
+     "es": "Los vecinos protestan contra la construcción de la presa.",
+     "de": "Die Anwohner protestieren gegen den Bau des Staudamms.",
+     "it": "Gli abitanti protestano contro la costruzione della diga.",
+     "ru": "Жители протестуют против строительства плотины.",
+     "pl": "Mieszkańcy protestują przeciwko budowie tamy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.tairitsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "対立する",
+   "ruby": "対立[たいりつ]する",
+   "fr": "s'opposer, être en conflit",
+   "en": "to be opposed, to be in conflict",
+   "es": "oponerse, estar enfrentado",
+   "de": "sich gegenüberstehen, im Konflikt sein",
+   "it": "opporsi, essere in conflitto",
+   "ru": "противостоять, находиться в конфликте",
+   "pl": "przeciwstawiać się, być w konflikcie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この問題では、二つの政党が対立しています。",
+     "ruby": "この問題[もんだい]では、二[ふた]つの政党[せいとう]が対立[たいりつ]しています。",
+     "fr": "Sur cette question, deux partis s'opposent.",
+     "en": "On this issue, two parties are in conflict.",
+     "es": "En esta cuestión, dos partidos se enfrentan.",
+     "de": "In dieser Frage stehen sich zwei Parteien gegenüber.",
+     "it": "Su questo tema due partiti si oppongono.",
+     "ru": "По этому вопросу две партии противостоят друг другу.",
+     "pl": "W tej kwestii dwie partie stoją w opozycji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.arasou",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "争う",
+   "ruby": "争[あらそ]う",
+   "fr": "se disputer, lutter",
+   "en": "to fight, to compete",
+   "es": "disputar, luchar",
+   "de": "streiten, kämpfen",
+   "it": "contendersi, lottare",
+   "ru": "спорить, бороться",
+   "pl": "spierać się, rywalizować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "兄弟が親の財産をめぐって争っています。",
+     "ruby": "兄弟[きょうだい]が親[おや]の財産[ざいさん]をめぐって争[あらそ]っています。",
+     "fr": "Les frères se disputent la fortune de leurs parents.",
+     "en": "The brothers are fighting over their parents' fortune.",
+     "es": "Los hermanos se disputan la fortuna de sus padres.",
+     "de": "Die Brüder streiten um das Vermögen ihrer Eltern.",
+     "it": "I fratelli si contendono il patrimonio dei genitori.",
+     "ru": "Братья спорят из-за имущества родителей.",
+     "pl": "Bracia spierają się o majątek rodziców."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.kaishousuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "解消する",
+   "ruby": "解消[かいしょう]する",
+   "fr": "faire disparaître, dissiper, résoudre",
+   "en": "to eliminate, to relieve, to resolve",
+   "es": "hacer desaparecer, disipar, resolver",
+   "de": "beseitigen, auflösen, lösen",
+   "it": "eliminare, dissipare, risolvere",
+   "ru": "устранять, разрешать, снимать",
+   "pl": "usuwać, rozwiązywać, likwidować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "駅の混雑を解消するために、出口を増やしました。",
+     "ruby": "駅[えき]の混雑[こんざつ]を解消[かいしょう]するために、出口[でぐち]を増[ふ]やしました。",
+     "fr": "Pour désengorger la gare, on a ajouté des sorties.",
+     "en": "To relieve congestion at the station, more exits were added.",
+     "es": "Para descongestionar la estación, se añadieron salidas.",
+     "de": "Um das Gedränge im Bahnhof zu beseitigen, wurden mehr Ausgänge geschaffen.",
+     "it": "Per decongestionare la stazione, sono state aggiunte delle uscite.",
+     "ru": "Чтобы разгрузить вокзал, увеличили число выходов.",
+     "pl": "Aby zlikwidować tłok na dworcu, dodano wyjścia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.kaizensuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "改善する",
+   "ruby": "改善[かいぜん]する",
+   "fr": "améliorer",
+   "en": "to improve",
+   "es": "mejorar",
+   "de": "verbessern",
+   "it": "migliorare",
+   "ru": "улучшать",
+   "pl": "poprawiać, ulepszać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "会社は働く環境を改善しました。",
+     "ruby": "会社[かいしゃ]は働[はたら]く環境[かんきょう]を改善[かいぜん]しました。",
+     "fr": "L'entreprise a amélioré les conditions de travail.",
+     "en": "The company improved working conditions.",
+     "es": "La empresa mejoró las condiciones de trabajo.",
+     "de": "Das Unternehmen hat die Arbeitsbedingungen verbessert.",
+     "it": "L'azienda ha migliorato le condizioni di lavoro.",
+     "ru": "Компания улучшила условия труда.",
+     "pl": "Firma poprawiła warunki pracy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.akkasuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "悪化する",
+   "ruby": "悪化[あっか]する",
+   "fr": "s'aggraver, se détériorer",
+   "en": "to worsen, to deteriorate",
+   "es": "agravarse, deteriorarse",
+   "de": "sich verschlechtern",
+   "it": "aggravarsi, peggiorare",
+   "ru": "ухудшаться",
+   "pl": "pogarszać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "二つの国の関係が急に悪化しました。",
+     "ruby": "二[ふた]つの国[くに]の関係[かんけい]が急[きゅう]に悪化[あっか]しました。",
+     "fr": "Les relations entre les deux pays se sont brusquement détériorées.",
+     "en": "Relations between the two countries suddenly deteriorated.",
+     "es": "Las relaciones entre los dos países se deterioraron bruscamente.",
+     "de": "Die Beziehungen zwischen den beiden Ländern haben sich plötzlich verschlechtert.",
+     "it": "Le relazioni tra i due paesi sono peggiorate bruscamente.",
+     "ru": "Отношения между двумя странами резко ухудшились.",
+     "pl": "Stosunki między oboma krajami gwałtownie się pogorszyły."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.shinkoku",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "深刻",
+   "ruby": "深刻[しんこく]",
+   "fr": "grave, sérieux (problème)",
+   "en": "serious, grave (problem)",
+   "es": "grave, serio (problema)",
+   "de": "schwerwiegend, ernst (Problem)",
+   "it": "grave, serio (problema)",
+   "ru": "серьёзный, тяжёлый (о проблеме)",
+   "pl": "poważny (problem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この地域の医者不足は深刻です。",
+     "ruby": "この地域[ちいき]の医者不足[いしゃぶそく]は深刻[しんこく]です。",
+     "fr": "Le manque de médecins dans cette région est grave.",
+     "en": "The shortage of doctors in this region is serious.",
+     "es": "La falta de médicos en esta región es grave.",
+     "de": "Der Ärztemangel in dieser Region ist gravierend.",
+     "it": "La carenza di medici in questa regione è grave.",
+     "ru": "Нехватка врачей в этом регионе — серьёзная проблема.",
+     "pl": "Brak lekarzy w tym regionie jest poważnym problemem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.taishosuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "対処する",
+   "ruby": "対処[たいしょ]する",
+   "fr": "faire face à, gérer",
+   "en": "to deal with, to handle",
+   "es": "afrontar, gestionar",
+   "de": "bewältigen, umgehen mit",
+   "it": "far fronte a, gestire",
+   "ru": "справляться с, принимать меры",
+   "pl": "radzić sobie z, zająć się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "問題が小さいうちに対処したほうがいいです。",
+     "ruby": "問題[もんだい]が小[ちい]さいうちに対処[たいしょ]したほうがいいです。",
+     "fr": "Mieux vaut s'occuper du problème tant qu'il est mineur.",
+     "en": "It's better to deal with a problem while it is still small.",
+     "es": "Es mejor ocuparse del problema mientras es pequeño.",
+     "de": "Man sollte ein Problem angehen, solange es noch klein ist.",
+     "it": "È meglio occuparsi del problema finché è piccolo.",
+     "ru": "Лучше заняться проблемой, пока она небольшая.",
+     "pl": "Lepiej zająć się problemem, póki jest mały."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.misuteru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "見捨てる",
+   "ruby": "見捨[みす]てる",
+   "fr": "abandonner, laisser tomber",
+   "en": "to abandon, to desert",
+   "es": "abandonar, dejar tirado",
+   "de": "im Stich lassen, aufgeben",
+   "it": "abbandonare, lasciar perdere",
+   "ru": "бросать на произвол судьбы, отказываться от",
+   "pl": "porzucić, zostawić na pastwę losu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "困っている友達を見捨てることはできません。",
+     "ruby": "困[こま]っている友達[ともだち]を見捨[みす]てることはできません。",
+     "fr": "Je ne peux pas abandonner un ami en difficulté.",
+     "en": "I can't abandon a friend in need.",
+     "es": "No puedo abandonar a un amigo en apuros.",
+     "de": "Einen Freund in Not kann ich nicht im Stich lassen.",
+     "it": "Non posso abbandonare un amico in difficoltà.",
+     "ru": "Я не могу бросить друга, попавшего в беду.",
+     "pl": "Nie mogę porzucić przyjaciela w potrzebie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.tasukeau",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "助け合う",
+   "ruby": "助[たす]け合[あ]う",
+   "fr": "s'entraider",
+   "en": "to help each other",
+   "es": "ayudarse mutuamente",
+   "de": "einander helfen",
+   "it": "aiutarsi a vicenda",
+   "ru": "помогать друг другу",
+   "pl": "wspierać się nawzajem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "地震のあと、近所の人たちが助け合いました。",
+     "ruby": "地震[じしん]のあと、近所[きんじょ]の人[ひと]たちが助[たす]け合[あ]いました。",
+     "fr": "Après le séisme, les voisins se sont entraidés.",
+     "en": "After the earthquake, the neighbors helped each other.",
+     "es": "Después del terremoto, los vecinos se ayudaron unos a otros.",
+     "de": "Nach dem Erdbeben halfen sich die Nachbarn gegenseitig.",
+     "it": "Dopo il terremoto, i vicini si sono aiutati a vicenda.",
+     "ru": "После землетрясения соседи помогали друг другу.",
+     "pl": "Po trzęsieniu ziemi sąsiedzi wspierali się nawzajem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.tayousei",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "多様性",
+   "ruby": "多様性[たようせい]",
+   "fr": "diversité",
+   "en": "diversity",
+   "es": "diversidad",
+   "de": "Vielfalt",
+   "it": "diversità",
+   "ru": "разнообразие",
+   "pl": "różnorodność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "会社にとって、社員の多様性は大きな力です。",
+     "ruby": "会社[かいしゃ]にとって、社員[しゃいん]の多様性[たようせい]は大[おお]きな力[ちから]です。",
+     "fr": "Pour une entreprise, la diversité du personnel est une grande force.",
+     "en": "For a company, the diversity of its staff is a great strength.",
+     "es": "Para una empresa, la diversidad de su personal es una gran fortaleza.",
+     "de": "Für ein Unternehmen ist die Vielfalt der Belegschaft eine große Stärke.",
+     "it": "Per un'azienda, la diversità del personale è una grande forza.",
+     "ru": "Для компании разнообразие сотрудников — большая сила.",
+     "pl": "Dla firmy różnorodność pracowników to wielka siła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.danjobyoudou",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "男女平等",
+   "ruby": "男女平等[だんじょびょうどう]",
+   "fr": "égalité des sexes",
+   "en": "gender equality",
+   "es": "igualdad de género",
+   "de": "Gleichstellung der Geschlechter",
+   "it": "parità tra i sessi",
+   "ru": "равенство полов",
+   "pl": "równość płci",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "男女平等について授業で話し合いました。",
+     "ruby": "男女平等[だんじょびょうどう]について授業[じゅぎょう]で話[はな]し合[あ]いました。",
+     "fr": "Nous avons discuté en cours de l'égalité des sexes.",
+     "en": "We discussed gender equality in class.",
+     "es": "En clase hablamos de la igualdad de género.",
+     "de": "Wir haben im Unterricht über die Gleichstellung der Geschlechter diskutiert.",
+     "it": "A lezione abbiamo discusso della parità tra i sessi.",
+     "ru": "На занятии мы обсуждали равенство полов.",
+     "pl": "Na zajęciach dyskutowaliśmy o równości płci."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.rikonsuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "離婚する",
+   "ruby": "離婚[りこん]する",
+   "fr": "divorcer",
+   "en": "to get divorced",
+   "es": "divorciarse",
+   "de": "sich scheiden lassen",
+   "it": "divorziare",
+   "ru": "разводиться",
+   "pl": "rozwieść się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "両親は私が十歳のときに離婚しました。",
+     "ruby": "両親[りょうしん]は私[わたし]が十歳[じゅっさい]のときに離婚[りこん]しました。",
+     "fr": "Mes parents ont divorcé quand j'avais dix ans.",
+     "en": "My parents got divorced when I was ten.",
+     "es": "Mis padres se divorciaron cuando yo tenía diez años.",
+     "de": "Meine Eltern haben sich scheiden lassen, als ich zehn war.",
+     "it": "I miei genitori hanno divorziato quando avevo dieci anni.",
+     "ru": "Мои родители развелись, когда мне было десять лет.",
+     "pl": "Moi rodzice rozwiedli się, gdy miałem dziesięć lat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.kakukazoku",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "核家族",
+   "ruby": "核家族[かくかぞく]",
+   "fr": "famille nucléaire",
+   "en": "nuclear family",
+   "es": "familia nuclear",
+   "de": "Kleinfamilie",
+   "it": "famiglia nucleare",
+   "ru": "нуклеарная семья",
+   "pl": "rodzina nuklearna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "都会では核家族が一般的です。",
+     "ruby": "都会[とかい]では核家族[かくかぞく]が一般的[いっぱんてき]です。",
+     "fr": "En ville, la famille nucléaire est la norme.",
+     "en": "In cities, the nuclear family is the norm.",
+     "es": "En la ciudad, la familia nuclear es lo habitual.",
+     "de": "In der Stadt ist die Kleinfamilie die Regel.",
+     "it": "In città la famiglia nucleare è la norma.",
+     "ru": "В городе нуклеарная семья — обычное явление.",
+     "pl": "W mieście rodzina nuklearna jest normą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.dokushin",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "独身",
+   "ruby": "独身[どくしん]",
+   "fr": "célibataire",
+   "en": "single, unmarried",
+   "es": "soltero",
+   "de": "alleinstehend, ledig",
+   "it": "celibe, nubile",
+   "ru": "холостой, незамужняя, одинокий",
+   "pl": "stanu wolnego, nieżonaty, niezamężna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "四十歳ですが、まだ独身です。",
+     "ruby": "四十歳[よんじゅっさい]ですが、まだ独身[どくしん]です。",
+     "fr": "J'ai quarante ans, mais je suis encore célibataire.",
+     "en": "I'm forty, but I'm still single.",
+     "es": "Tengo cuarenta años, pero sigo soltero.",
+     "de": "Ich bin vierzig, aber noch ledig.",
+     "it": "Ho quarant'anni, ma sono ancora celibe.",
+     "ru": "Мне сорок лет, но я всё ещё не женат.",
+     "pl": "Mam czterdzieści lat, ale jestem jeszcze stanu wolnego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.roujinhoomu",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "老人ホーム",
+   "ruby": "老人[ろうじん]ホーム",
+   "fr": "maison de retraite",
+   "en": "nursing home, retirement home",
+   "es": "residencia de ancianos",
+   "de": "Altenheim",
+   "it": "casa di riposo",
+   "ru": "дом престарелых",
+   "pl": "dom opieki dla osób starszych",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖母は去年から老人ホームで暮らしています。",
+     "ruby": "祖母[そぼ]は去年[きょねん]から老人[ろうじん]ホームで暮[く]らしています。",
+     "fr": "Ma grand-mère vit en maison de retraite depuis l'an dernier.",
+     "en": "My grandmother has lived in a nursing home since last year.",
+     "es": "Mi abuela vive en una residencia de ancianos desde el año pasado.",
+     "de": "Meine Großmutter lebt seit letztem Jahr in einem Altenheim.",
+     "it": "Mia nonna vive in una casa di riposo dall'anno scorso.",
+     "ru": "Моя бабушка живёт в доме престарелых с прошлого года.",
+     "pl": "Moja babcia mieszka w domu opieki od zeszłego roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.hoikuen",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "保育園",
+   "ruby": "保育園[ほいくえん]",
+   "fr": "crèche, garderie",
+   "en": "nursery, day-care center",
+   "es": "guardería",
+   "de": "Kinderkrippe, Kita",
+   "it": "asilo nido, scuola materna",
+   "ru": "детский сад, ясли",
+   "pl": "żłobek, przedszkole",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "仕事の前に息子を保育園に連れて行きます。",
+     "ruby": "仕事[しごと]の前[まえ]に息子[むすこ]を保育園[ほいくえん]に連[つ]れて行[い]きます。",
+     "fr": "Avant le travail, j'emmène mon fils à la crèche.",
+     "en": "Before work, I take my son to the day-care center.",
+     "es": "Antes de ir a trabajar, llevo a mi hijo a la guardería.",
+     "de": "Vor der Arbeit bringe ich meinen Sohn in die Kita.",
+     "it": "Prima del lavoro porto mio figlio all'asilo nido.",
+     "ru": "Перед работой я отвожу сына в детский сад.",
+     "pl": "Przed pracą zawożę syna do żłobka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.futoukou",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "不登校",
+   "ruby": "不登校[ふとうこう]",
+   "fr": "refus scolaire, déscolarisation",
+   "en": "school refusal, not attending school",
+   "es": "rechazo escolar, absentismo escolar",
+   "de": "Schulverweigerung, Schulabsentismus",
+   "it": "rifiuto scolastico, abbandono della scuola",
+   "ru": "отказ от посещения школы",
+   "pl": "niechodzenie do szkoły, unikanie szkoły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "不登校の子供のための教室があります。",
+     "ruby": "不登校[ふとうこう]の子供[こども]のための教室[きょうしつ]があります。",
+     "fr": "Il existe des classes pour les enfants qui ne vont plus à l'école.",
+     "en": "There are classes for children who no longer attend school.",
+     "es": "Existen aulas para los niños que ya no van a la escuela.",
+     "de": "Es gibt Klassen für Kinder, die nicht mehr zur Schule gehen.",
+     "it": "Esistono classi per i bambini che non vanno più a scuola.",
+     "ru": "Есть классы для детей, которые не ходят в школу.",
+     "pl": "Są klasy dla dzieci, które przestały chodzić do szkoły."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.hikikomori",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "引きこもり",
+   "ruby": "引[ひ]きこもり",
+   "fr": "reclus chez soi, repli social",
+   "en": "social withdrawal, hikikomori",
+   "es": "recluido en casa, aislamiento social",
+   "de": "sozialer Rückzug, Hikikomori",
+   "it": "isolamento sociale, ritiro in casa",
+   "ru": "затворничество, социальная изоляция (хикикомори)",
+   "pl": "zamknięcie się w domu, wycofanie społeczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "引きこもりの若者を支援する団体です。",
+     "ruby": "引[ひ]きこもりの若者[わかもの]を支援[しえん]する団体[だんたい]です。",
+     "fr": "C'est une association d'aide aux jeunes qui vivent reclus chez eux.",
+     "en": "It is an organization that supports young people who have withdrawn from society.",
+     "es": "Es una asociación de ayuda a jóvenes que viven recluidos en casa.",
+     "de": "Das ist ein Verein, der junge Menschen unterstützt, die sich zu Hause zurückgezogen haben.",
+     "it": "È un'associazione che aiuta i giovani che vivono isolati in casa.",
+     "ru": "Это организация, помогающая молодым людям, живущим затворниками.",
+     "pl": "To stowarzyszenie wspierające młodych ludzi, którzy zamknęli się w domu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.inshuunten",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "飲酒運転",
+   "ruby": "飲酒運転[いんしゅうんてん]",
+   "fr": "conduite en état d'ivresse",
+   "en": "drunk driving",
+   "es": "conducción bajo los efectos del alcohol",
+   "de": "Trunkenheit am Steuer",
+   "it": "guida in stato di ebbrezza",
+   "ru": "вождение в нетрезвом виде",
+   "pl": "jazda pod wpływem alkoholu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "飲酒運転は絶対にやめてください。",
+     "ruby": "飲酒運転[いんしゅうんてん]は絶対[ぜったい]にやめてください。",
+     "fr": "Ne conduisez surtout pas après avoir bu.",
+     "en": "Never drive after drinking.",
+     "es": "Por favor, no conduzca nunca después de beber.",
+     "de": "Fahren Sie bitte auf keinen Fall unter Alkoholeinfluss.",
+     "it": "Non guidi mai dopo aver bevuto.",
+     "ru": "Ни в коем случае не садитесь за руль после выпивки.",
+     "pl": "Proszę absolutnie nie prowadzić po alkoholu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.mayaku",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "麻薬",
+   "ruby": "麻薬[まやく]",
+   "fr": "drogue, stupéfiant",
+   "en": "drugs, narcotics",
+   "es": "droga, estupefaciente",
+   "de": "Rauschgift, Drogen",
+   "it": "droga, stupefacente",
+   "ru": "наркотик",
+   "pl": "narkotyk",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "空港で麻薬が見つかりました。",
+     "ruby": "空港[くうこう]で麻薬[まやく]が見[み]つかりました。",
+     "fr": "De la drogue a été découverte à l'aéroport.",
+     "en": "Drugs were found at the airport.",
+     "es": "Se descubrió droga en el aeropuerto.",
+     "de": "Am Flughafen wurden Drogen gefunden.",
+     "it": "In aeroporto è stata trovata della droga.",
+     "ru": "В аэропорту обнаружили наркотики.",
+     "pl": "Na lotnisku znaleziono narkotyki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.bouryoku",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "暴力",
+   "ruby": "暴力[ぼうりょく]",
+   "fr": "violence",
+   "en": "violence",
+   "es": "violencia",
+   "de": "Gewalt",
+   "it": "violenza",
+   "ru": "насилие",
+   "pl": "przemoc",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "どんな理由があっても、暴力はいけません。",
+     "ruby": "どんな理由[りゆう]があっても、暴力[ぼうりょく]はいけません。",
+     "fr": "Quelle qu'en soit la raison, la violence est inacceptable.",
+     "en": "Whatever the reason, violence is unacceptable.",
+     "es": "Sea cual sea el motivo, la violencia es inaceptable.",
+     "de": "Aus welchem Grund auch immer: Gewalt ist nicht akzeptabel.",
+     "it": "Qualunque sia il motivo, la violenza è inaccettabile.",
+     "ru": "Какова бы ни была причина, насилие недопустимо.",
+     "pl": "Bez względu na powód przemoc jest niedopuszczalna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.seishounen",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "青少年",
+   "ruby": "青少年[せいしょうねん]",
+   "fr": "jeunes, adolescents",
+   "en": "young people, teenagers",
+   "es": "jóvenes, adolescentes",
+   "de": "Jugendliche",
+   "it": "giovani, adolescenti",
+   "ru": "молодёжь, подростки",
+   "pl": "młodzież",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このセンターは青少年のための施設です。",
+     "ruby": "このセンターは青少年[せいしょうねん]のための施設[しせつ]です。",
+     "fr": "Ce centre est un établissement destiné aux jeunes.",
+     "en": "This center is a facility for young people.",
+     "es": "Este centro es un establecimiento destinado a los jóvenes.",
+     "de": "Dieses Zentrum ist eine Einrichtung für Jugendliche.",
+     "it": "Questo centro è una struttura destinata ai giovani.",
+     "ru": "Этот центр — учреждение для молодёжи.",
+     "pl": "To centrum jest placówką dla młodzieży."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.yononaka",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "世の中",
+   "ruby": "世[よ]の中[なか]",
+   "fr": "le monde, la société",
+   "en": "the world, society",
+   "es": "el mundo, la sociedad",
+   "de": "die Welt, die Gesellschaft",
+   "it": "il mondo, la società",
+   "ru": "мир, общество",
+   "pl": "świat, społeczeństwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "世の中には、いろいろな考えの人がいます。",
+     "ruby": "世[よ]の中[なか]には、いろいろな考[かんが]えの人[ひと]がいます。",
+     "fr": "Dans le monde, il y a des gens de toutes opinions.",
+     "en": "In the world, there are people with all kinds of opinions.",
+     "es": "En el mundo hay gente de todas las opiniones.",
+     "de": "In der Welt gibt es Menschen mit den unterschiedlichsten Ansichten.",
+     "it": "Nel mondo ci sono persone con le opinioni più diverse.",
+     "ru": "В мире встречаются люди самых разных взглядов.",
+     "pl": "Na świecie są ludzie o różnych poglądach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.mijika",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "身近",
+   "ruby": "身近[みぢか]",
+   "fr": "proche, familier",
+   "en": "close to home, familiar",
+   "es": "cercano, familiar",
+   "de": "nah, vertraut",
+   "it": "vicino, familiare",
+   "ru": "близкий, знакомый, касающийся лично",
+   "pl": "bliski, znajomy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "ごみの問題は私たちにとって身近な問題です。",
+     "ruby": "ごみの問題[もんだい]は私[わたし]たちにとって身近[みぢか]な問題[もんだい]です。",
+     "fr": "Le problème des déchets nous touche de près.",
+     "en": "The garbage problem is one that hits close to home for us.",
+     "es": "El problema de la basura nos afecta de cerca.",
+     "de": "Das Müllproblem betrifft uns unmittelbar.",
+     "it": "Il problema dei rifiuti ci riguarda da vicino.",
+     "ru": "Проблема мусора для нас — близкая проблема.",
+     "pl": "Problem śmieci dotyczy nas bezpośrednio."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.bokin",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "募金",
+   "ruby": "募金[ぼきん]",
+   "fr": "collecte de fonds",
+   "en": "fundraising",
+   "es": "recaudación de fondos",
+   "de": "Spendensammlung",
+   "it": "raccolta di fondi",
+   "ru": "сбор пожертвований",
+   "pl": "zbiórka pieniędzy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅前で学生たちが募金を呼びかけていました。",
+     "ruby": "駅前[えきまえ]で学生[がくせい]たちが募金[ぼきん]を呼[よ]びかけていました。",
+     "fr": "Des étudiants appelaient aux dons devant la gare.",
+     "en": "Students were appealing for donations in front of the station.",
+     "es": "Unos estudiantes pedían donativos delante de la estación.",
+     "de": "Vor dem Bahnhof riefen Studenten zu Spenden auf.",
+     "it": "Davanti alla stazione degli studenti invitavano a fare donazioni.",
+     "ru": "Студенты призывали к пожертвованиям перед вокзалом.",
+     "pl": "Przed dworcem studenci apelowali o datki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.kenketsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "献血する",
+   "ruby": "献血[けんけつ]する",
+   "fr": "donner son sang",
+   "en": "to donate blood",
+   "es": "donar sangre",
+   "de": "Blut spenden",
+   "it": "donare il sangue",
+   "ru": "сдавать кровь (донорство)",
+   "pl": "oddawać krew",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "健康な人は年に何回か献血することができます。",
+     "ruby": "健康[けんこう]な人[ひと]は年[ねん]に何回[なんかい]か献血[けんけつ]することができます。",
+     "fr": "Une personne en bonne santé peut donner son sang plusieurs fois par an.",
+     "en": "A healthy person can donate blood several times a year.",
+     "es": "Una persona sana puede donar sangre varias veces al año.",
+     "de": "Ein gesunder Mensch kann mehrmals im Jahr Blut spenden.",
+     "it": "Una persona in buona salute può donare il sangue più volte l'anno.",
+     "ru": "Здоровый человек может сдавать кровь несколько раз в год.",
+     "pl": "Zdrowa osoba może oddawać krew kilka razy w roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.koukyou",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "公共",
+   "ruby": "公共[こうきょう]",
+   "fr": "public, collectif",
+   "en": "public, communal",
+   "es": "público, colectivo",
+   "de": "öffentlich, gemeinschaftlich",
+   "it": "pubblico, collettivo",
+   "ru": "общественный, публичный",
+   "pl": "publiczny, zbiorowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "公共の交通機関を使って来てください。",
+     "ruby": "公共[こうきょう]の交通機関[こうつうきかん]を使[つか]って来[き]てください。",
+     "fr": "Veuillez venir par les transports en commun.",
+     "en": "Please come by public transportation.",
+     "es": "Venga en transporte público, por favor.",
+     "de": "Bitte kommen Sie mit öffentlichen Verkehrsmitteln.",
+     "it": "Venga con i mezzi pubblici.",
+     "ru": "Пожалуйста, приезжайте на общественном транспорте.",
+     "pl": "Proszę przyjechać środkami komunikacji publicznej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.chitsujo",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "秩序",
+   "ruby": "秩序[ちつじょ]",
+   "fr": "ordre (social)",
+   "en": "order (social)",
+   "es": "orden (social)",
+   "de": "(gesellschaftliche) Ordnung",
+   "it": "ordine (sociale)",
+   "ru": "порядок (общественный)",
+   "pl": "porządek (społeczny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "警察は社会の秩序を守っています。",
+     "ruby": "警察[けいさつ]は社会[しゃかい]の秩序[ちつじょ]を守[まも]っています。",
+     "fr": "La police veille à l'ordre public.",
+     "en": "The police maintain public order.",
+     "es": "La policía vela por el orden público.",
+     "de": "Die Polizei wahrt die öffentliche Ordnung.",
+     "it": "La polizia vigila sull'ordine pubblico.",
+     "ru": "Полиция охраняет общественный порядок.",
+     "pl": "Policja dba o porządek publiczny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.hitodebusoku",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "人手不足",
+   "ruby": "人手不足[ひとでぶそく]",
+   "fr": "manque de main-d'œuvre",
+   "en": "labor shortage",
+   "es": "falta de mano de obra",
+   "de": "Personalmangel",
+   "it": "carenza di manodopera",
+   "ru": "нехватка рабочей силы",
+   "pl": "brak rąk do pracy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "人手不足で、店の営業時間が短くなりました。",
+     "ruby": "人手不足[ひとでぶそく]で、店[みせ]の営業時間[えいぎょうじかん]が短[みじか]くなりました。",
+     "fr": "Faute de personnel, le magasin a réduit ses horaires d'ouverture.",
+     "en": "Because of a labor shortage, the shop has shortened its opening hours.",
+     "es": "Por falta de personal, la tienda redujo su horario de apertura.",
+     "de": "Wegen Personalmangels wurden die Öffnungszeiten des Ladens verkürzt.",
+     "it": "Per mancanza di personale, il negozio ha ridotto gli orari di apertura.",
+     "ru": "Из-за нехватки персонала магазин сократил часы работы.",
+     "pl": "Z powodu braku pracowników sklep skrócił godziny otwarcia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.roudousha",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "労働者",
+   "ruby": "労働者[ろうどうしゃ]",
+   "fr": "travailleur, ouvrier",
+   "en": "worker, laborer",
+   "es": "trabajador, obrero",
+   "de": "Arbeiter, Arbeitnehmer",
+   "it": "lavoratore, operaio",
+   "ru": "работник, рабочий",
+   "pl": "pracownik, robotnik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外国人の労働者が年々増えています。",
+     "ruby": "外国人[がいこくじん]の労働者[ろうどうしゃ]が年々[ねんねん]増[ふ]えています。",
+     "fr": "Le nombre de travailleurs étrangers augmente d'année en année.",
+     "en": "The number of foreign workers is increasing year by year.",
+     "es": "El número de trabajadores extranjeros aumenta año tras año.",
+     "de": "Die Zahl ausländischer Arbeitskräfte nimmt von Jahr zu Jahr zu.",
+     "it": "Il numero di lavoratori stranieri aumenta di anno in anno.",
+     "ru": "Число иностранных работников растёт с каждым годом.",
+     "pl": "Liczba zagranicznych pracowników rośnie z roku na rok."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.roudoukumiai",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "労働組合",
+   "ruby": "労働組合[ろうどうくみあい]",
+   "fr": "syndicat",
+   "en": "labor union",
+   "es": "sindicato",
+   "de": "Gewerkschaft",
+   "it": "sindacato",
+   "ru": "профсоюз",
+   "pl": "związek zawodowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "労働組合は会社に給料を上げるよう求めました。",
+     "ruby": "労働組合[ろうどうくみあい]は会社[かいしゃ]に給料[きゅうりょう]を上[あ]げるよう求[もと]めました。",
+     "fr": "Le syndicat a demandé à l'entreprise d'augmenter les salaires.",
+     "en": "The union asked the company to raise salaries.",
+     "es": "El sindicato pidió a la empresa que subiera los salarios.",
+     "de": "Die Gewerkschaft hat vom Unternehmen höhere Gehälter gefordert.",
+     "it": "Il sindacato ha chiesto all'azienda di aumentare gli stipendi.",
+     "ru": "Профсоюз потребовал от компании повысить зарплаты.",
+     "pl": "Związek zawodowy zażądał od firmy podwyżki płac."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.sutoraiki",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "ストライキ",
+   "fr": "grève",
+   "en": "strike",
+   "es": "huelga",
+   "de": "Streik",
+   "it": "sciopero",
+   "ru": "забастовка",
+   "pl": "strajk",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "明日は電車のストライキがあるそうです。",
+     "ruby": "明日[あした]は電車[でんしゃ]のストライキがあるそうです。",
+     "fr": "Il paraît qu'il y a une grève des trains demain.",
+     "en": "I hear there's a train strike tomorrow.",
+     "es": "Parece que mañana hay huelga de trenes.",
+     "de": "Morgen soll es einen Bahnstreik geben.",
+     "it": "Pare che domani ci sia uno sciopero dei treni.",
+     "ru": "Говорят, завтра будет забастовка железнодорожников.",
+     "pl": "Podobno jutro będzie strajk kolejarzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.societe-et-problemes-sociaux.gisei",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "犠牲",
+   "ruby": "犠牲[ぎせい]",
+   "fr": "sacrifice, victime",
+   "en": "sacrifice, victim",
+   "es": "sacrificio, víctima",
+   "de": "Opfer, Aufopferung",
+   "it": "sacrificio, vittima",
+   "ru": "жертва, пожертвование",
+   "pl": "poświęcenie, ofiara",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は家族との時間を犠牲にして働きました。",
+     "ruby": "彼[かれ]は家族[かぞく]との時間[じかん]を犠牲[ぎせい]にして働[はたら]きました。",
+     "fr": "Il a travaillé en sacrifiant le temps passé en famille.",
+     "en": "He worked at the sacrifice of time with his family.",
+     "es": "Trabajó sacrificando el tiempo que pasaba en familia.",
+     "de": "Er hat gearbeitet und dafür die Zeit mit seiner Familie geopfert.",
+     "it": "Ha lavorato sacrificando il tempo trascorso con la famiglia.",
+     "ru": "Он работал, жертвуя временем, которое мог бы провести с семьёй.",
+     "pl": "Pracował kosztem czasu spędzanego z rodziną."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.societe-et-problemes-sociaux.meiwakuokakeru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "迷惑をかける",
+   "ruby": "迷惑[めいわく]をかける",
+   "fr": "causer des ennuis, déranger",
+   "en": "to cause trouble, to inconvenience",
+   "es": "causar molestias, molestar",
+   "de": "Ärger bereiten, zur Last fallen",
+   "it": "causare fastidi, disturbare",
+   "ru": "причинять неудобства, беспокоить",
+   "pl": "sprawiać kłopot, przeszkadzać",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "皆さんに迷惑をかけて、申し訳ありませんでした。",
+     "ruby": "皆[みな]さんに迷惑[めいわく]をかけて、申[もう]し訳[わけ]ありませんでした。",
+     "fr": "Je suis vraiment désolé de vous avoir causé des ennuis à tous.",
+     "en": "I am truly sorry for the trouble I caused you all.",
+     "es": "Lamento mucho haberles causado molestias a todos.",
+     "de": "Es tut mir sehr leid, dass ich euch allen Umstände gemacht habe.",
+     "it": "Mi dispiace molto di aver causato disagi a tutti voi.",
+     "ru": "Искренне прошу прощения за доставленные всем неудобства.",
+     "pl": "Bardzo przepraszam, że wszystkim państwu sprawiłem kłopot."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.societe-et-problemes-sociaux.miteminufuriosuru",
+   "level": "B2",
+   "tags": [
+    "theme:societe-et-problemes-sociaux"
+   ],
+   "text": "見て見ぬふりをする",
+   "ruby": "見[み]て見[み]ぬふりをする",
+   "fr": "fermer les yeux sur, faire semblant de ne pas voir",
+   "en": "to turn a blind eye, to pretend not to see",
+   "es": "hacer la vista gorda, fingir no ver",
+   "de": "wegsehen, die Augen verschließen",
+   "it": "chiudere un occhio, far finta di non vedere",
+   "ru": "закрывать глаза на, делать вид, что не замечаешь",
+   "pl": "przymykać oczy, udawać, że się nie widzi",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "いじめを見て見ぬふりをするのはよくありません。",
+     "ruby": "いじめを見[み]て見[み]ぬふりをするのはよくありません。",
+     "fr": "Ce n'est pas bien de fermer les yeux sur le harcèlement.",
+     "en": "It is not right to turn a blind eye to bullying.",
+     "es": "No está bien hacer la vista gorda ante el acoso.",
+     "de": "Bei Mobbing wegzusehen ist nicht in Ordnung.",
+     "it": "Non è bene far finta di non vedere il bullismo.",
+     "ru": "Закрывать глаза на травлю — нехорошо.",
+     "pl": "Nieładnie jest przymykać oczy na prześladowanie."
+    }
+   ]
+  }
+ ]
 }

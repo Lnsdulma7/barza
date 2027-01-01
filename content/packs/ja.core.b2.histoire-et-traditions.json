@@ -1,1020 +1,1560 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.histoire-et-traditions",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Histoire et traditions",
-      "en": "History and traditions"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:histoire-et-traditions"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.histoire-et-traditions",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Histoire et traditions",
+   "en": "History and traditions"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kodai",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "古代",
-      "ruby": "古代[こだい]",
-      "fr": "Antiquité, époque ancienne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "古代の人々は星を見て季節を知りました。",
-          "ruby": "古代[こだい]の人々[ひとびと]は星[ほし]を見[み]て季節[きせつ]を知[し]りました。",
-          "fr": "Dans l'Antiquité, on connaissait les saisons en observant les étoiles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.chuusei",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "中世",
-      "ruby": "中世[ちゅうせい]",
-      "fr": "Moyen Âge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この町には中世の建物が残っています。",
-          "ruby": "この町[まち]には中世[ちゅうせい]の建物[たてもの]が残[のこ]っています。",
-          "fr": "Des bâtiments du Moyen Âge subsistent dans cette ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kindai",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "近代",
-      "ruby": "近代[きんだい]",
-      "fr": "époque moderne (au Japon, à partir de Meiji)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の近代は明治時代に始まったと言われます。",
-          "ruby": "日本[にほん]の近代[きんだい]は明治時代[めいじじだい]に始[はじ]まったと言[い]われます。",
-          "fr": "On dit que l'époque moderne a commencé au Japon à l'ère Meiji."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.seiki",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "世紀",
-      "ruby": "世紀[せいき]",
-      "fr": "siècle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "このお寺は八世紀に建てられました。",
-          "ruby": "このお寺[てら]は八世紀[はっせいき]に建[た]てられました。",
-          "fr": "Ce temple a été construit au VIIIe siècle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.edojidai",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "江戸時代",
-      "ruby": "江戸時代[えどじだい]",
-      "fr": "époque d'Edo (1603-1868)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "江戸時代の地図を見ながら町を歩きました。",
-          "ruby": "江戸時代[えどじだい]の地図[ちず]を見[み]ながら町[まち]を歩[ある]きました。",
-          "fr": "J'ai marché en ville en suivant une carte de l'époque d'Edo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kigenzen",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "紀元前",
-      "ruby": "紀元前[きげんぜん]",
-      "fr": "avant Jésus-Christ, avant notre ère",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この遺跡は紀元前三百年ごろのものです。",
-          "ruby": "この遺跡[いせき]は紀元前[きげんぜん]三百年[さんびゃくねん]ごろのものです。",
-          "fr": "Ces vestiges datent d'environ 300 avant Jésus-Christ."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.bushi",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "武士",
-      "ruby": "武士[ぶし]",
-      "fr": "samouraï, guerrier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔、この辺りには武士の家が並んでいました。",
-          "ruby": "昔[むかし]、この辺[あた]りには武士[ぶし]の家[いえ]が並[なら]んでいました。",
-          "fr": "Autrefois, des maisons de samouraïs s'alignaient par ici."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shougun",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "将軍",
-      "ruby": "将軍[しょうぐん]",
-      "fr": "shogun, général",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "徳川家康は江戸幕府の最初の将軍です。",
-          "ruby": "徳川家康[とくがわいえやす]は江戸幕府[えどばくふ]の最初[さいしょ]の将軍[しょうぐん]です。",
-          "fr": "Tokugawa Ieyasu est le premier shogun du shogunat d'Edo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kizoku",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "貴族",
-      "ruby": "貴族[きぞく]",
-      "fr": "noble, aristocratie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都の貴族は歌を詠むことを楽しみました。",
-          "ruby": "京都[きょうと]の貴族[きぞく]は歌[うた]を詠[よ]むことを楽[たの]しみました。",
-          "fr": "Les nobles de Kyoto prenaient plaisir à composer des poèmes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.tennou",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "天皇",
-      "ruby": "天皇[てんのう]",
-      "fr": "empereur du Japon",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "二月には天皇誕生日という祝日があります。",
-          "ruby": "二月[にがつ]には天皇[てんのう]誕生日[たんじょうび]という祝日[しゅくじつ]があります。",
-          "fr": "En février, il y a un jour férié pour l'anniversaire de l'empereur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.joou",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "女王",
-      "ruby": "女王[じょおう]",
-      "fr": "reine",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "その国は長い間、女王が治めていました。",
-          "ruby": "その国[くに]は長[なが]い間[あいだ]、女王[じょおう]が治[おさ]めていました。",
-          "fr": "Ce pays a longtemps été gouverné par une reine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.ryoudo",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "領土",
-      "ruby": "領土[りょうど]",
-      "fr": "territoire (d'un État)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "二つの国は領土をめぐって争いました。",
-          "ruby": "二[ふた]つの国[くに]は領土[りょうど]をめぐって争[あらそ]いました。",
-          "fr": "Les deux pays se sont disputé des territoires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shokuminchi",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "植民地",
-      "ruby": "植民地[しょくみんち]",
-      "fr": "colonie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この国は昔、フランスの植民地でした。",
-          "ruby": "この国[くに]は昔[むかし]、フランスの植民地[しょくみんち]でした。",
-          "fr": "Ce pays était autrefois une colonie française."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.dokuritsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "独立する",
-      "ruby": "独立[どくりつ]する",
-      "fr": "devenir indépendant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "多くの国が戦後に独立しました。",
-          "ruby": "多[おお]くの国[くに]が戦後[せんご]に独立[どくりつ]しました。",
-          "fr": "De nombreux pays sont devenus indépendants après la guerre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kakumei",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "革命",
-      "ruby": "革命[かくめい]",
-      "fr": "révolution",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "フランス革命は一七八九年に始まりました。",
-          "ruby": "フランス革命[かくめい]は一七八九年[せんななひゃくはちじゅうきゅうねん]に始[はじ]まりました。",
-          "fr": "La Révolution française a commencé en 1789."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shihaisuru",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "支配する",
-      "ruby": "支配[しはい]する",
-      "fr": "dominer, contrôler (un territoire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "その王は広い土地を支配していました。",
-          "ruby": "その王[おう]は広[ひろ]い土地[とち]を支配[しはい]していました。",
-          "fr": "Ce roi dominait de vastes terres."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.tatakau",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "戦う",
-      "ruby": "戦[たたか]う",
-      "fr": "se battre, combattre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼らは国のために最後まで戦いました。",
-          "ruby": "彼[かれ]らは国[くに]のために最後[さいご]まで戦[たたか]いました。",
-          "fr": "Ils se sont battus pour leur pays jusqu'au bout."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.teki",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "敵",
-      "ruby": "敵[てき]",
-      "fr": "ennemi, adversaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "城の周りの堀は敵を防ぐためのものです。",
-          "ruby": "城[しろ]の周[まわ]りの堀[ほり]は敵[てき]を防[ふせ]ぐためのものです。",
-          "fr": "Les douves autour du château servent à se défendre de l'ennemi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.mikata",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "味方",
-      "ruby": "味方[みかた]",
-      "fr": "allié, partisan",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "何があっても、私はあなたの味方です。",
-          "ruby": "何[なに]があっても、私[わたし]はあなたの味方[みかた]です。",
-          "fr": "Quoi qu'il arrive, je suis de ton côté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.buki",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "武器",
-      "ruby": "武器[ぶき]",
-      "fr": "arme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "博物館には昔の武器が並んでいます。",
-          "ruby": "博物館[はくぶつかん]には昔[むかし]の武器[ぶき]が並[なら]んでいます。",
-          "fr": "Des armes anciennes sont exposées au musée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.heishi",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "兵士",
-      "ruby": "兵士[へいし]",
-      "fr": "soldat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この戦争で若い兵士が大勢亡くなりました。",
-          "ruby": "この戦争[せんそう]で若[わか]い兵士[へいし]が大勢[おおぜい]亡[な]くなりました。",
-          "fr": "De nombreux jeunes soldats sont morts dans cette guerre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.guntai",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "軍隊",
-      "ruby": "軍隊[ぐんたい]",
-      "fr": "armée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祖父は若いころ軍隊にいました。",
-          "ruby": "祖父[そふ]は若[わか]いころ軍隊[ぐんたい]にいました。",
-          "fr": "Mon grand-père était dans l'armée quand il était jeune."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kougekisuru",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "攻撃する",
-      "ruby": "攻撃[こうげき]する",
-      "fr": "attaquer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "敵は夜の間に城を攻撃しました。",
-          "ruby": "敵[てき]は夜[よる]の間[あいだ]に城[しろ]を攻撃[こうげき]しました。",
-          "fr": "L'ennemi a attaqué le château pendant la nuit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shuusen",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "終戦",
-      "ruby": "終戦[しゅうせん]",
-      "fr": "fin de la guerre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "八月十五日は終戦の日です。",
-          "ruby": "八月十五日[はちがつじゅうごにち]は終戦[しゅうせん]の日[ひ]です。",
-          "fr": "Le 15 août est le jour de la fin de la guerre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.iseki",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "遺跡",
-      "ruby": "遺跡[いせき]",
-      "fr": "vestiges, site archéologique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "工事中に古い遺跡が見つかりました。",
-          "ruby": "工事中[こうじちゅう]に古[ふる]い遺跡[いせき]が見[み]つかりました。",
-          "fr": "Des vestiges anciens ont été découverts pendant les travaux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kaseki",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "化石",
-      "ruby": "化石[かせき]",
-      "fr": "fossile",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この山では恐竜の化石が見つかっています。",
-          "ruby": "この山[やま]では恐竜[きょうりゅう]の化石[かせき]が見[み]つかっています。",
-          "fr": "On a trouvé des fossiles de dinosaures dans cette montagne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.bunmei",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "文明",
-      "ruby": "文明[ぶんめい]",
-      "fr": "civilisation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大きな川の近くで文明が生まれました。",
-          "ruby": "大[おお]きな川[かわ]の近[ちか]くで文明[ぶんめい]が生[う]まれました。",
-          "fr": "Les civilisations sont nées près des grands fleuves."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.bunkazai",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "文化財",
-      "ruby": "文化財[ぶんかざい]",
-      "fr": "bien culturel, patrimoine culturel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この橋は町の大切な文化財です。",
-          "ruby": "この橋[はし]は町[まち]の大切[たいせつ]な文化財[ぶんかざい]です。",
-          "fr": "Ce pont est un précieux élément du patrimoine de la ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.kokuhou",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "国宝",
-      "ruby": "国宝[こくほう]",
-      "fr": "trésor national",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "姫路城は国宝に指定されています。",
-          "ruby": "姫路城[ひめじじょう]は国宝[こくほう]に指定[してい]されています。",
-          "fr": "Le château de Himeji est classé trésor national."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.bukkyou",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "仏教",
-      "ruby": "仏教[ぶっきょう]",
-      "fr": "bouddhisme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "仏教は六世紀に日本に伝わりました。",
-          "ruby": "仏教[ぶっきょう]は六世紀[ろくせいき]に日本[にほん]に伝[つた]わりました。",
-          "fr": "Le bouddhisme est arrivé au Japon au VIe siècle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.butsuzou",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "仏像",
-      "ruby": "仏像[ぶつぞう]",
-      "fr": "statue de Bouddha",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "奈良で大きな仏像を見ました。",
-          "ruby": "奈良[なら]で大[おお]きな仏像[ぶつぞう]を見[み]ました。",
-          "fr": "J'ai vu une grande statue de Bouddha à Nara."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shuukyou",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "宗教",
-      "ruby": "宗教[しゅうきょう]",
-      "fr": "religion",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "世界にはさまざまな宗教があります。",
-          "ruby": "世界[せかい]にはさまざまな宗教[しゅうきょう]があります。",
-          "fr": "Il existe toutes sortes de religions dans le monde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.gishiki",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "儀式",
-      "ruby": "儀式[ぎしき]",
-      "fr": "cérémonie, rite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "神社で伝統的な儀式が行われました。",
-          "ruby": "神社[じんじゃ]で伝統的[でんとうてき]な儀式[ぎしき]が行[おこな]われました。",
-          "fr": "Une cérémonie traditionnelle a eu lieu au sanctuaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.ogamu",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "拝む",
-      "ruby": "拝[おが]む",
-      "fr": "prier (devant une divinité), se recueillir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "祖母は毎朝、仏様を拝みます。",
-          "ruby": "祖母[そぼ]は毎朝[まいあさ]、仏様[ほとけさま]を拝[おが]みます。",
-          "fr": "Ma grand-mère prie chaque matin devant l'autel bouddhique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.senzo",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "先祖",
-      "ruby": "先祖[せんぞ]",
-      "fr": "ancêtre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お盆には先祖のお墓にお参りします。",
-          "ruby": "お盆[ぼん]には先祖[せんぞ]のお墓[はか]にお参[まい]りします。",
-          "fr": "Pour la fête d'Obon, on va se recueillir sur la tombe des ancêtres."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shison",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "子孫",
-      "ruby": "子孫[しそん]",
-      "fr": "descendant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は有名な武士の子孫だそうです。",
-          "ruby": "彼[かれ]は有名[ゆうめい]な武士[ぶし]の子孫[しそん]だそうです。",
-          "fr": "Il paraît qu'il descend d'un samouraï célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.densetsu",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "伝説",
-      "ruby": "伝説[でんせつ]",
-      "fr": "légende",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この湖には竜の伝説があります。",
-          "ruby": "この湖[みずうみ]には竜[りゅう]の伝説[でんせつ]があります。",
-          "fr": "Il existe une légende de dragon à propos de ce lac."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shinwa",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "神話",
-      "ruby": "神話[しんわ]",
-      "fr": "mythe, mythologie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の神話にはたくさんの神様が出てきます。",
-          "ruby": "日本[にほん]の神話[しんわ]にはたくさんの神様[かみさま]が出[で]てきます。",
-          "fr": "De nombreux dieux apparaissent dans la mythologie japonaise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.uketsugu",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "受け継ぐ",
-      "ruby": "受[う]け継[つ]ぐ",
-      "fr": "hériter de, perpétuer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼女は三代続く店を受け継ぎました。",
-          "ruby": "彼女[かのじょ]は三代[さんだい]続[つづ]く店[みせ]を受[う]け継[つ]ぎました。",
-          "fr": "Elle a repris une boutique tenue depuis trois générations."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.koten",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "古典",
-      "ruby": "古典[こてん]",
-      "fr": "classique (littérature)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "高校で日本の古典を勉強しました。",
-          "ruby": "高校[こうこう]で日本[にほん]の古典[こてん]を勉強[べんきょう]しました。",
-          "fr": "J'ai étudié les classiques japonais au lycée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.minzoku",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "民族",
-      "ruby": "民族[みんぞく]",
-      "fr": "ethnie, peuple",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この国にはさまざまな民族が暮らしています。",
-          "ruby": "この国[くに]にはさまざまな民族[みんぞく]が暮[く]らしています。",
-          "fr": "Divers peuples vivent dans ce pays."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.shokunin",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "職人",
-      "ruby": "職人[しょくにん]",
-      "fr": "artisan",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この包丁は職人が一本ずつ作っています。",
-          "ruby": "この包丁[ほうちょう]は職人[しょくにん]が一本[いっぽん]ずつ作[つく]っています。",
-          "fr": "Ces couteaux sont fabriqués un à un par des artisans."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.yurai",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "由来",
-      "ruby": "由来[ゆらい]",
-      "fr": "origine (d'un nom, d'une coutume)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この町の名前の由来を知っていますか。",
-          "ruby": "この町[まち]の名前[なまえ]の由来[ゆらい]を知[し]っていますか。",
-          "fr": "Connaissez-vous l'origine du nom de cette ville ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.mibun",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "身分",
-      "ruby": "身分[みぶん]",
-      "fr": "statut social, rang",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "昔は身分によって着る物が決まっていました。",
-          "ruby": "昔[むかし]は身分[みぶん]によって着[き]る物[もの]が決[き]まっていました。",
-          "fr": "Autrefois, les vêtements étaient déterminés par le rang social."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.histoire-et-traditions.bakufu",
-      "level": "B2",
-      "tags": [
-        "theme:histoire-et-traditions"
-      ],
-      "text": "幕府",
-      "ruby": "幕府[ばくふ]",
-      "fr": "shogunat, gouvernement militaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "江戸幕府は二百年以上続きました。",
-          "ruby": "江戸幕府[えどばくふ]は二百年[にひゃくねん]以上[いじょう]続[つづ]きました。",
-          "fr": "Le shogunat d'Edo a duré plus de deux cents ans."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:histoire-et-traditions"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kodai",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "古代",
+   "ruby": "古代[こだい]",
+   "fr": "Antiquité, époque ancienne",
+   "en": "antiquity, ancient times",
+   "es": "Antigüedad, época antigua",
+   "de": "Altertum, Antike",
+   "it": "Antichità, epoca antica",
+   "ru": "Древность, древние времена",
+   "pl": "starożytność, epoka starożytna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "古代の人々は星を見て季節を知りました。",
+     "ruby": "古代[こだい]の人々[ひとびと]は星[ほし]を見[み]て季節[きせつ]を知[し]りました。",
+     "fr": "Dans l'Antiquité, on connaissait les saisons en observant les étoiles.",
+     "en": "In antiquity, people knew the seasons by watching the stars.",
+     "es": "En la Antigüedad, se conocían las estaciones observando las estrellas.",
+     "de": "In der Antike erkannte man die Jahreszeiten an den Sternen.",
+     "it": "Nell'Antichità le stagioni si riconoscevano osservando le stelle.",
+     "ru": "В древности люди узнавали о смене времён года, наблюдая за звёздами.",
+     "pl": "W starożytności ludzie poznawali pory roku, obserwując gwiazdy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.chuusei",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "中世",
+   "ruby": "中世[ちゅうせい]",
+   "fr": "Moyen Âge",
+   "en": "Middle Ages",
+   "es": "Edad Media",
+   "de": "Mittelalter",
+   "it": "Medioevo",
+   "ru": "Средневековье",
+   "pl": "średniowiecze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この町には中世の建物が残っています。",
+     "ruby": "この町[まち]には中世[ちゅうせい]の建物[たてもの]が残[のこ]っています。",
+     "fr": "Des bâtiments du Moyen Âge subsistent dans cette ville.",
+     "en": "Buildings from the Middle Ages remain in this town.",
+     "es": "En esta ciudad se conservan edificios de la Edad Media.",
+     "de": "In dieser Stadt sind noch Gebäude aus dem Mittelalter erhalten.",
+     "it": "In questa città sopravvivono edifici del Medioevo.",
+     "ru": "В этом городе сохранились средневековые здания.",
+     "pl": "W tym mieście zachowały się średniowieczne budynki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kindai",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "近代",
+   "ruby": "近代[きんだい]",
+   "fr": "époque moderne (au Japon, à partir de Meiji)",
+   "en": "modern era (in Japan, from Meiji)",
+   "es": "época moderna (en Japón, a partir de Meiji)",
+   "de": "Neuzeit (in Japan ab der Meiji-Zeit)",
+   "it": "epoca moderna (in Giappone, dal periodo Meiji)",
+   "ru": "Новое время (в Японии — начиная с эпохи Мэйдзи)",
+   "pl": "epoka nowożytna (w Japonii od ery Meiji)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の近代は明治時代に始まったと言われます。",
+     "ruby": "日本[にほん]の近代[きんだい]は明治時代[めいじじだい]に始[はじ]まったと言[い]われます。",
+     "fr": "On dit que l'époque moderne a commencé au Japon à l'ère Meiji.",
+     "en": "The modern era in Japan is said to have begun in the Meiji period.",
+     "es": "Se dice que la época moderna comenzó en Japón en la era Meiji.",
+     "de": "Man sagt, die Neuzeit habe in Japan in der Meiji-Zeit begonnen.",
+     "it": "Si dice che in Giappone l'epoca moderna sia iniziata nel periodo Meiji.",
+     "ru": "Говорят, что Новое время в Японии началось в эпоху Мэйдзи.",
+     "pl": "Mówi się, że w Japonii epoka nowożytna zaczęła się w erze Meiji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.seiki",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "世紀",
+   "ruby": "世紀[せいき]",
+   "fr": "siècle",
+   "en": "century",
+   "es": "siglo",
+   "de": "Jahrhundert",
+   "it": "secolo",
+   "ru": "век",
+   "pl": "wiek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "このお寺は八世紀に建てられました。",
+     "ruby": "このお寺[てら]は八世紀[はっせいき]に建[た]てられました。",
+     "fr": "Ce temple a été construit au VIIIe siècle.",
+     "en": "This temple was built in the 8th century.",
+     "es": "Este templo fue construido en el siglo VIII.",
+     "de": "Dieser Tempel wurde im 8. Jahrhundert erbaut.",
+     "it": "Questo tempio è stato costruito nell'VIII secolo.",
+     "ru": "Этот храм был построен в VIII веке.",
+     "pl": "Ta świątynia została zbudowana w VIII wieku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.edojidai",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "江戸時代",
+   "ruby": "江戸時代[えどじだい]",
+   "fr": "époque d'Edo (1603-1868)",
+   "en": "Edo period (1603-1868)",
+   "es": "época de Edo (1603-1868)",
+   "de": "Edo-Zeit (1603–1868)",
+   "it": "periodo Edo (1603-1868)",
+   "ru": "эпоха Эдо (1603—1868)",
+   "pl": "okres Edo (1603–1868)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "江戸時代の地図を見ながら町を歩きました。",
+     "ruby": "江戸時代[えどじだい]の地図[ちず]を見[み]ながら町[まち]を歩[ある]きました。",
+     "fr": "J'ai marché en ville en suivant une carte de l'époque d'Edo.",
+     "en": "I walked around town following a map from the Edo period.",
+     "es": "Caminé por la ciudad siguiendo un mapa de la época de Edo.",
+     "de": "Ich bin mit einer Karte aus der Edo-Zeit durch die Stadt gelaufen.",
+     "it": "Ho camminato per la città guardando una mappa del periodo Edo.",
+     "ru": "Я гулял по городу, глядя на карту эпохи Эдо.",
+     "pl": "Spacerowałem po mieście, patrząc na mapę z okresu Edo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kigenzen",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "紀元前",
+   "ruby": "紀元前[きげんぜん]",
+   "fr": "avant Jésus-Christ, avant notre ère",
+   "en": "BC, before the Common Era",
+   "es": "antes de Cristo, antes de nuestra era",
+   "de": "vor Christus, vor unserer Zeitrechnung",
+   "it": "avanti Cristo, prima della nostra era",
+   "ru": "до нашей эры, до Рождества Христова",
+   "pl": "przed Chrystusem, przed naszą erą",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この遺跡は紀元前三百年ごろのものです。",
+     "ruby": "この遺跡[いせき]は紀元前[きげんぜん]三百年[さんびゃくねん]ごろのものです。",
+     "fr": "Ces vestiges datent d'environ 300 avant Jésus-Christ.",
+     "en": "These ruins date from around 300 BC.",
+     "es": "Estos vestigios datan de alrededor del año 300 antes de Cristo.",
+     "de": "Diese Ruinen stammen aus der Zeit um 300 vor Christus.",
+     "it": "Queste rovine risalgono a circa il 300 a.C.",
+     "ru": "Эти руины относятся примерно к 300 году до нашей эры.",
+     "pl": "Te ruiny pochodzą z około 300 roku przed naszą erą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.bushi",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "武士",
+   "ruby": "武士[ぶし]",
+   "fr": "samouraï, guerrier",
+   "en": "samurai, warrior",
+   "es": "samurái, guerrero",
+   "de": "Samurai, Krieger",
+   "it": "samurai, guerriero",
+   "ru": "самурай, воин",
+   "pl": "samuraj, wojownik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔、この辺りには武士の家が並んでいました。",
+     "ruby": "昔[むかし]、この辺[あた]りには武士[ぶし]の家[いえ]が並[なら]んでいました。",
+     "fr": "Autrefois, des maisons de samouraïs s'alignaient par ici.",
+     "en": "Long ago, samurai houses lined this area.",
+     "es": "Antiguamente, había casas de samuráis alineadas por aquí.",
+     "de": "Früher standen hier Samurai-Häuser in einer Reihe.",
+     "it": "Un tempo, da queste parti sorgevano in fila case di samurai.",
+     "ru": "Когда-то здесь стояли дома самураев.",
+     "pl": "Dawniej w tej okolicy stały rzędem domy samurajów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shougun",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "将軍",
+   "ruby": "将軍[しょうぐん]",
+   "fr": "shogun, général",
+   "en": "shogun, general",
+   "es": "shogun, general",
+   "de": "Shogun, General",
+   "it": "shogun, generale",
+   "ru": "сёгун, полководец",
+   "pl": "siogun, wódz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "徳川家康は江戸幕府の最初の将軍です。",
+     "ruby": "徳川家康[とくがわいえやす]は江戸幕府[えどばくふ]の最初[さいしょ]の将軍[しょうぐん]です。",
+     "fr": "Tokugawa Ieyasu est le premier shogun du shogunat d'Edo.",
+     "en": "Tokugawa Ieyasu was the first shogun of the Edo shogunate.",
+     "es": "Tokugawa Ieyasu es el primer shogun del shogunato de Edo.",
+     "de": "Tokugawa Ieyasu ist der erste Shogun des Edo-Shogunats.",
+     "it": "Tokugawa Ieyasu è il primo shogun dello shogunato di Edo.",
+     "ru": "Токугава Иэясу — первый сёгун сёгуната Эдо.",
+     "pl": "Tokugawa Ieyasu jest pierwszym siogunem siogunatu Edo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kizoku",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "貴族",
+   "ruby": "貴族[きぞく]",
+   "fr": "noble, aristocratie",
+   "en": "noble, aristocracy",
+   "es": "noble, aristocracia",
+   "de": "Adliger, Adel",
+   "it": "nobile, aristocrazia",
+   "ru": "дворянин, аристократия",
+   "pl": "szlachcic, arystokracja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都の貴族は歌を詠むことを楽しみました。",
+     "ruby": "京都[きょうと]の貴族[きぞく]は歌[うた]を詠[よ]むことを楽[たの]しみました。",
+     "fr": "Les nobles de Kyoto prenaient plaisir à composer des poèmes.",
+     "en": "The nobles of Kyoto enjoyed composing poems.",
+     "es": "Los nobles de Kioto disfrutaban componiendo poemas.",
+     "de": "Die Adligen in Kyoto vergnügten sich mit dem Dichten von Gedichten.",
+     "it": "I nobili di Kyoto amavano comporre poesie.",
+     "ru": "Киотские аристократы любили сочинять стихи.",
+     "pl": "Szlachta z Kioto lubiła układać wiersze."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.tennou",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "天皇",
+   "ruby": "天皇[てんのう]",
+   "fr": "empereur du Japon",
+   "en": "emperor of Japan",
+   "es": "emperador de Japón",
+   "de": "Kaiser von Japan",
+   "it": "imperatore del Giappone",
+   "ru": "император Японии",
+   "pl": "cesarz Japonii",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "二月には天皇誕生日という祝日があります。",
+     "ruby": "二月[にがつ]には天皇[てんのう]誕生日[たんじょうび]という祝日[しゅくじつ]があります。",
+     "fr": "En février, il y a un jour férié pour l'anniversaire de l'empereur.",
+     "en": "In February, there is a public holiday for the Emperor's birthday.",
+     "es": "En febrero hay un día festivo por el cumpleaños del emperador.",
+     "de": "Im Februar gibt es einen Feiertag, den Geburtstag des Kaisers.",
+     "it": "A febbraio c'è un giorno festivo per il compleanno dell'imperatore.",
+     "ru": "В феврале есть праздничный день — день рождения императора.",
+     "pl": "W lutym jest święto państwowe z okazji urodzin cesarza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.joou",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "女王",
+   "ruby": "女王[じょおう]",
+   "fr": "reine",
+   "en": "queen",
+   "es": "reina",
+   "de": "Königin",
+   "it": "regina",
+   "ru": "королева",
+   "pl": "królowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "その国は長い間、女王が治めていました。",
+     "ruby": "その国[くに]は長[なが]い間[あいだ]、女王[じょおう]が治[おさ]めていました。",
+     "fr": "Ce pays a longtemps été gouverné par une reine.",
+     "en": "That country was ruled by a queen for a long time.",
+     "es": "Este país fue gobernado durante mucho tiempo por una reina.",
+     "de": "Dieses Land wurde lange von einer Königin regiert.",
+     "it": "Questo paese è stato governato a lungo da una regina.",
+     "ru": "Эта страна долгое время находилась под властью королевы.",
+     "pl": "Ten kraj przez długi czas rządziła królowa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.ryoudo",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "領土",
+   "ruby": "領土[りょうど]",
+   "fr": "territoire (d'un État)",
+   "en": "territory (of a state)",
+   "es": "territorio (de un Estado)",
+   "de": "Hoheitsgebiet, Territorium (eines Staates)",
+   "it": "territorio (di uno Stato)",
+   "ru": "территория (государства)",
+   "pl": "terytorium (państwa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "二つの国は領土をめぐって争いました。",
+     "ruby": "二[ふた]つの国[くに]は領土[りょうど]をめぐって争[あらそ]いました。",
+     "fr": "Les deux pays se sont disputé des territoires.",
+     "en": "The two countries fought over territory.",
+     "es": "Los dos países se disputaron territorios.",
+     "de": "Die beiden Länder stritten um Gebiete.",
+     "it": "I due paesi si sono contesi dei territori.",
+     "ru": "Две страны спорили из-за территорий.",
+     "pl": "Oba kraje spierały się o terytoria."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shokuminchi",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "植民地",
+   "ruby": "植民地[しょくみんち]",
+   "fr": "colonie",
+   "en": "colony",
+   "es": "colonia",
+   "de": "Kolonie",
+   "it": "colonia",
+   "ru": "колония",
+   "pl": "kolonia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この国は昔、フランスの植民地でした。",
+     "ruby": "この国[くに]は昔[むかし]、フランスの植民地[しょくみんち]でした。",
+     "fr": "Ce pays était autrefois une colonie française.",
+     "en": "This country was once a French colony.",
+     "es": "Este país fue antiguamente una colonia francesa.",
+     "de": "Dieses Land war früher eine französische Kolonie.",
+     "it": "Un tempo questo paese era una colonia francese.",
+     "ru": "Эта страна когда-то была французской колонией.",
+     "pl": "Ten kraj był dawniej kolonią francuską."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.dokuritsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "独立する",
+   "ruby": "独立[どくりつ]する",
+   "fr": "devenir indépendant",
+   "en": "to become independent",
+   "es": "independizarse",
+   "de": "unabhängig werden",
+   "it": "diventare indipendente",
+   "ru": "обрести независимость",
+   "pl": "stać się niepodległym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "多くの国が戦後に独立しました。",
+     "ruby": "多[おお]くの国[くに]が戦後[せんご]に独立[どくりつ]しました。",
+     "fr": "De nombreux pays sont devenus indépendants après la guerre.",
+     "en": "Many countries became independent after the war.",
+     "es": "Muchos países se independizaron después de la guerra.",
+     "de": "Viele Länder wurden nach dem Krieg unabhängig.",
+     "it": "Molti paesi sono diventati indipendenti dopo la guerra.",
+     "ru": "Многие страны обрели независимость после войны.",
+     "pl": "Wiele krajów uzyskało niepodległość po wojnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kakumei",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "革命",
+   "ruby": "革命[かくめい]",
+   "fr": "révolution",
+   "en": "revolution",
+   "es": "revolución",
+   "de": "Revolution",
+   "it": "rivoluzione",
+   "ru": "революция",
+   "pl": "rewolucja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "フランス革命は一七八九年に始まりました。",
+     "ruby": "フランス革命[かくめい]は一七八九年[せんななひゃくはちじゅうきゅうねん]に始[はじ]まりました。",
+     "fr": "La Révolution française a commencé en 1789.",
+     "en": "The French Revolution began in 1789.",
+     "es": "La Revolución francesa comenzó en 1789.",
+     "de": "Die Französische Revolution begann 1789.",
+     "it": "La Rivoluzione francese è iniziata nel 1789.",
+     "ru": "Французская революция началась в 1789 году.",
+     "pl": "Rewolucja francuska rozpoczęła się w 1789 roku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shihaisuru",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "支配する",
+   "ruby": "支配[しはい]する",
+   "fr": "dominer, contrôler (un territoire)",
+   "en": "to rule, to control (a territory)",
+   "es": "dominar, controlar (un territorio)",
+   "de": "beherrschen, kontrollieren (ein Gebiet)",
+   "it": "dominare, controllare (un territorio)",
+   "ru": "господствовать, контролировать (территорию)",
+   "pl": "panować, kontrolować (terytorium)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "その王は広い土地を支配していました。",
+     "ruby": "その王[おう]は広[ひろ]い土地[とち]を支配[しはい]していました。",
+     "fr": "Ce roi dominait de vastes terres.",
+     "en": "That king ruled vast lands.",
+     "es": "Ese rey dominaba vastas tierras.",
+     "de": "Dieser König beherrschte weite Ländereien.",
+     "it": "Quel re dominava vaste terre.",
+     "ru": "Этот король властвовал над обширными землями.",
+     "pl": "Ten król panował nad rozległymi ziemiami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.tatakau",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "戦う",
+   "ruby": "戦[たたか]う",
+   "fr": "se battre, combattre",
+   "en": "to fight, to battle",
+   "es": "luchar, combatir",
+   "de": "kämpfen",
+   "it": "combattere, lottare",
+   "ru": "сражаться, воевать",
+   "pl": "walczyć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼らは国のために最後まで戦いました。",
+     "ruby": "彼[かれ]らは国[くに]のために最後[さいご]まで戦[たたか]いました。",
+     "fr": "Ils se sont battus pour leur pays jusqu'au bout.",
+     "en": "They fought for their country to the very end.",
+     "es": "Lucharon por su país hasta el final.",
+     "de": "Sie haben bis zum Schluss für ihr Land gekämpft.",
+     "it": "Hanno combattuto per il loro paese fino alla fine.",
+     "ru": "Они сражались за свою страну до конца.",
+     "pl": "Walczyli za swój kraj do samego końca."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.teki",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "敵",
+   "ruby": "敵[てき]",
+   "fr": "ennemi, adversaire",
+   "en": "enemy, opponent",
+   "es": "enemigo, adversario",
+   "de": "Feind, Gegner",
+   "it": "nemico, avversario",
+   "ru": "враг, противник",
+   "pl": "wróg, przeciwnik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "城の周りの堀は敵を防ぐためのものです。",
+     "ruby": "城[しろ]の周[まわ]りの堀[ほり]は敵[てき]を防[ふせ]ぐためのものです。",
+     "fr": "Les douves autour du château servent à se défendre de l'ennemi.",
+     "en": "The moat around the castle serves to defend against the enemy.",
+     "es": "El foso alrededor del castillo sirve para defenderse del enemigo.",
+     "de": "Die Gräben um die Burg dienen dazu, den Feind abzuwehren.",
+     "it": "Il fossato attorno al castello serve a difendersi dal nemico.",
+     "ru": "Ров вокруг замка служит защитой от врага.",
+     "pl": "Fosa wokół zamku służy do obrony przed wrogiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.mikata",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "味方",
+   "ruby": "味方[みかた]",
+   "fr": "allié, partisan",
+   "en": "ally, supporter",
+   "es": "aliado, partidario",
+   "de": "Verbündeter, Anhänger",
+   "it": "alleato, sostenitore",
+   "ru": "союзник, сторонник",
+   "pl": "sojusznik, zwolennik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "何があっても、私はあなたの味方です。",
+     "ruby": "何[なに]があっても、私[わたし]はあなたの味方[みかた]です。",
+     "fr": "Quoi qu'il arrive, je suis de ton côté.",
+     "en": "No matter what happens, I'm on your side.",
+     "es": "Pase lo que pase, estoy de tu lado.",
+     "de": "Was auch passiert, ich stehe auf deiner Seite.",
+     "it": "Qualunque cosa accada, io sono dalla tua parte.",
+     "ru": "Что бы ни случилось, я на твоей стороне.",
+     "pl": "Cokolwiek się stanie, jestem po twojej stronie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.buki",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "武器",
+   "ruby": "武器[ぶき]",
+   "fr": "arme",
+   "en": "weapon",
+   "es": "arma",
+   "de": "Waffe",
+   "it": "arma",
+   "ru": "оружие",
+   "pl": "broń",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "博物館には昔の武器が並んでいます。",
+     "ruby": "博物館[はくぶつかん]には昔[むかし]の武器[ぶき]が並[なら]んでいます。",
+     "fr": "Des armes anciennes sont exposées au musée.",
+     "en": "Ancient weapons are displayed in the museum.",
+     "es": "En el museo se exponen armas antiguas.",
+     "de": "Im Museum sind alte Waffen ausgestellt.",
+     "it": "Al museo sono esposte armi antiche.",
+     "ru": "В музее выставлено старинное оружие.",
+     "pl": "W muzeum są wystawione dawne rodzaje broni."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.heishi",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "兵士",
+   "ruby": "兵士[へいし]",
+   "fr": "soldat",
+   "en": "soldier",
+   "es": "soldado",
+   "de": "Soldat",
+   "it": "soldato",
+   "ru": "солдат",
+   "pl": "żołnierz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この戦争で若い兵士が大勢亡くなりました。",
+     "ruby": "この戦争[せんそう]で若[わか]い兵士[へいし]が大勢[おおぜい]亡[な]くなりました。",
+     "fr": "De nombreux jeunes soldats sont morts dans cette guerre.",
+     "en": "Many young soldiers died in this war.",
+     "es": "Muchos jóvenes soldados murieron en esta guerra.",
+     "de": "In diesem Krieg sind viele junge Soldaten gestorben.",
+     "it": "In questa guerra sono morti molti giovani soldati.",
+     "ru": "В этой войне погибло множество молодых солдат.",
+     "pl": "W tej wojnie zginęło wielu młodych żołnierzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.guntai",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "軍隊",
+   "ruby": "軍隊[ぐんたい]",
+   "fr": "armée",
+   "en": "army",
+   "es": "ejército",
+   "de": "Armee",
+   "it": "esercito",
+   "ru": "армия",
+   "pl": "armia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祖父は若いころ軍隊にいました。",
+     "ruby": "祖父[そふ]は若[わか]いころ軍隊[ぐんたい]にいました。",
+     "fr": "Mon grand-père était dans l'armée quand il était jeune.",
+     "en": "My grandfather was in the army when he was young.",
+     "es": "Mi abuelo estuvo en el ejército cuando era joven.",
+     "de": "Mein Großvater war in seiner Jugend bei der Armee.",
+     "it": "Mio nonno da giovane era nell'esercito.",
+     "ru": "Мой дедушка в молодости служил в армии.",
+     "pl": "Mój dziadek w młodości służył w armii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kougekisuru",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "攻撃する",
+   "ruby": "攻撃[こうげき]する",
+   "fr": "attaquer",
+   "en": "to attack",
+   "es": "atacar",
+   "de": "angreifen",
+   "it": "attaccare",
+   "ru": "атаковать",
+   "pl": "atakować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "敵は夜の間に城を攻撃しました。",
+     "ruby": "敵[てき]は夜[よる]の間[あいだ]に城[しろ]を攻撃[こうげき]しました。",
+     "fr": "L'ennemi a attaqué le château pendant la nuit.",
+     "en": "The enemy attacked the castle during the night.",
+     "es": "El enemigo atacó el castillo durante la noche.",
+     "de": "Der Feind hat die Burg in der Nacht angegriffen.",
+     "it": "Il nemico ha attaccato il castello durante la notte.",
+     "ru": "Враг атаковал замок ночью.",
+     "pl": "Wróg zaatakował zamek w nocy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shuusen",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "終戦",
+   "ruby": "終戦[しゅうせん]",
+   "fr": "fin de la guerre",
+   "en": "end of the war",
+   "es": "fin de la guerra",
+   "de": "Kriegsende",
+   "it": "fine della guerra",
+   "ru": "конец войны",
+   "pl": "koniec wojny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "八月十五日は終戦の日です。",
+     "ruby": "八月十五日[はちがつじゅうごにち]は終戦[しゅうせん]の日[ひ]です。",
+     "fr": "Le 15 août est le jour de la fin de la guerre.",
+     "en": "August 15 is the day marking the end of the war.",
+     "es": "El 15 de agosto es el día del fin de la guerra.",
+     "de": "Der 15. August ist der Tag des Kriegsendes.",
+     "it": "Il 15 agosto è il giorno della fine della guerra.",
+     "ru": "15 августа — день окончания войны.",
+     "pl": "15 sierpnia to dzień zakończenia wojny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.iseki",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "遺跡",
+   "ruby": "遺跡[いせき]",
+   "fr": "vestiges, site archéologique",
+   "en": "ruins, archaeological site",
+   "es": "vestigios, yacimiento arqueológico",
+   "de": "Ruinen, archäologische Stätte",
+   "it": "rovine, sito archeologico",
+   "ru": "руины, археологический памятник",
+   "pl": "ruiny, stanowisko archeologiczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "工事中に古い遺跡が見つかりました。",
+     "ruby": "工事中[こうじちゅう]に古[ふる]い遺跡[いせき]が見[み]つかりました。",
+     "fr": "Des vestiges anciens ont été découverts pendant les travaux.",
+     "en": "Ancient ruins were discovered during construction.",
+     "es": "Durante las obras se descubrieron vestigios antiguos.",
+     "de": "Bei den Bauarbeiten wurden alte Ruinen entdeckt.",
+     "it": "Durante i lavori sono state scoperte rovine antiche.",
+     "ru": "Во время строительных работ обнаружили древние руины.",
+     "pl": "Podczas prac budowlanych odkryto dawne ruiny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kaseki",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "化石",
+   "ruby": "化石[かせき]",
+   "fr": "fossile",
+   "en": "fossil",
+   "es": "fósil",
+   "de": "Fossil",
+   "it": "fossile",
+   "ru": "окаменелость",
+   "pl": "skamielina",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この山では恐竜の化石が見つかっています。",
+     "ruby": "この山[やま]では恐竜[きょうりゅう]の化石[かせき]が見[み]つかっています。",
+     "fr": "On a trouvé des fossiles de dinosaures dans cette montagne.",
+     "en": "Dinosaur fossils have been found in this mountain.",
+     "es": "En esta montaña se han encontrado fósiles de dinosaurios.",
+     "de": "In diesem Berg hat man Dinosaurierfossilien gefunden.",
+     "it": "In questa montagna sono stati trovati fossili di dinosauri.",
+     "ru": "В этих горах находят окаменелости динозавров.",
+     "pl": "W tej górze znaleziono skamieliny dinozaurów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.bunmei",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "文明",
+   "ruby": "文明[ぶんめい]",
+   "fr": "civilisation",
+   "en": "civilization",
+   "es": "civilización",
+   "de": "Zivilisation, Hochkultur",
+   "it": "civiltà",
+   "ru": "цивилизация",
+   "pl": "cywilizacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大きな川の近くで文明が生まれました。",
+     "ruby": "大[おお]きな川[かわ]の近[ちか]くで文明[ぶんめい]が生[う]まれました。",
+     "fr": "Les civilisations sont nées près des grands fleuves.",
+     "en": "Civilizations arose near great rivers.",
+     "es": "Las civilizaciones nacieron cerca de los grandes ríos.",
+     "de": "Hochkulturen entstanden in der Nähe großer Flüsse.",
+     "it": "Le civiltà sono nate vicino ai grandi fiumi.",
+     "ru": "Цивилизации возникли вблизи великих рек.",
+     "pl": "Cywilizacje narodziły się w pobliżu wielkich rzek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.bunkazai",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "文化財",
+   "ruby": "文化財[ぶんかざい]",
+   "fr": "bien culturel, patrimoine culturel",
+   "en": "cultural property, cultural heritage",
+   "es": "bien cultural, patrimonio cultural",
+   "de": "Kulturgut, Kulturerbe",
+   "it": "bene culturale, patrimonio culturale",
+   "ru": "культурное достояние, объект культурного наследия",
+   "pl": "dobro kultury, dziedzictwo kulturowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この橋は町の大切な文化財です。",
+     "ruby": "この橋[はし]は町[まち]の大切[たいせつ]な文化財[ぶんかざい]です。",
+     "fr": "Ce pont est un précieux élément du patrimoine de la ville.",
+     "en": "This bridge is a precious piece of the town's heritage.",
+     "es": "Este puente es un valioso elemento del patrimonio de la ciudad.",
+     "de": "Diese Brücke ist ein wertvolles Kulturgut der Stadt.",
+     "it": "Questo ponte è un prezioso bene culturale della città.",
+     "ru": "Этот мост — ценный объект культурного наследия города.",
+     "pl": "Ten most to cenny zabytek miasta."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.kokuhou",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "国宝",
+   "ruby": "国宝[こくほう]",
+   "fr": "trésor national",
+   "en": "national treasure",
+   "es": "tesoro nacional",
+   "de": "Nationalschatz",
+   "it": "tesoro nazionale",
+   "ru": "национальное сокровище",
+   "pl": "skarb narodowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姫路城は国宝に指定されています。",
+     "ruby": "姫路城[ひめじじょう]は国宝[こくほう]に指定[してい]されています。",
+     "fr": "Le château de Himeji est classé trésor national.",
+     "en": "Himeji Castle is designated a national treasure.",
+     "es": "El castillo de Himeji está clasificado como tesoro nacional.",
+     "de": "Die Burg Himeji ist als Nationalschatz eingestuft.",
+     "it": "Il castello di Himeji è classificato tesoro nazionale.",
+     "ru": "Замок Химэдзи признан национальным сокровищем.",
+     "pl": "Zamek Himeji został uznany za skarb narodowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.bukkyou",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "仏教",
+   "ruby": "仏教[ぶっきょう]",
+   "fr": "bouddhisme",
+   "en": "Buddhism",
+   "es": "budismo",
+   "de": "Buddhismus",
+   "it": "buddismo",
+   "ru": "буддизм",
+   "pl": "buddyzm",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "仏教は六世紀に日本に伝わりました。",
+     "ruby": "仏教[ぶっきょう]は六世紀[ろくせいき]に日本[にほん]に伝[つた]わりました。",
+     "fr": "Le bouddhisme est arrivé au Japon au VIe siècle.",
+     "en": "Buddhism reached Japan in the 6th century.",
+     "es": "El budismo llegó a Japón en el siglo VI.",
+     "de": "Der Buddhismus gelangte im 6. Jahrhundert nach Japan.",
+     "it": "Il buddismo è arrivato in Giappone nel VI secolo.",
+     "ru": "Буддизм пришёл в Японию в VI веке.",
+     "pl": "Buddyzm dotarł do Japonii w VI wieku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.butsuzou",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "仏像",
+   "ruby": "仏像[ぶつぞう]",
+   "fr": "statue de Bouddha",
+   "en": "Buddha statue",
+   "es": "estatua de Buda",
+   "de": "Buddha-Statue",
+   "it": "statua di Buddha",
+   "ru": "статуя Будды",
+   "pl": "posąg Buddy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "奈良で大きな仏像を見ました。",
+     "ruby": "奈良[なら]で大[おお]きな仏像[ぶつぞう]を見[み]ました。",
+     "fr": "J'ai vu une grande statue de Bouddha à Nara.",
+     "en": "I saw a large Buddha statue in Nara.",
+     "es": "Vi una gran estatua de Buda en Nara.",
+     "de": "In Nara habe ich eine große Buddha-Statue gesehen.",
+     "it": "A Nara ho visto una grande statua di Buddha.",
+     "ru": "В Наре я видел большую статую Будды.",
+     "pl": "W Narze widziałem duży posąg Buddy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shuukyou",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "宗教",
+   "ruby": "宗教[しゅうきょう]",
+   "fr": "religion",
+   "en": "religion",
+   "es": "religión",
+   "de": "Religion",
+   "it": "religione",
+   "ru": "религия",
+   "pl": "religia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "世界にはさまざまな宗教があります。",
+     "ruby": "世界[せかい]にはさまざまな宗教[しゅうきょう]があります。",
+     "fr": "Il existe toutes sortes de religions dans le monde.",
+     "en": "There are all kinds of religions in the world.",
+     "es": "En el mundo existen todo tipo de religiones.",
+     "de": "Auf der Welt gibt es alle möglichen Religionen.",
+     "it": "Nel mondo esistono religioni di ogni genere.",
+     "ru": "В мире существуют самые разные религии.",
+     "pl": "Na świecie istnieją różne religie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.gishiki",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "儀式",
+   "ruby": "儀式[ぎしき]",
+   "fr": "cérémonie, rite",
+   "en": "ceremony, rite",
+   "es": "ceremonia, rito",
+   "de": "Zeremonie, Ritual",
+   "it": "cerimonia, rito",
+   "ru": "церемония, обряд",
+   "pl": "ceremonia, obrzęd",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "神社で伝統的な儀式が行われました。",
+     "ruby": "神社[じんじゃ]で伝統的[でんとうてき]な儀式[ぎしき]が行[おこな]われました。",
+     "fr": "Une cérémonie traditionnelle a eu lieu au sanctuaire.",
+     "en": "A traditional ceremony was held at the shrine.",
+     "es": "Se celebró una ceremonia tradicional en el santuario.",
+     "de": "Im Schrein fand eine traditionelle Zeremonie statt.",
+     "it": "Al santuario si è svolta una cerimonia tradizionale.",
+     "ru": "В святилище прошла традиционная церемония.",
+     "pl": "W świątyni szintoistycznej odbyła się tradycyjna ceremonia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.ogamu",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "拝む",
+   "ruby": "拝[おが]む",
+   "fr": "prier (devant une divinité), se recueillir",
+   "en": "to pray (before a deity), to worship",
+   "es": "rezar (ante una divinidad), recogerse",
+   "de": "beten (vor einer Gottheit), andächtig verweilen",
+   "it": "pregare (davanti a una divinità), raccogliersi",
+   "ru": "молиться (перед божеством), совершать молитву",
+   "pl": "modlić się (przed bóstwem), oddawać cześć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "祖母は毎朝、仏様を拝みます。",
+     "ruby": "祖母[そぼ]は毎朝[まいあさ]、仏様[ほとけさま]を拝[おが]みます。",
+     "fr": "Ma grand-mère prie chaque matin devant l'autel bouddhique.",
+     "en": "My grandmother prays before the Buddhist altar every morning.",
+     "es": "Mi abuela reza cada mañana ante el altar budista.",
+     "de": "Meine Großmutter betet jeden Morgen vor dem buddhistischen Hausaltar.",
+     "it": "Mia nonna ogni mattina prega davanti all'altare buddista.",
+     "ru": "Моя бабушка каждое утро молится перед буддийским алтарём.",
+     "pl": "Moja babcia co rano modli się przed ołtarzem buddyjskim."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.senzo",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "先祖",
+   "ruby": "先祖[せんぞ]",
+   "fr": "ancêtre",
+   "en": "ancestor",
+   "es": "antepasado",
+   "de": "Vorfahr, Ahne",
+   "it": "antenato",
+   "ru": "предок",
+   "pl": "przodek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お盆には先祖のお墓にお参りします。",
+     "ruby": "お盆[ぼん]には先祖[せんぞ]のお墓[はか]にお参[まい]りします。",
+     "fr": "Pour la fête d'Obon, on va se recueillir sur la tombe des ancêtres.",
+     "en": "At Obon, we visit our ancestors' graves.",
+     "es": "En la fiesta de Obon, se va a rendir homenaje a la tumba de los antepasados.",
+     "de": "Zu Obon besucht man die Gräber der Vorfahren.",
+     "it": "Per la festa di Obon si va a rendere omaggio alla tomba degli antenati.",
+     "ru": "На праздник Обон ходят поклониться могилам предков.",
+     "pl": "W święto Obon chodzi się złożyć hołd na grobach przodków."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shison",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "子孫",
+   "ruby": "子孫[しそん]",
+   "fr": "descendant",
+   "en": "descendant",
+   "es": "descendiente",
+   "de": "Nachkomme",
+   "it": "discendente",
+   "ru": "потомок",
+   "pl": "potomek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は有名な武士の子孫だそうです。",
+     "ruby": "彼[かれ]は有名[ゆうめい]な武士[ぶし]の子孫[しそん]だそうです。",
+     "fr": "Il paraît qu'il descend d'un samouraï célèbre.",
+     "en": "I hear he is a descendant of a famous samurai.",
+     "es": "Dicen que es descendiente de un famoso samurái.",
+     "de": "Er soll ein Nachkomme eines berühmten Samurai sein.",
+     "it": "Pare che discenda da un famoso samurai.",
+     "ru": "Говорят, он потомок знаменитого самурая.",
+     "pl": "Podobno jest potomkiem słynnego samuraja."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.densetsu",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "伝説",
+   "ruby": "伝説[でんせつ]",
+   "fr": "légende",
+   "en": "legend",
+   "es": "leyenda",
+   "de": "Legende, Sage",
+   "it": "leggenda",
+   "ru": "легенда",
+   "pl": "legenda",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この湖には竜の伝説があります。",
+     "ruby": "この湖[みずうみ]には竜[りゅう]の伝説[でんせつ]があります。",
+     "fr": "Il existe une légende de dragon à propos de ce lac.",
+     "en": "There is a dragon legend about this lake.",
+     "es": "Existe una leyenda de un dragón sobre este lago.",
+     "de": "Um diesen See gibt es eine Drachensage.",
+     "it": "Su questo lago esiste una leggenda di un drago.",
+     "ru": "С этим озером связана легенда о драконе.",
+     "pl": "O tym jeziorze krąży legenda o smoku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shinwa",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "神話",
+   "ruby": "神話[しんわ]",
+   "fr": "mythe, mythologie",
+   "en": "myth, mythology",
+   "es": "mito, mitología",
+   "de": "Mythos, Mythologie",
+   "it": "mito, mitologia",
+   "ru": "миф, мифология",
+   "pl": "mit, mitologia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の神話にはたくさんの神様が出てきます。",
+     "ruby": "日本[にほん]の神話[しんわ]にはたくさんの神様[かみさま]が出[で]てきます。",
+     "fr": "De nombreux dieux apparaissent dans la mythologie japonaise.",
+     "en": "Many gods appear in Japanese mythology.",
+     "es": "En la mitología japonesa aparecen muchos dioses.",
+     "de": "In der japanischen Mythologie kommen viele Götter vor.",
+     "it": "Nella mitologia giapponese compaiono moltissime divinità.",
+     "ru": "В японской мифологии появляется множество богов.",
+     "pl": "W japońskiej mitologii występuje wielu bogów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.uketsugu",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "受け継ぐ",
+   "ruby": "受[う]け継[つ]ぐ",
+   "fr": "hériter de, perpétuer",
+   "en": "to inherit, to carry on",
+   "es": "heredar, perpetuar",
+   "de": "erben, weiterführen",
+   "it": "ereditare, tramandare",
+   "ru": "наследовать, продолжать (дело)",
+   "pl": "przejmować, kontynuować (tradycję)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼女は三代続く店を受け継ぎました。",
+     "ruby": "彼女[かのじょ]は三代[さんだい]続[つづ]く店[みせ]を受[う]け継[つ]ぎました。",
+     "fr": "Elle a repris une boutique tenue depuis trois générations.",
+     "en": "She took over a shop that has been run for three generations.",
+     "es": "Ella se hizo cargo de una tienda que lleva tres generaciones en la familia.",
+     "de": "Sie hat ein Geschäft übernommen, das seit drei Generationen besteht.",
+     "it": "Ha rilevato un negozio gestito da tre generazioni.",
+     "ru": "Она унаследовала лавку, которая существует уже три поколения.",
+     "pl": "Przejęła sklep prowadzony od trzech pokoleń."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.koten",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "古典",
+   "ruby": "古典[こてん]",
+   "fr": "classique (littérature)",
+   "en": "classic (literature)",
+   "es": "clásico (literatura)",
+   "de": "Klassiker (Literatur)",
+   "it": "classico (letteratura)",
+   "ru": "классика (литература)",
+   "pl": "klasyka (literatura)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "高校で日本の古典を勉強しました。",
+     "ruby": "高校[こうこう]で日本[にほん]の古典[こてん]を勉強[べんきょう]しました。",
+     "fr": "J'ai étudié les classiques japonais au lycée.",
+     "en": "I studied Japanese classics in high school.",
+     "es": "Estudié los clásicos japoneses en el instituto.",
+     "de": "In der Oberschule habe ich die japanischen Klassiker gelernt.",
+     "it": "Al liceo ho studiato i classici giapponesi.",
+     "ru": "В старшей школе я изучал японскую классику.",
+     "pl": "W liceum uczyłem się japońskiej klasyki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.minzoku",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "民族",
+   "ruby": "民族[みんぞく]",
+   "fr": "ethnie, peuple",
+   "en": "ethnic group, people",
+   "es": "etnia, pueblo",
+   "de": "Ethnie, Volk",
+   "it": "etnia, popolo",
+   "ru": "этнос, народ",
+   "pl": "grupa etniczna, naród",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この国にはさまざまな民族が暮らしています。",
+     "ruby": "この国[くに]にはさまざまな民族[みんぞく]が暮[く]らしています。",
+     "fr": "Divers peuples vivent dans ce pays.",
+     "en": "Various ethnic groups live in this country.",
+     "es": "En este país viven diversos pueblos.",
+     "de": "In diesem Land leben verschiedene Volksgruppen.",
+     "it": "In questo paese vivono popoli diversi.",
+     "ru": "В этой стране живут разные народы.",
+     "pl": "W tym kraju żyją różne grupy etniczne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.shokunin",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "職人",
+   "ruby": "職人[しょくにん]",
+   "fr": "artisan",
+   "en": "craftsman, artisan",
+   "es": "artesano",
+   "de": "Handwerker",
+   "it": "artigiano",
+   "ru": "мастер, ремесленник",
+   "pl": "rzemieślnik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この包丁は職人が一本ずつ作っています。",
+     "ruby": "この包丁[ほうちょう]は職人[しょくにん]が一本[いっぽん]ずつ作[つく]っています。",
+     "fr": "Ces couteaux sont fabriqués un à un par des artisans.",
+     "en": "These knives are made one by one by craftsmen.",
+     "es": "Estos cuchillos los fabrican artesanos uno a uno.",
+     "de": "Diese Messer werden von Handwerkern einzeln gefertigt.",
+     "it": "Questi coltelli sono fabbricati uno a uno da artigiani.",
+     "ru": "Эти ножи изготавливают мастера, по одному.",
+     "pl": "Te noże wytwarzają jeden po drugim rzemieślnicy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.yurai",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "由来",
+   "ruby": "由来[ゆらい]",
+   "fr": "origine (d'un nom, d'une coutume)",
+   "en": "origin (of a name, a custom)",
+   "es": "origen (de un nombre, una costumbre)",
+   "de": "Herkunft, Ursprung (eines Namens, eines Brauchs)",
+   "it": "origine (di un nome, di un'usanza)",
+   "ru": "происхождение (названия, обычая)",
+   "pl": "pochodzenie (nazwy, zwyczaju)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この町の名前の由来を知っていますか。",
+     "ruby": "この町[まち]の名前[なまえ]の由来[ゆらい]を知[し]っていますか。",
+     "fr": "Connaissez-vous l'origine du nom de cette ville ?",
+     "en": "Do you know the origin of this town's name?",
+     "es": "¿Conoce el origen del nombre de esta ciudad?",
+     "de": "Kennen Sie den Ursprung des Namens dieser Stadt?",
+     "it": "Conosce l'origine del nome di questa città?",
+     "ru": "Знаете ли вы, откуда произошло название этого города?",
+     "pl": "Czy znasz pochodzenie nazwy tego miasta?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.mibun",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "身分",
+   "ruby": "身分[みぶん]",
+   "fr": "statut social, rang",
+   "en": "social status, rank",
+   "es": "estatus social, rango",
+   "de": "Stand, gesellschaftlicher Rang",
+   "it": "status sociale, rango",
+   "ru": "социальное положение, сословие",
+   "pl": "status społeczny, stan",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "昔は身分によって着る物が決まっていました。",
+     "ruby": "昔[むかし]は身分[みぶん]によって着[き]る物[もの]が決[き]まっていました。",
+     "fr": "Autrefois, les vêtements étaient déterminés par le rang social.",
+     "en": "In the past, what people wore was determined by their social rank.",
+     "es": "Antiguamente, la ropa venía determinada por el rango social.",
+     "de": "Früher war die Kleidung vom gesellschaftlichen Stand bestimmt.",
+     "it": "Un tempo gli abiti erano stabiliti dal rango sociale.",
+     "ru": "Раньше одежда определялась сословием.",
+     "pl": "Dawniej ubiór zależał od stanu społecznego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.histoire-et-traditions.bakufu",
+   "level": "B2",
+   "tags": [
+    "theme:histoire-et-traditions"
+   ],
+   "text": "幕府",
+   "ruby": "幕府[ばくふ]",
+   "fr": "shogunat, gouvernement militaire",
+   "en": "shogunate, military government",
+   "es": "shogunato, gobierno militar",
+   "de": "Shogunat, Militärregierung",
+   "it": "shogunato, governo militare",
+   "ru": "сёгунат, военное правительство",
+   "pl": "siogunat, rząd wojskowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "江戸幕府は二百年以上続きました。",
+     "ruby": "江戸幕府[えどばくふ]は二百年[にひゃくねん]以上[いじょう]続[つづ]きました。",
+     "fr": "Le shogunat d'Edo a duré plus de deux cents ans.",
+     "en": "The Edo shogunate lasted for more than two hundred years.",
+     "es": "El shogunato de Edo duró más de doscientos años.",
+     "de": "Das Edo-Shogunat dauerte über zweihundert Jahre.",
+     "it": "Lo shogunato di Edo è durato più di duecento anni.",
+     "ru": "Сёгунат Эдо просуществовал более двухсот лет.",
+     "pl": "Siogunat Edo trwał ponad dwieście lat."
+    }
+   ]
+  }
+ ]
 }

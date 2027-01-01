@@ -1,1018 +1,1558 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c2.droit-et-administration-specialises",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Droit et administration spécialisés",
-      "en": "Specialised law and administration"
-    },
-    "level": "C2",
-    "tags": [
-      "theme:droit-et-administration-specialises"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées C2 (japonais standard). C2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c2.droit-et-administration-specialises",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Droit et administration spécialisés",
+   "en": "Specialised law and administration"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.saimufurikou",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "債務不履行",
-      "ruby": "債務不履行[さいむふりこう]",
-      "fr": "inexécution d'une obligation, défaut de paiement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "期限までに代金を払わなければ、債務不履行になります。",
-          "ruby": "期限[きげん]までに代金[だいきん]を払[はら]わなければ、債務不履行[さいむふりこう]になります。",
-          "fr": "Ne pas payer le prix dans les délais constitue une inexécution de ses obligations."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.teitouken",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "抵当権",
-      "ruby": "抵当権[ていとうけん]",
-      "fr": "hypothèque",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "銀行は融資の条件として、土地に抵当権を設定しました。",
-          "ruby": "銀行[ぎんこう]は融資[ゆうし]の条件[じょうけん]として、土地[とち]に抵当権[ていとうけん]を設定[せってい]しました。",
-          "fr": "La banque a pris une hypothèque sur le terrain comme condition du prêt."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.rikkensuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "立件する",
-      "ruby": "立件[りっけん]する",
-      "fr": "engager une procédure pénale, constituer un dossier pénal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "警察は証拠がそろい次第、事件を立件する方針です。",
-          "ruby": "警察[けいさつ]は証拠[しょうこ]がそろい次第[しだい]、事件[じけん]を立件[りっけん]する方針[ほうしん]です。",
-          "fr": "La police entend engager une procédure pénale dès que les preuves seront réunies."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.soukensuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "送検する",
-      "ruby": "送検[そうけん]する",
-      "fr": "transmettre au parquet, déférer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "警察は、逮捕した男を窃盗の疑いで送検しました。",
-          "ruby": "警察[けいさつ]は、逮捕[たいほ]した男[おとこ]を窃盗[せっとう]の疑[うたが]いで送検[そうけん]しました。",
-          "fr": "La police a déféré au parquet l'homme arrêté, soupçonné de vol."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.kouryuu",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "勾留",
-      "ruby": "勾留[こうりゅう]",
-      "fr": "détention provisoire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "裁判所は、逃亡の恐れがあるとして勾留を認めました。",
-          "ruby": "裁判所[さいばんしょ]は、逃亡[とうぼう]の恐[おそ]れがあるとして勾留[こうりゅう]を認[みと]めました。",
-          "fr": "Le tribunal a autorisé la détention provisoire en raison du risque de fuite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.choutei",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "調停",
-      "ruby": "調停[ちょうてい]",
-      "fr": "médiation, conciliation (judiciaire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "離婚の条件がまとまらず、家庭裁判所の調停を利用しました。",
-          "ruby": "離婚[りこん]の条件[じょうけん]がまとまらず、家庭裁判所[かていさいばんしょ]の調停[ちょうてい]を利用[りよう]しました。",
-          "fr": "Faute d'accord sur les conditions du divorce, ils ont eu recours à la conciliation du tribunal des affaires familiales."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.keisouchuu",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "係争中",
-      "ruby": "係争中[けいそうちゅう]",
-      "fr": "en litige, pendant devant la justice",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "係争中の案件については、お答えを控えます。",
-          "ruby": "係争中[けいそうちゅう]の案件[あんけん]については、お答[こた]えを控[ひか]えます。",
-          "fr": "Nous nous abstenons de tout commentaire sur les affaires en cours de jugement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.sotsuisuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "訴追する",
-      "ruby": "訴追[そつい]する",
-      "fr": "poursuivre en justice, engager des poursuites",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "検察には、罪を犯した者を訴追する権限があります。",
-          "ruby": "検察[けんさつ]には、罪[つみ]を犯[おか]した者[もの]を訴追[そつい]する権限[けんげん]があります。",
-          "fr": "Le parquet a le pouvoir de poursuivre les auteurs d'infractions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.shimonkikan",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "諮問機関",
-      "ruby": "諮問機関[しもんきかん]",
-      "fr": "organe consultatif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大臣は、専門家から成る諮問機関に意見を求めました。",
-          "ruby": "大臣[だいじん]は、専門家[せんもんか]から成[な]る諮問機関[しもんきかん]に意見[いけん]を求[もと]めました。",
-          "fr": "Le ministre a demandé l'avis d'un organe consultatif composé d'experts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.toushinsuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "答申する",
-      "ruby": "答申[とうしん]する",
-      "fr": "remettre un avis (organe consultatif)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "審議会は、制度を見直すべきだと大臣に答申しました。",
-          "ruby": "審議会[しんぎかい]は、制度[せいど]を見直[みなお]すべきだと大臣[だいじん]に答申[とうしん]しました。",
-          "fr": "Le conseil a remis au ministre un avis préconisant de revoir le dispositif."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.seirei",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "政令",
-      "ruby": "政令[せいれい]",
-      "fr": "décret du gouvernement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "法律の細かい基準は、政令で定められています。",
-          "ruby": "法律[ほうりつ]の細[こま]かい基準[きじゅん]は、政令[せいれい]で定[さだ]められています。",
-          "fr": "Les critères détaillés de la loi sont fixés par décret."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.koushounin",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "公証人",
-      "ruby": "公証人[こうしょうにん]",
-      "fr": "notaire (officier public)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "遺言書を公証人に作成してもらいました。",
-          "ruby": "遺言書[ゆいごんしょ]を公証人[こうしょうにん]に作成[さくせい]してもらいました。",
-          "fr": "J'ai fait rédiger mon testament par un notaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.kosekitouhon",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "戸籍謄本",
-      "ruby": "戸籍謄本[こせきとうほん]",
-      "fr": "copie intégrale du registre de famille",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "手続きには、戸籍謄本の提出が必要です。",
-          "ruby": "手続[てつづ]きには、戸籍謄本[こせきとうほん]の提出[ていしゅつ]が必要[ひつよう]です。",
-          "fr": "La démarche exige de fournir une copie intégrale du registre de famille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.touki",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "登記",
-      "ruby": "登記[とうき]",
-      "fr": "inscription au registre (foncier, du commerce)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "家を買った後、司法書士に登記を依頼しました。",
-          "ruby": "家[いえ]を買[か]った後[あと]、司法書士[しほうしょし]に登記[とうき]を依頼[いらい]しました。",
-          "fr": "Après l'achat de la maison, j'ai confié l'enregistrement foncier à un juriste spécialisé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.souzokuhouki",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "相続放棄",
-      "ruby": "相続放棄[そうぞくほうき]",
-      "fr": "renonciation à la succession",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "父に多額の借金があったので、相続放棄を選びました。",
-          "ruby": "父[ちち]に多額[たがく]の借金[しゃっきん]があったので、相続放棄[そうぞくほうき]を選[えら]びました。",
-          "fr": "Mon père ayant beaucoup de dettes, j'ai choisi de renoncer à la succession."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.shinkokuzai",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "親告罪",
-      "ruby": "親告罪[しんこくざい]",
-      "fr": "infraction poursuivie seulement sur plainte de la victime",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "名誉毀損は親告罪なので、被害者の告訴がなければ起訴できません。",
-          "ruby": "名誉毀損[めいよきそん]は親告罪[しんこくざい]なので、被害者[ひがいしゃ]の告訴[こくそ]がなければ起訴[きそ]できません。",
-          "fr": "La diffamation n'étant poursuivie que sur plainte, aucune poursuite ne peut être engagée si la victime ne porte pas plainte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.mihitsunokoi",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "未必の故意",
-      "ruby": "未必[みひつ]の故意[こい]",
-      "fr": "dol éventuel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "弁護側は、被告には未必の故意もなかったと主張しています。",
-          "ruby": "弁護側[べんごがわ]は、被告[ひこく]には未必[みひつ]の故意[こい]もなかったと主張[しゅちょう]しています。",
-          "fr": "La défense soutient qu'il n'y avait pas même de dol éventuel chez l'accusé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.shinshinsoushitsu",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "心神喪失",
-      "ruby": "心神喪失[しんしんそうしつ]",
-      "fr": "abolition du discernement (irresponsabilité pénale)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "事件当時、被告は心神喪失の状態だったと判断されました。",
-          "ruby": "事件当時[じけんとうじ]、被告[ひこく]は心神喪失[しんしんそうしつ]の状態[じょうたい]だったと判断[はんだん]されました。",
-          "fr": "Il a été jugé que le discernement de l'accusé était aboli au moment des faits."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.kyakkasuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "却下する",
-      "ruby": "却下[きゃっか]する",
-      "fr": "rejeter (une demande), déclarer irrecevable",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "裁判官は、弁護人の申し立てを却下しました。",
-          "ruby": "裁判官[さいばんかん]は、弁護人[べんごにん]の申[もう]し立[た]てを却下[きゃっか]しました。",
-          "fr": "Le juge a rejeté la requête de l'avocat."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.sashimodosu",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "差し戻す",
-      "ruby": "差[さ]し戻[もど]す",
-      "fr": "renvoyer (une affaire devant la juridiction inférieure)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "最高裁は二審判決を破棄し、審理を高裁に差し戻しました。",
-          "ruby": "最高裁[さいこうさい]は二審判決[にしんはんけつ]を破棄[はき]し、審理[しんり]を高裁[こうさい]に差[さ]し戻[もど]しました。",
-          "fr": "La Cour suprême a cassé l'arrêt rendu en appel et renvoyé l'affaire devant la haute cour."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.shihoutorihiki",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "司法取引",
-      "ruby": "司法取引[しほうとりひき]",
-      "fr": "accord négocié avec le parquet, réduction de peine contre coopération",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "捜査に協力する代わりに刑を軽くする制度を、司法取引と呼びます。",
-          "ruby": "捜査[そうさ]に協力[きょうりょく]する代[か]わりに刑[けい]を軽[かる]くする制度[せいど]を、司法取引[しほうとりひき]と呼[よ]びます。",
-          "fr": "L'accord négocié avec le parquet est un système qui allège la peine en échange d'une coopération à l'enquête."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.gyouseishidou",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "行政指導",
-      "ruby": "行政指導[ぎょうせいしどう]",
-      "fr": "recommandation administrative (non contraignante)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "行政指導には、法的な強制力がありません。",
-          "ruby": "行政指導[ぎょうせいしどう]には、法的[ほうてき]な強制力[きょうせいりょく]がありません。",
-          "fr": "Les recommandations de l'administration n'ont pas de force contraignante."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.amakudari",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "天下り",
-      "ruby": "天下[あまくだ]り",
-      "fr": "pantouflage (reconversion de hauts fonctionnaires dans le privé)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "官僚の天下りは、癒着を招くとして批判されてきました。",
-          "ruby": "官僚[かんりょう]の天下[あまくだ]りは、癒着[ゆちゃく]を招[まね]くとして批判[ひはん]されてきました。",
-          "fr": "Le pantouflage des hauts fonctionnaires est critiqué de longue date, car il favorise la collusion."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.sairyouken",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "裁量権",
-      "ruby": "裁量権[さいりょうけん]",
-      "fr": "pouvoir discrétionnaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "どの事業を優先するかは、知事の裁量権に属します。",
-          "ruby": "どの事業[じぎょう]を優先[ゆうせん]するかは、知事[ちじ]の裁量権[さいりょうけん]に属[ぞく]します。",
-          "fr": "Le choix des projets prioritaires relève du pouvoir discrétionnaire du gouverneur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.zaikeihouteishugi",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "罪刑法定主義",
-      "ruby": "罪刑法定主義[ざいけいほうていしゅぎ]",
-      "fr": "principe de légalité des délits et des peines",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "罪刑法定主義によれば、法律に定めのない行為は罰せられません。",
-          "ruby": "罪刑法定主義[ざいけいほうていしゅぎ]によれば、法律[ほうりつ]に定[さだ]めのない行為[こうい]は罰[ばっ]せられません。",
-          "fr": "Selon le principe de légalité des délits et des peines, un acte non prévu par la loi ne peut être puni."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.suiteimuzai",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "推定無罪",
-      "ruby": "推定無罪[すいていむざい]",
-      "fr": "présomption d'innocence",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "推定無罪の原則を、報道機関も尊重すべきです。",
-          "ruby": "推定無罪[すいていむざい]の原則[げんそく]を、報道機関[ほうどうきかん]も尊重[そんちょう]すべきです。",
-          "fr": "Les médias aussi devraient respecter le principe de la présomption d'innocence."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.hantaijinmon",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "反対尋問",
-      "ruby": "反対尋問[はんたいじんもん]",
-      "fr": "contre-interrogatoire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "反対尋問で、証言の矛盾が明らかになりました。",
-          "ruby": "反対尋問[はんたいじんもん]で、証言[しょうげん]の矛盾[むじゅん]が明[あき]らかになりました。",
-          "fr": "Le contre-interrogatoire a fait apparaître les contradictions du témoignage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.saibanin",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "裁判員",
-      "ruby": "裁判員[さいばんいん]",
-      "fr": "juré citoyen (au Japon)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "重大な刑事事件の裁判には、市民が裁判員として参加します。",
-          "ruby": "重大[じゅうだい]な刑事事件[けいじじけん]の裁判[さいばん]には、市民[しみん]が裁判員[さいばんいん]として参加[さんか]します。",
-          "fr": "Dans les procès des affaires criminelles graves, des citoyens siègent comme jurés."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.sokyuusuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "遡及する",
-      "ruby": "遡及[そきゅう]する",
-      "fr": "rétroagir, avoir un effet rétroactif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "刑罰法規の効力は、原則として過去に遡及しません。",
-          "ruby": "刑罰法規[けいばつほうき]の効力[こうりょく]は、原則[げんそく]として過去[かこ]に遡及[そきゅう]しません。",
-          "fr": "En principe, les lois pénales ne rétroagissent pas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.junyousuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "準用する",
-      "ruby": "準用[じゅんよう]する",
-      "fr": "appliquer (une disposition) mutatis mutandis",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この規定は、非常勤の職員にも準用されます。",
-          "ruby": "この規定[きてい]は、非常勤[ひじょうきん]の職員[しょくいん]にも準用[じゅんよう]されます。",
-          "fr": "Cette disposition s'applique également, avec les adaptations nécessaires, au personnel vacataire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.shinshakusuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "斟酌する",
-      "ruby": "斟酌[しんしゃく]する",
-      "fr": "prendre en considération, tenir compte de (soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "裁判所は、被告の生い立ちも斟酌して刑を決めました。",
-          "ruby": "裁判所[さいばんしょ]は、被告[ひこく]の生[お]い立[た]ちも斟酌[しんしゃく]して刑[けい]を決[き]めました。",
-          "fr": "Le tribunal a fixé la peine en tenant compte aussi du parcours de l'accusé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.kyousa",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "教唆",
-      "ruby": "教唆[きょうさ]",
-      "fr": "instigation, incitation (à un délit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "自ら手を下さなくても、教唆の罪に問われることがあります。",
-          "ruby": "自[みずか]ら手[て]を下[くだ]さなくても、教唆[きょうさ]の罪[つみ]に問[と]われることがあります。",
-          "fr": "Même sans agir soi-même, on peut être poursuivi pour instigation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.hainin",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "背任",
-      "ruby": "背任[はいにん]",
-      "fr": "abus de confiance (d'un dirigeant, d'un mandataire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "元社長は、会社に損害を与えたとして背任の疑いで逮捕されました。",
-          "ruby": "元社長[もとしゃちょう]は、会社[かいしゃ]に損害[そんがい]を与[あた]えたとして背任[はいにん]の疑[うたが]いで逮捕[たいほ]されました。",
-          "fr": "L'ancien président a été arrêté pour abus de confiance, soupçonné d'avoir causé un préjudice à la société."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.shuuwai",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "収賄",
-      "ruby": "収賄[しゅうわい]",
-      "fr": "corruption passive",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "市長は業者から現金を受け取り、収賄の罪で起訴されました。",
-          "ruby": "市長[しちょう]は業者[ぎょうしゃ]から現金[げんきん]を受[う]け取[と]り、収賄[しゅうわい]の罪[つみ]で起訴[きそ]されました。",
-          "fr": "Le maire a été poursuivi pour corruption passive pour avoir accepté de l'argent liquide d'un entrepreneur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.bouchousuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "傍聴する",
-      "ruby": "傍聴[ぼうちょう]する",
-      "fr": "assister à (une audience, une séance) en tant que public",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "裁判は原則として公開され、誰でも傍聴することができます。",
-          "ruby": "裁判[さいばん]は原則[げんそく]として公開[こうかい]され、誰[だれ]でも傍聴[ぼうちょう]することができます。",
-          "fr": "Les procès sont en principe publics et chacun peut y assister."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.tadashigaki",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "但し書き",
-      "ruby": "但[ただ]し書[が]き",
-      "fr": "clause restrictive, réserve",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "契約書の但し書きを見落としていました。",
-          "ruby": "契約書[けいやくしょ]の但[ただ]し書[が]きを見落[みお]としていました。",
-          "fr": "La clause restrictive du contrat m'avait échappé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.ringi",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "稟議",
-      "ruby": "稟議[りんぎ]",
-      "fr": "approbation interne par circulation d'un document",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この金額の契約には、社内の稟議を通す必要があります。",
-          "ruby": "この金額[きんがく]の契約[けいやく]には、社内[しゃない]の稟議[りんぎ]を通[とお]す必要[ひつよう]があります。",
-          "fr": "Un contrat de ce montant doit passer par le circuit d'approbation interne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.onsha",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "恩赦",
-      "ruby": "恩赦[おんしゃ]",
-      "fr": "amnistie, grâce",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "国の慶事に際して、恩赦が行われることがあります。",
-          "ruby": "国[くに]の慶事[けいじ]に際[さい]して、恩赦[おんしゃ]が行[おこな]われることがあります。",
-          "fr": "Il arrive qu'une amnistie soit accordée à l'occasion d'un heureux événement national."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.karishakuhou",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "仮釈放",
-      "ruby": "仮釈放[かりしゃくほう]",
-      "fr": "libération conditionnelle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "受刑者は服役態度が良く、仮釈放が認められました。",
-          "ruby": "受刑者[じゅけいしゃ]は服役態度[ふくえきたいど]が良[よ]く、仮釈放[かりしゃくほう]が認[みと]められました。",
-          "fr": "Le détenu a obtenu une libération conditionnelle pour bonne conduite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.futakusuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "付託する",
-      "ruby": "付託[ふたく]する",
-      "fr": "renvoyer, confier (à une commission)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "法案は委員会に付託され、詳しく審議されます。",
-          "ruby": "法案[ほうあん]は委員会[いいんかい]に付託[ふたく]され、詳[くわ]しく審議[しんぎ]されます。",
-          "fr": "Le projet de loi est renvoyé en commission pour y être examiné en détail."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.kankasuru",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "看過する",
-      "ruby": "看過[かんか]する",
-      "fr": "fermer les yeux sur, laisser passer (soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "このような人権侵害を看過することは、決して許されません。",
-          "ruby": "このような人権侵害[じんけんしんがい]を看過[かんか]することは、決[けっ]して許[ゆる]されません。",
-          "fr": "Il est inadmissible de fermer les yeux sur une telle atteinte aux droits humains."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.koukennin",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "後見人",
-      "ruby": "後見人[こうけんにん]",
-      "fr": "tuteur (légal)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "未成年者の両親が亡くなり、祖父が後見人に選ばれました。",
-          "ruby": "未成年者[みせいねんしゃ]の両親[りょうしん]が亡[な]くなり、祖父[そふ]が後見人[こうけんにん]に選[えら]ばれました。",
-          "fr": "Les parents du mineur étant décédés, son grand-père a été désigné comme tuteur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.droit-et-administration-specialises.shinken",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "親権",
-      "ruby": "親権[しんけん]",
-      "fr": "autorité parentale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "離婚後の子どもの親権をめぐって、二人は争っています。",
-          "ruby": "離婚後[りこんご]の子[こ]どもの親権[しんけん]をめぐって、二人[ふたり]は争[あらそ]っています。",
-          "fr": "Tous deux se disputent l'autorité parentale après leur divorce."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.droit-et-administration-specialises.hounomotonobyoudou",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "法の下の平等",
-      "ruby": "法[ほう]の下[もと]の平等[びょうどう]",
-      "fr": "égalité devant la loi",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "法の下の平等は、憲法が保障する基本原則です。",
-          "ruby": "法[ほう]の下[もと]の平等[びょうどう]は、憲法[けんぽう]が保障[ほしょう]する基本原則[きほんげんそく]です。",
-          "fr": "L'égalité devant la loi est un principe fondamental garanti par la Constitution."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.droit-et-administration-specialises.utagawashikihabassezu",
-      "level": "C2",
-      "tags": [
-        "theme:droit-et-administration-specialises"
-      ],
-      "text": "疑わしきは罰せず",
-      "ruby": "疑[うたが]わしきは罰[ばっ]せず",
-      "fr": "le doute profite à l'accusé",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "証拠が不十分なら、「疑わしきは罰せず」の原則に従うべきです。",
-          "ruby": "証拠[しょうこ]が不十分[ふじゅうぶん]なら、「疑[うたが]わしきは罰[ばっ]せず」の原則[げんそく]に従[したが]うべきです。",
-          "fr": "Si les preuves sont insuffisantes, il faut appliquer le principe selon lequel le doute profite à l'accusé."
-        }
-      ]
-    }
+  "level": "C2",
+  "tags": [
+   "theme:droit-et-administration-specialises"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées C2 (japonais standard). C2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.saimufurikou",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "債務不履行",
+   "ruby": "債務不履行[さいむふりこう]",
+   "fr": "inexécution d'une obligation, défaut de paiement",
+   "en": "default, breach of obligation",
+   "es": "incumplimiento de una obligación, impago",
+   "de": "Nichterfüllung einer Verbindlichkeit, Zahlungsverzug",
+   "it": "inadempimento di un'obbligazione, mancato pagamento",
+   "ru": "неисполнение обязательства, просрочка платежа",
+   "pl": "niewykonanie zobowiązania, niewypłacalność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "期限までに代金を払わなければ、債務不履行になります。",
+     "ruby": "期限[きげん]までに代金[だいきん]を払[はら]わなければ、債務不履行[さいむふりこう]になります。",
+     "fr": "Ne pas payer le prix dans les délais constitue une inexécution de ses obligations.",
+     "en": "Failing to pay the price by the deadline constitutes a default.",
+     "es": "No pagar el precio dentro del plazo constituye un incumplimiento de las obligaciones.",
+     "de": "Wird der Preis nicht fristgerecht bezahlt, liegt ein Leistungsverzug vor.",
+     "it": "Non pagare il prezzo entro i termini costituisce un inadempimento.",
+     "ru": "Если не заплатить вовремя, это будет неисполнением обязательства.",
+     "pl": "Niezapłacenie należności w terminie oznacza niewykonanie zobowiązania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.teitouken",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "抵当権",
+   "ruby": "抵当権[ていとうけん]",
+   "fr": "hypothèque",
+   "en": "mortgage",
+   "es": "hipoteca",
+   "de": "Hypothek",
+   "it": "ipoteca",
+   "ru": "ипотека, залог недвижимости",
+   "pl": "hipoteka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "銀行は融資の条件として、土地に抵当権を設定しました。",
+     "ruby": "銀行[ぎんこう]は融資[ゆうし]の条件[じょうけん]として、土地[とち]に抵当権[ていとうけん]を設定[せってい]しました。",
+     "fr": "La banque a pris une hypothèque sur le terrain comme condition du prêt.",
+     "en": "The bank set a mortgage on the land as a condition of the loan.",
+     "es": "El banco constituyó una hipoteca sobre el terreno como condición del préstamo.",
+     "de": "Die Bank hat als Bedingung für das Darlehen eine Hypothek auf das Grundstück eingetragen.",
+     "it": "La banca ha iscritto un'ipoteca sul terreno come condizione del prestito.",
+     "ru": "Банк оформил залог на землю как условие кредита.",
+     "pl": "Bank ustanowił hipotekę na gruncie jako warunek kredytu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.rikkensuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "立件する",
+   "ruby": "立件[りっけん]する",
+   "fr": "engager une procédure pénale, constituer un dossier pénal",
+   "en": "to file criminal charges, build a criminal case",
+   "es": "abrir una causa penal, formar un expediente penal",
+   "de": "ein Strafverfahren einleiten, eine Strafsache aufbauen",
+   "it": "avviare un procedimento penale, formare un fascicolo penale",
+   "ru": "возбудить уголовное дело, сформировать уголовное дело",
+   "pl": "wszcząć postępowanie karne, sporządzić akta sprawy karnej",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "警察は証拠がそろい次第、事件を立件する方針です。",
+     "ruby": "警察[けいさつ]は証拠[しょうこ]がそろい次第[しだい]、事件[じけん]を立件[りっけん]する方針[ほうしん]です。",
+     "fr": "La police entend engager une procédure pénale dès que les preuves seront réunies.",
+     "en": "The police intend to build a criminal case once the evidence is assembled.",
+     "es": "La policía pretende abrir una causa penal en cuanto se reúnan las pruebas.",
+     "de": "Die Polizei will ein Strafverfahren einleiten, sobald die Beweise vollständig sind.",
+     "it": "La polizia intende avviare il procedimento penale non appena saranno raccolte le prove.",
+     "ru": "Полиция намерена возбудить дело, как только будут собраны доказательства.",
+     "pl": "Policja zamierza wszcząć postępowanie karne, gdy tylko zbierze dowody."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.soukensuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "送検する",
+   "ruby": "送検[そうけん]する",
+   "fr": "transmettre au parquet, déférer",
+   "en": "to refer to the prosecutors",
+   "es": "remitir a la fiscalía, poner a disposición de la fiscalía",
+   "de": "an die Staatsanwaltschaft übergeben",
+   "it": "trasmettere alla procura, deferire",
+   "ru": "передать дело в прокуратуру",
+   "pl": "przekazać prokuraturze, oddać w ręce prokuratury",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "警察は、逮捕した男を窃盗の疑いで送検しました。",
+     "ruby": "警察[けいさつ]は、逮捕[たいほ]した男[おとこ]を窃盗[せっとう]の疑[うたが]いで送検[そうけん]しました。",
+     "fr": "La police a déféré au parquet l'homme arrêté, soupçonné de vol.",
+     "en": "The police referred the arrested man to the prosecutors on suspicion of theft.",
+     "es": "La policía puso a disposición de la fiscalía al hombre detenido, sospechoso de robo.",
+     "de": "Die Polizei hat den festgenommenen Mann wegen Diebstahlsverdachts an die Staatsanwaltschaft übergeben.",
+     "it": "La polizia ha deferito alla procura l'uomo arrestato con l'accusa di furto.",
+     "ru": "Полиция передала в прокуратуру арестованного по подозрению в краже.",
+     "pl": "Policja przekazała prokuraturze aresztowanego mężczyznę podejrzanego o kradzież."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.kouryuu",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "勾留",
+   "ruby": "勾留[こうりゅう]",
+   "fr": "détention provisoire",
+   "en": "pretrial detention",
+   "es": "prisión provisional",
+   "de": "Untersuchungshaft",
+   "it": "custodia cautelare",
+   "ru": "предварительное заключение",
+   "pl": "areszt tymczasowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "裁判所は、逃亡の恐れがあるとして勾留を認めました。",
+     "ruby": "裁判所[さいばんしょ]は、逃亡[とうぼう]の恐[おそ]れがあるとして勾留[こうりゅう]を認[みと]めました。",
+     "fr": "Le tribunal a autorisé la détention provisoire en raison du risque de fuite.",
+     "en": "The court approved pretrial detention on the grounds of a flight risk.",
+     "es": "El tribunal autorizó la prisión provisional por riesgo de fuga.",
+     "de": "Das Gericht hat wegen Fluchtgefahr die Untersuchungshaft angeordnet.",
+     "it": "Il tribunale ha autorizzato la custodia cautelare per il rischio di fuga.",
+     "ru": "Суд санкционировал содержание под стражей из-за риска побега.",
+     "pl": "Sąd zgodził się na areszt tymczasowy z uwagi na obawę ucieczki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.choutei",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "調停",
+   "ruby": "調停[ちょうてい]",
+   "fr": "médiation, conciliation (judiciaire)",
+   "en": "mediation, conciliation (judicial)",
+   "es": "mediación, conciliación (judicial)",
+   "de": "Schlichtung, Vermittlung (gerichtlich)",
+   "it": "mediazione, conciliazione (giudiziaria)",
+   "ru": "посредничество, примирение (судебное)",
+   "pl": "mediacja, postępowanie pojednawcze (sądowe)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "離婚の条件がまとまらず、家庭裁判所の調停を利用しました。",
+     "ruby": "離婚[りこん]の条件[じょうけん]がまとまらず、家庭裁判所[かていさいばんしょ]の調停[ちょうてい]を利用[りよう]しました。",
+     "fr": "Faute d'accord sur les conditions du divorce, ils ont eu recours à la conciliation du tribunal des affaires familiales.",
+     "en": "Unable to agree on the terms of the divorce, they turned to family court mediation.",
+     "es": "Al no llegar a un acuerdo sobre las condiciones del divorcio, recurrieron a la conciliación del tribunal de familia.",
+     "de": "Da man sich nicht über die Scheidungsbedingungen einigen konnte, nutzte man die Schlichtung des Familiengerichts.",
+     "it": "Non avendo trovato un accordo sulle condizioni del divorzio, hanno fatto ricorso alla conciliazione del tribunale della famiglia.",
+     "ru": "Не сумев договориться об условиях развода, они обратились в примирительную комиссию семейного суда.",
+     "pl": "Nie mogąc dojść do porozumienia w sprawie warunków rozwodu, skorzystali z mediacji w sądzie rodzinnym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.keisouchuu",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "係争中",
+   "ruby": "係争中[けいそうちゅう]",
+   "fr": "en litige, pendant devant la justice",
+   "en": "in litigation, pending in court",
+   "es": "en litigio, pendiente ante la justicia",
+   "de": "streitbefangen, vor Gericht anhängig",
+   "it": "in contenzioso, pendente in giudizio",
+   "ru": "в судебном споре, находящийся на рассмотрении суда",
+   "pl": "w sporze, w toku przed sądem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "係争中の案件については、お答えを控えます。",
+     "ruby": "係争中[けいそうちゅう]の案件[あんけん]については、お答[こた]えを控[ひか]えます。",
+     "fr": "Nous nous abstenons de tout commentaire sur les affaires en cours de jugement.",
+     "en": "We refrain from commenting on cases currently in litigation.",
+     "es": "Nos abstenemos de hacer comentarios sobre los asuntos que están siendo juzgados.",
+     "de": "Zu laufenden Verfahren äußern wir uns nicht.",
+     "it": "Ci asteniamo da ogni commento sulle cause in corso.",
+     "ru": "Мы воздерживаемся от комментариев по делам, находящимся в производстве.",
+     "pl": "W sprawach będących w toku postępowania sądowego powstrzymujemy się od komentarza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.sotsuisuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "訴追する",
+   "ruby": "訴追[そつい]する",
+   "fr": "poursuivre en justice, engager des poursuites",
+   "en": "to prosecute, bring charges",
+   "es": "procesar, ejercer la acción penal",
+   "de": "strafrechtlich verfolgen, Anklage erheben",
+   "it": "perseguire in giudizio, esercitare l'azione penale",
+   "ru": "преследовать в судебном порядке, предъявлять обвинение",
+   "pl": "ścigać sądownie, wnosić oskarżenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "検察には、罪を犯した者を訴追する権限があります。",
+     "ruby": "検察[けんさつ]には、罪[つみ]を犯[おか]した者[もの]を訴追[そつい]する権限[けんげん]があります。",
+     "fr": "Le parquet a le pouvoir de poursuivre les auteurs d'infractions.",
+     "en": "The prosecutors have the authority to prosecute those who commit crimes.",
+     "es": "La fiscalía tiene la facultad de procesar a quienes cometen delitos.",
+     "de": "Die Staatsanwaltschaft ist befugt, Straftäter strafrechtlich zu verfolgen.",
+     "it": "La procura ha il potere di perseguire gli autori di reati.",
+     "ru": "Прокуратура уполномочена привлекать к ответственности лиц, совершивших преступление.",
+     "pl": "Prokuratura ma uprawnienie do ścigania sprawców przestępstw."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.shimonkikan",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "諮問機関",
+   "ruby": "諮問機関[しもんきかん]",
+   "fr": "organe consultatif",
+   "en": "advisory body",
+   "es": "órgano consultivo",
+   "de": "beratendes Gremium",
+   "it": "organo consultivo",
+   "ru": "консультативный орган",
+   "pl": "organ doradczy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大臣は、専門家から成る諮問機関に意見を求めました。",
+     "ruby": "大臣[だいじん]は、専門家[せんもんか]から成[な]る諮問機関[しもんきかん]に意見[いけん]を求[もと]めました。",
+     "fr": "Le ministre a demandé l'avis d'un organe consultatif composé d'experts.",
+     "en": "The minister sought the opinion of an advisory body made up of experts.",
+     "es": "El ministro pidió la opinión de un órgano consultivo formado por expertos.",
+     "de": "Der Minister holte die Meinung eines aus Fachleuten bestehenden Beratungsgremiums ein.",
+     "it": "Il ministro ha chiesto il parere di un organo consultivo composto da esperti.",
+     "ru": "Министр запросил мнение консультативного органа, состоящего из специалистов.",
+     "pl": "Minister zasięgnął opinii organu doradczego złożonego z ekspertów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.toushinsuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "答申する",
+   "ruby": "答申[とうしん]する",
+   "fr": "remettre un avis (organe consultatif)",
+   "en": "to submit a report (advisory body)",
+   "es": "emitir un dictamen (órgano consultivo)",
+   "de": "ein Gutachten abgeben (beratendes Gremium)",
+   "it": "presentare un parere (organo consultivo)",
+   "ru": "представлять заключение (консультативного органа)",
+   "pl": "przedłożyć opinię (organ doradczy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "審議会は、制度を見直すべきだと大臣に答申しました。",
+     "ruby": "審議会[しんぎかい]は、制度[せいど]を見直[みなお]すべきだと大臣[だいじん]に答申[とうしん]しました。",
+     "fr": "Le conseil a remis au ministre un avis préconisant de revoir le dispositif.",
+     "en": "The council reported to the minister that the system should be reviewed.",
+     "es": "El consejo emitió un dictamen ante el ministro recomendando revisar el sistema.",
+     "de": "Der Rat hat dem Minister empfohlen, das System zu überprüfen.",
+     "it": "Il consiglio ha presentato al ministro un parere che raccomanda di rivedere il sistema.",
+     "ru": "Совет представил министру заключение о необходимости пересмотра системы.",
+     "pl": "Rada przedstawiła ministrowi opinię zalecającą zmianę systemu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.seirei",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "政令",
+   "ruby": "政令[せいれい]",
+   "fr": "décret du gouvernement",
+   "en": "cabinet order (government decree)",
+   "es": "decreto del gobierno",
+   "de": "Regierungsverordnung",
+   "it": "decreto del governo",
+   "ru": "правительственный указ",
+   "pl": "rozporządzenie rządu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "法律の細かい基準は、政令で定められています。",
+     "ruby": "法律[ほうりつ]の細[こま]かい基準[きじゅん]は、政令[せいれい]で定[さだ]められています。",
+     "fr": "Les critères détaillés de la loi sont fixés par décret.",
+     "en": "The detailed standards of the law are set by cabinet order.",
+     "es": "Los criterios detallados de la ley se fijan por decreto.",
+     "de": "Die detaillierten Kriterien des Gesetzes sind in einer Verordnung festgelegt.",
+     "it": "I criteri dettagliati della legge sono fissati da un decreto.",
+     "ru": "Подробные критерии закона установлены правительственным указом.",
+     "pl": "Szczegółowe kryteria ustawy określa rozporządzenie rządu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.koushounin",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "公証人",
+   "ruby": "公証人[こうしょうにん]",
+   "fr": "notaire (officier public)",
+   "en": "notary public (public official)",
+   "es": "notario (funcionario público)",
+   "de": "Notar (Urkundsperson)",
+   "it": "notaio (pubblico ufficiale)",
+   "ru": "нотариус (публичное должностное лицо)",
+   "pl": "notariusz (funkcjonariusz publiczny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "遺言書を公証人に作成してもらいました。",
+     "ruby": "遺言書[ゆいごんしょ]を公証人[こうしょうにん]に作成[さくせい]してもらいました。",
+     "fr": "J'ai fait rédiger mon testament par un notaire.",
+     "en": "I had my will drawn up by a notary public.",
+     "es": "Hice redactar mi testamento por un notario.",
+     "de": "Ich habe mein Testament von einem Notar aufsetzen lassen.",
+     "it": "Ho fatto redigere il mio testamento da un notaio.",
+     "ru": "Я поручил нотариусу составить моё завещание.",
+     "pl": "Testament kazałem sporządzić notariuszowi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.kosekitouhon",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "戸籍謄本",
+   "ruby": "戸籍謄本[こせきとうほん]",
+   "fr": "copie intégrale du registre de famille",
+   "en": "full certified copy of the family register",
+   "es": "copia íntegra del registro familiar",
+   "de": "vollständige Abschrift des Familienregisters",
+   "it": "copia integrale del registro di famiglia",
+   "ru": "полная выписка из семейного реестра",
+   "pl": "pełny odpis księgi rodzinnej",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "手続きには、戸籍謄本の提出が必要です。",
+     "ruby": "手続[てつづ]きには、戸籍謄本[こせきとうほん]の提出[ていしゅつ]が必要[ひつよう]です。",
+     "fr": "La démarche exige de fournir une copie intégrale du registre de famille.",
+     "en": "The procedure requires submitting a full certified copy of the family register.",
+     "es": "El trámite exige presentar una copia íntegra del registro familiar.",
+     "de": "Für das Verfahren muss eine vollständige Abschrift des Familienregisters eingereicht werden.",
+     "it": "La pratica richiede la presentazione di una copia integrale del registro di famiglia.",
+     "ru": "Для оформления необходимо предоставить полную выписку из семейного реестра.",
+     "pl": "Do załatwienia sprawy wymagane jest złożenie pełnego odpisu księgi rodzinnej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.touki",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "登記",
+   "ruby": "登記[とうき]",
+   "fr": "inscription au registre (foncier, du commerce)",
+   "en": "registration (of land, of a company)",
+   "es": "inscripción en el registro (de la propiedad, mercantil)",
+   "de": "Eintragung ins Register (Grundbuch, Handelsregister)",
+   "it": "iscrizione nel registro (fondiario, delle imprese)",
+   "ru": "регистрация (недвижимости, коммерческая)",
+   "pl": "wpis do rejestru (gruntowego, handlowego)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "家を買った後、司法書士に登記を依頼しました。",
+     "ruby": "家[いえ]を買[か]った後[あと]、司法書士[しほうしょし]に登記[とうき]を依頼[いらい]しました。",
+     "fr": "Après l'achat de la maison, j'ai confié l'enregistrement foncier à un juriste spécialisé.",
+     "en": "After buying the house, I asked a judicial scrivener to handle the registration.",
+     "es": "Tras comprar la casa, encargué la inscripción registral a un jurista especializado.",
+     "de": "Nach dem Hauskauf habe ich die Grundbucheintragung einem Fachjuristen übertragen.",
+     "it": "Dopo l'acquisto della casa, ho affidato la registrazione catastale a un giurista specializzato.",
+     "ru": "После покупки дома я поручил регистрацию недвижимости юристу-специалисту.",
+     "pl": "Po kupnie domu zleciłem wpis do księgi wieczystej prawnikowi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.souzokuhouki",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "相続放棄",
+   "ruby": "相続放棄[そうぞくほうき]",
+   "fr": "renonciation à la succession",
+   "en": "renunciation of inheritance",
+   "es": "renuncia a la herencia",
+   "de": "Ausschlagung der Erbschaft",
+   "it": "rinuncia all'eredità",
+   "ru": "отказ от наследства",
+   "pl": "zrzeczenie się spadku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "父に多額の借金があったので、相続放棄を選びました。",
+     "ruby": "父[ちち]に多額[たがく]の借金[しゃっきん]があったので、相続放棄[そうぞくほうき]を選[えら]びました。",
+     "fr": "Mon père ayant beaucoup de dettes, j'ai choisi de renoncer à la succession.",
+     "en": "Because my father had a lot of debt, I chose to renounce the inheritance.",
+     "es": "Como mi padre tenía muchas deudas, opté por renunciar a la herencia.",
+     "de": "Da mein Vater hohe Schulden hatte, habe ich die Erbschaft ausgeschlagen.",
+     "it": "Poiché mio padre aveva molti debiti, ho scelto di rinunciare all'eredità.",
+     "ru": "Поскольку у отца было много долгов, я решил отказаться от наследства.",
+     "pl": "Ojciec miał duże długi, więc wybrałem zrzeczenie się spadku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.shinkokuzai",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "親告罪",
+   "ruby": "親告罪[しんこくざい]",
+   "fr": "infraction poursuivie seulement sur plainte de la victime",
+   "en": "offense prosecuted only on the victim's complaint",
+   "es": "delito perseguible solo a instancia de la víctima",
+   "de": "Antragsdelikt (nur auf Antrag des Opfers verfolgt)",
+   "it": "reato perseguibile solo a querela della vittima",
+   "ru": "преступление, преследуемое только по жалобе потерпевшего",
+   "pl": "przestępstwo ścigane na wniosek pokrzywdzonego",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "名誉毀損は親告罪なので、被害者の告訴がなければ起訴できません。",
+     "ruby": "名誉毀損[めいよきそん]は親告罪[しんこくざい]なので、被害者[ひがいしゃ]の告訴[こくそ]がなければ起訴[きそ]できません。",
+     "fr": "La diffamation n'étant poursuivie que sur plainte, aucune poursuite ne peut être engagée si la victime ne porte pas plainte.",
+     "en": "Since defamation is prosecuted only on complaint, charges cannot be brought unless the victim files one.",
+     "es": "Como la difamación solo se persigue previa denuncia, no se puede procesar si la víctima no presenta denuncia.",
+     "de": "Üble Nachrede ist ein Antragsdelikt, daher kann ohne Strafantrag des Opfers keine Anklage erhoben werden.",
+     "it": "La diffamazione è perseguibile solo a querela, quindi senza la denuncia della vittima non si può procedere.",
+     "ru": "Клевета преследуется только по жалобе потерпевшего, поэтому без его заявления обвинение предъявить нельзя.",
+     "pl": "Zniesławienie jest ścigane tylko na wniosek, więc bez skargi poszkodowanego nie można wnieść oskarżenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.mihitsunokoi",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "未必の故意",
+   "ruby": "未必[みひつ]の故意[こい]",
+   "fr": "dol éventuel",
+   "en": "conditional intent (dolus eventualis)",
+   "es": "dolo eventual",
+   "de": "bedingter Vorsatz",
+   "it": "dolo eventuale",
+   "ru": "возможный умысел, косвенный умысел",
+   "pl": "zamiar ewentualny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "弁護側は、被告には未必の故意もなかったと主張しています。",
+     "ruby": "弁護側[べんごがわ]は、被告[ひこく]には未必[みひつ]の故意[こい]もなかったと主張[しゅちょう]しています。",
+     "fr": "La défense soutient qu'il n'y avait pas même de dol éventuel chez l'accusé.",
+     "en": "The defense argues that the defendant had not even conditional intent.",
+     "es": "La defensa sostiene que el acusado no tenía ni siquiera dolo eventual.",
+     "de": "Die Verteidigung behauptet, der Angeklagte habe nicht einmal mit bedingtem Vorsatz gehandelt.",
+     "it": "La difesa sostiene che l'imputato non aveva nemmeno il dolo eventuale.",
+     "ru": "Защита утверждает, что у подсудимого не было даже косвенного умысла.",
+     "pl": "Obrona twierdzi, że oskarżony nie miał nawet zamiaru ewentualnego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.shinshinsoushitsu",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "心神喪失",
+   "ruby": "心神喪失[しんしんそうしつ]",
+   "fr": "abolition du discernement (irresponsabilité pénale)",
+   "en": "loss of mental capacity (criminal non-responsibility)",
+   "es": "abolición del discernimiento (irresponsabilidad penal)",
+   "de": "Aufhebung der Einsichtsfähigkeit (Schuldunfähigkeit)",
+   "it": "incapacità di intendere e di volere (non imputabilità)",
+   "ru": "невменяемость (исключающая уголовную ответственность)",
+   "pl": "zniesienie poczytalności (niepoczytalność)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "事件当時、被告は心神喪失の状態だったと判断されました。",
+     "ruby": "事件当時[じけんとうじ]、被告[ひこく]は心神喪失[しんしんそうしつ]の状態[じょうたい]だったと判断[はんだん]されました。",
+     "fr": "Il a été jugé que le discernement de l'accusé était aboli au moment des faits.",
+     "en": "The defendant was judged to have been in a state of diminished responsibility at the time of the incident.",
+     "es": "Se juzgó que el acusado tenía el discernimiento abolido en el momento de los hechos.",
+     "de": "Es wurde festgestellt, dass der Angeklagte zur Tatzeit schuldunfähig war.",
+     "it": "È stato giudicato che al momento dei fatti l'imputato era incapace di intendere e di volere.",
+     "ru": "Было признано, что в момент преступления подсудимый находился в состоянии невменяемости.",
+     "pl": "Uznano, że w chwili zdarzenia oskarżony był niepoczytalny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.kyakkasuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "却下する",
+   "ruby": "却下[きゃっか]する",
+   "fr": "rejeter (une demande), déclarer irrecevable",
+   "en": "to dismiss (a request), reject",
+   "es": "rechazar (una solicitud), declarar inadmisible",
+   "de": "abweisen (einen Antrag), für unzulässig erklären",
+   "it": "respingere (una richiesta), dichiarare inammissibile",
+   "ru": "отклонять (ходатайство), признавать неприемлемым",
+   "pl": "odrzucić (wniosek), uznać za niedopuszczalny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "裁判官は、弁護人の申し立てを却下しました。",
+     "ruby": "裁判官[さいばんかん]は、弁護人[べんごにん]の申[もう]し立[た]てを却下[きゃっか]しました。",
+     "fr": "Le juge a rejeté la requête de l'avocat.",
+     "en": "The judge dismissed the defense lawyer's motion.",
+     "es": "El juez rechazó la petición del abogado.",
+     "de": "Der Richter hat den Antrag des Verteidigers abgewiesen.",
+     "it": "Il giudice ha respinto l'istanza dell'avvocato.",
+     "ru": "Судья отклонил ходатайство адвоката.",
+     "pl": "Sędzia odrzucił wniosek obrońcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.sashimodosu",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "差し戻す",
+   "ruby": "差[さ]し戻[もど]す",
+   "fr": "renvoyer (une affaire devant la juridiction inférieure)",
+   "en": "to remand (a case to a lower court)",
+   "es": "devolver (un caso a la instancia inferior)",
+   "de": "zurückverweisen (eine Sache an die Vorinstanz)",
+   "it": "rinviare (una causa al giudice inferiore)",
+   "ru": "возвращать (дело в нижестоящую инстанцию)",
+   "pl": "przekazać do ponownego rozpoznania (sprawę sądowi niższej instancji)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "最高裁は二審判決を破棄し、審理を高裁に差し戻しました。",
+     "ruby": "最高裁[さいこうさい]は二審判決[にしんはんけつ]を破棄[はき]し、審理[しんり]を高裁[こうさい]に差[さ]し戻[もど]しました。",
+     "fr": "La Cour suprême a cassé l'arrêt rendu en appel et renvoyé l'affaire devant la haute cour.",
+     "en": "The Supreme Court overturned the appellate ruling and remanded the case to the high court.",
+     "es": "El Tribunal Supremo casó la sentencia de apelación y devolvió el caso al tribunal superior.",
+     "de": "Das Oberste Gericht hob das Berufungsurteil auf und verwies die Sache an das Obergericht zurück.",
+     "it": "La Corte suprema ha annullato la sentenza d'appello e rinviato la causa all'alta corte.",
+     "ru": "Верховный суд отменил решение апелляционной инстанции и вернул дело в высший суд.",
+     "pl": "Sąd Najwyższy uchylił wyrok drugiej instancji i przekazał sprawę sądowi wyższej instancji do ponownego rozpoznania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.shihoutorihiki",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "司法取引",
+   "ruby": "司法取引[しほうとりひき]",
+   "fr": "accord négocié avec le parquet, réduction de peine contre coopération",
+   "en": "plea bargain, reduced sentence in exchange for cooperation",
+   "es": "acuerdo negociado con la fiscalía, reducción de pena a cambio de colaboración",
+   "de": "Absprache mit der Staatsanwaltschaft, Strafmilderung gegen Kooperation",
+   "it": "patteggiamento con la procura, riduzione di pena in cambio di collaborazione",
+   "ru": "сделка с правосудием, смягчение наказания в обмен на сотрудничество",
+   "pl": "ugoda z prokuraturą, łagodniejszy wyrok za współpracę",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "捜査に協力する代わりに刑を軽くする制度を、司法取引と呼びます。",
+     "ruby": "捜査[そうさ]に協力[きょうりょく]する代[か]わりに刑[けい]を軽[かる]くする制度[せいど]を、司法取引[しほうとりひき]と呼[よ]びます。",
+     "fr": "L'accord négocié avec le parquet est un système qui allège la peine en échange d'une coopération à l'enquête.",
+     "en": "A system that lightens a sentence in exchange for cooperating with the investigation is called a plea bargain.",
+     "es": "El acuerdo negociado con la fiscalía es un sistema que reduce la pena a cambio de colaborar en la investigación.",
+     "de": "Die Absprache mit der Staatsanwaltschaft ist ein System, das die Strafe im Gegenzug für Mitarbeit an den Ermittlungen mildert.",
+     "it": "Il sistema che riduce la pena in cambio della collaborazione alle indagini si chiama patteggiamento.",
+     "ru": "Сделкой с правосудием называют систему, смягчающую наказание в обмен на сотрудничество со следствием.",
+     "pl": "System łagodzenia kary w zamian za współpracę w śledztwie nazywa się ugodą z prokuraturą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.gyouseishidou",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "行政指導",
+   "ruby": "行政指導[ぎょうせいしどう]",
+   "fr": "recommandation administrative (non contraignante)",
+   "en": "administrative guidance (non-binding)",
+   "es": "recomendación administrativa (no vinculante)",
+   "de": "behördliche Empfehlung (nicht verbindlich)",
+   "it": "raccomandazione amministrativa (non vincolante)",
+   "ru": "административное предписание (рекомендательное)",
+   "pl": "zalecenie administracyjne (niewiążące)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "行政指導には、法的な強制力がありません。",
+     "ruby": "行政指導[ぎょうせいしどう]には、法的[ほうてき]な強制力[きょうせいりょく]がありません。",
+     "fr": "Les recommandations de l'administration n'ont pas de force contraignante.",
+     "en": "Administrative guidance has no legally binding force.",
+     "es": "Las recomendaciones de la administración no tienen fuerza vinculante.",
+     "de": "Behördliche Empfehlungen haben keine rechtlich bindende Kraft.",
+     "it": "Le raccomandazioni dell'amministrazione non hanno forza vincolante.",
+     "ru": "Административные рекомендации не имеют юридически обязательной силы.",
+     "pl": "Zalecenia administracji nie mają mocy wiążącej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.amakudari",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "天下り",
+   "ruby": "天下[あまくだ]り",
+   "fr": "pantouflage (reconversion de hauts fonctionnaires dans le privé)",
+   "en": "amakudari (retired senior officials taking private-sector jobs)",
+   "es": "puertas giratorias (reconversión de altos funcionarios en el sector privado)",
+   "de": "Wechsel hoher Beamter in die Privatwirtschaft (Amakudari)",
+   "it": "amakudari (passaggio di alti funzionari al settore privato)",
+   "ru": "переход высокопоставленных чиновников на работу в частный сектор",
+   "pl": "przechodzenie wysokich urzędników do sektora prywatnego",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "官僚の天下りは、癒着を招くとして批判されてきました。",
+     "ruby": "官僚[かんりょう]の天下[あまくだ]りは、癒着[ゆちゃく]を招[まね]くとして批判[ひはん]されてきました。",
+     "fr": "Le pantouflage des hauts fonctionnaires est critiqué de longue date, car il favorise la collusion.",
+     "en": "The amakudari of senior bureaucrats has long been criticized for breeding collusion.",
+     "es": "Las puertas giratorias de los altos funcionarios se critican desde hace tiempo, porque favorecen la connivencia.",
+     "de": "Der Wechsel hoher Beamter in die Privatwirtschaft wird seit Langem kritisiert, weil er Vetternwirtschaft begünstigt.",
+     "it": "L'amakudari degli alti funzionari è criticato da tempo perché favorisce le collusioni.",
+     "ru": "Переход высокопоставленных чиновников в частные компании давно критикуют за то, что он порождает сговор.",
+     "pl": "Przechodzenie wysokich urzędników do sektora prywatnego od dawna krytykuje się, gdyż sprzyja układom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.sairyouken",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "裁量権",
+   "ruby": "裁量権[さいりょうけん]",
+   "fr": "pouvoir discrétionnaire",
+   "en": "discretionary power",
+   "es": "poder discrecional",
+   "de": "Ermessensbefugnis",
+   "it": "potere discrezionale",
+   "ru": "дискреционные полномочия",
+   "pl": "władza dyskrecjonalna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "どの事業を優先するかは、知事の裁量権に属します。",
+     "ruby": "どの事業[じぎょう]を優先[ゆうせん]するかは、知事[ちじ]の裁量権[さいりょうけん]に属[ぞく]します。",
+     "fr": "Le choix des projets prioritaires relève du pouvoir discrétionnaire du gouverneur.",
+     "en": "Which projects to prioritize falls within the governor's discretionary power.",
+     "es": "La elección de los proyectos prioritarios es competencia del poder discrecional del gobernador.",
+     "de": "Welche Projekte Vorrang haben, liegt im Ermessen des Gouverneurs.",
+     "it": "La scelta dei progetti prioritari rientra nel potere discrezionale del governatore.",
+     "ru": "Выбор приоритетных проектов относится к дискреционным полномочиям губернатора.",
+     "pl": "To, które przedsięwzięcie będzie priorytetem, należy do władzy dyskrecjonalnej gubernatora."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.zaikeihouteishugi",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "罪刑法定主義",
+   "ruby": "罪刑法定主義[ざいけいほうていしゅぎ]",
+   "fr": "principe de légalité des délits et des peines",
+   "en": "principle of legality (no crime or punishment without law)",
+   "es": "principio de legalidad de los delitos y las penas",
+   "de": "Grundsatz der Gesetzmäßigkeit von Straftat und Strafe (nulla poena sine lege)",
+   "it": "principio di legalità dei reati e delle pene",
+   "ru": "принцип законности преступлений и наказаний",
+   "pl": "zasada nullum crimen sine lege (legalizm kar)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "罪刑法定主義によれば、法律に定めのない行為は罰せられません。",
+     "ruby": "罪刑法定主義[ざいけいほうていしゅぎ]によれば、法律[ほうりつ]に定[さだ]めのない行為[こうい]は罰[ばっ]せられません。",
+     "fr": "Selon le principe de légalité des délits et des peines, un acte non prévu par la loi ne peut être puni.",
+     "en": "Under the principle of legality, an act not provided for by law cannot be punished.",
+     "es": "Según el principio de legalidad de los delitos y las penas, un acto no previsto por la ley no puede ser castigado.",
+     "de": "Nach dem Grundsatz „keine Strafe ohne Gesetz“ darf eine gesetzlich nicht geregelte Handlung nicht bestraft werden.",
+     "it": "Secondo il principio di legalità, un atto non previsto dalla legge non può essere punito.",
+     "ru": "Согласно принципу «нет преступления без указания на то в законе», деяние, не предусмотренное законом, не может быть наказано.",
+     "pl": "Zgodnie z zasadą nullum crimen sine lege nie można karać za czyn, którego ustawa nie przewiduje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.suiteimuzai",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "推定無罪",
+   "ruby": "推定無罪[すいていむざい]",
+   "fr": "présomption d'innocence",
+   "en": "presumption of innocence",
+   "es": "presunción de inocencia",
+   "de": "Unschuldsvermutung",
+   "it": "presunzione di innocenza",
+   "ru": "презумпция невиновности",
+   "pl": "domniemanie niewinności",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "推定無罪の原則を、報道機関も尊重すべきです。",
+     "ruby": "推定無罪[すいていむざい]の原則[げんそく]を、報道機関[ほうどうきかん]も尊重[そんちょう]すべきです。",
+     "fr": "Les médias aussi devraient respecter le principe de la présomption d'innocence.",
+     "en": "The media, too, should respect the principle of the presumption of innocence.",
+     "es": "Los medios de comunicación también deberían respetar el principio de presunción de inocencia.",
+     "de": "Auch die Medien sollten den Grundsatz der Unschuldsvermutung achten.",
+     "it": "Anche i media dovrebbero rispettare il principio della presunzione di innocenza.",
+     "ru": "Принцип презумпции невиновности должны уважать и СМИ.",
+     "pl": "Zasadę domniemania niewinności powinny szanować także media."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.hantaijinmon",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "反対尋問",
+   "ruby": "反対尋問[はんたいじんもん]",
+   "fr": "contre-interrogatoire",
+   "en": "cross-examination",
+   "es": "contrainterrogatorio",
+   "de": "Kreuzverhör",
+   "it": "controinterrogatorio",
+   "ru": "перекрёстный допрос",
+   "pl": "przesłuchanie krzyżowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "反対尋問で、証言の矛盾が明らかになりました。",
+     "ruby": "反対尋問[はんたいじんもん]で、証言[しょうげん]の矛盾[むじゅん]が明[あき]らかになりました。",
+     "fr": "Le contre-interrogatoire a fait apparaître les contradictions du témoignage.",
+     "en": "Cross-examination exposed contradictions in the testimony.",
+     "es": "El contrainterrogatorio puso de manifiesto las contradicciones del testimonio.",
+     "de": "Im Kreuzverhör traten die Widersprüche der Zeugenaussage zutage.",
+     "it": "Il controinterrogatorio ha fatto emergere le contraddizioni della testimonianza.",
+     "ru": "Перекрёстный допрос выявил противоречия в показаниях.",
+     "pl": "Przesłuchanie krzyżowe ujawniło sprzeczności w zeznaniach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.saibanin",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "裁判員",
+   "ruby": "裁判員[さいばんいん]",
+   "fr": "juré citoyen (au Japon)",
+   "en": "lay judge (citizen judge, in Japan)",
+   "es": "jurado ciudadano (en Japón)",
+   "de": "Laienrichter (in Japan)",
+   "it": "giudice popolare (in Giappone)",
+   "ru": "присяжный (в Японии)",
+   "pl": "ławnik obywatelski (w Japonii)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "重大な刑事事件の裁判には、市民が裁判員として参加します。",
+     "ruby": "重大[じゅうだい]な刑事事件[けいじじけん]の裁判[さいばん]には、市民[しみん]が裁判員[さいばんいん]として参加[さんか]します。",
+     "fr": "Dans les procès des affaires criminelles graves, des citoyens siègent comme jurés.",
+     "en": "In trials for serious criminal cases, citizens take part as lay judges.",
+     "es": "En los juicios por delitos graves participan ciudadanos como jurados.",
+     "de": "An Gerichtsverfahren zu schweren Straftaten nehmen Bürger als Laienrichter teil.",
+     "it": "Nei processi per reati gravi, i cittadini partecipano come giudici popolari.",
+     "ru": "В судебных процессах по тяжким уголовным делам участвуют граждане в качестве присяжных.",
+     "pl": "W procesach w sprawach o ciężkie przestępstwa uczestniczą obywatele jako ławnicy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.sokyuusuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "遡及する",
+   "ruby": "遡及[そきゅう]する",
+   "fr": "rétroagir, avoir un effet rétroactif",
+   "en": "to apply retroactively, take retroactive effect",
+   "es": "retroactuar, tener efecto retroactivo",
+   "de": "zurückwirken, rückwirkende Kraft haben",
+   "it": "avere effetto retroattivo, retroagire",
+   "ru": "иметь обратную силу",
+   "pl": "działać wstecz, mieć moc wsteczną",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "刑罰法規の効力は、原則として過去に遡及しません。",
+     "ruby": "刑罰法規[けいばつほうき]の効力[こうりょく]は、原則[げんそく]として過去[かこ]に遡及[そきゅう]しません。",
+     "fr": "En principe, les lois pénales ne rétroagissent pas.",
+     "en": "As a rule, criminal laws do not apply retroactively.",
+     "es": "En principio, las leyes penales no tienen efecto retroactivo.",
+     "de": "Strafgesetze wirken grundsätzlich nicht auf die Vergangenheit zurück.",
+     "it": "In linea di principio, le norme penali non hanno effetto retroattivo.",
+     "ru": "Как правило, уголовные законы не имеют обратной силы.",
+     "pl": "Zasadniczo przepisy karne nie działają wstecz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.junyousuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "準用する",
+   "ruby": "準用[じゅんよう]する",
+   "fr": "appliquer (une disposition) mutatis mutandis",
+   "en": "to apply (a provision) with the necessary modifications",
+   "es": "aplicar (una disposición) mutatis mutandis",
+   "de": "(eine Bestimmung) sinngemäß anwenden",
+   "it": "applicare (una disposizione) per analogia, mutatis mutandis",
+   "ru": "применять (положение) по аналогии",
+   "pl": "stosować (przepis) odpowiednio",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この規定は、非常勤の職員にも準用されます。",
+     "ruby": "この規定[きてい]は、非常勤[ひじょうきん]の職員[しょくいん]にも準用[じゅんよう]されます。",
+     "fr": "Cette disposition s'applique également, avec les adaptations nécessaires, au personnel vacataire.",
+     "en": "This provision also applies, mutatis mutandis, to part-time staff.",
+     "es": "Esta disposición se aplica también, con las adaptaciones necesarias, al personal a tiempo parcial.",
+     "de": "Diese Bestimmung gilt sinngemäß auch für Teilzeitbeschäftigte.",
+     "it": "Questa disposizione si applica, con gli adattamenti necessari, anche al personale non di ruolo.",
+     "ru": "Это положение применяется по аналогии и к внештатным сотрудникам.",
+     "pl": "Ten przepis stosuje się odpowiednio także do pracowników zatrudnionych dorywczo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.shinshakusuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "斟酌する",
+   "ruby": "斟酌[しんしゃく]する",
+   "fr": "prendre en considération, tenir compte de (soutenu)",
+   "en": "to take into consideration, make allowance for (formal)",
+   "es": "tener en consideración, tomar en cuenta (formal)",
+   "de": "berücksichtigen, in Betracht ziehen (gehoben)",
+   "it": "prendere in considerazione, tenere conto di (registro formale)",
+   "ru": "принимать во внимание, учитывать (книжн.)",
+   "pl": "uwzględniać, brać pod uwagę (styl podniosły)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "裁判所は、被告の生い立ちも斟酌して刑を決めました。",
+     "ruby": "裁判所[さいばんしょ]は、被告[ひこく]の生[お]い立[た]ちも斟酌[しんしゃく]して刑[けい]を決[き]めました。",
+     "fr": "Le tribunal a fixé la peine en tenant compte aussi du parcours de l'accusé.",
+     "en": "The court set the sentence taking the defendant's background into account as well.",
+     "es": "El tribunal fijó la pena teniendo en cuenta también los antecedentes personales del acusado.",
+     "de": "Das Gericht hat das Strafmaß unter Berücksichtigung des Werdegangs des Angeklagten festgelegt.",
+     "it": "Il tribunale ha stabilito la pena tenendo conto anche del vissuto dell'imputato.",
+     "ru": "Суд определил наказание, учитывая в том числе жизненный путь подсудимого.",
+     "pl": "Sąd ustalił karę, biorąc pod uwagę także przeszłość oskarżonego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.kyousa",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "教唆",
+   "ruby": "教唆[きょうさ]",
+   "fr": "instigation, incitation (à un délit)",
+   "en": "instigation, incitement (to a crime)",
+   "es": "instigación, incitación (a un delito)",
+   "de": "Anstiftung (zu einer Straftat)",
+   "it": "istigazione, incitamento (a un reato)",
+   "ru": "подстрекательство (к преступлению)",
+   "pl": "podżeganie, nakłanianie (do przestępstwa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "自ら手を下さなくても、教唆の罪に問われることがあります。",
+     "ruby": "自[みずか]ら手[て]を下[くだ]さなくても、教唆[きょうさ]の罪[つみ]に問[と]われることがあります。",
+     "fr": "Même sans agir soi-même, on peut être poursuivi pour instigation.",
+     "en": "Even without acting yourself, you can be charged with instigation.",
+     "es": "Incluso sin actuar uno mismo, se puede ser procesado por instigación.",
+     "de": "Auch wenn man nicht selbst Hand anlegt, kann man wegen Anstiftung belangt werden.",
+     "it": "Anche senza agire in prima persona, si può essere perseguiti per istigazione.",
+     "ru": "Даже если человек сам ничего не совершал, его могут привлечь к ответственности за подстрекательство.",
+     "pl": "Nawet jeśli samemu się nic nie zrobiło, można odpowiadać za podżeganie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.hainin",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "背任",
+   "ruby": "背任[はいにん]",
+   "fr": "abus de confiance (d'un dirigeant, d'un mandataire)",
+   "en": "breach of trust (by an executive, an agent)",
+   "es": "abuso de confianza (de un directivo, de un mandatario)",
+   "de": "Untreue (eines Leiters, eines Bevollmächtigten)",
+   "it": "abuso di fiducia, infedeltà patrimoniale (di un dirigente, di un mandatario)",
+   "ru": "злоупотребление доверием (руководителя, доверенного лица)",
+   "pl": "nadużycie zaufania (przez kierownika, pełnomocnika)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "元社長は、会社に損害を与えたとして背任の疑いで逮捕されました。",
+     "ruby": "元社長[もとしゃちょう]は、会社[かいしゃ]に損害[そんがい]を与[あた]えたとして背任[はいにん]の疑[うたが]いで逮捕[たいほ]されました。",
+     "fr": "L'ancien président a été arrêté pour abus de confiance, soupçonné d'avoir causé un préjudice à la société.",
+     "en": "The former president was arrested on suspicion of breach of trust for causing losses to the company.",
+     "es": "El expresidente fue detenido por abuso de confianza, bajo sospecha de haber causado un perjuicio a la empresa.",
+     "de": "Der frühere Präsident wurde wegen des Verdachts der Untreue festgenommen, da er der Firma Schaden zugefügt haben soll.",
+     "it": "L'ex presidente è stato arrestato con l'accusa di infedeltà patrimoniale, per aver causato un danno all'azienda.",
+     "ru": "Бывший президент арестован по подозрению в злоупотреблении доверием, причинившем ущерб компании.",
+     "pl": "Były prezes został aresztowany pod zarzutem nadużycia zaufania i wyrządzenia firmie szkody."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.shuuwai",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "収賄",
+   "ruby": "収賄[しゅうわい]",
+   "fr": "corruption passive",
+   "en": "taking bribes, passive bribery",
+   "es": "cohecho pasivo",
+   "de": "Bestechlichkeit",
+   "it": "corruzione passiva",
+   "ru": "получение взятки",
+   "pl": "łapownictwo bierne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "市長は業者から現金を受け取り、収賄の罪で起訴されました。",
+     "ruby": "市長[しちょう]は業者[ぎょうしゃ]から現金[げんきん]を受[う]け取[と]り、収賄[しゅうわい]の罪[つみ]で起訴[きそ]されました。",
+     "fr": "Le maire a été poursuivi pour corruption passive pour avoir accepté de l'argent liquide d'un entrepreneur.",
+     "en": "The mayor was indicted for taking bribes after accepting cash from a contractor.",
+     "es": "El alcalde fue procesado por cohecho pasivo por aceptar dinero en efectivo de un contratista.",
+     "de": "Der Bürgermeister wurde wegen Bestechlichkeit angeklagt, weil er von einem Unternehmer Bargeld angenommen hatte.",
+     "it": "Il sindaco è stato incriminato per corruzione passiva per aver accettato denaro contante da un imprenditore.",
+     "ru": "Мэр получил наличные от подрядчика и был привлечён к ответственности за взяточничество.",
+     "pl": "Burmistrz został oskarżony o przyjęcie łapówki, gdyż wziął gotówkę od przedsiębiorcy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.bouchousuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "傍聴する",
+   "ruby": "傍聴[ぼうちょう]する",
+   "fr": "assister à (une audience, une séance) en tant que public",
+   "en": "to attend (a hearing, a session) as a spectator",
+   "es": "asistir como público (a una audiencia, una sesión)",
+   "de": "als Zuhörer (einer Verhandlung, Sitzung) beiwohnen",
+   "it": "assistere (a un'udienza, a una seduta) come pubblico",
+   "ru": "присутствовать (на заседании, слушании) в качестве публики",
+   "pl": "być obecnym (na rozprawie, posiedzeniu) jako publiczność",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "裁判は原則として公開され、誰でも傍聴することができます。",
+     "ruby": "裁判[さいばん]は原則[げんそく]として公開[こうかい]され、誰[だれ]でも傍聴[ぼうちょう]することができます。",
+     "fr": "Les procès sont en principe publics et chacun peut y assister.",
+     "en": "Trials are in principle open to the public, and anyone can attend.",
+     "es": "Los juicios son en principio públicos y cualquiera puede asistir a ellos.",
+     "de": "Gerichtsverhandlungen sind grundsätzlich öffentlich, und jeder kann ihnen beiwohnen.",
+     "it": "I processi sono in linea di principio pubblici e chiunque può assistervi.",
+     "ru": "Судебные заседания, как правило, открыты, и присутствовать на них может любой.",
+     "pl": "Procesy są zasadniczo jawne i każdy może w nich uczestniczyć jako słuchacz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.tadashigaki",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "但し書き",
+   "ruby": "但[ただ]し書[が]き",
+   "fr": "clause restrictive, réserve",
+   "en": "proviso, qualifying clause",
+   "es": "cláusula restrictiva, salvedad",
+   "de": "einschränkende Klausel, Vorbehalt",
+   "it": "clausola restrittiva, riserva",
+   "ru": "оговорка, ограничительное условие",
+   "pl": "klauzula zastrzegająca, zastrzeżenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "契約書の但し書きを見落としていました。",
+     "ruby": "契約書[けいやくしょ]の但[ただ]し書[が]きを見落[みお]としていました。",
+     "fr": "La clause restrictive du contrat m'avait échappé.",
+     "en": "I had overlooked the proviso in the contract.",
+     "es": "Se me había pasado por alto la cláusula restrictiva del contrato.",
+     "de": "Die einschränkende Klausel im Vertrag hatte ich übersehen.",
+     "it": "Mi era sfuggita la clausola restrittiva del contratto.",
+     "ru": "Я не заметил оговорку в договоре.",
+     "pl": "Przeoczyłem zastrzeżenie w umowie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.ringi",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "稟議",
+   "ruby": "稟議[りんぎ]",
+   "fr": "approbation interne par circulation d'un document",
+   "en": "internal approval by circulating a document",
+   "es": "aprobación interna mediante la circulación de un documento",
+   "de": "interne Genehmigung durch Umlauf eines Dokuments",
+   "it": "approvazione interna tramite circolazione di un documento",
+   "ru": "внутреннее согласование с помощью циркулирующего документа",
+   "pl": "wewnętrzne zatwierdzanie przez obieg dokumentu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この金額の契約には、社内の稟議を通す必要があります。",
+     "ruby": "この金額[きんがく]の契約[けいやく]には、社内[しゃない]の稟議[りんぎ]を通[とお]す必要[ひつよう]があります。",
+     "fr": "Un contrat de ce montant doit passer par le circuit d'approbation interne.",
+     "en": "A contract of this amount must go through the company's internal approval process.",
+     "es": "Un contrato de este importe debe pasar por el circuito de aprobación interna de la empresa.",
+     "de": "Ein Vertrag dieser Höhe muss das interne Genehmigungsverfahren durchlaufen.",
+     "it": "Un contratto di questo importo deve passare per l'iter di approvazione interna.",
+     "ru": "Контракт на такую сумму должен пройти внутреннее согласование в компании.",
+     "pl": "Umowa na taką kwotę musi przejść wewnętrzną procedurę zatwierdzenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.onsha",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "恩赦",
+   "ruby": "恩赦[おんしゃ]",
+   "fr": "amnistie, grâce",
+   "en": "amnesty, pardon",
+   "es": "amnistía, indulto",
+   "de": "Amnestie, Begnadigung",
+   "it": "amnistia, grazia",
+   "ru": "амнистия, помилование",
+   "pl": "amnestia, ułaskawienie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "国の慶事に際して、恩赦が行われることがあります。",
+     "ruby": "国[くに]の慶事[けいじ]に際[さい]して、恩赦[おんしゃ]が行[おこな]われることがあります。",
+     "fr": "Il arrive qu'une amnistie soit accordée à l'occasion d'un heureux événement national.",
+     "en": "An amnesty is sometimes granted on the occasion of a national celebration.",
+     "es": "A veces se concede un indulto con motivo de un feliz acontecimiento nacional.",
+     "de": "Anlässlich eines freudigen Ereignisses im Land wird mitunter eine Amnestie gewährt.",
+     "it": "A volte viene concessa un'amnistia in occasione di un lieto evento nazionale.",
+     "ru": "Амнистия иногда объявляется по случаю радостного события в жизни страны.",
+     "pl": "Z okazji pomyślnego wydarzenia państwowego czasem stosuje się amnestię."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.karishakuhou",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "仮釈放",
+   "ruby": "仮釈放[かりしゃくほう]",
+   "fr": "libération conditionnelle",
+   "en": "parole",
+   "es": "libertad condicional",
+   "de": "bedingte Entlassung",
+   "it": "libertà condizionale",
+   "ru": "условно-досрочное освобождение",
+   "pl": "zwolnienie warunkowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "受刑者は服役態度が良く、仮釈放が認められました。",
+     "ruby": "受刑者[じゅけいしゃ]は服役態度[ふくえきたいど]が良[よ]く、仮釈放[かりしゃくほう]が認[みと]められました。",
+     "fr": "Le détenu a obtenu une libération conditionnelle pour bonne conduite.",
+     "en": "The inmate was granted parole for good conduct.",
+     "es": "El recluso obtuvo la libertad condicional por buena conducta.",
+     "de": "Dem Häftling wurde wegen guter Führung die bedingte Entlassung gewährt.",
+     "it": "Il detenuto ha ottenuto la libertà condizionale per buona condotta.",
+     "ru": "Заключённый получил условно-досрочное освобождение за хорошее поведение.",
+     "pl": "Skazany uzyskał zwolnienie warunkowe za dobre sprawowanie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.futakusuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "付託する",
+   "ruby": "付託[ふたく]する",
+   "fr": "renvoyer, confier (à une commission)",
+   "en": "to refer (to a committee), entrust",
+   "es": "remitir, encomendar (a una comisión)",
+   "de": "überweisen, übertragen (an einen Ausschuss)",
+   "it": "rimettere, deferire (a una commissione)",
+   "ru": "передавать (в комиссию)",
+   "pl": "przekazać (do komisji)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "法案は委員会に付託され、詳しく審議されます。",
+     "ruby": "法案[ほうあん]は委員会[いいんかい]に付託[ふたく]され、詳[くわ]しく審議[しんぎ]されます。",
+     "fr": "Le projet de loi est renvoyé en commission pour y être examiné en détail.",
+     "en": "The bill is referred to a committee for detailed deliberation.",
+     "es": "El proyecto de ley se remite a comisión para ser examinado en detalle.",
+     "de": "Der Gesetzentwurf wird zur eingehenden Beratung an den Ausschuss überwiesen.",
+     "it": "Il disegno di legge è assegnato alla commissione per un esame approfondito.",
+     "ru": "Законопроект передан в комитет для детального рассмотрения.",
+     "pl": "Projekt ustawy zostaje przekazany do komisji i szczegółowo rozpatrzony."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.kankasuru",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "看過する",
+   "ruby": "看過[かんか]する",
+   "fr": "fermer les yeux sur, laisser passer (soutenu)",
+   "en": "to turn a blind eye to, to overlook (formal)",
+   "es": "hacer la vista gorda, dejar pasar (formal)",
+   "de": "hinwegsehen über, durchgehen lassen (gehoben)",
+   "it": "chiudere un occhio su, lasciar passare (registro formale)",
+   "ru": "закрывать глаза на, оставлять без внимания (книжн.)",
+   "pl": "przymykać oczy na, przepuścić (styl podniosły)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "このような人権侵害を看過することは、決して許されません。",
+     "ruby": "このような人権侵害[じんけんしんがい]を看過[かんか]することは、決[けっ]して許[ゆる]されません。",
+     "fr": "Il est inadmissible de fermer les yeux sur une telle atteinte aux droits humains.",
+     "en": "Overlooking such a violation of human rights is absolutely unacceptable.",
+     "es": "Es inadmisible hacer la vista gorda ante una violación de los derechos humanos como esta.",
+     "de": "Es ist unzulässig, über eine solche Menschenrechtsverletzung hinwegzusehen.",
+     "it": "Non si può assolutamente tollerare una simile violazione dei diritti umani.",
+     "ru": "Закрывать глаза на подобное нарушение прав человека совершенно недопустимо.",
+     "pl": "Przymykanie oczu na takie naruszenie praw człowieka jest niedopuszczalne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.koukennin",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "後見人",
+   "ruby": "後見人[こうけんにん]",
+   "fr": "tuteur (légal)",
+   "en": "guardian (legal)",
+   "es": "tutor (legal)",
+   "de": "Vormund (gesetzlicher)",
+   "it": "tutore (legale)",
+   "ru": "опекун (законный)",
+   "pl": "opiekun (prawny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "未成年者の両親が亡くなり、祖父が後見人に選ばれました。",
+     "ruby": "未成年者[みせいねんしゃ]の両親[りょうしん]が亡[な]くなり、祖父[そふ]が後見人[こうけんにん]に選[えら]ばれました。",
+     "fr": "Les parents du mineur étant décédés, son grand-père a été désigné comme tuteur.",
+     "en": "The minor's parents having died, his grandfather was appointed guardian.",
+     "es": "Al fallecer los padres del menor, se designó a su abuelo como tutor.",
+     "de": "Nachdem die Eltern des Minderjährigen gestorben waren, wurde sein Großvater zum Vormund bestimmt.",
+     "it": "Essendo morti i genitori del minore, il nonno è stato designato come tutore.",
+     "ru": "После смерти родителей несовершеннолетнего опекуном назначили его деда.",
+     "pl": "Rodzice małoletniego zmarli, a jego dziadek został wyznaczony na opiekuna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.droit-et-administration-specialises.shinken",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "親権",
+   "ruby": "親権[しんけん]",
+   "fr": "autorité parentale",
+   "en": "parental authority, custody",
+   "es": "patria potestad",
+   "de": "elterliche Sorge",
+   "it": "potestà genitoriale",
+   "ru": "родительские права",
+   "pl": "władza rodzicielska",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "離婚後の子どもの親権をめぐって、二人は争っています。",
+     "ruby": "離婚後[りこんご]の子[こ]どもの親権[しんけん]をめぐって、二人[ふたり]は争[あらそ]っています。",
+     "fr": "Tous deux se disputent l'autorité parentale après leur divorce.",
+     "en": "The two are fighting over custody of their child after the divorce.",
+     "es": "Ambos se disputan la patria potestad tras su divorcio.",
+     "de": "Die beiden streiten nach der Scheidung um das Sorgerecht für das Kind.",
+     "it": "I due si contendono la potestà genitoriale sul figlio dopo il divorzio.",
+     "ru": "Двое спорят о родительских правах на ребёнка после развода.",
+     "pl": "Oboje spierają się o władzę rodzicielską po rozwodzie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.droit-et-administration-specialises.hounomotonobyoudou",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "法の下の平等",
+   "ruby": "法[ほう]の下[もと]の平等[びょうどう]",
+   "fr": "égalité devant la loi",
+   "en": "equality before the law",
+   "es": "igualdad ante la ley",
+   "de": "Gleichheit vor dem Gesetz",
+   "it": "uguaglianza davanti alla legge",
+   "ru": "равенство перед законом",
+   "pl": "równość wobec prawa",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "法の下の平等は、憲法が保障する基本原則です。",
+     "ruby": "法[ほう]の下[もと]の平等[びょうどう]は、憲法[けんぽう]が保障[ほしょう]する基本原則[きほんげんそく]です。",
+     "fr": "L'égalité devant la loi est un principe fondamental garanti par la Constitution.",
+     "en": "Equality before the law is a fundamental principle guaranteed by the Constitution.",
+     "es": "La igualdad ante la ley es un principio fundamental garantizado por la Constitución.",
+     "de": "Die Gleichheit vor dem Gesetz ist ein von der Verfassung garantierter Grundsatz.",
+     "it": "L'uguaglianza davanti alla legge è un principio fondamentale garantito dalla Costituzione.",
+     "ru": "Равенство перед законом — основной принцип, гарантированный Конституцией.",
+     "pl": "Równość wobec prawa to podstawowa zasada gwarantowana przez konstytucję."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.droit-et-administration-specialises.utagawashikihabassezu",
+   "level": "C2",
+   "tags": [
+    "theme:droit-et-administration-specialises"
+   ],
+   "text": "疑わしきは罰せず",
+   "ruby": "疑[うたが]わしきは罰[ばっ]せず",
+   "fr": "le doute profite à l'accusé",
+   "en": "when in doubt, do not punish",
+   "es": "la duda favorece al acusado",
+   "de": "im Zweifel für den Angeklagten",
+   "it": "nel dubbio, non si punisce",
+   "ru": "сомнения толкуются в пользу обвиняемого",
+   "pl": "wątpliwości rozstrzyga się na korzyść oskarżonego",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "証拠が不十分なら、「疑わしきは罰せず」の原則に従うべきです。",
+     "ruby": "証拠[しょうこ]が不十分[ふじゅうぶん]なら、「疑[うたが]わしきは罰[ばっ]せず」の原則[げんそく]に従[したが]うべきです。",
+     "fr": "Si les preuves sont insuffisantes, il faut appliquer le principe selon lequel le doute profite à l'accusé.",
+     "en": "If the evidence is insufficient, the principle of “when in doubt, do not punish” should be followed.",
+     "es": "Si las pruebas son insuficientes, hay que aplicar el principio de que la duda favorece al acusado.",
+     "de": "Bei unzureichenden Beweisen muss der Grundsatz „im Zweifel für den Angeklagten“ gelten.",
+     "it": "Se le prove sono insufficienti, bisogna applicare il principio «nel dubbio, non si punisce».",
+     "ru": "При недостаточности доказательств следует руководствоваться принципом «сомнения толкуются в пользу обвиняемого».",
+     "pl": "Jeśli dowodów jest za mało, należy stosować zasadę, że wątpliwości rozstrzyga się na korzyść oskarżonego."
+    }
+   ]
+  }
+ ]
 }

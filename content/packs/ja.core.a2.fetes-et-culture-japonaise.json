@@ -1,907 +1,1387 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a2.fetes-et-culture-japonaise",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Fêtes et culture japonaise",
-      "en": "Festivals and Japanese culture"
-    },
-    "level": "A2",
-    "tags": [
-      "theme:fetes-et-culture-japonaise"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 40 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.fetes-et-culture-japonaise",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Fêtes et culture japonaise",
+   "en": "Festivals and Japanese culture"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.oshougatsu",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "お正月",
-      "ruby": "お正月[しょうがつ]",
-      "fr": "Nouvel An (japonais)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お正月は家族と過ごします。",
-          "ruby": "お正月[しょうがつ]は家族[かぞく]と過[す]ごします。",
-          "fr": "Je passe le Nouvel An en famille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.hanami",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "花見",
-      "ruby": "花見[はなみ]",
-      "fr": "contemplation des cerisiers en fleurs",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "友達と花見に行きます。",
-          "ruby": "友達[ともだち]と花見[はなみ]に行[い]きます。",
-          "fr": "Je vais voir les cerisiers en fleurs avec des amis."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.hanabi",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "花火",
-      "ruby": "花火[はなび]",
-      "fr": "feu d'artifice",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夏の夜に花火を見ました。",
-          "ruby": "夏[なつ]の夜[よる]に花火[はなび]を見[み]ました。",
-          "fr": "J'ai vu un feu d'artifice par une nuit d'été."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.matsuri",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "祭り",
-      "ruby": "祭[まつ]り",
-      "fr": "fête, festival",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "町で夏祭りがあります。",
-          "ruby": "町[まち]で夏祭[なつまつ]りがあります。",
-          "fr": "Il y a une fête d'été dans la ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.obon",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "お盆",
-      "ruby": "お盆[ぼん]",
-      "fr": "fête des défunts d'août (Obon)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お盆に田舎へ帰ります。",
-          "ruby": "お盆[ぼん]に田舎[いなか]へ帰[かえ]ります。",
-          "fr": "À Obon, je rentre dans ma région natale."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.hatsumoude",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "初詣",
-      "ruby": "初詣[はつもうで]",
-      "fr": "première visite au sanctuaire de l'année",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "一月一日に初詣に行きます。",
-          "ruby": "一月[いちがつ]一日[ついたち]に初詣[はつもうで]に行[い]きます。",
-          "fr": "Le premier janvier, je vais au sanctuaire pour la première visite de l'année."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.kamisama",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "神様",
-      "ruby": "神様[かみさま]",
-      "fr": "dieu, divinité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "神社で神様にお願いします。",
-          "ruby": "神社[じんじゃ]で神様[かみさま]にお願[ねが]いします。",
-          "fr": "Je fais un vœu aux dieux au sanctuaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.yukata",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "浴衣",
-      "ruby": "浴衣[ゆかた]",
-      "fr": "yukata (kimono léger d'été)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "浴衣を着て花火を見に行きます。",
-          "ruby": "浴衣[ゆかた]を着[き]て花火[はなび]を見[み]に行[い]きます。",
-          "fr": "Je mets un yukata pour aller voir le feu d'artifice."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.sadou",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "茶道",
-      "ruby": "茶道[さどう]",
-      "fr": "cérémonie du thé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "姉は茶道を習っています。",
-          "ruby": "姉[あね]は茶道[さどう]を習[なら]っています。",
-          "fr": "Ma grande sœur apprend la cérémonie du thé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.ikebana",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "生け花",
-      "ruby": "生[い]け花[ばな]",
-      "fr": "ikebana, art floral",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "母は生け花が好きです。",
-          "ruby": "母[はは]は生[い]け花[ばな]が好[す]きです。",
-          "fr": "Ma mère aime l'ikebana."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.shodou",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "書道",
-      "ruby": "書道[しょどう]",
-      "fr": "calligraphie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "小学校で書道を習いました。",
-          "ruby": "小学校[しょうがっこう]で書道[しょどう]を習[なら]いました。",
-          "fr": "J'ai appris la calligraphie à l'école primaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.sumou",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "相撲",
-      "ruby": "相撲[すもう]",
-      "fr": "sumo",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "相撲をテレビで見ました。",
-          "ruby": "相撲[すもう]をテレビで見[み]ました。",
-          "fr": "J'ai regardé du sumo à la télévision."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.juudou",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "柔道",
-      "ruby": "柔道[じゅうどう]",
-      "fr": "judo",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "弟は柔道をしています。",
-          "ruby": "弟[おとうと]は柔道[じゅうどう]をしています。",
-          "fr": "Mon petit frère fait du judo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.karate",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "空手",
-      "ruby": "空手[からて]",
-      "fr": "karaté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "空手を習いたいです。",
-          "ruby": "空手[からて]を習[なら]いたいです。",
-          "fr": "Je voudrais apprendre le karaté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.kendou",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "剣道",
-      "ruby": "剣道[けんどう]",
-      "fr": "kendo",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "剣道は日本の武道です。",
-          "ruby": "剣道[けんどう]は日本[にほん]の武道[ぶどう]です。",
-          "fr": "Le kendo est un art martial japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.kabuki",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "歌舞伎",
-      "ruby": "歌舞伎[かぶき]",
-      "fr": "kabuki",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "東京で歌舞伎を見ました。",
-          "ruby": "東京[とうきょう]で歌舞伎[かぶき]を見[み]ました。",
-          "fr": "J'ai vu du kabuki à Tokyo."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.manga",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "漫画",
-      "ruby": "漫画[まんが]",
-      "fr": "manga, bande dessinée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "私は漫画をよく読みます。",
-          "ruby": "私[わたし]は漫画[まんが]をよく読[よ]みます。",
-          "fr": "Je lis souvent des mangas."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.anime",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "アニメ",
-      "fr": "dessin animé japonais",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "アニメが好きな外国人は多いです。",
-          "ruby": "アニメが好[す]きな外国人[がいこくじん]は多[おお]いです。",
-          "fr": "Beaucoup d'étrangers aiment les animes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.onsen",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "温泉",
-      "ruby": "温泉[おんせん]",
-      "fr": "source chaude, onsen",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "週末に温泉へ行きます。",
-          "ruby": "週末[しゅうまつ]に温泉[おんせん]へ行[い]きます。",
-          "fr": "Ce week-end, je vais à une source chaude."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.ryokan",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "旅館",
-      "ruby": "旅館[りょかん]",
-      "fr": "auberge japonaise (ryokan)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "旅館に二日泊まりました。",
-          "ruby": "旅館[りょかん]に二日[ふつか]泊[と]まりました。",
-          "fr": "J'ai passé deux nuits dans une auberge japonaise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.shiro",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "城",
-      "ruby": "城[しろ]",
-      "fr": "château",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大阪で古い城を見ました。",
-          "ruby": "大阪[おおさか]で古[ふる]い城[しろ]を見[み]ました。",
-          "fr": "J'ai vu un vieux château à Osaka."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.torii",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "鳥居",
-      "ruby": "鳥居[とりい]",
-      "fr": "torii (portique de sanctuaire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "神社の入口に鳥居があります。",
-          "ruby": "神社[じんじゃ]の入口[いりぐち]に鳥居[とりい]があります。",
-          "fr": "Il y a un torii à l'entrée du sanctuaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.dentou",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "伝統",
-      "ruby": "伝統[でんとう]",
-      "fr": "tradition",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本には古い伝統があります。",
-          "ruby": "日本[にほん]には古[ふる]い伝統[でんとう]があります。",
-          "fr": "Le Japon a de vieilles traditions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.bunka",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "文化",
-      "ruby": "文化[ぶんか]",
-      "fr": "culture",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本の文化に興味があります。",
-          "ruby": "日本[にほん]の文化[ぶんか]に興味[きょうみ]があります。",
-          "fr": "Je m'intéresse à la culture japonaise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.rekishi",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "歴史",
-      "ruby": "歴史[れきし]",
-      "fr": "histoire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都は歴史のある町です。",
-          "ruby": "京都[きょうと]は歴史[れきし]のある町[まち]です。",
-          "fr": "Kyoto est une ville riche d'histoire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.shukujitsu",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "祝日",
-      "ruby": "祝日[しゅくじつ]",
-      "fr": "jour férié",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "月曜日は祝日です。",
-          "ruby": "月曜日[げつようび]は祝日[しゅくじつ]です。",
-          "fr": "Lundi est un jour férié."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.otoshidama",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "お年玉",
-      "ruby": "お年玉[としだま]",
-      "fr": "étrennes (argent offert aux enfants)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "お正月に子供はお年玉をもらいます。",
-          "ruby": "お正月[しょうがつ]に子供[こども]はお年玉[としだま]をもらいます。",
-          "fr": "Au Nouvel An, les enfants reçoivent des étrennes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.nengajou",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "年賀状",
-      "ruby": "年賀状[ねんがじょう]",
-      "fr": "carte de vœux du Nouvel An",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "友達に年賀状を書きます。",
-          "ruby": "友達[ともだち]に年賀状[ねんがじょう]を書[か]きます。",
-          "fr": "J'écris des cartes de vœux à mes amis."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.kurisumasu",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "クリスマス",
-      "fr": "Noël",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "クリスマスにケーキを食べます。",
-          "ruby": "クリスマスにケーキを食[た]べます。",
-          "fr": "À Noël, on mange du gâteau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.oomisoka",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "大晦日",
-      "ruby": "大晦日[おおみそか]",
-      "fr": "veille du Nouvel An",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "大晦日の夜、そばを食べます。",
-          "ruby": "大晦日[おおみそか]の夜[よる]、そばを食[た]べます。",
-          "fr": "Le soir du 31 décembre, on mange des soba."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.kekkonshiki",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "結婚式",
-      "ruby": "結婚式[けっこんしき]",
-      "fr": "cérémonie de mariage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来月、友達の結婚式があります。",
-          "ruby": "来月[らいげつ]、友達[ともだち]の結婚式[けっこんしき]があります。",
-          "fr": "Le mois prochain, il y a le mariage d'un ami."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.oiwai",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "お祝い",
-      "ruby": "お祝[いわ]い",
-      "fr": "félicitations, cadeau (pour un événement heureux)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "結婚のお祝いを送ります。",
-          "ruby": "結婚[けっこん]のお祝[いわ]いを送[おく]ります。",
-          "fr": "J'envoie un cadeau pour le mariage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.iwau",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "祝う",
-      "ruby": "祝[いわ]う",
-      "fr": "fêter, célébrer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "家族で誕生日を祝います。",
-          "ruby": "家族[かぞく]で誕生日[たんじょうび]を祝[いわ]います。",
-          "fr": "Nous fêtons l'anniversaire en famille."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.odoru",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "踊る",
-      "ruby": "踊[おど]る",
-      "fr": "danser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "祭りでみんなが踊ります。",
-          "ruby": "祭[まつ]りでみんなが踊[おど]ります。",
-          "fr": "À la fête, tout le monde danse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.taiko",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "太鼓",
-      "ruby": "太鼓[たいこ]",
-      "fr": "tambour japonais (taiko)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "祭りで太鼓を聞きました。",
-          "ruby": "祭[まつ]りで太鼓[たいこ]を聞[き]きました。",
-          "fr": "J'ai entendu des tambours à la fête."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.haiku",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "俳句",
-      "ruby": "俳句[はいく]",
-      "fr": "haïku",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "俳句は短い詩です。",
-          "ruby": "俳句[はいく]は短[みじか]い詩[し]です。",
-          "fr": "Le haïku est un poème court."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.origami",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "折り紙",
-      "ruby": "折[お]り紙[がみ]",
-      "fr": "origami",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "子供と折り紙で鳥を作りました。",
-          "ruby": "子供[こども]と折[お]り紙[がみ]で鳥[とり]を作[つく]りました。",
-          "fr": "J'ai fait un oiseau en origami avec mon enfant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.natsuyasumi",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "夏休み",
-      "ruby": "夏休[なつやす]み",
-      "fr": "vacances d'été",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夏休みに旅行します。",
-          "ruby": "夏休[なつやす]みに旅行[りょこう]します。",
-          "fr": "Je voyage pendant les vacances d'été."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.renkyuu",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "連休",
-      "ruby": "連休[れんきゅう]",
-      "fr": "jours de congé consécutifs, long week-end",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来週から連休です。",
-          "ruby": "来週[らいしゅう]から連休[れんきゅう]です。",
-          "fr": "À partir de la semaine prochaine, il y a plusieurs jours de congé d'affilée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.fetes-et-culture-japonaise.goorudenwiiku",
-      "level": "A2",
-      "tags": [
-        "theme:fetes-et-culture-japonaise"
-      ],
-      "text": "ゴールデンウィーク",
-      "fr": "Golden Week (fin avril - début mai)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ゴールデンウィークは旅行する人が多いです。",
-          "ruby": "ゴールデンウィークは旅行[りょこう]する人[ひと]が多[おお]いです。",
-          "fr": "Pendant la Golden Week, beaucoup de gens voyagent."
-        }
-      ]
-    }
+  "level": "A2",
+  "tags": [
+   "theme:fetes-et-culture-japonaise"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 40 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.oshougatsu",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "お正月",
+   "ruby": "お正月[しょうがつ]",
+   "fr": "Nouvel An (japonais)",
+   "en": "New Year (Japanese)",
+   "es": "Año Nuevo (japonés)",
+   "de": "Neujahr (japanisch)",
+   "it": "Capodanno (giapponese)",
+   "ru": "Новый год (японский)",
+   "pl": "Nowy Rok (japoński)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お正月は家族と過ごします。",
+     "ruby": "お正月[しょうがつ]は家族[かぞく]と過[す]ごします。",
+     "fr": "Je passe le Nouvel An en famille.",
+     "en": "I spend New Year with my family.",
+     "es": "Paso el Año Nuevo en familia.",
+     "de": "Neujahr verbringe ich mit der Familie.",
+     "it": "Passo il Capodanno in famiglia.",
+     "ru": "Новый год я провожу с семьёй.",
+     "pl": "Nowy Rok spędzam z rodziną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.hanami",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "花見",
+   "ruby": "花見[はなみ]",
+   "fr": "contemplation des cerisiers en fleurs",
+   "en": "cherry blossom viewing",
+   "es": "contemplación de los cerezos en flor",
+   "de": "Kirschblütenschau (Hanami)",
+   "it": "contemplazione dei ciliegi in fiore",
+   "ru": "любование цветущей сакурой",
+   "pl": "podziwianie kwitnących wiśni (hanami)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達と花見に行きます。",
+     "ruby": "友達[ともだち]と花見[はなみ]に行[い]きます。",
+     "fr": "Je vais voir les cerisiers en fleurs avec des amis.",
+     "en": "I go cherry blossom viewing with friends.",
+     "es": "Voy a ver los cerezos en flor con amigos.",
+     "de": "Ich gehe mit Freunden zum Hanami.",
+     "it": "Vado a vedere i ciliegi in fiore con gli amici.",
+     "ru": "Я иду любоваться цветущей сакурой с друзьями.",
+     "pl": "Idę z przyjaciółmi na hanami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.hanabi",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "花火",
+   "ruby": "花火[はなび]",
+   "fr": "feu d'artifice",
+   "en": "fireworks",
+   "es": "fuegos artificiales",
+   "de": "Feuerwerk",
+   "it": "fuochi d'artificio",
+   "ru": "фейерверк",
+   "pl": "fajerwerki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夏の夜に花火を見ました。",
+     "ruby": "夏[なつ]の夜[よる]に花火[はなび]を見[み]ました。",
+     "fr": "J'ai vu un feu d'artifice par une nuit d'été.",
+     "en": "I watched fireworks on a summer night.",
+     "es": "Vi fuegos artificiales en una noche de verano.",
+     "de": "In einer Sommernacht habe ich ein Feuerwerk gesehen.",
+     "it": "Ho visto i fuochi d'artificio in una notte d'estate.",
+     "ru": "Летней ночью я видел(а) фейерверк.",
+     "pl": "Widziałem(-am) fajerwerki w letnią noc."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.matsuri",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "祭り",
+   "ruby": "祭[まつ]り",
+   "fr": "fête, festival",
+   "en": "festival",
+   "es": "fiesta, festival",
+   "de": "Fest, Festival",
+   "it": "festa, festival",
+   "ru": "праздник, фестиваль",
+   "pl": "festiwal, święto",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "町で夏祭りがあります。",
+     "ruby": "町[まち]で夏祭[なつまつ]りがあります。",
+     "fr": "Il y a une fête d'été dans la ville.",
+     "en": "There is a summer festival in town.",
+     "es": "Hay una fiesta de verano en la ciudad.",
+     "de": "In der Stadt gibt es ein Sommerfest.",
+     "it": "In città c'è una festa estiva.",
+     "ru": "В городе проходит летний праздник.",
+     "pl": "W mieście jest letni festiwal."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.obon",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "お盆",
+   "ruby": "お盆[ぼん]",
+   "fr": "fête des défunts d'août (Obon)",
+   "en": "Obon (the August festival of the dead)",
+   "es": "fiesta de los difuntos de agosto (Obon)",
+   "de": "Totenfest im August (Obon)",
+   "it": "festa dei defunti di agosto (Obon)",
+   "ru": "августовский праздник поминовения усопших (Обон)",
+   "pl": "sierpniowe święto zmarłych (Obon)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お盆に田舎へ帰ります。",
+     "ruby": "お盆[ぼん]に田舎[いなか]へ帰[かえ]ります。",
+     "fr": "À Obon, je rentre dans ma région natale.",
+     "en": "At Obon, I go back to my hometown.",
+     "es": "En Obon vuelvo a mi pueblo natal.",
+     "de": "Zu Obon fahre ich in meine Heimat.",
+     "it": "A Obon torno al mio paese d'origine.",
+     "ru": "На Обон я возвращаюсь на родину.",
+     "pl": "W czasie Obon wracam w rodzinne strony."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.hatsumoude",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "初詣",
+   "ruby": "初詣[はつもうで]",
+   "fr": "première visite au sanctuaire de l'année",
+   "en": "first shrine visit of the year",
+   "es": "primera visita al santuario del año",
+   "de": "erster Schreinbesuch des Jahres (Hatsumode)",
+   "it": "prima visita dell'anno al santuario",
+   "ru": "первое посещение святилища в новом году",
+   "pl": "pierwsza wizyta w świątyni w nowym roku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "一月一日に初詣に行きます。",
+     "ruby": "一月[いちがつ]一日[ついたち]に初詣[はつもうで]に行[い]きます。",
+     "fr": "Le premier janvier, je vais au sanctuaire pour la première visite de l'année.",
+     "en": "On January first, I go to the shrine for the first visit of the year.",
+     "es": "El uno de enero voy al santuario para la primera visita del año.",
+     "de": "Am ersten Januar gehe ich zum ersten Schreinbesuch des Jahres.",
+     "it": "Il primo gennaio vado al santuario per la prima visita dell'anno.",
+     "ru": "Первого января я иду в святилище на первое посещение в новом году.",
+     "pl": "Pierwszego stycznia idę na pierwszą wizytę w świątyni."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.kamisama",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "神様",
+   "ruby": "神様[かみさま]",
+   "fr": "dieu, divinité",
+   "en": "god, deity",
+   "es": "dios, divinidad",
+   "de": "Gott, Gottheit",
+   "it": "dio, divinità",
+   "ru": "бог, божество",
+   "pl": "bóg, bóstwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "神社で神様にお願いします。",
+     "ruby": "神社[じんじゃ]で神様[かみさま]にお願[ねが]いします。",
+     "fr": "Je fais un vœu aux dieux au sanctuaire.",
+     "en": "I make a wish to the gods at the shrine.",
+     "es": "Pido un deseo a los dioses en el santuario.",
+     "de": "Am Schrein äußere ich einen Wunsch an die Götter.",
+     "it": "Al santuario faccio un desiderio agli dèi.",
+     "ru": "В святилище я загадываю желание богам.",
+     "pl": "W świątyni składam życzenie bogom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.yukata",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "浴衣",
+   "ruby": "浴衣[ゆかた]",
+   "fr": "yukata (kimono léger d'été)",
+   "en": "yukata (light summer kimono)",
+   "es": "yukata (kimono ligero de verano)",
+   "de": "Yukata (leichter Sommerkimono)",
+   "it": "yukata (kimono leggero estivo)",
+   "ru": "юката (лёгкое летнее кимоно)",
+   "pl": "yukata (lekkie letnie kimono)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "浴衣を着て花火を見に行きます。",
+     "ruby": "浴衣[ゆかた]を着[き]て花火[はなび]を見[み]に行[い]きます。",
+     "fr": "Je mets un yukata pour aller voir le feu d'artifice.",
+     "en": "I wear a yukata to go see the fireworks.",
+     "es": "Me pongo un yukata para ir a ver los fuegos artificiales.",
+     "de": "Ich ziehe einen Yukata an und gehe zum Feuerwerk.",
+     "it": "Indosso uno yukata per andare a vedere i fuochi d'artificio.",
+     "ru": "Я надеваю юкату и иду смотреть фейерверк.",
+     "pl": "Zakładam yukatę i idę oglądać fajerwerki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.sadou",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "茶道",
+   "ruby": "茶道[さどう]",
+   "fr": "cérémonie du thé",
+   "en": "tea ceremony",
+   "es": "ceremonia del té",
+   "de": "Teezeremonie",
+   "it": "cerimonia del tè",
+   "ru": "чайная церемония",
+   "pl": "ceremonia parzenia herbaty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姉は茶道を習っています。",
+     "ruby": "姉[あね]は茶道[さどう]を習[なら]っています。",
+     "fr": "Ma grande sœur apprend la cérémonie du thé.",
+     "en": "My older sister is learning the tea ceremony.",
+     "es": "Mi hermana mayor aprende la ceremonia del té.",
+     "de": "Meine große Schwester lernt die Teezeremonie.",
+     "it": "Mia sorella maggiore studia la cerimonia del tè.",
+     "ru": "Моя старшая сестра учится чайной церемонии.",
+     "pl": "Moja starsza siostra uczy się ceremonii parzenia herbaty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.ikebana",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "生け花",
+   "ruby": "生[い]け花[ばな]",
+   "fr": "ikebana, art floral",
+   "en": "ikebana, flower arranging",
+   "es": "ikebana, arte floral",
+   "de": "Ikebana, Blumenstecken",
+   "it": "ikebana, arte floreale",
+   "ru": "икебана, искусство цветов",
+   "pl": "ikebana, sztuka układania kwiatów",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "母は生け花が好きです。",
+     "ruby": "母[はは]は生[い]け花[ばな]が好[す]きです。",
+     "fr": "Ma mère aime l'ikebana.",
+     "en": "My mother likes ikebana.",
+     "es": "A mi madre le gusta el ikebana.",
+     "de": "Meine Mutter mag Ikebana.",
+     "it": "A mia madre piace l'ikebana.",
+     "ru": "Моя мама любит икебану.",
+     "pl": "Moja mama lubi ikebanę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.shodou",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "書道",
+   "ruby": "書道[しょどう]",
+   "fr": "calligraphie",
+   "en": "calligraphy",
+   "es": "caligrafía",
+   "de": "Kalligrafie",
+   "it": "calligrafia",
+   "ru": "каллиграфия",
+   "pl": "kaligrafia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "小学校で書道を習いました。",
+     "ruby": "小学校[しょうがっこう]で書道[しょどう]を習[なら]いました。",
+     "fr": "J'ai appris la calligraphie à l'école primaire.",
+     "en": "I learned calligraphy in elementary school.",
+     "es": "Aprendí caligrafía en la escuela primaria.",
+     "de": "In der Grundschule habe ich Kalligrafie gelernt.",
+     "it": "Ho imparato la calligrafia alla scuola elementare.",
+     "ru": "В начальной школе я учился (училась) каллиграфии.",
+     "pl": "W szkole podstawowej uczyłem(-am) się kaligrafii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.sumou",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "相撲",
+   "ruby": "相撲[すもう]",
+   "fr": "sumo",
+   "en": "sumo",
+   "es": "sumo",
+   "de": "Sumo",
+   "it": "sumo",
+   "ru": "сумо",
+   "pl": "sumo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "相撲をテレビで見ました。",
+     "ruby": "相撲[すもう]をテレビで見[み]ました。",
+     "fr": "J'ai regardé du sumo à la télévision.",
+     "en": "I watched sumo on TV.",
+     "es": "Vi sumo por televisión.",
+     "de": "Ich habe im Fernsehen Sumo gesehen.",
+     "it": "Ho guardato il sumo in televisione.",
+     "ru": "Я смотрел(а) сумо по телевизору.",
+     "pl": "Oglądałem(-am) sumo w telewizji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.juudou",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "柔道",
+   "ruby": "柔道[じゅうどう]",
+   "fr": "judo",
+   "en": "judo",
+   "es": "judo",
+   "de": "Judo",
+   "it": "judo",
+   "ru": "дзюдо",
+   "pl": "judo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "弟は柔道をしています。",
+     "ruby": "弟[おとうと]は柔道[じゅうどう]をしています。",
+     "fr": "Mon petit frère fait du judo.",
+     "en": "My younger brother does judo.",
+     "es": "Mi hermano pequeño practica judo.",
+     "de": "Mein kleiner Bruder macht Judo.",
+     "it": "Mio fratello minore pratica il judo.",
+     "ru": "Мой младший брат занимается дзюдо.",
+     "pl": "Mój młodszy brat trenuje judo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.karate",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "空手",
+   "ruby": "空手[からて]",
+   "fr": "karaté",
+   "en": "karate",
+   "es": "kárate",
+   "de": "Karate",
+   "it": "karate",
+   "ru": "каратэ",
+   "pl": "karate",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "空手を習いたいです。",
+     "ruby": "空手[からて]を習[なら]いたいです。",
+     "fr": "Je voudrais apprendre le karaté.",
+     "en": "I would like to learn karate.",
+     "es": "Quisiera aprender kárate.",
+     "de": "Ich möchte Karate lernen.",
+     "it": "Vorrei imparare il karate.",
+     "ru": "Я хочу заняться каратэ.",
+     "pl": "Chciałbym(-abym) uczyć się karate."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.kendou",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "剣道",
+   "ruby": "剣道[けんどう]",
+   "fr": "kendo",
+   "en": "kendo",
+   "es": "kendo",
+   "de": "Kendo",
+   "it": "kendo",
+   "ru": "кэндо",
+   "pl": "kendo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "剣道は日本の武道です。",
+     "ruby": "剣道[けんどう]は日本[にほん]の武道[ぶどう]です。",
+     "fr": "Le kendo est un art martial japonais.",
+     "en": "Kendo is a Japanese martial art.",
+     "es": "El kendo es un arte marcial japonés.",
+     "de": "Kendo ist eine japanische Kampfkunst.",
+     "it": "Il kendo è un'arte marziale giapponese.",
+     "ru": "Кэндо — японское боевое искусство.",
+     "pl": "Kendo to japońska sztuka walki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.kabuki",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "歌舞伎",
+   "ruby": "歌舞伎[かぶき]",
+   "fr": "kabuki",
+   "en": "kabuki",
+   "es": "kabuki",
+   "de": "Kabuki",
+   "it": "kabuki",
+   "ru": "кабуки",
+   "pl": "kabuki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "東京で歌舞伎を見ました。",
+     "ruby": "東京[とうきょう]で歌舞伎[かぶき]を見[み]ました。",
+     "fr": "J'ai vu du kabuki à Tokyo.",
+     "en": "I saw kabuki in Tokyo.",
+     "es": "Vi kabuki en Tokio.",
+     "de": "In Tokyo habe ich Kabuki gesehen.",
+     "it": "Ho visto il kabuki a Tokyo.",
+     "ru": "Я видел(а) кабуки в Токио.",
+     "pl": "Widziałem(-am) kabuki w Tokio."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.manga",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "漫画",
+   "ruby": "漫画[まんが]",
+   "fr": "manga, bande dessinée",
+   "en": "manga, comic",
+   "es": "manga, cómic",
+   "de": "Manga, Comic",
+   "it": "manga, fumetto",
+   "ru": "манга, комиксы",
+   "pl": "manga, komiks",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "私は漫画をよく読みます。",
+     "ruby": "私[わたし]は漫画[まんが]をよく読[よ]みます。",
+     "fr": "Je lis souvent des mangas.",
+     "en": "I often read manga.",
+     "es": "Leo manga a menudo.",
+     "de": "Ich lese oft Manga.",
+     "it": "Leggo spesso manga.",
+     "ru": "Я часто читаю мангу.",
+     "pl": "Często czytam mangę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.anime",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "アニメ",
+   "fr": "dessin animé japonais",
+   "en": "Japanese animation",
+   "es": "dibujos animados japoneses",
+   "de": "japanischer Zeichentrickfilm",
+   "it": "cartone animato giapponese",
+   "ru": "японская анимация",
+   "pl": "japońska animacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "アニメが好きな外国人は多いです。",
+     "ruby": "アニメが好[す]きな外国人[がいこくじん]は多[おお]いです。",
+     "fr": "Beaucoup d'étrangers aiment les animes.",
+     "en": "Many foreigners like anime.",
+     "es": "A muchos extranjeros les gusta el anime.",
+     "de": "Viele Ausländer mögen Anime.",
+     "it": "Molti stranieri amano gli anime.",
+     "ru": "Многие иностранцы любят аниме.",
+     "pl": "Wielu cudzoziemców lubi anime."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.onsen",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "温泉",
+   "ruby": "温泉[おんせん]",
+   "fr": "source chaude, onsen",
+   "en": "hot spring, onsen",
+   "es": "aguas termales, onsen",
+   "de": "heiße Quelle, Onsen",
+   "it": "sorgente termale, onsen",
+   "ru": "горячий источник, онсэн",
+   "pl": "gorące źródło, onsen",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "週末に温泉へ行きます。",
+     "ruby": "週末[しゅうまつ]に温泉[おんせん]へ行[い]きます。",
+     "fr": "Ce week-end, je vais à une source chaude.",
+     "en": "This weekend, I am going to a hot spring.",
+     "es": "Este fin de semana voy a unas aguas termales.",
+     "de": "Dieses Wochenende gehe ich zu einer heißen Quelle.",
+     "it": "Questo fine settimana vado alle terme.",
+     "ru": "В эти выходные я еду на горячий источник.",
+     "pl": "W ten weekend jadę do gorących źródeł."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.ryokan",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "旅館",
+   "ruby": "旅館[りょかん]",
+   "fr": "auberge japonaise (ryokan)",
+   "en": "Japanese inn (ryokan)",
+   "es": "posada japonesa (ryokan)",
+   "de": "japanisches Gasthaus (Ryokan)",
+   "it": "locanda giapponese (ryokan)",
+   "ru": "японская гостиница (рёкан)",
+   "pl": "japońska gospoda (ryokan)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "旅館に二日泊まりました。",
+     "ruby": "旅館[りょかん]に二日[ふつか]泊[と]まりました。",
+     "fr": "J'ai passé deux nuits dans une auberge japonaise.",
+     "en": "I stayed two nights at a Japanese inn.",
+     "es": "Pasé dos noches en una posada japonesa.",
+     "de": "Ich habe zwei Nächte in einem japanischen Gasthaus verbracht.",
+     "it": "Ho passato due notti in una locanda giapponese.",
+     "ru": "Я провёл (провела) две ночи в японской гостинице.",
+     "pl": "Spędziłem(-am) dwie noce w ryokanie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.shiro",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "城",
+   "ruby": "城[しろ]",
+   "fr": "château",
+   "en": "castle",
+   "es": "castillo",
+   "de": "Burg",
+   "it": "castello",
+   "ru": "замок",
+   "pl": "zamek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大阪で古い城を見ました。",
+     "ruby": "大阪[おおさか]で古[ふる]い城[しろ]を見[み]ました。",
+     "fr": "J'ai vu un vieux château à Osaka.",
+     "en": "I saw an old castle in Osaka.",
+     "es": "Vi un castillo antiguo en Osaka.",
+     "de": "In Osaka habe ich eine alte Burg gesehen.",
+     "it": "Ho visto un vecchio castello a Osaka.",
+     "ru": "В Осаке я видел(а) старый замок.",
+     "pl": "W Osace widziałem(-am) stary zamek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.torii",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "鳥居",
+   "ruby": "鳥居[とりい]",
+   "fr": "torii (portique de sanctuaire)",
+   "en": "torii (shrine gate)",
+   "es": "torii (pórtico de santuario)",
+   "de": "Torii (Schreintor)",
+   "it": "torii (portale del santuario)",
+   "ru": "тории (ворота святилища)",
+   "pl": "torii (brama świątyni)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "神社の入口に鳥居があります。",
+     "ruby": "神社[じんじゃ]の入口[いりぐち]に鳥居[とりい]があります。",
+     "fr": "Il y a un torii à l'entrée du sanctuaire.",
+     "en": "There is a torii at the entrance of the shrine.",
+     "es": "Hay un torii a la entrada del santuario.",
+     "de": "Am Eingang des Schreins steht ein Torii.",
+     "it": "All'ingresso del santuario c'è un torii.",
+     "ru": "У входа в святилище есть тории.",
+     "pl": "Przy wejściu do świątyni stoi torii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.dentou",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "伝統",
+   "ruby": "伝統[でんとう]",
+   "fr": "tradition",
+   "en": "tradition",
+   "es": "tradición",
+   "de": "Tradition",
+   "it": "tradizione",
+   "ru": "традиция",
+   "pl": "tradycja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本には古い伝統があります。",
+     "ruby": "日本[にほん]には古[ふる]い伝統[でんとう]があります。",
+     "fr": "Le Japon a de vieilles traditions.",
+     "en": "Japan has old traditions.",
+     "es": "Japón tiene antiguas tradiciones.",
+     "de": "Japan hat alte Traditionen.",
+     "it": "Il Giappone ha antiche tradizioni.",
+     "ru": "В Японии есть древние традиции.",
+     "pl": "Japonia ma stare tradycje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.bunka",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "文化",
+   "ruby": "文化[ぶんか]",
+   "fr": "culture",
+   "en": "culture",
+   "es": "cultura",
+   "de": "Kultur",
+   "it": "cultura",
+   "ru": "культура",
+   "pl": "kultura",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本の文化に興味があります。",
+     "ruby": "日本[にほん]の文化[ぶんか]に興味[きょうみ]があります。",
+     "fr": "Je m'intéresse à la culture japonaise.",
+     "en": "I am interested in Japanese culture.",
+     "es": "Me interesa la cultura japonesa.",
+     "de": "Ich interessiere mich für die japanische Kultur.",
+     "it": "Mi interessa la cultura giapponese.",
+     "ru": "Я интересуюсь японской культурой.",
+     "pl": "Interesuję się kulturą japońską."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.rekishi",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "歴史",
+   "ruby": "歴史[れきし]",
+   "fr": "histoire",
+   "en": "history",
+   "es": "historia",
+   "de": "Geschichte",
+   "it": "storia",
+   "ru": "история",
+   "pl": "historia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都は歴史のある町です。",
+     "ruby": "京都[きょうと]は歴史[れきし]のある町[まち]です。",
+     "fr": "Kyoto est une ville riche d'histoire.",
+     "en": "Kyoto is a city rich in history.",
+     "es": "Kioto es una ciudad con mucha historia.",
+     "de": "Kyoto ist eine Stadt mit viel Geschichte.",
+     "it": "Kyoto è una città ricca di storia.",
+     "ru": "Киото — город с богатой историей.",
+     "pl": "Kioto to miasto o bogatej historii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.shukujitsu",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "祝日",
+   "ruby": "祝日[しゅくじつ]",
+   "fr": "jour férié",
+   "en": "public holiday",
+   "es": "día festivo",
+   "de": "Feiertag",
+   "it": "giorno festivo",
+   "ru": "праздничный день",
+   "pl": "święto państwowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "月曜日は祝日です。",
+     "ruby": "月曜日[げつようび]は祝日[しゅくじつ]です。",
+     "fr": "Lundi est un jour férié.",
+     "en": "Monday is a public holiday.",
+     "es": "El lunes es festivo.",
+     "de": "Montag ist ein Feiertag.",
+     "it": "Lunedì è un giorno festivo.",
+     "ru": "Понедельник — праздничный день.",
+     "pl": "Poniedziałek jest dniem świątecznym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.otoshidama",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "お年玉",
+   "ruby": "お年玉[としだま]",
+   "fr": "étrennes (argent offert aux enfants)",
+   "en": "New Year's money gift (given to children)",
+   "es": "aguinaldo de Año Nuevo (dinero que se da a los niños)",
+   "de": "Otoshidama (Neujahrsgeld für Kinder)",
+   "it": "otoshidama (soldi regalati ai bambini a Capodanno)",
+   "ru": "отосидама (деньги, даримые детям на Новый год)",
+   "pl": "otoshidama (pieniądze dawane dzieciom)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "お正月に子供はお年玉をもらいます。",
+     "ruby": "お正月[しょうがつ]に子供[こども]はお年玉[としだま]をもらいます。",
+     "fr": "Au Nouvel An, les enfants reçoivent des étrennes.",
+     "en": "At New Year, children receive otoshidama (New Year's money).",
+     "es": "En Año Nuevo, los niños reciben aguinaldos.",
+     "de": "An Neujahr bekommen die Kinder Otoshidama.",
+     "it": "A Capodanno i bambini ricevono l'otoshidama.",
+     "ru": "На Новый год дети получают отосидама.",
+     "pl": "W Nowy Rok dzieci dostają otoshidamę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.nengajou",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "年賀状",
+   "ruby": "年賀状[ねんがじょう]",
+   "fr": "carte de vœux du Nouvel An",
+   "en": "New Year's card",
+   "es": "tarjeta de felicitación de Año Nuevo",
+   "de": "Neujahrskarte",
+   "it": "cartolina di auguri di Capodanno",
+   "ru": "новогодняя открытка",
+   "pl": "kartka noworoczna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達に年賀状を書きます。",
+     "ruby": "友達[ともだち]に年賀状[ねんがじょう]を書[か]きます。",
+     "fr": "J'écris des cartes de vœux à mes amis.",
+     "en": "I write New Year's cards to my friends.",
+     "es": "Escribo tarjetas de felicitación a mis amigos.",
+     "de": "Ich schreibe meinen Freunden Neujahrskarten.",
+     "it": "Scrivo le cartoline di auguri ai miei amici.",
+     "ru": "Я пишу новогодние открытки друзьям.",
+     "pl": "Piszę kartki noworoczne do przyjaciół."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.kurisumasu",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "クリスマス",
+   "fr": "Noël",
+   "en": "Christmas",
+   "es": "Navidad",
+   "de": "Weihnachten",
+   "it": "Natale",
+   "ru": "Рождество",
+   "pl": "Boże Narodzenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "クリスマスにケーキを食べます。",
+     "ruby": "クリスマスにケーキを食[た]べます。",
+     "fr": "À Noël, on mange du gâteau.",
+     "en": "At Christmas, we eat cake.",
+     "es": "En Navidad se come pastel.",
+     "de": "An Weihnachten isst man Kuchen.",
+     "it": "A Natale si mangia la torta.",
+     "ru": "На Рождество едят торт.",
+     "pl": "W Boże Narodzenie jemy ciasto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.oomisoka",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "大晦日",
+   "ruby": "大晦日[おおみそか]",
+   "fr": "veille du Nouvel An",
+   "en": "New Year's Eve",
+   "es": "Nochevieja",
+   "de": "Silvester",
+   "it": "vigilia di Capodanno",
+   "ru": "канун Нового года",
+   "pl": "sylwester (wigilia Nowego Roku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "大晦日の夜、そばを食べます。",
+     "ruby": "大晦日[おおみそか]の夜[よる]、そばを食[た]べます。",
+     "fr": "Le soir du 31 décembre, on mange des soba.",
+     "en": "On the evening of December 31, we eat soba.",
+     "es": "En la noche del 31 de diciembre se comen soba.",
+     "de": "Am Abend des 31. Dezember isst man Soba.",
+     "it": "La sera del 31 dicembre si mangiano i soba.",
+     "ru": "Вечером 31 декабря едят соба.",
+     "pl": "Wieczorem 31 grudnia jemy soba."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.kekkonshiki",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "結婚式",
+   "ruby": "結婚式[けっこんしき]",
+   "fr": "cérémonie de mariage",
+   "en": "wedding ceremony",
+   "es": "ceremonia de boda",
+   "de": "Hochzeitsfeier",
+   "it": "cerimonia nuziale",
+   "ru": "свадебная церемония",
+   "pl": "ceremonia ślubna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来月、友達の結婚式があります。",
+     "ruby": "来月[らいげつ]、友達[ともだち]の結婚式[けっこんしき]があります。",
+     "fr": "Le mois prochain, il y a le mariage d'un ami.",
+     "en": "Next month, a friend is getting married.",
+     "es": "El mes que viene es la boda de un amigo.",
+     "de": "Nächsten Monat ist die Hochzeit eines Freundes.",
+     "it": "Il mese prossimo c'è il matrimonio di un amico.",
+     "ru": "В следующем месяце свадьба друга.",
+     "pl": "W przyszłym miesiącu jest ślub przyjaciela."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.oiwai",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "お祝い",
+   "ruby": "お祝[いわ]い",
+   "fr": "félicitations, cadeau (pour un événement heureux)",
+   "en": "congratulations, gift (for a happy event)",
+   "es": "felicitaciones, regalo (por un acontecimiento feliz)",
+   "de": "Glückwunsch, Geschenk (zu einem freudigen Anlass)",
+   "it": "congratulazioni, regalo (per un evento felice)",
+   "ru": "поздравление, подарок (по радостному поводу)",
+   "pl": "gratulacje, prezent (z okazji radosnego wydarzenia)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "結婚のお祝いを送ります。",
+     "ruby": "結婚[けっこん]のお祝[いわ]いを送[おく]ります。",
+     "fr": "J'envoie un cadeau pour le mariage.",
+     "en": "I send a wedding gift.",
+     "es": "Envío un regalo por la boda.",
+     "de": "Ich schicke ein Hochzeitsgeschenk.",
+     "it": "Mando un regalo per il matrimonio.",
+     "ru": "Я посылаю подарок на свадьбу.",
+     "pl": "Wysyłam prezent ślubny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.iwau",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "祝う",
+   "ruby": "祝[いわ]う",
+   "fr": "fêter, célébrer",
+   "en": "to celebrate",
+   "es": "celebrar, festejar",
+   "de": "feiern",
+   "it": "festeggiare, celebrare",
+   "ru": "праздновать, отмечать",
+   "pl": "świętować, obchodzić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "家族で誕生日を祝います。",
+     "ruby": "家族[かぞく]で誕生日[たんじょうび]を祝[いわ]います。",
+     "fr": "Nous fêtons l'anniversaire en famille.",
+     "en": "We celebrate the birthday with the family.",
+     "es": "Celebramos el cumpleaños en familia.",
+     "de": "Wir feiern den Geburtstag im Familienkreis.",
+     "it": "Festeggiamo il compleanno in famiglia.",
+     "ru": "Мы отмечаем день рождения в кругу семьи.",
+     "pl": "Obchodzimy urodziny w gronie rodziny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.odoru",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "踊る",
+   "ruby": "踊[おど]る",
+   "fr": "danser",
+   "en": "to dance",
+   "es": "bailar",
+   "de": "tanzen",
+   "it": "ballare",
+   "ru": "танцевать",
+   "pl": "tańczyć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "祭りでみんなが踊ります。",
+     "ruby": "祭[まつ]りでみんなが踊[おど]ります。",
+     "fr": "À la fête, tout le monde danse.",
+     "en": "At the festival, everyone dances.",
+     "es": "En la fiesta todos bailan.",
+     "de": "Beim Fest tanzen alle.",
+     "it": "Alla festa ballano tutti.",
+     "ru": "На празднике все танцуют.",
+     "pl": "Na festiwalu wszyscy tańczą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.taiko",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "太鼓",
+   "ruby": "太鼓[たいこ]",
+   "fr": "tambour japonais (taiko)",
+   "en": "Japanese drum (taiko)",
+   "es": "tambor japonés (taiko)",
+   "de": "japanische Trommel (Taiko)",
+   "it": "tamburo giapponese (taiko)",
+   "ru": "японский барабан (тайко)",
+   "pl": "japoński bęben (taiko)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祭りで太鼓を聞きました。",
+     "ruby": "祭[まつ]りで太鼓[たいこ]を聞[き]きました。",
+     "fr": "J'ai entendu des tambours à la fête.",
+     "en": "I heard drums at the festival.",
+     "es": "Oí tambores en la fiesta.",
+     "de": "Auf dem Fest habe ich Trommeln gehört.",
+     "it": "Alla festa ho sentito i tamburi.",
+     "ru": "На празднике я слышал(а) барабаны.",
+     "pl": "Na festiwalu słyszałem(-am) bębny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.haiku",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "俳句",
+   "ruby": "俳句[はいく]",
+   "fr": "haïku",
+   "en": "haiku",
+   "es": "haiku",
+   "de": "Haiku",
+   "it": "haiku",
+   "ru": "хайку",
+   "pl": "haiku",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "俳句は短い詩です。",
+     "ruby": "俳句[はいく]は短[みじか]い詩[し]です。",
+     "fr": "Le haïku est un poème court.",
+     "en": "A haiku is a short poem.",
+     "es": "El haiku es un poema breve.",
+     "de": "Das Haiku ist ein kurzes Gedicht.",
+     "it": "L'haiku è una poesia breve.",
+     "ru": "Хайку — короткое стихотворение.",
+     "pl": "Haiku to krótki wiersz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.origami",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "折り紙",
+   "ruby": "折[お]り紙[がみ]",
+   "fr": "origami",
+   "en": "origami",
+   "es": "origami",
+   "de": "Origami",
+   "it": "origami",
+   "ru": "оригами",
+   "pl": "origami",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "子供と折り紙で鳥を作りました。",
+     "ruby": "子供[こども]と折[お]り紙[がみ]で鳥[とり]を作[つく]りました。",
+     "fr": "J'ai fait un oiseau en origami avec mon enfant.",
+     "en": "I made an origami bird with my child.",
+     "es": "Hice un pájaro de origami con mi hijo.",
+     "de": "Ich habe mit meinem Kind einen Vogel aus Origami gefaltet.",
+     "it": "Con mio figlio ho fatto un uccellino di origami.",
+     "ru": "Мы с ребёнком сделали птичку из оригами.",
+     "pl": "Zrobiłem(-am) z dzieckiem ptaka z origami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.natsuyasumi",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "夏休み",
+   "ruby": "夏休[なつやす]み",
+   "fr": "vacances d'été",
+   "en": "summer vacation",
+   "es": "vacaciones de verano",
+   "de": "Sommerferien",
+   "it": "vacanze estive",
+   "ru": "летние каникулы",
+   "pl": "wakacje letnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夏休みに旅行します。",
+     "ruby": "夏休[なつやす]みに旅行[りょこう]します。",
+     "fr": "Je voyage pendant les vacances d'été.",
+     "en": "I travel during summer vacation.",
+     "es": "Viajo durante las vacaciones de verano.",
+     "de": "In den Sommerferien verreise ich.",
+     "it": "Durante le vacanze estive faccio un viaggio.",
+     "ru": "На летних каникулах я путешествую.",
+     "pl": "Na wakacjach letnich podróżuję."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.renkyuu",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "連休",
+   "ruby": "連休[れんきゅう]",
+   "fr": "jours de congé consécutifs, long week-end",
+   "en": "consecutive days off, long weekend",
+   "es": "días festivos seguidos, puente largo",
+   "de": "mehrere freie Tage in Folge, langes Wochenende",
+   "it": "giorni festivi consecutivi, lungo fine settimana",
+   "ru": "несколько выходных подряд, длинные выходные",
+   "pl": "kilka dni wolnych z rzędu, długi weekend",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来週から連休です。",
+     "ruby": "来週[らいしゅう]から連休[れんきゅう]です。",
+     "fr": "À partir de la semaine prochaine, il y a plusieurs jours de congé d'affilée.",
+     "en": "Starting next week, there are several days off in a row.",
+     "es": "A partir de la semana que viene hay varios días festivos seguidos.",
+     "de": "Ab nächster Woche habe ich mehrere Tage frei.",
+     "it": "Dalla settimana prossima ci sono più giorni di festa di fila.",
+     "ru": "Со следующей недели несколько выходных подряд.",
+     "pl": "Od przyszłego tygodnia jest długi weekend."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.fetes-et-culture-japonaise.goorudenwiiku",
+   "level": "A2",
+   "tags": [
+    "theme:fetes-et-culture-japonaise"
+   ],
+   "text": "ゴールデンウィーク",
+   "fr": "Golden Week (fin avril - début mai)",
+   "en": "Golden Week (late April to early May)",
+   "es": "Golden Week (finales de abril - principios de mayo)",
+   "de": "Golden Week (Ende April bis Anfang Mai)",
+   "it": "Golden Week (fine aprile - inizio maggio)",
+   "ru": "Золотая неделя (конец апреля — начало мая)",
+   "pl": "Golden Week (koniec kwietnia - początek maja)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ゴールデンウィークは旅行する人が多いです。",
+     "ruby": "ゴールデンウィークは旅行[りょこう]する人[ひと]が多[おお]いです。",
+     "fr": "Pendant la Golden Week, beaucoup de gens voyagent.",
+     "en": "During Golden Week, many people travel.",
+     "es": "Durante la Golden Week mucha gente viaja.",
+     "de": "In der Golden Week verreisen viele Leute.",
+     "it": "Durante la Golden Week molte persone viaggiano.",
+     "ru": "В Золотую неделю многие путешествуют.",
+     "pl": "W czasie Golden Week wiele osób podróżuje."
+    }
+   ]
+  }
+ ]
 }

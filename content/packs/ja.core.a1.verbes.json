@@ -1,752 +1,1148 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.verbes",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Verbes du quotidien",
-      "en": "Everyday verbs"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:verbes"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 33 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.verbes",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Verbes du quotidien",
+   "en": "Everyday verbs"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.miru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "見る",
-      "ruby": "見[み]る",
-      "fr": "voir, regarder",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "映画を見ます。",
-          "ruby": "映画[えいが]を見[み]ます。",
-          "fr": "Je regarde un film."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.kiku",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "聞く",
-      "ruby": "聞[き]く",
-      "fr": "écouter, entendre, demander",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "音楽を聞きます。",
-          "ruby": "音楽[おんがく]を聞[き]きます。",
-          "fr": "J'écoute de la musique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.yomu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "読む",
-      "ruby": "読[よ]む",
-      "fr": "lire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "毎日本を読みます。",
-          "ruby": "毎日[まいにち]本[ほん]を読[よ]みます。",
-          "fr": "Je lis un livre tous les jours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.kaku",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "書く",
-      "ruby": "書[か]く",
-      "fr": "écrire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "名前を書きます。",
-          "ruby": "名前[なまえ]を書[か]きます。",
-          "fr": "J'écris mon nom."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.hanasu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "話す",
-      "ruby": "話[はな]す",
-      "fr": "parler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "日本語で話します。",
-          "ruby": "日本語[にほんご]で話[はな]します。",
-          "fr": "Je parle en japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.iu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "言う",
-      "ruby": "言[い]う",
-      "fr": "dire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "先生は何と言いましたか。",
-          "ruby": "先生[せんせい]は何[なん]と言[い]いましたか。",
-          "fr": "Qu'a dit le professeur ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.iku",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "行く",
-      "ruby": "行[い]く",
-      "fr": "aller",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "毎日学校に行きます。",
-          "ruby": "毎日[まいにち]学校[がっこう]に行[い]きます。",
-          "fr": "Je vais à l'école tous les jours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.kuru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "来る",
-      "ruby": "来[く]る",
-      "fr": "venir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "友達が来ます。",
-          "ruby": "友達[ともだち]が来[き]ます。",
-          "fr": "Mon ami vient."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.kaeru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "帰る",
-      "ruby": "帰[かえ]る",
-      "fr": "rentrer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "六時に家に帰ります。",
-          "ruby": "六時[ろくじ]に家[いえ]に帰[かえ]ります。",
-          "fr": "Je rentre à la maison à six heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.aruku",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "歩く",
-      "ruby": "歩[ある]く",
-      "fr": "marcher",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "駅まで歩きます。",
-          "ruby": "駅[えき]まで歩[ある]きます。",
-          "fr": "Je marche jusqu'à la gare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.tatsu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "立つ",
-      "ruby": "立[た]つ",
-      "fr": "se tenir debout, se lever",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ここに立ってください。",
-          "ruby": "ここに立[た]ってください。",
-          "fr": "Tenez-vous ici, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.suwaru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "座る",
-      "ruby": "座[すわ]る",
-      "fr": "s'asseoir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ここに座ってください。",
-          "ruby": "ここに座[すわ]ってください。",
-          "fr": "Asseyez-vous ici, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.matsu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "待つ",
-      "ruby": "待[ま]つ",
-      "fr": "attendre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ここで待ちます。",
-          "ruby": "ここで待[ま]ちます。",
-          "fr": "J'attends ici."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.au",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "会う",
-      "ruby": "会[あ]う",
-      "fr": "rencontrer, voir (quelqu'un)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "友達に会います。",
-          "ruby": "友達[ともだち]に会[あ]います。",
-          "fr": "Je vois un ami."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.tsukau",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "使う",
-      "ruby": "使[つか]う",
-      "fr": "utiliser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この辞書を使います。",
-          "ruby": "この辞書[じしょ]を使[つか]います。",
-          "fr": "J'utilise ce dictionnaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.tsukuru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "作る",
-      "ruby": "作[つく]る",
-      "fr": "faire, fabriquer, préparer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "晩ご飯を作ります。",
-          "ruby": "晩[ばん]ご飯[はん]を作[つく]ります。",
-          "fr": "Je prépare le dîner."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.akeru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "開ける",
-      "ruby": "開[あ]ける",
-      "fr": "ouvrir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "窓を開けます。",
-          "ruby": "窓[まど]を開[あ]けます。",
-          "fr": "J'ouvre la fenêtre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.shimeru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "閉める",
-      "ruby": "閉[し]める",
-      "fr": "fermer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ドアを閉めます。",
-          "ruby": "ドアを閉[し]めます。",
-          "fr": "Je ferme la porte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.tsukeru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "つける",
-      "fr": "allumer (lumière, appareil)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "電気をつけます。",
-          "ruby": "電気[でんき]をつけます。",
-          "fr": "J'allume la lumière."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.hajimaru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "始まる",
-      "ruby": "始[はじ]まる",
-      "fr": "commencer (intransitif)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "映画は七時に始まります。",
-          "ruby": "映画[えいが]は七時[しちじ]に始[はじ]まります。",
-          "fr": "Le film commence à sept heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.owaru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "終わる",
-      "ruby": "終[お]わる",
-      "fr": "finir (intransitif)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "仕事は五時に終わります。",
-          "ruby": "仕事[しごと]は五時[ごじ]に終[お]わります。",
-          "fr": "Le travail finit à cinq heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.benkyousuru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "勉強する",
-      "ruby": "勉強[べんきょう]する",
-      "fr": "étudier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "毎日日本語を勉強します。",
-          "ruby": "毎日[まいにち]日本語[にほんご]を勉強[べんきょう]します。",
-          "fr": "J'étudie le japonais tous les jours."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.yasumu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "休む",
-      "ruby": "休[やす]む",
-      "fr": "se reposer, s'absenter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "日曜日は休みます。",
-          "ruby": "日曜日[にちようび]は休[やす]みます。",
-          "fr": "Le dimanche, je me repose."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.shiru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "知る",
-      "ruby": "知[し]る",
-      "fr": "savoir, connaître",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "彼を知っています。",
-          "ruby": "彼[かれ]を知[し]っています。",
-          "fr": "Je le connais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.wakaru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "分かる",
-      "ruby": "分[わ]かる",
-      "fr": "comprendre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "日本語が分かります。",
-          "ruby": "日本語[にほんご]が分[わ]かります。",
-          "fr": "Je comprends le japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.oshieru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "教える",
-      "ruby": "教[おし]える",
-      "fr": "enseigner, apprendre à quelqu'un",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "先生は日本語を教えます。",
-          "ruby": "先生[せんせい]は日本語[にほんご]を教[おし]えます。",
-          "fr": "Le professeur enseigne le japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.oboeru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "覚える",
-      "ruby": "覚[おぼ]える",
-      "fr": "mémoriser, retenir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "漢字を覚えます。",
-          "ruby": "漢字[かんじ]を覚[おぼ]えます。",
-          "fr": "J'apprends les kanji par cœur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.deru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "出る",
-      "ruby": "出[で]る",
-      "fr": "sortir, partir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "八時に家を出ます。",
-          "ruby": "八時[はちじ]に家[いえ]を出[で]ます。",
-          "fr": "Je pars de chez moi à huit heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.hairu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "入る",
-      "ruby": "入[はい]る",
-      "fr": "entrer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "部屋に入ります。",
-          "ruby": "部屋[へや]に入[はい]ります。",
-          "fr": "J'entre dans la pièce."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.suru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "する",
-      "fr": "faire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "今日は何をしますか。",
-          "ruby": "今日[きょう]は何[なに]をしますか。",
-          "fr": "Que faites-vous aujourd'hui ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.aru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "ある",
-      "fr": "il y a, exister, avoir (choses)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "机の上に本があります。",
-          "ruby": "机[つくえ]の上[うえ]に本[ほん]があります。",
-          "fr": "Il y a un livre sur le bureau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.iru",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "いる",
-      "fr": "il y a, être, se trouver (êtres vivants)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "庭に猫がいます。",
-          "ruby": "庭[にわ]に猫[ねこ]がいます。",
-          "fr": "Il y a un chat dans le jardin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.verbes.asobu",
-      "level": "A1",
-      "tags": [
-        "theme:verbes"
-      ],
-      "text": "遊ぶ",
-      "ruby": "遊[あそ]ぶ",
-      "fr": "jouer, s'amuser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "友達と遊びます。",
-          "ruby": "友達[ともだち]と遊[あそ]びます。",
-          "fr": "Je joue avec mes amis."
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:verbes"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 33 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.miru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "見る",
+   "ruby": "見[み]る",
+   "fr": "voir, regarder",
+   "en": "to see, to watch",
+   "es": "ver, mirar",
+   "de": "sehen, ansehen",
+   "it": "vedere, guardare",
+   "ru": "смотреть",
+   "pl": "widzieć, oglądać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "映画を見ます。",
+     "ruby": "映画[えいが]を見[み]ます。",
+     "fr": "Je regarde un film.",
+     "en": "I watch a movie.",
+     "es": "Veo una película.",
+     "de": "Ich sehe einen Film.",
+     "it": "Guardo un film.",
+     "ru": "Я смотрю фильм.",
+     "pl": "Oglądam film."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.kiku",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "聞く",
+   "ruby": "聞[き]く",
+   "fr": "écouter, entendre, demander",
+   "en": "to listen, to hear, to ask",
+   "es": "escuchar, oír, preguntar",
+   "de": "hören, zuhören, fragen",
+   "it": "ascoltare, sentire, chiedere",
+   "ru": "слушать, слышать, спрашивать",
+   "pl": "słuchać, słyszeć, pytać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "音楽を聞きます。",
+     "ruby": "音楽[おんがく]を聞[き]きます。",
+     "fr": "J'écoute de la musique.",
+     "en": "I listen to music.",
+     "es": "Escucho música.",
+     "de": "Ich höre Musik.",
+     "it": "Ascolto musica.",
+     "ru": "Я слушаю музыку.",
+     "pl": "Słucham muzyki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.yomu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "読む",
+   "ruby": "読[よ]む",
+   "fr": "lire",
+   "en": "to read",
+   "es": "leer",
+   "de": "lesen",
+   "it": "leggere",
+   "ru": "читать",
+   "pl": "czytać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "毎日本を読みます。",
+     "ruby": "毎日[まいにち]本[ほん]を読[よ]みます。",
+     "fr": "Je lis un livre tous les jours.",
+     "en": "I read a book every day.",
+     "es": "Leo un libro todos los días.",
+     "de": "Ich lese jeden Tag ein Buch.",
+     "it": "Leggo un libro ogni giorno.",
+     "ru": "Я читаю книгу каждый день.",
+     "pl": "Codziennie czytam książkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.kaku",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "書く",
+   "ruby": "書[か]く",
+   "fr": "écrire",
+   "en": "to write",
+   "es": "escribir",
+   "de": "schreiben",
+   "it": "scrivere",
+   "ru": "писать",
+   "pl": "pisać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "名前を書きます。",
+     "ruby": "名前[なまえ]を書[か]きます。",
+     "fr": "J'écris mon nom.",
+     "en": "I write my name.",
+     "es": "Escribo mi nombre.",
+     "de": "Ich schreibe meinen Namen.",
+     "it": "Scrivo il mio nome.",
+     "ru": "Я пишу своё имя.",
+     "pl": "Piszę swoje imię."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.hanasu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "話す",
+   "ruby": "話[はな]す",
+   "fr": "parler",
+   "en": "to speak",
+   "es": "hablar",
+   "de": "sprechen",
+   "it": "parlare",
+   "ru": "говорить, разговаривать",
+   "pl": "mówić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "日本語で話します。",
+     "ruby": "日本語[にほんご]で話[はな]します。",
+     "fr": "Je parle en japonais.",
+     "en": "I speak in Japanese.",
+     "es": "Hablo en japonés.",
+     "de": "Ich spreche Japanisch.",
+     "it": "Parlo in giapponese.",
+     "ru": "Я говорю по-японски.",
+     "pl": "Mówię po japońsku."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.iu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "言う",
+   "ruby": "言[い]う",
+   "fr": "dire",
+   "en": "to say",
+   "es": "decir",
+   "de": "sagen",
+   "it": "dire",
+   "ru": "говорить, сказать",
+   "pl": "powiedzieć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "先生は何と言いましたか。",
+     "ruby": "先生[せんせい]は何[なん]と言[い]いましたか。",
+     "fr": "Qu'a dit le professeur ?",
+     "en": "What did the teacher say?",
+     "es": "¿Qué dijo el profesor?",
+     "de": "Was hat der Lehrer gesagt?",
+     "it": "Che cosa ha detto il professore?",
+     "ru": "Что сказал учитель?",
+     "pl": "Co powiedział nauczyciel?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.iku",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "行く",
+   "ruby": "行[い]く",
+   "fr": "aller",
+   "en": "to go",
+   "es": "ir",
+   "de": "gehen",
+   "it": "andare",
+   "ru": "идти, ехать, ходить",
+   "pl": "iść, jechać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "毎日学校に行きます。",
+     "ruby": "毎日[まいにち]学校[がっこう]に行[い]きます。",
+     "fr": "Je vais à l'école tous les jours.",
+     "en": "I go to school every day.",
+     "es": "Voy a la escuela todos los días.",
+     "de": "Ich gehe jeden Tag zur Schule.",
+     "it": "Vado a scuola tutti i giorni.",
+     "ru": "Я хожу в школу каждый день.",
+     "pl": "Codziennie chodzę do szkoły."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.kuru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "来る",
+   "ruby": "来[く]る",
+   "fr": "venir",
+   "en": "to come",
+   "es": "venir",
+   "de": "kommen",
+   "it": "venire",
+   "ru": "приходить, приезжать",
+   "pl": "przychodzić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "友達が来ます。",
+     "ruby": "友達[ともだち]が来[き]ます。",
+     "fr": "Mon ami vient.",
+     "en": "My friend is coming.",
+     "es": "Viene mi amigo.",
+     "de": "Mein Freund kommt.",
+     "it": "Il mio amico viene.",
+     "ru": "Мой друг приходит.",
+     "pl": "Mój przyjaciel przychodzi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.kaeru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "帰る",
+   "ruby": "帰[かえ]る",
+   "fr": "rentrer",
+   "en": "to go home, to return",
+   "es": "volver (a casa)",
+   "de": "nach Hause gehen, zurückkehren",
+   "it": "tornare a casa",
+   "ru": "возвращаться домой",
+   "pl": "wracać (do domu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "六時に家に帰ります。",
+     "ruby": "六時[ろくじ]に家[いえ]に帰[かえ]ります。",
+     "fr": "Je rentre à la maison à six heures.",
+     "en": "I go home at six o'clock.",
+     "es": "Vuelvo a casa a las seis.",
+     "de": "Ich gehe um sechs Uhr nach Hause.",
+     "it": "Torno a casa alle sei.",
+     "ru": "Я возвращаюсь домой в шесть часов.",
+     "pl": "Wracam do domu o szóstej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.aruku",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "歩く",
+   "ruby": "歩[ある]く",
+   "fr": "marcher",
+   "en": "to walk",
+   "es": "caminar",
+   "de": "gehen, zu Fuß gehen",
+   "it": "camminare",
+   "ru": "ходить пешком, идти пешком",
+   "pl": "chodzić, iść pieszo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "駅まで歩きます。",
+     "ruby": "駅[えき]まで歩[ある]きます。",
+     "fr": "Je marche jusqu'à la gare.",
+     "en": "I walk to the station.",
+     "es": "Camino hasta la estación.",
+     "de": "Ich gehe zu Fuß zum Bahnhof.",
+     "it": "Vado a piedi fino alla stazione.",
+     "ru": "Я иду пешком до станции.",
+     "pl": "Idę pieszo na dworzec."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.tatsu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "立つ",
+   "ruby": "立[た]つ",
+   "fr": "se tenir debout, se lever",
+   "en": "to stand, to stand up",
+   "es": "estar de pie, levantarse",
+   "de": "stehen, aufstehen",
+   "it": "stare in piedi, alzarsi",
+   "ru": "стоять, вставать",
+   "pl": "stać, wstawać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ここに立ってください。",
+     "ruby": "ここに立[た]ってください。",
+     "fr": "Tenez-vous ici, s'il vous plaît.",
+     "en": "Please stand here.",
+     "es": "Póngase de pie aquí, por favor.",
+     "de": "Bitte stellen Sie sich hierher.",
+     "it": "Si metta qui, per favore.",
+     "ru": "Встаньте здесь, пожалуйста.",
+     "pl": "Proszę tu stanąć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.suwaru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "座る",
+   "ruby": "座[すわ]る",
+   "fr": "s'asseoir",
+   "en": "to sit",
+   "es": "sentarse",
+   "de": "sich setzen",
+   "it": "sedersi",
+   "ru": "садиться, сидеть",
+   "pl": "siadać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ここに座ってください。",
+     "ruby": "ここに座[すわ]ってください。",
+     "fr": "Asseyez-vous ici, s'il vous plaît.",
+     "en": "Please sit here.",
+     "es": "Siéntese aquí, por favor.",
+     "de": "Bitte setzen Sie sich hierher.",
+     "it": "Si sieda qui, per favore.",
+     "ru": "Садитесь здесь, пожалуйста.",
+     "pl": "Proszę tu usiąść."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.matsu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "待つ",
+   "ruby": "待[ま]つ",
+   "fr": "attendre",
+   "en": "to wait",
+   "es": "esperar",
+   "de": "warten",
+   "it": "aspettare",
+   "ru": "ждать",
+   "pl": "czekać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ここで待ちます。",
+     "ruby": "ここで待[ま]ちます。",
+     "fr": "J'attends ici.",
+     "en": "I wait here.",
+     "es": "Espero aquí.",
+     "de": "Ich warte hier.",
+     "it": "Aspetto qui.",
+     "ru": "Я жду здесь.",
+     "pl": "Czekam tutaj."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.au",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "会う",
+   "ruby": "会[あ]う",
+   "fr": "rencontrer, voir (quelqu'un)",
+   "en": "to meet, to see (someone)",
+   "es": "encontrarse con, ver (a alguien)",
+   "de": "treffen, sehen (jemanden)",
+   "it": "incontrare, vedere (qualcuno)",
+   "ru": "встречаться, видеться (с кем-то)",
+   "pl": "spotykać, widywać (kogoś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "友達に会います。",
+     "ruby": "友達[ともだち]に会[あ]います。",
+     "fr": "Je vois un ami.",
+     "en": "I see a friend.",
+     "es": "Veo a un amigo.",
+     "de": "Ich treffe einen Freund.",
+     "it": "Vedo un amico.",
+     "ru": "Я встречаюсь с другом.",
+     "pl": "Spotykam się z przyjacielem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.tsukau",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "使う",
+   "ruby": "使[つか]う",
+   "fr": "utiliser",
+   "en": "to use",
+   "es": "usar",
+   "de": "benutzen",
+   "it": "usare",
+   "ru": "использовать, пользоваться",
+   "pl": "używać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この辞書を使います。",
+     "ruby": "この辞書[じしょ]を使[つか]います。",
+     "fr": "J'utilise ce dictionnaire.",
+     "en": "I use this dictionary.",
+     "es": "Uso este diccionario.",
+     "de": "Ich benutze dieses Wörterbuch.",
+     "it": "Uso questo dizionario.",
+     "ru": "Я пользуюсь этим словарём.",
+     "pl": "Używam tego słownika."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.tsukuru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "作る",
+   "ruby": "作[つく]る",
+   "fr": "faire, fabriquer, préparer",
+   "en": "to make, to prepare",
+   "es": "hacer, fabricar, preparar",
+   "de": "machen, herstellen, zubereiten",
+   "it": "fare, costruire, preparare",
+   "ru": "делать, изготавливать, готовить",
+   "pl": "robić, wytwarzać, przygotowywać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "晩ご飯を作ります。",
+     "ruby": "晩[ばん]ご飯[はん]を作[つく]ります。",
+     "fr": "Je prépare le dîner.",
+     "en": "I make dinner.",
+     "es": "Preparo la cena.",
+     "de": "Ich bereite das Abendessen zu.",
+     "it": "Preparo la cena.",
+     "ru": "Я готовлю ужин.",
+     "pl": "Przygotowuję kolację."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.akeru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "開ける",
+   "ruby": "開[あ]ける",
+   "fr": "ouvrir",
+   "en": "to open",
+   "es": "abrir",
+   "de": "öffnen",
+   "it": "aprire",
+   "ru": "открывать",
+   "pl": "otwierać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "窓を開けます。",
+     "ruby": "窓[まど]を開[あ]けます。",
+     "fr": "J'ouvre la fenêtre.",
+     "en": "I open the window.",
+     "es": "Abro la ventana.",
+     "de": "Ich öffne das Fenster.",
+     "it": "Apro la finestra.",
+     "ru": "Я открываю окно.",
+     "pl": "Otwieram okno."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.shimeru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "閉める",
+   "ruby": "閉[し]める",
+   "fr": "fermer",
+   "en": "to close",
+   "es": "cerrar",
+   "de": "schließen",
+   "it": "chiudere",
+   "ru": "закрывать",
+   "pl": "zamykać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ドアを閉めます。",
+     "ruby": "ドアを閉[し]めます。",
+     "fr": "Je ferme la porte.",
+     "en": "I close the door.",
+     "es": "Cierro la puerta.",
+     "de": "Ich schließe die Tür.",
+     "it": "Chiudo la porta.",
+     "ru": "Я закрываю дверь.",
+     "pl": "Zamykam drzwi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.tsukeru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "つける",
+   "fr": "allumer (lumière, appareil)",
+   "en": "to turn on (light, device)",
+   "es": "encender (luz, aparato)",
+   "de": "anmachen (Licht, Gerät)",
+   "it": "accendere (luce, apparecchio)",
+   "ru": "включать (свет, прибор)",
+   "pl": "włączać (światło, urządzenie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "電気をつけます。",
+     "ruby": "電気[でんき]をつけます。",
+     "fr": "J'allume la lumière.",
+     "en": "I turn on the light.",
+     "es": "Enciendo la luz.",
+     "de": "Ich mache das Licht an.",
+     "it": "Accendo la luce.",
+     "ru": "Я включаю свет.",
+     "pl": "Włączam światło."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.hajimaru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "始まる",
+   "ruby": "始[はじ]まる",
+   "fr": "commencer (intransitif)",
+   "en": "to begin (intransitive)",
+   "es": "empezar (intransitivo)",
+   "de": "anfangen (intransitiv)",
+   "it": "cominciare (intransitivo)",
+   "ru": "начинаться (непереходный)",
+   "pl": "zaczynać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "映画は七時に始まります。",
+     "ruby": "映画[えいが]は七時[しちじ]に始[はじ]まります。",
+     "fr": "Le film commence à sept heures.",
+     "en": "The movie starts at seven o'clock.",
+     "es": "La película empieza a las siete.",
+     "de": "Der Film beginnt um sieben Uhr.",
+     "it": "Il film comincia alle sette.",
+     "ru": "Фильм начинается в семь часов.",
+     "pl": "Film zaczyna się o siódmej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.owaru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "終わる",
+   "ruby": "終[お]わる",
+   "fr": "finir (intransitif)",
+   "en": "to end (intransitive)",
+   "es": "terminar (intransitivo)",
+   "de": "enden (intransitiv)",
+   "it": "finire (intransitivo)",
+   "ru": "заканчиваться (непереходный)",
+   "pl": "kończyć się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "仕事は五時に終わります。",
+     "ruby": "仕事[しごと]は五時[ごじ]に終[お]わります。",
+     "fr": "Le travail finit à cinq heures.",
+     "en": "Work ends at five o'clock.",
+     "es": "El trabajo termina a las cinco.",
+     "de": "Die Arbeit endet um fünf Uhr.",
+     "it": "Il lavoro finisce alle cinque.",
+     "ru": "Работа заканчивается в пять часов.",
+     "pl": "Praca kończy się o piątej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.benkyousuru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "勉強する",
+   "ruby": "勉強[べんきょう]する",
+   "fr": "étudier",
+   "en": "to study",
+   "es": "estudiar",
+   "de": "lernen, studieren",
+   "it": "studiare",
+   "ru": "учиться, изучать",
+   "pl": "uczyć się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "毎日日本語を勉強します。",
+     "ruby": "毎日[まいにち]日本語[にほんご]を勉強[べんきょう]します。",
+     "fr": "J'étudie le japonais tous les jours.",
+     "en": "I study Japanese every day.",
+     "es": "Estudio japonés todos los días.",
+     "de": "Ich lerne jeden Tag Japanisch.",
+     "it": "Studio il giapponese ogni giorno.",
+     "ru": "Я изучаю японский каждый день.",
+     "pl": "Codziennie uczę się japońskiego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.yasumu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "休む",
+   "ruby": "休[やす]む",
+   "fr": "se reposer, s'absenter",
+   "en": "to rest, to be absent",
+   "es": "descansar, faltar (al trabajo o a clase)",
+   "de": "sich ausruhen, fehlen",
+   "it": "riposarsi, assentarsi",
+   "ru": "отдыхать, отсутствовать",
+   "pl": "odpoczywać, być nieobecnym",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "日曜日は休みます。",
+     "ruby": "日曜日[にちようび]は休[やす]みます。",
+     "fr": "Le dimanche, je me repose.",
+     "en": "On Sundays, I rest.",
+     "es": "Los domingos descanso.",
+     "de": "Am Sonntag ruhe ich mich aus.",
+     "it": "La domenica mi riposo.",
+     "ru": "По воскресеньям я отдыхаю.",
+     "pl": "W niedzielę odpoczywam."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.shiru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "知る",
+   "ruby": "知[し]る",
+   "fr": "savoir, connaître",
+   "en": "to know",
+   "es": "saber, conocer",
+   "de": "wissen, kennen",
+   "it": "sapere, conoscere",
+   "ru": "знать",
+   "pl": "wiedzieć, znać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "彼を知っています。",
+     "ruby": "彼[かれ]を知[し]っています。",
+     "fr": "Je le connais.",
+     "en": "I know him.",
+     "es": "Lo conozco.",
+     "de": "Ich kenne ihn.",
+     "it": "Lo conosco.",
+     "ru": "Я его знаю.",
+     "pl": "Znam go."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.wakaru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "分かる",
+   "ruby": "分[わ]かる",
+   "fr": "comprendre",
+   "en": "to understand",
+   "es": "entender",
+   "de": "verstehen",
+   "it": "capire",
+   "ru": "понимать",
+   "pl": "rozumieć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "日本語が分かります。",
+     "ruby": "日本語[にほんご]が分[わ]かります。",
+     "fr": "Je comprends le japonais.",
+     "en": "I understand Japanese.",
+     "es": "Entiendo japonés.",
+     "de": "Ich verstehe Japanisch.",
+     "it": "Capisco il giapponese.",
+     "ru": "Я понимаю японский.",
+     "pl": "Rozumiem japoński."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.oshieru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "教える",
+   "ruby": "教[おし]える",
+   "fr": "enseigner, apprendre à quelqu'un",
+   "en": "to teach",
+   "es": "enseñar",
+   "de": "unterrichten, beibringen",
+   "it": "insegnare, spiegare a qualcuno",
+   "ru": "преподавать, обучать кого-то",
+   "pl": "uczyć, nauczać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "先生は日本語を教えます。",
+     "ruby": "先生[せんせい]は日本語[にほんご]を教[おし]えます。",
+     "fr": "Le professeur enseigne le japonais.",
+     "en": "The teacher teaches Japanese.",
+     "es": "El profesor enseña japonés.",
+     "de": "Der Lehrer unterrichtet Japanisch.",
+     "it": "Il professore insegna il giapponese.",
+     "ru": "Учитель преподаёт японский.",
+     "pl": "Nauczyciel uczy japońskiego."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.oboeru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "覚える",
+   "ruby": "覚[おぼ]える",
+   "fr": "mémoriser, retenir",
+   "en": "to memorize, to remember",
+   "es": "memorizar, recordar",
+   "de": "sich merken, auswendig lernen",
+   "it": "memorizzare, ricordare",
+   "ru": "запоминать, помнить",
+   "pl": "zapamiętywać, uczyć się na pamięć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "漢字を覚えます。",
+     "ruby": "漢字[かんじ]を覚[おぼ]えます。",
+     "fr": "J'apprends les kanji par cœur.",
+     "en": "I memorize kanji.",
+     "es": "Me aprendo los kanji de memoria.",
+     "de": "Ich lerne die Kanji auswendig.",
+     "it": "Imparo i kanji a memoria.",
+     "ru": "Я запоминаю кандзи.",
+     "pl": "Uczę się kanji na pamięć."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.deru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "出る",
+   "ruby": "出[で]る",
+   "fr": "sortir, partir",
+   "en": "to leave, to go out",
+   "es": "salir, irse",
+   "de": "hinausgehen, weggehen",
+   "it": "uscire, partire",
+   "ru": "выходить, уходить",
+   "pl": "wychodzić, opuszczać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "八時に家を出ます。",
+     "ruby": "八時[はちじ]に家[いえ]を出[で]ます。",
+     "fr": "Je pars de chez moi à huit heures.",
+     "en": "I leave home at eight o'clock.",
+     "es": "Salgo de casa a las ocho.",
+     "de": "Ich gehe um acht Uhr aus dem Haus.",
+     "it": "Esco di casa alle otto.",
+     "ru": "Я выхожу из дома в восемь часов.",
+     "pl": "Wychodzę z domu o ósmej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.hairu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "入る",
+   "ruby": "入[はい]る",
+   "fr": "entrer",
+   "en": "to enter",
+   "es": "entrar",
+   "de": "eintreten, hineingehen",
+   "it": "entrare",
+   "ru": "входить",
+   "pl": "wchodzić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "部屋に入ります。",
+     "ruby": "部屋[へや]に入[はい]ります。",
+     "fr": "J'entre dans la pièce.",
+     "en": "I enter the room.",
+     "es": "Entro en la habitación.",
+     "de": "Ich betrete das Zimmer.",
+     "it": "Entro nella stanza.",
+     "ru": "Я вхожу в комнату.",
+     "pl": "Wchodzę do pokoju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.suru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "する",
+   "fr": "faire",
+   "en": "to do",
+   "es": "hacer",
+   "de": "machen, tun",
+   "it": "fare",
+   "ru": "делать",
+   "pl": "robić",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今日は何をしますか。",
+     "ruby": "今日[きょう]は何[なに]をしますか。",
+     "fr": "Que faites-vous aujourd'hui ?",
+     "en": "What are you doing today?",
+     "es": "¿Qué hace usted hoy?",
+     "de": "Was machen Sie heute?",
+     "it": "Che cosa fa oggi?",
+     "ru": "Что вы делаете сегодня?",
+     "pl": "Co dziś robisz?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.aru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "ある",
+   "fr": "il y a, exister, avoir (choses)",
+   "en": "to be, to exist, to have (things)",
+   "es": "haber, existir, tener (cosas)",
+   "de": "es gibt, sich befinden, haben (Dinge)",
+   "it": "esserci, esistere, avere (cose)",
+   "ru": "есть, находиться, иметься (о неодушевлённом)",
+   "pl": "być, znajdować się (rzeczy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "机の上に本があります。",
+     "ruby": "机[つくえ]の上[うえ]に本[ほん]があります。",
+     "fr": "Il y a un livre sur le bureau.",
+     "en": "There is a book on the desk.",
+     "es": "Hay un libro sobre el escritorio.",
+     "de": "Auf dem Schreibtisch liegt ein Buch.",
+     "it": "C'è un libro sulla scrivania.",
+     "ru": "На столе лежит книга.",
+     "pl": "Na biurku leży książka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.iru",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "いる",
+   "fr": "il y a, être, se trouver (êtres vivants)",
+   "en": "to be, to exist (living beings)",
+   "es": "haber, estar, encontrarse (seres vivos)",
+   "de": "es gibt, sein, sich befinden (Lebewesen)",
+   "it": "esserci, essere, trovarsi (esseri viventi)",
+   "ru": "есть, быть, находиться (об одушевлённом)",
+   "pl": "być, znajdować się (istoty żywe)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "庭に猫がいます。",
+     "ruby": "庭[にわ]に猫[ねこ]がいます。",
+     "fr": "Il y a un chat dans le jardin.",
+     "en": "There is a cat in the garden.",
+     "es": "Hay un gato en el jardín.",
+     "de": "Im Garten ist eine Katze.",
+     "it": "C'è un gatto in giardino.",
+     "ru": "В саду есть кошка.",
+     "pl": "W ogrodzie jest kot."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.verbes.asobu",
+   "level": "A1",
+   "tags": [
+    "theme:verbes"
+   ],
+   "text": "遊ぶ",
+   "ruby": "遊[あそ]ぶ",
+   "fr": "jouer, s'amuser",
+   "en": "to play, to have fun",
+   "es": "jugar, divertirse",
+   "de": "spielen, sich vergnügen",
+   "it": "giocare, divertirsi",
+   "ru": "играть, развлекаться",
+   "pl": "bawić się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "友達と遊びます。",
+     "ruby": "友達[ともだち]と遊[あそ]びます。",
+     "fr": "Je joue avec mes amis.",
+     "en": "I play with my friends.",
+     "es": "Juego con mis amigos.",
+     "de": "Ich spiele mit meinen Freunden.",
+     "it": "Gioco con i miei amici.",
+     "ru": "Я играю с друзьями.",
+     "pl": "Bawię się z przyjaciółmi."
+    }
+   ]
+  }
+ ]
 }

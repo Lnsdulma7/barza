@@ -1,753 +1,1149 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c2.adjectifs-nuances",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Adjectifs et nuances fines",
-      "en": "Adjectives and fine nuances"
-    },
-    "level": "C2",
-    "tags": [
-      "theme:adjectifs-nuances"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 33 entrées C2 (japonais standard). C2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c2.adjectifs-nuances",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Adjectifs et nuances fines",
+   "en": "Adjectives and fine nuances"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.obitadashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "夥しい",
-      "ruby": "夥[おびただ]しい",
-      "fr": "innombrable, en quantité effrayante",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "事故現場には夥しい数の破片が散らばっていました。",
-          "ruby": "事故現場[じこげんば]には夥[おびただ]しい数[かず]の破片[はへん]が散[ち]らばっていました。",
-          "fr": "D'innombrables débris jonchaient les lieux de l'accident."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.imawashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "忌まわしい",
-      "ruby": "忌[い]まわしい",
-      "fr": "abominable, sinistre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "忌まわしい事件の記憶は、今も村人を苦しめています。",
-          "ruby": "忌[い]まわしい事件[じけん]の記憶[きおく]は、今[いま]も村人[むらびと]を苦[くる]しめています。",
-          "fr": "Le souvenir de cette abominable affaire tourmente encore les villageois."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.utomashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "疎ましい",
-      "ruby": "疎[うと]ましい",
-      "fr": "détestable, qu'on voudrait tenir à distance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "若いころは親の忠告が疎ましく感じられました。",
-          "ruby": "若[わか]いころは親[おや]の忠告[ちゅうこく]が疎[うと]ましく感[かん]じられました。",
-          "fr": "Dans ma jeunesse, les conseils de mes parents m'étaient insupportables."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.ijirashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "いじらしい",
-      "fr": "touchant, attendrissant (dans ses efforts)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "小さな手で母を手伝う姿がいじらしいです。",
-          "ruby": "小[ちい]さな手[て]で母[はは]を手伝[てつだ]う姿[すがた]がいじらしいです。",
-          "fr": "Il est touchant de la voir aider sa mère de ses petites mains."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.kenage",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "健気",
-      "ruby": "健気[けなげ]",
-      "fr": "brave, d'un courage touchant (enfant, faible)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "少女は病気の弟を健気に支えていました。",
-          "ruby": "少女[しょうじょ]は病気[びょうき]の弟[おとうと]を健気[けなげ]に支[ささ]えていました。",
-          "fr": "La fillette soutenait avec un courage touchant son petit frère malade."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.adokenai",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "あどけない",
-      "fr": "innocent, candide (enfantin)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "眠っている息子のあどけない顔を見ると、疲れが消えます。",
-          "ruby": "眠[ねむ]っている息子[むすこ]のあどけない顔[かお]を見[み]ると、疲[つか]れが消[き]えます。",
-          "fr": "Quand je vois le visage innocent de mon fils endormi, ma fatigue s'envole."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.monomonoshii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "物々しい",
-      "ruby": "物々[ものもの]しい",
-      "fr": "imposant, impressionnant (dispositif)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "首脳会談の会場は物々しい警備に包まれていました。",
-          "ruby": "首脳会談[しゅのうかいだん]の会場[かいじょう]は物々[ものもの]しい警備[けいび]に包[つつ]まれていました。",
-          "fr": "Le lieu du sommet était entouré d'un dispositif de sécurité impressionnant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.gyougyoushii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "仰々しい",
-      "ruby": "仰々[ぎょうぎょう]しい",
-      "fr": "pompeux, exagéré",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "身内の集まりですから、仰々しい挨拶は抜きにしましょう。",
-          "ruby": "身内[みうち]の集[あつ]まりですから、仰々[ぎょうぎょう]しい挨拶[あいさつ]は抜[ぬ]きにしましょう。",
-          "fr": "C'est une réunion de famille : passons-nous de discours pompeux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.shirajirashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "白々しい",
-      "ruby": "白々[しらじら]しい",
-      "fr": "cousu de fil blanc, d'une hypocrisie flagrante",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "証拠を見せられても、彼は白々しい嘘をつき続けました。",
-          "ruby": "証拠[しょうこ]を見[み]せられても、彼[かれ]は白々[しらじら]しい嘘[うそ]をつき続[つづ]けました。",
-          "fr": "Même mis devant les preuves, il a continué à mentir effrontément."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.sorazorashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "空々しい",
-      "ruby": "空々[そらぞら]しい",
-      "fr": "qui sonne faux, feint",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "心のこもらないお世辞は空々しく響きます。",
-          "ruby": "心[こころ]のこもらないお世辞[せじ]は空々[そらぞら]しく響[ひび]きます。",
-          "fr": "Des compliments sans cœur sonnent faux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.takedakeshii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "猛々しい",
-      "ruby": "猛々[たけだけ]しい",
-      "fr": "féroce, farouche",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "門の両脇には猛々しい表情の像が立っています。",
-          "ruby": "門[もん]の両脇[りょうわき]には猛々[たけだけ]しい表情[ひょうじょう]の像[ぞう]が立[た]っています。",
-          "fr": "De chaque côté du portail se dressent des statues à l'expression farouche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.magamagashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "禍々しい",
-      "ruby": "禍々[まがまが]しい",
-      "fr": "sinistre, de mauvais augure",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "古い絵には、禍々しい姿の鬼が描かれています。",
-          "ruby": "古[ふる]い絵[え]には、禍々[まがまが]しい姿[すがた]の鬼[おに]が描[えが]かれています。",
-          "fr": "Sur la vieille peinture figure un démon à l'allure sinistre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.mizumizushii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "瑞々しい",
-      "ruby": "瑞々[みずみず]しい",
-      "fr": "frais, plein de fraîcheur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "朝露に濡れた瑞々しい若葉が目にしみます。",
-          "ruby": "朝露[あさつゆ]に濡[ぬ]れた瑞々[みずみず]しい若葉[わかば]が目[め]にしみます。",
-          "fr": "Les jeunes feuilles pleines de fraîcheur, mouillées de rosée, éblouissent les yeux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.uiuishii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "初々しい",
-      "ruby": "初々[ういうい]しい",
-      "fr": "d'une fraîcheur ingénue, touchant de timidité (débutant)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "制服姿の新入生たちが初々しいですね。",
-          "ruby": "制服姿[せいふくすがた]の新入生[しんにゅうせい]たちが初々[ういうい]しいですね。",
-          "fr": "Qu'ils ont l'air ingénus, ces nouveaux élèves en uniforme !"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.ririshii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "凛々しい",
-      "ruby": "凛々[りり]しい",
-      "fr": "digne et fier, de noble prestance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "袴をはいた若者の凛々しい姿に、皆が見とれました。",
-          "ruby": "袴[はかま]をはいた若者[わかもの]の凛々[りり]しい姿[すがた]に、皆[みな]が見[み]とれました。",
-          "fr": "Tous ont admiré la noble prestance du jeune homme en tenue traditionnelle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.kougoushii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "神々しい",
-      "ruby": "神々[こうごう]しい",
-      "fr": "divin, d'une majesté sacrée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "雲間から差す光が神々しく山を照らしました。",
-          "ruby": "雲間[くもま]から差[さ]す光[ひかり]が神々[こうごう]しく山[やま]を照[て]らしました。",
-          "fr": "La lumière perçant les nuages éclairait la montagne d'un éclat divin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.uruwashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "麗しい",
-      "ruby": "麗[うるわ]しい",
-      "fr": "beau, gracieux ; touchant (amitié)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "二人の麗しい友情は、長く語り継がれました。",
-          "ruby": "二人[ふたり]の麗[うるわ]しい友情[ゆうじょう]は、長[なが]く語[かた]り継[つ]がれました。",
-          "fr": "Leur belle amitié est restée longtemps dans les mémoires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.kaguwashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "芳しい",
-      "ruby": "芳[かぐわ]しい",
-      "fr": "odorant, au parfum exquis",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "茶室には芳しいお香の香りが漂っていました。",
-          "ruby": "茶室[ちゃしつ]には芳[かぐわ]しいお香[こう]の香[かお]りが漂[ただよ]っていました。",
-          "fr": "Un parfum d'encens exquis flottait dans le pavillon de thé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.tsutsumashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "慎ましい",
-      "ruby": "慎[つつ]ましい",
-      "fr": "modeste, réservé, frugal",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "夫婦は小さな家で慎ましく暮らしています。",
-          "ruby": "夫婦[ふうふ]は小[ちい]さな家[いえ]で慎[つつ]ましく暮[く]らしています。",
-          "fr": "Le couple vit modestement dans une petite maison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.okuyukashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "奥床しい",
-      "ruby": "奥床[おくゆか]しい",
-      "fr": "d'une réserve pleine de distinction",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "自分の手柄を語らないところが、いかにも奥床しいですね。",
-          "ruby": "自分[じぶん]の手柄[てがら]を語[かた]らないところが、いかにも奥床[おくゆか]しいですね。",
-          "fr": "Ne pas parler de ses mérites : voilà bien une réserve pleine d'élégance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.yuyushii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "由々しい",
-      "ruby": "由々[ゆゆ]しい",
-      "fr": "grave, préoccupant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "水不足は、この地方の農業にとって由々しい問題です。",
-          "ruby": "水不足[みずぶそく]は、この地方[ちほう]の農業[のうぎょう]にとって由々[ゆゆ]しい問題[もんだい]です。",
-          "fr": "Le manque d'eau est un problème grave pour l'agriculture de cette région."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.kuruoshii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "狂おしい",
-      "ruby": "狂[くる]おしい",
-      "fr": "à rendre fou, éperdu",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "彼女は狂おしいほどの恋に身を焦がしていました。",
-          "ruby": "彼女[かのじょ]は狂[くる]おしいほどの恋[こい]に身[み]を焦[こ]がしていました。",
-          "fr": "Elle se consumait d'un amour éperdu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.odoroodoroshii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "おどろおどろしい",
-      "fr": "terrifiant, lugubre (atmosphère)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "おどろおどろしい音楽とともに、舞台に幽霊が現れました。",
-          "ruby": "おどろおどろしい音楽[おんがく]とともに、舞台[ぶたい]に幽霊[ゆうれい]が現[あらわ]れました。",
-          "fr": "Sur une musique lugubre, un fantôme est apparu sur scène."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.asamashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "浅ましい",
-      "ruby": "浅[あさ]ましい",
-      "fr": "vil, honteux, mesquin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "遺産をめぐる浅ましい争いは、見るに堪えません。",
-          "ruby": "遺産[いさん]をめぐる浅[あさ]ましい争[あらそ]いは、見[み]るに堪[た]えません。",
-          "fr": "Cette dispute sordide autour de l'héritage est insupportable à voir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.yamashii",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "疚しい",
-      "ruby": "疚[やま]しい",
-      "fr": "coupable, qui a mauvaise conscience",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "疚しいことがないなら、堂々と説明すればいいのです。",
-          "ruby": "疚[やま]しいことがないなら、堂々[どうどう]と説明[せつめい]すればいいのです。",
-          "fr": "Si vous n'avez rien à vous reprocher, expliquez-vous la tête haute."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.kokoromotonai",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "心許ない",
-      "ruby": "心許[こころもと]ない",
-      "fr": "peu rassurant, incertain",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この古い地図だけでは心許ないので、案内人を頼みました。",
-          "ruby": "この古[ふる]い地図[ちず]だけでは心許[こころもと]ないので、案内人[あんないにん]を頼[たの]みました。",
-          "fr": "Cette vieille carte seule n'étant guère rassurante, j'ai fait appel à un guide."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.obotsukanai",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "覚束ない",
-      "ruby": "覚束[おぼつか]ない",
-      "fr": "mal assuré, douteux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "退院したばかりの父は、まだ足元が覚束ないです。",
-          "ruby": "退院[たいいん]したばかりの父[ちち]は、まだ足元[あしもと]が覚束[おぼつか]ないです。",
-          "fr": "Mon père, qui vient de sortir de l'hôpital, a encore le pas mal assuré."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.roukai",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "老獪",
-      "ruby": "老獪[ろうかい]",
-      "fr": "retors, rusé par expérience",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "老獪な政治家は、相手の弱点を見逃しませんでした。",
-          "ruby": "老獪[ろうかい]な政治家[せいじか]は、相手[あいて]の弱点[じゃくてん]を見逃[みのが]しませんでした。",
-          "fr": "Le politicien retors n'a pas laissé passer le point faible de son adversaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.shinratsu",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "辛辣",
-      "ruby": "辛辣[しんらつ]",
-      "fr": "caustique, acerbe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "その批評家の辛辣な文章には、多くの読者がいます。",
-          "ruby": "その批評家[ひひょうか]の辛辣[しんらつ]な文章[ぶんしょう]には、多[おお]くの読者[どくしゃ]がいます。",
-          "fr": "La prose caustique de ce critique a de nombreux lecteurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.bokutotsu",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "朴訥",
-      "ruby": "朴訥[ぼくとつ]",
-      "fr": "simple et taciturne, sans fard",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "朴訥な口調の中に、農夫の温かさが感じられます。",
-          "ruby": "朴訥[ぼくとつ]な口調[くちょう]の中[なか]に、農夫[のうふ]の温[あたた]かさが感[かん]じられます。",
-          "fr": "Dans son parler simple et sans fard, on sent la chaleur humaine du paysan."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.shousha",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "瀟洒",
-      "ruby": "瀟洒[しょうしゃ]",
-      "fr": "élégant, raffiné et sobre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "港を見下ろす丘に瀟洒な洋館が並んでいます。",
-          "ruby": "港[みなと]を見下[みお]ろす丘[おか]に瀟洒[しょうしゃ]な洋館[ようかん]が並[なら]んでいます。",
-          "fr": "D'élégantes demeures à l'occidentale s'alignent sur la colline dominant le port."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.keu",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "稀有",
-      "ruby": "稀有[けう]",
-      "fr": "rarissime, exceptionnel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "一人で三つの楽器を極めた稀有な音楽家です。",
-          "ruby": "一人[ひとり]で三[みっ]つの楽器[がっき]を極[きわ]めた稀有[けう]な音楽家[おんがくか]です。",
-          "fr": "C'est un musicien exceptionnel, qui maîtrise à lui seul trois instruments."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.adjectifs-nuances.zusan",
-      "level": "C2",
-      "tags": [
-        "theme:adjectifs-nuances"
-      ],
-      "text": "杜撰",
-      "ruby": "杜撰[ずさん]",
-      "fr": "négligé, bâclé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "杜撰な管理が原因で、大切な書類が失われました。",
-          "ruby": "杜撰[ずさん]な管理[かんり]が原因[げんいん]で、大切[たいせつ]な書類[しょるい]が失[うしな]われました。",
-          "fr": "Des documents importants ont été perdus à cause d'une gestion négligente."
-        }
-      ]
-    }
+  "level": "C2",
+  "tags": [
+   "theme:adjectifs-nuances"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 33 entrées C2 (japonais standard). C2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.obitadashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "夥しい",
+   "ruby": "夥[おびただ]しい",
+   "fr": "innombrable, en quantité effrayante",
+   "en": "countless, in appalling numbers",
+   "es": "incontable, en cantidad espantosa",
+   "de": "unzählig, in erschreckender Menge",
+   "it": "innumerevole, in quantità spaventosa",
+   "ru": "несметный, устрашающе многочисленный",
+   "pl": "niezliczony, w przerażającej ilości",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "事故現場には夥しい数の破片が散らばっていました。",
+     "ruby": "事故現場[じこげんば]には夥[おびただ]しい数[かず]の破片[はへん]が散[ち]らばっていました。",
+     "fr": "D'innombrables débris jonchaient les lieux de l'accident.",
+     "en": "Countless fragments were scattered across the accident site.",
+     "es": "En el lugar del accidente estaban esparcidos innumerables fragmentos.",
+     "de": "Am Unfallort lagen unzählige Trümmerteile verstreut.",
+     "it": "Sul luogo dell'incidente erano sparsi innumerevoli frammenti.",
+     "ru": "На месте аварии было разбросано несметное множество обломков.",
+     "pl": "Na miejscu wypadku leżały niezliczone odłamki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.imawashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "忌まわしい",
+   "ruby": "忌[い]まわしい",
+   "fr": "abominable, sinistre",
+   "en": "abominable, ominous",
+   "es": "abominable, siniestro",
+   "de": "abscheulich, unheilvoll",
+   "it": "abominevole, sinistro",
+   "ru": "зловещий, проклятый",
+   "pl": "przeklęty, złowrogi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "忌まわしい事件の記憶は、今も村人を苦しめています。",
+     "ruby": "忌[い]まわしい事件[じけん]の記憶[きおく]は、今[いま]も村人[むらびと]を苦[くる]しめています。",
+     "fr": "Le souvenir de cette abominable affaire tourmente encore les villageois.",
+     "en": "The memory of that abominable incident still torments the villagers.",
+     "es": "El recuerdo de aquel abominable suceso sigue atormentando a los aldeanos.",
+     "de": "Die Erinnerung an dieses abscheuliche Verbrechen quält die Dorfbewohner noch heute.",
+     "it": "Il ricordo di quella terribile vicenda tormenta ancora gli abitanti del villaggio.",
+     "ru": "Память об этом ужасном происшествии до сих пор терзает жителей деревни.",
+     "pl": "Wspomnienie tej przeklętej sprawy wciąż dręczy mieszkańców wsi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.utomashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "疎ましい",
+   "ruby": "疎[うと]ましい",
+   "fr": "détestable, qu'on voudrait tenir à distance",
+   "en": "off-putting, something one wants to keep at a distance",
+   "es": "detestable, que uno querría mantener lejos",
+   "de": "widerwärtig, lästig (jemand, den man sich vom Leib halten möchte)",
+   "it": "detestabile, da tenere a distanza",
+   "ru": "неприятный, вызывающий желание держаться подальше",
+   "pl": "wstrętny, taki, którego chce się unikać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "若いころは親の忠告が疎ましく感じられました。",
+     "ruby": "若[わか]いころは親[おや]の忠告[ちゅうこく]が疎[うと]ましく感[かん]じられました。",
+     "fr": "Dans ma jeunesse, les conseils de mes parents m'étaient insupportables.",
+     "en": "When I was young, my parents' advice felt unbearably irritating.",
+     "es": "En mi juventud, los consejos de mis padres me resultaban insoportables.",
+     "de": "In meiner Jugend empfand ich die Ratschläge meiner Eltern als lästig.",
+     "it": "Da giovane i consigli dei miei genitori mi sembravano insopportabili.",
+     "ru": "В молодости советы родителей казались мне невыносимыми.",
+     "pl": "W młodości rady rodziców wydawały mi się nie do zniesienia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.ijirashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "いじらしい",
+   "fr": "touchant, attendrissant (dans ses efforts)",
+   "en": "touching, endearing (in its efforts)",
+   "es": "conmovedor, enternecedor (en su esfuerzo)",
+   "de": "rührend (in seinem Bemühen)",
+   "it": "commovente, tenero (nei suoi sforzi)",
+   "ru": "трогательный (в своих стараниях)",
+   "pl": "wzruszający (w swoim wysiłku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "小さな手で母を手伝う姿がいじらしいです。",
+     "ruby": "小[ちい]さな手[て]で母[はは]を手伝[てつだ]う姿[すがた]がいじらしいです。",
+     "fr": "Il est touchant de la voir aider sa mère de ses petites mains.",
+     "en": "It is touching to see her helping her mother with her small hands.",
+     "es": "Resulta enternecedor verla ayudar a su madre con sus manitas.",
+     "de": "Es ist rührend, wie sie ihrer Mutter mit ihren kleinen Händen hilft.",
+     "it": "È commovente vederla aiutare la madre con le sue manine.",
+     "ru": "Трогательно видеть, как она своими маленькими ручками помогает маме.",
+     "pl": "Wzrusza widok, jak pomaga matce swoimi małymi rączkami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.kenage",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "健気",
+   "ruby": "健気[けなげ]",
+   "fr": "brave, d'un courage touchant (enfant, faible)",
+   "en": "brave, touchingly plucky (child, someone vulnerable)",
+   "es": "valiente, de un coraje conmovedor (niño, débil)",
+   "de": "tapfer, rührend mutig (Kind, Schwacher)",
+   "it": "coraggioso, di un coraggio commovente (bambino, persona fragile)",
+   "ru": "мужественный, трогательно стойкий (о ребёнке, слабом)",
+   "pl": "dzielny, wzruszająco odważny (dziecko, słaby)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "少女は病気の弟を健気に支えていました。",
+     "ruby": "少女[しょうじょ]は病気[びょうき]の弟[おとうと]を健気[けなげ]に支[ささ]えていました。",
+     "fr": "La fillette soutenait avec un courage touchant son petit frère malade.",
+     "en": "The little girl bravely supported her sick younger brother.",
+     "es": "La niña cuidaba con un coraje conmovedor a su hermano pequeño enfermo.",
+     "de": "Das Mädchen stützte ihren kranken kleinen Bruder mit rührender Tapferkeit.",
+     "it": "La bambina sosteneva con commovente coraggio il fratellino malato.",
+     "ru": "Девочка стойко и трогательно поддерживала больного братишку.",
+     "pl": "Dziewczynka ze wzruszającą dzielnością opiekowała się chorym młodszym bratem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.adokenai",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "あどけない",
+   "fr": "innocent, candide (enfantin)",
+   "en": "innocent, artless (childlike)",
+   "es": "inocente, cándido (infantil)",
+   "de": "unschuldig, naiv (kindlich)",
+   "it": "innocente, candido (infantile)",
+   "ru": "невинный, простодушный (по-детски)",
+   "pl": "niewinny, naiwny (dziecięcy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "眠っている息子のあどけない顔を見ると、疲れが消えます。",
+     "ruby": "眠[ねむ]っている息子[むすこ]のあどけない顔[かお]を見[み]ると、疲[つか]れが消[き]えます。",
+     "fr": "Quand je vois le visage innocent de mon fils endormi, ma fatigue s'envole.",
+     "en": "When I see my sleeping son's innocent face, my tiredness disappears.",
+     "es": "Cuando veo la cara inocente de mi hijo dormido, se me va el cansancio.",
+     "de": "Wenn ich das unschuldige Gesicht meines schlafenden Sohnes sehe, ist meine Müdigkeit verflogen.",
+     "it": "Quando vedo il viso innocente di mio figlio che dorme, la stanchezza svanisce.",
+     "ru": "Глядя на безмятежное личико спящего сына, я забываю об усталости.",
+     "pl": "Gdy widzę niewinną twarz śpiącego syna, zmęczenie mija."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.monomonoshii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "物々しい",
+   "ruby": "物々[ものもの]しい",
+   "fr": "imposant, impressionnant (dispositif)",
+   "en": "imposing, elaborate (security)",
+   "es": "imponente, impresionante (dispositivo)",
+   "de": "martialisch, aufwendig (Aufgebot)",
+   "it": "imponente, impressionante (apparato)",
+   "ru": "грозный, внушительный (меры, охрана)",
+   "pl": "imponujący, przytłaczający (środki)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "首脳会談の会場は物々しい警備に包まれていました。",
+     "ruby": "首脳会談[しゅのうかいだん]の会場[かいじょう]は物々[ものもの]しい警備[けいび]に包[つつ]まれていました。",
+     "fr": "Le lieu du sommet était entouré d'un dispositif de sécurité impressionnant.",
+     "en": "The summit venue was surrounded by imposing security.",
+     "es": "El lugar de la cumbre estaba rodeado de un impresionante dispositivo de seguridad.",
+     "de": "Der Tagungsort des Gipfeltreffens war von einem martialischen Sicherheitsaufgebot umgeben.",
+     "it": "La sede del vertice era circondata da un imponente dispositivo di sicurezza.",
+     "ru": "Место проведения саммита было окружено внушительными мерами безопасности.",
+     "pl": "Miejsce szczytu otoczone było imponującymi środkami bezpieczeństwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.gyougyoushii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "仰々しい",
+   "ruby": "仰々[ぎょうぎょう]しい",
+   "fr": "pompeux, exagéré",
+   "en": "pompous, over the top",
+   "es": "ampuloso, exagerado",
+   "de": "übertrieben feierlich, großspurig",
+   "it": "pomposo, esagerato",
+   "ru": "напыщенный, преувеличенный",
+   "pl": "napuszony, przesadny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "身内の集まりですから、仰々しい挨拶は抜きにしましょう。",
+     "ruby": "身内[みうち]の集[あつ]まりですから、仰々[ぎょうぎょう]しい挨拶[あいさつ]は抜[ぬ]きにしましょう。",
+     "fr": "C'est une réunion de famille : passons-nous de discours pompeux.",
+     "en": "It's a family gathering, so let's skip the pompous speeches.",
+     "es": "Es una reunión familiar: prescindamos de discursos ampulosos.",
+     "de": "Es ist ein Familientreffen, also lassen wir die pompösen Reden weg.",
+     "it": "È una riunione di famiglia: facciamo a meno dei discorsi pomposi.",
+     "ru": "Это семейная встреча, так что обойдёмся без высокопарных речей.",
+     "pl": "To spotkanie rodzinne, więc darujmy sobie napuszone przemówienia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.shirajirashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "白々しい",
+   "ruby": "白々[しらじら]しい",
+   "fr": "cousu de fil blanc, d'une hypocrisie flagrante",
+   "en": "transparent, blatantly insincere",
+   "es": "de burda hipocresía, descarado",
+   "de": "durchsichtig, offenkundig verlogen",
+   "it": "palese, di una falsità evidente",
+   "ru": "шитый белыми нитками, откровенно лицемерный",
+   "pl": "grubymi nićmi szyty, jawnie obłudny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "証拠を見せられても、彼は白々しい嘘をつき続けました。",
+     "ruby": "証拠[しょうこ]を見[み]せられても、彼[かれ]は白々[しらじら]しい嘘[うそ]をつき続[つづ]けました。",
+     "fr": "Même mis devant les preuves, il a continué à mentir effrontément.",
+     "en": "Even when shown the evidence, he kept lying shamelessly.",
+     "es": "Incluso ante las pruebas, siguió mintiendo descaradamente.",
+     "de": "Selbst als man ihm die Beweise vorlegte, log er unverfroren weiter.",
+     "it": "Anche messo davanti alle prove, ha continuato a mentire sfacciatamente.",
+     "ru": "Даже когда ему предъявили доказательства, он продолжал беззастенчиво лгать.",
+     "pl": "Nawet postawiony wobec dowodów, wciąż bezczelnie kłamał."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.sorazorashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "空々しい",
+   "ruby": "空々[そらぞら]しい",
+   "fr": "qui sonne faux, feint",
+   "en": "hollow, insincere",
+   "es": "que suena falso, fingido",
+   "de": "hohl klingend, geheuchelt",
+   "it": "che suona falso, finto",
+   "ru": "фальшивый, неискренний",
+   "pl": "brzmiący fałszywie, udawany",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "心のこもらないお世辞は空々しく響きます。",
+     "ruby": "心[こころ]のこもらないお世辞[せじ]は空々[そらぞら]しく響[ひび]きます。",
+     "fr": "Des compliments sans cœur sonnent faux.",
+     "en": "Heartless compliments sound hollow.",
+     "es": "Los cumplidos sin corazón suenan falsos.",
+     "de": "Herzlose Komplimente klingen hohl.",
+     "it": "I complimenti privi di sincerità suonano falsi.",
+     "ru": "Неискренние комплименты звучат фальшиво.",
+     "pl": "Komplementy bez serca brzmią fałszywie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.takedakeshii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "猛々しい",
+   "ruby": "猛々[たけだけ]しい",
+   "fr": "féroce, farouche",
+   "en": "fierce, ferocious",
+   "es": "feroz, fiero",
+   "de": "wild, grimmig",
+   "it": "feroce, fiero",
+   "ru": "свирепый, грозный",
+   "pl": "groźny, srogi",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "門の両脇には猛々しい表情の像が立っています。",
+     "ruby": "門[もん]の両脇[りょうわき]には猛々[たけだけ]しい表情[ひょうじょう]の像[ぞう]が立[た]っています。",
+     "fr": "De chaque côté du portail se dressent des statues à l'expression farouche.",
+     "en": "Statues with ferocious expressions stand on either side of the gate.",
+     "es": "A ambos lados del portal se alzan estatuas de expresión fiera.",
+     "de": "Zu beiden Seiten des Tors stehen Statuen mit grimmigem Gesichtsausdruck.",
+     "it": "Ai due lati del portale si ergono statue dall'espressione feroce.",
+     "ru": "По обеим сторонам ворот стоят статуи с грозным выражением лица.",
+     "pl": "Po obu stronach bramy stoją posągi o srogim wyrazie twarzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.magamagashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "禍々しい",
+   "ruby": "禍々[まがまが]しい",
+   "fr": "sinistre, de mauvais augure",
+   "en": "ominous, of ill omen",
+   "es": "siniestro, de mal agüero",
+   "de": "unheilvoll, von böser Vorbedeutung",
+   "it": "sinistro, di cattivo augurio",
+   "ru": "зловещий, предвещающий недоброе",
+   "pl": "złowieszczy, zwiastujący pecha",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "古い絵には、禍々しい姿の鬼が描かれています。",
+     "ruby": "古[ふる]い絵[え]には、禍々[まがまが]しい姿[すがた]の鬼[おに]が描[えが]かれています。",
+     "fr": "Sur la vieille peinture figure un démon à l'allure sinistre.",
+     "en": "The old painting depicts a demon with an ominous appearance.",
+     "es": "En la pintura antigua aparece un demonio de aspecto siniestro.",
+     "de": "Auf dem alten Gemälde ist ein Dämon von unheilvoller Gestalt abgebildet.",
+     "it": "Nell'antico dipinto è raffigurato un demone dall'aspetto sinistro.",
+     "ru": "На старой картине изображён демон зловещего вида.",
+     "pl": "Na starym obrazie namalowano demona o złowieszczym wyglądzie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.mizumizushii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "瑞々しい",
+   "ruby": "瑞々[みずみず]しい",
+   "fr": "frais, plein de fraîcheur",
+   "en": "fresh, dewy",
+   "es": "fresco, lleno de frescura",
+   "de": "frisch, voller Frische",
+   "it": "fresco, pieno di freschezza",
+   "ru": "свежий, полный свежести",
+   "pl": "świeży, pełen świeżości",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "朝露に濡れた瑞々しい若葉が目にしみます。",
+     "ruby": "朝露[あさつゆ]に濡[ぬ]れた瑞々[みずみず]しい若葉[わかば]が目[め]にしみます。",
+     "fr": "Les jeunes feuilles pleines de fraîcheur, mouillées de rosée, éblouissent les yeux.",
+     "en": "The fresh young leaves wet with morning dew dazzle the eyes.",
+     "es": "Las hojas jóvenes, llenas de frescura y mojadas de rocío, deslumbran la vista.",
+     "de": "Die jungen, taufeuchten Blätter im Morgentau blenden die Augen.",
+     "it": "Le giovani foglie piene di freschezza, bagnate di rugiada, abbagliano gli occhi.",
+     "ru": "Молодая листва, омытая утренней росой, слепит глаза свежестью.",
+     "pl": "Świeże młode liście, mokre od porannej rosy, aż rażą w oczy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.uiuishii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "初々しい",
+   "ruby": "初々[ういうい]しい",
+   "fr": "d'une fraîcheur ingénue, touchant de timidité (débutant)",
+   "en": "fresh and innocent, endearingly shy (beginner)",
+   "es": "de frescura ingenua, tímido y enternecedor (principiante)",
+   "de": "von unschuldiger Frische, rührend schüchtern (Anfänger)",
+   "it": "di una freschezza ingenua, tenero di timidezza (principiante)",
+   "ru": "трогательно свежий, по-детски робкий (новичок)",
+   "pl": "o niewinnej świeżości, wzruszająco nieśmiały (nowicjusz)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "制服姿の新入生たちが初々しいですね。",
+     "ruby": "制服姿[せいふくすがた]の新入生[しんにゅうせい]たちが初々[ういうい]しいですね。",
+     "fr": "Qu'ils ont l'air ingénus, ces nouveaux élèves en uniforme !",
+     "en": "How fresh and innocent they look, these new students in their uniforms!",
+     "es": "¡Qué aspecto tan ingenuo tienen esos alumnos nuevos con su uniforme!",
+     "de": "Wie unschuldig die Erstklässler in ihren Uniformen aussehen!",
+     "it": "Che aria ingenua hanno questi nuovi studenti in uniforme!",
+     "ru": "Какие же они трогательно юные, эти первокурсники в школьной форме!",
+     "pl": "Jacy niewinni wydają się ci nowi uczniowie w mundurkach!"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.ririshii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "凛々しい",
+   "ruby": "凛々[りり]しい",
+   "fr": "digne et fier, de noble prestance",
+   "en": "dignified, gallant",
+   "es": "digno y orgulloso, de noble porte",
+   "de": "würdevoll und stolz, von edler Haltung",
+   "it": "dignitoso e fiero, di nobile portamento",
+   "ru": "статный, исполненный достоинства",
+   "pl": "dostojny, godny, o szlachetnej postawie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "袴をはいた若者の凛々しい姿に、皆が見とれました。",
+     "ruby": "袴[はかま]をはいた若者[わかもの]の凛々[りり]しい姿[すがた]に、皆[みな]が見[み]とれました。",
+     "fr": "Tous ont admiré la noble prestance du jeune homme en tenue traditionnelle.",
+     "en": "Everyone was captivated by the gallant figure of the young man in traditional hakama.",
+     "es": "Todos admiraron el noble porte del joven con el traje tradicional.",
+     "de": "Alle bewunderten die edle Haltung des jungen Mannes in traditioneller Kleidung.",
+     "it": "Tutti hanno ammirato il nobile portamento del giovane in abito tradizionale.",
+     "ru": "Все залюбовались статной фигурой юноши в хакама.",
+     "pl": "Wszyscy podziwiali szlachetną postawę młodzieńca w tradycyjnym stroju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.kougoushii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "神々しい",
+   "ruby": "神々[こうごう]しい",
+   "fr": "divin, d'une majesté sacrée",
+   "en": "divine, sacredly majestic",
+   "es": "divino, de majestad sagrada",
+   "de": "göttlich, von heiliger Erhabenheit",
+   "it": "divino, di una maestà sacra",
+   "ru": "божественный, величественный, исполненный святости",
+   "pl": "boski, o świętym majestacie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "雲間から差す光が神々しく山を照らしました。",
+     "ruby": "雲間[くもま]から差[さ]す光[ひかり]が神々[こうごう]しく山[やま]を照[て]らしました。",
+     "fr": "La lumière perçant les nuages éclairait la montagne d'un éclat divin.",
+     "en": "The light breaking through the clouds lit the mountain with a divine glow.",
+     "es": "La luz que se filtraba entre las nubes iluminaba la montaña con un resplandor divino.",
+     "de": "Das durch die Wolken dringende Licht tauchte den Berg in göttlichen Glanz.",
+     "it": "La luce che filtrava tra le nuvole illuminava la montagna con un fulgore divino.",
+     "ru": "Свет, пробивающийся сквозь облака, озарял гору божественным сиянием.",
+     "pl": "Światło przebijające się spomiędzy chmur oświetlało górę boskim blaskiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.uruwashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "麗しい",
+   "ruby": "麗[うるわ]しい",
+   "fr": "beau, gracieux ; touchant (amitié)",
+   "en": "beautiful, graceful; touching (friendship)",
+   "es": "hermoso, gracioso; conmovedor (amistad)",
+   "de": "schön, anmutig; rührend (Freundschaft)",
+   "it": "bello, aggraziato; commovente (amicizia)",
+   "ru": "прекрасный, благородный; трогательный (дружба)",
+   "pl": "piękny, wdzięczny; wzruszający (przyjaźń)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "二人の麗しい友情は、長く語り継がれました。",
+     "ruby": "二人[ふたり]の麗[うるわ]しい友情[ゆうじょう]は、長[なが]く語[かた]り継[つ]がれました。",
+     "fr": "Leur belle amitié est restée longtemps dans les mémoires.",
+     "en": "Their beautiful friendship was remembered for a long time.",
+     "es": "Su hermosa amistad se recordó durante mucho tiempo.",
+     "de": "Ihre schöne Freundschaft wurde noch lange erzählt.",
+     "it": "La loro bella amicizia è rimasta a lungo nella memoria.",
+     "ru": "О их прекрасной дружбе долго помнили и рассказывали.",
+     "pl": "Ich piękna przyjaźń była długo przekazywana z ust do ust."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.kaguwashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "芳しい",
+   "ruby": "芳[かぐわ]しい",
+   "fr": "odorant, au parfum exquis",
+   "en": "fragrant, sweet-scented",
+   "es": "fragante, de aroma exquisito",
+   "de": "duftend, wohlriechend",
+   "it": "profumato, dal profumo squisito",
+   "ru": "благоухающий, с тонким ароматом",
+   "pl": "pachnący, o wspaniałym zapachu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "茶室には芳しいお香の香りが漂っていました。",
+     "ruby": "茶室[ちゃしつ]には芳[かぐわ]しいお香[こう]の香[かお]りが漂[ただよ]っていました。",
+     "fr": "Un parfum d'encens exquis flottait dans le pavillon de thé.",
+     "en": "A fragrant scent of incense drifted through the tea room.",
+     "es": "En la casa de té flotaba un exquisito aroma de incienso.",
+     "de": "Im Teehaus hing ein köstlicher Weihrauchduft.",
+     "it": "Nella stanza del tè aleggiava un profumo squisito di incenso.",
+     "ru": "В чайном домике витал тонкий аромат благовоний.",
+     "pl": "W domku herbacianym unosił się wspaniały zapach kadzidła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.tsutsumashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "慎ましい",
+   "ruby": "慎[つつ]ましい",
+   "fr": "modeste, réservé, frugal",
+   "en": "modest, reserved, frugal",
+   "es": "modesto, reservado, frugal",
+   "de": "bescheiden, zurückhaltend, genügsam",
+   "it": "modesto, riservato, sobrio",
+   "ru": "скромный, сдержанный, бережливый",
+   "pl": "skromny, powściągliwy, oszczędny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "夫婦は小さな家で慎ましく暮らしています。",
+     "ruby": "夫婦[ふうふ]は小[ちい]さな家[いえ]で慎[つつ]ましく暮[く]らしています。",
+     "fr": "Le couple vit modestement dans une petite maison.",
+     "en": "The couple lives modestly in a small house.",
+     "es": "El matrimonio vive modestamente en una casa pequeña.",
+     "de": "Das Ehepaar lebt bescheiden in einem kleinen Haus.",
+     "it": "I due coniugi vivono modestamente in una piccola casa.",
+     "ru": "Супруги скромно живут в маленьком домике.",
+     "pl": "Małżeństwo żyje skromnie w małym domu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.okuyukashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "奥床しい",
+   "ruby": "奥床[おくゆか]しい",
+   "fr": "d'une réserve pleine de distinction",
+   "en": "gracefully reserved, modest with refinement",
+   "es": "de una reserva llena de distinción",
+   "de": "von vornehmer Zurückhaltung",
+   "it": "di una riservatezza piena di distinzione",
+   "ru": "исполненный утончённой сдержанности",
+   "pl": "pełen dystyngowanej powściągliwości",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "自分の手柄を語らないところが、いかにも奥床しいですね。",
+     "ruby": "自分[じぶん]の手柄[てがら]を語[かた]らないところが、いかにも奥床[おくゆか]しいですね。",
+     "fr": "Ne pas parler de ses mérites : voilà bien une réserve pleine d'élégance.",
+     "en": "Not speaking of one's own achievements is truly a mark of graceful modesty.",
+     "es": "No hablar de los propios méritos: esa sí que es una reserva llena de elegancia.",
+     "de": "Nicht von den eigenen Verdiensten zu sprechen, das ist wahrlich vornehme Zurückhaltung.",
+     "it": "Non parlare dei propri meriti: questa sì che è una riservatezza piena di eleganza.",
+     "ru": "Не рассказывать о своих заслугах — вот поистине изысканная скромность.",
+     "pl": "Niemówienie o własnych zasługach to prawdziwa elegancka powściągliwość."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.yuyushii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "由々しい",
+   "ruby": "由々[ゆゆ]しい",
+   "fr": "grave, préoccupant",
+   "en": "grave, serious",
+   "es": "grave, preocupante",
+   "de": "ernst, bedenklich",
+   "it": "grave, preoccupante",
+   "ru": "серьёзный, тревожный",
+   "pl": "poważny, niepokojący",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "水不足は、この地方の農業にとって由々しい問題です。",
+     "ruby": "水不足[みずぶそく]は、この地方[ちほう]の農業[のうぎょう]にとって由々[ゆゆ]しい問題[もんだい]です。",
+     "fr": "Le manque d'eau est un problème grave pour l'agriculture de cette région.",
+     "en": "The lack of water is a serious problem for this region's agriculture.",
+     "es": "La falta de agua es un problema grave para la agricultura de esta región.",
+     "de": "Wassermangel ist ein ernstes Problem für die Landwirtschaft dieser Region.",
+     "it": "La carenza d'acqua è un problema grave per l'agricoltura di questa regione.",
+     "ru": "Нехватка воды — серьёзная проблема для сельского хозяйства этого региона.",
+     "pl": "Brak wody to poważny problem dla rolnictwa w tym regionie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.kuruoshii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "狂おしい",
+   "ruby": "狂[くる]おしい",
+   "fr": "à rendre fou, éperdu",
+   "en": "maddening, frenzied",
+   "es": "que vuelve loco, desesperado",
+   "de": "zum Wahnsinn treibend, verzehrend",
+   "it": "da far impazzire, appassionato fino alla follia",
+   "ru": "сводящий с ума, безумный",
+   "pl": "doprowadzający do szaleństwa, szalony",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "彼女は狂おしいほどの恋に身を焦がしていました。",
+     "ruby": "彼女[かのじょ]は狂[くる]おしいほどの恋[こい]に身[み]を焦[こ]がしていました。",
+     "fr": "Elle se consumait d'un amour éperdu.",
+     "en": "She was consumed by a maddening, passionate love.",
+     "es": "Se consumía en un amor desesperado.",
+     "de": "Sie verzehrte sich in leidenschaftlicher Liebe.",
+     "it": "Si consumava in un amore folle.",
+     "ru": "Она сгорала от безумной любви.",
+     "pl": "Trawiła ją szalona miłość."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.odoroodoroshii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "おどろおどろしい",
+   "fr": "terrifiant, lugubre (atmosphère)",
+   "en": "eerie, spine-chilling (atmosphere)",
+   "es": "aterrador, lúgubre (ambiente)",
+   "de": "schaurig, gespenstisch (Atmosphäre)",
+   "it": "terrificante, lugubre (atmosfera)",
+   "ru": "жуткий, зловещий (атмосфера)",
+   "pl": "przerażający, mroczny (atmosfera)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "おどろおどろしい音楽とともに、舞台に幽霊が現れました。",
+     "ruby": "おどろおどろしい音楽[おんがく]とともに、舞台[ぶたい]に幽霊[ゆうれい]が現[あらわ]れました。",
+     "fr": "Sur une musique lugubre, un fantôme est apparu sur scène.",
+     "en": "To the sound of eerie music, a ghost appeared on stage.",
+     "es": "Con una música lúgubre, apareció un fantasma en el escenario.",
+     "de": "Zu gespenstischer Musik erschien ein Geist auf der Bühne.",
+     "it": "Su una musica lugubre, un fantasma è apparso sul palco.",
+     "ru": "Под жуткую музыку на сцене появилось привидение.",
+     "pl": "Przy mrocznej muzyce na scenie pojawił się duch."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.asamashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "浅ましい",
+   "ruby": "浅[あさ]ましい",
+   "fr": "vil, honteux, mesquin",
+   "en": "wretched, shameful, mean",
+   "es": "vil, vergonzoso, mezquino",
+   "de": "niederträchtig, schändlich, gemein",
+   "it": "vile, vergognoso, meschino",
+   "ru": "низкий, постыдный, мелочный",
+   "pl": "nikczemny, haniebny, podły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "遺産をめぐる浅ましい争いは、見るに堪えません。",
+     "ruby": "遺産[いさん]をめぐる浅[あさ]ましい争[あらそ]いは、見[み]るに堪[た]えません。",
+     "fr": "Cette dispute sordide autour de l'héritage est insupportable à voir.",
+     "en": "This sordid quarrel over the inheritance is unbearable to watch.",
+     "es": "Esta sórdida disputa por la herencia es insoportable de ver.",
+     "de": "Dieser gemeine Streit ums Erbe ist nicht mit anzusehen.",
+     "it": "Questa misera lite per l'eredità è insopportabile da vedere.",
+     "ru": "Смотреть на эту гнусную распрю из-за наследства невыносимо.",
+     "pl": "Ta podła kłótnia o spadek jest nie do zniesienia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.yamashii",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "疚しい",
+   "ruby": "疚[やま]しい",
+   "fr": "coupable, qui a mauvaise conscience",
+   "en": "guilty, with a bad conscience",
+   "es": "culpable, con mala conciencia",
+   "de": "schuldbewusst, mit schlechtem Gewissen",
+   "it": "colpevole, con la coscienza sporca",
+   "ru": "виноватый, с нечистой совестью",
+   "pl": "winny, z nieczystym sumieniem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "疚しいことがないなら、堂々と説明すればいいのです。",
+     "ruby": "疚[やま]しいことがないなら、堂々[どうどう]と説明[せつめい]すればいいのです。",
+     "fr": "Si vous n'avez rien à vous reprocher, expliquez-vous la tête haute.",
+     "en": "If you have nothing to feel guilty about, just explain yourself openly.",
+     "es": "Si no tiene nada que reprocharse, explíquese con la cabeza bien alta.",
+     "de": "Wenn Sie nichts zu verbergen haben, erklären Sie es doch einfach offen.",
+     "it": "Se non hai nulla da rimproverarti, spiegati a testa alta.",
+     "ru": "Если вам нечего стыдиться, объясните всё с достоинством.",
+     "pl": "Jeśli nie masz nic na sumieniu, wyjaśnij to z podniesioną głową."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.kokoromotonai",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "心許ない",
+   "ruby": "心許[こころもと]ない",
+   "fr": "peu rassurant, incertain",
+   "en": "unreassuring, uncertain",
+   "es": "poco tranquilizador, incierto",
+   "de": "wenig beruhigend, unsicher",
+   "it": "poco rassicurante, incerto",
+   "ru": "ненадёжный, вызывающий беспокойство",
+   "pl": "niepewny, niezbyt pewny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この古い地図だけでは心許ないので、案内人を頼みました。",
+     "ruby": "この古[ふる]い地図[ちず]だけでは心許[こころもと]ないので、案内人[あんないにん]を頼[たの]みました。",
+     "fr": "Cette vieille carte seule n'étant guère rassurante, j'ai fait appel à un guide.",
+     "en": "This old map alone is not very reassuring, so I asked for a guide.",
+     "es": "Como este mapa viejo por sí solo no da mucha seguridad, contraté a un guía.",
+     "de": "Diese alte Karte allein war mir nicht ganz geheuer, also habe ich einen Führer engagiert.",
+     "it": "Non fidandomi di questa vecchia mappa da sola, ho chiesto una guida.",
+     "ru": "Одной этой старой карты было недостаточно, поэтому я нанял проводника.",
+     "pl": "Sama ta stara mapa nie wystarczała, więc wynająłem przewodnika."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.obotsukanai",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "覚束ない",
+   "ruby": "覚束[おぼつか]ない",
+   "fr": "mal assuré, douteux",
+   "en": "shaky, doubtful",
+   "es": "inseguro, dudoso",
+   "de": "unsicher, zweifelhaft",
+   "it": "malfermo, dubbio",
+   "ru": "нетвёрдый, сомнительный",
+   "pl": "chwiejny, niepewny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "退院したばかりの父は、まだ足元が覚束ないです。",
+     "ruby": "退院[たいいん]したばかりの父[ちち]は、まだ足元[あしもと]が覚束[おぼつか]ないです。",
+     "fr": "Mon père, qui vient de sortir de l'hôpital, a encore le pas mal assuré.",
+     "en": "My father, who has just left the hospital, is still unsteady on his feet.",
+     "es": "Mi padre, que acaba de salir del hospital, todavía anda con paso inseguro.",
+     "de": "Mein Vater, der gerade aus dem Krankenhaus entlassen wurde, ist noch unsicher auf den Beinen.",
+     "it": "Mio padre, appena uscito dall'ospedale, è ancora malfermo sulle gambe.",
+     "ru": "Отец, только что выписавшийся из больницы, ещё нетвёрдо стоит на ногах.",
+     "pl": "Mój ojciec, który dopiero co wyszedł ze szpitala, wciąż chodzi niepewnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.roukai",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "老獪",
+   "ruby": "老獪[ろうかい]",
+   "fr": "retors, rusé par expérience",
+   "en": "crafty, shrewd with experience",
+   "es": "astuto, ladino por experiencia",
+   "de": "gerissen, durch Erfahrung gewieft",
+   "it": "scaltro, astuto per esperienza",
+   "ru": "искушённый, хитрый по опыту",
+   "pl": "przebiegły, zaprawiony w bojach",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "老獪な政治家は、相手の弱点を見逃しませんでした。",
+     "ruby": "老獪[ろうかい]な政治家[せいじか]は、相手[あいて]の弱点[じゃくてん]を見逃[みのが]しませんでした。",
+     "fr": "Le politicien retors n'a pas laissé passer le point faible de son adversaire.",
+     "en": "The shrewd old politician did not overlook his opponent's weak point.",
+     "es": "El astuto político no dejó pasar el punto débil de su adversario.",
+     "de": "Der gewiefte Politiker ließ die Schwäche seines Gegners nicht ungenutzt.",
+     "it": "Lo scaltro politico non si è lasciato sfuggire il punto debole dell'avversario.",
+     "ru": "Опытный политик не упустил слабого места противника.",
+     "pl": "Przebiegły polityk nie przepuścił słabego punktu przeciwnika."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.shinratsu",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "辛辣",
+   "ruby": "辛辣[しんらつ]",
+   "fr": "caustique, acerbe",
+   "en": "scathing, biting",
+   "es": "mordaz, acerbo",
+   "de": "beißend, scharf",
+   "it": "caustico, pungente",
+   "ru": "едкий, язвительный",
+   "pl": "zjadliwy, cierpki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "その批評家の辛辣な文章には、多くの読者がいます。",
+     "ruby": "その批評家[ひひょうか]の辛辣[しんらつ]な文章[ぶんしょう]には、多[おお]くの読者[どくしゃ]がいます。",
+     "fr": "La prose caustique de ce critique a de nombreux lecteurs.",
+     "en": "That critic's scathing prose has many readers.",
+     "es": "La prosa mordaz de ese crítico tiene muchos lectores.",
+     "de": "Die scharfzüngigen Texte dieses Kritikers haben viele Leser.",
+     "it": "La prosa caustica di quel critico ha molti lettori.",
+     "ru": "У язвительных статей этого критика много читателей.",
+     "pl": "Zjadliwy styl tego krytyka ma wielu czytelników."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.bokutotsu",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "朴訥",
+   "ruby": "朴訥[ぼくとつ]",
+   "fr": "simple et taciturne, sans fard",
+   "en": "simple and taciturn, unpolished",
+   "es": "sencillo y parco en palabras, sin artificio",
+   "de": "schlicht und wortkarg, ungekünstelt",
+   "it": "schietto e taciturno, senza fronzoli",
+   "ru": "простой и немногословный, бесхитростный",
+   "pl": "prosty i małomówny, bez ozdób",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "朴訥な口調の中に、農夫の温かさが感じられます。",
+     "ruby": "朴訥[ぼくとつ]な口調[くちょう]の中[なか]に、農夫[のうふ]の温[あたた]かさが感[かん]じられます。",
+     "fr": "Dans son parler simple et sans fard, on sent la chaleur humaine du paysan.",
+     "en": "In his plain, unpolished way of speaking, one senses the farmer's warmth.",
+     "es": "En su forma de hablar sencilla y sin artificio se siente la calidez del campesino.",
+     "de": "In seiner schlichten, ungekünstelten Sprechweise spürt man die Wärme des Bauern.",
+     "it": "Nel suo parlare semplice e schietto si sente il calore umano del contadino.",
+     "ru": "В его простой, бесхитростной речи чувствуется теплота крестьянина.",
+     "pl": "W jego prostym sposobie mówienia czuć ciepło chłopa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.shousha",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "瀟洒",
+   "ruby": "瀟洒[しょうしゃ]",
+   "fr": "élégant, raffiné et sobre",
+   "en": "stylish, refined and understated",
+   "es": "elegante, refinado y sobrio",
+   "de": "elegant, schlicht und fein",
+   "it": "elegante, raffinato e sobrio",
+   "ru": "изящный, утончённый и неброский",
+   "pl": "elegancki, wytworny i stonowany",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "港を見下ろす丘に瀟洒な洋館が並んでいます。",
+     "ruby": "港[みなと]を見下[みお]ろす丘[おか]に瀟洒[しょうしゃ]な洋館[ようかん]が並[なら]んでいます。",
+     "fr": "D'élégantes demeures à l'occidentale s'alignent sur la colline dominant le port.",
+     "en": "Elegant Western-style houses line the hill overlooking the harbor.",
+     "es": "Elegantes mansiones de estilo occidental se alinean en la colina que domina el puerto.",
+     "de": "Auf dem Hügel mit Blick auf den Hafen reihen sich elegante Villen im westlichen Stil.",
+     "it": "Eleganti ville all'occidentale si allineano sulla collina che domina il porto.",
+     "ru": "На холме, обращённом к порту, выстроились изящные особняки в западном стиле.",
+     "pl": "Na wzgórzu nad portem stoją w rzędzie eleganckie domy w stylu zachodnim."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.keu",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "稀有",
+   "ruby": "稀有[けう]",
+   "fr": "rarissime, exceptionnel",
+   "en": "very rare, exceptional",
+   "es": "rarísimo, excepcional",
+   "de": "äußerst selten, außergewöhnlich",
+   "it": "rarissimo, eccezionale",
+   "ru": "редчайший, исключительный",
+   "pl": "niezwykle rzadki, wyjątkowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "一人で三つの楽器を極めた稀有な音楽家です。",
+     "ruby": "一人[ひとり]で三[みっ]つの楽器[がっき]を極[きわ]めた稀有[けう]な音楽家[おんがくか]です。",
+     "fr": "C'est un musicien exceptionnel, qui maîtrise à lui seul trois instruments.",
+     "en": "He is a rare musician who has mastered three instruments on his own.",
+     "es": "Es un músico excepcional, que domina él solo tres instrumentos.",
+     "de": "Er ist ein außergewöhnlicher Musiker, der allein drei Instrumente meistert.",
+     "it": "È un musicista eccezionale, che padroneggia da solo tre strumenti.",
+     "ru": "Это редкий музыкант, в одиночку овладевший тремя инструментами.",
+     "pl": "To wyjątkowy muzyk, który sam opanował trzy instrumenty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.adjectifs-nuances.zusan",
+   "level": "C2",
+   "tags": [
+    "theme:adjectifs-nuances"
+   ],
+   "text": "杜撰",
+   "ruby": "杜撰[ずさん]",
+   "fr": "négligé, bâclé",
+   "en": "sloppy, careless",
+   "es": "descuidado, chapucero",
+   "de": "nachlässig, schlampig",
+   "it": "trascurato, raffazzonato",
+   "ru": "небрежный, халтурный",
+   "pl": "niedbały, byle jaki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "杜撰な管理が原因で、大切な書類が失われました。",
+     "ruby": "杜撰[ずさん]な管理[かんり]が原因[げんいん]で、大切[たいせつ]な書類[しょるい]が失[うしな]われました。",
+     "fr": "Des documents importants ont été perdus à cause d'une gestion négligente.",
+     "en": "Important documents were lost because of careless management.",
+     "es": "Se perdieron documentos importantes por una gestión descuidada.",
+     "de": "Wegen nachlässiger Verwaltung gingen wichtige Unterlagen verloren.",
+     "it": "Documenti importanti sono andati persi a causa di una gestione trascurata.",
+     "ru": "Из-за небрежного хранения были утеряны важные документы.",
+     "pl": "Ważne dokumenty zaginęły z powodu niedbałego zarządzania."
+    }
+   ]
+  }
+ ]
 }

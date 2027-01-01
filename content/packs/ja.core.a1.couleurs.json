@@ -1,924 +1,1416 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a1.couleurs",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Couleurs",
-      "en": "Colours"
-    },
-    "level": "A1",
-    "tags": [
-      "theme:couleurs"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 41 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.couleurs",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Couleurs",
+   "en": "Colours"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.iro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "色",
-      "ruby": "色[いろ]",
-      "fr": "couleur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この色が好きです。",
-          "ruby": "この色[いろ]が好[す]きです。",
-          "fr": "J'aime cette couleur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.naniiro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "何色",
-      "ruby": "何色[なにいろ]",
-      "fr": "quelle couleur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この花は何色ですか。",
-          "ruby": "この花[はな]は何色[なにいろ]ですか。",
-          "fr": "De quelle couleur est cette fleur ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.aka",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "赤",
-      "ruby": "赤[あか]",
-      "fr": "rouge",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "赤はきれいな色です。",
-          "ruby": "赤[あか]はきれいな色[いろ]です。",
-          "fr": "Le rouge est une belle couleur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.ao",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "青",
-      "ruby": "青[あお]",
-      "fr": "bleu",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "青が好きです。",
-          "ruby": "青[あお]が好[す]きです。",
-          "fr": "J'aime le bleu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kiiro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "黄色",
-      "ruby": "黄色[きいろ]",
-      "fr": "jaune",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "黄色は明るい色です。",
-          "ruby": "黄色[きいろ]は明[あか]るい色[いろ]です。",
-          "fr": "Le jaune est une couleur vive."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.midori",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "緑",
-      "ruby": "緑[みどり]",
-      "fr": "vert ; verdure",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "公園は緑がきれいです。",
-          "ruby": "公園[こうえん]は緑[みどり]がきれいです。",
-          "fr": "Dans le parc, la verdure est belle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.shiro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "白",
-      "ruby": "白[しろ]",
-      "fr": "blanc",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "白が好きです。",
-          "ruby": "白[しろ]が好[す]きです。",
-          "fr": "J'aime le blanc."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kuro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "黒",
-      "ruby": "黒[くろ]",
-      "fr": "noir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "黒のかばんを買いました。",
-          "ruby": "黒[くろ]のかばんを買[か]いました。",
-          "fr": "J'ai acheté un sac noir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.chairo",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "茶色",
-      "ruby": "茶色[ちゃいろ]",
-      "fr": "marron, brun",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "茶色のかばんを持っています。",
-          "ruby": "茶色[ちゃいろ]のかばんを持[も]っています。",
-          "fr": "J'ai un sac marron."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.murasaki",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "紫",
-      "ruby": "紫[むらさき]",
-      "fr": "violet",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "紫のシャツを買いました。",
-          "ruby": "紫[むらさき]のシャツを買[か]いました。",
-          "fr": "J'ai acheté une chemise violette."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.pinku",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "ピンク",
-      "fr": "rose",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ピンクのワンピースが好きです。",
-          "ruby": "ピンクのワンピースが好[す]きです。",
-          "fr": "J'aime la robe rose."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.orenji",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "オレンジ",
-      "fr": "orange",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "オレンジの服を着ます。",
-          "ruby": "オレンジの服[ふく]を着[き]ます。",
-          "fr": "Je mets des vêtements orange."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.guree",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "グレー",
-      "fr": "gris",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "グレーのコートを買いました。",
-          "ruby": "グレーのコートを買[か]いました。",
-          "fr": "J'ai acheté un manteau gris."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.haiiro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "灰色",
-      "ruby": "灰色[はいいろ]",
-      "fr": "gris (couleur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "空は灰色です。",
-          "ruby": "空[そら]は灰色[はいいろ]です。",
-          "fr": "Le ciel est gris."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kiniro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "金色",
-      "ruby": "金色[きんいろ]",
-      "fr": "doré",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "金色の時計です。",
-          "ruby": "金色[きんいろ]の時計[とけい]です。",
-          "fr": "C'est une montre dorée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.giniro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "銀色",
-      "ruby": "銀色[ぎんいろ]",
-      "fr": "argenté",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "銀色の車が来ました。",
-          "ruby": "銀色[ぎんいろ]の車[くるま]が来[き]ました。",
-          "fr": "Une voiture argentée est arrivée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.mizuiro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "水色",
-      "ruby": "水色[みずいろ]",
-      "fr": "bleu clair, bleu ciel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "水色のシャツがほしいです。",
-          "ruby": "水色[みずいろ]のシャツがほしいです。",
-          "fr": "Je voudrais une chemise bleu clair."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.akai",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "赤い",
-      "ruby": "赤[あか]い",
-      "fr": "rouge (adj.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "赤い花をもらいました。",
-          "ruby": "赤[あか]い花[はな]をもらいました。",
-          "fr": "J'ai reçu une fleur rouge."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.aoi",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "青い",
-      "ruby": "青[あお]い",
-      "fr": "bleu (adj.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "空は青いです。",
-          "ruby": "空[そら]は青[あお]いです。",
-          "fr": "Le ciel est bleu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.shiroi",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "白い",
-      "ruby": "白[しろ]い",
-      "fr": "blanc (adj.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "白い猫がいます。",
-          "ruby": "白[しろ]い猫[ねこ]がいます。",
-          "fr": "Il y a un chat blanc."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kuroi",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "黒い",
-      "ruby": "黒[くろ]い",
-      "fr": "noir (adj.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "黒い犬が走っています。",
-          "ruby": "黒[くろ]い犬[いぬ]が走[はし]っています。",
-          "fr": "Un chien noir court."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kiiroi",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "黄色い",
-      "ruby": "黄色[きいろ]い",
-      "fr": "jaune (adj.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "黄色いバナナを食べます。",
-          "ruby": "黄色[きいろ]いバナナを食[た]べます。",
-          "fr": "Je mange une banane jaune."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.chairoi",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "茶色い",
-      "ruby": "茶色[ちゃいろ]い",
-      "fr": "marron (adj.)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "茶色い犬がいます。",
-          "ruby": "茶色[ちゃいろ]い犬[いぬ]がいます。",
-          "fr": "Il y a un chien marron."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.akarui",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "明るい",
-      "ruby": "明[あか]るい",
-      "fr": "clair, lumineux, vif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この部屋は明るいです。",
-          "ruby": "この部屋[へや]は明[あか]るいです。",
-          "fr": "Cette pièce est lumineuse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kurai",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "暗い",
-      "ruby": "暗[くら]い",
-      "fr": "sombre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "夜の道は暗いです。",
-          "ruby": "夜[よる]の道[みち]は暗[くら]いです。",
-          "fr": "La rue est sombre la nuit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.koi",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "濃い",
-      "ruby": "濃[こ]い",
-      "fr": "foncé, intense (couleur, goût)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "濃い青のシャツです。",
-          "ruby": "濃[こ]い青[あお]のシャツです。",
-          "fr": "C'est une chemise bleu foncé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.usui",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "薄い",
-      "ruby": "薄[うす]い",
-      "fr": "clair, pâle, fin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "薄いピンクが好きです。",
-          "ruby": "薄[うす]いピンクが好[す]きです。",
-          "fr": "J'aime le rose pâle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.hade",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "派手",
-      "ruby": "派手[はで]",
-      "fr": "voyant, criard",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この服は派手です。",
-          "ruby": "この服[ふく]は派手[はで]です。",
-          "fr": "Ce vêtement est voyant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.sora",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "空",
-      "ruby": "空[そら]",
-      "fr": "ciel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今日は空がきれいです。",
-          "ruby": "今日[きょう]は空[そら]がきれいです。",
-          "fr": "Le ciel est beau aujourd'hui."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.umi",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "海",
-      "ruby": "海[うみ]",
-      "fr": "mer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "海は青いです。",
-          "ruby": "海[うみ]は青[あお]いです。",
-          "fr": "La mer est bleue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.yuki",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "雪",
-      "ruby": "雪[ゆき]",
-      "fr": "neige",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "雪は白いです。",
-          "ruby": "雪[ゆき]は白[しろ]いです。",
-          "fr": "La neige est blanche."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.hana",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "花",
-      "ruby": "花[はな]",
-      "fr": "fleur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "花を買いました。",
-          "ruby": "花[はな]を買[か]いました。",
-          "fr": "J'ai acheté des fleurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kusa",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "草",
-      "ruby": "草[くさ]",
-      "fr": "herbe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "草は緑です。",
-          "ruby": "草[くさ]は緑[みどり]です。",
-          "fr": "L'herbe est verte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.fuku",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "服",
-      "ruby": "服[ふく]",
-      "fr": "vêtements",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "白い服を着ます。",
-          "ruby": "白[しろ]い服[ふく]を着[き]ます。",
-          "fr": "Je mets des vêtements blancs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.shatsu",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "シャツ",
-      "fr": "chemise",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "青いシャツを着ています。",
-          "ruby": "青[あお]いシャツを着[き]ています。",
-          "fr": "Je porte une chemise bleue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.kutsu",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "靴",
-      "ruby": "靴[くつ]",
-      "fr": "chaussures",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "黒い靴を買いました。",
-          "ruby": "黒[くろ]い靴[くつ]を買[か]いました。",
-          "fr": "J'ai acheté des chaussures noires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.shingou",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "信号",
-      "ruby": "信号[しんごう]",
-      "fr": "feu de signalisation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "信号が赤です。",
-          "ruby": "信号[しんごう]が赤[あか]です。",
-          "fr": "Le feu est rouge."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.couleurs.iroiro",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "いろいろ",
-      "fr": "divers, toutes sortes",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "いろいろな色があります。",
-          "ruby": "いろいろな色[いろ]があります。",
-          "fr": "Il y a toutes sortes de couleurs."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.couleurs.sukinairohanandesuka",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "好きな色は何ですか",
-      "ruby": "好[す]きな色[いろ]は何[なん]ですか",
-      "fr": "quelle est votre couleur préférée ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "好きな色は何ですか。青です。",
-          "ruby": "好[す]きな色[いろ]は何[なん]ですか。青[あお]です。",
-          "fr": "Quelle est votre couleur préférée ? Le bleu."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.couleurs.naniirogaiidesuka",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "何色がいいですか",
-      "ruby": "何色[なにいろ]がいいですか",
-      "fr": "quelle couleur voulez-vous ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "何色がいいですか。白をお願いします。",
-          "ruby": "何色[なにいろ]がいいですか。白[しろ]をお願[ねが]いします。",
-          "fr": "Quelle couleur voulez-vous ? Blanc, s'il vous plaît."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.couleurs.konoirohakireidesune",
-      "level": "A1",
-      "tags": [
-        "theme:couleurs"
-      ],
-      "text": "この色はきれいですね",
-      "ruby": "この色[いろ]はきれいですね",
-      "fr": "cette couleur est jolie, n'est-ce pas ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "この色はきれいですね。",
-          "ruby": "この色[いろ]はきれいですね。",
-          "fr": "Cette couleur est jolie, n'est-ce pas ?"
-        }
-      ]
-    }
+  "level": "A1",
+  "tags": [
+   "theme:couleurs"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 41 entrées A1 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures des kanji vérifiées, 60 corrections de sens et d'exemples intégrées, doublons retirés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.iro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "色",
+   "ruby": "色[いろ]",
+   "fr": "couleur",
+   "en": "color",
+   "es": "color",
+   "de": "Farbe",
+   "it": "colore",
+   "ru": "цвет",
+   "pl": "kolor",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この色が好きです。",
+     "ruby": "この色[いろ]が好[す]きです。",
+     "fr": "J'aime cette couleur.",
+     "en": "I like this color.",
+     "es": "Me gusta este color.",
+     "de": "Ich mag diese Farbe.",
+     "it": "Mi piace questo colore.",
+     "ru": "Мне нравится этот цвет.",
+     "pl": "Lubię ten kolor."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.naniiro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "何色",
+   "ruby": "何色[なにいろ]",
+   "fr": "quelle couleur",
+   "en": "what color",
+   "es": "qué color",
+   "de": "welche Farbe",
+   "it": "che colore",
+   "ru": "какого цвета",
+   "pl": "jaki kolor",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この花は何色ですか。",
+     "ruby": "この花[はな]は何色[なにいろ]ですか。",
+     "fr": "De quelle couleur est cette fleur ?",
+     "en": "What color is this flower?",
+     "es": "¿De qué color es esta flor?",
+     "de": "Welche Farbe hat diese Blume?",
+     "it": "Di che colore è questo fiore?",
+     "ru": "Какого цвета этот цветок?",
+     "pl": "Jakiego koloru jest ten kwiat?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.aka",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "赤",
+   "ruby": "赤[あか]",
+   "fr": "rouge",
+   "en": "red",
+   "es": "rojo",
+   "de": "rot",
+   "it": "rosso",
+   "ru": "красный",
+   "pl": "czerwony",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "赤はきれいな色です。",
+     "ruby": "赤[あか]はきれいな色[いろ]です。",
+     "fr": "Le rouge est une belle couleur.",
+     "en": "Red is a beautiful color.",
+     "es": "El rojo es un color bonito.",
+     "de": "Rot ist eine schöne Farbe.",
+     "it": "Il rosso è un bel colore.",
+     "ru": "Красный — красивый цвет.",
+     "pl": "Czerwony to piękny kolor."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.ao",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "青",
+   "ruby": "青[あお]",
+   "fr": "bleu",
+   "en": "blue",
+   "es": "azul",
+   "de": "blau",
+   "it": "blu",
+   "ru": "синий, голубой",
+   "pl": "niebieski",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "青が好きです。",
+     "ruby": "青[あお]が好[す]きです。",
+     "fr": "J'aime le bleu.",
+     "en": "I like blue.",
+     "es": "Me gusta el azul.",
+     "de": "Ich mag Blau.",
+     "it": "Mi piace il blu.",
+     "ru": "Я люблю синий цвет.",
+     "pl": "Lubię niebieski."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kiiro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "黄色",
+   "ruby": "黄色[きいろ]",
+   "fr": "jaune",
+   "en": "yellow",
+   "es": "amarillo",
+   "de": "gelb",
+   "it": "giallo",
+   "ru": "жёлтый",
+   "pl": "żółty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "黄色は明るい色です。",
+     "ruby": "黄色[きいろ]は明[あか]るい色[いろ]です。",
+     "fr": "Le jaune est une couleur vive.",
+     "en": "Yellow is a bright color.",
+     "es": "El amarillo es un color vivo.",
+     "de": "Gelb ist eine leuchtende Farbe.",
+     "it": "Il giallo è un colore vivace.",
+     "ru": "Жёлтый — яркий цвет.",
+     "pl": "Żółty to jaskrawy kolor."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.midori",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "緑",
+   "ruby": "緑[みどり]",
+   "fr": "vert ; verdure",
+   "en": "green; greenery",
+   "es": "verde; vegetación",
+   "de": "grün; Grün, Pflanzen",
+   "it": "verde; verde (vegetazione)",
+   "ru": "зелёный; зелень",
+   "pl": "zielony; zieleń",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "公園は緑がきれいです。",
+     "ruby": "公園[こうえん]は緑[みどり]がきれいです。",
+     "fr": "Dans le parc, la verdure est belle.",
+     "en": "In the park, the greenery is beautiful.",
+     "es": "En el parque, la vegetación es preciosa.",
+     "de": "Im Park ist das Grün schön.",
+     "it": "Nel parco il verde è bellissimo.",
+     "ru": "В парке красивая зелень.",
+     "pl": "W parku ładnie zieleni się roślinność."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.shiro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "白",
+   "ruby": "白[しろ]",
+   "fr": "blanc",
+   "en": "white",
+   "es": "blanco",
+   "de": "weiß",
+   "it": "bianco",
+   "ru": "белый",
+   "pl": "biały",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "白が好きです。",
+     "ruby": "白[しろ]が好[す]きです。",
+     "fr": "J'aime le blanc.",
+     "en": "I like white.",
+     "es": "Me gusta el blanco.",
+     "de": "Ich mag Weiß.",
+     "it": "Mi piace il bianco.",
+     "ru": "Я люблю белый цвет.",
+     "pl": "Lubię biały."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kuro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "黒",
+   "ruby": "黒[くろ]",
+   "fr": "noir",
+   "en": "black",
+   "es": "negro",
+   "de": "schwarz",
+   "it": "nero",
+   "ru": "чёрный",
+   "pl": "czarny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "黒のかばんを買いました。",
+     "ruby": "黒[くろ]のかばんを買[か]いました。",
+     "fr": "J'ai acheté un sac noir.",
+     "en": "I bought a black bag.",
+     "es": "Compré un bolso negro.",
+     "de": "Ich habe eine schwarze Tasche gekauft.",
+     "it": "Ho comprato una borsa nera.",
+     "ru": "Я купил чёрную сумку.",
+     "pl": "Kupiłem czarną torbę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.chairo",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "茶色",
+   "ruby": "茶色[ちゃいろ]",
+   "fr": "marron, brun",
+   "en": "brown",
+   "es": "marrón, castaño",
+   "de": "braun",
+   "it": "marrone",
+   "ru": "коричневый",
+   "pl": "brązowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "茶色のかばんを持っています。",
+     "ruby": "茶色[ちゃいろ]のかばんを持[も]っています。",
+     "fr": "J'ai un sac marron.",
+     "en": "I have a brown bag.",
+     "es": "Tengo un bolso marrón.",
+     "de": "Ich habe eine braune Tasche.",
+     "it": "Ho una borsa marrone.",
+     "ru": "У меня коричневая сумка.",
+     "pl": "Mam brązową torbę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.murasaki",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "紫",
+   "ruby": "紫[むらさき]",
+   "fr": "violet",
+   "en": "purple",
+   "es": "morado, violeta",
+   "de": "violett, lila",
+   "it": "viola",
+   "ru": "фиолетовый",
+   "pl": "fioletowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "紫のシャツを買いました。",
+     "ruby": "紫[むらさき]のシャツを買[か]いました。",
+     "fr": "J'ai acheté une chemise violette.",
+     "en": "I bought a purple shirt.",
+     "es": "Compré una camisa morada.",
+     "de": "Ich habe ein lila Hemd gekauft.",
+     "it": "Ho comprato una camicia viola.",
+     "ru": "Я купил фиолетовую рубашку.",
+     "pl": "Kupiłem fioletową koszulę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.pinku",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "ピンク",
+   "fr": "rose",
+   "en": "pink",
+   "es": "rosa",
+   "de": "rosa",
+   "it": "rosa",
+   "ru": "розовый",
+   "pl": "różowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ピンクのワンピースが好きです。",
+     "ruby": "ピンクのワンピースが好[す]きです。",
+     "fr": "J'aime la robe rose.",
+     "en": "I like the pink dress.",
+     "es": "Me gusta el vestido rosa.",
+     "de": "Ich mag das rosa Kleid.",
+     "it": "Mi piace il vestito rosa.",
+     "ru": "Мне нравится розовое платье.",
+     "pl": "Lubię różową sukienkę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.orenji",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "オレンジ",
+   "fr": "orange",
+   "en": "orange",
+   "es": "naranja",
+   "de": "orange",
+   "it": "arancione",
+   "ru": "оранжевый",
+   "pl": "pomarańczowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "オレンジの服を着ます。",
+     "ruby": "オレンジの服[ふく]を着[き]ます。",
+     "fr": "Je mets des vêtements orange.",
+     "en": "I wear orange clothes.",
+     "es": "Me pongo ropa naranja.",
+     "de": "Ich ziehe orangefarbene Kleidung an.",
+     "it": "Indosso vestiti arancioni.",
+     "ru": "Я ношу оранжевую одежду.",
+     "pl": "Noszę pomarańczowe ubrania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.guree",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "グレー",
+   "fr": "gris",
+   "en": "gray",
+   "es": "gris",
+   "de": "grau",
+   "it": "grigio",
+   "ru": "серый",
+   "pl": "szary",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "グレーのコートを買いました。",
+     "ruby": "グレーのコートを買[か]いました。",
+     "fr": "J'ai acheté un manteau gris.",
+     "en": "I bought a gray coat.",
+     "es": "Compré un abrigo gris.",
+     "de": "Ich habe einen grauen Mantel gekauft.",
+     "it": "Ho comprato un cappotto grigio.",
+     "ru": "Я купил серое пальто.",
+     "pl": "Kupiłem szary płaszcz."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.haiiro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "灰色",
+   "ruby": "灰色[はいいろ]",
+   "fr": "gris (couleur)",
+   "en": "gray (color)",
+   "es": "gris (color)",
+   "de": "grau (Farbe)",
+   "it": "grigio (colore)",
+   "ru": "серый (цвет), пепельный",
+   "pl": "szary (kolor)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "空は灰色です。",
+     "ruby": "空[そら]は灰色[はいいろ]です。",
+     "fr": "Le ciel est gris.",
+     "en": "The sky is gray.",
+     "es": "El cielo está gris.",
+     "de": "Der Himmel ist grau.",
+     "it": "Il cielo è grigio.",
+     "ru": "Небо серое.",
+     "pl": "Niebo jest szare."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kiniro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "金色",
+   "ruby": "金色[きんいろ]",
+   "fr": "doré",
+   "en": "gold, golden",
+   "es": "dorado",
+   "de": "golden",
+   "it": "dorato",
+   "ru": "золотой, золотистый",
+   "pl": "złoty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "金色の時計です。",
+     "ruby": "金色[きんいろ]の時計[とけい]です。",
+     "fr": "C'est une montre dorée.",
+     "en": "It is a gold watch.",
+     "es": "Es un reloj dorado.",
+     "de": "Das ist eine goldene Uhr.",
+     "it": "È un orologio dorato.",
+     "ru": "Это золотистые часы.",
+     "pl": "To złoty zegarek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.giniro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "銀色",
+   "ruby": "銀色[ぎんいろ]",
+   "fr": "argenté",
+   "en": "silver",
+   "es": "plateado",
+   "de": "silbern",
+   "it": "argentato",
+   "ru": "серебристый",
+   "pl": "srebrny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "銀色の車が来ました。",
+     "ruby": "銀色[ぎんいろ]の車[くるま]が来[き]ました。",
+     "fr": "Une voiture argentée est arrivée.",
+     "en": "A silver car arrived.",
+     "es": "Llegó un coche plateado.",
+     "de": "Ein silbernes Auto ist gekommen.",
+     "it": "È arrivata una macchina argentata.",
+     "ru": "Подъехала серебристая машина.",
+     "pl": "Nadjechał srebrny samochód."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.mizuiro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "水色",
+   "ruby": "水色[みずいろ]",
+   "fr": "bleu clair, bleu ciel",
+   "en": "light blue, sky blue",
+   "es": "azul claro, celeste",
+   "de": "hellblau, himmelblau",
+   "it": "azzurro, celeste",
+   "ru": "светло-голубой, небесно-голубой",
+   "pl": "jasnoniebieski, błękitny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "水色のシャツがほしいです。",
+     "ruby": "水色[みずいろ]のシャツがほしいです。",
+     "fr": "Je voudrais une chemise bleu clair.",
+     "en": "I would like a light blue shirt.",
+     "es": "Quisiera una camisa azul claro.",
+     "de": "Ich möchte ein hellblaues Hemd.",
+     "it": "Vorrei una camicia azzurra.",
+     "ru": "Я хочу светло-голубую рубашку.",
+     "pl": "Chciałbym jasnoniebieską koszulę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.akai",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "赤い",
+   "ruby": "赤[あか]い",
+   "fr": "rouge (adj.)",
+   "en": "red (adj.)",
+   "es": "rojo (adj.)",
+   "de": "rot (Adj.)",
+   "it": "rosso (agg.)",
+   "ru": "красный (прил.)",
+   "pl": "czerwony (przym.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "赤い花をもらいました。",
+     "ruby": "赤[あか]い花[はな]をもらいました。",
+     "fr": "J'ai reçu une fleur rouge.",
+     "en": "I received a red flower.",
+     "es": "Me regalaron una flor roja.",
+     "de": "Ich habe eine rote Blume bekommen.",
+     "it": "Ho ricevuto un fiore rosso.",
+     "ru": "Мне подарили красный цветок.",
+     "pl": "Dostałem czerwony kwiat."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.aoi",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "青い",
+   "ruby": "青[あお]い",
+   "fr": "bleu (adj.)",
+   "en": "blue (adj.)",
+   "es": "azul (adj.)",
+   "de": "blau (Adj.)",
+   "it": "blu (agg.)",
+   "ru": "синий (прил.)",
+   "pl": "niebieski (przym.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "空は青いです。",
+     "ruby": "空[そら]は青[あお]いです。",
+     "fr": "Le ciel est bleu.",
+     "en": "The sky is blue.",
+     "es": "El cielo es azul.",
+     "de": "Der Himmel ist blau.",
+     "it": "Il cielo è blu.",
+     "ru": "Небо синее.",
+     "pl": "Niebo jest niebieskie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.shiroi",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "白い",
+   "ruby": "白[しろ]い",
+   "fr": "blanc (adj.)",
+   "en": "white (adj.)",
+   "es": "blanco (adj.)",
+   "de": "weiß (Adj.)",
+   "it": "bianco (agg.)",
+   "ru": "белый (прил.)",
+   "pl": "biały (przym.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "白い猫がいます。",
+     "ruby": "白[しろ]い猫[ねこ]がいます。",
+     "fr": "Il y a un chat blanc.",
+     "en": "There is a white cat.",
+     "es": "Hay un gato blanco.",
+     "de": "Da ist eine weiße Katze.",
+     "it": "C'è un gatto bianco.",
+     "ru": "Там белая кошка.",
+     "pl": "Jest biały kot."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kuroi",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "黒い",
+   "ruby": "黒[くろ]い",
+   "fr": "noir (adj.)",
+   "en": "black (adj.)",
+   "es": "negro (adj.)",
+   "de": "schwarz (Adj.)",
+   "it": "nero (agg.)",
+   "ru": "чёрный (прил.)",
+   "pl": "czarny (przym.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "黒い犬が走っています。",
+     "ruby": "黒[くろ]い犬[いぬ]が走[はし]っています。",
+     "fr": "Un chien noir court.",
+     "en": "A black dog is running.",
+     "es": "Un perro negro corre.",
+     "de": "Ein schwarzer Hund rennt.",
+     "it": "Un cane nero corre.",
+     "ru": "Бежит чёрная собака.",
+     "pl": "Biegnie czarny pies."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kiiroi",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "黄色い",
+   "ruby": "黄色[きいろ]い",
+   "fr": "jaune (adj.)",
+   "en": "yellow (adj.)",
+   "es": "amarillo (adj.)",
+   "de": "gelb (Adj.)",
+   "it": "giallo (agg.)",
+   "ru": "жёлтый (прил.)",
+   "pl": "żółty (przym.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "黄色いバナナを食べます。",
+     "ruby": "黄色[きいろ]いバナナを食[た]べます。",
+     "fr": "Je mange une banane jaune.",
+     "en": "I eat a yellow banana.",
+     "es": "Como un plátano amarillo.",
+     "de": "Ich esse eine gelbe Banane.",
+     "it": "Mangio una banana gialla.",
+     "ru": "Я ем жёлтый банан.",
+     "pl": "Jem żółtego banana."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.chairoi",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "茶色い",
+   "ruby": "茶色[ちゃいろ]い",
+   "fr": "marron (adj.)",
+   "en": "brown (adj.)",
+   "es": "marrón (adj.)",
+   "de": "braun (Adj.)",
+   "it": "marrone (agg.)",
+   "ru": "коричневый (прил.)",
+   "pl": "brązowy (przym.)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "茶色い犬がいます。",
+     "ruby": "茶色[ちゃいろ]い犬[いぬ]がいます。",
+     "fr": "Il y a un chien marron.",
+     "en": "There is a brown dog.",
+     "es": "Hay un perro marrón.",
+     "de": "Da ist ein brauner Hund.",
+     "it": "C'è un cane marrone.",
+     "ru": "Там коричневая собака.",
+     "pl": "Jest brązowy pies."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.akarui",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "明るい",
+   "ruby": "明[あか]るい",
+   "fr": "clair, lumineux, vif",
+   "en": "bright, light, cheerful",
+   "es": "claro, luminoso, vivo",
+   "de": "hell, leuchtend, lebhaft",
+   "it": "chiaro, luminoso, vivace",
+   "ru": "светлый, яркий",
+   "pl": "jasny, widny, żywy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この部屋は明るいです。",
+     "ruby": "この部屋[へや]は明[あか]るいです。",
+     "fr": "Cette pièce est lumineuse.",
+     "en": "This room is bright.",
+     "es": "Esta habitación es luminosa.",
+     "de": "Dieses Zimmer ist hell.",
+     "it": "Questa stanza è luminosa.",
+     "ru": "Эта комната светлая.",
+     "pl": "Ten pokój jest jasny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kurai",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "暗い",
+   "ruby": "暗[くら]い",
+   "fr": "sombre",
+   "en": "dark",
+   "es": "oscuro",
+   "de": "dunkel",
+   "it": "buio, scuro",
+   "ru": "тёмный",
+   "pl": "ciemny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "夜の道は暗いです。",
+     "ruby": "夜[よる]の道[みち]は暗[くら]いです。",
+     "fr": "La rue est sombre la nuit.",
+     "en": "The street is dark at night.",
+     "es": "La calle es oscura de noche.",
+     "de": "Nachts ist die Straße dunkel.",
+     "it": "La strada di notte è buia.",
+     "ru": "Ночью на улице темно.",
+     "pl": "Nocą ulica jest ciemna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.koi",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "濃い",
+   "ruby": "濃[こ]い",
+   "fr": "foncé, intense (couleur, goût)",
+   "en": "dark, deep, strong (color, taste)",
+   "es": "oscuro, intenso (color, sabor)",
+   "de": "dunkel, kräftig (Farbe, Geschmack)",
+   "it": "scuro, intenso (colore, sapore)",
+   "ru": "тёмный, насыщенный (о цвете, вкусе)",
+   "pl": "ciemny, intensywny (o kolorze, smaku)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "濃い青のシャツです。",
+     "ruby": "濃[こ]い青[あお]のシャツです。",
+     "fr": "C'est une chemise bleu foncé.",
+     "en": "It is a dark blue shirt.",
+     "es": "Es una camisa azul oscuro.",
+     "de": "Das ist ein dunkelblaues Hemd.",
+     "it": "È una camicia blu scuro.",
+     "ru": "Это тёмно-синяя рубашка.",
+     "pl": "To ciemnoniebieska koszula."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.usui",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "薄い",
+   "ruby": "薄[うす]い",
+   "fr": "clair, pâle, fin",
+   "en": "light, pale, thin",
+   "es": "claro, pálido, fino",
+   "de": "hell, blass, dünn",
+   "it": "chiaro, tenue, sottile",
+   "ru": "светлый, бледный, тонкий",
+   "pl": "jasny, blady, cienki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "薄いピンクが好きです。",
+     "ruby": "薄[うす]いピンクが好[す]きです。",
+     "fr": "J'aime le rose pâle.",
+     "en": "I like light pink.",
+     "es": "Me gusta el rosa pálido.",
+     "de": "Ich mag helles Rosa.",
+     "it": "Mi piace il rosa tenue.",
+     "ru": "Я люблю бледно-розовый цвет.",
+     "pl": "Lubię jasnoróżowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.hade",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "派手",
+   "ruby": "派手[はで]",
+   "fr": "voyant, criard",
+   "en": "flashy, showy",
+   "es": "llamativo, vistoso",
+   "de": "auffällig, knallig",
+   "it": "vistoso, appariscente",
+   "ru": "яркий, броский",
+   "pl": "krzykliwy, rzucający się w oczy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この服は派手です。",
+     "ruby": "この服[ふく]は派手[はで]です。",
+     "fr": "Ce vêtement est voyant.",
+     "en": "This outfit is flashy.",
+     "es": "Esta ropa es llamativa.",
+     "de": "Diese Kleidung ist auffällig.",
+     "it": "Questo vestito è appariscente.",
+     "ru": "Эта одежда яркая.",
+     "pl": "Te ubrania są krzykliwe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.sora",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "空",
+   "ruby": "空[そら]",
+   "fr": "ciel",
+   "en": "sky",
+   "es": "cielo",
+   "de": "Himmel",
+   "it": "cielo",
+   "ru": "небо",
+   "pl": "niebo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今日は空がきれいです。",
+     "ruby": "今日[きょう]は空[そら]がきれいです。",
+     "fr": "Le ciel est beau aujourd'hui.",
+     "en": "The sky is beautiful today.",
+     "es": "Hoy el cielo está precioso.",
+     "de": "Heute ist der Himmel schön.",
+     "it": "Oggi il cielo è bellissimo.",
+     "ru": "Сегодня красивое небо.",
+     "pl": "Dzisiaj niebo jest piękne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.umi",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "海",
+   "ruby": "海[うみ]",
+   "fr": "mer",
+   "en": "sea",
+   "es": "mar",
+   "de": "Meer",
+   "it": "mare",
+   "ru": "море",
+   "pl": "morze",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "海は青いです。",
+     "ruby": "海[うみ]は青[あお]いです。",
+     "fr": "La mer est bleue.",
+     "en": "The sea is blue.",
+     "es": "El mar es azul.",
+     "de": "Das Meer ist blau.",
+     "it": "Il mare è blu.",
+     "ru": "Море синее.",
+     "pl": "Morze jest niebieskie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.yuki",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "雪",
+   "ruby": "雪[ゆき]",
+   "fr": "neige",
+   "en": "snow",
+   "es": "nieve",
+   "de": "Schnee",
+   "it": "neve",
+   "ru": "снег",
+   "pl": "śnieg",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "雪は白いです。",
+     "ruby": "雪[ゆき]は白[しろ]いです。",
+     "fr": "La neige est blanche.",
+     "en": "Snow is white.",
+     "es": "La nieve es blanca.",
+     "de": "Der Schnee ist weiß.",
+     "it": "La neve è bianca.",
+     "ru": "Снег белый.",
+     "pl": "Śnieg jest biały."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.hana",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "花",
+   "ruby": "花[はな]",
+   "fr": "fleur",
+   "en": "flower",
+   "es": "flor",
+   "de": "Blume",
+   "it": "fiore",
+   "ru": "цветок",
+   "pl": "kwiat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "花を買いました。",
+     "ruby": "花[はな]を買[か]いました。",
+     "fr": "J'ai acheté des fleurs.",
+     "en": "I bought flowers.",
+     "es": "Compré flores.",
+     "de": "Ich habe Blumen gekauft.",
+     "it": "Ho comprato dei fiori.",
+     "ru": "Я купил цветы.",
+     "pl": "Kupiłem kwiaty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kusa",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "草",
+   "ruby": "草[くさ]",
+   "fr": "herbe",
+   "en": "grass",
+   "es": "hierba",
+   "de": "Gras",
+   "it": "erba",
+   "ru": "трава",
+   "pl": "trawa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "草は緑です。",
+     "ruby": "草[くさ]は緑[みどり]です。",
+     "fr": "L'herbe est verte.",
+     "en": "The grass is green.",
+     "es": "La hierba es verde.",
+     "de": "Das Gras ist grün.",
+     "it": "L'erba è verde.",
+     "ru": "Трава зелёная.",
+     "pl": "Trawa jest zielona."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.fuku",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "服",
+   "ruby": "服[ふく]",
+   "fr": "vêtements",
+   "en": "clothes",
+   "es": "ropa",
+   "de": "Kleidung",
+   "it": "vestiti",
+   "ru": "одежда",
+   "pl": "ubrania",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "白い服を着ます。",
+     "ruby": "白[しろ]い服[ふく]を着[き]ます。",
+     "fr": "Je mets des vêtements blancs.",
+     "en": "I wear white clothes.",
+     "es": "Me pongo ropa blanca.",
+     "de": "Ich ziehe weiße Kleidung an.",
+     "it": "Indosso vestiti bianchi.",
+     "ru": "Я ношу белую одежду.",
+     "pl": "Noszę białe ubrania."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.shatsu",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "シャツ",
+   "fr": "chemise",
+   "en": "shirt",
+   "es": "camisa",
+   "de": "Hemd",
+   "it": "camicia",
+   "ru": "рубашка",
+   "pl": "koszula",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "青いシャツを着ています。",
+     "ruby": "青[あお]いシャツを着[き]ています。",
+     "fr": "Je porte une chemise bleue.",
+     "en": "I am wearing a blue shirt.",
+     "es": "Llevo una camisa azul.",
+     "de": "Ich trage ein blaues Hemd.",
+     "it": "Indosso una camicia blu.",
+     "ru": "Я ношу синюю рубашку.",
+     "pl": "Mam na sobie niebieską koszulę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.kutsu",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "靴",
+   "ruby": "靴[くつ]",
+   "fr": "chaussures",
+   "en": "shoes",
+   "es": "zapatos",
+   "de": "Schuhe",
+   "it": "scarpe",
+   "ru": "обувь",
+   "pl": "buty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "黒い靴を買いました。",
+     "ruby": "黒[くろ]い靴[くつ]を買[か]いました。",
+     "fr": "J'ai acheté des chaussures noires.",
+     "en": "I bought black shoes.",
+     "es": "Compré zapatos negros.",
+     "de": "Ich habe schwarze Schuhe gekauft.",
+     "it": "Ho comprato delle scarpe nere.",
+     "ru": "Я купил чёрную обувь.",
+     "pl": "Kupiłem czarne buty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.shingou",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "信号",
+   "ruby": "信号[しんごう]",
+   "fr": "feu de signalisation",
+   "en": "traffic light",
+   "es": "semáforo",
+   "de": "Ampel",
+   "it": "semaforo",
+   "ru": "светофор",
+   "pl": "sygnalizacja świetlna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "信号が赤です。",
+     "ruby": "信号[しんごう]が赤[あか]です。",
+     "fr": "Le feu est rouge.",
+     "en": "The light is red.",
+     "es": "El semáforo está en rojo.",
+     "de": "Die Ampel ist rot.",
+     "it": "Il semaforo è rosso.",
+     "ru": "Светофор красный.",
+     "pl": "Światło jest czerwone."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.couleurs.iroiro",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "いろいろ",
+   "fr": "divers, toutes sortes",
+   "en": "various, all sorts of",
+   "es": "diverso, variado",
+   "de": "verschieden, allerlei",
+   "it": "vario, di tutti i tipi",
+   "ru": "разный, всякий",
+   "pl": "różne, rozmaite",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "いろいろな色があります。",
+     "ruby": "いろいろな色[いろ]があります。",
+     "fr": "Il y a toutes sortes de couleurs.",
+     "en": "There are all sorts of colors.",
+     "es": "Hay colores de todo tipo.",
+     "de": "Es gibt allerlei Farben.",
+     "it": "Ci sono colori di tutti i tipi.",
+     "ru": "Бывают цвета на любой вкус.",
+     "pl": "Jest mnóstwo różnych kolorów."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.couleurs.sukinairohanandesuka",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "好きな色は何ですか",
+   "ruby": "好[す]きな色[いろ]は何[なん]ですか",
+   "fr": "quelle est votre couleur préférée ?",
+   "en": "what is your favorite color?",
+   "es": "¿cuál es su color favorito?",
+   "de": "was ist Ihre Lieblingsfarbe?",
+   "it": "qual è il suo colore preferito?",
+   "ru": "какой ваш любимый цвет?",
+   "pl": "jaki jest twój ulubiony kolor?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "好きな色は何ですか。青です。",
+     "ruby": "好[す]きな色[いろ]は何[なん]ですか。青[あお]です。",
+     "fr": "Quelle est votre couleur préférée ? Le bleu.",
+     "en": "What is your favorite color? Blue.",
+     "es": "¿Cuál es su color favorito? El azul.",
+     "de": "Was ist Ihre Lieblingsfarbe? Blau.",
+     "it": "Qual è il suo colore preferito? Il blu.",
+     "ru": "Какой ваш любимый цвет? Синий.",
+     "pl": "Jaki jest twój ulubiony kolor? Niebieski."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.couleurs.naniirogaiidesuka",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "何色がいいですか",
+   "ruby": "何色[なにいろ]がいいですか",
+   "fr": "quelle couleur voulez-vous ?",
+   "en": "what color would you like?",
+   "es": "¿de qué color lo quiere?",
+   "de": "welche Farbe hätten Sie gern?",
+   "it": "che colore desidera?",
+   "ru": "какой цвет вы хотите?",
+   "pl": "jaki kolor chcesz?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "何色がいいですか。白をお願いします。",
+     "ruby": "何色[なにいろ]がいいですか。白[しろ]をお願[ねが]いします。",
+     "fr": "Quelle couleur voulez-vous ? Blanc, s'il vous plaît.",
+     "en": "What color would you like? White, please.",
+     "es": "¿De qué color lo quiere? Blanco, por favor.",
+     "de": "Welche Farbe hätten Sie gern? Weiß, bitte.",
+     "it": "Che colore desidera? Bianco, per favore.",
+     "ru": "Какой цвет вы хотите? Белый, пожалуйста.",
+     "pl": "Jaki kolor chcesz? Poproszę biały."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.couleurs.konoirohakireidesune",
+   "level": "A1",
+   "tags": [
+    "theme:couleurs"
+   ],
+   "text": "この色はきれいですね",
+   "ruby": "この色[いろ]はきれいですね",
+   "fr": "cette couleur est jolie, n'est-ce pas ?",
+   "en": "this color is pretty, isn't it?",
+   "es": "qué bonito es este color, ¿verdad?",
+   "de": "diese Farbe ist schön, nicht wahr?",
+   "it": "questo colore è bello, vero?",
+   "ru": "какой красивый цвет, не правда ли?",
+   "pl": "ten kolor jest ładny, prawda?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "この色はきれいですね。",
+     "ruby": "この色[いろ]はきれいですね。",
+     "fr": "Cette couleur est jolie, n'est-ce pas ?",
+     "en": "This color is pretty, isn't it?",
+     "es": "Qué bonito es este color, ¿verdad?",
+     "de": "Diese Farbe ist schön, nicht wahr?",
+     "it": "Questo colore è bello, vero?",
+     "ru": "Какой красивый цвет, не правда ли?",
+     "pl": "Ten kolor jest ładny, prawda?"
+    }
+   ]
+  }
+ ]
 }

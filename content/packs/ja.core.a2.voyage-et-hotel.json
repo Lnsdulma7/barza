@@ -1,769 +1,1177 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a2.voyage-et-hotel",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Voyage et hôtel",
-      "en": "Travel and hotel"
-    },
-    "level": "A2",
-    "tags": [
-      "theme:voyage-et-hotel"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 34 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.voyage-et-hotel",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Voyage et hôtel",
+   "en": "Travel and hotel"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.nimotsu",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "荷物",
-      "ruby": "荷物[にもつ]",
-      "fr": "bagages, colis",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "荷物が多いです。",
-          "ruby": "荷物[にもつ]が多[おお]いです。",
-          "fr": "J'ai beaucoup de bagages."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.suutsukeesu",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "スーツケース",
-      "fr": "valise",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スーツケースが重いです。",
-          "ruby": "スーツケースが重[おも]いです。",
-          "fr": "La valise est lourde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.kankou",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "観光",
-      "ruby": "観光[かんこう]",
-      "fr": "tourisme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都へ観光に行きます。",
-          "ruby": "京都[きょうと]へ観光[かんこう]に行[い]きます。",
-          "fr": "Je vais faire du tourisme à Kyoto."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.annai",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "案内",
-      "ruby": "案内[あんない]",
-      "fr": "visite guidée, accompagnement, information",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "友達が町を案内してくれます。",
-          "ruby": "友達[ともだち]が町[まち]を案内[あんない]してくれます。",
-          "fr": "Mon ami me fait visiter la ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.gaikoku",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "外国",
-      "ruby": "外国[がいこく]",
-      "fr": "pays étranger",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外国に行ったことがありません。",
-          "ruby": "外国[がいこく]に行[い]ったことがありません。",
-          "fr": "Je ne suis jamais allé à l'étranger."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.kaigai",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "海外",
-      "ruby": "海外[かいがい]",
-      "fr": "étranger, outre-mer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来年、海外へ旅行します。",
-          "ruby": "来年[らいねん]、海外[かいがい]へ旅行[りょこう]します。",
-          "fr": "L'année prochaine, je voyagerai à l'étranger."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.choushoku",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "朝食",
-      "ruby": "朝食[ちょうしょく]",
-      "fr": "petit-déjeuner (registre soutenu)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "朝食は七時からです。",
-          "ruby": "朝食[ちょうしょく]は七時[しちじ]からです。",
-          "fr": "Le petit-déjeuner est servi à partir de sept heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.yuushoku",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "夕食",
-      "ruby": "夕食[ゆうしょく]",
-      "fr": "dîner (repas du soir)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "夕食は六時です。",
-          "ruby": "夕食[ゆうしょく]は六時[ろくじ]です。",
-          "fr": "Le dîner est à six heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.chekkuin",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "チェックイン",
-      "fr": "enregistrement à l'hôtel",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "チェックインは三時からです。",
-          "ruby": "チェックインは三時[さんじ]からです。",
-          "fr": "L'enregistrement se fait à partir de quinze heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.chekkuauto",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "チェックアウト",
-      "fr": "libération de la chambre (départ)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "チェックアウトは十一時です。",
-          "ruby": "チェックアウトは十一時[じゅういちじ]です。",
-          "fr": "Il faut libérer la chambre à onze heures."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.ryoukin",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "料金",
-      "ruby": "料金[りょうきん]",
-      "fr": "tarif, prix à payer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "料金は一泊一万円です。",
-          "ruby": "料金[りょうきん]は一泊一万円[いっぱくいちまんえん]です。",
-          "fr": "Le tarif est de dix mille yens la nuit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.manshitsu",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "満室",
-      "ruby": "満室[まんしつ]",
-      "fr": "complet (hôtel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "今日は満室です。",
-          "ruby": "今日[きょう]は満室[まんしつ]です。",
-          "fr": "Aujourd'hui, c'est complet."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.shawaa",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "シャワー",
-      "fr": "douche",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "部屋にシャワーがあります。",
-          "ruby": "部屋[へや]にシャワーがあります。",
-          "fr": "Il y a une douche dans la chambre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.erebeetaa",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "エレベーター",
-      "fr": "ascenseur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "エレベーターは右にあります。",
-          "ruby": "エレベーターは右[みぎ]にあります。",
-          "fr": "L'ascenseur est sur la droite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.furonto",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "フロント",
-      "fr": "réception (d'un hôtel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "フロントで鍵をもらいます。",
-          "ruby": "フロントで鍵[かぎ]をもらいます。",
-          "fr": "On prend la clé à la réception."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.dekakeru",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "出かける",
-      "ruby": "出[で]かける",
-      "fr": "sortir, partir (pour une sortie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "今日は朝から出かけます。",
-          "ruby": "今日[きょう]は朝[あさ]から出[で]かけます。",
-          "fr": "Aujourd'hui, je sors dès le matin."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.azukeru",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "預ける",
-      "ruby": "預[あず]ける",
-      "fr": "confier, déposer en garde",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "荷物をフロントに預けます。",
-          "ruby": "荷物[にもつ]をフロントに預[あず]けます。",
-          "fr": "Je laisse mes bagages à la réception."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.higaeri",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "日帰り",
-      "ruby": "日帰[ひがえ]り",
-      "fr": "aller-retour dans la journée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日帰りで温泉に行きました。",
-          "ruby": "日帰[ひがえ]りで温泉[おんせん]に行[い]きました。",
-          "fr": "Je suis allé aux sources chaudes pour la journée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.omoide",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "思い出",
-      "ruby": "思[おも]い出[で]",
-      "fr": "souvenir (dans la mémoire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "旅行は楽しい思い出になりました。",
-          "ruby": "旅行[りょこう]は楽[たの]しい思[おも]い出[で]になりました。",
-          "fr": "Le voyage est devenu un bon souvenir."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.ehagaki",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "絵はがき",
-      "ruby": "絵[え]はがき",
-      "fr": "carte postale illustrée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都で絵はがきを買いました。",
-          "ruby": "京都[きょうと]で絵[え]はがきを買[か]いました。",
-          "fr": "J'ai acheté des cartes postales à Kyoto."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.yotei",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "予定",
-      "ruby": "予定[よてい]",
-      "fr": "programme, ce qui est prévu",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "明日の予定は何ですか。",
-          "ruby": "明日[あした]の予定[よてい]は何[なん]ですか。",
-          "fr": "Quel est votre programme demain ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.keikaku",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "計画",
-      "ruby": "計画[けいかく]",
-      "fr": "projet, plan",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "旅行の計画を立てます。",
-          "ruby": "旅行[りょこう]の計画[けいかく]を立[た]てます。",
-          "fr": "Je fais le plan du voyage."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.norimono",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "乗り物",
-      "ruby": "乗[の]り物[もの]",
-      "fr": "moyen de transport, véhicule",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "電車は便利な乗り物です。",
-          "ruby": "電車[でんしゃ]は便利[べんり]な乗[の]り物[もの]です。",
-          "fr": "Le train est un moyen de transport pratique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.kenbutsu",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "見物",
-      "ruby": "見物[けんぶつ]",
-      "fr": "visite touristique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都の町を見物しました。",
-          "ruby": "京都[きょうと]の町[まち]を見物[けんぶつ]しました。",
-          "fr": "J'ai visité la ville de Kyoto."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.annaijo",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "案内所",
-      "ruby": "案内所[あんないじょ]",
-      "fr": "bureau d'information",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "駅の案内所で地図をもらいました。",
-          "ruby": "駅[えき]の案内所[あんないじょ]で地図[ちず]をもらいました。",
-          "fr": "J'ai pris un plan au bureau d'information de la gare."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.voyage-et-hotel.ippakuikuradesuka",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "一泊いくらですか",
-      "ruby": "一泊[いっぱく]いくらですか",
-      "fr": "Combien coûte une nuit ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "すみません、一泊いくらですか。",
-          "ruby": "すみません、一泊[いっぱく]いくらですか。",
-          "fr": "Excusez-moi, combien coûte une nuit ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.voyage-et-hotel.nimotsuoazukattemoraemasuka",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "荷物を預かってもらえますか",
-      "ruby": "荷物[にもつ]を預[あず]かってもらえますか",
-      "fr": "Pouvez-vous garder mes bagages ?",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "すみません、荷物を預かってもらえますか。",
-          "ruby": "すみません、荷物[にもつ]を預[あず]かってもらえますか。",
-          "fr": "Excusez-moi, pouvez-vous garder mes bagages ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.shukuhaku",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "宿泊",
-      "ruby": "宿泊[しゅくはく]",
-      "fr": "hébergement, nuitée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ホテルに宿泊します。",
-          "ruby": "ホテルに宿泊[しゅくはく]します。",
-          "fr": "Je loge à l'hôtel."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.kokunai",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "国内",
-      "ruby": "国内[こくない]",
-      "fr": "à l'intérieur du pays",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "国内を旅行します。",
-          "ruby": "国内[こくない]を旅行[りょこう]します。",
-          "fr": "Je voyage dans mon pays."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.kankouchi",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "観光地",
-      "ruby": "観光地[かんこうち]",
-      "fr": "site touristique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都は有名な観光地です。",
-          "ruby": "京都[きょうと]は有名[ゆうめい]な観光地[かんこうち]です。",
-          "fr": "Kyoto est un site touristique célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.kikoku",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "帰国",
-      "ruby": "帰国[きこく]",
-      "fr": "retour dans son pays",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来月、帰国します。",
-          "ruby": "来月[らいげつ]、帰国[きこく]します。",
-          "fr": "Je rentre dans mon pays le mois prochain."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.ryokousha",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "旅行者",
-      "ruby": "旅行者[りょこうしゃ]",
-      "fr": "voyageur, touriste",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "外国から来た旅行者が多いです。",
-          "ruby": "外国[がいこく]から来[き]た旅行者[りょこうしゃ]が多[おお]いです。",
-          "fr": "Il y a beaucoup de voyageurs venus de l'étranger."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.gaido",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "ガイド",
-      "fr": "guide (personne ou livre)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ガイドが町を案内します。",
-          "ruby": "ガイドが町[まち]を案内[あんない]します。",
-          "fr": "Le guide fait visiter la ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.voyage-et-hotel.meibutsu",
-      "level": "A2",
-      "tags": [
-        "theme:voyage-et-hotel"
-      ],
-      "text": "名物",
-      "ruby": "名物[めいぶつ]",
-      "fr": "spécialité locale",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "京都の名物は何ですか。",
-          "ruby": "京都[きょうと]の名物[めいぶつ]は何[なん]ですか。",
-          "fr": "Quelle est la spécialité de Kyoto ?"
-        }
-      ]
-    }
+  "level": "A2",
+  "tags": [
+   "theme:voyage-et-hotel"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 34 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.nimotsu",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "荷物",
+   "ruby": "荷物[にもつ]",
+   "fr": "bagages, colis",
+   "en": "luggage, baggage, package",
+   "es": "equipaje, paquete",
+   "de": "Gepäck, Pakete",
+   "it": "bagagli, pacco",
+   "ru": "багаж, вещи",
+   "pl": "bagaż, paczka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "荷物が多いです。",
+     "ruby": "荷物[にもつ]が多[おお]いです。",
+     "fr": "J'ai beaucoup de bagages.",
+     "en": "I have a lot of luggage.",
+     "es": "Tengo mucho equipaje.",
+     "de": "Ich habe viel Gepäck.",
+     "it": "Ho molti bagagli.",
+     "ru": "У меня много багажа.",
+     "pl": "Mam dużo bagażu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.suutsukeesu",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "スーツケース",
+   "fr": "valise",
+   "en": "suitcase",
+   "es": "maleta",
+   "de": "Koffer",
+   "it": "valigia",
+   "ru": "чемодан",
+   "pl": "walizka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スーツケースが重いです。",
+     "ruby": "スーツケースが重[おも]いです。",
+     "fr": "La valise est lourde.",
+     "en": "The suitcase is heavy.",
+     "es": "La maleta pesa.",
+     "de": "Der Koffer ist schwer.",
+     "it": "La valigia è pesante.",
+     "ru": "Чемодан тяжёлый.",
+     "pl": "Walizka jest ciężka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.kankou",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "観光",
+   "ruby": "観光[かんこう]",
+   "fr": "tourisme",
+   "en": "sightseeing",
+   "es": "turismo",
+   "de": "Tourismus, Besichtigung",
+   "it": "turismo",
+   "ru": "туризм, осмотр достопримечательностей",
+   "pl": "turystyka, zwiedzanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都へ観光に行きます。",
+     "ruby": "京都[きょうと]へ観光[かんこう]に行[い]きます。",
+     "fr": "Je vais faire du tourisme à Kyoto.",
+     "en": "I'm going sightseeing in Kyoto.",
+     "es": "Voy a hacer turismo a Kioto.",
+     "de": "Ich fahre nach Kyoto, um die Sehenswürdigkeiten zu besichtigen.",
+     "it": "Vado a fare turismo a Kyoto.",
+     "ru": "Я поеду осматривать достопримечательности Киото.",
+     "pl": "Jadę zwiedzać Kioto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.annai",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "案内",
+   "ruby": "案内[あんない]",
+   "fr": "visite guidée, accompagnement, information",
+   "en": "guidance, guided tour, information",
+   "es": "visita guiada, acompañamiento, información",
+   "de": "Führung, Begleitung, Auskunft",
+   "it": "visita guidata, accompagnamento, informazione",
+   "ru": "экскурсия, сопровождение, информация",
+   "pl": "oprowadzanie, przewodnictwo, informacja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "友達が町を案内してくれます。",
+     "ruby": "友達[ともだち]が町[まち]を案内[あんない]してくれます。",
+     "fr": "Mon ami me fait visiter la ville.",
+     "en": "My friend is showing me around the town.",
+     "es": "Mi amigo me enseña la ciudad.",
+     "de": "Mein Freund zeigt mir die Stadt.",
+     "it": "Il mio amico mi fa da guida in città.",
+     "ru": "Друг показывает мне город.",
+     "pl": "Przyjaciel oprowadza mnie po mieście."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.gaikoku",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "外国",
+   "ruby": "外国[がいこく]",
+   "fr": "pays étranger",
+   "en": "foreign country",
+   "es": "país extranjero",
+   "de": "Ausland, fremdes Land",
+   "it": "paese straniero",
+   "ru": "зарубежная страна",
+   "pl": "zagranica, obcy kraj",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外国に行ったことがありません。",
+     "ruby": "外国[がいこく]に行[い]ったことがありません。",
+     "fr": "Je ne suis jamais allé à l'étranger.",
+     "en": "I've never been abroad.",
+     "es": "Nunca he estado en el extranjero.",
+     "de": "Ich war noch nie im Ausland.",
+     "it": "Non sono mai stato all'estero.",
+     "ru": "Я никогда не был за границей.",
+     "pl": "Nigdy nie byłem za granicą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.kaigai",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "海外",
+   "ruby": "海外[かいがい]",
+   "fr": "étranger, outre-mer",
+   "en": "overseas",
+   "es": "extranjero, ultramar",
+   "de": "Übersee, Ausland",
+   "it": "estero, oltremare",
+   "ru": "заграница, зарубежье",
+   "pl": "zagranica, za morzem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来年、海外へ旅行します。",
+     "ruby": "来年[らいねん]、海外[かいがい]へ旅行[りょこう]します。",
+     "fr": "L'année prochaine, je voyagerai à l'étranger.",
+     "en": "Next year, I'll travel overseas.",
+     "es": "El año que viene viajaré al extranjero.",
+     "de": "Nächstes Jahr reise ich ins Ausland.",
+     "it": "L'anno prossimo viaggerò all'estero.",
+     "ru": "В следующем году я поеду путешествовать за границу.",
+     "pl": "W przyszłym roku pojadę za granicę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.choushoku",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "朝食",
+   "ruby": "朝食[ちょうしょく]",
+   "fr": "petit-déjeuner (registre soutenu)",
+   "en": "breakfast (formal)",
+   "es": "desayuno (registro formal)",
+   "de": "Frühstück (gehobener Sprachstil)",
+   "it": "colazione (registro formale)",
+   "ru": "завтрак (книжное слово)",
+   "pl": "śniadanie (styl oficjalny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "朝食は七時からです。",
+     "ruby": "朝食[ちょうしょく]は七時[しちじ]からです。",
+     "fr": "Le petit-déjeuner est servi à partir de sept heures.",
+     "en": "Breakfast is served from seven o'clock.",
+     "es": "El desayuno se sirve a partir de las siete.",
+     "de": "Das Frühstück gibt es ab sieben Uhr.",
+     "it": "La colazione è servita dalle sette.",
+     "ru": "Завтрак подают с семи часов.",
+     "pl": "Śniadanie jest podawane od siódmej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.yuushoku",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "夕食",
+   "ruby": "夕食[ゆうしょく]",
+   "fr": "dîner (repas du soir)",
+   "en": "dinner (evening meal)",
+   "es": "cena (comida de la noche)",
+   "de": "Abendessen",
+   "it": "cena (pasto serale)",
+   "ru": "ужин (вечерняя еда)",
+   "pl": "kolacja (posiłek wieczorny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夕食は六時です。",
+     "ruby": "夕食[ゆうしょく]は六時[ろくじ]です。",
+     "fr": "Le dîner est à six heures.",
+     "en": "Dinner is at six o'clock.",
+     "es": "La cena es a las seis.",
+     "de": "Das Abendessen ist um sechs Uhr.",
+     "it": "La cena è alle sei.",
+     "ru": "Ужин в шесть часов.",
+     "pl": "Kolacja jest o szóstej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.chekkuin",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "チェックイン",
+   "fr": "enregistrement à l'hôtel",
+   "en": "check-in (hotel)",
+   "es": "registro en el hotel",
+   "de": "Check-in (im Hotel)",
+   "it": "check-in (in albergo)",
+   "ru": "регистрация в отеле",
+   "pl": "zameldowanie w hotelu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "チェックインは三時からです。",
+     "ruby": "チェックインは三時[さんじ]からです。",
+     "fr": "L'enregistrement se fait à partir de quinze heures.",
+     "en": "Check-in is from three p.m.",
+     "es": "El registro es a partir de las tres de la tarde.",
+     "de": "Der Check-in ist ab fünfzehn Uhr.",
+     "it": "Il check-in è dalle quindici.",
+     "ru": "Регистрация с трёх часов дня.",
+     "pl": "Zameldowanie jest od piętnastej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.chekkuauto",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "チェックアウト",
+   "fr": "libération de la chambre (départ)",
+   "en": "check-out (hotel)",
+   "es": "salida del hotel (dejar la habitación)",
+   "de": "Check-out (Abreise)",
+   "it": "check-out (rilascio della camera)",
+   "ru": "освобождение номера (выезд)",
+   "pl": "wymeldowanie (z pokoju)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "チェックアウトは十一時です。",
+     "ruby": "チェックアウトは十一時[じゅういちじ]です。",
+     "fr": "Il faut libérer la chambre à onze heures.",
+     "en": "Check-out is at eleven o'clock.",
+     "es": "Hay que dejar la habitación a las once.",
+     "de": "Der Check-out ist um elf Uhr.",
+     "it": "Il check-out è alle undici.",
+     "ru": "Номер нужно освободить в одиннадцать часов.",
+     "pl": "Wymeldowanie jest o jedenastej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.ryoukin",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "料金",
+   "ruby": "料金[りょうきん]",
+   "fr": "tarif, prix à payer",
+   "en": "fee, rate",
+   "es": "tarifa, precio a pagar",
+   "de": "Preis, Gebühr",
+   "it": "tariffa, importo da pagare",
+   "ru": "тариф, плата",
+   "pl": "opłata, cena",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "料金は一泊一万円です。",
+     "ruby": "料金[りょうきん]は一泊一万円[いっぱくいちまんえん]です。",
+     "fr": "Le tarif est de dix mille yens la nuit.",
+     "en": "The rate is ten thousand yen per night.",
+     "es": "La tarifa es de diez mil yenes la noche.",
+     "de": "Der Preis beträgt zehntausend Yen pro Nacht.",
+     "it": "La tariffa è di diecimila yen a notte.",
+     "ru": "Стоимость — десять тысяч иен за ночь.",
+     "pl": "Cena wynosi dziesięć tysięcy jenów za noc."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.manshitsu",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "満室",
+   "ruby": "満室[まんしつ]",
+   "fr": "complet (hôtel)",
+   "en": "fully booked (hotel)",
+   "es": "completo (hotel)",
+   "de": "ausgebucht (Hotel)",
+   "it": "tutto esaurito (albergo), completo",
+   "ru": "мест нет (отель)",
+   "pl": "brak wolnych pokoi (hotel)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "今日は満室です。",
+     "ruby": "今日[きょう]は満室[まんしつ]です。",
+     "fr": "Aujourd'hui, c'est complet.",
+     "en": "We're fully booked today.",
+     "es": "Hoy está completo.",
+     "de": "Heute ist alles ausgebucht.",
+     "it": "Oggi è tutto esaurito.",
+     "ru": "Сегодня мест нет.",
+     "pl": "Dzisiaj nie ma wolnych pokoi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.shawaa",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "シャワー",
+   "fr": "douche",
+   "en": "shower",
+   "es": "ducha",
+   "de": "Dusche",
+   "it": "doccia",
+   "ru": "душ",
+   "pl": "prysznic",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "部屋にシャワーがあります。",
+     "ruby": "部屋[へや]にシャワーがあります。",
+     "fr": "Il y a une douche dans la chambre.",
+     "en": "The room has a shower.",
+     "es": "Hay una ducha en la habitación.",
+     "de": "Im Zimmer gibt es eine Dusche.",
+     "it": "In camera c'è la doccia.",
+     "ru": "В номере есть душ.",
+     "pl": "W pokoju jest prysznic."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.erebeetaa",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "エレベーター",
+   "fr": "ascenseur",
+   "en": "elevator",
+   "es": "ascensor",
+   "de": "Aufzug",
+   "it": "ascensore",
+   "ru": "лифт",
+   "pl": "winda",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "エレベーターは右にあります。",
+     "ruby": "エレベーターは右[みぎ]にあります。",
+     "fr": "L'ascenseur est sur la droite.",
+     "en": "The elevator is on the right.",
+     "es": "El ascensor está a la derecha.",
+     "de": "Der Aufzug ist auf der rechten Seite.",
+     "it": "L'ascensore è sulla destra.",
+     "ru": "Лифт справа.",
+     "pl": "Winda jest po prawej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.furonto",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "フロント",
+   "fr": "réception (d'un hôtel)",
+   "en": "front desk (of a hotel)",
+   "es": "recepción (de un hotel)",
+   "de": "Rezeption (eines Hotels)",
+   "it": "reception (di un albergo)",
+   "ru": "стойка регистрации (в отеле)",
+   "pl": "recepcja (hotelowa)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "フロントで鍵をもらいます。",
+     "ruby": "フロントで鍵[かぎ]をもらいます。",
+     "fr": "On prend la clé à la réception.",
+     "en": "You get the key at the front desk.",
+     "es": "La llave se recoge en la recepción.",
+     "de": "An der Rezeption bekommt man den Schlüssel.",
+     "it": "Si ritira la chiave alla reception.",
+     "ru": "Ключ получают на стойке регистрации.",
+     "pl": "Klucz odbiera się w recepcji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.dekakeru",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "出かける",
+   "ruby": "出[で]かける",
+   "fr": "sortir, partir (pour une sortie)",
+   "en": "to go out, to leave (for an outing)",
+   "es": "salir (de excursión)",
+   "de": "ausgehen, aufbrechen (zu einem Ausflug)",
+   "it": "uscire (per una gita)",
+   "ru": "уходить, отправляться (на прогулку)",
+   "pl": "wychodzić (z domu), wyruszać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今日は朝から出かけます。",
+     "ruby": "今日[きょう]は朝[あさ]から出[で]かけます。",
+     "fr": "Aujourd'hui, je sors dès le matin.",
+     "en": "Today, I'm going out from the morning.",
+     "es": "Hoy salgo desde por la mañana.",
+     "de": "Heute breche ich schon am Morgen auf.",
+     "it": "Oggi esco fin dal mattino.",
+     "ru": "Сегодня я ухожу с самого утра.",
+     "pl": "Dzisiaj wychodzę od rana."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.azukeru",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "預ける",
+   "ruby": "預[あず]ける",
+   "fr": "confier, déposer en garde",
+   "en": "to entrust, to leave in someone's care",
+   "es": "dejar en depósito, confiar",
+   "de": "anvertrauen, in Verwahrung geben",
+   "it": "affidare, lasciare in custodia",
+   "ru": "сдавать на хранение, отдавать",
+   "pl": "oddawać na przechowanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "荷物をフロントに預けます。",
+     "ruby": "荷物[にもつ]をフロントに預[あず]けます。",
+     "fr": "Je laisse mes bagages à la réception.",
+     "en": "I leave my luggage at the front desk.",
+     "es": "Dejo mi equipaje en la recepción.",
+     "de": "Ich gebe mein Gepäck an der Rezeption ab.",
+     "it": "Lascio i bagagli alla reception.",
+     "ru": "Я оставляю багаж на стойке регистрации.",
+     "pl": "Zostawiam bagaż w recepcji."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.higaeri",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "日帰り",
+   "ruby": "日帰[ひがえ]り",
+   "fr": "aller-retour dans la journée",
+   "en": "day trip",
+   "es": "viaje de ida y vuelta en el día",
+   "de": "Tagesausflug (Hin- und Rückfahrt am selben Tag)",
+   "it": "gita in giornata",
+   "ru": "поездка на один день",
+   "pl": "wycieczka jednodniowa",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日帰りで温泉に行きました。",
+     "ruby": "日帰[ひがえ]りで温泉[おんせん]に行[い]きました。",
+     "fr": "Je suis allé aux sources chaudes pour la journée.",
+     "en": "I went to a hot spring on a day trip.",
+     "es": "Fui a las aguas termales en una excursión de un día.",
+     "de": "Ich bin für einen Tagesausflug zu den heißen Quellen gefahren.",
+     "it": "Sono andato alle terme in giornata.",
+     "ru": "Я съездил на горячие источники на один день.",
+     "pl": "Pojechałem na jednodniową wycieczkę do gorących źródeł."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.omoide",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "思い出",
+   "ruby": "思[おも]い出[で]",
+   "fr": "souvenir (dans la mémoire)",
+   "en": "memory, keepsake",
+   "es": "recuerdo (en la memoria)",
+   "de": "Erinnerung",
+   "it": "ricordo (nella memoria)",
+   "ru": "воспоминание (в памяти)",
+   "pl": "wspomnienie (w pamięci)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "旅行は楽しい思い出になりました。",
+     "ruby": "旅行[りょこう]は楽[たの]しい思[おも]い出[で]になりました。",
+     "fr": "Le voyage est devenu un bon souvenir.",
+     "en": "The trip became a happy memory.",
+     "es": "El viaje se convirtió en un buen recuerdo.",
+     "de": "Die Reise ist zu einer schönen Erinnerung geworden.",
+     "it": "Il viaggio è diventato un bel ricordo.",
+     "ru": "Поездка стала хорошим воспоминанием.",
+     "pl": "Podróż stała się miłym wspomnieniem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.ehagaki",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "絵はがき",
+   "ruby": "絵[え]はがき",
+   "fr": "carte postale illustrée",
+   "en": "picture postcard",
+   "es": "postal ilustrada",
+   "de": "Ansichtskarte",
+   "it": "cartolina illustrata",
+   "ru": "открытка с картинкой",
+   "pl": "pocztówka (z obrazkiem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都で絵はがきを買いました。",
+     "ruby": "京都[きょうと]で絵[え]はがきを買[か]いました。",
+     "fr": "J'ai acheté des cartes postales à Kyoto.",
+     "en": "I bought picture postcards in Kyoto.",
+     "es": "Compré postales en Kioto.",
+     "de": "In Kyoto habe ich Ansichtskarten gekauft.",
+     "it": "Ho comprato delle cartoline a Kyoto.",
+     "ru": "Я купил открытки в Киото.",
+     "pl": "W Kioto kupiłem pocztówki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.yotei",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "予定",
+   "ruby": "予定[よてい]",
+   "fr": "programme, ce qui est prévu",
+   "en": "schedule, plans",
+   "es": "programa, lo previsto",
+   "de": "Programm, Vorhaben",
+   "it": "programma, ciò che è previsto",
+   "ru": "программа, планы",
+   "pl": "plan, to, co zaplanowane",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "明日の予定は何ですか。",
+     "ruby": "明日[あした]の予定[よてい]は何[なん]ですか。",
+     "fr": "Quel est votre programme demain ?",
+     "en": "What are your plans tomorrow?",
+     "es": "¿Qué planes tiene para mañana?",
+     "de": "Was haben Sie morgen vor?",
+     "it": "Qual è il Suo programma per domani?",
+     "ru": "Какие у вас планы на завтра?",
+     "pl": "Jakie ma Pan/Pani plany na jutro?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.keikaku",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "計画",
+   "ruby": "計画[けいかく]",
+   "fr": "projet, plan",
+   "en": "plan, project",
+   "es": "proyecto, plan",
+   "de": "Plan, Vorhaben",
+   "it": "progetto, piano",
+   "ru": "проект, план",
+   "pl": "projekt, plan",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "旅行の計画を立てます。",
+     "ruby": "旅行[りょこう]の計画[けいかく]を立[た]てます。",
+     "fr": "Je fais le plan du voyage.",
+     "en": "I'm making plans for the trip.",
+     "es": "Hago el plan del viaje.",
+     "de": "Ich plane die Reise.",
+     "it": "Faccio il piano del viaggio.",
+     "ru": "Я составляю план поездки.",
+     "pl": "Układam plan podróży."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.norimono",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "乗り物",
+   "ruby": "乗[の]り物[もの]",
+   "fr": "moyen de transport, véhicule",
+   "en": "means of transportation, vehicle",
+   "es": "medio de transporte, vehículo",
+   "de": "Verkehrsmittel, Fahrzeug",
+   "it": "mezzo di trasporto, veicolo",
+   "ru": "транспортное средство, транспорт",
+   "pl": "środek transportu, pojazd",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "電車は便利な乗り物です。",
+     "ruby": "電車[でんしゃ]は便利[べんり]な乗[の]り物[もの]です。",
+     "fr": "Le train est un moyen de transport pratique.",
+     "en": "The train is a convenient means of transportation.",
+     "es": "El tren es un medio de transporte práctico.",
+     "de": "Der Zug ist ein praktisches Verkehrsmittel.",
+     "it": "Il treno è un mezzo di trasporto comodo.",
+     "ru": "Поезд — удобный вид транспорта.",
+     "pl": "Pociąg jest wygodnym środkiem transportu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.kenbutsu",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "見物",
+   "ruby": "見物[けんぶつ]",
+   "fr": "visite touristique",
+   "en": "sightseeing, visit",
+   "es": "visita turística",
+   "de": "Besichtigung, Sightseeing",
+   "it": "visita turistica",
+   "ru": "осмотр достопримечательностей",
+   "pl": "zwiedzanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都の町を見物しました。",
+     "ruby": "京都[きょうと]の町[まち]を見物[けんぶつ]しました。",
+     "fr": "J'ai visité la ville de Kyoto.",
+     "en": "I went sightseeing in the city of Kyoto.",
+     "es": "Visité la ciudad de Kioto.",
+     "de": "Ich habe die Stadt Kyoto besichtigt.",
+     "it": "Ho visitato la città di Kyoto.",
+     "ru": "Я осмотрел город Киото.",
+     "pl": "Zwiedziłem miasto Kioto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.annaijo",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "案内所",
+   "ruby": "案内所[あんないじょ]",
+   "fr": "bureau d'information",
+   "en": "information office",
+   "es": "oficina de información",
+   "de": "Touristeninformation, Auskunftsstelle",
+   "it": "ufficio informazioni",
+   "ru": "справочное бюро",
+   "pl": "punkt informacyjny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "駅の案内所で地図をもらいました。",
+     "ruby": "駅[えき]の案内所[あんないじょ]で地図[ちず]をもらいました。",
+     "fr": "J'ai pris un plan au bureau d'information de la gare.",
+     "en": "I got a map at the information office at the station.",
+     "es": "Conseguí un mapa en la oficina de información de la estación.",
+     "de": "In der Touristeninformation am Bahnhof habe ich einen Stadtplan bekommen.",
+     "it": "Ho preso una mappa all'ufficio informazioni della stazione.",
+     "ru": "В справочном бюро на вокзале я взял карту.",
+     "pl": "Na stacji dostałem mapę w punkcie informacyjnym."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.voyage-et-hotel.ippakuikuradesuka",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "一泊いくらですか",
+   "ruby": "一泊[いっぱく]いくらですか",
+   "fr": "Combien coûte une nuit ?",
+   "en": "How much is one night?",
+   "es": "¿Cuánto cuesta una noche?",
+   "de": "Wie viel kostet eine Nacht?",
+   "it": "Quanto costa una notte?",
+   "ru": "Сколько стоит одна ночь?",
+   "pl": "Ile kosztuje jedna noc?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すみません、一泊いくらですか。",
+     "ruby": "すみません、一泊[いっぱく]いくらですか。",
+     "fr": "Excusez-moi, combien coûte une nuit ?",
+     "en": "Excuse me, how much is one night?",
+     "es": "Disculpe, ¿cuánto cuesta una noche?",
+     "de": "Entschuldigung, wie viel kostet eine Nacht?",
+     "it": "Mi scusi, quanto costa una notte?",
+     "ru": "Извините, сколько стоит одна ночь?",
+     "pl": "Przepraszam, ile kosztuje jedna noc?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.voyage-et-hotel.nimotsuoazukattemoraemasuka",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "荷物を預かってもらえますか",
+   "ruby": "荷物[にもつ]を預[あず]かってもらえますか",
+   "fr": "Pouvez-vous garder mes bagages ?",
+   "en": "Could you keep my luggage for me?",
+   "es": "¿Puede guardarme el equipaje?",
+   "de": "Können Sie mein Gepäck aufbewahren?",
+   "it": "Potrebbe custodire i miei bagagli?",
+   "ru": "Не могли бы вы подержать мой багаж?",
+   "pl": "Czy mogą Państwo przechować mój bagaż?",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すみません、荷物を預かってもらえますか。",
+     "ruby": "すみません、荷物[にもつ]を預[あず]かってもらえますか。",
+     "fr": "Excusez-moi, pouvez-vous garder mes bagages ?",
+     "en": "Excuse me, could you keep my luggage for me?",
+     "es": "Disculpe, ¿puede guardarme el equipaje?",
+     "de": "Entschuldigung, können Sie mein Gepäck aufbewahren?",
+     "it": "Mi scusi, potrebbe custodire i miei bagagli?",
+     "ru": "Извините, можно оставить у вас багаж?",
+     "pl": "Przepraszam, czy mogą Państwo przechować mój bagaż?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.shukuhaku",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "宿泊",
+   "ruby": "宿泊[しゅくはく]",
+   "fr": "hébergement, nuitée",
+   "en": "lodging, overnight stay",
+   "es": "alojamiento, pernoctación",
+   "de": "Unterkunft, Übernachtung",
+   "it": "alloggio, pernottamento",
+   "ru": "проживание, ночлег",
+   "pl": "nocleg, zakwaterowanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ホテルに宿泊します。",
+     "ruby": "ホテルに宿泊[しゅくはく]します。",
+     "fr": "Je loge à l'hôtel.",
+     "en": "I'm staying at a hotel.",
+     "es": "Me alojo en el hotel.",
+     "de": "Ich übernachte im Hotel.",
+     "it": "Alloggio in albergo.",
+     "ru": "Я остановлюсь в отеле.",
+     "pl": "Nocuję w hotelu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.kokunai",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "国内",
+   "ruby": "国内[こくない]",
+   "fr": "à l'intérieur du pays",
+   "en": "domestic, within the country",
+   "es": "dentro del país",
+   "de": "im Inland",
+   "it": "all'interno del paese",
+   "ru": "внутри страны",
+   "pl": "wewnątrz kraju",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "国内を旅行します。",
+     "ruby": "国内[こくない]を旅行[りょこう]します。",
+     "fr": "Je voyage dans mon pays.",
+     "en": "I travel within my country.",
+     "es": "Viajo por mi país.",
+     "de": "Ich reise im Inland.",
+     "it": "Viaggio nel mio paese.",
+     "ru": "Я путешествую по своей стране.",
+     "pl": "Podróżuję po kraju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.kankouchi",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "観光地",
+   "ruby": "観光地[かんこうち]",
+   "fr": "site touristique",
+   "en": "tourist spot",
+   "es": "lugar turístico",
+   "de": "Touristenort, Sehenswürdigkeit",
+   "it": "località turistica",
+   "ru": "туристическое место",
+   "pl": "miejsce turystyczne",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都は有名な観光地です。",
+     "ruby": "京都[きょうと]は有名[ゆうめい]な観光地[かんこうち]です。",
+     "fr": "Kyoto est un site touristique célèbre.",
+     "en": "Kyoto is a famous tourist spot.",
+     "es": "Kioto es un famoso lugar turístico.",
+     "de": "Kyoto ist ein berühmtes Touristenziel.",
+     "it": "Kyoto è una famosa località turistica.",
+     "ru": "Киото — известное туристическое место.",
+     "pl": "Kioto jest znanym miejscem turystycznym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.kikoku",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "帰国",
+   "ruby": "帰国[きこく]",
+   "fr": "retour dans son pays",
+   "en": "returning to one's home country",
+   "es": "regreso al país",
+   "de": "Rückkehr ins Heimatland",
+   "it": "ritorno in patria",
+   "ru": "возвращение на родину",
+   "pl": "powrót do kraju",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来月、帰国します。",
+     "ruby": "来月[らいげつ]、帰国[きこく]します。",
+     "fr": "Je rentre dans mon pays le mois prochain.",
+     "en": "I'm returning to my home country next month.",
+     "es": "El mes que viene vuelvo a mi país.",
+     "de": "Nächsten Monat kehre ich in mein Heimatland zurück.",
+     "it": "Il mese prossimo torno in patria.",
+     "ru": "В следующем месяце я возвращаюсь на родину.",
+     "pl": "W przyszłym miesiącu wracam do kraju."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.ryokousha",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "旅行者",
+   "ruby": "旅行者[りょこうしゃ]",
+   "fr": "voyageur, touriste",
+   "en": "traveler, tourist",
+   "es": "viajero, turista",
+   "de": "Reisender, Tourist",
+   "it": "viaggiatore, turista",
+   "ru": "путешественник, турист",
+   "pl": "podróżny, turysta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "外国から来た旅行者が多いです。",
+     "ruby": "外国[がいこく]から来[き]た旅行者[りょこうしゃ]が多[おお]いです。",
+     "fr": "Il y a beaucoup de voyageurs venus de l'étranger.",
+     "en": "There are many travelers from abroad.",
+     "es": "Hay muchos viajeros venidos del extranjero.",
+     "de": "Es gibt viele Reisende aus dem Ausland.",
+     "it": "Ci sono molti viaggiatori venuti dall'estero.",
+     "ru": "Много путешественников приезжает из-за границы.",
+     "pl": "Jest wielu turystów z zagranicy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.gaido",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "ガイド",
+   "fr": "guide (personne ou livre)",
+   "en": "guide (person or book)",
+   "es": "guía (persona o libro)",
+   "de": "Reiseführer (Person oder Buch)",
+   "it": "guida (persona o libro)",
+   "ru": "гид (человек или путеводитель)",
+   "pl": "przewodnik (osoba lub książka)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ガイドが町を案内します。",
+     "ruby": "ガイドが町[まち]を案内[あんない]します。",
+     "fr": "Le guide fait visiter la ville.",
+     "en": "The guide shows us around the town.",
+     "es": "El guía enseña la ciudad.",
+     "de": "Der Reiseführer zeigt die Stadt.",
+     "it": "La guida fa visitare la città.",
+     "ru": "Гид показывает город.",
+     "pl": "Przewodnik oprowadza po mieście."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.voyage-et-hotel.meibutsu",
+   "level": "A2",
+   "tags": [
+    "theme:voyage-et-hotel"
+   ],
+   "text": "名物",
+   "ruby": "名物[めいぶつ]",
+   "fr": "spécialité locale",
+   "en": "local specialty",
+   "es": "especialidad local",
+   "de": "lokale Spezialität",
+   "it": "specialità locale",
+   "ru": "местная достопримечательность, местный специалитет",
+   "pl": "specjalność regionalna",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "京都の名物は何ですか。",
+     "ruby": "京都[きょうと]の名物[めいぶつ]は何[なん]ですか。",
+     "fr": "Quelle est la spécialité de Kyoto ?",
+     "en": "What is Kyoto's specialty?",
+     "es": "¿Cuál es la especialidad de Kioto?",
+     "de": "Was ist die Spezialität von Kyoto?",
+     "it": "Qual è la specialità di Kyoto?",
+     "ru": "Что в Киото считается местной достопримечательностью?",
+     "pl": "Jaka jest specjalność Kioto?"
+    }
+   ]
+  }
+ ]
 }

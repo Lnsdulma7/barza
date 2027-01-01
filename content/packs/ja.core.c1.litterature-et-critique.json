@@ -1,995 +1,1523 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.c1.litterature-et-critique",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Littérature et critique",
-      "en": "Literature and criticism"
-    },
-    "level": "C1",
-    "tags": [
-      "theme:litterature-et-critique"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 44 entrées C1 (japonais standard). C1 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.c1.litterature-et-critique",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Littérature et critique",
+   "en": "Literature and criticism"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.jojishi",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "叙事詩",
-      "ruby": "叙事詩[じょじし]",
-      "fr": "épopée, poème épique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「イリアス」は、古代ギリシャを代表する叙事詩です。",
-          "ruby": "「イリアス」は、古代[こだい]ギリシャを代表[だいひょう]する叙事詩[じょじし]です。",
-          "fr": "L'Iliade est une épopée emblématique de la Grèce antique."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.litterature-et-critique.inofumu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "韻を踏む",
-      "ruby": "韻[いん]を踏[ふ]む",
-      "fr": "rimer, faire des rimes",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "この歌詞は、行の終わりで韻を踏んでいます。",
-          "ruby": "この歌詞[かし]は、行[ぎょう]の終[お]わりで韻[いん]を踏[ふ]んでいます。",
-          "fr": "Les paroles de cette chanson riment en fin de vers."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.hiyu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "比喩",
-      "ruby": "比喩[ひゆ]",
-      "fr": "métaphore, image, comparaison",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "難しい概念も、比喩を使えばわかりやすく説明できます。",
-          "ruby": "難[むずか]しい概念[がいねん]も、比喩[ひゆ]を使[つか]えばわかりやすく説明[せつめい]できます。",
-          "fr": "Même un concept difficile s'explique clairement si l'on recourt à une image."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.gijinhou",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "擬人法",
-      "ruby": "擬人法[ぎじんほう]",
-      "fr": "personnification (figure de style)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「風がささやく」という表現には、擬人法が使われています。",
-          "ruby": "「風[かぜ]がささやく」という表現[ひょうげん]には、擬人法[ぎじんほう]が使[つか]われています。",
-          "fr": "L'expression « le vent murmure » est une personnification."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.goi",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "語彙",
-      "ruby": "語彙[ごい]",
-      "fr": "vocabulaire, lexique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "幼いころからの読書が、彼女の豊かな語彙を育みました。",
-          "ruby": "幼[おさな]いころからの読書[どくしょ]が、彼女[かのじょ]の豊[ゆた]かな語彙[ごい]を育[はぐく]みました。",
-          "fr": "La lecture, dès l'enfance, lui a donné un riche vocabulaire."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.buntai",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "文体",
-      "ruby": "文体[ぶんたい]",
-      "fr": "style (littéraire)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "短い文を重ねる文体が、作品に緊張感を与えています。",
-          "ruby": "短[みじか]い文[ぶん]を重[かさ]ねる文体[ぶんたい]が、作品[さくひん]に緊張感[きんちょうかん]を与[あた]えています。",
-          "fr": "Son style fait de phrases courtes donne de la tension à l'œuvre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.bunmyaku",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "文脈",
-      "ruby": "文脈[ぶんみゃく]",
-      "fr": "contexte (d'un texte)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "知らない単語の意味は、まず文脈から推測してみましょう。",
-          "ruby": "知[し]らない単語[たんご]の意味[いみ]は、まず文脈[ぶんみゃく]から推測[すいそく]してみましょう。",
-          "fr": "Pour un mot inconnu, essayez d'abord d'en deviner le sens d'après le contexte."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.litterature-et-critique.gyoukanoyomu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "行間を読む",
-      "ruby": "行間[ぎょうかん]を読[よ]む",
-      "fr": "lire entre les lignes",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "母の手紙は短いですが、行間を読むと心配が伝わってきます。",
-          "ruby": "母[はは]の手紙[てがみ]は短[みじか]いですが、行間[ぎょうかん]を読[よ]むと心配[しんぱい]が伝[つた]わってきます。",
-          "fr": "La lettre de ma mère est courte, mais, en lisant entre les lignes, on sent son inquiétude."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.fukusen",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "伏線",
-      "ruby": "伏線[ふくせん]",
-      "fr": "indice annonciateur (dans un récit), amorce",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "第一章の何気ない会話が、実は結末の伏線でした。",
-          "ruby": "第一章[だいいっしょう]の何気[なにげ]ない会話[かいわ]が、実[じつ]は結末[けつまつ]の伏線[ふくせん]でした。",
-          "fr": "Une conversation anodine du premier chapitre annonçait en fait le dénouement."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kishoutenketsu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "起承転結",
-      "ruby": "起承転結[きしょうてんけつ]",
-      "fr": "construction en quatre temps (introduction, développement, retournement, conclusion)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "四コマ漫画は、起承転結を学ぶのに最適な教材です。",
-          "ruby": "四[よん]コマ漫画[まんが]は、起承転結[きしょうてんけつ]を学[まな]ぶのに最適[さいてき]な教材[きょうざい]です。",
-          "fr": "Le manga en quatre cases est idéal pour apprendre la construction du récit en quatre temps."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.boutou",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "冒頭",
-      "ruby": "冒頭[ぼうとう]",
-      "fr": "début, ouverture (d'un texte, d'un discours)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「雪国」の冒頭は、日本文学の中でも特に有名です。",
-          "ruby": "「雪国[ゆきぐに]」の冒頭[ぼうとう]は、日本文学[にほんぶんがく]の中[なか]でも特[とく]に有名[ゆうめい]です。",
-          "fr": "Le début de « Pays de neige » est l'un des plus célèbres de la littérature japonaise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.sujigaki",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "筋書き",
-      "ruby": "筋書[すじが]き",
-      "fr": "intrigue, scénario ; plan prévu",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "事態は、彼の筋書きどおりには進みませんでした。",
-          "ruby": "事態[じたい]は、彼[かれ]の筋書[すじが]きどおりには進[すす]みませんでした。",
-          "fr": "Les choses ne se sont pas déroulées selon le scénario qu'il avait imaginé."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.byoushasuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "描写する",
-      "ruby": "描写[びょうしゃ]する",
-      "fr": "décrire, dépeindre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "下町の暮らしを生き生きと描写した短編集です。",
-          "ruby": "下町[したまち]の暮[く]らしを生[い]き生[い]きと描写[びょうしゃ]した短編集[たんぺんしゅう]です。",
-          "fr": "C'est un recueil de nouvelles qui dépeint avec vivacité la vie des quartiers populaires."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.joukei",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "情景",
-      "ruby": "情景[じょうけい]",
-      "fr": "scène, tableau (évocateur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "目を閉じると、故郷の夏祭りの情景が浮かびます。",
-          "ruby": "目[め]を閉[と]じると、故郷[こきょう]の夏祭[なつまつ]りの情景[じょうけい]が浮[う]かびます。",
-          "fr": "Quand je ferme les yeux, je revois les scènes de la fête d'été de mon pays natal."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kyakushokusuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "脚色する",
-      "ruby": "脚色[きゃくしょく]する",
-      "fr": "adapter (pour la scène, l'écran) ; enjoliver",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この映画は、実話をかなり脚色しているそうです。",
-          "ruby": "この映画[えいが]は、実話[じつわ]をかなり脚色[きゃくしょく]しているそうです。",
-          "fr": "Il paraît que ce film a pas mal enjolivé l'histoire vraie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.gikyoku",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "戯曲",
-      "ruby": "戯曲[ぎきょく]",
-      "fr": "pièce de théâtre (texte)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "シェイクスピアの戯曲は、四百年以上たった今も上演されています。",
-          "ruby": "シェイクスピアの戯曲[ぎきょく]は、四百年[よんひゃくねん]以上[いじょう]たった今[いま]も上演[じょうえん]されています。",
-          "fr": "Plus de quatre cents ans après, les pièces de Shakespeare sont toujours jouées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.hinikuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "皮肉る",
-      "ruby": "皮肉[ひにく]る",
-      "fr": "ironiser sur, tourner en dérision",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "権力者を皮肉る絵が、新聞の一面に載りました。",
-          "ruby": "権力者[けんりょくしゃ]を皮肉[ひにく]る絵[え]が、新聞[しんぶん]の一面[いちめん]に載[の]りました。",
-          "fr": "Un dessin tournant les puissants en dérision a paru en une du journal."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kokkei",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "滑稽",
-      "ruby": "滑稽[こっけい]",
-      "fr": "comique, ridicule, cocasse",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "本人が真剣であればあるほど、その姿は滑稽に見えました。",
-          "ruby": "本人[ほんにん]が真剣[しんけん]であればあるほど、その姿[すがた]は滑稽[こっけい]に見[み]えました。",
-          "fr": "Plus il était sérieux, plus il paraissait comique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.shajitsuteki",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "写実的",
-      "ruby": "写実的[しゃじつてき]",
-      "fr": "réaliste (représentation)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この絵は、布のしわまで写実的に描かれています。",
-          "ruby": "この絵[え]は、布[ぬの]のしわまで写実的[しゃじつてき]に描[えが]かれています。",
-          "fr": "Ce tableau est peint avec réalisme, jusqu'aux plis du tissu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.shojosaku",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "処女作",
-      "ruby": "処女作[しょじょさく]",
-      "fr": "première œuvre (d'un auteur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "処女作がいきなりベストセラーになり、作者自身も戸惑ったそうです。",
-          "ruby": "処女作[しょじょさく]がいきなりベストセラーになり、作者[さくしゃ]自身[じしん]も戸惑[とまど]ったそうです。",
-          "fr": "Son premier livre est devenu d'emblée un best-seller, ce qui l'a lui-même déconcerté."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.tousaku",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "盗作",
-      "ruby": "盗作[とうさく]",
-      "fr": "plagiat",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "有名な曲に似すぎていると、盗作を疑われました。",
-          "ruby": "有名[ゆうめい]な曲[きょく]に似[に]すぎていると、盗作[とうさく]を疑[うたが]われました。",
-          "fr": "On l'a soupçonné de plagiat, tant l'air ressemblait à une chanson célèbre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.mohousuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "模倣する",
-      "ruby": "模倣[もほう]する",
-      "fr": "imiter, copier",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "初心者のうちは、優れた作品を模倣することも大切な練習です。",
-          "ruby": "初心者[しょしんしゃ]のうちは、優[すぐ]れた作品[さくひん]を模倣[もほう]することも大切[たいせつ]な練習[れんしゅう]です。",
-          "fr": "Quand on débute, imiter les grandes œuvres est aussi un exercice précieux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.chuushaku",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "注釈",
-      "ruby": "注釈[ちゅうしゃく]",
-      "fr": "note explicative, annotation",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "古典を読むときは、注釈の多い本を選びます。",
-          "ruby": "古典[こてん]を読[よ]むときは、注釈[ちゅうしゃく]の多[おお]い本[ほん]を選[えら]びます。",
-          "fr": "Pour lire les classiques, je choisis des éditions richement annotées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.hyouron",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "評論",
-      "ruby": "評論[ひょうろん]",
-      "fr": "critique, essai critique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "入試の国語では、小説と評論の両方が出題されます。",
-          "ruby": "入試[にゅうし]の国語[こくご]では、小説[しょうせつ]と評論[ひょうろん]の両方[りょうほう]が出題[しゅつだい]されます。",
-          "fr": "À l'épreuve de japonais du concours d'entrée, on trouve à la fois un extrait de roman et un essai critique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kokuhyousuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "酷評する",
-      "ruby": "酷評[こくひょう]する",
-      "fr": "éreinter, critiquer sévèrement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "発表当時は酷評された作品が、今では傑作とされています。",
-          "ruby": "発表[はっぴょう]当時[とうじ]は酷評[こくひょう]された作品[さくひん]が、今[いま]では傑作[けっさく]とされています。",
-          "fr": "Cette œuvre, éreintée à sa sortie, est aujourd'hui tenue pour un chef-d'œuvre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.zessansuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "絶賛する",
-      "ruby": "絶賛[ぜっさん]する",
-      "fr": "encenser, louer sans réserve",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "審査員は、彼女の演奏を口々に絶賛しました。",
-          "ruby": "審査員[しんさいん]は、彼女[かのじょ]の演奏[えんそう]を口々[くちぐち]に絶賛[ぜっさん]しました。",
-          "fr": "Les membres du jury ont tous encensé son interprétation."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.suikousuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "推敲する",
-      "ruby": "推敲[すいこう]する",
-      "fr": "peaufiner, retravailler (un texte)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "締め切りの直前まで、何度も文章を推敲しました。",
-          "ruby": "締[し]め切[き]りの直前[ちょくぜん]まで、何度[なんど]も文章[ぶんしょう]を推敲[すいこう]しました。",
-          "fr": "J'ai retravaillé mon texte maintes fois, jusqu'à la dernière minute."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.shippitsusuru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "執筆する",
-      "ruby": "執筆[しっぴつ]する",
-      "fr": "rédiger, écrire (une œuvre, un article)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "父は定年後、郷土の歴史について本を執筆しています。",
-          "ruby": "父[ちち]は定年後[ていねんご]、郷土[きょうど]の歴史[れきし]について本[ほん]を執筆[しっぴつ]しています。",
-          "fr": "Depuis sa retraite, mon père écrit un livre sur l'histoire de la région."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.soukou",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "草稿",
-      "ruby": "草稿[そうこう]",
-      "fr": "brouillon, manuscrit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "作家の死後、未発表の草稿が見つかりました。",
-          "ruby": "作家[さっか]の死後[しご]、未発表[みはっぴょう]の草稿[そうこう]が見[み]つかりました。",
-          "fr": "Après la mort de l'écrivain, on a retrouvé un manuscrit inédit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kouetsu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "校閲",
-      "ruby": "校閲[こうえつ]",
-      "fr": "révision, relecture critique (d'un texte)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "校閲の担当者は、文字だけでなく事実の誤りも確認します。",
-          "ruby": "校閲[こうえつ]の担当者[たんとうしゃ]は、文字[もじ]だけでなく事実[じじつ]の誤[あやま]りも確認[かくにん]します。",
-          "fr": "Les réviseurs vérifient non seulement les coquilles, mais aussi les erreurs factuelles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.zeppan",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "絶版",
-      "ruby": "絶版[ぜっぱん]",
-      "fr": "(ouvrage) épuisé, retiré du catalogue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "探していた写真集はすでに絶版で、古本屋にもありませんでした。",
-          "ruby": "探[さが]していた写真集[しゃしんしゅう]はすでに絶版[ぜっぱん]で、古本屋[ふるほんや]にもありませんでした。",
-          "fr": "Le livre de photos que je cherchais était déjà épuisé, introuvable même chez les bouquinistes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.bungou",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "文豪",
-      "ruby": "文豪[ぶんごう]",
-      "fr": "grand écrivain, maître des lettres",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ロシアの文豪トルストイの作品は、日本でも広く読まれています。",
-          "ruby": "ロシアの文豪[ぶんごう]トルストイの作品[さくひん]は、日本[にほん]でも広[ひろ]く読[よ]まれています。",
-          "fr": "Les œuvres de Tolstoï, ce géant des lettres russes, sont très lues au Japon aussi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kigo",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "季語",
-      "ruby": "季語[きご]",
-      "fr": "mot de saison (dans la poésie japonaise)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "俳句には、季語を一つ入れるのが原則です。",
-          "ruby": "俳句[はいく]には、季語[きご]を一[ひと]つ入[い]れるのが原則[げんそく]です。",
-          "fr": "La règle veut qu'un haïku comporte un mot de saison."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.yoin",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "余韻",
-      "ruby": "余韻[よいん]",
-      "fr": "impression qui persiste, résonance",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "映画が終わっても、しばらく余韻に浸っていました。",
-          "ruby": "映画[えいが]が終[お]わっても、しばらく余韻[よいん]に浸[ひた]っていました。",
-          "fr": "Le film terminé, je suis resté un moment sous le charme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.joucho",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "情緒",
-      "ruby": "情緒[じょうちょ]",
-      "fr": "charme, atmosphère ; émotion",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "石畳の小道が、古い温泉街の情緒を感じさせます。",
-          "ruby": "石畳[いしだたみ]の小道[こみち]が、古[ふる]い温泉街[おんせんがい]の情緒[じょうちょ]を感[かん]じさせます。",
-          "fr": "La ruelle pavée évoque tout le charme d'une vieille station thermale."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.guuwa",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "寓話",
-      "ruby": "寓話[ぐうわ]",
-      "fr": "fable, apologue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「うさぎと亀」は、油断を戒める寓話です。",
-          "ruby": "「うさぎと亀[かめ]」は、油断[ゆだん]を戒[いまし]める寓話[ぐうわ]です。",
-          "fr": "« Le Lièvre et la Tortue » est une fable qui met en garde contre l'excès de confiance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.chinpu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "陳腐",
-      "ruby": "陳腐[ちんぷ]",
-      "fr": "banal, éculé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "設定は面白いのに、台詞が陳腐で残念です。",
-          "ruby": "設定[せってい]は面白[おもしろ]いのに、台詞[せりふ]が陳腐[ちんぷ]で残念[ざんねん]です。",
-          "fr": "Le point de départ est intéressant ; dommage que les répliques soient éculées."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.zanshin",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "斬新",
-      "ruby": "斬新[ざんしん]",
-      "fr": "novateur, original",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "歌舞伎とロボットを組み合わせる発想は斬新です。",
-          "ruby": "歌舞伎[かぶき]とロボットを組[く]み合[あ]わせる発想[はっそう]は斬新[ざんしん]です。",
-          "fr": "Associer le kabuki et des robots, voilà une idée originale."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.jouchou",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "冗長",
-      "ruby": "冗長[じょうちょう]",
-      "fr": "verbeux, prolixe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "後半の説明が冗長なので、半分に縮めたほうがいいです。",
-          "ruby": "後半[こうはん]の説明[せつめい]が冗長[じょうちょう]なので、半分[はんぶん]に縮[ちぢ]めたほうがいいです。",
-          "fr": "Les explications de la seconde partie sont prolixes : mieux vaudrait les réduire de moitié."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.touryuumon",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "登竜門",
-      "ruby": "登竜門[とうりゅうもん]",
-      "fr": "tremplin, passage obligé vers la réussite",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "芥川賞は、新人作家の登竜門として知られています。",
-          "ruby": "芥川賞[あくたがわしょう]は、新人作家[しんじんさっか]の登竜門[とうりゅうもん]として知[し]られています。",
-          "fr": "Le prix Akutagawa est connu comme un tremplin pour les jeunes écrivains."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kamoshidasu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "醸し出す",
-      "ruby": "醸[かも]し出[だ]す",
-      "fr": "dégager, créer (une atmosphère)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "古い家具が、店内に落ち着いた雰囲気を醸し出しています。",
-          "ruby": "古[ふる]い家具[かぐ]が、店内[てんない]に落[お]ち着[つ]いた雰囲気[ふんいき]を醸[かも]し出[だ]しています。",
-          "fr": "Les meubles anciens confèrent au lieu une atmosphère paisible."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.litterature-et-critique.kinsennifureru",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "琴線に触れる",
-      "ruby": "琴線[きんせん]に触[ふ]れる",
-      "fr": "toucher la corde sensible, émouvoir profondément",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "何気ない一言が、私の琴線に触れました。",
-          "ruby": "何気[なにげ]ない一言[ひとこと]が、私[わたし]の琴線[きんせん]に触[ふ]れました。",
-          "fr": "Une petite phrase anodine m'a profondément touché."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.kokumei",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "克明",
-      "ruby": "克明[こくめい]",
-      "fr": "minutieux, très détaillé (récit)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "船長の日誌には、航海の様子が克明に記されています。",
-          "ruby": "船長[せんちょう]の日誌[にっし]には、航海[こうかい]の様子[ようす]が克明[こくめい]に記[しる]されています。",
-          "fr": "Le journal du capitaine relate la traversée dans ses moindres détails."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.litterature-et-critique.chisetsu",
-      "level": "C1",
-      "tags": [
-        "theme:litterature-et-critique"
-      ],
-      "text": "稚拙",
-      "ruby": "稚拙[ちせつ]",
-      "fr": "maladroit, naïf, malhabile",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "文章は稚拙ですが、書き手の情熱が伝わってきます。",
-          "ruby": "文章[ぶんしょう]は稚拙[ちせつ]ですが、書[か]き手[て]の情熱[じょうねつ]が伝[つた]わってきます。",
-          "fr": "L'écriture est maladroite, mais on y sent la passion de l'auteur."
-        }
-      ]
-    }
+  "level": "C1",
+  "tags": [
+   "theme:litterature-et-critique"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 44 entrées C1 (japonais standard). C1 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.jojishi",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "叙事詩",
+   "ruby": "叙事詩[じょじし]",
+   "fr": "épopée, poème épique",
+   "en": "epic, epic poem",
+   "es": "epopeya, poema épico",
+   "de": "Epos, Heldengedicht",
+   "it": "epopea, poema epico",
+   "ru": "эпос, эпическая поэма",
+   "pl": "epos, poemat epicki",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「イリアス」は、古代ギリシャを代表する叙事詩です。",
+     "ruby": "「イリアス」は、古代[こだい]ギリシャを代表[だいひょう]する叙事詩[じょじし]です。",
+     "fr": "L'Iliade est une épopée emblématique de la Grèce antique.",
+     "en": "The Iliad is an epic representative of ancient Greece.",
+     "es": "La Ilíada es una epopeya emblemática de la antigua Grecia.",
+     "de": "Die „Ilias“ ist ein Epos, das für das antike Griechenland steht.",
+     "it": "L'Iliade è un'epopea emblematica dell'antica Grecia.",
+     "ru": "«Илиада» — эпическая поэма, символ Древней Греции.",
+     "pl": "„Iliada” to epos reprezentatywny dla starożytnej Grecji."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.litterature-et-critique.inofumu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "韻を踏む",
+   "ruby": "韻[いん]を踏[ふ]む",
+   "fr": "rimer, faire des rimes",
+   "en": "to rhyme",
+   "es": "rimar, hacer rimas",
+   "de": "sich reimen, Reime bilden",
+   "it": "rimare, fare rime",
+   "ru": "рифмовать, составлять рифмы",
+   "pl": "rymować się",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "この歌詞は、行の終わりで韻を踏んでいます。",
+     "ruby": "この歌詞[かし]は、行[ぎょう]の終[お]わりで韻[いん]を踏[ふ]んでいます。",
+     "fr": "Les paroles de cette chanson riment en fin de vers.",
+     "en": "The lyrics of this song rhyme at the ends of the lines.",
+     "es": "La letra de esta canción rima al final de los versos.",
+     "de": "Dieser Liedtext reimt sich am Zeilenende.",
+     "it": "I versi di questa canzone rimano alla fine di ogni riga.",
+     "ru": "В этой песне слова рифмуются в конце строк.",
+     "pl": "W tym tekście piosenki wersy rymują się na końcu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.hiyu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "比喩",
+   "ruby": "比喩[ひゆ]",
+   "fr": "métaphore, image, comparaison",
+   "en": "metaphor, figure of speech, analogy",
+   "es": "metáfora, imagen, comparación",
+   "de": "Metapher, Bild, Vergleich",
+   "it": "metafora, immagine, paragone",
+   "ru": "метафора, образ, сравнение",
+   "pl": "metafora, obraz, porównanie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "難しい概念も、比喩を使えばわかりやすく説明できます。",
+     "ruby": "難[むずか]しい概念[がいねん]も、比喩[ひゆ]を使[つか]えばわかりやすく説明[せつめい]できます。",
+     "fr": "Même un concept difficile s'explique clairement si l'on recourt à une image.",
+     "en": "Even a difficult concept can be explained clearly by using an analogy.",
+     "es": "Incluso un concepto difícil se explica con claridad si se recurre a una imagen.",
+     "de": "Auch ein schwieriger Begriff lässt sich mit einem Bild verständlich erklären.",
+     "it": "Anche un concetto difficile si può spiegare chiaramente ricorrendo a un'immagine.",
+     "ru": "Даже сложное понятие можно ясно объяснить, если прибегнуть к образу.",
+     "pl": "Nawet trudne pojęcie można jasno wyjaśnić za pomocą metafory."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.gijinhou",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "擬人法",
+   "ruby": "擬人法[ぎじんほう]",
+   "fr": "personnification (figure de style)",
+   "en": "personification (figure of speech)",
+   "es": "personificación (figura retórica)",
+   "de": "Personifikation (Stilfigur)",
+   "it": "personificazione (figura retorica)",
+   "ru": "олицетворение (стилистическая фигура)",
+   "pl": "uosobienie (figura stylistyczna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「風がささやく」という表現には、擬人法が使われています。",
+     "ruby": "「風[かぜ]がささやく」という表現[ひょうげん]には、擬人法[ぎじんほう]が使[つか]われています。",
+     "fr": "L'expression « le vent murmure » est une personnification.",
+     "en": "The expression “the wind whispers” uses personification.",
+     "es": "La expresión «el viento susurra» es una personificación.",
+     "de": "Im Ausdruck „der Wind flüstert“ wird eine Personifikation verwendet.",
+     "it": "L'espressione «il vento sussurra» è una personificazione.",
+     "ru": "В выражении «ветер шепчет» использовано олицетворение.",
+     "pl": "W wyrażeniu „wiatr szepcze” użyto uosobienia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.goi",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "語彙",
+   "ruby": "語彙[ごい]",
+   "fr": "vocabulaire, lexique",
+   "en": "vocabulary",
+   "es": "vocabulario, léxico",
+   "de": "Wortschatz, Vokabular",
+   "it": "vocabolario, lessico",
+   "ru": "словарный запас, лексика",
+   "pl": "słownictwo, leksyka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "幼いころからの読書が、彼女の豊かな語彙を育みました。",
+     "ruby": "幼[おさな]いころからの読書[どくしょ]が、彼女[かのじょ]の豊[ゆた]かな語彙[ごい]を育[はぐく]みました。",
+     "fr": "La lecture, dès l'enfance, lui a donné un riche vocabulaire.",
+     "en": "Reading since childhood has given her a rich vocabulary.",
+     "es": "La lectura desde la infancia le dio un rico vocabulario.",
+     "de": "Das Lesen von Kindheit an hat ihren reichen Wortschatz geprägt.",
+     "it": "La lettura fin dall'infanzia le ha dato un ricco vocabolario.",
+     "ru": "Чтение с детства дало ей богатый словарный запас.",
+     "pl": "Czytanie od dzieciństwa wykształciło u niej bogate słownictwo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.buntai",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "文体",
+   "ruby": "文体[ぶんたい]",
+   "fr": "style (littéraire)",
+   "en": "style (literary)",
+   "es": "estilo (literario)",
+   "de": "Stil (literarisch)",
+   "it": "stile (letterario)",
+   "ru": "стиль (литературный)",
+   "pl": "styl (literacki)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "短い文を重ねる文体が、作品に緊張感を与えています。",
+     "ruby": "短[みじか]い文[ぶん]を重[かさ]ねる文体[ぶんたい]が、作品[さくひん]に緊張感[きんちょうかん]を与[あた]えています。",
+     "fr": "Son style fait de phrases courtes donne de la tension à l'œuvre.",
+     "en": "His style of piling up short sentences gives the work a sense of tension.",
+     "es": "Su estilo de frases cortas da tensión a la obra.",
+     "de": "Ihr Stil aus aneinandergereihten kurzen Sätzen verleiht dem Werk Spannung.",
+     "it": "Il suo stile fatto di frasi brevi dà tensione all'opera.",
+     "ru": "Стиль, построенный на коротких фразах, придаёт произведению напряжённость.",
+     "pl": "Jego styl, oparty na krótkich zdaniach, nadaje utworowi napięcie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.bunmyaku",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "文脈",
+   "ruby": "文脈[ぶんみゃく]",
+   "fr": "contexte (d'un texte)",
+   "en": "context (of a text)",
+   "es": "contexto (de un texto)",
+   "de": "Kontext (eines Textes)",
+   "it": "contesto (di un testo)",
+   "ru": "контекст (текста)",
+   "pl": "kontekst (tekstu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "知らない単語の意味は、まず文脈から推測してみましょう。",
+     "ruby": "知[し]らない単語[たんご]の意味[いみ]は、まず文脈[ぶんみゃく]から推測[すいそく]してみましょう。",
+     "fr": "Pour un mot inconnu, essayez d'abord d'en deviner le sens d'après le contexte.",
+     "en": "For an unknown word, first try guessing the meaning from the context.",
+     "es": "Ante una palabra desconocida, intenta primero adivinar su significado a partir del contexto.",
+     "de": "Versuchen Sie, die Bedeutung eines unbekannten Wortes zuerst aus dem Kontext zu erschließen.",
+     "it": "Per una parola sconosciuta, provate prima a indovinarne il significato dal contesto.",
+     "ru": "Смысл незнакомого слова сначала попробуйте угадать по контексту.",
+     "pl": "Znaczenie nieznanego słowa spróbuj najpierw odgadnąć z kontekstu."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.litterature-et-critique.gyoukanoyomu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "行間を読む",
+   "ruby": "行間[ぎょうかん]を読[よ]む",
+   "fr": "lire entre les lignes",
+   "en": "to read between the lines",
+   "es": "leer entre líneas",
+   "de": "zwischen den Zeilen lesen",
+   "it": "leggere tra le righe",
+   "ru": "читать между строк",
+   "pl": "czytać między wierszami",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "母の手紙は短いですが、行間を読むと心配が伝わってきます。",
+     "ruby": "母[はは]の手紙[てがみ]は短[みじか]いですが、行間[ぎょうかん]を読[よ]むと心配[しんぱい]が伝[つた]わってきます。",
+     "fr": "La lettre de ma mère est courte, mais, en lisant entre les lignes, on sent son inquiétude.",
+     "en": "My mother's letter is short, but reading between the lines, her worry comes through.",
+     "es": "La carta de mi madre es corta, pero, leyendo entre líneas, se percibe su preocupación.",
+     "de": "Der Brief meiner Mutter ist kurz, aber wenn man zwischen den Zeilen liest, spürt man ihre Sorge.",
+     "it": "La lettera di mia madre è breve, ma leggendo tra le righe si avverte la sua preoccupazione.",
+     "ru": "Письмо моей матери короткое, но, читая между строк, чувствуешь её тревогу.",
+     "pl": "List mamy jest krótki, ale czytając między wierszami, wyczuwa się jej niepokój."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.fukusen",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "伏線",
+   "ruby": "伏線[ふくせん]",
+   "fr": "indice annonciateur (dans un récit), amorce",
+   "en": "foreshadowing (in a story), setup",
+   "es": "indicio anunciador (en un relato), germen",
+   "de": "Vorausdeutung (in einer Erzählung), versteckter Hinweis",
+   "it": "indizio premonitore (in un racconto), preparazione",
+   "ru": "намёк на будущие события (в повествовании)",
+   "pl": "zapowiedź (w opowieści), zalążek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "第一章の何気ない会話が、実は結末の伏線でした。",
+     "ruby": "第一章[だいいっしょう]の何気[なにげ]ない会話[かいわ]が、実[じつ]は結末[けつまつ]の伏線[ふくせん]でした。",
+     "fr": "Une conversation anodine du premier chapitre annonçait en fait le dénouement.",
+     "en": "A casual conversation in the first chapter was actually foreshadowing the ending.",
+     "es": "Una conversación trivial del primer capítulo anunciaba en realidad el desenlace.",
+     "de": "Ein beiläufiges Gespräch im ersten Kapitel war in Wahrheit eine Vorausdeutung auf das Ende.",
+     "it": "Una conversazione banale del primo capitolo preannunciava in realtà il finale.",
+     "ru": "Обычный разговор в первой главе на самом деле намекал на развязку.",
+     "pl": "Niepozorna rozmowa z pierwszego rozdziału okazała się zapowiedzią zakończenia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kishoutenketsu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "起承転結",
+   "ruby": "起承転結[きしょうてんけつ]",
+   "fr": "construction en quatre temps (introduction, développement, retournement, conclusion)",
+   "en": "four-part structure (introduction, development, twist, conclusion)",
+   "es": "construcción en cuatro tiempos (introducción, desarrollo, giro, conclusión)",
+   "de": "Aufbau in vier Schritten (Einleitung, Entwicklung, Wendung, Schluss)",
+   "it": "struttura in quattro tempi (introduzione, sviluppo, svolta, conclusione)",
+   "ru": "четырёхчастная композиция (зачин, развитие, поворот, завершение)",
+   "pl": "czterotaktowa konstrukcja (wstęp, rozwinięcie, zwrot, zakończenie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "四コマ漫画は、起承転結を学ぶのに最適な教材です。",
+     "ruby": "四[よん]コマ漫画[まんが]は、起承転結[きしょうてんけつ]を学[まな]ぶのに最適[さいてき]な教材[きょうざい]です。",
+     "fr": "Le manga en quatre cases est idéal pour apprendre la construction du récit en quatre temps.",
+     "en": "The four-panel manga is an ideal teaching tool for learning four-part story structure.",
+     "es": "El manga de cuatro viñetas es ideal para aprender la construcción del relato en cuatro tiempos.",
+     "de": "Der Vier-Bilder-Manga ist ein ideales Lehrmittel, um den Vier-Schritte-Aufbau einer Erzählung zu lernen.",
+     "it": "Il manga in quattro vignette è ideale per imparare la struttura narrativa in quattro tempi.",
+     "ru": "Манга из четырёх кадров — идеальный материал для изучения четырёхчастной композиции.",
+     "pl": "Manga w czterech kadrach to idealny materiał do nauki czterotaktowej konstrukcji opowieści."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.boutou",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "冒頭",
+   "ruby": "冒頭[ぼうとう]",
+   "fr": "début, ouverture (d'un texte, d'un discours)",
+   "en": "opening, beginning (of a text, speech)",
+   "es": "comienzo, apertura (de un texto, de un discurso)",
+   "de": "Anfang, Eröffnung (eines Textes, einer Rede)",
+   "it": "inizio, apertura (di un testo, di un discorso)",
+   "ru": "начало, зачин (текста, речи)",
+   "pl": "początek, otwarcie (tekstu, przemówienia)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「雪国」の冒頭は、日本文学の中でも特に有名です。",
+     "ruby": "「雪国[ゆきぐに]」の冒頭[ぼうとう]は、日本文学[にほんぶんがく]の中[なか]でも特[とく]に有名[ゆうめい]です。",
+     "fr": "Le début de « Pays de neige » est l'un des plus célèbres de la littérature japonaise.",
+     "en": "The opening of “Snow Country” is especially famous even among Japanese literature.",
+     "es": "El comienzo de «País de nieve» es uno de los más famosos de la literatura japonesa.",
+     "de": "Der Anfang von „Schneeland“ gehört zu den berühmtesten der japanischen Literatur.",
+     "it": "L'incipit di «Il paese delle nevi» è uno dei più famosi della letteratura giapponese.",
+     "ru": "Начало «Страны снегов» — одно из самых известных в японской литературе.",
+     "pl": "Początek „Kraju śniegu” należy do najsłynniejszych w literaturze japońskiej."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.sujigaki",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "筋書き",
+   "ruby": "筋書[すじが]き",
+   "fr": "intrigue, scénario ; plan prévu",
+   "en": "plot, storyline; planned scenario",
+   "es": "argumento, guion; plan previsto",
+   "de": "Handlung, Drehbuch; geplanter Ablauf",
+   "it": "trama, copione; piano previsto",
+   "ru": "сюжет, сценарий; намеченный план",
+   "pl": "fabuła, scenariusz; zaplanowany przebieg",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "事態は、彼の筋書きどおりには進みませんでした。",
+     "ruby": "事態[じたい]は、彼[かれ]の筋書[すじが]きどおりには進[すす]みませんでした。",
+     "fr": "Les choses ne se sont pas déroulées selon le scénario qu'il avait imaginé.",
+     "en": "Things did not go according to the scenario he had imagined.",
+     "es": "Las cosas no se desarrollaron según el guion que él había imaginado.",
+     "de": "Die Dinge verliefen nicht nach dem Drehbuch, das er sich ausgemalt hatte.",
+     "it": "Le cose non sono andate secondo il copione da lui immaginato.",
+     "ru": "Всё пошло не по тому сценарию, который он себе представлял.",
+     "pl": "Sprawy nie potoczyły się zgodnie z jego scenariuszem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.byoushasuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "描写する",
+   "ruby": "描写[びょうしゃ]する",
+   "fr": "décrire, dépeindre",
+   "en": "to depict, to describe",
+   "es": "describir, retratar",
+   "de": "beschreiben, schildern",
+   "it": "descrivere, dipingere",
+   "ru": "описывать, изображать",
+   "pl": "opisywać, odmalowywać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "下町の暮らしを生き生きと描写した短編集です。",
+     "ruby": "下町[したまち]の暮[く]らしを生[い]き生[い]きと描写[びょうしゃ]した短編集[たんぺんしゅう]です。",
+     "fr": "C'est un recueil de nouvelles qui dépeint avec vivacité la vie des quartiers populaires.",
+     "en": "It is a short story collection that vividly depicts life in the old downtown.",
+     "es": "Es un libro de relatos que retrata con viveza la vida de los barrios populares.",
+     "de": "Es ist ein Erzählband, der das Leben in den Vierteln der einfachen Leute lebendig schildert.",
+     "it": "È una raccolta di racconti che descrive con vivacità la vita dei quartieri popolari.",
+     "ru": "Это сборник рассказов, живо описывающий жизнь простых городских кварталов.",
+     "pl": "To zbiór opowiadań, który żywo odmalowuje życie zwykłych dzielnic."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.joukei",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "情景",
+   "ruby": "情景[じょうけい]",
+   "fr": "scène, tableau (évocateur)",
+   "en": "scene, (evocative) sight",
+   "es": "escena, cuadro (evocador)",
+   "de": "Szene, Bild (anschaulich)",
+   "it": "scena, quadro (evocativo)",
+   "ru": "картина, сцена (образная)",
+   "pl": "scena, obraz (sugestywny)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "目を閉じると、故郷の夏祭りの情景が浮かびます。",
+     "ruby": "目[め]を閉[と]じると、故郷[こきょう]の夏祭[なつまつ]りの情景[じょうけい]が浮[う]かびます。",
+     "fr": "Quand je ferme les yeux, je revois les scènes de la fête d'été de mon pays natal.",
+     "en": "When I close my eyes, scenes of my hometown's summer festival come to mind.",
+     "es": "Cuando cierro los ojos, vuelvo a ver las escenas de la fiesta de verano de mi pueblo natal.",
+     "de": "Wenn ich die Augen schließe, sehe ich die Bilder des Sommerfestes in meiner Heimat vor mir.",
+     "it": "Quando chiudo gli occhi, rivedo le scene della festa estiva del mio paese natale.",
+     "ru": "Когда я закрываю глаза, передо мной всплывают сцены летнего праздника в родных местах.",
+     "pl": "Gdy zamykam oczy, widzę sceny z letniego festynu w rodzinnych stronach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kyakushokusuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "脚色する",
+   "ruby": "脚色[きゃくしょく]する",
+   "fr": "adapter (pour la scène, l'écran) ; enjoliver",
+   "en": "to adapt (for stage, screen); to embellish",
+   "es": "adaptar (para el teatro, la pantalla); adornar",
+   "de": "bearbeiten (für Bühne, Leinwand); ausschmücken",
+   "it": "adattare (per la scena, lo schermo); abbellire",
+   "ru": "инсценировать, адаптировать (для сцены, экрана); приукрашивать",
+   "pl": "adaptować (na scenę, ekran); upiększać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この映画は、実話をかなり脚色しているそうです。",
+     "ruby": "この映画[えいが]は、実話[じつわ]をかなり脚色[きゃくしょく]しているそうです。",
+     "fr": "Il paraît que ce film a pas mal enjolivé l'histoire vraie.",
+     "en": "This film reportedly embellishes the true story quite a bit.",
+     "es": "Parece que esta película ha adornado bastante la historia real.",
+     "de": "Dieser Film soll die wahre Geschichte ziemlich stark ausgeschmückt haben.",
+     "it": "Pare che questo film abbia romanzato parecchio la storia vera.",
+     "ru": "Говорят, что в этом фильме реальная история сильно приукрашена.",
+     "pl": "Podobno ten film dość mocno podkolorował prawdziwą historię."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.gikyoku",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "戯曲",
+   "ruby": "戯曲[ぎきょく]",
+   "fr": "pièce de théâtre (texte)",
+   "en": "play, drama (text)",
+   "es": "obra de teatro (texto)",
+   "de": "Theaterstück (Text)",
+   "it": "opera teatrale (testo)",
+   "ru": "пьеса (текст)",
+   "pl": "sztuka teatralna (tekst)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "シェイクスピアの戯曲は、四百年以上たった今も上演されています。",
+     "ruby": "シェイクスピアの戯曲[ぎきょく]は、四百年[よんひゃくねん]以上[いじょう]たった今[いま]も上演[じょうえん]されています。",
+     "fr": "Plus de quatre cents ans après, les pièces de Shakespeare sont toujours jouées.",
+     "en": "More than four hundred years later, Shakespeare's plays are still performed.",
+     "es": "Más de cuatrocientos años después, las obras de Shakespeare se siguen representando.",
+     "de": "Shakespeares Stücke werden auch mehr als vierhundert Jahre später noch aufgeführt.",
+     "it": "A più di quattrocento anni di distanza, le opere di Shakespeare vengono ancora rappresentate.",
+     "ru": "Пьесы Шекспира ставят и спустя более четырёхсот лет.",
+     "pl": "Ponad czterysta lat później sztuki Szekspira wciąż są wystawiane."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.hinikuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "皮肉る",
+   "ruby": "皮肉[ひにく]る",
+   "fr": "ironiser sur, tourner en dérision",
+   "en": "to satirize, to mock",
+   "es": "ironizar sobre, poner en ridículo",
+   "de": "verspotten, ironisch kritisieren",
+   "it": "ironizzare su, prendere in giro",
+   "ru": "высмеивать, иронизировать над",
+   "pl": "wyśmiewać, ironizować na temat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "権力者を皮肉る絵が、新聞の一面に載りました。",
+     "ruby": "権力者[けんりょくしゃ]を皮肉[ひにく]る絵[え]が、新聞[しんぶん]の一面[いちめん]に載[の]りました。",
+     "fr": "Un dessin tournant les puissants en dérision a paru en une du journal.",
+     "en": "A cartoon satirizing the powerful appeared on the newspaper's front page.",
+     "es": "Una caricatura que ponía en ridículo a los poderosos apareció en la portada del periódico.",
+     "de": "Eine Zeichnung, die die Mächtigen verspottet, erschien auf der Titelseite der Zeitung.",
+     "it": "Una vignetta che ironizza sui potenti è apparsa in prima pagina sul giornale.",
+     "ru": "Карикатура, высмеивающая сильных мира сего, появилась на первой полосе газеты.",
+     "pl": "Rysunek szydzący z ludzi władzy ukazał się na pierwszej stronie gazety."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kokkei",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "滑稽",
+   "ruby": "滑稽[こっけい]",
+   "fr": "comique, ridicule, cocasse",
+   "en": "comical, ridiculous, funny",
+   "es": "cómico, ridículo, estrafalario",
+   "de": "komisch, lächerlich, possierlich",
+   "it": "comico, ridicolo, buffo",
+   "ru": "комичный, нелепый, забавный",
+   "pl": "komiczny, śmieszny, groteskowy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "本人が真剣であればあるほど、その姿は滑稽に見えました。",
+     "ruby": "本人[ほんにん]が真剣[しんけん]であればあるほど、その姿[すがた]は滑稽[こっけい]に見[み]えました。",
+     "fr": "Plus il était sérieux, plus il paraissait comique.",
+     "en": "The more serious he was, the more comical he looked.",
+     "es": "Cuanto más serio se ponía, más cómico parecía.",
+     "de": "Je ernster er es meinte, desto komischer wirkte er.",
+     "it": "Più lui era serio, più appariva comico.",
+     "ru": "Чем серьёзнее он был, тем комичнее выглядел.",
+     "pl": "Im poważniej się zachowywał, tym bardziej komicznie wyglądał."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.shajitsuteki",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "写実的",
+   "ruby": "写実的[しゃじつてき]",
+   "fr": "réaliste (représentation)",
+   "en": "realistic (depiction)",
+   "es": "realista (representación)",
+   "de": "realistisch (Darstellung)",
+   "it": "realistico (rappresentazione)",
+   "ru": "реалистичный (изображение)",
+   "pl": "realistyczny (przedstawienie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この絵は、布のしわまで写実的に描かれています。",
+     "ruby": "この絵[え]は、布[ぬの]のしわまで写実的[しゃじつてき]に描[えが]かれています。",
+     "fr": "Ce tableau est peint avec réalisme, jusqu'aux plis du tissu.",
+     "en": "This painting is rendered realistically, down to the folds of the cloth.",
+     "es": "Este cuadro está pintado con realismo, hasta en los pliegues de la tela.",
+     "de": "Dieses Bild ist realistisch gemalt, bis hin zu den Falten im Stoff.",
+     "it": "Questo quadro è dipinto con realismo, fin nelle pieghe della stoffa.",
+     "ru": "Эта картина написана реалистично, вплоть до складок ткани.",
+     "pl": "Ten obraz jest namalowany realistycznie, aż po fałdy tkaniny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.shojosaku",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "処女作",
+   "ruby": "処女作[しょじょさく]",
+   "fr": "première œuvre (d'un auteur)",
+   "en": "debut work, first work (of an author)",
+   "es": "primera obra (de un autor)",
+   "de": "Erstlingswerk (eines Autors)",
+   "it": "opera prima (di un autore)",
+   "ru": "первое произведение (автора)",
+   "pl": "pierwsze dzieło (autora)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "処女作がいきなりベストセラーになり、作者自身も戸惑ったそうです。",
+     "ruby": "処女作[しょじょさく]がいきなりベストセラーになり、作者[さくしゃ]自身[じしん]も戸惑[とまど]ったそうです。",
+     "fr": "Son premier livre est devenu d'emblée un best-seller, ce qui l'a lui-même déconcerté.",
+     "en": "His first book became a bestseller right away, which reportedly bewildered even the author.",
+     "es": "Su primer libro se convirtió de golpe en un superventas, lo que desconcertó al propio autor.",
+     "de": "Sein Erstlingswerk wurde auf Anhieb ein Bestseller, was den Autor selbst verblüfft haben soll.",
+     "it": "Pare che la sua opera prima sia diventata subito un best seller, il che ha spiazzato lo stesso autore.",
+     "ru": "Говорят, его первая книга сразу стала бестселлером, что смутило самого автора.",
+     "pl": "Jego pierwsza książka od razu stała się bestsellerem, co podobno zaskoczyło samego autora."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.tousaku",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "盗作",
+   "ruby": "盗作[とうさく]",
+   "fr": "plagiat",
+   "en": "plagiarism",
+   "es": "plagio",
+   "de": "Plagiat",
+   "it": "plagio",
+   "ru": "плагиат",
+   "pl": "plagiat",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "有名な曲に似すぎていると、盗作を疑われました。",
+     "ruby": "有名[ゆうめい]な曲[きょく]に似[に]すぎていると、盗作[とうさく]を疑[うたが]われました。",
+     "fr": "On l'a soupçonné de plagiat, tant l'air ressemblait à une chanson célèbre.",
+     "en": "She was suspected of plagiarism because the tune was too similar to a famous song.",
+     "es": "Se sospechó que era un plagio, de lo mucho que la melodía se parecía a una canción famosa.",
+     "de": "Man verdächtigte ihn des Plagiats, weil die Melodie einem berühmten Lied zu sehr ähnelte.",
+     "it": "È stato sospettato di plagio, tanto il motivo somigliava a una canzone famosa.",
+     "ru": "Его заподозрили в плагиате: мелодия слишком похожа на известную песню.",
+     "pl": "Podejrzewano go o plagiat, bo melodia była zbyt podobna do znanej piosenki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.mohousuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "模倣する",
+   "ruby": "模倣[もほう]する",
+   "fr": "imiter, copier",
+   "en": "to imitate, to copy",
+   "es": "imitar, copiar",
+   "de": "nachahmen, kopieren",
+   "it": "imitare, copiare",
+   "ru": "подражать, копировать",
+   "pl": "naśladować, kopiować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "初心者のうちは、優れた作品を模倣することも大切な練習です。",
+     "ruby": "初心者[しょしんしゃ]のうちは、優[すぐ]れた作品[さくひん]を模倣[もほう]することも大切[たいせつ]な練習[れんしゅう]です。",
+     "fr": "Quand on débute, imiter les grandes œuvres est aussi un exercice précieux.",
+     "en": "For beginners, imitating excellent works is also valuable practice.",
+     "es": "Cuando se empieza, imitar las grandes obras también es un ejercicio valioso.",
+     "de": "Als Anfänger ist es auch eine wertvolle Übung, hervorragende Werke nachzuahmen.",
+     "it": "Quando si comincia, imitare le grandi opere è anch'esso un esercizio prezioso.",
+     "ru": "Новичку важно также упражняться, подражая выдающимся произведениям.",
+     "pl": "Na początku nauki naśladowanie wybitnych dzieł to także cenne ćwiczenie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.chuushaku",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "注釈",
+   "ruby": "注釈[ちゅうしゃく]",
+   "fr": "note explicative, annotation",
+   "en": "annotation, explanatory note",
+   "es": "nota explicativa, anotación",
+   "de": "Anmerkung, Kommentar",
+   "it": "nota esplicativa, annotazione",
+   "ru": "примечание, комментарий",
+   "pl": "przypis, objaśnienie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "古典を読むときは、注釈の多い本を選びます。",
+     "ruby": "古典[こてん]を読[よ]むときは、注釈[ちゅうしゃく]の多[おお]い本[ほん]を選[えら]びます。",
+     "fr": "Pour lire les classiques, je choisis des éditions richement annotées.",
+     "en": "When reading the classics, I choose books with plenty of annotations.",
+     "es": "Para leer los clásicos, elijo ediciones con muchas anotaciones.",
+     "de": "Beim Lesen der Klassiker wähle ich Ausgaben mit vielen Anmerkungen.",
+     "it": "Per leggere i classici scelgo edizioni ricche di note.",
+     "ru": "Читая классику, я выбираю издания с обильными примечаниями.",
+     "pl": "Czytając klasykę, wybieram wydania z licznymi przypisami."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.hyouron",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "評論",
+   "ruby": "評論[ひょうろん]",
+   "fr": "critique, essai critique",
+   "en": "criticism, critical essay",
+   "es": "crítica, ensayo crítico",
+   "de": "Kritik, kritischer Essay",
+   "it": "critica, saggio critico",
+   "ru": "критика, критическое эссе",
+   "pl": "krytyka, esej krytyczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "入試の国語では、小説と評論の両方が出題されます。",
+     "ruby": "入試[にゅうし]の国語[こくご]では、小説[しょうせつ]と評論[ひょうろん]の両方[りょうほう]が出題[しゅつだい]されます。",
+     "fr": "À l'épreuve de japonais du concours d'entrée, on trouve à la fois un extrait de roman et un essai critique.",
+     "en": "In the Japanese language section of entrance exams, both a novel and a critical essay appear.",
+     "es": "En el examen de japonés de la prueba de acceso, se incluyen tanto una novela como un ensayo crítico.",
+     "de": "In der Japanischprüfung der Aufnahmeprüfung werden sowohl ein Romanauszug als auch ein kritischer Essay gestellt.",
+     "it": "Nella prova di giapponese dell'esame di ammissione ci sono sia un brano di romanzo sia un saggio critico.",
+     "ru": "На вступительном экзамене по японскому языку встречаются и отрывок из романа, и критическое эссе.",
+     "pl": "Na egzaminie wstępnym z japońskiego pojawiają się zarówno fragment powieści, jak i esej krytyczny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kokuhyousuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "酷評する",
+   "ruby": "酷評[こくひょう]する",
+   "fr": "éreinter, critiquer sévèrement",
+   "en": "to pan, to criticize harshly",
+   "es": "vapulear, criticar con dureza",
+   "de": "verreißen, scharf kritisieren",
+   "it": "stroncare, criticare severamente",
+   "ru": "разносить, жёстко критиковать",
+   "pl": "zmiażdżyć krytyką, ostro krytykować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "発表当時は酷評された作品が、今では傑作とされています。",
+     "ruby": "発表[はっぴょう]当時[とうじ]は酷評[こくひょう]された作品[さくひん]が、今[いま]では傑作[けっさく]とされています。",
+     "fr": "Cette œuvre, éreintée à sa sortie, est aujourd'hui tenue pour un chef-d'œuvre.",
+     "en": "This work, panned when it was released, is now regarded as a masterpiece.",
+     "es": "Esta obra, vapuleada cuando se publicó, hoy se considera una obra maestra.",
+     "de": "Dieses Werk, das bei seinem Erscheinen verrissen wurde, gilt heute als Meisterwerk.",
+     "it": "Quest'opera, stroncata all'uscita, è oggi considerata un capolavoro.",
+     "ru": "Произведение, разруганное при выходе, сегодня считается шедевром.",
+     "pl": "To dzieło, zmiażdżone przy publikacji, dziś uchodzi za arcydzieło."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.zessansuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "絶賛する",
+   "ruby": "絶賛[ぜっさん]する",
+   "fr": "encenser, louer sans réserve",
+   "en": "to acclaim, to praise highly",
+   "es": "alabar, elogiar sin reservas",
+   "de": "in den höchsten Tönen loben, uneingeschränkt preisen",
+   "it": "osannare, lodare senza riserve",
+   "ru": "превозносить, безоговорочно хвалить",
+   "pl": "wychwalać, chwalić bez zastrzeżeń",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "審査員は、彼女の演奏を口々に絶賛しました。",
+     "ruby": "審査員[しんさいん]は、彼女[かのじょ]の演奏[えんそう]を口々[くちぐち]に絶賛[ぜっさん]しました。",
+     "fr": "Les membres du jury ont tous encensé son interprétation.",
+     "en": "The judges all praised her performance highly.",
+     "es": "Todos los miembros del jurado elogiaron sin reservas su interpretación.",
+     "de": "Die Jurymitglieder lobten ihren Vortrag einhellig in den höchsten Tönen.",
+     "it": "I membri della giuria hanno tutti osannato la sua esecuzione.",
+     "ru": "Члены жюри в один голос превозносили её исполнение.",
+     "pl": "Członkowie jury jednogłośnie wychwalali jej wykonanie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.suikousuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "推敲する",
+   "ruby": "推敲[すいこう]する",
+   "fr": "peaufiner, retravailler (un texte)",
+   "en": "to polish, to revise (a text)",
+   "es": "pulir, retocar (un texto)",
+   "de": "überarbeiten, feilen (an einem Text)",
+   "it": "rifinire, rielaborare (un testo)",
+   "ru": "шлифовать, дорабатывать (текст)",
+   "pl": "szlifować, dopracowywać (tekst)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "締め切りの直前まで、何度も文章を推敲しました。",
+     "ruby": "締[し]め切[き]りの直前[ちょくぜん]まで、何度[なんど]も文章[ぶんしょう]を推敲[すいこう]しました。",
+     "fr": "J'ai retravaillé mon texte maintes fois, jusqu'à la dernière minute.",
+     "en": "I revised my text many times, right up to the deadline.",
+     "es": "Pulí mi texto muchas veces, hasta el último minuto.",
+     "de": "Ich habe meinen Text bis kurz vor dem Abgabetermin immer wieder überarbeitet.",
+     "it": "Ho rielaborato il mio testo più volte, fino all'ultimo minuto.",
+     "ru": "Я много раз дорабатывал текст вплоть до последней минуты перед сроком.",
+     "pl": "Wielokrotnie dopracowywałem tekst, aż do ostatniej chwili przed terminem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.shippitsusuru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "執筆する",
+   "ruby": "執筆[しっぴつ]する",
+   "fr": "rédiger, écrire (une œuvre, un article)",
+   "en": "to write (a work, an article)",
+   "es": "redactar, escribir (una obra, un artículo)",
+   "de": "verfassen, schreiben (ein Werk, einen Artikel)",
+   "it": "redigere, scrivere (un'opera, un articolo)",
+   "ru": "писать, сочинять (произведение, статью)",
+   "pl": "pisać, tworzyć (dzieło, artykuł)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "父は定年後、郷土の歴史について本を執筆しています。",
+     "ruby": "父[ちち]は定年後[ていねんご]、郷土[きょうど]の歴史[れきし]について本[ほん]を執筆[しっぴつ]しています。",
+     "fr": "Depuis sa retraite, mon père écrit un livre sur l'histoire de la région.",
+     "en": "Since retiring, my father has been writing a book on local history.",
+     "es": "Desde que se jubiló, mi padre escribe un libro sobre la historia de la región.",
+     "de": "Seit seiner Pensionierung schreibt mein Vater ein Buch über die Geschichte der Region.",
+     "it": "Da quando è in pensione, mio padre scrive un libro sulla storia della regione.",
+     "ru": "После выхода на пенсию отец пишет книгу об истории родного края.",
+     "pl": "Od przejścia na emeryturę tata pisze książkę o historii regionu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.soukou",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "草稿",
+   "ruby": "草稿[そうこう]",
+   "fr": "brouillon, manuscrit",
+   "en": "draft, manuscript",
+   "es": "borrador, manuscrito",
+   "de": "Entwurf, Manuskript",
+   "it": "bozza, manoscritto",
+   "ru": "черновик, рукопись",
+   "pl": "szkic, brudnopis, rękopis",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "作家の死後、未発表の草稿が見つかりました。",
+     "ruby": "作家[さっか]の死後[しご]、未発表[みはっぴょう]の草稿[そうこう]が見[み]つかりました。",
+     "fr": "Après la mort de l'écrivain, on a retrouvé un manuscrit inédit.",
+     "en": "After the writer's death, an unpublished manuscript was found.",
+     "es": "Tras la muerte del escritor, se encontró un manuscrito inédito.",
+     "de": "Nach dem Tod des Schriftstellers wurde ein unveröffentlichtes Manuskript gefunden.",
+     "it": "Dopo la morte dello scrittore è stato ritrovato un manoscritto inedito.",
+     "ru": "После смерти писателя была найдена неопубликованная рукопись.",
+     "pl": "Po śmierci pisarza odnaleziono niepublikowany rękopis."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kouetsu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "校閲",
+   "ruby": "校閲[こうえつ]",
+   "fr": "révision, relecture critique (d'un texte)",
+   "en": "proofreading, editorial review (of a text)",
+   "es": "revisión, relectura crítica (de un texto)",
+   "de": "Lektorat, kritische Durchsicht (eines Textes)",
+   "it": "revisione, rilettura critica (di un testo)",
+   "ru": "редактура, вычитка (текста)",
+   "pl": "redakcja, korekta merytoryczna (tekstu)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "校閲の担当者は、文字だけでなく事実の誤りも確認します。",
+     "ruby": "校閲[こうえつ]の担当者[たんとうしゃ]は、文字[もじ]だけでなく事実[じじつ]の誤[あやま]りも確認[かくにん]します。",
+     "fr": "Les réviseurs vérifient non seulement les coquilles, mais aussi les erreurs factuelles.",
+     "en": "Proofreaders check not only typos but also factual errors.",
+     "es": "Los revisores comprueban no solo las erratas, sino también los errores factuales.",
+     "de": "Die Lektoren prüfen nicht nur Tippfehler, sondern auch sachliche Fehler.",
+     "it": "I revisori controllano non solo i refusi, ma anche gli errori di fatto.",
+     "ru": "Корректоры проверяют не только опечатки, но и фактические ошибки.",
+     "pl": "Korektorzy sprawdzają nie tylko literówki, ale także błędy merytoryczne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.zeppan",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "絶版",
+   "ruby": "絶版[ぜっぱん]",
+   "fr": "(ouvrage) épuisé, retiré du catalogue",
+   "en": "out of print",
+   "es": "(obra) agotada, retirada del catálogo",
+   "de": "vergriffen, nicht mehr aufgelegt (Werk)",
+   "it": "(opera) esaurita, fuori catalogo",
+   "ru": "(издание) распроданное, снятое с печати",
+   "pl": "(książka) wyczerpany nakład, wycofany z oferty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "探していた写真集はすでに絶版で、古本屋にもありませんでした。",
+     "ruby": "探[さが]していた写真集[しゃしんしゅう]はすでに絶版[ぜっぱん]で、古本屋[ふるほんや]にもありませんでした。",
+     "fr": "Le livre de photos que je cherchais était déjà épuisé, introuvable même chez les bouquinistes.",
+     "en": "The photo book I was looking for was already out of print, and not even in secondhand bookstores.",
+     "es": "El libro de fotografías que buscaba ya estaba agotado y no lo había ni en las librerías de segunda mano.",
+     "de": "Der Bildband, den ich suchte, war bereits vergriffen und nicht einmal im Antiquariat zu finden.",
+     "it": "Il libro fotografico che cercavo era già fuori catalogo, introvabile persino dagli antiquari.",
+     "ru": "Фотоальбом, который я искал, уже не переиздаётся, и его не было даже у букинистов.",
+     "pl": "Album, którego szukałem, miał już wyczerpany nakład, nie było go nawet w antykwariatach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.bungou",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "文豪",
+   "ruby": "文豪[ぶんごう]",
+   "fr": "grand écrivain, maître des lettres",
+   "en": "literary giant, master of letters",
+   "es": "gran escritor, maestro de las letras",
+   "de": "großer Schriftsteller, Meister der Literatur",
+   "it": "grande scrittore, maestro delle lettere",
+   "ru": "великий писатель, мастер слова",
+   "pl": "wielki pisarz, mistrz pióra",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ロシアの文豪トルストイの作品は、日本でも広く読まれています。",
+     "ruby": "ロシアの文豪[ぶんごう]トルストイの作品[さくひん]は、日本[にほん]でも広[ひろ]く読[よ]まれています。",
+     "fr": "Les œuvres de Tolstoï, ce géant des lettres russes, sont très lues au Japon aussi.",
+     "en": "The works of Tolstoy, the giant of Russian literature, are widely read in Japan too.",
+     "es": "Las obras de Tolstói, ese gigante de las letras rusas, también se leen mucho en Japón.",
+     "de": "Die Werke Tolstois, dieses Giganten der russischen Literatur, werden auch in Japan viel gelesen.",
+     "it": "Le opere di Tolstoj, gigante delle lettere russe, sono molto lette anche in Giappone.",
+     "ru": "Произведения великого русского писателя Толстого широко читают и в Японии.",
+     "pl": "Dzieła Tołstoja, tego giganta literatury rosyjskiej, są w Japonii także szeroko czytane."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kigo",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "季語",
+   "ruby": "季語[きご]",
+   "fr": "mot de saison (dans la poésie japonaise)",
+   "en": "seasonal word (in Japanese poetry)",
+   "es": "palabra de estación (en la poesía japonesa)",
+   "de": "Jahreszeitenwort (in der japanischen Dichtung)",
+   "it": "parola stagionale (nella poesia giapponese)",
+   "ru": "сезонное слово (в японской поэзии)",
+   "pl": "słowo sezonowe (w poezji japońskiej)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "俳句には、季語を一つ入れるのが原則です。",
+     "ruby": "俳句[はいく]には、季語[きご]を一[ひと]つ入[い]れるのが原則[げんそく]です。",
+     "fr": "La règle veut qu'un haïku comporte un mot de saison.",
+     "en": "As a rule, a haiku includes one seasonal word.",
+     "es": "La regla es que un haiku incluya una palabra de estación.",
+     "de": "Die Regel besagt, dass ein Haiku ein Jahreszeitenwort enthalten muss.",
+     "it": "La regola vuole che un haiku contenga una parola stagionale.",
+     "ru": "По правилу в хайку должно быть одно сезонное слово.",
+     "pl": "Zasadą jest, że haiku zawiera jedno słowo sezonowe."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.yoin",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "余韻",
+   "ruby": "余韻[よいん]",
+   "fr": "impression qui persiste, résonance",
+   "en": "lingering impression, afterglow",
+   "es": "impresión que perdura, resonancia",
+   "de": "Nachklang, nachwirkender Eindruck",
+   "it": "impressione che persiste, risonanza",
+   "ru": "послевкусие, отзвук",
+   "pl": "trwające wrażenie, pogłos",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "映画が終わっても、しばらく余韻に浸っていました。",
+     "ruby": "映画[えいが]が終[お]わっても、しばらく余韻[よいん]に浸[ひた]っていました。",
+     "fr": "Le film terminé, je suis resté un moment sous le charme.",
+     "en": "Even after the film ended, I stayed under its spell for a while.",
+     "es": "Terminada la película, me quedé un rato bajo su embrujo.",
+     "de": "Auch als der Film zu Ende war, schwelgte ich noch eine Weile im Nachklang.",
+     "it": "Finito il film, sono rimasto per un po' sotto il suo incanto.",
+     "ru": "Фильм закончился, а я ещё какое-то время оставался под его впечатлением.",
+     "pl": "Gdy film się skończył, jeszcze długo chłonąłem jego nastrój."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.joucho",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "情緒",
+   "ruby": "情緒[じょうちょ]",
+   "fr": "charme, atmosphère ; émotion",
+   "en": "charm, atmosphere; emotion",
+   "es": "encanto, ambiente; emoción",
+   "de": "Stimmung, Atmosphäre; Gefühl",
+   "it": "fascino, atmosfera; emozione",
+   "ru": "очарование, атмосфера; эмоция",
+   "pl": "urok, atmosfera; wzruszenie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "石畳の小道が、古い温泉街の情緒を感じさせます。",
+     "ruby": "石畳[いしだたみ]の小道[こみち]が、古[ふる]い温泉街[おんせんがい]の情緒[じょうちょ]を感[かん]じさせます。",
+     "fr": "La ruelle pavée évoque tout le charme d'une vieille station thermale.",
+     "en": "The cobbled lane evokes the full charm of an old hot spring town.",
+     "es": "El callejón empedrado evoca todo el encanto de un antiguo balneario.",
+     "de": "Der gepflasterte Gang lässt die Stimmung eines alten Thermalbadeortes spüren.",
+     "it": "Il vicolo lastricato evoca tutto il fascino di una vecchia cittadina termale.",
+     "ru": "Мощёный камнем переулок передаёт очарование старого курортного городка с горячими источниками.",
+     "pl": "Brukowana uliczka przywołuje cały urok starego uzdrowiska."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.guuwa",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "寓話",
+   "ruby": "寓話[ぐうわ]",
+   "fr": "fable, apologue",
+   "en": "fable",
+   "es": "fábula, apólogo",
+   "de": "Fabel, Gleichnis",
+   "it": "favola, apologo",
+   "ru": "басня, притча",
+   "pl": "bajka, przypowieść",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「うさぎと亀」は、油断を戒める寓話です。",
+     "ruby": "「うさぎと亀[かめ]」は、油断[ゆだん]を戒[いまし]める寓話[ぐうわ]です。",
+     "fr": "« Le Lièvre et la Tortue » est une fable qui met en garde contre l'excès de confiance.",
+     "en": "“The Tortoise and the Hare” is a fable that warns against overconfidence.",
+     "es": "«La liebre y la tortuga» es una fábula que advierte contra el exceso de confianza.",
+     "de": "„Der Hase und die Schildkröte“ ist eine Fabel, die vor Leichtsinn warnt.",
+     "it": "«La lepre e la tartaruga» è una favola che mette in guardia contro l'eccesso di sicurezza.",
+     "ru": "«Заяц и черепаха» — басня, предостерегающая от самоуверенности.",
+     "pl": "„Zając i żółw” to bajka przestrzegająca przed nadmierną pewnością siebie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.chinpu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "陳腐",
+   "ruby": "陳腐[ちんぷ]",
+   "fr": "banal, éculé",
+   "en": "banal, hackneyed",
+   "es": "banal, trillado",
+   "de": "abgedroschen, banal",
+   "it": "banale, trito",
+   "ru": "банальный, избитый",
+   "pl": "banalny, wyświechtany",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "設定は面白いのに、台詞が陳腐で残念です。",
+     "ruby": "設定[せってい]は面白[おもしろ]いのに、台詞[せりふ]が陳腐[ちんぷ]で残念[ざんねん]です。",
+     "fr": "Le point de départ est intéressant ; dommage que les répliques soient éculées.",
+     "en": "The premise is interesting, but it's a pity the lines are so hackneyed.",
+     "es": "El punto de partida es interesante; lástima que los diálogos sean tan trillados.",
+     "de": "Die Ausgangsidee ist interessant; schade, dass die Dialoge abgedroschen sind.",
+     "it": "Lo spunto è interessante; peccato che le battute siano banali.",
+     "ru": "Завязка интересна, жаль только, что реплики банальны.",
+     "pl": "Punkt wyjścia jest ciekawy, szkoda, że dialogi są banalne."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.zanshin",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "斬新",
+   "ruby": "斬新[ざんしん]",
+   "fr": "novateur, original",
+   "en": "novel, original",
+   "es": "novedoso, original",
+   "de": "neuartig, originell",
+   "it": "innovativo, originale",
+   "ru": "новаторский, оригинальный",
+   "pl": "nowatorski, oryginalny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "歌舞伎とロボットを組み合わせる発想は斬新です。",
+     "ruby": "歌舞伎[かぶき]とロボットを組[く]み合[あ]わせる発想[はっそう]は斬新[ざんしん]です。",
+     "fr": "Associer le kabuki et des robots, voilà une idée originale.",
+     "en": "Combining kabuki and robots is an original idea.",
+     "es": "Combinar el kabuki con robots es una idea original.",
+     "de": "Kabuki und Roboter zu kombinieren, ist eine originelle Idee.",
+     "it": "Unire il kabuki e i robot è un'idea originale.",
+     "ru": "Сочетать кабуки и роботов — оригинальная идея.",
+     "pl": "Połączenie kabuki z robotami to oryginalny pomysł."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.jouchou",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "冗長",
+   "ruby": "冗長[じょうちょう]",
+   "fr": "verbeux, prolixe",
+   "en": "wordy, verbose",
+   "es": "verboso, prolijo",
+   "de": "weitschweifig, langatmig",
+   "it": "prolisso, verboso",
+   "ru": "многословный, растянутый",
+   "pl": "rozwlekły, rozwodny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "後半の説明が冗長なので、半分に縮めたほうがいいです。",
+     "ruby": "後半[こうはん]の説明[せつめい]が冗長[じょうちょう]なので、半分[はんぶん]に縮[ちぢ]めたほうがいいです。",
+     "fr": "Les explications de la seconde partie sont prolixes : mieux vaudrait les réduire de moitié.",
+     "en": "The explanations in the second half are wordy; it would be better to cut them in half.",
+     "es": "Las explicaciones de la segunda parte son prolijas: sería mejor reducirlas a la mitad.",
+     "de": "Die Erklärungen in der zweiten Hälfte sind langatmig; man sollte sie auf die Hälfte kürzen.",
+     "it": "Le spiegazioni della seconda parte sono prolisse: sarebbe meglio dimezzarle.",
+     "ru": "Объяснения во второй половине многословны, лучше сократить их вдвое.",
+     "pl": "Wyjaśnienia w drugiej części są rozwlekłe, lepiej skrócić je o połowę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.touryuumon",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "登竜門",
+   "ruby": "登竜門[とうりゅうもん]",
+   "fr": "tremplin, passage obligé vers la réussite",
+   "en": "stepping stone to success, gateway (to a career)",
+   "es": "trampolín, paso obligado hacia el éxito",
+   "de": "Sprungbrett, Tor zum Erfolg",
+   "it": "trampolino di lancio, passaggio obbligato verso il successo",
+   "ru": "трамплин, путь к успеху",
+   "pl": "trampolina, droga do sukcesu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "芥川賞は、新人作家の登竜門として知られています。",
+     "ruby": "芥川賞[あくたがわしょう]は、新人作家[しんじんさっか]の登竜門[とうりゅうもん]として知[し]られています。",
+     "fr": "Le prix Akutagawa est connu comme un tremplin pour les jeunes écrivains.",
+     "en": "The Akutagawa Prize is known as a gateway for new writers.",
+     "es": "El premio Akutagawa es conocido como un trampolín para los jóvenes escritores.",
+     "de": "Der Akutagawa-Preis ist als Sprungbrett für junge Schriftsteller bekannt.",
+     "it": "Il premio Akutagawa è noto come trampolino di lancio per i giovani scrittori.",
+     "ru": "Премия Акутагавы известна как трамплин для молодых писателей.",
+     "pl": "Nagroda Akutagawy jest znana jako trampolina dla młodych pisarzy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kamoshidasu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "醸し出す",
+   "ruby": "醸[かも]し出[だ]す",
+   "fr": "dégager, créer (une atmosphère)",
+   "en": "to create, to give off (an atmosphere)",
+   "es": "crear, generar (un ambiente)",
+   "de": "erzeugen, schaffen (eine Atmosphäre)",
+   "it": "creare, suscitare (un'atmosfera)",
+   "ru": "создавать (атмосферу), рождать",
+   "pl": "wytwarzać, budować (atmosferę)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "古い家具が、店内に落ち着いた雰囲気を醸し出しています。",
+     "ruby": "古[ふる]い家具[かぐ]が、店内[てんない]に落[お]ち着[つ]いた雰囲気[ふんいき]を醸[かも]し出[だ]しています。",
+     "fr": "Les meubles anciens confèrent au lieu une atmosphère paisible.",
+     "en": "The old furniture gives the shop a calm atmosphere.",
+     "es": "Los muebles antiguos dan al local un ambiente sosegado.",
+     "de": "Die alten Möbel verleihen dem Raum eine ruhige Atmosphäre.",
+     "it": "I mobili antichi conferiscono al locale un'atmosfera tranquilla.",
+     "ru": "Старинная мебель создаёт в заведении спокойную атмосферу.",
+     "pl": "Stare meble nadają wnętrzu spokojną atmosferę."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.litterature-et-critique.kinsennifureru",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "琴線に触れる",
+   "ruby": "琴線[きんせん]に触[ふ]れる",
+   "fr": "toucher la corde sensible, émouvoir profondément",
+   "en": "to touch a chord, to move deeply",
+   "es": "tocar la fibra sensible, conmover profundamente",
+   "de": "eine Saite zum Klingen bringen, tief berühren",
+   "it": "toccare le corde più profonde, commuovere nel profondo",
+   "ru": "затронуть струны души, глубоко тронуть",
+   "pl": "trącić czułą strunę, głęboko poruszyć",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "何気ない一言が、私の琴線に触れました。",
+     "ruby": "何気[なにげ]ない一言[ひとこと]が、私[わたし]の琴線[きんせん]に触[ふ]れました。",
+     "fr": "Une petite phrase anodine m'a profondément touché.",
+     "en": "A casual remark touched me deeply.",
+     "es": "Una frase sin importancia me llegó muy hondo.",
+     "de": "Ein beiläufiger Satz hat mich tief berührt.",
+     "it": "Una semplice frase qualunque mi ha toccato nel profondo.",
+     "ru": "Одна простая фраза глубоко меня тронула.",
+     "pl": "Zwyczajne zdanie trąciło moją czułą strunę."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.kokumei",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "克明",
+   "ruby": "克明[こくめい]",
+   "fr": "minutieux, très détaillé (récit)",
+   "en": "detailed, minute (account)",
+   "es": "minucioso, muy detallado (relato)",
+   "de": "detailliert, ausführlich (Bericht)",
+   "it": "minuzioso, molto dettagliato (racconto)",
+   "ru": "подробный, детальный (рассказ)",
+   "pl": "szczegółowy, drobiazgowy (opis)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "船長の日誌には、航海の様子が克明に記されています。",
+     "ruby": "船長[せんちょう]の日誌[にっし]には、航海[こうかい]の様子[ようす]が克明[こくめい]に記[しる]されています。",
+     "fr": "Le journal du capitaine relate la traversée dans ses moindres détails.",
+     "en": "The captain's log records the voyage in minute detail.",
+     "es": "El diario del capitán relata la travesía con todo detalle.",
+     "de": "Im Tagebuch des Kapitäns ist die Überfahrt bis ins kleinste Detail festgehalten.",
+     "it": "Il diario del capitano racconta la traversata nei minimi dettagli.",
+     "ru": "В судовом журнале капитана плавание описано до мельчайших подробностей.",
+     "pl": "Dziennik kapitana opisuje rejs w najdrobniejszych szczegółach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.litterature-et-critique.chisetsu",
+   "level": "C1",
+   "tags": [
+    "theme:litterature-et-critique"
+   ],
+   "text": "稚拙",
+   "ruby": "稚拙[ちせつ]",
+   "fr": "maladroit, naïf, malhabile",
+   "en": "clumsy, naive, unskilled",
+   "es": "torpe, ingenuo, falto de oficio",
+   "de": "ungelenk, naiv, unbeholfen",
+   "it": "maldestro, ingenuo, goffo",
+   "ru": "неумелый, наивный, неискусный",
+   "pl": "nieudolny, naiwny, nieporadny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "文章は稚拙ですが、書き手の情熱が伝わってきます。",
+     "ruby": "文章[ぶんしょう]は稚拙[ちせつ]ですが、書[か]き手[て]の情熱[じょうねつ]が伝[つた]わってきます。",
+     "fr": "L'écriture est maladroite, mais on y sent la passion de l'auteur.",
+     "en": "The writing is clumsy, but the writer's passion comes through.",
+     "es": "La escritura es torpe, pero se percibe la pasión del autor.",
+     "de": "Der Schreibstil ist unbeholfen, aber man spürt die Leidenschaft des Autors.",
+     "it": "Lo stile è maldestro, ma si avverte la passione dell'autore.",
+     "ru": "Слог неумелый, но чувствуется страсть автора.",
+     "pl": "Styl jest nieporadny, ale czuć w nim pasję autora."
+    }
+   ]
+  }
+ ]
 }

@@ -1,903 +1,1383 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.a2.caractere-et-description-des-personnes",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Caractère et description des personnes",
-      "en": "Character and describing people"
-    },
-    "level": "A2",
-    "tags": [
-      "theme:caractere-et-description-des-personnes"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 40 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a2.caractere-et-description-des-personnes",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Caractère et description des personnes",
+   "en": "Character and describing people"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.shoujiki",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "正直",
-      "ruby": "正直[しょうじき]",
-      "fr": "honnête, franc",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "彼は正直です。",
-          "ruby": "彼[かれ]は正直[しょうじき]です。",
-          "fr": "Il est honnête."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.kashikoi",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "賢い",
-      "ruby": "賢[かしこ]い",
-      "fr": "intelligent, malin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この犬は賢いです。",
-          "ruby": "この犬[いぬ]は賢[かしこ]いです。",
-          "fr": "Ce chien est intelligent."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.otonashii",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "おとなしい",
-      "fr": "calme, sage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "弟はおとなしいです。",
-          "ruby": "弟[おとうと]はおとなしいです。",
-          "fr": "Mon petit frère est calme."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.ganko",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "頑固",
-      "ruby": "頑固[がんこ]",
-      "fr": "têtu, obstiné",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "祖父は頑固です。",
-          "ruby": "祖父[そふ]は頑固[がんこ]です。",
-          "fr": "Mon grand-père est têtu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.wagamama",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "わがまま",
-      "fr": "capricieux, égoïste",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "妹はわがままです。",
-          "ruby": "妹[いもうと]はわがままです。",
-          "fr": "Ma petite sœur est capricieuse."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.seikaku",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "性格",
-      "ruby": "性格[せいかく]",
-      "fr": "caractère, personnalité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女は性格がいいです。",
-          "ruby": "彼女[かのじょ]は性格[せいかく]がいいです。",
-          "fr": "Elle a bon caractère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.se",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "背",
-      "ruby": "背[せ]",
-      "fr": "taille (stature), dos",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "兄は背が高いです。",
-          "ruby": "兄[あに]は背[せ]が高[たか]いです。",
-          "fr": "Mon grand frère est grand."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.yaseru",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "痩せる",
-      "ruby": "痩[や]せる",
-      "fr": "maigrir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "三キロ痩せました。",
-          "ruby": "三[さん]キロ痩[や]せました。",
-          "fr": "J'ai perdu trois kilos."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.bijin",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "美人",
-      "ruby": "美人[びじん]",
-      "fr": "belle femme",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "姉は美人です。",
-          "ruby": "姉[あね]は美人[びじん]です。",
-          "fr": "Ma grande sœur est belle."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.hansamu",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "ハンサム",
-      "fr": "beau (homme)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "あの俳優はハンサムです。",
-          "ruby": "あの俳優[はいゆう]はハンサムです。",
-          "fr": "Cet acteur est beau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.kakkoii",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "かっこいい",
-      "fr": "classe, beau",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "あの人はかっこいいです。",
-          "ruby": "あの人[ひと]はかっこいいです。",
-          "fr": "Cette personne est classe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.teinei",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "丁寧",
-      "ruby": "丁寧[ていねい]",
-      "fr": "poli, soigneux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "丁寧に話します。",
-          "ruby": "丁寧[ていねい]に話[はな]します。",
-          "fr": "Je parle poliment."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.sewa",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "世話",
-      "ruby": "世話[せわ]",
-      "fr": "soin, aide (s'occuper de)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "弟の世話をします。",
-          "ruby": "弟[おとうと]の世話[せわ]をします。",
-          "fr": "Je m'occupe de mon petit frère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.tanki",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "短気",
-      "ruby": "短気[たんき]",
-      "fr": "colérique, impatient",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "父は短気です。",
-          "ruby": "父[ちち]は短気[たんき]です。",
-          "fr": "Mon père est colérique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.nonbiri",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "のんびり",
-      "fr": "tranquillement, sans se presser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adverbe",
-      "examples": [
-        {
-          "text": "のんびりした人です。",
-          "ruby": "のんびりした人[ひと]です。",
-          "fr": "C'est une personne décontractée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.toshiue",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "年上",
-      "ruby": "年上[としうえ]",
-      "fr": "plus âgé",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女は私より年上です。",
-          "ruby": "彼女[かのじょ]は私[わたし]より年上[としうえ]です。",
-          "fr": "Elle est plus âgée que moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.toshishita",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "年下",
-      "ruby": "年下[としした]",
-      "fr": "plus jeune",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は私より二つ年下です。",
-          "ruby": "彼[かれ]は私[わたし]より二[ふた]つ年下[としした]です。",
-          "fr": "Il a deux ans de moins que moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.jishin",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "自信",
-      "ruby": "自信[じしん]",
-      "fr": "confiance en soi",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "自信がありません。",
-          "ruby": "自信[じしん]がありません。",
-          "fr": "Je n'ai pas confiance en moi."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.doryoku",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "努力",
-      "ruby": "努力[どりょく]",
-      "fr": "effort",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼は努力する人です。",
-          "ruby": "彼[かれ]は努力[どりょく]する人[ひと]です。",
-          "fr": "C'est quelqu'un qui fait des efforts."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.ijiwaru",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "意地悪",
-      "ruby": "意地悪[いじわる]",
-      "fr": "méchant, taquin",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "あの人は意地悪です。",
-          "ruby": "あの人[ひと]は意地悪[いじわる]です。",
-          "fr": "Cette personne est méchante."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.jibun",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "自分",
-      "ruby": "自分[じぶん]",
-      "fr": "soi-même, moi-même",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "pronom",
-      "examples": [
-        {
-          "text": "自分で作ります。",
-          "ruby": "自分[じぶん]で作[つく]ります。",
-          "fr": "Je le fais moi-même."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.egao",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "笑顔",
-      "ruby": "笑顔[えがお]",
-      "fr": "sourire, visage souriant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼女の笑顔はすてきです。",
-          "ruby": "彼女[かのじょ]の笑顔[えがお]はすてきです。",
-          "fr": "Son sourire est charmant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.mukuchi",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "無口",
-      "ruby": "無口[むくち]",
-      "fr": "taciturne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "兄は無口です。",
-          "ruby": "兄[あに]は無口[むくち]です。",
-          "fr": "Mon grand frère est taciturne."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.oshaberi",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "おしゃべり",
-      "fr": "bavard, bavardage",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "妹はおしゃべりです。",
-          "ruby": "妹[いもうと]はおしゃべりです。",
-          "fr": "Ma petite sœur est bavarde."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.sunao",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "素直",
-      "ruby": "素直[すなお]",
-      "fr": "franc, docile",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "素直な子供です。",
-          "ruby": "素直[すなお]な子供[こども]です。",
-          "fr": "C'est un enfant docile."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.caractere-et-description-des-personnes.otoshihaoikutsudesuka",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "お年はおいくつですか",
-      "ruby": "お年[とし]はおいくつですか",
-      "fr": "Quel âge avez-vous ? (poli)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "失礼ですが、お年はおいくつですか。",
-          "ruby": "失礼[しつれい]ですが、お年[とし]はおいくつですか。",
-          "fr": "Excusez-moi, quel âge avez-vous ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.shitashii",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "親しい",
-      "ruby": "親[した]しい",
-      "fr": "proche, intime",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "親しい友達が三人います。",
-          "ruby": "親[した]しい友達[ともだち]が三人[さんにん]います。",
-          "fr": "J'ai trois amis proches."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.erai",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "偉い",
-      "ruby": "偉[えら]い",
-      "fr": "admirable, important",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "あの人は偉いです。",
-          "ruby": "あの人[ひと]は偉[えら]いです。",
-          "fr": "Cette personne est admirable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.rippa",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "立派",
-      "ruby": "立派[りっぱ]",
-      "fr": "admirable, magnifique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "立派な先生です。",
-          "ruby": "立派[りっぱ]な先生[せんせい]です。",
-          "fr": "C'est un excellent professeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.jouhin",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "上品",
-      "ruby": "上品[じょうひん]",
-      "fr": "élégant, distingué",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "あの人は上品です。",
-          "ruby": "あの人[ひと]は上品[じょうひん]です。",
-          "fr": "Cette personne est distinguée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.kappatsu",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "活発",
-      "ruby": "活発[かっぱつ]",
-      "fr": "actif, vif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "妹は活発な子供です。",
-          "ruby": "妹[いもうと]は活発[かっぱつ]な子供[こども]です。",
-          "fr": "Ma petite sœur est une enfant vive."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.sekkyokuteki",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "積極的",
-      "ruby": "積極的[せっきょくてき]",
-      "fr": "actif, proactif",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "兄は積極的な人です。",
-          "ruby": "兄[あに]は積極的[せっきょくてき]な人[ひと]です。",
-          "fr": "Mon grand frère est quelqu'un de proactif."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.yuushuu",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "優秀",
-      "ruby": "優秀[ゆうしゅう]",
-      "fr": "excellent, brillant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "彼女は優秀な学生です。",
-          "ruby": "彼女[かのじょ]は優秀[ゆうしゅう]な学生[がくせい]です。",
-          "fr": "C'est une excellente étudiante."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.kiyou",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "器用",
-      "ruby": "器用[きよう]",
-      "fr": "habile (de ses mains)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "姉は器用です。",
-          "ruby": "姉[あね]は器用[きよう]です。",
-          "fr": "Ma grande sœur est habile de ses mains."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.bukiyou",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "不器用",
-      "ruby": "不器用[ぶきよう]",
-      "fr": "maladroit",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "私は不器用です。",
-          "ruby": "私[わたし]は不器用[ぶきよう]です。",
-          "fr": "Je suis maladroit."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.kichoumen",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "几帳面",
-      "ruby": "几帳面[きちょうめん]",
-      "fr": "méticuleux, soigneux",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "父は几帳面です。",
-          "ruby": "父[ちち]は几帳面[きちょうめん]です。",
-          "fr": "Mon père est méticuleux."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.uchiki",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "内気",
-      "ruby": "内気[うちき]",
-      "fr": "timide",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "弟は内気です。",
-          "ruby": "弟[おとうと]は内気[うちき]です。",
-          "fr": "Mon petit frère est timide."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.hitogara",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "人柄",
-      "ruby": "人柄[ひとがら]",
-      "fr": "personnalité, nature d'une personne",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "人柄がいい人です。",
-          "ruby": "人柄[ひとがら]がいい人[ひと]です。",
-          "fr": "C'est une personne agréable de caractère."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.reigi",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "礼儀",
-      "ruby": "礼儀[れいぎ]",
-      "fr": "politesse, bonnes manières",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "礼儀正しい人です。",
-          "ruby": "礼儀[れいぎ]正[ただ]しい人[ひと]です。",
-          "fr": "C'est une personne très polie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.caractere-et-description-des-personnes.medatsu",
-      "level": "A2",
-      "tags": [
-        "theme:caractere-et-description-des-personnes"
-      ],
-      "text": "目立つ",
-      "ruby": "目立[めだ]つ",
-      "fr": "se faire remarquer, ressortir",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "赤い服は目立ちます。",
-          "ruby": "赤[あか]い服[ふく]は目立[めだ]ちます。",
-          "fr": "Les vêtements rouges se remarquent."
-        }
-      ]
-    }
+  "level": "A2",
+  "tags": [
+   "theme:caractere-et-description-des-personnes"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 40 entrées A2 (japonais standard). Relecture indépendante (4 relecteurs sans contexte de production, non natifs, sans source externe) : lectures vérifiées, une lecture et plusieurs découpages de furigana corrigés, 21 classes grammaticales et une soixantaine de sens et d'exemples corrigés."
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.shoujiki",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "正直",
+   "ruby": "正直[しょうじき]",
+   "fr": "honnête, franc",
+   "en": "honest, frank",
+   "es": "honesto, sincero",
+   "de": "ehrlich, aufrichtig",
+   "it": "onesto, schietto",
+   "ru": "честный, искренний",
+   "pl": "uczciwy, szczery",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "彼は正直です。",
+     "ruby": "彼[かれ]は正直[しょうじき]です。",
+     "fr": "Il est honnête.",
+     "en": "He is honest.",
+     "es": "Es honesto.",
+     "de": "Er ist ehrlich.",
+     "it": "È onesto.",
+     "ru": "Он честный.",
+     "pl": "On jest uczciwy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.kashikoi",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "賢い",
+   "ruby": "賢[かしこ]い",
+   "fr": "intelligent, malin",
+   "en": "clever, smart",
+   "es": "inteligente, listo",
+   "de": "klug, schlau",
+   "it": "intelligente, furbo",
+   "ru": "умный, сообразительный",
+   "pl": "mądry, bystry",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この犬は賢いです。",
+     "ruby": "この犬[いぬ]は賢[かしこ]いです。",
+     "fr": "Ce chien est intelligent.",
+     "en": "This dog is smart.",
+     "es": "Este perro es inteligente.",
+     "de": "Dieser Hund ist klug.",
+     "it": "Questo cane è intelligente.",
+     "ru": "Эта собака умная.",
+     "pl": "Ten pies jest mądry."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.otonashii",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "おとなしい",
+   "fr": "calme, sage",
+   "en": "quiet, well-behaved",
+   "es": "tranquilo, formal",
+   "de": "ruhig, brav",
+   "it": "calmo, buono",
+   "ru": "спокойный, послушный",
+   "pl": "spokojny, grzeczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "弟はおとなしいです。",
+     "ruby": "弟[おとうと]はおとなしいです。",
+     "fr": "Mon petit frère est calme.",
+     "en": "My younger brother is quiet.",
+     "es": "Mi hermano pequeño es tranquilo.",
+     "de": "Mein kleiner Bruder ist brav.",
+     "it": "Mio fratello minore è calmo.",
+     "ru": "Мой младший брат спокойный.",
+     "pl": "Mój młodszy brat jest spokojny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.ganko",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "頑固",
+   "ruby": "頑固[がんこ]",
+   "fr": "têtu, obstiné",
+   "en": "stubborn, obstinate",
+   "es": "terco, obstinado",
+   "de": "stur, eigensinnig",
+   "it": "testardo, ostinato",
+   "ru": "упрямый",
+   "pl": "uparty, zawzięty",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "祖父は頑固です。",
+     "ruby": "祖父[そふ]は頑固[がんこ]です。",
+     "fr": "Mon grand-père est têtu.",
+     "en": "My grandfather is stubborn.",
+     "es": "Mi abuelo es terco.",
+     "de": "Mein Großvater ist stur.",
+     "it": "Mio nonno è testardo.",
+     "ru": "Мой дедушка упрямый.",
+     "pl": "Mój dziadek jest uparty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.wagamama",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "わがまま",
+   "fr": "capricieux, égoïste",
+   "en": "selfish, willful",
+   "es": "caprichoso, egoísta",
+   "de": "eigensinnig, egoistisch",
+   "it": "capriccioso, egoista",
+   "ru": "капризный, эгоистичный",
+   "pl": "kapryśny, samolubny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "妹はわがままです。",
+     "ruby": "妹[いもうと]はわがままです。",
+     "fr": "Ma petite sœur est capricieuse.",
+     "en": "My younger sister is selfish.",
+     "es": "Mi hermana pequeña es caprichosa.",
+     "de": "Meine kleine Schwester ist eigensinnig.",
+     "it": "Mia sorella minore è capricciosa.",
+     "ru": "Моя младшая сестра капризная.",
+     "pl": "Moja młodsza siostra jest kapryśna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.seikaku",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "性格",
+   "ruby": "性格[せいかく]",
+   "fr": "caractère, personnalité",
+   "en": "character, personality",
+   "es": "carácter, personalidad",
+   "de": "Charakter, Persönlichkeit",
+   "it": "carattere, personalità",
+   "ru": "характер, личность",
+   "pl": "charakter, osobowość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女は性格がいいです。",
+     "ruby": "彼女[かのじょ]は性格[せいかく]がいいです。",
+     "fr": "Elle a bon caractère.",
+     "en": "She has a good personality.",
+     "es": "Ella tiene buen carácter.",
+     "de": "Sie hat einen guten Charakter.",
+     "it": "Ha un buon carattere.",
+     "ru": "У неё хороший характер.",
+     "pl": "Ona ma dobry charakter."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.se",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "背",
+   "ruby": "背[せ]",
+   "fr": "taille (stature), dos",
+   "en": "height (stature), back",
+   "es": "estatura, espalda",
+   "de": "Körpergröße, Rücken",
+   "it": "statura, schiena",
+   "ru": "рост, спина",
+   "pl": "wzrost, plecy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "兄は背が高いです。",
+     "ruby": "兄[あに]は背[せ]が高[たか]いです。",
+     "fr": "Mon grand frère est grand.",
+     "en": "My older brother is tall.",
+     "es": "Mi hermano mayor es alto.",
+     "de": "Mein großer Bruder ist groß.",
+     "it": "Mio fratello maggiore è alto.",
+     "ru": "Мой старший брат высокий.",
+     "pl": "Mój starszy brat jest wysoki."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.yaseru",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "痩せる",
+   "ruby": "痩[や]せる",
+   "fr": "maigrir",
+   "en": "to lose weight",
+   "es": "adelgazar",
+   "de": "abnehmen",
+   "it": "dimagrire",
+   "ru": "худеть",
+   "pl": "chudnąć",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "三キロ痩せました。",
+     "ruby": "三[さん]キロ痩[や]せました。",
+     "fr": "J'ai perdu trois kilos.",
+     "en": "I lost three kilos.",
+     "es": "He perdido tres kilos.",
+     "de": "Ich habe drei Kilo abgenommen.",
+     "it": "Ho perso tre chili.",
+     "ru": "Я похудел(а) на три килограмма.",
+     "pl": "Schudłem(-am) trzy kilo."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.bijin",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "美人",
+   "ruby": "美人[びじん]",
+   "fr": "belle femme",
+   "en": "beautiful woman",
+   "es": "mujer hermosa",
+   "de": "schöne Frau",
+   "it": "bella donna",
+   "ru": "красавица",
+   "pl": "piękna kobieta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "姉は美人です。",
+     "ruby": "姉[あね]は美人[びじん]です。",
+     "fr": "Ma grande sœur est belle.",
+     "en": "My older sister is beautiful.",
+     "es": "Mi hermana mayor es hermosa.",
+     "de": "Meine große Schwester ist schön.",
+     "it": "Mia sorella maggiore è bella.",
+     "ru": "Моя старшая сестра красавица.",
+     "pl": "Moja starsza siostra jest piękna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.hansamu",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "ハンサム",
+   "fr": "beau (homme)",
+   "en": "handsome (man)",
+   "es": "guapo (hombre)",
+   "de": "gutaussehend (Mann)",
+   "it": "bello (uomo)",
+   "ru": "красивый (о мужчине)",
+   "pl": "przystojny (mężczyzna)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "あの俳優はハンサムです。",
+     "ruby": "あの俳優[はいゆう]はハンサムです。",
+     "fr": "Cet acteur est beau.",
+     "en": "That actor is handsome.",
+     "es": "Ese actor es guapo.",
+     "de": "Dieser Schauspieler sieht gut aus.",
+     "it": "Quell'attore è bello.",
+     "ru": "Этот актёр красив.",
+     "pl": "Ten aktor jest przystojny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.kakkoii",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "かっこいい",
+   "fr": "classe, beau",
+   "en": "cool, good-looking",
+   "es": "con estilo, guay",
+   "de": "cool, gutaussehend",
+   "it": "figo, di bell'aspetto",
+   "ru": "классный, красивый",
+   "pl": "stylowy, fajny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "あの人はかっこいいです。",
+     "ruby": "あの人[ひと]はかっこいいです。",
+     "fr": "Cette personne est classe.",
+     "en": "That person is cool.",
+     "es": "Esa persona tiene estilo.",
+     "de": "Diese Person ist cool.",
+     "it": "Quella persona è figa.",
+     "ru": "Этот человек классный.",
+     "pl": "Ta osoba jest fajna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.teinei",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "丁寧",
+   "ruby": "丁寧[ていねい]",
+   "fr": "poli, soigneux",
+   "en": "polite, careful",
+   "es": "educado, esmerado",
+   "de": "höflich, sorgfältig",
+   "it": "educato, accurato",
+   "ru": "вежливый, аккуратный",
+   "pl": "uprzejmy, staranny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "丁寧に話します。",
+     "ruby": "丁寧[ていねい]に話[はな]します。",
+     "fr": "Je parle poliment.",
+     "en": "I speak politely.",
+     "es": "Hablo con educación.",
+     "de": "Ich spreche höflich.",
+     "it": "Parlo con cortesia.",
+     "ru": "Я говорю вежливо.",
+     "pl": "Mówię uprzejmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.sewa",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "世話",
+   "ruby": "世話[せわ]",
+   "fr": "soin, aide (s'occuper de)",
+   "en": "care, help (looking after)",
+   "es": "cuidado, ayuda (ocuparse de)",
+   "de": "Fürsorge, Hilfe (sich kümmern um)",
+   "it": "cura, assistenza (occuparsi di)",
+   "ru": "забота, уход (заботиться)",
+   "pl": "opieka, pomoc (zajmowanie się kimś)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "弟の世話をします。",
+     "ruby": "弟[おとうと]の世話[せわ]をします。",
+     "fr": "Je m'occupe de mon petit frère.",
+     "en": "I look after my younger brother.",
+     "es": "Me ocupo de mi hermano pequeño.",
+     "de": "Ich kümmere mich um meinen kleinen Bruder.",
+     "it": "Mi occupo di mio fratello minore.",
+     "ru": "Я забочусь о младшем брате.",
+     "pl": "Opiekuję się młodszym bratem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.tanki",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "短気",
+   "ruby": "短気[たんき]",
+   "fr": "colérique, impatient",
+   "en": "short-tempered, impatient",
+   "es": "irascible, impaciente",
+   "de": "jähzornig, ungeduldig",
+   "it": "irascibile, impaziente",
+   "ru": "вспыльчивый, нетерпеливый",
+   "pl": "wybuchowy, niecierpliwy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "父は短気です。",
+     "ruby": "父[ちち]は短気[たんき]です。",
+     "fr": "Mon père est colérique.",
+     "en": "My father is short-tempered.",
+     "es": "Mi padre es irascible.",
+     "de": "Mein Vater ist jähzornig.",
+     "it": "Mio padre è irascibile.",
+     "ru": "Мой отец вспыльчивый.",
+     "pl": "Mój ojciec jest wybuchowy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.nonbiri",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "のんびり",
+   "fr": "tranquillement, sans se presser",
+   "en": "leisurely, without hurrying",
+   "es": "con calma, sin prisas",
+   "de": "gemütlich, ohne Eile",
+   "it": "con calma, senza fretta",
+   "ru": "неторопливо, не спеша",
+   "pl": "spokojnie, bez pośpiechu",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adverbe",
+   "examples": [
+    {
+     "text": "のんびりした人です。",
+     "ruby": "のんびりした人[ひと]です。",
+     "fr": "C'est une personne décontractée.",
+     "en": "He is a laid-back person.",
+     "es": "Es una persona relajada.",
+     "de": "Er ist ein entspannter Mensch.",
+     "it": "È una persona rilassata.",
+     "ru": "Это неторопливый человек.",
+     "pl": "To człowiek wyluzowany."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.toshiue",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "年上",
+   "ruby": "年上[としうえ]",
+   "fr": "plus âgé",
+   "en": "older",
+   "es": "mayor (en edad)",
+   "de": "älter",
+   "it": "più grande (di età)",
+   "ru": "старше (по возрасту)",
+   "pl": "starszy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女は私より年上です。",
+     "ruby": "彼女[かのじょ]は私[わたし]より年上[としうえ]です。",
+     "fr": "Elle est plus âgée que moi.",
+     "en": "She is older than me.",
+     "es": "Ella es mayor que yo.",
+     "de": "Sie ist älter als ich.",
+     "it": "Lei è più grande di me.",
+     "ru": "Она старше меня.",
+     "pl": "Ona jest starsza ode mnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.toshishita",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "年下",
+   "ruby": "年下[としした]",
+   "fr": "plus jeune",
+   "en": "younger",
+   "es": "menor (en edad)",
+   "de": "jünger",
+   "it": "più giovane",
+   "ru": "младше (по возрасту)",
+   "pl": "młodszy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は私より二つ年下です。",
+     "ruby": "彼[かれ]は私[わたし]より二[ふた]つ年下[としした]です。",
+     "fr": "Il a deux ans de moins que moi.",
+     "en": "He is two years younger than me.",
+     "es": "Es dos años menor que yo.",
+     "de": "Er ist zwei Jahre jünger als ich.",
+     "it": "Ha due anni meno di me.",
+     "ru": "Он младше меня на два года.",
+     "pl": "On jest młodszy ode mnie o dwa lata."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.jishin",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "自信",
+   "ruby": "自信[じしん]",
+   "fr": "confiance en soi",
+   "en": "self-confidence",
+   "es": "confianza en uno mismo",
+   "de": "Selbstvertrauen",
+   "it": "fiducia in sé stessi",
+   "ru": "уверенность в себе",
+   "pl": "pewność siebie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "自信がありません。",
+     "ruby": "自信[じしん]がありません。",
+     "fr": "Je n'ai pas confiance en moi.",
+     "en": "I have no self-confidence.",
+     "es": "No tengo confianza en mí mismo.",
+     "de": "Ich habe kein Selbstvertrauen.",
+     "it": "Non ho fiducia in me stesso.",
+     "ru": "У меня нет уверенности в себе.",
+     "pl": "Nie mam pewności siebie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.doryoku",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "努力",
+   "ruby": "努力[どりょく]",
+   "fr": "effort",
+   "en": "effort",
+   "es": "esfuerzo",
+   "de": "Anstrengung, Bemühung",
+   "it": "impegno, sforzo",
+   "ru": "усилие, старание",
+   "pl": "wysiłek",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼は努力する人です。",
+     "ruby": "彼[かれ]は努力[どりょく]する人[ひと]です。",
+     "fr": "C'est quelqu'un qui fait des efforts.",
+     "en": "He is someone who makes an effort.",
+     "es": "Es una persona que se esfuerza.",
+     "de": "Er ist ein Mensch, der sich anstrengt.",
+     "it": "È una persona che si impegna.",
+     "ru": "Он человек, который прилагает усилия.",
+     "pl": "To osoba, która się stara."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.ijiwaru",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "意地悪",
+   "ruby": "意地悪[いじわる]",
+   "fr": "méchant, taquin",
+   "en": "mean, spiteful",
+   "es": "malo, travieso",
+   "de": "gemein, boshaft",
+   "it": "cattivo, dispettoso",
+   "ru": "злой, вредный",
+   "pl": "złośliwy, dokuczliwy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "あの人は意地悪です。",
+     "ruby": "あの人[ひと]は意地悪[いじわる]です。",
+     "fr": "Cette personne est méchante.",
+     "en": "That person is mean.",
+     "es": "Esa persona es mala.",
+     "de": "Diese Person ist gemein.",
+     "it": "Quella persona è cattiva.",
+     "ru": "Этот человек вредный.",
+     "pl": "Ta osoba jest złośliwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.jibun",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "自分",
+   "ruby": "自分[じぶん]",
+   "fr": "soi-même, moi-même",
+   "en": "oneself, myself",
+   "es": "uno mismo, yo mismo",
+   "de": "selbst, ich selbst",
+   "it": "sé stesso, me stesso",
+   "ru": "сам, себя, я сам",
+   "pl": "sam, samemu, ja sam",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "pronom",
+   "examples": [
+    {
+     "text": "自分で作ります。",
+     "ruby": "自分[じぶん]で作[つく]ります。",
+     "fr": "Je le fais moi-même.",
+     "en": "I make it myself.",
+     "es": "Lo hago yo mismo.",
+     "de": "Ich mache es selbst.",
+     "it": "Lo faccio da solo.",
+     "ru": "Я делаю это сам(а).",
+     "pl": "Robię to sam(-a)."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.egao",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "笑顔",
+   "ruby": "笑顔[えがお]",
+   "fr": "sourire, visage souriant",
+   "en": "smile, smiling face",
+   "es": "sonrisa, cara sonriente",
+   "de": "Lächeln, lächelndes Gesicht",
+   "it": "sorriso, volto sorridente",
+   "ru": "улыбка, улыбающееся лицо",
+   "pl": "uśmiech, uśmiechnięta twarz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼女の笑顔はすてきです。",
+     "ruby": "彼女[かのじょ]の笑顔[えがお]はすてきです。",
+     "fr": "Son sourire est charmant.",
+     "en": "Her smile is lovely.",
+     "es": "Su sonrisa es encantadora.",
+     "de": "Ihr Lächeln ist bezaubernd.",
+     "it": "Il suo sorriso è incantevole.",
+     "ru": "У неё прекрасная улыбка.",
+     "pl": "Jej uśmiech jest uroczy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.mukuchi",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "無口",
+   "ruby": "無口[むくち]",
+   "fr": "taciturne",
+   "en": "quiet, of few words",
+   "es": "taciturno",
+   "de": "schweigsam",
+   "it": "taciturno",
+   "ru": "молчаливый",
+   "pl": "małomówny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "兄は無口です。",
+     "ruby": "兄[あに]は無口[むくち]です。",
+     "fr": "Mon grand frère est taciturne.",
+     "en": "My older brother is quiet.",
+     "es": "Mi hermano mayor es taciturno.",
+     "de": "Mein großer Bruder ist schweigsam.",
+     "it": "Mio fratello maggiore è taciturno.",
+     "ru": "Мой старший брат молчаливый.",
+     "pl": "Mój starszy brat jest małomówny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.oshaberi",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "おしゃべり",
+   "fr": "bavard, bavardage",
+   "en": "chatterbox, chatter",
+   "es": "hablador, charlatán",
+   "de": "gesprächig, Plauderei",
+   "it": "chiacchierone, chiacchiere",
+   "ru": "болтливый, болтовня",
+   "pl": "gadatliwy, gadulstwo",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "妹はおしゃべりです。",
+     "ruby": "妹[いもうと]はおしゃべりです。",
+     "fr": "Ma petite sœur est bavarde.",
+     "en": "My younger sister is a chatterbox.",
+     "es": "Mi hermana pequeña es habladora.",
+     "de": "Meine kleine Schwester ist gesprächig.",
+     "it": "Mia sorella minore è chiacchierona.",
+     "ru": "Моя младшая сестра болтливая.",
+     "pl": "Moja młodsza siostra jest gadatliwa."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.sunao",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "素直",
+   "ruby": "素直[すなお]",
+   "fr": "franc, docile",
+   "en": "frank, obedient",
+   "es": "sincero, dócil",
+   "de": "offen, folgsam",
+   "it": "sincero, docile",
+   "ru": "искренний, послушный",
+   "pl": "szczery, posłuszny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "素直な子供です。",
+     "ruby": "素直[すなお]な子供[こども]です。",
+     "fr": "C'est un enfant docile.",
+     "en": "He is an obedient child.",
+     "es": "Es un niño dócil.",
+     "de": "Er ist ein folgsames Kind.",
+     "it": "È un bambino docile.",
+     "ru": "Это послушный ребёнок.",
+     "pl": "To posłuszne dziecko."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.caractere-et-description-des-personnes.otoshihaoikutsudesuka",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "お年はおいくつですか",
+   "ruby": "お年[とし]はおいくつですか",
+   "fr": "Quel âge avez-vous ? (poli)",
+   "en": "How old are you? (polite)",
+   "es": "¿Cuántos años tiene? (cortés)",
+   "de": "Wie alt sind Sie? (höflich)",
+   "it": "Quanti anni ha? (cortese)",
+   "ru": "Сколько вам лет? (вежливо)",
+   "pl": "Ile Pan/Pani ma lat? (grzecznie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "失礼ですが、お年はおいくつですか。",
+     "ruby": "失礼[しつれい]ですが、お年[とし]はおいくつですか。",
+     "fr": "Excusez-moi, quel âge avez-vous ?",
+     "en": "Excuse me, how old are you?",
+     "es": "Disculpe, ¿cuántos años tiene usted?",
+     "de": "Entschuldigung, wie alt sind Sie?",
+     "it": "Mi scusi, quanti anni ha?",
+     "ru": "Извините, сколько вам лет?",
+     "pl": "Przepraszam, ile Pan/Pani ma lat?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.shitashii",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "親しい",
+   "ruby": "親[した]しい",
+   "fr": "proche, intime",
+   "en": "close, intimate",
+   "es": "cercano, íntimo",
+   "de": "vertraut, eng",
+   "it": "stretto, intimo",
+   "ru": "близкий, тесно знакомый",
+   "pl": "bliski, zażyły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "親しい友達が三人います。",
+     "ruby": "親[した]しい友達[ともだち]が三人[さんにん]います。",
+     "fr": "J'ai trois amis proches.",
+     "en": "I have three close friends.",
+     "es": "Tengo tres amigos cercanos.",
+     "de": "Ich habe drei enge Freunde.",
+     "it": "Ho tre amici intimi.",
+     "ru": "У меня трое близких друзей.",
+     "pl": "Mam trzech bliskich przyjaciół."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.erai",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "偉い",
+   "ruby": "偉[えら]い",
+   "fr": "admirable, important",
+   "en": "admirable, great",
+   "es": "admirable, importante",
+   "de": "bewundernswert, bedeutend",
+   "it": "ammirevole, importante",
+   "ru": "достойный уважения, важный",
+   "pl": "godny podziwu, ważny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "あの人は偉いです。",
+     "ruby": "あの人[ひと]は偉[えら]いです。",
+     "fr": "Cette personne est admirable.",
+     "en": "That person is admirable.",
+     "es": "Esa persona es admirable.",
+     "de": "Diese Person ist bewundernswert.",
+     "it": "Quella persona è ammirevole.",
+     "ru": "Этот человек достоин уважения.",
+     "pl": "Ta osoba jest godna podziwu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.rippa",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "立派",
+   "ruby": "立派[りっぱ]",
+   "fr": "admirable, magnifique",
+   "en": "admirable, splendid",
+   "es": "admirable, magnífico",
+   "de": "prächtig, großartig",
+   "it": "magnifico, eccellente",
+   "ru": "замечательный, великолепный",
+   "pl": "znakomity, wspaniały",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "立派な先生です。",
+     "ruby": "立派[りっぱ]な先生[せんせい]です。",
+     "fr": "C'est un excellent professeur.",
+     "en": "He is an excellent teacher.",
+     "es": "Es un profesor excelente.",
+     "de": "Er ist ein hervorragender Lehrer.",
+     "it": "È un ottimo insegnante.",
+     "ru": "Это замечательный учитель.",
+     "pl": "To znakomity nauczyciel."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.jouhin",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "上品",
+   "ruby": "上品[じょうひん]",
+   "fr": "élégant, distingué",
+   "en": "elegant, refined",
+   "es": "elegante, distinguido",
+   "de": "elegant, vornehm",
+   "it": "elegante, distinto",
+   "ru": "изящный, утончённый",
+   "pl": "elegancki, wytworny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "あの人は上品です。",
+     "ruby": "あの人[ひと]は上品[じょうひん]です。",
+     "fr": "Cette personne est distinguée.",
+     "en": "That person is refined.",
+     "es": "Esa persona es distinguida.",
+     "de": "Diese Person ist vornehm.",
+     "it": "Quella persona è distinta.",
+     "ru": "Этот человек утончённый.",
+     "pl": "Ta osoba jest wytworna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.kappatsu",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "活発",
+   "ruby": "活発[かっぱつ]",
+   "fr": "actif, vif",
+   "en": "active, lively",
+   "es": "activo, vivaz",
+   "de": "lebhaft, aktiv",
+   "it": "attivo, vivace",
+   "ru": "активный, живой",
+   "pl": "aktywny, żywy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "妹は活発な子供です。",
+     "ruby": "妹[いもうと]は活発[かっぱつ]な子供[こども]です。",
+     "fr": "Ma petite sœur est une enfant vive.",
+     "en": "My younger sister is a lively child.",
+     "es": "Mi hermana pequeña es una niña vivaz.",
+     "de": "Meine kleine Schwester ist ein lebhaftes Kind.",
+     "it": "Mia sorella minore è una bambina vivace.",
+     "ru": "Моя младшая сестра — живой ребёнок.",
+     "pl": "Moja młodsza siostra jest żywym dzieckiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.sekkyokuteki",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "積極的",
+   "ruby": "積極的[せっきょくてき]",
+   "fr": "actif, proactif",
+   "en": "active, proactive",
+   "es": "activo, proactivo",
+   "de": "aktiv, proaktiv",
+   "it": "attivo, intraprendente",
+   "ru": "активный, инициативный",
+   "pl": "aktywny, proaktywny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "兄は積極的な人です。",
+     "ruby": "兄[あに]は積極的[せっきょくてき]な人[ひと]です。",
+     "fr": "Mon grand frère est quelqu'un de proactif.",
+     "en": "My older brother is a proactive person.",
+     "es": "Mi hermano mayor es una persona proactiva.",
+     "de": "Mein großer Bruder ist ein proaktiver Mensch.",
+     "it": "Mio fratello maggiore è una persona intraprendente.",
+     "ru": "Мой старший брат — инициативный человек.",
+     "pl": "Mój starszy brat jest osobą proaktywną."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.yuushuu",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "優秀",
+   "ruby": "優秀[ゆうしゅう]",
+   "fr": "excellent, brillant",
+   "en": "excellent, brilliant",
+   "es": "excelente, brillante",
+   "de": "ausgezeichnet, hervorragend",
+   "it": "eccellente, brillante",
+   "ru": "отличный, блестящий",
+   "pl": "doskonały, znakomity",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "彼女は優秀な学生です。",
+     "ruby": "彼女[かのじょ]は優秀[ゆうしゅう]な学生[がくせい]です。",
+     "fr": "C'est une excellente étudiante.",
+     "en": "She is an excellent student.",
+     "es": "Es una estudiante excelente.",
+     "de": "Sie ist eine hervorragende Studentin.",
+     "it": "È un'ottima studentessa.",
+     "ru": "Она отличная студентка.",
+     "pl": "To znakomita studentka."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.kiyou",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "器用",
+   "ruby": "器用[きよう]",
+   "fr": "habile (de ses mains)",
+   "en": "skillful (with one's hands)",
+   "es": "hábil (con las manos)",
+   "de": "geschickt (mit den Händen)",
+   "it": "abile (con le mani)",
+   "ru": "ловкий (руками)",
+   "pl": "zręczny (w rękach)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "姉は器用です。",
+     "ruby": "姉[あね]は器用[きよう]です。",
+     "fr": "Ma grande sœur est habile de ses mains.",
+     "en": "My older sister is good with her hands.",
+     "es": "Mi hermana mayor es hábil con las manos.",
+     "de": "Meine große Schwester ist geschickt.",
+     "it": "Mia sorella maggiore è abile con le mani.",
+     "ru": "Моя старшая сестра ловкая на руку.",
+     "pl": "Moja starsza siostra jest zręczna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.bukiyou",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "不器用",
+   "ruby": "不器用[ぶきよう]",
+   "fr": "maladroit",
+   "en": "clumsy",
+   "es": "torpe",
+   "de": "ungeschickt",
+   "it": "maldestro",
+   "ru": "неловкий, неумелый",
+   "pl": "niezdarny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "私は不器用です。",
+     "ruby": "私[わたし]は不器用[ぶきよう]です。",
+     "fr": "Je suis maladroit.",
+     "en": "I am clumsy.",
+     "es": "Soy torpe.",
+     "de": "Ich bin ungeschickt.",
+     "it": "Sono maldestro.",
+     "ru": "Я неловкий (неловкая).",
+     "pl": "Jestem niezdarny(-a)."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.kichoumen",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "几帳面",
+   "ruby": "几帳面[きちょうめん]",
+   "fr": "méticuleux, soigneux",
+   "en": "meticulous, careful",
+   "es": "meticuloso, cuidadoso",
+   "de": "gewissenhaft, ordentlich",
+   "it": "meticoloso, preciso",
+   "ru": "аккуратный, педантичный",
+   "pl": "skrupulatny, staranny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "父は几帳面です。",
+     "ruby": "父[ちち]は几帳面[きちょうめん]です。",
+     "fr": "Mon père est méticuleux.",
+     "en": "My father is meticulous.",
+     "es": "Mi padre es meticuloso.",
+     "de": "Mein Vater ist gewissenhaft.",
+     "it": "Mio padre è meticoloso.",
+     "ru": "Мой отец педантичный.",
+     "pl": "Mój ojciec jest skrupulatny."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.uchiki",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "内気",
+   "ruby": "内気[うちき]",
+   "fr": "timide",
+   "en": "shy",
+   "es": "tímido",
+   "de": "schüchtern",
+   "it": "timido",
+   "ru": "робкий, застенчивый",
+   "pl": "nieśmiały",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "弟は内気です。",
+     "ruby": "弟[おとうと]は内気[うちき]です。",
+     "fr": "Mon petit frère est timide.",
+     "en": "My younger brother is shy.",
+     "es": "Mi hermano pequeño es tímido.",
+     "de": "Mein kleiner Bruder ist schüchtern.",
+     "it": "Mio fratello minore è timido.",
+     "ru": "Мой младший брат застенчивый.",
+     "pl": "Mój młodszy brat jest nieśmiały."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.hitogara",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "人柄",
+   "ruby": "人柄[ひとがら]",
+   "fr": "personnalité, nature d'une personne",
+   "en": "personality, a person's nature",
+   "es": "personalidad, forma de ser",
+   "de": "Wesen, Persönlichkeit eines Menschen",
+   "it": "personalità, indole di una persona",
+   "ru": "характер, личность человека",
+   "pl": "charakter, osobowość (człowieka)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "人柄がいい人です。",
+     "ruby": "人柄[ひとがら]がいい人[ひと]です。",
+     "fr": "C'est une personne agréable de caractère.",
+     "en": "He is a person with a pleasant character.",
+     "es": "Es una persona de carácter agradable.",
+     "de": "Er ist ein Mensch mit angenehmem Wesen.",
+     "it": "È una persona di carattere piacevole.",
+     "ru": "Это человек с приятным характером.",
+     "pl": "To osoba o miłym usposobieniu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.reigi",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "礼儀",
+   "ruby": "礼儀[れいぎ]",
+   "fr": "politesse, bonnes manières",
+   "en": "politeness, good manners",
+   "es": "cortesía, buenos modales",
+   "de": "Höflichkeit, gute Manieren",
+   "it": "educazione, buone maniere",
+   "ru": "вежливость, хорошие манеры",
+   "pl": "uprzejmość, dobre maniery",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "礼儀正しい人です。",
+     "ruby": "礼儀[れいぎ]正[ただ]しい人[ひと]です。",
+     "fr": "C'est une personne très polie.",
+     "en": "He is a very polite person.",
+     "es": "Es una persona muy educada.",
+     "de": "Er ist ein sehr höflicher Mensch.",
+     "it": "È una persona molto educata.",
+     "ru": "Это очень вежливый человек.",
+     "pl": "To bardzo dobrze wychowana osoba."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.caractere-et-description-des-personnes.medatsu",
+   "level": "A2",
+   "tags": [
+    "theme:caractere-et-description-des-personnes"
+   ],
+   "text": "目立つ",
+   "ruby": "目立[めだ]つ",
+   "fr": "se faire remarquer, ressortir",
+   "en": "to stand out",
+   "es": "destacar, llamar la atención",
+   "de": "auffallen, hervorstechen",
+   "it": "farsi notare, risaltare",
+   "ru": "бросаться в глаза, выделяться",
+   "pl": "rzucać się w oczy, wyróżniać się",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "赤い服は目立ちます。",
+     "ruby": "赤[あか]い服[ふく]は目立[めだ]ちます。",
+     "fr": "Les vêtements rouges se remarquent.",
+     "en": "Red clothes stand out.",
+     "es": "La ropa roja llama la atención.",
+     "de": "Rote Kleidung fällt auf.",
+     "it": "I vestiti rossi si fanno notare.",
+     "ru": "Красная одежда бросается в глаза.",
+     "pl": "Czerwone ubrania rzucają się w oczy."
+    }
+   ]
+  }
+ ]
 }

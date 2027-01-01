@@ -1,779 +1,1199 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.politesse-et-keigo",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Politesse et keigo",
-      "en": "Politeness and keigo"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:politesse-et-keigo"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 35 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.politesse-et-keigo",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Politesse et keigo",
+   "en": "Politeness and keigo"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.uketamawaru",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "承る",
-      "ruby": "承[うけたまわ]る",
-      "fr": "recevoir (une commande), prendre note (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ご予約はお電話で承ります。",
-          "ruby": "ご予約[よやく]はお電話[でんわ]で承[うけたまわ]ります。",
-          "fr": "Nous prenons les réservations par téléphone."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.omenikakaru",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お目にかかる",
-      "ruby": "お目[め]にかかる",
-      "fr": "rencontrer (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "社長にお目にかかれて、大変光栄です。",
-          "ruby": "社長[しゃちょう]にお目[め]にかかれて、大変[たいへん]光栄[こうえい]です。",
-          "fr": "C'est un grand honneur de vous rencontrer, monsieur le président."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.haishakusuru",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "拝借する",
-      "ruby": "拝借[はいしゃく]する",
-      "fr": "emprunter (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "こちらのペンを拝借してもよろしいですか。",
-          "ruby": "こちらのペンを拝借[はいしゃく]してもよろしいですか。",
-          "fr": "Puis-je vous emprunter ce stylo ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.choudaisuru",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "頂戴する",
-      "ruby": "頂戴[ちょうだい]する",
-      "fr": "recevoir (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "結構な物を頂戴しまして、ありがとうございます。",
-          "ruby": "結構[けっこう]な物[もの]を頂戴[ちょうだい]しまして、ありがとうございます。",
-          "fr": "Je vous remercie pour ce beau cadeau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.okoshininaru",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お越しになる",
-      "ruby": "お越[こ]しになる",
-      "fr": "venir (honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "ぜひまたお越しになってください。",
-          "ruby": "ぜひまたお越[こ]しになってください。",
-          "fr": "Revenez nous voir, je vous en prie."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.omeshininaru",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お召しになる",
-      "ruby": "お召[め]しになる",
-      "fr": "porter, mettre (vêtement, honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "奥様は素敵な着物をお召しになっていました。",
-          "ruby": "奥様[おくさま]は素敵[すてき]な着物[きもの]をお召[め]しになっていました。",
-          "fr": "Madame portait un magnifique kimono."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.gozonji",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "ご存じ",
-      "ruby": "ご存[ぞん]じ",
-      "fr": "qui sait, au courant (honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この近くにいい店をご存じですか。",
-          "ruby": "この近[ちか]くにいい店[みせ]をご存[ぞん]じですか。",
-          "fr": "Connaissez-vous un bon restaurant près d'ici ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.onsha",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "御社",
-      "ruby": "御社[おんしゃ]",
-      "fr": "votre entreprise (oral, poli)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "御社で働きたい理由をお話しします。",
-          "ruby": "御社[おんしゃ]で働[はたら]きたい理由[りゆう]をお話[はな]しします。",
-          "fr": "Je vais vous expliquer pourquoi je souhaite travailler dans votre entreprise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.keigo",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "敬語",
-      "ruby": "敬語[けいご]",
-      "fr": "langage honorifique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "敬語の使い方は、日本人にも難しいです。",
-          "ruby": "敬語[けいご]の使[つか]い方[かた]は、日本人[にほんじん]にも難[むずか]しいです。",
-          "fr": "Le langage honorifique est difficile même pour les Japonais."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.sonkeigo",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "尊敬語",
-      "ruby": "尊敬語[そんけいご]",
-      "fr": "langage de respect (pour l'interlocuteur)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "「おっしゃる」は「言う」の尊敬語です。",
-          "ruby": "「おっしゃる」は「言[い]う」の尊敬語[そんけいご]です。",
-          "fr": "« Ossharu » est la forme de respect de « dire »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.kenjougo",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "謙譲語",
-      "ruby": "謙譲語[けんじょうご]",
-      "fr": "langage d'humilité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "自分の行動には謙譲語を使います。",
-          "ruby": "自分[じぶん]の行動[こうどう]には謙譲語[けんじょうご]を使[つか]います。",
-          "fr": "On emploie le langage d'humilité pour ses propres actions."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.owabi",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お詫び",
-      "ruby": "お詫[わ]び",
-      "fr": "excuses (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "ご迷惑をおかけしたことを、心からお詫び申し上げます。",
-          "ruby": "ご迷惑[めいわく]をおかけしたことを、心[こころ]からお詫[わ]び申[もう]し上[あ]げます。",
-          "fr": "Nous vous présentons nos sincères excuses pour la gêne occasionnée."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.ojigi",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お辞儀",
-      "ruby": "お辞儀[じぎ]",
-      "fr": "courbette, salut en s'inclinant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本人は挨拶のとき、お辞儀をします。",
-          "ruby": "日本人[にほんじん]は挨拶[あいさつ]のとき、お辞儀[じぎ]をします。",
-          "fr": "Les Japonais s'inclinent pour se saluer."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.meue",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "目上",
-      "ruby": "目上[めうえ]",
-      "fr": "supérieur, personne plus âgée ou haut placée",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "目上の人には丁寧に話しましょう。",
-          "ruby": "目上[めうえ]の人[ひと]には丁寧[ていねい]に話[はな]しましょう。",
-          "fr": "Parlons poliment à nos supérieurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.haikei",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "拝啓",
-      "ruby": "拝啓[はいけい]",
-      "fr": "formule d'ouverture d'une lettre (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "日本語の改まった手紙は「拝啓」で始まります。",
-          "ruby": "日本語[にほんご]の改[あらた]まった手紙[てがみ]は「拝啓[はいけい]」で始[はじ]まります。",
-          "fr": "En japonais, une lettre formelle commence par « haikei »."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.keigu",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "敬具",
-      "ruby": "敬具[けいぐ]",
-      "fr": "formule de clôture d'une lettre (formel)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "手紙の最後に「敬具」と書きます。",
-          "ruby": "手紙[てがみ]の最後[さいご]に「敬具[けいぐ]」と書[か]きます。",
-          "fr": "À la fin de la lettre, on écrit « keigu »."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.osoreirimasu",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "恐れ入ります",
-      "ruby": "恐[おそ]れ入[い]ります",
-      "fr": "je vous remercie, excusez-moi (très poli)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お待ちいただき、恐れ入ります。",
-          "ruby": "お待[ま]ちいただき、恐[おそ]れ入[い]ります。",
-          "fr": "Je vous remercie de votre patience."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.gobusatashiteorimasu",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "ご無沙汰しております",
-      "ruby": "ご無沙汰[ぶさた]しております",
-      "fr": "cela fait longtemps que je ne vous ai pas donné de nouvelles",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "先生、ご無沙汰しております。お元気でしたか。",
-          "ruby": "先生[せんせい]、ご無沙汰[ぶさた]しております。お元気[げんき]でしたか。",
-          "fr": "Professeur, cela fait bien longtemps. Comment allez-vous ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.osewaninatteorimasu",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お世話になっております",
-      "ruby": "お世話[せわ]になっております",
-      "fr": "formule de salutation professionnelle",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "いつもお世話になっております。山田商事の佐藤です。",
-          "ruby": "いつもお世話[せわ]になっております。山田[やまだ]商事[しょうじ]の佐藤[さとう]です。",
-          "fr": "Bonjour, ici Satō, de la société Yamada Shōji."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.oisogashiitokoro",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お忙しいところ",
-      "ruby": "お忙[いそが]しいところ",
-      "fr": "alors que vous êtes occupé (formule)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "お忙しいところ、来てくださってありがとうございます。",
-          "ruby": "お忙[いそが]しいところ、来[き]てくださってありがとうございます。",
-          "fr": "Merci d'être venu malgré votre emploi du temps chargé."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.goenryokudasai",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "ご遠慮ください",
-      "ruby": "ご遠慮[えんりょ]ください",
-      "fr": "veuillez vous abstenir de",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "館内での撮影はご遠慮ください。",
-          "ruby": "館内[かんない]での撮影[さつえい]はご遠慮[えんりょ]ください。",
-          "fr": "Merci de ne pas prendre de photos dans le bâtiment."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.okizukainaku",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お気遣いなく",
-      "ruby": "お気遣[きづか]いなく",
-      "fr": "ne vous donnez pas cette peine",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "すぐに失礼しますので、どうぞお気遣いなく。",
-          "ruby": "すぐに失礼[しつれい]しますので、どうぞお気遣[きづか]いなく。",
-          "fr": "Je ne reste pas longtemps, ne vous dérangez surtout pas pour moi."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.okotobaniamaete",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お言葉に甘えて",
-      "ruby": "お言葉[ことば]に甘[あま]えて",
-      "fr": "puisque vous me le proposez si gentiment",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "では、お言葉に甘えて、いただきます。",
-          "ruby": "では、お言葉[ことば]に甘[あま]えて、いただきます。",
-          "fr": "Eh bien, puisque vous insistez, j'accepte volontiers."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.sashitsukaenakereba",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "差し支えなければ",
-      "ruby": "差[さ]し支[つか]えなければ",
-      "fr": "si cela ne vous dérange pas",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "差し支えなければ、お名前を教えていただけますか。",
-          "ruby": "差[さ]し支[つか]えなければ、お名前[なまえ]を教[おし]えていただけますか。",
-          "fr": "Si cela ne vous dérange pas, puis-je connaître votre nom ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.okakekudasai",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "おかけください",
-      "fr": "asseyez-vous, je vous prie",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "どうぞ、こちらの椅子におかけください。",
-          "ruby": "どうぞ、こちらの椅子[いす]におかけください。",
-          "fr": "Je vous en prie, prenez place sur cette chaise."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.yoroshikuotsutaekudasai",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "よろしくお伝えください",
-      "ruby": "よろしくお伝[つた]えください",
-      "fr": "transmettez mes salutations",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "ご家族の皆様によろしくお伝えください。",
-          "ruby": "ご家族[かぞく]の皆様[みなさま]によろしくお伝[つた]えください。",
-          "fr": "Transmettez mes salutations à toute votre famille."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.omachishiteorimasu",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お待ちしております",
-      "ruby": "お待[ま]ちしております",
-      "fr": "nous vous attendons (humble)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "明日、三時に受付でお待ちしております。",
-          "ruby": "明日[あした]、三時[さんじ]に受付[うけつけ]でお待[ま]ちしております。",
-          "fr": "Je vous attendrai demain à trois heures à la réception."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.gotsugouhaikagadeshouka",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "ご都合はいかがでしょうか",
-      "ruby": "ご都合[つごう]はいかがでしょうか",
-      "fr": "cela vous conviendrait-il ? (rendez-vous)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "来週の水曜日、ご都合はいかがでしょうか。",
-          "ruby": "来週[らいしゅう]の水曜日[すいようび]、ご都合[つごう]はいかがでしょうか。",
-          "fr": "Mercredi prochain vous conviendrait-il ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.tsumaranaimonodesuga",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "つまらないものですが",
-      "fr": "ce n'est pas grand-chose (en offrant)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "つまらないものですが、どうぞ召し上がってください。",
-          "ruby": "つまらないものですが、どうぞ召[め]し上[あ]がってください。",
-          "fr": "Ce n'est pas grand-chose, mais régalez-vous."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.sekiohazushiteorimasu",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "席を外しております",
-      "ruby": "席[せき]を外[はず]しております",
-      "fr": "il/elle n'est pas à son poste (téléphone)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "申し訳ございませんが、田中はただいま席を外しております。",
-          "ruby": "申[もう]し訳[わけ]ございませんが、田中[たなか]はただいま席[せき]を外[はず]しております。",
-          "fr": "Je suis désolé, M. Tanaka n'est pas à son poste pour le moment."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.gokentoukudasai",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "ご検討ください",
-      "ruby": "ご検討[けんとう]ください",
-      "fr": "veuillez y réfléchir, merci d'étudier la proposition",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "新しいプランを、ぜひご検討ください。",
-          "ruby": "新[あたら]しいプランを、ぜひご検討[けんとう]ください。",
-          "fr": "Nous vous invitons à étudier notre nouvelle formule."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.kyoushukudesuga",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "恐縮ですが",
-      "ruby": "恐縮[きょうしゅく]ですが",
-      "fr": "je suis confus de vous demander cela, mais",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "恐縮ですが、こちらにサインをお願いいたします。",
-          "ruby": "恐縮[きょうしゅく]ですが、こちらにサインをお願[ねが]いいたします。",
-          "fr": "Excusez-moi, mais pourriez-vous signer ici ?"
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.politesse-et-keigo.oideninaru",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "おいでになる",
-      "fr": "venir, aller, être là (honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "社長は何時ごろおいでになりますか。",
-          "ruby": "社長[しゃちょう]は何時[なんじ]ごろおいでになりますか。",
-          "fr": "Vers quelle heure monsieur le président viendra-t-il ?"
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.okinimesu",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "お気に召す",
-      "ruby": "お気[き]に召[め]す",
-      "fr": "plaire (honorifique)",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "プレゼントがお気に召すといいのですが。",
-          "ruby": "プレゼントがお気[き]に召[め]すといいのですが。",
-          "fr": "J'espère que le cadeau vous plaira."
-        }
-      ]
-    },
-    {
-      "type": "phrase",
-      "id": "exp.ja.politesse-et-keigo.gofumeinatengagozaimashitara",
-      "level": "B2",
-      "tags": [
-        "theme:politesse-et-keigo"
-      ],
-      "text": "ご不明な点がございましたら",
-      "ruby": "ご不明[ふめい]な点[てん]がございましたら",
-      "fr": "si vous avez la moindre question",
-      "review": {
-        "status": "ok"
-      },
-      "examples": [
-        {
-          "text": "ご不明な点がございましたら、いつでもお問い合わせください。",
-          "ruby": "ご不明[ふめい]な点[てん]がございましたら、いつでもお問[と]い合[あ]わせください。",
-          "fr": "Si vous avez la moindre question, n'hésitez pas à nous contacter."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:politesse-et-keigo"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 35 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.uketamawaru",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "承る",
+   "ruby": "承[うけたまわ]る",
+   "fr": "recevoir (une commande), prendre note (humble)",
+   "en": "to receive (an order), to take note of (humble)",
+   "es": "recibir (un pedido), tomar nota (humilde)",
+   "de": "entgegennehmen (eine Bestellung), zur Kenntnis nehmen (bescheiden)",
+   "it": "ricevere (un ordine), prendere nota (umile)",
+   "ru": "принимать (заказ), выслушивать (скромная форма)",
+   "pl": "przyjmować (zamówienie), przyjmować do wiadomości (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ご予約はお電話で承ります。",
+     "ruby": "ご予約[よやく]はお電話[でんわ]で承[うけたまわ]ります。",
+     "fr": "Nous prenons les réservations par téléphone.",
+     "en": "We take reservations by telephone.",
+     "es": "Aceptamos reservas por teléfono.",
+     "de": "Reservierungen nehmen wir telefonisch entgegen.",
+     "it": "Le prenotazioni si ricevono per telefono.",
+     "ru": "Бронирование принимаем по телефону.",
+     "pl": "Rezerwacje przyjmujemy telefonicznie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.omenikakaru",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お目にかかる",
+   "ruby": "お目[め]にかかる",
+   "fr": "rencontrer (humble)",
+   "en": "to meet (humble)",
+   "es": "encontrarse con (humilde)",
+   "de": "treffen (bescheiden)",
+   "it": "incontrare (umile)",
+   "ru": "встретиться (скромная форма)",
+   "pl": "spotkać się (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "社長にお目にかかれて、大変光栄です。",
+     "ruby": "社長[しゃちょう]にお目[め]にかかれて、大変[たいへん]光栄[こうえい]です。",
+     "fr": "C'est un grand honneur de vous rencontrer, monsieur le président.",
+     "en": "It is a great honor to meet you, Mr. President.",
+     "es": "Es un gran honor conocerle, señor presidente.",
+     "de": "Es ist mir eine große Ehre, Sie kennenzulernen, Herr Direktor.",
+     "it": "È un grande onore incontrarLa, signor presidente.",
+     "ru": "Для меня большая честь встретиться с вами, господин президент.",
+     "pl": "To dla mnie wielki zaszczyt spotkać się z panem prezesem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.haishakusuru",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "拝借する",
+   "ruby": "拝借[はいしゃく]する",
+   "fr": "emprunter (humble)",
+   "en": "to borrow (humble)",
+   "es": "tomar prestado (humilde)",
+   "de": "ausleihen (bescheiden)",
+   "it": "prendere in prestito (umile)",
+   "ru": "одолжить, взять на время (скромная форма)",
+   "pl": "pożyczyć (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "こちらのペンを拝借してもよろしいですか。",
+     "ruby": "こちらのペンを拝借[はいしゃく]してもよろしいですか。",
+     "fr": "Puis-je vous emprunter ce stylo ?",
+     "en": "May I borrow this pen?",
+     "es": "¿Puedo tomar prestado este bolígrafo?",
+     "de": "Darf ich mir diesen Stift ausleihen?",
+     "it": "Posso prendere in prestito questa penna?",
+     "ru": "Можно позаимствовать у вас эту ручку?",
+     "pl": "Czy mogę pożyczyć od pana to pióro?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.choudaisuru",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "頂戴する",
+   "ruby": "頂戴[ちょうだい]する",
+   "fr": "recevoir (humble)",
+   "en": "to receive (humble)",
+   "es": "recibir (humilde)",
+   "de": "erhalten (bescheiden)",
+   "it": "ricevere (umile)",
+   "ru": "получать (скромная форма)",
+   "pl": "otrzymać (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "結構な物を頂戴しまして、ありがとうございます。",
+     "ruby": "結構[けっこう]な物[もの]を頂戴[ちょうだい]しまして、ありがとうございます。",
+     "fr": "Je vous remercie pour ce beau cadeau.",
+     "en": "Thank you for the lovely gift.",
+     "es": "Le agradezco este hermoso regalo.",
+     "de": "Ich danke Ihnen für das schöne Geschenk.",
+     "it": "La ringrazio per il bellissimo regalo.",
+     "ru": "Благодарю вас за прекрасный подарок.",
+     "pl": "Dziękuję za tak wspaniały prezent."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.okoshininaru",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お越しになる",
+   "ruby": "お越[こ]しになる",
+   "fr": "venir (honorifique)",
+   "en": "to come (honorific)",
+   "es": "venir (honorífico)",
+   "de": "kommen (ehrerbietig)",
+   "it": "venire (onorifico)",
+   "ru": "приходить (почтительная форма)",
+   "pl": "przybyć (honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "ぜひまたお越しになってください。",
+     "ruby": "ぜひまたお越[こ]しになってください。",
+     "fr": "Revenez nous voir, je vous en prie.",
+     "en": "Please do come again.",
+     "es": "Le ruego que vuelva a visitarnos.",
+     "de": "Besuchen Sie uns bitte bald wieder.",
+     "it": "Torni a trovarci, La prego.",
+     "ru": "Пожалуйста, приходите к нам ещё.",
+     "pl": "Proszę koniecznie znów nas odwiedzić."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.omeshininaru",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お召しになる",
+   "ruby": "お召[め]しになる",
+   "fr": "porter, mettre (vêtement, honorifique)",
+   "en": "to wear, to put on (clothing, honorific)",
+   "es": "llevar, vestir (ropa, honorífico)",
+   "de": "tragen, anziehen (Kleidung, ehrerbietig)",
+   "it": "indossare (vestito, onorifico)",
+   "ru": "носить, надевать (одежду, почтительная форма)",
+   "pl": "nosić, mieć na sobie (ubranie, honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "奥様は素敵な着物をお召しになっていました。",
+     "ruby": "奥様[おくさま]は素敵[すてき]な着物[きもの]をお召[め]しになっていました。",
+     "fr": "Madame portait un magnifique kimono.",
+     "en": "The lady was wearing a gorgeous kimono.",
+     "es": "La señora llevaba un magnífico kimono.",
+     "de": "Die gnädige Frau trug einen prächtigen Kimono.",
+     "it": "La signora indossava un magnifico kimono.",
+     "ru": "Госпожа была в великолепном кимоно.",
+     "pl": "Pani miała na sobie piękne kimono."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.gozonji",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "ご存じ",
+   "ruby": "ご存[ぞん]じ",
+   "fr": "qui sait, au courant (honorifique)",
+   "en": "to know, to be aware (honorific)",
+   "es": "que sabe, al corriente (honorífico)",
+   "de": "wissen, kennen (ehrerbietig)",
+   "it": "sapere, essere al corrente (onorifico)",
+   "ru": "знающий, осведомлённый (почтительная форма)",
+   "pl": "wiedzieć, znać (honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この近くにいい店をご存じですか。",
+     "ruby": "この近[ちか]くにいい店[みせ]をご存[ぞん]じですか。",
+     "fr": "Connaissez-vous un bon restaurant près d'ici ?",
+     "en": "Do you know a good restaurant near here?",
+     "es": "¿Conoce algún buen restaurante por aquí cerca?",
+     "de": "Kennen Sie ein gutes Restaurant in der Nähe?",
+     "it": "Conosce un buon ristorante qui vicino?",
+     "ru": "Вы не знаете хорошего ресторана поблизости?",
+     "pl": "Czy zna pan jakąś dobrą restaurację w pobliżu?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.onsha",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "御社",
+   "ruby": "御社[おんしゃ]",
+   "fr": "votre entreprise (oral, poli)",
+   "en": "your company (spoken, polite)",
+   "es": "su empresa (oral, cortés)",
+   "de": "Ihr Unternehmen (mündlich, höflich)",
+   "it": "la vostra azienda (parlato, cortese)",
+   "ru": "ваша компания (устное, вежливое)",
+   "pl": "państwa firma (w mowie, grzecznie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "御社で働きたい理由をお話しします。",
+     "ruby": "御社[おんしゃ]で働[はたら]きたい理由[りゆう]をお話[はな]しします。",
+     "fr": "Je vais vous expliquer pourquoi je souhaite travailler dans votre entreprise.",
+     "en": "I will explain why I want to work at your company.",
+     "es": "Le explicaré por qué deseo trabajar en su empresa.",
+     "de": "Ich werde Ihnen erläutern, warum ich in Ihrem Unternehmen arbeiten möchte.",
+     "it": "Le spiego perché desidero lavorare nella Vostra azienda.",
+     "ru": "Я расскажу, почему хочу работать в вашей компании.",
+     "pl": "Wyjaśnię, dlaczego chciałbym pracować w państwa firmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.keigo",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "敬語",
+   "ruby": "敬語[けいご]",
+   "fr": "langage honorifique",
+   "en": "honorific language",
+   "es": "lenguaje honorífico",
+   "de": "Höflichkeitssprache, Honorativ",
+   "it": "linguaggio onorifico",
+   "ru": "почтительная речь, кэйго",
+   "pl": "język honoryfikatywny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "敬語の使い方は、日本人にも難しいです。",
+     "ruby": "敬語[けいご]の使[つか]い方[かた]は、日本人[にほんじん]にも難[むずか]しいです。",
+     "fr": "Le langage honorifique est difficile même pour les Japonais.",
+     "en": "Honorific language is difficult even for Japanese people.",
+     "es": "El lenguaje honorífico es difícil incluso para los japoneses.",
+     "de": "Den richtigen Gebrauch der Höflichkeitssprache finden selbst Japaner schwierig.",
+     "it": "Il linguaggio onorifico è difficile anche per i giapponesi.",
+     "ru": "Почтительная речь трудна даже для японцев.",
+     "pl": "Używanie języka honoryfikatywnego jest trudne nawet dla Japończyków."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.sonkeigo",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "尊敬語",
+   "ruby": "尊敬語[そんけいご]",
+   "fr": "langage de respect (pour l'interlocuteur)",
+   "en": "respectful language (for the person addressed)",
+   "es": "lenguaje de respeto (para el interlocutor)",
+   "de": "Respektsprache (für das Gegenüber)",
+   "it": "linguaggio di rispetto (per l'interlocutore)",
+   "ru": "почтительная форма (по отношению к собеседнику)",
+   "pl": "język szacunku (wobec rozmówcy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "「おっしゃる」は「言う」の尊敬語です。",
+     "ruby": "「おっしゃる」は「言[い]う」の尊敬語[そんけいご]です。",
+     "fr": "« Ossharu » est la forme de respect de « dire ».",
+     "en": "“Ossharu” is the respectful form of “to say.”",
+     "es": "«Ossharu» es la forma de respeto de «decir».",
+     "de": "„Ossharu“ ist die Respektform von „sagen“.",
+     "it": "«Ossharu» è la forma di rispetto di «dire».",
+     "ru": "«Оссяру» — почтительная форма глагола «говорить».",
+     "pl": "„Ossharu” to forma szacunku od „mówić”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.kenjougo",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "謙譲語",
+   "ruby": "謙譲語[けんじょうご]",
+   "fr": "langage d'humilité",
+   "en": "humble language",
+   "es": "lenguaje de humildad",
+   "de": "Bescheidenheitssprache",
+   "it": "linguaggio di umiltà",
+   "ru": "скромная форма",
+   "pl": "język pokory",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "自分の行動には謙譲語を使います。",
+     "ruby": "自分[じぶん]の行動[こうどう]には謙譲語[けんじょうご]を使[つか]います。",
+     "fr": "On emploie le langage d'humilité pour ses propres actions.",
+     "en": "Humble language is used for one's own actions.",
+     "es": "Se emplea el lenguaje de humildad para las propias acciones.",
+     "de": "Für die eigenen Handlungen verwendet man die Bescheidenheitssprache.",
+     "it": "Per le proprie azioni si usa il linguaggio di umiltà.",
+     "ru": "Для собственных действий используют скромную форму.",
+     "pl": "Mówiąc o własnych działaniach, używa się języka pokory."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.owabi",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お詫び",
+   "ruby": "お詫[わ]び",
+   "fr": "excuses (formel)",
+   "en": "apology (formal)",
+   "es": "disculpas (formal)",
+   "de": "Entschuldigung (formell)",
+   "it": "scuse (formale)",
+   "ru": "извинения (формальное)",
+   "pl": "przeprosiny (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "ご迷惑をおかけしたことを、心からお詫び申し上げます。",
+     "ruby": "ご迷惑[めいわく]をおかけしたことを、心[こころ]からお詫[わ]び申[もう]し上[あ]げます。",
+     "fr": "Nous vous présentons nos sincères excuses pour la gêne occasionnée.",
+     "en": "We sincerely apologize for the inconvenience.",
+     "es": "Le presentamos nuestras más sinceras disculpas por las molestias ocasionadas.",
+     "de": "Wir bitten Sie von Herzen um Entschuldigung für die entstandenen Unannehmlichkeiten.",
+     "it": "Le porgiamo le nostre più sincere scuse per il disturbo arrecato.",
+     "ru": "Приносим искренние извинения за причинённые неудобства.",
+     "pl": "Składamy szczere przeprosiny za sprawione niedogodności."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.ojigi",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お辞儀",
+   "ruby": "お辞儀[じぎ]",
+   "fr": "courbette, salut en s'inclinant",
+   "en": "bow",
+   "es": "reverencia, saludo inclinándose",
+   "de": "Verbeugung",
+   "it": "inchino, saluto con un inchino",
+   "ru": "поклон",
+   "pl": "ukłon, powitanie ukłonem",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本人は挨拶のとき、お辞儀をします。",
+     "ruby": "日本人[にほんじん]は挨拶[あいさつ]のとき、お辞儀[じぎ]をします。",
+     "fr": "Les Japonais s'inclinent pour se saluer.",
+     "en": "Japanese people bow when they greet each other.",
+     "es": "Los japoneses hacen una reverencia al saludarse.",
+     "de": "Die Japaner verbeugen sich zur Begrüßung.",
+     "it": "I giapponesi si inchinano per salutarsi.",
+     "ru": "Японцы кланяются при приветствии.",
+     "pl": "Japończycy na powitanie kłaniają się."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.meue",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "目上",
+   "ruby": "目上[めうえ]",
+   "fr": "supérieur, personne plus âgée ou haut placée",
+   "en": "superior, someone older or higher in rank",
+   "es": "superior, persona mayor o de rango más alto",
+   "de": "Höhergestellter, Älterer oder Ranghöherer",
+   "it": "superiore, persona più anziana o di rango più alto",
+   "ru": "старший, вышестоящий (по возрасту или положению)",
+   "pl": "przełożony, osoba starsza lub wyższa rangą",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "目上の人には丁寧に話しましょう。",
+     "ruby": "目上[めうえ]の人[ひと]には丁寧[ていねい]に話[はな]しましょう。",
+     "fr": "Parlons poliment à nos supérieurs.",
+     "en": "Let's speak politely to our superiors.",
+     "es": "Hablemos con cortesía a nuestros superiores.",
+     "de": "Sprechen wir mit Höhergestellten höflich.",
+     "it": "Con i superiori parliamo in modo cortese.",
+     "ru": "Со старшими давайте говорить вежливо.",
+     "pl": "Do starszych i przełożonych mówmy uprzejmie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.haikei",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "拝啓",
+   "ruby": "拝啓[はいけい]",
+   "fr": "formule d'ouverture d'une lettre (formel)",
+   "en": "opening of a letter (formal)",
+   "es": "fórmula de apertura de una carta (formal)",
+   "de": "Briefanfangsformel (formell)",
+   "it": "formula di apertura di una lettera (formale)",
+   "ru": "начальная формула письма (формальное)",
+   "pl": "formuła otwierająca list (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "日本語の改まった手紙は「拝啓」で始まります。",
+     "ruby": "日本語[にほんご]の改[あらた]まった手紙[てがみ]は「拝啓[はいけい]」で始[はじ]まります。",
+     "fr": "En japonais, une lettre formelle commence par « haikei ».",
+     "en": "In Japanese, a formal letter begins with “haikei.”",
+     "es": "En japonés, una carta formal empieza con «haikei».",
+     "de": "Ein formeller Brief auf Japanisch beginnt mit „Haikei“.",
+     "it": "In giapponese una lettera formale comincia con «haikei».",
+     "ru": "Формальное письмо на японском начинается со слова «хайкэй».",
+     "pl": "Formalny list po japońsku zaczyna się od „haikei”."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.keigu",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "敬具",
+   "ruby": "敬具[けいぐ]",
+   "fr": "formule de clôture d'une lettre (formel)",
+   "en": "closing of a letter (formal)",
+   "es": "fórmula de cierre de una carta (formal)",
+   "de": "Briefschlussformel (formell)",
+   "it": "formula di chiusura di una lettera (formale)",
+   "ru": "заключительная формула письма (формальное)",
+   "pl": "formuła zamykająca list (formalnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "手紙の最後に「敬具」と書きます。",
+     "ruby": "手紙[てがみ]の最後[さいご]に「敬具[けいぐ]」と書[か]きます。",
+     "fr": "À la fin de la lettre, on écrit « keigu ».",
+     "en": "At the end of the letter, you write “keigu.”",
+     "es": "Al final de la carta, se escribe «keigu».",
+     "de": "Am Ende des Briefes schreibt man „Keigu“.",
+     "it": "Alla fine della lettera si scrive «keigu».",
+     "ru": "В конце письма пишут «кэйгу».",
+     "pl": "Na końcu listu pisze się „keigu”."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.osoreirimasu",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "恐れ入ります",
+   "ruby": "恐[おそ]れ入[い]ります",
+   "fr": "je vous remercie, excusez-moi (très poli)",
+   "en": "thank you, I'm sorry to trouble you (very polite)",
+   "es": "se lo agradezco, disculpe (muy cortés)",
+   "de": "ich danke Ihnen, entschuldigen Sie (sehr höflich)",
+   "it": "la ringrazio, mi scusi (molto cortese)",
+   "ru": "благодарю вас, прошу прощения (очень вежливо)",
+   "pl": "dziękuję, przepraszam (bardzo grzecznie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お待ちいただき、恐れ入ります。",
+     "ruby": "お待[ま]ちいただき、恐[おそ]れ入[い]ります。",
+     "fr": "Je vous remercie de votre patience.",
+     "en": "Thank you for waiting.",
+     "es": "Le agradezco su paciencia.",
+     "de": "Ich danke Ihnen für Ihre Geduld.",
+     "it": "La ringrazio per la pazienza.",
+     "ru": "Благодарю вас за ваше терпение.",
+     "pl": "Dziękuję za cierpliwość."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.gobusatashiteorimasu",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "ご無沙汰しております",
+   "ruby": "ご無沙汰[ぶさた]しております",
+   "fr": "cela fait longtemps que je ne vous ai pas donné de nouvelles",
+   "en": "it has been a long time since I last contacted you",
+   "es": "hace tiempo que no le doy noticias mías",
+   "de": "ich habe lange nichts von mir hören lassen",
+   "it": "è da molto che non mi faccio sentire",
+   "ru": "давно не подавал вестей",
+   "pl": "dawno się nie odzywałem",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "先生、ご無沙汰しております。お元気でしたか。",
+     "ruby": "先生[せんせい]、ご無沙汰[ぶさた]しております。お元気[げんき]でしたか。",
+     "fr": "Professeur, cela fait bien longtemps. Comment allez-vous ?",
+     "en": "Professor, it's been a long time. How have you been?",
+     "es": "Profesor, hace mucho tiempo que no sé de usted. ¿Cómo está?",
+     "de": "Herr Professor, es ist lange her. Wie geht es Ihnen?",
+     "it": "Professore, è passato molto tempo. Come sta?",
+     "ru": "Сэнсэй, давно не виделись. Как вы поживаете?",
+     "pl": "Panie profesorze, dawno się nie odzywałem. Jak się pan miewa?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.osewaninatteorimasu",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お世話になっております",
+   "ruby": "お世話[せわ]になっております",
+   "fr": "formule de salutation professionnelle",
+   "en": "business greeting formula",
+   "es": "fórmula de saludo profesional",
+   "de": "geschäftliche Grußformel",
+   "it": "formula di saluto professionale",
+   "ru": "деловая формула приветствия",
+   "pl": "formuła powitania w kontaktach zawodowych",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "いつもお世話になっております。山田商事の佐藤です。",
+     "ruby": "いつもお世話[せわ]になっております。山田[やまだ]商事[しょうじ]の佐藤[さとう]です。",
+     "fr": "Bonjour, ici Satō, de la société Yamada Shōji.",
+     "en": "Hello, this is Satō from Yamada Shōji.",
+     "es": "Buenos días, le habla Satō, de la empresa Yamada Shōji.",
+     "de": "Guten Tag, hier spricht Satō von der Firma Yamada Shōji.",
+     "it": "Buongiorno, sono Satō della Yamada Shōji.",
+     "ru": "Здравствуйте, это Сато из компании «Ямада сёдзи».",
+     "pl": "Dzień dobry, mówi Satō z firmy Yamada Shōji."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.oisogashiitokoro",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お忙しいところ",
+   "ruby": "お忙[いそが]しいところ",
+   "fr": "alors que vous êtes occupé (formule)",
+   "en": "while you are busy (set phrase)",
+   "es": "a pesar de estar usted ocupado (fórmula)",
+   "de": "obwohl Sie beschäftigt sind (Formel)",
+   "it": "nonostante i Suoi impegni (formula)",
+   "ru": "несмотря на вашу занятость (формула вежливости)",
+   "pl": "mimo że jest pan zajęty (formuła)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "お忙しいところ、来てくださってありがとうございます。",
+     "ruby": "お忙[いそが]しいところ、来[き]てくださってありがとうございます。",
+     "fr": "Merci d'être venu malgré votre emploi du temps chargé.",
+     "en": "Thank you for coming despite your busy schedule.",
+     "es": "Gracias por venir a pesar de su apretada agenda.",
+     "de": "Danke, dass Sie trotz Ihres vollen Terminkalenders gekommen sind.",
+     "it": "Grazie di essere venuto nonostante i Suoi numerosi impegni.",
+     "ru": "Благодарю вас за то, что пришли, несмотря на занятость.",
+     "pl": "Dziękuję, że pan przyszedł mimo napiętego grafiku."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.goenryokudasai",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "ご遠慮ください",
+   "ruby": "ご遠慮[えんりょ]ください",
+   "fr": "veuillez vous abstenir de",
+   "en": "please refrain from",
+   "es": "le ruego que se abstenga de",
+   "de": "bitte unterlassen Sie",
+   "it": "si prega di astenersi da",
+   "ru": "просим воздержаться от",
+   "pl": "proszę się powstrzymać od",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "館内での撮影はご遠慮ください。",
+     "ruby": "館内[かんない]での撮影[さつえい]はご遠慮[えんりょ]ください。",
+     "fr": "Merci de ne pas prendre de photos dans le bâtiment.",
+     "en": "Please refrain from taking photographs inside the building.",
+     "es": "Le rogamos que no tome fotografías en el interior del edificio.",
+     "de": "Bitte unterlassen Sie Fotoaufnahmen im Gebäude.",
+     "it": "Si prega di non scattare fotografie all'interno dell'edificio.",
+     "ru": "Просим не фотографировать внутри здания.",
+     "pl": "Prosimy nie robić zdjęć wewnątrz budynku."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.okizukainaku",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お気遣いなく",
+   "ruby": "お気遣[きづか]いなく",
+   "fr": "ne vous donnez pas cette peine",
+   "en": "please don't go to any trouble",
+   "es": "no se moleste",
+   "de": "machen Sie sich bitte keine Umstände",
+   "it": "non si disturbi",
+   "ru": "не беспокойтесь, пожалуйста",
+   "pl": "proszę się nie trudzić",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "すぐに失礼しますので、どうぞお気遣いなく。",
+     "ruby": "すぐに失礼[しつれい]しますので、どうぞお気遣[きづか]いなく。",
+     "fr": "Je ne reste pas longtemps, ne vous dérangez surtout pas pour moi.",
+     "en": "I'll only stay a moment, so please don't go to any trouble for me.",
+     "es": "No me quedaré mucho tiempo, por favor, no se moleste por mí.",
+     "de": "Ich bleibe nicht lange, machen Sie sich bitte keine Umstände.",
+     "it": "Resto solo un momento, La prego di non disturbarsi per me.",
+     "ru": "Я ненадолго, так что, пожалуйста, не беспокойтесь обо мне.",
+     "pl": "Nie zostanę długo, proszę się dla mnie absolutnie nie kłopotać."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.okotobaniamaete",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お言葉に甘えて",
+   "ruby": "お言葉[ことば]に甘[あま]えて",
+   "fr": "puisque vous me le proposez si gentiment",
+   "en": "since you so kindly offer",
+   "es": "ya que me lo ofrece tan amablemente",
+   "de": "da Sie es so freundlich anbieten",
+   "it": "visto che me lo offre con tanta gentilezza",
+   "ru": "раз вы так любезно предлагаете",
+   "pl": "skoro tak uprzejmie pan proponuje",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "では、お言葉に甘えて、いただきます。",
+     "ruby": "では、お言葉[ことば]に甘[あま]えて、いただきます。",
+     "fr": "Eh bien, puisque vous insistez, j'accepte volontiers.",
+     "en": "Well then, since you insist, I'll gladly accept.",
+     "es": "Bueno, ya que insiste, acepto con gusto.",
+     "de": "Nun, wenn Sie darauf bestehen, nehme ich gern an.",
+     "it": "Allora, visto che insiste, accetto volentieri.",
+     "ru": "Что ж, раз вы так настаиваете, с удовольствием приму.",
+     "pl": "W takim razie skorzystam z pana uprzejmości i chętnie przyjmę."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.sashitsukaenakereba",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "差し支えなければ",
+   "ruby": "差[さ]し支[つか]えなければ",
+   "fr": "si cela ne vous dérange pas",
+   "en": "if it's no trouble",
+   "es": "si no le importa",
+   "de": "wenn es Sie nicht stört",
+   "it": "se non Le dispiace",
+   "ru": "если вас это не затруднит",
+   "pl": "jeśli nie będzie to problemem",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "差し支えなければ、お名前を教えていただけますか。",
+     "ruby": "差[さ]し支[つか]えなければ、お名前[なまえ]を教[おし]えていただけますか。",
+     "fr": "Si cela ne vous dérange pas, puis-je connaître votre nom ?",
+     "en": "If it's no trouble, may I ask your name?",
+     "es": "Si no le importa, ¿podría decirme su nombre?",
+     "de": "Wenn es Sie nicht stört, dürfte ich Ihren Namen erfahren?",
+     "it": "Se non Le dispiace, potrei sapere il Suo nome?",
+     "ru": "Если вас это не затруднит, не могли бы вы назвать своё имя?",
+     "pl": "Jeśli nie będzie to problemem, czy mogę poznać pana imię i nazwisko?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.okakekudasai",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "おかけください",
+   "fr": "asseyez-vous, je vous prie",
+   "en": "please have a seat",
+   "es": "siéntese, por favor",
+   "de": "nehmen Sie bitte Platz",
+   "it": "si accomodi",
+   "ru": "присаживайтесь, пожалуйста",
+   "pl": "proszę usiąść",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "どうぞ、こちらの椅子におかけください。",
+     "ruby": "どうぞ、こちらの椅子[いす]におかけください。",
+     "fr": "Je vous en prie, prenez place sur cette chaise.",
+     "en": "Please, have a seat on this chair.",
+     "es": "Por favor, tome asiento en esta silla.",
+     "de": "Bitte, nehmen Sie auf diesem Stuhl Platz.",
+     "it": "Prego, si accomodi su questa sedia.",
+     "ru": "Прошу вас, присаживайтесь на этот стул.",
+     "pl": "Proszę, niech pan usiądzie na tym krześle."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.yoroshikuotsutaekudasai",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "よろしくお伝えください",
+   "ruby": "よろしくお伝[つた]えください",
+   "fr": "transmettez mes salutations",
+   "en": "please give my regards",
+   "es": "salúdelos de mi parte",
+   "de": "richten Sie bitte Grüße aus",
+   "it": "porga i miei saluti",
+   "ru": "передавайте привет",
+   "pl": "proszę przekazać pozdrowienia",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "ご家族の皆様によろしくお伝えください。",
+     "ruby": "ご家族[かぞく]の皆様[みなさま]によろしくお伝[つた]えください。",
+     "fr": "Transmettez mes salutations à toute votre famille.",
+     "en": "Please give my regards to your whole family.",
+     "es": "Salude de mi parte a toda su familia.",
+     "de": "Richten Sie bitte Ihrer ganzen Familie meine Grüße aus.",
+     "it": "Porga i miei saluti a tutta la Sua famiglia.",
+     "ru": "Передавайте привет всей вашей семье.",
+     "pl": "Proszę przekazać pozdrowienia całej rodzinie."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.omachishiteorimasu",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お待ちしております",
+   "ruby": "お待[ま]ちしております",
+   "fr": "nous vous attendons (humble)",
+   "en": "we look forward to seeing you (humble)",
+   "es": "le esperamos (humilde)",
+   "de": "wir erwarten Sie (bescheiden)",
+   "it": "La attendiamo (umile)",
+   "ru": "мы вас ждём (скромная форма)",
+   "pl": "czekamy na pana (pokornie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "明日、三時に受付でお待ちしております。",
+     "ruby": "明日[あした]、三時[さんじ]に受付[うけつけ]でお待[ま]ちしております。",
+     "fr": "Je vous attendrai demain à trois heures à la réception.",
+     "en": "I will be waiting for you at the reception desk tomorrow at three o'clock.",
+     "es": "Le esperaré mañana a las tres en recepción.",
+     "de": "Ich erwarte Sie morgen um drei Uhr an der Rezeption.",
+     "it": "La aspetterò domani alle tre alla reception.",
+     "ru": "Буду ждать вас завтра в три часа у стойки регистрации.",
+     "pl": "Będę czekał jutro o trzeciej przy recepcji."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.gotsugouhaikagadeshouka",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "ご都合はいかがでしょうか",
+   "ruby": "ご都合[つごう]はいかがでしょうか",
+   "fr": "cela vous conviendrait-il ? (rendez-vous)",
+   "en": "would that be convenient for you? (appointment)",
+   "es": "¿le vendría bien? (cita)",
+   "de": "würde es Ihnen passen? (Termin)",
+   "it": "Le andrebbe bene? (appuntamento)",
+   "ru": "вам будет удобно? (встреча)",
+   "pl": "czy termin panu odpowiada? (spotkanie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "来週の水曜日、ご都合はいかがでしょうか。",
+     "ruby": "来週[らいしゅう]の水曜日[すいようび]、ご都合[つごう]はいかがでしょうか。",
+     "fr": "Mercredi prochain vous conviendrait-il ?",
+     "en": "Would next Wednesday be convenient for you?",
+     "es": "¿Le vendría bien el miércoles de la semana que viene?",
+     "de": "Würde es Ihnen am nächsten Mittwoch passen?",
+     "it": "Mercoledì prossimo Le andrebbe bene?",
+     "ru": "Вам удобно в следующую среду?",
+     "pl": "Czy w przyszłą środę panu odpowiada?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.tsumaranaimonodesuga",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "つまらないものですが",
+   "fr": "ce n'est pas grand-chose (en offrant)",
+   "en": "it's just a trifle (when offering)",
+   "es": "no es gran cosa (al ofrecer algo)",
+   "de": "es ist nur eine Kleinigkeit (beim Überreichen)",
+   "it": "è una sciocchezza (nell'offrire)",
+   "ru": "пустяк, но (при вручении подарка)",
+   "pl": "to drobiazg (przy wręczaniu)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "つまらないものですが、どうぞ召し上がってください。",
+     "ruby": "つまらないものですが、どうぞ召[め]し上[あ]がってください。",
+     "fr": "Ce n'est pas grand-chose, mais régalez-vous.",
+     "en": "It's just a trifle, but please help yourself.",
+     "es": "No es gran cosa, pero por favor, sírvase.",
+     "de": "Es ist nur eine Kleinigkeit, aber greifen Sie bitte zu.",
+     "it": "È una sciocchezza, ma si serva pure.",
+     "ru": "Это сущий пустяк, но, пожалуйста, угощайтесь.",
+     "pl": "To drobiazg, ale proszę się poczęstować."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.sekiohazushiteorimasu",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "席を外しております",
+   "ruby": "席[せき]を外[はず]しております",
+   "fr": "il/elle n'est pas à son poste (téléphone)",
+   "en": "he/she is away from his/her desk (phone)",
+   "es": "no está en su puesto (teléfono)",
+   "de": "er/sie ist nicht an seinem/ihrem Platz (Telefon)",
+   "it": "non è alla sua postazione (telefono)",
+   "ru": "его/её нет на месте (по телефону)",
+   "pl": "jego/jej nie ma przy biurku (telefon)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "申し訳ございませんが、田中はただいま席を外しております。",
+     "ruby": "申[もう]し訳[わけ]ございませんが、田中[たなか]はただいま席[せき]を外[はず]しております。",
+     "fr": "Je suis désolé, M. Tanaka n'est pas à son poste pour le moment.",
+     "en": "I'm sorry, but Mr. Tanaka is away from his desk at the moment.",
+     "es": "Lo siento, el señor Tanaka no se encuentra en su puesto en este momento.",
+     "de": "Es tut mir leid, Herr Tanaka ist im Moment nicht an seinem Platz.",
+     "it": "Mi dispiace, ma il signor Tanaka al momento non è alla sua postazione.",
+     "ru": "Прошу прощения, господина Танаки сейчас нет на месте.",
+     "pl": "Przepraszam, pana Tanaki chwilowo nie ma przy biurku."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.gokentoukudasai",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "ご検討ください",
+   "ruby": "ご検討[けんとう]ください",
+   "fr": "veuillez y réfléchir, merci d'étudier la proposition",
+   "en": "please consider, please review the proposal",
+   "es": "le ruego que lo considere, le agradeceríamos que estudie la propuesta",
+   "de": "bitte ziehen Sie in Betracht, bitte prüfen Sie den Vorschlag",
+   "it": "La prego di valutare, voglia esaminare la proposta",
+   "ru": "прошу вас обдумать, рассмотрите предложение",
+   "pl": "proszę to rozważyć, prosimy o rozpatrzenie propozycji",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "新しいプランを、ぜひご検討ください。",
+     "ruby": "新[あたら]しいプランを、ぜひご検討[けんとう]ください。",
+     "fr": "Nous vous invitons à étudier notre nouvelle formule.",
+     "en": "We invite you to consider our new plan.",
+     "es": "Le invitamos a considerar nuestro nuevo plan.",
+     "de": "Wir laden Sie ein, unser neues Angebot in Betracht zu ziehen.",
+     "it": "La invitiamo a valutare la nostra nuova formula.",
+     "ru": "Просим вас обязательно рассмотреть наш новый тариф.",
+     "pl": "Zapraszamy do rozważenia naszej nowej oferty."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.kyoushukudesuga",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "恐縮ですが",
+   "ruby": "恐縮[きょうしゅく]ですが",
+   "fr": "je suis confus de vous demander cela, mais",
+   "en": "I'm sorry to trouble you, but",
+   "es": "lamento pedirle esto, pero",
+   "de": "es ist mir unangenehm, Sie darum zu bitten, aber",
+   "it": "mi dispiace chiederLe questo, ma",
+   "ru": "мне неловко вас просить, но",
+   "pl": "przepraszam, że o to proszę, ale",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "恐縮ですが、こちらにサインをお願いいたします。",
+     "ruby": "恐縮[きょうしゅく]ですが、こちらにサインをお願[ねが]いいたします。",
+     "fr": "Excusez-moi, mais pourriez-vous signer ici ?",
+     "en": "I'm sorry to trouble you, but could you sign here?",
+     "es": "Disculpe, pero ¿podría firmar aquí?",
+     "de": "Entschuldigen Sie, aber könnten Sie hier bitte unterschreiben?",
+     "it": "Mi scusi, ma potrebbe firmare qui?",
+     "ru": "Простите за беспокойство, но не могли бы вы расписаться здесь?",
+     "pl": "Przepraszam, ale czy mógłby pan się tu podpisać?"
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.politesse-et-keigo.oideninaru",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "おいでになる",
+   "fr": "venir, aller, être là (honorifique)",
+   "en": "to come, to go, to be (honorific)",
+   "es": "venir, ir, estar (honorífico)",
+   "de": "kommen, gehen, da sein (ehrerbietig)",
+   "it": "venire, andare, essere presente (onorifico)",
+   "ru": "приходить, идти, находиться (почтительная форма)",
+   "pl": "przyjść, pójść, być (honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "社長は何時ごろおいでになりますか。",
+     "ruby": "社長[しゃちょう]は何時[なんじ]ごろおいでになりますか。",
+     "fr": "Vers quelle heure monsieur le président viendra-t-il ?",
+     "en": "About what time will the president arrive?",
+     "es": "¿A qué hora vendrá aproximadamente el señor presidente?",
+     "de": "Gegen wie viel Uhr wird der Herr Direktor kommen?",
+     "it": "Verso che ora verrà il presidente?",
+     "ru": "Примерно в котором часу придёт президент компании?",
+     "pl": "Mniej więcej o której godzinie przyjedzie pan prezes?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.okinimesu",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "お気に召す",
+   "ruby": "お気[き]に召[め]す",
+   "fr": "plaire (honorifique)",
+   "en": "to be pleased with, to like (honorific)",
+   "es": "agradar (honorífico)",
+   "de": "gefallen (ehrerbietig)",
+   "it": "piacere (onorifico)",
+   "ru": "нравиться (почтительная форма)",
+   "pl": "spodobać się (honoryfikatywnie)",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "プレゼントがお気に召すといいのですが。",
+     "ruby": "プレゼントがお気[き]に召[め]すといいのですが。",
+     "fr": "J'espère que le cadeau vous plaira.",
+     "en": "I hope you will like the gift.",
+     "es": "Espero que el regalo sea de su agrado.",
+     "de": "Ich hoffe, das Geschenk gefällt Ihnen.",
+     "it": "Spero che il regalo sia di Suo gradimento.",
+     "ru": "Надеюсь, подарок вам понравится.",
+     "pl": "Mam nadzieję, że prezent się panu spodoba."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.ja.politesse-et-keigo.gofumeinatengagozaimashitara",
+   "level": "B2",
+   "tags": [
+    "theme:politesse-et-keigo"
+   ],
+   "text": "ご不明な点がございましたら",
+   "ruby": "ご不明[ふめい]な点[てん]がございましたら",
+   "fr": "si vous avez la moindre question",
+   "en": "if you have any questions",
+   "es": "si tiene alguna duda",
+   "de": "falls Sie irgendwelche Fragen haben",
+   "it": "se ha qualsiasi dubbio",
+   "ru": "если у вас возникнут какие-либо вопросы",
+   "pl": "jeśli ma pan jakiekolwiek wątpliwości",
+   "review": {
+    "status": "ok"
+   },
+   "examples": [
+    {
+     "text": "ご不明な点がございましたら、いつでもお問い合わせください。",
+     "ruby": "ご不明[ふめい]な点[てん]がございましたら、いつでもお問[と]い合[あ]わせください。",
+     "fr": "Si vous avez la moindre question, n'hésitez pas à nous contacter.",
+     "en": "If you have any questions, please feel free to contact us at any time.",
+     "es": "Si tiene alguna duda, no dude en ponerse en contacto con nosotros.",
+     "de": "Falls Sie irgendwelche Fragen haben, wenden Sie sich jederzeit gern an uns.",
+     "it": "Se ha qualsiasi dubbio, non esiti a contattarci in qualsiasi momento.",
+     "ru": "Если у вас возникнут какие-либо вопросы, обращайтесь к нам в любое время.",
+     "pl": "Jeśli ma pan jakiekolwiek wątpliwości, proszę kontaktować się z nami o każdej porze."
+    }
+   ]
+  }
+ ]
 }

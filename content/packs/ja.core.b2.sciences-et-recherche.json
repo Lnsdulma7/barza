@@ -1,1020 +1,1560 @@
 {
-  "$schema": "../schema/pack-3.schema.json",
-  "formatVersion": 3,
-  "lang": "ja",
-  "sources": [
-    "fr"
-  ],
-  "pack": {
-    "id": "ja.core.b2.sciences-et-recherche",
-    "version": "0.1.0",
-    "title": {
-      "fr": "Sciences et recherche",
-      "en": "Science and research"
-    },
-    "level": "B2",
-    "tags": [
-      "theme:sciences-et-recherche"
-    ],
-    "reviewedAt": "2026-12-31",
-    "changelog": [
-      {
-        "version": "0.1.0",
-        "date": "2026-12-31",
-        "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
-      }
-    ]
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b2.sciences-et-recherche",
+  "version": "0.1.0",
+  "title": {
+   "fr": "Sciences et recherche",
+   "en": "Science and research"
   },
-  "items": [
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.jikkensuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "実験する",
-      "ruby": "実験[じっけん]する",
-      "fr": "faire une expérience, expérimenter",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "新しい薬の効果をネズミで実験しました。",
-          "ruby": "新[あたら]しい薬[くすり]の効果[こうか]をネズミで実験[じっけん]しました。",
-          "fr": "On a testé l'effet du nouveau médicament sur des souris."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.kansatsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "観察する",
-      "ruby": "観察[かんさつ]する",
-      "fr": "observer attentivement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "子供たちは毎日花の成長を観察しています。",
-          "ruby": "子供[こども]たちは毎日[まいにち]花[はな]の成長[せいちょう]を観察[かんさつ]しています。",
-          "fr": "Les enfants observent chaque jour la croissance des fleurs."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.bunsekisuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "分析する",
-      "ruby": "分析[ぶんせき]する",
-      "fr": "analyser",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "集めたデータを詳しく分析しました。",
-          "ruby": "集[あつ]めたデータを詳[くわ]しく分析[ぶんせき]しました。",
-          "fr": "J'ai analysé en détail les données recueillies."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.sokuteisuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "測定する",
-      "ruby": "測定[そくてい]する",
-      "fr": "mesurer (avec un instrument)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この機械で空気の汚れを測定します。",
-          "ruby": "この機械[きかい]で空気[くうき]の汚[よご]れを測定[そくてい]します。",
-          "fr": "On mesure la pollution de l'air avec cet appareil."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.riron",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "理論",
-      "ruby": "理論[りろん]",
-      "fr": "théorie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "彼の理論は今では広く認められています。",
-          "ruby": "彼[かれ]の理論[りろん]は今[いま]では広[ひろ]く認[みと]められています。",
-          "fr": "Sa théorie est aujourd'hui largement admise."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.housoku",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "法則",
-      "ruby": "法則[ほうそく]",
-      "fr": "loi (scientifique), principe",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "自然には決まった法則があります。",
-          "ruby": "自然[しぜん]には決[き]まった法則[ほうそく]があります。",
-          "fr": "La nature obéit à des lois précises."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.genri",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "原理",
-      "ruby": "原理[げんり]",
-      "fr": "principe (de fonctionnement)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この機械は簡単な原理で動いています。",
-          "ruby": "この機械[きかい]は簡単[かんたん]な原理[げんり]で動[うご]いています。",
-          "fr": "Cette machine fonctionne selon un principe simple."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.teigi",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "定義",
-      "ruby": "定義[ていぎ]",
-      "fr": "définition",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "まず、言葉の定義をはっきりさせましょう。",
-          "ruby": "まず、言葉[ことば]の定義[ていぎ]をはっきりさせましょう。",
-          "fr": "Commençons par clarifier la définition des termes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.shoumeisuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "証明する",
-      "ruby": "証明[しょうめい]する",
-      "fr": "prouver, démontrer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "その説が正しいことを証明するのは難しいです。",
-          "ruby": "その説[せつ]が正[ただ]しいことを証明[しょうめい]するのは難[むずか]しいです。",
-          "fr": "Il est difficile de prouver que cette thèse est juste."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.busshitsu",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "物質",
-      "ruby": "物質[ぶっしつ]",
-      "fr": "substance, matière",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この水には有害な物質が含まれています。",
-          "ruby": "この水[みず]には有害[ゆうがい]な物質[ぶっしつ]が含[ふく]まれています。",
-          "fr": "Cette eau contient des substances nocives."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.butsuri",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "物理",
-      "ruby": "物理[ぶつり]",
-      "fr": "physique (discipline)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "高校では物理が一番苦手でした。",
-          "ruby": "高校[こうこう]では物理[ぶつり]が一番[いちばん]苦手[にがて]でした。",
-          "fr": "Au lycée, la physique était la matière où j'étais le plus faible."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.seibutsu",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "生物",
-      "ruby": "生物[せいぶつ]",
-      "fr": "être vivant, biologie",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "深い海には不思議な生物がたくさんいます。",
-          "ruby": "深[ふか]い海[うみ]には不思議[ふしぎ]な生物[せいぶつ]がたくさんいます。",
-          "fr": "Les grands fonds marins abritent beaucoup d'êtres vivants étranges."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.genshi",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "原子",
-      "ruby": "原子[げんし]",
-      "fr": "atome",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "原子は目に見えないほど小さいです。",
-          "ruby": "原子[げんし]は目[め]に見[み]えないほど小[ちい]さいです。",
-          "fr": "Les atomes sont si petits qu'on ne les voit pas à l'œil nu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.sanso",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "酸素",
-      "ruby": "酸素[さんそ]",
-      "fr": "oxygène",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "高い山の上は酸素が薄いです。",
-          "ruby": "高[たか]い山[やま]の上[うえ]は酸素[さんそ]が薄[うす]いです。",
-          "fr": "En haute montagne, l'oxygène est rare."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.suiso",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "水素",
-      "ruby": "水素[すいそ]",
-      "fr": "hydrogène",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "水素で走るバスが町に登場しました。",
-          "ruby": "水素[すいそ]で走[はし]るバスが町[まち]に登場[とうじょう]しました。",
-          "fr": "Des bus roulant à l'hydrogène ont fait leur apparition en ville."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.ekitai",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "液体",
-      "ruby": "液体[えきたい]",
-      "fr": "liquide",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この液体は燃えやすいので注意してください。",
-          "ruby": "この液体[えきたい]は燃[も]えやすいので注意[ちゅうい]してください。",
-          "fr": "Faites attention, ce liquide est inflammable."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.kotai",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "固体",
-      "ruby": "固体[こたい]",
-      "fr": "solide (état de la matière)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "氷は水が固体になったものです。",
-          "ruby": "氷[こおり]は水[みず]が固体[こたい]になったものです。",
-          "fr": "La glace est de l'eau à l'état solide."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.kitai",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "気体",
-      "ruby": "気体[きたい]",
-      "fr": "gaz (état de la matière)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この気体には色もにおいもありません。",
-          "ruby": "この気体[きたい]には色[いろ]もにおいもありません。",
-          "fr": "Ce gaz n'a ni couleur ni odeur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.denryuu",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "電流",
-      "ruby": "電流[でんりゅう]",
-      "fr": "courant électrique",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "スイッチを入れると電流が流れます。",
-          "ruby": "スイッチを入[い]れると電流[でんりゅう]が流[なが]れます。",
-          "fr": "Quand on actionne l'interrupteur, le courant passe."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.juuryoku",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "重力",
-      "ruby": "重力[じゅうりょく]",
-      "fr": "pesanteur, gravité",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "月の重力は地球の約六分の一です。",
-          "ruby": "月[つき]の重力[じゅうりょく]は地球[ちきゅう]の約[やく]六分[ろくぶん]の一[いち]です。",
-          "fr": "La pesanteur sur la Lune est d'environ un sixième de celle de la Terre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.jouhatsusuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "蒸発する",
-      "ruby": "蒸発[じょうはつ]する",
-      "fr": "s'évaporer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "暑い日は水が早く蒸発します。",
-          "ruby": "暑[あつ]い日[ひ]は水[みず]が早[はや]く蒸発[じょうはつ]します。",
-          "fr": "Par temps chaud, l'eau s'évapore vite."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.kooru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "凍る",
-      "ruby": "凍[こお]る",
-      "fr": "geler",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "寒さで湖の水が凍りました。",
-          "ruby": "寒[さむ]さで湖[みずうみ]の水[みず]が凍[こお]りました。",
-          "fr": "Le froid a fait geler l'eau du lac."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.jishaku",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "磁石",
-      "ruby": "磁石[じしゃく]",
-      "fr": "aimant",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "メモを磁石で冷蔵庫に貼りました。",
-          "ruby": "メモを磁石[じしゃく]で冷蔵庫[れいぞうこ]に貼[は]りました。",
-          "fr": "J'ai fixé le mot sur le réfrigérateur avec un aimant."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.kenbikyou",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "顕微鏡",
-      "ruby": "顕微鏡[けんびきょう]",
-      "fr": "microscope",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "顕微鏡で水の中の小さな虫を見ました。",
-          "ruby": "顕微鏡[けんびきょう]で水[みず]の中[なか]の小[ちい]さな虫[むし]を見[み]ました。",
-          "fr": "J'ai regardé au microscope de minuscules bêtes présentes dans l'eau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.bouenkyou",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "望遠鏡",
-      "ruby": "望遠鏡[ぼうえんきょう]",
-      "fr": "télescope, longue-vue",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "望遠鏡で月を見るのが好きです。",
-          "ruby": "望遠鏡[ぼうえんきょう]で月[つき]を見[み]るのが好[す]きです。",
-          "fr": "J'aime regarder la Lune au télescope."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.uchuuhikoushi",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "宇宙飛行士",
-      "ruby": "宇宙飛行士[うちゅうひこうし]",
-      "fr": "astronaute",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "息子の夢は宇宙飛行士になることです。",
-          "ruby": "息子[むすこ]の夢[ゆめ]は宇宙飛行士[うちゅうひこうし]になることです。",
-          "fr": "Le rêve de mon fils est de devenir astronaute."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.ouyousuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "応用する",
-      "ruby": "応用[おうよう]する",
-      "fr": "appliquer (à la pratique, à un autre domaine)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "この技術は医療にも応用できます。",
-          "ruby": "この技術[ぎじゅつ]は医療[いりょう]にも応用[おうよう]できます。",
-          "fr": "Cette technique peut aussi être appliquée à la médecine."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.shinkasuru",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "進化する",
-      "ruby": "進化[しんか]する",
-      "fr": "évoluer",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "verbe",
-      "examples": [
-        {
-          "text": "生物は環境に合わせて進化してきました。",
-          "ruby": "生物[せいぶつ]は環境[かんきょう]に合[あ]わせて進化[しんか]してきました。",
-          "fr": "Les êtres vivants ont évolué en s'adaptant à leur milieu."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.kouzou",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "構造",
-      "ruby": "構造[こうぞう]",
-      "fr": "structure",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この建物は地震に強い構造になっています。",
-          "ruby": "この建物[たてもの]は地震[じしん]に強[つよ]い構造[こうぞう]になっています。",
-          "fr": "Ce bâtiment a une structure résistante aux séismes."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.seishitsu",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "性質",
-      "ruby": "性質[せいしつ]",
-      "fr": "propriété, nature (d'une chose)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "油には水に浮く性質があります。",
-          "ruby": "油[あぶら]には水[みず]に浮[う]く性質[せいしつ]があります。",
-          "fr": "L'huile a la propriété de flotter sur l'eau."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.youso",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "要素",
-      "ruby": "要素[ようそ]",
-      "fr": "élément, facteur",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "成功には運という要素も必要です。",
-          "ruby": "成功[せいこう]には運[うん]という要素[ようそ]も必要[ひつよう]です。",
-          "fr": "La réussite demande aussi une part de chance."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.genshou",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "現象",
-      "ruby": "現象[げんしょう]",
-      "fr": "phénomène",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "これは冬だけに見られる珍しい現象です。",
-          "ruby": "これは冬[ふゆ]だけに見[み]られる珍[めずら]しい現象[げんしょう]です。",
-          "fr": "C'est un phénomène rare que l'on n'observe qu'en hiver."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.masatsu",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "摩擦",
-      "ruby": "摩擦[まさつ]",
-      "fr": "frottement, friction",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "摩擦によって熱が生まれます。",
-          "ruby": "摩擦[まさつ]によって熱[ねつ]が生[う]まれます。",
-          "fr": "Le frottement produit de la chaleur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.atsuryoku",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "圧力",
-      "ruby": "圧力[あつりょく]",
-      "fr": "pression",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "深い海では水の圧力がとても強いです。",
-          "ruby": "深[ふか]い海[うみ]では水[みず]の圧力[あつりょく]がとても強[つよ]いです。",
-          "fr": "En mer profonde, la pression de l'eau est très forte."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.kakudo",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "角度",
-      "ruby": "角度[かくど]",
-      "fr": "angle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "写真は撮る角度で印象が変わります。",
-          "ruby": "写真[しゃしん]は撮[と]る角度[かくど]で印象[いんしょう]が変[か]わります。",
-          "fr": "L'impression que donne une photo change selon l'angle de prise de vue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.chokkei",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "直径",
-      "ruby": "直径[ちょっけい]",
-      "fr": "diamètre",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "この木は直径が二メートルもあります。",
-          "ruby": "この木[き]は直径[ちょっけい]が二[に]メートルもあります。",
-          "fr": "Cet arbre fait pas moins de deux mètres de diamètre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.menseki",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "面積",
-      "ruby": "面積[めんせき]",
-      "fr": "superficie, aire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "北海道の面積は日本の約五分の一です。",
-          "ruby": "北海道[ほっかいどう]の面積[めんせき]は日本[にほん]の約[やく]五分[ごぶん]の一[いち]です。",
-          "fr": "La superficie de Hokkaido représente environ un cinquième du Japon."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.taiseki",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "体積",
-      "ruby": "体積[たいせき]",
-      "fr": "volume (géométrie)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "水は凍ると体積が増えます。",
-          "ruby": "水[みず]は凍[こお]ると体積[たいせき]が増[ふ]えます。",
-          "fr": "Quand l'eau gèle, son volume augmente."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.suichoku",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "垂直",
-      "ruby": "垂直[すいちょく]",
-      "fr": "vertical, perpendiculaire",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "壁に対して垂直に線を引いてください。",
-          "ruby": "壁[かべ]に対[たい]して垂直[すいちょく]に線[せん]を引[ひ]いてください。",
-          "fr": "Tracez une ligne perpendiculaire au mur."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.heikou",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "平行",
-      "ruby": "平行[へいこう]",
-      "fr": "parallèle",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "adjectif",
-      "examples": [
-        {
-          "text": "この二本の道は平行に走っています。",
-          "ruby": "この二本[にほん]の道[みち]は平行[へいこう]に走[はし]っています。",
-          "fr": "Ces deux routes sont parallèles."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.shikumi",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "仕組み",
-      "ruby": "仕組[しく]み",
-      "fr": "mécanisme, fonctionnement",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "時計の仕組みを子供に説明しました。",
-          "ruby": "時計[とけい]の仕組[しく]みを子供[こども]に説明[せつめい]しました。",
-          "fr": "J'ai expliqué à un enfant le mécanisme d'une montre."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.toukei",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "統計",
-      "ruby": "統計[とうけい]",
-      "fr": "statistiques",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "統計によると、この町の人口は減っています。",
-          "ruby": "統計[とうけい]によると、この町[まち]の人口[じんこう]は減[へ]っています。",
-          "fr": "Selon les statistiques, la population de cette ville diminue."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.konkyo",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "根拠",
-      "ruby": "根拠[こんきょ]",
-      "fr": "fondement, base (d'une affirmation)",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "その話には科学的な根拠がありません。",
-          "ruby": "その話[はなし]には科学的[かがくてき]な根拠[こんきょ]がありません。",
-          "fr": "Cette histoire n'a aucun fondement scientifique."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.gakkai",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "学会",
-      "ruby": "学会[がっかい]",
-      "fr": "congrès scientifique, société savante",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "来週、京都の学会で発表します。",
-          "ruby": "来週[らいしゅう]、京都[きょうと]の学会[がっかい]で発表[はっぴょう]します。",
-          "fr": "La semaine prochaine, je fais une présentation à un congrès à Kyoto."
-        }
-      ]
-    },
-    {
-      "type": "vocab",
-      "id": "voc.ja.sciences-et-recherche.jinrui",
-      "level": "B2",
-      "tags": [
-        "theme:sciences-et-recherche"
-      ],
-      "text": "人類",
-      "ruby": "人類[じんるい]",
-      "fr": "humanité, genre humain",
-      "review": {
-        "status": "ok"
-      },
-      "pos": "nom",
-      "examples": [
-        {
-          "text": "火の発見は人類の生活を大きく変えました。",
-          "ruby": "火[ひ]の発見[はっけん]は人類[じんるい]の生活[せいかつ]を大[おお]きく変[か]えました。",
-          "fr": "La découverte du feu a profondément changé la vie de l'humanité."
-        }
-      ]
-    }
+  "level": "B2",
+  "tags": [
+   "theme:sciences-et-recherche"
+  ],
+  "reviewedAt": "2026-12-31",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2026-12-31",
+    "note": "Création : 45 entrées B2 (japonais standard). B2 : relecture indépendante"
+   }
   ]
+ },
+ "items": [
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.jikkensuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "実験する",
+   "ruby": "実験[じっけん]する",
+   "fr": "faire une expérience, expérimenter",
+   "en": "to experiment, to conduct an experiment",
+   "es": "hacer un experimento, experimentar",
+   "de": "ein Experiment durchführen, experimentieren",
+   "it": "fare un esperimento, sperimentare",
+   "ru": "проводить эксперимент, экспериментировать",
+   "pl": "przeprowadzać eksperyment, eksperymentować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "新しい薬の効果をネズミで実験しました。",
+     "ruby": "新[あたら]しい薬[くすり]の効果[こうか]をネズミで実験[じっけん]しました。",
+     "fr": "On a testé l'effet du nouveau médicament sur des souris.",
+     "en": "We tested the effect of the new drug on mice.",
+     "es": "Se probó el efecto del nuevo medicamento en ratones.",
+     "de": "Die Wirkung des neuen Medikaments wurde an Mäusen getestet.",
+     "it": "Abbiamo provato l'effetto del nuovo farmaco sui topi.",
+     "ru": "Действие нового лекарства проверили на мышах.",
+     "pl": "Skutki nowego leku przetestowano na myszach."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.kansatsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "観察する",
+   "ruby": "観察[かんさつ]する",
+   "fr": "observer attentivement",
+   "en": "to observe closely",
+   "es": "observar atentamente",
+   "de": "genau beobachten",
+   "it": "osservare attentamente",
+   "ru": "наблюдать",
+   "pl": "obserwować uważnie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "子供たちは毎日花の成長を観察しています。",
+     "ruby": "子供[こども]たちは毎日[まいにち]花[はな]の成長[せいちょう]を観察[かんさつ]しています。",
+     "fr": "Les enfants observent chaque jour la croissance des fleurs.",
+     "en": "The children observe the flowers' growth every day.",
+     "es": "Los niños observan cada día el crecimiento de las flores.",
+     "de": "Die Kinder beobachten jeden Tag das Wachstum der Blumen.",
+     "it": "I bambini osservano ogni giorno la crescita dei fiori.",
+     "ru": "Дети каждый день наблюдают за ростом цветов.",
+     "pl": "Dzieci codziennie obserwują, jak rosną kwiaty."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.bunsekisuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "分析する",
+   "ruby": "分析[ぶんせき]する",
+   "fr": "analyser",
+   "en": "to analyze",
+   "es": "analizar",
+   "de": "analysieren",
+   "it": "analizzare",
+   "ru": "анализировать",
+   "pl": "analizować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "集めたデータを詳しく分析しました。",
+     "ruby": "集[あつ]めたデータを詳[くわ]しく分析[ぶんせき]しました。",
+     "fr": "J'ai analysé en détail les données recueillies.",
+     "en": "I analyzed the collected data in detail.",
+     "es": "Analicé en detalle los datos recogidos.",
+     "de": "Ich habe die gesammelten Daten genau analysiert.",
+     "it": "Ho analizzato nel dettaglio i dati raccolti.",
+     "ru": "Я подробно проанализировал собранные данные.",
+     "pl": "Szczegółowo przeanalizowałem zebrane dane."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.sokuteisuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "測定する",
+   "ruby": "測定[そくてい]する",
+   "fr": "mesurer (avec un instrument)",
+   "en": "to measure (with an instrument)",
+   "es": "medir (con un instrumento)",
+   "de": "messen (mit einem Instrument)",
+   "it": "misurare (con uno strumento)",
+   "ru": "измерять (прибором)",
+   "pl": "mierzyć (przyrządem)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この機械で空気の汚れを測定します。",
+     "ruby": "この機械[きかい]で空気[くうき]の汚[よご]れを測定[そくてい]します。",
+     "fr": "On mesure la pollution de l'air avec cet appareil.",
+     "en": "We measure air pollution with this device.",
+     "es": "Con este aparato se mide la contaminación del aire.",
+     "de": "Mit diesem Gerät misst man die Luftverschmutzung.",
+     "it": "Con questo apparecchio si misura l'inquinamento dell'aria.",
+     "ru": "Этим прибором измеряют загрязнение воздуха.",
+     "pl": "Tym urządzeniem mierzy się zanieczyszczenie powietrza."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.riron",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "理論",
+   "ruby": "理論[りろん]",
+   "fr": "théorie",
+   "en": "theory",
+   "es": "teoría",
+   "de": "Theorie",
+   "it": "teoria",
+   "ru": "теория",
+   "pl": "teoria",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "彼の理論は今では広く認められています。",
+     "ruby": "彼[かれ]の理論[りろん]は今[いま]では広[ひろ]く認[みと]められています。",
+     "fr": "Sa théorie est aujourd'hui largement admise.",
+     "en": "His theory is now widely accepted.",
+     "es": "Su teoría es hoy ampliamente aceptada.",
+     "de": "Seine Theorie ist heute weithin anerkannt.",
+     "it": "La sua teoria oggi è ampiamente riconosciuta.",
+     "ru": "Его теория сейчас широко признана.",
+     "pl": "Jego teoria jest dziś powszechnie uznawana."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.housoku",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "法則",
+   "ruby": "法則[ほうそく]",
+   "fr": "loi (scientifique), principe",
+   "en": "law (scientific), principle",
+   "es": "ley (científica), principio",
+   "de": "(wissenschaftliches) Gesetz, Gesetzmäßigkeit",
+   "it": "legge (scientifica), principio",
+   "ru": "закон (научный), закономерность",
+   "pl": "prawo (naukowe), zasada",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "自然には決まった法則があります。",
+     "ruby": "自然[しぜん]には決[き]まった法則[ほうそく]があります。",
+     "fr": "La nature obéit à des lois précises.",
+     "en": "Nature follows fixed laws.",
+     "es": "La naturaleza obedece a leyes precisas.",
+     "de": "In der Natur gibt es feste Gesetzmäßigkeiten.",
+     "it": "La natura obbedisce a leggi precise.",
+     "ru": "В природе действуют определённые закономерности.",
+     "pl": "Przyroda podlega ściśle określonym prawom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.genri",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "原理",
+   "ruby": "原理[げんり]",
+   "fr": "principe (de fonctionnement)",
+   "en": "principle (of operation)",
+   "es": "principio (de funcionamiento)",
+   "de": "Prinzip (der Funktionsweise)",
+   "it": "principio (di funzionamento)",
+   "ru": "принцип (действия)",
+   "pl": "zasada (działania)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この機械は簡単な原理で動いています。",
+     "ruby": "この機械[きかい]は簡単[かんたん]な原理[げんり]で動[うご]いています。",
+     "fr": "Cette machine fonctionne selon un principe simple.",
+     "en": "This machine works on a simple principle.",
+     "es": "Esta máquina funciona según un principio sencillo.",
+     "de": "Diese Maschine funktioniert nach einem einfachen Prinzip.",
+     "it": "Questa macchina funziona secondo un principio semplice.",
+     "ru": "Эта машина работает по простому принципу.",
+     "pl": "Ta maszyna działa na prostej zasadzie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.teigi",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "定義",
+   "ruby": "定義[ていぎ]",
+   "fr": "définition",
+   "en": "definition",
+   "es": "definición",
+   "de": "Definition",
+   "it": "definizione",
+   "ru": "определение",
+   "pl": "definicja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "まず、言葉の定義をはっきりさせましょう。",
+     "ruby": "まず、言葉[ことば]の定義[ていぎ]をはっきりさせましょう。",
+     "fr": "Commençons par clarifier la définition des termes.",
+     "en": "Let's start by clarifying the definition of the terms.",
+     "es": "Empecemos por aclarar la definición de los términos.",
+     "de": "Klären wir zuerst die Definition der Begriffe.",
+     "it": "Cominciamo chiarendo la definizione dei termini.",
+     "ru": "Давайте сначала уточним определение терминов.",
+     "pl": "Zacznijmy od wyjaśnienia definicji terminów."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.shoumeisuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "証明する",
+   "ruby": "証明[しょうめい]する",
+   "fr": "prouver, démontrer",
+   "en": "to prove, to demonstrate",
+   "es": "demostrar, probar",
+   "de": "beweisen, nachweisen",
+   "it": "dimostrare, provare",
+   "ru": "доказывать",
+   "pl": "dowodzić, udowadniać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "その説が正しいことを証明するのは難しいです。",
+     "ruby": "その説[せつ]が正[ただ]しいことを証明[しょうめい]するのは難[むずか]しいです。",
+     "fr": "Il est difficile de prouver que cette thèse est juste.",
+     "en": "It is difficult to prove that this theory is correct.",
+     "es": "Es difícil demostrar que esa tesis es correcta.",
+     "de": "Es ist schwer zu beweisen, dass diese These richtig ist.",
+     "it": "È difficile dimostrare che quella tesi è giusta.",
+     "ru": "Трудно доказать, что эта теория верна.",
+     "pl": "Trudno udowodnić, że ta teza jest słuszna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.busshitsu",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "物質",
+   "ruby": "物質[ぶっしつ]",
+   "fr": "substance, matière",
+   "en": "substance, matter",
+   "es": "sustancia, materia",
+   "de": "Substanz, Stoff",
+   "it": "sostanza, materia",
+   "ru": "вещество, материя",
+   "pl": "substancja, materia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この水には有害な物質が含まれています。",
+     "ruby": "この水[みず]には有害[ゆうがい]な物質[ぶっしつ]が含[ふく]まれています。",
+     "fr": "Cette eau contient des substances nocives.",
+     "en": "This water contains harmful substances.",
+     "es": "Esta agua contiene sustancias nocivas.",
+     "de": "Dieses Wasser enthält schädliche Stoffe.",
+     "it": "Quest'acqua contiene sostanze nocive.",
+     "ru": "В этой воде содержатся вредные вещества.",
+     "pl": "Ta woda zawiera szkodliwe substancje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.butsuri",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "物理",
+   "ruby": "物理[ぶつり]",
+   "fr": "physique (discipline)",
+   "en": "physics (subject)",
+   "es": "física (disciplina)",
+   "de": "Physik (Fach)",
+   "it": "fisica (disciplina)",
+   "ru": "физика (наука)",
+   "pl": "fizyka (dyscyplina)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "高校では物理が一番苦手でした。",
+     "ruby": "高校[こうこう]では物理[ぶつり]が一番[いちばん]苦手[にがて]でした。",
+     "fr": "Au lycée, la physique était la matière où j'étais le plus faible.",
+     "en": "In high school, physics was my weakest subject.",
+     "es": "En el instituto, la física era la asignatura que peor se me daba.",
+     "de": "In der Oberschule war Physik mein schwächstes Fach.",
+     "it": "Al liceo la fisica era la materia in cui ero più debole.",
+     "ru": "В старшей школе физика давалась мне хуже всего.",
+     "pl": "W liceum fizyka była moim najsłabszym przedmiotem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.seibutsu",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "生物",
+   "ruby": "生物[せいぶつ]",
+   "fr": "être vivant, biologie",
+   "en": "living thing, biology",
+   "es": "ser vivo, biología",
+   "de": "Lebewesen, Biologie",
+   "it": "essere vivente, biologia",
+   "ru": "живое существо, биология",
+   "pl": "istota żywa, biologia",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "深い海には不思議な生物がたくさんいます。",
+     "ruby": "深[ふか]い海[うみ]には不思議[ふしぎ]な生物[せいぶつ]がたくさんいます。",
+     "fr": "Les grands fonds marins abritent beaucoup d'êtres vivants étranges.",
+     "en": "The deep sea is home to many strange living creatures.",
+     "es": "En las profundidades del mar hay muchos seres vivos extraños.",
+     "de": "In der Tiefsee leben viele seltsame Lebewesen.",
+     "it": "Nelle profondità del mare vivono molti strani esseri viventi.",
+     "ru": "В глубинах моря обитает много удивительных живых существ.",
+     "pl": "W głębinach morskich żyje wiele dziwnych istot."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.genshi",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "原子",
+   "ruby": "原子[げんし]",
+   "fr": "atome",
+   "en": "atom",
+   "es": "átomo",
+   "de": "Atom",
+   "it": "atomo",
+   "ru": "атом",
+   "pl": "atom",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "原子は目に見えないほど小さいです。",
+     "ruby": "原子[げんし]は目[め]に見[み]えないほど小[ちい]さいです。",
+     "fr": "Les atomes sont si petits qu'on ne les voit pas à l'œil nu.",
+     "en": "Atoms are so small that they can't be seen with the naked eye.",
+     "es": "Los átomos son tan pequeños que no se ven a simple vista.",
+     "de": "Atome sind so klein, dass man sie mit bloßem Auge nicht sieht.",
+     "it": "Gli atomi sono così piccoli che non si vedono a occhio nudo.",
+     "ru": "Атомы настолько малы, что их не видно невооружённым глазом.",
+     "pl": "Atomy są tak małe, że nie widać ich gołym okiem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.sanso",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "酸素",
+   "ruby": "酸素[さんそ]",
+   "fr": "oxygène",
+   "en": "oxygen",
+   "es": "oxígeno",
+   "de": "Sauerstoff",
+   "it": "ossigeno",
+   "ru": "кислород",
+   "pl": "tlen",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "高い山の上は酸素が薄いです。",
+     "ruby": "高[たか]い山[やま]の上[うえ]は酸素[さんそ]が薄[うす]いです。",
+     "fr": "En haute montagne, l'oxygène est rare.",
+     "en": "High in the mountains, oxygen is thin.",
+     "es": "En la alta montaña, el oxígeno escasea.",
+     "de": "Hoch oben in den Bergen ist die Luft sauerstoffarm.",
+     "it": "In alta montagna l'ossigeno scarseggia.",
+     "ru": "В высоких горах кислорода мало.",
+     "pl": "Wysoko w górach brakuje tlenu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.suiso",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "水素",
+   "ruby": "水素[すいそ]",
+   "fr": "hydrogène",
+   "en": "hydrogen",
+   "es": "hidrógeno",
+   "de": "Wasserstoff",
+   "it": "idrogeno",
+   "ru": "водород",
+   "pl": "wodór",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "水素で走るバスが町に登場しました。",
+     "ruby": "水素[すいそ]で走[はし]るバスが町[まち]に登場[とうじょう]しました。",
+     "fr": "Des bus roulant à l'hydrogène ont fait leur apparition en ville.",
+     "en": "Hydrogen-powered buses have appeared in town.",
+     "es": "En la ciudad han aparecido autobuses que funcionan con hidrógeno.",
+     "de": "In der Stadt sind Busse aufgetaucht, die mit Wasserstoff fahren.",
+     "it": "In città sono comparsi autobus a idrogeno.",
+     "ru": "В городе появились автобусы на водородном топливе.",
+     "pl": "W mieście pojawiły się autobusy napędzane wodorem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.ekitai",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "液体",
+   "ruby": "液体[えきたい]",
+   "fr": "liquide",
+   "en": "liquid",
+   "es": "líquido",
+   "de": "Flüssigkeit",
+   "it": "liquido",
+   "ru": "жидкость",
+   "pl": "ciecz",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この液体は燃えやすいので注意してください。",
+     "ruby": "この液体[えきたい]は燃[も]えやすいので注意[ちゅうい]してください。",
+     "fr": "Faites attention, ce liquide est inflammable.",
+     "en": "Be careful, this liquid is flammable.",
+     "es": "Tenga cuidado, este líquido es inflamable.",
+     "de": "Achten Sie darauf, diese Flüssigkeit ist leicht entflammbar.",
+     "it": "Faccia attenzione, questo liquido è infiammabile.",
+     "ru": "Будьте осторожны: эта жидкость легко воспламеняется.",
+     "pl": "Proszę uważać, ta ciecz jest łatwopalna."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.kotai",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "固体",
+   "ruby": "固体[こたい]",
+   "fr": "solide (état de la matière)",
+   "en": "solid (state of matter)",
+   "es": "sólido (estado de la materia)",
+   "de": "fest (Aggregatzustand)",
+   "it": "solido (stato della materia)",
+   "ru": "твёрдое тело (состояние вещества)",
+   "pl": "ciało stałe (stan skupienia)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "氷は水が固体になったものです。",
+     "ruby": "氷[こおり]は水[みず]が固体[こたい]になったものです。",
+     "fr": "La glace est de l'eau à l'état solide.",
+     "en": "Ice is water in its solid state.",
+     "es": "El hielo es agua en estado sólido.",
+     "de": "Eis ist Wasser im festen Zustand.",
+     "it": "Il ghiaccio è acqua allo stato solido.",
+     "ru": "Лёд — это вода в твёрдом состоянии.",
+     "pl": "Lód to woda w stanie stałym."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.kitai",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "気体",
+   "ruby": "気体[きたい]",
+   "fr": "gaz (état de la matière)",
+   "en": "gas (state of matter)",
+   "es": "gas (estado de la materia)",
+   "de": "Gas (Aggregatzustand)",
+   "it": "gas (stato della materia)",
+   "ru": "газ (состояние вещества)",
+   "pl": "gaz (stan skupienia)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この気体には色もにおいもありません。",
+     "ruby": "この気体[きたい]には色[いろ]もにおいもありません。",
+     "fr": "Ce gaz n'a ni couleur ni odeur.",
+     "en": "This gas has neither color nor smell.",
+     "es": "Este gas no tiene ni color ni olor.",
+     "de": "Dieses Gas hat weder Farbe noch Geruch.",
+     "it": "Questo gas non ha né colore né odore.",
+     "ru": "У этого газа нет ни цвета, ни запаха.",
+     "pl": "Ten gaz nie ma ani koloru, ani zapachu."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.denryuu",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "電流",
+   "ruby": "電流[でんりゅう]",
+   "fr": "courant électrique",
+   "en": "electric current",
+   "es": "corriente eléctrica",
+   "de": "elektrischer Strom",
+   "it": "corrente elettrica",
+   "ru": "электрический ток",
+   "pl": "prąd elektryczny",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "スイッチを入れると電流が流れます。",
+     "ruby": "スイッチを入[い]れると電流[でんりゅう]が流[なが]れます。",
+     "fr": "Quand on actionne l'interrupteur, le courant passe.",
+     "en": "When you turn on the switch, current flows.",
+     "es": "Al accionar el interruptor, pasa la corriente.",
+     "de": "Wenn man den Schalter betätigt, fließt Strom.",
+     "it": "Quando si aziona l'interruttore, passa la corrente.",
+     "ru": "Когда включаешь выключатель, течёт ток.",
+     "pl": "Po włączeniu przełącznika płynie prąd."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.juuryoku",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "重力",
+   "ruby": "重力[じゅうりょく]",
+   "fr": "pesanteur, gravité",
+   "en": "gravity",
+   "es": "gravedad",
+   "de": "Schwerkraft, Gravitation",
+   "it": "gravità",
+   "ru": "сила тяжести, гравитация",
+   "pl": "grawitacja, siła ciężkości",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "月の重力は地球の約六分の一です。",
+     "ruby": "月[つき]の重力[じゅうりょく]は地球[ちきゅう]の約[やく]六分[ろくぶん]の一[いち]です。",
+     "fr": "La pesanteur sur la Lune est d'environ un sixième de celle de la Terre.",
+     "en": "Gravity on the Moon is about one sixth of that on Earth.",
+     "es": "La gravedad en la Luna es aproximadamente una sexta parte de la de la Tierra.",
+     "de": "Die Schwerkraft auf dem Mond beträgt etwa ein Sechstel der Erdanziehung.",
+     "it": "La gravità sulla Luna è circa un sesto di quella terrestre.",
+     "ru": "Сила тяжести на Луне составляет примерно одну шестую земной.",
+     "pl": "Grawitacja na Księżycu to około jedna szósta grawitacji na Ziemi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.jouhatsusuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "蒸発する",
+   "ruby": "蒸発[じょうはつ]する",
+   "fr": "s'évaporer",
+   "en": "to evaporate",
+   "es": "evaporarse",
+   "de": "verdunsten",
+   "it": "evaporare",
+   "ru": "испаряться",
+   "pl": "parować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "暑い日は水が早く蒸発します。",
+     "ruby": "暑[あつ]い日[ひ]は水[みず]が早[はや]く蒸発[じょうはつ]します。",
+     "fr": "Par temps chaud, l'eau s'évapore vite.",
+     "en": "On hot days, water evaporates quickly.",
+     "es": "Los días de calor, el agua se evapora rápido.",
+     "de": "An heißen Tagen verdunstet Wasser schnell.",
+     "it": "Nei giorni caldi l'acqua evapora in fretta.",
+     "ru": "В жаркие дни вода быстро испаряется.",
+     "pl": "W upalne dni woda szybko paruje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.kooru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "凍る",
+   "ruby": "凍[こお]る",
+   "fr": "geler",
+   "en": "to freeze",
+   "es": "helarse, congelarse",
+   "de": "gefrieren, zufrieren",
+   "it": "gelare",
+   "ru": "замерзать",
+   "pl": "zamarzać",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "寒さで湖の水が凍りました。",
+     "ruby": "寒[さむ]さで湖[みずうみ]の水[みず]が凍[こお]りました。",
+     "fr": "Le froid a fait geler l'eau du lac.",
+     "en": "The cold made the lake water freeze.",
+     "es": "El frío heló el agua del lago.",
+     "de": "Durch die Kälte ist das Wasser des Sees gefroren.",
+     "it": "Il freddo ha fatto gelare l'acqua del lago.",
+     "ru": "От холода вода в озере замёрзла.",
+     "pl": "Od zimna woda w jeziorze zamarzła."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.jishaku",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "磁石",
+   "ruby": "磁石[じしゃく]",
+   "fr": "aimant",
+   "en": "magnet",
+   "es": "imán",
+   "de": "Magnet",
+   "it": "calamita",
+   "ru": "магнит",
+   "pl": "magnes",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "メモを磁石で冷蔵庫に貼りました。",
+     "ruby": "メモを磁石[じしゃく]で冷蔵庫[れいぞうこ]に貼[は]りました。",
+     "fr": "J'ai fixé le mot sur le réfrigérateur avec un aimant.",
+     "en": "I stuck the note on the fridge with a magnet.",
+     "es": "Sujeté la nota en el frigorífico con un imán.",
+     "de": "Ich habe den Zettel mit einem Magneten am Kühlschrank befestigt.",
+     "it": "Ho attaccato il biglietto al frigorifero con una calamita.",
+     "ru": "Я прикрепил записку к холодильнику магнитом.",
+     "pl": "Przypiąłem karteczkę do lodówki magnesem."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.kenbikyou",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "顕微鏡",
+   "ruby": "顕微鏡[けんびきょう]",
+   "fr": "microscope",
+   "en": "microscope",
+   "es": "microscopio",
+   "de": "Mikroskop",
+   "it": "microscopio",
+   "ru": "микроскоп",
+   "pl": "mikroskop",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "顕微鏡で水の中の小さな虫を見ました。",
+     "ruby": "顕微鏡[けんびきょう]で水[みず]の中[なか]の小[ちい]さな虫[むし]を見[み]ました。",
+     "fr": "J'ai regardé au microscope de minuscules bêtes présentes dans l'eau.",
+     "en": "I looked at tiny creatures in the water under a microscope.",
+     "es": "Miré por el microscopio unos bichitos diminutos que había en el agua.",
+     "de": "Ich habe mit dem Mikroskop winzige Tierchen im Wasser betrachtet.",
+     "it": "Ho osservato al microscopio dei minuscoli animaletti presenti nell'acqua.",
+     "ru": "Я рассматривал в микроскоп мелких существ в воде.",
+     "pl": "Przez mikroskop oglądałem malutkie stworzonka w wodzie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.bouenkyou",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "望遠鏡",
+   "ruby": "望遠鏡[ぼうえんきょう]",
+   "fr": "télescope, longue-vue",
+   "en": "telescope",
+   "es": "telescopio, catalejo",
+   "de": "Teleskop, Fernrohr",
+   "it": "telescopio, cannocchiale",
+   "ru": "телескоп, подзорная труба",
+   "pl": "teleskop, luneta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "望遠鏡で月を見るのが好きです。",
+     "ruby": "望遠鏡[ぼうえんきょう]で月[つき]を見[み]るのが好[す]きです。",
+     "fr": "J'aime regarder la Lune au télescope.",
+     "en": "I like looking at the Moon through a telescope.",
+     "es": "Me gusta mirar la Luna con el telescopio.",
+     "de": "Ich schaue gern mit dem Teleskop den Mond an.",
+     "it": "Mi piace guardare la Luna con il telescopio.",
+     "ru": "Я люблю смотреть на Луну в телескоп.",
+     "pl": "Lubię oglądać Księżyc przez teleskop."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.uchuuhikoushi",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "宇宙飛行士",
+   "ruby": "宇宙飛行士[うちゅうひこうし]",
+   "fr": "astronaute",
+   "en": "astronaut",
+   "es": "astronauta",
+   "de": "Astronaut",
+   "it": "astronauta",
+   "ru": "космонавт",
+   "pl": "astronauta",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "息子の夢は宇宙飛行士になることです。",
+     "ruby": "息子[むすこ]の夢[ゆめ]は宇宙飛行士[うちゅうひこうし]になることです。",
+     "fr": "Le rêve de mon fils est de devenir astronaute.",
+     "en": "My son's dream is to become an astronaut.",
+     "es": "El sueño de mi hijo es ser astronauta.",
+     "de": "Der Traum meines Sohnes ist es, Astronaut zu werden.",
+     "it": "Il sogno di mio figlio è diventare astronauta.",
+     "ru": "Мой сын мечтает стать космонавтом.",
+     "pl": "Marzeniem mojego syna jest zostać astronautą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.ouyousuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "応用する",
+   "ruby": "応用[おうよう]する",
+   "fr": "appliquer (à la pratique, à un autre domaine)",
+   "en": "to apply (to practice, to another field)",
+   "es": "aplicar (a la práctica, a otro campo)",
+   "de": "anwenden (in der Praxis, auf ein anderes Gebiet)",
+   "it": "applicare (alla pratica, a un altro campo)",
+   "ru": "применять (на практике, в другой области)",
+   "pl": "stosować (w praktyce, w innej dziedzinie)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "この技術は医療にも応用できます。",
+     "ruby": "この技術[ぎじゅつ]は医療[いりょう]にも応用[おうよう]できます。",
+     "fr": "Cette technique peut aussi être appliquée à la médecine.",
+     "en": "This technique can also be applied to medicine.",
+     "es": "Esta técnica también puede aplicarse a la medicina.",
+     "de": "Diese Technik lässt sich auch in der Medizin anwenden.",
+     "it": "Questa tecnica può essere applicata anche alla medicina.",
+     "ru": "Эту технологию можно применять и в медицине.",
+     "pl": "Tę technikę można stosować także w medycynie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.shinkasuru",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "進化する",
+   "ruby": "進化[しんか]する",
+   "fr": "évoluer",
+   "en": "to evolve",
+   "es": "evolucionar",
+   "de": "sich entwickeln, evolvieren",
+   "it": "evolversi",
+   "ru": "эволюционировать",
+   "pl": "ewoluować",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "生物は環境に合わせて進化してきました。",
+     "ruby": "生物[せいぶつ]は環境[かんきょう]に合[あ]わせて進化[しんか]してきました。",
+     "fr": "Les êtres vivants ont évolué en s'adaptant à leur milieu.",
+     "en": "Living things have evolved by adapting to their environment.",
+     "es": "Los seres vivos han evolucionado adaptándose a su entorno.",
+     "de": "Die Lebewesen haben sich in Anpassung an ihre Umwelt entwickelt.",
+     "it": "Gli esseri viventi si sono evoluti adattandosi all'ambiente.",
+     "ru": "Живые существа эволюционировали, приспосабливаясь к среде.",
+     "pl": "Istoty żywe ewoluowały, dostosowując się do środowiska."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.kouzou",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "構造",
+   "ruby": "構造[こうぞう]",
+   "fr": "structure",
+   "en": "structure",
+   "es": "estructura",
+   "de": "Struktur, Bauweise",
+   "it": "struttura",
+   "ru": "структура, конструкция",
+   "pl": "struktura, konstrukcja",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この建物は地震に強い構造になっています。",
+     "ruby": "この建物[たてもの]は地震[じしん]に強[つよ]い構造[こうぞう]になっています。",
+     "fr": "Ce bâtiment a une structure résistante aux séismes.",
+     "en": "This building has an earthquake-resistant structure.",
+     "es": "Este edificio tiene una estructura resistente a los terremotos.",
+     "de": "Dieses Gebäude hat eine erdbebensichere Bauweise.",
+     "it": "Questo edificio ha una struttura resistente ai terremoti.",
+     "ru": "Это здание имеет сейсмостойкую конструкцию.",
+     "pl": "Ten budynek ma konstrukcję odporną na trzęsienia ziemi."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.seishitsu",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "性質",
+   "ruby": "性質[せいしつ]",
+   "fr": "propriété, nature (d'une chose)",
+   "en": "property, nature (of a thing)",
+   "es": "propiedad, naturaleza (de una cosa)",
+   "de": "Eigenschaft (eines Dinges)",
+   "it": "proprietà, natura (di una cosa)",
+   "ru": "свойство, природа (вещи)",
+   "pl": "właściwość, natura (rzeczy)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "油には水に浮く性質があります。",
+     "ruby": "油[あぶら]には水[みず]に浮[う]く性質[せいしつ]があります。",
+     "fr": "L'huile a la propriété de flotter sur l'eau.",
+     "en": "Oil has the property of floating on water.",
+     "es": "El aceite tiene la propiedad de flotar sobre el agua.",
+     "de": "Öl hat die Eigenschaft, auf Wasser zu schwimmen.",
+     "it": "L'olio ha la proprietà di galleggiare sull'acqua.",
+     "ru": "У масла есть свойство плавать на воде.",
+     "pl": "Olej ma właściwość unoszenia się na wodzie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.youso",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "要素",
+   "ruby": "要素[ようそ]",
+   "fr": "élément, facteur",
+   "en": "element, factor",
+   "es": "elemento, factor",
+   "de": "Element, Faktor",
+   "it": "elemento, fattore",
+   "ru": "элемент, фактор",
+   "pl": "element, czynnik",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "成功には運という要素も必要です。",
+     "ruby": "成功[せいこう]には運[うん]という要素[ようそ]も必要[ひつよう]です。",
+     "fr": "La réussite demande aussi une part de chance.",
+     "en": "Success also requires an element of luck.",
+     "es": "El éxito requiere también una parte de suerte.",
+     "de": "Zum Erfolg gehört auch ein Stück Glück.",
+     "it": "Il successo richiede anche un elemento di fortuna.",
+     "ru": "Для успеха нужен и такой фактор, как удача.",
+     "pl": "Do sukcesu potrzebny jest też element szczęścia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.genshou",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "現象",
+   "ruby": "現象[げんしょう]",
+   "fr": "phénomène",
+   "en": "phenomenon",
+   "es": "fenómeno",
+   "de": "Phänomen",
+   "it": "fenomeno",
+   "ru": "явление",
+   "pl": "zjawisko",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "これは冬だけに見られる珍しい現象です。",
+     "ruby": "これは冬[ふゆ]だけに見[み]られる珍[めずら]しい現象[げんしょう]です。",
+     "fr": "C'est un phénomène rare que l'on n'observe qu'en hiver.",
+     "en": "This is a rare phenomenon seen only in winter.",
+     "es": "Es un fenómeno raro que solo se observa en invierno.",
+     "de": "Das ist ein seltenes Phänomen, das man nur im Winter beobachtet.",
+     "it": "È un fenomeno raro che si osserva solo in inverno.",
+     "ru": "Это редкое явление, которое наблюдается только зимой.",
+     "pl": "To rzadkie zjawisko, które można zaobserwować tylko zimą."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.masatsu",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "摩擦",
+   "ruby": "摩擦[まさつ]",
+   "fr": "frottement, friction",
+   "en": "friction",
+   "es": "rozamiento, fricción",
+   "de": "Reibung",
+   "it": "attrito, sfregamento",
+   "ru": "трение",
+   "pl": "tarcie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "摩擦によって熱が生まれます。",
+     "ruby": "摩擦[まさつ]によって熱[ねつ]が生[う]まれます。",
+     "fr": "Le frottement produit de la chaleur.",
+     "en": "Friction produces heat.",
+     "es": "El rozamiento produce calor.",
+     "de": "Durch Reibung entsteht Wärme.",
+     "it": "L'attrito produce calore.",
+     "ru": "Трение порождает тепло.",
+     "pl": "Tarcie wytwarza ciepło."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.atsuryoku",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "圧力",
+   "ruby": "圧力[あつりょく]",
+   "fr": "pression",
+   "en": "pressure",
+   "es": "presión",
+   "de": "Druck",
+   "it": "pressione",
+   "ru": "давление",
+   "pl": "ciśnienie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "深い海では水の圧力がとても強いです。",
+     "ruby": "深[ふか]い海[うみ]では水[みず]の圧力[あつりょく]がとても強[つよ]いです。",
+     "fr": "En mer profonde, la pression de l'eau est très forte.",
+     "en": "In the deep sea, water pressure is very strong.",
+     "es": "En el mar profundo, la presión del agua es muy fuerte.",
+     "de": "In der Tiefsee ist der Wasserdruck sehr hoch.",
+     "it": "In mare profondo la pressione dell'acqua è fortissima.",
+     "ru": "В глубоком море давление воды очень велико.",
+     "pl": "W głębokim morzu ciśnienie wody jest bardzo duże."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.kakudo",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "角度",
+   "ruby": "角度[かくど]",
+   "fr": "angle",
+   "en": "angle",
+   "es": "ángulo",
+   "de": "Winkel",
+   "it": "angolo (angolazione)",
+   "ru": "угол",
+   "pl": "kąt",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "写真は撮る角度で印象が変わります。",
+     "ruby": "写真[しゃしん]は撮[と]る角度[かくど]で印象[いんしょう]が変[か]わります。",
+     "fr": "L'impression que donne une photo change selon l'angle de prise de vue.",
+     "en": "The impression a photo gives changes depending on the angle it is taken from.",
+     "es": "La impresión que da una foto cambia según el ángulo de la toma.",
+     "de": "Der Eindruck eines Fotos ändert sich mit dem Aufnahmewinkel.",
+     "it": "L'impressione che dà una foto cambia a seconda dell'angolazione.",
+     "ru": "Впечатление от фотографии меняется в зависимости от ракурса съёмки.",
+     "pl": "Wrażenie, jakie robi zdjęcie, zmienia się w zależności od kąta ujęcia."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.chokkei",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "直径",
+   "ruby": "直径[ちょっけい]",
+   "fr": "diamètre",
+   "en": "diameter",
+   "es": "diámetro",
+   "de": "Durchmesser",
+   "it": "diametro",
+   "ru": "диаметр",
+   "pl": "średnica",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "この木は直径が二メートルもあります。",
+     "ruby": "この木[き]は直径[ちょっけい]が二[に]メートルもあります。",
+     "fr": "Cet arbre fait pas moins de deux mètres de diamètre.",
+     "en": "This tree is a full two meters in diameter.",
+     "es": "Este árbol tiene nada menos que dos metros de diámetro.",
+     "de": "Dieser Baum hat einen Durchmesser von ganzen zwei Metern.",
+     "it": "Questo albero ha un diametro di ben due metri.",
+     "ru": "Диаметр этого дерева целых два метра.",
+     "pl": "To drzewo ma aż dwa metry średnicy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.menseki",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "面積",
+   "ruby": "面積[めんせき]",
+   "fr": "superficie, aire",
+   "en": "area, surface area",
+   "es": "superficie, área",
+   "de": "Fläche, Flächeninhalt",
+   "it": "superficie, area",
+   "ru": "площадь",
+   "pl": "powierzchnia, pole",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "北海道の面積は日本の約五分の一です。",
+     "ruby": "北海道[ほっかいどう]の面積[めんせき]は日本[にほん]の約[やく]五分[ごぶん]の一[いち]です。",
+     "fr": "La superficie de Hokkaido représente environ un cinquième du Japon.",
+     "en": "The area of Hokkaido is about one fifth of Japan.",
+     "es": "La superficie de Hokkaido representa aproximadamente una quinta parte de Japón.",
+     "de": "Die Fläche Hokkaidōs beträgt etwa ein Fünftel von Japan.",
+     "it": "La superficie di Hokkaido è circa un quinto del Giappone.",
+     "ru": "Площадь Хоккайдо составляет примерно одну пятую площади Японии.",
+     "pl": "Powierzchnia Hokkaido to około jedna piąta Japonii."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.taiseki",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "体積",
+   "ruby": "体積[たいせき]",
+   "fr": "volume (géométrie)",
+   "en": "volume (geometry)",
+   "es": "volumen (geometría)",
+   "de": "Volumen (Geometrie)",
+   "it": "volume (geometria)",
+   "ru": "объём (геометрия)",
+   "pl": "objętość (geometria)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "水は凍ると体積が増えます。",
+     "ruby": "水[みず]は凍[こお]ると体積[たいせき]が増[ふ]えます。",
+     "fr": "Quand l'eau gèle, son volume augmente.",
+     "en": "When water freezes, its volume increases.",
+     "es": "Cuando el agua se congela, su volumen aumenta.",
+     "de": "Wenn Wasser gefriert, nimmt sein Volumen zu.",
+     "it": "Quando l'acqua gela, il suo volume aumenta.",
+     "ru": "При замерзании объём воды увеличивается.",
+     "pl": "Gdy woda zamarza, jej objętość rośnie."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.suichoku",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "垂直",
+   "ruby": "垂直[すいちょく]",
+   "fr": "vertical, perpendiculaire",
+   "en": "vertical, perpendicular",
+   "es": "vertical, perpendicular",
+   "de": "senkrecht",
+   "it": "verticale, perpendicolare",
+   "ru": "вертикальный, перпендикулярный",
+   "pl": "pionowy, prostopadły",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "壁に対して垂直に線を引いてください。",
+     "ruby": "壁[かべ]に対[たい]して垂直[すいちょく]に線[せん]を引[ひ]いてください。",
+     "fr": "Tracez une ligne perpendiculaire au mur.",
+     "en": "Draw a line perpendicular to the wall.",
+     "es": "Trace una línea perpendicular a la pared.",
+     "de": "Ziehen Sie eine Linie senkrecht zur Wand.",
+     "it": "Tracci una linea perpendicolare alla parete.",
+     "ru": "Проведите линию перпендикулярно стене.",
+     "pl": "Proszę poprowadzić linię prostopadle do ściany."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.heikou",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "平行",
+   "ruby": "平行[へいこう]",
+   "fr": "parallèle",
+   "en": "parallel",
+   "es": "paralelo",
+   "de": "parallel",
+   "it": "parallelo",
+   "ru": "параллельный",
+   "pl": "równoległy",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "この二本の道は平行に走っています。",
+     "ruby": "この二本[にほん]の道[みち]は平行[へいこう]に走[はし]っています。",
+     "fr": "Ces deux routes sont parallèles.",
+     "en": "These two roads run parallel.",
+     "es": "Estas dos carreteras son paralelas.",
+     "de": "Diese beiden Straßen verlaufen parallel.",
+     "it": "Queste due strade sono parallele.",
+     "ru": "Эти две дороги идут параллельно.",
+     "pl": "Te dwie drogi biegną równolegle."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.shikumi",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "仕組み",
+   "ruby": "仕組[しく]み",
+   "fr": "mécanisme, fonctionnement",
+   "en": "mechanism, how something works",
+   "es": "mecanismo, funcionamiento",
+   "de": "Mechanismus, Funktionsweise",
+   "it": "meccanismo, funzionamento",
+   "ru": "механизм, устройство",
+   "pl": "mechanizm, sposób działania",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "時計の仕組みを子供に説明しました。",
+     "ruby": "時計[とけい]の仕組[しく]みを子供[こども]に説明[せつめい]しました。",
+     "fr": "J'ai expliqué à un enfant le mécanisme d'une montre.",
+     "en": "I explained to a child how a clock works.",
+     "es": "Le expliqué a un niño el mecanismo de un reloj.",
+     "de": "Ich habe einem Kind die Funktionsweise einer Uhr erklärt.",
+     "it": "Ho spiegato a un bambino il meccanismo di un orologio.",
+     "ru": "Я объяснил ребёнку, как устроены часы.",
+     "pl": "Wyjaśniłem dziecku, jak działa zegarek."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.toukei",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "統計",
+   "ruby": "統計[とうけい]",
+   "fr": "statistiques",
+   "en": "statistics",
+   "es": "estadísticas",
+   "de": "Statistik",
+   "it": "statistiche",
+   "ru": "статистика",
+   "pl": "statystyka",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "統計によると、この町の人口は減っています。",
+     "ruby": "統計[とうけい]によると、この町[まち]の人口[じんこう]は減[へ]っています。",
+     "fr": "Selon les statistiques, la population de cette ville diminue.",
+     "en": "According to statistics, the population of this town is decreasing.",
+     "es": "Según las estadísticas, la población de esta ciudad disminuye.",
+     "de": "Laut Statistik schrumpft die Bevölkerung dieser Stadt.",
+     "it": "Secondo le statistiche, la popolazione di questa città sta diminuendo.",
+     "ru": "По статистике, население этого города сокращается.",
+     "pl": "Według statystyk liczba ludności tego miasta maleje."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.konkyo",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "根拠",
+   "ruby": "根拠[こんきょ]",
+   "fr": "fondement, base (d'une affirmation)",
+   "en": "grounds, basis (for a claim)",
+   "es": "fundamento, base (de una afirmación)",
+   "de": "Grundlage, Beleg (einer Behauptung)",
+   "it": "fondamento, base (di un'affermazione)",
+   "ru": "основание, обоснование (утверждения)",
+   "pl": "podstawa, uzasadnienie (twierdzenia)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "その話には科学的な根拠がありません。",
+     "ruby": "その話[はなし]には科学的[かがくてき]な根拠[こんきょ]がありません。",
+     "fr": "Cette histoire n'a aucun fondement scientifique.",
+     "en": "That story has no scientific basis.",
+     "es": "Esta historia no tiene ningún fundamento científico.",
+     "de": "Diese Geschichte hat keine wissenschaftliche Grundlage.",
+     "it": "Quella storia non ha alcun fondamento scientifico.",
+     "ru": "У этой истории нет научного обоснования.",
+     "pl": "Ta historia nie ma żadnych naukowych podstaw."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.gakkai",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "学会",
+   "ruby": "学会[がっかい]",
+   "fr": "congrès scientifique, société savante",
+   "en": "academic conference, learned society",
+   "es": "congreso científico, sociedad científica",
+   "de": "Fachkongress, wissenschaftliche Gesellschaft",
+   "it": "congresso scientifico, società scientifica",
+   "ru": "научная конференция, научное общество",
+   "pl": "kongres naukowy, towarzystwo naukowe",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "来週、京都の学会で発表します。",
+     "ruby": "来週[らいしゅう]、京都[きょうと]の学会[がっかい]で発表[はっぴょう]します。",
+     "fr": "La semaine prochaine, je fais une présentation à un congrès à Kyoto.",
+     "en": "Next week, I'm giving a presentation at a conference in Kyoto.",
+     "es": "La semana que viene presento una ponencia en un congreso en Kioto.",
+     "de": "Nächste Woche halte ich auf einem Kongress in Kyoto einen Vortrag.",
+     "it": "La settimana prossima farò una presentazione a un congresso a Kyoto.",
+     "ru": "На следующей неделе я выступаю на конференции в Киото.",
+     "pl": "W przyszłym tygodniu wygłaszam referat na kongresie w Kioto."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.ja.sciences-et-recherche.jinrui",
+   "level": "B2",
+   "tags": [
+    "theme:sciences-et-recherche"
+   ],
+   "text": "人類",
+   "ruby": "人類[じんるい]",
+   "fr": "humanité, genre humain",
+   "en": "humankind, humanity",
+   "es": "humanidad, género humano",
+   "de": "Menschheit",
+   "it": "umanità, genere umano",
+   "ru": "человечество",
+   "pl": "ludzkość",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "火の発見は人類の生活を大きく変えました。",
+     "ruby": "火[ひ]の発見[はっけん]は人類[じんるい]の生活[せいかつ]を大[おお]きく変[か]えました。",
+     "fr": "La découverte du feu a profondément changé la vie de l'humanité.",
+     "en": "The discovery of fire profoundly changed the lives of humankind.",
+     "es": "El descubrimiento del fuego cambió profundamente la vida de la humanidad.",
+     "de": "Die Entdeckung des Feuers hat das Leben der Menschheit stark verändert.",
+     "it": "La scoperta del fuoco ha cambiato profondamente la vita dell'umanità.",
+     "ru": "Открытие огня сильно изменило жизнь человечества.",
+     "pl": "Odkrycie ognia głęboko zmieniło życie ludzkości."
+    }
+   ]
+  }
+ ]
 }
