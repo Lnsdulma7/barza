@@ -1,4 +1,4 @@
-// Ouverture du cours de swahili : A1 à B2 en ligne, C1 et C2 retenus jusqu'à l'accord de Léo.
+// Ouverture du cours de swahili : A1 à C2 en ligne (C1 et C2 ouverts à la demande de Léo, 2027-01-01).
 import { readdirSync, readFileSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 import type { Pack } from '../src/engine/content-types'
@@ -15,17 +15,13 @@ describe('ouverture du swahili', () => {
   it('le swahili fait partie des langues à apprendre', () => {
     expect(LEARN_LANGS.map((l) => l.code)).toContain('sw')
   })
-  it('A1 à B2 donnent des cartes, C1 et C2 restent retenus', () => {
-    for (const niveau of ['A1', 'A2', 'B1', 'B2']) {
+  it('les six niveaux, de A1 à C2, sont en ligne et donnent des cartes', () => {
+    for (const niveau of ['A1', 'A2', 'B1', 'B2', 'C1', 'C2']) {
       const pack = sw.find((p) => p.pack.level === niveau && p.items.some((i) => i.type === 'vocab'))!
       expect(estRetenu(pack), pack.pack.id).toBe(false)
       expect(cardsToCreate(pack, new Set(), new Date()).length, pack.pack.id).toBeGreaterThan(0)
     }
-    for (const niveau of ['C1', 'C2']) {
-      const pack = sw.find((p) => p.pack.level === niveau && p.items.some((i) => i.type === 'vocab'))!
-      expect(estRetenu(pack), pack.pack.id).toBe(true)
-    }
-    expect(new Set(packsOfLang(packs, 'sw').map((p) => p.pack.level))).toEqual(new Set(['A1', 'A2', 'B1', 'B2']))
+    expect(new Set(packsOfLang(packs, 'sw').map((p) => p.pack.level))).toEqual(new Set(['A1', 'A2', 'B1', 'B2', 'C1', 'C2']))
   })
   it('les autres langues ne changent pas', () => {
     expect(packs.filter((p) => p.lang === 'ru').some(estRetenu)).toBe(false)
