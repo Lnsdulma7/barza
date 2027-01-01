@@ -37,7 +37,7 @@ export function loadEmbeddedPacks(): Promise<Pack[]> {
 export function loadEmbeddedPacksOfLang(lang: LangCode): Promise<Pack[]> {
   let hit = byLang.get(lang)
   if (!hit) {
-    hit = (lang === 'ja' || lang === 'zh' ? asieChargeurs() : Promise.resolve({})).then((a) => {
+    hit = (lang === 'ja' || lang === 'zh' ? asieChargeurs() : Promise.resolve({} as Record<string, () => Promise<Pack>>)).then((a) => {
       const wanted = Object.entries({ ...real, ...a, ...demo }).filter(([path]) => {
         const owner = packLangOfId(path.split('/').pop()!)
         return owner === undefined || owner === lang
