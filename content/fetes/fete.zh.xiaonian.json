@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.xiaonian",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Le Petit Nouvel An",
+   "en": "Festival: The Little New Year"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-xiaonian"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-xiaonian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "fr": "Le Petit Nouvel An",
+   "en": "Little New Year",
+   "title": {
+    "fr": "Le Petit Nouvel An",
+    "en": "Little New Year"
+   },
+   "body": {
+    "fr": "Le **小年** (Xiǎonián), le Petit Nouvel An, tombe le 23e jour du douzième mois lunaire (dans le Sud, souvent le 24). C’est le jour du grand ménage : on **打扫** (dǎsǎo) toute la maison pour qu’elle soit **干净** (gānjìng). On offre aussi un peu de **糖** (táng) au dieu du Foyer, parti faire son rapport sur la famille. Après cela, on **准备** (zhǔnbèi) le **过年** (guònián), le Nouvel An.",
+    "en": "**小年** (Xiǎonián), the Little New Year, falls on the 23rd day of the twelfth lunar month (in the South, often the 24th). It is the day of the big spring clean: people **打扫** (dǎsǎo) the whole house to make it **干净** (gānjìng). They also offer a little **糖** (táng) to the Kitchen God, who is off to report on the family. Then they **准备** (zhǔnbèi) for **过年** (guònián), the New Year."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-xiaonian.xiaonian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "小年",
+   "ruby": "小[xiǎo]年[nián]",
+   "fr": "Petit Nouvel An (23e jour du 12e mois lunaire)",
+   "en": "Little New Year (23rd day of the 12th lunar month)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "小年以后，就要过年了。",
+     "ruby": "小[xiǎo]年[nián]以[yǐ]后[hòu]，就[jiù]要[yào]过[guò]年[nián]了[le]。",
+     "fr": "Après le Petit Nouvel An, on va bientôt fêter le Nouvel An.",
+     "en": "After the Little New Year, the New Year is near."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-xiaonian.dasao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "打扫",
+   "ruby": "打[dǎ]扫[sǎo]",
+   "fr": "nettoyer, balayer",
+   "en": "to clean, to sweep",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "我们今天打扫房间。",
+     "ruby": "我[wǒ]们[men]今[jīn]天[tiān]打[dǎ]扫[sǎo]房[fáng]间[jiān]。",
+     "fr": "Aujourd’hui, nous nettoyons les pièces.",
+     "en": "Today we are cleaning the rooms."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-xiaonian.ganjing",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "干净",
+   "ruby": "干[gān]净[jìng]",
+   "fr": "propre",
+   "en": "clean",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "房间很干净。",
+     "ruby": "房[fáng]间[jiān]很[hěn]干[gān]净[jìng]。",
+     "fr": "La chambre est propre.",
+     "en": "The room is clean."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-xiaonian.tang",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "糖",
+   "ruby": "糖[táng]",
+   "fr": "bonbon ; sucre",
+   "en": "candy; sugar",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "这块糖很甜。",
+     "ruby": "这[zhè]块[kuài]糖[táng]很[hěn]甜[tián]。",
+     "fr": "Ce bonbon est très sucré.",
+     "en": "This candy is very sweet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-xiaonian.zhunbei",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "准备",
+   "ruby": "准[zhǔn]备[bèi]",
+   "fr": "préparer, se préparer",
+   "en": "to prepare",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "我们在家准备过年。",
+     "ruby": "我[wǒ]们[men]在[zài]家[jiā]准[zhǔn]备[bèi]过[guò]年[nián]。",
+     "fr": "Nous nous préparons chez nous pour le Nouvel An.",
+     "en": "We are getting ready for the New Year at home."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-xiaonian.guonian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "过年",
+   "ruby": "过[guò]年[nián]",
+   "fr": "fêter le Nouvel An",
+   "en": "to celebrate the New Year",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "我们回家过年。",
+     "ruby": "我[wǒ]们[men]回[huí]家[jiā]过[guò]年[nián]。",
+     "fr": "Nous rentrons à la maison pour fêter le Nouvel An.",
+     "en": "We are going home to celebrate the New Year."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-xiaonian.xiaoniankuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "小年快乐！",
+   "ruby": "小[xiǎo]年[nián]快[kuài]乐[lè]！",
+   "fr": "Bon Petit Nouvel An !",
+   "en": "Happy Little New Year!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "小年快乐，明天大扫除！",
+     "ruby": "小[xiǎo]年[nián]快[kuài]乐[lè]，明[míng]天[tiān]大[dà]扫[sǎo]除[chú]！",
+     "fr": "Bon Petit Nouvel An, demain c’est le grand ménage !",
+     "en": "Happy Little New Year, tomorrow is the big clean-up!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-xiaonian.womenyiqidasaoba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "我们一起打扫吧！",
+   "ruby": "我[wǒ]们[men]一[yì]起[qǐ]打[dǎ]扫[sǎo]吧[ba]！",
+   "fr": "Nettoyons ensemble !",
+   "en": "Let's clean together!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "来，我们一起打扫房间吧！",
+     "ruby": "来[lái]，我[wǒ]们[men]一[yì]起[qǐ]打[dǎ]扫[sǎo]房[fáng]间[jiān]吧[ba]！",
+     "fr": "Allez, nettoyons les pièces ensemble !",
+     "en": "Come on, let's clean the rooms together!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-xiaonian.kuaiguonianle",
+   "level": "A2",
+   "tags": [
+    "theme:fete-xiaonian"
+   ],
+   "text": "快过年了！",
+   "ruby": "快[kuài]过[guò]年[nián]了[le]！",
+   "fr": "Bientôt le Nouvel An !",
+   "en": "The New Year is almost here!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "小年到了，快过年了。",
+     "ruby": "小[xiǎo]年[nián]到[dào]了[le]，快[kuài]过[guò]年[nián]了[le]。",
+     "fr": "Le Petit Nouvel An est là, bientôt le Nouvel An.",
+     "en": "The Little New Year is here, and the New Year is almost here."
+    }
+   ]
+  }
+ ]
+}

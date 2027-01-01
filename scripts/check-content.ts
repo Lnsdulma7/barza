@@ -128,6 +128,23 @@ if (queteElErrs.length) {
 }
 console.log(`✓ quête grecque valide : ${queteEl.cities.length} villes, ${queteEl.cities.length * 2} boss.`)
 
+// Voyage chinois : mêmes contrôles (6 alliés propres au monde chinois).
+const voyageZh = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.zh.json', 'utf8'))) as VoyageFile
+const voyageZhErrs = validateVoyage(voyageZh)
+if (voyageZhErrs.length) {
+  for (const e of voyageZhErrs) console.error(`✗ [voyage zh] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ voyage chinois valide : ${voyageZh.stages.length} étapes, ${voyageZh.allies.length} alliés.`)
+
+const queteZh = normalizeQuete(JSON.parse(readFileSync('content/quete/quete.zh.json', 'utf8')))
+const queteZhErrs = validateQuete(queteZh, voyageZh.stages.map((s) => s.id))
+if (queteZhErrs.length) {
+  for (const e of queteZhErrs) console.error(`✗ [quête zh] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ quête chinoise valide : ${queteZh.cities.length} villes, ${queteZh.cities.length * 2} boss.`)
+
 // Voyage swahili : mêmes contrôles (6 alliés propres au monde swahili).
 const voyageSw = normalizeLearned(JSON.parse(readFileSync('content/voyage/voyage.sw.json', 'utf8'))) as VoyageFile
 const voyageSwErrs = validateVoyage(voyageSw)
@@ -382,6 +399,19 @@ if (calJaErrs.length) {
   process.exit(1)
 }
 console.log(`✓ calendrier des fêtes japonais valide : ${calendrierJa.fetes.length} fête(s), ${skinDefsJa.length} skin(s).`)
+
+// Monde chinois : même contrôle (skins seulement pour les deux fêtes partagées), plus la règle `table` de onze fêtes (lunaires et solaires).
+const calendrierZh: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.zh.json'), 'utf8'))
+const calZhErrs = validateCalendrier(calendrierZh, new Set(packs.map((p) => p.pack.id)))
+for (const f of calendrierZh.fetes) if (!existsSync(`src/assets/fetes/${f.icone}.svg`)) calZhErrs.push(`icône de fête manquante : ${f.id}`)
+const skinDefsZh: SkinDef[] = JSON.parse(readFileSync(join(FETES, 'skins.zh.json'), 'utf8')).skins
+calZhErrs.push(...validateSkins(skinDefsZh, fetesAvecSkins, OBJET_IDS))
+for (const d of skinDefsZh) if (!existsSync(`src/assets/skins/${d.fete}--${d.objet}.svg`)) calZhErrs.push(`icône manquante : ${d.id}`)
+if (calZhErrs.length) {
+  for (const e of calZhErrs) console.error(`✗ [fêtes zh] ${e}`)
+  process.exit(1)
+}
+console.log(`✓ calendrier des fêtes chinois valide : ${calendrierZh.fetes.length} fête(s), ${skinDefsZh.length} skin(s).`)
 
 // Monde grec : même contrôle que le polonais (skins seulement pour les deux fêtes partagées).
 const calendrierEl: CalendrierFile = JSON.parse(readFileSync(join(FETES, 'calendrier.el.json'), 'utf8'))

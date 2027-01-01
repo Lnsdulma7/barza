@@ -1,0 +1,717 @@
+{
+  "version": "0.1.0",
+  "lang": "zh",
+  "title": "Le voyage à travers la Chine",
+  "reviewNote": "Relecture indépendante (non native) à faire. Validation native souhaitable.",
+  "note": "Voyage du monde chinois (folklore chinois « selon la légende », 8 étapes et 6 alliés ; Huángshān et Dūnhuáng retrouvent Xiǎo Lǐ et Xiǎo Lín, déjà rencontrés). Répliques en chinois simplifié, tutoiement (你), sans forme genrée pour l’utilisateur. Source : monde-chinois.md (route validée par Léo le 2027-01-01). Les seuils d’XP sont ceux des autres voyages.",
+  "formatVersion": 3,
+  "sources": [
+    "fr"
+  ],
+  "stages": [
+    {
+      "id": "pekin",
+      "name": "Pékin",
+      "xp": 0,
+      "tagline": {
+        "fr": "les hutongs et le salon de thé",
+        "en": "the hutong alleys and the tea house"
+      },
+      "intro": {
+        "fr": "Pékin, dans un hutong. Wáng āyí te sert un thé : ici commence la recherche de ton frère.",
+        "en": "Beijing, in a hutong alley. Wáng āyí pours you some tea: this is where the search for your brother begins."
+      },
+      "allies": [
+        "wang"
+      ],
+      "greeting": {
+        "text": "你好！我是王阿姨。我有一家茶馆。",
+        "fr": "Bonjour ! Je suis Wáng āyí. J’ai un salon de thé.",
+        "en": "Hello! I'm Wáng āyí. I have a tea house.",
+        "ally": "wang"
+      },
+      "culture": {
+        "icon": "zh-nian",
+        "title": {
+          "fr": "Nián",
+          "en": "Nián"
+        },
+        "sub": {
+          "fr": "selon la légende, le monstre du Nouvel An, qui craint le rouge et le bruit",
+          "en": "according to the legend, the New Year monster, who fears red and loud noise"
+        }
+      },
+      "boss": {
+        "id": "yutu",
+        "name": "Yùtù",
+        "topic": {
+          "fr": "Pékin · questions (吗, 呢, 什么)",
+          "en": "Beijing · questions (吗, 呢, 什么)"
+        }
+      }
+    },
+    {
+      "id": "xian",
+      "name": "Xī’ān",
+      "xp": 1500,
+      "tagline": {
+        "fr": "les remparts à vélo",
+        "en": "the city walls by bike"
+      },
+      "intro": {
+        "fr": "Xī’ān, sur les remparts. Xiǎo Lǐ te prête un vélo : ici, on fait le tour de la ville par le haut.",
+        "en": "Xi'an, on the city walls. Xiǎo Lǐ lends you a bike: here, you ride around the city from above."
+      },
+      "allies": [
+        "li"
+      ],
+      "greeting": {
+        "text": "你好！我是小李。我骑自行车带客人看城墙。",
+        "fr": "Bonjour ! Je suis Xiǎo Lǐ. Je fais visiter les remparts à vélo.",
+        "en": "Hello! I'm Xiǎo Lǐ. I take visitors around the city walls by bike.",
+        "ally": "li"
+      },
+      "culture": {
+        "icon": "zh-huli",
+        "title": {
+          "fr": "Jiǔwěihú",
+          "en": "Jiǔwěihú"
+        },
+        "sub": {
+          "fr": "selon la légende, un esprit renard à neuf queues",
+          "en": "according to the legend, a fox spirit with nine tails"
+        }
+      },
+      "boss": {
+        "id": "taotie",
+        "name": "Tāotiè",
+        "topic": {
+          "fr": "Xī’ān · classificateurs (个, 本, 杯)",
+          "en": "Xi'an · measure words (个, 本, 杯)"
+        }
+      }
+    },
+    {
+      "id": "chengdu",
+      "name": "Chéngdū",
+      "xp": 4000,
+      "tagline": {
+        "fr": "la fondue pimentée",
+        "en": "the spicy hotpot"
+      },
+      "intro": {
+        "fr": "Chéngdū, dans un restaurant de fondue. Xiǎo Lín pose devant toi deux bouillons : un doux et un piquant.",
+        "en": "Chengdu, in a hotpot restaurant. Xiǎo Lín sets two broths in front of you: one mild and one spicy."
+      },
+      "allies": [
+        "lin"
+      ],
+      "greeting": {
+        "text": "你好！我是小林。我是火锅店的厨师。你吃辣吗？",
+        "fr": "Bonjour ! Je suis Xiǎo Lín. Je suis cheffe dans un restaurant de fondue. Tu manges pimenté ?",
+        "en": "Hello! I'm Xiǎo Lín. I'm a chef in a hotpot restaurant. Do you eat spicy food?",
+        "ally": "lin"
+      },
+      "culture": {
+        "icon": "zh-pixiu",
+        "title": {
+          "fr": "Píxiū",
+          "en": "Píxiū"
+        },
+        "sub": {
+          "fr": "selon la légende, le gardien des richesses, qui ne rend jamais rien",
+          "en": "according to the legend, the guardian of riches, who never gives anything back"
+        }
+      },
+      "boss": {
+        "id": "jingwei",
+        "name": "Jīngwèi",
+        "topic": {
+          "fr": "Chéngdū · l’action accomplie (了)",
+          "en": "Chengdu · completed actions (了)"
+        }
+      }
+    },
+    {
+      "id": "guilin",
+      "name": "Guìlín",
+      "xp": 8000,
+      "tagline": {
+        "fr": "les montagnes et la rivière Lí",
+        "en": "the mountains and the Li River"
+      },
+      "intro": {
+        "fr": "Guìlín, au bord de la rivière Lí. Lǎo Zhōu t’emmène sur son bateau : ici, les montagnes sortent de la brume.",
+        "en": "Guilin, on the Li River. Lǎo Zhōu takes you out on his boat: here, the mountains rise out of the mist."
+      },
+      "allies": [
+        "zhou"
+      ],
+      "greeting": {
+        "text": "年轻人，你好！我是老周。我在漓江上打鱼。",
+        "fr": "Bonjour, jeune voyageur ! Je suis Lǎo Zhōu. Je pêche sur la rivière Lí.",
+        "en": "Hello, young traveller! I'm Lǎo Zhōu. I fish on the Li River.",
+        "ally": "zhou"
+      },
+      "culture": {
+        "icon": "zh-qilin",
+        "title": {
+          "fr": "Qílín",
+          "en": "Qílín"
+        },
+        "sub": {
+          "fr": "selon la légende, une chimère bienveillante qui marche sur les nuages",
+          "en": "according to the legend, a kindly chimera that walks on clouds"
+        }
+      },
+      "boss": {
+        "id": "zhulong",
+        "name": "Zhúlóng",
+        "topic": {
+          "fr": "Guìlín · la négation (不, 没)",
+          "en": "Guilin · negation (不, 没)"
+        }
+      }
+    },
+    {
+      "id": "hangzhou",
+      "name": "Hángzhōu",
+      "xp": 13000,
+      "tagline": {
+        "fr": "le lac de l’Ouest",
+        "en": "West Lake"
+      },
+      "intro": {
+        "fr": "Hángzhōu, au bord du lac de l’Ouest. Xiǎo Chén plie des raviolis : ici, l’eau est calme et le thé est vert.",
+        "en": "Hangzhou, beside West Lake. Xiǎo Chén folds dumplings: here, the water is calm and the tea is green."
+      },
+      "allies": [
+        "chen"
+      ],
+      "greeting": {
+        "text": "你好！我是小陈。我是厨师，我做饺子。",
+        "fr": "Bonjour ! Je suis Xiǎo Chén. Je suis cuisinier, je fais des raviolis.",
+        "en": "Hello! I'm Xiǎo Chén. I'm a cook, and I make dumplings.",
+        "ally": "chen"
+      },
+      "culture": {
+        "icon": "zh-baisu",
+        "title": {
+          "fr": "Bái Sùzhēn",
+          "en": "Bái Sùzhēn"
+        },
+        "sub": {
+          "fr": "selon la légende, le serpent blanc qui prête son ombrelle",
+          "en": "according to the legend, the white snake who lends her umbrella"
+        }
+      },
+      "boss": {
+        "id": "dapeng",
+        "name": "Dàpéng",
+        "topic": {
+          "fr": "Hángzhōu · le comparatif (比, 更, 最)",
+          "en": "Hangzhou · comparisons (比, 更, 最)"
+        }
+      }
+    },
+    {
+      "id": "huangshan",
+      "name": "Huángshān",
+      "xp": 19000,
+      "tagline": {
+        "fr": "la mer de nuages",
+        "en": "the sea of clouds"
+      },
+      "intro": {
+        "fr": "Huángshān, au-dessus des nuages. Xiǎo Lǐ guide des visiteurs dans la montagne et te retrouve ici.",
+        "en": "Huangshan, above the clouds. Xiǎo Lǐ is guiding visitors on the mountain and meets you again here."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "我们又见面了！我现在在黄山带客人。你看，云海多漂亮！",
+        "fr": "On se retrouve ! Je guide des visiteurs à Huángshān, maintenant. Regarde, la mer de nuages est magnifique !",
+        "en": "We meet again! I'm guiding visitors on Huangshan now. Look, the sea of clouds is so beautiful!",
+        "ally": "li"
+      },
+      "culture": {
+        "icon": "zh-fenghuang",
+        "title": {
+          "fr": "Fènghuáng",
+          "en": "Fènghuáng"
+        },
+        "sub": {
+          "fr": "selon la légende, l’oiseau aux cinq couleurs",
+          "en": "according to the legend, the bird of five colours"
+        }
+      },
+      "boss": {
+        "id": "tiangou",
+        "name": "Tiāngǒu",
+        "topic": {
+          "fr": "Huángshān · 把 et 被",
+          "en": "Huangshan · 把 and 被"
+        }
+      }
+    },
+    {
+      "id": "dunhuang",
+      "name": "Dūnhuáng",
+      "xp": 26000,
+      "tagline": {
+        "fr": "les dunes et les grottes peintes",
+        "en": "the dunes and the painted caves"
+      },
+      "intro": {
+        "fr": "Dūnhuáng, aux portes du désert. Xiǎo Lín donne un coup de main dans une cuisine et te fait signe.",
+        "en": "Dunhuang, at the edge of the desert. Xiǎo Lín is helping out in a kitchen and waves at you."
+      },
+      "allies": [],
+      "greeting": {
+        "text": "是你！我在敦煌的饭馆帮忙。这里的面条很好吃！",
+        "fr": "C’est toi ! Je donne un coup de main dans un restaurant de Dūnhuáng. Les nouilles d’ici sont délicieuses !",
+        "en": "It's you! I'm helping out in a restaurant in Dunhuang. The noodles here are delicious!",
+        "ally": "lin"
+      },
+      "culture": {
+        "icon": "zh-wukong",
+        "title": {
+          "fr": "Sūn Wùkōng",
+          "en": "Sūn Wùkōng"
+        },
+        "sub": {
+          "fr": "selon le roman, le Roi Singe aux soixante-douze métamorphoses",
+          "en": "according to the novel, the Monkey King with seventy-two transformations"
+        }
+      },
+      "boss": {
+        "id": "xiezhi",
+        "name": "Xièzhì",
+        "topic": {
+          "fr": "Dūnhuáng · cause et concession (因为…所以, 虽然…但是)",
+          "en": "Dunhuang · cause and concession (因为…所以, 虽然…但是)"
+        }
+      }
+    },
+    {
+      "id": "poyang",
+      "name": "Lac Póyáng",
+      "xp": 34000,
+      "tagline": {
+        "fr": "les grues et les cigognes d’hiver",
+        "en": "the winter cranes and storks"
+      },
+      "intro": {
+        "fr": "Le lac Póyáng, en hiver. Méi compte les oiseaux sur la rive : la recherche touche à sa fin.",
+        "en": "Poyang Lake, in winter. Méi is counting the birds on the shore: the search is nearly over."
+      },
+      "allies": [
+        "mei"
+      ],
+      "greeting": {
+        "text": "你好！我是梅。我照顾这里的东方白鹳。",
+        "fr": "Bonjour ! Je suis Méi. Je m’occupe des cigognes orientales d’ici.",
+        "en": "Hello! I'm Méi. I look after the oriental storks here.",
+        "ally": "mei"
+      },
+      "culture": {
+        "icon": "zh-longwang",
+        "title": {
+          "fr": "Lóngwáng",
+          "en": "Lóngwáng"
+        },
+        "sub": {
+          "fr": "selon la légende, le roi-dragon qui garde la pluie",
+          "en": "according to the legend, the dragon king who keeps the rain"
+        }
+      },
+      "boss": {
+        "id": "baize",
+        "name": "Báizé",
+        "topic": {
+          "fr": "Lac Póyáng · chengyu et registres",
+          "en": "Poyang Lake · chengyu and registers"
+        }
+      }
+    }
+  ],
+  "allies": [
+    {
+      "id": "wang",
+      "name": "Wáng āyí",
+      "age": {
+        "fr": "58 ans",
+        "en": "58 years old"
+      },
+      "place": {
+        "fr": "Pékin",
+        "en": "Beijing"
+      },
+      "bio": {
+        "fr": "Patronne de salon de thé. Elle ressert ta tasse avant que tu t’aperçoives qu’elle est vide.",
+        "en": "Tea house owner. She tops up your cup before you notice it is empty."
+      },
+      "register": {
+        "fr": "Oral chaleureux et simple",
+        "en": "Warm and simple speech"
+      },
+      "grammar": {
+        "fr": "Présentations, questions avec 吗 et 呢, politesse",
+        "en": "Introductions, questions with 吗 and 呢, politeness"
+      },
+      "themes": {
+        "fr": "Thé, salon de thé, matinées, voyage des oiseaux",
+        "en": "Tea, the tea house, mornings, the birds' journey"
+      },
+      "voice": {
+        "pitch": 0.98,
+        "rate": 0.9,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "你好！我是王阿姨。我有一家茶馆。",
+          "fr": "Bonjour ! Je suis Wáng āyí. J’ai un salon de thé.",
+          "en": "Hello! I'm Wáng āyí. I have a tea house."
+        },
+        {
+          "text": "请坐，请喝茶。茶是热的。",
+          "fr": "Assieds-toi, bois du thé. Il est chaud.",
+          "en": "Sit down, have some tea. It's hot."
+        },
+        {
+          "text": "你喜欢绿茶还是红茶？",
+          "fr": "Tu préfères le thé vert ou le thé noir ?",
+          "en": "Do you prefer green tea or black tea?"
+        },
+        {
+          "text": "我每天早上六点开门。你呢？",
+          "fr": "J’ouvre tous les matins à six heures. Et toi ?",
+          "en": "I open at six every morning. And you?"
+        },
+        {
+          "text": "昨天我看见一只大鸟，往西安飞去了。",
+          "fr": "Hier, j’ai vu un grand oiseau s’envoler vers Xī’ān.",
+          "en": "Yesterday I saw a big bird fly off towards Xi'an."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "li",
+      "name": "Xiǎo Lǐ",
+      "age": {
+        "fr": "31 ans",
+        "en": "31 years old"
+      },
+      "place": {
+        "fr": "Xī’ān et Huángshān",
+        "en": "Xi'an and Huangshan"
+      },
+      "bio": {
+        "fr": "Guide à vélo. Il fait le tour des remparts chaque matin, et le refait pour toi.",
+        "en": "Cycling guide. He rides round the city walls every morning, and does it again for you."
+      },
+      "register": {
+        "fr": "Oral décontracté, ton de guide",
+        "en": "Relaxed speech, a guide's tone"
+      },
+      "grammar": {
+        "fr": "Classificateurs, nombres, 会 et 想, ordre des actions",
+        "en": "Measure words, numbers, 会 and 想, order of actions"
+      },
+      "themes": {
+        "fr": "Vélo, remparts, visite, nouilles",
+        "en": "Bikes, city walls, sightseeing, noodles"
+      },
+      "voice": {
+        "pitch": 0.95,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "你好！我是小李。我是导游。",
+          "fr": "Bonjour ! Je suis Xiǎo Lǐ. Je suis guide.",
+          "en": "Hello! I'm Xiǎo Lǐ. I'm a guide."
+        },
+        {
+          "text": "城墙很高，也很长。骑车要一个半小时。",
+          "fr": "Le rempart est haut, et aussi long. Il faut une heure et demie à vélo.",
+          "en": "The wall is high, and long too. It takes an hour and a half by bike."
+        },
+        {
+          "text": "你会骑自行车吗？我有两辆车。",
+          "fr": "Tu sais faire du vélo ? J’ai deux vélos.",
+          "en": "Can you ride a bike? I have two bikes."
+        },
+        {
+          "text": "我们先去钟楼，然后去吃面。",
+          "fr": "On va d’abord à la tour de la Cloche, puis on mange des nouilles.",
+          "en": "We'll go to the Bell Tower first, then eat noodles."
+        },
+        {
+          "text": "我听说一只大鸟往成都飞去了。你想去看看吗？",
+          "fr": "J’ai entendu dire qu’un grand oiseau est parti vers Chéngdū. Tu veux aller voir ?",
+          "en": "I heard a big bird flew off towards Chengdu. Do you want to go and see?"
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "lin",
+      "name": "Xiǎo Lín",
+      "age": {
+        "fr": "26 ans",
+        "en": "26 years old"
+      },
+      "place": {
+        "fr": "Chéngdū et Dūnhuáng",
+        "en": "Chengdu and Dunhuang"
+      },
+      "bio": {
+        "fr": "Cheffe de fondue. Son « un peu piquant » n’est pas le tien : le bouillon doux est à droite.",
+        "en": "Hotpot chef. Her “a little spicy” is not yours: the mild broth is on the right."
+      },
+      "register": {
+        "fr": "Oral vif et amical",
+        "en": "Lively, friendly speech"
+      },
+      "grammar": {
+        "fr": "了 pour l’action accomplie, goûts, adjectifs",
+        "en": "了 for completed actions, tastes, adjectives"
+      },
+      "themes": {
+        "fr": "Fondue, piment, légumes, viande, boissons",
+        "en": "Hotpot, chilli, vegetables, meat, drinks"
+      },
+      "voice": {
+        "pitch": 1.1,
+        "rate": 1.05,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "你好！我是小林。我是火锅店的厨师。",
+          "fr": "Bonjour ! Je suis Xiǎo Lín. Je suis cheffe dans un restaurant de fondue.",
+          "en": "Hello! I'm Xiǎo Lín. I'm a chef in a hotpot restaurant."
+        },
+        {
+          "text": "这个锅不辣，那个锅很辣。你要哪个？",
+          "fr": "Ce bouillon n’est pas pimenté, celui-là est très pimenté. Tu veux lequel ?",
+          "en": "This pot isn't spicy, that one is very spicy. Which one do you want?"
+        },
+        {
+          "text": "我放了牛肉和蔬菜。",
+          "fr": "J’ai mis du bœuf et des légumes.",
+          "en": "I put in beef and vegetables."
+        },
+        {
+          "text": "小心！这个辣椒很辣，喝点儿水吧。",
+          "fr": "Attention ! Ce piment est très fort, bois un peu d’eau.",
+          "en": "Careful! This chilli is very hot, have some water."
+        },
+        {
+          "text": "有个客人说，他看见一只大鸟往桂林飞去了。",
+          "fr": "Un client m’a dit qu’il avait vu un grand oiseau partir vers Guìlín.",
+          "en": "A customer told me he saw a big bird fly off towards Guilin."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "zhou",
+      "name": "Lǎo Zhōu",
+      "age": {
+        "fr": "74 ans",
+        "en": "74 years old"
+      },
+      "place": {
+        "fr": "Guìlín",
+        "en": "Guilin"
+      },
+      "bio": {
+        "fr": "Pêcheur et conteur. Son cormoran ne pêche plus : il écoute les histoires et corrige les détails.",
+        "en": "Fisherman and storyteller. His cormorant no longer fishes: it listens to the stories and corrects the details."
+      },
+      "register": {
+        "fr": "Oral posé, ton de conteur",
+        "en": "Unhurried speech, a storyteller's tone"
+      },
+      "grammar": {
+        "fr": "Négation 不 et 没, récit au passé, il y a",
+        "en": "Negation 不 and 没, telling a story in the past, there is"
+      },
+      "themes": {
+        "fr": "Rivière, montagnes, pêche, histoires d’autrefois",
+        "en": "The river, mountains, fishing, stories of long ago"
+      },
+      "voice": {
+        "pitch": 0.82,
+        "rate": 0.85,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "年轻人，你好！我是老周。我打鱼，也讲故事。",
+          "fr": "Bonjour, jeune voyageur ! Je suis Lǎo Zhōu. Je pêche, et je raconte des histoires.",
+          "en": "Hello, young traveller! I'm Lǎo Zhōu. I fish, and I tell stories."
+        },
+        {
+          "text": "我的鸬鹚现在不打鱼，只听故事。",
+          "fr": "Mon cormoran ne pêche plus, maintenant : il écoute seulement les histoires.",
+          "en": "My cormorant doesn't fish any more: it only listens to stories."
+        },
+        {
+          "text": "从前，这里没有山，只有水。",
+          "fr": "Autrefois, il n’y avait pas de montagnes ici, seulement de l’eau.",
+          "en": "Long ago, there were no mountains here, only water."
+        },
+        {
+          "text": "今天没有风，河很安静。",
+          "fr": "Aujourd’hui, il n’y a pas de vent, la rivière est calme.",
+          "en": "There's no wind today, and the river is quiet."
+        },
+        {
+          "text": "昨天我看见那只大鸟了。它往杭州的西湖飞去了。",
+          "fr": "Hier, j’ai vu ce grand oiseau. Il s’est envolé vers le lac de l’Ouest, à Hángzhōu.",
+          "en": "Yesterday I saw that big bird. It flew off towards West Lake in Hangzhou."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "chen",
+      "name": "Xiǎo Chén",
+      "age": {
+        "fr": "35 ans",
+        "en": "35 years old"
+      },
+      "place": {
+        "fr": "Hángzhōu",
+        "en": "Hangzhou"
+      },
+      "bio": {
+        "fr": "Cuisinier. Il plie ses raviolis comme Barza plie ses ailes : sans y penser.",
+        "en": "Cook. He folds his dumplings the way Barza folds her wings: without thinking."
+      },
+      "register": {
+        "fr": "Oral calme, ton de cuisinier",
+        "en": "Calm speech, a cook's tone"
+      },
+      "grammar": {
+        "fr": "Comparatifs 比, 更, 最, recettes simples",
+        "en": "Comparisons with 比, 更, 最, simple recipes"
+      },
+      "themes": {
+        "fr": "Raviolis, thé, lac, cuisine du matin",
+        "en": "Dumplings, tea, the lake, morning cooking"
+      },
+      "voice": {
+        "pitch": 0.9,
+        "rate": 1.0,
+        "gender": "m"
+      },
+      "lines": [
+        {
+          "text": "你好！我是小陈。我是厨师，我做饺子。",
+          "fr": "Bonjour ! Je suis Xiǎo Chén. Je suis cuisinier, je fais des raviolis.",
+          "en": "Hello! I'm Xiǎo Chén. I'm a cook, and I make dumplings."
+        },
+        {
+          "text": "这个饺子比那个大，也比那个好吃。",
+          "fr": "Ce ravioli est plus gros que celui-là, et meilleur aussi.",
+          "en": "This dumpling is bigger than that one, and tastier too."
+        },
+        {
+          "text": "杭州的龙井茶最有名。你想尝尝吗？",
+          "fr": "Le thé Longjing est le plus célèbre de Hángzhōu. Tu veux goûter ?",
+          "en": "Longjing tea is the most famous in Hangzhou. Would you like to try it?"
+        },
+        {
+          "text": "西湖的早上更漂亮，人也更少。",
+          "fr": "Le matin, le lac de l’Ouest est encore plus beau, et il y a moins de monde.",
+          "en": "West Lake is even prettier in the morning, and there are fewer people."
+        },
+        {
+          "text": "昨天有一只大鸟从湖上飞过，往黄山去了。",
+          "fr": "Hier, un grand oiseau a survolé le lac, en direction de Huángshān.",
+          "en": "Yesterday a big bird flew over the lake, heading for Huangshan."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    },
+    {
+      "id": "mei",
+      "name": "Méi",
+      "age": {
+        "fr": "38 ans",
+        "en": "38 years old"
+      },
+      "place": {
+        "fr": "Lac Póyáng",
+        "en": "Poyang Lake"
+      },
+      "bio": {
+        "fr": "Soigneuse de cigognes. Elle note chaque bague, chaque hiver, et le jour exact du retour.",
+        "en": "Stork keeper. She notes every ring, every winter, and the exact day of the return."
+      },
+      "register": {
+        "fr": "Oral simple et précis",
+        "en": "Simple, precise speech"
+      },
+      "grammar": {
+        "fr": "Nombres, saisons, 可是 et 因为, descriptions",
+        "en": "Numbers, seasons, 可是 and 因为, descriptions"
+      },
+      "themes": {
+        "fr": "Oiseaux, lac, hiver, bagues, migration",
+        "en": "Birds, the lake, winter, rings, migration"
+      },
+      "voice": {
+        "pitch": 1.05,
+        "rate": 0.95,
+        "gender": "f"
+      },
+      "lines": [
+        {
+          "text": "你好！我是梅。我照顾这里的东方白鹳。",
+          "fr": "Bonjour ! Je suis Méi. Je m’occupe des cigognes orientales d’ici.",
+          "en": "Hello! I'm Méi. I look after the oriental storks here."
+        },
+        {
+          "text": "每年冬天，很多鸟飞到鄱阳湖。我给它们数数。",
+          "fr": "Chaque hiver, beaucoup d’oiseaux viennent au lac Póyáng. Je les compte.",
+          "en": "Every winter, many birds fly to Poyang Lake. I count them."
+        },
+        {
+          "text": "这只鸟的腿上有一个环。你看，上面有号码。",
+          "fr": "Cet oiseau a une bague à la patte. Regarde, il y a un numéro dessus.",
+          "en": "This bird has a ring on its leg. Look, there's a number on it."
+        },
+        {
+          "text": "冬天很冷，可是鸟儿来了，湖就热闹了。",
+          "fr": "L’hiver est froid, mais quand les oiseaux arrivent, le lac s’anime.",
+          "en": "Winter is cold, but when the birds arrive, the lake comes alive."
+        },
+        {
+          "text": "你的兄弟？我看见他了！他在湖中间的小岛上。",
+          "fr": "Ton frère ? Je l’ai vu ! Il est sur la petite île, au milieu du lac.",
+          "en": "Your brother? I saw him! He's on the little island in the middle of the lake."
+        }
+      ],
+      "review": {
+        "status": "doute"
+      }
+    }
+  ]
+}

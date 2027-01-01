@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.laba",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : La fête de Laba",
+   "en": "Festival: The Laba Festival"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-laba"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-laba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "fr": "La fête de Laba",
+   "en": "Laba Festival",
+   "title": {
+    "fr": "La fête de Laba",
+    "en": "Laba Festival"
+   },
+   "body": {
+    "fr": "Le **腊八** (Làbā) tombe le huitième jour du douzième mois lunaire. On fait mijoter (**煮** zhǔ) une **粥** (zhōu), la bouillie de Laba, avec du **米** (mǐ), des haricots, des **红枣** (hóngzǎo), dattes rouges, et des **莲子** (liánzǐ), graines de lotus. Le Nouvel An approche : bientôt viendra le grand ménage.",
+    "en": "**腊八** (Làbā) falls on the eighth day of the twelfth lunar month. People simmer (**煮** zhǔ) a **粥** (zhōu), the Laba porridge, with **米** (mǐ) rice, beans, **红枣** (hóngzǎo) red dates and **莲子** (liánzǐ) lotus seeds. The New Year is near: the big spring clean will soon follow."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-laba.laba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "腊八",
+   "ruby": "腊[là]八[bā]",
+   "fr": "fête de Laba (8e jour du 12e mois lunaire)",
+   "en": "Laba Festival (8th day of the 12th lunar month)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "腊八是农历十二月初八。",
+     "ruby": "腊[là]八[bā]是[shì]农[nóng]历[lì]十[shí]二[èr]月[yuè]初[chū]八[bā]。",
+     "fr": "Laba tombe le huitième jour du douzième mois lunaire.",
+     "en": "Laba is the eighth day of the twelfth lunar month."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-laba.zhou",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "粥",
+   "ruby": "粥[zhōu]",
+   "fr": "bouillie de riz, congee",
+   "en": "porridge, congee",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "妈妈在厨房煮粥。",
+     "ruby": "妈[mā]妈[ma]在[zài]厨[chú]房[fáng]煮[zhǔ]粥[zhōu]。",
+     "fr": "Maman prépare la bouillie à la cuisine.",
+     "en": "Mum is cooking porridge in the kitchen."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-laba.mi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "米",
+   "ruby": "米[mǐ]",
+   "fr": "riz (décortiqué, cru)",
+   "en": "rice (hulled, uncooked)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "粥里有米和红枣。",
+     "ruby": "粥[zhōu]里[li]有[yǒu]米[mǐ]和[hé]红[hóng]枣[zǎo]。",
+     "fr": "Dans la bouillie, il y a du riz et des dattes rouges.",
+     "en": "There is rice and red dates in the porridge."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-laba.hongzao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "红枣",
+   "ruby": "红[hóng]枣[zǎo]",
+   "fr": "datte rouge, jujube",
+   "en": "red date, jujube",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "红枣又红又甜。",
+     "ruby": "红[hóng]枣[zǎo]又[yòu]红[hóng]又[yòu]甜[tián]。",
+     "fr": "Les dattes rouges sont rouges et sucrées.",
+     "en": "Red dates are red and sweet."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-laba.lianzi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "莲子",
+   "ruby": "莲[lián]子[zǐ]",
+   "fr": "graine de lotus",
+   "en": "lotus seed",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "莲子在粥里很软。",
+     "ruby": "莲[lián]子[zǐ]在[zài]粥[zhōu]里[li]很[hěn]软[ruǎn]。",
+     "fr": "Les graines de lotus sont tendres dans la bouillie.",
+     "en": "The lotus seeds are soft in the porridge."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-laba.zhu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "煮",
+   "ruby": "煮[zhǔ]",
+   "fr": "faire cuire, mijoter (à l’eau)",
+   "en": "to cook, to simmer (in water)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "粥要煮很久。",
+     "ruby": "粥[zhōu]要[yào]煮[zhǔ]很[hěn]久[jiǔ]。",
+     "fr": "La bouillie doit mijoter longtemps.",
+     "en": "The porridge has to simmer for a long time."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-laba.labajiekuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "腊八节快乐！",
+   "ruby": "腊[là]八[bā]节[jié]快[kuài]乐[lè]！",
+   "fr": "Bonne fête de Laba !",
+   "en": "Happy Laba Festival!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "祝你腊八节快乐！",
+     "ruby": "祝[zhù]你[nǐ]腊[là]八[bā]节[jié]快[kuài]乐[lè]！",
+     "fr": "Je te souhaite une bonne fête de Laba !",
+     "en": "I wish you a happy Laba Festival!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-laba.heyiwanlabazhouba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "喝一碗腊八粥吧！",
+   "ruby": "喝[hē]一[yì]碗[wǎn]腊[là]八[bā]粥[zhōu]吧[ba]！",
+   "fr": "Bois un bol de bouillie de Laba !",
+   "en": "Have a bowl of Laba porridge!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "来，喝一碗热粥吧！",
+     "ruby": "来[lái]，喝[hē]一[yì]碗[wǎn]热[rè]粥[zhōu]吧[ba]！",
+     "fr": "Tiens, bois un bol de bouillie chaude !",
+     "en": "Here, have a bowl of hot porridge!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-laba.niankuaidaole",
+   "level": "A2",
+   "tags": [
+    "theme:fete-laba"
+   ],
+   "text": "年快到了！",
+   "ruby": "年[nián]快[kuài]到[dào]了[le]！",
+   "fr": "Le Nouvel An approche !",
+   "en": "The New Year is coming soon!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "腊八过了，年就快到了。",
+     "ruby": "腊[là]八[bā]过[guò]了[le]，年[nián]就[jiù]快[kuài]到[dào]了[le]。",
+     "fr": "Laba est passé, le Nouvel An approche.",
+     "en": "Laba is over, and the New Year is nearly here."
+    }
+   ]
+  }
+ ]
+}

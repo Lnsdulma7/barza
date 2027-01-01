@@ -1,0 +1,4100 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.core.a1.yufa",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Grammaire chinoise A1",
+   "en": "Chinese Grammar A1"
+  },
+  "level": "A1",
+  "tags": [
+   "theme:grammaire"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2027-01-01",
+    "note": "Création : 15 leçons de grammaire chinoise (A1) et leurs 120 exercices, en français seul, chinois en caractères simplifiés (mots séparés par des espaces)."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2027-01-01",
+    "note": "Relecture indépendante faite le 2027-01-01 par un relecteur distinct de l'auteur (agent non natif, sans recherche externe). Aucune validation par un locuteur natif."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "lesson",
+   "id": "gram.zh.shi-de",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "fr": "Être : 是 et 不是",
+   "title": {
+    "fr": "Être : 是 et 不是"
+   },
+   "teaser": "我 是 学生。",
+   "body": {
+    "fr": "- *是* (shì) relie deux noms : *A 是 B* = « A est B ». *我 是 学生* (wǒ shì xuésheng) : « Je suis étudiant. »\n- Négation : on place *不* (bù) devant *是*, qui se prononce alors *bú shì*. *我 不 是 老师* (wǒ bú shì lǎoshī) : « Je ne suis pas professeur. »\n- *是* ne change jamais : *我 是*, *你 是*, *他 是*, *我们 是*… la forme est toujours la même.\n- Il sert à relier des noms, pas des adjectifs (voir la leçon sur *很*).\n\n| | phrase |\n|---|---|\n| est | *他 是 医生* (tā shì yīshēng) |\n| n'est pas | *他 不 是 医生* (tā bú shì yīshēng) |"
+   },
+   "idea": {
+    "fr": "En français, « être » se conjugue (suis, es, est…). En chinois, *是* (shì) reste identique pour toutes les personnes et tous les temps."
+   },
+   "pitfall": {
+    "fr": "On ne met pas *是* devant un adjectif : on ne dit pas *我 是 高兴* (wǒ shì gāoxìng) mais *我 很 高兴*. Et la négation est *不 是* (bú shì), jamais *没 是* (méi shì)."
+   },
+   "examples": [
+    {
+     "text": "我 是 学生。",
+     "fr": "Je suis étudiant."
+    },
+    {
+     "text": "他 是 我 的 老师。",
+     "fr": "Il est mon professeur."
+    },
+    {
+     "text": "她 不 是 中国人。",
+     "fr": "Elle n'est pas chinoise."
+    },
+    {
+     "text": "我们 是 朋友。",
+     "fr": "Nous sommes amis."
+    }
+   ],
+   "exercises": [
+    "ex.zh.shi-de-01",
+    "ex.zh.shi-de-02",
+    "ex.zh.shi-de-03",
+    "ex.zh.shi-de-04",
+    "ex.zh.shi-de-05",
+    "ex.zh.shi-de-06",
+    "ex.zh.shi-de-07",
+    "ex.zh.shi-de-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-01",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{是}} 学生。 (être)",
+   "fr": "Je suis étudiant.",
+   "accept": {
+    "1": [
+     "是"
+    ]
+   },
+   "explain": {
+    "fr": "*是* relie *我* et *学生* : « je suis étudiant »."
+   },
+   "options": [
+    "是",
+    "有",
+    "在",
+    "很"
+   ],
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-02",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{是}} 老师。 (il est professeur)",
+   "fr": "Il est professeur.",
+   "accept": {
+    "1": [
+     "是"
+    ]
+   },
+   "explain": {
+    "fr": "*是* se place entre le sujet et le nom."
+   },
+   "options": [
+    "是",
+    "有",
+    "去",
+    "好"
+   ],
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-03",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "cloze",
+   "prompt": "她 不 {{是}} 中国人。 (elle n'est pas chinoise)",
+   "fr": "Elle n'est pas chinoise.",
+   "accept": {
+    "1": [
+     "是"
+    ]
+   },
+   "explain": {
+    "fr": "La négation est *不 是* : *不* se place devant *是*."
+   },
+   "options": [
+    "是",
+    "有",
+    "叫",
+    "在"
+   ],
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-04",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "cloze",
+   "prompt": "我们 {{是}} 朋友。 (nous sommes amis)",
+   "fr": "Nous sommes amis.",
+   "accept": {
+    "1": [
+     "是"
+    ]
+   },
+   "explain": {
+    "fr": "*是* ne change pas avec *我们*."
+   },
+   "options": [
+    "是",
+    "有",
+    "去",
+    "很"
+   ],
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-05",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "cloze",
+   "prompt": "他们 {{不}} 是 学生。 (ils ne sont pas étudiants)",
+   "fr": "Ils ne sont pas étudiants.",
+   "accept": {
+    "1": [
+     "不"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *是*, on nie avec *不*, pas avec *没*."
+   },
+   "options": [
+    "不",
+    "没",
+    "很",
+    "有"
+   ],
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-06",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Elle est médecin. » ?",
+   "fr": "Elle est médecin.",
+   "accept": {
+    "1": [
+     "她 是 医生。"
+    ]
+   },
+   "explain": {
+    "fr": "Ordre sujet + *是* + nom."
+   },
+   "options": [
+    "她 是 医生。",
+    "她 很 医生。",
+    "她 有 医生。",
+    "她 医生 是。"
+   ],
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-07",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je ne suis pas chinois. » ?",
+   "fr": "Je ne suis pas chinois.",
+   "accept": {
+    "1": [
+     "我 不 是 中国人。"
+    ]
+   },
+   "explain": {
+    "fr": "*不* se place juste devant *是*."
+   },
+   "options": [
+    "我 不 是 中国人。",
+    "我 没 是 中国人。",
+    "我 是 不 中国人。",
+    "我 不 中国人。"
+   ],
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shi-de-08",
+   "level": "A1",
+   "tags": [
+    "gram:shi-de"
+   ],
+   "kind": "order",
+   "prompt": "我 不 是 老师。",
+   "fr": "Je ne suis pas professeur.",
+   "accept": {
+    "1": [
+     "我 不 是 老师。"
+    ]
+   },
+   "explain": {
+    "fr": "*不* précède *是*, et le nom vient à la fin."
+   },
+   "see": [
+    "gram.zh.shi-de"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.ma-ne",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "fr": "Questions : 吗 et 呢",
+   "title": {
+    "fr": "Questions : 吗 et 呢"
+   },
+   "teaser": "你 是 学生 吗？ · 你 呢？",
+   "body": {
+    "fr": "- Pour une question à réponse oui/non, on garde la phrase et on ajoute *吗* (ma) à la fin. *你 是 学生* (nǐ shì xuésheng) → *你 是 学生 吗* : « Es-tu étudiant ? »\n- On répond en reprenant le verbe : *是* (oui), *不 是* (non). Il n'existe pas de vrai mot « oui » unique.\n- *呢* (ne) reprend la question déjà posée : « et toi ? », « et lui ? ». *我 很 好，你 呢* (wǒ hěn hǎo, nǐ ne) : « Je vais bien, et toi ? »\n- L'ordre des mots ne change pas, il n'y a pas d'inversion.\n- À l'écrit, la question se termine par *？*."
+   },
+   "idea": {
+    "fr": "*吗* joue le rôle de « est-ce que » en français, mais il se place à la fin. *呢* remplace une phrase entière : « et toi ? »."
+   },
+   "pitfall": {
+    "fr": "On n'emploie pas *吗* et *呢* ensemble, et on ne met pas *吗* avec un mot interrogatif comme *什么* (shénme) : *你 吃 什么 吗* est fautif."
+   },
+   "examples": [
+    {
+     "text": "你 是 老师 吗？",
+     "fr": "Es-tu professeur ?"
+    },
+    {
+     "text": "你 喝 茶 吗？",
+     "fr": "Bois-tu du thé ?"
+    },
+    {
+     "text": "我 是 学生，你 呢？",
+     "fr": "Je suis étudiant, et toi ?"
+    },
+    {
+     "text": "我 很 忙，他 呢？",
+     "fr": "Je suis très occupé, et lui ?"
+    }
+   ],
+   "exercises": [
+    "ex.zh.ma-ne-01",
+    "ex.zh.ma-ne-02",
+    "ex.zh.ma-ne-03",
+    "ex.zh.ma-ne-04",
+    "ex.zh.ma-ne-05",
+    "ex.zh.ma-ne-06",
+    "ex.zh.ma-ne-07",
+    "ex.zh.ma-ne-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-01",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "cloze",
+   "prompt": "你 是 老师 {{吗}}？ (est-ce que)",
+   "fr": "Es-tu professeur ?",
+   "accept": {
+    "1": [
+     "吗"
+    ]
+   },
+   "explain": {
+    "fr": "*吗* à la fin transforme l'énoncé en question oui/non."
+   },
+   "options": [
+    "吗",
+    "呢",
+    "的",
+    "了"
+   ],
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-02",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "cloze",
+   "prompt": "他 喝 茶 {{吗}}？ (boit-il du thé ?)",
+   "fr": "Boit-il du thé ?",
+   "accept": {
+    "1": [
+     "吗"
+    ]
+   },
+   "explain": {
+    "fr": "La question oui/non se termine par *吗*."
+   },
+   "options": [
+    "吗",
+    "呢",
+    "不",
+    "的"
+   ],
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-03",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "cloze",
+   "prompt": "我 是 学生，你 {{呢}}？ (et toi ?)",
+   "fr": "Je suis étudiant, et toi ?",
+   "accept": {
+    "1": [
+     "呢"
+    ]
+   },
+   "explain": {
+    "fr": "*呢* reprend la question : « et toi ? »."
+   },
+   "options": [
+    "吗",
+    "呢",
+    "的",
+    "了"
+   ],
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-04",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "cloze",
+   "prompt": "我 很 好，他 {{呢}}？ (et lui ?)",
+   "fr": "Je vais bien, et lui ?",
+   "accept": {
+    "1": [
+     "呢"
+    ]
+   },
+   "explain": {
+    "fr": "*呢* évite de répéter toute la phrase."
+   },
+   "options": [
+    "吗",
+    "呢",
+    "的",
+    "了"
+   ],
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-05",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "cloze",
+   "prompt": "她 有 朋友 {{吗}}？ (a-t-elle des amis ?)",
+   "fr": "A-t-elle des amis ?",
+   "accept": {
+    "1": [
+     "吗"
+    ]
+   },
+   "explain": {
+    "fr": "*吗* se place en fin de phrase."
+   },
+   "options": [
+    "吗",
+    "呢",
+    "的",
+    "了"
+   ],
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-06",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "choice",
+   "prompt": "Laquelle est une question oui/non correcte ?",
+   "fr": "Es-tu étudiant ?",
+   "accept": {
+    "1": [
+     "你 是 学生 吗？"
+    ]
+   },
+   "explain": {
+    "fr": "*吗* se place tout à la fin."
+   },
+   "options": [
+    "你 是 学生 吗？",
+    "你 吗 是 学生？",
+    "吗 你 是 学生？",
+    "你 是 吗 学生？"
+   ],
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-07",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Et toi ? » ?",
+   "fr": "Et toi ?",
+   "accept": {
+    "1": [
+     "你 呢？"
+    ]
+   },
+   "explain": {
+    "fr": "*呢* suit le mot sur lequel porte la question."
+   },
+   "options": [
+    "你 呢？",
+    "你 吗？",
+    "呢 你？",
+    "你 的？"
+   ],
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ma-ne-08",
+   "level": "A1",
+   "tags": [
+    "gram:ma-ne"
+   ],
+   "kind": "order",
+   "prompt": "你 是 老师 吗？",
+   "fr": "Es-tu professeur ?",
+   "accept": {
+    "1": [
+     "你 是 老师 吗？"
+    ]
+   },
+   "explain": {
+    "fr": "Phrase affirmative + *吗* à la fin."
+   },
+   "see": [
+    "gram.zh.ma-ne"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.bu-mei",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "fr": "Négation : 不 et 没",
+   "title": {
+    "fr": "Négation : 不 et 没"
+   },
+   "teaser": "我 不 去。 · 我 没有 钱。",
+   "body": {
+    "fr": "- *不* (bù) nie le présent, l'habitude, le futur et la volonté : *我 不 喝 咖啡* (wǒ bù hē kāfēi) : « Je ne bois pas de café. » Il se place devant le verbe ou l'adjectif.\n- *没* (méi) nie le passé (une action qui n'a pas eu lieu) : *他 昨天 没 来* (tā zuótiān méi lái) : « Il n'est pas venu hier. » On n'ajoute pas *了* (le).\n- « Ne pas avoir » se dit *没有* (méiyǒu), jamais *不有* : *我 没有 钱* (wǒ méiyǒu qián) : « Je n'ai pas d'argent. »\n- *不* devient *bú* devant un mot au 4e ton : *不 是* (bú shì).\n\n| | négation |\n|---|---|\n| présent, futur, goût | *不* |\n| passé, *有* | *没 (有)* |"
+   },
+   "idea": {
+    "fr": "Le français a *ne… pas* pour tout. Le chinois choisit entre *不* (présent, futur) et *没* (passé, avoir), selon le temps de l'action."
+   },
+   "pitfall": {
+    "fr": "On dit *没有*, jamais *不有* (bù yǒu). Et au passé, on nie avec *没* sans *了* : *我 没 吃* (wǒ méi chī), pas *我 没 吃 了*."
+   },
+   "examples": [
+    {
+     "text": "我 不 喝 咖啡。",
+     "fr": "Je ne bois pas de café."
+    },
+    {
+     "text": "我 没有 钱。",
+     "fr": "Je n'ai pas d'argent."
+    },
+    {
+     "text": "他 昨天 没 去 学校。",
+     "fr": "Il n'est pas allé à l'école hier."
+    },
+    {
+     "text": "我 明天 不 去 学校。",
+     "fr": "Demain, je n'irai pas à l'école."
+    }
+   ],
+   "exercises": [
+    "ex.zh.bu-mei-01",
+    "ex.zh.bu-mei-02",
+    "ex.zh.bu-mei-03",
+    "ex.zh.bu-mei-04",
+    "ex.zh.bu-mei-05",
+    "ex.zh.bu-mei-06",
+    "ex.zh.bu-mei-07",
+    "ex.zh.bu-mei-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-01",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{不}} 喝 咖啡。 (je ne bois pas de café, en général)",
+   "fr": "Je ne bois pas de café.",
+   "accept": {
+    "1": [
+     "不"
+    ]
+   },
+   "explain": {
+    "fr": "Pour une habitude ou un goût, on nie avec *不*."
+   },
+   "options": [
+    "不",
+    "没",
+    "没有",
+    "很"
+   ],
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-02",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{没}} 有 钱。 (je n'ai pas d'argent)",
+   "fr": "Je n'ai pas d'argent.",
+   "accept": {
+    "1": [
+     "没"
+    ]
+   },
+   "explain": {
+    "fr": "*有* se nie avec *没* : *没有*."
+   },
+   "options": [
+    "不",
+    "没",
+    "很",
+    "是"
+   ],
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-03",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "cloze",
+   "prompt": "他 昨天 {{没}} 来。 (il n'est pas venu hier)",
+   "fr": "Il n'est pas venu hier.",
+   "accept": {
+    "1": [
+     "没"
+    ]
+   },
+   "explain": {
+    "fr": "Une action passée qui n'a pas eu lieu se nie avec *没*."
+   },
+   "options": [
+    "不",
+    "没",
+    "有",
+    "是"
+   ],
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-04",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "cloze",
+   "prompt": "我 明天 {{不}} 去 学校。 (demain, je n'irai pas)",
+   "fr": "Demain, je n'irai pas à l'école.",
+   "accept": {
+    "1": [
+     "不"
+    ]
+   },
+   "explain": {
+    "fr": "Pour le futur, on emploie *不*."
+   },
+   "options": [
+    "不",
+    "没",
+    "有",
+    "了"
+   ],
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-05",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 菜 {{不}} 好吃。 (ce plat n'est pas bon)",
+   "fr": "Ce plat n'est pas bon.",
+   "accept": {
+    "1": [
+     "不"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un adjectif, on emploie *不*."
+   },
+   "options": [
+    "不",
+    "没",
+    "没有",
+    "有"
+   ],
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-06",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je n'ai pas de frère. » ?",
+   "fr": "Je n'ai pas de frère.",
+   "accept": {
+    "1": [
+     "我 没有 哥哥。"
+    ]
+   },
+   "explain": {
+    "fr": "« Ne pas avoir » = *没有*."
+   },
+   "options": [
+    "我 没有 哥哥。",
+    "我 不 有 哥哥。",
+    "我 没 是 哥哥。",
+    "我 不 哥哥。"
+   ],
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-07",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il n'est pas allé à l'école hier. » ?",
+   "fr": "Il n'est pas allé à l'école hier.",
+   "accept": {
+    "1": [
+     "他 昨天 没 去 学校。"
+    ]
+   },
+   "explain": {
+    "fr": "Au passé : *没* + verbe, sans *了*."
+   },
+   "options": [
+    "他 昨天 没 去 学校。",
+    "他 昨天 不 去 了 学校。",
+    "他 昨天 没 去 了 学校。",
+    "他 昨天 没有 学校 去。"
+   ],
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bu-mei-08",
+   "level": "A1",
+   "tags": [
+    "gram:bu-mei"
+   ],
+   "kind": "order",
+   "prompt": "我 今天 不 去 学校。",
+   "fr": "Aujourd'hui, je ne vais pas à l'école.",
+   "accept": {
+    "1": [
+     "我 今天 不 去 学校。"
+    ]
+   },
+   "explain": {
+    "fr": "*不* se place juste devant le verbe *去*."
+   },
+   "see": [
+    "gram.zh.bu-mei"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.you",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "fr": "Avoir et il y a : 有 et 没有",
+   "title": {
+    "fr": "Avoir et il y a : 有 et 没有"
+   },
+   "teaser": "我 有 书。 · 这里 有 人。",
+   "body": {
+    "fr": "- *有* (yǒu) veut dire « avoir » : *我 有 一 个 哥哥* (wǒ yǒu yí gè gēge) : « J'ai un grand frère. »\n- Il veut aussi dire « il y a » : *教室 里 有 学生* (jiàoshì lǐ yǒu xuésheng) : « Il y a des élèves dans la salle. »\n- La négation est *没有* (méiyǒu), jamais *不有*.\n- Question : *你 有 书 吗* (nǐ yǒu shū ma) ou *你 有 没有 书* (nǐ yǒu méiyǒu shū), « As-tu des livres ? ».\n- *有* ne change pas avec le sujet ni avec le temps."
+   },
+   "idea": {
+    "fr": "Le chinois emploie le même mot *有* (yǒu) pour « avoir » et pour « il y a », là où le français distingue deux expressions."
+   },
+   "pitfall": {
+    "fr": "On ne dit pas *不有* (bù yǒu) : la négation est *没有* (méiyǒu). Pour « il y a », on ne place pas *是* (shì) à la place de *有*."
+   },
+   "examples": [
+    {
+     "text": "我 有 一 个 哥哥。",
+     "fr": "J'ai un grand frère."
+    },
+    {
+     "text": "他 没有 钱。",
+     "fr": "Il n'a pas d'argent."
+    },
+    {
+     "text": "桌子 上 有 一 本 书。",
+     "fr": "Il y a un livre sur la table."
+    },
+    {
+     "text": "你 有 手机 吗？",
+     "fr": "As-tu un téléphone portable ?"
+    }
+   ],
+   "exercises": [
+    "ex.zh.you-01",
+    "ex.zh.you-02",
+    "ex.zh.you-03",
+    "ex.zh.you-04",
+    "ex.zh.you-05",
+    "ex.zh.you-06",
+    "ex.zh.you-07",
+    "ex.zh.you-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-01",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{有}} 一 个 姐姐。 (avoir)",
+   "fr": "J'ai une grande sœur.",
+   "accept": {
+    "1": [
+     "有"
+    ]
+   },
+   "explain": {
+    "fr": "*有* exprime la possession."
+   },
+   "options": [
+    "有",
+    "是",
+    "在",
+    "很"
+   ],
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-02",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{没有}} 手机。 (il n'a pas de téléphone)",
+   "fr": "Il n'a pas de téléphone.",
+   "accept": {
+    "1": [
+     "没有"
+    ]
+   },
+   "explain": {
+    "fr": "La négation de *有* est *没有*."
+   },
+   "options": [
+    "没有",
+    "不有",
+    "不",
+    "很"
+   ],
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-03",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "cloze",
+   "prompt": "教室 里 {{有}} 很 多 学生。 (il y a beaucoup d'élèves)",
+   "fr": "Il y a beaucoup d'élèves dans la salle de classe.",
+   "accept": {
+    "1": [
+     "有"
+    ]
+   },
+   "explain": {
+    "fr": "*有* dit aussi « il y a »."
+   },
+   "options": [
+    "有",
+    "是",
+    "在",
+    "去"
+   ],
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-04",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "cloze",
+   "prompt": "你 {{有}} 没有 时间？ (as-tu du temps ?)",
+   "fr": "As-tu du temps ?",
+   "accept": {
+    "1": [
+     "有"
+    ]
+   },
+   "explain": {
+    "fr": "Question positive-négative : *有 没有*."
+   },
+   "options": [
+    "有",
+    "是",
+    "在",
+    "不"
+   ],
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-05",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "cloze",
+   "prompt": "我 家 {{没有}} 电视。 (il n'y a pas de télévision chez moi)",
+   "fr": "Il n'y a pas de télévision chez moi.",
+   "accept": {
+    "1": [
+     "没有"
+    ]
+   },
+   "explain": {
+    "fr": "« Il n'y a pas » se dit *没有*."
+   },
+   "options": [
+    "没有",
+    "不有",
+    "不",
+    "很"
+   ],
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-06",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il y a un livre sur la table. » ?",
+   "fr": "Il y a un livre sur la table.",
+   "accept": {
+    "1": [
+     "桌子 上 有 一 本 书。"
+    ]
+   },
+   "explain": {
+    "fr": "Lieu + *有* + chose."
+   },
+   "options": [
+    "桌子 上 有 一 本 书。",
+    "桌子 上 在 一 本 书。",
+    "桌子 上 不有 一 本 书。",
+    "有 桌子 上 一 本 书。"
+   ],
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-07",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je n'ai pas de voiture. » ?",
+   "fr": "Je n'ai pas de voiture.",
+   "accept": {
+    "1": [
+     "我 没有 车。"
+    ]
+   },
+   "explain": {
+    "fr": "*没有* nie *有*."
+   },
+   "options": [
+    "我 没有 车。",
+    "我 不有 车。",
+    "我 不 是 车。",
+    "我 没 车 有。"
+   ],
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.you-08",
+   "level": "A1",
+   "tags": [
+    "gram:you"
+   ],
+   "kind": "order",
+   "prompt": "你 有 哥哥 吗？",
+   "fr": "As-tu un grand frère ?",
+   "accept": {
+    "1": [
+     "你 有 哥哥 吗？"
+    ]
+   },
+   "explain": {
+    "fr": "*有* suit le sujet ; *吗* termine la question."
+   },
+   "see": [
+    "gram.zh.you"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.de-possession",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "fr": "Possession et adjectifs : 的",
+   "title": {
+    "fr": "Possession et adjectifs : 的"
+   },
+   "teaser": "我 的 书 · 漂亮 的 衣服",
+   "body": {
+    "fr": "- *的* (de) relie ce qui détermine et ce qui est déterminé : *A 的 B* = « le B de A ». *我 的 书* (wǒ de shū) : « mon livre ».\n- Il marque la possession : *老师 的 手机* (lǎoshī de shǒujī) : « le téléphone du professeur ».\n- Il relie aussi un adjectif à un nom : *漂亮 的 衣服* (piàoliang de yīfu) : « un joli vêtement ».\n- On peut l'omettre pour les proches et les groupes : *我 妈妈* (wǒ māma), *我们 学校* (wǒmen xuéxiào).\n- À la fin d'une phrase, *的* remplace le nom : *这 本 书 是 我 的* (zhè běn shū shì wǒ de) : « Ce livre est à moi. »"
+   },
+   "idea": {
+    "fr": "*的* (de) remplace à la fois « de » (le livre de Paul) et les possessifs (mon livre), et il relie aussi l'adjectif au nom. Avec un possesseur nom, l'ordre est inverse du français : le possesseur vient d'abord."
+   },
+   "pitfall": {
+    "fr": "L'ordre est l'inverse du français : *老师 的 书* (lǎoshī de shū) se lit mot à mot « professeur de livre » mais signifie « le livre du professeur ». Le possesseur est toujours avant *的*."
+   },
+   "examples": [
+    {
+     "text": "这 是 我 的 书。",
+     "fr": "C'est mon livre."
+    },
+    {
+     "text": "那 是 老师 的 手机。",
+     "fr": "C'est le téléphone du professeur."
+    },
+    {
+     "text": "她 有 一 件 漂亮 的 衣服。",
+     "fr": "Elle a un joli vêtement."
+    },
+    {
+     "text": "这 本 书 是 我 的。",
+     "fr": "Ce livre est à moi."
+    }
+   ],
+   "exercises": [
+    "ex.zh.de-possession-01",
+    "ex.zh.de-possession-02",
+    "ex.zh.de-possession-03",
+    "ex.zh.de-possession-04",
+    "ex.zh.de-possession-05",
+    "ex.zh.de-possession-06",
+    "ex.zh.de-possession-07",
+    "ex.zh.de-possession-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-01",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "cloze",
+   "prompt": "这 是 我 {{的}} 书。 (mon livre)",
+   "fr": "C'est mon livre.",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "*的* relie le possesseur *我* et le nom *书*."
+   },
+   "options": [
+    "的",
+    "是",
+    "有",
+    "了"
+   ],
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-02",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "cloze",
+   "prompt": "那 是 老师 {{的}} 手机。 (le téléphone du professeur)",
+   "fr": "C'est le téléphone du professeur.",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "Possesseur + *的* + objet."
+   },
+   "options": [
+    "的",
+    "是",
+    "了",
+    "吗"
+   ],
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-03",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "cloze",
+   "prompt": "她 有 一 件 漂亮 {{的}} 衣服。 (un joli vêtement)",
+   "fr": "Elle a un joli vêtement.",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "Adjectif + *的* + nom."
+   },
+   "options": [
+    "的",
+    "了",
+    "很",
+    "吗"
+   ],
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-04",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "cloze",
+   "prompt": "这 本 书 是 我 {{的}}。 (c'est le mien)",
+   "fr": "Ce livre est à moi.",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "*我 的* sans nom veut dire « le mien »."
+   },
+   "options": [
+    "的",
+    "是",
+    "吗",
+    "了"
+   ],
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-05",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "cloze",
+   "prompt": "这 是 小 王 {{的}} 狗。 (le chien de Xiao Wang)",
+   "fr": "C'est le chien de Xiao Wang.",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "*的* suit le possesseur."
+   },
+   "options": [
+    "的",
+    "是",
+    "有",
+    "很"
+   ],
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-06",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « le livre de mon ami » ?",
+   "fr": "le livre de mon ami",
+   "accept": {
+    "1": [
+     "我 朋友 的 书"
+    ]
+   },
+   "explain": {
+    "fr": "Possesseur (*我 朋友*) + *的* + objet."
+   },
+   "options": [
+    "我 朋友 的 书",
+    "我 的 朋友 书",
+    "的 我 朋友 书",
+    "我 朋友 书 的"
+   ],
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-07",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ce livre est à moi. » ?",
+   "fr": "Ce livre est à moi.",
+   "accept": {
+    "1": [
+     "这 本 书 是 我 的。"
+    ]
+   },
+   "explain": {
+    "fr": "*我 的* termine la phrase."
+   },
+   "options": [
+    "这 本 书 是 我 的。",
+    "这 本 书 是 的 我。",
+    "这 本 书 的 是 我。",
+    "这 本 书 我 是 的。"
+   ],
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.de-possession-08",
+   "level": "A1",
+   "tags": [
+    "gram:de-possession"
+   ],
+   "kind": "order",
+   "prompt": "这 是 我 妈妈 的 手机。",
+   "fr": "C'est le téléphone de ma mère.",
+   "accept": {
+    "1": [
+     "这 是 我 妈妈 的 手机。"
+    ]
+   },
+   "explain": {
+    "fr": "*我 妈妈* est le possesseur, suivi de *的*."
+   },
+   "see": [
+    "gram.zh.de-possession"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.zhe-na",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "fr": "Ce et cela : 这 et 那",
+   "title": {
+    "fr": "Ce et cela : 这 et 那"
+   },
+   "teaser": "这 个 人 · 那 本 书",
+   "body": {
+    "fr": "- *这* (zhè) désigne ce qui est proche, *那* (nà) ce qui est loin. *这 是 我 的 手机* (zhè shì wǒ de shǒujī) : « C'est mon téléphone. »\n- Devant un nom, on intercale un classificateur : *这 + classificateur + nom*. *这 个 人* (zhè gè rén) : « cette personne » ; *那 本 书* (nà běn shū) : « ce livre-là ».\n- Pluriel : *这 些* (zhè xiē), *那 些* (nà xiē) : *这 些 苹果* (zhè xiē píngguǒ) : « ces pommes ».\n- Seul devant *是*, il n'y a pas de classificateur : *那 是 书*."
+   },
+   "idea": {
+    "fr": "Le français a « ce, cette, ces » qui varient en genre et en nombre. Le chinois n'a que *这* et *那*, mais ajoute un classificateur."
+   },
+   "pitfall": {
+    "fr": "Après *这* ou *那*, on ne colle pas le nom directement : on dit *这 本 书* (zhè běn shū), pas *这 书*. Le pluriel est *这 些*, pas *这 们*."
+   },
+   "examples": [
+    {
+     "text": "这 是 我 的 手机。",
+     "fr": "C'est mon téléphone."
+    },
+    {
+     "text": "这 个 杯子 很 好。",
+     "fr": "Ce verre est bien."
+    },
+    {
+     "text": "那 本 书 是 我 的。",
+     "fr": "Ce livre-là est à moi."
+    },
+    {
+     "text": "那 些 人 是 我 同学。",
+     "fr": "Ces gens-là sont mes camarades."
+    }
+   ],
+   "exercises": [
+    "ex.zh.zhe-na-01",
+    "ex.zh.zhe-na-02",
+    "ex.zh.zhe-na-03",
+    "ex.zh.zhe-na-04",
+    "ex.zh.zhe-na-05",
+    "ex.zh.zhe-na-06",
+    "ex.zh.zhe-na-07",
+    "ex.zh.zhe-na-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-01",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "cloze",
+   "prompt": "{{这}} 是 我 的 手机。 (ceci, près de moi)",
+   "fr": "C'est mon téléphone.",
+   "accept": {
+    "1": [
+     "这"
+    ]
+   },
+   "explain": {
+    "fr": "*这* désigne ce qui est proche."
+   },
+   "options": [
+    "这",
+    "那",
+    "哪",
+    "谁"
+   ],
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-02",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "cloze",
+   "prompt": "{{那}} 个 人 是 我 老师。 (cette personne-là, au loin)",
+   "fr": "Cette personne-là est mon professeur.",
+   "accept": {
+    "1": [
+     "那"
+    ]
+   },
+   "explain": {
+    "fr": "*那* désigne ce qui est loin."
+   },
+   "options": [
+    "这",
+    "那",
+    "哪",
+    "谁"
+   ],
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-03",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "cloze",
+   "prompt": "这 {{个}} 人 是 我 朋友。 (classificateur général)",
+   "fr": "Cette personne est mon ami.",
+   "accept": {
+    "1": [
+     "个"
+    ]
+   },
+   "explain": {
+    "fr": "*个* est le classificateur général, il convient pour *人*."
+   },
+   "options": [
+    "个",
+    "本",
+    "杯",
+    "条"
+   ],
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-04",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "cloze",
+   "prompt": "那 {{本}} 书 很 好看。 (classificateur des livres)",
+   "fr": "Ce livre-là est très bien.",
+   "accept": {
+    "1": [
+     "本"
+    ]
+   },
+   "explain": {
+    "fr": "*本* est le classificateur des livres."
+   },
+   "options": [
+    "本",
+    "杯",
+    "条",
+    "张"
+   ],
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-05",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "cloze",
+   "prompt": "这 {{些}} 苹果 很 好吃。 (ces pommes, pluriel)",
+   "fr": "Ces pommes sont très bonnes.",
+   "accept": {
+    "1": [
+     "些"
+    ]
+   },
+   "explain": {
+    "fr": "*这 些* = « ces »."
+   },
+   "options": [
+    "些",
+    "个",
+    "本",
+    "们"
+   ],
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-06",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Cette personne-là est mon ami. » ?",
+   "fr": "Cette personne-là est mon ami.",
+   "accept": {
+    "1": [
+     "那 个 人 是 我 朋友。"
+    ]
+   },
+   "explain": {
+    "fr": "*那* + classificateur + nom."
+   },
+   "options": [
+    "那 个 人 是 我 朋友。",
+    "那 人 个 是 我 朋友。",
+    "个 那 人 是 我 朋友。",
+    "那 是 个 人 我 朋友。"
+   ],
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-07",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ces livres sont à moi. » ?",
+   "fr": "Ces livres sont à moi.",
+   "accept": {
+    "1": [
+     "这 些 书 是 我 的。"
+    ]
+   },
+   "explain": {
+    "fr": "Le pluriel est *这 些*."
+   },
+   "options": [
+    "这 些 书 是 我 的。",
+    "这 们 书 是 我 的。",
+    "这 个 些 书 是 我 的。",
+    "些 这 书 是 我 的。"
+   ],
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhe-na-08",
+   "level": "A1",
+   "tags": [
+    "gram:zhe-na"
+   ],
+   "kind": "order",
+   "prompt": "那 本 书 是 我 的。",
+   "fr": "Ce livre-là est à moi.",
+   "accept": {
+    "1": [
+     "那 本 书 是 我 的。"
+    ]
+   },
+   "explain": {
+    "fr": "*那 本 书* est le sujet, suivi de *是 我 的*."
+   },
+   "see": [
+    "gram.zh.zhe-na"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.liangci",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "fr": "Classificateurs : 个 本 杯 张 条",
+   "title": {
+    "fr": "Classificateurs : 个 本 杯 张 条"
+   },
+   "teaser": "一 个 人 · 一 本 书 · 一 杯 茶",
+   "body": {
+    "fr": "- Entre un nombre (ou *这*, *那*) et un nom, le chinois met un classificateur : *nombre + classificateur + nom*.\n- *个* (gè) : général (personnes, beaucoup d'objets) : *一 个 人* (yí gè rén).\n- *本* (běn) : les livres : *三 本 书* (sān běn shū).\n- *杯* (bēi) : un verre, une tasse : *两 杯 茶* (liǎng bēi chá).\n- *张* (zhāng) : les objets plats (feuille, table, billet) : *一 张 纸* (yì zhāng zhǐ).\n- *条* (tiáo) : les objets longs et souples (rue, pantalon, poisson) : *一 条 鱼* (yì tiáo yú)."
+   },
+   "idea": {
+    "fr": "Le français dit « une tasse de thé » avec « de », mais pas pour tout. En chinois, presque chaque nom compté a besoin d'un classificateur, un peu comme « un grain de », « une feuille de »."
+   },
+   "pitfall": {
+    "fr": "On ne peut pas dire *三 书* (sān shū) : il faut *三 本 书*. Et pour 2, on emploie *两* (liǎng), pas *二* : *两 杯 茶*. En cas de doute, *个* est le choix par défaut."
+   },
+   "examples": [
+    {
+     "text": "我 有 三 本 书。",
+     "fr": "J'ai trois livres."
+    },
+    {
+     "text": "请 给 我 一 杯 茶。",
+     "fr": "Donnez-moi une tasse de thé, s'il vous plaît."
+    },
+    {
+     "text": "桌子 上 有 一 张 纸。",
+     "fr": "Il y a une feuille sur la table."
+    },
+    {
+     "text": "我 有 一 条 裤子。",
+     "fr": "J'ai un pantalon."
+    }
+   ],
+   "exercises": [
+    "ex.zh.liangci-01",
+    "ex.zh.liangci-02",
+    "ex.zh.liangci-03",
+    "ex.zh.liangci-04",
+    "ex.zh.liangci-05",
+    "ex.zh.liangci-06",
+    "ex.zh.liangci-07",
+    "ex.zh.liangci-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-01",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "cloze",
+   "prompt": "我 有 三 {{本}} 书。 (classificateur des livres)",
+   "fr": "J'ai trois livres.",
+   "accept": {
+    "1": [
+     "本"
+    ]
+   },
+   "explain": {
+    "fr": "*书* se compte avec *本*."
+   },
+   "options": [
+    "个",
+    "本",
+    "杯",
+    "条"
+   ],
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-02",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "cloze",
+   "prompt": "请 给 我 一 {{杯}} 水。 (un verre d'eau)",
+   "fr": "Donnez-moi un verre d'eau, s'il vous plaît.",
+   "accept": {
+    "1": [
+     "杯"
+    ]
+   },
+   "explain": {
+    "fr": "*杯* compte les verres et les tasses."
+   },
+   "options": [
+    "本",
+    "张",
+    "杯",
+    "条"
+   ],
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-03",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "cloze",
+   "prompt": "桌子 上 有 两 {{张}} 纸。 (deux feuilles)",
+   "fr": "Il y a deux feuilles sur la table.",
+   "accept": {
+    "1": [
+     "张"
+    ]
+   },
+   "explain": {
+    "fr": "*张* s'emploie pour les objets plats comme *纸*."
+   },
+   "options": [
+    "本",
+    "张",
+    "条",
+    "杯"
+   ],
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-04",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "cloze",
+   "prompt": "这 {{条}} 鱼 很 大。 (poisson, objet long)",
+   "fr": "Ce poisson est très gros.",
+   "accept": {
+    "1": [
+     "条"
+    ]
+   },
+   "explain": {
+    "fr": "*条* compte les poissons."
+   },
+   "options": [
+    "本",
+    "张",
+    "条",
+    "杯"
+   ],
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-05",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "cloze",
+   "prompt": "我 家 有 五 {{个}} 人。 (classificateur général)",
+   "fr": "Il y a cinq personnes chez moi.",
+   "accept": {
+    "1": [
+     "个"
+    ]
+   },
+   "explain": {
+    "fr": "*个* est le classificateur des personnes."
+   },
+   "options": [
+    "个",
+    "本",
+    "条",
+    "杯"
+   ],
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-06",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « deux tasses de thé » ?",
+   "fr": "deux tasses de thé",
+   "accept": {
+    "1": [
+     "两 杯 茶"
+    ]
+   },
+   "explain": {
+    "fr": "Pour 2 devant un classificateur, on prend *两*."
+   },
+   "options": [
+    "两 杯 茶",
+    "二 杯 茶",
+    "两 个 茶",
+    "杯 两 茶"
+   ],
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-07",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "choice",
+   "prompt": "Quel classificateur va avec 书 (livre) ?",
+   "fr": "Le classificateur des livres est *本*.",
+   "accept": {
+    "1": [
+     "本"
+    ]
+   },
+   "explain": {
+    "fr": "*本* est le classificateur des livres."
+   },
+   "options": [
+    "本",
+    "杯",
+    "条",
+    "张"
+   ],
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.liangci-08",
+   "level": "A1",
+   "tags": [
+    "gram:liangci"
+   ],
+   "kind": "order",
+   "prompt": "我 要 一 杯 茶。",
+   "fr": "Je voudrais une tasse de thé.",
+   "accept": {
+    "1": [
+     "我 要 一 杯 茶。"
+    ]
+   },
+   "explain": {
+    "fr": "Ordre : nombre + classificateur + nom."
+   },
+   "see": [
+    "gram.zh.liangci"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.shuzi",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "fr": "Nombres, âge et prix",
+   "title": {
+    "fr": "Nombres, âge et prix"
+   },
+   "teaser": "我 二十 岁。 · 两 个 · 五 块",
+   "body": {
+    "fr": "- De 1 à 10 : *一 二 三 四 五 六 七 八 九 十* (yī èr sān sì wǔ liù qī bā jiǔ shí). Après dix, on empile : *十一* (11), *二十* (20), *二十三* (23), *一百* (100).\n- *二* (èr) sert pour compter et dans les nombres : *二十*. Devant un classificateur, on dit *两* (liǎng) : *两 个 人*.\n- Âge : nombre + *岁* (suì), sans *是* : *我 二十 岁* (wǒ èrshí suì) : « J'ai vingt ans. » On demande *你 几 岁* (nǐ jǐ suì) à un enfant.\n- Prix : nombre + *块* (kuài, « yuan » à l'oral) : *三十 块* (sānshí kuài). On demande *多少 钱* (duōshao qián) : « Combien ça coûte ? »"
+   },
+   "idea": {
+    "fr": "En français, l'âge se dit avec « avoir » (j'ai vingt ans). En chinois, on dit directement *我 二十 岁* : le nombre suit le sujet, sans verbe."
+   },
+   "pitfall": {
+    "fr": "On ne dit pas *两十* (liǎng shí) pour 20 : c'est *二十*. Mais devant un classificateur, *二 个* est faux : on dit *两 个*."
+   },
+   "examples": [
+    {
+     "text": "我 今年 二十 岁。",
+     "fr": "J'ai vingt ans cette année."
+    },
+    {
+     "text": "我 有 两 个 弟弟。",
+     "fr": "J'ai deux petits frères."
+    },
+    {
+     "text": "这 个 杯子 二十 块。",
+     "fr": "Ce verre coûte vingt yuans."
+    },
+    {
+     "text": "这 本 书 多少 钱？",
+     "fr": "Combien coûte ce livre ?"
+    }
+   ],
+   "exercises": [
+    "ex.zh.shuzi-01",
+    "ex.zh.shuzi-02",
+    "ex.zh.shuzi-03",
+    "ex.zh.shuzi-04",
+    "ex.zh.shuzi-05",
+    "ex.zh.shuzi-06",
+    "ex.zh.shuzi-07",
+    "ex.zh.shuzi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-01",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 有 {{两}} 个 孩子。 (deux)",
+   "fr": "J'ai deux enfants.",
+   "accept": {
+    "1": [
+     "两"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un classificateur, 2 se dit *两*."
+   },
+   "options": [
+    "一",
+    "两",
+    "二",
+    "三"
+   ],
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-02",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 今年 {{二十}} 岁。 (vingt)",
+   "fr": "J'ai vingt ans cette année.",
+   "accept": {
+    "1": [
+     "二十"
+    ]
+   },
+   "explain": {
+    "fr": "20 se dit *二十*, pas *两十*."
+   },
+   "options": [
+    "二十",
+    "两十",
+    "十二",
+    "二百"
+   ],
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-03",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 弟弟 今年 {{十二}} 岁。 (douze)",
+   "fr": "Mon petit frère a douze ans cette année.",
+   "accept": {
+    "1": [
+     "十二"
+    ]
+   },
+   "explain": {
+    "fr": "12 = *十* + *二*."
+   },
+   "options": [
+    "十二",
+    "二十",
+    "两十",
+    "一二"
+   ],
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-04",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 杯子 五 {{块}}。 (yuans)",
+   "fr": "Ce verre coûte cinq yuans.",
+   "accept": {
+    "1": [
+     "块"
+    ]
+   },
+   "explain": {
+    "fr": "*块* compte l'argent, *岁* les années d'âge."
+   },
+   "options": [
+    "块",
+    "个",
+    "岁",
+    "本"
+   ],
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-05",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 杯子 多少 钱？——{{二十}} 块。 (vingt)",
+   "fr": "Combien coûte ce verre ? Vingt yuans.",
+   "accept": {
+    "1": [
+     "二十"
+    ]
+   },
+   "explain": {
+    "fr": "Un prix se dit : nombre + *块*."
+   },
+   "options": [
+    "二十",
+    "两十",
+    "十二",
+    "二百"
+   ],
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-06",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'ai deux petits frères. » ?",
+   "fr": "J'ai deux petits frères.",
+   "accept": {
+    "1": [
+     "我 有 两 个 弟弟。"
+    ]
+   },
+   "explain": {
+    "fr": "*两* + classificateur + nom."
+   },
+   "options": [
+    "我 有 两 个 弟弟。",
+    "我 有 二 个 弟弟。",
+    "我 有 两 弟弟。",
+    "我 两 有 个 弟弟。"
+   ],
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-07",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ce livre coûte vingt yuans. » ?",
+   "fr": "Ce livre coûte vingt yuans.",
+   "accept": {
+    "1": [
+     "这 本 书 二十 块。"
+    ]
+   },
+   "explain": {
+    "fr": "Prix : nombre + *块*."
+   },
+   "options": [
+    "这 本 书 二十 块。",
+    "这 本 书 两十 块。",
+    "这 本 书 二十 岁。",
+    "这 本 书 十二 块。"
+   ],
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shuzi-08",
+   "level": "A1",
+   "tags": [
+    "gram:shuzi"
+   ],
+   "kind": "order",
+   "prompt": "我 今年 二十 岁。",
+   "fr": "J'ai vingt ans cette année.",
+   "accept": {
+    "1": [
+     "我 今年 二十 岁。"
+    ]
+   },
+   "explain": {
+    "fr": "L'âge se dit nombre + *岁*, sans verbe."
+   },
+   "see": [
+    "gram.zh.shuzi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.shijian",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "fr": "Date, jours et heure",
+   "title": {
+    "fr": "Date, jours et heure"
+   },
+   "teaser": "今天 星期 三。 · 我 七 点 起床。",
+   "body": {
+    "fr": "- Date : du plus grand au plus petit : *年* (nián), *月* (yuè), *号* (hào). *五 月 十 号* (wǔ yuè shí hào) : « le 10 mai ».\n- Jours : *星期一* (xīngqī yī) … *星期六*, *星期天* (dimanche). Pas de *是* nécessaire : *今天 星期 三* (jīntiān xīngqī sān).\n- Heure : *点* (diǎn) pour l'heure, *分* (fēn) pour les minutes, *半* (bàn) pour la demie : *三 点 半* (sān diǎn bàn). 2 h se dit *两 点* (liǎng diǎn).\n- Le mot de temps se place avant le verbe : *我 七 点 起床* (wǒ qī diǎn qǐchuáng) : « Je me lève à sept heures. »"
+   },
+   "idea": {
+    "fr": "Le français place souvent l'heure à la fin (« Je me lève à sept heures »). En chinois, l'heure vient avant le verbe : *我 七 点 起床*."
+   },
+   "pitfall": {
+    "fr": "On ne met pas l'heure après le verbe : *我 去 学校 八 点* est fautif. Et on dit *两 点* (liǎng diǎn), pas *二 点*, pour 2 h."
+   },
+   "examples": [
+    {
+     "text": "今天 星期 三。",
+     "fr": "Aujourd'hui, c'est mercredi."
+    },
+    {
+     "text": "我 七 点 起床。",
+     "fr": "Je me lève à sept heures."
+    },
+    {
+     "text": "现在 三 点 半。",
+     "fr": "Il est trois heures et demie."
+    },
+    {
+     "text": "我们 八 点 去 学校。",
+     "fr": "Nous allons à l'école à huit heures."
+    }
+   ],
+   "exercises": [
+    "ex.zh.shijian-01",
+    "ex.zh.shijian-02",
+    "ex.zh.shijian-03",
+    "ex.zh.shijian-04",
+    "ex.zh.shijian-05",
+    "ex.zh.shijian-06",
+    "ex.zh.shijian-07",
+    "ex.zh.shijian-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-01",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "cloze",
+   "prompt": "现在 {{两}} 点。 (deux heures)",
+   "fr": "Il est deux heures.",
+   "accept": {
+    "1": [
+     "两"
+    ]
+   },
+   "explain": {
+    "fr": "2 h se dit *两 点*."
+   },
+   "options": [
+    "二",
+    "两",
+    "零",
+    "一"
+   ],
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-02",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "cloze",
+   "prompt": "今天 {{星期}} 三。 (mercredi)",
+   "fr": "Aujourd'hui, c'est mercredi.",
+   "accept": {
+    "1": [
+     "星期"
+    ]
+   },
+   "explain": {
+    "fr": "Les jours se forment avec *星期*."
+   },
+   "options": [
+    "星期",
+    "点",
+    "号",
+    "月"
+   ],
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-03",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "cloze",
+   "prompt": "今天 五 月 十 {{号}}。 (le dix mai)",
+   "fr": "Aujourd'hui, nous sommes le 10 mai.",
+   "accept": {
+    "1": [
+     "号"
+    ]
+   },
+   "explain": {
+    "fr": "*号* indique le jour du mois."
+   },
+   "options": [
+    "号",
+    "点",
+    "岁",
+    "块"
+   ],
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-04",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "cloze",
+   "prompt": "现在 三 点 {{半}}。 (et demie)",
+   "fr": "Il est trois heures et demie.",
+   "accept": {
+    "1": [
+     "半"
+    ]
+   },
+   "explain": {
+    "fr": "*半* veut dire « et demie »."
+   },
+   "options": [
+    "半",
+    "分",
+    "号",
+    "月"
+   ],
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-05",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "cloze",
+   "prompt": "我们 晚上 七 点 {{吃}} 饭。 (manger)",
+   "fr": "Nous dînons à sept heures du soir.",
+   "accept": {
+    "1": [
+     "吃"
+    ]
+   },
+   "explain": {
+    "fr": "L'heure précède le verbe *吃*."
+   },
+   "options": [
+    "吃",
+    "去",
+    "来",
+    "看"
+   ],
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-06",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je vais à l'école à huit heures. » ?",
+   "fr": "Je vais à l'école à huit heures.",
+   "accept": {
+    "1": [
+     "我 八 点 去 学校。"
+    ]
+   },
+   "explain": {
+    "fr": "L'heure se place avant le verbe."
+   },
+   "options": [
+    "我 八 点 去 学校。",
+    "我 去 八 点 学校。",
+    "我 去 学校 在 八 点。",
+    "八 点 去 我 学校。"
+   ],
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-07",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "choice",
+   "prompt": "Comment écrire « le 3 mars 2025 » ?",
+   "fr": "le 3 mars 2025",
+   "accept": {
+    "1": [
+     "二〇二五 年 三 月 三 号"
+    ]
+   },
+   "explain": {
+    "fr": "En chinois : année, mois, jour."
+   },
+   "options": [
+    "二〇二五 年 三 月 三 号",
+    "三 号 三 月 二〇二五 年",
+    "三 月 三 号 二〇二五 年",
+    "二〇二五 年 三 号 三 月"
+   ],
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shijian-08",
+   "level": "A1",
+   "tags": [
+    "gram:shijian"
+   ],
+   "kind": "order",
+   "prompt": "我们 八 点 去 学校。",
+   "fr": "Nous allons à l'école à huit heures.",
+   "accept": {
+    "1": [
+     "我们 八 点 去 学校。"
+    ]
+   },
+   "explain": {
+    "fr": "*八 点* se place avant *去*."
+   },
+   "see": [
+    "gram.zh.shijian"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.weizhi",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "fr": "Lieu : 在, 这里 et 那里",
+   "title": {
+    "fr": "Lieu : 在, 这里 et 那里"
+   },
+   "teaser": "我 在 家。 · 我 在 家 吃 饭。",
+   "body": {
+    "fr": "- *在* (zài) veut dire « être à, se trouver à » : *我 在 家* (wǒ zài jiā) : « Je suis à la maison. » Négation : *不 在* (bú zài).\n- Lieux : *这里* (zhèlǐ) « ici », *那里* (nàlǐ) « là-bas ». À l'oral, on dit aussi *这儿* (zhèr), *那儿* (nàr).\n- *在* + lieu se place avant le verbe d'action : *我 在 家 吃 饭* (wǒ zài jiā chī fàn) : « Je mange à la maison. »\n- Objet : *书 在 那里* (shū zài nàlǐ) : « Le livre est là-bas. »"
+   },
+   "idea": {
+    "fr": "En français, le lieu est en général après le verbe (« je mange à la maison »). En chinois, *在 + lieu* se place avant le verbe."
+   },
+   "pitfall": {
+    "fr": "On n'écrit pas *我 吃 饭 在 家* : le groupe *在 家* précède le verbe. Et pour nier, on dit *不 在* (bú zài), pas *不 是 这里*."
+   },
+   "examples": [
+    {
+     "text": "他 在 家。",
+     "fr": "Il est à la maison."
+    },
+    {
+     "text": "我 在 家 吃 饭。",
+     "fr": "Je mange à la maison."
+    },
+    {
+     "text": "书 在 那里。",
+     "fr": "Le livre est là-bas."
+    },
+    {
+     "text": "他 不 在 这里。",
+     "fr": "Il n'est pas ici."
+    }
+   ],
+   "exercises": [
+    "ex.zh.weizhi-01",
+    "ex.zh.weizhi-02",
+    "ex.zh.weizhi-03",
+    "ex.zh.weizhi-04",
+    "ex.zh.weizhi-05",
+    "ex.zh.weizhi-06",
+    "ex.zh.weizhi-07",
+    "ex.zh.weizhi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-01",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{在}} 家。 (être à)",
+   "fr": "Je suis à la maison.",
+   "accept": {
+    "1": [
+     "在"
+    ]
+   },
+   "explain": {
+    "fr": "*在* indique où l'on se trouve."
+   },
+   "options": [
+    "在",
+    "是",
+    "很",
+    "去"
+   ],
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-02",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "cloze",
+   "prompt": "他 不 {{在}} 这里。 (n'est pas ici)",
+   "fr": "Il n'est pas ici.",
+   "accept": {
+    "1": [
+     "在"
+    ]
+   },
+   "explain": {
+    "fr": "La négation de *在* est *不 在*."
+   },
+   "options": [
+    "在",
+    "是",
+    "有",
+    "去"
+   ],
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-03",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{在}} 公司 工作。 (je travaille dans l'entreprise)",
+   "fr": "Je travaille dans l'entreprise.",
+   "accept": {
+    "1": [
+     "在"
+    ]
+   },
+   "explain": {
+    "fr": "*在 公司* se place avant le verbe *工作*."
+   },
+   "options": [
+    "在",
+    "是",
+    "很",
+    "吗"
+   ],
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-04",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "cloze",
+   "prompt": "书 在 {{那里}}。 (là-bas)",
+   "fr": "Le livre est là-bas.",
+   "accept": {
+    "1": [
+     "那里"
+    ]
+   },
+   "explain": {
+    "fr": "*那里* veut dire « là-bas »."
+   },
+   "options": [
+    "这里",
+    "那里",
+    "哪里",
+    "我们"
+   ],
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-05",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 的 手机 {{在}} 桌子 上。 (se trouve)",
+   "fr": "Mon téléphone est sur la table.",
+   "accept": {
+    "1": [
+     "在"
+    ]
+   },
+   "explain": {
+    "fr": "*在* dit où se trouve un objet."
+   },
+   "options": [
+    "在",
+    "有",
+    "是",
+    "去"
+   ],
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-06",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je mange à la maison. » ?",
+   "fr": "Je mange à la maison.",
+   "accept": {
+    "1": [
+     "我 在 家 吃 饭。"
+    ]
+   },
+   "explain": {
+    "fr": "*在 家* se place avant le verbe."
+   },
+   "options": [
+    "我 在 家 吃 饭。",
+    "我 吃 饭 在 家。",
+    "我 家 在 吃 饭。",
+    "我 吃 在 家 饭。"
+   ],
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-07",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Mon téléphone n'est pas ici. » ?",
+   "fr": "Mon téléphone n'est pas ici.",
+   "accept": {
+    "1": [
+     "我 的 手机 不 在 这里。"
+    ]
+   },
+   "explain": {
+    "fr": "*不 在* + lieu."
+   },
+   "options": [
+    "我 的 手机 不 在 这里。",
+    "我 的 手机 不 是 这里。",
+    "我 的 手机 这里 不 在。",
+    "我 的 手机 在 不 这里。"
+   ],
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.weizhi-08",
+   "level": "A1",
+   "tags": [
+    "gram:weizhi"
+   ],
+   "kind": "order",
+   "prompt": "他 在 学校 学习。",
+   "fr": "Il étudie à l'école.",
+   "accept": {
+    "1": [
+     "他 在 学校 学习。"
+    ]
+   },
+   "explain": {
+    "fr": "*在 学校* précède le verbe *学习*."
+   },
+   "see": [
+    "gram.zh.weizhi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.hen-xingrongci",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "fr": "Adjectifs : 很 + adjectif",
+   "title": {
+    "fr": "Adjectifs : 很 + adjectif"
+   },
+   "teaser": "我 很 忙。 · 今天 很 冷。",
+   "body": {
+    "fr": "- Un adjectif peut être le prédicat à lui seul, sans *是* : *我 忙* sonne incomplet (il suggère une comparaison), on dit *我 很 忙* (wǒ hěn máng) : « Je suis occupé. »\n- *很* (hěn) n'a souvent qu'un sens faible : il sert à compléter la phrase, pas seulement à dire « très ».\n- Pour un degré fort : *非常* (fēicháng), *太* (tài) « trop ». *她 非常 漂亮* (tā fēicháng piàoliang).\n- Négation : *不* + adjectif, sans *很* : *我 不 忙* (wǒ bù máng) : « Je ne suis pas occupé. »"
+   },
+   "idea": {
+    "fr": "Le français utilise « être » avec l'adjectif (« je suis grand »). En chinois, l'adjectif joue le rôle du verbe : *我 很 高*, sans *是*."
+   },
+   "pitfall": {
+    "fr": "On ne dit pas *我 是 忙* (wǒ shì máng). Et *我 忙* seul donne une idée de comparaison : on prend *很* en phrase simple."
+   },
+   "examples": [
+    {
+     "text": "今天 很 冷。",
+     "fr": "Aujourd'hui, il fait très froid."
+    },
+    {
+     "text": "这 个 菜 很 好吃。",
+     "fr": "Ce plat est très bon."
+    },
+    {
+     "text": "我 不 忙。",
+     "fr": "Je ne suis pas occupé."
+    },
+    {
+     "text": "她 非常 漂亮。",
+     "fr": "Elle est très jolie."
+    }
+   ],
+   "exercises": [
+    "ex.zh.hen-xingrongci-01",
+    "ex.zh.hen-xingrongci-02",
+    "ex.zh.hen-xingrongci-03",
+    "ex.zh.hen-xingrongci-04",
+    "ex.zh.hen-xingrongci-05",
+    "ex.zh.hen-xingrongci-06",
+    "ex.zh.hen-xingrongci-07",
+    "ex.zh.hen-xingrongci-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-01",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{很}} 忙。 (très occupé)",
+   "fr": "Je suis très occupé.",
+   "accept": {
+    "1": [
+     "很"
+    ]
+   },
+   "explain": {
+    "fr": "*很* introduit l'adjectif, sans *是*."
+   },
+   "options": [
+    "很",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-02",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "cloze",
+   "prompt": "今天 {{很}} 冷。 (très froid)",
+   "fr": "Aujourd'hui, il fait très froid.",
+   "accept": {
+    "1": [
+     "很"
+    ]
+   },
+   "explain": {
+    "fr": "Adjectif sans *是*, précédé de *很*."
+   },
+   "options": [
+    "很",
+    "是",
+    "了",
+    "吗"
+   ],
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-03",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 菜 {{不}} 好吃。 (n'est pas bon)",
+   "fr": "Ce plat n'est pas bon.",
+   "accept": {
+    "1": [
+     "不"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un adjectif, on nie avec *不*."
+   },
+   "options": [
+    "不",
+    "没",
+    "没有",
+    "是"
+   ],
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-04",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "cloze",
+   "prompt": "她 {{非常}} 漂亮。 (extrêmement)",
+   "fr": "Elle est extrêmement jolie.",
+   "accept": {
+    "1": [
+     "非常"
+    ]
+   },
+   "explain": {
+    "fr": "*非常* renforce l'adjectif."
+   },
+   "options": [
+    "非常",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-05",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "cloze",
+   "prompt": "他 今天 很 {{高兴}}。 (joyeux)",
+   "fr": "Il est très content aujourd'hui.",
+   "accept": {
+    "1": [
+     "高兴"
+    ]
+   },
+   "explain": {
+    "fr": "*高兴* est un adjectif, précédé de *很*."
+   },
+   "options": [
+    "高兴",
+    "喝",
+    "去",
+    "学习"
+   ],
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-06",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je suis très fatigué. » ?",
+   "fr": "Je suis très fatigué.",
+   "accept": {
+    "1": [
+     "我 很 累。"
+    ]
+   },
+   "explain": {
+    "fr": "*很* + adjectif, sans *是*."
+   },
+   "options": [
+    "我 很 累。",
+    "我 是 累。",
+    "我 有 累。",
+    "我 在 累。"
+   ],
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-07",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ce thé n'est pas chaud. » ?",
+   "fr": "Ce thé n'est pas chaud.",
+   "accept": {
+    "1": [
+     "这 杯 茶 不 热。"
+    ]
+   },
+   "explain": {
+    "fr": "*不* + adjectif."
+   },
+   "options": [
+    "这 杯 茶 不 热。",
+    "这 杯 茶 不 是 热。",
+    "这 杯 茶 没 热。",
+    "这 杯 茶 是 不 热。"
+   ],
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hen-xingrongci-08",
+   "level": "A1",
+   "tags": [
+    "gram:hen-xingrongci"
+   ],
+   "kind": "order",
+   "prompt": "今天 天气 很 好。",
+   "fr": "Il fait très beau aujourd'hui.",
+   "accept": {
+    "1": [
+     "今天 天气 很 好。"
+    ]
+   },
+   "explain": {
+    "fr": "Sujet + *很* + adjectif."
+   },
+   "see": [
+    "gram.zh.hen-xingrongci"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.xiang-yao",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "fr": "Vouloir : 想 et 要",
+   "title": {
+    "fr": "Vouloir : 想 et 要"
+   },
+   "teaser": "我 想 去。 · 我 要 一 杯 茶。",
+   "body": {
+    "fr": "- *想* (xiǎng) + verbe : avoir envie de, souhaiter. *我 想 去 中国* (wǒ xiǎng qù Zhōngguó) : « J'ai envie d'aller en Chine. »\n- *要* (yào) : vouloir, prendre (plus direct) : *我 要 一 杯 咖啡* (wǒ yào yì bēi kāfēi) : « Je prends un café. »\n- *不 想* (bù xiǎng) : ne pas avoir envie. *他 不 想 吃 肉* (tā bù xiǎng chī ròu).\n- *不 要* (bú yào) est plus fort : « ne veux pas », ou « ne… pas ! » à l'impératif.\n- Devant un verbe, *想* et *要* sont parfois proches ; *想* est la forme douce."
+   },
+   "idea": {
+    "fr": "Le français a « vouloir » pour tout, avec le conditionnel pour adoucir (« je voudrais »). Le chinois choisit : *想* est doux (avoir envie), *要* est direct."
+   },
+   "pitfall": {
+    "fr": "On n'emploie pas *想* devant un nom pour commander : *我 想 一 杯 茶* est incomplet. On dit *我 要 一 杯 茶*. *不 要* peut sonner comme un ordre sec."
+   },
+   "examples": [
+    {
+     "text": "我 想 去 中国。",
+     "fr": "J'ai envie d'aller en Chine."
+    },
+    {
+     "text": "我 要 一 杯 咖啡。",
+     "fr": "Je prends un café."
+    },
+    {
+     "text": "他 不 想 吃 肉。",
+     "fr": "Il n'a pas envie de manger de la viande."
+    },
+    {
+     "text": "你 想 喝 什么？",
+     "fr": "Qu'as-tu envie de boire ?"
+    }
+   ],
+   "exercises": [
+    "ex.zh.xiang-yao-01",
+    "ex.zh.xiang-yao-02",
+    "ex.zh.xiang-yao-03",
+    "ex.zh.xiang-yao-04",
+    "ex.zh.xiang-yao-05",
+    "ex.zh.xiang-yao-06",
+    "ex.zh.xiang-yao-07",
+    "ex.zh.xiang-yao-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-01",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{想}} 去 中国。 (avoir envie)",
+   "fr": "J'ai envie d'aller en Chine.",
+   "accept": {
+    "1": [
+     "想"
+    ]
+   },
+   "explain": {
+    "fr": "*想* + verbe exprime le souhait."
+   },
+   "options": [
+    "想",
+    "是",
+    "很",
+    "在"
+   ],
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-02",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "cloze",
+   "prompt": "服务员，我 {{要}} 一 杯 咖啡。 (je prends)",
+   "fr": "Serveur, je prends un café.",
+   "accept": {
+    "1": [
+     "要"
+    ]
+   },
+   "explain": {
+    "fr": "*要* + nom sert à commander."
+   },
+   "options": [
+    "要",
+    "在",
+    "很",
+    "吗"
+   ],
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-03",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "cloze",
+   "prompt": "他 不 {{想}} 吃 肉。 (pas envie)",
+   "fr": "Il n'a pas envie de manger de viande.",
+   "accept": {
+    "1": [
+     "想"
+    ]
+   },
+   "explain": {
+    "fr": "*不 想* = ne pas avoir envie."
+   },
+   "options": [
+    "想",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-04",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "cloze",
+   "prompt": "你 {{想}} 喝 什么？ (as-tu envie de)",
+   "fr": "Qu'as-tu envie de boire ?",
+   "accept": {
+    "1": [
+     "想"
+    ]
+   },
+   "explain": {
+    "fr": "*想* + verbe."
+   },
+   "options": [
+    "想",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-05",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{要}} 两 张 票。 (je prends)",
+   "fr": "Je prends deux billets.",
+   "accept": {
+    "1": [
+     "要"
+    ]
+   },
+   "explain": {
+    "fr": "*要* + quantité + nom."
+   },
+   "options": [
+    "要",
+    "在",
+    "很",
+    "是"
+   ],
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-06",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'ai envie de boire de l'eau. » ?",
+   "fr": "J'ai envie de boire de l'eau.",
+   "accept": {
+    "1": [
+     "我 想 喝 水。"
+    ]
+   },
+   "explain": {
+    "fr": "*想* se place avant le verbe."
+   },
+   "options": [
+    "我 想 喝 水。",
+    "我 是 喝 水。",
+    "我 想 水 喝。",
+    "我 喝 想 水。"
+   ],
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-07",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "choice",
+   "prompt": "Comment commander « Je voudrais une tasse de thé. » ?",
+   "fr": "Je voudrais une tasse de thé.",
+   "accept": {
+    "1": [
+     "我 要 一 杯 茶。"
+    ]
+   },
+   "explain": {
+    "fr": "*要* + nombre + classificateur + nom."
+   },
+   "options": [
+    "我 要 一 杯 茶。",
+    "我 要 一 茶 杯。",
+    "我 一 杯 要 茶。",
+    "要 我 杯 一 茶。"
+   ],
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-yao-08",
+   "level": "A1",
+   "tags": [
+    "gram:xiang-yao"
+   ],
+   "kind": "order",
+   "prompt": "我 想 去 北京。",
+   "fr": "J'ai envie d'aller à Pékin.",
+   "accept": {
+    "1": [
+     "我 想 去 北京。"
+    ]
+   },
+   "explain": {
+    "fr": "*想* se place avant le verbe *去*."
+   },
+   "see": [
+    "gram.zh.xiang-yao"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.hui-neng",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "fr": "Savoir et pouvoir : 会 et 能",
+   "title": {
+    "fr": "Savoir et pouvoir : 会 et 能"
+   },
+   "teaser": "我 会 游泳。 · 我 不 能 来。",
+   "body": {
+    "fr": "- *会* (huì) : savoir faire quelque chose qu'on a appris. *我 会 游泳* (wǒ huì yóuyǒng) : « Je sais nager. »\n- *能* (néng) : pouvoir, être en mesure ou autorisé, selon la situation. *我 今天 不 能 来* (wǒ jīntiān bù néng lái) : « Aujourd'hui, je ne peux pas venir. »\n- *会* dit aussi qu'une chose va probablement arriver : *明天 会 下雨* (míngtiān huì xiàyǔ).\n- Négations : *不 会*, *不 能* ; questions : *你 会 说 汉语 吗*, ou *你 会 不 会 说 汉语*.\n- Les deux se placent avant le verbe."
+   },
+   "idea": {
+    "fr": "Le français dit « savoir » (savoir nager) et « pouvoir » (je ne peux pas venir). *会* ressemble à « savoir », *能* à « pouvoir », mais les deux peuvent parfois se recouvrir."
+   },
+   "pitfall": {
+    "fr": "Ne dites pas *我 不 能 游泳* pour « je ne sais pas nager » : c'est plutôt *我 不 会 游泳*. La nuance entre *会* et *能* dépend du contexte, restez prudent."
+   },
+   "examples": [
+    {
+     "text": "我 会 说 汉语。",
+     "fr": "Je sais parler chinois."
+    },
+    {
+     "text": "他 会 游泳。",
+     "fr": "Il sait nager."
+    },
+    {
+     "text": "我 今天 不 能 来。",
+     "fr": "Aujourd'hui, je ne peux pas venir."
+    },
+    {
+     "text": "这里 不 能 吃 东西。",
+     "fr": "On ne peut pas manger ici."
+    }
+   ],
+   "exercises": [
+    "ex.zh.hui-neng-01",
+    "ex.zh.hui-neng-02",
+    "ex.zh.hui-neng-03",
+    "ex.zh.hui-neng-04",
+    "ex.zh.hui-neng-05",
+    "ex.zh.hui-neng-06",
+    "ex.zh.hui-neng-07",
+    "ex.zh.hui-neng-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-01",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{会}} 游泳。 (il sait nager)",
+   "fr": "Il sait nager.",
+   "accept": {
+    "1": [
+     "会"
+    ]
+   },
+   "explain": {
+    "fr": "*会* indique une compétence apprise."
+   },
+   "options": [
+    "会",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-02",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "cloze",
+   "prompt": "我 今天 有 事，不 {{能}} 来。 (empêché)",
+   "fr": "J'ai à faire aujourd'hui, je ne peux pas venir.",
+   "accept": {
+    "1": [
+     "能"
+    ]
+   },
+   "explain": {
+    "fr": "*能* exprime la possibilité selon la situation."
+   },
+   "options": [
+    "能",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-03",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "cloze",
+   "prompt": "这里 不 {{能}} 吃 东西。 (interdit)",
+   "fr": "On ne peut pas manger ici.",
+   "accept": {
+    "1": [
+     "能"
+    ]
+   },
+   "explain": {
+    "fr": "*不 能* dit ce qui n'est pas permis."
+   },
+   "options": [
+    "能",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-04",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "cloze",
+   "prompt": "我 不 {{会}} 开车。 (ne sait pas)",
+   "fr": "Je ne sais pas conduire.",
+   "accept": {
+    "1": [
+     "会"
+    ]
+   },
+   "explain": {
+    "fr": "*不 会* = ne pas savoir faire."
+   },
+   "options": [
+    "会",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-05",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "cloze",
+   "prompt": "你 {{会}} 不 会 做 饭？ (sais-tu ?)",
+   "fr": "Sais-tu faire la cuisine ?",
+   "accept": {
+    "1": [
+     "会"
+    ]
+   },
+   "explain": {
+    "fr": "*会 不 会* forme la question."
+   },
+   "options": [
+    "会",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-06",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je ne sais pas nager. » ?",
+   "fr": "Je ne sais pas nager.",
+   "accept": {
+    "1": [
+     "我 不 会 游泳。"
+    ]
+   },
+   "explain": {
+    "fr": "*不 会* + verbe."
+   },
+   "options": [
+    "我 不 会 游泳。",
+    "我 没 会 游泳。",
+    "我 会 不 游泳。",
+    "我 不 是 游泳。"
+   ],
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-07",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Demain, je ne pourrai pas venir. » ?",
+   "fr": "Demain, je ne pourrai pas venir.",
+   "accept": {
+    "1": [
+     "我 明天 不 能 来。"
+    ]
+   },
+   "explain": {
+    "fr": "*不 能* + verbe."
+   },
+   "options": [
+    "我 明天 不 能 来。",
+    "我 明天 没 能 来。",
+    "我 明天 不有 来。",
+    "我 明天 能 不 来。"
+   ],
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.hui-neng-08",
+   "level": "A1",
+   "tags": [
+    "gram:hui-neng"
+   ],
+   "kind": "order",
+   "prompt": "他 会 说 汉语。",
+   "fr": "Il sait parler chinois.",
+   "accept": {
+    "1": [
+     "他 会 说 汉语。"
+    ]
+   },
+   "explain": {
+    "fr": "*会* précède le verbe *说*."
+   },
+   "see": [
+    "gram.zh.hui-neng"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.le-wancheng",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "fr": "了 d'accomplissement",
+   "title": {
+    "fr": "了 d'accomplissement"
+   },
+   "teaser": "我 买 了 书。",
+   "body": {
+    "fr": "- *了* (le) après le verbe indique qu'une action est accomplie : *我 买 了 一 本 书* (wǒ mǎi le yì běn shū) : « J'ai acheté un livre. »\n- Avec un objet précis (nombre, quantité), *了* suit directement le verbe.\n- Sans objet, on peut placer *了* à la fin : *他 昨天 来 了* (tā zuótiān lái le) : « Il est venu hier. »\n- Négation au passé : *没 (有)* + verbe, sans *了* : *我 没 买* (wǒ méi mǎi) : « Je n'ai pas acheté. »\n- *了* marque l'accompli, pas forcément le passé : ce n'est pas une terminaison de temps."
+   },
+   "idea": {
+    "fr": "Le français a un passé composé (« j'ai acheté »). Le chinois ne conjugue pas : *了* dit seulement que l'action est accomplie."
+   },
+   "pitfall": {
+    "fr": "On ne met pas *了* avec *没* : *我 没 买 了* (wǒ méi mǎi le) est faux. Et on ne l'emploie pas pour les habitudes (*我 每天 喝 茶*, wǒ měitiān hē chá)."
+   },
+   "examples": [
+    {
+     "text": "我 买 了 一 本 书。",
+     "fr": "J'ai acheté un livre."
+    },
+    {
+     "text": "他 昨天 来 了。",
+     "fr": "Il est venu hier."
+    },
+    {
+     "text": "我们 看 了 一 部 电影。",
+     "fr": "Nous avons regardé un film."
+    },
+    {
+     "text": "她 没 买 书。",
+     "fr": "Elle n'a pas acheté de livre."
+    }
+   ],
+   "exercises": [
+    "ex.zh.le-wancheng-01",
+    "ex.zh.le-wancheng-02",
+    "ex.zh.le-wancheng-03",
+    "ex.zh.le-wancheng-04",
+    "ex.zh.le-wancheng-05",
+    "ex.zh.le-wancheng-06",
+    "ex.zh.le-wancheng-07",
+    "ex.zh.le-wancheng-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-01",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "cloze",
+   "prompt": "我 买 {{了}} 一 本 书。 (accompli)",
+   "fr": "J'ai acheté un livre.",
+   "accept": {
+    "1": [
+     "了"
+    ]
+   },
+   "explain": {
+    "fr": "*了* suit le verbe pour marquer l'accompli."
+   },
+   "options": [
+    "了",
+    "吗",
+    "的",
+    "呢"
+   ],
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-02",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "cloze",
+   "prompt": "他 昨天 来 {{了}}。 (accompli)",
+   "fr": "Il est venu hier.",
+   "accept": {
+    "1": [
+     "了"
+    ]
+   },
+   "explain": {
+    "fr": "*了* en fin de phrase marque l'accompli."
+   },
+   "options": [
+    "了",
+    "吗",
+    "呢",
+    "的"
+   ],
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-03",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "cloze",
+   "prompt": "我 昨天 {{没}} 去 学校。 (je ne suis pas allé)",
+   "fr": "Hier, je ne suis pas allé à l'école.",
+   "accept": {
+    "1": [
+     "没"
+    ]
+   },
+   "explain": {
+    "fr": "Au passé, on nie avec *没*."
+   },
+   "options": [
+    "没",
+    "不",
+    "了",
+    "吗"
+   ],
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-04",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "cloze",
+   "prompt": "我们 看 {{了}} 一 部 电影。 (nous avons regardé)",
+   "fr": "Nous avons regardé un film.",
+   "accept": {
+    "1": [
+     "了"
+    ]
+   },
+   "explain": {
+    "fr": "*了* se place après le verbe, avant l'objet chiffré."
+   },
+   "options": [
+    "了",
+    "的",
+    "吗",
+    "呢"
+   ],
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-05",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "cloze",
+   "prompt": "我 朋友 去 {{了}} 中国。 (est allé)",
+   "fr": "Mon ami est allé en Chine.",
+   "accept": {
+    "1": [
+     "了"
+    ]
+   },
+   "explain": {
+    "fr": "*了* suit le verbe *去*."
+   },
+   "options": [
+    "了",
+    "的",
+    "吗",
+    "呢"
+   ],
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-06",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'ai acheté deux pommes. » ?",
+   "fr": "J'ai acheté deux pommes.",
+   "accept": {
+    "1": [
+     "我 买 了 两 个 苹果。"
+    ]
+   },
+   "explain": {
+    "fr": "*了* se place juste après le verbe."
+   },
+   "options": [
+    "我 买 了 两 个 苹果。",
+    "我 了 买 两 个 苹果。",
+    "我 买 两 个 了 苹果。",
+    "我 没 买 了 两 个 苹果。"
+   ],
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-07",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je n'ai pas bu de café. » ?",
+   "fr": "Je n'ai pas bu de café.",
+   "accept": {
+    "1": [
+     "我 没 喝 咖啡。"
+    ]
+   },
+   "explain": {
+    "fr": "Négation du passé : *没* sans *了*."
+   },
+   "options": [
+    "我 没 喝 咖啡。",
+    "我 没 喝 了 咖啡。",
+    "我 不 喝 了 咖啡。",
+    "我 没有 喝 了 咖啡。"
+   ],
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.le-wancheng-08",
+   "level": "A1",
+   "tags": [
+    "gram:le-wancheng"
+   ],
+   "kind": "order",
+   "prompt": "他 买 了 一 本 书。",
+   "fr": "Il a acheté un livre.",
+   "accept": {
+    "1": [
+     "他 买 了 一 本 书。"
+    ]
+   },
+   "explain": {
+    "fr": "*了* suit le verbe *买*."
+   },
+   "see": [
+    "gram.zh.le-wancheng"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.shei-shenme",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "fr": "Mots interrogatifs",
+   "title": {
+    "fr": "Mots interrogatifs"
+   },
+   "teaser": "你 吃 什么？ · 他 是 谁？",
+   "body": {
+    "fr": "- *谁* (shéi) : qui ; *什么* (shénme) : quoi, quel ; *哪* (nǎ) + classificateur : lequel ; *几* (jǐ) + classificateur : combien (petit nombre) ; *多少* (duōshao) : combien.\n- Le mot interrogatif prend la place de la réponse : *你 吃 什么* (nǐ chī shénme) : « Que manges-tu ? »\n- *他 是 谁* (tā shì shéi) : « Qui est-il ? » ; *你 要 哪 个* (nǐ yào nǎ gè) : « Lequel veux-tu ? »\n- *你 有 几 个 孩子* (nǐ yǒu jǐ gè háizi) : « Combien d'enfants as-tu ? » ; *多少 钱* (duōshao qián) : « Combien ça coûte ? »\n- On n'ajoute pas *吗*."
+   },
+   "idea": {
+    "fr": "En français, le mot interrogatif passe souvent en tête (« Que manges-tu ? »). En chinois, il reste à la place de la réponse, comme dans « tu manges quoi ? »."
+   },
+   "pitfall": {
+    "fr": "On ne met pas le mot interrogatif au début : *什么 你 吃* est faux. Et on n'ajoute pas *吗* (ma) : *你 吃 什么 吗* est fautif."
+   },
+   "examples": [
+    {
+     "text": "你 吃 什么？",
+     "fr": "Que manges-tu ?"
+    },
+    {
+     "text": "他 是 谁？",
+     "fr": "Qui est-il ?"
+    },
+    {
+     "text": "你 要 哪 个？",
+     "fr": "Lequel veux-tu ?"
+    },
+    {
+     "text": "你 有 几 个 孩子？",
+     "fr": "Combien d'enfants as-tu ?"
+    }
+   ],
+   "exercises": [
+    "ex.zh.shei-shenme-01",
+    "ex.zh.shei-shenme-02",
+    "ex.zh.shei-shenme-03",
+    "ex.zh.shei-shenme-04",
+    "ex.zh.shei-shenme-05",
+    "ex.zh.shei-shenme-06",
+    "ex.zh.shei-shenme-07",
+    "ex.zh.shei-shenme-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-01",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "cloze",
+   "prompt": "他 是 {{谁}}？ (qui)",
+   "fr": "Qui est-il ?",
+   "accept": {
+    "1": [
+     "谁"
+    ]
+   },
+   "explain": {
+    "fr": "*谁* veut dire « qui »."
+   },
+   "options": [
+    "谁",
+    "什么",
+    "哪",
+    "几"
+   ],
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-02",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "cloze",
+   "prompt": "你 吃 {{什么}}？ (quoi)",
+   "fr": "Que manges-tu ?",
+   "accept": {
+    "1": [
+     "什么"
+    ]
+   },
+   "explain": {
+    "fr": "*什么* prend la place de l'objet."
+   },
+   "options": [
+    "谁",
+    "什么",
+    "哪",
+    "几"
+   ],
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-03",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "cloze",
+   "prompt": "你 要 {{哪}} 个？ (lequel)",
+   "fr": "Lequel veux-tu ?",
+   "accept": {
+    "1": [
+     "哪"
+    ]
+   },
+   "explain": {
+    "fr": "*哪* + classificateur = « lequel »."
+   },
+   "options": [
+    "谁",
+    "什么",
+    "哪",
+    "怎么"
+   ],
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-04",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "cloze",
+   "prompt": "你 有 {{几}} 个 孩子？ (combien, petit nombre)",
+   "fr": "Combien d'enfants as-tu ?",
+   "accept": {
+    "1": [
+     "几"
+    ]
+   },
+   "explain": {
+    "fr": "*几* + classificateur demande un petit nombre."
+   },
+   "options": [
+    "谁",
+    "什么",
+    "哪",
+    "几"
+   ],
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-05",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "cloze",
+   "prompt": "这 本 书 {{多少}} 钱？ (combien)",
+   "fr": "Combien coûte ce livre ?",
+   "accept": {
+    "1": [
+     "多少"
+    ]
+   },
+   "explain": {
+    "fr": "*多少 钱* demande le prix."
+   },
+   "options": [
+    "多少",
+    "什么",
+    "谁",
+    "哪"
+   ],
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-06",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Que bois-tu ? » ?",
+   "fr": "Que bois-tu ?",
+   "accept": {
+    "1": [
+     "你 喝 什么？"
+    ]
+   },
+   "explain": {
+    "fr": "*什么* reste à la place de l'objet."
+   },
+   "options": [
+    "你 喝 什么？",
+    "什么 你 喝？",
+    "你 喝 什么 吗？",
+    "你 什么 喝？"
+   ],
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-07",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Qui est cette personne ? » ?",
+   "fr": "Qui est cette personne ?",
+   "accept": {
+    "1": [
+     "那 个 人 是 谁？"
+    ]
+   },
+   "explain": {
+    "fr": "*谁* prend la place de la réponse, sans *吗*."
+   },
+   "options": [
+    "那 个 人 是 谁？",
+    "谁 那 个 人 是？",
+    "那 个 人 是 谁 吗？",
+    "是 谁 那 个 人？"
+   ],
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shei-shenme-08",
+   "level": "A1",
+   "tags": [
+    "gram:shei-shenme"
+   ],
+   "kind": "order",
+   "prompt": "你 有 几 个 朋友？",
+   "fr": "Combien d'amis as-tu ?",
+   "accept": {
+    "1": [
+     "你 有 几 个 朋友？"
+    ]
+   },
+   "explain": {
+    "fr": "*几* se place avant le classificateur."
+   },
+   "see": [
+    "gram.zh.shei-shenme"
+   ]
+  }
+ ]
+}

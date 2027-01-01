@@ -96,6 +96,12 @@ if (BOOT_TARGET_LANG === 'ja' && ICONS.yuzukosho) {
   ICONS.coffre = ICONS['ja-coffre']
   ICONS['coffre-ouvert'] = ICONS['ja-coffre-ouvert']
 }
+// Monde chinois : l'huile de piment (làjiāoyóu) prend la place du piment.
+if (BOOT_TARGET_LANG === 'zh' && ICONS.lajiaoyou) {
+  ICONS.ardei = ICONS.lajiaoyou
+  ICONS.coffre = ICONS['zh-coffre']
+  ICONS['coffre-ouvert'] = ICONS['zh-coffre-ouvert']
+}
 // Monde italien : l'huile pimentée prend la place du piment.
 if (BOOT_TARGET_LANG === 'it' && ICONS.huile) {
   ICONS.ardei = ICONS.huile

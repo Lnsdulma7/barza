@@ -1,0 +1,597 @@
+{
+ "version": "0.1.0",
+ "lang": "zh",
+ "note": "Quête de Barza dans le monde chinois. Répliques en chinois simplifié, tutoiement (你), sans forme genrée pour l’utilisateur. Répliques des boss d’Apprendre : la réplique « defi » est celle d’apprendre-chinois.md (APP_ZH), les trois autres humeurs sont de nouvelles répliques. Le frère de Barza est désigné par 兄弟, faute de savoir s’il est aîné ou cadet (à trancher avec un natif).",
+ "review": {
+  "status": "doute",
+  "note": "Relecture indépendante (non native) à faire. Validation native souhaitable."
+ },
+ "formatVersion": 3,
+ "sources": [
+  "fr"
+ ],
+ "story": {
+  "title": {
+   "fr": "Le grand vol de Cocor",
+   "en": "Cocor's Great Flight"
+  },
+  "brother": "Cocor",
+  "defiBarza": {
+   "text": "我在找我的兄弟。你让我过去吗？",
+   "fr": "Je cherche mon frère. Tu me laisses passer ?",
+   "en": "I'm looking for my brother. Will you let me pass?"
+  },
+  "defiBoss": {
+   "text": "那就让我看看你会什么！",
+   "fr": "Alors montre-moi ce que tu sais !",
+   "en": "Then show me what you know!"
+  },
+  "finale": {
+   "text": "你在这儿！我现在也会说中文了。",
+   "fr": "Te voilà ! Moi aussi, je parle chinois maintenant.",
+   "en": "There you are! I speak Chinese now too."
+  }
+ },
+ "cities": [
+  {
+   "stage": "pekin",
+   "superBoss": {
+    "id": "nian",
+    "name": "Nián",
+    "lines": {
+     "defi": {
+      "text": "我是年！我怕红色，也怕鞭炮的声音。你怕什么？",
+      "fr": "Je suis Nián ! J’ai peur du rouge et du bruit des pétards. Et toi, de quoi as-tu peur ?",
+      "en": "I'm Nián! I'm afraid of red and of the noise of firecrackers. And you, what are you afraid of?"
+     },
+     "moqueur": {
+      "text": "不对！红灯笼，红对联……我都不敢看！",
+      "fr": "Faux ! Les lanternes rouges, les vœux rouges sur les portes… je n’ose pas regarder !",
+      "en": "Wrong! Red lanterns, red couplets on the doors… I don't dare look!"
+     },
+     "touche": {
+      "text": "哎呀！我的尾巴上有红布！",
+      "fr": "Oh ! Il y a un tissu rouge à ma queue !",
+      "en": "Oh! There's a red cloth tied to my tail!"
+     },
+     "vaincu": {
+      "text": "好，好！我走了。你的兄弟往西安去了，去城墙那边找吧。",
+      "fr": "Bon, bon ! Je m’en vais. Ton frère est parti vers Xī’ān, cherche du côté des remparts.",
+      "en": "All right, all right! I'm going. Your brother went towards Xi'an, look around the city walls."
+     }
+    },
+    "place": {
+     "fr": "les hutongs de Pékin, la nuit du Nouvel An",
+     "en": "the hutong alleys of Beijing, on New Year's night"
+    }
+   },
+   "apprendreBoss": {
+    "id": "yutu",
+    "name": "Yùtù",
+    "lines": {
+     "defi": {
+      "text": "月亮上有什么？你知道吗？我知道，你呢？",
+      "fr": "Qu’y a-t-il sur la Lune ? Tu le sais ? Moi oui, et toi ?",
+      "en": "What is there on the Moon? Do you know? I do, and you?"
+     },
+     "moqueur": {
+      "text": "错了！“你呢？”是“你怎么样”的意思。我问你，你要回答！",
+      "fr": "Faux ! « 你呢？ » veut dire « et toi ? ». C’est moi qui te pose la question, à toi de répondre !",
+      "en": "Wrong! “你呢?” means “and you?”. I'm asking you, so you must answer!"
+     },
+     "touche": {
+      "text": "哎哟！我的药杵掉了！",
+      "fr": "Aïe ! Mon pilon est tombé !",
+      "en": "Ouch! My pestle fell!"
+     },
+     "vaincu": {
+      "text": "好！你回答得很好。月亮上有一只兔子，那就是我！",
+      "fr": "Bravo ! Tu as bien répondu. Sur la Lune, il y a un lapin : c’est moi !",
+      "en": "Well done! You answered well. There's a rabbit on the Moon: that's me!"
+     }
+    },
+    "topic": {
+     "fr": "Pékin · questions (吗, 呢, 什么)",
+     "en": "Beijing · questions (吗, 呢, 什么)"
+    }
+   },
+   "souvenir": {
+    "id": "hongbao",
+    "title": {
+     "fr": "Une enveloppe rouge (hongbao)",
+     "en": "A red envelope (hongbao)"
+    }
+   }
+  },
+  {
+   "stage": "xian",
+   "superBoss": {
+    "id": "huli",
+    "name": "Jiǔwěihú",
+    "lines": {
+     "defi": {
+      "text": "我是九尾狐。我有九条尾巴，也有九个问题。第一个：你叫什么名字？",
+      "fr": "Je suis Jiǔwěihú. J’ai neuf queues et neuf questions. La première : comment t’appelles-tu ?",
+      "en": "I'm Jiǔwěihú. I have nine tails and nine questions. The first one: what's your name?"
+     },
+     "moqueur": {
+      "text": "不对！我有九条尾巴，不是八条，也不是十条！",
+      "fr": "Faux ! J’ai neuf queues, pas huit, pas dix non plus !",
+      "en": "Wrong! I have nine tails, not eight, and not ten either!"
+     },
+     "touche": {
+      "text": "哎哟！我的一条尾巴！",
+      "fr": "Aïe ! Une de mes queues !",
+      "en": "Ouch! One of my tails!"
+     },
+     "vaincu": {
+      "text": "好，你真聪明！你的兄弟去成都了。",
+      "fr": "Bravo, tu es malin ! Ton frère est parti pour Chéngdū.",
+      "en": "Well done, you're clever! Your brother has gone to Chengdu."
+     }
+    },
+    "place": {
+     "fr": "les remparts de Xī’ān, au crépuscule",
+     "en": "the city walls of Xi'an, at dusk"
+    }
+   },
+   "apprendreBoss": {
+    "id": "taotie",
+    "name": "Tāotiè",
+    "lines": {
+     "defi": {
+      "text": "我要吃十个包子，喝八杯茶！这本书也好吃吗？",
+      "fr": "Je veux manger dix petits pains farcis et boire huit tasses de thé ! Et ce livre, il est bon aussi ?",
+      "en": "I want to eat ten stuffed buns and drink eight cups of tea! And this book, is it tasty too?"
+     },
+     "moqueur": {
+      "text": "错了！书要用“本”，茶要用“杯”，包子要用“个”！",
+      "fr": "Faux ! Il faut « 本 » pour un livre, « 杯 » pour le thé, « 个 » pour un petit pain !",
+      "en": "Wrong! You need “本” for a book, “杯” for tea, and “个” for a bun!"
+     },
+     "touche": {
+      "text": "哎哟！我的包子！",
+      "fr": "Aïe ! Mes petits pains !",
+      "en": "Ouch! My buns!"
+     },
+     "vaincu": {
+      "text": "好！你数得很对。我吃饱了，谢谢你！",
+      "fr": "Bravo ! Tu as bien compté. Je suis rassasié, merci !",
+      "en": "Well done! You counted correctly. I'm full, thank you!"
+     }
+    },
+    "topic": {
+     "fr": "Xī’ān · classificateurs (个, 本, 杯)",
+     "en": "Xi'an · measure words (个, 本, 杯)"
+    }
+   },
+   "souvenir": {
+    "id": "cavalier",
+    "title": {
+     "fr": "Un petit cavalier en argile",
+     "en": "A little clay horseman"
+    }
+   }
+  },
+  {
+   "stage": "chengdu",
+   "superBoss": {
+    "id": "pixiu",
+    "name": "Píxiū",
+    "lines": {
+     "defi": {
+      "text": "我是貔貅。我吃金子，从来不还。你有多少钱？",
+      "fr": "Je suis Píxiū. Je mange l’or et je ne le rends jamais. Combien as-tu d’argent ?",
+      "en": "I'm Píxiū. I eat gold and never give it back. How much money do you have?"
+     },
+     "moqueur": {
+      "text": "错了！我不小气，我只是在“保管”。",
+      "fr": "Faux ! Je ne suis pas radin, je « garde », c’est tout.",
+      "en": "Wrong! I'm not stingy, I'm just “keeping it safe”."
+     },
+     "touche": {
+      "text": "哎呀！我的金子掉了一块！",
+      "fr": "Oh ! J’ai perdu un morceau d’or !",
+      "en": "Oh! I dropped a piece of gold!"
+     },
+     "vaincu": {
+      "text": "好吧，给你一块金子。你的兄弟去桂林了，那里有很多山。",
+      "fr": "Bon, je te donne un morceau d’or. Ton frère est allé à Guìlín, où il y a beaucoup de montagnes.",
+      "en": "Fine, here's a piece of gold. Your brother has gone to Guilin, where there are many mountains."
+     }
+    },
+    "place": {
+     "fr": "les maisons de thé de Chéngdū",
+     "en": "the tea houses of Chengdu"
+    }
+   },
+   "apprendreBoss": {
+    "id": "jingwei",
+    "name": "Jīngwèi",
+    "lines": {
+     "defi": {
+      "text": "我今天扔了一百块石头！大海还没填满，你已经累了？",
+      "fr": "Aujourd’hui, j’ai jeté cent cailloux ! La mer n’est pas encore comblée, et toi, tu es déjà fatigué ?",
+      "en": "Today I threw a hundred stones! The sea is not filled yet, and you're already tired?"
+     },
+     "moqueur": {
+      "text": "错了！事情做完了，要说“扔了”，不是只说“扔”！",
+      "fr": "Faux ! Quand c’est fait, on dit « 扔了 », pas seulement « 扔 » !",
+      "en": "Wrong! When it's done, you say “扔了”, not just “扔”!"
+     },
+     "touche": {
+      "text": "哎呀！我的石头掉了！",
+      "fr": "Oh ! Mon caillou est tombé !",
+      "en": "Oh! My stone fell!"
+     },
+     "vaincu": {
+      "text": "好！你今天学了很多。我明天再扔一百块！",
+      "fr": "Bravo ! Aujourd’hui, tu as beaucoup appris. Demain, je jetterai encore cent cailloux !",
+      "en": "Well done! You learned a lot today. Tomorrow I'll throw another hundred stones!"
+     }
+    },
+    "topic": {
+     "fr": "Chéngdū · l’action accomplie (了)",
+     "en": "Chengdu · completed actions (了)"
+    }
+   },
+   "souvenir": {
+    "id": "piment",
+    "title": {
+     "fr": "Un piment séché",
+     "en": "A dried chilli"
+    }
+   }
+  },
+  {
+   "stage": "guilin",
+   "superBoss": {
+    "id": "qilin",
+    "name": "Qílín",
+    "lines": {
+     "defi": {
+      "text": "我是麒麟。我走路很轻，不会踩弯一根草。你呢？",
+      "fr": "Je suis Qílín. Je marche si doucement que je ne plie pas un brin d’herbe. Et toi ?",
+      "en": "I'm Qílín. I walk so softly I never bend a blade of grass. And you?"
+     },
+     "moqueur": {
+      "text": "不对！轻轻地走，慢慢地看。你走得太快了！",
+      "fr": "Faux ! Marche doucement, regarde lentement. Tu vas trop vite !",
+      "en": "Wrong! Walk softly, look slowly. You're going too fast!"
+     },
+     "touche": {
+      "text": "哎呀！我的云不见了！",
+      "fr": "Oh ! Mon nuage a disparu !",
+      "en": "Oh! My cloud has vanished!"
+     },
+     "vaincu": {
+      "text": "你真有礼貌。请过吧。你的兄弟在杭州的西湖边。",
+      "fr": "Tu es vraiment poli. Passe. Ton frère est au bord du lac de l’Ouest, à Hángzhōu.",
+      "en": "You are truly polite. Please pass. Your brother is by West Lake in Hangzhou."
+     }
+    },
+    "place": {
+     "fr": "les pitons de la rivière Lí",
+     "en": "the karst peaks of the Li River"
+    }
+   },
+   "apprendreBoss": {
+    "id": "zhulong",
+    "name": "Zhúlóng",
+    "lines": {
+     "defi": {
+      "text": "我不睁眼，天就不亮。昨天我没闭眼，谁都没睡！",
+      "fr": "Si je n’ouvre pas les yeux, le jour ne se lève pas. Hier, je ne les ai pas fermés : personne n’a dormi !",
+      "en": "If I don't open my eyes, the day doesn't break. Yesterday I didn't close them: nobody slept!"
+     },
+     "moqueur": {
+      "text": "错了！说昨天的事用“没”，说今天的事用“不”！",
+      "fr": "Faux ! Pour parler d’hier, on dit « 没 » ; pour parler d’aujourd’hui, « 不 » !",
+      "en": "Wrong! For yesterday you use “没”, for today you use “不”!"
+     },
+     "touche": {
+      "text": "哎呀！我的眼睛闭上了！",
+      "fr": "Oh ! Mes yeux se sont fermés !",
+      "en": "Oh! My eyes have closed!"
+     },
+     "vaincu": {
+      "text": "好！天亮了！我现在可以睡一会儿。",
+      "fr": "Bravo ! Le jour se lève ! Je peux dormir un moment, maintenant.",
+      "en": "Well done! The day is breaking! Now I can sleep for a while."
+     }
+    },
+    "topic": {
+     "fr": "Guìlín · la négation (不, 没)",
+     "en": "Guilin · negation (不, 没)"
+    }
+   },
+   "souvenir": {
+    "id": "plume-cormoran",
+    "title": {
+     "fr": "Une plume de cormoran",
+     "en": "A cormorant feather"
+    }
+   }
+  },
+  {
+   "stage": "hangzhou",
+   "superBoss": {
+    "id": "baisu",
+    "name": "Bái Sùzhēn",
+    "lines": {
+     "defi": {
+      "text": "我是白素贞。下雨了，你有伞吗？",
+      "fr": "Je suis Bái Sùzhēn. Il pleut. Tu as un parapluie ?",
+      "en": "I'm Bái Sùzhēn. It's raining. Do you have an umbrella?"
+     },
+     "moqueur": {
+      "text": "不对！我的伞借给你，你要还给我。别忘了！",
+      "fr": "Faux ! Je te prête mon parapluie, tu me le rendras. Ne l’oublie pas !",
+      "en": "Wrong! I'll lend you my umbrella, and you must give it back. Don't forget!"
+     },
+     "touche": {
+      "text": "哎呀！我的伞湿了！",
+      "fr": "Oh ! Mon parapluie est mouillé !",
+      "en": "Oh! My umbrella is wet!"
+     },
+     "vaincu": {
+      "text": "谢谢你还我的伞！你的兄弟往黄山飞去了。山很高，多穿点儿衣服。",
+      "fr": "Merci de m’avoir rendu mon parapluie ! Ton frère s’est envolé vers Huángshān. La montagne est haute, couvre-toi bien.",
+      "en": "Thank you for returning my umbrella! Your brother flew off towards Huangshan. The mountain is high, so wear more clothes."
+     }
+    },
+    "place": {
+     "fr": "le lac de l’Ouest, sous la pluie",
+     "en": "West Lake, in the rain"
+    }
+   },
+   "apprendreBoss": {
+    "id": "dapeng",
+    "name": "Dàpéng",
+    "lines": {
+     "defi": {
+      "text": "我比山大，飞得比云更高。谁最厉害？当然是我！",
+      "fr": "Je suis plus grand qu’une montagne, et je vole plus haut encore que les nuages. Qui est le plus fort ? Moi, bien sûr !",
+      "en": "I'm bigger than a mountain, and I fly even higher than the clouds. Who is the strongest? Me, of course!"
+     },
+     "moqueur": {
+      "text": "错了！说“A 比 B 大”，我比你大！",
+      "fr": "Faux ! On dit « A 比 B 大 » : je suis plus grand que toi !",
+      "en": "Wrong! You say “A 比 B 大”: I'm bigger than you!"
+     },
+     "touche": {
+      "text": "哎呀！我的翅膀！",
+      "fr": "Aïe ! Mon aile !",
+      "en": "Ouch! My wing!"
+     },
+     "vaincu": {
+      "text": "好！今天你最厉害。我飞走了！",
+      "fr": "Bravo ! Aujourd’hui, c’est toi le plus fort. Je m’envole !",
+      "en": "Well done! Today you are the strongest. I'm flying away!"
+     }
+    },
+    "topic": {
+     "fr": "Hángzhōu · le comparatif (比, 更, 最)",
+     "en": "Hangzhou · comparisons (比, 更, 最)"
+    }
+   },
+   "souvenir": {
+    "id": "ombrelle",
+    "title": {
+     "fr": "Une ombrelle en papier huilé",
+     "en": "An oiled-paper umbrella"
+    }
+   }
+  },
+  {
+   "stage": "huangshan",
+   "superBoss": {
+    "id": "fenghuang",
+    "name": "Fènghuáng",
+    "lines": {
+     "defi": {
+      "text": "我是凤凰。我有五种颜色。你说，我的尾巴是什么颜色的？",
+      "fr": "Je suis Fènghuáng. J’ai cinq couleurs. Dis-moi, de quelle couleur est ma queue ?",
+      "en": "I'm Fènghuáng. I have five colours. Tell me, what colour is my tail?"
+     },
+     "moqueur": {
+      "text": "不对！红的、黄的、蓝的、绿的、白的，我都有！",
+      "fr": "Faux ! Rouge, jaune, bleu, vert, blanc : j’ai tout !",
+      "en": "Wrong! Red, yellow, blue, green, white: I have them all!"
+     },
+     "touche": {
+      "text": "哎呀！我的一根羽毛！",
+      "fr": "Oh ! Une de mes plumes !",
+      "en": "Oh! One of my feathers!"
+     },
+     "vaincu": {
+      "text": "你的眼睛真好！去敦煌吧，你的兄弟在沙漠里。",
+      "fr": "Tu as de bons yeux ! Va à Dūnhuáng, ton frère est dans le désert.",
+      "en": "You have good eyes! Go to Dunhuang, your brother is in the desert."
+     }
+    },
+    "place": {
+     "fr": "la mer de nuages de Huángshān",
+     "en": "the sea of clouds of Huangshan"
+    }
+   },
+   "apprendreBoss": {
+    "id": "tiangou",
+    "name": "Tiāngǒu",
+    "lines": {
+     "defi": {
+      "text": "我把月亮吞了！要是你答错，你的灯也会被我吞掉！",
+      "fr": "J’ai avalé la Lune ! Si tu te trompes, ta lampe aussi sera avalée !",
+      "en": "I swallowed the Moon! If you answer wrong, your lamp will be swallowed by me too!"
+     },
+     "moqueur": {
+      "text": "错了！“我把灯吞了”，或者“灯被我吞了”，你要看谁做了什么！",
+      "fr": "Faux ! « 我把灯吞了 » ou « 灯被我吞了 » : regarde qui fait quoi !",
+      "en": "Wrong! “我把灯吞了” or “灯被我吞了”: look at who does what!"
+     },
+     "touche": {
+      "text": "哎哟！月亮被我吐出来了！",
+      "fr": "Aïe ! J’ai recraché la Lune !",
+      "en": "Ouch! I spat the Moon out!"
+     },
+     "vaincu": {
+      "text": "好！灯还给你。月亮也回到天上去了！",
+      "fr": "Bravo ! Je te rends ta lampe. Et la Lune retourne dans le ciel !",
+      "en": "Well done! I'm giving your lamp back. And the Moon goes back up into the sky!"
+     }
+    },
+    "topic": {
+     "fr": "Huángshān · 把 et 被",
+     "en": "Huangshan · 把 and 被"
+    }
+   },
+   "souvenir": {
+    "id": "pin",
+    "title": {
+     "fr": "Un petit pin de montagne",
+     "en": "A little mountain pine"
+    }
+   }
+  },
+  {
+   "stage": "dunhuang",
+   "superBoss": {
+    "id": "wukong",
+    "name": "Sūn Wùkōng",
+    "lines": {
+     "defi": {
+      "text": "我是孙悟空，我会七十二变！你认识我吗？",
+      "fr": "Je suis Sūn Wùkōng, je connais soixante-douze métamorphoses ! Tu me connais ?",
+      "en": "I'm Sūn Wùkōng, I know seventy-two transformations! Do you know me?"
+     },
+     "moqueur": {
+      "text": "哈哈！我变成了一只小鸟，你没看见！",
+      "fr": "Ha ha ! Je me suis changé en petit oiseau et tu ne m’as pas vu !",
+      "en": "Ha ha! I turned into a little bird and you didn't see me!"
+     },
+     "touche": {
+      "text": "哎哟！我的金箍棒！",
+      "fr": "Aïe ! Mon bâton !",
+      "en": "Ouch! My staff!"
+     },
+     "vaincu": {
+      "text": "好，好，我没有耐心了。你的兄弟在鄱阳湖，去找龙王吧！",
+      "fr": "Bon, bon, je n’ai plus de patience. Ton frère est au lac Póyáng, va voir le roi-dragon !",
+      "en": "All right, all right, I've run out of patience. Your brother is at Poyang Lake, go and find the Dragon King!"
+     }
+    },
+    "place": {
+     "fr": "les dunes de Dūnhuáng",
+     "en": "the dunes of Dunhuang"
+    }
+   },
+   "apprendreBoss": {
+    "id": "xiezhi",
+    "name": "Xièzhì",
+    "lines": {
+     "defi": {
+      "text": "虽然我只有一只角，但是我分得清对错。因为我很公平，所以谁错了我就顶谁！",
+      "fr": "Je n’ai qu’une corne, mais je distingue le vrai du faux. Et comme je suis juste, je bouscule celui qui se trompe !",
+      "en": "Although I have only one horn, I can tell right from wrong. And because I'm fair, I butt whoever is wrong!"
+     },
+     "moqueur": {
+      "text": "错了！因为你错了，所以我顶你！你要说“因为……所以……”。",
+      "fr": "Faux ! Comme tu t’es trompé, je te bouscule ! Dis « 因为……所以…… ».",
+      "en": "Wrong! Because you're wrong, I butt you! Say “因为……所以……”."
+     },
+     "touche": {
+      "text": "哎哟！我的角！",
+      "fr": "Aïe ! Ma corne !",
+      "en": "Ouch! My horn!"
+     },
+     "vaincu": {
+      "text": "好！虽然你有时候会错，但是你会改。这很好！",
+      "fr": "Bravo ! Même si tu te trompes parfois, tu corriges. C’est très bien !",
+      "en": "Well done! Although you sometimes make mistakes, you correct them. That's very good!"
+     }
+    },
+    "topic": {
+     "fr": "Dūnhuáng · cause et concession (因为…所以, 虽然…但是)",
+     "en": "Dunhuang · cause and concession (因为…所以, 虽然…但是)"
+    }
+   },
+   "souvenir": {
+    "id": "clochette",
+    "title": {
+     "fr": "Une clochette de chameau",
+     "en": "A camel bell"
+    }
+   }
+  },
+  {
+   "stage": "poyang",
+   "superBoss": {
+    "id": "longwang",
+    "name": "Lóngwáng",
+    "lines": {
+     "defi": {
+      "text": "我是龙王。这个湖是我的。你要找谁？",
+      "fr": "Je suis Lóngwáng. Ce lac est à moi. Qui cherches-tu ?",
+      "en": "I'm Lóngwáng. This lake is mine. Who are you looking for?"
+     },
+     "moqueur": {
+      "text": "不对！雨是我的，云也是我的。你要说清楚！",
+      "fr": "Faux ! La pluie est à moi, les nuages aussi. Parle clairement !",
+      "en": "Wrong! The rain is mine, and the clouds too. Speak clearly!"
+     },
+     "touche": {
+      "text": "哎呀！我的小云散了！",
+      "fr": "Oh ! Mon petit nuage s’est dissipé !",
+      "en": "Oh! My little cloud has scattered!"
+     },
+     "vaincu": {
+      "text": "你赢了。你的兄弟就在那边，那个小岛上。去吧，他等你很久了！",
+      "fr": "Tu as gagné. Ton frère est juste là-bas, sur cette petite île. Vas-y, il t’attend depuis longtemps !",
+      "en": "You've won. Your brother is right over there, on that little island. Go, he's been waiting for you a long time!"
+     }
+    },
+    "place": {
+     "fr": "le lac Póyáng, sous la pluie d’hiver",
+     "en": "Poyang Lake, in the winter rain"
+    }
+   },
+   "apprendreBoss": {
+    "id": "baize",
+    "name": "Báizé",
+    "lines": {
+     "defi": {
+      "text": "天下万物，在下无所不知。阁下可愿赐教一二？……说白了，你行不行？",
+      "fr": "Des êtres de ce monde, je n’ignore rien. Daigneriez-vous m’éclairer ? … Bref : tu sais, ou tu sais pas ?",
+      "en": "Of all the beings in this world, there is nothing I do not know. Would you be so kind as to enlighten me? … In plain words: can you do it or not?"
+     },
+     "moqueur": {
+      "text": "错了！你说得太文了。说白了，就是要说得简单点儿！",
+      "fr": "Faux ! Tu parles de façon trop savante. Bref : dis-le plus simplement !",
+      "en": "Wrong! You speak too formally. In plain words: say it more simply!"
+     },
+     "touche": {
+      "text": "哎呀！我的眼镜！",
+      "fr": "Oh ! Mes lunettes !",
+      "en": "Oh! My glasses!"
+     },
+     "vaincu": {
+      "text": "好！你行！天下万物我都知道，可是没想到你这么厉害！",
+      "fr": "Bravo ! Tu y arrives ! Je sais tout de ce monde, mais je n’imaginais pas que tu serais si fort !",
+      "en": "Well done! You can do it! I know everything in this world, but I never imagined you'd be this good!"
+     }
+    },
+    "topic": {
+     "fr": "Lac Póyáng · chengyu et registres",
+     "en": "Poyang Lake · chengyu and registers"
+    }
+   },
+   "souvenir": {
+    "id": "bague",
+    "title": {
+     "fr": "Une bague d’oiseau",
+     "en": "A bird ring"
+    }
+   }
+  }
+ ]
+}

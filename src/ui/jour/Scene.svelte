@@ -15,6 +15,7 @@
   import { canSpeak, stopSpeech } from '../speech'
   import Stepper from './Stepper.svelte'
 
+
   let { scene, fresh, items, onnext, onquit }: {
     scene: Scene
     fresh: string[]
@@ -74,7 +75,7 @@
   <Stepper phase={1} onquit={() => { stop(); onquit() }} />
 
   <div class="head">
-    <h1 lang={getTargetLang()}><Cible text={scene.title} /></h1>
+    <h1 lang={getTargetLang()}><Cible text={scene.title} ruby={scene.titleRuby} inline /></h1>
     <span class="muted s13">{tx(scene.where)}</span>
   </div>
 
@@ -95,14 +96,14 @@
               {#if seg.ref}
                 {@const it = items.get(seg.ref)}
                 <button class="w" class:new={fresh.includes(seg.ref)} aria-expanded={tip?.line === i && tip.ref === seg.ref}
-                  onclick={() => (tip = tip?.line === i && tip.ref === seg.ref ? null : { line: i, ref: seg.ref! })}><Cible text={seg.t} ruby={rubies[k]} part="texte" /></button>{#if tip?.line === i && tip.ref === seg.ref && it}
+                  onclick={() => (tip = tip?.line === i && tip.ref === seg.ref ? null : { line: i, ref: seg.ref! })}><Cible text={seg.t} ruby={rubies[k]} part="texte" inline /></button>{#if tip?.line === i && tip.ref === seg.ref && it}
                   <span class="tip" role="status">
-                    <b lang={getTargetLang()}><Cible text={it.text} /></b>
+                    <b lang={getTargetLang()}><Cible text={it.text} inline /></b>
                     <span>{it.fr}</span>
                     <span class="tip-n">{fresh.includes(seg.ref) ? t('scene.motDuJour') : t('scene.dejaVu')}</span>
                   </span>
                 {/if}
-              {:else}<Cible text={seg.t} ruby={rubies[k]} part="texte" />{/if}
+              {:else}<Cible text={seg.t} ruby={rubies[k]} part="texte" inline />{/if}
             {/each}<Cible text={plainLine(line.ro)} part="romaji" />
           </p>
           {#if showFr}<span class="fr">{frNb(line.fr)}</span>{/if}
@@ -123,7 +124,7 @@
     <div class="chips">
       {#each scene.words.filter((w) => fresh.includes(w)) as w}
         {@const it = items.get(w)}
-        {#if it}<span class="chip" lang={getTargetLang()} title={shortFr(it.fr)}><Cible text={it.text} part="texte" /></span>{/if}
+        {#if it}<span class="chip" lang={getTargetLang()} title={shortFr(it.fr)}><Cible text={it.text} part="texte" inline /></span>{/if}
       {/each}
     </div>
   </div>

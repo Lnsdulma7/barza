@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.chunjie",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Le Nouvel An lunaire",
+   "en": "Festival: Lunar New Year"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-chunjie"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-chunjie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "fr": "Le Nouvel An lunaire",
+   "en": "Lunar New Year",
+   "title": {
+    "fr": "Le Nouvel An lunaire",
+    "en": "Lunar New Year"
+   },
+   "body": {
+    "fr": "Le **春节** (Chūnjié) est le Nouvel An lunaire, la plus grande fête de Chine ; sa date change chaque année. On **回家** (huí jiā) retrouver les **家人** (jiārén) pour la **团圆** (tuányuán), le repas des retrouvailles. Les enfants reçoivent un **红包** (hóngbāo), une enveloppe rouge. On va aussi **拜年** (bàinián) : souhaiter la bonne année à ses proches.",
+    "en": "**春节** (Chūnjié) is the Lunar New Year, the biggest holiday in China; its date changes every year. People **回家** (huí jiā) go home to their **家人** (jiārén) for the **团圆** (tuányuán), the reunion dinner. Children get a **红包** (hóngbāo), a red envelope. People also **拜年** (bàinián): they pay New Year visits and wish their relatives a happy year."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chunjie.chunjie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "春节",
+   "ruby": "春[chūn]节[jié]",
+   "fr": "Nouvel An lunaire, fête du Printemps",
+   "en": "Lunar New Year, Spring Festival",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "春节是中国最大的节日。",
+     "ruby": "春[chūn]节[jié]是[shì]中[zhōng]国[guó]最[zuì]大[dà]的[de]节[jié]日[rì]。",
+     "fr": "Le Nouvel An lunaire est la plus grande fête de Chine.",
+     "en": "The Spring Festival is the biggest holiday in China."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chunjie.huijia",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "回家",
+   "ruby": "回[huí]家[jiā]",
+   "fr": "rentrer à la maison",
+   "en": "to go home",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "春节我们都回家。",
+     "ruby": "春[chūn]节[jié]我[wǒ]们[men]都[dōu]回[huí]家[jiā]。",
+     "fr": "Au Nouvel An, nous rentrons tous à la maison.",
+     "en": "At the Spring Festival, we all go home."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chunjie.jiaren",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "家人",
+   "ruby": "家[jiā]人[rén]",
+   "fr": "famille, proches",
+   "en": "family members",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "我和家人一起吃饭。",
+     "ruby": "我[wǒ]和[hé]家[jiā]人[rén]一[yì]起[qǐ]吃[chī]饭[fàn]。",
+     "fr": "Je mange avec ma famille.",
+     "en": "I eat together with my family."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chunjie.tuanyuan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "团圆",
+   "ruby": "团[tuán]圆[yuán]",
+   "fr": "se réunir en famille",
+   "en": "to have a family reunion",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "春节是团圆的日子。",
+     "ruby": "春[chūn]节[jié]是[shì]团[tuán]圆[yuán]的[de]日[rì]子[zi]。",
+     "fr": "Le Nouvel An est un jour de retrouvailles.",
+     "en": "The Spring Festival is a day for family reunions."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chunjie.hongbao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "红包",
+   "ruby": "红[hóng]包[bāo]",
+   "fr": "enveloppe rouge (d’argent)",
+   "en": "red envelope (with money)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "奶奶给我一个红包。",
+     "ruby": "奶[nǎi]奶[nai]给[gěi]我[wǒ]一[yí]个[gè]红[hóng]包[bāo]。",
+     "fr": "Grand-mère me donne une enveloppe rouge.",
+     "en": "Grandma gives me a red envelope."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chunjie.bainian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "拜年",
+   "ruby": "拜[bài]年[nián]",
+   "fr": "souhaiter la bonne année (en visite)",
+   "en": "to pay a New Year visit",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "初一早上，我们去拜年。",
+     "ruby": "初[chū]一[yī]早[zǎo]上[shang]，我[wǒ]们[men]去[qù]拜[bài]年[nián]。",
+     "fr": "Le matin du premier jour, nous allons souhaiter la bonne année.",
+     "en": "On the morning of the first day, we go and pay New Year visits."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-chunjie.chunjiekuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "春节快乐！",
+   "ruby": "春[chūn]节[jié]快[kuài]乐[lè]！",
+   "fr": "Joyeux Nouvel An lunaire !",
+   "en": "Happy Spring Festival!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "祝你春节快乐，身体健康！",
+     "ruby": "祝[zhù]你[nǐ]春[chūn]节[jié]快[kuài]乐[lè]，身[shēn]体[tǐ]健[jiàn]康[kāng]！",
+     "fr": "Joyeux Nouvel An, et bonne santé !",
+     "en": "Happy Spring Festival, and good health!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-chunjie.xinnianhao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "新年好！",
+   "ruby": "新[xīn]年[nián]好[hǎo]！",
+   "fr": "Bonne année !",
+   "en": "Happy New Year!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "大家新年好！",
+     "ruby": "大[dà]家[jiā]新[xīn]年[nián]好[hǎo]！",
+     "fr": "Bonne année à tous !",
+     "en": "Happy New Year, everyone!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-chunjie.gongxifacai",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chunjie"
+   ],
+   "text": "恭喜发财！",
+   "ruby": "恭[gōng]喜[xǐ]发[fā]财[cái]！",
+   "fr": "Bonne année et prospérité !",
+   "en": "Wishing you a prosperous New Year!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "恭喜发财，红包拿来！",
+     "ruby": "恭[gōng]喜[xǐ]发[fā]财[cái]，红[hóng]包[bāo]拿[ná]来[lái]！",
+     "fr": "Bonne année et prospérité, et mon enveloppe rouge !",
+     "en": "Prosperity to you, and hand over the red envelope!"
+    }
+   ]
+  }
+ ]
+}

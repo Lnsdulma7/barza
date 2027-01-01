@@ -1,0 +1,846 @@
+{
+ "id": "placement.zh.v1",
+ "version": "1.0.0",
+ "reviewedAt": "2027-01-01",
+ "skills": {
+  "vocab-quotidien": {
+   "fr": "Vocabulaire du quotidien",
+   "en": "Everyday vocabulary"
+  },
+  "expressions": {
+   "fr": "Expressions toutes faites",
+   "en": "Ready-made expressions"
+  },
+  "grammaire-base": {
+   "fr": "Grammaire de base (ordre des mots, 是, 吗, 在, 过, 离)",
+   "en": "Basic grammar (word order, 是, 吗, 在, 过, 离)"
+  },
+  "temps-modes": {
+   "fr": "Structures avancées (把, compléments résultatifs, concession, hypothèse)",
+   "en": "Advanced structures (把, resultative complements, concession, hypothesis)"
+  },
+  "ecoute": {
+   "fr": "Compréhension orale",
+   "en": "Listening comprehension"
+  }
+ },
+ "blocks": [
+  {
+   "id": "vocab",
+   "title": {
+    "fr": "Vocabulaire",
+    "en": "Vocabulary"
+   },
+   "questions": [
+    {
+     "id": "placement.zh.vocab.pingguo",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "他喜欢吃**苹果**。",
+     "answer": "la pomme",
+     "distractors": [
+      "la poire",
+      "l'orange",
+      "la banane"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.gou",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "我家有一只**狗**。",
+     "answer": "un chien",
+     "distractors": [
+      "un chat",
+      "un oiseau",
+      "un poisson"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.xuexiao",
+     "level": "A1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "我每天坐公共汽车去**学校**。",
+     "answer": "l'école",
+     "distractors": [
+      "le bureau",
+      "la gare",
+      "l'hôpital"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.tianqi",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "明天的**天气**怎么样？",
+     "answer": "le temps (la météo)",
+     "distractors": [
+      "le programme",
+      "le repas",
+      "le rendez-vous"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.yao",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "我感冒了，要吃**药**。",
+     "answer": "un médicament",
+     "distractors": [
+      "un jus de fruits",
+      "une soupe",
+      "un café"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.jie",
+     "level": "A2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "我在图书馆**借**了一本书。",
+     "answer": "emprunter",
+     "distractors": [
+      "rendre",
+      "lire",
+      "oublier"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.jingyan",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "他有在国外工作的**经验**。",
+     "answer": "l'expérience",
+     "distractors": [
+      "la permission",
+      "l'intention",
+      "la chance"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.yuding",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "我忘了**预订**餐厅的座位。",
+     "answer": "réserver",
+     "distractors": [
+      "annuler",
+      "nettoyer",
+      "payer"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.fangqi",
+     "level": "B1",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "他没有**放弃**自己的梦想。",
+     "answer": "abandonner",
+     "distractors": [
+      "raconter",
+      "comprendre",
+      "réaliser"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.yingxiang",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "受台风的**影响**，火车停开了。",
+     "answer": "l'influence, l'effet",
+     "distractors": [
+      "l'annonce",
+      "l'approche",
+      "la crainte"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.jiejue",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "这个问题的**解决**需要时间。",
+     "answer": "la résolution",
+     "distractors": [
+      "l'explication",
+      "la rédaction",
+      "la discussion"
+     ]
+    },
+    {
+     "id": "placement.zh.vocab.hanhu",
+     "level": "B2",
+     "skill": "vocab-quotidien",
+     "instruction": {
+      "fr": "Que veut dire le mot en gras ?",
+      "en": "What does the bold word mean?"
+     },
+     "text": "他的回答总是很**含糊**。",
+     "answer": "vague",
+     "distractors": [
+      "sincère",
+      "bref",
+      "drôle"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "grammaire",
+   "title": {
+    "fr": "Grammaire",
+    "en": "Grammar"
+   },
+   "questions": [
+    {
+     "id": "placement.zh.grammaire.shi",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "我____学生。",
+     "answer": "是",
+     "distractors": [
+      "有",
+      "在",
+      "很"
+     ],
+     "fr": "Je suis étudiant."
+    },
+    {
+     "id": "placement.zh.grammaire.ma",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "这是你的书____？",
+     "answer": "吗",
+     "distractors": [
+      "了",
+      "的",
+      "也"
+     ],
+     "fr": "Est-ce ton livre ?"
+    },
+    {
+     "id": "placement.zh.grammaire.zai",
+     "level": "A1",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "他____看电视，别打扰他。",
+     "answer": "在",
+     "distractors": [
+      "了",
+      "的",
+      "过"
+     ],
+     "fr": "Il est en train de regarder la télévision, ne le dérange pas."
+    },
+    {
+     "id": "placement.zh.grammaire.li",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "我家____学校很近。",
+     "answer": "离",
+     "distractors": [
+      "跟",
+      "对",
+      "给"
+     ],
+     "fr": "Ma maison est très près de l'école."
+    },
+    {
+     "id": "placement.zh.grammaire.guo",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "我以前去____北京。",
+     "answer": "过",
+     "distractors": [
+      "着",
+      "地",
+      "得"
+     ],
+     "fr": "Je suis déjà allé à Pékin auparavant."
+    },
+    {
+     "id": "placement.zh.grammaire.man",
+     "level": "A2",
+     "skill": "grammaire-base",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "请你说得____一点儿。",
+     "answer": "慢",
+     "distractors": [
+      "慢慢",
+      "很慢",
+      "太慢"
+     ],
+     "fr": "Parlez un peu plus lentement, s'il vous plaît."
+    },
+    {
+     "id": "placement.zh.grammaire.zhiyao",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "____你努力，就一定能成功。",
+     "answer": "只要",
+     "distractors": [
+      "虽然",
+      "因为",
+      "除非"
+     ],
+     "fr": "Du moment que tu fais des efforts, tu réussiras à coup sûr."
+    },
+    {
+     "id": "placement.zh.grammaire.ba",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "他____我的自行车骑走了。",
+     "answer": "把",
+     "distractors": [
+      "被",
+      "让",
+      "对"
+     ],
+     "fr": "Il est parti avec mon vélo."
+    },
+    {
+     "id": "placement.zh.grammaire.chiwan",
+     "level": "B1",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "这么多菜，我一个人吃不____。",
+     "answer": "完",
+     "distractors": [
+      "懂",
+      "见",
+      "错"
+     ],
+     "fr": "Il y a tant de plats que je ne peux pas tout finir seul."
+    },
+    {
+     "id": "placement.zh.grammaire.buguan",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "____天气多么糟糕，比赛也要照常进行。",
+     "answer": "不管",
+     "distractors": [
+      "因为",
+      "虽然",
+      "如果"
+     ],
+     "fr": "Quel que soit le mauvais temps, le match aura lieu comme prévu."
+    },
+    {
+     "id": "placement.zh.grammaire.yaoshi",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "____早点出发，我们就赶上火车了。",
+     "answer": "要是",
+     "distractors": [
+      "既然",
+      "即使",
+      "由于"
+     ],
+     "fr": "Si nous étions partis plus tôt, nous aurions eu le train."
+    },
+    {
+     "id": "placement.zh.grammaire.ershi",
+     "level": "B2",
+     "skill": "temps-modes",
+     "instruction": {
+      "fr": "Complète la phrase",
+      "en": "Complete the sentence"
+     },
+     "text": "他不是不同意，____是根本没听懂。",
+     "answer": "而",
+     "distractors": [
+      "但",
+      "且",
+      "与"
+     ],
+     "fr": "Ce n'est pas qu'il soit contre, c'est qu'il n'a absolument rien compris."
+    }
+   ]
+  },
+  {
+   "id": "expressions",
+   "title": {
+    "fr": "Expressions",
+    "en": "Expressions"
+   },
+   "questions": [
+    {
+     "id": "placement.zh.expressions.zaoshanghao",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**早上好！**",
+     "answer": "Bonjour (le matin).",
+     "distractors": [
+      "Bonsoir.",
+      "Bonne nuit.",
+      "Au revoir."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.xiexie",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**谢谢你。**",
+     "answer": "Merci.",
+     "distractors": [
+      "Excusez-moi.",
+      "De rien.",
+      "Enchanté."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.bukeqi",
+     "level": "A1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**不客气。**",
+     "answer": "De rien.",
+     "distractors": [
+      "Merci beaucoup.",
+      "Excusez-moi.",
+      "Enchanté."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.manzou",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**慢走。**",
+     "answer": "Bonne route (dit à celui qui s'en va).",
+     "distractors": [
+      "Entrez, je vous en prie.",
+      "Ne courez pas.",
+      "Attention à la marche."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.baozhong",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**多保重身体。**",
+     "answer": "Prenez bien soin de vous.",
+     "distractors": [
+      "Toutes mes félicitations.",
+      "Faites bon voyage.",
+      "Faites comme chez vous."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.haojiubujian",
+     "level": "A2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**好久不见！**",
+     "answer": "Ça fait longtemps !",
+     "distractors": [
+      "C'est dommage !",
+      "Vous êtes en avance !",
+      "Il fait bon aujourd'hui !"
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.mafan",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**麻烦你了。**",
+     "answer": "Excusez-moi de vous causer du dérangement.",
+     "distractors": [
+      "Je vais m'occuper de vous.",
+      "Je suis ravi de vous aider.",
+      "Ne vous dérangez pas."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.meibanfa",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**没办法。**",
+     "answer": "On n'y peut rien.",
+     "distractors": [
+      "Ce n'est pas juste.",
+      "Cela ne me regarde pas.",
+      "Il n'y a pas d'urgence."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.xinshang",
+     "level": "B1",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**别放在心上。**",
+     "answer": "Ne vous en faites pas.",
+     "distractors": [
+      "Ne touchez à rien.",
+      "Faites attention.",
+      "Ne le dites à personne."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.darao",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**您这么忙还来打扰，实在不好意思。**",
+     "answer": "Je suis désolé de vous déranger alors que vous êtes occupé.",
+     "distractors": [
+      "Je suis malheureusement trop occupé pour vous recevoir.",
+      "Merci de vous dépêcher, c'est urgent.",
+      "Je reviendrai quand je serai moins occupé."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.zhuangyuan",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**三百六十行，行行出状元。**",
+     "answer": "Il n'y a pas de sot métier : on peut exceller dans n'importe lequel.",
+     "distractors": [
+      "Qui se ressemble s'assemble.",
+      "Il faut battre le fer tant qu'il est chaud.",
+      "L'habit ne fait pas le moine."
+     ]
+    },
+    {
+     "id": "placement.zh.expressions.bufen-nianling",
+     "level": "B2",
+     "skill": "expressions",
+     "instruction": {
+      "fr": "Que veut dire cette expression ?",
+      "en": "What does this expression mean?"
+     },
+     "text": "**不分年龄**",
+     "answer": "Quel que soit l'âge",
+     "distractors": [
+      "Selon l'âge",
+      "En raison de l'âge",
+      "Malgré son âge"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "ecoute",
+   "title": {
+    "fr": "Écoute",
+    "en": "Listening"
+   },
+   "audio": true,
+   "questions": [
+    {
+     "id": "placement.zh.ecoute.mingzi",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "我叫小雪。",
+     "answer": "Je m'appelle Xiaoxue.",
+     "distractors": [
+      "Mon amie s'appelle Xiaoxue.",
+      "Je cherche Xiaoxue.",
+      "Je viens avec Xiaoxue."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.xishoujian",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "洗手间在哪儿？",
+     "answer": "Où sont les toilettes ?",
+     "distractors": [
+      "Où est la sortie ?",
+      "Les toilettes sont ici.",
+      "Il n'y a pas de toilettes ?"
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.kafei",
+     "level": "A1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "我喜欢喝咖啡。",
+     "answer": "J'aime boire du café.",
+     "distractors": [
+      "Je n'aime pas le café.",
+      "Je bois un café.",
+      "Je prépare du café."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.dianying",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "明天我和朋友去看电影。",
+     "answer": "Demain, je vais voir un film avec un ami.",
+     "distractors": [
+      "Hier, je suis allé voir un film avec un ami.",
+      "Demain, je vais voir un film tout seul.",
+      "Demain, un ami vient dîner chez moi."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.chuzuche",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "下雨了，我们坐出租车去吧。",
+     "answer": "Il pleut, alors allons-y en taxi.",
+     "distractors": [
+      "Il pleut, alors restons ici.",
+      "Il ne pleut plus, allons-y à pied.",
+      "Il va pleuvoir, prenons un parapluie."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.chezhan",
+     "level": "A2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "我们三点在车站前面见面吧。",
+     "answer": "Retrouvons-nous devant la gare à trois heures.",
+     "distractors": [
+      "Retrouvons-nous derrière la gare à trois heures.",
+      "Retrouvons-nous devant la gare à quatre heures.",
+      "Le train part de la gare à trois heures."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.yinggai",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "他还没到，不过应该快到了。",
+     "answer": "Il n'est pas encore là, mais il devrait bientôt arriver.",
+     "distractors": [
+      "Il est déjà là, mais il doit bientôt repartir.",
+      "Il n'est pas venu et il ne viendra sans doute pas.",
+      "Il vient d'arriver, mais il est en retard."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.dangao",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "弟弟把我的蛋糕吃掉了。",
+     "answer": "Mon petit frère a mangé mon gâteau.",
+     "distractors": [
+      "Mon petit frère m'a préparé un gâteau.",
+      "J'ai mangé le gâteau de mon petit frère.",
+      "Mon petit frère n'a pas fini son gâteau."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.tuire",
+     "level": "B1",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "我吃了药，可是烧还没退。",
+     "answer": "J'ai pris un médicament, pourtant la fièvre ne baisse pas.",
+     "distractors": [
+      "J'ai pris un médicament, donc la fièvre a baissé.",
+      "Si je prends un médicament, la fièvre baissera.",
+      "Je n'ai pas pris de médicament, car je n'ai pas de fièvre."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.zhidao",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "要是当时知道，我就帮你了。",
+     "answer": "Si je l'avais su à ce moment-là, je t'aurais aidé.",
+     "distractors": [
+      "Comme je le savais à ce moment-là, je t'ai aidé.",
+      "Si tu me préviens à temps, je t'aiderai.",
+      "Je le savais, mais je n'ai pas pu t'aider."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.jingli",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "经理现在不在办公室，请您稍后再来电话。",
+     "answer": "Le directeur n'est pas à son bureau pour le moment ; il faut rappeler plus tard.",
+     "distractors": [
+      "Le directeur a quitté l'entreprise.",
+      "Le directeur va vous recevoir tout de suite.",
+      "Le directeur vous attend à son bureau."
+     ]
+    },
+    {
+     "id": "placement.zh.ecoute.tuichi",
+     "level": "B2",
+     "skill": "ecoute",
+     "instruction": {
+      "fr": "Écoute et choisis le sens",
+      "en": "Listen and choose the meaning"
+     },
+     "text": "会议决定推迟到下周举行。",
+     "answer": "Il a été décidé de reporter la réunion à la semaine prochaine.",
+     "distractors": [
+      "La réunion de la semaine prochaine a été annulée.",
+      "La réunion a été avancée à cette semaine.",
+      "Il faut préparer la réunion de la semaine prochaine."
+     ]
+    }
+   ]
+  }
+ ]
+}

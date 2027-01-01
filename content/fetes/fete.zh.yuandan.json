@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.yuandan",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Le Nouvel An solaire",
+   "en": "Festival: New Year's Day"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-yuandan"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-yuandan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "fr": "Le Nouvel An solaire",
+   "en": "New Year's Day",
+   "title": {
+    "fr": "Le Nouvel An solaire",
+    "en": "New Year's Day"
+   },
+   "body": {
+    "fr": "Le **元旦** (Yuándàn), c’est le 1er janvier : un jour de congé et un **日历** (rìlì) tout neuf. La grande fête de l’année, elle, attend encore la Lune. Ce jour-là, on se dit **新年快乐** (xīnnián kuàilè) et l’on **放假** (fàngjià), on est en congé, pour se **休息** (xiūxi).",
+    "en": "**元旦** (Yuándàn) is January 1st: a day off and a brand-new **日历** (rìlì). The big holiday of the year still waits for the Moon. On this day we say **新年快乐** (xīnnián kuàilè) and **放假** (fàngjià), we are off work, to **休息** (xiūxi)."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-yuandan.yuandan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "元旦",
+   "ruby": "元[yuán]旦[dàn]",
+   "fr": "Nouvel An solaire (1er janvier)",
+   "en": "New Year's Day (January 1st)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "元旦是一月一日。",
+     "ruby": "元[yuán]旦[dàn]是[shì]一[yī]月[yuè]一[yī]日[rì]。",
+     "fr": "Le Yuandan, c’est le 1er janvier.",
+     "en": "Yuandan is January 1st."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-yuandan.xinnian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "新年",
+   "ruby": "新[xīn]年[nián]",
+   "fr": "nouvel an, nouvelle année",
+   "en": "new year",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "新年到了。",
+     "ruby": "新[xīn]年[nián]到[dào]了[le]。",
+     "fr": "Le nouvel an arrive.",
+     "en": "The new year is here."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-yuandan.rili",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "日历",
+   "ruby": "日[rì]历[lì]",
+   "fr": "calendrier",
+   "en": "calendar",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "墙上有一本新日历。",
+     "ruby": "墙[qiáng]上[shang]有[yǒu]一[yì]本[běn]新[xīn]日[rì]历[lì]。",
+     "fr": "Il y a un nouveau calendrier sur le mur.",
+     "en": "There is a new calendar on the wall."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-yuandan.fangjia",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "放假",
+   "ruby": "放[fàng]假[jià]",
+   "fr": "être en congé, avoir congé",
+   "en": "to have a day off",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "我们元旦放假一天。",
+     "ruby": "我[wǒ]们[men]元[yuán]旦[dàn]放[fàng]假[jià]一[yì]天[tiān]。",
+     "fr": "Nous avons un jour de congé pour le Nouvel An.",
+     "en": "We have one day off for New Year's Day."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-yuandan.kuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "快乐",
+   "ruby": "快[kuài]乐[lè]",
+   "fr": "heureux, joyeux",
+   "en": "happy, joyful",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "孩子们很快乐。",
+     "ruby": "孩[hái]子[zi]们[men]很[hěn]快[kuài]乐[lè]。",
+     "fr": "Les enfants sont joyeux.",
+     "en": "The children are happy."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-yuandan.xiuxi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "休息",
+   "ruby": "休[xiū]息[xi]",
+   "fr": "se reposer",
+   "en": "to rest",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "今天我在家休息。",
+     "ruby": "今[jīn]天[tiān]我[wǒ]在[zài]家[jiā]休[xiū]息[xi]。",
+     "fr": "Aujourd’hui, je me repose à la maison.",
+     "en": "Today I am resting at home."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-yuandan.xinniankuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "新年快乐！",
+   "ruby": "新[xīn]年[nián]快[kuài]乐[lè]！",
+   "fr": "Bonne année !",
+   "en": "Happy New Year!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "祝大家新年快乐！",
+     "ruby": "祝[zhù]大[dà]家[jiā]新[xīn]年[nián]快[kuài]乐[lè]！",
+     "fr": "Bonne année à tous !",
+     "en": "Happy New Year, everyone!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-yuandan.zhunixinniankuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "祝你新年快乐！",
+   "ruby": "祝[zhù]你[nǐ]新[xīn]年[nián]快[kuài]乐[lè]！",
+   "fr": "Je te souhaite une bonne année !",
+   "en": "I wish you a happy New Year!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "谢谢，也祝你新年快乐！",
+     "ruby": "谢[xiè]谢[xie]，也[yě]祝[zhù]你[nǐ]新[xīn]年[nián]快[kuài]乐[lè]！",
+     "fr": "Merci, bonne année à toi aussi !",
+     "en": "Thanks, happy New Year to you too!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-yuandan.yuandankuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-yuandan"
+   ],
+   "text": "元旦快乐！",
+   "ruby": "元[yuán]旦[dàn]快[kuài]乐[lè]！",
+   "fr": "Joyeux 1er janvier !",
+   "en": "Happy New Year's Day!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "元旦快乐，我的朋友！",
+     "ruby": "元[yuán]旦[dàn]快[kuài]乐[lè]，我[wǒ]的[de]朋[péng]友[you]！",
+     "fr": "Joyeux 1er janvier, mon ami !",
+     "en": "Happy New Year's Day, my friend!"
+    }
+   ]
+  }
+ ]
+}

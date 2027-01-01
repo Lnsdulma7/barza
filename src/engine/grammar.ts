@@ -10,7 +10,7 @@ import { Rating } from './skills'
 import { lazyFields, lazyObject, msg } from '../i18n/lazy'
 
 /** Thèmes de grammaire, dans l'ordre d'affichage. La clé est le 2e segment de l'ID (`gram.<thème>.<slug>`). */
-export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'swbase', 'swclasses', 'swtemps', 'swmode', 'swstructures', 'elbase', 'elcas', 'eltemps', 'elmode', 'elstructures', 'jabase', 'jaformes', 'jaliens', 'jaregistres', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
+export const GRAM_THEMES: { id: string; title: string; summary: string; topics: string }[] = (['noms', 'cas', 'pronoms', 'adjectifs', 'nombres', 'syntaxe', 'enbase', 'entemps', 'enconditions', 'enstructures', 'envoix', 'esbase', 'estiempos', 'esmodo', 'esestructuras', 'debase', 'detiempos', 'demodo', 'destructuren', 'itbase', 'ittempi', 'itmodo', 'itstrutture', 'rubase', 'rutemps', 'rumodo', 'rustructures', 'plbase', 'plcas', 'pltemps', 'plmode', 'plstructures', 'ukbase', 'ukcas', 'uktemps', 'ukmode', 'ukstructures', 'swbase', 'swclasses', 'swtemps', 'swmode', 'swstructures', 'elbase', 'elcas', 'eltemps', 'elmode', 'elstructures', 'jabase', 'jaformes', 'jaliens', 'jaregistres', 'zhbase', 'zhformes', 'zhliens', 'zhregistres', 'frbase', 'frtemps', 'frmode', 'frstructures'] as const).map((id) =>
   lazyFields({ id }, { title: () => msg(`grammaireMoteur.themes.${id}.title`), summary: () => msg(`grammaireMoteur.themes.${id}.summary`), topics: () => msg(`grammaireMoteur.themes.${id}.topics`) }),
 )
 
@@ -89,6 +89,14 @@ const SW_THEMES: Record<string, string[]> = {
   swstructures: ['kulinganisha', 'amba', 'ye-o', 'tendea', 'tendwa', 'sababisha', 'tendana', 'tendeka', 'ji-nafsi', 'rejeshi-hasi', 'viunganishi', 'ndiye-ndicho'],
 }
 
+/** Thèmes des leçons de chinois (`gram.zh.<slug>`). */
+const ZH_THEMES: Record<string, string[]> = {
+  zhbase: ['shi-de', 'ma-ne', 'bu-mei', 'you', 'de-possession', 'zhe-na', 'liangci', 'shuzi', 'shijian', 'weizhi', 'hen-xingrongci', 'xiang-yao', 'hui-neng', 'le-wancheng', 'shei-shenme'],
+  zhformes: ['ye-dou', 'zai-jinxing', 'guo', 'le-xinshijian', 'bi-bijiao', 'geng-zui', 'cong-dao', 'gen-he', 'yinwei-suoyi', 'danshi-keshi', 'ruguo', 'de-buyu', 'jieguo-buyu', 'fangxiang-buyu', 'yixia'],
+  zhliens: ['ba-zi', 'bei-beidong', 'lian-dou', 'yue-yue', 'yi-jiu', 'suiran', 'zhiyou-cai', 'budan-erqie', 'keyi-buyu', 'shiyi-jianyu', 'cunxian-ju', 'zhuanyi-shi', 'fuci-cai-jiu', 'yijing-hai', 'dui-guanyu'],
+  zhregistres: ['bi-jiaowei', 'tuiduan', 'fanwen', 'yiwei-yijue', 'jixiang', 'xiang-zhi-yu', 'jiegou-shumian', 'fuju-dingyu', 'chengyu-yongfa', 'zhuyu-hua', 'zhuan-zhe', 'zhengshi-koyu'],
+}
+
 /** Thèmes des leçons de japonais (`gram.ja.<slug>`) ; ajouter chaque nouvelle leçon à son thème. */
 const JA_THEMES: Record<string, string[]> = {
   jabase: ['wa-desu', 'ka-shitsumon', 'no-shoyuu', 'kore-sore-are', 'kono-sono-ano', 'ko-so-a-do-basho', 'i-keiyoushi', 'na-keiyoushi', 'masu-genzai', 'wo-mokutekigo', 'ni-he-de', 'masu-kako', 'arimasu-imasu', 'kazu-josuushi', 'mo-to-ya'],
@@ -117,6 +125,7 @@ export function themeOfLesson(id: string): string {
   if (theme === 'ru') return Object.entries(RU_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'rustructures'
   if (theme === 'pl') return Object.entries(PL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'plstructures'
   if (theme === 'uk') return Object.entries(UK_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'ukstructures'
+  if (theme === 'zh') return Object.entries(ZH_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'zhregistres'
   if (theme === 'ja') return Object.entries(JA_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'jaregistres'
   if (theme === 'sw') return Object.entries(SW_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'swstructures'
   if (theme === 'el') return Object.entries(EL_THEMES).find(([, slugs]) => slugs.includes(slug))?.[0] ?? 'elstructures'
@@ -134,6 +143,16 @@ export function themeTitle(id: string): string {
  * vocabulaire. Une leçon absente de la liste passe à la fin.
  */
 const ORDRE_LECONS: Record<string, string[]> = {
+  zh: [
+    // A1
+    'shi-de', 'ma-ne', 'bu-mei', 'you', 'de-possession', 'zhe-na', 'liangci', 'shuzi', 'shijian', 'weizhi', 'hen-xingrongci', 'xiang-yao', 'hui-neng', 'le-wancheng', 'shei-shenme',
+    // A2
+    'ye-dou', 'zai-jinxing', 'guo', 'le-xinshijian', 'bi-bijiao', 'geng-zui', 'cong-dao', 'gen-he', 'yinwei-suoyi', 'danshi-keshi', 'ruguo', 'de-buyu', 'jieguo-buyu', 'fangxiang-buyu', 'yixia',
+    // B1
+    'ba-zi', 'bei-beidong', 'lian-dou', 'yue-yue', 'yi-jiu', 'suiran', 'zhiyou-cai', 'budan-erqie', 'keyi-buyu', 'shiyi-jianyu', 'cunxian-ju', 'zhuanyi-shi', 'fuci-cai-jiu', 'yijing-hai', 'dui-guanyu',
+    // B2
+    'bi-jiaowei', 'tuiduan', 'fanwen', 'yiwei-yijue', 'jixiang', 'xiang-zhi-yu', 'jiegou-shumian', 'fuju-dingyu', 'chengyu-yongfa', 'zhuyu-hua', 'zhuan-zhe', 'zhengshi-koyu',
+  ],
   ja: [
     // A1
     'wa-desu', 'ka-shitsumon', 'no-shoyuu', 'kore-sore-are', 'kono-sono-ano', 'ko-so-a-do-basho', 'i-keiyoushi', 'na-keiyoushi', 'masu-genzai', 'wo-mokutekigo', 'ni-he-de', 'masu-kako', 'arimasu-imasu', 'kazu-josuushi', 'mo-to-ya',

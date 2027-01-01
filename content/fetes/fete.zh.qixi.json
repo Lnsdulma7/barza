@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.qixi",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : La Septième Nuit",
+   "en": "Festival: Qixi, the Double Seventh"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-qixi"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-qixi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "fr": "La Septième Nuit",
+   "en": "Qixi, the Double Seventh",
+   "title": {
+    "fr": "La Septième Nuit",
+    "en": "Qixi, the Double Seventh"
+   },
+   "body": {
+    "fr": "Selon la légende, le **牛郎** (Niúláng), le Bouvier, et la **织女** (Zhīnǚ), la Tisserande, vivent de part et d’autre de la **银河** (yínhé), la Voie lactée. Le soir du 7e jour du 7e mois, des **喜鹊** (xǐquè), des pies, forment un **桥** (qiáo), un pont, dans le ciel, et les deux amoureux peuvent enfin **相见** (xiāngjiàn), se retrouver. C’est le **七夕** (Qīxī), parfois appelé la Saint-Valentin chinoise.",
+    "en": "According to the legend, the **牛郎** (Niúláng), the Cowherd, and the **织女** (Zhīnǚ), the Weaver Girl, live on either side of the **银河** (yínhé), the Milky Way. On the evening of the 7th day of the 7th month, **喜鹊** (xǐquè), magpies, form a **桥** (qiáo), a bridge, across the sky, and the two lovers can finally **相见** (xiāngjiàn), meet again. This is **七夕** (Qīxī), sometimes called the Chinese Valentine's Day."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qixi.niulang",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "牛郎",
+   "ruby": "牛[niú]郎[láng]",
+   "fr": "le Bouvier (Niulang)",
+   "en": "the Cowherd (Niulang)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "牛郎是一个放牛的人。",
+     "ruby": "牛[niú]郎[láng]是[shì]一[yí]个[gè]放[fàng]牛[niú]的[de]人[rén]。",
+     "fr": "Niulang est un gardien de bœufs.",
+     "en": "Niulang looks after cattle."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qixi.zhin",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "织女",
+   "ruby": "织[zhī]女[nǚ]",
+   "fr": "la Tisserande (Zhinü)",
+   "en": "the Weaver Girl (Zhinü)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "织女会织漂亮的布。",
+     "ruby": "织[zhī]女[nǚ]会[huì]织[zhī]漂[piào]亮[liang]的[de]布[bù]。",
+     "fr": "Zhinü sait tisser de beaux tissus.",
+     "en": "Zhinü can weave beautiful cloth."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qixi.xique",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "喜鹊",
+   "ruby": "喜[xǐ]鹊[què]",
+   "fr": "pie",
+   "en": "magpie",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "喜鹊在树上叫。",
+     "ruby": "喜[xǐ]鹊[què]在[zài]树[shù]上[shang]叫[jiào]。",
+     "fr": "Les pies chantent dans l’arbre.",
+     "en": "The magpies are calling in the tree."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qixi.qiao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "桥",
+   "ruby": "桥[qiáo]",
+   "fr": "pont",
+   "en": "bridge",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "河上有一座桥。",
+     "ruby": "河[hé]上[shàng]有[yǒu]一[yí]座[zuò]桥[qiáo]。",
+     "fr": "Il y a un pont sur la rivière.",
+     "en": "There is a bridge over the river."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qixi.yinhe",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "银河",
+   "ruby": "银[yín]河[hé]",
+   "fr": "Voie lactée",
+   "en": "Milky Way",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜里可以看见银河。",
+     "ruby": "夜[yè]里[lǐ]可[kě]以[yǐ]看[kàn]见[jiàn]银[yín]河[hé]。",
+     "fr": "La nuit, on peut voir la Voie lactée.",
+     "en": "At night you can see the Milky Way."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qixi.xiangjian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "相见",
+   "ruby": "相[xiāng]见[jiàn]",
+   "fr": "se retrouver, se voir",
+   "en": "to meet, to see each other",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "他们一年只能相见一次。",
+     "ruby": "他[tā]们[men]一[yì]年[nián]只[zhǐ]能[néng]相[xiāng]见[jiàn]一[yí]次[cì]。",
+     "fr": "Ils ne peuvent se retrouver qu’une fois par an.",
+     "en": "They can only meet once a year."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-qixi.qixikuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "七夕快乐！",
+   "ruby": "七[qī]夕[xī]快[kuài]乐[lè]！",
+   "fr": "Joyeux Qixi !",
+   "en": "Happy Qixi!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "七夕快乐，祝你幸福！",
+     "ruby": "七[qī]夕[xī]快[kuài]乐[lè]，祝[zhù]你[nǐ]幸[xìng]福[fú]！",
+     "fr": "Joyeux Qixi, je te souhaite le bonheur !",
+     "en": "Happy Qixi, I wish you happiness!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-qixi.xiquedaqiaole",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "喜鹊搭桥了！",
+   "ruby": "喜[xǐ]鹊[què]搭[dā]桥[qiáo]了[le]！",
+   "fr": "Les pies font le pont !",
+   "en": "The magpies are building the bridge!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "看，喜鹊搭桥了，他们见面了！",
+     "ruby": "看[kàn]，喜[xǐ]鹊[què]搭[dā]桥[qiáo]了[le]，他[tā]们[men]见[jiàn]面[miàn]了[le]！",
+     "fr": "Regarde, les pies font le pont, ils se retrouvent !",
+     "en": "Look, the magpies have made the bridge, and they are together!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-qixi.womenmingnianzaijian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qixi"
+   ],
+   "text": "我们明年再见！",
+   "ruby": "我[wǒ]们[men]明[míng]年[nián]再[zài]见[jiàn]！",
+   "fr": "On se retrouve l’année prochaine !",
+   "en": "See you again next year!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "牛郎说：“我们明年再见！”",
+     "ruby": "牛[niú]郎[láng]说[shuō]：“我[wǒ]们[men]明[míng]年[nián]再[zài]见[jiàn]！”",
+     "fr": "Niulang dit : « On se retrouve l’année prochaine ! »",
+     "en": "Niulang says: “See you again next year!”"
+    }
+   ]
+  }
+ ]
+}

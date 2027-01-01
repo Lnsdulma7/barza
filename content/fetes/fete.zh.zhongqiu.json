@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.zhongqiu",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : La fête de la mi-automne",
+   "en": "Festival: The Mid-Autumn Festival"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-zhongqiu"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-zhongqiu",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "fr": "La fête de la mi-automne",
+   "en": "Mid-Autumn Festival",
+   "title": {
+    "fr": "La fête de la mi-automne",
+    "en": "Mid-Autumn Festival"
+   },
+   "body": {
+    "fr": "Le **中秋节** (Zhōngqiūjié), fête de la mi-automne, tombe le 15e jour du 8e mois lunaire, quand la lune est la plus ronde. En famille, on **赏月** (shǎngyuè), on admire la lune, et l’on **分** (fēn), on partage, un **月饼** (yuèbǐng), un gâteau de lune. Ceux qui sont loin regardent la même lune : on **想念** (xiǎngniàn) ses **亲人** (qīnrén), ses proches.",
+    "en": "**中秋节** (Zhōngqiūjié), the Mid-Autumn Festival, falls on the 15th day of the 8th lunar month, when the moon is at its roundest. Families **赏月** (shǎngyuè), admire the moon, and **分** (fēn), share, a **月饼** (yuèbǐng), a mooncake. Those who are far away look at the same moon: people **想念** (xiǎngniàn), miss, their **亲人** (qīnrén), their loved ones."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-zhongqiu.zhongqiujie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "中秋节",
+   "ruby": "中[zhōng]秋[qiū]节[jié]",
+   "fr": "fête de la mi-automne",
+   "en": "Mid-Autumn Festival",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "中秋节在八月十五。",
+     "ruby": "中[zhōng]秋[qiū]节[jié]在[zài]八[bā]月[yuè]十[shí]五[wǔ]。",
+     "fr": "La mi-automne est le quinze du huitième mois.",
+     "en": "The Mid-Autumn Festival is on the fifteenth of the eighth month."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-zhongqiu.yuebing",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "月饼",
+   "ruby": "月[yuè]饼[bǐng]",
+   "fr": "gâteau de lune",
+   "en": "mooncake",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "我最喜欢吃月饼。",
+     "ruby": "我[wǒ]最[zuì]喜[xǐ]欢[huan]吃[chī]月[yuè]饼[bǐng]。",
+     "fr": "Ce que je préfère, ce sont les gâteaux de lune.",
+     "en": "What I like to eat most is mooncakes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-zhongqiu.shangyue",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "赏月",
+   "ruby": "赏[shǎng]月[yuè]",
+   "fr": "admirer la lune",
+   "en": "to admire the moon",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "晚上，我们一起赏月。",
+     "ruby": "晚[wǎn]上[shang]，我[wǒ]们[men]一[yì]起[qǐ]赏[shǎng]月[yuè]。",
+     "fr": "Le soir, nous admirons la lune ensemble.",
+     "en": "In the evening, we admire the moon together."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-zhongqiu.fen",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "分",
+   "ruby": "分[fēn]",
+   "fr": "partager, diviser",
+   "en": "to share, to divide",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "我们分月饼吧。",
+     "ruby": "我[wǒ]们[men]分[fēn]月[yuè]饼[bǐng]吧[ba]。",
+     "fr": "Partageons les gâteaux de lune.",
+     "en": "Let's share the mooncakes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-zhongqiu.xiangnian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "想念",
+   "ruby": "想[xiǎng]念[niàn]",
+   "fr": "penser à, s’ennuyer de quelqu’un",
+   "en": "to miss",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "我很想念远方的家人。",
+     "ruby": "我[wǒ]很[hěn]想[xiǎng]念[niàn]远[yuǎn]方[fāng]的[de]家[jiā]人[rén]。",
+     "fr": "Ma famille lointaine me manque beaucoup.",
+     "en": "I miss my family far away very much."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-zhongqiu.qinren",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "亲人",
+   "ruby": "亲[qīn]人[rén]",
+   "fr": "proches, membres de la famille",
+   "en": "loved ones, relatives",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "亲人们坐在一起。",
+     "ruby": "亲[qīn]人[rén]们[men]坐[zuò]在[zài]一[yì]起[qǐ]。",
+     "fr": "Les proches sont assis ensemble.",
+     "en": "The relatives are sitting together."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-zhongqiu.zhongqiujiekuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "中秋节快乐！",
+   "ruby": "中[zhōng]秋[qiū]节[jié]快[kuài]乐[lè]！",
+   "fr": "Joyeuse mi-automne !",
+   "en": "Happy Mid-Autumn Festival!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "祝你中秋节快乐，全家幸福！",
+     "ruby": "祝[zhù]你[nǐ]中[zhōng]秋[qiū]节[jié]快[kuài]乐[lè]，全[quán]家[jiā]幸[xìng]福[fú]！",
+     "fr": "Joyeuse mi-automne, bonheur à toute ta famille !",
+     "en": "Happy Mid-Autumn Festival, and happiness to your whole family!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-zhongqiu.yueliangzhenyuana",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "月亮真圆啊！",
+   "ruby": "月[yuè]亮[liang]真[zhēn]圆[yuán]啊[a]！",
+   "fr": "Comme la lune est ronde !",
+   "en": "How round the moon is!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "你看，今晚的月亮真圆啊！",
+     "ruby": "你[nǐ]看[kàn]，今[jīn]晚[wǎn]的[de]月[yuè]亮[liang]真[zhēn]圆[yuán]啊[a]！",
+     "fr": "Regarde, ce soir la lune est vraiment ronde !",
+     "en": "Look, the moon is so round tonight!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-zhongqiu.xiangnile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-zhongqiu"
+   ],
+   "text": "想你了！",
+   "ruby": "想[xiǎng]你[nǐ]了[le]！",
+   "fr": "Tu me manques !",
+   "en": "I miss you!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "月亮很圆，我想你了。",
+     "ruby": "月[yuè]亮[liang]很[hěn]圆[yuán]，我[wǒ]想[xiǎng]你[nǐ]了[le]。",
+     "fr": "La lune est ronde, tu me manques.",
+     "en": "The moon is round, and I miss you."
+    }
+   ]
+  }
+ ]
+}

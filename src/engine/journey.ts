@@ -25,7 +25,9 @@ export type SwAllyId = 'neema' | 'juma' | 'saidi' | 'zawadi' | 'ally' | 'amina'
 export type ElAllyId = 'eleni' | 'stavros' | 'yannis' | 'despina' | 'manolis' | 'katerina'
 /** Alliés du monde japonais (voyage.ja.json). */
 export type JaAllyId = 'tanaka' | 'kenji' | 'yuki' | 'ota' | 'taka' | 'mio'
-export type AllyId = JaAllyId | ElAllyId | RoAllyId | EnAllyId | EsAllyId | DeAllyId | ItAllyId | RuAllyId | PlAllyId | UkAllyId | SwAllyId
+/** Alliés du monde chinois (voyage.zh.json). */
+export type ZhAllyId = 'wang' | 'li' | 'lin' | 'zhou' | 'chen' | 'mei'
+export type AllyId = JaAllyId | ZhAllyId | ElAllyId | RoAllyId | EnAllyId | EsAllyId | DeAllyId | ItAllyId | RuAllyId | PlAllyId | UkAllyId | SwAllyId
 export const ALLY_IDS: AllyId[] = ['andrei', 'nicu', 'lilia', 'bunica', 'cumatra', 'nanas']
 export const EN_ALLY_IDS: EnAllyId[] = ['peggy', 'olly', 'rosie', 'dev', 'morwenna', 'hamish']
 export const ES_ALLY_IDS: EsAllyId[] = ['carmen', 'paco', 'lola', 'jordi', 'nerea', 'xoan']
@@ -37,6 +39,7 @@ export const UK_ALLY_IDS: UkAllyId[] = ['oksana', 'taras', 'iryna', 'dmytro', 's
 export const EL_ALLY_IDS: ElAllyId[] = ['eleni', 'stavros', 'yannis', 'despina', 'manolis', 'katerina']
 export const SW_ALLY_IDS: SwAllyId[] = ['neema', 'juma', 'saidi', 'zawadi', 'ally', 'amina']
 export const JA_ALLY_IDS: JaAllyId[] = ['tanaka', 'kenji', 'yuki', 'ota', 'taka', 'mio']
+export const ZH_ALLY_IDS: ZhAllyId[] = ['wang', 'li', 'lin', 'zhou', 'chen', 'mei']
 export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
 /** Icônes de culture du monde anglais (assets/icones/en-<nom>.svg). */
   | 'horloge' | 'bois' | 'arc' | 'peniche' | 'pont' | 'phare' | 'mur' | 'chardon'
@@ -58,6 +61,8 @@ export type IconId = 'sac' | 'carnet' | 'bol' | 'parchemin'
   | 'el-kallikantzaros' | 'el-drakos' | 'el-neraida' | 'el-vrykolakas' | 'el-stoicheio' | 'el-lamia' | 'el-gorgona' | 'el-charos'
 /** Icônes de culture du monde japonais (assets/icones/ja-<nom>.svg), reprises du dessin du boss de ville. */
   | 'ja-tanuki' | 'ja-tengu' | 'ja-kitsune' | 'ja-kodama' | 'ja-kappa' | 'ja-nue' | 'ja-kijimuna' | 'ja-ryujin'
+/** Icônes de culture du monde chinois (assets/icones/zh-<nom>.svg), reprises du dessin du boss de ville. */
+  | 'zh-nian' | 'zh-huli' | 'zh-pixiu' | 'zh-qilin' | 'zh-baisu' | 'zh-fenghuang' | 'zh-wukong' | 'zh-longwang'
 
 export interface Line { ro: string; fr: string; region?: { code: string; note: Localized } }
 export interface Stage {
@@ -132,7 +137,7 @@ const RO_SPACE = /\s[!?:;]/
 export function validateVoyage(v: VoyageFile): string[] {
   const errs: string[] = []
   const allyIds = new Set(v.allies.map((a) => a.id))
-  const expected: AllyId[] = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : v.allies.some((a) => (ES_ALLY_IDS as string[]).includes(a.id)) ? ES_ALLY_IDS : v.allies.some((a) => (DE_ALLY_IDS as string[]).includes(a.id)) ? DE_ALLY_IDS : v.allies.some((a) => (IT_ALLY_IDS as string[]).includes(a.id)) ? IT_ALLY_IDS : v.allies.some((a) => (RU_ALLY_IDS as string[]).includes(a.id)) ? RU_ALLY_IDS : v.allies.some((a) => (PL_ALLY_IDS as string[]).includes(a.id)) ? PL_ALLY_IDS : v.allies.some((a) => (UK_ALLY_IDS as string[]).includes(a.id)) ? UK_ALLY_IDS : v.allies.some((a) => (SW_ALLY_IDS as string[]).includes(a.id)) ? SW_ALLY_IDS : v.allies.some((a) => (EL_ALLY_IDS as string[]).includes(a.id)) ? EL_ALLY_IDS : v.allies.some((a) => (JA_ALLY_IDS as string[]).includes(a.id)) ? JA_ALLY_IDS : ALLY_IDS
+  const expected: AllyId[] = v.allies.some((a) => (EN_ALLY_IDS as string[]).includes(a.id)) ? EN_ALLY_IDS : v.allies.some((a) => (ES_ALLY_IDS as string[]).includes(a.id)) ? ES_ALLY_IDS : v.allies.some((a) => (DE_ALLY_IDS as string[]).includes(a.id)) ? DE_ALLY_IDS : v.allies.some((a) => (IT_ALLY_IDS as string[]).includes(a.id)) ? IT_ALLY_IDS : v.allies.some((a) => (RU_ALLY_IDS as string[]).includes(a.id)) ? RU_ALLY_IDS : v.allies.some((a) => (PL_ALLY_IDS as string[]).includes(a.id)) ? PL_ALLY_IDS : v.allies.some((a) => (UK_ALLY_IDS as string[]).includes(a.id)) ? UK_ALLY_IDS : v.allies.some((a) => (SW_ALLY_IDS as string[]).includes(a.id)) ? SW_ALLY_IDS : v.allies.some((a) => (EL_ALLY_IDS as string[]).includes(a.id)) ? EL_ALLY_IDS : v.allies.some((a) => (JA_ALLY_IDS as string[]).includes(a.id)) ? JA_ALLY_IDS : v.allies.some((a) => (ZH_ALLY_IDS as string[]).includes(a.id)) ? ZH_ALLY_IDS : ALLY_IDS
   for (const id of expected) if (!allyIds.has(id)) errs.push(`allié manquant : ${id}`)
   if (v.stages[0]?.xp !== 0) errs.push('la première étape doit être à 0 XP')
   const seen = new Set<string>()

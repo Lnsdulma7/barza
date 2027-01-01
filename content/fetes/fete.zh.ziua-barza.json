@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.ziua-barza",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Anniversaire de Barza",
+   "en": "Festival: Barza's birthday"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-ziua-barza"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-ziua-barza",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "fr": "Anniversaire de Barza",
+   "en": "Barza's birthday",
+   "title": {
+    "fr": "Anniversaire de Barza",
+    "en": "Barza's birthday"
+   },
+   "body": {
+    "fr": "Le 9 décembre, c’est l’anniversaire de Barza, la cigogne (**鹳** guàn). Chaque année, elle revient au **巢** (cháo), son nid, où elle a pondu un **蛋** (dàn). Une **羽毛** (yǔmáo) blanche est tombée : Barza va **飞** (fēi) de ses propres ailes, puis **回** (huí) chez elle. Merci d’apprendre avec nous, jour après jour !",
+    "en": "On December 9th it is the birthday of Barza the stork (**鹳** guàn). Every year she comes back to her **巢** (cháo), her nest, where she has laid a **蛋** (dàn), an egg. A white **羽毛** (yǔmáo) feather has fallen: Barza will **飞** (fēi), fly, and then **回** (huí), go back home. Thank you for learning with us, day after day!"
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-ziua-barza.guan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "鹳",
+   "ruby": "鹳[guàn]",
+   "fr": "cigogne",
+   "en": "stork",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "鹳在屋顶上。",
+     "ruby": "鹳[guàn]在[zài]屋[wū]顶[dǐng]上[shàng]。",
+     "fr": "La cigogne est sur le toit.",
+     "en": "The stork is on the roof."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-ziua-barza.chao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "巢",
+   "ruby": "巢[cháo]",
+   "fr": "nid",
+   "en": "nest",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "鹳在巢里。",
+     "ruby": "鹳[guàn]在[zài]巢[cháo]里[lǐ]。",
+     "fr": "La cigogne est dans son nid.",
+     "en": "The stork is in her nest."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-ziua-barza.dan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "蛋",
+   "ruby": "蛋[dàn]",
+   "fr": "œuf",
+   "en": "egg",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "巢里有一个蛋。",
+     "ruby": "巢[cháo]里[lǐ]有[yǒu]一[yí]个[gè]蛋[dàn]。",
+     "fr": "Il y a un œuf dans le nid.",
+     "en": "There is an egg in the nest."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-ziua-barza.yumao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "羽毛",
+   "ruby": "羽[yǔ]毛[máo]",
+   "fr": "plume",
+   "en": "feather",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "地上有一根白羽毛。",
+     "ruby": "地[dì]上[shàng]有[yǒu]一[yì]根[gēn]白[bái]羽[yǔ]毛[máo]。",
+     "fr": "Il y a une plume blanche par terre.",
+     "en": "There is a white feather on the ground."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-ziua-barza.fei",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "飞",
+   "ruby": "飞[fēi]",
+   "fr": "voler (dans les airs)",
+   "en": "to fly",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "鹳飞得很高。",
+     "ruby": "鹳[guàn]飞[fēi]得[de]很[hěn]高[gāo]。",
+     "fr": "La cigogne vole très haut.",
+     "en": "The stork flies very high."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-ziua-barza.hui",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "回",
+   "ruby": "回[huí]",
+   "fr": "revenir, rentrer",
+   "en": "to return, to go back",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "鹳回家了。",
+     "ruby": "鹳[guàn]回[huí]家[jiā]了[le]。",
+     "fr": "La cigogne rentre chez elle.",
+     "en": "The stork is going back home."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-ziua-barza.shengrikuailebaerzha",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "生日快乐，巴尔扎！",
+   "ruby": "生[shēng]日[rì]快[kuài]乐[lè]，巴[bā]尔[ěr]扎[zhā]！",
+   "fr": "Joyeux anniversaire, Barza !",
+   "en": "Happy birthday, Barza!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "生日快乐，亲爱的巴尔扎！",
+     "ruby": "生[shēng]日[rì]快[kuài]乐[lè]，亲[qīn]爱[ài]的[de]巴[bā]尔[ěr]扎[zhā]！",
+     "fr": "Joyeux anniversaire, chère Barza !",
+     "en": "Happy birthday, dear Barza!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-ziua-barza.huanyinghuijiabaerzha",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "欢迎回家，巴尔扎！",
+   "ruby": "欢[huān]迎[yíng]回[huí]家[jiā]，巴[bā]尔[ěr]扎[zhā]！",
+   "fr": "Bienvenue à la maison, Barza !",
+   "en": "Welcome home, Barza!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "欢迎回家，我们的鹳！",
+     "ruby": "欢[huān]迎[yíng]回[huí]家[jiā]，我[wǒ]们[men]的[de]鹳[guàn]！",
+     "fr": "Bienvenue à la maison, notre cigogne !",
+     "en": "Welcome home, our stork!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-ziua-barza.feigaoyidian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-ziua-barza"
+   ],
+   "text": "飞高一点！",
+   "ruby": "飞[fēi]高[gāo]一[yì]点[diǎn]！",
+   "fr": "Vole plus haut !",
+   "en": "Fly higher!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "飞高一点，巴尔扎！",
+     "ruby": "飞[fēi]高[gāo]一[yì]点[diǎn]，巴[bā]尔[ěr]扎[zhā]！",
+     "fr": "Vole plus haut, Barza !",
+     "en": "Fly higher, Barza!"
+    }
+   ]
+  }
+ ]
+}

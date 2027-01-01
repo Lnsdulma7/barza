@@ -17,6 +17,8 @@ export const calendrierFetes = {
   noteSw: 'Les fêtes viennent de Tanzanie et de la côte swahilie. Pâques, Idd el-Fitr et Idd el-Hajj changent de date chaque année ; les deux Idd suivent la lune et sont donnés à un jour près (table de 2027 à 2032). Mwaka Kogwa est placé vers le 23 juillet.',
   sousJa: 'Fêtes du Japon et anniversaires',
   noteJa: 'Les fêtes viennent du Japon. Setsubun et Tōji changent parfois d’un jour, Tsukimi suit la lune (table de 2027 à 2032). Hanami est placé fin mars : les cerisiers fleurissent plus tôt au sud, plus tard au nord. Obon se fête en juillet à Tokyo.',
+  sousZh: 'Fêtes de Chine et anniversaires',
+  noteZh: 'Les fêtes viennent de Chine. Le Nouvel An, les Lanternes, les Bateaux-dragons, la Septième Nuit, la mi-automne et le Double Neuf suivent la Lune ; Qingming et le solstice d’hiver suivent le Soleil. Les dates sont écrites à l’avance, de 2027 à 2029 (Observatoire de Hong Kong).',
   sousEl: 'Fêtes de Grèce et anniversaires',
   noteEl: 'Les fêtes viennent de Grèce. Pâques orthodoxe, Tsiknopempti et Kathara Deftera changent de date chaque année ; Noël est le 25 décembre.',
   noteIt: 'Les fêtes viennent d’Italie. Pâques et le Mardi gras changent de date chaque année ; Ognissanti et le 25 avril sont des fêtes sobres.',

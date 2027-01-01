@@ -1,0 +1,3549 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.core.b2.yufa",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Grammaire chinoise B2",
+   "en": "Chinese Grammar B2"
+  },
+  "level": "B2",
+  "tags": [
+   "theme:grammaire"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2027-01-01",
+    "note": "Création : 12 leçons de grammaire chinoise (B2) et leurs 107 exercices, en français seul, chinois en caractères simplifiés (mots séparés par des espaces)."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2027-01-01",
+    "note": "Relecture indépendante faite le 2027-01-01 par un relecteur distinct de l'auteur (agent non natif, sans recherche externe). Aucune validation par un locuteur natif."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "lesson",
+   "id": "gram.zh.bi-jiaowei",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "fr": "Préférer et comparer : 宁可…也…, 与其…不如…",
+   "title": {
+    "fr": "Préférer et comparer : 宁可…也…, 与其…不如…"
+   },
+   "teaser": "宁可 走路， 也 不 坐 车。",
+   "body": {
+    "fr": "- *宁可…也…* (nìngkě… yě…) : « plutôt… que… », on choisit le moindre mal. Souvent *宁可 A，也 不 B* : « plutôt A que B ».\n- *与其 A，不如 B* (yǔqí A, bùrú B) : « plutôt que de A, mieux vaut B ». Le choix porte sur B, le second terme.\n- *别说 A，就是 B 也…* (biéshuō A, jiùshì B yě…) : « sans parler de A, même B… ». A est le cas le plus fort (a fortiori), B le cas plus faible qui échoue déjà.\n\n| Structure | Valeur |\n|---|---|\n| *宁可 A，也 不 B* | je choisis A (pénible), je refuse B |\n| *与其 A，不如 B* | A est écarté, B est meilleur |"
+   },
+   "idea": {
+    "fr": "Le français dit « plutôt… que… » pour tout. Le chinois sépare deux idées : un sacrifice consenti avec *宁可* (nìngkě), un conseil comparé avec *与其…不如…* (yǔqí… bùrú…)."
+   },
+   "pitfall": {
+    "fr": "Ne mélangez pas les paires : on n'a pas *与其…也…* ni *宁可…不如…* dans le sens habituel. Après *与其* (yǔqí), le terme rejeté vient d'abord, et le terme préféré suit *不如* (bùrú)."
+   },
+   "examples": [
+    {
+     "text": "我 宁可 走路 去， 也 不 想 坐 公交车。",
+     "fr": "Je préfère y aller à pied plutôt que de prendre le bus."
+    },
+    {
+     "text": "与其 在 家 等， 不如 出去 走走。",
+     "fr": "Plutôt que d'attendre à la maison, autant sortir se promener."
+    },
+    {
+     "text": "别说 三 天， 就是 三 个 小时 我 也 坚持 不 了。",
+     "fr": "Sans parler de trois jours, même trois heures, je ne tiendrais pas."
+    },
+    {
+     "text": "宁可 多 花 点儿 钱， 也 要 买 质量 好 的。",
+     "fr": "Je préfère dépenser un peu plus plutôt que de ne pas acheter de la qualité."
+    }
+   ],
+   "exercises": [
+    "ex.zh.bi-jiaowei-01",
+    "ex.zh.bi-jiaowei-02",
+    "ex.zh.bi-jiaowei-03",
+    "ex.zh.bi-jiaowei-04",
+    "ex.zh.bi-jiaowei-05",
+    "ex.zh.bi-jiaowei-06",
+    "ex.zh.bi-jiaowei-07",
+    "ex.zh.bi-jiaowei-08",
+    "ex.zh.bi-jiaowei-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-01",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{宁可}} 饿 着， 也 不 吃 这 种 东西。 (plutôt)",
+   "fr": "Je préfère rester affamé plutôt que de manger ça.",
+   "accept": {
+    "1": [
+     "宁可"
+    ]
+   },
+   "explain": {
+    "fr": "*宁可* introduit ce qu'on accepte, *也 不* ce qu'on refuse."
+   },
+   "options": [
+    "宁可",
+    "与其",
+    "即使",
+    "别说"
+   ],
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-02",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "cloze",
+   "prompt": "{{与其}} 抱怨， 不如 自己 想 办法。 (plutôt que de)",
+   "fr": "Plutôt que de se plaindre, mieux vaut trouver une solution soi-même.",
+   "accept": {
+    "1": [
+     "与其"
+    ]
+   },
+   "explain": {
+    "fr": "*与其* se place devant ce qu'on écarte, *不如* devant ce qu'on préfère."
+   },
+   "options": [
+    "与其",
+    "宁可",
+    "虽然",
+    "只要"
+   ],
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-03",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "cloze",
+   "prompt": "与其 坐 地铁， {{不如}} 走路 去。 (mieux vaut)",
+   "fr": "Plutôt que de prendre le métro, autant y aller à pied.",
+   "accept": {
+    "1": [
+     "不如"
+    ]
+   },
+   "explain": {
+    "fr": "*与其 A，不如 B* : le second terme est le meilleur choix."
+   },
+   "options": [
+    "不如",
+    "也",
+    "就",
+    "才"
+   ],
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-04",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "cloze",
+   "prompt": "宁可 少 睡 一 会儿， {{也}} 要 把 作业 做完。 (quand même)",
+   "fr": "Je préfère dormir moins que de ne pas finir mes devoirs.",
+   "accept": {
+    "1": [
+     "也"
+    ]
+   },
+   "explain": {
+    "fr": "*宁可 A，也 B* : le second membre commence par *也*."
+   },
+   "options": [
+    "也",
+    "就",
+    "才",
+    "却"
+   ],
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-05",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "cloze",
+   "prompt": "别说 飞机， {{就是}} 火车 我 也 很 少 坐。 (même)",
+   "fr": "Sans parler de l'avion, je prends très rarement même le train.",
+   "accept": {
+    "1": [
+     "就是"
+    ]
+   },
+   "explain": {
+    "fr": "*别说 A，就是 B 也…* : *就是* introduit le cas plus faible, suivi de *也*."
+   },
+   "options": [
+    "就是",
+    "但是",
+    "因为",
+    "如果"
+   ],
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-06",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Plutôt que d'attendre ici, mieux vaut partir. » ?",
+   "fr": "Plutôt que d'attendre ici, mieux vaut partir.",
+   "accept": {
+    "1": [
+     "与其 在 这里 等， 不如 走 吧。"
+    ]
+   },
+   "explain": {
+    "fr": "La paire correcte est *与其…不如…*."
+   },
+   "options": [
+    "与其 在 这里 等， 不如 走 吧。",
+    "宁可 在 这里 等， 不如 走 吧。",
+    "与其 在 这里 等， 也 走 吧。",
+    "别说 在 这里 等， 不如 走 吧。"
+   ],
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-07",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Je préfère marcher plutôt que de prendre un taxi cher. » ?",
+   "fr": "Je préfère marcher plutôt que de prendre un taxi cher.",
+   "accept": {
+    "1": [
+     "我 宁可 走路， 也 不 打 贵 的 出租车。"
+    ]
+   },
+   "explain": {
+    "fr": "*宁可 A，也 不 B* exprime une préférence forcée : on accepte A pour éviter B."
+   },
+   "options": [
+    "我 宁可 走路， 也 不 打 贵 的 出租车。",
+    "我 与其 走路， 也 不 打 贵 的 出租车。",
+    "我 宁可 走路， 不如 打 贵 的 出租车。",
+    "我 别说 走路， 就是 打 贵 的 出租车。"
+   ],
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-08",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "order",
+   "prompt": "我 宁可 走路， 也 不 坐 车。",
+   "fr": "Je préfère marcher plutôt que de prendre la voiture.",
+   "accept": {
+    "1": [
+     "我 宁可 走路， 也 不 坐 车。"
+    ]
+   },
+   "explain": {
+    "fr": "*宁可* vient avant le verbe choisi, *也 不* avant celui qu'on refuse."
+   },
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bi-jiaowei-09",
+   "level": "B2",
+   "tags": [
+    "gram:bi-jiaowei"
+   ],
+   "kind": "order",
+   "prompt": "与其 等 他， 不如 自己 去。",
+   "fr": "Plutôt que de l'attendre, autant y aller soi-même.",
+   "accept": {
+    "1": [
+     "与其 等 他， 不如 自己 去。"
+    ]
+   },
+   "explain": {
+    "fr": "*与其* ouvre la première partie et *不如* la seconde."
+   },
+   "see": [
+    "gram.zh.bi-jiaowei"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.tuiduan",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "fr": "Suppositions : 难道, 莫非, 恐怕, 大概",
+   "title": {
+    "fr": "Suppositions : 难道, 莫非, 恐怕, 大概"
+   },
+   "teaser": "难道 你 不 知道 吗？",
+   "body": {
+    "fr": "- *大概* (dàgài) : « probablement, environ ». Neutre, pour une estimation (heure, prix).\n- *恐怕* (kǒngpà) : « je crains que… ». Suppose souvent une issue fâcheuse ou un refus poli.\n- *莫非* (mòfēi) : « serait-ce que… ? ». Soupçon devant un indice, plutôt en question.\n- *难道* (nándào) : « se pourrait-il que… ? ». Question rhétorique, souvent avec *吗* en fin de phrase, qui marque la surprise ou le reproche.\n\n| Mot | Nuance |\n|---|---|\n| *大概* | estimation neutre |\n| *恐怕* | crainte, mauvaise nouvelle |\n| *莫非* | soupçon |\n| *难道…吗* | surprise, reproche |"
+   },
+   "idea": {
+    "fr": "Le français répartit ces nuances avec « peut-être », « j'ai bien peur que », « se pourrait-il que ». Le chinois a un adverbe par nuance, placé avant le verbe ou en début de phrase."
+   },
+   "pitfall": {
+    "fr": "Ne dites pas *恐怕* (kǒngpà) pour une simple probabilité heureuse : « Il viendra probablement » se dit *大概* (dàgài), pas *恐怕*, qui annonce plutôt une mauvaise nouvelle."
+   },
+   "examples": [
+    {
+     "text": "难道 你 不 知道 今天 放假 吗？",
+     "fr": "Tu ne sais vraiment pas qu'aujourd'hui est férié ?"
+    },
+    {
+     "text": "灯 还 亮 着， 莫非 他 还 没 睡？",
+     "fr": "La lumière est encore allumée, serait-ce qu'il ne dort pas encore ?"
+    },
+    {
+     "text": "天 这么 黑， 恐怕 要 下雨 了。",
+     "fr": "Le ciel est si sombre, j'ai bien peur qu'il pleuve."
+    },
+    {
+     "text": "他 大概 八 点 到。",
+     "fr": "Il arrivera vers huit heures, probablement."
+    }
+   ],
+   "exercises": [
+    "ex.zh.tuiduan-01",
+    "ex.zh.tuiduan-02",
+    "ex.zh.tuiduan-03",
+    "ex.zh.tuiduan-04",
+    "ex.zh.tuiduan-05",
+    "ex.zh.tuiduan-06",
+    "ex.zh.tuiduan-07",
+    "ex.zh.tuiduan-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-01",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "cloze",
+   "prompt": "{{难道}} 你 忘 了 今天 是 她 的 生日 吗？ (se pourrait-il)",
+   "fr": "Aurais-tu vraiment oublié que c'est son anniversaire ?",
+   "accept": {
+    "1": [
+     "难道"
+    ]
+   },
+   "explain": {
+    "fr": "*难道…吗* exprime la surprise ou le reproche sous forme de question."
+   },
+   "options": [
+    "难道",
+    "大概",
+    "恐怕",
+    "已经"
+   ],
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-02",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "cloze",
+   "prompt": "天 这么 阴， {{恐怕}} 要 下雨 了。 (j'ai bien peur)",
+   "fr": "Le ciel est si couvert que j'ai bien peur qu'il pleuve.",
+   "accept": {
+    "1": [
+     "恐怕"
+    ]
+   },
+   "explain": {
+    "fr": "*恐怕* annonce une prévision plutôt fâcheuse."
+   },
+   "options": [
+    "恐怕",
+    "难道",
+    "一直",
+    "已经"
+   ],
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-03",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "cloze",
+   "prompt": "他 今天 没 来， {{莫非}} 他 病 了？ (serait-ce que)",
+   "fr": "Il n'est pas venu aujourd'hui, serait-ce qu'il est malade ?",
+   "accept": {
+    "1": [
+     "莫非"
+    ]
+   },
+   "explain": {
+    "fr": "*莫非* exprime un soupçon devant un indice."
+   },
+   "options": [
+    "莫非",
+    "已经",
+    "刚才",
+    "一共"
+   ],
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-04",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "cloze",
+   "prompt": "这 本 书 {{大概}} 三十 块。 (environ)",
+   "fr": "Ce livre coûte environ trente yuans.",
+   "accept": {
+    "1": [
+     "大概"
+    ]
+   },
+   "explain": {
+    "fr": "*大概* donne une estimation approximative."
+   },
+   "options": [
+    "大概",
+    "难道",
+    "莫非",
+    "非常"
+   ],
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-05",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "cloze",
+   "prompt": "这么 晚 了， 他 {{恐怕}} 不 会 来 了。 (je crains que)",
+   "fr": "Il est si tard que j'ai bien peur qu'il ne vienne plus.",
+   "accept": {
+    "1": [
+     "恐怕"
+    ]
+   },
+   "explain": {
+    "fr": "*恐怕* introduit une crainte, ici que la personne ne vienne pas."
+   },
+   "options": [
+    "恐怕",
+    "难道",
+    "莫非",
+    "一共"
+   ],
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-06",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Aurait-il oublié ? » (soupçon) ?",
+   "fr": "Serait-ce qu'il a oublié ?",
+   "accept": {
+    "1": [
+     "莫非 他 忘 了？"
+    ]
+   },
+   "explain": {
+    "fr": "*莫非* ouvre la phrase et pose une question de soupçon."
+   },
+   "options": [
+    "莫非 他 忘 了？",
+    "恐怕 他 忘 了 吗？",
+    "大概 他 忘 了 吗？",
+    "他 莫非 忘 了 吗 不？"
+   ],
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-07",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase est une question de reproche : « Tu ne sais vraiment pas ? »",
+   "fr": "Tu ne sais vraiment pas ?",
+   "accept": {
+    "1": [
+     "难道 你 不 知道 吗？"
+    ]
+   },
+   "explain": {
+    "fr": "*难道 … 吗* est la forme type de la question de surprise."
+   },
+   "options": [
+    "难道 你 不 知道 吗？",
+    "大概 你 不 知道 吗？",
+    "恐怕 你 不 知道 吗？",
+    "你 不 知道 莫非 吗？"
+   ],
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.tuiduan-08",
+   "level": "B2",
+   "tags": [
+    "gram:tuiduan"
+   ],
+   "kind": "order",
+   "prompt": "难道 你 真的 不 知道 吗？",
+   "fr": "Tu ne le sais vraiment pas ?",
+   "accept": {
+    "1": [
+     "难道 你 真的 不 知道 吗？"
+    ]
+   },
+   "explain": {
+    "fr": "*难道* est en tête, *吗* à la fin."
+   },
+   "see": [
+    "gram.zh.tuiduan"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.fanwen",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "fr": "Questions rhétoriques : 不是…吗, 哪儿…, 怎么…",
+   "title": {
+    "fr": "Questions rhétoriques : 不是…吗, 哪儿…, 怎么…"
+   },
+   "teaser": "我 哪儿 有 时间 啊？",
+   "body": {
+    "fr": "- *不是 … 吗？* (búshì… ma ?) : « ne … pas … ? », rappelle une évidence. *你 不是 说 过 吗？* : « Tu l'avais pourtant dit, non ? »\n- *哪儿 / 哪里 + verbe* (nǎr / nǎli) : « où ça ? » = « pas du tout ». *我 哪儿 有 钱？* : « Où aurais-je de l'argent ? » (je n'en ai pas).\n- *怎么 + 会 / 能 … ？* (zěnme huì / néng) : « comment pourrait-on… ? ». *我 怎么 会 不 知道？* : « Comment ne le saurais-je pas ? »\n- *谁 不 …？* (shéi bù…) : « qui ne… pas ? » = tout le monde.\n\nLa phrase est affirmative pour le sens, négative en forme, ou l'inverse : la question n'attend pas de réponse."
+   },
+   "idea": {
+    "fr": "Le français a aussi des questions rhétoriques (« Comment veux-tu que je le sache ? »). En chinois, la négation est souvent placée dans la question : une forme négative donne un sens positif, et l'inverse."
+   },
+   "pitfall": {
+    "fr": "Ne traduisez pas *哪儿* (nǎr) par « où » quand il n'y a pas de lieu : *他 哪儿 会 做 饭？* ne demande pas un endroit, cela veut dire « Il ne sait pas cuisiner ! »."
+   },
+   "examples": [
+    {
+     "text": "你 不是 说 今天 来 吗？",
+     "fr": "Tu n'avais pas dit que tu viendrais aujourd'hui ?"
+    },
+    {
+     "text": "我 哪儿 有 时间 去 旅游 啊？",
+     "fr": "Où aurais-je le temps de partir en voyage ?"
+    },
+    {
+     "text": "这么 简单 的 事， 我 怎么 会 不 知道？",
+     "fr": "Une chose si simple, comment ne la saurais-je pas ?"
+    },
+    {
+     "text": "谁 不 想 过 好 日子 呢？",
+     "fr": "Qui ne voudrait pas mener une belle vie ?"
+    }
+   ],
+   "exercises": [
+    "ex.zh.fanwen-01",
+    "ex.zh.fanwen-02",
+    "ex.zh.fanwen-03",
+    "ex.zh.fanwen-04",
+    "ex.zh.fanwen-05",
+    "ex.zh.fanwen-06",
+    "ex.zh.fanwen-07",
+    "ex.zh.fanwen-08",
+    "ex.zh.fanwen-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-01",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "cloze",
+   "prompt": "你 {{不是}} 说 要 请客 吗？ (n'avais-tu pas dit)",
+   "fr": "N'avais-tu pas dit que tu inviterais ?",
+   "accept": {
+    "1": [
+     "不是"
+    ]
+   },
+   "explain": {
+    "fr": "*不是 … 吗* rappelle quelque chose que l'interlocuteur a dit ou sait."
+   },
+   "options": [
+    "不是",
+    "没有",
+    "不",
+    "别"
+   ],
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-02",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{哪儿}} 会 做 饭 啊？ (lui ? pas du tout)",
+   "fr": "Lui, cuisiner ? Il n'en est pas capable !",
+   "accept": {
+    "1": [
+     "哪儿",
+     "哪里"
+    ]
+   },
+   "explain": {
+    "fr": "*哪儿 + 会* nie avec force, sans demander de lieu."
+   },
+   "options": [
+    "哪儿",
+    "哪个",
+    "怎样",
+    "什么"
+   ],
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-03",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{怎么}} 会 不 知道 呢？ (comment)",
+   "fr": "Comment ne le saurais-je pas ?",
+   "accept": {
+    "1": [
+     "怎么"
+    ]
+   },
+   "explain": {
+    "fr": "*怎么 会* marque l'incrédulité : « comment serait-ce possible ? »."
+   },
+   "options": [
+    "怎么",
+    "哪个",
+    "几",
+    "多少"
+   ],
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-04",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "cloze",
+   "prompt": "{{谁}} 不 喜欢 钱 呢？ (qui… ?)",
+   "fr": "Qui n'aime pas l'argent ?",
+   "accept": {
+    "1": [
+     "谁"
+    ]
+   },
+   "explain": {
+    "fr": "*谁 不 …* veut dire « tout le monde »."
+   },
+   "options": [
+    "谁",
+    "什么",
+    "哪",
+    "几"
+   ],
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-05",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "cloze",
+   "prompt": "他 的 话 我 {{哪里}} 敢 相信 啊？ (comment oser)",
+   "fr": "Comment oserais-je croire ce qu'il dit ?",
+   "accept": {
+    "1": [
+     "哪里",
+     "哪儿",
+     "怎么"
+    ]
+   },
+   "explain": {
+    "fr": "*哪里 / 哪儿* avant un verbe exprime un refus net."
+   },
+   "options": [
+    "哪里",
+    "哪个",
+    "哪些",
+    "几"
+   ],
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-06",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "choice",
+   "prompt": "Laquelle est une question rhétorique (tout le monde le sait) ?",
+   "fr": "Qui ne le sait pas ?",
+   "accept": {
+    "1": [
+     "谁 不 知道 呢？"
+    ]
+   },
+   "explain": {
+    "fr": "*谁 不 知道 呢* n'attend pas de réponse : tout le monde sait."
+   },
+   "options": [
+    "谁 不 知道 呢？",
+    "你 知道 吗？",
+    "他 在 哪儿？",
+    "几 点 了？"
+   ],
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-07",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Tu n'avais pas dit que tu viendrais ? » ?",
+   "fr": "Tu n'avais pas dit que tu viendrais ?",
+   "accept": {
+    "1": [
+     "你 不是 说 过 会 来 吗？"
+    ]
+   },
+   "explain": {
+    "fr": "L'ordre est *不是* avant le verbe, *吗* en fin de phrase."
+   },
+   "options": [
+    "你 不是 说 过 会 来 吗？",
+    "吗 你 不是 说 过 会 来？",
+    "你 说 不是 过 会 来 吗？",
+    "你 不是 过 说 会 来 吗？"
+   ],
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-08",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "order",
+   "prompt": "我 哪儿 有 时间 啊？",
+   "fr": "Où aurais-je le temps ?",
+   "accept": {
+    "1": [
+     "我 哪儿 有 时间 啊？"
+    ]
+   },
+   "explain": {
+    "fr": "*哪儿* précède le verbe *有* et la phrase finit sur *啊*."
+   },
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fanwen-09",
+   "level": "B2",
+   "tags": [
+    "gram:fanwen"
+   ],
+   "kind": "order",
+   "prompt": "你 不是 说 过 吗？",
+   "fr": "Tu l'avais pourtant dit, non ?",
+   "accept": {
+    "1": [
+     "你 不是 说 过 吗？"
+    ]
+   },
+   "explain": {
+    "fr": "*不是 … 吗* encadre le verbe."
+   },
+   "see": [
+    "gram.zh.fanwen"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.yiwei-yijue",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "fr": "Penser : 以为 vs 认为 vs 觉得",
+   "title": {
+    "fr": "Penser : 以为 vs 认为 vs 觉得"
+   },
+   "teaser": "我 以为 你 已经 走 了。",
+   "body": {
+    "fr": "- *以为* (yǐwéi) : « croire (à tort) ». La suite montre souvent que c'était faux : *我 以为 他 会 来，原来 没 来*.\n- *认为* (rènwéi) : « estimer, considérer que ». Jugement réfléchi, plutôt formel : *专家 认为…*.\n- *觉得* (juéde) : « avoir l'impression, trouver ». Avis personnel ou sensation, courant à l'oral : *我 觉得 有点儿 冷*.\n\n| Verbe | Sens |\n|---|---|\n| *以为* | croyance erronée |\n| *认为* | opinion argumentée |\n| *觉得* | impression, ressenti |"
+   },
+   "idea": {
+    "fr": "Le français n'a qu'un verbe, « penser », avec le contexte pour nuancer. Le chinois choisit : *以为* (yǐwéi) signale que l'on s'est trompé, *认为* (rènwéi) que l'on pèse son jugement, *觉得* (juéde) que l'on parle de ce que l'on ressent."
+   },
+   "pitfall": {
+    "fr": "Ne dites pas *我 以为 你 是 对 的* pour « je pense que tu as raison » : cela signifierait « je croyais que tu avais raison (mais non) ». Utilisez *我 认为* (rènwéi) ou *我 觉得* (juéde)."
+   },
+   "examples": [
+    {
+     "text": "我 以为 你 已经 走 了。",
+     "fr": "Je croyais que tu étais déjà parti."
+    },
+    {
+     "text": "我 认为 这个 计划 可行。",
+     "fr": "J'estime que ce plan est réalisable."
+    },
+    {
+     "text": "我 觉得 今天 有点儿 冷。",
+     "fr": "Je trouve qu'il fait un peu froid aujourd'hui."
+    },
+    {
+     "text": "大家 都 以为 他 不 会 来， 可是 他 来 了。",
+     "fr": "Tout le monde croyait qu'il ne viendrait pas, mais il est venu."
+    }
+   ],
+   "exercises": [
+    "ex.zh.yiwei-yijue-01",
+    "ex.zh.yiwei-yijue-02",
+    "ex.zh.yiwei-yijue-03",
+    "ex.zh.yiwei-yijue-04",
+    "ex.zh.yiwei-yijue-05",
+    "ex.zh.yiwei-yijue-06",
+    "ex.zh.yiwei-yijue-07",
+    "ex.zh.yiwei-yijue-08",
+    "ex.zh.yiwei-yijue-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-01",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{以为}} 今天 是 星期六， 原来 是 星期五。 (je croyais à tort)",
+   "fr": "Je croyais qu'on était samedi, mais on est vendredi.",
+   "accept": {
+    "1": [
+     "以为"
+    ]
+   },
+   "explain": {
+    "fr": "*原来* révèle l'erreur : on emploie *以为*."
+   },
+   "options": [
+    "以为",
+    "认为",
+    "觉得",
+    "希望"
+   ],
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-02",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "cloze",
+   "prompt": "专家 {{认为}} 这 个 方法 不 太 合适。 (estiment)",
+   "fr": "Les experts estiment que cette méthode n'est pas très appropriée.",
+   "accept": {
+    "1": [
+     "认为"
+    ]
+   },
+   "explain": {
+    "fr": "*认为* introduit un jugement de spécialiste."
+   },
+   "options": [
+    "认为",
+    "以为",
+    "喜欢",
+    "希望"
+   ],
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-03",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{觉得}} 有点儿 累， 想 休息 一下。 (je me sens)",
+   "fr": "Je me sens un peu fatigué, je veux me reposer.",
+   "accept": {
+    "1": [
+     "觉得"
+    ]
+   },
+   "explain": {
+    "fr": "*觉得* exprime une sensation personnelle."
+   },
+   "options": [
+    "觉得",
+    "以为",
+    "认为",
+    "希望"
+   ],
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-04",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{以为}} 我 是 老师， 其实 我 是 学生。 (croyait à tort)",
+   "fr": "Il pensait que j'étais professeur, alors que je suis étudiant.",
+   "accept": {
+    "1": [
+     "以为"
+    ]
+   },
+   "explain": {
+    "fr": "*其实* oppose la réalité à la croyance erronée."
+   },
+   "options": [
+    "以为",
+    "知道",
+    "希望",
+    "看见"
+   ],
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-05",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "cloze",
+   "prompt": "别 {{以为}} 我 不 知道！ (ne crois pas que)",
+   "fr": "Ne crois pas que je ne sache pas !",
+   "accept": {
+    "1": [
+     "以为"
+    ]
+   },
+   "explain": {
+    "fr": "*别 以为* se dit pour contredire une idée fausse de l'autre."
+   },
+   "options": [
+    "以为",
+    "知道",
+    "喜欢",
+    "希望"
+   ],
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-06",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Je croyais qu'il était malade, mais non. » ?",
+   "fr": "Je croyais qu'il était malade, mais non.",
+   "accept": {
+    "1": [
+     "我 以为 他 病 了， 原来 没 有。"
+    ]
+   },
+   "explain": {
+    "fr": "*以为 … 原来* va avec une erreur découverte ensuite."
+   },
+   "options": [
+    "我 以为 他 病 了， 原来 没 有。",
+    "我 认为 他 病 了， 原来 没 有。",
+    "我 知道 他 病 了， 原来 没 有。",
+    "我 看见 他 病 了， 原来 没 有。"
+   ],
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-07",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "choice",
+   "prompt": "Que veut dire *我 以为 他 会 来* ?",
+   "fr": "Que veut dire cette phrase ?",
+   "accept": {
+    "1": [
+     "Je croyais qu'il viendrait (et il n'est pas venu)."
+    ]
+   },
+   "explain": {
+    "fr": "*以为* sous-entend que la croyance s'est révélée fausse."
+   },
+   "options": [
+    "Je croyais qu'il viendrait (et il n'est pas venu).",
+    "Je pense qu'il viendra, d'après mon analyse.",
+    "Je suis sûr qu'il viendra.",
+    "Je veux qu'il vienne."
+   ],
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-08",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "order",
+   "prompt": "我 以为 你 已经 走 了。",
+   "fr": "Je croyais que tu étais déjà parti.",
+   "accept": {
+    "1": [
+     "我 以为 你 已经 走 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*以为* introduit la croyance, suivie de la proposition."
+   },
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yiwei-yijue-09",
+   "level": "B2",
+   "tags": [
+    "gram:yiwei-yijue"
+   ],
+   "kind": "order",
+   "prompt": "我 觉得 这 部 电影 很 好看。",
+   "fr": "Je trouve ce film très bien.",
+   "accept": {
+    "1": [
+     "我 觉得 这 部 电影 很 好看。"
+    ]
+   },
+   "explain": {
+    "fr": "*觉得* exprime un avis personnel."
+   },
+   "see": [
+    "gram.zh.yiwei-yijue"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.jixiang",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "fr": "Concession et indifférence : 即使/哪怕…也…, 无论…都…",
+   "title": {
+    "fr": "Concession et indifférence : 即使/哪怕…也…, 无论…都…"
+   },
+   "teaser": "无论 谁 来， 我 都 不 怕。",
+   "body": {
+    "fr": "- *即使 / 哪怕 … 也 …* (jíshǐ / nǎpà… yě…) : « même si… ». Le fait est hypothétique ; *哪怕* est plus familier et plus fort.\n- *无论 … 都 …* (wúlùn… dōu…) : « quel que soit… ». Il faut un mot interrogatif (*谁*, *什么*, *怎么*) ou une alternative (*A 还是 B*, *去 不 去*).\n\n| Structure | Sens |\n|---|---|\n| *即使 A，也 B* | même si A, B quand même |\n| *无论 A，都 B* | quel que soit A, B toujours |\n\nDans la seconde partie, *也* ou *都* est obligatoire devant le verbe."
+   },
+   "idea": {
+    "fr": "« Même si » et « quel que soit » se traduisent en français par deux expressions différentes, ce qui aide : *即使* (jíshǐ) = « même si », *无论* (wúlùn) = « quoi que, quel que soit »."
+   },
+   "pitfall": {
+    "fr": "N'oubliez pas *也* (yě) ou *都* (dōu) dans la seconde partie : *即使 下雨，我们 去* est incomplet. Et ne mettez pas *即使* après un mot interrogatif : avec « qui / quoi », on dit *无论*."
+   },
+   "examples": [
+    {
+     "text": "即使 下雨， 我们 也 要 去。",
+     "fr": "Même s'il pleut, nous irons."
+    },
+    {
+     "text": "哪怕 只 有 一 个 人， 他 也 会 演 下去。",
+     "fr": "Même s'il n'y a qu'une personne, il continuera à jouer."
+    },
+    {
+     "text": "无论 多么 忙， 他 都 会 打 电话。",
+     "fr": "Quelle que soit sa charge de travail, il téléphone."
+    },
+    {
+     "text": "无论 谁 来， 我 都 不 开门。",
+     "fr": "Quel que soit le visiteur, je n'ouvrirai pas."
+    }
+   ],
+   "exercises": [
+    "ex.zh.jixiang-01",
+    "ex.zh.jixiang-02",
+    "ex.zh.jixiang-03",
+    "ex.zh.jixiang-04",
+    "ex.zh.jixiang-05",
+    "ex.zh.jixiang-06",
+    "ex.zh.jixiang-07",
+    "ex.zh.jixiang-08",
+    "ex.zh.jixiang-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-01",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "cloze",
+   "prompt": "{{即使}} 很 累， 他 也 要 坚持 到 最后。 (même si)",
+   "fr": "Même très fatigué, il tiendra jusqu'au bout.",
+   "accept": {
+    "1": [
+     "即使",
+     "哪怕"
+    ]
+   },
+   "explain": {
+    "fr": "*即使 A，也 B* : concession avec *也* dans la seconde partie."
+   },
+   "options": [
+    "即使",
+    "因为",
+    "所以",
+    "不但"
+   ],
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-02",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "cloze",
+   "prompt": "无论 天气 怎么样， 我们 {{都}} 去 爬山。 (dans tous les cas)",
+   "fr": "Quel que soit le temps, nous allons faire de la randonnée.",
+   "accept": {
+    "1": [
+     "都"
+    ]
+   },
+   "explain": {
+    "fr": "*无论* est repris par *都* devant le verbe."
+   },
+   "options": [
+    "都",
+    "才",
+    "却",
+    "又"
+   ],
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-03",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "cloze",
+   "prompt": "{{无论}} 你 去 哪儿， 我 都 跟 着 你。 (quel que soit)",
+   "fr": "Où que tu ailles, je te suivrai.",
+   "accept": {
+    "1": [
+     "无论"
+    ]
+   },
+   "explain": {
+    "fr": "*哪儿* est un mot interrogatif : *无论* convient."
+   },
+   "options": [
+    "无论",
+    "即使",
+    "因为",
+    "虽然"
+   ],
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-04",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "cloze",
+   "prompt": "哪怕 只 有 一 分钟， 我 {{也}} 想 见 他 一 面。 (même)",
+   "fr": "Même s'il n'y a qu'une minute, je veux le voir.",
+   "accept": {
+    "1": [
+     "也"
+    ]
+   },
+   "explain": {
+    "fr": "*哪怕 A，也 B* : la seconde partie commence par *也*."
+   },
+   "options": [
+    "也",
+    "才",
+    "却",
+    "又"
+   ],
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-05",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "cloze",
+   "prompt": "{{哪怕}} 只 有 一 次 机会， 我 也 要 试试。 (même si)",
+   "fr": "Même s'il n'y a qu'une seule chance, je veux essayer.",
+   "accept": {
+    "1": [
+     "哪怕",
+     "即使"
+    ]
+   },
+   "explain": {
+    "fr": "*哪怕* introduit une concession hypothétique, sans mot interrogatif."
+   },
+   "options": [
+    "哪怕",
+    "无论",
+    "因为",
+    "除非"
+   ],
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-06",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Quoi qu'il dise, je n'y crois pas. » ?",
+   "fr": "Quoi qu'il dise, je n'y crois pas.",
+   "accept": {
+    "1": [
+     "无论 他 说 什么， 我 都 不 信。"
+    ]
+   },
+   "explain": {
+    "fr": "*什么* est un mot interrogatif : on utilise *无论…都*."
+   },
+   "options": [
+    "无论 他 说 什么， 我 都 不 信。",
+    "即使 他 说 什么， 我 都 不 信。",
+    "无论 他 说 什么， 我 才 不 信。",
+    "因为 他 说 什么， 我 都 不 信。"
+   ],
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-07",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "choice",
+   "prompt": "Laquelle contient *无论* (quel que soit) ?",
+   "fr": "Quelle phrase dit « Qui que ce soit, nous l'accueillons » ?",
+   "accept": {
+    "1": [
+     "无论 谁 来， 我们 都 欢迎。"
+    ]
+   },
+   "explain": {
+    "fr": "*无论 + 谁 … 都* couvre tous les cas possibles."
+   },
+   "options": [
+    "无论 谁 来， 我们 都 欢迎。",
+    "即使 他 来， 我们 也 欢迎。",
+    "如果 他 来， 我们 就 欢迎。",
+    "虽然 他 来， 我们 不 欢迎。"
+   ],
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-08",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "order",
+   "prompt": "即使 下雨， 我们 也 去。",
+   "fr": "Même s'il pleut, nous y allons.",
+   "accept": {
+    "1": [
+     "即使 下雨， 我们 也 去。"
+    ]
+   },
+   "explain": {
+    "fr": "*即使* ouvre, *也* précède le verbe principal."
+   },
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jixiang-09",
+   "level": "B2",
+   "tags": [
+    "gram:jixiang"
+   ],
+   "kind": "order",
+   "prompt": "无论 谁 来， 我 都 不 怕。",
+   "fr": "Qui que ce soit, je n'ai pas peur.",
+   "accept": {
+    "1": [
+     "无论 谁 来， 我 都 不 怕。"
+    ]
+   },
+   "explain": {
+    "fr": "*无论* est en tête, *都* avant le verbe."
+   },
+   "see": [
+    "gram.zh.jixiang"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.xiang-zhi-yu",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "fr": "But et évitement : 以便, 以免, 免得, 省得",
+   "title": {
+    "fr": "But et évitement : 以便, 以免, 免得, 省得"
+   },
+   "teaser": "早点儿 走， 免得 迟到。",
+   "body": {
+    "fr": "- *以便* (yǐbiàn) : « afin de, pour que ». But positif, registre écrit.\n- *以免* (yǐmiǎn) : « afin d'éviter que ». Écrit, plutôt soigné.\n- *免得* (miǎnde) : « pour ne pas, de peur que ». Plus courant à l'oral.\n- *省得* (shěngde) : « pour s'épargner… ». Familier, souvent avec une idée de peine ou de tracas évités.\n\nCes mots se placent dans la **deuxième** proposition : d'abord l'action faite, ensuite le but ou ce qu'on veut éviter. *多 穿 点儿，以免 感冒。* : « Mets-en plus, pour ne pas t'enrhumer. »"
+   },
+   "idea": {
+    "fr": "Le français dit « pour que » ou « afin de » pour le but, « de peur que » ou « pour éviter que » pour l'évitement. Le chinois fait de même, mais avec une place fixe en début de la seconde partie."
+   },
+   "pitfall": {
+    "fr": "Ne confondez pas *以便* (yǐbiàn, but souhaité) et *以免* (yǐmiǎn, but évité) : *带 伞 以便 淋 湿* serait absurde. Le verbe qui suit *以免* est ce qu'on ne veut pas voir arriver."
+   },
+   "examples": [
+    {
+     "text": "请 提前 告诉 我， 以便 我 安排 时间。",
+     "fr": "Prévenez-moi à l'avance, afin que je puisse organiser mon temps."
+    },
+    {
+     "text": "出门 带 把 伞， 以免 被 雨 淋 湿。",
+     "fr": "Prends un parapluie en sortant, pour ne pas être mouillé par la pluie."
+    },
+    {
+     "text": "你 早点儿 走， 免得 路上 堵车。",
+     "fr": "Pars un peu plus tôt, pour ne pas rester coincé dans les embouteillages."
+    },
+    {
+     "text": "我 自己 去 就 行， 省得 麻烦 你。",
+     "fr": "J'irai moi-même, pour ne pas te déranger."
+    }
+   ],
+   "exercises": [
+    "ex.zh.xiang-zhi-yu-01",
+    "ex.zh.xiang-zhi-yu-02",
+    "ex.zh.xiang-zhi-yu-03",
+    "ex.zh.xiang-zhi-yu-04",
+    "ex.zh.xiang-zhi-yu-05",
+    "ex.zh.xiang-zhi-yu-06",
+    "ex.zh.xiang-zhi-yu-07",
+    "ex.zh.xiang-zhi-yu-08",
+    "ex.zh.xiang-zhi-yu-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-01",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "cloze",
+   "prompt": "请 留下 电话 号码， {{以便}} 我们 联系 您。 (afin de)",
+   "fr": "Laissez votre numéro de téléphone afin que nous puissions vous contacter.",
+   "accept": {
+    "1": [
+     "以便"
+    ]
+   },
+   "explain": {
+    "fr": "*以便* introduit un but que l'on souhaite atteindre."
+   },
+   "options": [
+    "以便",
+    "以免",
+    "免得",
+    "省得"
+   ],
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-02",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "cloze",
+   "prompt": "多 穿 点儿， {{以免}} 感冒。 (pour éviter)",
+   "fr": "Mets un vêtement de plus pour ne pas t'enrhumer.",
+   "accept": {
+    "1": [
+     "以免",
+     "免得"
+    ]
+   },
+   "explain": {
+    "fr": "*以免* introduit ce que l'on veut éviter."
+   },
+   "options": [
+    "以免",
+    "以便",
+    "虽然",
+    "除非"
+   ],
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-03",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "cloze",
+   "prompt": "快 点儿 走， {{免得}} 迟到。 (de peur de)",
+   "fr": "Dépêche-toi, pour ne pas être en retard.",
+   "accept": {
+    "1": [
+     "免得",
+     "以免"
+    ]
+   },
+   "explain": {
+    "fr": "*免得* s'emploie beaucoup à l'oral pour éviter une conséquence."
+   },
+   "options": [
+    "免得",
+    "以便",
+    "即使",
+    "无论"
+   ],
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-04",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 自己 做 吧， {{省得}} 麻烦 别人。 (pour s'épargner)",
+   "fr": "Je le ferai moi-même, pour ne pas déranger les autres.",
+   "accept": {
+    "1": [
+     "省得",
+     "免得"
+    ]
+   },
+   "explain": {
+    "fr": "*省得* exprime qu'on s'évite ou qu'on évite un tracas."
+   },
+   "options": [
+    "省得",
+    "以便",
+    "即使",
+    "只要"
+   ],
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-05",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "cloze",
+   "prompt": "他 把 地址 写下来 了， {{以便}} 以后 查看。 (afin de)",
+   "fr": "Il a noté l'adresse pour pouvoir la consulter plus tard.",
+   "accept": {
+    "1": [
+     "以便"
+    ]
+   },
+   "explain": {
+    "fr": "Consulter plus tard est un but souhaité : *以便*."
+   },
+   "options": [
+    "以便",
+    "以免",
+    "虽然",
+    "除非"
+   ],
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-06",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Prends un parapluie pour ne pas être mouillé. » ?",
+   "fr": "Prends un parapluie pour ne pas être mouillé.",
+   "accept": {
+    "1": [
+     "带 把 伞， 以免 被 淋 湿。"
+    ]
+   },
+   "explain": {
+    "fr": "*以免* précède ce qu'on cherche à éviter."
+   },
+   "options": [
+    "带 把 伞， 以免 被 淋 湿。",
+    "带 把 伞， 以便 被 淋 湿。",
+    "带 把 伞， 即使 被 淋 湿。",
+    "带 把 伞， 除非 被 淋 湿。"
+   ],
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-07",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "choice",
+   "prompt": "Quel mot introduit un but positif (« afin de ») ?",
+   "fr": "Lequel exprime un but positif ?",
+   "accept": {
+    "1": [
+     "以便"
+    ]
+   },
+   "explain": {
+    "fr": "Les trois autres servent à éviter quelque chose."
+   },
+   "options": [
+    "以便",
+    "以免",
+    "免得",
+    "省得"
+   ],
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-08",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "order",
+   "prompt": "早点儿 走， 免得 迟到。",
+   "fr": "Pars tôt, pour ne pas être en retard.",
+   "accept": {
+    "1": [
+     "早点儿 走， 免得 迟到。"
+    ]
+   },
+   "explain": {
+    "fr": "*免得* introduit ce qu'on évite, dans la seconde partie."
+   },
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.xiang-zhi-yu-09",
+   "level": "B2",
+   "tags": [
+    "gram:xiang-zhi-yu"
+   ],
+   "kind": "order",
+   "prompt": "请 告诉 我， 以便 我 准备。",
+   "fr": "Dites-le-moi, afin que je me prépare.",
+   "accept": {
+    "1": [
+     "请 告诉 我， 以便 我 准备。"
+    ]
+   },
+   "explain": {
+    "fr": "*以便* introduit le but, après l'action."
+   },
+   "see": [
+    "gram.zh.xiang-zhi-yu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.jiegou-shumian",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "fr": "Langue écrite : 之, 其, 于, 而, 将",
+   "title": {
+    "fr": "Langue écrite : 之, 其, 于, 而, 将"
+   },
+   "teaser": "会议 将 于 明天 举行。",
+   "body": {
+    "fr": "- *之* (zhī) : équivalent écrit de *的* (de). *生命 之 源* : « la source de la vie ».\n- *其* (qí) : « son, sa, leur » ; *其中* (qízhōng) : « parmi eux, dont ».\n- *于* (yú) : « à, en, dans, de » (lieu, date, origine). *成立 于 二〇〇〇 年* : « fondé en 2000 ».\n- *而* (ér) : « et, mais » entre deux adjectifs ou deux actions : *年轻 而 有 经验*.\n- *将* (jiāng) : futur soutenu, « va, sera ». *将 于 明天 举行* : « aura lieu demain ».\n\nOn les trouve dans les annonces, articles, formulaires : à l'oral on dirait plutôt *的*, *他的*, *在*, *又*, *会*."
+   },
+   "idea": {
+    "fr": "Le français a aussi un registre soutenu (« ledit », « en l'espèce »). Ces caractères isolés sont l'équivalent chinois : brefs, venus de la langue classique, ils condensent ce que l'oral dit avec des mots plus longs."
+   },
+   "pitfall": {
+    "fr": "N'employez pas *之*, *其* ou *于* à l'oral : *我 之 书* ou *我 于 家* sonneraient faux. Gardez-les pour des tournures fixes vues en lecture (annonce, titre, article)."
+   },
+   "examples": [
+    {
+     "text": "这 是 通往 成功 之 路。",
+     "fr": "C'est le chemin qui mène au succès."
+    },
+    {
+     "text": "这 家 公司 成立 于 二〇〇〇 年。",
+     "fr": "Cette entreprise a été fondée en 2000."
+    },
+    {
+     "text": "他 年轻 而 有 经验。",
+     "fr": "Il est jeune et expérimenté."
+    },
+    {
+     "text": "会议 将 于 明天 举行。",
+     "fr": "La réunion se tiendra demain."
+    }
+   ],
+   "exercises": [
+    "ex.zh.jiegou-shumian-01",
+    "ex.zh.jiegou-shumian-02",
+    "ex.zh.jiegou-shumian-03",
+    "ex.zh.jiegou-shumian-04",
+    "ex.zh.jiegou-shumian-05",
+    "ex.zh.jiegou-shumian-06",
+    "ex.zh.jiegou-shumian-07",
+    "ex.zh.jiegou-shumian-08",
+    "ex.zh.jiegou-shumian-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-01",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "cloze",
+   "prompt": "这 家 店 成立 {{于}} 一九九八 年。 (en)",
+   "fr": "Ce magasin a été fondé en 1998.",
+   "accept": {
+    "1": [
+     "于"
+    ]
+   },
+   "explain": {
+    "fr": "*成立 于 + date* : « fondé en »."
+   },
+   "options": [
+    "于",
+    "之",
+    "而",
+    "其"
+   ],
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-02",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "cloze",
+   "prompt": "水 是 生命 {{之}} 源。 (de)",
+   "fr": "L'eau est la source de la vie.",
+   "accept": {
+    "1": [
+     "之"
+    ]
+   },
+   "explain": {
+    "fr": "*A 之 B* équivaut à *A 的 B* en langue écrite."
+   },
+   "options": [
+    "之",
+    "于",
+    "而",
+    "将"
+   ],
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-03",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "cloze",
+   "prompt": "会议 {{将}} 于 下周 举行。 (aura lieu)",
+   "fr": "La réunion aura lieu la semaine prochaine.",
+   "accept": {
+    "1": [
+     "将"
+    ]
+   },
+   "explain": {
+    "fr": "*将* marque le futur dans une annonce."
+   },
+   "options": [
+    "将",
+    "其",
+    "之",
+    "而"
+   ],
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-04",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "cloze",
+   "prompt": "他 聪明 {{而}} 勤奋， 老师 都 很 喜欢 他。 (et)",
+   "fr": "Il est intelligent et travailleur, tous les professeurs l'apprécient.",
+   "accept": {
+    "1": [
+     "而"
+    ]
+   },
+   "explain": {
+    "fr": "*而* relie deux adjectifs de même poids."
+   },
+   "options": [
+    "而",
+    "之",
+    "于",
+    "其"
+   ],
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-05",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "cloze",
+   "prompt": "这里 有 十 个 学生， {{其中}} 六 个 是 女生。 (dont)",
+   "fr": "Il y a dix élèves ici, dont six sont des filles.",
+   "accept": {
+    "1": [
+     "其中"
+    ]
+   },
+   "explain": {
+    "fr": "*其中* renvoie au groupe qui vient d'être cité."
+   },
+   "options": [
+    "其中",
+    "其他",
+    "之后",
+    "以外"
+   ],
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-06",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « La réunion aura lieu demain » à l'écrit ?",
+   "fr": "La réunion aura lieu demain.",
+   "accept": {
+    "1": [
+     "会议 将 于 明天 举行。"
+    ]
+   },
+   "explain": {
+    "fr": "L'ordre soutenu est *将 于 + date + verbe*."
+   },
+   "options": [
+    "会议 将 于 明天 举行。",
+    "会议 于 将 明天 举行。",
+    "会议 将 之 明天 举行。",
+    "会议 将 而 明天 举行。"
+   ],
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-07",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "choice",
+   "prompt": "Dans *成功 之 路*, *之* joue le rôle de quel mot courant ?",
+   "fr": "Dans « 成功 之 路 », *之* équivaut à quel mot de l'oral ?",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "*之* remplace *的* à l'écrit : *成功 的 路*."
+   },
+   "options": [
+    "的",
+    "了",
+    "吗",
+    "吧"
+   ],
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-08",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "order",
+   "prompt": "会议 将 于 明天 举行。",
+   "fr": "La réunion aura lieu demain.",
+   "accept": {
+    "1": [
+     "会议 将 于 明天 举行。"
+    ]
+   },
+   "explain": {
+    "fr": "*将 于* précède la date, puis vient le verbe."
+   },
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.jiegou-shumian-09",
+   "level": "B2",
+   "tags": [
+    "gram:jiegou-shumian"
+   ],
+   "kind": "order",
+   "prompt": "他 年轻 而 有 经验。",
+   "fr": "Il est jeune et expérimenté.",
+   "accept": {
+    "1": [
+     "他 年轻 而 有 经验。"
+    ]
+   },
+   "explain": {
+    "fr": "*而* relie *年轻* et *有 经验*."
+   },
+   "see": [
+    "gram.zh.jiegou-shumian"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.fuju-dingyu",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "fr": "Long déterminant et 的 : la relative chinoise",
+   "title": {
+    "fr": "Long déterminant et 的 : la relative chinoise"
+   },
+   "teaser": "我 昨天 买 的 书 很 贵。",
+   "body": {
+    "fr": "- En chinois, la relative se place **avant** le nom et se termine par *的* (de) : *我 昨天 买 的 书* (wǒ zuótiān mǎi de shū) = « le livre que j'ai acheté hier ».\n- Il n'y a pas de pronom relatif (« que », « qui », « dont ») : le verbe et ses compléments forment un bloc, puis *的*, puis le nom.\n- Le déterminant peut être long : lieu, temps, verbe, complément, tout s'empile avant *的* : *站 在 门口 的 那 个 人*.\n- On peut placer un démonstratif et un classificateur après *的* : *我 买 的 那 本 书*.\n\n| Français | Chinois |\n|---|---|\n| le livre que j'ai acheté | *我 买 的 书* |\n| l'homme qui est à la porte | *在 门口 的 人* |"
+   },
+   "idea": {
+    "fr": "Le français dit d'abord le nom, puis la relative : « l'homme qui… ». Le chinois renverse : on décrit d'abord, on nomme à la fin, et *的* (de) joue le rôle de « qui, que, dont »."
+   },
+   "pitfall": {
+    "fr": "Ne mettez pas la relative après le nom : *书 我 买 的* (shū wǒ mǎi de) est faux pour « le livre que j'ai acheté ». Dites aussi *的* (de) même quand la phrase est longue : pas de pronom relatif, mais *的* est toujours là."
+   },
+   "examples": [
+    {
+     "text": "我 昨天 在 书店 买 的 那 本 书 很 有意思。",
+     "fr": "Le livre que j'ai acheté hier à la librairie est très intéressant."
+    },
+    {
+     "text": "站 在 门口 的 那 个 人 是 我 的 老师。",
+     "fr": "L'homme qui se tient à la porte est mon professeur."
+    },
+    {
+     "text": "他 说 的 话 让 我 很 感动。",
+     "fr": "Ce qu'il a dit m'a beaucoup touché."
+    },
+    {
+     "text": "这 是 一 家 环境 很 好， 价格 也 不 贵 的 餐厅。",
+     "fr": "C'est un restaurant dont le cadre est très agréable et dont les prix ne sont pas élevés."
+    }
+   ],
+   "exercises": [
+    "ex.zh.fuju-dingyu-01",
+    "ex.zh.fuju-dingyu-02",
+    "ex.zh.fuju-dingyu-03",
+    "ex.zh.fuju-dingyu-04",
+    "ex.zh.fuju-dingyu-05",
+    "ex.zh.fuju-dingyu-06",
+    "ex.zh.fuju-dingyu-07",
+    "ex.zh.fuju-dingyu-08",
+    "ex.zh.fuju-dingyu-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-01",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 昨天 认识 {{的}} 朋友 是 医生。 (que)",
+   "fr": "L'ami que j'ai rencontré hier est médecin.",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "*的* relie la relative au nom *朋友*."
+   },
+   "options": [
+    "的",
+    "了",
+    "地",
+    "得"
+   ],
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-02",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 想 买 的 {{是}} 那 本 词典。 (c'est)",
+   "fr": "Ce que je voudrais acheter, c'est ce dictionnaire.",
+   "accept": {
+    "1": [
+     "是"
+    ]
+   },
+   "explain": {
+    "fr": "*我 想 买 的* est le thème ; *是* introduit l'identification."
+   },
+   "options": [
+    "是",
+    "有",
+    "在",
+    "用"
+   ],
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-03",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 昨天 买 的 {{那}} 本 书 很 贵。 (ce)",
+   "fr": "Ce livre que j'ai acheté hier est cher.",
+   "accept": {
+    "1": [
+     "那",
+     "这"
+    ]
+   },
+   "explain": {
+    "fr": "Après la relative et *的*, on place *那 + classificateur + nom*."
+   },
+   "options": [
+    "那",
+    "的",
+    "了",
+    "在"
+   ],
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-04",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 认识 的 人 {{当中}}， 他 最 聪明。 (parmi)",
+   "fr": "Parmi les gens que je connais, c'est lui le plus intelligent.",
+   "accept": {
+    "1": [
+     "当中"
+    ]
+   },
+   "explain": {
+    "fr": "*当中* veut dire « parmi » après un groupe de personnes."
+   },
+   "options": [
+    "当中",
+    "以后",
+    "上面",
+    "旁边"
+   ],
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-05",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{说}} 的 话 我 完全 听 不 懂。 (dit)",
+   "fr": "Je ne comprends rien à ce qu'il dit.",
+   "accept": {
+    "1": [
+     "说"
+    ]
+   },
+   "explain": {
+    "fr": "*他 说 的 话* : verbe + *的* + nom."
+   },
+   "options": [
+    "说",
+    "是",
+    "有",
+    "在"
+   ],
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-06",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « le livre que j'ai acheté hier » ?",
+   "fr": "Le livre que j'ai acheté hier.",
+   "accept": {
+    "1": [
+     "我 昨天 买 的 书"
+    ]
+   },
+   "explain": {
+    "fr": "La relative précède toujours le nom : *relative + 的 + nom*."
+   },
+   "options": [
+    "我 昨天 买 的 书",
+    "书 我 昨天 买 的",
+    "我 买 书 昨天 的",
+    "的 我 昨天 买 书"
+   ],
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-07",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "choice",
+   "prompt": "Dans « 站 在 门口 的 那 个 人 », quel est le nom principal (celui qui est décrit) ?",
+   "fr": "Quel est le nom décrit ?",
+   "accept": {
+    "1": [
+     "人"
+    ]
+   },
+   "explain": {
+    "fr": "Le nom décrit est le dernier : *人*."
+   },
+   "options": [
+    "人",
+    "门口",
+    "站",
+    "的"
+   ],
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-08",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "order",
+   "prompt": "我 喜欢 他 做 的 菜。",
+   "fr": "J'aime les plats qu'il cuisine.",
+   "accept": {
+    "1": [
+     "我 喜欢 他 做 的 菜。"
+    ]
+   },
+   "explain": {
+    "fr": "*他 做 的* décrit *菜*."
+   },
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuju-dingyu-09",
+   "level": "B2",
+   "tags": [
+    "gram:fuju-dingyu"
+   ],
+   "kind": "order",
+   "prompt": "站 在 门口 的 人 是 谁？",
+   "fr": "Qui est la personne qui se tient à la porte ?",
+   "accept": {
+    "1": [
+     "站 在 门口 的 人 是 谁？"
+    ]
+   },
+   "explain": {
+    "fr": "Tout le bloc *站 在 门口 的* décrit *人*."
+   },
+   "see": [
+    "gram.zh.fuju-dingyu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.chengyu-yongfa",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "fr": "Les 成语 comme prédicat et modificateur",
+   "title": {
+    "fr": "Les 成语 comme prédicat et modificateur"
+   },
+   "teaser": "祝 你 一帆风顺！",
+   "body": {
+    "fr": "- Un *成语* (chéngyǔ) est une expression de quatre caractères, souvent tirée de la langue classique, employée comme un seul mot.\n- **Prédicat** : il tient lieu de verbe ou d'adjectif. *祝 你 一帆风顺* (yì fān fēng shùn) : « Que tout aille bien pour toi ».\n- **Complément de degré** : *吃 得 津津有味* (jīnjīn yǒuwèi) : « manger avec délectation ».\n- **Déterminant** : avec *的* ou *地*, il qualifie un nom ou un verbe : *半信半疑 的 表情* (bàn xìn bàn yí), *津津有味 地 吃*.\n\nPrécédez-les d'un sujet clair, et évitez d'ajouter *很* (hěn) devant : le sens d'intensité est déjà dedans."
+   },
+   "idea": {
+    "fr": "Le français a des expressions figées (« tirer son épingle du jeu »), mais moins compactes et moins fréquentes. En chinois, le *成语* (chéngyǔ) se glisse comme un mot ordinaire : il n'est pas décoratif, il fait le travail d'un adjectif ou d'un adverbe."
+   },
+   "pitfall": {
+    "fr": "Ne traduisez pas mot à mot : *一帆风顺* (yì fān fēng shùn) est une image (la voile gonflée par le vent) qui signifie « tout va bien », pas un bateau à comprendre littéralement. Et ne déformez pas un *成语* (chéngyǔ) : on ne change ni l'ordre ni un caractère."
+   },
+   "examples": [
+    {
+     "text": "他 做 事 总是 三心二意， 进步 很 慢。",
+     "fr": "Il travaille toujours sans se concentrer, il progresse lentement."
+    },
+    {
+     "text": "孩子们 津津有味 地 吃 着 蛋糕。",
+     "fr": "Les enfants mangent le gâteau avec délectation."
+    },
+    {
+     "text": "祝 你 工作 一帆风顺！",
+     "fr": "Que tout se passe bien dans ton travail !"
+    },
+    {
+     "text": "学习 不 能 半途而废。",
+     "fr": "On ne doit pas abandonner ses études en cours de route."
+    }
+   ],
+   "exercises": [
+    "ex.zh.chengyu-yongfa-01",
+    "ex.zh.chengyu-yongfa-02",
+    "ex.zh.chengyu-yongfa-03",
+    "ex.zh.chengyu-yongfa-04",
+    "ex.zh.chengyu-yongfa-05",
+    "ex.zh.chengyu-yongfa-06",
+    "ex.zh.chengyu-yongfa-07",
+    "ex.zh.chengyu-yongfa-08",
+    "ex.zh.chengyu-yongfa-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-01",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "cloze",
+   "prompt": "祝 你 旅途 {{一帆风顺}}！ (tout se passe bien)",
+   "fr": "Bon voyage, que tout se passe bien !",
+   "accept": {
+    "1": [
+     "一帆风顺"
+    ]
+   },
+   "explain": {
+    "fr": "*一帆风顺* est un souhait de réussite."
+   },
+   "options": [
+    "一帆风顺",
+    "马马虎虎",
+    "三心二意",
+    "半途而废"
+   ],
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-02",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "cloze",
+   "prompt": "他 听 得 {{津津有味}}， 一点儿 也 不 想 走。 (avec délectation)",
+   "fr": "Il écoute avec plaisir, il n'a pas envie de partir.",
+   "accept": {
+    "1": [
+     "津津有味"
+    ]
+   },
+   "explain": {
+    "fr": "Après *得*, le *成语* décrit le degré."
+   },
+   "options": [
+    "津津有味",
+    "三心二意",
+    "半途而废",
+    "马马虎虎"
+   ],
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-03",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "cloze",
+   "prompt": "你 做 事 不 能 {{三心二意}}， 要 专心。 (manquer de concentration)",
+   "fr": "Tu ne dois pas travailler sans te concentrer, sois attentif.",
+   "accept": {
+    "1": [
+     "三心二意"
+    ]
+   },
+   "explain": {
+    "fr": "*三心二意* décrit quelqu'un qui n'est pas concentré."
+   },
+   "options": [
+    "三心二意",
+    "一帆风顺",
+    "津津有味",
+    "一心一意"
+   ],
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-04",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "cloze",
+   "prompt": "做 事 要 坚持， 不 要 {{半途而废}}。 (abandonner à mi-chemin)",
+   "fr": "Il faut persévérer, ne pas abandonner à mi-chemin.",
+   "accept": {
+    "1": [
+     "半途而废"
+    ]
+   },
+   "explain": {
+    "fr": "*半途而废* fait un prédicat de sens négatif."
+   },
+   "options": [
+    "半途而废",
+    "一帆风顺",
+    "津津有味",
+    "各种各样"
+   ],
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-05",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "cloze",
+   "prompt": "你 的 汉语 怎么样？ ——{{马马虎虎}}。 (comme ci comme ça)",
+   "fr": "Comment est ton chinois ? Comme ci comme ça.",
+   "accept": {
+    "1": [
+     "马马虎虎"
+    ]
+   },
+   "explain": {
+    "fr": "*马马虎虎* répond sur un ton modeste : « passable »."
+   },
+   "options": [
+    "马马虎虎",
+    "一帆风顺",
+    "半途而废",
+    "三心二意"
+   ],
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-06",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Il mangeait avec délectation » ?",
+   "fr": "Il mangeait avec délectation.",
+   "accept": {
+    "1": [
+     "他 津津有味 地 吃 着。"
+    ]
+   },
+   "explain": {
+    "fr": "Le *成语* adverbial précède le verbe et se termine par *地*."
+   },
+   "options": [
+    "他 津津有味 地 吃 着。",
+    "他 地 津津有味 吃 着。",
+    "他 吃 津津有味 着。",
+    "他 津津有味 了 吃。"
+   ],
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-07",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "choice",
+   "prompt": "Que veut dire 三心二意 ?",
+   "fr": "Quel est le sens de 三心二意 ?",
+   "accept": {
+    "1": [
+     "Ne pas être concentré, être partagé entre plusieurs idées"
+    ]
+   },
+   "explain": {
+    "fr": "Littéralement « trois cœurs, deux idées » : on n'a pas l'esprit à une seule chose."
+   },
+   "options": [
+    "Ne pas être concentré, être partagé entre plusieurs idées",
+    "Travailler avec soin",
+    "Réussir du premier coup",
+    "Manger avec plaisir"
+   ],
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-08",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "order",
+   "prompt": "祝 你 事业 一帆风顺！",
+   "fr": "Que tout se passe bien dans ta carrière !",
+   "accept": {
+    "1": [
+     "祝 你 事业 一帆风顺！"
+    ]
+   },
+   "explain": {
+    "fr": "*一帆风顺* sert de prédicat après le sujet souhaité."
+   },
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.chengyu-yongfa-09",
+   "level": "B2",
+   "tags": [
+    "gram:chengyu-yongfa"
+   ],
+   "kind": "order",
+   "prompt": "他 吃 得 津津有味。",
+   "fr": "Il mange avec délectation.",
+   "accept": {
+    "1": [
+     "他 吃 得 津津有味。"
+    ]
+   },
+   "explain": {
+    "fr": "Le *成语* suit *得* comme complément de degré."
+   },
+   "see": [
+    "gram.zh.chengyu-yongfa"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.zhuyu-hua",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "fr": "Thème et commentaire : phrase à thème, sujet omis",
+   "title": {
+    "fr": "Thème et commentaire : phrase à thème, sujet omis"
+   },
+   "teaser": "这 本 书 我 看 过。",
+   "body": {
+    "fr": "- Le chinois pose d'abord **le thème** (ce dont on parle), puis un commentaire. *这 本 书，我 看 过* (zhè běn shū, wǒ kàn guo) : « Ce livre, je l'ai lu ».\n- Le thème peut être un complément d'objet, un lieu ou un temps mis en tête : *鱼 我 不 吃* (yú wǒ bù chī) : « Le poisson, je n'en mange pas ».\n- Le **sujet est omis** quand le contexte est clair : *去 过 北京 吗？ 去 过。* (« Es-tu déjà allé à Pékin ? J'y suis allé. »).\n- Double sujet : *他 身体 很 好* (tā shēntǐ hěn hǎo) : « Il se porte bien (lui, son corps est bon) ».\n\nLe français doit répéter le pronom sujet (« je », « il »), le chinois le laisse tomber quand tout le monde sait de qui il s'agit."
+   },
+   "idea": {
+    "fr": "En français on dit « J'ai lu ce livre », puis au besoin « Ce livre, je l'ai lu » pour insister. En chinois, cette mise en tête est ordinaire et neutre, sans effet de style."
+   },
+   "pitfall": {
+    "fr": "Ne mettez pas un pronom partout : un francophone dira *我 去 过 北京，我 觉得 很 好*, alors que le chinois préfère *去 过 北京，觉得 很 好*. Et ne déplacez pas le thème après le verbe."
+   },
+   "examples": [
+    {
+     "text": "这 本 书 我 已经 看 完 了。",
+     "fr": "Ce livre, je l'ai déjà fini."
+    },
+    {
+     "text": "他 身体 很 好， 工作 也 很 忙。",
+     "fr": "Il est en bonne santé, et il a aussi beaucoup de travail."
+    },
+    {
+     "text": "去年 夏天 去 了 上海， 玩 得 很 开心。",
+     "fr": "L'été dernier, je suis allé à Shanghai, je me suis bien amusé."
+    },
+    {
+     "text": "鱼 我 不 吃， 肉 可以。",
+     "fr": "Le poisson, je n'en mange pas ; la viande, oui."
+    }
+   ],
+   "exercises": [
+    "ex.zh.zhuyu-hua-01",
+    "ex.zh.zhuyu-hua-02",
+    "ex.zh.zhuyu-hua-03",
+    "ex.zh.zhuyu-hua-04",
+    "ex.zh.zhuyu-hua-05",
+    "ex.zh.zhuyu-hua-06",
+    "ex.zh.zhuyu-hua-07",
+    "ex.zh.zhuyu-hua-08",
+    "ex.zh.zhuyu-hua-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-01",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "cloze",
+   "prompt": "这 部 电影 我 {{看}} 过 两 次。 (vu)",
+   "fr": "Ce film, je l'ai vu deux fois.",
+   "accept": {
+    "1": [
+     "看"
+    ]
+   },
+   "explain": {
+    "fr": "Le thème *这 部 电影* est suivi du sujet *我* et du verbe."
+   },
+   "options": [
+    "看",
+    "吃",
+    "听",
+    "穿"
+   ],
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-02",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{身体}} 很 好， 很少 生病。 (santé)",
+   "fr": "Il est en bonne santé et tombe rarement malade.",
+   "accept": {
+    "1": [
+     "身体"
+    ]
+   },
+   "explain": {
+    "fr": "*他 身体 很 好* : double sujet, *身体* est le thème secondaire."
+   },
+   "options": [
+    "身体",
+    "身份",
+    "身材",
+    "身上"
+   ],
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-03",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "cloze",
+   "prompt": "这些 菜 我 {{都}} 喜欢。 (tous)",
+   "fr": "Ces plats, je les aime tous.",
+   "accept": {
+    "1": [
+     "都"
+    ]
+   },
+   "explain": {
+    "fr": "Le thème pluriel *这些 菜* est repris par *都* devant le verbe."
+   },
+   "options": [
+    "都",
+    "就",
+    "才",
+    "又"
+   ],
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-04",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "cloze",
+   "prompt": "北京 我 去 过， 上海 我 {{没}} 去 过。 (pas)",
+   "fr": "Pékin, j'y suis allé ; Shanghai, non.",
+   "accept": {
+    "1": [
+     "没"
+    ]
+   },
+   "explain": {
+    "fr": "Avec *过*, la négation est *没*."
+   },
+   "options": [
+    "没",
+    "不",
+    "别",
+    "无"
+   ],
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-05",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "cloze",
+   "prompt": "这 家 饭店 {{菜}} 很 好吃。 (les plats)",
+   "fr": "Dans ce restaurant, les plats sont très bons.",
+   "accept": {
+    "1": [
+     "菜"
+    ]
+   },
+   "explain": {
+    "fr": "*这 家 饭店 菜 很 好吃* : thème + sujet + prédicat."
+   },
+   "options": [
+    "菜",
+    "的",
+    "是",
+    "有"
+   ],
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-06",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "choice",
+   "prompt": "Laquelle de ces phrases a un thème mis en tête ?",
+   "fr": "Quelle phrase commence par le thème ?",
+   "accept": {
+    "1": [
+     "这 本 书 我 看 过。"
+    ]
+   },
+   "explain": {
+    "fr": "Dans la première, *这 本 书* est le thème, suivi de *我 看 过*."
+   },
+   "options": [
+    "这 本 书 我 看 过。",
+    "我 看 过 这 本 书。",
+    "我 昨天 看 过 书。",
+    "他 看 书。"
+   ],
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-07",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "choice",
+   "prompt": "Comment répondre à « Tu es déjà allé à Pékin ? » en omettant le sujet ?",
+   "fr": "Réponse naturelle : « Oui, j'y suis allé. »",
+   "accept": {
+    "1": [
+     "去 过。"
+    ]
+   },
+   "explain": {
+    "fr": "Le sujet *我* est clair par le contexte, on l'omet."
+   },
+   "options": [
+    "去 过。",
+    "我 去 过 它。",
+    "它 去 过。",
+    "是 去 过 我。"
+   ],
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-08",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "order",
+   "prompt": "这 本 书 我 看 过。",
+   "fr": "Ce livre, je l'ai lu.",
+   "accept": {
+    "1": [
+     "这 本 书 我 看 过。"
+    ]
+   },
+   "explain": {
+    "fr": "Thème, sujet, verbe."
+   },
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuyu-hua-09",
+   "level": "B2",
+   "tags": [
+    "gram:zhuyu-hua"
+   ],
+   "kind": "order",
+   "prompt": "他 身体 很 好。",
+   "fr": "Il est en bonne santé.",
+   "accept": {
+    "1": [
+     "他 身体 很 好。"
+    ]
+   },
+   "explain": {
+    "fr": "Double sujet : *他* puis *身体*, puis *很 好*."
+   },
+   "see": [
+    "gram.zh.zhuyu-hua"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.zhuan-zhe",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "fr": "Opposition et concession : 然而, 反而, 倒",
+   "title": {
+    "fr": "Opposition et concession : 然而, 反而, 倒"
+   },
+   "teaser": "他 的 病 反而 更 重 了。",
+   "body": {
+    "fr": "- *然而* (rán'ér) : « cependant, pourtant ». Écrit, en début de seconde proposition.\n- *反而* (fǎn'ér) : « au contraire, contre toute attente ». Le résultat va dans le sens opposé à l'attente : *吃 了 药，病 反而 重 了*.\n- *倒* (dào) : marque un contraste ou une concession. *好吃 倒 好吃，就是 贵* : « bon, certes, mais cher » ; *你 说 得 倒 轻松* : « c'est facile à dire ».\n\n| Mot | Usage |\n|---|---|\n| *然而* | opposition écrite |\n| *反而* | résultat inverse de l'attente |\n| *倒* | concession, contraste |"
+   },
+   "idea": {
+    "fr": "Le français dit « pourtant » ou « au contraire » en général. Ici, *反而* (fǎn'ér) est plus précis : il insiste sur un résultat opposé à ce que l'on attendait. *倒* (dào) rappelle le « certes… mais » : on concède une partie."
+   },
+   "pitfall": {
+    "fr": "Ne traduisez pas *反而* (fǎn'ér) par « mais » : il demande une attente contrariée. Et *倒* (dào) se répète : *好吃 倒 好吃* répète l'adjectif avant la réserve."
+   },
+   "examples": [
+    {
+     "text": "他 很 努力， 然而 成绩 并 不 理想。",
+     "fr": "Il travaille dur, cependant ses résultats ne sont pas bons."
+    },
+    {
+     "text": "吃 了 药， 他 的 病 反而 更 重 了。",
+     "fr": "Après avoir pris le médicament, sa maladie a au contraire empiré."
+    },
+    {
+     "text": "这 件 衣服 好看 倒 好看， 就是 太 贵 了。",
+     "fr": "Ce vêtement est joli, certes, mais trop cher."
+    },
+    {
+     "text": "你 说 得 倒 轻松， 自己 做 做 看 吧。",
+     "fr": "C'est facile à dire, essaie toi-même."
+    }
+   ],
+   "exercises": [
+    "ex.zh.zhuan-zhe-01",
+    "ex.zh.zhuan-zhe-02",
+    "ex.zh.zhuan-zhe-03",
+    "ex.zh.zhuan-zhe-04",
+    "ex.zh.zhuan-zhe-05",
+    "ex.zh.zhuan-zhe-06",
+    "ex.zh.zhuan-zhe-07",
+    "ex.zh.zhuan-zhe-08",
+    "ex.zh.zhuan-zhe-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-01",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "cloze",
+   "prompt": "他 很 努力， {{然而}} 成绩 不 理想。 (cependant)",
+   "fr": "Il travaille dur, cependant ses résultats ne sont pas bons.",
+   "accept": {
+    "1": [
+     "然而"
+    ]
+   },
+   "explain": {
+    "fr": "*然而* oppose deux faits à l'écrit."
+   },
+   "options": [
+    "然而",
+    "反而",
+    "所以",
+    "因此"
+   ],
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-02",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "cloze",
+   "prompt": "吃 了 药， 病 {{反而}} 重 了。 (au contraire)",
+   "fr": "Il a pris le médicament et la maladie s'est aggravée.",
+   "accept": {
+    "1": [
+     "反而"
+    ]
+   },
+   "explain": {
+    "fr": "*反而* indique un résultat opposé à l'attente."
+   },
+   "options": [
+    "反而",
+    "然而",
+    "所以",
+    "因此"
+   ],
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-03",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 菜 好吃 {{倒}} 好吃， 就是 太 油 了。 (certes)",
+   "fr": "Ce plat est bon, certes, mais trop gras.",
+   "accept": {
+    "1": [
+     "倒"
+    ]
+   },
+   "explain": {
+    "fr": "*A 倒 A，就是 B* : on concède A, puis on ajoute une réserve."
+   },
+   "options": [
+    "倒",
+    "就",
+    "也",
+    "才"
+   ],
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-04",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "cloze",
+   "prompt": "他 不但 没 生气， {{反而}} 笑 了。 (au contraire)",
+   "fr": "Non seulement il ne s'est pas fâché, mais il a ri.",
+   "accept": {
+    "1": [
+     "反而"
+    ]
+   },
+   "explain": {
+    "fr": "*不但 没…，反而…* : le résultat est l'inverse de l'attente."
+   },
+   "options": [
+    "反而",
+    "然而",
+    "所以",
+    "如果"
+   ],
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-05",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "cloze",
+   "prompt": "你 说 得 {{倒}} 轻松， 你 来 试试！ (facile à dire)",
+   "fr": "C'est facile à dire, essaie toi-même !",
+   "accept": {
+    "1": [
+     "倒"
+    ]
+   },
+   "explain": {
+    "fr": "*倒* souligne le contraste avec la réalité."
+   },
+   "options": [
+    "倒",
+    "就",
+    "才",
+    "都"
+   ],
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-06",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « Au lieu de s'améliorer, son état a empiré » ?",
+   "fr": "Au lieu de s'améliorer, son état a empiré.",
+   "accept": {
+    "1": [
+     "他 的 病 没 好， 反而 更 重 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*反而* introduit le résultat contraire à ce qu'on attendait."
+   },
+   "options": [
+    "他 的 病 没 好， 反而 更 重 了。",
+    "他 的 病 没 好， 即使 更 重 了。",
+    "他 的 病 没 好， 只要 更 重 了。",
+    "他 的 病 没 好， 除非 更 重 了。"
+   ],
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-07",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "choice",
+   "prompt": "Lequel est le plus formel, à l'écrit ?",
+   "fr": "Quel mot est le plus écrit pour dire « cependant » ?",
+   "accept": {
+    "1": [
+     "然而"
+    ]
+   },
+   "explain": {
+    "fr": "*可是*, *不过*, *就是* sont plus oraux ; *然而* est écrit."
+   },
+   "options": [
+    "然而",
+    "可是",
+    "不过",
+    "就是"
+   ],
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-08",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "order",
+   "prompt": "他 的 病 反而 更 重 了。",
+   "fr": "Sa maladie a empiré au contraire.",
+   "accept": {
+    "1": [
+     "他 的 病 反而 更 重 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*反而* se place avant le verbe ou l'adjectif."
+   },
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuan-zhe-09",
+   "level": "B2",
+   "tags": [
+    "gram:zhuan-zhe"
+   ],
+   "kind": "order",
+   "prompt": "这 件 衣服 好看 倒 好看。",
+   "fr": "Ce vêtement est joli, certes.",
+   "accept": {
+    "1": [
+     "这 件 衣服 好看 倒 好看。"
+    ]
+   },
+   "explain": {
+    "fr": "*倒* reprend le mot qu'on concède."
+   },
+   "see": [
+    "gram.zh.zhuan-zhe"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.zhengshi-koyu",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "fr": "Registre : langue soutenue et orale, 们, 咱们, 啊 吧 嘛 呢",
+   "title": {
+    "fr": "Registre : langue soutenue et orale, 们, 咱们, 啊 吧 嘛 呢"
+   },
+   "teaser": "咱们 一起 走 吧。",
+   "body": {
+    "fr": "- *们* (men) : pluriel des pronoms et des noms de personnes (*朋友们*, *同学们*). Jamais après un nombre : *三 个 朋友*, pas *三 个 朋友们*.\n- *咱们* (zánmen) inclut l'interlocuteur (« nous, toi et moi »), *我们* (wǒmen) peut l'exclure.\n- Particules finales d'oral : *吧* (ba) suggestion ou supposition ; *啊* (a) adoucit ou exclame ; *嘛* (ma) « voyons, c'est évident » ; *呢* (ne) action en cours ou « et toi ? ».\n- Registre : *因此*, *并且* (écrit) face à *所以*, *还* (oral) ; *挺* (tǐng, « plutôt ») est courant à l'oral.\n\nL'usage varie selon les régions : le nord emploie *咱们* plus volontiers."
+   },
+   "idea": {
+    "fr": "Le français joue sur « vous » et « tu », sur « nous » inclusif ou non. Le chinois ajoute aussi des particules finales qui n'ont pas d'équivalent exact : elles portent le ton, la nuance, l'attitude du locuteur."
+   },
+   "pitfall": {
+    "fr": "Ne dites pas *三 个 朋友们* (sān ge péngyoumen) : *们* (men) ne s'emploie pas avec un nombre. Et ne mettez pas *嘛* (ma) ou *啊* (a) partout : ce sont des nuances d'oral qui seraient déplacées dans un texte formel."
+   },
+   "examples": [
+    {
+     "text": "同学们， 请 安静 一下。",
+     "fr": "Chers élèves, un peu de silence, s'il vous plaît."
+    },
+    {
+     "text": "咱们 一起 走 吧。",
+     "fr": "Partons ensemble, d'accord ?"
+    },
+    {
+     "text": "这 不 是 很 简单 嘛！",
+     "fr": "Mais voyons, c'est tout simple !"
+    },
+    {
+     "text": "你 吃 了 吗？ 我 还 没 吃 呢。",
+     "fr": "Tu as mangé ? Moi, pas encore."
+    }
+   ],
+   "exercises": [
+    "ex.zh.zhengshi-koyu-01",
+    "ex.zh.zhengshi-koyu-02",
+    "ex.zh.zhengshi-koyu-03",
+    "ex.zh.zhengshi-koyu-04",
+    "ex.zh.zhengshi-koyu-05",
+    "ex.zh.zhengshi-koyu-06",
+    "ex.zh.zhengshi-koyu-07",
+    "ex.zh.zhengshi-koyu-08",
+    "ex.zh.zhengshi-koyu-09"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-01",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "cloze",
+   "prompt": "老师 对 学生 说： {{你们}} 好！ (vous, pluriel)",
+   "fr": "Le professeur dit aux élèves : « Bonjour à vous tous ! »",
+   "accept": {
+    "1": [
+     "你们"
+    ]
+   },
+   "explain": {
+    "fr": "*你们* est le pluriel de *你* : le suffixe *们* fait le pluriel."
+   },
+   "options": [
+    "你们",
+    "你",
+    "您",
+    "我"
+   ],
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-02",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "cloze",
+   "prompt": "天 这么 冷， 咱们 回家 {{吧}}。 (suggestion)",
+   "fr": "Il fait si froid, rentrons à la maison, d'accord ?",
+   "accept": {
+    "1": [
+     "吧"
+    ]
+   },
+   "explain": {
+    "fr": "*吧* adoucit une suggestion."
+   },
+   "options": [
+    "吧",
+    "嘛",
+    "呢",
+    "吗"
+   ],
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-03",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 问题 很 简单 {{嘛}}， 你 怎么 不 会？ (voyons)",
+   "fr": "Mais voyons, cette question est simple, pourquoi tu ne sais pas ?",
+   "accept": {
+    "1": [
+     "嘛"
+    ]
+   },
+   "explain": {
+    "fr": "*嘛* marque une évidence, avec un ton de reproche amical."
+   },
+   "options": [
+    "嘛",
+    "呢",
+    "吗",
+    "的"
+   ],
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-04",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "cloze",
+   "prompt": "他 在 睡觉 {{呢}}， 别 吵 他。 (en train de)",
+   "fr": "Il est en train de dormir, ne le réveille pas.",
+   "accept": {
+    "1": [
+     "呢"
+    ]
+   },
+   "explain": {
+    "fr": "*呢* à la fin marque que l'action est en cours."
+   },
+   "options": [
+    "呢",
+    "吗",
+    "的",
+    "过"
+   ],
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-05",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 觉得 这 家 店 {{挺}} 不错 的。 (plutôt)",
+   "fr": "Je trouve que ce magasin est plutôt bien.",
+   "accept": {
+    "1": [
+     "挺"
+    ]
+   },
+   "explain": {
+    "fr": "*挺* est un adverbe très courant à l'oral."
+   },
+   "options": [
+    "挺",
+    "因此",
+    "然而",
+    "并且"
+   ],
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-06",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase dit « J'ai trois amis. » ?",
+   "fr": "J'ai trois amis.",
+   "accept": {
+    "1": [
+     "我 有 三 个 朋友。"
+    ]
+   },
+   "explain": {
+    "fr": "*们* ne s'emploie pas après un nombre."
+   },
+   "options": [
+    "我 有 三 个 朋友。",
+    "我 有 三 个 朋友们。",
+    "我 有 三 朋友们。",
+    "我 有 朋友们 三 个。"
+   ],
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-07",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "choice",
+   "prompt": "Un employé parle au client : « Nous (sans vous) fermons à six heures. » Quel pronom ?",
+   "fr": "Quel pronom choisir ?",
+   "accept": {
+    "1": [
+     "我们"
+    ]
+   },
+   "explain": {
+    "fr": "*咱们* inclut l'interlocuteur, *我们* peut l'exclure."
+   },
+   "options": [
+    "我们",
+    "咱们",
+    "你们",
+    "他们"
+   ],
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-08",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "order",
+   "prompt": "咱们 一起 走 吧。",
+   "fr": "Partons ensemble.",
+   "accept": {
+    "1": [
+     "咱们 一起 走 吧。"
+    ]
+   },
+   "explain": {
+    "fr": "*吧* à la fin adoucit la suggestion."
+   },
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhengshi-koyu-09",
+   "level": "B2",
+   "tags": [
+    "gram:zhengshi-koyu"
+   ],
+   "kind": "order",
+   "prompt": "同学们， 请 坐下。",
+   "fr": "Chers élèves, asseyez-vous.",
+   "accept": {
+    "1": [
+     "同学们， 请 坐下。"
+    ]
+   },
+   "explain": {
+    "fr": "*们* suit le nom, *请* commence la consigne."
+   },
+   "see": [
+    "gram.zh.zhengshi-koyu"
+   ]
+  }
+ ]
+}

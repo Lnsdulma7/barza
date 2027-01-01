@@ -1,0 +1,4120 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.core.b1.yufa",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Grammaire chinoise B1",
+   "en": "Chinese Grammar B1"
+  },
+  "level": "B1",
+  "tags": [
+   "theme:grammaire"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2027-01-01",
+    "note": "Création : 15 leçons de grammaire chinoise (B1) et leurs 120 exercices, en français seul, chinois en caractères simplifiés (mots séparés par des espaces)."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2027-01-01",
+    "note": "Relecture indépendante faite le 2027-01-01 par un relecteur distinct de l'auteur (agent non natif, sans recherche externe). Aucune validation par un locuteur natif."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "lesson",
+   "id": "gram.zh.ba-zi",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "fr": "La construction avec 把",
+   "title": {
+    "fr": "La construction avec 把"
+   },
+   "teaser": "我 把 书 放 在 桌子 上。",
+   "body": {
+    "fr": "- *把* (bǎ) amène l'objet **avant** le verbe : *sujet + 把 + objet + verbe + complément*.\n- L'objet est déterminé (connu de l'interlocuteur) et le verbe ne reste jamais « nu » : il est suivi d'un résultat, d'un lieu, d'une direction ou de *了* (le).\n- *我把书放在桌子上。* (wǒ bǎ shū fàng zài zhuōzi shang) : « J'ai posé le livre sur la table. »\n- *请你把门关上。* (qǐng nǐ bǎ mén guān shàng) : « Ferme la porte, s'il te plaît. »\n- La négation et les adverbes se placent **avant** *把* : *我没把作业做完。* (wǒ méi bǎ zuòyè zuò wán) : « Je n'ai pas fini mes devoirs. »"
+   },
+   "idea": {
+    "fr": "Le français garde l'ordre sujet-verbe-objet. Avec *把* (bǎ), on « prend » l'objet d'abord, puis on dit ce qu'on en fait et ce qu'il devient : l'accent est mis sur le traitement subi par l'objet."
+   },
+   "pitfall": {
+    "fr": "Ne dites pas *我把书看* (wǒ bǎ shū kàn) : le verbe doit avoir un complément. Et ne mettez pas *没* (méi) ou *不* (bù) entre *把* et le verbe : *我没把…*, jamais *我把没…*."
+   },
+   "examples": [
+    {
+     "text": "我 把 作业 做完 了。",
+     "fr": "J'ai fini mes devoirs."
+    },
+    {
+     "text": "请 你 把 门 关上。",
+     "fr": "Ferme la porte, s'il te plaît."
+    },
+    {
+     "text": "他 把 手机 放 在 包 里。",
+     "fr": "Il a mis son téléphone dans son sac."
+    },
+    {
+     "text": "我 没 把 钱 带 来。",
+     "fr": "Je n'ai pas apporté l'argent."
+    }
+   ],
+   "exercises": [
+    "ex.zh.ba-zi-01",
+    "ex.zh.ba-zi-02",
+    "ex.zh.ba-zi-03",
+    "ex.zh.ba-zi-04",
+    "ex.zh.ba-zi-05",
+    "ex.zh.ba-zi-06",
+    "ex.zh.ba-zi-07",
+    "ex.zh.ba-zi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-01",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{把}} 书 放 在 桌子 上。 (particule qui place l'objet avant le verbe)",
+   "fr": "J'ai posé le livre sur la table.",
+   "accept": {
+    "1": [
+     "把"
+    ]
+   },
+   "explain": {
+    "fr": "*把* place l'objet avant le verbe."
+   },
+   "options": [
+    "把",
+    "被",
+    "对",
+    "跟"
+   ],
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-02",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "cloze",
+   "prompt": "请 你 把 门 {{关上}}。 (fermer)",
+   "fr": "Ferme la porte, s'il te plaît.",
+   "accept": {
+    "1": [
+     "关上"
+    ]
+   },
+   "explain": {
+    "fr": "Après *把*, le verbe doit être accompagné d'un complément : *关上*."
+   },
+   "options": [
+    "关",
+    "想关",
+    "会关",
+    "关上"
+   ],
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-03",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{没}} 把 作业 做完。 (n'a pas, passé)",
+   "fr": "Il n'a pas fini ses devoirs.",
+   "accept": {
+    "1": [
+     "没"
+    ]
+   },
+   "explain": {
+    "fr": "La négation du passé se place avant *把* : *没把*."
+   },
+   "options": [
+    "很",
+    "会",
+    "没",
+    "别"
+   ],
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-04",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 把 这 杯 咖啡 {{喝完}} 了。 (bu jusqu'au bout)",
+   "fr": "J'ai fini de boire ce café.",
+   "accept": {
+    "1": [
+     "喝完"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe suivi d'un résultat (*完*) convient à la construction avec *把*."
+   },
+   "options": [
+    "喜欢喝",
+    "喝完",
+    "喝",
+    "想喝"
+   ],
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-05",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "cloze",
+   "prompt": "妈妈 把 衣服 {{洗}} 干净 了。 (laver)",
+   "fr": "Maman a lavé les vêtements jusqu'à ce qu'ils soient propres.",
+   "accept": {
+    "1": [
+     "洗"
+    ]
+   },
+   "explain": {
+    "fr": "*洗干净* : le verbe *洗* suivi du résultat *干净*."
+   },
+   "options": [
+    "洗",
+    "写",
+    "看",
+    "买"
+   ],
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-06",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase est correcte ?",
+   "fr": "J'ai fini de lire ce livre.",
+   "accept": {
+    "1": [
+     "我 把 这 本 书 看完 了。"
+    ]
+   },
+   "explain": {
+    "fr": "Avec *把*, l'objet précède le verbe et le verbe est suivi d'un complément."
+   },
+   "options": [
+    "我 把 这 本 书 看。",
+    "我 看 把 这 本 书 完 了。",
+    "把 我 这 本 书 看完 了。",
+    "我 把 这 本 书 看完 了。"
+   ],
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-07",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "choice",
+   "prompt": "Où place-t-on la négation du passé ? « Je n'ai pas apporté l'argent. »",
+   "fr": "Je n'ai pas apporté l'argent.",
+   "accept": {
+    "1": [
+     "我 没 把 钱 带 来。"
+    ]
+   },
+   "explain": {
+    "fr": "*没* se place avant *把*."
+   },
+   "options": [
+    "我 把 没 钱 带 来。",
+    "我 把 钱 带 没 来。",
+    "我 没 把 钱 带 来。",
+    "我 把 钱 没 带 来。"
+   ],
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.ba-zi-08",
+   "level": "B1",
+   "tags": [
+    "gram:ba-zi"
+   ],
+   "kind": "order",
+   "prompt": "他 把 手机 放 在 包 里。",
+   "fr": "Il a mis son téléphone dans son sac.",
+   "accept": {
+    "1": [
+     "他 把 手机 放 在 包 里。"
+    ]
+   },
+   "explain": {
+    "fr": "Structure : sujet, *把*, objet, verbe, complément de lieu."
+   },
+   "see": [
+    "gram.zh.ba-zi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.bei-beidong",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "fr": "Le passif avec 被",
+   "title": {
+    "fr": "Le passif avec 被"
+   },
+   "teaser": "我 的 手机 被 偷 了。",
+   "body": {
+    "fr": "- *被* (bèi) marque le passif : *sujet (subi) + 被 + (auteur) + verbe + complément*.\n- *我的手机被小偷偷走了。* (wǒ de shǒujī bèi xiǎotōu tōu zǒu le) : « Mon téléphone a été volé par un voleur. »\n- L'auteur peut être omis : *我的钱包被偷了。* (wǒ de qiánbāo bèi tōu le) : « Mon portefeuille a été volé. »\n- Comme avec *把*, le verbe est suivi d'un complément ou de *了* (le).\n- Dans la langue parlée, *让* (ràng) et *叫* (jiào) s'emploient aussi, mais l'auteur doit alors être mentionné.\n- La négation se place avant *被* : *没被* (méi bèi)."
+   },
+   "idea": {
+    "fr": "Le passif français (« être + participe ») est très courant et neutre. Le passif en *被* (bèi) est plus marqué : il évoque souvent un événement fâcheux ou non voulu, même si l'usage actuel est plus large."
+   },
+   "pitfall": {
+    "fr": "Ne traduisez pas tous les passifs français par *被*. Pour un fait simple, le chinois préfère souvent la voix active. Et ne placez pas *没* (méi) après *被*."
+   },
+   "examples": [
+    {
+     "text": "我 的 自行车 被 偷 了。",
+     "fr": "On a volé mon vélo."
+    },
+    {
+     "text": "杯子 被 弟弟 打破 了。",
+     "fr": "Le verre a été cassé par mon petit frère."
+    },
+    {
+     "text": "他 被 老师 批评 了。",
+     "fr": "Il a été critiqué par le professeur."
+    },
+    {
+     "text": "我 被 雨 淋湿 了。",
+     "fr": "J'ai été trempé par la pluie."
+    }
+   ],
+   "exercises": [
+    "ex.zh.bei-beidong-01",
+    "ex.zh.bei-beidong-02",
+    "ex.zh.bei-beidong-03",
+    "ex.zh.bei-beidong-04",
+    "ex.zh.bei-beidong-05",
+    "ex.zh.bei-beidong-06",
+    "ex.zh.bei-beidong-07",
+    "ex.zh.bei-beidong-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-01",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "cloze",
+   "prompt": "我 的 手机 {{被}} 小偷 偷 走 了。 (marque du passif)",
+   "fr": "Mon téléphone a été volé par un voleur.",
+   "accept": {
+    "1": [
+     "被"
+    ]
+   },
+   "explain": {
+    "fr": "*被* introduit l'auteur de l'action dans une phrase passive."
+   },
+   "options": [
+    "被",
+    "把",
+    "对",
+    "跟"
+   ],
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-02",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "cloze",
+   "prompt": "杯子 被 弟弟 {{打破}} 了。 (cassé)",
+   "fr": "Le verre a été cassé par mon petit frère.",
+   "accept": {
+    "1": [
+     "打破"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe du passif est suivi d'un résultat : *打破*."
+   },
+   "options": [
+    "打",
+    "想打",
+    "打算",
+    "打破"
+   ],
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-03",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{没}} 被 老师 批评。 (n'a pas été)",
+   "fr": "Il n'a pas été critiqué par le professeur.",
+   "accept": {
+    "1": [
+     "没"
+    ]
+   },
+   "explain": {
+    "fr": "La négation se place avant *被* : *没被*."
+   },
+   "options": [
+    "很",
+    "会",
+    "没",
+    "别"
+   ],
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-04",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "cloze",
+   "prompt": "那 本 书 被 他 借 {{走}} 了。 (emporté)",
+   "fr": "Ce livre a été emprunté (emporté) par lui.",
+   "accept": {
+    "1": [
+     "走"
+    ]
+   },
+   "explain": {
+    "fr": "*借走* : le complément directionnel *走* indique que le livre a disparu de chez soi."
+   },
+   "options": [
+    "吗",
+    "走",
+    "着",
+    "过"
+   ],
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-05",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "cloze",
+   "prompt": "我 被 雨 {{淋湿}} 了。 (trempé)",
+   "fr": "J'ai été trempé par la pluie.",
+   "accept": {
+    "1": [
+     "淋湿"
+    ]
+   },
+   "explain": {
+    "fr": "Le passif demande un verbe avec complément : *淋湿*."
+   },
+   "options": [
+    "淋湿",
+    "淋",
+    "喜欢淋",
+    "会淋"
+   ],
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-06",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase passive est correcte ?",
+   "fr": "Les devoirs ont été terminés par moi.",
+   "accept": {
+    "1": [
+     "作业 被 我 写完 了。"
+    ]
+   },
+   "explain": {
+    "fr": "Ordre : sujet subi, *被*, auteur, verbe + complément."
+   },
+   "options": [
+    "作业 被 写 我 完 了。",
+    "被 作业 我 写完 了。",
+    "作业 我 被 写完 了。",
+    "作业 被 我 写完 了。"
+   ],
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-07",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "choice",
+   "prompt": "« Mon vélo n'a pas été volé. »",
+   "fr": "Mon vélo n'a pas été volé.",
+   "accept": {
+    "1": [
+     "我 的 自行车 没 被 偷。"
+    ]
+   },
+   "explain": {
+    "fr": "*没* se place avant *被*."
+   },
+   "options": [
+    "我 的 自行车 被 偷 没。",
+    "我 的 自行车 被 偷 不 了。",
+    "我 的 自行车 没 被 偷。",
+    "我 的 自行车 被 没 偷。"
+   ],
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.bei-beidong-08",
+   "level": "B1",
+   "tags": [
+    "gram:bei-beidong"
+   ],
+   "kind": "order",
+   "prompt": "他 被 老师 叫 走 了。",
+   "fr": "Il a été appelé ailleurs par le professeur.",
+   "accept": {
+    "1": [
+     "他 被 老师 叫 走 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*被* suit le sujet ; l'auteur précède le verbe."
+   },
+   "see": [
+    "gram.zh.bei-beidong"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.lian-dou",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "fr": "连…都… : même",
+   "title": {
+    "fr": "连…都… : même"
+   },
+   "teaser": "他 连 自己 的 名字 都 不 会 写。",
+   "body": {
+    "fr": "- *连…都/也…* (lián…dōu/yě) signifie « même… » : on cite un élément extrême pour en souligner d'autres.\n- Structure : *连 + élément + 都/也 + verbe*. L'élément (nom, verbe, quantité) se place entre *连* et *都*.\n- *他连自己的名字都不会写。* (tā lián zìjǐ de míngzi dōu bú huì xiě) : « Il ne sait même pas écrire son nom. »\n- Avec une négation, le sens est très fort : *连一杯水也没喝* (lián yì bēi shuǐ yě méi hē) : « il n'a même pas bu un verre d'eau ».\n- *甚至* (shènzhì) « voire, jusqu'à » introduit un cas extrême : *他甚至不想说话。* (tā shènzhì bù xiǎng shuōhuà)"
+   },
+   "idea": {
+    "fr": "Le français dit « même » devant l'élément. Le chinois l'encadre : *连* (lián) devant, *都* (dōu) ou *也* (yě) juste avant le verbe."
+   },
+   "pitfall": {
+    "fr": "On oublie souvent *都* ou *也*. *连他不知道* (lián tā bù zhīdào) est incomplet : il faut *连他都不知道*. Avec une négation, *都* (dōu) ou *也* (yě) se place avant *不* (bù) ou *没* (méi) : *连一杯水也没喝*."
+   },
+   "examples": [
+    {
+     "text": "连 老师 都 不 知道。",
+     "fr": "Même le professeur ne le sait pas."
+    },
+    {
+     "text": "他 忙 得 连 饭 都 没 吃。",
+     "fr": "Il était si occupé qu'il n'a même pas mangé."
+    },
+    {
+     "text": "这 个 字 连 孩子 也 认识。",
+     "fr": "Même les enfants connaissent ce caractère."
+    },
+    {
+     "text": "我 累 得 甚至 不 想 说话。",
+     "fr": "Je suis si fatigué que je n'ai même plus envie de parler."
+    }
+   ],
+   "exercises": [
+    "ex.zh.lian-dou-01",
+    "ex.zh.lian-dou-02",
+    "ex.zh.lian-dou-03",
+    "ex.zh.lian-dou-04",
+    "ex.zh.lian-dou-05",
+    "ex.zh.lian-dou-06",
+    "ex.zh.lian-dou-07",
+    "ex.zh.lian-dou-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-01",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{连}} 自己 的 名字 都 不 会 写。 (même)",
+   "fr": "Il ne sait même pas écrire son nom.",
+   "accept": {
+    "1": [
+     "连"
+    ]
+   },
+   "explain": {
+    "fr": "*连…都…* encadre l'élément souligné."
+   },
+   "options": [
+    "连",
+    "把",
+    "被",
+    "从"
+   ],
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-02",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "cloze",
+   "prompt": "这个 问题 太 简单 了，连 小孩子 {{都}} 知道。 (même…)",
+   "fr": "Cette question est si simple que même un enfant la connaît.",
+   "accept": {
+    "1": [
+     "都",
+     "也"
+    ]
+   },
+   "explain": {
+    "fr": "*连* est suivi de *都* ou de *也* devant le verbe."
+   },
+   "options": [
+    "就",
+    "才",
+    "再",
+    "都"
+   ],
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-03",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "cloze",
+   "prompt": "他 忙 得 连 饭 都 {{没}} 吃。 (n'a pas eu le temps, passé)",
+   "fr": "Il était si occupé qu'il n'a même pas mangé.",
+   "accept": {
+    "1": [
+     "没"
+    ]
+   },
+   "explain": {
+    "fr": "Le passé se nie avec *没*, placé après *都*."
+   },
+   "options": [
+    "会",
+    "很",
+    "没",
+    "别"
+   ],
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-04",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "cloze",
+   "prompt": "我 累 得 {{甚至}} 不 想 说话。 (voire)",
+   "fr": "Je suis tellement fatigué que je n'ai même plus envie de parler.",
+   "accept": {
+    "1": [
+     "甚至"
+    ]
+   },
+   "explain": {
+    "fr": "*甚至* introduit un cas extrême."
+   },
+   "options": [
+    "如果",
+    "甚至",
+    "因为",
+    "虽然"
+   ],
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-05",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "cloze",
+   "prompt": "他 连 一 杯 水 也 没 {{喝}}。 (bu)",
+   "fr": "Il n'a même pas bu un verre d'eau.",
+   "accept": {
+    "1": [
+     "喝"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe correspond à *一杯水* : *喝*."
+   },
+   "options": [
+    "喝",
+    "买",
+    "看",
+    "写"
+   ],
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-06",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « 连 他 都 不 知道 » ?",
+   "fr": "Même lui ne le sait pas.",
+   "accept": {
+    "1": [
+     "Même lui ne le sait pas."
+    ]
+   },
+   "explain": {
+    "fr": "*连…都…* veut dire « même »."
+   },
+   "options": [
+    "Lui seul ne le sait pas.",
+    "Il ne le sait pas non plus.",
+    "Il ne le sait pas encore.",
+    "Même lui ne le sait pas."
+   ],
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-07",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase est correcte ?",
+   "fr": "Il n'a même pas pris son petit-déjeuner.",
+   "accept": {
+    "1": [
+     "他 连 早饭 都 没 吃。"
+    ]
+   },
+   "explain": {
+    "fr": "*都* se place entre l'élément et le verbe."
+   },
+   "options": [
+    "他 都 连 早饭 没 吃。",
+    "他 连 早饭 没 都 吃。",
+    "他 连 早饭 都 没 吃。",
+    "他 连 都 早饭 没 吃。"
+   ],
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.lian-dou-08",
+   "level": "B1",
+   "tags": [
+    "gram:lian-dou"
+   ],
+   "kind": "order",
+   "prompt": "连 老师 都 不 知道。",
+   "fr": "Même le professeur ne le sait pas.",
+   "accept": {
+    "1": [
+     "连 老师 都 不 知道。"
+    ]
+   },
+   "explain": {
+    "fr": "Structure : *连* + élément + *都* + verbe."
+   },
+   "see": [
+    "gram.zh.lian-dou"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.yue-yue",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "fr": "越…越… : plus…, plus…",
+   "title": {
+    "fr": "越…越… : plus…, plus…"
+   },
+   "teaser": "雨 越 下 越 大。",
+   "body": {
+    "fr": "- *越 A 越 B* (yuè…yuè…) : « plus A, plus B ». Les deux parties évoluent ensemble.\n- *雨越下越大。* (yǔ yuè xià yuè dà) : « Plus il pleut, plus la pluie est forte. »\n- *你越着急，越容易出错。* (nǐ yuè zháojí, yuè róngyì chūcuò) : « Plus tu es pressé, plus tu fais d'erreurs. »\n- *越来越 + adjectif* (yuè lái yuè) : « de plus en plus » : *天气越来越冷了。* (tiānqì yuè lái yuè lěng le)\n- Après *越* on met un verbe ou un adjectif, pas de *很* (hěn) ni de *更* (gèng)."
+   },
+   "idea": {
+    "fr": "Le français dit « plus…, plus… » avec deux fois le même mot. Le chinois répète *越* (yuè) devant chaque élément : c'est très régulier et sans équivalent de « plus » seul."
+   },
+   "pitfall": {
+    "fr": "N'ajoutez pas *很* (hěn) : *越很大* est faux. Et *越来越* (yuè lái yuè) ne s'emploie pas devant un verbe sans degré : on dit *越来越好*, pas *越来越去*."
+   },
+   "examples": [
+    {
+     "text": "他 越 跑 越 快。",
+     "fr": "Plus il court, plus il va vite."
+    },
+    {
+     "text": "天气 越来越 冷 了。",
+     "fr": "Il fait de plus en plus froid."
+    },
+    {
+     "text": "这 首 歌 越 听 越 好听。",
+     "fr": "Plus on écoute cette chanson, plus elle est agréable."
+    },
+    {
+     "text": "他 的 汉语 越来越 好 了。",
+     "fr": "Son chinois est de mieux en mieux."
+    }
+   ],
+   "exercises": [
+    "ex.zh.yue-yue-01",
+    "ex.zh.yue-yue-02",
+    "ex.zh.yue-yue-03",
+    "ex.zh.yue-yue-04",
+    "ex.zh.yue-yue-05",
+    "ex.zh.yue-yue-06",
+    "ex.zh.yue-yue-07",
+    "ex.zh.yue-yue-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-01",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "cloze",
+   "prompt": "雨 {{越}} 下 越 大。 (plus)",
+   "fr": "Plus il pleut, plus la pluie est forte.",
+   "accept": {
+    "1": [
+     "越"
+    ]
+   },
+   "explain": {
+    "fr": "*越…越…* relie deux évolutions."
+   },
+   "options": [
+    "越",
+    "更",
+    "最",
+    "太"
+   ],
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-02",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "cloze",
+   "prompt": "他 的 汉语 越来越 {{好}} 了。 (meilleur)",
+   "fr": "Son chinois est de mieux en mieux.",
+   "accept": {
+    "1": [
+     "好"
+    ]
+   },
+   "explain": {
+    "fr": "*越来越* est suivi d'un adjectif."
+   },
+   "options": [
+    "吃",
+    "去",
+    "买",
+    "好"
+   ],
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-03",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "cloze",
+   "prompt": "天气 越来越 {{冷}} 了。 (froid)",
+   "fr": "Il fait de plus en plus froid.",
+   "accept": {
+    "1": [
+     "冷"
+    ]
+   },
+   "explain": {
+    "fr": "*越来越冷* : « de plus en plus froid »."
+   },
+   "options": [
+    "看",
+    "写",
+    "冷",
+    "吃"
+   ],
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-04",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "cloze",
+   "prompt": "你 {{越}} 着急，越 容易 出错。 (plus)",
+   "fr": "Plus tu es pressé, plus tu fais d'erreurs.",
+   "accept": {
+    "1": [
+     "越"
+    ]
+   },
+   "explain": {
+    "fr": "Il faut répéter *越* dans les deux parties."
+   },
+   "options": [
+    "最",
+    "越",
+    "更",
+    "很"
+   ],
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-05",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "cloze",
+   "prompt": "这 首 歌 越 听 越 {{好听}}。 (agréable à écouter)",
+   "fr": "Plus on écoute cette chanson, plus elle est agréable.",
+   "accept": {
+    "1": [
+     "好听"
+    ]
+   },
+   "explain": {
+    "fr": "*好听* est un adjectif, comme il convient après *越*."
+   },
+   "options": [
+    "好听",
+    "听到",
+    "听见",
+    "听说"
+   ],
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-06",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "choice",
+   "prompt": "« Il parle de mieux en mieux. »",
+   "fr": "Il parle de mieux en mieux.",
+   "accept": {
+    "1": [
+     "他 说 得 越来越 好。"
+    ]
+   },
+   "explain": {
+    "fr": "*越来越* précède l'adjectif."
+   },
+   "options": [
+    "他 说 得 越 来 越 来 好。",
+    "他 越 说 来 越 好。",
+    "他 越来越 说 好 得。",
+    "他 说 得 越来越 好。"
+   ],
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-07",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase signifie « Plus on mange, plus on a faim » ?",
+   "fr": "Plus on mange, plus on a faim.",
+   "accept": {
+    "1": [
+     "越 吃 越 饿。"
+    ]
+   },
+   "explain": {
+    "fr": "On garde l'ordre des deux évolutions : manger, puis avoir faim."
+   },
+   "options": [
+    "吃 越 越 饿。",
+    "越 吃 饿 越。",
+    "越 吃 越 饿。",
+    "越 饿 越 吃。"
+   ],
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yue-yue-08",
+   "level": "B1",
+   "tags": [
+    "gram:yue-yue"
+   ],
+   "kind": "order",
+   "prompt": "他 越 跑 越 快。",
+   "fr": "Plus il court, plus il va vite.",
+   "accept": {
+    "1": [
+     "他 越 跑 越 快。"
+    ]
+   },
+   "explain": {
+    "fr": "*越* est répété devant le verbe puis devant l'adjectif."
+   },
+   "see": [
+    "gram.zh.yue-yue"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.yi-jiu",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "fr": "一…就… et 刚…就…",
+   "title": {
+    "fr": "一…就… et 刚…就…"
+   },
+   "teaser": "我 一 到 家 就 给 你 打 电话。",
+   "body": {
+    "fr": "- *一 V1 就 V2* (yī…jiù…) : « dès que V1, aussitôt V2 ». Deux actions qui s'enchaînent immédiatement.\n- *我一到家就给你打电话。* (wǒ yí dào jiā jiù gěi nǐ dǎ diànhuà) : « Dès que je suis rentré, je t'appelle. »\n- Il peut aussi exprimer une conséquence habituelle : *他一喝酒就脸红。* (tā yì hē jiǔ jiù liǎn hóng)\n- *刚 V1 就 V2* (gāng…jiù…) : « à peine V1, V2 déjà » : *他刚走就下雨了。* (tā gāng zǒu jiù xià yǔ le)\n- Sujets identiques ou différents : *一* et *就* se placent devant les verbes."
+   },
+   "idea": {
+    "fr": "Le français utilise « dès que » ou « à peine… que » en tête de phrase. Le chinois coupe la phrase en deux avec *一* (yī) devant le premier verbe et *就* (jiù) devant le second."
+   },
+   "pitfall": {
+    "fr": "Ne remplacez pas *就* (jiù) par *才* (cái) : *才* dit que l'action est tardive ou difficile. Et *一* doit rester collé au verbe : *一到家*, pas *到一家*."
+   },
+   "examples": [
+    {
+     "text": "我 一 下班 就 回家。",
+     "fr": "Dès que je finis le travail, je rentre."
+    },
+    {
+     "text": "他 一 看 就 懂 了。",
+     "fr": "Il a compris dès qu'il a regardé."
+    },
+    {
+     "text": "孩子 一 看到 妈妈 就 笑 了。",
+     "fr": "L'enfant a ri dès qu'il a vu sa mère."
+    },
+    {
+     "text": "我 刚 到 北京 就 生病 了。",
+     "fr": "À peine arrivé à Pékin, je suis tombé malade."
+    }
+   ],
+   "exercises": [
+    "ex.zh.yi-jiu-01",
+    "ex.zh.yi-jiu-02",
+    "ex.zh.yi-jiu-03",
+    "ex.zh.yi-jiu-04",
+    "ex.zh.yi-jiu-05",
+    "ex.zh.yi-jiu-06",
+    "ex.zh.yi-jiu-07",
+    "ex.zh.yi-jiu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-01",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 一 到 家 {{就}} 给 你 打 电话。 (aussitôt)",
+   "fr": "Dès que je suis rentré, je t'appelle.",
+   "accept": {
+    "1": [
+     "就"
+    ]
+   },
+   "explain": {
+    "fr": "*一…就…* exprime l'enchaînement immédiat."
+   },
+   "options": [
+    "就",
+    "才",
+    "都",
+    "也"
+   ],
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-02",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{一}} 看 就 懂 了。 (dès que)",
+   "fr": "Il a compris dès qu'il a regardé.",
+   "accept": {
+    "1": [
+     "一"
+    ]
+   },
+   "explain": {
+    "fr": "*一* précède le premier verbe."
+   },
+   "options": [
+    "每",
+    "只",
+    "也",
+    "一"
+   ],
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-03",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{刚}} 走 就 下 雨 了。 (à peine)",
+   "fr": "À peine était-il parti qu'il s'est mis à pleuvoir.",
+   "accept": {
+    "1": [
+     "刚"
+    ]
+   },
+   "explain": {
+    "fr": "*刚…就…* : « à peine… que »."
+   },
+   "options": [
+    "都",
+    "也",
+    "刚",
+    "还"
+   ],
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-04",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "孩子 一 看到 妈妈 就 {{笑}} 了。 (rire)",
+   "fr": "L'enfant a ri dès qu'il a vu sa mère.",
+   "accept": {
+    "1": [
+     "笑"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe est défini par l'indice : *笑*."
+   },
+   "options": [
+    "跑",
+    "笑",
+    "哭",
+    "睡"
+   ],
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-05",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 刚 到 北京 {{就}} 生病 了。 (aussitôt)",
+   "fr": "À peine arrivé à Pékin, je suis tombé malade.",
+   "accept": {
+    "1": [
+     "就"
+    ]
+   },
+   "explain": {
+    "fr": "*刚* appelle *就* dans la seconde partie."
+   },
+   "options": [
+    "就",
+    "才",
+    "都",
+    "再"
+   ],
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-06",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "choice",
+   "prompt": "« Dès qu'il rentre, il allume la télé. »",
+   "fr": "Dès qu'il rentre, il allume la télé.",
+   "accept": {
+    "1": [
+     "他 一 回家 就 开 电视。"
+    ]
+   },
+   "explain": {
+    "fr": "*一* devant le premier verbe, *就* devant le second."
+   },
+   "options": [
+    "他 一 回家 才 开 电视。",
+    "他 回家 一 就 开 电视。",
+    "他 就 回家 一 开 电视。",
+    "他 一 回家 就 开 电视。"
+   ],
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-07",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "choice",
+   "prompt": "Laquelle signifie « À peine arrivé, il est reparti » ?",
+   "fr": "À peine arrivé, il est reparti.",
+   "accept": {
+    "1": [
+     "他 刚 到 就 走 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*刚* précède le premier verbe."
+   },
+   "options": [
+    "他 刚 走 就 到 了。",
+    "他 一 到 才 走。",
+    "他 刚 到 就 走 了。",
+    "他 到 了 就 刚 走。"
+   ],
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yi-jiu-08",
+   "level": "B1",
+   "tags": [
+    "gram:yi-jiu"
+   ],
+   "kind": "order",
+   "prompt": "我 一 下班 就 回家。",
+   "fr": "Dès que je finis le travail, je rentre.",
+   "accept": {
+    "1": [
+     "我 一 下班 就 回家。"
+    ]
+   },
+   "explain": {
+    "fr": "Structure : *一* + verbe 1 + *就* + verbe 2."
+   },
+   "see": [
+    "gram.zh.yi-jiu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.suiran",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "fr": "虽然…但是… : bien que",
+   "title": {
+    "fr": "虽然…但是… : bien que"
+   },
+   "teaser": "虽然 很 累，但是 我 很 开心。",
+   "body": {
+    "fr": "- *虽然 A，但是 B* (suīrán…dànshì…) : « bien que A, B ». Le chinois emploie **les deux** mots.\n- *虽然很累，但是我很开心。* (suīrán hěn lèi, dànshì wǒ hěn kāixīn) : « Bien que je sois fatigué, je suis content. »\n- *但是* peut être remplacé par *可是* (kěshì) ou *却* (què) : *他虽然年轻，却很有经验。* (tā suīrán niánqīng, què hěn yǒu jīngyàn)\n- *尽管* (jǐnguǎn) se rapproche de *虽然* mais est plus insistant : *尽管下着大雨，比赛还是继续了。*\n- *虽然* se place avant ou après le sujet ; *但是* ouvre la seconde partie."
+   },
+   "idea": {
+    "fr": "Le français ne dit pas « bien que… mais… » : on choisit l'un ou l'autre. Le chinois utilise presque toujours le couple *虽然…但是…* (suīrán…dànshì…), qui est tout à fait naturel."
+   },
+   "pitfall": {
+    "fr": "Ne supprimez pas *但是* (dànshì) par calque du français. Et ne mélangez pas avec *所以* (suǒyǐ) : *虽然…所以…* est faux."
+   },
+   "examples": [
+    {
+     "text": "虽然 天气 很 冷，但是 我们 还是 去 了。",
+     "fr": "Bien qu'il fasse froid, nous y sommes quand même allés."
+    },
+    {
+     "text": "他 虽然 年轻，却 很 有 经验。",
+     "fr": "Bien que jeune, il a beaucoup d'expérience."
+    },
+    {
+     "text": "尽管 下 着 大雨，比赛 还是 继续 了。",
+     "fr": "Malgré la forte pluie, le match a continué."
+    },
+    {
+     "text": "虽然 汉字 很 难，可是 我 很 喜欢。",
+     "fr": "Bien que les caractères soient difficiles, je les aime."
+    }
+   ],
+   "exercises": [
+    "ex.zh.suiran-01",
+    "ex.zh.suiran-02",
+    "ex.zh.suiran-03",
+    "ex.zh.suiran-04",
+    "ex.zh.suiran-05",
+    "ex.zh.suiran-06",
+    "ex.zh.suiran-07",
+    "ex.zh.suiran-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-01",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "cloze",
+   "prompt": "{{虽然}} 他 很 忙，但是 他 还是 来 了。 (bien que)",
+   "fr": "Bien qu'il soit très occupé, il est quand même venu.",
+   "accept": {
+    "1": [
+     "虽然",
+     "尽管"
+    ]
+   },
+   "explain": {
+    "fr": "*虽然* se combine avec *但是*."
+   },
+   "options": [
+    "虽然",
+    "因为",
+    "如果",
+    "只要"
+   ],
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-02",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "cloze",
+   "prompt": "虽然 天气 很 冷，{{但是}} 我们 还是 去 爬山 了。 (mais)",
+   "fr": "Bien qu'il fasse froid, nous sommes quand même allés faire de la randonnée.",
+   "accept": {
+    "1": [
+     "但是",
+     "可是"
+    ]
+   },
+   "explain": {
+    "fr": "La seconde partie s'ouvre avec *但是*."
+   },
+   "options": [
+    "所以",
+    "因为",
+    "如果",
+    "但是"
+   ],
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-03",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "cloze",
+   "prompt": "他 虽然 年轻，{{却}} 很 有 经验。 (pourtant)",
+   "fr": "Bien que jeune, il a beaucoup d'expérience.",
+   "accept": {
+    "1": [
+     "却",
+     "但是",
+     "可是"
+    ]
+   },
+   "explain": {
+    "fr": "*却* se place devant le prédicat dans la seconde partie, pour marquer le contraste."
+   },
+   "options": [
+    "才",
+    "还",
+    "却",
+    "就"
+   ],
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-04",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "cloze",
+   "prompt": "{{尽管}} 下 着 大雨，比赛 还是 继续 了。 (malgré le fait que)",
+   "fr": "Malgré la forte pluie, le match a continué.",
+   "accept": {
+    "1": [
+     "尽管",
+     "虽然"
+    ]
+   },
+   "explain": {
+    "fr": "*尽管* équivaut ici à *虽然*."
+   },
+   "options": [
+    "除非",
+    "尽管",
+    "如果",
+    "只要"
+   ],
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-05",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "cloze",
+   "prompt": "虽然 汉字 很 难，{{可是}} 我 很 喜欢。 (mais)",
+   "fr": "Bien que les caractères soient difficiles, je les aime.",
+   "accept": {
+    "1": [
+     "可是",
+     "但是"
+    ]
+   },
+   "explain": {
+    "fr": "*可是* est proche de *但是* et plus parlé."
+   },
+   "options": [
+    "可是",
+    "所以",
+    "因为",
+    "如果"
+   ],
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-06",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase est correcte ?",
+   "fr": "Bien qu'il soit malade, il est allé travailler.",
+   "accept": {
+    "1": [
+     "虽然 他 病 了，但是 他 去 上班 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*虽然* s'associe à *但是*."
+   },
+   "options": [
+    "虽然 他 病 了，所以 他 去 上班 了。",
+    "因为 他 病 了，但是 他 去 上班 了。",
+    "虽然 他 病 了，而且 他 去 上班 了。",
+    "虽然 他 病 了，但是 他 去 上班 了。"
+   ],
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-07",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "choice",
+   "prompt": "Quel mot est le plus proche de *虽然* ?",
+   "fr": "Quel mot est proche de *虽然* ?",
+   "accept": {
+    "1": [
+     "尽管"
+    ]
+   },
+   "explain": {
+    "fr": "*尽管* exprime aussi la concession."
+   },
+   "options": [
+    "因为",
+    "只要",
+    "尽管",
+    "如果"
+   ],
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.suiran-08",
+   "level": "B1",
+   "tags": [
+    "gram:suiran"
+   ],
+   "kind": "order",
+   "prompt": "虽然 很 累，但是 我 很 开心。",
+   "fr": "Bien que je sois très fatigué, je suis très content.",
+   "accept": {
+    "1": [
+     "虽然 很 累，但是 我 很 开心。"
+    ]
+   },
+   "explain": {
+    "fr": "Couple *虽然…但是…*."
+   },
+   "see": [
+    "gram.zh.suiran"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.zhiyou-cai",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "fr": "只有…才…, 只要…就…, 除非",
+   "title": {
+    "fr": "只有…才…, 只要…就…, 除非"
+   },
+   "teaser": "只有 努力，才 能 成功。",
+   "body": {
+    "fr": "- *只有 A，才 B* (zhǐyǒu…cái…) : « seulement si A, alors B ». A est la condition **unique**, indispensable.\n- *只有努力，才能成功。* (zhǐyǒu nǔlì, cái néng chénggōng) : « Ce n'est qu'en travaillant dur qu'on réussit. »\n- *只要 A，就 B* (zhǐyào…jiù…) : « il suffit que A pour que B ». A est une condition suffisante.\n- *只要你来，我就高兴。* (zhǐyào nǐ lái, wǒ jiù gāoxìng) : « Il suffit que tu viennes pour que je sois content. »\n- *除非 A，才 B* (chúfēi…cái…) : « seulement si A » (« à moins que A, pas B »). *除非你道歉，我才原谅你。*"
+   },
+   "idea": {
+    "fr": "Le français dit « seulement si » ou « il suffit que » avec des locutions lourdes. Le chinois les oppose par deux couples fixes : *只有…才…* (condition nécessaire) et *只要…就…* (condition suffisante)."
+   },
+   "pitfall": {
+    "fr": "On mélange facilement *才* (cái) et *就* (jiù) : *才* va avec *只有* et *除非*, *就* va avec *只要*. *只要…才…* est à éviter."
+   },
+   "examples": [
+    {
+     "text": "只有 坚持，才 能 成功。",
+     "fr": "Ce n'est qu'en persévérant qu'on réussit."
+    },
+    {
+     "text": "只要 有 时间，我 就 去 旅行。",
+     "fr": "Du moment que j'ai le temps, je voyage."
+    },
+    {
+     "text": "除非 你 道歉，我 才 原谅 你。",
+     "fr": "À moins que tu ne t'excuses, je ne te pardonnerai pas."
+    },
+    {
+     "text": "只有 多 练习，才 能 说 好 汉语。",
+     "fr": "Il faut beaucoup s'exercer pour bien parler chinois."
+    }
+   ],
+   "exercises": [
+    "ex.zh.zhiyou-cai-01",
+    "ex.zh.zhiyou-cai-02",
+    "ex.zh.zhiyou-cai-03",
+    "ex.zh.zhiyou-cai-04",
+    "ex.zh.zhiyou-cai-05",
+    "ex.zh.zhiyou-cai-06",
+    "ex.zh.zhiyou-cai-07",
+    "ex.zh.zhiyou-cai-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-01",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "cloze",
+   "prompt": "{{只有}} 努力，才 能 成功。 (seulement si)",
+   "fr": "Ce n'est qu'en travaillant dur qu'on réussit.",
+   "accept": {
+    "1": [
+     "只有"
+    ]
+   },
+   "explain": {
+    "fr": "*只有…才…* exprime une condition indispensable."
+   },
+   "options": [
+    "只有",
+    "只要",
+    "如果",
+    "虽然"
+   ],
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-02",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "cloze",
+   "prompt": "{{只要}} 你 来，我 就 高兴。 (il suffit que)",
+   "fr": "Il suffit que tu viennes pour que je sois content.",
+   "accept": {
+    "1": [
+     "只要"
+    ]
+   },
+   "explain": {
+    "fr": "*只要…就…* exprime une condition suffisante."
+   },
+   "options": [
+    "只有",
+    "除非",
+    "虽然",
+    "只要"
+   ],
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-03",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "cloze",
+   "prompt": "只有 多 练习，{{才}} 能 说 好 汉语。 (alors seulement)",
+   "fr": "Il faut beaucoup s'exercer pour bien parler chinois.",
+   "accept": {
+    "1": [
+     "才"
+    ]
+   },
+   "explain": {
+    "fr": "*只有* appelle *才*."
+   },
+   "options": [
+    "也",
+    "都",
+    "才",
+    "就"
+   ],
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-04",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "cloze",
+   "prompt": "只要 有 时间，我 {{就}} 去 旅行。 (alors)",
+   "fr": "Du moment que j'ai le temps, je voyage.",
+   "accept": {
+    "1": [
+     "就"
+    ]
+   },
+   "explain": {
+    "fr": "*只要* appelle *就*."
+   },
+   "options": [
+    "还",
+    "就",
+    "才",
+    "却"
+   ],
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-05",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "cloze",
+   "prompt": "{{除非}} 你 道歉，我 才 原谅 你。 (à moins que)",
+   "fr": "À moins que tu ne t'excuses, je ne te pardonnerai pas.",
+   "accept": {
+    "1": [
+     "除非",
+     "只有"
+    ]
+   },
+   "explain": {
+    "fr": "*除非…才…* pose une condition exclusive."
+   },
+   "options": [
+    "除非",
+    "只要",
+    "因为",
+    "虽然"
+   ],
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-06",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "choice",
+   "prompt": "« Il suffit d'appuyer ici pour l'ouvrir. »",
+   "fr": "Il suffit d'appuyer ici pour l'ouvrir.",
+   "accept": {
+    "1": [
+     "只要 按 这里 就 能 打开。"
+    ]
+   },
+   "explain": {
+    "fr": "*只要* va avec *就*."
+   },
+   "options": [
+    "只有 按 这里 就 能 打开。",
+    "只要 按 这里 才 能 打开。",
+    "除非 按 这里 就 能 打开。",
+    "只要 按 这里 就 能 打开。"
+   ],
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-07",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "choice",
+   "prompt": "« On ne peut entrer qu'avec un billet. »",
+   "fr": "On ne peut entrer qu'avec un billet.",
+   "accept": {
+    "1": [
+     "只有 有 票，才 能 进去。"
+    ]
+   },
+   "explain": {
+    "fr": "*只有* va avec *才*."
+   },
+   "options": [
+    "只有 有 票，就 能 进去。",
+    "只要 票，才 进去。",
+    "只有 有 票，才 能 进去。",
+    "只要 有 票，才 能 进去。"
+   ],
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhiyou-cai-08",
+   "level": "B1",
+   "tags": [
+    "gram:zhiyou-cai"
+   ],
+   "kind": "order",
+   "prompt": "只有 坚持，才 能 成功。",
+   "fr": "Ce n'est qu'en persévérant qu'on réussit.",
+   "accept": {
+    "1": [
+     "只有 坚持，才 能 成功。"
+    ]
+   },
+   "explain": {
+    "fr": "Couple *只有…才…*."
+   },
+   "see": [
+    "gram.zh.zhiyou-cai"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.budan-erqie",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "fr": "不但…而且… : non seulement…",
+   "title": {
+    "fr": "不但…而且… : non seulement…"
+   },
+   "teaser": "她 不但 聪明，而且 很 努力。",
+   "body": {
+    "fr": "- *不但 A，而且 B* (búdàn…érqiě…) : « non seulement A, mais encore B ».\n- *她不但聪明，而且很努力。* (tā búdàn cōngmíng, érqiě hěn nǔlì) : « Elle est non seulement intelligente, mais aussi travailleuse. »\n- *不仅* (bùjǐn) remplace *不但*, *还* (hái) ou *也* (yě) peuvent remplacer *而且* : *这家饭馆不仅便宜，还很好吃。*\n- Même sujet : *不但* se place après le sujet. Sujets différents : *不但* précède le premier sujet.\n- *不但我喜欢，他也喜欢。* (búdàn wǒ xǐhuan, tā yě xǐhuan)"
+   },
+   "idea": {
+    "fr": "« Non seulement… mais encore… » est soutenu en français. Le chinois emploie ce couple couramment, à l'oral comme à l'écrit, pour accumuler deux qualités ou deux faits."
+   },
+   "pitfall": {
+    "fr": "Ne traduisez pas « mais » par *但是* (dànshì) : *不但…但是…* est faux. Le second terme doit ajouter, non s'opposer : il faut *而且*, *还* ou *也*."
+   },
+   "examples": [
+    {
+     "text": "他 不但 会 说 英语，而且 会 说 法语。",
+     "fr": "Il parle non seulement anglais, mais aussi français."
+    },
+    {
+     "text": "这 家 饭馆 不仅 便宜，还 很 好吃。",
+     "fr": "Ce restaurant est non seulement bon marché, mais aussi délicieux."
+    },
+    {
+     "text": "天气 不但 冷，而且 下 雨。",
+     "fr": "Non seulement il fait froid, mais il pleut."
+    },
+    {
+     "text": "不但 我 喜欢，他 也 喜欢。",
+     "fr": "Non seulement j'aime, mais lui aussi."
+    }
+   ],
+   "exercises": [
+    "ex.zh.budan-erqie-01",
+    "ex.zh.budan-erqie-02",
+    "ex.zh.budan-erqie-03",
+    "ex.zh.budan-erqie-04",
+    "ex.zh.budan-erqie-05",
+    "ex.zh.budan-erqie-06",
+    "ex.zh.budan-erqie-07",
+    "ex.zh.budan-erqie-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-01",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "cloze",
+   "prompt": "她 不但 聪明，{{而且}} 很 努力。 (mais encore)",
+   "fr": "Elle est non seulement intelligente, mais aussi travailleuse.",
+   "accept": {
+    "1": [
+     "而且",
+     "还"
+    ]
+   },
+   "explain": {
+    "fr": "*不但* est suivi de *而且*."
+   },
+   "options": [
+    "而且",
+    "但是",
+    "所以",
+    "因为"
+   ],
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-02",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "cloze",
+   "prompt": "这 家 饭馆 不仅 便宜，{{还}} 很 好吃。 (en plus)",
+   "fr": "Ce restaurant est non seulement bon marché, mais aussi délicieux.",
+   "accept": {
+    "1": [
+     "还",
+     "也",
+     "而且"
+    ]
+   },
+   "explain": {
+    "fr": "*还* (ou *也*) ajoute une information."
+   },
+   "options": [
+    "却",
+    "才",
+    "就",
+    "还"
+   ],
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-03",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{不但}} 会 说 英语，而且 会 说 法语。 (non seulement)",
+   "fr": "Il parle non seulement anglais, mais aussi français.",
+   "accept": {
+    "1": [
+     "不但",
+     "不仅"
+    ]
+   },
+   "explain": {
+    "fr": "*不但* (ou *不仅*) ouvre la phrase."
+   },
+   "options": [
+    "除非",
+    "虽然",
+    "不但",
+    "只要"
+   ],
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-04",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "cloze",
+   "prompt": "这 件 事 {{不仅}} 你 知道，大家 都 知道。 (non seulement)",
+   "fr": "Non seulement toi, mais tout le monde est au courant.",
+   "accept": {
+    "1": [
+     "不仅",
+     "不但"
+    ]
+   },
+   "explain": {
+    "fr": "*不仅* est un synonyme de *不但*."
+   },
+   "options": [
+    "除非",
+    "不仅",
+    "只有",
+    "只要"
+   ],
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-05",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "cloze",
+   "prompt": "天气 不但 冷，{{而且}} 下 雨。 (mais encore)",
+   "fr": "Non seulement il fait froid, mais il pleut.",
+   "accept": {
+    "1": [
+     "而且",
+     "还"
+    ]
+   },
+   "explain": {
+    "fr": "*而且* ajoute un second fait."
+   },
+   "options": [
+    "而且",
+    "所以",
+    "因为",
+    "如果"
+   ],
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-06",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "choice",
+   "prompt": "« Non seulement il chante, mais il danse aussi. »",
+   "fr": "Non seulement il chante, mais il danse aussi.",
+   "accept": {
+    "1": [
+     "他 不但 会 唱歌，而且 会 跳舞。"
+    ]
+   },
+   "explain": {
+    "fr": "*不但* s'associe à *而且*."
+   },
+   "options": [
+    "他 虽然 会 唱歌，而且 会 跳舞。",
+    "他 不但 会 唱歌，但是 会 跳舞。",
+    "他 只要 会 唱歌，而且 会 跳舞。",
+    "他 不但 会 唱歌，而且 会 跳舞。"
+   ],
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-07",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "choice",
+   "prompt": "Quand les sujets diffèrent, où place-t-on d'ordinaire *不但* ?",
+   "fr": "Non seulement j'aime, mais lui aussi.",
+   "accept": {
+    "1": [
+     "不但 我 喜欢，他 也 喜欢。"
+    ]
+   },
+   "explain": {
+    "fr": "Avec deux sujets différents, *不但* se met généralement avant le premier."
+   },
+   "options": [
+    "我 喜欢 不但，他 也 喜欢。",
+    "我 喜欢，不但 他 也 喜欢。",
+    "不但 我 喜欢，他 也 喜欢。",
+    "我 不但 喜欢，他 也 喜欢。"
+   ],
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.budan-erqie-08",
+   "level": "B1",
+   "tags": [
+    "gram:budan-erqie"
+   ],
+   "kind": "order",
+   "prompt": "他 不但 聪明，而且 勤奋。",
+   "fr": "Il est non seulement intelligent, mais aussi travailleur.",
+   "accept": {
+    "1": [
+     "他 不但 聪明，而且 勤奋。"
+    ]
+   },
+   "explain": {
+    "fr": "Couple *不但…而且…*."
+   },
+   "see": [
+    "gram.zh.budan-erqie"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.keyi-buyu",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "fr": "Le complément de possibilité",
+   "title": {
+    "fr": "Le complément de possibilité"
+   },
+   "teaser": "我 看不懂 这 个 字。",
+   "body": {
+    "fr": "- Verbe + *得* (de) + résultat = **possible** ; verbe + *不* (bù) + résultat = **impossible**.\n- *看得见* (kàn de jiàn) « on peut voir » / *看不见* (kàn bu jiàn) « on ne voit pas ».\n- *听得懂 / 听不懂* (tīng de dǒng / tīng bu dǒng) : comprendre / ne pas comprendre à l'écoute.\n- *吃得完 / 吃不完* (chī de wán / chī bu wán) ; *买得起 / 买不起* (mǎi de qǐ / mǎi bu qǐ) : avoir / ne pas avoir les moyens d'acheter.\n- La forme négative est la plus courante. Pour poser une question : *你看得见吗？* ou *你看得见看不见？*"
+   },
+   "idea": {
+    "fr": "Le français utilise « pouvoir », « arriver à ». Le chinois insère *得* (de) ou *不* (bù) **à l'intérieur** du verbe composé : la possibilité est liée au résultat atteint, non à une simple autorisation."
+   },
+   "pitfall": {
+    "fr": "Ne mélangez pas avec *不能* (bù néng), plus général : *我不能看懂* est peu naturel. Et ne dites pas *没看见* si vous voulez dire « je n'arrive pas à voir » : *没* porte sur un fait passé."
+   },
+   "examples": [
+    {
+     "text": "我 听不懂 他 说 的 话。",
+     "fr": "Je ne comprends pas ce qu'il dit."
+    },
+    {
+     "text": "这么 多 菜，我们 吃不完。",
+     "fr": "Il y a trop de plats, nous ne pourrons pas tout finir."
+    },
+    {
+     "text": "你 看得见 黑板 吗？",
+     "fr": "Est-ce que tu vois le tableau ?"
+    },
+    {
+     "text": "这 件 衣服 太 贵，我 买不起。",
+     "fr": "Ce vêtement est trop cher, je n'ai pas les moyens."
+    }
+   ],
+   "exercises": [
+    "ex.zh.keyi-buyu-01",
+    "ex.zh.keyi-buyu-02",
+    "ex.zh.keyi-buyu-03",
+    "ex.zh.keyi-buyu-04",
+    "ex.zh.keyi-buyu-05",
+    "ex.zh.keyi-buyu-06",
+    "ex.zh.keyi-buyu-07",
+    "ex.zh.keyi-buyu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-01",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 字 太 难 了，我 {{看不懂}}。 (ne peux pas comprendre en lisant)",
+   "fr": "Ce caractère est trop difficile, je ne le comprends pas.",
+   "accept": {
+    "1": [
+     "看不懂"
+    ]
+   },
+   "explain": {
+    "fr": "*看不懂* : impossible d'arriver à comprendre en lisant."
+   },
+   "options": [
+    "看不懂",
+    "看得懂",
+    "不看懂",
+    "看不到"
+   ],
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-02",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "cloze",
+   "prompt": "这么 多 菜，我们 {{吃得完}} 吗？ (peut-on finir)",
+   "fr": "Avec tant de plats, pouvons-nous tout finir ?",
+   "accept": {
+    "1": [
+     "吃得完"
+    ]
+   },
+   "explain": {
+    "fr": "*吃得完* : il est possible de tout manger."
+   },
+   "options": [
+    "吃没完",
+    "吃完得",
+    "不吃完",
+    "吃得完"
+   ],
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-03",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "cloze",
+   "prompt": "这 件 衣服 太 贵 了，我 {{买不起}}。 (n'ai pas les moyens)",
+   "fr": "Ce vêtement est trop cher, je n'ai pas les moyens.",
+   "accept": {
+    "1": [
+     "买不起"
+    ]
+   },
+   "explain": {
+    "fr": "*买不起* exprime un manque de moyens."
+   },
+   "options": [
+    "买不到",
+    "买不完",
+    "买不起",
+    "买得起"
+   ],
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-04",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "cloze",
+   "prompt": "门 太 重 了，我 {{打不开}}。 (n'arrive pas à ouvrir)",
+   "fr": "La porte est trop lourde, je n'arrive pas à l'ouvrir.",
+   "accept": {
+    "1": [
+     "打不开"
+    ]
+   },
+   "explain": {
+    "fr": "*打不开* : impossible d'ouvrir."
+   },
+   "options": [
+    "打开不",
+    "打不开",
+    "打得开",
+    "不打开"
+   ],
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-05",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "cloze",
+   "prompt": "你 {{看得见}} 远处 的 山 吗？ (peux-tu voir)",
+   "fr": "Peux-tu voir la montagne au loin ?",
+   "accept": {
+    "1": [
+     "看得见"
+    ]
+   },
+   "explain": {
+    "fr": "*看得见* : est-il possible de voir ?"
+   },
+   "options": [
+    "看得见",
+    "看见得",
+    "看见不",
+    "不看见"
+   ],
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-06",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "choice",
+   "prompt": "« Je ne peux pas finir ce travail. »",
+   "fr": "Je ne peux pas finir ce travail.",
+   "accept": {
+    "1": [
+     "这 个 工作 我 做不完。"
+    ]
+   },
+   "explain": {
+    "fr": "*不* s'insère entre le verbe et le résultat."
+   },
+   "options": [
+    "这 个 工作 我 不做完。",
+    "这 个 工作 我 做完不。",
+    "这 个 工作 我 做 没 完。",
+    "这 个 工作 我 做不完。"
+   ],
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-07",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "choice",
+   "prompt": "« La porte est trop petite, nous ne pouvons pas entrer. »",
+   "fr": "La porte est trop petite, nous ne pouvons pas entrer.",
+   "accept": {
+    "1": [
+     "门 太 小 了，我们 进不去。"
+    ]
+   },
+   "explain": {
+    "fr": "*进不去* exprime l'impossibilité d'entrer."
+   },
+   "options": [
+    "门 太 小 了，我们 没进去。",
+    "门 太 小 了，我们 进去不。",
+    "门 太 小 了，我们 进不去。",
+    "门 太 小 了，我们 不进去。"
+   ],
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.keyi-buyu-08",
+   "level": "B1",
+   "tags": [
+    "gram:keyi-buyu"
+   ],
+   "kind": "order",
+   "prompt": "我 听不懂 他 说 的 话。",
+   "fr": "Je ne comprends pas ce qu'il dit.",
+   "accept": {
+    "1": [
+     "我 听不懂 他 说 的 话。"
+    ]
+   },
+   "explain": {
+    "fr": "*听不懂* forme un bloc."
+   },
+   "see": [
+    "gram.zh.keyi-buyu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.shiyi-jianyu",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "fr": "让, 叫, 使 : le causatif",
+   "title": {
+    "fr": "让, 叫, 使 : le causatif"
+   },
+   "teaser": "老师 让 我们 回答 问题。",
+   "body": {
+    "fr": "- *让* (ràng), *叫* (jiào) et *使* (shǐ) : « faire faire, laisser, obliger ». Structure : *A + 让/叫/使 + B + verbe*.\n- *妈妈让我早点儿回家。* (māma ràng wǒ zǎodiǎnr huí jiā) : « Maman me demande de rentrer plus tôt. »\n- *让* : permettre ou demander ; *叫* : ordonner, plus parlé ; *使* : provoquer un effet, plus écrit.\n- *这个消息使大家很高兴。* (zhège xiāoxi shǐ dàjiā hěn gāoxìng) : « Cette nouvelle a rendu tout le monde content. »\n- Négation devant le verbe causatif : *爸爸不让我玩游戏。* (bàba bú ràng wǒ wán yóuxì)"
+   },
+   "idea": {
+    "fr": "Le français dit « faire + infinitif » ou « laisser + infinitif ». Le chinois place simplement le causatif avant la personne concernée, et cette personne est aussi le sujet du verbe suivant."
+   },
+   "pitfall": {
+    "fr": "Ne confondez pas *让/叫* causatifs avec leur emploi passif (voir *被*). Et *使* se combine surtout avec un effet abstrait ou un sentiment, rarement avec un ordre du quotidien."
+   },
+   "examples": [
+    {
+     "text": "老师 让 我们 回答 问题。",
+     "fr": "Le professeur nous fait répondre à la question."
+    },
+    {
+     "text": "这 个 消息 使 大家 很 高兴。",
+     "fr": "Cette nouvelle a rendu tout le monde heureux."
+    },
+    {
+     "text": "爸爸 不 让 我 玩 游戏。",
+     "fr": "Papa ne me laisse pas jouer aux jeux."
+    },
+    {
+     "text": "别 让 他 知道。",
+     "fr": "Qu'il ne le sache pas."
+    }
+   ],
+   "exercises": [
+    "ex.zh.shiyi-jianyu-01",
+    "ex.zh.shiyi-jianyu-02",
+    "ex.zh.shiyi-jianyu-03",
+    "ex.zh.shiyi-jianyu-04",
+    "ex.zh.shiyi-jianyu-05",
+    "ex.zh.shiyi-jianyu-06",
+    "ex.zh.shiyi-jianyu-07",
+    "ex.zh.shiyi-jianyu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-01",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "cloze",
+   "prompt": "妈妈 {{让}} 我 早点儿 回家。 (demande)",
+   "fr": "Maman me demande de rentrer plus tôt.",
+   "accept": {
+    "1": [
+     "让",
+     "叫"
+    ]
+   },
+   "explain": {
+    "fr": "*让* introduit la personne qui doit agir."
+   },
+   "options": [
+    "让",
+    "把",
+    "被",
+    "对"
+   ],
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-02",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "cloze",
+   "prompt": "这 个 消息 {{使}} 大家 很 高兴。 (rend)",
+   "fr": "Cette nouvelle a rendu tout le monde content.",
+   "accept": {
+    "1": [
+     "使",
+     "让"
+    ]
+   },
+   "explain": {
+    "fr": "*使* exprime un effet produit."
+   },
+   "options": [
+    "把",
+    "被",
+    "对",
+    "使"
+   ],
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-03",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "cloze",
+   "prompt": "爸爸 不 {{让}} 我 玩 游戏。 (ne laisse pas)",
+   "fr": "Papa ne me laisse pas jouer aux jeux.",
+   "accept": {
+    "1": [
+     "让",
+     "叫"
+    ]
+   },
+   "explain": {
+    "fr": "*不让* : « ne pas laisser »."
+   },
+   "options": [
+    "被",
+    "给",
+    "让",
+    "把"
+   ],
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-04",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "cloze",
+   "prompt": "对不起，请 让 我 {{想想}}。 (réfléchir)",
+   "fr": "Excusez-moi, laissez-moi réfléchir.",
+   "accept": {
+    "1": [
+     "想想"
+    ]
+   },
+   "explain": {
+    "fr": "*让我想想* : une tournure courante."
+   },
+   "options": [
+    "想起",
+    "想想",
+    "想",
+    "想到"
+   ],
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-05",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "cloze",
+   "prompt": "别 让 他 {{知道}}。 (savoir)",
+   "fr": "Ne lui laisse pas savoir.",
+   "accept": {
+    "1": [
+     "知道"
+    ]
+   },
+   "explain": {
+    "fr": "*让他知道* : « qu'il le sache »."
+   },
+   "options": [
+    "知道",
+    "知识",
+    "认识",
+    "重要"
+   ],
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-06",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase est correcte ?",
+   "fr": "Le patron lui fait faire des heures supplémentaires.",
+   "accept": {
+    "1": [
+     "老板 让 他 加班。"
+    ]
+   },
+   "explain": {
+    "fr": "*让* se place entre la personne qui commande et celle qui agit."
+   },
+   "options": [
+    "老板 他 让 加班。",
+    "让 老板 他 加班。",
+    "老板 加班 让 他。",
+    "老板 让 他 加班。"
+   ],
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-07",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "choice",
+   "prompt": "Dans laquelle *使* est-il le plus naturel ?",
+   "fr": "Le succès lui donne plus confiance en lui.",
+   "accept": {
+    "1": [
+     "成功 使 他 更 自信。"
+    ]
+   },
+   "explain": {
+    "fr": "*使* décrit un effet ou un sentiment, pas un ordre."
+   },
+   "options": [
+    "老师 使 我们 打开 书。",
+    "医生 使 我 吃药。",
+    "成功 使 他 更 自信。",
+    "妈妈 使 我 去 买 菜。"
+   ],
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.shiyi-jianyu-08",
+   "level": "B1",
+   "tags": [
+    "gram:shiyi-jianyu"
+   ],
+   "kind": "order",
+   "prompt": "老师 让 我们 回答 问题。",
+   "fr": "Le professeur nous fait répondre à la question.",
+   "accept": {
+    "1": [
+     "老师 让 我们 回答 问题。"
+    ]
+   },
+   "explain": {
+    "fr": "Ordre : sujet, *让*, personne, verbe, objet."
+   },
+   "see": [
+    "gram.zh.shiyi-jianyu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.cunxian-ju",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "fr": "Les phrases d'existence",
+   "title": {
+    "fr": "Les phrases d'existence"
+   },
+   "teaser": "墙 上 挂 着 一 幅 画。",
+   "body": {
+    "fr": "- **Lieu + verbe + *着* + nom** : on décrit ce qui se trouve quelque part, avec un verbe de position.\n- *墙上挂着一幅画。* (qiáng shang guà zhe yì fú huà) : « Sur le mur est accroché un tableau. »\n- *桌子上放着两本书。* (zhuōzi shang fàng zhe liǎng běn shū)\n- **Lieu + verbe + *了* + nom** : apparition ou disparition : *前面来了一个人。* (qiánmian lái le yí ge rén) : « Quelqu'un est arrivé. »\n- Le nom après le verbe est indéfini (souvent *un/une + classificateur*). Le lieu ouvre la phrase."
+   },
+   "idea": {
+    "fr": "En français, le sujet ouvre la phrase (« Un tableau est accroché au mur »). En chinois, on commence par le lieu, puis le verbe, puis l'élément nouveau : la nouveauté vient en fin de phrase."
+   },
+   "pitfall": {
+    "fr": "Ne placez pas le nom indéfini avant le verbe : *一幅画挂在墙上* est maladroit ; *画挂在墙上* (le tableau est accroché au mur) répond à une autre question (« où est le tableau ? »). Pour présenter qqch de nouveau, partez du lieu."
+   },
+   "examples": [
+    {
+     "text": "教室 里 坐 着 很 多 学生。",
+     "fr": "Dans la salle de classe sont assis beaucoup d'élèves."
+    },
+    {
+     "text": "桌子 上 摆 着 三 个 杯子。",
+     "fr": "Il y a trois verres posés sur la table."
+    },
+    {
+     "text": "前面 来 了 一 辆 车。",
+     "fr": "Une voiture est arrivée devant."
+    },
+    {
+     "text": "昨天 我们 班 来 了 一 个 新 同学。",
+     "fr": "Hier, un nouvel élève est arrivé dans notre classe."
+    }
+   ],
+   "exercises": [
+    "ex.zh.cunxian-ju-01",
+    "ex.zh.cunxian-ju-02",
+    "ex.zh.cunxian-ju-03",
+    "ex.zh.cunxian-ju-04",
+    "ex.zh.cunxian-ju-05",
+    "ex.zh.cunxian-ju-06",
+    "ex.zh.cunxian-ju-07",
+    "ex.zh.cunxian-ju-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-01",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "cloze",
+   "prompt": "墙 上 {{挂}} 着 一 幅 画。 (accrocher)",
+   "fr": "Un tableau est accroché au mur.",
+   "accept": {
+    "1": [
+     "挂"
+    ]
+   },
+   "explain": {
+    "fr": "*挂着* décrit l'état : ce qui est accroché."
+   },
+   "options": [
+    "挂",
+    "站",
+    "写",
+    "跑"
+   ],
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-02",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "cloze",
+   "prompt": "门口 {{站}} 着 一 个 人。 (se tenir debout)",
+   "fr": "Une personne se tient à la porte.",
+   "accept": {
+    "1": [
+     "站"
+    ]
+   },
+   "explain": {
+    "fr": "*站着* : être debout."
+   },
+   "options": [
+    "挂",
+    "写",
+    "吃",
+    "站"
+   ],
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-03",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "cloze",
+   "prompt": "桌子 上 放 {{着}} 两 本 书。 (état résultant)",
+   "fr": "Deux livres sont posés sur la table.",
+   "accept": {
+    "1": [
+     "着"
+    ]
+   },
+   "explain": {
+    "fr": "*着* indique un état qui dure."
+   },
+   "options": [
+    "的",
+    "吗",
+    "着",
+    "过"
+   ],
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-04",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "cloze",
+   "prompt": "昨天 我们 班 {{来}} 了 一 个 新 同学。 (venir)",
+   "fr": "Hier, un nouvel élève est arrivé dans notre classe.",
+   "accept": {
+    "1": [
+     "来"
+    ]
+   },
+   "explain": {
+    "fr": "*来了* indique une apparition."
+   },
+   "options": [
+    "跑",
+    "来",
+    "去",
+    "走"
+   ],
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-05",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "cloze",
+   "prompt": "前面 走过来 {{一}} 个 小孩。 (un)",
+   "fr": "Un enfant s'avance devant.",
+   "accept": {
+    "1": [
+     "一"
+    ]
+   },
+   "explain": {
+    "fr": "Le nom après le verbe est indéfini : *一个*."
+   },
+   "options": [
+    "一",
+    "这",
+    "那",
+    "他"
+   ],
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-06",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase est correcte ?",
+   "fr": "Dans la salle de classe sont assis beaucoup d'élèves.",
+   "accept": {
+    "1": [
+     "教室 里 坐 着 很 多 学生。"
+    ]
+   },
+   "explain": {
+    "fr": "Ordre : lieu, verbe + *着*, nom."
+   },
+   "options": [
+    "很 多 学生 教室 里 坐 着。",
+    "坐 着 教室 里 很 多 学生。",
+    "教室 里 坐 很 多 学生 着。",
+    "教室 里 坐 着 很 多 学生。"
+   ],
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-07",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "choice",
+   "prompt": "« Il y a un colis devant la porte. »",
+   "fr": "Il y a un colis devant la porte.",
+   "accept": {
+    "1": [
+     "门口 有 一 个 包裹。"
+    ]
+   },
+   "explain": {
+    "fr": "Le lieu ouvre la phrase ; *有* introduit le nom."
+   },
+   "options": [
+    "有 门口 一 个 包裹。",
+    "门口 一 个 包裹 有。",
+    "门口 有 一 个 包裹。",
+    "一 个 包裹 门口 有。"
+   ],
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.cunxian-ju-08",
+   "level": "B1",
+   "tags": [
+    "gram:cunxian-ju"
+   ],
+   "kind": "order",
+   "prompt": "桌子 上 摆 着 三 个 杯子。",
+   "fr": "Trois verres sont posés sur la table.",
+   "accept": {
+    "1": [
+     "桌子 上 摆 着 三 个 杯子。"
+    ]
+   },
+   "explain": {
+    "fr": "Lieu, verbe + *着*, quantité + nom."
+   },
+   "see": [
+    "gram.zh.cunxian-ju"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.zhuanyi-shi",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "fr": "是…的 : préciser une circonstance",
+   "title": {
+    "fr": "是…的 : préciser une circonstance"
+   },
+   "teaser": "你 是 什么 时候 来 的？",
+   "body": {
+    "fr": "- *是…的* (shì…de) met en relief **quand, où, comment ou avec qui** une action **déjà passée** a eu lieu.\n- *你是什么时候来的？* (nǐ shì shénme shíhou lái de) : « C'est quand que tu es venu ? »\n- *我是坐飞机来的。* (wǒ shì zuò fēijī lái de) : « Je suis venu en avion. »\n- Le thème souligné se place entre *是* et le verbe ; *的* termine la phrase (avec un objet, il peut aussi le précéder : *我是在北京学的汉语*).\n- Négation : *不是…的* (bú shì…de). À l'affirmative, *是* peut être omis : *我昨天来的。*"
+   },
+   "idea": {
+    "fr": "Le français utilise la structure « c'est… que… » (« C'est hier que je suis venu »). *是…的* (shì…de) joue le même rôle : l'action est connue, on précise la circonstance."
+   },
+   "pitfall": {
+    "fr": "Ne confondez pas avec *了* (le). *了* annonce un fait accompli ; *是…的* pose la question sur ses circonstances. Et *是…的* ne sert pas à préciser les circonstances d'une action à venir."
+   },
+   "examples": [
+    {
+     "text": "我 是 昨天 来 的。",
+     "fr": "C'est hier que je suis venu."
+    },
+    {
+     "text": "他 是 开车 来 的。",
+     "fr": "Il est venu en voiture."
+    },
+    {
+     "text": "这 本 书 是 谁 送 给 你 的？",
+     "fr": "Qui t'a offert ce livre ?"
+    },
+    {
+     "text": "他 不 是 在 北京 出生 的。",
+     "fr": "Il n'est pas né à Pékin."
+    }
+   ],
+   "exercises": [
+    "ex.zh.zhuanyi-shi-01",
+    "ex.zh.zhuanyi-shi-02",
+    "ex.zh.zhuanyi-shi-03",
+    "ex.zh.zhuanyi-shi-04",
+    "ex.zh.zhuanyi-shi-05",
+    "ex.zh.zhuanyi-shi-06",
+    "ex.zh.zhuanyi-shi-07",
+    "ex.zh.zhuanyi-shi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-01",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "cloze",
+   "prompt": "你 {{是}} 什么 时候 来 的？ (c'est)",
+   "fr": "C'est quand que tu es venu ?",
+   "accept": {
+    "1": [
+     "是"
+    ]
+   },
+   "explain": {
+    "fr": "*是* introduit la circonstance."
+   },
+   "options": [
+    "是",
+    "有",
+    "在",
+    "会"
+   ],
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-02",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "cloze",
+   "prompt": "我 是 坐 飞机 来 {{的}}。 (particule finale)",
+   "fr": "Je suis venu en avion.",
+   "accept": {
+    "1": [
+     "的"
+    ]
+   },
+   "explain": {
+    "fr": "*的* clôt la construction *是…的*."
+   },
+   "options": [
+    "了",
+    "过",
+    "着",
+    "的"
+   ],
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-03",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "cloze",
+   "prompt": "他 不 {{是}} 在 北京 出生 的。 (n'est pas)",
+   "fr": "Il n'est pas né à Pékin.",
+   "accept": {
+    "1": [
+     "是"
+    ]
+   },
+   "explain": {
+    "fr": "La négation est *不是…的*."
+   },
+   "options": [
+    "会",
+    "要",
+    "是",
+    "有"
+   ],
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-04",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "cloze",
+   "prompt": "你 是 在 哪儿 {{学}} 汉语 的？ (apprendre)",
+   "fr": "Où as-tu appris le chinois ?",
+   "accept": {
+    "1": [
+     "学"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe se place après la circonstance : *在哪儿学*."
+   },
+   "options": [
+    "会",
+    "学",
+    "想",
+    "要"
+   ],
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-05",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "cloze",
+   "prompt": "这 本 书 是 谁 {{送}} 给 你 的？ (offert)",
+   "fr": "Qui t'a offert ce livre ?",
+   "accept": {
+    "1": [
+     "送"
+    ]
+   },
+   "explain": {
+    "fr": "*谁送给你的* : qui a offert ?"
+   },
+   "options": [
+    "送",
+    "看",
+    "写",
+    "读"
+   ],
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-06",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "choice",
+   "prompt": "« C'est hier que je suis venu. »",
+   "fr": "C'est hier que je suis venu.",
+   "accept": {
+    "1": [
+     "我 是 昨天 来 的。"
+    ]
+   },
+   "explain": {
+    "fr": "*是* précède la circonstance, *的* à la fin."
+   },
+   "options": [
+    "我 昨天 是 来 了。",
+    "我 是 来 昨天 的。",
+    "我 来 是 昨天 了。",
+    "我 是 昨天 来 的。"
+   ],
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-07",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "choice",
+   "prompt": "Quand emploie-t-on *是…的* ?",
+   "fr": "Quand emploie-t-on *是…的* ?",
+   "accept": {
+    "1": [
+     "Pour préciser quand, où ou comment un fait passé s'est produit."
+    ]
+   },
+   "explain": {
+    "fr": "*是…的* met en relief une circonstance d'un fait passé."
+   },
+   "options": [
+    "Pour nier un adjectif.",
+    "Pour marquer la possession.",
+    "Pour préciser quand, où ou comment un fait passé s'est produit.",
+    "Pour exprimer une action future."
+   ],
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.zhuanyi-shi-08",
+   "level": "B1",
+   "tags": [
+    "gram:zhuanyi-shi"
+   ],
+   "kind": "order",
+   "prompt": "他 是 开车 来 的。",
+   "fr": "Il est venu en voiture.",
+   "accept": {
+    "1": [
+     "他 是 开车 来 的。"
+    ]
+   },
+   "explain": {
+    "fr": "*是* + circonstance + verbe + *的*."
+   },
+   "see": [
+    "gram.zh.zhuanyi-shi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.fuci-cai-jiu",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "fr": "才 et 就, 再 et 又",
+   "title": {
+    "fr": "才 et 就, 再 et 又"
+   },
+   "teaser": "我 六 点 就 起床 了。",
+   "body": {
+    "fr": "- *就* (jiù) : action **tôt, rapide, facile** : *我六点就起床了。* (wǒ liù diǎn jiù qǐchuáng le) : « Je me suis levé dès six heures. »\n- *才* (cái) : action **tardive, lente, difficile** : *已经八点了，他才起床。* (yǐjīng bā diǎn le, tā cái qǐchuáng) : « Il est huit heures, il ne fait que se lever. »\n- *再* (zài) : répétition **à venir** : *请你再说一遍。* (qǐng nǐ zài shuō yí biàn) : « Répétez, s'il vous plaît. »\n- *又* (yòu) : répétition **déjà survenue** : *他昨天又迟到了。* (tā zuótiān yòu chídào le)\n- On choisit *就/才* selon l'attente du locuteur."
+   },
+   "idea": {
+    "fr": "Le français dit « déjà » ou « seulement » avec des adverbes différents selon le contexte. Le chinois place *就* ou *才* juste avant le verbe, pour exprimer le jugement de celui qui parle."
+   },
+   "pitfall": {
+    "fr": "Ne traduisez pas « encore » toujours par *还* : *再* est futur, *又* est passé. Pour une action à venir, on emploie normalement *再* (*他明天再来*). Les deux couples dépendent du temps et du jugement."
+   },
+   "examples": [
+    {
+     "text": "他 七 点 就 走 了。",
+     "fr": "Il est parti dès sept heures."
+    },
+    {
+     "text": "他 三十 岁 才 结婚。",
+     "fr": "Il ne s'est marié qu'à trente ans."
+    },
+    {
+     "text": "请 你 再 说 一 遍。",
+     "fr": "Répétez-le encore une fois, s'il vous plaît."
+    },
+    {
+     "text": "他 昨天 又 迟到 了。",
+     "fr": "Hier encore, il est arrivé en retard."
+    }
+   ],
+   "exercises": [
+    "ex.zh.fuci-cai-jiu-01",
+    "ex.zh.fuci-cai-jiu-02",
+    "ex.zh.fuci-cai-jiu-03",
+    "ex.zh.fuci-cai-jiu-04",
+    "ex.zh.fuci-cai-jiu-05",
+    "ex.zh.fuci-cai-jiu-06",
+    "ex.zh.fuci-cai-jiu-07",
+    "ex.zh.fuci-cai-jiu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-01",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "已经 八 点 了，他 {{才}} 起床。 (seulement à)",
+   "fr": "Il est déjà huit heures et il ne fait que se lever.",
+   "accept": {
+    "1": [
+     "才"
+    ]
+   },
+   "explain": {
+    "fr": "*才* exprime un fait tardif."
+   },
+   "options": [
+    "才",
+    "就",
+    "都",
+    "也"
+   ],
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-02",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 六 点 {{就}} 起床 了。 (déjà, dès)",
+   "fr": "Je me suis levé dès six heures.",
+   "accept": {
+    "1": [
+     "就"
+    ]
+   },
+   "explain": {
+    "fr": "*就* exprime un fait précoce."
+   },
+   "options": [
+    "才",
+    "再",
+    "又",
+    "就"
+   ],
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-03",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "请 你 {{再}} 说 一 遍。 (encore, à venir)",
+   "fr": "Répétez-le encore une fois, s'il vous plaît.",
+   "accept": {
+    "1": [
+     "再"
+    ]
+   },
+   "explain": {
+    "fr": "*再* est utilisé pour une répétition à venir."
+   },
+   "options": [
+    "才",
+    "就",
+    "再",
+    "又"
+   ],
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-04",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "他 昨天 {{又}} 迟到 了。 (encore, passé)",
+   "fr": "Hier encore, il est arrivé en retard.",
+   "accept": {
+    "1": [
+     "又"
+    ]
+   },
+   "explain": {
+    "fr": "*又* indique une répétition déjà survenue."
+   },
+   "options": [
+    "就",
+    "又",
+    "再",
+    "才"
+   ],
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-05",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "cloze",
+   "prompt": "他 三十 岁 {{才}} 结婚。 (seulement à)",
+   "fr": "Il ne s'est marié qu'à trente ans.",
+   "accept": {
+    "1": [
+     "才"
+    ]
+   },
+   "explain": {
+    "fr": "*才* marque un fait tardif."
+   },
+   "options": [
+    "才",
+    "就",
+    "再",
+    "又"
+   ],
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-06",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "choice",
+   "prompt": "« Il est parti dès sept heures. »",
+   "fr": "Il est parti dès sept heures.",
+   "accept": {
+    "1": [
+     "他 七 点 就 走 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*就* exprime la précocité."
+   },
+   "options": [
+    "他 七 点 才 走 了。",
+    "他 七 点 再 走 了。",
+    "他 七 点 又 走。",
+    "他 七 点 就 走 了。"
+   ],
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-07",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "choice",
+   "prompt": "« Je n'ai pas compris, répétez, s'il vous plaît. »",
+   "fr": "Je n'ai pas compris, répétez, s'il vous plaît.",
+   "accept": {
+    "1": [
+     "我 没 听懂，请 再 说 一 遍。"
+    ]
+   },
+   "explain": {
+    "fr": "*再* pour une répétition à venir."
+   },
+   "options": [
+    "我 没 听懂，请 才 说 一 遍。",
+    "我 没 听懂，请 就 说 一 遍。",
+    "我 没 听懂，请 再 说 一 遍。",
+    "我 没 听懂，请 又 说 一 遍。"
+   ],
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.fuci-cai-jiu-08",
+   "level": "B1",
+   "tags": [
+    "gram:fuci-cai-jiu"
+   ],
+   "kind": "order",
+   "prompt": "你 明天 再 来 吧。",
+   "fr": "Reviens demain.",
+   "accept": {
+    "1": [
+     "你 明天 再 来 吧。"
+    ]
+   },
+   "explain": {
+    "fr": "*再* se place avant le verbe."
+   },
+   "see": [
+    "gram.zh.fuci-cai-jiu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.yijing-hai",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "fr": "已经, 还, 曾经, 正在",
+   "title": {
+    "fr": "已经, 还, 曾经, 正在"
+   },
+   "teaser": "他 已经 走 了。",
+   "body": {
+    "fr": "- *已经* (yǐjīng) « déjà » + *了* (le) : *他已经走了。* (tā yǐjīng zǒu le) : « Il est déjà parti. »\n- *还* (hái) « encore, toujours » : *他还在工作。* (tā hái zài gōngzuò) ; *还没…呢* (hái méi…ne) : « pas encore ».\n- *曾经* (céngjīng) « jadis » + *过* (guo) : *我小时候曾经住过这里。* (wǒ xiǎoshíhou céngjīng zhù guo zhèlǐ)\n- *正在* (zhèngzài) « en train de » : *他正在开会。* (tā zhèngzài kāihuì)\n- Ces adverbes se placent avant le verbe, après le sujet."
+   },
+   "idea": {
+    "fr": "Le français exprime le temps par la conjugaison (imparfait, passé composé…). Le chinois ajoute des adverbes d'aspect devant le verbe : ils précisent si l'action est déjà faite, encore en cours ou révolue."
+   },
+   "pitfall": {
+    "fr": "Ne mettez pas *了* (le) avec *还没*. On dit *我还没吃饭*, pas *我还没吃饭了*. Et n'ajoutez pas *正在* avec un verbe d'état : *他正在有钱* est faux."
+   },
+   "examples": [
+    {
+     "text": "他 已经 到 家 了。",
+     "fr": "Il est déjà arrivé chez lui."
+    },
+    {
+     "text": "我 还 没 吃饭 呢。",
+     "fr": "Je n'ai pas encore mangé."
+    },
+    {
+     "text": "我 小时候 曾经 住 过 这里。",
+     "fr": "Quand j'étais petit, j'ai habité ici."
+    },
+    {
+     "text": "他 正在 开会，请 等 一下。",
+     "fr": "Il est en réunion, attendez un instant."
+    }
+   ],
+   "exercises": [
+    "ex.zh.yijing-hai-01",
+    "ex.zh.yijing-hai-02",
+    "ex.zh.yijing-hai-03",
+    "ex.zh.yijing-hai-04",
+    "ex.zh.yijing-hai-05",
+    "ex.zh.yijing-hai-06",
+    "ex.zh.yijing-hai-07",
+    "ex.zh.yijing-hai-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-01",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{已经}} 走 了。 (déjà)",
+   "fr": "Il est déjà parti.",
+   "accept": {
+    "1": [
+     "已经"
+    ]
+   },
+   "explain": {
+    "fr": "*已经…了* exprime un fait accompli."
+   },
+   "options": [
+    "已经",
+    "还",
+    "曾经",
+    "正在"
+   ],
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-02",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "cloze",
+   "prompt": "我 {{还}} 没 吃饭 呢。 (pas encore)",
+   "fr": "Je n'ai pas encore mangé.",
+   "accept": {
+    "1": [
+     "还"
+    ]
+   },
+   "explain": {
+    "fr": "*还没…呢* : « pas encore »."
+   },
+   "options": [
+    "已经",
+    "曾经",
+    "正在",
+    "还"
+   ],
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-03",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "cloze",
+   "prompt": "他 {{正在}} 开会，请 等 一下。 (en train de)",
+   "fr": "Il est en réunion, attendez un instant.",
+   "accept": {
+    "1": [
+     "正在"
+    ]
+   },
+   "explain": {
+    "fr": "*正在* exprime l'action en cours."
+   },
+   "options": [
+    "曾经",
+    "还",
+    "正在",
+    "已经"
+   ],
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-04",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "cloze",
+   "prompt": "我 小时候 {{曾经}} 住 过 这里。 (jadis)",
+   "fr": "Quand j'étais petit, j'ai habité ici.",
+   "accept": {
+    "1": [
+     "曾经"
+    ]
+   },
+   "explain": {
+    "fr": "*曾经…过* évoque une expérience passée."
+   },
+   "options": [
+    "就",
+    "曾经",
+    "正在",
+    "还"
+   ],
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-05",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "cloze",
+   "prompt": "都 十二 点 了，他 {{还}} 在 工作。 (toujours)",
+   "fr": "Il est déjà minuit et il travaille encore.",
+   "accept": {
+    "1": [
+     "还"
+    ]
+   },
+   "explain": {
+    "fr": "*还* marque la persistance."
+   },
+   "options": [
+    "还",
+    "曾经",
+    "已经",
+    "就"
+   ],
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-06",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "choice",
+   "prompt": "Laquelle veut dire « Elle travaille toujours » ?",
+   "fr": "Elle travaille toujours.",
+   "accept": {
+    "1": [
+     "她 还 在 工作。"
+    ]
+   },
+   "explain": {
+    "fr": "*还在* exprime la persistance."
+   },
+   "options": [
+    "她 已经 工作 了。",
+    "她 曾经 工作。",
+    "她 没 工作 过。",
+    "她 还 在 工作。"
+   ],
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-07",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "choice",
+   "prompt": "« Je n'ai pas encore mangé. »",
+   "fr": "Je n'ai pas encore mangé.",
+   "accept": {
+    "1": [
+     "我 还 没 吃饭 呢。"
+    ]
+   },
+   "explain": {
+    "fr": "*还没…呢* se traduit par « pas encore »."
+   },
+   "options": [
+    "我 曾经 没 吃饭。",
+    "我 正在 没 吃饭。",
+    "我 还 没 吃饭 呢。",
+    "我 已经 没 吃饭 了。"
+   ],
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.yijing-hai-08",
+   "level": "B1",
+   "tags": [
+    "gram:yijing-hai"
+   ],
+   "kind": "order",
+   "prompt": "他 已经 到 家 了。",
+   "fr": "Il est déjà rentré.",
+   "accept": {
+    "1": [
+     "他 已经 到 家 了。"
+    ]
+   },
+   "explain": {
+    "fr": "*已经* avant le verbe, *了* à la fin."
+   },
+   "see": [
+    "gram.zh.yijing-hai"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.zh.dui-guanyu",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "fr": "对于, 关于, 至于, 按照, 根据",
+   "title": {
+    "fr": "对于, 关于, 至于, 按照, 根据"
+   },
+   "teaser": "关于 这 件 事，我 不 太 清楚。",
+   "body": {
+    "fr": "- *关于* (guānyú) : « au sujet de » : *关于这件事，我不太清楚。* (guānyú zhè jiàn shì, wǒ bú tài qīngchu)\n- *对于* (duìyú) : « à l'égard de, en ce qui concerne » : *这件事对于我来说很重要。*\n- *至于* (zhìyú) : « quant à », change de sujet : *我想去北京，至于什么时候去，还没决定。*\n- *按照* (ànzhào) : « conformément à » (règle, habitude) : *按照规定，这里不能抽烟。*\n- *根据* (gēnjù) : « d'après » (preuve, donnée) : *根据天气预报，明天会下雨。*"
+   },
+   "idea": {
+    "fr": "Le français dispose de « concernant », « quant à », « selon » qu'on choisit selon le contexte. Le chinois répartit ces valeurs sur cinq prépositions : on les choisit selon qu'il s'agit d'un thème, d'un changement de sujet, d'une règle ou d'une source."
+   },
+   "pitfall": {
+    "fr": "Ne confondez pas *按照* (règle, manière de faire) et *根据* (base de raisonnement, source). Et *关于* (thème) se place surtout en début de phrase ou devant un nom : *关于…的书*."
+   },
+   "examples": [
+    {
+     "text": "关于 这 个 问题，我们 再 讨论。",
+     "fr": "Au sujet de ce problème, nous en reparlerons."
+    },
+    {
+     "text": "按照 规定，这里 不 能 抽烟。",
+     "fr": "Conformément au règlement, on ne peut pas fumer ici."
+    },
+    {
+     "text": "根据 天气 预报，明天 会 下雨。",
+     "fr": "D'après la météo, il pleuvra demain."
+    },
+    {
+     "text": "我 想 去 北京，至于 什么 时候 去，还 没 决定。",
+     "fr": "Je veux aller à Pékin, quant à savoir quand, ce n'est pas décidé."
+    }
+   ],
+   "exercises": [
+    "ex.zh.dui-guanyu-01",
+    "ex.zh.dui-guanyu-02",
+    "ex.zh.dui-guanyu-03",
+    "ex.zh.dui-guanyu-04",
+    "ex.zh.dui-guanyu-05",
+    "ex.zh.dui-guanyu-06",
+    "ex.zh.dui-guanyu-07",
+    "ex.zh.dui-guanyu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-01",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "cloze",
+   "prompt": "{{关于}} 这 件 事，我 不 太 清楚。 (au sujet de)",
+   "fr": "Au sujet de cette affaire, je ne suis pas très au courant.",
+   "accept": {
+    "1": [
+     "关于",
+     "对于"
+    ]
+   },
+   "explain": {
+    "fr": "*关于* introduit le thème."
+   },
+   "options": [
+    "关于",
+    "按照",
+    "根据",
+    "至于"
+   ],
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-02",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "cloze",
+   "prompt": "{{按照}} 规定，这里 不 能 抽烟。 (conformément à)",
+   "fr": "Conformément au règlement, on ne peut pas fumer ici.",
+   "accept": {
+    "1": [
+     "按照",
+     "根据"
+    ]
+   },
+   "explain": {
+    "fr": "*按照* renvoie à une règle."
+   },
+   "options": [
+    "关于",
+    "至于",
+    "对于",
+    "按照"
+   ],
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-03",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "cloze",
+   "prompt": "{{根据}} 天气 预报，明天 会 下雨。 (d'après)",
+   "fr": "D'après la météo, il pleuvra demain.",
+   "accept": {
+    "1": [
+     "根据"
+    ]
+   },
+   "explain": {
+    "fr": "*根据* renvoie à une source ou à une donnée."
+   },
+   "options": [
+    "至于",
+    "对于",
+    "根据",
+    "关于"
+   ],
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-04",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "cloze",
+   "prompt": "这 件 事 {{对于}} 我 来说 很 重要。 (pour)",
+   "fr": "Cette affaire est très importante pour moi.",
+   "accept": {
+    "1": [
+     "对于",
+     "对"
+    ]
+   },
+   "explain": {
+    "fr": "*对于…来说* : « pour… »."
+   },
+   "options": [
+    "关于",
+    "对于",
+    "至于",
+    "按照"
+   ],
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-05",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "cloze",
+   "prompt": "我 想 去 北京，{{至于}} 什么 时候 去，还 没 决定。 (quant à)",
+   "fr": "Je veux aller à Pékin, quant à savoir quand, ce n'est pas décidé.",
+   "accept": {
+    "1": [
+     "至于"
+    ]
+   },
+   "explain": {
+    "fr": "*至于* fait passer à un nouveau point."
+   },
+   "options": [
+    "至于",
+    "关于",
+    "按照",
+    "根据"
+   ],
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-06",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "choice",
+   "prompt": "Lequel signifie « quant à » (changement de sujet) ?",
+   "fr": "Quant à…",
+   "accept": {
+    "1": [
+     "至于"
+    ]
+   },
+   "explain": {
+    "fr": "*至于* introduit un point qu'on traite à part."
+   },
+   "options": [
+    "按照",
+    "根据",
+    "对于",
+    "至于"
+   ],
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-07",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "choice",
+   "prompt": "« Un livre au sujet de l'histoire de Chine »",
+   "fr": "Un livre au sujet de l'histoire de Chine.",
+   "accept": {
+    "1": [
+     "一 本 关于 中国 历史 的 书"
+    ]
+   },
+   "explain": {
+    "fr": "*关于…的* est la forme habituelle pour « au sujet de » devant un nom."
+   },
+   "options": [
+    "一 本 按照 中国 历史 的 书",
+    "一 本 至于 中国 历史 的 书",
+    "一 本 关于 中国 历史 的 书",
+    "一 本 对于 中国 历史 的 书"
+   ],
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.zh.dui-guanyu-08",
+   "level": "B1",
+   "tags": [
+    "gram:dui-guanyu"
+   ],
+   "kind": "order",
+   "prompt": "关于 这 个 问题，我们 再 讨论。",
+   "fr": "Au sujet de ce problème, nous en reparlerons.",
+   "accept": {
+    "1": [
+     "关于 这 个 问题，我们 再 讨论。"
+    ]
+   },
+   "explain": {
+    "fr": "*关于* ouvre la phrase."
+   },
+   "see": [
+    "gram.zh.dui-guanyu"
+   ]
+  }
+ ]
+}

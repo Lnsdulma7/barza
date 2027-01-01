@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.qingming",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : La fête de la Pure Clarté",
+   "en": "Festival: The Qingming Festival"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-qingming"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-qingming",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "fr": "La fête de la Pure Clarté",
+   "en": "Qingming Festival",
+   "title": {
+    "fr": "La fête de la Pure Clarté",
+    "en": "Qingming Festival"
+   },
+   "body": {
+    "fr": "Le **清明节** (Qīngmíngjié), la fête de la Pure Clarté, tombe vers le 4 ou 5 avril, quand le Soleil atteint 15° de longitude : sa date suit le Soleil, pas la Lune. C’est un jour de recueillement : on **怀念** (huáiniàn) ses **祖先** (zǔxiān), ses aïeux. Puis on part en **踏青** (tàqīng), une promenade dans l’herbe neuve (**草** cǎo), et l’on fait voler un **风筝** (fēngzheng), un cerf-volant.",
+    "en": "**清明节** (Qīngmíngjié), the Qingming Festival, falls around April 4th or 5th, when the Sun reaches 15° of longitude: its date follows the Sun, not the Moon. It is a quiet day of remembrance: people **怀念** (huáiniàn) fondly remember their **祖先** (zǔxiān), their ancestors. Then they go **踏青** (tàqīng), for a walk on the fresh **草** (cǎo) grass, and fly a **风筝** (fēngzheng), a kite."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qingming.zuxian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "祖先",
+   "ruby": "祖[zǔ]先[xiān]",
+   "fr": "aïeux, ancêtres",
+   "en": "ancestors",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "我们常常想起祖先。",
+     "ruby": "我[wǒ]们[men]常[cháng]常[cháng]想[xiǎng]起[qǐ]祖[zǔ]先[xiān]。",
+     "fr": "Nous pensons souvent à nos aïeux.",
+     "en": "We often think of our ancestors."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qingming.huainian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "怀念",
+   "ruby": "怀[huái]念[niàn]",
+   "fr": "se souvenir avec tendresse, regretter",
+   "en": "to remember fondly, to miss",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "我很怀念我的爷爷。",
+     "ruby": "我[wǒ]很[hěn]怀[huái]念[niàn]我[wǒ]的[de]爷[yé]爷[ye]。",
+     "fr": "Mon grand-père me manque beaucoup.",
+     "en": "I miss my grandfather very much."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qingming.taqing",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "踏青",
+   "ruby": "踏[tà]青[qīng]",
+   "fr": "se promener dans l’herbe neuve (sortie de printemps)",
+   "en": "to go for a spring outing",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "春天我们去踏青。",
+     "ruby": "春[chūn]天[tiān]我[wǒ]们[men]去[qù]踏[tà]青[qīng]。",
+     "fr": "Au printemps, nous allons nous promener dans la nature.",
+     "en": "In spring we go for a walk in the countryside."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qingming.fengzheng",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "风筝",
+   "ruby": "风[fēng]筝[zheng]",
+   "fr": "cerf-volant",
+   "en": "kite",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "孩子们在放风筝。",
+     "ruby": "孩[hái]子[zi]们[men]在[zài]放[fàng]风[fēng]筝[zheng]。",
+     "fr": "Les enfants font voler des cerfs-volants.",
+     "en": "The children are flying kites."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qingming.cao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "草",
+   "ruby": "草[cǎo]",
+   "fr": "herbe",
+   "en": "grass",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "草地上的草很绿。",
+     "ruby": "草[cǎo]地[dì]上[shàng]的[de]草[cǎo]很[hěn]绿[lǜ]。",
+     "fr": "L’herbe est très verte sur la pelouse.",
+     "en": "The grass on the lawn is very green."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-qingming.qingmingjie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "清明节",
+   "ruby": "清[qīng]明[míng]节[jié]",
+   "fr": "fête de la Pure Clarté (Qingming)",
+   "en": "Qingming Festival (Pure Brightness)",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "清明节是四月五日前后。",
+     "ruby": "清[qīng]明[míng]节[jié]是[shì]四[sì]月[yuè]五[wǔ]日[rì]前[qián]后[hòu]。",
+     "fr": "Qingming tombe vers le 5 avril.",
+     "en": "Qingming is around April 5th."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-qingming.qingmingankang",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "清明安康！",
+   "ruby": "清[qīng]明[míng]安[ān]康[kāng]！",
+   "fr": "Santé et sérénité pour Qingming !",
+   "en": "Wishing you health and peace at Qingming!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "祝你清明安康。",
+     "ruby": "祝[zhù]你[nǐ]清[qīng]明[míng]安[ān]康[kāng]。",
+     "fr": "Je te souhaite santé et sérénité pour Qingming.",
+     "en": "I wish you health and peace at Qingming."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-qingming.qutaqingba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "去踏青吧！",
+   "ruby": "去[qù]踏[tà]青[qīng]吧[ba]！",
+   "fr": "Allons nous promener dans la nature !",
+   "en": "Let's go for a spring outing!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "天气好，我们去踏青吧！",
+     "ruby": "天[tiān]气[qì]好[hǎo]，我[wǒ]们[men]去[qù]踏[tà]青[qīng]吧[ba]！",
+     "fr": "Il fait beau, allons nous promener dans la nature !",
+     "en": "The weather is nice, let's go for a spring outing!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-qingming.fengzhengfeidezhengao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-qingming"
+   ],
+   "text": "风筝飞得真高！",
+   "ruby": "风[fēng]筝[zheng]飞[fēi]得[de]真[zhēn]高[gāo]！",
+   "fr": "Le cerf-volant vole bien haut !",
+   "en": "The kite is flying so high!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "看，风筝飞得真高！",
+     "ruby": "看[kàn]，风[fēng]筝[zheng]飞[fēi]得[de]真[zhēn]高[gāo]！",
+     "fr": "Regarde, le cerf-volant vole bien haut !",
+     "en": "Look, the kite is flying so high!"
+    }
+   ]
+  }
+ ]
+}

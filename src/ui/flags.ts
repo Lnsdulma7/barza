@@ -23,6 +23,9 @@ const TANZANIE =
 const JAPON =
   '<svg viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="40" fill="#FFFFFF"/><circle cx="30" cy="20" r="11" fill="#BC002D"/></svg>'
 
+const CHINE =
+  '<svg viewBox="0 0 60 40" preserveAspectRatio="none" aria-hidden="true"><rect width="60" height="40" fill="#DE2910"/><path fill="#FFDE00" d="M10 5l1.8 5.6h5.9l-4.8 3.5 1.8 5.6-4.7-3.4-4.8 3.4 1.8-5.6-4.7-3.5h5.8z"/></svg>'
+
 export const FLAGS: Record<LangCode, string> = {
   ro: bars(['#002B7F', '#FCD116', '#CE1126'], true),
   en: UNION,
@@ -36,4 +39,5 @@ export const FLAGS: Record<LangCode, string> = {
   uk: bars(['#0057B7', '#FFD700'], false),
   sw: TANZANIE,
   ja: JAPON,
+  zh: CHINE,
 }

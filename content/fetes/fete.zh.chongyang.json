@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.chongyang",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : La fête du Double Neuf",
+   "en": "Festival: The Double Ninth Festival"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-chongyang"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-chongyang",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "fr": "La fête du Double Neuf",
+   "en": "Double Ninth Festival",
+   "title": {
+    "fr": "La fête du Double Neuf",
+    "en": "Double Ninth Festival"
+   },
+   "body": {
+    "fr": "Le **重阳节** (Chóngyángjié), la fête du Double Neuf, tombe le 9e jour du 9e mois lunaire : deux fois le chiffre neuf, **九** (jiǔ), qui se dit comme **久** (jiǔ), « longtemps ». On monte en hauteur (**登高** dēnggāo) pour voir loin, on admire les **菊花** (júhuā), chrysanthèmes, et l’on fête les **老人** (lǎorén), les anciens, en leur souhaitant une bonne **健康** (jiànkāng), santé.",
+    "en": "**重阳节** (Chóngyángjié), the Double Ninth Festival, falls on the 9th day of the 9th lunar month: the number nine, **九** (jiǔ), twice, and it sounds like **久** (jiǔ), “long-lasting”. People climb to a high place (**登高** dēnggāo) to see far, admire the **菊花** (júhuā), chrysanthemums, and honour the **老人** (lǎorén), the elderly, wishing them good **健康** (jiànkāng), health."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chongyang.chongyangjie",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "重阳节",
+   "ruby": "重[chóng]阳[yáng]节[jié]",
+   "fr": "fête du Double Neuf",
+   "en": "Double Ninth Festival",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "重阳节在九月初九。",
+     "ruby": "重[chóng]阳[yáng]节[jié]在[zài]九[jiǔ]月[yuè]初[chū]九[jiǔ]。",
+     "fr": "Le Double Neuf est le neuvième jour du neuvième mois.",
+     "en": "The Double Ninth Festival is on the ninth day of the ninth month."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chongyang.denggao",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "登高",
+   "ruby": "登[dēng]高[gāo]",
+   "fr": "monter en hauteur, gravir une hauteur",
+   "en": "to climb to a high place",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "重阳节，我们去登高。",
+     "ruby": "重[chóng]阳[yáng]节[jié]，我[wǒ]们[men]去[qù]登[dēng]高[gāo]。",
+     "fr": "Pour le Double Neuf, nous montons en hauteur.",
+     "en": "On the Double Ninth, we go up to a high place."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chongyang.pashan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "爬山",
+   "ruby": "爬[pá]山[shān]",
+   "fr": "faire de la montagne, grimper une montagne",
+   "en": "to climb a mountain, to hike",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "verbe",
+   "examples": [
+    {
+     "text": "爷爷每天都爬山。",
+     "ruby": "爷[yé]爷[ye]每[měi]天[tiān]都[dōu]爬[pá]山[shān]。",
+     "fr": "Grand-père fait de la montagne tous les jours.",
+     "en": "Grandpa climbs the mountain every day."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chongyang.juhua",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "菊花",
+   "ruby": "菊[jú]花[huā]",
+   "fr": "chrysanthème",
+   "en": "chrysanthemum",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "公园里的菊花开了。",
+     "ruby": "公[gōng]园[yuán]里[lǐ]的[de]菊[jú]花[huā]开[kāi]了[le]。",
+     "fr": "Les chrysanthèmes du parc sont en fleurs.",
+     "en": "The chrysanthemums in the park are in bloom."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chongyang.laoren",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "老人",
+   "ruby": "老[lǎo]人[rén]",
+   "fr": "personne âgée, ancien",
+   "en": "elderly person",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "我们要关心老人。",
+     "ruby": "我[wǒ]们[men]要[yào]关[guān]心[xīn]老[lǎo]人[rén]。",
+     "fr": "Nous devons prendre soin des personnes âgées.",
+     "en": "We should care for the elderly."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-chongyang.jiankang",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "健康",
+   "ruby": "健[jiàn]康[kāng]",
+   "fr": "santé",
+   "en": "health",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "祝您身体健康！",
+     "ruby": "祝[zhù]您[nín]身[shēn]体[tǐ]健[jiàn]康[kāng]！",
+     "fr": "Je vous souhaite une bonne santé !",
+     "en": "I wish you good health!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-chongyang.chongyangjiekuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "重阳节快乐！",
+   "ruby": "重[chóng]阳[yáng]节[jié]快[kuài]乐[lè]！",
+   "fr": "Joyeux Double Neuf !",
+   "en": "Happy Double Ninth Festival!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "爷爷奶奶，重阳节快乐！",
+     "ruby": "爷[yé]爷[ye]奶[nǎi]奶[nai]，重[chóng]阳[yáng]节[jié]快[kuài]乐[lè]！",
+     "fr": "Grand-père, grand-mère, joyeux Double Neuf !",
+     "en": "Grandpa, Grandma, happy Double Ninth Festival!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-chongyang.shentijiankang",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "身体健康！",
+   "ruby": "身[shēn]体[tǐ]健[jiàn]康[kāng]！",
+   "fr": "Bonne santé !",
+   "en": "Good health!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "祝老人们身体健康！",
+     "ruby": "祝[zhù]老[lǎo]人[rén]们[men]身[shēn]体[tǐ]健[jiàn]康[kāng]！",
+     "fr": "Bonne santé à nos aînés !",
+     "en": "Good health to our elders!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-chongyang.womenqudenggaoba",
+   "level": "A2",
+   "tags": [
+    "theme:fete-chongyang"
+   ],
+   "text": "我们去登高吧！",
+   "ruby": "我[wǒ]们[men]去[qù]登[dēng]高[gāo]吧[ba]！",
+   "fr": "Montons en hauteur !",
+   "en": "Let's go up to a high place!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "天气真好，我们去登高吧！",
+     "ruby": "天[tiān]气[qì]真[zhēn]好[hǎo]，我[wǒ]们[men]去[qù]登[dēng]高[gāo]吧[ba]！",
+     "fr": "Il fait vraiment beau, montons en hauteur !",
+     "en": "The weather is lovely, let's go up to a high place!"
+    }
+   ]
+  }
+ ]
+}

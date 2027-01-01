@@ -1,0 +1,264 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "zh",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "zh.fete.dongzhi",
+  "version": "1.0.0",
+  "title": {
+   "fr": "Fête : Le solstice d’hiver",
+   "en": "Festival: The Winter Solstice"
+  },
+  "level": "A2",
+  "tags": [
+   "theme:fete-dongzhi"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "1.0.0",
+    "date": "2027-01-01",
+    "note": "Création du pack de la fête du monde chinois, glose en français et en anglais. Pinyin écrit avec pypinyin puis relu à la main (tons de 一 et 不, ton neutre). Relecture indépendante (non native) à faire."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "culture",
+   "id": "cult.zh.fete-dongzhi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "fr": "Le solstice d’hiver",
+   "en": "Winter Solstice",
+   "title": {
+    "fr": "Le solstice d’hiver",
+    "en": "Winter Solstice"
+   },
+   "body": {
+    "fr": "Le **冬至** (Dōngzhì), solstice d’hiver, tombe le 21 ou le 22 décembre, quand le Soleil atteint 270° de longitude : c’est la nuit (**夜晚** yèwǎn) la plus longue de l’année. En plein **冬天** (dōngtiān), quand il fait **冷** (lěng), on mange chaud : des **饺子** (jiǎozi), raviolis, dans le Nord (**北方** běifāng), et des **汤圆** (tāngyuán), boulettes de riz, dans le Sud (**南方** nánfāng).",
+    "en": "**冬至** (Dōngzhì), the winter solstice, falls on December 21st or 22nd, when the Sun reaches 270° of longitude: it is the longest **夜晚** (yèwǎn), night, of the year. In the middle of **冬天** (dōngtiān), winter, when it is **冷** (lěng), cold, people eat something hot: **饺子** (jiǎozi), dumplings, in the North (**北方** běifāng), and **汤圆** (tāngyuán), rice balls, in the South (**南方** nánfāng)."
+   }
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-dongzhi.dongzhi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "冬至",
+   "ruby": "冬[dōng]至[zhì]",
+   "fr": "solstice d’hiver",
+   "en": "winter solstice",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬至是一年里夜晚最长的一天。",
+     "ruby": "冬[dōng]至[zhì]是[shì]一[yì]年[nián]里[lǐ]夜[yè]晚[wǎn]最[zuì]长[cháng]的[de]一[yì]天[tiān]。",
+     "fr": "Le solstice d’hiver est le jour de l’année où la nuit est la plus longue.",
+     "en": "The winter solstice is the day of the year with the longest night."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-dongzhi.dongtian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "冬天",
+   "ruby": "冬[dōng]天[tiān]",
+   "fr": "hiver",
+   "en": "winter",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "冬天的夜晚很长。",
+     "ruby": "冬[dōng]天[tiān]的[de]夜[yè]晚[wǎn]很[hěn]长[cháng]。",
+     "fr": "En hiver, les nuits sont longues.",
+     "en": "In winter, the nights are long."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-dongzhi.leng",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "冷",
+   "ruby": "冷[lěng]",
+   "fr": "froid",
+   "en": "cold",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "adjectif",
+   "examples": [
+    {
+     "text": "今天真冷，多穿点衣服。",
+     "ruby": "今[jīn]天[tiān]真[zhēn]冷[lěng]，多[duō]穿[chuān]点[diǎn]衣[yī]服[fu]。",
+     "fr": "Il fait vraiment froid aujourd’hui, mets plus de vêtements.",
+     "en": "It is really cold today, put on more clothes."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-dongzhi.jiaozi",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "饺子",
+   "ruby": "饺[jiǎo]子[zi]",
+   "fr": "jiaozi, raviolis chinois",
+   "en": "jiaozi, Chinese dumplings",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "北方人冬至吃饺子。",
+     "ruby": "北[běi]方[fāng]人[rén]冬[dōng]至[zhì]吃[chī]饺[jiǎo]子[zi]。",
+     "fr": "Dans le Nord, on mange des raviolis au solstice d’hiver.",
+     "en": "In the North, people eat dumplings at the winter solstice."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-dongzhi.tangyuan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "汤圆",
+   "ruby": "汤[tāng]圆[yuán]",
+   "fr": "tangyuan, boulettes de riz gluant",
+   "en": "tangyuan, glutinous rice balls",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "南方人冬至吃汤圆。",
+     "ruby": "南[nán]方[fāng]人[rén]冬[dōng]至[zhì]吃[chī]汤[tāng]圆[yuán]。",
+     "fr": "Dans le Sud, on mange des boulettes de riz au solstice d’hiver.",
+     "en": "In the South, people eat rice balls at the winter solstice."
+    }
+   ]
+  },
+  {
+   "type": "vocab",
+   "id": "voc.zh.fete-dongzhi.yewan",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "夜晚",
+   "ruby": "夜[yè]晚[wǎn]",
+   "fr": "nuit, soirée",
+   "en": "night, evening",
+   "review": {
+    "status": "ok"
+   },
+   "pos": "nom",
+   "examples": [
+    {
+     "text": "夜晚来得很早。",
+     "ruby": "夜[yè]晚[wǎn]来[lái]得[de]很[hěn]早[zǎo]。",
+     "fr": "La nuit tombe très tôt.",
+     "en": "Night comes very early."
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-dongzhi.dongzhikuaile",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "冬至快乐！",
+   "ruby": "冬[dōng]至[zhì]快[kuài]乐[lè]！",
+   "fr": "Joyeux solstice d’hiver !",
+   "en": "Happy Winter Solstice!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "冬至快乐，多吃点热的！",
+     "ruby": "冬[dōng]至[zhì]快[kuài]乐[lè]，多[duō]吃[chī]点[diǎn]热[rè]的[de]！",
+     "fr": "Joyeux solstice d’hiver, mange bien chaud !",
+     "en": "Happy Winter Solstice, eat plenty of something hot!"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-dongzhi.chijiaozilema",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "吃饺子了吗？",
+   "ruby": "吃[chī]饺[jiǎo]子[zi]了[le]吗[ma]？",
+   "fr": "Tu as mangé des raviolis ?",
+   "en": "Have you had dumplings yet?",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "冬至到了，你吃饺子了吗？",
+     "ruby": "冬[dōng]至[zhì]到[dào]了[le]，你[nǐ]吃[chī]饺[jiǎo]子[zi]了[le]吗[ma]？",
+     "fr": "Le solstice est là, as-tu mangé des raviolis ?",
+     "en": "The winter solstice is here, have you had dumplings yet?"
+    }
+   ]
+  },
+  {
+   "type": "phrase",
+   "id": "exp.zh.fete-dongzhi.tianlengleduochuandian",
+   "level": "A2",
+   "tags": [
+    "theme:fete-dongzhi"
+   ],
+   "text": "天冷了，多穿点！",
+   "ruby": "天[tiān]冷[lěng]了[le]，多[duō]穿[chuān]点[diǎn]！",
+   "fr": "Il fait froid, couvre-toi !",
+   "en": "It's getting cold, wrap up warm!",
+   "review": {
+    "status": "ok"
+   },
+   "register": "courant",
+   "examples": [
+    {
+     "text": "冬天到了，天冷了，多穿点！",
+     "ruby": "冬[dōng]天[tiān]到[dào]了[le]，天[tiān]冷[lěng]了[le]，多[duō]穿[chuān]点[diǎn]！",
+     "fr": "L’hiver est là, il fait froid, couvre-toi !",
+     "en": "Winter is here, it's cold, wrap up warm!"
+    }
+   ]
+  }
+ ]
+}
