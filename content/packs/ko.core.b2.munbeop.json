@@ -1,0 +1,3314 @@
+{
+  "$schema": "../schema/pack-3.schema.json",
+  "formatVersion": 3,
+  "lang": "ko",
+  "sources": [
+    "fr"
+  ],
+  "pack": {
+    "id": "ko.core.b2.munbeop",
+    "version": "0.1.0",
+    "title": {
+      "fr": "Grammaire coréenne B2",
+      "en": "Korean Grammar B2"
+    },
+    "level": "B2",
+    "tags": [
+      "theme:grammaire"
+    ],
+    "reviewedAt": "2027-01-01",
+    "changelog": [
+      {
+        "version": "0.1.0",
+        "date": "2027-01-01",
+        "note": "Création : 12 leçons de grammaire coréenne (B2) et leurs 97 exercices, en français seul, coréen en hangeul. Relecture indépendante faite le 2027-01-01 par un relecteur distinct de l'auteur (agent non natif, sans recherche externe). Aucune validation par un locuteur natif."
+      }
+    ]
+  },
+  "items": [
+    {
+      "id": "gram.ko.neun-barame",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "fr": "Cause fâcheuse : -는 바람에",
+      "title": {
+        "fr": "Cause fâcheuse : -는 바람에"
+      },
+      "teaser": "-는 바람에 · à cause de",
+      "body": {
+        "fr": "- Verbe + *-는 바람에* : un événement, souvent imprévu, a provoqué un résultat **fâcheux**. *늦잠을 자는 바람에 지각했어요.*\n- Le verbe principal est le plus souvent au passé : *지각했어요*, *놓쳤어요*.\n- Pas d'ordre ni de proposition (*-세요*, *-ㅂ시다*) dans la principale.\n- Formation : radical + *-는 바람에*. Les verbes en ㄹ perdent leur ㄹ : *놀다* → *노는 바람에*.\n- Le sujet de la cause peut différer de celui du résultat : *비가 오는 바람에 경기가 취소됐어요.*\n\n| verbe | forme |\n|---|---|\n| *자다* | *자는 바람에* |\n| *놀다* | *노는 바람에* |"
+      },
+      "idea": {
+        "fr": "En français, « à cause de » ou « comme » suffit. En coréen, *-는 바람에* contient déjà un « malheureusement » : il annonce un résultat négatif."
+      },
+      "pitfall": {
+        "fr": "Ne l'employez pas pour une cause heureuse (on dit alors *덕분에*), ni avec un ordre ou une proposition dans la principale."
+      },
+      "examples": [
+        {
+          "text": "늦잠을 자는 바람에 지각했어요.",
+          "fr": "J'ai fait la grasse matinée, donc je suis arrivé en retard."
+        },
+        {
+          "text": "비가 갑자기 오는 바람에 옷이 다 젖었어요.",
+          "fr": "Il s'est mis à pleuvoir d'un coup, et mes vêtements sont trempés."
+        },
+        {
+          "text": "길이 막히는 바람에 약속에 늦었어요.",
+          "fr": "À cause des embouteillages, je suis arrivé en retard au rendez-vous."
+        },
+        {
+          "text": "휴대폰을 잃어버리는 바람에 연락을 못 했어요.",
+          "fr": "J'ai perdu mon téléphone, donc je n'ai pas pu prendre contact."
+        }
+      ],
+      "exercises": [
+        "ex.ko.neun-barame-01",
+        "ex.ko.neun-barame-02",
+        "ex.ko.neun-barame-03",
+        "ex.ko.neun-barame-04",
+        "ex.ko.neun-barame-05",
+        "ex.ko.neun-barame-06",
+        "ex.ko.neun-barame-07",
+        "ex.ko.neun-barame-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.neun-barame-01",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "cloze",
+      "prompt": "늦잠을 자{{는}} 바람에 버스를 놓쳤어요. (à cause de)",
+      "fr": "J'ai fait la grasse matinée, donc j'ai raté le bus.",
+      "accept": {
+        "1": [
+          "는"
+        ]
+      },
+      "explain": {
+        "fr": "Après un verbe, la cause fâcheuse se forme avec *-는 바람에*."
+      },
+      "options": [
+        "는",
+        "은",
+        "을",
+        "던"
+      ],
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-barame-02",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "cloze",
+      "prompt": "길이 막히는 {{바람에}} 회의에 늦었어요. (à cause de)",
+      "fr": "À cause des embouteillages, je suis arrivé en retard à la réunion.",
+      "accept": {
+        "1": [
+          "바람에"
+        ]
+      },
+      "explain": {
+        "fr": "*바람에* introduit la cause d'un résultat fâcheux."
+      },
+      "options": [
+        "바람에",
+        "수록",
+        "자마자",
+        "뻔"
+      ],
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-barame-03",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "cloze",
+      "prompt": "친구가 갑자기 찾아오{{는}} 바람에 숙제를 못 했어요. (à cause de)",
+      "fr": "Un ami est passé à l'improviste, donc je n'ai pas pu faire mes devoirs.",
+      "accept": {
+        "1": [
+          "는"
+        ]
+      },
+      "explain": {
+        "fr": "Un événement imprévu a gêné la suite : *-는 바람에*."
+      },
+      "options": [
+        "는",
+        "은",
+        "을",
+        "던"
+      ],
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-barame-04",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "cloze",
+      "prompt": "친구들과 노{{는}} 바람에 공부를 못 했어요. (à cause de)",
+      "fr": "J'ai joué avec mes amis, donc je n'ai pas pu étudier.",
+      "accept": {
+        "1": [
+          "는"
+        ]
+      },
+      "explain": {
+        "fr": "*놀다* perd son ㄹ devant *-는* : *노는*."
+      },
+      "options": [
+        "는",
+        "을",
+        "은",
+        "ㄴ"
+      ],
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-barame-05",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "cloze",
+      "prompt": "휴대폰이 고장 나는 바람에 연락을 못 했{{어요}}. (passé poli)",
+      "fr": "Mon téléphone est tombé en panne, donc je n'ai pas pu prendre contact.",
+      "accept": {
+        "1": [
+          "어요"
+        ]
+      },
+      "explain": {
+        "fr": "La principale se met au passé et n'accepte ni ordre ni proposition."
+      },
+      "options": [
+        "어요",
+        "세요",
+        "ㅂ시다",
+        "으십시오"
+      ],
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-barame-06",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "choice",
+      "prompt": "Quelle phrase est correcte ? (cause fâcheuse)",
+      "fr": "Comme il pleuvait, nous n'avons pas pu aller pique-niquer.",
+      "accept": {
+        "1": [
+          "비가 오는 바람에 소풍을 못 갔어요."
+        ]
+      },
+      "explain": {
+        "fr": "Après *-는 바람에*, on ne met ni proposition ni ordre ni question de suggestion."
+      },
+      "options": [
+        "비가 오는 바람에 소풍을 못 갔어요.",
+        "비가 오는 바람에 소풍을 갑시다.",
+        "비가 오는 바람에 소풍을 가세요.",
+        "비가 오는 바람에 소풍을 갈까요?"
+      ],
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-barame-07",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle de ces phrases exprime une cause fâcheuse ?",
+      "fr": "Ma voiture est tombée en panne, donc je suis arrivé en retard.",
+      "accept": {
+        "1": [
+          "차가 고장 나는 바람에 늦었어요."
+        ]
+      },
+      "explain": {
+        "fr": "*-는 바람에* annonce un résultat négatif au passé."
+      },
+      "options": [
+        "차가 고장 나는 바람에 늦었어요.",
+        "차가 고장 나는 덕분에 일찍 왔어요.",
+        "차가 고장 나면 늦을 거예요.",
+        "차가 고장 나서 고쳤으면 좋겠어요."
+      ],
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-barame-08",
+      "level": "B2",
+      "tags": [
+        "gram:neun-barame"
+      ],
+      "kind": "order",
+      "prompt": "늦잠을 자는 바람에 지각했어요.",
+      "fr": "J'ai fait la grasse matinée, donc je suis arrivé en retard.",
+      "accept": {
+        "1": [
+          "늦잠을 자는 바람에 지각했어요."
+        ]
+      },
+      "explain": {
+        "fr": "*바람에* est un nom dépendant, séparé du verbe par une espace."
+      },
+      "see": [
+        "gram.ko.neun-barame"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.neurago",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "fr": "Cause en cours : -느라고",
+      "title": {
+        "fr": "Cause en cours : -느라고"
+      },
+      "teaser": "-느라고 · en train de…",
+      "body": {
+        "fr": "- Verbe + *-느라고* (ou *-느라*) : « parce que je suis occupé à… », suivi d'un résultat souvent négatif. *숙제를 하느라고 못 잤어요.*\n- Le sujet est le **même** dans les deux propositions : *저는 숙제를 하느라고 (저는) 못 잤어요.*\n- Pas de temps dans la première partie : on ne dit pas *했느라고*.\n- Pas d'ordre ni de proposition dans la principale.\n- Les verbes en ㄹ perdent leur ㄹ : *놀다* → *노느라고*, *만들다* → *만드느라고*.\n\n| verbe | forme |\n|---|---|\n| *하다* | *하느라고* |\n| *만들다* | *만드느라고* |"
+      },
+      "idea": {
+        "fr": "Le français dirait « occupé à » ou « à cause d'avoir été occupé à ». En coréen, l'action de la première partie est ce qui prend le temps ou l'énergie de la seconde."
+      },
+      "pitfall": {
+        "fr": "Le sujet ne change pas : on ne dit pas *비가 오느라고*. Avec un sujet différent, on utilise *-는 바람에*."
+      },
+      "examples": [
+        {
+          "text": "숙제를 하느라고 한숨도 못 잤어요.",
+          "fr": "J'ai passé la nuit sur mes devoirs et je n'ai pas fermé l'œil."
+        },
+        {
+          "text": "친구와 이야기하느라고 시간 가는 줄 몰랐어요.",
+          "fr": "J'étais tellement occupé à parler avec un ami que je n'ai pas vu le temps passer."
+        },
+        {
+          "text": "요리를 하느라 바빴어요.",
+          "fr": "J'étais occupé à cuisiner."
+        },
+        {
+          "text": "아르바이트를 하느라고 공부를 못 했어요.",
+          "fr": "Avec mon petit boulot, je n'ai pas pu étudier."
+        }
+      ],
+      "exercises": [
+        "ex.ko.neurago-01",
+        "ex.ko.neurago-02",
+        "ex.ko.neurago-03",
+        "ex.ko.neurago-04",
+        "ex.ko.neurago-05",
+        "ex.ko.neurago-06",
+        "ex.ko.neurago-07",
+        "ex.ko.neurago-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.neurago-01",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "cloze",
+      "prompt": "숙제를 하{{느라고}} 잠을 못 잤어요. (occupé à)",
+      "fr": "J'ai fait mes devoirs et je n'ai pas dormi.",
+      "accept": {
+        "1": [
+          "느라고",
+          "느라"
+        ]
+      },
+      "explain": {
+        "fr": "La forme est radical + *-느라고*, sans marque de temps."
+      },
+      "options": [
+        "느라고",
+        "았느라고",
+        "겠느라고",
+        "ㄴ느라고"
+      ],
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neurago-02",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "cloze",
+      "prompt": "친구와 이야기하{{느라고}} 약속 시간을 잊어버렸어요. (occupé à)",
+      "fr": "J'étais en train de discuter avec un ami et j'ai oublié l'heure du rendez-vous.",
+      "accept": {
+        "1": [
+          "느라고",
+          "느라"
+        ]
+      },
+      "explain": {
+        "fr": "Même sujet dans les deux parties : *-느라고*."
+      },
+      "options": [
+        "느라고",
+        "았느라고",
+        "겠느라고",
+        "는라고"
+      ],
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neurago-03",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "cloze",
+      "prompt": "케이크를 만드{{느라고}} 정신이 없었어요. (occupé à)",
+      "fr": "J'étais absorbé par la préparation du gâteau.",
+      "accept": {
+        "1": [
+          "느라고",
+          "느라"
+        ]
+      },
+      "explain": {
+        "fr": "*만들다* perd son ㄹ : *만드느라고*."
+      },
+      "options": [
+        "느라고",
+        "으느라고",
+        "는라고",
+        "을느라고"
+      ],
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neurago-04",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "cloze",
+      "prompt": "시험을 준비하느라고 요즘 많이 {{바빴어요}}. (j'ai été occupé)",
+      "fr": "J'ai été très occupé ces temps-ci à préparer l'examen.",
+      "accept": {
+        "1": [
+          "바빴어요",
+          "바빴습니다"
+        ]
+      },
+      "explain": {
+        "fr": "La principale est au passé et ne prend ni ordre ni proposition."
+      },
+      "options": [
+        "바빴어요",
+        "바빠라",
+        "바쁩시다",
+        "바쁘십시오"
+      ],
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neurago-05",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "cloze",
+      "prompt": "아이를 돌보{{느라고}} 쉬지 못했어요. (occupé à)",
+      "fr": "J'ai gardé l'enfant, donc je n'ai pas pu me reposer.",
+      "accept": {
+        "1": [
+          "느라고",
+          "느라"
+        ]
+      },
+      "explain": {
+        "fr": "*-느라고* relie deux actions du même sujet, la première empêchant la seconde."
+      },
+      "options": [
+        "느라고",
+        "려고",
+        "으러",
+        "자마자"
+      ],
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neurago-06",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "choice",
+      "prompt": "Quelle phrase est correcte ?",
+      "fr": "J'étais occupé à faire le ménage, donc je n'ai pas pu répondre.",
+      "accept": {
+        "1": [
+          "청소를 하느라고 전화를 못 받았어요."
+        ]
+      },
+      "explain": {
+        "fr": "*-느라고* n'a pas de temps et garde le même sujet ; la principale est au passé."
+      },
+      "options": [
+        "청소를 하느라고 전화를 못 받았어요.",
+        "청소를 했느라고 전화를 못 받았어요.",
+        "청소를 하느라고 전화를 받으세요.",
+        "비가 오느라고 전화를 못 받았어요."
+      ],
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neurago-07",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "choice",
+      "prompt": "Même sujet, cause : « Je n'ai pas pu dormir car je regardais un film. » Laquelle ?",
+      "fr": "Je regardais un film, donc je n'ai pas dormi.",
+      "accept": {
+        "1": [
+          "영화를 보느라고 못 잤어요."
+        ]
+      },
+      "explain": {
+        "fr": "*-느라고* est la bonne forme pour dire « occupé à… ; du coup… »."
+      },
+      "options": [
+        "영화를 보느라고 못 잤어요.",
+        "영화를 보자마자 못 잤어요.",
+        "영화를 볼수록 못 잤어요.",
+        "영화를 볼 뻔해서 못 잤어요."
+      ],
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neurago-08",
+      "level": "B2",
+      "tags": [
+        "gram:neurago"
+      ],
+      "kind": "order",
+      "prompt": "아르바이트를 하느라고 공부를 못 했어요.",
+      "fr": "Avec mon petit boulot, je n'ai pas pu étudier.",
+      "accept": {
+        "1": [
+          "아르바이트를 하느라고 공부를 못 했어요."
+        ]
+      },
+      "explain": {
+        "fr": "*못 했어요* : *못* est un mot à part, devant le verbe."
+      },
+      "see": [
+        "gram.ko.neurago"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.ppeonhada",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "fr": "Faillir faire : -(으)ㄹ 뻔하다",
+      "title": {
+        "fr": "Faillir faire : -(으)ㄹ 뻔하다"
+      },
+      "teaser": "-(으)ㄹ 뻔했다 · faillir",
+      "body": {
+        "fr": "- Verbe + *-(으)ㄹ 뻔하다* : « j'ai failli… », l'événement **n'a pas eu lieu**. *넘어질 뻔했어요.*\n- Presque toujours au passé : *-(으)ㄹ 뻔했어요*.\n- Voyelle finale : *-ㄹ 뻔* (*가다* → *갈 뻔*). Consonne finale : *-을 뻔* (*죽다* → *죽을 뻔*). Verbes en ㄹ : *울 뻔*.\n- *뻔* est un nom dépendant, séparé du verbe par une espace ; *하다* est collé à lui : *뻔했어요*.\n- Souvent avec *하마터면* (« un peu plus et ») : *하마터면 사고가 날 뻔했어요.*\n\n| verbe | forme |\n|---|---|\n| *놓치다* | *놓칠 뻔했어요* |\n| *죽다* | *죽을 뻔했어요* |"
+      },
+      "idea": {
+        "fr": "En français, « j'ai failli » est un verbe conjugué au passé. En coréen, la locution *-(으)ㄹ 뻔했다* se colle derrière le verbe, qui reste au futur-modificateur."
+      },
+      "pitfall": {
+        "fr": "Ne dites pas *넘어졌을 뻔했어요* : le verbe reste au radical + *-(으)ㄹ*. Et *뻔했어요* dit que la chose ne s'est pas produite."
+      },
+      "examples": [
+        {
+          "text": "길에서 넘어질 뻔했어요.",
+          "fr": "J'ai failli tomber dans la rue."
+        },
+        {
+          "text": "오늘 지각할 뻔했어요.",
+          "fr": "J'ai failli être en retard aujourd'hui."
+        },
+        {
+          "text": "하마터면 사고가 날 뻔했어요.",
+          "fr": "Un peu plus et il y avait un accident."
+        },
+        {
+          "text": "약속을 잊을 뻔했어요.",
+          "fr": "J'ai failli oublier le rendez-vous."
+        }
+      ],
+      "exercises": [
+        "ex.ko.ppeonhada-01",
+        "ex.ko.ppeonhada-02",
+        "ex.ko.ppeonhada-03",
+        "ex.ko.ppeonhada-04",
+        "ex.ko.ppeonhada-05",
+        "ex.ko.ppeonhada-06",
+        "ex.ko.ppeonhada-07",
+        "ex.ko.ppeonhada-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.ppeonhada-01",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "cloze",
+      "prompt": "길에서 넘어{{질}} 뻔했어요. (j'ai failli)",
+      "fr": "J'ai failli tomber dans la rue.",
+      "accept": {
+        "1": [
+          "질"
+        ]
+      },
+      "explain": {
+        "fr": "Le verbe prend *-(으)ㄹ* devant *뻔* : *넘어지다* → *넘어질*."
+      },
+      "options": [
+        "질",
+        "진",
+        "지는",
+        "지면"
+      ],
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.ppeonhada-02",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "cloze",
+      "prompt": "버스를 놓{{칠}} 뻔했어요. (j'ai failli)",
+      "fr": "J'ai failli rater le bus.",
+      "accept": {
+        "1": [
+          "칠"
+        ]
+      },
+      "explain": {
+        "fr": "*놓치다* + *-ㄹ* = *놓칠*."
+      },
+      "options": [
+        "칠",
+        "친",
+        "치는",
+        "치면"
+      ],
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.ppeonhada-03",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "cloze",
+      "prompt": "약속을 잊{{을}} 뻔했어요. (j'ai failli)",
+      "fr": "J'ai failli oublier le rendez-vous.",
+      "accept": {
+        "1": [
+          "을"
+        ]
+      },
+      "explain": {
+        "fr": "Après une consonne finale, on ajoute *-을* : *잊을 뻔*."
+      },
+      "options": [
+        "을",
+        "ㄹ",
+        "는",
+        "은"
+      ],
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.ppeonhada-04",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "cloze",
+      "prompt": "지갑을 잃어버릴 {{뻔했어요}}. (j'ai failli)",
+      "fr": "J'ai failli perdre mon portefeuille.",
+      "accept": {
+        "1": [
+          "뻔했어요"
+        ]
+      },
+      "explain": {
+        "fr": "*뻔했어요* exprime « j'ai failli »."
+      },
+      "options": [
+        "뻔했어요",
+        "만해요",
+        "편이에요",
+        "텐데요"
+      ],
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.ppeonhada-05",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "cloze",
+      "prompt": "너무 웃겨서 울 {{뻔}}했어요. (j'ai failli pleurer)",
+      "fr": "C'était si drôle que j'ai failli pleurer.",
+      "accept": {
+        "1": [
+          "뻔"
+        ]
+      },
+      "explain": {
+        "fr": "*울다* : le ㄹ final reçoit simplement *뻔* après lui, *울 뻔*."
+      },
+      "options": [
+        "뻔",
+        "만",
+        "편",
+        "텐"
+      ],
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.ppeonhada-06",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle veut dire « J'ai failli tomber » ?",
+      "fr": "J'ai failli tomber.",
+      "accept": {
+        "1": [
+          "넘어질 뻔했어요."
+        ]
+      },
+      "explain": {
+        "fr": "Seule la première dit que la chute n'a pas eu lieu."
+      },
+      "options": [
+        "넘어질 뻔했어요.",
+        "넘어졌어요.",
+        "넘어질 거예요.",
+        "넘어지는 중이에요."
+      ],
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.ppeonhada-07",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "choice",
+      "prompt": "« Je suis tombé » ou « j'ai failli tomber » ? Choisissez la phrase où l'on n'est pas tombé.",
+      "fr": "J'ai failli tomber dans le bus.",
+      "accept": {
+        "1": [
+          "버스에서 넘어질 뻔했어요."
+        ]
+      },
+      "explain": {
+        "fr": "*-(으)ㄹ 뻔했어요* = l'événement a été évité de peu."
+      },
+      "options": [
+        "버스에서 넘어질 뻔했어요.",
+        "버스에서 넘어졌어요.",
+        "버스에서 넘어지고 있어요.",
+        "버스에서 넘어질 거예요."
+      ],
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.ppeonhada-08",
+      "level": "B2",
+      "tags": [
+        "gram:ppeonhada"
+      ],
+      "kind": "order",
+      "prompt": "오늘 지각할 뻔했어요.",
+      "fr": "J'ai failli être en retard aujourd'hui.",
+      "accept": {
+        "1": [
+          "오늘 지각할 뻔했어요."
+        ]
+      },
+      "explain": {
+        "fr": "*지각할 뻔했어요* : *뻔* se détache du verbe, *했어요* se colle à *뻔*."
+      },
+      "see": [
+        "gram.ko.ppeonhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.eulsurok",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "fr": "Plus… plus… : -(으)ㄹ수록",
+      "title": {
+        "fr": "Plus… plus… : -(으)ㄹ수록"
+      },
+      "teaser": "-(으)ㄹ수록 · plus… plus",
+      "body": {
+        "fr": "- Radical + *-(으)ㄹ수록* : « plus on… , plus… ». *배울수록 재미있어요.*\n- Voyelle finale : *-ㄹ수록* (*가다* → *갈수록*). Consonne finale : *-을수록* (*먹다* → *먹을수록*). Verbes en ㄹ : *-ㄹ수록* sans ajout (*살다* → *살수록*).\n- Marche aussi avec les adjectifs : *높을수록*, *많을수록*.\n- La seconde partie s'accompagne souvent de *더* (« davantage ») ou d'un verbe de changement en *-아/어지다* : *올라갈수록 추워져요.*\n- *-(으)ㄹ수록* est écrit collé, sans espace.\n\n| forme | exemple |\n|---|---|\n| voyelle | *갈수록* |\n| consonne | *먹을수록* |\n| ㄹ | *살수록* |"
+      },
+      "idea": {
+        "fr": "Le français dit « plus… plus… » avec deux « plus ». En coréen, un seul suffixe *-(으)ㄹ수록* suffit dans la première partie."
+      },
+      "pitfall": {
+        "fr": "Ne collez pas de temps avant -(으)ㄹ수록 (*먹었을수록* est faux). Attention aux verbes en ㄹ : *살수록* et non *살을수록*. La seconde partie prend souvent *더* : *먹을수록 더 먹고 싶어요*."
+      },
+      "examples": [
+        {
+          "text": "한국어는 배울수록 재미있어요.",
+          "fr": "Plus on apprend le coréen, plus c'est amusant."
+        },
+        {
+          "text": "나이가 들수록 시간이 빨리 가요.",
+          "fr": "Plus on vieillit, plus le temps passe vite."
+        },
+        {
+          "text": "볼수록 예뻐요.",
+          "fr": "Plus on regarde, plus c'est beau."
+        },
+        {
+          "text": "높이 올라갈수록 추워져요.",
+          "fr": "Plus on monte haut, plus il fait froid."
+        }
+      ],
+      "exercises": [
+        "ex.ko.eulsurok-01",
+        "ex.ko.eulsurok-02",
+        "ex.ko.eulsurok-03",
+        "ex.ko.eulsurok-04",
+        "ex.ko.eulsurok-05",
+        "ex.ko.eulsurok-06",
+        "ex.ko.eulsurok-07",
+        "ex.ko.eulsurok-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.eulsurok-01",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "cloze",
+      "prompt": "한국어는 배울{{수록}} 재미있어요. (plus… plus)",
+      "fr": "Plus on apprend le coréen, plus c'est amusant.",
+      "accept": {
+        "1": [
+          "수록"
+        ]
+      },
+      "explain": {
+        "fr": "*-(으)ㄹ수록* exprime « plus… plus… »."
+      },
+      "options": [
+        "수록",
+        "자마자",
+        "뻔",
+        "바람에"
+      ],
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulsurok-02",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "cloze",
+      "prompt": "음식은 먹{{을수록}} 더 먹고 싶어요. (plus… plus)",
+      "fr": "Plus on mange, plus on a envie de manger.",
+      "accept": {
+        "1": [
+          "을수록"
+        ]
+      },
+      "explain": {
+        "fr": "Après une consonne finale (*먹*), on ajoute *-을수록*."
+      },
+      "options": [
+        "을수록",
+        "ㄹ수록",
+        "는수록",
+        "은수록"
+      ],
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulsurok-03",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "cloze",
+      "prompt": "산은 높{{을수록}} 경치가 좋아요. (plus… plus)",
+      "fr": "Plus la montagne est haute, plus le paysage est beau.",
+      "accept": {
+        "1": [
+          "을수록"
+        ]
+      },
+      "explain": {
+        "fr": "Ça marche aussi avec un adjectif à consonne finale : *높을수록*."
+      },
+      "options": [
+        "을수록",
+        "ㄹ수록",
+        "는수록",
+        "은수록"
+      ],
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulsurok-04",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "cloze",
+      "prompt": "서울은 살{{수록}} 마음에 들어요. (plus… plus)",
+      "fr": "Plus je vis à Séoul, plus j'aime.",
+      "accept": {
+        "1": [
+          "수록"
+        ]
+      },
+      "explain": {
+        "fr": "Le verbe *살다* finit par ㄹ : on ajoute *-수록* directement."
+      },
+      "options": [
+        "수록",
+        "을수록",
+        "는수록",
+        "울수록"
+      ],
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulsurok-05",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "cloze",
+      "prompt": "날이 갈{{수록}} 날씨가 추워져요. (plus… plus)",
+      "fr": "Plus les jours passent, plus il fait froid.",
+      "accept": {
+        "1": [
+          "수록"
+        ]
+      },
+      "explain": {
+        "fr": "*가다* + *-ㄹ수록* = *갈수록*."
+      },
+      "options": [
+        "수록",
+        "을수록",
+        "는수록",
+        "자마자"
+      ],
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulsurok-06",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle de ces phrases dit « Plus on lit, plus c'est intéressant » ?",
+      "fr": "Plus on lit, plus c'est intéressant.",
+      "accept": {
+        "1": [
+          "읽을수록 재미있어요."
+        ]
+      },
+      "explain": {
+        "fr": "*-(으)ㄹ수록* exprime une progression parallèle."
+      },
+      "options": [
+        "읽을수록 재미있어요.",
+        "읽자마자 재미있어요.",
+        "읽을 뻔했어요.",
+        "읽는 바람에 재미있어요."
+      ],
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulsurok-07",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "choice",
+      "prompt": "Quelle forme est correcte pour *먹다* ?",
+      "fr": "plus on mange",
+      "accept": {
+        "1": [
+          "먹을수록"
+        ]
+      },
+      "explain": {
+        "fr": "Après une consonne finale, on ajoute *-을수록*, sans temps."
+      },
+      "options": [
+        "먹을수록",
+        "먹ㄹ수록",
+        "먹는수록",
+        "먹었수록"
+      ],
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulsurok-08",
+      "level": "B2",
+      "tags": [
+        "gram:eulsurok"
+      ],
+      "kind": "order",
+      "prompt": "갈수록 날씨가 추워져요.",
+      "fr": "Plus le temps passe, plus il fait froid.",
+      "accept": {
+        "1": [
+          "갈수록 날씨가 추워져요."
+        ]
+      },
+      "explain": {
+        "fr": "*갈수록* est un seul mot, *추워져요* exprime le changement."
+      },
+      "see": [
+        "gram.ko.eulsurok"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.deoni",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "fr": "Constat passé : -더니",
+      "title": {
+        "fr": "Constat passé : -더니"
+      },
+      "teaser": "-더니 · avant… maintenant",
+      "body": {
+        "fr": "- Radical + *-더니* : le locuteur a **constaté** une situation passée, qui est suivie d'un changement ou d'une conséquence. *어제는 덥더니 오늘은 시원하네요.*\n- Le sujet est en général une troisième personne (ou « toi ») ; *-더니* (sans *-았/었-*) ne se dit pas avec « je » comme sujet : pas de *제가 공부하더니*.\n- *-았/었더니* : le locuteur a fait quelque chose et a **découvert** un résultat. *집에 갔더니 아무도 없었어요.*\n- Les verbes en ㄹ gardent leur ㄹ : *울다* → *울더니*.\n- Toujours collé au radical.\n\n| forme | sens |\n|---|---|\n| *-더니* | j'ai vu X, puis Y |\n| *-았/었더니* | j'ai fait X, j'ai constaté Y |"
+      },
+      "idea": {
+        "fr": "Le français utilise « puis » ou « et voilà que ». *-더니* dit en plus : « je l'ai vu de mes yeux »."
+      },
+      "pitfall": {
+        "fr": "N'utilisez pas *-더니* avec « je » comme sujet d'une observation : pour soi-même, c'est *-았/었더니*."
+      },
+      "examples": [
+        {
+          "text": "어제는 춥더니 오늘은 따뜻하네요.",
+          "fr": "Hier il faisait froid, mais aujourd'hui il fait bon."
+        },
+        {
+          "text": "동생이 열심히 공부하더니 합격했어요.",
+          "fr": "Mon frère a bien travaillé, et il a réussi."
+        },
+        {
+          "text": "아까까지 울더니 지금은 웃어요.",
+          "fr": "Il pleurait tout à l'heure, et maintenant il rit."
+        },
+        {
+          "text": "집에 갔더니 아무도 없었어요.",
+          "fr": "Je suis rentré et il n'y avait personne."
+        }
+      ],
+      "exercises": [
+        "ex.ko.deoni-01",
+        "ex.ko.deoni-02",
+        "ex.ko.deoni-03",
+        "ex.ko.deoni-04",
+        "ex.ko.deoni-05",
+        "ex.ko.deoni-06",
+        "ex.ko.deoni-07",
+        "ex.ko.deoni-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.deoni-01",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "cloze",
+      "prompt": "어제는 덥{{더니}} 오늘은 시원하네요. (hier… aujourd'hui)",
+      "fr": "Hier il faisait chaud, et aujourd'hui il fait frais.",
+      "accept": {
+        "1": [
+          "더니"
+        ]
+      },
+      "explain": {
+        "fr": "*-더니* oppose un constat passé à la situation actuelle."
+      },
+      "options": [
+        "더니",
+        "도록",
+        "려고",
+        "러"
+      ],
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.deoni-02",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "cloze",
+      "prompt": "동생이 매일 운동하{{더니}} 살이 빠졌어요. (j'ai vu… puis)",
+      "fr": "Mon frère faisait du sport tous les jours, et il a maigri.",
+      "accept": {
+        "1": [
+          "더니"
+        ]
+      },
+      "explain": {
+        "fr": "*-더니* relie un comportement observé et sa conséquence."
+      },
+      "options": [
+        "더니",
+        "도록",
+        "려고",
+        "러"
+      ],
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.deoni-03",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "cloze",
+      "prompt": "집에 갔{{더니}} 아무도 없었어요. (j'y suis allé, alors…)",
+      "fr": "Je suis allé chez moi et il n'y avait personne.",
+      "accept": {
+        "1": [
+          "더니"
+        ]
+      },
+      "explain": {
+        "fr": "*-았/었더니* : j'ai fait quelque chose et j'ai constaté le résultat."
+      },
+      "options": [
+        "더니",
+        "도록",
+        "으면",
+        "려고"
+      ],
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.deoni-04",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "cloze",
+      "prompt": "아이가 아까까지 울{{더니}} 지금은 웃어요. (tout à l'heure… maintenant)",
+      "fr": "Tout à l'heure l'enfant pleurait, et maintenant il rit.",
+      "accept": {
+        "1": [
+          "더니"
+        ]
+      },
+      "explain": {
+        "fr": "*울다* garde son ㄹ devant *-더니*."
+      },
+      "options": [
+        "더니",
+        "으더니",
+        "는더니",
+        "ㄴ더니"
+      ],
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.deoni-05",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "cloze",
+      "prompt": "친구가 어제 많이 먹{{더니}} 배탈이 났어요. (j'ai vu… puis)",
+      "fr": "Mon ami a beaucoup mangé hier, et il a mal au ventre.",
+      "accept": {
+        "1": [
+          "더니"
+        ]
+      },
+      "explain": {
+        "fr": "Le locuteur a vu l'action ; la conséquence est venue ensuite."
+      },
+      "options": [
+        "더니",
+        "도록",
+        "려고",
+        "러"
+      ],
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.deoni-06",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle est correcte ? (constat sur quelqu'un d'autre)",
+      "fr": "Mon frère a travaillé dur, et il a réussi.",
+      "accept": {
+        "1": [
+          "동생이 열심히 하더니 합격했어요."
+        ]
+      },
+      "explain": {
+        "fr": "*-더니* rapporte une observation sur un tiers, suivie d'un fait."
+      },
+      "options": [
+        "동생이 열심히 하더니 합격했어요.",
+        "제가 열심히 하더니 합격했어요.",
+        "동생이 열심히 하더니 합격하세요.",
+        "동생이 열심히 하더니 합격합시다."
+      ],
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.deoni-07",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle veut dire « Je suis allé, et j'ai constaté que… » ?",
+      "fr": "Je suis allé à la maison et mon ami y était.",
+      "accept": {
+        "1": [
+          "집에 갔더니 친구가 와 있었어요."
+        ]
+      },
+      "explain": {
+        "fr": "Quand le locuteur est l'acteur, on emploie *-았/었더니*."
+      },
+      "options": [
+        "집에 갔더니 친구가 와 있었어요.",
+        "집에 가더니 친구가 와 있었어요.",
+        "집에 갈수록 친구가 와 있었어요.",
+        "집에 갈 뻔해서 친구가 와 있었어요."
+      ],
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.deoni-08",
+      "level": "B2",
+      "tags": [
+        "gram:deoni"
+      ],
+      "kind": "order",
+      "prompt": "어제는 비가 오더니 오늘은 맑네요.",
+      "fr": "Hier il pleuvait, et aujourd'hui il fait beau.",
+      "accept": {
+        "1": [
+          "어제는 비가 오더니 오늘은 맑네요.",
+          "어제는 비가 오더니 오늘은 맑아요."
+        ]
+      },
+      "explain": {
+        "fr": "*오더니* relie les deux moments, *오늘은* marque le contraste."
+      },
+      "see": [
+        "gram.ko.deoni"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.jamaja",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "fr": "Dès que : -자마자",
+      "title": {
+        "fr": "Dès que : -자마자"
+      },
+      "teaser": "-자마자 · dès que",
+      "body": {
+        "fr": "- Radical + *-자마자* : « dès que… ». *집에 도착하자마자 전화할게요.*\n- Deux actions qui se suivent immédiatement ; le sujet peut être identique ou différent.\n- Se fixe au radical sans temps, sans *-았/었-*, et sans changement pour les verbes en ㄹ : *만들자마자*.\n- Uniquement avec les verbes, pas les adjectifs.\n- La principale peut être au passé, au présent, au futur ou à l'impératif.\n- S'écrit collé : *보자마자*.\n\n| verbe | forme |\n|---|---|\n| *도착하다* | *도착하자마자* |\n| *끝나다* | *끝나자마자* |"
+      },
+      "idea": {
+        "fr": "Le français utilise « dès que » ou « aussitôt que ». *-자마자* est plus bref et insiste sur l'absence de délai."
+      },
+      "pitfall": {
+        "fr": "Pas de temps avant *-자마자* (*했자마자* est faux). Et il ne se construit pas avec un adjectif."
+      },
+      "examples": [
+        {
+          "text": "집에 도착하자마자 전화할게요.",
+          "fr": "Dès que j'arrive à la maison, je t'appelle."
+        },
+        {
+          "text": "눈을 뜨자마자 커피를 마셔요.",
+          "fr": "Dès que j'ouvre les yeux, je bois du café."
+        },
+        {
+          "text": "수업이 끝나자마자 뛰어나갔어요.",
+          "fr": "Dès la fin du cours, il est sorti en courant."
+        },
+        {
+          "text": "그 사람을 보자마자 반했어요.",
+          "fr": "J'ai craqué dès que je l'ai vu."
+        }
+      ],
+      "exercises": [
+        "ex.ko.jamaja-01",
+        "ex.ko.jamaja-02",
+        "ex.ko.jamaja-03",
+        "ex.ko.jamaja-04",
+        "ex.ko.jamaja-05",
+        "ex.ko.jamaja-06",
+        "ex.ko.jamaja-07",
+        "ex.ko.jamaja-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.jamaja-01",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "cloze",
+      "prompt": "집에 도착하{{자마자}} 샤워했어요. (dès que)",
+      "fr": "Dès que je suis arrivé à la maison, j'ai pris une douche.",
+      "accept": {
+        "1": [
+          "자마자"
+        ]
+      },
+      "explain": {
+        "fr": "*-자마자* exprime « dès que »."
+      },
+      "options": [
+        "자마자",
+        "수록",
+        "는 바람에",
+        "느라고"
+      ],
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.jamaja-02",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "cloze",
+      "prompt": "수업이 끝나{{자마자}} 친구를 만났어요. (dès que)",
+      "fr": "Dès la fin du cours, j'ai retrouvé mon ami.",
+      "accept": {
+        "1": [
+          "자마자"
+        ]
+      },
+      "explain": {
+        "fr": "*-자마자* se fixe au radical sans temps."
+      },
+      "options": [
+        "자마자",
+        "수록",
+        "뻔",
+        "더니"
+      ],
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.jamaja-03",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "cloze",
+      "prompt": "눈을 뜨{{자마자}} 핸드폰을 봐요. (dès que)",
+      "fr": "Dès que j'ouvre les yeux, je regarde mon téléphone.",
+      "accept": {
+        "1": [
+          "자마자"
+        ]
+      },
+      "explain": {
+        "fr": "Le verbe est au radical : *뜨다* → *뜨자마자*."
+      },
+      "options": [
+        "자마자",
+        "수록",
+        "려고",
+        "러"
+      ],
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.jamaja-04",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "cloze",
+      "prompt": "그 사람을 보{{자마자}} 반했어요. (dès que)",
+      "fr": "J'ai craqué dès que je l'ai vu.",
+      "accept": {
+        "1": [
+          "자마자"
+        ]
+      },
+      "explain": {
+        "fr": "*-자마자* relie deux faits immédiatement consécutifs."
+      },
+      "options": [
+        "자마자",
+        "수록",
+        "려고",
+        "러"
+      ],
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.jamaja-05",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "cloze",
+      "prompt": "아이가 집에 오자마자 숙제를 {{했어요}}. (il a fait)",
+      "fr": "L'enfant a fait ses devoirs dès qu'il est rentré.",
+      "accept": {
+        "1": [
+          "했어요",
+          "했습니다"
+        ]
+      },
+      "explain": {
+        "fr": "Le temps se met dans la principale, pas avant *-자마자*."
+      },
+      "options": [
+        "했어요",
+        "했자마자",
+        "하자마자",
+        "하더니"
+      ],
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.jamaja-06",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "choice",
+      "prompt": "Quelle forme est correcte ?",
+      "fr": "dès que j'arrive",
+      "accept": {
+        "1": [
+          "도착하자마자"
+        ]
+      },
+      "explain": {
+        "fr": "*-자마자* se met directement derrière le radical."
+      },
+      "options": [
+        "도착하자마자",
+        "도착했자마자",
+        "도착하는자마자",
+        "도착할자마자"
+      ],
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.jamaja-07",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle exprime « dès que » ?",
+      "fr": "Dès que je suis rentré, j'ai dormi.",
+      "accept": {
+        "1": [
+          "집에 오자마자 잤어요."
+        ]
+      },
+      "explain": {
+        "fr": "*-자마자* exprime l'enchaînement immédiat."
+      },
+      "options": [
+        "집에 오자마자 잤어요.",
+        "집에 올수록 잤어요.",
+        "집에 올 뻔했어요.",
+        "집에 오느라고 잤어요."
+      ],
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.jamaja-08",
+      "level": "B2",
+      "tags": [
+        "gram:jamaja"
+      ],
+      "kind": "order",
+      "prompt": "집에 오자마자 바로 잤어요.",
+      "fr": "Je suis allé dormir dès que je suis rentré.",
+      "accept": {
+        "1": [
+          "집에 오자마자 바로 잤어요."
+        ]
+      },
+      "explain": {
+        "fr": "*바로* (« aussitôt ») renforce *-자마자*."
+      },
+      "see": [
+        "gram.ko.jamaja"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.eulrende",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "fr": "Supposition : -(으)ㄹ 텐데",
+      "title": {
+        "fr": "Supposition : -(으)ㄹ 텐데"
+      },
+      "teaser": "-(으)ㄹ 텐데 · ça doit être…",
+      "body": {
+        "fr": "- Radical + *-(으)ㄹ 텐데* : « ça doit être… (mais/et donc…) ». On suppose quelque chose et on enchaîne avec un conseil ou un contraste. *피곤할 텐데 좀 쉬세요.*\n- Voyelle finale : *-ㄹ 텐데* ; consonne finale : *-을 텐데*. *춥다* → *추울 텐데* (ㅂ irrégulier).\n- Au passé : *-았/었을 텐데* : *벌써 도착했을 텐데.*\n- Avec un nom : *학생일 텐데*.\n- *텐데* est un nom dépendant + *이다* : il se détache du verbe.\n\n| forme | exemple |\n|---|---|\n| présent | *바쁠 텐데* |\n| passé | *도착했을 텐데* |"
+      },
+      "idea": {
+        "fr": "Le français joue sur « doit » et « devrait ». *-(으)ㄹ 텐데* exprime cette supposition et appelle la suite : conseil, question, contraste."
+      },
+      "pitfall": {
+        "fr": "Attention à *춥다* : *추울 텐데*, pas *출 텐데*. Et ne pas l'employer pour un fait que le locuteur maîtrise (*제 이름은 민수일 텐데* est faux)."
+      },
+      "examples": [
+        {
+          "text": "내일은 비가 올 텐데 우산을 가져가세요.",
+          "fr": "Il va sûrement pleuvoir demain, prenez un parapluie."
+        },
+        {
+          "text": "피곤할 텐데 좀 쉬세요.",
+          "fr": "Vous devez être fatigué, reposez-vous un peu."
+        },
+        {
+          "text": "지금 가면 길이 막힐 텐데 택시를 타세요.",
+          "fr": "Si vous partez maintenant il y aura des embouteillages, prenez un taxi."
+        },
+        {
+          "text": "벌써 도착했을 텐데 왜 연락이 없지요?",
+          "fr": "Il doit déjà être arrivé, pourquoi pas de nouvelles ?"
+        }
+      ],
+      "exercises": [
+        "ex.ko.eulrende-01",
+        "ex.ko.eulrende-02",
+        "ex.ko.eulrende-03",
+        "ex.ko.eulrende-04",
+        "ex.ko.eulrende-05",
+        "ex.ko.eulrende-06",
+        "ex.ko.eulrende-07",
+        "ex.ko.eulrende-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.eulrende-01",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "cloze",
+      "prompt": "내일은 비가 {{올}} 텐데 우산을 가져가세요. (il va sûrement…)",
+      "fr": "Il va sûrement pleuvoir demain, prenez un parapluie.",
+      "accept": {
+        "1": [
+          "올"
+        ]
+      },
+      "explain": {
+        "fr": "*오다* + *-ㄹ* = *올*."
+      },
+      "options": [
+        "올",
+        "온",
+        "오는",
+        "오을"
+      ],
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulrende-02",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "cloze",
+      "prompt": "오늘은 많이 추{{울}} 텐데 따뜻하게 입으세요. (il doit faire…)",
+      "fr": "Il doit faire très froid aujourd'hui, habillez-vous chaudement.",
+      "accept": {
+        "1": [
+          "울"
+        ]
+      },
+      "explain": {
+        "fr": "*춥다* (ㅂ irrégulier) devient *추울 텐데*."
+      },
+      "options": [
+        "울",
+        "을",
+        "운",
+        "는"
+      ],
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulrende-03",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "cloze",
+      "prompt": "피곤했{{을}} 텐데 푹 쉬세요. (vous avez dû être…)",
+      "fr": "Vous avez dû être fatigué, reposez-vous bien.",
+      "accept": {
+        "1": [
+          "을"
+        ]
+      },
+      "explain": {
+        "fr": "Au passé : *-았/었을 텐데*."
+      },
+      "options": [
+        "을",
+        "는",
+        "은",
+        "던"
+      ],
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulrende-04",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "cloze",
+      "prompt": "벌써 도착했을 {{텐데}} 왜 연락이 없지요? (il doit…)",
+      "fr": "Il doit déjà être arrivé, pourquoi pas de nouvelles ?",
+      "accept": {
+        "1": [
+          "텐데"
+        ]
+      },
+      "explain": {
+        "fr": "*-ㄹ 텐데* exprime la supposition."
+      },
+      "options": [
+        "텐데",
+        "뻔",
+        "편",
+        "만"
+      ],
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulrende-05",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "cloze",
+      "prompt": "시험이 어려울 {{텐데}} 열심히 준비하세요. (ça doit être…)",
+      "fr": "L'examen doit être difficile, préparez-vous sérieusement.",
+      "accept": {
+        "1": [
+          "텐데"
+        ]
+      },
+      "explain": {
+        "fr": "*텐데* relie la supposition à un conseil."
+      },
+      "options": [
+        "텐데",
+        "뻔",
+        "편",
+        "만"
+      ],
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulrende-06",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle exprime « Vous devez avoir faim » ?",
+      "fr": "Vous devez avoir faim, mangez d'abord.",
+      "accept": {
+        "1": [
+          "배고플 텐데 먼저 드세요."
+        ]
+      },
+      "explain": {
+        "fr": "*-ㄹ 텐데* exprime la supposition."
+      },
+      "options": [
+        "배고플 텐데 먼저 드세요.",
+        "배고플 뻔했어요.",
+        "배고픈 편이에요.",
+        "배고플수록 많이 먹어요."
+      ],
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulrende-07",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "choice",
+      "prompt": "Quelle forme est correcte pour *춥다* ?",
+      "fr": "il doit faire froid",
+      "accept": {
+        "1": [
+          "추울 텐데"
+        ]
+      },
+      "explain": {
+        "fr": "ㅂ irrégulier : *춥다* → *추울*."
+      },
+      "options": [
+        "추울 텐데",
+        "춥을 텐데",
+        "출 텐데",
+        "춥는 텐데"
+      ],
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulrende-08",
+      "level": "B2",
+      "tags": [
+        "gram:eulrende"
+      ],
+      "kind": "order",
+      "prompt": "지금 가면 길이 막힐 텐데 택시를 타세요.",
+      "fr": "Si vous partez maintenant il y aura des embouteillages, prenez un taxi.",
+      "accept": {
+        "1": [
+          "지금 가면 길이 막힐 텐데 택시를 타세요."
+        ]
+      },
+      "explain": {
+        "fr": "*막힐 텐데* suppose, *택시를 타세요* conseille."
+      },
+      "see": [
+        "gram.ko.eulrende"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.geodeunyo-janayo",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "fr": "Donner une explication : -거든요 et -잖아요",
+      "title": {
+        "fr": "Donner une explication : -거든요 et -잖아요"
+      },
+      "teaser": "-거든요 · -잖아요",
+      "body": {
+        "fr": "- *-거든요* : on donne une **raison nouvelle** que l'interlocuteur ne connaît pas. *오늘은 일찍 갈게요. 약속이 있거든요.*\n- *-잖아요* : on **rappelle** quelque chose que l'interlocuteur sait déjà. *내일은 휴일이잖아요.* (« tu sais bien, c'est férié »).\n- Les deux se collent au radical. Passé : *-았/었거든요*, *-았/었잖아요*.\n- Ils se placent souvent dans une seconde phrase qui explique la première.\n- *-잖아요* peut paraître brusque avec un supérieur : on le réserve à des proches ou à une égalité.\n\n| forme | sens |\n|---|---|\n| *-거든요* | car (tu l'ignorais) |\n| *-잖아요* | car (tu le sais) |"
+      },
+      "idea": {
+        "fr": "Le français dit « en fait » pour *-거든요* et « tu sais bien » ou « rappelle-toi » pour *-잖아요*."
+      },
+      "pitfall": {
+        "fr": "Le piège est de choisir le mauvais : rappeler quelque chose que l'autre ignore avec *-잖아요* est vexant ; expliquer avec *-거든요* une chose connue sonne faux. Notez aussi que *-잖아요* peut prendre un ton de reproche (« tu sais bien ! »)."
+      },
+      "examples": [
+        {
+          "text": "오늘은 일찍 갈게요. 약속이 있거든요.",
+          "fr": "Je pars tôt aujourd'hui. J'ai un rendez-vous, voyez-vous."
+        },
+        {
+          "text": "저는 김치를 잘 못 먹어요. 너무 맵거든요.",
+          "fr": "Je ne mange pas bien le kimchi. C'est trop épicé."
+        },
+        {
+          "text": "내일은 휴일이잖아요.",
+          "fr": "Demain, c'est férié, tu sais bien."
+        },
+        {
+          "text": "어제 같이 영화 봤잖아요.",
+          "fr": "Hier on a vu un film ensemble, tu te souviens."
+        }
+      ],
+      "exercises": [
+        "ex.ko.geodeunyo-janayo-01",
+        "ex.ko.geodeunyo-janayo-02",
+        "ex.ko.geodeunyo-janayo-03",
+        "ex.ko.geodeunyo-janayo-04",
+        "ex.ko.geodeunyo-janayo-05",
+        "ex.ko.geodeunyo-janayo-06",
+        "ex.ko.geodeunyo-janayo-07",
+        "ex.ko.geodeunyo-janayo-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-01",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "cloze",
+      "prompt": "오늘은 못 가요. 일이 많{{거든요}}. (explication nouvelle)",
+      "fr": "Je ne peux pas y aller aujourd'hui. J'ai beaucoup de travail.",
+      "accept": {
+        "1": [
+          "거든요"
+        ]
+      },
+      "explain": {
+        "fr": "*-거든요* donne une raison que l'autre ignore."
+      },
+      "options": [
+        "거든요",
+        "잖아요",
+        "더니",
+        "느라고"
+      ],
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-02",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "cloze",
+      "prompt": "어제 같이 갔{{잖아요}}. 기억 안 나요? (rappel)",
+      "fr": "On y est allés ensemble hier. Vous ne vous en souvenez pas ?",
+      "accept": {
+        "1": [
+          "잖아요"
+        ]
+      },
+      "explain": {
+        "fr": "*-잖아요* rappelle un fait connu des deux."
+      },
+      "options": [
+        "잖아요",
+        "거든요",
+        "더니",
+        "느라고"
+      ],
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-03",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "cloze",
+      "prompt": "왜 웃어요? 재미있는 얘기를 들었{{거든요}}. (explication nouvelle)",
+      "fr": "Pourquoi riez-vous ? J'ai entendu une histoire drôle.",
+      "accept": {
+        "1": [
+          "거든요"
+        ]
+      },
+      "explain": {
+        "fr": "Le locuteur explique une raison nouvelle pour l'interlocuteur."
+      },
+      "options": [
+        "거든요",
+        "잖아요",
+        "더니",
+        "느라고"
+      ],
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-04",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "cloze",
+      "prompt": "내일은 휴일이{{잖아요}}. 푹 쉬세요. (rappel)",
+      "fr": "Demain, c'est férié, vous savez. Reposez-vous bien.",
+      "accept": {
+        "1": [
+          "잖아요"
+        ]
+      },
+      "explain": {
+        "fr": "Avec *이다*, on a *휴일이잖아요*."
+      },
+      "options": [
+        "잖아요",
+        "거든요",
+        "더니",
+        "느라고"
+      ],
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-05",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "cloze",
+      "prompt": "저는 운동을 안 해요. 시간이 없{{거든요}}. (explication nouvelle)",
+      "fr": "Je ne fais pas de sport. Je n'ai pas le temps, voyez-vous.",
+      "accept": {
+        "1": [
+          "거든요"
+        ]
+      },
+      "explain": {
+        "fr": "Raison donnée à quelqu'un qui ne la connaît pas."
+      },
+      "options": [
+        "거든요",
+        "잖아요",
+        "더니",
+        "느라고"
+      ],
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-06",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "choice",
+      "prompt": "Vous rappelez à un ami que le magasin ferme tôt, ce qu'il sait déjà. Laquelle ?",
+      "fr": "Le magasin ferme tôt, tu sais bien.",
+      "accept": {
+        "1": [
+          "가게가 일찍 닫잖아요."
+        ]
+      },
+      "explain": {
+        "fr": "*-잖아요* rappelle un fait partagé."
+      },
+      "options": [
+        "가게가 일찍 닫잖아요.",
+        "가게가 일찍 닫거든요.",
+        "가게가 일찍 닫을 텐데.",
+        "가게가 일찍 닫는 편이에요."
+      ],
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-07",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "choice",
+      "prompt": "Vous expliquez pour la première fois pourquoi vous êtes en retard. Laquelle ?",
+      "fr": "Il y avait des embouteillages, voyez-vous.",
+      "accept": {
+        "1": [
+          "길이 막혔거든요."
+        ]
+      },
+      "explain": {
+        "fr": "*-거든요* apporte une information nouvelle."
+      },
+      "options": [
+        "길이 막혔거든요.",
+        "길이 막혔잖아요.",
+        "길이 막힐수록요.",
+        "길이 막힐 뻔했어요."
+      ],
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.geodeunyo-janayo-08",
+      "level": "B2",
+      "tags": [
+        "gram:geodeunyo-janayo"
+      ],
+      "kind": "order",
+      "prompt": "요즘 회사 일이 너무 바쁘거든요.",
+      "fr": "C'est que j'ai beaucoup de travail à l'entreprise ces temps-ci.",
+      "accept": {
+        "1": [
+          "요즘 회사 일이 너무 바쁘거든요."
+        ]
+      },
+      "explain": {
+        "fr": "*바쁘거든요* est un mot collé, *너무* le précède."
+      },
+      "see": [
+        "gram.ko.geodeunyo-janayo"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.eulmanhada",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "fr": "Valoir la peine : -(으)ㄹ 만하다",
+      "title": {
+        "fr": "Valoir la peine : -(으)ㄹ 만하다"
+      },
+      "teaser": "-(으)ㄹ 만하다 · valoir la peine",
+      "body": {
+        "fr": "- Verbe + *-(으)ㄹ 만하다* : « ça vaut la peine de… » ou « c'est acceptable ». *이 영화는 볼 만해요.*\n- Voyelle finale : *-ㄹ 만하다* ; consonne finale : *-을 만하다*. Verbes en ㄹ : *놀 만하다*.\n- Devant un nom : *-(으)ㄹ 만한* : *가 볼 만한 곳* (« un endroit qui vaut le détour »).\n- Sens affaibli : « passable, supportable » : *이 음식은 먹을 만해요.*\n- Négation : *볼 만하지 않아요*.\n\n| forme | exemple |\n|---|---|\n| verbe + nom | *읽을 만한 책* |\n| fin de phrase | *볼 만해요* |"
+      },
+      "idea": {
+        "fr": "Le français dit « ça vaut le coup de » ou « c'est mangeable ». *-(으)ㄹ 만하다* couvre ces deux nuances, qui se distinguent par le contexte."
+      },
+      "pitfall": {
+        "fr": "Écrivez *만* séparé du verbe : *볼 만해요*, *볼 만한 곳* (la norme est l'espace ; *볼만해요* collé n'est que toléré par l'Académie). Et ne l'employez pas avec un adjectif."
+      },
+      "examples": [
+        {
+          "text": "이 영화는 볼 만해요.",
+          "fr": "Ce film vaut le coup d'être vu."
+        },
+        {
+          "text": "이 김치찌개는 먹을 만해요?",
+          "fr": "Ce kimchi-jjigae, ça se mange ?"
+        },
+        {
+          "text": "제주도는 가 볼 만한 곳이에요.",
+          "fr": "Jeju est un endroit qui vaut le détour."
+        },
+        {
+          "text": "이 동네는 살 만해요.",
+          "fr": "Ce quartier est agréable à vivre."
+        }
+      ],
+      "exercises": [
+        "ex.ko.eulmanhada-01",
+        "ex.ko.eulmanhada-02",
+        "ex.ko.eulmanhada-03",
+        "ex.ko.eulmanhada-04",
+        "ex.ko.eulmanhada-05",
+        "ex.ko.eulmanhada-06",
+        "ex.ko.eulmanhada-07",
+        "ex.ko.eulmanhada-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.eulmanhada-01",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "cloze",
+      "prompt": "이 영화는 꼭 {{볼}} 만해요. (vaut la peine)",
+      "fr": "Ce film vaut vraiment la peine d'être vu.",
+      "accept": {
+        "1": [
+          "볼"
+        ]
+      },
+      "explain": {
+        "fr": "*보다* + *-ㄹ* = *볼*."
+      },
+      "options": [
+        "볼",
+        "본",
+        "보는",
+        "보을"
+      ],
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulmanhada-02",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "cloze",
+      "prompt": "서울에는 가 볼 {{만한}} 곳이 많아요. (qui valent le détour)",
+      "fr": "À Séoul, il y a beaucoup d'endroits qui valent le détour.",
+      "accept": {
+        "1": [
+          "만한"
+        ]
+      },
+      "explain": {
+        "fr": "Devant un nom, *-(으)ㄹ 만하다* devient *-(으)ㄹ 만한*."
+      },
+      "options": [
+        "만한",
+        "뻔한",
+        "편한",
+        "바람한"
+      ],
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulmanhada-03",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "cloze",
+      "prompt": "이 식당 음식은 먹{{을}} 만해요. (acceptable)",
+      "fr": "La nourriture de ce restaurant est correcte.",
+      "accept": {
+        "1": [
+          "을"
+        ]
+      },
+      "explain": {
+        "fr": "Après une consonne finale, on ajoute *-을*."
+      },
+      "options": [
+        "을",
+        "는",
+        "은",
+        "던"
+      ],
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulmanhada-04",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "cloze",
+      "prompt": "이 동네는 살 {{만한}} 곳이에요. (agréable)",
+      "fr": "Ce quartier est agréable pour y vivre.",
+      "accept": {
+        "1": [
+          "만한"
+        ]
+      },
+      "explain": {
+        "fr": "*살 만한* : le verbe en ㄹ reste intact, on ajoute seulement *만한*."
+      },
+      "options": [
+        "만한",
+        "뻔한",
+        "편한",
+        "바람한"
+      ],
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulmanhada-05",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "cloze",
+      "prompt": "이 책은 아이들도 읽을 {{만해요}}. (vaut la peine)",
+      "fr": "Ce livre est lisible même pour les enfants.",
+      "accept": {
+        "1": [
+          "만해요",
+          "만합니다"
+        ]
+      },
+      "explain": {
+        "fr": "*-(으)ㄹ 만해요* : valeur ou acceptabilité."
+      },
+      "options": [
+        "만해요",
+        "뻔했어요",
+        "편이에요",
+        "텐데요"
+      ],
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulmanhada-06",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "choice",
+      "prompt": "Laquelle veut dire « Ce livre vaut la peine d'être lu » ?",
+      "fr": "Ce livre vaut la peine d'être lu.",
+      "accept": {
+        "1": [
+          "이 책은 읽을 만해요."
+        ]
+      },
+      "explain": {
+        "fr": "*읽을 만해요* exprime la valeur."
+      },
+      "options": [
+        "이 책은 읽을 만해요.",
+        "이 책은 읽을 뻔했어요.",
+        "이 책은 읽는 편이에요.",
+        "이 책은 읽을수록 좋아요."
+      ],
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulmanhada-07",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "choice",
+      "prompt": "Quelle forme est correcte devant un nom ? (« un film à voir »)",
+      "fr": "un film à voir",
+      "accept": {
+        "1": [
+          "볼 만한 영화"
+        ]
+      },
+      "explain": {
+        "fr": "*-(으)ㄹ 만한* + nom."
+      },
+      "options": [
+        "볼 만한 영화",
+        "볼만 한 영화",
+        "보는 만한 영화",
+        "본 만해요 영화"
+      ],
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.eulmanhada-08",
+      "level": "B2",
+      "tags": [
+        "gram:eulmanhada"
+      ],
+      "kind": "order",
+      "prompt": "제주도는 가 볼 만한 곳이에요.",
+      "fr": "Jeju est un endroit qui vaut le détour.",
+      "accept": {
+        "1": [
+          "제주도는 가 볼 만한 곳이에요."
+        ]
+      },
+      "explain": {
+        "fr": "*가 볼 만한 곳* : *가 보다* puis *-ㄹ 만한*, devant le nom *곳*."
+      },
+      "see": [
+        "gram.ko.eulmanhada"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.neun-pyeonida",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "fr": "Plutôt : -는 편이다",
+      "title": {
+        "fr": "Plutôt : -는 편이다"
+      },
+      "teaser": "-는 편이다 · plutôt",
+      "body": {
+        "fr": "- *-는 편이다* décrit une **tendance** : « plutôt… », « j'ai tendance à… ». *저는 아침에 일찍 일어나는 편이에요.*\n- Verbe : radical + *-는 편이다*. Verbes en ㄹ : *놀다* → *노는 편이다*.\n- Adjectif : radical + *-ㄴ/은 편이다* : *큰 편이에요*, *작은 편이에요*. ㅂ irrégulier : *춥다* → *추운 편이에요*.\n- Passé : *-는 편이었어요* pour une habitude passée (*어릴 때 책을 많이 읽는 편이었어요*) ; *-(으)ㄴ 편이었어요* pour un adjectif (*큰 편이었어요*) ou un fait accompli (*많이 읽은 편이었어요*).\n- *있다/없다* suivent le verbe : *맛있다* → *맛있는 편이에요*, *재미없다* → *재미없는 편이에요*.\n- *편* est un nom dépendant : il se détache du verbe ou de l'adjectif.\n\n| mot | forme |\n|---|---|\n| *읽다* | *읽는 편이에요* |\n| *크다* | *큰 편이에요* |\n| *춥다* | *추운 편이에요* |"
+      },
+      "idea": {
+        "fr": "Le français dit « plutôt » ou « en général ». *-는 편이다* nuance l'affirmation : ni tout à fait, ni toujours."
+      },
+      "pitfall": {
+        "fr": "Le verbe et l'adjectif n'ont pas la même forme : *읽는 편* mais *큰 편*. Pour dire « grand », ne dites pas *크는 편* (*크다* verbe signifie « grandir »)."
+      },
+      "examples": [
+        {
+          "text": "저는 키가 큰 편이에요.",
+          "fr": "Je suis plutôt grand."
+        },
+        {
+          "text": "동생은 책을 많이 읽는 편이에요.",
+          "fr": "Mon frère lit plutôt beaucoup."
+        },
+        {
+          "text": "이 식당은 비싼 편이에요.",
+          "fr": "Ce restaurant est plutôt cher."
+        },
+        {
+          "text": "한국은 겨울이 추운 편이에요.",
+          "fr": "En Corée, l'hiver est plutôt froid."
+        }
+      ],
+      "exercises": [
+        "ex.ko.neun-pyeonida-01",
+        "ex.ko.neun-pyeonida-02",
+        "ex.ko.neun-pyeonida-03",
+        "ex.ko.neun-pyeonida-04",
+        "ex.ko.neun-pyeonida-05",
+        "ex.ko.neun-pyeonida-06",
+        "ex.ko.neun-pyeonida-07",
+        "ex.ko.neun-pyeonida-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-01",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "cloze",
+      "prompt": "저는 키가 {{큰}} 편이에요. (plutôt)",
+      "fr": "Je suis plutôt grand.",
+      "accept": {
+        "1": [
+          "큰"
+        ]
+      },
+      "explain": {
+        "fr": "Adjectif : radical + *-ㄴ/은*. *크다* → *큰*."
+      },
+      "options": [
+        "큰",
+        "크는",
+        "클",
+        "크은"
+      ],
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-02",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "cloze",
+      "prompt": "동생은 책을 많이 읽{{는}} 편이에요. (plutôt)",
+      "fr": "Mon frère lit plutôt beaucoup.",
+      "accept": {
+        "1": [
+          "는"
+        ]
+      },
+      "explain": {
+        "fr": "Verbe : radical + *-는 편이다*."
+      },
+      "options": [
+        "는",
+        "ㄴ",
+        "을",
+        "던"
+      ],
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-03",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "cloze",
+      "prompt": "이 집은 월세가 비{{싼}} 편이에요. (plutôt)",
+      "fr": "Le loyer de cette maison est plutôt cher.",
+      "accept": {
+        "1": [
+          "싼"
+        ]
+      },
+      "explain": {
+        "fr": "*비싸다* est un adjectif : *비싼 편이다*."
+      },
+      "options": [
+        "싼",
+        "싸는",
+        "쌀",
+        "싸은"
+      ],
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-04",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "cloze",
+      "prompt": "저는 친구들과 자주 노{{는}} 편이에요. (j'ai tendance à)",
+      "fr": "J'ai plutôt tendance à sortir souvent avec mes amis.",
+      "accept": {
+        "1": [
+          "는"
+        ]
+      },
+      "explain": {
+        "fr": "*놀다* est un verbe en ㄹ : *노는 편이다*."
+      },
+      "options": [
+        "는",
+        "은",
+        "을",
+        "던"
+      ],
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-05",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "cloze",
+      "prompt": "한국의 겨울은 추{{운}} 편이에요. (plutôt)",
+      "fr": "L'hiver en Corée est plutôt froid.",
+      "accept": {
+        "1": [
+          "운"
+        ]
+      },
+      "explain": {
+        "fr": "*춥다* (ㅂ irrégulier) donne *추운 편이다*."
+      },
+      "options": [
+        "운",
+        "은",
+        "는",
+        "울"
+      ],
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-06",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "cloze",
+      "prompt": "저는 일찍 자는 {{편이에요}}. (plutôt)",
+      "fr": "J'ai plutôt tendance à me coucher tôt.",
+      "accept": {
+        "1": [
+          "편이에요"
+        ]
+      },
+      "explain": {
+        "fr": "*편이에요* exprime une tendance."
+      },
+      "options": [
+        "편이에요",
+        "뻔했어요",
+        "만해요",
+        "텐데요"
+      ],
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-07",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "choice",
+      "prompt": "Comment dire « Je parle plutôt vite » ?",
+      "fr": "Je parle plutôt vite.",
+      "accept": {
+        "1": [
+          "말이 빠른 편이에요."
+        ]
+      },
+      "explain": {
+        "fr": "*빠르다* est un adjectif : *빠른 편이다*."
+      },
+      "options": [
+        "말이 빠른 편이에요.",
+        "말이 빠르는 편이에요.",
+        "말이 빠를 뻔했어요.",
+        "말이 빠를수록 좋아요."
+      ],
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.neun-pyeonida-08",
+      "level": "B2",
+      "tags": [
+        "gram:neun-pyeonida"
+      ],
+      "kind": "order",
+      "prompt": "저는 아침에 일찍 일어나는 편이에요.",
+      "fr": "Je me lève plutôt tôt le matin.",
+      "accept": {
+        "1": [
+          "저는 아침에 일찍 일어나는 편이에요."
+        ]
+      },
+      "explain": {
+        "fr": "*일어나는 편이에요* : verbe + *-는*, *편* détaché."
+      },
+      "see": [
+        "gram.ko.neun-pyeonida"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.honorifique-si",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "fr": "Honorifique : -(으)시-",
+      "title": {
+        "fr": "Honorifique : -(으)시-"
+      },
+      "teaser": "-(으)시- · 읽으세요, 가세요",
+      "body": {
+        "fr": "- *-(으)시-* se glisse entre le radical et la terminaison pour honorer le **sujet** (pas soi-même). *선생님은 책을 읽으세요.*\n- Voyelle finale : *-시-* (*가다* → *가세요*). Consonne finale : *-으시-* (*읽다* → *읽으세요*). Verbes en ㄹ : *만들다* → *만드세요*.\n- Au passé : *-(으)셨-* : *오셨어요*. Sujet marqué par *께서* (ou *께서는*), le plus soutenu ; *이/가* et *은/는* restent fréquents à l'oral.\n- Verbes spéciaux : *먹다* → *드시다*, *자다* → *주무시다*, *있다* → *계시다* (pour « avoir », c'est *있으시다* : *시간 있으세요?*), *말하다* → *말씀하시다*.\n- Jamais pour soi-même, ni pour un objet.\n\n| verbe | honorifique |\n|---|---|\n| *가다* | *가세요* |\n| *먹다* | *드세요* |\n| *자다* | *주무세요* |"
+      },
+      "idea": {
+        "fr": "Le français honore avec « vous » et des formules. Le coréen marque l'honneur dans le verbe lui-même et change même certains verbes."
+      },
+      "pitfall": {
+        "fr": "Ne mettez jamais *-(으)시-* pour vous-même. Et évitez-le pour les objets : on ne dit pas *커피 나오셨습니다*."
+      },
+      "examples": [
+        {
+          "text": "선생님은 지금 책을 읽으세요.",
+          "fr": "Le professeur lit un livre en ce moment."
+        },
+        {
+          "text": "할머니께서 집에 계세요.",
+          "fr": "Ma grand-mère est à la maison."
+        },
+        {
+          "text": "어제 사장님이 우리 집에 오셨어요.",
+          "fr": "Hier, le directeur est venu chez nous."
+        },
+        {
+          "text": "아버지는 요리를 잘하세요.",
+          "fr": "Mon père cuisine bien."
+        }
+      ],
+      "exercises": [
+        "ex.ko.honorifique-si-01",
+        "ex.ko.honorifique-si-02",
+        "ex.ko.honorifique-si-03",
+        "ex.ko.honorifique-si-04",
+        "ex.ko.honorifique-si-05",
+        "ex.ko.honorifique-si-06",
+        "ex.ko.honorifique-si-07",
+        "ex.ko.honorifique-si-08"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.honorifique-si-01",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "cloze",
+      "prompt": "선생님은 지금 책을 읽{{으세요}}. (honorifique)",
+      "fr": "Le professeur lit un livre en ce moment.",
+      "accept": {
+        "1": [
+          "으세요"
+        ]
+      },
+      "explain": {
+        "fr": "Consonne finale : *-으세요*."
+      },
+      "options": [
+        "으세요",
+        "세요",
+        "어요",
+        "는다"
+      ],
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.honorifique-si-02",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "cloze",
+      "prompt": "할머니께서 집에 {{계세요}}. (honorifique)",
+      "fr": "Ma grand-mère est à la maison.",
+      "accept": {
+        "1": [
+          "계세요"
+        ]
+      },
+      "explain": {
+        "fr": "*있다* devient *계시다* pour une personne à honorer."
+      },
+      "options": [
+        "계세요",
+        "있어요",
+        "가세요",
+        "주무세요"
+      ],
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.honorifique-si-03",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "cloze",
+      "prompt": "할머니{{께서}} 시장에 가세요. (particule sujet honorifique)",
+      "fr": "Ma grand-mère va au marché.",
+      "accept": {
+        "1": [
+          "께서"
+        ]
+      },
+      "explain": {
+        "fr": "*께서* remplace *이/가* pour honorer le sujet."
+      },
+      "options": [
+        "께서",
+        "가",
+        "한테",
+        "를"
+      ],
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.honorifique-si-04",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "cloze",
+      "prompt": "어제 선생님이 우리 집에 오{{셨}}어요. (honorifique, passé)",
+      "fr": "Hier, le professeur est venu chez nous.",
+      "accept": {
+        "1": [
+          "셨"
+        ]
+      },
+      "explain": {
+        "fr": "Au passé : *-시-* + *-었-* = *-셨-*."
+      },
+      "options": [
+        "셨",
+        "었",
+        "으셨",
+        "시"
+      ],
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.honorifique-si-05",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "cloze",
+      "prompt": "어머니는 케이크를 만{{드세요}}. (honorifique)",
+      "fr": "Ma mère fait un gâteau.",
+      "accept": {
+        "1": [
+          "드세요"
+        ]
+      },
+      "explain": {
+        "fr": "*만들다* perd son ㄹ devant *-(으)시-* : *만드세요*."
+      },
+      "options": [
+        "드세요",
+        "들세요",
+        "들으세요",
+        "들어요"
+      ],
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.honorifique-si-06",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "choice",
+      "prompt": "Quel verbe honorifique correspond à *말하다* ?",
+      "fr": "parler (honorifique)",
+      "accept": {
+        "1": [
+          "말씀하시다"
+        ]
+      },
+      "explain": {
+        "fr": "*말씀하시다* est le verbe spécial."
+      },
+      "options": [
+        "말씀하시다",
+        "말씀시다",
+        "말씀하다",
+        "이야기시다"
+      ],
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.honorifique-si-07",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "choice",
+      "prompt": "Quel verbe honorifique correspond à *자다* ?",
+      "fr": "dormir (honorifique)",
+      "accept": {
+        "1": [
+          "주무시다"
+        ]
+      },
+      "explain": {
+        "fr": "*주무시다* est l'honorifique de *자다*."
+      },
+      "options": [
+        "주무시다",
+        "자시다",
+        "잡수시다",
+        "계시다"
+      ],
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.honorifique-si-08",
+      "level": "B2",
+      "tags": [
+        "gram:honorifique-si"
+      ],
+      "kind": "order",
+      "prompt": "할머니께서 집에서 책을 읽으세요.",
+      "fr": "Ma grand-mère lit un livre à la maison.",
+      "accept": {
+        "1": [
+          "할머니께서 집에서 책을 읽으세요.",
+          "할머니가 집에서 책을 읽으세요."
+        ]
+      },
+      "explain": {
+        "fr": "*께서* marque le sujet honoré, *읽으세요* le verbe honorifique."
+      },
+      "see": [
+        "gram.ko.honorifique-si"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "gram.ko.niveaux-de-parole",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "fr": "Niveaux de parole",
+      "title": {
+        "fr": "Niveaux de parole"
+      },
+      "teaser": "합쇼체 · 해요체 · 해체",
+      "body": {
+        "fr": "- *합쇼체* (très formel) : *-ㅂ니다/-습니다*, question *-ㅂ니까/-습니까*. Présentations, annonces, journal télévisé.\n- *해요체* (poli courant) : *-아요/-어요*. C'est le plus fréquent avec les inconnus.\n- *해체* (*반말*) : on retire *요*. Entre amis proches ou envers plus jeune, quand les deux sont d'accord.\n- *해라체* : *-ㄴ/는다* (présent), *-았/었다* (passé), à l'écrit (journal intime, presse, textes, articles), et pour parler à un enfant. Question : *-니?* / *-냐?*.\n- Les niveaux se combinent avec l'honorifique : *드십니다* (très formel), *드세요* (poli).\n\n| niveau | *먹다* |\n|---|---|\n| *합쇼체* | *먹습니다* |\n| *해요체* | *먹어요* |\n| *해체* | *먹어* |\n| *해라체* | *먹는다* |"
+      },
+      "idea": {
+        "fr": "Le français choisit « tu » ou « vous ». Le coréen encode la même chose dans la terminaison du verbe, avec quatre niveaux usuels."
+      },
+      "pitfall": {
+        "fr": "Ne passez pas à la *반말* tout seul : attendez que l'autre le propose. Et ne mélangez pas les niveaux dans une même phrase."
+      },
+      "examples": [
+        {
+          "text": "처음 뵙겠습니다. 저는 김민수입니다.",
+          "fr": "Enchanté de vous rencontrer. Je m'appelle Kim Minsu."
+        },
+        {
+          "text": "내일 회의가 있습니까?",
+          "fr": "Y a-t-il une réunion demain ?"
+        },
+        {
+          "text": "밥 먹었어요?",
+          "fr": "Vous avez mangé ?"
+        },
+        {
+          "text": "밥 먹었어?",
+          "fr": "Tu as mangé ?"
+        }
+      ],
+      "exercises": [
+        "ex.ko.niveaux-de-parole-01",
+        "ex.ko.niveaux-de-parole-02",
+        "ex.ko.niveaux-de-parole-03",
+        "ex.ko.niveaux-de-parole-04",
+        "ex.ko.niveaux-de-parole-05",
+        "ex.ko.niveaux-de-parole-06",
+        "ex.ko.niveaux-de-parole-07",
+        "ex.ko.niveaux-de-parole-08",
+        "ex.ko.niveaux-de-parole-09"
+      ],
+      "review": {
+        "status": "ok"
+      },
+      "type": "lesson"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-01",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "cloze",
+      "prompt": "처음 뵙겠습니다. 저는 김민수{{입니다}}. (très formel)",
+      "fr": "Enchanté. Je m'appelle Kim Minsu.",
+      "accept": {
+        "1": [
+          "입니다"
+        ]
+      },
+      "explain": {
+        "fr": "Une présentation formelle utilise *-입니다*."
+      },
+      "options": [
+        "입니다",
+        "이에요",
+        "이야",
+        "이다"
+      ],
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-02",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "cloze",
+      "prompt": "친구에게 : 오늘 뭐 {{해}}? (entre amis)",
+      "fr": "Qu'est-ce que tu fais aujourd'hui ?",
+      "accept": {
+        "1": [
+          "해"
+        ]
+      },
+      "explain": {
+        "fr": "Entre amis, on retire *요* : *해*."
+      },
+      "options": [
+        "해",
+        "해요",
+        "합니다",
+        "한다"
+      ],
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-03",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "cloze",
+      "prompt": "상사에게 : 내일 회의가 있{{습니까}}? (très formel)",
+      "fr": "Y a-t-il une réunion demain ?",
+      "accept": {
+        "1": [
+          "습니까"
+        ]
+      },
+      "explain": {
+        "fr": "Le *합쇼체* question se termine par *-습니까*."
+      },
+      "options": [
+        "습니까",
+        "어요",
+        "니",
+        "냐"
+      ],
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-04",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "cloze",
+      "prompt": "일기 : 오늘은 친구를 만났{{다}}. (écrit neutre)",
+      "fr": "Aujourd'hui, j'ai retrouvé un ami.",
+      "accept": {
+        "1": [
+          "다"
+        ]
+      },
+      "explain": {
+        "fr": "Le *해라체* passé : *-았/었다*."
+      },
+      "options": [
+        "다",
+        "어요",
+        "습니다",
+        "어"
+      ],
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-05",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "cloze",
+      "prompt": "방송 뉴스 : 오늘은 전국에 비가 {{옵니다}}. (très formel)",
+      "fr": "Aujourd'hui, il pleut dans tout le pays.",
+      "accept": {
+        "1": [
+          "옵니다"
+        ]
+      },
+      "explain": {
+        "fr": "*오다* → *옵니다* (voyelle finale + *-ㅂ니다*)."
+      },
+      "options": [
+        "옵니다",
+        "와요",
+        "와",
+        "온다"
+      ],
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-06",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "choice",
+      "prompt": "À un ami proche de votre âge, laquelle dites-vous ?",
+      "fr": "Tu as mangé ?",
+      "accept": {
+        "1": [
+          "밥 먹었어?"
+        ]
+      },
+      "explain": {
+        "fr": "Entre amis proches, on emploie le *해체*."
+      },
+      "options": [
+        "밥 먹었어?",
+        "밥 드셨습니까?",
+        "밥 드셨어요?",
+        "식사하셨습니까?"
+      ],
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-07",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "choice",
+      "prompt": "Quelle est la version *해요체* de *먹습니다* ?",
+      "fr": "je mange (poli)",
+      "accept": {
+        "1": [
+          "먹어요"
+        ]
+      },
+      "explain": {
+        "fr": "*해요체* : *먹어요*."
+      },
+      "options": [
+        "먹어요",
+        "먹어",
+        "먹는다",
+        "먹습니까"
+      ],
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-08",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "order",
+      "prompt": "처음 뵙겠습니다. 저는 김민수라고 합니다.",
+      "fr": "Enchanté. Je m'appelle Kim Minsu.",
+      "accept": {
+        "1": [
+          "처음 뵙겠습니다. 저는 김민수라고 합니다."
+        ]
+      },
+      "explain": {
+        "fr": "Phrase de présentation formelle, *합쇼체*."
+      },
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    },
+    {
+      "id": "ex.ko.niveaux-de-parole-09",
+      "level": "B2",
+      "tags": [
+        "gram:niveaux-de-parole"
+      ],
+      "kind": "order",
+      "prompt": "오늘 저는 학교에 갑니다.",
+      "fr": "Aujourd'hui, je vais à l'école.",
+      "accept": {
+        "1": [
+          "오늘 저는 학교에 갑니다."
+        ]
+      },
+      "explain": {
+        "fr": "*가다* → *갑니다* au *합쇼체*."
+      },
+      "see": [
+        "gram.ko.niveaux-de-parole"
+      ],
+      "type": "exercise"
+    }
+  ]
+}

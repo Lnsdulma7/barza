@@ -107,7 +107,7 @@ const COMMON: TypoRule[] = [
   { name: 'trois points', bad: /\.\.\./, why: 'utiliser le caractère … et non trois points' },
   { name: 'guillemets droits', bad: /"/, why: 'guillemets droits : utiliser « » (français) ou “ ” (anglais)' },
 ]
-const FRENCH_SPACING: TypoRule = { name: 'espace avant ? ! ; :', bad: /[\p{L}\p{N})»…][?!;:](?=\s|$)/u, why: 'en français, une espace (insécable de préférence) précède ? ! ; :' }
+const FRENCH_SPACING: TypoRule = { name: 'espace avant ? ! ; :', bad: /(?!\p{Script=Hangul})[\p{L}\p{N})»…][?!;:](?=\s|$)/u, why: 'en français, une espace (insécable de préférence) précède ? ! ; :' }
 const NO_SPACE_BEFORE: TypoRule = { name: 'espace avant ? ! ; :', bad: /\s[?!;:](?=\s|$)/, why: 'dans cette langue, aucune espace avant ? ! ; :' }
 const TYPO: Partial<Record<LangCode, TypoRule[]>> = {
   fr: [...COMMON.filter((r) => r.name !== 'guillemets droits'), FRENCH_SPACING, { name: 'guillemets droits', bad: /"/, why: 'guillemets droits : utiliser « »' }],
@@ -134,16 +134,19 @@ export function* texts(item: Record<string, unknown>, id: string, learned: LangC
     for (const [k, x] of Object.entries(v)) {
       const p = `${path}.${k}`
       if (typeof x === 'string') {
-        if (k === 'text' || k === 'teaser') yield { path: p, lang: learned, kind: 'learned', text: x, sentence: k === 'text' && /[.!?]$/.test(x) }
+        if (k === 'text' || k === 'teaser') yield { path: p, lang: learned, kind: 'learned', text: learned === 'ko' ? x.replace(/[\p{Script=Latin}][\p{Script=Latin}'’-]*/gu, ' ') : x, sentence: k === 'text' && /[.!?]$/.test(x) }
         else if (isLang(k) && k !== 'ro') yield { path: p, lang: k, kind: 'source', text: x, sentence: false }
       } else if (k === 'accept' || k === 'options') {
+        // Coréen : les options d'exercice sont des distracteurs volontairement faux (춥을, 크은…) : pas de contrôle orthographique.
+        if (learned === 'ko' && k === 'options') continue
         for (const s of Object.values(x as object).flat() as string[]) if (typeof s === 'string') yield { path: p, lang: learned, kind: 'learned', text: s, sentence: false }
       } else if (k === 'review' || k === 'forms' || k === 'tags') continue
       else yield* walk(x, p, inExercise)
     }
   }
   const t = item as { prompt?: string }
-  if (typeof t.prompt === 'string') yield { path: `${id}.prompt`, lang: learned, kind: 'learned', text: t.prompt, sentence: true }
+  // Coréen : l'énoncé mêle hangeul et indices en français (« (manger) », « plutôt ») ; on ne contrôle que le hangeul.
+  if (typeof t.prompt === 'string') yield { path: `${id}.prompt`, lang: learned, kind: 'learned', text: learned === 'ko' ? t.prompt.replace(/[\p{Script=Latin}][\p{Script=Latin}'’-]*/gu, ' ') : t.prompt, sentence: true }
   yield* walk(item, id, false)
 }
 

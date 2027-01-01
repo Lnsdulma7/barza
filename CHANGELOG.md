@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.332.0 — 2027-01-01 — Coréen : grammaire et test de niveau (langue masquée)
+
+- 57 leçons de grammaire coréenne (A1 15, A2 15, B1 15, B2 12) et 477 exercices, en hangeul avec espaces, en 4 thèmes (bases, formes du verbe, relier et nuancer, politesse et nuances), textes du thème en 8 langues
+- Relecture indépendante par 4 relecteurs (non natifs), environ 100 corrections intégrées ; pas de relecture par un locuteur natif
+- Test de niveau coréen de 48 questions (vocabulaire, grammaire, expressions, écoute), avec ses tests
+- Contrôle de qualité : les distracteurs des exercices coréens ne sont plus vérifiés à l'orthographe, ni les indices en français
+- Le coréen reste masqué : il n'est pas encore dans les langues proposées.
+
 ## 0.331.0 — 2027-01-01 — Coréen : vocabulaire A1-C2 (langue masquée)
 
 - 5 004 entrées de vocabulaire coréen (A1 826, A2 781, B1 748, B2 893, C1 839, C2 917) en 130 packs, hangeul avec romanisation calculée, exemples en registre poli.
