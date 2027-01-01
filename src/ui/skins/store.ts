@@ -6,7 +6,7 @@ import { inventoryLive } from '../objets/session.svelte'
 import { SKIN_BY_ID } from '../../db/objets-data'
 
 const ICONS = Object.fromEntries(
-  Object.entries(import.meta.glob('../../assets/skins/*.svg', { eager: true, query: '?url', import: 'default' }) as Record<string, string>)
+  Object.entries(import.meta.glob('../../assets/skins/*.svg', { eager: true, query: '?no-inline', import: 'default' }) as Record<string, string>)
     .map(([k, v]) => [k.replace(/^.*\/|\.svg$/g, '').replace('--', ':'), v]),
 )
 
