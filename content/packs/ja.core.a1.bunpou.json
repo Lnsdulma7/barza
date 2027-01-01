@@ -1,0 +1,4116 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.a1.bunpou",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Grammaire japonaise A1",
+   "en": "Japanese Grammar A1"
+  },
+  "level": "A1",
+  "tags": [
+   "theme:grammaire"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2027-01-01",
+    "note": "Création : 15 leçons de grammaire japonaise (A1) et leurs 120 exercices, en français seul, japonais en kana."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2027-01-01",
+    "note": "Relecture indépendante faite le 2027-01-01 par un relecteur distinct de l'auteur (agent non natif, sans recherche externe) : réponses valables ajoutées, distracteurs ambigus remplacés, explications corrigées. Aucune validation par un locuteur natif."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "lesson",
+   "id": "gram.ja.wa-desu",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "fr": "Se présenter : は et です",
+   "title": {
+    "fr": "Se présenter : は et です"
+   },
+   "teaser": "わたしは がくせいです。",
+   "body": {
+    "fr": "- *は* se place après le mot dont on parle (le thème). *です* se place à la fin et correspond à « être ».\n- Modèle : *A は B です* = « A est B ». *わたしは がくせいです* : « Je suis étudiant. »\n- Négation polie : *です* devient *じゃありません*. *わたしは がくせいじゃありません* : « Je ne suis pas étudiant. » Forme plus soignée : *ではありません*.\n- *です* ne change jamais selon la personne : je, tu, il, nous… c'est toujours *です*.\n- Quand le thème est évident, on l'omet : *マリーです* suffit pour dire « Je m'appelle Marie ».\n\n| | forme polie |\n|---|---|\n| est | *がくせいです* |\n| n'est pas | *がくせいじゃありません* |"
+   },
+   "idea": {
+    "fr": "En français, le verbe « être » est au milieu de la phrase et se conjugue. En japonais, *です* est tout à la fin et garde la même forme pour tout le monde."
+   },
+   "pitfall": {
+    "fr": "La particule *は* s'écrit avec le kana « ha », mais elle se prononce « wa ». Et on n'ajoute pas *さん* à son propre nom."
+   },
+   "examples": [
+    {
+     "text": "わたしは がくせいです。",
+     "fr": "Je suis étudiant."
+    },
+    {
+     "text": "たなかさんは せんせいです。",
+     "fr": "Monsieur Tanaka est professeur."
+    },
+    {
+     "text": "わたしは いしゃじゃありません。",
+     "fr": "Je ne suis pas médecin."
+    },
+    {
+     "text": "はじめまして。マリーです。",
+     "fr": "Enchantée. Je m'appelle Marie."
+    }
+   ],
+   "exercises": [
+    "ex.ja.wa-desu-01",
+    "ex.ja.wa-desu-02",
+    "ex.ja.wa-desu-03",
+    "ex.ja.wa-desu-04",
+    "ex.ja.wa-desu-05",
+    "ex.ja.wa-desu-06",
+    "ex.ja.wa-desu-07",
+    "ex.ja.wa-desu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-01",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "cloze",
+   "prompt": "わたし{{は}} がくせいです。 (moi, je…)",
+   "fr": "Je suis étudiant.",
+   "accept": {
+    "1": [
+     "は"
+    ]
+   },
+   "explain": {
+    "fr": "*は* marque le thème, ce dont on parle."
+   },
+   "options": [
+    "は",
+    "を",
+    "に",
+    "で"
+   ],
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-02",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "cloze",
+   "prompt": "たなかさんは せんせい{{です}}。 (est)",
+   "fr": "Madame Tanaka est professeure.",
+   "accept": {
+    "1": [
+     "です"
+    ]
+   },
+   "explain": {
+    "fr": "Après un nom, « être » se dit *です*."
+   },
+   "options": [
+    "です",
+    "ます",
+    "あります",
+    "じゃありません"
+   ],
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-03",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "cloze",
+   "prompt": "わたしは いしゃ{{じゃありません}}。 (ne suis pas)",
+   "fr": "Je ne suis pas médecin.",
+   "accept": {
+    "1": [
+     "じゃありません"
+    ]
+   },
+   "explain": {
+    "fr": "La négation polie de *です* est *じゃありません*."
+   },
+   "options": [
+    "じゃありません",
+    "です",
+    "ません",
+    "ありません"
+   ],
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-04",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "cloze",
+   "prompt": "はじめまして。ポール{{です}}。 (je suis…)",
+   "fr": "Enchanté. Je m'appelle Paul.",
+   "accept": {
+    "1": [
+     "です"
+    ]
+   },
+   "explain": {
+    "fr": "Pour se présenter, le nom suivi de *です* suffit."
+   },
+   "options": [
+    "です",
+    "は",
+    "ます",
+    "を"
+   ],
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-05",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "cloze",
+   "prompt": "きょう{{は}} げつようびです。 (aujourd'hui, thème)",
+   "fr": "Aujourd'hui, c'est lundi.",
+   "accept": {
+    "1": [
+     "は"
+    ]
+   },
+   "explain": {
+    "fr": "Le thème peut aussi être un moment : *きょうは*."
+   },
+   "options": [
+    "は",
+    "を",
+    "で",
+    "へ"
+   ],
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-06",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je ne suis pas étudiant. » ?",
+   "fr": "Je ne suis pas étudiant.",
+   "accept": {
+    "1": [
+     "わたしは がくせいじゃありません。"
+    ]
+   },
+   "explain": {
+    "fr": "*じゃありません* se place après le nom, à la fin de la phrase."
+   },
+   "options": [
+    "わたしは がくせいじゃありません。",
+    "わたしは がくせいです。",
+    "わたしは がくせいません。",
+    "わたしは じゃありません がくせい。"
+   ],
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-07",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle phrase veut dire « Madame Tanaka est japonaise. » ?",
+   "fr": "Madame Tanaka est japonaise.",
+   "accept": {
+    "1": [
+     "たなかさんは にほんじんです。"
+    ]
+   },
+   "explain": {
+    "fr": "Thème + *は*, puis le nom, puis *です* à la fin."
+   },
+   "options": [
+    "たなかさんは にほんじんです。",
+    "たなかさんを にほんじんです。",
+    "たなかさんは にほんじんじゃありません。",
+    "たなかさんは です にほんじん。"
+   ],
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wa-desu-08",
+   "level": "A1",
+   "tags": [
+    "gram:wa-desu"
+   ],
+   "kind": "order",
+   "prompt": "わたしの なまえは マリーです。",
+   "fr": "Je m'appelle Marie.",
+   "accept": {
+    "1": [
+     "わたしの なまえは マリーです。"
+    ]
+   },
+   "explain": {
+    "fr": "Le thème *わたしの なまえは* vient en premier et *です* termine la phrase."
+   },
+   "see": [
+    "gram.ja.wa-desu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.ka-shitsumon",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "fr": "Poser une question avec か",
+   "title": {
+    "fr": "Poser une question avec か"
+   },
+   "teaser": "がくせいですか。 · なに · だれ",
+   "body": {
+    "fr": "- Pour poser une question polie, on ajoute *か* à la fin de la phrase. Rien d'autre ne change.\n- *がくせいです* (« Il est étudiant. ») → *がくせいですか* (« Est-il étudiant ? »)\n- On répond avec *はい* (oui) ou *いいえ* (non).\n- « Quoi » se dit *なに*. Devant *です*, il devient *なん* : *なんですか* (« Qu'est-ce que c'est ? »).\n- « Qui » se dit *だれ* : *だれですか* (« Qui est-ce ? »).\n- Le mot interrogatif reste à la place de la réponse : il ne passe pas en tête de phrase."
+   },
+   "idea": {
+    "fr": "*か* joue le rôle de « est-ce que », mais à la fin de la phrase. Il n'y a jamais d'inversion du sujet."
+   },
+   "pitfall": {
+    "fr": "Devant *です*, on dit *なんですか* et non *なにですか*. Après *か*, on écrit d'habitude un simple point *。* : le point d'interrogation n'est pas nécessaire."
+   },
+   "examples": [
+    {
+     "text": "がくせいですか。",
+     "fr": "Êtes-vous étudiant ?"
+    },
+    {
+     "text": "これは なんですか。",
+     "fr": "Qu'est-ce que c'est ?"
+    },
+    {
+     "text": "あの ひとは だれですか。",
+     "fr": "Qui est cette personne ?"
+    },
+    {
+     "text": "なにを たべますか。",
+     "fr": "Que mangez-vous ?"
+    }
+   ],
+   "exercises": [
+    "ex.ja.ka-shitsumon-01",
+    "ex.ja.ka-shitsumon-02",
+    "ex.ja.ka-shitsumon-03",
+    "ex.ja.ka-shitsumon-04",
+    "ex.ja.ka-shitsumon-05",
+    "ex.ja.ka-shitsumon-06",
+    "ex.ja.ka-shitsumon-07",
+    "ex.ja.ka-shitsumon-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-01",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "cloze",
+   "prompt": "たなかさんは せんせいです{{か}}。 (question)",
+   "fr": "Monsieur Tanaka est-il professeur ?",
+   "accept": {
+    "1": [
+     "か"
+    ]
+   },
+   "explain": {
+    "fr": "*か* en fin de phrase crée la question."
+   },
+   "options": [
+    "か",
+    "は",
+    "を",
+    "に"
+   ],
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-02",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "cloze",
+   "prompt": "これは {{なん}}ですか。 (quoi)",
+   "fr": "Qu'est-ce que c'est ?",
+   "accept": {
+    "1": [
+     "なん"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *です*, *なに* devient *なん*."
+   },
+   "options": [
+    "なん",
+    "だれ",
+    "どこ",
+    "はい"
+   ],
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-03",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "cloze",
+   "prompt": "あの ひとは {{だれ}}ですか。 (qui)",
+   "fr": "Qui est cette personne ?",
+   "accept": {
+    "1": [
+     "だれ"
+    ]
+   },
+   "explain": {
+    "fr": "*だれ* demande l'identité d'une personne."
+   },
+   "options": [
+    "だれ",
+    "なん",
+    "どこ",
+    "いつ"
+   ],
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-04",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "cloze",
+   "prompt": "{{なに}}を たべますか。 (quoi)",
+   "fr": "Que mangez-vous ?",
+   "accept": {
+    "1": [
+     "なに"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *を*, « quoi » se dit *なに*."
+   },
+   "options": [
+    "なに",
+    "だれ",
+    "どこ",
+    "なん"
+   ],
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-05",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "cloze",
+   "prompt": "「フランスじんですか。」「{{はい}}、フランスじんです。」 (oui)",
+   "fr": "« Êtes-vous français ? — Oui, je suis français. »",
+   "accept": {
+    "1": [
+     "はい"
+    ]
+   },
+   "explain": {
+    "fr": "On confirme avec *はい*."
+   },
+   "options": [
+    "はい",
+    "いいえ",
+    "なん",
+    "だれ"
+   ],
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-06",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "choice",
+   "prompt": "Comment demande-t-on « Êtes-vous médecin ? » ?",
+   "fr": "Êtes-vous médecin ?",
+   "accept": {
+    "1": [
+     "いしゃですか。"
+    ]
+   },
+   "explain": {
+    "fr": "*か* vient après *です*, tout à la fin."
+   },
+   "options": [
+    "いしゃですか。",
+    "いしゃです。",
+    "いしゃかです。",
+    "か いしゃです。"
+   ],
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-07",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "choice",
+   "prompt": "On te demande « せんせいですか。 » et tu ne l'es pas. Que réponds-tu ?",
+   "fr": "Non, je ne suis pas professeur.",
+   "accept": {
+    "1": [
+     "いいえ、せんせいじゃありません。"
+    ]
+   },
+   "explain": {
+    "fr": "*いいえ* est suivi ici de la forme négative *じゃありません*."
+   },
+   "options": [
+    "いいえ、せんせいじゃありません。",
+    "はい、せんせいです。",
+    "いいえ、せんせいです。",
+    "はい、せんせいじゃありません。"
+   ],
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ka-shitsumon-08",
+   "level": "A1",
+   "tags": [
+    "gram:ka-shitsumon"
+   ],
+   "kind": "order",
+   "prompt": "たなかさんは なにを のみますか。",
+   "fr": "Que boit Madame Tanaka ?",
+   "accept": {
+    "1": [
+     "たなかさんは なにを のみますか。",
+     "なにを たなかさんは のみますか。"
+    ]
+   },
+   "explain": {
+    "fr": "*なに* garde la place du complément, avec *を*, et le verbe suivi de *か* termine la phrase."
+   },
+   "see": [
+    "gram.ja.ka-shitsumon"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.no-shoyuu",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "fr": "Relier deux noms avec の",
+   "title": {
+    "fr": "Relier deux noms avec の"
+   },
+   "teaser": "わたしの ほん · にほんごの せんせい",
+   "body": {
+    "fr": "- *の* relie deux noms. Le mot principal est toujours le **dernier** : *A の B* = « le B de A ».\n- Possession : *わたしの ほん* (« mon livre »), *たなかさんの くるま* (« la voiture de Monsieur Tanaka »).\n- Précision : *にほんごの せんせい* (« un professeur de japonais »).\n- On peut enchaîner : *わたしの ともだちの なまえ* (« le nom de mon ami »).\n- Si le second nom est évident, on peut l'omettre : *わたしのです* (« C'est le mien. »).\n- « À qui ? » se dit *だれの*."
+   },
+   "idea": {
+    "fr": "*の* ressemble à « de », mais l'ordre est inversé : on dit d'abord le possesseur, puis la chose, comme dans l'anglais « Ken's car »."
+   },
+   "pitfall": {
+    "fr": "Ne suis pas l'ordre français : « la voiture de mon père » se dit *ちちの くるま*. *くるまの ちち* voudrait dire « le père de la voiture »."
+   },
+   "examples": [
+    {
+     "text": "わたしの かばんです。",
+     "fr": "C'est mon sac."
+    },
+    {
+     "text": "にほんごの せんせいです。",
+     "fr": "Je suis professeur de japonais."
+    },
+    {
+     "text": "たなかさんの くるまは あかいです。",
+     "fr": "La voiture de Madame Tanaka est rouge."
+    },
+    {
+     "text": "ともだちの なまえは ケンです。",
+     "fr": "Mon ami s'appelle Ken."
+    }
+   ],
+   "exercises": [
+    "ex.ja.no-shoyuu-01",
+    "ex.ja.no-shoyuu-02",
+    "ex.ja.no-shoyuu-03",
+    "ex.ja.no-shoyuu-04",
+    "ex.ja.no-shoyuu-05",
+    "ex.ja.no-shoyuu-06",
+    "ex.ja.no-shoyuu-07",
+    "ex.ja.no-shoyuu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-01",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "cloze",
+   "prompt": "これは わたし{{の}} ほんです。 (mon livre)",
+   "fr": "C'est mon livre.",
+   "accept": {
+    "1": [
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "« Mon » se dit *わたしの*."
+   },
+   "options": [
+    "の",
+    "は",
+    "を",
+    "に"
+   ],
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-02",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "cloze",
+   "prompt": "{{ともだち}}の いえは おおきいです。 (la maison de mon ami)",
+   "fr": "La maison de mon ami est grande.",
+   "accept": {
+    "1": [
+     "ともだち"
+    ]
+   },
+   "explain": {
+    "fr": "Le possesseur vient avant *の*."
+   },
+   "options": [
+    "ともだち",
+    "いえ",
+    "おおきい",
+    "へや"
+   ],
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-03",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "cloze",
+   "prompt": "「だれ{{の}} かさですか。」「わたしのです。」 (à qui)",
+   "fr": "« À qui est ce parapluie ? — À moi. »",
+   "accept": {
+    "1": [
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "« À qui » se dit *だれの*."
+   },
+   "options": [
+    "の",
+    "は",
+    "を",
+    "か"
+   ],
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-04",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "cloze",
+   "prompt": "この かさは わたし{{の}}です。 (à moi)",
+   "fr": "Ce parapluie est à moi.",
+   "accept": {
+    "1": [
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "Le nom *かさ* est déjà connu : on garde seulement *わたしの*."
+   },
+   "options": [
+    "の",
+    "は",
+    "が",
+    "を"
+   ],
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-05",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "cloze",
+   "prompt": "やまださんは にほんごの {{せんせい}}です。 (professeur de japonais)",
+   "fr": "Monsieur Yamada est professeur de japonais.",
+   "accept": {
+    "1": [
+     "せんせい"
+    ]
+   },
+   "explain": {
+    "fr": "Le nom principal, *せんせい*, vient après *の*."
+   },
+   "options": [
+    "せんせい",
+    "がくせい",
+    "がっこう",
+    "ほん"
+   ],
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-06",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « le nom de l'école » ?",
+   "fr": "Le nom de l'école.",
+   "accept": {
+    "1": [
+     "がっこうの なまえ"
+    ]
+   },
+   "explain": {
+    "fr": "Le mot principal, *なまえ*, vient en dernier."
+   },
+   "options": [
+    "がっこうの なまえ",
+    "なまえの がっこう",
+    "がっこう なまえの",
+    "がっこうは なまえ"
+   ],
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-07",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « la voiture de mon père » ?",
+   "fr": "La voiture de mon père.",
+   "accept": {
+    "1": [
+     "ちちの くるま"
+    ]
+   },
+   "explain": {
+    "fr": "Le possesseur *ちち* d'abord, puis *の*, puis la chose."
+   },
+   "options": [
+    "ちちの くるま",
+    "くるまの ちち",
+    "ちちを くるま",
+    "ちち くるまの"
+   ],
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.no-shoyuu-08",
+   "level": "A1",
+   "tags": [
+    "gram:no-shoyuu"
+   ],
+   "kind": "order",
+   "prompt": "わたしの ともだちの なまえは ケンです。",
+   "fr": "Mon ami s'appelle Ken.",
+   "accept": {
+    "1": [
+     "わたしの ともだちの なまえは ケンです。"
+    ]
+   },
+   "explain": {
+    "fr": "On va du possesseur vers la chose : moi, ami, nom."
+   },
+   "see": [
+    "gram.ja.no-shoyuu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.kore-sore-are",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "fr": "Ceci, cela : これ, それ, あれ, どれ",
+   "title": {
+    "fr": "Ceci, cela : これ, それ, あれ, どれ"
+   },
+   "teaser": "これ · それ · あれ · どれ",
+   "body": {
+    "fr": "- Ces mots remplacent le nom d'une chose que l'on montre. Le choix dépend de la distance.\n\n| mot | où est la chose ? |\n|---|---|\n| *これ* | près de moi |\n| *それ* | près de toi, qui m'écoutes |\n| *あれ* | loin de nous deux |\n| *どれ* | « lequel ? » (parmi trois choses ou plus) |\n\n- Ils s'emploient seuls, avec une particule : *これは ほんです* (« Ceci est un livre. »)."
+   },
+   "idea": {
+    "fr": "Le français oppose « ceci » et « cela ». Le japonais a trois degrés, car il tient compte aussi de la place de la personne qui écoute."
+   },
+   "pitfall": {
+    "fr": "Ces mots ne se collent jamais devant un nom : « ce livre » ne se dit pas *これ ほん*, mais *この ほん*."
+   },
+   "examples": [
+    {
+     "text": "これは わたしの ほんです。",
+     "fr": "Ceci est mon livre."
+    },
+    {
+     "text": "それは なんですか。",
+     "fr": "Qu'est-ce que c'est, ce que tu as là ?"
+    },
+    {
+     "text": "あれは がっこうです。",
+     "fr": "Là-bas, c'est l'école."
+    },
+    {
+     "text": "たなかさんの かさは どれですか。",
+     "fr": "Lequel est le parapluie de Monsieur Tanaka ?"
+    }
+   ],
+   "exercises": [
+    "ex.ja.kore-sore-are-01",
+    "ex.ja.kore-sore-are-02",
+    "ex.ja.kore-sore-are-03",
+    "ex.ja.kore-sore-are-04",
+    "ex.ja.kore-sore-are-05",
+    "ex.ja.kore-sore-are-06",
+    "ex.ja.kore-sore-are-07",
+    "ex.ja.kore-sore-are-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-01",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "cloze",
+   "prompt": "{{これ}}は わたしの かばんです。 (ceci, près de moi)",
+   "fr": "Ceci est mon sac.",
+   "accept": {
+    "1": [
+     "これ"
+    ]
+   },
+   "explain": {
+    "fr": "Près de celui qui parle : *これ*."
+   },
+   "options": [
+    "これ",
+    "それ",
+    "あれ",
+    "どれ"
+   ],
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-02",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "cloze",
+   "prompt": "{{それ}}は なんですか。 (cela, près de toi)",
+   "fr": "Qu'est-ce que c'est, ce que tu as là ?",
+   "accept": {
+    "1": [
+     "それ"
+    ]
+   },
+   "explain": {
+    "fr": "Près de la personne qui écoute : *それ*."
+   },
+   "options": [
+    "それ",
+    "これ",
+    "あれ",
+    "どれ"
+   ],
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-03",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "cloze",
+   "prompt": "{{あれ}}は ぎんこうです。 (cela, loin de nous deux)",
+   "fr": "Là-bas, c'est une banque.",
+   "accept": {
+    "1": [
+     "あれ"
+    ]
+   },
+   "explain": {
+    "fr": "Loin des deux personnes : *あれ*."
+   },
+   "options": [
+    "あれ",
+    "これ",
+    "それ",
+    "どれ"
+   ],
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-04",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "cloze",
+   "prompt": "たなかさんの ほんは {{どれ}}ですか。 (lequel)",
+   "fr": "Lequel est le livre de Madame Tanaka ?",
+   "accept": {
+    "1": [
+     "どれ"
+    ]
+   },
+   "explain": {
+    "fr": "*どれ* demande de choisir parmi plusieurs choses."
+   },
+   "options": [
+    "どれ",
+    "これ",
+    "だれ",
+    "あれ"
+   ],
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-05",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "cloze",
+   "prompt": "{{これ}}を ください。 (ceci)",
+   "fr": "Je voudrais ceci, s'il vous plaît.",
+   "accept": {
+    "1": [
+     "これ"
+    ]
+   },
+   "explain": {
+    "fr": "Le mot est seul devant *を* : il faut *これ*, pas *この*."
+   },
+   "options": [
+    "これ",
+    "この",
+    "ここ",
+    "どれ"
+   ],
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-06",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "choice",
+   "prompt": "Ton ami tient un objet dans sa main. Comment lui demandes-tu « Qu'est-ce que c'est ? » ?",
+   "fr": "Qu'est-ce que c'est, ce que tu as là ?",
+   "accept": {
+    "1": [
+     "それは なんですか。"
+    ]
+   },
+   "explain": {
+    "fr": "L'objet est près de la personne qui écoute : *それ*."
+   },
+   "options": [
+    "それは なんですか。",
+    "これは なんですか。",
+    "あれは なんですか。",
+    "どれは なんですか。"
+   ],
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-07",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "choice",
+   "prompt": "Tu as un objet dans la main. Comment dis-tu « Ceci n'est pas un livre. » ?",
+   "fr": "Ceci n'est pas un livre.",
+   "accept": {
+    "1": [
+     "これは ほんじゃありません。"
+    ]
+   },
+   "explain": {
+    "fr": "L'objet est près de toi (*これ*) et la phrase est négative."
+   },
+   "options": [
+    "これは ほんじゃありません。",
+    "あれは ほんじゃありません。",
+    "これは ほんです。",
+    "この ほんじゃありません。"
+   ],
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kore-sore-are-08",
+   "level": "A1",
+   "tags": [
+    "gram:kore-sore-are"
+   ],
+   "kind": "order",
+   "prompt": "あれは わたしの くるまです。",
+   "fr": "Là-bas, c'est ma voiture.",
+   "accept": {
+    "1": [
+     "あれは わたしの くるまです。"
+    ]
+   },
+   "explain": {
+    "fr": "Le thème *あれは* vient en premier, *です* en dernier."
+   },
+   "see": [
+    "gram.ja.kore-sore-are"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.kono-sono-ano",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "fr": "Ce livre, cette personne : この, その, あの + nom",
+   "title": {
+    "fr": "Ce livre, cette personne : この, その, あの + nom"
+   },
+   "teaser": "この ほん · その かばん · あの ひと",
+   "body": {
+    "fr": "- Pour dire « ce », « cette » ou « ces » **devant un nom**, on emploie *この*, *その*, *あの*.\n\n| seul | devant un nom | distance |\n|---|---|---|\n| *これ* | *この ほん* | près de moi |\n| *それ* | *その ほん* | près de toi |\n| *あれ* | *あの ほん* | loin de nous deux |\n| *どれ* | *どの ほん* | « quel livre ? » |\n\n- La particule vient après le nom : *この ほんは たかいです* (« Ce livre est cher. »)."
+   },
+   "idea": {
+    "fr": "En français, « ce », « cette » et « ces » changent avec le genre et le nombre. *この* ne change jamais, mais il précise la distance."
+   },
+   "pitfall": {
+    "fr": "*この* ne peut pas rester seul : on dit *これは ほんです* ou *この ほんは…*, jamais *このは*."
+   },
+   "examples": [
+    {
+     "text": "この ほんは おもしろいです。",
+     "fr": "Ce livre est intéressant."
+    },
+    {
+     "text": "その かばんは いくらですか。",
+     "fr": "Combien coûte ce sac, près de vous ?"
+    },
+    {
+     "text": "あの ひとは せんせいです。",
+     "fr": "Cette personne là-bas est professeur."
+    },
+    {
+     "text": "どの かさですか。",
+     "fr": "Quel parapluie est-ce ?"
+    }
+   ],
+   "exercises": [
+    "ex.ja.kono-sono-ano-01",
+    "ex.ja.kono-sono-ano-02",
+    "ex.ja.kono-sono-ano-03",
+    "ex.ja.kono-sono-ano-04",
+    "ex.ja.kono-sono-ano-05",
+    "ex.ja.kono-sono-ano-06",
+    "ex.ja.kono-sono-ano-07",
+    "ex.ja.kono-sono-ano-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-01",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "cloze",
+   "prompt": "{{この}} ほんは おもしろいです。 (ce, près de moi)",
+   "fr": "Ce livre est intéressant.",
+   "accept": {
+    "1": [
+     "この"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un nom, il faut *この*, pas *これ*."
+   },
+   "options": [
+    "この",
+    "これ",
+    "ここ",
+    "どれ"
+   ],
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-02",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "cloze",
+   "prompt": "{{その}} かばんは たかいですか。 (ce, près de toi)",
+   "fr": "Ce sac, près de toi, est-il cher ?",
+   "accept": {
+    "1": [
+     "その"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un nom et près de la personne qui écoute : *その*."
+   },
+   "options": [
+    "その",
+    "それ",
+    "そこ",
+    "どれ"
+   ],
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-03",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "cloze",
+   "prompt": "{{あの}} ひとは いしゃです。 (cette, là-bas)",
+   "fr": "Cette personne là-bas est médecin.",
+   "accept": {
+    "1": [
+     "あの"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un nom et loin des deux : *あの*."
+   },
+   "options": [
+    "あの",
+    "あれ",
+    "あそこ",
+    "だれ"
+   ],
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-04",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "cloze",
+   "prompt": "{{どの}} ほんを よみますか。 (quel)",
+   "fr": "Quel livre lisez-vous ?",
+   "accept": {
+    "1": [
+     "どの"
+    ]
+   },
+   "explain": {
+    "fr": "« Quel » devant un nom se dit *どの*."
+   },
+   "options": [
+    "どの",
+    "どれ",
+    "どこ",
+    "だれ"
+   ],
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-05",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "cloze",
+   "prompt": "{{これ}}は わたしの かさです。 (ceci)",
+   "fr": "Ceci est mon parapluie.",
+   "accept": {
+    "1": [
+     "これ"
+    ]
+   },
+   "explain": {
+    "fr": "Il n'y a pas de nom juste après, mais la particule *は* : il faut *これ*."
+   },
+   "options": [
+    "これ",
+    "この",
+    "その",
+    "どの"
+   ],
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-06",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Cette montre est chère. » ?",
+   "fr": "Cette montre est chère.",
+   "accept": {
+    "1": [
+     "この とけいは たかいです。"
+    ]
+   },
+   "explain": {
+    "fr": "*この* se place juste devant le nom."
+   },
+   "options": [
+    "この とけいは たかいです。",
+    "これ とけいは たかいです。",
+    "とけい このは たかいです。",
+    "ここ とけいは たかいです。"
+   ],
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-07",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "choice",
+   "prompt": "Comment demande-t-on « Qui est cette personne là-bas ? » ?",
+   "fr": "Qui est cette personne là-bas ?",
+   "accept": {
+    "1": [
+     "あの ひとは だれですか。"
+    ]
+   },
+   "explain": {
+    "fr": "*あの* se met devant le nom et *だれ* veut dire « qui »."
+   },
+   "options": [
+    "あの ひとは だれですか。",
+    "あれ ひとは だれですか。",
+    "あの ひとは なんですか。",
+    "あそこ ひとは だれですか。"
+   ],
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kono-sono-ano-08",
+   "level": "A1",
+   "tags": [
+    "gram:kono-sono-ano"
+   ],
+   "kind": "order",
+   "prompt": "その くつは いくらですか。",
+   "fr": "Combien coûtent ces chaussures ?",
+   "accept": {
+    "1": [
+     "その くつは いくらですか。"
+    ]
+   },
+   "explain": {
+    "fr": "*その* + nom + *は*, puis la question."
+   },
+   "see": [
+    "gram.ja.kono-sono-ano"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.ko-so-a-do-basho",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "fr": "Ici, là, là-bas, où : ここ, そこ, あそこ, どこ",
+   "title": {
+    "fr": "Ici, là, là-bas, où : ここ, そこ, あそこ, どこ"
+   },
+   "teaser": "ここ · そこ · あそこ · どこ",
+   "body": {
+    "fr": "- Pour les lieux, on retrouve les mêmes débuts : *こ* (près de moi), *そ* (près de toi), *あ* (loin), *ど* (question).\n\n| mot | sens |\n|---|---|\n| *ここ* | ici |\n| *そこ* | là, près de toi |\n| *あそこ* | là-bas |\n| *どこ* | où ? |\n\n- Pour demander un lieu : *トイレは どこですか* (« Où sont les toilettes ? »).\n- Pour répondre : *あそこです* (« C'est là-bas. »)."
+   },
+   "idea": {
+    "fr": "Le français dit « ici », « là » et « là-bas ». En japonais, *そこ* désigne surtout l'endroit où se trouve la personne qui écoute."
+   },
+   "pitfall": {
+    "fr": "Le mot « là-bas » est irrégulier : on dit *あそこ*, avec un *そ* au milieu, et non *あこ*."
+   },
+   "examples": [
+    {
+     "text": "ここは がっこうです。",
+     "fr": "Ici, c'est l'école."
+    },
+    {
+     "text": "トイレは どこですか。",
+     "fr": "Où sont les toilettes ?"
+    },
+    {
+     "text": "えきは あそこです。",
+     "fr": "La gare est là-bas."
+    },
+    {
+     "text": "かぎは そこです。",
+     "fr": "La clé est là, près de toi."
+    }
+   ],
+   "exercises": [
+    "ex.ja.ko-so-a-do-basho-01",
+    "ex.ja.ko-so-a-do-basho-02",
+    "ex.ja.ko-so-a-do-basho-03",
+    "ex.ja.ko-so-a-do-basho-04",
+    "ex.ja.ko-so-a-do-basho-05",
+    "ex.ja.ko-so-a-do-basho-06",
+    "ex.ja.ko-so-a-do-basho-07",
+    "ex.ja.ko-so-a-do-basho-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-01",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "cloze",
+   "prompt": "{{ここ}}は としょかんです。 (ici)",
+   "fr": "Ici, c'est la bibliothèque.",
+   "accept": {
+    "1": [
+     "ここ"
+    ]
+   },
+   "explain": {
+    "fr": "*ここ* désigne le lieu où se trouve celui qui parle."
+   },
+   "options": [
+    "ここ",
+    "この",
+    "どこ",
+    "どの"
+   ],
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-02",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "cloze",
+   "prompt": "トイレは {{どこ}}ですか。 (où)",
+   "fr": "Où sont les toilettes ?",
+   "accept": {
+    "1": [
+     "どこ"
+    ]
+   },
+   "explain": {
+    "fr": "*どこ* demande un lieu."
+   },
+   "options": [
+    "どこ",
+    "だれ",
+    "どの",
+    "いつ"
+   ],
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-03",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "cloze",
+   "prompt": "ぎんこうは {{あそこ}}です。 (là-bas)",
+   "fr": "La banque est là-bas.",
+   "accept": {
+    "1": [
+     "あそこ"
+    ]
+   },
+   "explain": {
+    "fr": "Un lieu loin des deux personnes : *あそこ*."
+   },
+   "options": [
+    "あそこ",
+    "あの",
+    "ここ",
+    "どこ"
+   ],
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-04",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "cloze",
+   "prompt": "「かぎは どこですか。」「{{そこ}}です。」 (là, près de toi)",
+   "fr": "« Où est la clé ? — Là, près de toi. »",
+   "accept": {
+    "1": [
+     "そこ"
+    ]
+   },
+   "explain": {
+    "fr": "*そこ* désigne le lieu près de la personne qui écoute."
+   },
+   "options": [
+    "そこ",
+    "その",
+    "ここ",
+    "あそこ"
+   ],
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-05",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "cloze",
+   "prompt": "{{ここ}}で たべます。 (ici)",
+   "fr": "Je mange ici.",
+   "accept": {
+    "1": [
+     "ここ"
+    ]
+   },
+   "explain": {
+    "fr": "*ここで* : à cet endroit, ici."
+   },
+   "options": [
+    "ここ",
+    "この",
+    "その",
+    "どこ"
+   ],
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-06",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « La gare est là-bas. » ?",
+   "fr": "La gare est là-bas.",
+   "accept": {
+    "1": [
+     "えきは あそこです。"
+    ]
+   },
+   "explain": {
+    "fr": "Pour un lieu éloigné, on emploie *あそこ*."
+   },
+   "options": [
+    "えきは あそこです。",
+    "えきは あのです。",
+    "えきは ここです。",
+    "えきは どこですか。"
+   ],
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-07",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle suite veut dire « ici, là (près de toi), là-bas » ?",
+   "fr": "Ici, là, là-bas.",
+   "accept": {
+    "1": [
+     "ここ、そこ、あそこ"
+    ]
+   },
+   "explain": {
+    "fr": "*こ* : près de moi ; *そ* : près de toi ; *あ* : loin."
+   },
+   "options": [
+    "ここ、そこ、あそこ",
+    "そこ、ここ、あそこ",
+    "あそこ、そこ、ここ",
+    "ここ、あそこ、そこ"
+   ],
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ko-so-a-do-basho-08",
+   "level": "A1",
+   "tags": [
+    "gram:ko-so-a-do-basho"
+   ],
+   "kind": "order",
+   "prompt": "ちかてつの えきは どこですか。",
+   "fr": "Où est la station de métro ?",
+   "accept": {
+    "1": [
+     "ちかてつの えきは どこですか。"
+    ]
+   },
+   "explain": {
+    "fr": "Le lieu cherché est le thème ; *どこですか* termine la phrase."
+   },
+   "see": [
+    "gram.ja.ko-so-a-do-basho"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.i-keiyoushi",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "fr": "Les adjectifs en い",
+   "title": {
+    "fr": "Les adjectifs en い"
+   },
+   "teaser": "たかいです · たかくないです",
+   "body": {
+    "fr": "- Beaucoup d'adjectifs se terminent par *い* : *たかい* (cher, haut), *おおきい* (grand), *さむい* (froid).\n- À la fin de la phrase, on ajoute *です* : *この ほんは たかいです*.\n- Négation : on remplace le *い* final par *くない* : *たかい* → *たかくないです*. On dit aussi *たかくありません*.\n- Question : on ajoute *か* : *たかいですか* (« Est-ce cher ? »).\n- Devant un nom, on ne change rien : *たかい ほん* (« un livre cher »).\n\n| sens | affirmatif | négatif |\n|---|---|---|\n| froid | *さむいです* | *さむくないです* |\n| bien, bon | *いいです* | *よくないです* |"
+   },
+   "idea": {
+    "fr": "En français, c'est « être » qui porte la négation (« n'est pas cher »). En japonais, c'est l'adjectif lui-même qui change de forme."
+   },
+   "pitfall": {
+    "fr": "N'emploie pas *じゃありません* avec ces adjectifs : « pas cher » se dit *たかくないです*. Et *いい* est irrégulier : *よくない*, pas *いくない*."
+   },
+   "examples": [
+    {
+     "text": "この ケーキは おいしいです。",
+     "fr": "Ce gâteau est bon."
+    },
+    {
+     "text": "きょうは さむくないです。",
+     "fr": "Il ne fait pas froid aujourd'hui."
+    },
+    {
+     "text": "にほんごは むずかしいですか。",
+     "fr": "Le japonais est-il difficile ?"
+    },
+    {
+     "text": "あたらしい くるまです。",
+     "fr": "C'est une voiture neuve."
+    }
+   ],
+   "exercises": [
+    "ex.ja.i-keiyoushi-01",
+    "ex.ja.i-keiyoushi-02",
+    "ex.ja.i-keiyoushi-03",
+    "ex.ja.i-keiyoushi-04",
+    "ex.ja.i-keiyoushi-05",
+    "ex.ja.i-keiyoushi-06",
+    "ex.ja.i-keiyoushi-07",
+    "ex.ja.i-keiyoushi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-01",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "この ほんは {{おもしろい}}です。 (intéressant)",
+   "fr": "Ce livre est intéressant.",
+   "accept": {
+    "1": [
+     "おもしろい"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *です*, l'adjectif garde son *い*."
+   },
+   "options": [
+    "おもしろい",
+    "おもしろく",
+    "おもしろいな",
+    "おもしろくない"
+   ],
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-02",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "きょうは {{さむくない}}です。 (pas froid)",
+   "fr": "Il ne fait pas froid aujourd'hui.",
+   "accept": {
+    "1": [
+     "さむくない"
+    ]
+   },
+   "explain": {
+    "fr": "Le *い* final devient *くない*."
+   },
+   "options": [
+    "さむくない",
+    "さむい",
+    "さむいない",
+    "さむいくない"
+   ],
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-03",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "これは {{あたらしい}} くるまです。 (neuve)",
+   "fr": "C'est une voiture neuve.",
+   "accept": {
+    "1": [
+     "あたらしい"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un nom, l'adjectif en *い* ne change pas."
+   },
+   "options": [
+    "あたらしい",
+    "あたらしいな",
+    "あたらしいの",
+    "あたらしく"
+   ],
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-04",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "きょうは てんきが {{よくない}}です。 (pas bon)",
+   "fr": "Il ne fait pas beau aujourd'hui.",
+   "accept": {
+    "1": [
+     "よくない"
+    ]
+   },
+   "explain": {
+    "fr": "La négation de *いい* est *よくない*."
+   },
+   "options": [
+    "よくない",
+    "いくない",
+    "いいない",
+    "いい"
+   ],
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-05",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "にほんごは むずかしいです{{か}}。 (question)",
+   "fr": "Le japonais est-il difficile ?",
+   "accept": {
+    "1": [
+     "か"
+    ]
+   },
+   "explain": {
+    "fr": "La question se fait avec *か* après *です*."
+   },
+   "options": [
+    "か",
+    "は",
+    "く",
+    "に"
+   ],
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-06",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ce n'est pas cher. » ?",
+   "fr": "Ce n'est pas cher.",
+   "accept": {
+    "1": [
+     "たかくないです。"
+    ]
+   },
+   "explain": {
+    "fr": "On retire *い* et on ajoute *くない*."
+   },
+   "options": [
+    "たかくないです。",
+    "たかいじゃありません。",
+    "たかいくないです。",
+    "たかいないです。"
+   ],
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-07",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « une petite maison » ?",
+   "fr": "Une petite maison.",
+   "accept": {
+    "1": [
+     "ちいさい いえ"
+    ]
+   },
+   "explain": {
+    "fr": "L'adjectif se place devant le nom, sans rien ajouter."
+   },
+   "options": [
+    "ちいさい いえ",
+    "ちいさいの いえ",
+    "いえ ちいさい",
+    "ちいさく いえ"
+   ],
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.i-keiyoushi-08",
+   "level": "A1",
+   "tags": [
+    "gram:i-keiyoushi"
+   ],
+   "kind": "order",
+   "prompt": "わたしの へやは ひろくないです。",
+   "fr": "Ma chambre n'est pas grande.",
+   "accept": {
+    "1": [
+     "わたしの へやは ひろくないです。"
+    ]
+   },
+   "explain": {
+    "fr": "*ひろい* donne *ひろくない*, et la phrase finit par *です*."
+   },
+   "see": [
+    "gram.ja.i-keiyoushi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.na-keiyoushi",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "fr": "Les adjectifs en な",
+   "title": {
+    "fr": "Les adjectifs en な"
+   },
+   "teaser": "しずかな まち · しずかじゃありません",
+   "body": {
+    "fr": "- D'autres adjectifs se comportent presque comme des noms : *しずか* (calme), *きれい* (joli, propre), *げんき* (en forme), *ひま* (libre), *すき* (aimé).\n- À la fin de la phrase : *しずかです* (« C'est calme. »).\n- Négation : *しずかじゃありません* (« Ce n'est pas calme. »), comme avec un nom.\n- Devant un nom, on ajoute *な* : *しずかな まち* (« une ville calme »).\n\n| | adjectif en *い* | adjectif en *な* |\n|---|---|---|\n| affirmatif | *たかいです* | *しずかです* |\n| négatif | *たかくないです* | *しずかじゃありません* |\n| devant un nom | *たかい やま* | *しずかな まち* |"
+   },
+   "idea": {
+    "fr": "En français, tous les adjectifs suivent le même modèle. En japonais, il y a deux familles, et il faut apprendre à laquelle appartient chaque adjectif."
+   },
+   "pitfall": {
+    "fr": "*きれい* et *きらい* (détesté) finissent par *い*, mais ce sont des adjectifs en *な* : on dit *きれいな はな* et *きれいじゃありません*, pas *きれくない*."
+   },
+   "examples": [
+    {
+     "text": "この まちは しずかです。",
+     "fr": "Cette ville est calme."
+    },
+    {
+     "text": "きれいな はなですね。",
+     "fr": "Quelles jolies fleurs !"
+    },
+    {
+     "text": "きょうは ひまじゃありません。",
+     "fr": "Je ne suis pas libre aujourd'hui."
+    },
+    {
+     "text": "すきな たべものは なんですか。",
+     "fr": "Quel est votre plat préféré ?"
+    }
+   ],
+   "exercises": [
+    "ex.ja.na-keiyoushi-01",
+    "ex.ja.na-keiyoushi-02",
+    "ex.ja.na-keiyoushi-03",
+    "ex.ja.na-keiyoushi-04",
+    "ex.ja.na-keiyoushi-05",
+    "ex.ja.na-keiyoushi-06",
+    "ex.ja.na-keiyoushi-07",
+    "ex.ja.na-keiyoushi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-01",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "ここは しずか{{な}} まちです。 (ville calme)",
+   "fr": "Ici, c'est une ville calme.",
+   "accept": {
+    "1": [
+     "な"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un nom, *しずか* prend *な*."
+   },
+   "options": [
+    "な",
+    "い",
+    "の",
+    "は"
+   ],
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-02",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "この トイレは きれい{{じゃありません}}。 (n'est pas)",
+   "fr": "Ces toilettes ne sont pas propres.",
+   "accept": {
+    "1": [
+     "じゃありません"
+    ]
+   },
+   "explain": {
+    "fr": "*きれい* est un adjectif en *な* : sa négation est *じゃありません*."
+   },
+   "options": [
+    "じゃありません",
+    "くないです",
+    "ありません",
+    "ません"
+   ],
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-03",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "たなかさんは {{げんき}}です。 (en forme)",
+   "fr": "Monsieur Tanaka est en forme.",
+   "accept": {
+    "1": [
+     "げんき"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *です*, on ne met pas *な*."
+   },
+   "options": [
+    "げんき",
+    "げんきな",
+    "げんきい",
+    "げんきの"
+   ],
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-04",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "すき{{な}} いろは なんですか。 (préférée)",
+   "fr": "Quelle est votre couleur préférée ?",
+   "accept": {
+    "1": [
+     "な"
+    ]
+   },
+   "explain": {
+    "fr": "*すき* est un adjectif en *な* : *すきな いろ*."
+   },
+   "options": [
+    "な",
+    "い",
+    "の",
+    "は"
+   ],
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-05",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "cloze",
+   "prompt": "きょうは {{ひまじゃありません}}。 (pas libre)",
+   "fr": "Je ne suis pas libre aujourd'hui.",
+   "accept": {
+    "1": [
+     "ひまじゃありません"
+    ]
+   },
+   "explain": {
+    "fr": "Négation : *ひま* + *じゃありません*."
+   },
+   "options": [
+    "ひまじゃありません",
+    "ひまくないです",
+    "ひまありません",
+    "ひまなです"
+   ],
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-06",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « une jolie fleur » ?",
+   "fr": "Une jolie fleur.",
+   "accept": {
+    "1": [
+     "きれいな はな"
+    ]
+   },
+   "explain": {
+    "fr": "*きれい* prend *な* devant un nom."
+   },
+   "options": [
+    "きれいな はな",
+    "きれい はな",
+    "きれいの はな",
+    "はな きれいな"
+   ],
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-07",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Cette ville n'est pas calme. » ?",
+   "fr": "Cette ville n'est pas calme.",
+   "accept": {
+    "1": [
+     "この まちは しずかじゃありません。"
+    ]
+   },
+   "explain": {
+    "fr": "La négation se fait avec *じゃありません*, sans *な*."
+   },
+   "options": [
+    "この まちは しずかじゃありません。",
+    "この まちは しずかくないです。",
+    "この まちは しずかなじゃありません。",
+    "この まちは しずかです。"
+   ],
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.na-keiyoushi-08",
+   "level": "A1",
+   "tags": [
+    "gram:na-keiyoushi"
+   ],
+   "kind": "order",
+   "prompt": "これは とても きれいな しゃしんです。",
+   "fr": "C'est une très belle photo.",
+   "accept": {
+    "1": [
+     "これは とても きれいな しゃしんです。"
+    ]
+   },
+   "explain": {
+    "fr": "*とても* précise l'adjectif, qui prend *な* devant le nom."
+   },
+   "see": [
+    "gram.ja.na-keiyoushi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.masu-genzai",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "fr": "Les verbes en ます : présent et futur",
+   "title": {
+    "fr": "Les verbes en ます : présent et futur"
+   },
+   "teaser": "たべます · たべません",
+   "body": {
+    "fr": "- À la forme polie, tous les verbes se terminent par *ます* : *たべます* (manger), *のみます* (boire), *いきます* (aller).\n- Cette forme sert pour l'habitude **et** pour le futur : *あした いきます* (« J'irai demain. »).\n- Négation : *ます* devient *ません* : *たべません* (« Je ne mange pas. »).\n- Question : on ajoute *か* : *たべますか* (« Mangez-vous ? »).\n- Le verbe se place à la fin de la phrase et ne change pas selon la personne.\n\n| sens | affirmatif | négatif |\n|---|---|---|\n| voir, regarder | *みます* | *みません* |\n| faire | *します* | *しません* |\n| venir | *きます* | *きません* |"
+   },
+   "idea": {
+    "fr": "Plus besoin de conjuguer « je mange, tu manges, nous mangeons » : *たべます* vaut pour tout le monde. C'est le contexte ou un mot de temps qui indique le futur."
+   },
+   "pitfall": {
+    "fr": "N'ajoute pas *です* après un verbe : on dit *たべます*, jamais *たべますです* ni *たべるです*."
+   },
+   "examples": [
+    {
+     "text": "まいにち にほんごを べんきょうします。",
+     "fr": "J'étudie le japonais tous les jours."
+    },
+    {
+     "text": "あした ともだちが きます。",
+     "fr": "Un ami viendra demain."
+    },
+    {
+     "text": "わたしは おさけを のみません。",
+     "fr": "Je ne bois pas d'alcool."
+    },
+    {
+     "text": "テレビを みますか。",
+     "fr": "Regardez-vous la télévision ?"
+    }
+   ],
+   "exercises": [
+    "ex.ja.masu-genzai-01",
+    "ex.ja.masu-genzai-02",
+    "ex.ja.masu-genzai-03",
+    "ex.ja.masu-genzai-04",
+    "ex.ja.masu-genzai-05",
+    "ex.ja.masu-genzai-06",
+    "ex.ja.masu-genzai-07",
+    "ex.ja.masu-genzai-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-01",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "cloze",
+   "prompt": "まいあさ コーヒーを {{のみます}}。 (bois)",
+   "fr": "Je bois du café tous les matins.",
+   "accept": {
+    "1": [
+     "のみます"
+    ]
+   },
+   "explain": {
+    "fr": "Une habitude se dit avec *ます*."
+   },
+   "options": [
+    "のみます",
+    "のみません",
+    "のむです",
+    "のみです"
+   ],
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-02",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "cloze",
+   "prompt": "わたしは にくを {{たべません}}。 (ne mange pas)",
+   "fr": "Je ne mange pas de viande.",
+   "accept": {
+    "1": [
+     "たべません"
+    ]
+   },
+   "explain": {
+    "fr": "La négation de *ます* est *ません*."
+   },
+   "options": [
+    "たべません",
+    "たべます",
+    "たべるません",
+    "たべじゃありません"
+   ],
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-03",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "cloze",
+   "prompt": "あした ともだちに {{あいます}}。 (vais voir)",
+   "fr": "Demain, je vais voir un ami.",
+   "accept": {
+    "1": [
+     "あいます"
+    ]
+   },
+   "explain": {
+    "fr": "Le futur se dit aussi avec *ます*."
+   },
+   "options": [
+    "あいます",
+    "あいました",
+    "あいません",
+    "あうです"
+   ],
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-04",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "cloze",
+   "prompt": "わたしは テレビを み{{ません}}。 (ne regarde pas)",
+   "fr": "Je ne regarde pas la télévision.",
+   "accept": {
+    "1": [
+     "ません"
+    ]
+   },
+   "explain": {
+    "fr": "Après un verbe, la négation polie est *ません*."
+   },
+   "options": [
+    "ません",
+    "じゃありません",
+    "ありません",
+    "くないです"
+   ],
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-05",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "cloze",
+   "prompt": "にほんごを {{べんきょうします}}か。 (étudiez)",
+   "fr": "Étudiez-vous le japonais ?",
+   "accept": {
+    "1": [
+     "べんきょうします"
+    ]
+   },
+   "explain": {
+    "fr": "*べんきょうします* est un verbe formé avec *します* (faire)."
+   },
+   "options": [
+    "べんきょうします",
+    "べんきょうです",
+    "べんきょうあります",
+    "べんきょうするです"
+   ],
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-06",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Demain, j'irai à Tokyo. » ?",
+   "fr": "Demain, j'irai à Tokyo.",
+   "accept": {
+    "1": [
+     "あした とうきょうに いきます。"
+    ]
+   },
+   "explain": {
+    "fr": "Le mot *あした* suffit à indiquer le futur ; le verbe reste en *ます*."
+   },
+   "options": [
+    "あした とうきょうに いきます。",
+    "あした とうきょうに いきました。",
+    "あした とうきょうに いくです。",
+    "あした とうきょうに いきません。"
+   ],
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-07",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je ne bois pas d'alcool. » ?",
+   "fr": "Je ne bois pas d'alcool.",
+   "accept": {
+    "1": [
+     "おさけを のみません。"
+    ]
+   },
+   "explain": {
+    "fr": "On remplace *ます* par *ません*."
+   },
+   "options": [
+    "おさけを のみません。",
+    "おさけを のみます。",
+    "おさけを のむじゃありません。",
+    "おさけを のみじゃありません。"
+   ],
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-genzai-08",
+   "level": "A1",
+   "tags": [
+    "gram:masu-genzai"
+   ],
+   "kind": "order",
+   "prompt": "まいにち にほんごを べんきょうします。",
+   "fr": "J'étudie le japonais tous les jours.",
+   "accept": {
+    "1": [
+     "まいにち にほんごを べんきょうします。",
+     "にほんごを まいにち べんきょうします。"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe vient toujours à la fin."
+   },
+   "see": [
+    "gram.ja.masu-genzai"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.wo-mokutekigo",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "fr": "Le complément d'objet avec を",
+   "title": {
+    "fr": "Le complément d'objet avec を"
+   },
+   "teaser": "パンを たべます。",
+   "body": {
+    "fr": "- *を* se place après la chose sur laquelle porte l'action : *パンを たべます* (« Je mange du pain. »).\n- L'ordre habituel est : thème + *は*, objet + *を*, verbe. *ちちは しんぶんを よみます* (« Mon père lit le journal. »).\n- Pour demander « quoi » : *なにを のみますか* (« Que buvez-vous ? »).\n- Pour demander une chose : *これを ください* (« Ceci, s'il vous plaît. »).\n- *を* se prononce « o ». Ce kana ne sert pratiquement qu'à écrire cette particule."
+   },
+   "idea": {
+    "fr": "En français, c'est la place après le verbe qui indique l'objet : « je lis un livre ». En japonais, l'objet vient **avant** le verbe et c'est *を* qui le signale."
+   },
+   "pitfall": {
+    "fr": "Ne mets pas *を* partout où le français a un objet direct : avec *すき*, on apprend d'abord *が* : *ねこが すきです* (« J'aime les chats. »)."
+   },
+   "examples": [
+    {
+     "text": "まいあさ パンを たべます。",
+     "fr": "Je mange du pain tous les matins."
+    },
+    {
+     "text": "ちちは しんぶんを よみます。",
+     "fr": "Mon père lit le journal."
+    },
+    {
+     "text": "なにを かいますか。",
+     "fr": "Qu'achetez-vous ?"
+    },
+    {
+     "text": "みずを ください。",
+     "fr": "De l'eau, s'il vous plaît."
+    }
+   ],
+   "exercises": [
+    "ex.ja.wo-mokutekigo-01",
+    "ex.ja.wo-mokutekigo-02",
+    "ex.ja.wo-mokutekigo-03",
+    "ex.ja.wo-mokutekigo-04",
+    "ex.ja.wo-mokutekigo-05",
+    "ex.ja.wo-mokutekigo-06",
+    "ex.ja.wo-mokutekigo-07",
+    "ex.ja.wo-mokutekigo-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-01",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "cloze",
+   "prompt": "あさ パン{{を}} たべます。 (objet de « manger »)",
+   "fr": "Le matin, je mange du pain.",
+   "accept": {
+    "1": [
+     "を"
+    ]
+   },
+   "explain": {
+    "fr": "Le pain est l'objet de l'action : *を*."
+   },
+   "options": [
+    "を",
+    "が",
+    "に",
+    "で"
+   ],
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-02",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "cloze",
+   "prompt": "うちで えいがを {{みます}}。 (regarde)",
+   "fr": "Je regarde un film à la maison.",
+   "accept": {
+    "1": [
+     "みます"
+    ]
+   },
+   "explain": {
+    "fr": "Regarder un film : *えいがを みます*."
+   },
+   "options": [
+    "みます",
+    "のみます",
+    "ききます",
+    "いきます"
+   ],
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-03",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "cloze",
+   "prompt": "なに{{を}} かいますか。 (acheter quoi)",
+   "fr": "Qu'achetez-vous ?",
+   "accept": {
+    "1": [
+     "を"
+    ]
+   },
+   "explain": {
+    "fr": "*なに* est ici l'objet du verbe « acheter »."
+   },
+   "options": [
+    "を",
+    "は",
+    "で",
+    "の"
+   ],
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-04",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "cloze",
+   "prompt": "たなかさん{{は}} おちゃを のみます。 (thème)",
+   "fr": "Madame Tanaka boit du thé.",
+   "accept": {
+    "1": [
+     "は"
+    ]
+   },
+   "explain": {
+    "fr": "*おちゃ* est l'objet avec *を* ; la personne est le thème avec *は*."
+   },
+   "options": [
+    "は",
+    "を",
+    "に",
+    "で"
+   ],
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-05",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "cloze",
+   "prompt": "これ{{を}} ください。 (ceci, s'il vous plaît)",
+   "fr": "Je voudrais ceci, s'il vous plaît.",
+   "accept": {
+    "1": [
+     "を"
+    ]
+   },
+   "explain": {
+    "fr": "La chose demandée prend *を* devant *ください*."
+   },
+   "options": [
+    "を",
+    "に",
+    "が",
+    "の"
+   ],
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-06",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'écris une lettre. » ?",
+   "fr": "J'écris une lettre.",
+   "accept": {
+    "1": [
+     "てがみを かきます。"
+    ]
+   },
+   "explain": {
+    "fr": "L'objet, puis *を*, puis le verbe à la fin."
+   },
+   "options": [
+    "てがみを かきます。",
+    "てがみの かきます。",
+    "てがみが かきます。",
+    "を てがみ かきます。"
+   ],
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-07",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "choice",
+   "prompt": "Comment demande-t-on « Qu'est-ce que vous buvez ? » ?",
+   "fr": "Qu'est-ce que vous buvez ?",
+   "accept": {
+    "1": [
+     "なにを のみますか。"
+    ]
+   },
+   "explain": {
+    "fr": "« Quoi » objet se dit *なにを*."
+   },
+   "options": [
+    "なにを のみますか。",
+    "なにが のみますか。",
+    "なんを のみますか。",
+    "だれを のみますか。"
+   ],
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.wo-mokutekigo-08",
+   "level": "A1",
+   "tags": [
+    "gram:wo-mokutekigo"
+   ],
+   "kind": "order",
+   "prompt": "あねは まいばん おんがくを ききます。",
+   "fr": "Ma grande sœur écoute de la musique tous les soirs.",
+   "accept": {
+    "1": [
+     "あねは まいばん おんがくを ききます。",
+     "あねは おんがくを まいばん ききます。",
+     "まいばん あねは おんがくを ききます。",
+     "まいばん おんがくを あねは ききます。",
+     "おんがくを あねは まいばん ききます。",
+     "おんがくを まいばん あねは ききます。"
+    ]
+   },
+   "explain": {
+    "fr": "*を* marque l'objet ; le verbe termine la phrase."
+   },
+   "see": [
+    "gram.ja.wo-mokutekigo"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.ni-he-de",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "fr": "Lieu, destination, moyen : に, へ, で",
+   "title": {
+    "fr": "Lieu, destination, moyen : に, へ, で"
+   },
+   "teaser": "がっこうに · がっこうへ · がっこうで",
+   "body": {
+    "fr": "- *に* indique la **destination** : *がっこうに いきます* (« Je vais à l'école. »). Il sert aussi pour l'heure : *しちじに おきます* (« Je me lève à sept heures. »).\n- *へ* indique la **direction**. Avec *いきます*, *きます* et *かえります*, on peut choisir *に* ou *へ*.\n- *で* indique le **lieu de l'action** : *がっこうで べんきょうします* (« J'étudie à l'école. »).\n- *で* indique aussi le **moyen** : *バスで いきます* (« J'y vais en bus. »).\n\n| particule | idée | exemple |\n|---|---|---|\n| *に* | vers un but, à une heure | *えきに いきます* |\n| *へ* | vers | *えきへ いきます* |\n| *で* | action à cet endroit, moyen | *えきで まちます* |"
+   },
+   "idea": {
+    "fr": "Le français dit « à l'école » dans « je vais à l'école » et dans « j'étudie à l'école ». Le japonais distingue les deux : *に* pour le but, *で* pour l'endroit où l'on agit."
+   },
+   "pitfall": {
+    "fr": "Ne traduis pas « à » toujours par *に* : pour une action sur place, comme manger ou étudier, il faut *で*. Et la particule *へ* se prononce « e »."
+   },
+   "examples": [
+    {
+     "text": "まいにち がっこうに いきます。",
+     "fr": "Je vais à l'école tous les jours."
+    },
+    {
+     "text": "らいねん にほんへ いきます。",
+     "fr": "L'année prochaine, j'irai au Japon."
+    },
+    {
+     "text": "レストランで たべます。",
+     "fr": "Je mange au restaurant."
+    },
+    {
+     "text": "でんしゃで かえります。",
+     "fr": "Je rentre en train."
+    }
+   ],
+   "exercises": [
+    "ex.ja.ni-he-de-01",
+    "ex.ja.ni-he-de-02",
+    "ex.ja.ni-he-de-03",
+    "ex.ja.ni-he-de-04",
+    "ex.ja.ni-he-de-05",
+    "ex.ja.ni-he-de-06",
+    "ex.ja.ni-he-de-07",
+    "ex.ja.ni-he-de-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-01",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "cloze",
+   "prompt": "レストラン{{で}} ひるごはんを たべます。 (au, lieu de l'action)",
+   "fr": "Je déjeune au restaurant.",
+   "accept": {
+    "1": [
+     "で"
+    ]
+   },
+   "explain": {
+    "fr": "On mange sur place : lieu de l'action, donc *で*."
+   },
+   "options": [
+    "で",
+    "に",
+    "を",
+    "へ"
+   ],
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-02",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "cloze",
+   "prompt": "でんしゃ{{で}} かいしゃに いきます。 (en, moyen)",
+   "fr": "Je vais au travail en train.",
+   "accept": {
+    "1": [
+     "で"
+    ]
+   },
+   "explain": {
+    "fr": "Le moyen de transport prend *で*."
+   },
+   "options": [
+    "で",
+    "を",
+    "に",
+    "へ"
+   ],
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-03",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "cloze",
+   "prompt": "らいねん にほん{{へ}} いきます。 (au, direction)",
+   "fr": "L'année prochaine, j'irai au Japon.",
+   "accept": {
+    "1": [
+     "へ"
+    ]
+   },
+   "explain": {
+    "fr": "*へ* indique la direction ; *に* serait juste aussi."
+   },
+   "options": [
+    "へ",
+    "で",
+    "を",
+    "の"
+   ],
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-04",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "cloze",
+   "prompt": "まいあさ しちじ{{に}} おきます。 (à, heure)",
+   "fr": "Je me lève à sept heures tous les matins.",
+   "accept": {
+    "1": [
+     "に"
+    ]
+   },
+   "explain": {
+    "fr": "L'heure précise prend *に*."
+   },
+   "options": [
+    "に",
+    "で",
+    "を",
+    "へ"
+   ],
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-05",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "cloze",
+   "prompt": "ろくじに うち{{に}} かえります。 (à, destination)",
+   "fr": "Je rentre à la maison à six heures.",
+   "accept": {
+    "1": [
+     "に"
+    ]
+   },
+   "explain": {
+    "fr": "*かえります* demande une destination : *に* (ou *へ*)."
+   },
+   "options": [
+    "に",
+    "で",
+    "を",
+    "の"
+   ],
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-06",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'étudie à la bibliothèque. » ?",
+   "fr": "J'étudie à la bibliothèque.",
+   "accept": {
+    "1": [
+     "としょかんで べんきょうします。"
+    ]
+   },
+   "explain": {
+    "fr": "L'action se passe à cet endroit : *で*."
+   },
+   "options": [
+    "としょかんで べんきょうします。",
+    "としょかんに べんきょうします。",
+    "としょかんへ べんきょうします。",
+    "としょかんを べんきょうします。"
+   ],
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-07",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je vais à l'école en bus. » ?",
+   "fr": "Je vais à l'école en bus.",
+   "accept": {
+    "1": [
+     "バスで がっこうに いきます。"
+    ]
+   },
+   "explain": {
+    "fr": "Moyen avec *で*, destination avec *に*."
+   },
+   "options": [
+    "バスで がっこうに いきます。",
+    "バスに がっこうで いきます。",
+    "バスを がっこうに いきます。",
+    "バスで がっこうを いきます。"
+   ],
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ni-he-de-08",
+   "level": "A1",
+   "tags": [
+    "gram:ni-he-de"
+   ],
+   "kind": "order",
+   "prompt": "まいにち じてんしゃで がっこうへ いきます。",
+   "fr": "Je vais à l'école à vélo tous les jours.",
+   "accept": {
+    "1": [
+     "まいにち じてんしゃで がっこうへ いきます。",
+     "まいにち がっこうへ じてんしゃで いきます。",
+     "じてんしゃで まいにち がっこうへ いきます。",
+     "じてんしゃで がっこうへ まいにち いきます。",
+     "がっこうへ まいにち じてんしゃで いきます。",
+     "がっこうへ じてんしゃで まいにち いきます。"
+    ]
+   },
+   "explain": {
+    "fr": "Le moyen prend *で*, la direction *へ*, et le verbe vient à la fin."
+   },
+   "see": [
+    "gram.ja.ni-he-de"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.masu-kako",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "fr": "Le passé : ました et ませんでした",
+   "title": {
+    "fr": "Le passé : ました et ませんでした"
+   },
+   "teaser": "たべました · たべませんでした",
+   "body": {
+    "fr": "- Passé affirmatif : *ます* devient *ました* : *たべました* (« J'ai mangé. »).\n- Passé négatif : *ません* devient *ませんでした* : *たべませんでした* (« Je n'ai pas mangé. »).\n- Question : on ajoute *か* : *たべましたか* (« Avez-vous mangé ? »).\n- Mots utiles : *きのう* (hier), *けさ* (ce matin), *ゆうべ* (hier soir), *せんしゅう* (la semaine dernière).\n\n| | présent, futur | passé |\n|---|---|---|\n| affirmatif | *みます* | *みました* |\n| négatif | *みません* | *みませんでした* |"
+   },
+   "idea": {
+    "fr": "Le français choisit entre « j'ai mangé », « je mangeais » et « je mangeai ». Au niveau débutant, *ました* suffit pour une action passée et terminée."
+   },
+   "pitfall": {
+    "fr": "Le passé négatif s'obtient avec *ませんでした* : n'invente pas *ませんました*. Et pour une action d'hier, *ます* ne suffit pas."
+   },
+   "examples": [
+    {
+     "text": "きのう えいがを みました。",
+     "fr": "Hier, j'ai regardé un film."
+    },
+    {
+     "text": "けさ なにを たべましたか。",
+     "fr": "Qu'avez-vous mangé ce matin ?"
+    },
+    {
+     "text": "ゆうべ べんきょうしませんでした。",
+     "fr": "Je n'ai pas étudié hier soir."
+    },
+    {
+     "text": "せんしゅう きょうとに いきました。",
+     "fr": "Je suis allé à Kyoto la semaine dernière."
+    }
+   ],
+   "exercises": [
+    "ex.ja.masu-kako-01",
+    "ex.ja.masu-kako-02",
+    "ex.ja.masu-kako-03",
+    "ex.ja.masu-kako-04",
+    "ex.ja.masu-kako-05",
+    "ex.ja.masu-kako-06",
+    "ex.ja.masu-kako-07",
+    "ex.ja.masu-kako-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-01",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "cloze",
+   "prompt": "きのう えいがを {{みました}}。 (ai regardé)",
+   "fr": "Hier, j'ai regardé un film.",
+   "accept": {
+    "1": [
+     "みました"
+    ]
+   },
+   "explain": {
+    "fr": "Action passée : *ます* devient *ました*."
+   },
+   "options": [
+    "みました",
+    "みます",
+    "みません",
+    "みますでした"
+   ],
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-02",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "cloze",
+   "prompt": "きのう がっこうに {{いきませんでした}}。 (ne suis pas allé)",
+   "fr": "Hier, je ne suis pas allé à l'école.",
+   "accept": {
+    "1": [
+     "いきませんでした"
+    ]
+   },
+   "explain": {
+    "fr": "Passé négatif : *ません* + *でした*."
+   },
+   "options": [
+    "いきませんでした",
+    "いきません",
+    "いきました",
+    "いきませんました"
+   ],
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-03",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "cloze",
+   "prompt": "けさ パンを たべ{{ました}}。 (ai mangé)",
+   "fr": "Ce matin, j'ai mangé du pain.",
+   "accept": {
+    "1": [
+     "ました"
+    ]
+   },
+   "explain": {
+    "fr": "Le passé affirmatif se termine par *ました*."
+   },
+   "options": [
+    "ました",
+    "ます",
+    "でした",
+    "ません"
+   ],
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-04",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "cloze",
+   "prompt": "ゆうべ おさけを のみ{{ませんでした}}。 (n'ai pas bu)",
+   "fr": "Hier soir, je n'ai pas bu d'alcool.",
+   "accept": {
+    "1": [
+     "ませんでした"
+    ]
+   },
+   "explain": {
+    "fr": "Le passé négatif se termine par *ませんでした*."
+   },
+   "options": [
+    "ませんでした",
+    "ませんました",
+    "ました",
+    "でした"
+   ],
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-05",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "cloze",
+   "prompt": "せんしゅう なにを {{しました}}か。 (avez fait)",
+   "fr": "Qu'avez-vous fait la semaine dernière ?",
+   "accept": {
+    "1": [
+     "しました"
+    ]
+   },
+   "explain": {
+    "fr": "Le passé de *します* est *しました*."
+   },
+   "options": [
+    "しました",
+    "します",
+    "しますでした",
+    "でした"
+   ],
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-06",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je n'ai pas acheté de livre. » ?",
+   "fr": "Je n'ai pas acheté de livre.",
+   "accept": {
+    "1": [
+     "ほんを かいませんでした。"
+    ]
+   },
+   "explain": {
+    "fr": "Passé et négation ensemble : *ませんでした*."
+   },
+   "options": [
+    "ほんを かいませんでした。",
+    "ほんを かいません。",
+    "ほんを かいました。",
+    "ほんを かいましたません。"
+   ],
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-07",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Hier, j'ai étudié. » ?",
+   "fr": "Hier, j'ai étudié.",
+   "accept": {
+    "1": [
+     "きのう べんきょうしました。"
+    ]
+   },
+   "explain": {
+    "fr": "*します* donne *しました* au passé."
+   },
+   "options": [
+    "きのう べんきょうしました。",
+    "きのう べんきょうします。",
+    "きのう べんきょうしますでした。",
+    "きのう べんきょうするました。"
+   ],
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.masu-kako-08",
+   "level": "A1",
+   "tags": [
+    "gram:masu-kako"
+   ],
+   "kind": "order",
+   "prompt": "きのう ともだちに あいました。",
+   "fr": "Hier, j'ai vu un ami.",
+   "accept": {
+    "1": [
+     "きのう ともだちに あいました。",
+     "ともだちに きのう あいました。"
+    ]
+   },
+   "explain": {
+    "fr": "Le moment vient souvent en premier, le verbe au passé en dernier."
+   },
+   "see": [
+    "gram.ja.masu-kako"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.arimasu-imasu",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "fr": "Il y a : あります et います",
+   "title": {
+    "fr": "Il y a : あります et います"
+   },
+   "teaser": "ほんが あります · ねこが います",
+   "body": {
+    "fr": "- *あります* : pour les choses et les plantes. *います* : pour les personnes et les animaux.\n- Modèle : lieu + *に*, chose ou être + *が*, puis le verbe. *つくえの うえに ほんが あります* (« Il y a un livre sur la table. »).\n- Négation : *ありません* et *いません*.\n- Ces verbes servent aussi à dire « avoir » : *あにが います* (« J'ai un grand frère. »), *じかんが あります* (« J'ai le temps. »).\n\n| | il y a | il n'y a pas |\n|---|---|---|\n| chose, plante | *あります* | *ありません* |\n| personne, animal | *います* | *いません* |"
+   },
+   "idea": {
+    "fr": "Le français dit « il y a » pour tout. Le japonais demande d'abord : est-ce un être vivant qui peut bouger, ou non ?"
+   },
+   "pitfall": {
+    "fr": "Avec *あります* et *います*, le lieu prend *に*, et non *で* : *へやに ねこが います*."
+   },
+   "examples": [
+    {
+     "text": "つくえの うえに ほんが あります。",
+     "fr": "Il y a un livre sur la table."
+    },
+    {
+     "text": "こうえんに こどもが います。",
+     "fr": "Il y a des enfants dans le parc."
+    },
+    {
+     "text": "へやに テレビは ありません。",
+     "fr": "Il n'y a pas de télévision dans la chambre."
+    },
+    {
+     "text": "いもうとが います。",
+     "fr": "J'ai une petite sœur."
+    }
+   ],
+   "exercises": [
+    "ex.ja.arimasu-imasu-01",
+    "ex.ja.arimasu-imasu-02",
+    "ex.ja.arimasu-imasu-03",
+    "ex.ja.arimasu-imasu-04",
+    "ex.ja.arimasu-imasu-05",
+    "ex.ja.arimasu-imasu-06",
+    "ex.ja.arimasu-imasu-07",
+    "ex.ja.arimasu-imasu-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-01",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "cloze",
+   "prompt": "つくえの うえに ほんが {{あります}}。 (il y a)",
+   "fr": "Il y a un livre sur la table.",
+   "accept": {
+    "1": [
+     "あります"
+    ]
+   },
+   "explain": {
+    "fr": "Un livre est une chose : *あります*."
+   },
+   "options": [
+    "あります",
+    "います",
+    "いきます",
+    "です"
+   ],
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-02",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "cloze",
+   "prompt": "こうえんに こどもが {{います}}。 (il y a)",
+   "fr": "Il y a des enfants dans le parc.",
+   "accept": {
+    "1": [
+     "います"
+    ]
+   },
+   "explain": {
+    "fr": "Un enfant est une personne : *います*."
+   },
+   "options": [
+    "います",
+    "あります",
+    "です",
+    "いいます"
+   ],
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-03",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "cloze",
+   "prompt": "へや{{に}} テレビが あります。 (dans, lieu)",
+   "fr": "Il y a une télévision dans la chambre.",
+   "accept": {
+    "1": [
+     "に"
+    ]
+   },
+   "explain": {
+    "fr": "Avec *あります*, le lieu prend *に*."
+   },
+   "options": [
+    "に",
+    "で",
+    "を",
+    "へ"
+   ],
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-04",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "cloze",
+   "prompt": "にわに ねこ{{が}} います。 (il y a un chat)",
+   "fr": "Il y a un chat dans le jardin.",
+   "accept": {
+    "1": [
+     "が"
+    ]
+   },
+   "explain": {
+    "fr": "Ce qui existe prend *が*."
+   },
+   "options": [
+    "が",
+    "を",
+    "に",
+    "で"
+   ],
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-05",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "cloze",
+   "prompt": "ここに くるまは {{ありません}}。 (il n'y a pas)",
+   "fr": "Il n'y a pas de voiture ici.",
+   "accept": {
+    "1": [
+     "ありません"
+    ]
+   },
+   "explain": {
+    "fr": "Une voiture est une chose ; la négation est *ありません*."
+   },
+   "options": [
+    "ありません",
+    "いません",
+    "あります",
+    "じゃありません"
+   ],
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-06",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'ai un grand frère. » ?",
+   "fr": "J'ai un grand frère.",
+   "accept": {
+    "1": [
+     "あにが います。"
+    ]
+   },
+   "explain": {
+    "fr": "Pour une personne, on emploie *が います*."
+   },
+   "options": [
+    "あにが います。",
+    "あにが あります。",
+    "あにを います。",
+    "あにに あります。"
+   ],
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-07",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il y a un oiseau dans l'arbre. » ?",
+   "fr": "Il y a un oiseau dans l'arbre.",
+   "accept": {
+    "1": [
+     "きの うえに とりが います。"
+    ]
+   },
+   "explain": {
+    "fr": "Lieu avec *に*, animal avec *が*, puis *います*."
+   },
+   "options": [
+    "きの うえに とりが います。",
+    "きの うえに とりが あります。",
+    "きの うえで とりが います。",
+    "とりに きの うえが います。"
+   ],
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.arimasu-imasu-08",
+   "level": "A1",
+   "tags": [
+    "gram:arimasu-imasu"
+   ],
+   "kind": "order",
+   "prompt": "えきの ちかくに ぎんこうが あります。",
+   "fr": "Il y a une banque près de la gare.",
+   "accept": {
+    "1": [
+     "えきの ちかくに ぎんこうが あります。",
+     "ぎんこうが えきの ちかくに あります。"
+    ]
+   },
+   "explain": {
+    "fr": "Le lieu prend *に*, la chose prend *が*, et *あります* termine la phrase."
+   },
+   "see": [
+    "gram.ja.arimasu-imasu"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.kazu-josuushi",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "fr": "Compter : ひとつ, ～にん, ～まい, ～じ",
+   "title": {
+    "fr": "Compter : ひとつ, ～にん, ～まい, ～じ"
+   },
+   "teaser": "ひとつ · ふたり · さんまい · よじ",
+   "body": {
+    "fr": "- On ajoute au nombre un petit mot, le **compteur**, qui dépend de ce que l'on compte.\n- Le nombre se place souvent juste avant le verbe : *りんごを ふたつ ください* (« Deux pommes, s'il vous plaît. »).\n\n| | objets (*～つ*) | personnes (*～にん*) | objets plats (*～まい*) | heures (*～じ*) |\n|---|---|---|---|---|\n| 1 | *ひとつ* | *ひとり* | *いちまい* | *いちじ* |\n| 2 | *ふたつ* | *ふたり* | *にまい* | *にじ* |\n| 3 | *みっつ* | *さんにん* | *さんまい* | *さんじ* |\n| 4 | *よっつ* | *よにん* | *よんまい* | *よじ* |\n\n- *～つ* sert pour beaucoup d'objets, de un à neuf ; « dix » se dit *とお*.\n- Heures à retenir : *よじ* (4 h), *しちじ* (7 h), *くじ* (9 h). Pour demander : *なんじですか*."
+   },
+   "idea": {
+    "fr": "C'est un peu comme « deux **feuilles** de papier » ou « trois **tranches** de pain », mais en japonais on le fait pour presque tout."
+   },
+   "pitfall": {
+    "fr": "« Une personne » et « deux personnes » sont irréguliers : *ひとり*, *ふたり*. Et « quatre heures » se dit *よじ*, pas *よんじ*."
+   },
+   "examples": [
+    {
+     "text": "りんごを みっつ かいました。",
+     "fr": "J'ai acheté trois pommes."
+    },
+    {
+     "text": "こどもが ふたり います。",
+     "fr": "J'ai deux enfants."
+    },
+    {
+     "text": "きっぷを にまい ください。",
+     "fr": "Deux billets, s'il vous plaît."
+    },
+    {
+     "text": "いま くじです。",
+     "fr": "Il est neuf heures."
+    }
+   ],
+   "exercises": [
+    "ex.ja.kazu-josuushi-01",
+    "ex.ja.kazu-josuushi-02",
+    "ex.ja.kazu-josuushi-03",
+    "ex.ja.kazu-josuushi-04",
+    "ex.ja.kazu-josuushi-05",
+    "ex.ja.kazu-josuushi-06",
+    "ex.ja.kazu-josuushi-07",
+    "ex.ja.kazu-josuushi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-01",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "cloze",
+   "prompt": "りんごを {{ふたつ}} ください。 (deux)",
+   "fr": "Deux pommes, s'il vous plaît.",
+   "accept": {
+    "1": [
+     "ふたつ"
+    ]
+   },
+   "explain": {
+    "fr": "Pour des objets comme les pommes : *ふたつ*."
+   },
+   "options": [
+    "ふたつ",
+    "ふたり",
+    "にまい",
+    "にじ"
+   ],
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-02",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "cloze",
+   "prompt": "こどもが {{ふたり}} います。 (deux)",
+   "fr": "J'ai deux enfants.",
+   "accept": {
+    "1": [
+     "ふたり"
+    ]
+   },
+   "explain": {
+    "fr": "« Deux personnes » se dit *ふたり*, forme irrégulière."
+   },
+   "options": [
+    "ふたり",
+    "ふたつ",
+    "ににん",
+    "にまい"
+   ],
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-03",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "cloze",
+   "prompt": "きっぷを {{さんまい}} かいました。 (trois)",
+   "fr": "J'ai acheté trois billets.",
+   "accept": {
+    "1": [
+     "さんまい"
+    ]
+   },
+   "explain": {
+    "fr": "Un billet est un objet plat : compteur *～まい*."
+   },
+   "options": [
+    "さんまい",
+    "さんにん",
+    "さんじ",
+    "さんさい"
+   ],
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-04",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "cloze",
+   "prompt": "いま {{よじ}}です。 (quatre heures)",
+   "fr": "Il est quatre heures.",
+   "accept": {
+    "1": [
+     "よじ"
+    ]
+   },
+   "explain": {
+    "fr": "« Quatre heures » se dit *よじ*."
+   },
+   "options": [
+    "よじ",
+    "よんじ",
+    "しじ",
+    "よにん"
+   ],
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-05",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "cloze",
+   "prompt": "あそこに がくせいが よ{{にん}} います。 (quatre personnes)",
+   "fr": "Il y a quatre étudiants là-bas.",
+   "accept": {
+    "1": [
+     "にん"
+    ]
+   },
+   "explain": {
+    "fr": "On compte les personnes avec *～にん* à partir de trois."
+   },
+   "options": [
+    "にん",
+    "まい",
+    "じ",
+    "つ"
+   ],
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-06",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il est neuf heures. » ?",
+   "fr": "Il est neuf heures.",
+   "accept": {
+    "1": [
+     "くじです。"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *じ*, neuf se dit *く*."
+   },
+   "options": [
+    "くじです。",
+    "きゅうじです。",
+    "ここのつです。",
+    "きゅうにんです。"
+   ],
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-07",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment commande-t-on « Un café, s'il vous plaît. » ?",
+   "fr": "Un café, s'il vous plaît.",
+   "accept": {
+    "1": [
+     "コーヒーを ひとつ ください。"
+    ]
+   },
+   "explain": {
+    "fr": "Pour commander, on peut compter avec *ひとつ*, *ふたつ*…"
+   },
+   "options": [
+    "コーヒーを ひとつ ください。",
+    "コーヒーを ひとり ください。",
+    "コーヒーを いちじ ください。",
+    "コーヒーを いちまい ください。"
+   ],
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.kazu-josuushi-08",
+   "level": "A1",
+   "tags": [
+    "gram:kazu-josuushi"
+   ],
+   "kind": "order",
+   "prompt": "いもうとが ひとり います。",
+   "fr": "J'ai une petite sœur.",
+   "accept": {
+    "1": [
+     "いもうとが ひとり います。",
+     "ひとり いもうとが います。"
+    ]
+   },
+   "explain": {
+    "fr": "Le nombre se place le plus souvent juste avant le verbe."
+   },
+   "see": [
+    "gram.ja.kazu-josuushi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.mo-to-ya",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "fr": "Aussi, et, de… à… : も, と, や, から, まで",
+   "title": {
+    "fr": "Aussi, et, de… à… : も, と, や, から, まで"
+   },
+   "teaser": "わたしも · パンと たまご · くじから ごじまで",
+   "body": {
+    "fr": "- *も* veut dire « aussi ». Il **remplace** *は*, *が* ou *を* : *わたしも がくせいです* (« Moi aussi, je suis étudiant. »).\n- *と* relie des noms dans une liste complète : *パンと たまご* (« du pain et des œufs »). Après une personne, il veut dire « avec » : *ともだちと* (« avec un ami »).\n- *や* relie des noms dans une liste incomplète, souvent avec *など* (« etc. ») : *ほんや ペンなど* (« des livres, des stylos, etc. »).\n- *から* indique le point de départ, *まで* le point d'arrivée, dans le temps et dans l'espace : *くじから ごじまで* (« de neuf heures à cinq heures »)."
+   },
+   "idea": {
+    "fr": "Le français a un seul « et ». Le japonais précise si la liste est complète (*と*) ou s'il s'agit seulement d'exemples (*や*)."
+   },
+   "pitfall": {
+    "fr": "*と* et *や* relient des noms, pas des phrases. Et *も* ne s'ajoute pas à *は* ni à *を* : on dit *わたしも*, jamais *わたしはも*."
+   },
+   "examples": [
+    {
+     "text": "わたしも がくせいです。",
+     "fr": "Moi aussi, je suis étudiant."
+    },
+    {
+     "text": "パンと たまごを たべました。",
+     "fr": "J'ai mangé du pain et des œufs."
+    },
+    {
+     "text": "つくえの うえに ほんや ペンなどが あります。",
+     "fr": "Sur la table, il y a des livres, des stylos, etc."
+    },
+    {
+     "text": "くじから ごじまで はたらきます。",
+     "fr": "Je travaille de neuf heures à cinq heures."
+    }
+   ],
+   "exercises": [
+    "ex.ja.mo-to-ya-01",
+    "ex.ja.mo-to-ya-02",
+    "ex.ja.mo-to-ya-03",
+    "ex.ja.mo-to-ya-04",
+    "ex.ja.mo-to-ya-05",
+    "ex.ja.mo-to-ya-06",
+    "ex.ja.mo-to-ya-07",
+    "ex.ja.mo-to-ya-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-01",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "cloze",
+   "prompt": "たなかさんは がくせいです。わたし{{も}} がくせいです。 (moi aussi)",
+   "fr": "Madame Tanaka est étudiante. Moi aussi, je suis étudiant.",
+   "accept": {
+    "1": [
+     "も"
+    ]
+   },
+   "explain": {
+    "fr": "« Aussi » se dit *も*, qui remplace ici *は*."
+   },
+   "options": [
+    "も",
+    "と",
+    "や",
+    "を"
+   ],
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-02",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "cloze",
+   "prompt": "けさ パン{{と}} たまごを たべました。 (et, liste complète)",
+   "fr": "Ce matin, j'ai mangé du pain et des œufs.",
+   "accept": {
+    "1": [
+     "と"
+    ]
+   },
+   "explain": {
+    "fr": "*と* relie les deux noms d'une liste complète."
+   },
+   "options": [
+    "と",
+    "から",
+    "まで",
+    "も"
+   ],
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-03",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "cloze",
+   "prompt": "ともだち{{と}} えいがを みます。 (avec)",
+   "fr": "Je regarde un film avec un ami.",
+   "accept": {
+    "1": [
+     "と"
+    ]
+   },
+   "explain": {
+    "fr": "Après une personne, *と* veut dire « avec »."
+   },
+   "options": [
+    "と",
+    "や",
+    "に",
+    "を"
+   ],
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-04",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "cloze",
+   "prompt": "くじから ごじ{{まで}} はたらきます。 (jusqu'à)",
+   "fr": "Je travaille de neuf heures à cinq heures.",
+   "accept": {
+    "1": [
+     "まで"
+    ]
+   },
+   "explain": {
+    "fr": "*まで* marque le point d'arrivée."
+   },
+   "options": [
+    "まで",
+    "から",
+    "や",
+    "を"
+   ],
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-05",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "cloze",
+   "prompt": "つくえの うえに ほん{{や}} ペンなどが あります。 (et, entre autres)",
+   "fr": "Sur la table, il y a des livres, des stylos, etc.",
+   "accept": {
+    "1": [
+     "や"
+    ]
+   },
+   "explain": {
+    "fr": "*や* annonce une liste incomplète, ici avec *など*."
+   },
+   "options": [
+    "や",
+    "から",
+    "まで",
+    "を"
+   ],
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-06",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « du lundi au vendredi » ?",
+   "fr": "Du lundi au vendredi.",
+   "accept": {
+    "1": [
+     "げつようびから きんようびまで"
+    ]
+   },
+   "explain": {
+    "fr": "Départ avec *から*, arrivée avec *まで*."
+   },
+   "options": [
+    "げつようびから きんようびまで",
+    "げつようびまで きんようびから",
+    "げつようびと きんようびまで",
+    "げつようびや きんようびから"
+   ],
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-07",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'aime aussi les chats. » ?",
+   "fr": "J'aime aussi les chats.",
+   "accept": {
+    "1": [
+     "ねこも すきです。"
+    ]
+   },
+   "explain": {
+    "fr": "*も* remplace *が*, il ne s'y ajoute pas."
+   },
+   "options": [
+    "ねこも すきです。",
+    "ねこがも すきです。",
+    "ねこと すきです。",
+    "ねこや すきです。"
+   ],
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.mo-to-ya-08",
+   "level": "A1",
+   "tags": [
+    "gram:mo-to-ya"
+   ],
+   "kind": "order",
+   "prompt": "いえから えきまで あるきます。",
+   "fr": "Je marche de la maison jusqu'à la gare.",
+   "accept": {
+    "1": [
+     "いえから えきまで あるきます。",
+     "えきまで いえから あるきます。"
+    ]
+   },
+   "explain": {
+    "fr": "Départ avec *から*, arrivée avec *まで*, puis le verbe."
+   },
+   "see": [
+    "gram.ja.mo-to-ya"
+   ]
+  }
+ ]
+}

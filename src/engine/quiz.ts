@@ -138,7 +138,7 @@ export function grade(q: Question, answer: number | string): Verdict {
 
 /** Mots d'une phrase pour « mots dans l'ordre » : ponctuation finale retirée, le reste collé aux mots. */
 export function sentenceTiles(ro: string): string[] {
-  return ro.replace(/[.!?…]+$/u, '').trim().split(/\s+/)
+  return ro.replace(/[.!?…。！？]+$/u, '').trim().split(/\s+/)
 }
 
 /** Exemple utilisable pour « mots dans l'ordre » : 3 à 9 mots, pas de dialogue. */

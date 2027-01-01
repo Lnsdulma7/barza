@@ -1,0 +1,4524 @@
+{
+ "$schema": "../schema/pack-3.schema.json",
+ "formatVersion": 3,
+ "lang": "ja",
+ "sources": [
+  "fr"
+ ],
+ "pack": {
+  "id": "ja.core.b1.bunpou",
+  "version": "0.1.1",
+  "title": {
+   "fr": "Grammaire japonaise B1",
+   "en": "Japanese Grammar B1"
+  },
+  "level": "B1",
+  "tags": [
+   "theme:grammaire"
+  ],
+  "reviewedAt": "2027-01-01",
+  "changelog": [
+   {
+    "version": "0.1.0",
+    "date": "2027-01-01",
+    "note": "Création : 15 leçons de grammaire japonaise (B1) et leurs 134 exercices, en français seul, japonais en kana."
+   },
+   {
+    "version": "0.1.1",
+    "date": "2027-01-01",
+    "note": "Relecture indépendante (relecteur IA, non natif) : 26 leçons ou exercices corrigés (réponses multiples, indices, traductions)."
+   }
+  ]
+ },
+ "items": [
+  {
+   "type": "lesson",
+   "id": "gram.ja.tara-conditionnel",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "fr": "« Si » et « quand » avec たら",
+   "title": {
+    "fr": "« Si » et « quand » avec たら"
+   },
+   "teaser": "ふったら · たべたら · やすかったら · ひまだったら",
+   "body": {
+    "fr": "- Prends la forme neutre du **passé** et ajoute *ら* : *ふった* → *ふったら*, *たべた* → *たべたら*.\n- Cela marche avec tous les mots : verbes, adjectifs, noms, et aussi au négatif (*ない* → *なかったら*).\n- Sens 1, la condition : « si… ». Sens 2, la suite dans le temps : « quand… », « une fois que… ».\n- Après *たら*, tu peux donner un ordre, inviter ou dire ce que tu veux faire : *ついたら、でんわしてください*.\n- Si la phrase finit au passé, *たら* raconte une découverte : « quand j'ai fait cela, j'ai constaté que… ».\n\n| mot | passé neutre | avec *たら* |\n|---|---|---|\n| verbe *いく* | *いった* | *いったら* |\n| adjectif en *い* : *やすい* | *やすかった* | *やすかったら* |\n| adjectif en *な* : *ひま* | *ひまだった* | *ひまだったら* |\n| nom *あめ* | *あめだった* | *あめだったら* |"
+   },
+   "idea": {
+    "fr": "Le français hésite entre « si » et « quand » ; *たら* couvre les deux. La forme ressemble à un passé, mais elle peut parler du futur : elle dit seulement que la première action sera accomplie avant la seconde."
+   },
+   "pitfall": {
+    "fr": "Ne pars pas de la forme du dictionnaire : on dit *ふったら*, pas *ふるたら*. Pour un adjectif en *い*, on dit *やすかったら*, pas *やすいだったら*."
+   },
+   "examples": [
+    {
+     "text": "あめが ふったら、いえに います。",
+     "fr": "S'il pleut, je reste à la maison."
+    },
+    {
+     "text": "うちに かえったら、すぐ ねます。",
+     "fr": "Une fois rentré à la maison, je me couche tout de suite."
+    },
+    {
+     "text": "たかかったら、かいません。",
+     "fr": "Si c'est cher, je ne l'achète pas."
+    },
+    {
+     "text": "まどを あけたら、うみが みえました。",
+     "fr": "Quand j'ai ouvert la fenêtre, j'ai vu la mer."
+    }
+   ],
+   "exercises": [
+    "ex.ja.tara-conditionnel-01",
+    "ex.ja.tara-conditionnel-02",
+    "ex.ja.tara-conditionnel-03",
+    "ex.ja.tara-conditionnel-04",
+    "ex.ja.tara-conditionnel-05",
+    "ex.ja.tara-conditionnel-06",
+    "ex.ja.tara-conditionnel-07",
+    "ex.ja.tara-conditionnel-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-01",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "あした あめが {{ふったら}}、いえに います。 (si… pleut ; ふる)",
+   "fr": "S'il pleut demain, je reste à la maison.",
+   "accept": {
+    "1": [
+     "ふったら"
+    ]
+   },
+   "explain": {
+    "fr": "Passé neutre *ふった* + *ら* = *ふったら*."
+   },
+   "options": [
+    "ふったら",
+    "ふるたら",
+    "ふりたら",
+    "ふってら"
+   ],
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-02",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "えきに {{ついたら}}、でんわしてください。 (quand… arriver ; つく)",
+   "fr": "Quand tu arriveras à la gare, téléphone-moi.",
+   "accept": {
+    "1": [
+     "ついたら"
+    ]
+   },
+   "explain": {
+    "fr": "Passé neutre *ついた* + *ら* ; une demande est possible après *たら*."
+   },
+   "options": [
+    "つきたら",
+    "つくたら",
+    "ついてら",
+    "ついたら"
+   ],
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-03",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "この かばんが {{やすかったら}}、かいます。 (si… pas cher ; やすい)",
+   "fr": "Si ce sac n'est pas cher, je l'achète.",
+   "accept": {
+    "1": [
+     "やすかったら"
+    ]
+   },
+   "explain": {
+    "fr": "Un adjectif en *い* passe par son passé : *やすかった* + *ら*."
+   },
+   "options": [
+    "やすいだったら",
+    "やすくたら",
+    "やすかったら",
+    "やすいたら"
+   ],
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-04",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "にちようび {{ひまだったら}}、えいがを みませんか。 (si… libre ; ひま)",
+   "fr": "Si tu es libre dimanche, on regarde un film ?",
+   "accept": {
+    "1": [
+     "ひまだったら"
+    ]
+   },
+   "explain": {
+    "fr": "Un adjectif en *な* prend *だった* + *ら*."
+   },
+   "options": [
+    "ひまたら",
+    "ひまだったら",
+    "ひまかったら",
+    "ひまなったら"
+   ],
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-05",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "おかねが {{なかったら}}、りょこうが できません。 (si… il n'y a pas ; ない)",
+   "fr": "Si on n'a pas d'argent, on ne peut pas voyager.",
+   "accept": {
+    "1": [
+     "なかったら"
+    ]
+   },
+   "explain": {
+    "fr": "*ない* se conjugue comme un adjectif en *い* : *なかった* + *ら*."
+   },
+   "options": [
+    "なかったら",
+    "ないたら",
+    "なくたら",
+    "ないだったら"
+   ],
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-06",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Quand j'ai ouvert la fenêtre, il neigeait. » ?",
+   "fr": "Quand j'ai ouvert la fenêtre, il neigeait.",
+   "accept": {
+    "1": [
+     "まどを あけたら、ゆきが ふっていました。"
+    ]
+   },
+   "explain": {
+    "fr": "*あけたら* suivi du passé exprime une découverte, et la neige est le sujet : *ゆきが*."
+   },
+   "options": [
+    "まどを あけるたら、ゆきが ふっていました。",
+    "まどを あけたら、ゆきを ふっていました。",
+    "まどを あけたら、ゆきが ふります。",
+    "まどを あけたら、ゆきが ふっていました。"
+   ],
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-07",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « しごとが おわったら、でんわします。 » ?",
+   "fr": "Quand j'aurai fini le travail, je téléphonerai.",
+   "accept": {
+    "1": [
+     "Quand j'aurai fini le travail, je téléphonerai."
+    ]
+   },
+   "explain": {
+    "fr": "La première action est accomplie avant la seconde, même dans le futur."
+   },
+   "options": [
+    "J'ai téléphoné avant de finir le travail.",
+    "Même si je finis le travail, je ne téléphonerai pas.",
+    "Quand j'aurai fini le travail, je téléphonerai.",
+    "Je téléphone pendant le travail."
+   ],
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tara-conditionnel-08",
+   "level": "B1",
+   "tags": [
+    "gram:tara-conditionnel"
+   ],
+   "kind": "order",
+   "prompt": "うちに かえったら、 てを あらいます。",
+   "fr": "Quand je rentre à la maison, je me lave les mains.",
+   "accept": {
+    "1": [
+     "うちに かえったら、 てを あらいます。"
+    ]
+   },
+   "explain": {
+    "fr": "La partie en *たら* vient toujours avant la conséquence."
+   },
+   "see": [
+    "gram.ja.tara-conditionnel"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.ba-conditionnel",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "fr": "La condition avec ば",
+   "title": {
+    "fr": "La condition avec ば"
+   },
+   "teaser": "なれば · たべれば · やすければ · なければ",
+   "body": {
+    "fr": "- *ば* met l'accent sur la **condition nécessaire** : « si (et il faut cela) », « pourvu que ».\n- Verbes du groupe 1 : la voyelle finale *u* devient *e*, puis *ば* : *いく* → *いけば*, *のむ* → *のめば*.\n- Verbes en *る* du groupe 2 : *る* → *れば* : *たべる* → *たべれば*. Irréguliers : *する* → *すれば*, *くる* → *くれば*.\n- Adjectifs en *い* : *い* → *ければ* : *やすい* → *やすければ*. Attention : *いい* → *よければ*.\n- Négatif : *ない* → *なければ* : *いかない* → *いかなければ*.\n- Noms et adjectifs en *な* : on utilise *なら* : *ひまなら*, *あめなら*.\n- Très utile pour demander conseil : *どう すれば いいですか* (comment faut-il faire ?)."
+   },
+   "idea": {
+    "fr": "Le français dit « si » partout. *ば* insiste sur la condition : *この ボタンを おせば、ドアが あきます* répond à la question « que faut-il faire pour que la porte s'ouvre ? »."
+   },
+   "pitfall": {
+    "fr": "Après un verbe d'action en *ば*, évite un ordre ou une demande. Pour « quand tu arrives, téléphone-moi », dis *ついたら、でんわしてください*."
+   },
+   "examples": [
+    {
+     "text": "はやく いけば、まにあいます。",
+     "fr": "Si on part tôt, on sera à l'heure."
+    },
+    {
+     "text": "やすければ、かいます。",
+     "fr": "Si ce n'est pas cher, je l'achète."
+    },
+    {
+     "text": "どう すれば いいですか。",
+     "fr": "Comment faut-il faire ?"
+    },
+    {
+     "text": "くすりを のまなければ、なおりません。",
+     "fr": "Si on ne prend pas de médicament, ça ne guérit pas."
+    }
+   ],
+   "exercises": [
+    "ex.ja.ba-conditionnel-01",
+    "ex.ja.ba-conditionnel-02",
+    "ex.ja.ba-conditionnel-03",
+    "ex.ja.ba-conditionnel-04",
+    "ex.ja.ba-conditionnel-05",
+    "ex.ja.ba-conditionnel-06",
+    "ex.ja.ba-conditionnel-07",
+    "ex.ja.ba-conditionnel-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-01",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "はるに {{なれば}}、さくらが さきます。 (si/quand vient ; なる)",
+   "fr": "Quand vient le printemps, les cerisiers fleurissent.",
+   "accept": {
+    "1": [
+     "なれば"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 1 : *なる* → *なれ* + *ば*."
+   },
+   "options": [
+    "なりば",
+    "なえば",
+    "なれば",
+    "なるば"
+   ],
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-02",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "この ボタンを {{おせば}}、ドアが あきます。 (si on appuie ; おす)",
+   "fr": "Si on appuie sur ce bouton, la porte s'ouvre.",
+   "accept": {
+    "1": [
+     "おせば"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 1 : *おす* → *おせ* + *ば*."
+   },
+   "options": [
+    "おさば",
+    "おせば",
+    "おすば",
+    "おしば"
+   ],
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-03",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "てんきが {{よければ}}、さんぽします。 (si… bon ; いい)",
+   "fr": "S'il fait beau, je me promène.",
+   "accept": {
+    "1": [
+     "よければ"
+    ]
+   },
+   "explain": {
+    "fr": "*いい* se conjugue à partir de *よい* : *よければ*."
+   },
+   "options": [
+    "よければ",
+    "いいければ",
+    "いければ",
+    "よいければ"
+   ],
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-04",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "やさいを {{たべれば}}、げんきに なります。 (si on mange ; たべる)",
+   "fr": "Si on mange des légumes, on est en forme.",
+   "accept": {
+    "1": [
+     "たべれば"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 2 : *る* est remplacé par *れば*."
+   },
+   "options": [
+    "たべば",
+    "たべるば",
+    "たべりば",
+    "たべれば"
+   ],
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-05",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "cloze",
+   "prompt": "いま {{いかなければ}}、まにあいません。 (si on ne part pas ; いく)",
+   "fr": "Si on ne part pas maintenant, on sera en retard.",
+   "accept": {
+    "1": [
+     "いかなければ"
+    ]
+   },
+   "explain": {
+    "fr": "Au négatif, *いかない* devient *いかなければ*."
+   },
+   "options": [
+    "いきなければ",
+    "いかなくれば",
+    "いかなければ",
+    "いかないば"
+   ],
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-06",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "choice",
+   "prompt": "Comment demande-t-on « Comment faut-il faire ? » ?",
+   "fr": "Comment faut-il faire ?",
+   "accept": {
+    "1": [
+     "どう すれば いいですか。"
+    ]
+   },
+   "explain": {
+    "fr": "*する* est irrégulier : *すれば* ; on ajoute *いいですか*."
+   },
+   "options": [
+    "どう すれば いきますか。",
+    "どう すれば いいですか。",
+    "どう するば いいですか。",
+    "どう しれば いいですか。"
+   ],
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-07",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « やすければ、かいます。 » ?",
+   "fr": "Si ce n'est pas cher, je l'achète.",
+   "accept": {
+    "1": [
+     "Si ce n'est pas cher, je l'achète."
+    ]
+   },
+   "explain": {
+    "fr": "*やすければ* pose une condition, pas une cause."
+   },
+   "options": [
+    "Si ce n'est pas cher, je l'achète.",
+    "Je l'achète parce que ce n'est pas cher.",
+    "Même si c'est cher, je l'achète.",
+    "Je l'ai acheté parce que ce n'était pas cher."
+   ],
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ba-conditionnel-08",
+   "level": "B1",
+   "tags": [
+    "gram:ba-conditionnel"
+   ],
+   "kind": "order",
+   "prompt": "この みちを まっすぐ いけば、 えきに つきます。",
+   "fr": "Si on va tout droit par cette rue, on arrive à la gare.",
+   "accept": {
+    "1": [
+     "この みちを まっすぐ いけば、 えきに つきます。",
+     "まっすぐ この みちを いけば、 えきに つきます。"
+    ]
+   },
+   "explain": {
+    "fr": "La condition en *ば* se place avant le résultat."
+   },
+   "see": [
+    "gram.ja.ba-conditionnel"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.to-nara",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "fr": "Quatre façons de dire « si » : と, ば, たら, なら",
+   "title": {
+    "fr": "Quatre façons de dire « si » : と, ば, たら, なら"
+   },
+   "teaser": "と · ば · たら · なら",
+   "body": {
+    "fr": "- *と* : **conséquence automatique ou habituelle**. Il suit la forme neutre du présent : *おすと*, *なると*. Pas d'ordre ni d'invitation après.\n- *ば* : on insiste sur la **condition** à remplir : *おせば*.\n- *たら* : le plus large : « si » ou « une fois que ». Les ordres et les invitations sont permis après.\n- *なら* : on **reprend une information** ou un thème : « si c'est cela », « puisque tu en parles ». Un conseil vient souvent après.\n\n| forme | idée | exemple |\n|---|---|---|\n| *と* | chaque fois, c'est automatique | *はるに なると、あたたかく なります* |\n| *ば* | il suffit de, à condition de | *はやく いけば、まにあいます* |\n| *たら* | une fois que c'est fait | *ついたら、でんわしてください* |\n| *なら* | si c'est de cela qu'il s'agit | *にほんへ いくなら、きょうとが いいですよ* |"
+   },
+   "idea": {
+    "fr": "Le français n'a qu'un « si ». Pose-toi la question : est-ce automatique (*と*), une condition à remplir (*ば*), une étape accomplie (*たら*) ou une réponse à ce qu'on vient de dire (*なら*) ? En cas de doute, *たら* est souvent le choix le plus sûr."
+   },
+   "pitfall": {
+    "fr": "Ne mets pas de demande après *と* : *えきに つくと、でんわしてください* est incorrect ; il faut *ついたら*. Et avec *なら*, le conseil peut précéder l'action : *いくなら、ちずを かってください* (achète le plan avant de partir)."
+   },
+   "examples": [
+    {
+     "text": "まっすぐ いくと、こうえんが あります。",
+     "fr": "En allant tout droit, on trouve un parc."
+    },
+    {
+     "text": "れんしゅうすれば、じょうずに なります。",
+     "fr": "Si on s'entraîne, on progresse."
+    },
+    {
+     "text": "しごとが おわったら、のみに いきましょう。",
+     "fr": "Quand le travail sera fini, allons boire un verre."
+    },
+    {
+     "text": "カメラなら、あの みせが やすいですよ。",
+     "fr": "Pour un appareil photo, ce magasin-là n'est pas cher."
+    }
+   ],
+   "exercises": [
+    "ex.ja.to-nara-01",
+    "ex.ja.to-nara-02",
+    "ex.ja.to-nara-03",
+    "ex.ja.to-nara-04",
+    "ex.ja.to-nara-05",
+    "ex.ja.to-nara-06",
+    "ex.ja.to-nara-07",
+    "ex.ja.to-nara-08",
+    "ex.ja.to-nara-09",
+    "ex.ja.to-nara-10"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-01",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "cloze",
+   "prompt": "この ボタンを おす{{と}}、おつりが でます。 (conséquence automatique)",
+   "fr": "Quand on appuie sur ce bouton, la monnaie sort.",
+   "accept": {
+    "1": [
+     "と"
+    ]
+   },
+   "explain": {
+    "fr": "Après *おす* (forme du dictionnaire), *と* exprime un résultat automatique."
+   },
+   "options": [
+    "たら",
+    "ば",
+    "と",
+    "なら"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-02",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "cloze",
+   "prompt": "「パソコンを かいたいです。」「パソコン{{なら}}、あの みせが いいですよ。」(si c'est de cela que tu parles)",
+   "fr": "« Je voudrais acheter un ordinateur. — Pour un ordinateur, ce magasin-là est bien. »",
+   "accept": {
+    "1": [
+     "なら"
+    ]
+   },
+   "explain": {
+    "fr": "*なら* se met directement après le nom et reprend le thème."
+   },
+   "options": [
+    "ば",
+    "なら",
+    "と",
+    "たら"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-03",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "cloze",
+   "prompt": "ふゆに なる{{と}}、さむく なります。 (chaque année, c'est automatique)",
+   "fr": "Quand l'hiver arrive, il se met à faire froid.",
+   "accept": {
+    "1": [
+     "と"
+    ]
+   },
+   "explain": {
+    "fr": "Fait naturel et régulier : *なる* + *と*."
+   },
+   "options": [
+    "と",
+    "ば",
+    "たら",
+    "なら"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-04",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "cloze",
+   "prompt": "にほんへ いく{{なら}}、きょうとが いいですよ。 (conseil : si tu as ce projet)",
+   "fr": "Si tu vas au Japon, Kyoto est un bon choix.",
+   "accept": {
+    "1": [
+     "なら"
+    ]
+   },
+   "explain": {
+    "fr": "*なら* reprend le projet de l'autre pour donner un conseil."
+   },
+   "options": [
+    "と",
+    "たら",
+    "ば",
+    "なら"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-05",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "cloze",
+   "prompt": "みぎに {{まがると}}、ぎんこうが あります。 (en tournant, avec と ; まがる)",
+   "fr": "En tournant à droite, on trouve une banque.",
+   "accept": {
+    "1": [
+     "まがると"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *と*, le verbe reste à la forme neutre du présent."
+   },
+   "options": [
+    "まがりと",
+    "まがるたら",
+    "まがると",
+    "まがったと"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-06",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "cloze",
+   "prompt": "しけんに {{うかったら}}、パーティーを しましょう。 (une fois reçu ; うかる)",
+   "fr": "Si tu réussis l'examen, faisons une fête.",
+   "accept": {
+    "1": [
+     "うかったら"
+    ]
+   },
+   "explain": {
+    "fr": "Avec une invitation (*しましょう*), on emploie *たら*, pas *と*."
+   },
+   "options": [
+    "うかるたら",
+    "うかったら",
+    "うかると",
+    "うかりたら"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-07",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "cloze",
+   "prompt": "たべたくない{{なら}}、たべなくても いいですよ。 (si c'est bien le cas)",
+   "fr": "Si tu ne veux pas manger, tu n'es pas obligé.",
+   "accept": {
+    "1": [
+     "なら"
+    ]
+   },
+   "explain": {
+    "fr": "*なら* part de la situation constatée chez l'autre."
+   },
+   "options": [
+    "なら",
+    "と",
+    "たら",
+    "ば"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-08",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Quand tu arriveras à la gare, téléphone-moi. » ?",
+   "fr": "Quand tu arriveras à la gare, téléphone-moi.",
+   "accept": {
+    "1": [
+     "えきに ついたら、でんわしてください。"
+    ]
+   },
+   "explain": {
+    "fr": "« Une fois arrivé » + une demande : *ついたら*."
+   },
+   "options": [
+    "えきに つくと、でんわしてください。",
+    "えきに つくなら、でんわしてください。",
+    "えきに つくたら、でんわしてください。",
+    "えきに ついたら、でんわしてください。"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-09",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "choice",
+   "prompt": "Quel mot reprend ce que l'autre vient de dire pour donner un conseil ?",
+   "fr": "« Si c'est cela… »",
+   "accept": {
+    "1": [
+     "なら"
+    ]
+   },
+   "explain": {
+    "fr": "*なら* veut dire « si c'est de cela qu'il s'agit »."
+   },
+   "options": [
+    "ば",
+    "たら",
+    "なら",
+    "と"
+   ],
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.to-nara-10",
+   "level": "B1",
+   "tags": [
+    "gram:to-nara"
+   ],
+   "kind": "order",
+   "prompt": "この みちを いくと、 うみが みえます。",
+   "fr": "En suivant cette route, on voit la mer.",
+   "accept": {
+    "1": [
+     "この みちを いくと、 うみが みえます。"
+    ]
+   },
+   "explain": {
+    "fr": "La condition avec *と* vient avant le résultat constant."
+   },
+   "see": [
+    "gram.ja.to-nara"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.ukemi",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "fr": "Le passif : られる / れる",
+   "title": {
+    "fr": "Le passif : られる / れる"
+   },
+   "teaser": "ほめられる · いわれる · される · こられる",
+   "body": {
+    "fr": "- Groupe 1 : la voyelle finale *u* devient *a*, puis *れる* : *よむ* → *よまれる*. Les verbes en *う* donnent *わ* : *いう* → *いわれる*.\n- Groupe 2 : *る* → *られる* : *ほめる* → *ほめられる*. Irréguliers : *する* → *される*, *くる* → *こられる*.\n- Le verbe obtenu se conjugue comme *たべる* : *ほめられます*, *ほめられた*, *ほめられない*.\n- Celui qui fait l'action est marqué par *に* : *せんせいに ほめられました* (par le professeur).\n- On garde *を* pour la chose ou la partie du corps touchée : *さいふを ぬすまれました* (on m'a volé mon portefeuille).\n- Passif de désagrément : on subit un événement, même avec un verbe sans objet : *あめに ふられました*."
+   },
+   "idea": {
+    "fr": "Le français préfère souvent « on » : « on m'a volé mon portefeuille ». Le japonais prend le point de vue de la personne touchée et met le verbe au passif. « Par » se dit le plus souvent *に*."
+   },
+   "pitfall": {
+    "fr": "Pour « on m'a volé mon portefeuille », ne calque pas la tournure avec « mon portefeuille » comme sujet (*わたしの さいふが ぬすまれました* est correct, mais moins naturel) : on dit plutôt *(わたしは) さいふを ぬすまれました*, avec *を*, car c'est la personne qui subit."
+   },
+   "examples": [
+    {
+     "text": "せんせいに なまえを よばれました。",
+     "fr": "J'ai été appelé par le professeur."
+    },
+    {
+     "text": "ともだちに わらわれました。",
+     "fr": "Mon ami s'est moqué de moi."
+    },
+    {
+     "text": "この ほんは おおくの ひとに よまれています。",
+     "fr": "Ce livre est lu par beaucoup de gens."
+    },
+    {
+     "text": "よる、あかちゃんに なかれました。",
+     "fr": "La nuit, le bébé a pleuré (et cela m'a gêné)."
+    }
+   ],
+   "exercises": [
+    "ex.ja.ukemi-01",
+    "ex.ja.ukemi-02",
+    "ex.ja.ukemi-03",
+    "ex.ja.ukemi-04",
+    "ex.ja.ukemi-05",
+    "ex.ja.ukemi-06",
+    "ex.ja.ukemi-07",
+    "ex.ja.ukemi-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-01",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "cloze",
+   "prompt": "せんせいに {{ほめられました}}。 (être félicité ; ほめる)",
+   "fr": "J'ai été félicité par le professeur.",
+   "accept": {
+    "1": [
+     "ほめられました"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 2 : *ほめる* → *ほめられる*."
+   },
+   "options": [
+    "ほめられました",
+    "ほめれました",
+    "ほまれました",
+    "ほめされました"
+   ],
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-02",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "cloze",
+   "prompt": "いたずらを して、はは{{に}} しかられました。 (par)",
+   "fr": "J'ai fait une bêtise et je me suis fait gronder par ma mère.",
+   "accept": {
+    "1": [
+     "に"
+    ]
+   },
+   "explain": {
+    "fr": "La personne qui fait l'action est marquée par *に*."
+   },
+   "options": [
+    "へ",
+    "を",
+    "で",
+    "に"
+   ],
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-03",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "cloze",
+   "prompt": "でんしゃで さいふを {{ぬすまれました}}。 (se faire voler ; ぬすむ)",
+   "fr": "On m'a volé mon portefeuille dans le train.",
+   "accept": {
+    "1": [
+     "ぬすまれました"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 1 : *ぬすむ* → *ぬすまれる* ; l'objet garde *を*."
+   },
+   "options": [
+    "ぬすめれました",
+    "ぬすむれました",
+    "ぬすまれました",
+    "ぬすみられました"
+   ],
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-04",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "cloze",
+   "prompt": "かえりに あめに {{ふられました}}。 (subir la pluie ; ふる)",
+   "fr": "En rentrant, je me suis pris la pluie.",
+   "accept": {
+    "1": [
+     "ふられました"
+    ]
+   },
+   "explain": {
+    "fr": "Passif de désagrément : *ふる* → *ふられる*."
+   },
+   "options": [
+    "ふるられました",
+    "ふられました",
+    "ふりられました",
+    "ふらられました"
+   ],
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-05",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "cloze",
+   "prompt": "この おてらは ろっぴゃくねんまえに {{たてられました}}。 (être construit ; たてる)",
+   "fr": "Ce temple a été construit il y a six cents ans.",
+   "accept": {
+    "1": [
+     "たてられました"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 2 : *たてる* → *たてられる*."
+   },
+   "options": [
+    "たてられました",
+    "たてられるました",
+    "たたれました",
+    "たてれました"
+   ],
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-06",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « On m'a marché sur le pied dans le train. » ?",
+   "fr": "On m'a marché sur le pied dans le train.",
+   "accept": {
+    "1": [
+     "でんしゃで あしを ふまれました。"
+    ]
+   },
+   "explain": {
+    "fr": "*ふむ* → *ふまれる*, et la partie du corps garde *を*."
+   },
+   "options": [
+    "でんしゃで あしに ふみました。",
+    "でんしゃで あしを ふみられました。",
+    "でんしゃを あしで ふまれました。",
+    "でんしゃで あしを ふまれました。"
+   ],
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-07",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "choice",
+   "prompt": "Quel est le passif de « いう » (dire) ?",
+   "fr": "Être dit, se faire dire.",
+   "accept": {
+    "1": [
+     "いわれる"
+    ]
+   },
+   "explain": {
+    "fr": "Les verbes en *う* prennent *わ* devant *れる*."
+   },
+   "options": [
+    "いられる",
+    "いえる",
+    "いわれる",
+    "いあれる"
+   ],
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ukemi-08",
+   "level": "B1",
+   "tags": [
+    "gram:ukemi"
+   ],
+   "kind": "order",
+   "prompt": "おとうとは いぬに てを かまれました。",
+   "fr": "Mon petit frère s'est fait mordre la main par un chien.",
+   "accept": {
+    "1": [
+     "おとうとは いぬに てを かまれました。",
+     "おとうとは てを いぬに かまれました。",
+     "いぬに おとうとは てを かまれました。"
+    ]
+   },
+   "explain": {
+    "fr": "Personne touchée + *は*, auteur + *に*, partie du corps + *を*, verbe au passif."
+   },
+   "see": [
+    "gram.ja.ukemi"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.shieki",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "fr": "Faire faire, laisser faire : させる / せる",
+   "title": {
+    "fr": "Faire faire, laisser faire : させる / せる"
+   },
+   "teaser": "たべさせる · いかせる · させてください",
+   "body": {
+    "fr": "- Groupe 1 : la voyelle finale *u* devient *a*, puis *せる* : *いく* → *いかせる*, *よむ* → *よませる* ; *ならう* → *ならわせる*.\n- Groupe 2 : *る* → *させる* : *たべる* → *たべさせる*. Irréguliers : *する* → *させる*, *くる* → *こさせる*.\n- Deux sens selon la situation : **obliger** (« faire faire ») ou **permettre** (« laisser faire »).\n- Si le verbe a un objet en *を*, la personne prend *に* : *こどもに やさいを たべさせます*.\n- Sinon, la personne prend le plus souvent *を* : *こどもを かいものに いかせます*.\n- Demande polie : forme en *て* + *ください* : *させてください* (laissez-moi faire), *かえらせてください* (laissez-moi rentrer)."
+   },
+   "idea": {
+    "fr": "Le français ajoute un verbe (« faire manger », « laisser partir »). Le japonais change la fin du verbe, et un seul mot peut dire « faire » ou « laisser »."
+   },
+   "pitfall": {
+    "fr": "Dans *させてください*, c'est **moi** qui fais l'action : *わたしに させてください* veut dire « laissez-moi le faire », pas « faites-le »."
+   },
+   "examples": [
+    {
+     "text": "ははは わたしに へやを そうじさせました。",
+     "fr": "Ma mère m'a fait nettoyer la chambre."
+    },
+    {
+     "text": "こどもを こうえんで あそばせます。",
+     "fr": "Je laisse les enfants jouer au parc."
+    },
+    {
+     "text": "せんせいは がくせいに さくぶんを かかせました。",
+     "fr": "Le professeur a fait écrire une rédaction aux élèves."
+    },
+    {
+     "text": "すこし かんがえさせてください。",
+     "fr": "Laissez-moi réfléchir un peu."
+    }
+   ],
+   "exercises": [
+    "ex.ja.shieki-01",
+    "ex.ja.shieki-02",
+    "ex.ja.shieki-03",
+    "ex.ja.shieki-04",
+    "ex.ja.shieki-05",
+    "ex.ja.shieki-06",
+    "ex.ja.shieki-07",
+    "ex.ja.shieki-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-01",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "cloze",
+   "prompt": "ははは こどもに やさいを {{たべさせます}}。 (faire manger ; たべる)",
+   "fr": "La mère fait manger des légumes à son enfant.",
+   "accept": {
+    "1": [
+     "たべさせます"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 2 : *たべる* → *たべさせる*."
+   },
+   "options": [
+    "たべらせます",
+    "たべさせます",
+    "たばせます",
+    "たべせます"
+   ],
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-02",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "cloze",
+   "prompt": "せんせいは がくせいに ほんを {{よませました}}。 (faire lire ; よむ)",
+   "fr": "Le professeur a fait lire un livre aux élèves.",
+   "accept": {
+    "1": [
+     "よませました"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 1 : *よむ* → *よませる*."
+   },
+   "options": [
+    "よませました",
+    "よまさせました",
+    "よみせました",
+    "よめせました"
+   ],
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-03",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "cloze",
+   "prompt": "むすこ{{を}} かいものに いかせました。 (la personne envoyée)",
+   "fr": "J'ai envoyé mon fils faire les courses.",
+   "accept": {
+    "1": [
+     "を"
+    ]
+   },
+   "explain": {
+    "fr": "Comme *いく* n'a pas d'objet, la personne prend ici *を*."
+   },
+   "options": [
+    "で",
+    "や",
+    "へ",
+    "を"
+   ],
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-04",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "cloze",
+   "prompt": "その しごとは わたしに {{させてください}}。 (laissez-moi faire ; する)",
+   "fr": "Laissez-moi faire ce travail.",
+   "accept": {
+    "1": [
+     "させてください"
+    ]
+   },
+   "explain": {
+    "fr": "*する* → *させる*, puis la forme en *て* + *ください*."
+   },
+   "options": [
+    "されてください",
+    "すらせてください",
+    "させてください",
+    "しさせてください"
+   ],
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-05",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "cloze",
+   "prompt": "ねつが あるので、きょうは はやく {{かえらせてください}}。 (laissez-moi rentrer ; かえる)",
+   "fr": "J'ai de la fièvre : laissez-moi rentrer tôt aujourd'hui.",
+   "accept": {
+    "1": [
+     "かえらせてください"
+    ]
+   },
+   "explain": {
+    "fr": "*かえる* (rentrer) est du groupe 1 : *かえらせる* ; *かえさせる* viendrait d'un autre verbe."
+   },
+   "options": [
+    "かえられてください",
+    "かえらせてください",
+    "かえさせてください",
+    "かえりさせてください"
+   ],
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-06",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Le médecin a fait arrêter le tabac à mon père. » ?",
+   "fr": "Le médecin a fait arrêter le tabac à mon père.",
+   "accept": {
+    "1": [
+     "いしゃは ちちに たばこを やめさせました。"
+    ]
+   },
+   "explain": {
+    "fr": "Celui qui fait faire prend *は*, celui qui agit prend *に*."
+   },
+   "options": [
+    "いしゃは ちちに たばこを やめさせました。",
+    "ちちは いしゃに たばこを やめさせました。",
+    "いしゃは ちちに たばこを やめられました。",
+    "いしゃは ちちに たばこを やめました。"
+   ],
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-07",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "choice",
+   "prompt": "Quel est le causatif de « くる » (venir) ?",
+   "fr": "Faire venir.",
+   "accept": {
+    "1": [
+     "こさせる"
+    ]
+   },
+   "explain": {
+    "fr": "*くる* est irrégulier : *こさせる*."
+   },
+   "options": [
+    "くさせる",
+    "きさせる",
+    "きらせる",
+    "こさせる"
+   ],
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.shieki-08",
+   "level": "B1",
+   "tags": [
+    "gram:shieki"
+   ],
+   "kind": "order",
+   "prompt": "ちちは いもうとに ピアノを ならわせました。",
+   "fr": "Mon père a fait apprendre le piano à ma petite sœur.",
+   "accept": {
+    "1": [
+     "ちちは いもうとに ピアノを ならわせました。",
+     "ちちは ピアノを いもうとに ならわせました。",
+     "いもうとに ちちは ピアノを ならわせました。"
+    ]
+   },
+   "explain": {
+    "fr": "La personne qui agit prend *に*, l'objet prend *を*."
+   },
+   "see": [
+    "gram.ja.shieki"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.ishi-kei",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "fr": "Vouloir et projeter : よう / おう, つもり",
+   "title": {
+    "fr": "Vouloir et projeter : よう / おう, つもり"
+   },
+   "teaser": "いこう · たべよう · しよう · つもり",
+   "body": {
+    "fr": "- La forme volitive est la version neutre de *ましょう* : « allons ! », « je vais… ».\n- Groupe 1 : la voyelle finale *u* devient *o*, puis *う* : *いく* → *いこう*, *のむ* → *のもう*.\n- Groupe 2 : *る* → *よう* : *みる* → *みよう*. Irréguliers : *する* → *しよう*, *くる* → *こよう*.\n- *いこうと おもいます* : je pense y aller. *いこうと おもっています* : j'y pense depuis un moment, c'est un projet.\n- Forme du dictionnaire + *つもりです* : intention assez ferme. Négatif : *いかない つもりです*.\n- Volitif + *と する* : être sur le point de, essayer de : *でようと した とき* (au moment où j'allais sortir)."
+   },
+   "idea": {
+    "fr": "« On y va ! » entre amis se dit *いこう* ; « je compte y aller » se dit *いこうと おもっています* ou *いく つもりです*."
+   },
+   "pitfall": {
+    "fr": "Ne dis pas *いくと おもいます* pour ton propre projet : cela se comprend comme une supposition (« je pense qu'il ira »). Pour une intention, il faut *いこうと おもいます*."
+   },
+   "examples": [
+    {
+     "text": "いっしょに かえろう。",
+     "fr": "Rentrons ensemble."
+    },
+    {
+     "text": "らいねん、けっこんしようと おもっています。",
+     "fr": "Je pense me marier l'année prochaine."
+    },
+    {
+     "text": "なつやすみに くにへ かえる つもりです。",
+     "fr": "J'ai l'intention de rentrer dans mon pays pendant les vacances d'été."
+    },
+    {
+     "text": "ねようと した とき、でんわが なりました。",
+     "fr": "Au moment où j'allais dormir, le téléphone a sonné."
+    }
+   ],
+   "exercises": [
+    "ex.ja.ishi-kei-01",
+    "ex.ja.ishi-kei-02",
+    "ex.ja.ishi-kei-03",
+    "ex.ja.ishi-kei-04",
+    "ex.ja.ishi-kei-05",
+    "ex.ja.ishi-kei-06",
+    "ex.ja.ishi-kei-07",
+    "ex.ja.ishi-kei-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-01",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "cloze",
+   "prompt": "もう おそいから、{{かえろう}}。 (rentrons ; かえる)",
+   "fr": "Il est déjà tard, rentrons.",
+   "accept": {
+    "1": [
+     "かえろう"
+    ]
+   },
+   "explain": {
+    "fr": "*かえる* (rentrer) est du groupe 1 : *かえろう*."
+   },
+   "options": [
+    "かえよう",
+    "かえりよう",
+    "かえるう",
+    "かえろう"
+   ],
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-02",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "cloze",
+   "prompt": "しゅうまつ、えいがを {{みよう}}と おもいます。 (regarder ; みる)",
+   "fr": "Je pense regarder un film ce week-end.",
+   "accept": {
+    "1": [
+     "みよう"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 2 : *る* est remplacé par *よう*."
+   },
+   "options": [
+    "みるよう",
+    "みおう",
+    "みよう",
+    "みろう"
+   ],
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-03",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "cloze",
+   "prompt": "らいねん、にほんへ いく {{つもり}}です。 (avoir l'intention)",
+   "fr": "J'ai l'intention d'aller au Japon l'année prochaine.",
+   "accept": {
+    "1": [
+     "つもり"
+    ]
+   },
+   "explain": {
+    "fr": "Forme du dictionnaire + *つもりです* exprime une intention."
+   },
+   "options": [
+    "たい",
+    "つもり",
+    "ほしい",
+    "たがる"
+   ],
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-04",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "cloze",
+   "prompt": "にほんで {{はたらこう}}と おもっています。 (travailler ; はたらく)",
+   "fr": "Je projette de travailler au Japon.",
+   "accept": {
+    "1": [
+     "はたらこう"
+    ]
+   },
+   "explain": {
+    "fr": "Groupe 1 : *はたらく* → *はたらこう*."
+   },
+   "options": [
+    "はたらこう",
+    "はたらくよう",
+    "はたらきよう",
+    "はたらこよう"
+   ],
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-05",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "cloze",
+   "prompt": "でんしゃに {{のろう}}と した とき、ドアが しまりました。 (être sur le point de monter ; のる)",
+   "fr": "Au moment où j'allais monter dans le train, les portes se sont fermées.",
+   "accept": {
+    "1": [
+     "のろう"
+    ]
+   },
+   "explain": {
+    "fr": "Volitif + *と する* : être sur le point de faire."
+   },
+   "options": [
+    "のよう",
+    "のりよう",
+    "のるう",
+    "のろう"
+   ],
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-06",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "choice",
+   "prompt": "Quelle est la forme volitive de « する » (faire) ?",
+   "fr": "Faisons.",
+   "accept": {
+    "1": [
+     "しよう"
+    ]
+   },
+   "explain": {
+    "fr": "*する* est irrégulier : *しよう*."
+   },
+   "options": [
+    "するう",
+    "しろう",
+    "しよう",
+    "すよう"
+   ],
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-07",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'ai l'intention de ne pas acheter de voiture. » ?",
+   "fr": "J'ai l'intention de ne pas acheter de voiture.",
+   "accept": {
+    "1": [
+     "くるまを かわない つもりです。"
+    ]
+   },
+   "explain": {
+    "fr": "On met le verbe au négatif neutre devant *つもり*."
+   },
+   "options": [
+    "くるまを かわなく つもりです。",
+    "くるまを かわない つもりです。",
+    "くるまを かおうと おもっています。",
+    "くるまを かう つもりです。"
+   ],
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ishi-kei-08",
+   "level": "B1",
+   "tags": [
+    "gram:ishi-kei"
+   ],
+   "kind": "order",
+   "prompt": "あしたから まいにち はしろうと おもいます。",
+   "fr": "Je pense courir tous les jours à partir de demain.",
+   "accept": {
+    "1": [
+     "あしたから まいにち はしろうと おもいます。",
+     "まいにち あしたから はしろうと おもいます。"
+    ]
+   },
+   "explain": {
+    "fr": "*はしる* est du groupe 1 : *はしろう*, suivi de *と おもいます*."
+   },
+   "see": [
+    "gram.ja.ishi-kei"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.rashii-sou-you",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "fr": "Il paraît, on dirait : そうだ, らしい, ようだ, みたい",
+   "title": {
+    "fr": "Il paraît, on dirait : そうだ, らしい, ようだ, みたい"
+   },
+   "teaser": "おいしそう · ふるそうだ · らしい · ようだ · みたい",
+   "body": {
+    "fr": "- **Apparence** (ce qu'on voit) : base + *そうです*. *ふります* → *ふりそうです* ; *おいしい* → *おいしそうです* ; *げんき* → *げんきそうです*.\n- Exceptions : *いい* → *よさそうです* ; *ない* → *なさそうです*.\n- **Ouï-dire** (ce qu'on a lu ou entendu) : forme neutre + *そうです* : *ふるそうです*, *おいしいそうです*, *びょうきだそうです*.\n- *らしいです* : rumeur ou conclusion tirée d'informations ; sans *だ* : *びょうきらしいです*.\n- *ようです* : impression personnelle fondée sur des indices ; *の* après un nom, *な* après un adjectif en *な*.\n- *みたいです* : même idée que *ようです*, plus familier ; directement après le nom.\n\n| phrase | sens |\n|---|---|\n| *あめが ふりそうです* | on dirait qu'il va pleuvoir |\n| *あめが ふるそうです* | il paraît qu'il va pleuvoir |\n| *あめの ようです* | on dirait bien qu'il pleut |"
+   },
+   "idea": {
+    "fr": "Le français a « on dirait », « il paraît », « il semble ». En japonais, la question est : d'où vient l'information ? De mes yeux, de quelqu'un, ou de mon raisonnement ?"
+   },
+   "pitfall": {
+    "fr": "Un seul *い* change tout : *おいしそうです* = « ça a l'air bon » ; *おいしいそうです* = « il paraît que c'est bon »."
+   },
+   "examples": [
+    {
+     "text": "この りんごは あまそうです。",
+     "fr": "Cette pomme a l'air sucrée."
+    },
+    {
+     "text": "ニュースに よると、じしんが あったそうです。",
+     "fr": "D'après les informations, il y a eu un tremblement de terre."
+    },
+    {
+     "text": "あの ふたりは けっこんするらしいです。",
+     "fr": "Il paraît que ces deux-là vont se marier."
+    },
+    {
+     "text": "だれか きた ようです。",
+     "fr": "On dirait que quelqu'un est venu."
+    }
+   ],
+   "exercises": [
+    "ex.ja.rashii-sou-you-01",
+    "ex.ja.rashii-sou-you-02",
+    "ex.ja.rashii-sou-you-03",
+    "ex.ja.rashii-sou-you-04",
+    "ex.ja.rashii-sou-you-05",
+    "ex.ja.rashii-sou-you-06",
+    "ex.ja.rashii-sou-you-07",
+    "ex.ja.rashii-sou-you-08",
+    "ex.ja.rashii-sou-you-09",
+    "ex.ja.rashii-sou-you-10"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-01",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "cloze",
+   "prompt": "わあ、この ケーキは {{おいしそう}}です。 (à le voir, a l'air bon ; おいしい)",
+   "fr": "Oh, ce gâteau a l'air bon.",
+   "accept": {
+    "1": [
+     "おいしそう"
+    ]
+   },
+   "explain": {
+    "fr": "Apparence : on enlève *い* et on ajoute *そう*."
+   },
+   "options": [
+    "おいしのよう",
+    "おいしそう",
+    "おいしいそう",
+    "おいしくそう"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-02",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "cloze",
+   "prompt": "ニュースに よると、きのう ほっかいどうで ゆきが {{ふった}}そうです。 (ouï-dire : il a neigé ; ふる)",
+   "fr": "D'après les informations, il a neigé hier à Hokkaido.",
+   "accept": {
+    "1": [
+     "ふった"
+    ]
+   },
+   "explain": {
+    "fr": "Ouï-dire : forme neutre, ici au passé (*ふった*), + *そうです*."
+   },
+   "options": [
+    "ふり",
+    "ふった",
+    "ふって",
+    "ふろう"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-03",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "cloze",
+   "prompt": "そらが くらいです。いまにも あめが {{ふり}}そうです。 (sur le point de ; ふる)",
+   "fr": "Le ciel est sombre. On dirait qu'il va pleuvoir d'un instant à l'autre.",
+   "accept": {
+    "1": [
+     "ふり"
+    ]
+   },
+   "explain": {
+    "fr": "Apparence : base de *ふります* + *そうです*."
+   },
+   "options": [
+    "ふる",
+    "ふった",
+    "ふって",
+    "ふり"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-04",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "cloze",
+   "prompt": "たなかさんは びょうき{{の}} ようです。 (on dirait que)",
+   "fr": "On dirait que Tanaka est malade.",
+   "accept": {
+    "1": [
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "Après un nom, *よう* demande *の*."
+   },
+   "options": [
+    "だ",
+    "に",
+    "の",
+    "を"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-05",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "cloze",
+   "prompt": "まるで ゆめ{{みたい}}です。 (comme, familier)",
+   "fr": "On dirait un rêve.",
+   "accept": {
+    "1": [
+     "みたい"
+    ]
+   },
+   "explain": {
+    "fr": "*みたい* se place directement après le nom."
+   },
+   "options": [
+    "だそう",
+    "みたい",
+    "みたいな",
+    "のみたい"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-06",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "cloze",
+   "prompt": "しゃしんを みると、この ホテルは {{よさそう}}です。 (à voir la photo, a l'air bien ; いい)",
+   "fr": "À voir la photo, cet hôtel a l'air bien.",
+   "accept": {
+    "1": [
+     "よさそう"
+    ]
+   },
+   "explain": {
+    "fr": "Exception : *いい* donne *よさそう* pour l'apparence ; *いいそうです* voudrait dire « il paraît qu'il est bien »."
+   },
+   "options": [
+    "よさそう",
+    "いいそう",
+    "いそう",
+    "よいさそう"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-07",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "cloze",
+   "prompt": "へやには だれも {{いない}} ようです。 (il n'y a personne ; いる)",
+   "fr": "On dirait qu'il n'y a personne dans la pièce.",
+   "accept": {
+    "1": [
+     "いない"
+    ]
+   },
+   "explain": {
+    "fr": "Devant *よう*, le verbe est à la forme neutre."
+   },
+   "options": [
+    "いなく",
+    "いません",
+    "いなさ",
+    "いない"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-08",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il paraît que Tanaka est malade » (on te l'a dit) ?",
+   "fr": "Il paraît que Tanaka est malade.",
+   "accept": {
+    "1": [
+     "たなかさんは びょうきだそうです。"
+    ]
+   },
+   "explain": {
+    "fr": "Pour le ouï-dire, un nom garde *だ* devant *そうです*."
+   },
+   "options": [
+    "たなかさんは びょうきなそうです。",
+    "たなかさんは びょうきに そうです。",
+    "たなかさんは びょうきだそうです。",
+    "たなかさんは びょうきそうです。"
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-09",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « じこが あったらしいです。 » ?",
+   "fr": "Il paraît qu'il y a eu un accident.",
+   "accept": {
+    "1": [
+     "Il paraît qu'il y a eu un accident."
+    ]
+   },
+   "explain": {
+    "fr": "*あった* est au passé neutre, et *らしい* marque une information indirecte."
+   },
+   "options": [
+    "Il n'y a pas eu d'accident.",
+    "Il paraît qu'il y a eu un accident.",
+    "Il va y avoir un accident.",
+    "S'il y a un accident, c'est grave."
+   ],
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rashii-sou-you-10",
+   "level": "B1",
+   "tags": [
+    "gram:rashii-sou-you"
+   ],
+   "kind": "order",
+   "prompt": "あの みせの ラーメンは おいしいらしいです。",
+   "fr": "Il paraît que les ramen de ce restaurant sont bons.",
+   "accept": {
+    "1": [
+     "あの みせの ラーメンは おいしいらしいです。"
+    ]
+   },
+   "explain": {
+    "fr": "*らしい* suit directement l'adjectif à la forme neutre."
+   },
+   "see": [
+    "gram.ja.rashii-sou-you"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.te-miru-oku-shimau",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "fr": "Nuances avec て : みる, おく, しまう, いく, くる",
+   "title": {
+    "fr": "Nuances avec て : みる, おく, しまう, いく, くる"
+   },
+   "teaser": "てみる · ておく · てしまう · ていく · てくる",
+   "body": {
+    "fr": "- *て みる* : **essayer** pour voir : *たべて みます* (je vais goûter).\n- *て おく* : faire **à l'avance** ou laisser en l'état : *かって おきます* (je l'achète d'avance).\n- *て しまう* : action **complètement finie** ou faite par malheur : *わすれて しまいました* (j'ai oublié, hélas).\n- *て いく* : l'action ou le changement **s'éloigne** ou continue vers le futur : *ふえて いきます*.\n- *て くる* : l'action **vient vers moi** ou le changement est arrivé jusqu'à maintenant ; aussi « aller faire et revenir » : *かって きます*.\n- À l'oral : *ておく* → *とく* ; *てしまう* → *ちゃう* ; *でしまう* → *じゃう*."
+   },
+   "idea": {
+    "fr": "Le français ajoute des mots (« essayer de », « d'avance », « malheureusement »). Le japonais utilise un second verbe après la forme en *て* ; ce verbe perd une partie de son sens propre."
+   },
+   "pitfall": {
+    "fr": "« Essayer » avec *て みる* veut dire faire pour voir le résultat. Si tu tentes de faire sans être sûr d'y arriver, dis plutôt le volitif + *と する*."
+   },
+   "examples": [
+    {
+     "text": "この みせに はいって みましょう。",
+     "fr": "Entrons voir dans ce magasin."
+    },
+    {
+     "text": "ビールを ひやして おきました。",
+     "fr": "J'ai mis la bière au frais à l'avance."
+    },
+    {
+     "text": "でんしゃが いって しまいました。",
+     "fr": "Le train est parti (hélas)."
+    },
+    {
+     "text": "ゆきが ふって きました。",
+     "fr": "Il se met à neiger."
+    }
+   ],
+   "exercises": [
+    "ex.ja.te-miru-oku-shimau-01",
+    "ex.ja.te-miru-oku-shimau-02",
+    "ex.ja.te-miru-oku-shimau-03",
+    "ex.ja.te-miru-oku-shimau-04",
+    "ex.ja.te-miru-oku-shimau-05",
+    "ex.ja.te-miru-oku-shimau-06",
+    "ex.ja.te-miru-oku-shimau-07",
+    "ex.ja.te-miru-oku-shimau-08",
+    "ex.ja.te-miru-oku-shimau-09",
+    "ex.ja.te-miru-oku-shimau-10"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-01",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "cloze",
+   "prompt": "サイズが わからないので、はいて {{みます}}。 (essayer)",
+   "fr": "Je ne connais pas la taille, alors je vais essayer (ces chaussures).",
+   "accept": {
+    "1": [
+     "みます"
+    ]
+   },
+   "explain": {
+    "fr": "*て みる* : faire quelque chose pour voir."
+   },
+   "options": [
+    "あげます",
+    "みます",
+    "おきます",
+    "しまいます"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-02",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "cloze",
+   "prompt": "パーティーの まえに、のみものを かって {{おきます}}。 (à l'avance)",
+   "fr": "J'achète les boissons à l'avance, avant la fête.",
+   "accept": {
+    "1": [
+     "おきます"
+    ]
+   },
+   "explain": {
+    "fr": "*て おく* : préparer à l'avance."
+   },
+   "options": [
+    "おきます",
+    "みます",
+    "できます",
+    "なります"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-03",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "cloze",
+   "prompt": "でんしゃに かさを わすれて {{しまいました}}。 (malheureusement)",
+   "fr": "J'ai malheureusement oublié mon parapluie dans le train.",
+   "accept": {
+    "1": [
+     "しまいました"
+    ]
+   },
+   "explain": {
+    "fr": "*て しまう* marque ici le regret."
+   },
+   "options": [
+    "おきました",
+    "みました",
+    "あげました",
+    "しまいました"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-04",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "cloze",
+   "prompt": "さいきん、にほんごが すこしずつ わかって {{きました}}。 (jusqu'à maintenant)",
+   "fr": "Depuis peu, je commence petit à petit à comprendre le japonais.",
+   "accept": {
+    "1": [
+     "きました"
+    ]
+   },
+   "explain": {
+    "fr": "*て くる* : le changement est arrivé jusqu'au présent."
+   },
+   "options": [
+    "おきました",
+    "みました",
+    "きました",
+    "ありました"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-05",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "cloze",
+   "prompt": "これから どんどん さむく なって {{いきます}}。 (à partir de maintenant)",
+   "fr": "À partir de maintenant, il va faire de plus en plus froid.",
+   "accept": {
+    "1": [
+     "いきます"
+    ]
+   },
+   "explain": {
+    "fr": "*て いく* : le changement continue vers le futur."
+   },
+   "options": [
+    "みます",
+    "いきます",
+    "きました",
+    "おきます"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-06",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "cloze",
+   "prompt": "すぐ もどります。ちょっと パンを かって {{きます}}。 (aller faire et revenir)",
+   "fr": "Je reviens tout de suite : je vais juste acheter du pain.",
+   "accept": {
+    "1": [
+     "きます"
+    ]
+   },
+   "explain": {
+    "fr": "*て くる* peut dire « aller faire puis revenir »."
+   },
+   "options": [
+    "きます",
+    "みます",
+    "おきます",
+    "なります"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-07",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "cloze",
+   "prompt": "ケーキを ぜんぶ {{たべちゃった}}。 (oral de たべて しまった)",
+   "fr": "J'ai mangé tout le gâteau.",
+   "accept": {
+    "1": [
+     "たべちゃった"
+    ]
+   },
+   "explain": {
+    "fr": "À l'oral, *て しまった* se contracte en *ちゃった*."
+   },
+   "options": [
+    "たべじゃった",
+    "たべてちゃった",
+    "たべっちゃた",
+    "たべちゃった"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-08",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'ai déjà lu ce livre en entier. » ?",
+   "fr": "J'ai déjà lu ce livre en entier.",
+   "accept": {
+    "1": [
+     "この ほんは もう ぜんぶ よんで しまいました。"
+    ]
+   },
+   "explain": {
+    "fr": "*て しまう* marque aussi l'action complètement terminée ; la forme en *て* de *よむ* est *よんで*."
+   },
+   "options": [
+    "この ほんは もう ぜんぶ よんで いきます。",
+    "この ほんは もう ぜんぶ よんで みたいです。",
+    "この ほんは もう ぜんぶ よんで しまいました。",
+    "この ほんは もう ぜんぶ よみて しまいました。"
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-09",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « にほんの おさけを のんで みたいです。 » ?",
+   "fr": "J'aimerais goûter un alcool japonais.",
+   "accept": {
+    "1": [
+     "J'aimerais goûter un alcool japonais."
+    ]
+   },
+   "explain": {
+    "fr": "*て みる* + *たい* : avoir envie d'essayer."
+   },
+   "options": [
+    "J'ai bu tout l'alcool japonais.",
+    "J'aimerais goûter un alcool japonais.",
+    "J'ai déjà goûté un alcool japonais.",
+    "Je prépare à l'avance un alcool japonais."
+   ],
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.te-miru-oku-shimau-10",
+   "level": "B1",
+   "tags": [
+    "gram:te-miru-oku-shimau"
+   ],
+   "kind": "order",
+   "prompt": "りょこうの まえに ホテルを よやくして おきます。",
+   "fr": "Je réserve l'hôtel à l'avance, avant le voyage.",
+   "accept": {
+    "1": [
+     "りょこうの まえに ホテルを よやくして おきます。",
+     "ホテルを りょこうの まえに よやくして おきます。"
+    ]
+   },
+   "explain": {
+    "fr": "Le verbe *おく* vient en dernier, après la forme en *て*."
+   },
+   "see": [
+    "gram.ja.te-miru-oku-shimau"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.tsunagu-kakeru",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "fr": "En même temps, entre autres, et puis : ながら, たり, し",
+   "title": {
+    "fr": "En même temps, entre autres, et puis : ながら, たり, し"
+   },
+   "teaser": "ききながら · よんだり · やすいし",
+   "body": {
+    "fr": "- *ながら* : **deux actions en même temps**, par la même personne. Base de *ます* + *ながら* : *ききます* → *ききながら*.\n- L'action principale vient à la fin : *おんがくを ききながら、べんきょうします*.\n- *たり～たり する* : des **exemples d'actions**, sans ordre : passé neutre + *り* : *よんだり*, *みたり*.\n- On termine par *する*, qui porte le temps : *よんだり、みたり しました*.\n- *し* : on **ajoute des raisons** ou des qualités : « et en plus ». Il suit la forme neutre : *やすいし、おいしいです*.\n- Avec un nom ou un adjectif en *な*, *し* demande *だ* : *しずかだし*, *にちようびだし*."
+   },
+   "idea": {
+    "fr": "*ながら* correspond à « en + participe présent » (« en écoutant »). *たり* correspond à « des choses comme lire, regarder des films ». *し* correspond à « et puis », « et en plus »."
+   },
+   "pitfall": {
+    "fr": "N'oublie pas *する* à la fin d'une liste en *たり* : *ほんを よんだり、えいがを みたり します*. Et *ながら* ne convient pas quand deux personnes différentes agissent."
+   },
+   "examples": [
+    {
+     "text": "テレビを みながら、ごはんを たべます。",
+     "fr": "Je mange en regardant la télé."
+    },
+    {
+     "text": "きのうは うたったり、おどったり しました。",
+     "fr": "Hier, on a chanté, dansé, etc."
+    },
+    {
+     "text": "この へやは ひろいし、あかるいです。",
+     "fr": "Cette chambre est grande, et en plus elle est claire."
+    },
+    {
+     "text": "あめだし、うちに いましょう。",
+     "fr": "Et puis il pleut : restons à la maison."
+    }
+   ],
+   "exercises": [
+    "ex.ja.tsunagu-kakeru-01",
+    "ex.ja.tsunagu-kakeru-02",
+    "ex.ja.tsunagu-kakeru-03",
+    "ex.ja.tsunagu-kakeru-04",
+    "ex.ja.tsunagu-kakeru-05",
+    "ex.ja.tsunagu-kakeru-06",
+    "ex.ja.tsunagu-kakeru-07",
+    "ex.ja.tsunagu-kakeru-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-01",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "cloze",
+   "prompt": "おんがくを {{ききながら}}、べんきょうします。 (en écoutant ; きく)",
+   "fr": "J'étudie en écoutant de la musique.",
+   "accept": {
+    "1": [
+     "ききながら"
+    ]
+   },
+   "explain": {
+    "fr": "Base de *ききます* + *ながら*."
+   },
+   "options": [
+    "きいながら",
+    "ききながら",
+    "きくながら",
+    "きいてながら"
+   ],
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-02",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "cloze",
+   "prompt": "しゅうまつは ほんを {{よんだり}}、えいがを みたり します。 (lire, entre autres ; よむ)",
+   "fr": "Le week-end, je lis, je regarde des films, etc.",
+   "accept": {
+    "1": [
+     "よんだり"
+    ]
+   },
+   "explain": {
+    "fr": "Passé neutre *よんだ* + *り*."
+   },
+   "options": [
+    "よんだり",
+    "よみたり",
+    "よむたり",
+    "よんたり"
+   ],
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-03",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "cloze",
+   "prompt": "きのうは そうじを したり、せんたくを したり {{しました}}。 (verbe final)",
+   "fr": "Hier, j'ai fait le ménage, la lessive, etc.",
+   "accept": {
+    "1": [
+     "しました"
+    ]
+   },
+   "explain": {
+    "fr": "La liste en *たり* se termine par *する*, ici au passé."
+   },
+   "options": [
+    "いました",
+    "ありました",
+    "でした",
+    "しました"
+   ],
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-04",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "cloze",
+   "prompt": "この みせは やすい{{し}}、おいしいです。 (et en plus)",
+   "fr": "Ce restaurant n'est pas cher, et en plus c'est bon.",
+   "accept": {
+    "1": [
+     "し"
+    ]
+   },
+   "explain": {
+    "fr": "*し* ajoute une qualité à une autre ; après un adjectif en *い*, pas de *だ*."
+   },
+   "options": [
+    "だし",
+    "や",
+    "し",
+    "たり"
+   ],
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-05",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "cloze",
+   "prompt": "きょうは にちようび{{だし}}、てんきも いいし、でかけましょう。 (et puis, c'est)",
+   "fr": "Aujourd'hui c'est dimanche, et puis il fait beau : sortons !",
+   "accept": {
+    "1": [
+     "だし"
+    ]
+   },
+   "explain": {
+    "fr": "Après un nom, il faut *だ* devant *し*."
+   },
+   "options": [
+    "でし",
+    "だし",
+    "なし",
+    "し"
+   ],
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-06",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ne regardez pas votre téléphone en marchant. » ?",
+   "fr": "Ne regardez pas votre téléphone en marchant.",
+   "accept": {
+    "1": [
+     "あるきながら スマホを みないでください。"
+    ]
+   },
+   "explain": {
+    "fr": "Base de *あるきます* + *ながら*, puis l'action principale."
+   },
+   "options": [
+    "あるきながら スマホを みないでください。",
+    "あるくながら スマホを みないでください。",
+    "あるいてながら スマホを みないでください。",
+    "スマホを みながら あるいてください。"
+   ],
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-07",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « たかいし、おいしくないし、もう いきません。 » ?",
+   "fr": "C'est cher, et puis ce n'est pas bon : je n'irai plus.",
+   "accept": {
+    "1": [
+     "C'est cher, et puis ce n'est pas bon : je n'irai plus."
+    ]
+   },
+   "explain": {
+    "fr": "Les deux *し* accumulent les raisons de la conclusion."
+   },
+   "options": [
+    "C'est cher, mais comme c'est bon, j'irai encore.",
+    "Si c'est cher ou mauvais, n'y va pas.",
+    "C'était cher et mauvais, mais j'y retourne.",
+    "C'est cher, et puis ce n'est pas bon : je n'irai plus."
+   ],
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.tsunagu-kakeru-08",
+   "level": "B1",
+   "tags": [
+    "gram:tsunagu-kakeru"
+   ],
+   "kind": "order",
+   "prompt": "コーヒーを のみながら しんぶんを よみます。",
+   "fr": "Je lis le journal en buvant du café.",
+   "accept": {
+    "1": [
+     "コーヒーを のみながら しんぶんを よみます。"
+    ]
+   },
+   "explain": {
+    "fr": "L'action secondaire avec *ながら* précède l'action principale."
+   },
+   "see": [
+    "gram.ja.tsunagu-kakeru"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.rentaikei",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "fr": "La proposition relative : forme neutre + nom",
+   "title": {
+    "fr": "La proposition relative : forme neutre + nom"
+   },
+   "teaser": "かった ほん · すんでいる まち · たべない ひと",
+   "body": {
+    "fr": "- Le japonais **n'a pas de pronom relatif** : on place la phrase entière **avant** le nom. *きのう かった* + *ほん* = le livre que j'ai acheté hier.\n- Le verbe est toujours à la **forme neutre** : *かう*, *かった*, *かわない*, *かっている*. La politesse se met à la fin de la phrase.\n- Adjectif en *い* : *せが たかい ひと*. Adjectif en *な* : *な* devant le nom : *ピアノが じょうずな ひと*.\n- Dans la relative, le sujet prend *が* (ou *の*), pas *は* : *ははが つくった ケーキ*, *ははの つくった ケーキ*.\n- Le même ordre traduit « qui », « que », « où », « dont » : *わたしが うまれた まち* = la ville où je suis né."
+   },
+   "idea": {
+    "fr": "En français, on dit « le gâteau **que** ma mère a fait » : le nom d'abord, puis l'explication. En japonais, c'est l'inverse : « ma mère a fait » + « gâteau »."
+   },
+   "pitfall": {
+    "fr": "N'ajoute rien entre le verbe et le nom : *かった ほん*, pas *かったの ほん*. Et n'emploie pas la forme polie : *かいました ほん* est incorrect."
+   },
+   "examples": [
+    {
+     "text": "あそこに いる ひとは だれですか。",
+     "fr": "Qui est la personne qui est là-bas ?"
+    },
+    {
+     "text": "ともだちに もらった とけいです。",
+     "fr": "C'est une montre que j'ai reçue d'un ami."
+    },
+    {
+     "text": "わたしが うまれた まちは ちいさいです。",
+     "fr": "La ville où je suis né est petite."
+    },
+    {
+     "text": "にほんごが じょうずな ひとを さがしています。",
+     "fr": "Je cherche quelqu'un qui parle bien japonais."
+    }
+   ],
+   "exercises": [
+    "ex.ja.rentaikei-01",
+    "ex.ja.rentaikei-02",
+    "ex.ja.rentaikei-03",
+    "ex.ja.rentaikei-04",
+    "ex.ja.rentaikei-05",
+    "ex.ja.rentaikei-06",
+    "ex.ja.rentaikei-07",
+    "ex.ja.rentaikei-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-01",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "cloze",
+   "prompt": "これは きのう {{かった}} ほんです。 (que j'ai acheté ; かう)",
+   "fr": "C'est le livre que j'ai acheté hier.",
+   "accept": {
+    "1": [
+     "かった"
+    ]
+   },
+   "explain": {
+    "fr": "Devant un nom, le verbe est à la forme neutre, ici au passé."
+   },
+   "options": [
+    "かった",
+    "かいました",
+    "かったの",
+    "かって"
+   ],
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-02",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "cloze",
+   "prompt": "あそこで ほんを {{よんでいる}} ひとは だれですか。 (qui lit ; よむ)",
+   "fr": "Qui est la personne qui lit un livre là-bas ?",
+   "accept": {
+    "1": [
+     "よんでいる"
+    ]
+   },
+   "explain": {
+    "fr": "Action en cours : *よんでいる*, à la forme neutre devant *ひと*."
+   },
+   "options": [
+    "よんでいます",
+    "よんでいるの",
+    "よんでいて",
+    "よんでいる"
+   ],
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-03",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "cloze",
+   "prompt": "わたし{{が}} すんでいる まちは しずかです。 (sujet de la relative)",
+   "fr": "La ville où j'habite est calme.",
+   "accept": {
+    "1": [
+     "が",
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "Dans une relative, le sujet prend *が* ; *の* serait aussi possible."
+   },
+   "options": [
+    "を",
+    "に",
+    "が",
+    "は"
+   ],
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-04",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "cloze",
+   "prompt": "めがねを {{かけた}} ひとが たなかさんです。 (qui porte ; かける)",
+   "fr": "La personne qui porte des lunettes est Tanaka.",
+   "accept": {
+    "1": [
+     "かけた"
+    ]
+   },
+   "explain": {
+    "fr": "*かけた* à la forme neutre décrit directement *ひと*."
+   },
+   "options": [
+    "かけたの",
+    "かけた",
+    "かけました",
+    "かけて"
+   ],
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-05",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "cloze",
+   "prompt": "にくを {{たべない}} ひとも います。 (qui ne mange pas ; たべる)",
+   "fr": "Il y a aussi des gens qui ne mangent pas de viande.",
+   "accept": {
+    "1": [
+     "たべない"
+    ]
+   },
+   "explain": {
+    "fr": "Le négatif neutre se place devant le nom."
+   },
+   "options": [
+    "たべない",
+    "たべません",
+    "たべなくて",
+    "たべないの"
+   ],
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-06",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « le gâteau que ma mère a fait » ?",
+   "fr": "Le gâteau que ma mère a fait.",
+   "accept": {
+    "1": [
+     "ははが つくった ケーキ"
+    ]
+   },
+   "explain": {
+    "fr": "La phrase à la forme neutre se place avant le nom, sans rien entre les deux."
+   },
+   "options": [
+    "ケーキ ははが つくった",
+    "ははが つくりました ケーキ",
+    "ははが つくったの ケーキ",
+    "ははが つくった ケーキ"
+   ],
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-07",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « いもうとに あげた プレゼント » ?",
+   "fr": "Le cadeau que j'ai offert à ma petite sœur.",
+   "accept": {
+    "1": [
+     "Le cadeau que j'ai offert à ma petite sœur"
+    ]
+   },
+   "explain": {
+    "fr": "*いもうとに* = à ma petite sœur ; *あげた* est au passé ; le dernier mot est le nom décrit."
+   },
+   "options": [
+    "La petite sœur qui a offert un cadeau",
+    "Le cadeau que j'offrirai à ma petite sœur",
+    "Le cadeau que j'ai offert à ma petite sœur",
+    "Le cadeau que ma petite sœur m'a offert"
+   ],
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.rentaikei-08",
+   "level": "B1",
+   "tags": [
+    "gram:rentaikei"
+   ],
+   "kind": "order",
+   "prompt": "きのう みた えいがは とても おもしろかったです。",
+   "fr": "Le film que j'ai vu hier était très intéressant.",
+   "accept": {
+    "1": [
+     "きのう みた えいがは とても おもしろかったです。"
+    ]
+   },
+   "explain": {
+    "fr": "La relative *きのう みた* précède *えいが*."
+   },
+   "see": [
+    "gram.ja.rentaikei"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.koto-no",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "fr": "Transformer un verbe en nom : こと et の",
+   "title": {
+    "fr": "Transformer un verbe en nom : こと et の"
+   },
+   "teaser": "することが すき · いった ことが ある · ことに する",
+   "body": {
+    "fr": "- Pour dire « le fait de… », ajoute *こと* ou *の* après la forme neutre : *およぐのが すきです* (j'aime nager).\n- Seulement *の* avec ce qu'on voit ou entend : *ピアノを ひいているのが きこえます*.\n- Seulement *こと* juste avant *です* (*しゅみは よむ ことです*) et dans les expressions figées ci-dessous.\n\n| expression | sens |\n|---|---|\n| passé + *ことが ある* | avoir déjà fait (expérience) |\n| présent + *ことが ある* | il arrive que |\n| présent + *ことが できる* | pouvoir, savoir faire |\n| présent + *ことに する* | décider de |\n| présent + *ことに なる* | il a été décidé que |"
+   },
+   "idea": {
+    "fr": "Le français met l'infinitif : « nager est amusant ». En japonais, un verbe ne peut pas être suivi directement de *が* ou de *を* : il faut *こと* ou *の* pour en faire un nom."
+   },
+   "pitfall": {
+    "fr": "Compare *いった ことが あります* (j'y suis déjà allé) et *いく ことが あります* (il m'arrive d'y aller). Et pour une décision qui ne vient pas de toi seul, dis *ことに なりました*, pas *ことに しました*."
+   },
+   "examples": [
+    {
+     "text": "わたしの しゅみは えを かく ことです。",
+     "fr": "Mon passe-temps, c'est de dessiner."
+    },
+    {
+     "text": "ひとりで りょこうするのは たのしいです。",
+     "fr": "C'est amusant de voyager seul."
+    },
+    {
+     "text": "ふじさんに のぼった ことが あります。",
+     "fr": "J'ai déjà gravi le mont Fuji."
+    },
+    {
+     "text": "まいあさ はしる ことに しました。",
+     "fr": "J'ai décidé de courir tous les matins."
+    }
+   ],
+   "exercises": [
+    "ex.ja.koto-no-01",
+    "ex.ja.koto-no-02",
+    "ex.ja.koto-no-03",
+    "ex.ja.koto-no-04",
+    "ex.ja.koto-no-05",
+    "ex.ja.koto-no-06",
+    "ex.ja.koto-no-07",
+    "ex.ja.koto-no-08",
+    "ex.ja.koto-no-09",
+    "ex.ja.koto-no-10"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-01",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "cloze",
+   "prompt": "しゅみは しゃしんを とる {{こと}}です。 (le fait de)",
+   "fr": "Mon passe-temps, c'est de prendre des photos.",
+   "accept": {
+    "1": [
+     "こと"
+    ]
+   },
+   "explain": {
+    "fr": "Juste avant *です*, on transforme le verbe en nom avec *こと*."
+   },
+   "options": [
+    "とき",
+    "ため",
+    "こと",
+    "もの"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-02",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "cloze",
+   "prompt": "いちど にほんへ {{いった}} ことが あります。 (expérience passée ; いく)",
+   "fr": "Je suis déjà allé une fois au Japon.",
+   "accept": {
+    "1": [
+     "いった"
+    ]
+   },
+   "explain": {
+    "fr": "Passé neutre + *ことが ある* : avoir déjà fait."
+   },
+   "options": [
+    "いき",
+    "いった",
+    "いく",
+    "いって"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-03",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "cloze",
+   "prompt": "けんこうの ために、ジムに かよう ことに {{しました}}。 (j'ai décidé)",
+   "fr": "J'ai décidé d'aller à la salle de sport pour ma santé.",
+   "accept": {
+    "1": [
+     "しました"
+    ]
+   },
+   "explain": {
+    "fr": "*ことに する* : décision personnelle."
+   },
+   "options": [
+    "しました",
+    "いました",
+    "ありました",
+    "できました"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-04",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "cloze",
+   "prompt": "かいしゃの つごうで、おおさかに てんきんする ことに {{なりました}}。 (cela a été décidé)",
+   "fr": "Pour les besoins de l'entreprise, je vais être muté à Osaka.",
+   "accept": {
+    "1": [
+     "なりました"
+    ]
+   },
+   "explain": {
+    "fr": "*ことに なる* : décision prise par les autres ou par les circonstances."
+   },
+   "options": [
+    "いました",
+    "ありました",
+    "できました",
+    "なりました"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-05",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "cloze",
+   "prompt": "となりの へやで ピアノを ひいている{{の}}が きこえます。 (ce qu'on entend)",
+   "fr": "J'entends quelqu'un jouer du piano dans la pièce voisine.",
+   "accept": {
+    "1": [
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "Avec un verbe de perception, on emploie *の*."
+   },
+   "options": [
+    "もの",
+    "とき",
+    "の",
+    "こと"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-06",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "cloze",
+   "prompt": "ひとりで りょうりを する{{の}}が すきです。 (le fait de)",
+   "fr": "J'aime cuisiner seul.",
+   "accept": {
+    "1": [
+     "の",
+     "こと"
+    ]
+   },
+   "explain": {
+    "fr": "*の* transforme le verbe en nom ; *こと* serait aussi possible."
+   },
+   "options": [
+    "もの",
+    "の",
+    "に",
+    "を"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-07",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « あさごはんを たべない ことが あります。 » ?",
+   "fr": "Il m'arrive de ne pas prendre de petit déjeuner.",
+   "accept": {
+    "1": [
+     "Il m'arrive de ne pas prendre de petit déjeuner."
+    ]
+   },
+   "explain": {
+    "fr": "Présent + *ことが ある* : il arrive que."
+   },
+   "options": [
+    "Il m'arrive de ne pas prendre de petit déjeuner.",
+    "Je n'ai jamais pris de petit déjeuner.",
+    "J'ai décidé de ne pas prendre de petit déjeuner.",
+    "Je ne peux pas prendre de petit déjeuner."
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-08",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Je sais conduire une voiture. » ?",
+   "fr": "Je sais conduire une voiture.",
+   "accept": {
+    "1": [
+     "くるまを うんてんする ことが できます。"
+    ]
+   },
+   "explain": {
+    "fr": "Forme du dictionnaire + *ことが できる*."
+   },
+   "options": [
+    "くるまを うんてんした ことが できます。",
+    "くるまを うんてんする ことを できます。",
+    "くるまを うんてんして ことが できます。",
+    "くるまを うんてんする ことが できます。"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-09",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'ai vu Yamada entrer dans le magasin. » ?",
+   "fr": "J'ai vu Yamada entrer dans le magasin.",
+   "accept": {
+    "1": [
+     "やまださんが みせに はいるのを みました。"
+    ]
+   },
+   "explain": {
+    "fr": "Avec *みる*, on emploie *の* après la forme neutre."
+   },
+   "options": [
+    "やまださんが みせに はいるを みました。",
+    "やまださんが みせに はいりますのを みました。",
+    "やまださんが みせに はいるのを みました。",
+    "やまださんが みせに はいる ことを みました。"
+   ],
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.koto-no-10",
+   "level": "B1",
+   "tags": [
+    "gram:koto-no"
+   ],
+   "kind": "order",
+   "prompt": "いちども さしみを たべた ことが ありません。",
+   "fr": "Je n'ai jamais mangé de sashimi.",
+   "accept": {
+    "1": [
+     "いちども さしみを たべた ことが ありません。",
+     "さしみを いちども たべた ことが ありません。",
+     "さしみを たべた ことが いちども ありません。"
+    ]
+   },
+   "explain": {
+    "fr": "Passé neutre + *ことが ありません* : ne jamais avoir fait."
+   },
+   "see": [
+    "gram.ja.koto-no"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.hazu-kamoshirenai",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "fr": "Peut-être, sans doute, sûrement : かもしれない, でしょう, はず",
+   "title": {
+    "fr": "Peut-être, sans doute, sûrement : かもしれない, でしょう, はず"
+   },
+   "teaser": "かもしれない · でしょう · はず · にちがいない",
+   "body": {
+    "fr": "- Du moins sûr au plus sûr, en gros :\n\n| forme | degré | sens |\n|---|---|---|\n| *かもしれません* | possible | peut-être |\n| *でしょう* | probable | sans doute |\n| *はずです* | attendu, logique | normalement, ça devrait |\n| *にちがいありません* | conviction | c'est sûrement, à coup sûr |\n\n- Toutes suivent la forme neutre : *くるかもしれません*, *くるでしょう*, *くる はずです*.\n- Après un nom ou un adjectif en *な*, pas de *だ* : *あめかもしれません*, *あめでしょう*, *あめに ちがいありません*.\n- *はず* est un nom : il demande *の* après un nom (*やすみの はず*) et *な* après un adjectif en *な* (*ひまな はず*).\n- *はずが ありません* : « c'est impossible que… »."
+   },
+   "idea": {
+    "fr": "*はず* ne dit pas une obligation : c'est « devoir » au sens de « il devrait être arrivé, vu l'heure ». Il faut une raison pour le dire."
+   },
+   "pitfall": {
+    "fr": "N'utilise pas *はず* pour ton propre projet : « je compte y aller » se dit *いく つもりです*. Et ne garde pas *だ* : on dit *あめかもしれません*, pas *あめだかもしれません*."
+   },
+   "examples": [
+    {
+     "text": "あしたは いそがしいかもしれません。",
+     "fr": "Demain, je serai peut-être occupé."
+    },
+    {
+     "text": "ごごは はれるでしょう。",
+     "fr": "Il fera sans doute beau l'après-midi."
+    },
+    {
+     "text": "にもつは きょう とどく はずです。",
+     "fr": "Le colis devrait arriver aujourd'hui."
+    },
+    {
+     "text": "あの ひとは せんせいに ちがいありません。",
+     "fr": "Cette personne est sûrement professeur."
+    }
+   ],
+   "exercises": [
+    "ex.ja.hazu-kamoshirenai-01",
+    "ex.ja.hazu-kamoshirenai-02",
+    "ex.ja.hazu-kamoshirenai-03",
+    "ex.ja.hazu-kamoshirenai-04",
+    "ex.ja.hazu-kamoshirenai-05",
+    "ex.ja.hazu-kamoshirenai-06",
+    "ex.ja.hazu-kamoshirenai-07",
+    "ex.ja.hazu-kamoshirenai-08"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-01",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "cloze",
+   "prompt": "かぎを かけましたから、ドアは しまっている {{はず}}です。 (normalement, c'est logique)",
+   "fr": "J'ai fermé à clé, donc la porte devrait être fermée.",
+   "accept": {
+    "1": [
+     "はず"
+    ]
+   },
+   "explain": {
+    "fr": "*はず* : on attend ce résultat pour une raison logique."
+   },
+   "options": [
+    "はず",
+    "こと",
+    "もの",
+    "つもり"
+   ],
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-02",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "cloze",
+   "prompt": "もしかすると、あしたは ゆきが ふる{{かもしれません}}。 (peut-être)",
+   "fr": "Il va peut-être neiger demain.",
+   "accept": {
+    "1": [
+     "かもしれません"
+    ]
+   },
+   "explain": {
+    "fr": "*もしかすると* annonce une simple possibilité : *かもしれません*."
+   },
+   "options": [
+    "ことです",
+    "つもりです",
+    "ほしいです",
+    "かもしれません"
+   ],
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-03",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "cloze",
+   "prompt": "ぎんこうは きょう やすみ{{の}} はずです。 (nom + はず)",
+   "fr": "La banque devrait être fermée aujourd'hui.",
+   "accept": {
+    "1": [
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "*はず* est un nom : après un autre nom, il faut *の*."
+   },
+   "options": [
+    "な",
+    "に",
+    "の",
+    "だ"
+   ],
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-04",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "cloze",
+   "prompt": "あの ひとは いしゃ{{かもしれません}}。 (peut-être)",
+   "fr": "Cette personne est peut-être médecin.",
+   "accept": {
+    "1": [
+     "かもしれません"
+    ]
+   },
+   "explain": {
+    "fr": "Après un nom, *かもしれません* se place directement, sans *だ*."
+   },
+   "options": [
+    "にかもしれません",
+    "かもしれません",
+    "だかもしれません",
+    "なかもしれません"
+   ],
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-05",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "cloze",
+   "prompt": "ゆびわを しています。けっこんしている{{に}} ちがいありません。 (à coup sûr)",
+   "fr": "Elle porte une alliance. Elle est sûrement mariée.",
+   "accept": {
+    "1": [
+     "に"
+    ]
+   },
+   "explain": {
+    "fr": "L'expression est figée : *に ちがいありません*."
+   },
+   "options": [
+    "に",
+    "が",
+    "を",
+    "と"
+   ],
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-06",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « たなかさんが くる はずが ありません。 » ?",
+   "fr": "Il est impossible que Tanaka vienne.",
+   "accept": {
+    "1": [
+     "Il est impossible que Tanaka vienne."
+    ]
+   },
+   "explain": {
+    "fr": "*はずが ない* exclut totalement la possibilité."
+   },
+   "options": [
+    "Tanaka viendra peut-être.",
+    "Tanaka devrait normalement venir.",
+    "Tanaka n'a pas besoin de venir.",
+    "Il est impossible que Tanaka vienne."
+   ],
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-07",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Il fera sans doute beau demain. » ?",
+   "fr": "Il fera sans doute beau demain.",
+   "accept": {
+    "1": [
+     "あしたは はれるでしょう。"
+    ]
+   },
+   "explain": {
+    "fr": "*でしょう* suit la forme neutre : *はれる*."
+   },
+   "options": [
+    "あしたは はれだでしょう。",
+    "あしたは はれてでしょう。",
+    "あしたは はれるでしょう。",
+    "あしたは はれるだでしょう。"
+   ],
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.hazu-kamoshirenai-08",
+   "level": "B1",
+   "tags": [
+    "gram:hazu-kamoshirenai"
+   ],
+   "kind": "order",
+   "prompt": "この もんだいは こどもには むずかしいかもしれません。",
+   "fr": "Cette question est peut-être difficile pour un enfant.",
+   "accept": {
+    "1": [
+     "この もんだいは こどもには むずかしいかもしれません。",
+     "こどもには この もんだいは むずかしいかもしれません。"
+    ]
+   },
+   "explain": {
+    "fr": "*かもしれません* termine la phrase, après l'adjectif en *い*."
+   },
+   "see": [
+    "gram.ja.hazu-kamoshirenai"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.youni",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "fr": "But et changement : ように et ために",
+   "title": {
+    "fr": "But et changement : ように et ために"
+   },
+   "teaser": "みえる ように · ように なる · ように する · ために",
+   "body": {
+    "fr": "- *ように* : « pour que, de façon que ». Il suit un verbe **qui ne dépend pas directement de la volonté** (potentiel, état) ou un négatif : *みえる ように*, *わすれない ように*.\n- *ために* : « pour, afin de ». Il suit un verbe d'**action voulue** par la même personne, ou un nom + *の* : *かう ために*, *かぞくの ために*.\n- *ように なる* : **en venir à**, un changement : *はなせる ように なりました* (j'arrive maintenant à parler).\n- *ように する* : **s'efforcer de**, veiller à : *まいにち あるく ように しています*.\n- *ように いう* : **dire de** faire : *はやく ねる ように いいました*."
+   },
+   "idea": {
+    "fr": "Le français dit « pour » dans les deux cas. Demande-toi si le but est une action que je décide (« pour acheter » : *ために*) ou un résultat que j'espère (« pour pouvoir voir » : *ように*)."
+   },
+   "pitfall": {
+    "fr": "Ne dis pas *はなせる ために* : avec le potentiel, on emploie *ように*. Et pour « devenir capable de », ne dis pas seulement *なる* : il faut *ように なる*."
+   },
+   "examples": [
+    {
+     "text": "わすれない ように、メモを とります。",
+     "fr": "Je prends des notes pour ne pas oublier."
+    },
+    {
+     "text": "おんがくを べんきょうする ために、ウィーンへ いきました。",
+     "fr": "Je suis allé à Vienne pour étudier la musique."
+    },
+    {
+     "text": "やっと およげる ように なりました。",
+     "fr": "Je sais enfin nager."
+    },
+    {
+     "text": "あまい ものを たべない ように しています。",
+     "fr": "Je m'efforce de ne pas manger de sucreries."
+    }
+   ],
+   "exercises": [
+    "ex.ja.youni-01",
+    "ex.ja.youni-02",
+    "ex.ja.youni-03",
+    "ex.ja.youni-04",
+    "ex.ja.youni-05",
+    "ex.ja.youni-06",
+    "ex.ja.youni-07",
+    "ex.ja.youni-08",
+    "ex.ja.youni-09",
+    "ex.ja.youni-10"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-01",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "cloze",
+   "prompt": "よく {{みえる}} ように、まえに すわります。 (pouvoir voir)",
+   "fr": "Je m'assieds devant pour bien voir.",
+   "accept": {
+    "1": [
+     "みえる"
+    ]
+   },
+   "explain": {
+    "fr": "*みえる* n'est pas une action voulue, et il reste au présent neutre devant *ように*."
+   },
+   "options": [
+    "みえる",
+    "みえた",
+    "みえて",
+    "みえ"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-02",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "cloze",
+   "prompt": "にほんごが すこし {{はなせる}} ように なりました。 (arriver à parler ; はなす)",
+   "fr": "J'arrive maintenant à parler un peu japonais.",
+   "accept": {
+    "1": [
+     "はなせる"
+    ]
+   },
+   "explain": {
+    "fr": "Potentiel + *ように なる* : capacité nouvelle."
+   },
+   "options": [
+    "はなした",
+    "はなして",
+    "はなせ",
+    "はなせる"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-03",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "cloze",
+   "prompt": "いえを かう {{ために}}、ちょきんしています。 (afin de)",
+   "fr": "J'économise pour acheter une maison.",
+   "accept": {
+    "1": [
+     "ために"
+    ]
+   },
+   "explain": {
+    "fr": "*かう* est une action voulue : on emploie *ために*."
+   },
+   "options": [
+    "ことに",
+    "ほうに",
+    "ために",
+    "ように"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-04",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "cloze",
+   "prompt": "まいにち やさいを たべる ように {{しています}}。 (s'efforcer de)",
+   "fr": "Je m'efforce de manger des légumes tous les jours.",
+   "accept": {
+    "1": [
+     "しています"
+    ]
+   },
+   "explain": {
+    "fr": "*ように する* : veiller à faire quelque chose."
+   },
+   "options": [
+    "できています",
+    "しています",
+    "あります",
+    "みています"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-05",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "cloze",
+   "prompt": "けんこう{{の}} ために、はやく ねます。 (pour la santé)",
+   "fr": "Je me couche tôt pour ma santé.",
+   "accept": {
+    "1": [
+     "の"
+    ]
+   },
+   "explain": {
+    "fr": "Entre un nom et *ために*, il faut *の*."
+   },
+   "options": [
+    "の",
+    "な",
+    "に",
+    "を"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-06",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "cloze",
+   "prompt": "かぜを {{ひかない}} ように、セーターを きます。 (ne pas attraper ; ひく)",
+   "fr": "Je mets un pull pour ne pas attraper froid.",
+   "accept": {
+    "1": [
+     "ひかない"
+    ]
+   },
+   "explain": {
+    "fr": "Un but négatif se dit avec *ない ように*."
+   },
+   "options": [
+    "ひく",
+    "ひかなく",
+    "ひかなくて",
+    "ひかない"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-07",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "cloze",
+   "prompt": "さいきん、はやく おきられる ように {{なりました}}。 (un changement)",
+   "fr": "Depuis peu, j'arrive à me lever tôt.",
+   "accept": {
+    "1": [
+     "なりました"
+    ]
+   },
+   "explain": {
+    "fr": "*ように なる* décrit un changement."
+   },
+   "options": [
+    "ありました",
+    "できました",
+    "なりました",
+    "いました"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-08",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ma mère m'a dit de rentrer tôt. » ?",
+   "fr": "Ma mère m'a dit de rentrer tôt.",
+   "accept": {
+    "1": [
+     "ははに はやく かえる ように いわれました。"
+    ]
+   },
+   "explain": {
+    "fr": "Forme neutre + *ように いう* : dire de faire ; ici au passif."
+   },
+   "options": [
+    "ははに はやく かえる ことが いわれました。",
+    "ははに はやく かえる ように いわれました。",
+    "ははに はやく かえる ために いわれました。",
+    "ははに はやく かえって ように いわれました。"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-09",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « J'étudie pour devenir médecin. » ?",
+   "fr": "J'étudie pour devenir médecin.",
+   "accept": {
+    "1": [
+     "いしゃに なる ために、べんきょうしています。"
+    ]
+   },
+   "explain": {
+    "fr": "But voulu : forme du dictionnaire + *ために*."
+   },
+   "options": [
+    "いしゃに なる ために、べんきょうしています。",
+    "いしゃに なって ために、べんきょうしています。",
+    "いしゃに なるの ために、べんきょうしています。",
+    "いしゃに なる ことに、べんきょうしています。"
+   ],
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.youni-10",
+   "level": "B1",
+   "tags": [
+    "gram:youni"
+   ],
+   "kind": "order",
+   "prompt": "おくれない ように、 はやく いえを でました。",
+   "fr": "Je suis parti tôt de la maison pour ne pas être en retard.",
+   "accept": {
+    "1": [
+     "おくれない ように、 はやく いえを でました。",
+     "おくれない ように、 いえを はやく でました。"
+    ]
+   },
+   "explain": {
+    "fr": "Le but avec *ように* vient en premier."
+   },
+   "see": [
+    "gram.ja.youni"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.ageru-morau-kureru",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "fr": "Donner et recevoir : あげる, もらう, くれる",
+   "title": {
+    "fr": "Donner et recevoir : あげる, もらう, くれる"
+   },
+   "teaser": "あげる · もらう · くれる · てくれる",
+   "body": {
+    "fr": "- *あげる* : **donner** vers l'extérieur (moi → un autre, ou un autre → un autre).\n- *くれる* : **donner vers moi** ou vers mes proches. Le donneur est le sujet.\n- *もらう* : **recevoir**. Celui qui reçoit est le sujet ; le donneur prend *に* (ou *から*).\n- Après la forme en *て*, ces verbes parlent d'un **service rendu** : *て あげる* (je le fais pour lui), *て くれる* (il le fait pour moi), *て もらう* (je le lui fais faire, j'en profite).\n\n| neutre | plus respectueux |\n|---|---|\n| *くれる* | *くださる* |\n| *もらう* | *いただく* |\n| *あげる* | *さしあげる* |"
+   },
+   "idea": {
+    "fr": "Le français a un seul « donner ». Le japonais regarde la direction du cadeau : il s'éloigne de moi (*あげる*) ou il vient vers moi (*くれる*)."
+   },
+   "pitfall": {
+    "fr": "Ne dis jamais *ともだちが わたしに あげました* : si le cadeau vient vers moi, c'est *くれました*. Et évite *て あげます* en face d'un supérieur : cela sonne comme une faveur accordée."
+   },
+   "examples": [
+    {
+     "text": "ははに はなを あげました。",
+     "fr": "J'ai offert des fleurs à ma mère."
+    },
+    {
+     "text": "そふが おかねを くれました。",
+     "fr": "Mon grand-père m'a donné de l'argent."
+    },
+    {
+     "text": "ともだちに てがみを もらいました。",
+     "fr": "J'ai reçu une lettre d'un ami."
+    },
+    {
+     "text": "えきいんさんが みちを おしえて くれました。",
+     "fr": "L'employé de la gare m'a indiqué le chemin."
+    }
+   ],
+   "exercises": [
+    "ex.ja.ageru-morau-kureru-01",
+    "ex.ja.ageru-morau-kureru-02",
+    "ex.ja.ageru-morau-kureru-03",
+    "ex.ja.ageru-morau-kureru-04",
+    "ex.ja.ageru-morau-kureru-05",
+    "ex.ja.ageru-morau-kureru-06",
+    "ex.ja.ageru-morau-kureru-07",
+    "ex.ja.ageru-morau-kureru-08",
+    "ex.ja.ageru-morau-kureru-09",
+    "ex.ja.ageru-morau-kureru-10"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-01",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "cloze",
+   "prompt": "わたしは ともだちに はなを {{あげました}}。 (j'ai offert)",
+   "fr": "J'ai offert des fleurs à un ami.",
+   "accept": {
+    "1": [
+     "あげました"
+    ]
+   },
+   "explain": {
+    "fr": "Le cadeau part de moi vers un autre : *あげる*."
+   },
+   "options": [
+    "くださいました",
+    "あげました",
+    "くれました",
+    "くれます"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-02",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "cloze",
+   "prompt": "ともだちが わたしに ほんを {{くれました}}。 (m'a offert)",
+   "fr": "Un ami m'a offert un livre.",
+   "accept": {
+    "1": [
+     "くれました"
+    ]
+   },
+   "explain": {
+    "fr": "Le cadeau vient vers moi et le donneur est le sujet : *くれる*."
+   },
+   "options": [
+    "くれました",
+    "あげました",
+    "もらいました",
+    "さしあげました"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-03",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "cloze",
+   "prompt": "わたしは あねから かばんを {{もらいました}}。 (j'ai reçu)",
+   "fr": "J'ai reçu un sac de ma grande sœur.",
+   "accept": {
+    "1": [
+     "もらいました"
+    ]
+   },
+   "explain": {
+    "fr": "Celui qui reçoit est le sujet : *もらう* ; le donneur prend *から* (ou *に*)."
+   },
+   "options": [
+    "くれました",
+    "くださいました",
+    "あげました",
+    "もらいました"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-04",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "cloze",
+   "prompt": "せんせいが わたしに にほんごを おしえて {{くださいました}}。 (respectueux)",
+   "fr": "Le professeur m'a enseigné le japonais.",
+   "accept": {
+    "1": [
+     "くださいました"
+    ]
+   },
+   "explain": {
+    "fr": "Le professeur est le sujet et agit pour moi : *くださる*, forme respectueuse de *くれる*."
+   },
+   "options": [
+    "さしあげました",
+    "もらいました",
+    "くださいました",
+    "いただきました"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-05",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "cloze",
+   "prompt": "わたしは ともだちに ひっこしを てつだって {{もらいました}}。 (je me suis fait aider)",
+   "fr": "Je me suis fait aider par un ami pour mon déménagement.",
+   "accept": {
+    "1": [
+     "もらいました"
+    ]
+   },
+   "explain": {
+    "fr": "Je suis le sujet et je profite de l'aide : *て もらう*."
+   },
+   "options": [
+    "くれます",
+    "もらいました",
+    "くれました",
+    "くださいました"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-06",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "cloze",
+   "prompt": "わたしは こどもに えほんを よんで {{あげました}}。 (je l'ai fait pour lui)",
+   "fr": "J'ai lu un livre d'images à l'enfant.",
+   "accept": {
+    "1": [
+     "あげました"
+    ]
+   },
+   "explain": {
+    "fr": "Je rends service à un autre : *て あげる*."
+   },
+   "options": [
+    "あげました",
+    "くれました",
+    "くださいました",
+    "くれます"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-07",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "cloze",
+   "prompt": "すみませんが、まどを あけて {{もらえませんか}}。 (demande polie)",
+   "fr": "Excusez-moi, pourriez-vous ouvrir la fenêtre ?",
+   "accept": {
+    "1": [
+     "もらえませんか"
+    ]
+   },
+   "explain": {
+    "fr": "*て もらえませんか* : « est-ce que je pourrais obtenir que vous… ? »."
+   },
+   "options": [
+    "あげませんか",
+    "くれましたか",
+    "もらいましたか",
+    "もらえませんか"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-08",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Mon grand frère m'a acheté un livre. » ?",
+   "fr": "Mon grand frère m'a acheté un livre.",
+   "accept": {
+    "1": [
+     "あには わたしに ほんを かって くれました。"
+    ]
+   },
+   "explain": {
+    "fr": "Le frère est le sujet et agit pour moi : *て くれる*."
+   },
+   "options": [
+    "わたしは あにに ほんを かって くれました。",
+    "わたしは あにに ほんを かって あげました。",
+    "あには わたしに ほんを かって くれました。",
+    "あには わたしに ほんを かって あげました。"
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-09",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "choice",
+   "prompt": "Que signifie « たなかさんに しゃしんを とって もらいました。 » ?",
+   "fr": "J'ai demandé à Tanaka de prendre une photo, et il l'a fait.",
+   "accept": {
+    "1": [
+     "J'ai demandé à Tanaka de prendre une photo, et il l'a fait."
+    ]
+   },
+   "explain": {
+    "fr": "*たなかさんに* désigne celui qui agit ; c'est moi qui en profite."
+   },
+   "options": [
+    "Tanaka m'a demandé de prendre une photo.",
+    "J'ai demandé à Tanaka de prendre une photo, et il l'a fait.",
+    "J'ai pris une photo pour Tanaka.",
+    "J'ai donné une photo à Tanaka."
+   ],
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.ageru-morau-kureru-10",
+   "level": "B1",
+   "tags": [
+    "gram:ageru-morau-kureru"
+   ],
+   "kind": "order",
+   "prompt": "ともだちが えきまで むかえに きて くれました。",
+   "fr": "Un ami est venu me chercher à la gare.",
+   "accept": {
+    "1": [
+     "ともだちが えきまで むかえに きて くれました。",
+     "えきまで ともだちが むかえに きて くれました。",
+     "ともだちが むかえに えきまで きて くれました。",
+     "えきまで むかえに ともだちが きて くれました。",
+     "むかえに ともだちが えきまで きて くれました。"
+    ]
+   },
+   "explain": {
+    "fr": "*て くれる* termine la phrase : l'ami agit pour moi."
+   },
+   "see": [
+    "gram.ja.ageru-morau-kureru"
+   ]
+  },
+  {
+   "type": "lesson",
+   "id": "gram.ja.sugiru-yasui",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "fr": "Trop, facile, difficile : すぎる, やすい, にくい, がる",
+   "title": {
+    "fr": "Trop, facile, difficile : すぎる, やすい, にくい, がる"
+   },
+   "teaser": "のみすぎる · かきやすい · よみにくい · ほしがる",
+   "body": {
+    "fr": "- *すぎる* : **trop**. Base de *ます* + *すぎる* : *のみすぎる* ; adjectif sans *い* : *たかすぎる* ; adjectif en *な* : *しずかすぎる*.\n- Exceptions : *いい* → *よすぎる* ; *ない* → *なさすぎる*.\n- *やすい* : **facile à** ; *にくい* : **difficile à**. Base de *ます* : *かきやすい*, *よみにくい*. Ils se conjuguent comme des adjectifs en *い*.\n- *がる* : montre le sentiment **d'une autre personne** : *ほしい* → *ほしがる*, *こわい* → *こわがる*, *いきたい* → *いきたがる*. L'objet prend *を*.\n- Avec *そうです* (apparence), on combine : *たべにくい* → *たべにくそうです* (ça a l'air difficile à manger)."
+   },
+   "idea": {
+    "fr": "Là où le français met un mot devant (« **trop** cher », « **facile à** lire »), le japonais ajoute une fin au mot : *たかすぎる*, *よみやすい*."
+   },
+   "pitfall": {
+    "fr": "*やすい* seul veut dire « pas cher » ; collé à un verbe, il veut dire « facile à ». Et n'ajoute pas *すぎる* à l'adjectif entier : *たかすぎる*, pas *たかいすぎる*."
+   },
+   "examples": [
+    {
+     "text": "ゆうべ たべすぎました。",
+     "fr": "J'ai trop mangé hier soir."
+    },
+    {
+     "text": "この くつは あるきやすいです。",
+     "fr": "Ces chaussures sont confortables pour marcher."
+    },
+    {
+     "text": "この じは ちいさくて、よみにくいです。",
+     "fr": "Ces caractères sont petits et difficiles à lire."
+    },
+    {
+     "text": "こどもが そとへ いきたがっています。",
+     "fr": "L'enfant a envie d'aller dehors."
+    }
+   ],
+   "exercises": [
+    "ex.ja.sugiru-yasui-01",
+    "ex.ja.sugiru-yasui-02",
+    "ex.ja.sugiru-yasui-03",
+    "ex.ja.sugiru-yasui-04",
+    "ex.ja.sugiru-yasui-05",
+    "ex.ja.sugiru-yasui-06",
+    "ex.ja.sugiru-yasui-07",
+    "ex.ja.sugiru-yasui-08",
+    "ex.ja.sugiru-yasui-09",
+    "ex.ja.sugiru-yasui-10"
+   ],
+   "review": {
+    "status": "ok"
+   }
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-01",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "cloze",
+   "prompt": "きのう おさけを {{のみすぎました}}。 (trop boire ; のむ)",
+   "fr": "Hier, j'ai trop bu.",
+   "accept": {
+    "1": [
+     "のみすぎました"
+    ]
+   },
+   "explain": {
+    "fr": "Base de *のみます* + *すぎる*."
+   },
+   "options": [
+    "のむすぎました",
+    "のんですぎました",
+    "のめすぎました",
+    "のみすぎました"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-02",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "cloze",
+   "prompt": "この くつは {{たかすぎます}}。 (trop cher ; たかい)",
+   "fr": "Ces chaussures sont trop chères.",
+   "accept": {
+    "1": [
+     "たかすぎます"
+    ]
+   },
+   "explain": {
+    "fr": "On enlève *い* de l'adjectif avant *すぎる*."
+   },
+   "options": [
+    "たかくすぎます",
+    "たかかすぎます",
+    "たかすぎます",
+    "たかいすぎます"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-03",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "cloze",
+   "prompt": "この ペンは とても {{かきやすい}}です。 (facile à écrire ; かく)",
+   "fr": "Ce stylo est très agréable pour écrire.",
+   "accept": {
+    "1": [
+     "かきやすい"
+    ]
+   },
+   "explain": {
+    "fr": "Base de *かきます* + *やすい*."
+   },
+   "options": [
+    "かけやすい",
+    "かきやすい",
+    "かくやすい",
+    "かいてやすい"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-04",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "cloze",
+   "prompt": "この かんじは {{おぼえにくい}}です。 (difficile à retenir ; おぼえる)",
+   "fr": "Ce kanji est difficile à retenir.",
+   "accept": {
+    "1": [
+     "おぼえにくい"
+    ]
+   },
+   "explain": {
+    "fr": "Base de *おぼえます* + *にくい*."
+   },
+   "options": [
+    "おぼえにくい",
+    "おぼえるにくい",
+    "おぼえてにくい",
+    "おぼえりにくい"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-05",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "cloze",
+   "prompt": "おとうとは あたらしい ゲームを {{ほしがっています}}。 (il veut ; ほしい)",
+   "fr": "Mon petit frère veut un nouveau jeu.",
+   "accept": {
+    "1": [
+     "ほしがっています"
+    ]
+   },
+   "explain": {
+    "fr": "Pour le désir d'une autre personne : *ほしい* → *ほしがる*, avec *を*."
+   },
+   "options": [
+    "ほしいがっています",
+    "ほしくがっています",
+    "ほしがいます",
+    "ほしがっています"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-06",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "cloze",
+   "prompt": "しゅくだいを する じかんが {{なさすぎます}}。 (trop peu ; ない)",
+   "fr": "J'ai vraiment trop peu de temps pour faire mes devoirs.",
+   "accept": {
+    "1": [
+     "なさすぎます"
+    ]
+   },
+   "explain": {
+    "fr": "Exception : *ない* devient *なさすぎる*."
+   },
+   "options": [
+    "なくすぎます",
+    "なかすぎます",
+    "なさすぎます",
+    "ないすぎます"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-07",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "cloze",
+   "prompt": "この ハンバーガーは おおきくて、{{たべにくそう}}です。 (à le voir, difficile à manger)",
+   "fr": "Ce hamburger est gros et a l'air difficile à manger.",
+   "accept": {
+    "1": [
+     "たべにくそう"
+    ]
+   },
+   "explain": {
+    "fr": "*たべにくい* perd son *い* devant le *そう* de l'apparence."
+   },
+   "options": [
+    "たべにくくそう",
+    "たべにくそう",
+    "たべにくさそう",
+    "たべるにくそう"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-08",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Cette question est trop difficile. » ?",
+   "fr": "Cette question est trop difficile.",
+   "accept": {
+    "1": [
+     "この もんだいは むずかしすぎます。"
+    ]
+   },
+   "explain": {
+    "fr": "*むずかしい* sans *い* + *すぎます* ; *むずかしそう* voudrait dire « a l'air difficile »."
+   },
+   "options": [
+    "この もんだいは むずかしすぎます。",
+    "この もんだいは むずかしいすぎます。",
+    "この もんだいは むずかしくすぎます。",
+    "この もんだいは むずかしそうです。"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-09",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "choice",
+   "prompt": "Comment dit-on « Ma fille a peur des chiens. » ?",
+   "fr": "Ma fille a peur des chiens.",
+   "accept": {
+    "1": [
+     "むすめは いぬを こわがります。"
+    ]
+   },
+   "explain": {
+    "fr": "*こわい* → *こわがる* ; ce qui fait peur prend *を*."
+   },
+   "options": [
+    "むすめは いぬを こわいがります。",
+    "むすめは いぬが こわがります。",
+    "いぬは むすめを こわがります。",
+    "むすめは いぬを こわがります。"
+   ],
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  },
+  {
+   "type": "exercise",
+   "id": "ex.ja.sugiru-yasui-10",
+   "level": "B1",
+   "tags": [
+    "gram:sugiru-yasui"
+   ],
+   "kind": "order",
+   "prompt": "この くすりは にがくて のみにくいです。",
+   "fr": "Ce médicament est amer et difficile à avaler.",
+   "accept": {
+    "1": [
+     "この くすりは にがくて のみにくいです。",
+     "にがくて この くすりは のみにくいです。"
+    ]
+   },
+   "explain": {
+    "fr": "Base de *のみます* + *にくい*, à la fin de la phrase."
+   },
+   "see": [
+    "gram.ja.sugiru-yasui"
+   ]
+  }
+ ]
+}

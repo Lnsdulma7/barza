@@ -1,5 +1,13 @@
 # Changelog
 
+## 0.328.1 — 2027-01-01 — Japonais : grammaire et test de niveau A1-B2 (langue masquée)
+
+- 57 leçons de grammaire japonaise (A1 15, A2 15, B1 15, B2 12) et 470 exercices, en français seul, japonais en kana avec espaces entre les mots : particules, ます, adjectifs, forme en て, ない, た, conditionnels, passif, causatif, keigo, style écrit. Quatre thèmes : bases, formes du verbe, relier et nuancer, politesse et écrit.
+- Test de niveau japonais de 48 questions (vocabulaire, grammaire, expressions, écoute), de A1 à B2.
+- Moteur : un 。 ou un ？ avant l'indice entre parenthèses ne le fait plus lire à voix haute ; le 。 final n'apparaît plus sur les tuiles « remets dans l'ordre ».
+- Relecture indépendante des leçons par 4 relecteurs (agents non natifs) : réponses valables ajoutées, distracteurs ambigus remplacés, explications corrigées (environ 75 corrections). Aucune validation par un locuteur natif.
+- Le japonais reste masqué : il n'est pas encore dans les langues proposées.
+
 ## 0.327.0 — 2026-12-31 — Japonais : moteur d'écritures (rien de visible)
 
 - Le japonais (`ja`) est ajouté comme langue à apprendre, masquée : code de langue, drapeau, voix ja-JP, schéma des packs.
